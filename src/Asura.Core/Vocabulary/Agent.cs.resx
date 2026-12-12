@@ -1,0 +1,3531 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="ActiveToolName" xml:space="preserve">
+    <value>Nástroj: {tool}</value>
+  </data>
+  <data name="ActiveToolRunningIn" xml:space="preserve">
+    <value>Běží v {target}</value>
+  </data>
+  <data name="ActiveToolTarget" xml:space="preserve">
+    <value>Cíl: {target}</value>
+  </data>
+  <data name="AgentActivityName" xml:space="preserve">
+    <value>Aktivita AI agenta</value>
+  </data>
+  <data name="AgentHistoryLoading" xml:space="preserve">
+    <value>Načítání ovládacích prvků historie agenta…</value>
+  </data>
+  <data name="AgentPanelTitle" xml:space="preserve">
+    <value>AI agent</value>
+  </data>
+  <data name="AgentProgressHeading" xml:space="preserve">
+    <value>Průběh agenta</value>
+  </data>
+  <data name="AgentProgressHelp" xml:space="preserve">
+    <value>Aktuální stav z modelu AI</value>
+  </data>
+  <data name="AgentProgressName" xml:space="preserve">
+    <value>Průběh AI agenta</value>
+  </data>
+  <data name="AgentStateChipName" xml:space="preserve">
+    <value>Stav AI agenta</value>
+  </data>
+  <data name="AgentStatusName" xml:space="preserve">
+    <value>Status AI agenta</value>
+  </data>
+  <data name="AgentWorkingName" xml:space="preserve">
+    <value>AI agent pracuje</value>
+  </data>
+  <data name="AgentWorkingStatusName" xml:space="preserve">
+    <value>Pracovní stav AI agenta</value>
+  </data>
+  <data name="AiProviderKindAnthropic" xml:space="preserve">
+    <value>Anthropic</value>
+  </data>
+  <data name="AiProviderKindBedrock" xml:space="preserve">
+    <value>Bedrock</value>
+  </data>
+  <data name="AiProviderKindDeepSeek" xml:space="preserve">
+    <value>DeepSeek</value>
+  </data>
+  <data name="AiProviderKindGitHubCopilot" xml:space="preserve">
+    <value>GitHub Copilot</value>
+  </data>
+  <data name="AiProviderKindGoogle" xml:space="preserve">
+    <value>Google</value>
+  </data>
+  <data name="AiProviderKindMoonshotAi" xml:space="preserve">
+    <value>Moonshot AI</value>
+  </data>
+  <data name="AiProviderKindOllama" xml:space="preserve">
+    <value>Ollama</value>
+  </data>
+  <data name="AiProviderKindOpenAi" xml:space="preserve">
+    <value>OpenAI</value>
+  </data>
+  <data name="AiProviderKindOpenAiCompatible" xml:space="preserve">
+    <value>Kompatibilní s OpenAI</value>
+  </data>
+  <data name="AiProviderKindOpenRouter" xml:space="preserve">
+    <value>OpenRouter</value>
+  </data>
+  <data name="AiProviderKindXAi" xml:space="preserve">
+    <value>xAI</value>
+  </data>
+  <data name="AiProviderProtocolAmazonBedrockConverse" xml:space="preserve">
+    <value>Amazon Bedrock Converse</value>
+  </data>
+  <data name="AiProviderProtocolAnthropicMessages" xml:space="preserve">
+    <value>Anthropic Messages</value>
+  </data>
+  <data name="AiProviderProtocolGitHubCopilot" xml:space="preserve">
+    <value>GitHub Copilot</value>
+  </data>
+  <data name="AiProviderProtocolGoogleGenerativeAi" xml:space="preserve">
+    <value>Google Generative AI</value>
+  </data>
+  <data name="AiProviderProtocolOpenAiChatCompletions" xml:space="preserve">
+    <value>OpenAI Chat Completions</value>
+  </data>
+  <data name="AiProviderProtocolOpenAiResponses" xml:space="preserve">
+    <value>OpenAI Responses API</value>
+  </data>
+  <data name="AiSettingsButton" xml:space="preserve">
+    <value>Nastavení AI…</value>
+  </data>
+  <data name="AnnounceApproval" xml:space="preserve">
+    <value>Vyžadováno schválení: {tool} v {target}</value>
+  </data>
+  <data name="AnnouncePermission" xml:space="preserve">
+    <value>Vyžádáno oprávnění: {title}</value>
+  </data>
+  <data name="AnnounceQuestion" xml:space="preserve">
+    <value>Agent se ptá: {question}</value>
+  </data>
+  <data name="AnnounceResponseComplete" xml:space="preserve">
+    <value>Odpověď dokončena</value>
+  </data>
+  <data name="AnnounceRunStarted" xml:space="preserve">
+    <value>Běh agenta spuštěn</value>
+  </data>
+  <data name="AnnounceRunStopped" xml:space="preserve">
+    <value>Běh zastaven</value>
+  </data>
+  <data name="ApprovalApproveOnceButton" xml:space="preserve">
+    <value>Schválit jednou</value>
+  </data>
+  <data name="ApprovalApproveOnceName" xml:space="preserve">
+    <value>Jednorázově schválit akci AI agenta</value>
+  </data>
+  <data name="ApprovalArgumentChange" xml:space="preserve">
+    <value>Změna</value>
+  </data>
+  <data name="ApprovalArgumentDestination" xml:space="preserve">
+    <value>Cíl</value>
+  </data>
+  <data name="ApprovalArgumentPanel" xml:space="preserve">
+    <value>Panel</value>
+  </data>
+  <data name="ApprovalArgumentPreview" xml:space="preserve">
+    <value>Náhled</value>
+  </data>
+  <data name="ApprovalArgumentResource" xml:space="preserve">
+    <value>Zdroj</value>
+  </data>
+  <data name="ApprovalArgumentReviewedJson" xml:space="preserve">
+    <value>Zkontrolovaná změna (JSON)</value>
+  </data>
+  <data name="ApprovalArgumentSession" xml:space="preserve">
+    <value>Relace</value>
+  </data>
+  <data name="ApprovalArgumentSplit" xml:space="preserve">
+    <value>Rozdělení</value>
+  </data>
+  <data name="ApprovalArgumentStartingAt" xml:space="preserve">
+    <value>Začátek od</value>
+  </data>
+  <data name="ApprovalArgumentTab" xml:space="preserve">
+    <value>Karta</value>
+  </data>
+  <data name="ApprovalArgumentUrlPattern" xml:space="preserve">
+    <value>Vzor URL</value>
+  </data>
+  <data name="ApprovalArgumentWindow" xml:space="preserve">
+    <value>Okno</value>
+  </data>
+  <data name="ApprovalCardHeading" xml:space="preserve">
+    <value>Vyžadováno schválení</value>
+  </data>
+  <data name="ApprovalCardHelp" xml:space="preserve">
+    <value>Před rozhodnutím zkontrolujte akci, kde se spustí, a její argumenty. Přesné identifikátory jsou v části Technické podrobnosti. Schválení platí jednorázově pouze pro tuto konkrétní akci.</value>
+  </data>
+  <data name="ApprovalCardName" xml:space="preserve">
+    <value>Vyžadováno schválení · {tool} · v {target} · {risk}</value>
+  </data>
+  <data name="ApprovalDenyButton" xml:space="preserve">
+    <value>Zamítnout</value>
+  </data>
+  <data name="ApprovalDenyName" xml:space="preserve">
+    <value>Zamítnout akci AI agenta</value>
+  </data>
+  <data name="ApprovalExactTargetLabel" xml:space="preserve">
+    <value>Přesný cíl</value>
+  </data>
+  <data name="ApprovalExpiresLabel" xml:space="preserve">
+    <value>Vyprší</value>
+  </data>
+  <data name="ApprovalModeAskMenu" xml:space="preserve">
+    <value>Ptát se na schválení</value>
+  </data>
+  <data name="ApprovalModeAskTooltip" xml:space="preserve">
+    <value>Zeptat se před každou akcí agenta, která něco mění</value>
+  </data>
+  <data name="ApprovalModeButtonName" xml:space="preserve">
+    <value>Vybrat způsob schvalování akcí AI</value>
+  </data>
+  <data name="ApprovalModeFullAccessMenu" xml:space="preserve">
+    <value>Plný přístup</value>
+  </data>
+  <data name="ApprovalModeFullAccessTooltip" xml:space="preserve">
+    <value>Umožnit agentovi jednat bez dotazování po zbytek tohoto běhu</value>
+  </data>
+  <data name="ApprovalPermissionLabel" xml:space="preserve">
+    <value>Oprávnění</value>
+  </data>
+  <data name="ApprovalRiskLabel" xml:space="preserve">
+    <value>Riziko</value>
+  </data>
+  <data name="ApprovalRuntimeTargetLabel" xml:space="preserve">
+    <value>Cíl běhu</value>
+  </data>
+  <data name="ApprovalScopeNote" xml:space="preserve">
+    <value>Schválení platí pouze pro tuto akci.</value>
+  </data>
+  <data name="ApprovalTargetFact" xml:space="preserve">
+    <value>Cíl</value>
+  </data>
+  <data name="ApprovalTargetIn" xml:space="preserve">
+    <value>V {target}</value>
+  </data>
+  <data name="ApprovalTechnicalDetails" xml:space="preserve">
+    <value>Technické podrobnosti</value>
+  </data>
+  <data name="ApprovalToolIdLabel" xml:space="preserve">
+    <value>ID nástroje</value>
+  </data>
+  <data name="ArgumentCount" xml:space="preserve">
+    <value>{count, plural, one {# argument} few {# argumenty} other {# argumentů}}</value>
+  </data>
+  <data name="AttachFileName" xml:space="preserve">
+    <value>Připojit soubor k výzvě AI agenta</value>
+  </data>
+  <data name="AttachFileTooltip" xml:space="preserve">
+    <value>Připojit soubor</value>
+  </data>
+  <data name="AttachFilesTitle" xml:space="preserve">
+    <value>Připojit soubory</value>
+  </data>
+  <data name="AttachedFilesName" xml:space="preserve">
+    <value>Soubory připojené k další zprávě</value>
+  </data>
+  <data name="AttachedImagesName" xml:space="preserve">
+    <value>Obrázky připojené k další zprávě</value>
+  </data>
+  <data name="AttachmentBadName" xml:space="preserve">
+    <value>Jeden ze souborů nelze připojit kvůli jeho názvu. Přejmenujte jej na jednoduchý název o délce nejvýše 255 znaků a připojte jej znovu.</value>
+  </data>
+  <data name="AttachmentClipboardTimeout" xml:space="preserve">
+    <value>Schránka neodpověděla včas. Zkopírujte položky znovu a poté je vložte.</value>
+  </data>
+  <data name="AttachmentComposerChanged" xml:space="preserve">
+    <value>Pole pro psaní zprávy se během importu souborů změnilo. Připojte je znovu.</value>
+  </data>
+  <data name="AttachmentFailed" xml:space="preserve">
+    <value>Asura nemohla připojit soubory. Zkuste to znovu.</value>
+  </data>
+  <data name="AttachmentFileGone" xml:space="preserve">
+    <value>Jeden ze souborů už neexistuje. Vyberte jej znovu.</value>
+  </data>
+  <data name="AttachmentFilesNotFolders" xml:space="preserve">
+    <value>Vyberte soubory, nikoli složky.</value>
+  </data>
+  <data name="AttachmentImageLimit" xml:space="preserve">
+    <value>K jedné výzvě můžete připojit až čtyři obrázky o celkové velikosti nejvýše 8 MiB.</value>
+  </data>
+  <data name="AttachmentIoFailed" xml:space="preserve">
+    <value>Jeden ze souborů se nepodařilo přečíst nebo uložit. Zkontrolujte, zda stále existuje a zda je na disku volné místo, a poté jej připojte znovu.</value>
+  </data>
+  <data name="AttachmentLimit" xml:space="preserve">
+    <value>K jedné výzvě můžete přidat až osm příloh.</value>
+  </data>
+  <data name="AttachmentNoPermission" xml:space="preserve">
+    <value>Asura nemá oprávnění ke čtení jednoho ze souborů. Zkontrolujte jeho oprávnění a poté jej připojte znovu.</value>
+  </data>
+  <data name="AttachmentProviderNoImages" xml:space="preserve">
+    <value>Vybraný poskytovatel nepodporuje obrázky. Vyberte poskytovatele, který obrázky podporuje.</value>
+  </data>
+  <data name="AttachmentStorageFull" xml:space="preserve">
+    <value>Konverzace s agentem v tomto pracovním prostoru vyčerpaly celý 1 GiB úložiště příloh. Odstraňte starší konverzace z historie konverzací a poté soubory připojte znovu.</value>
+  </data>
+  <data name="AttachmentTooLarge" xml:space="preserve">
+    <value>Příloha nemůže být větší než 50 MiB.</value>
+  </data>
+  <data name="AttachmentTotalTooLarge" xml:space="preserve">
+    <value>Přílohy nesmí mít dohromady více než 200 MiB. Některé odeberte a zkuste to znovu.</value>
+  </data>
+  <data name="AttachmentWaitForRun" xml:space="preserve">
+    <value>Před připojením souborů počkejte na dokončení aktuálního běhu.</value>
+  </data>
+  <data name="AttachmentWaitForRunImages" xml:space="preserve">
+    <value>Před připojením obrázků počkejte na dokončení aktuálního běhu, nebo jej zastavte.</value>
+  </data>
+  <data name="AuditAccessEnds" xml:space="preserve">
+    <value>Přístup končí {time}</value>
+  </data>
+  <data name="AuditChanged" xml:space="preserve">
+    <value>Zaznamenané akce se změnily. Obnovením zobrazíte nejnovější.</value>
+  </data>
+  <data name="AuditEmpty" xml:space="preserve">
+    <value>V této konverzaci zatím nejsou žádné zaznamenané akce.</value>
+  </data>
+  <data name="AuditEntryCount" xml:space="preserve">
+    <value>{count, plural, =0 {Žádné akce} one {# záznam} few {# záznamy} other {# záznamů}}</value>
+  </data>
+  <data name="AuditEntryDetailsName" xml:space="preserve">
+    <value>Podrobnosti pro {entry}</value>
+  </data>
+  <data name="AuditErrorCode" xml:space="preserve">
+    <value>Kód chyby</value>
+  </data>
+  <data name="AuditExpandToLoad" xml:space="preserve">
+    <value>Rozbalte pro načtení zaznamenaných akcí této konverzace.</value>
+  </data>
+  <data name="AuditExpanderHelp" xml:space="preserve">
+    <value>Zobrazit zaznamenané akce pro tuto konverzaci</value>
+  </data>
+  <data name="AuditExpanderName" xml:space="preserve">
+    <value>Zkontrolovat aktivitu AI agenta</value>
+  </data>
+  <data name="AuditHeading" xml:space="preserve">
+    <value>Zaznamenané akce</value>
+  </data>
+  <data name="AuditKindAction" xml:space="preserve">
+    <value>Akce</value>
+  </data>
+  <data name="AuditKindPermissions" xml:space="preserve">
+    <value>Oprávnění</value>
+  </data>
+  <data name="AuditLoadCanceled" xml:space="preserve">
+    <value>Načítání zaznamenaných akcí bylo zrušeno.</value>
+  </data>
+  <data name="AuditLoadOlderButton" xml:space="preserve">
+    <value>Načíst starší</value>
+  </data>
+  <data name="AuditLoadOlderName" xml:space="preserve">
+    <value>Načíst starší zaznamenané akce agenta</value>
+  </data>
+  <data name="AuditLoading" xml:space="preserve">
+    <value>Načítání zaznamenaných akcí…</value>
+  </data>
+  <data name="AuditLoadingName" xml:space="preserve">
+    <value>Načítání aktivity agenta</value>
+  </data>
+  <data name="AuditLoadingOlder" xml:space="preserve">
+    <value>Načítání starších akcí…</value>
+  </data>
+  <data name="AuditNotRun" xml:space="preserve">
+    <value>Nespuštěno · {reason}</value>
+  </data>
+  <data name="AuditOutcomeApproved" xml:space="preserve">
+    <value>Schváleno</value>
+  </data>
+  <data name="AuditOutcomeDenied" xml:space="preserve">
+    <value>Zamítnuto</value>
+  </data>
+  <data name="AuditOutcomeFailed" xml:space="preserve">
+    <value>Selhalo</value>
+  </data>
+  <data name="AuditOutcomeRequested" xml:space="preserve">
+    <value>Vyžádáno</value>
+  </data>
+  <data name="AuditOutcomeStarted" xml:space="preserve">
+    <value>Spuštěno</value>
+  </data>
+  <data name="AuditOutcomeSucceeded" xml:space="preserve">
+    <value>Úspěšné</value>
+  </data>
+  <data name="AuditPolicyGeneration" xml:space="preserve">
+    <value>Generace zásad</value>
+  </data>
+  <data name="AuditPrivacyNote" xml:space="preserve">
+    <value>Zaznamenávají se pouze akce. Citlivý obsah se nezobrazuje.</value>
+  </data>
+  <data name="AuditReadFailed" xml:space="preserve">
+    <value>Asura nemohla přečíst zaznamenané akce tohoto běhu, takže jsou skryté.</value>
+  </data>
+  <data name="AuditRefreshName" xml:space="preserve">
+    <value>Obnovit zaznamenané akce agenta</value>
+  </data>
+  <data name="AuditResultCode" xml:space="preserve">
+    <value>Výsledný kód</value>
+  </data>
+  <data name="AuditResultUnknown" xml:space="preserve">
+    <value>Výsledek neznámý · Asura byla ukončena před dokončením akce</value>
+  </data>
+  <data name="AuditSendToRecord" xml:space="preserve">
+    <value>Odešlete zprávu, aby se zaznamenávaly akce agenta.</value>
+  </data>
+  <data name="AuditShowingAll" xml:space="preserve">
+    <value>Zobrazují se všechny zaznamenané akce.</value>
+  </data>
+  <data name="AuditShowingNewest" xml:space="preserve">
+    <value>Zobrazují se nejnovější akce. K dispozici jsou i starší záznamy.</value>
+  </data>
+  <data name="AuditStatusName" xml:space="preserve">
+    <value>Stav zaznamenaných akcí agenta</value>
+  </data>
+  <data name="AuditTook" xml:space="preserve">
+    <value>Trvalo {duration}</value>
+  </data>
+  <data name="AuditUnavailable" xml:space="preserve">
+    <value>Zaznamenané akce jsou dočasně nedostupné.</value>
+  </data>
+  <data name="AuditVerifiedTarget" xml:space="preserve">
+    <value>Ověřený cíl</value>
+  </data>
+  <data name="AuthorYou" xml:space="preserve">
+    <value>Vy</value>
+  </data>
+  <data name="AuthorizationErrorAlreadyCompleted" xml:space="preserve">
+    <value>Opakovala akci, která již byla dokončena</value>
+  </data>
+  <data name="AuthorizationErrorApprovalActorMismatch" xml:space="preserve">
+    <value>Odpověď přišla mimo tuto konverzaci</value>
+  </data>
+  <data name="AuthorizationErrorApprovalDenied" xml:space="preserve">
+    <value>Zamítli jste ji</value>
+  </data>
+  <data name="AuthorizationErrorApprovalExpired" xml:space="preserve">
+    <value>Schválení vypršelo</value>
+  </data>
+  <data name="AuthorizationErrorApprovalNotFound" xml:space="preserve">
+    <value>Schválení již nečekalo</value>
+  </data>
+  <data name="AuthorizationErrorAuditUnavailable" xml:space="preserve">
+    <value>Asura ji nemohla zaznamenat</value>
+  </data>
+  <data name="AuthorizationErrorAuthorizationExpired" xml:space="preserve">
+    <value>Její oprávnění vypršelo</value>
+  </data>
+  <data name="AuthorizationErrorAuthorizationMismatch" xml:space="preserve">
+    <value>Akce se po povolení změnila</value>
+  </data>
+  <data name="AuthorizationErrorAuthorizationNotFound" xml:space="preserve">
+    <value>Její oprávnění již nebylo k dispozici</value>
+  </data>
+  <data name="AuthorizationErrorCancelled" xml:space="preserve">
+    <value>Byla zrušena</value>
+  </data>
+  <data name="AuthorizationErrorCapacityExceeded" xml:space="preserve">
+    <value>Čekalo příliš mnoho akcí</value>
+  </data>
+  <data name="AuthorizationErrorDuplicateAction" xml:space="preserve">
+    <value>Stejná akce již byla vyžádána</value>
+  </data>
+  <data name="AuthorizationErrorInvalidRequest" xml:space="preserve">
+    <value>Požadavek se nepodařilo přečíst</value>
+  </data>
+  <data name="AuthorizationErrorPolicyChanged" xml:space="preserve">
+    <value>Oprávnění agenta se před spuštěním změnila</value>
+  </data>
+  <data name="AuthorizationErrorPolicyDenied" xml:space="preserve">
+    <value>Oprávnění agenta ji nepovolují</value>
+  </data>
+  <data name="AuthorizationErrorRunActorMismatch" xml:space="preserve">
+    <value>Požadavek přišel z jiné konverzace</value>
+  </data>
+  <data name="AuthorizationErrorRunAlreadyRegistered" xml:space="preserve">
+    <value>Konverzace byla spuštěna dvakrát</value>
+  </data>
+  <data name="AuthorizationErrorRunCancelled" xml:space="preserve">
+    <value>Konverzace byla zastavena</value>
+  </data>
+  <data name="AuthorizationErrorRunNotFound" xml:space="preserve">
+    <value>Konverzace již skončila</value>
+  </data>
+  <data name="AuthorizationErrorRunSuspended" xml:space="preserve">
+    <value>Konverzace byla pozastavena</value>
+  </data>
+  <data name="AuthorizationErrorTargetOutsideRunScope" xml:space="preserve">
+    <value>Byla mimo rozsah toho, co může agent použít</value>
+  </data>
+  <data name="AuthorizationErrorUnknownTool" xml:space="preserve">
+    <value>Agent požádal o nástroj, který Asura nemá</value>
+  </data>
+  <data name="AuthorizationErrorYoloConfirmationRequired" xml:space="preserve">
+    <value>Plný přístup nebyl potvrzen</value>
+  </data>
+  <data name="AuthorizedByAutoPolicy" xml:space="preserve">
+    <value>Povoleno automaticky</value>
+  </data>
+  <data name="AuthorizedByHumanApproval" xml:space="preserve">
+    <value>Schváleno vámi</value>
+  </data>
+  <data name="AuthorizedByYoloPolicy" xml:space="preserve">
+    <value>Povoleno plným přístupem</value>
+  </data>
+  <data name="BrowserToolsAvailableNotice" xml:space="preserve">
+    <value>Nástroje prohlížeče jsou k dispozici.</value>
+  </data>
+  <data name="CancelAction" xml:space="preserve">
+    <value>Zrušit akci</value>
+  </data>
+  <data name="CancelActionName" xml:space="preserve">
+    <value>AI agent · {action}</value>
+  </data>
+  <data name="CancelTerminalActionHelp" xml:space="preserve">
+    <value>Zrušit aktuální akci v terminálu</value>
+  </data>
+  <data name="CancelingAction" xml:space="preserve">
+    <value>Rušení akce…</value>
+  </data>
+  <data name="CapabilityArtifactTransfer" xml:space="preserve">
+    <value>Přenos artefaktů</value>
+  </data>
+  <data name="CapabilityBrowserData" xml:space="preserve">
+    <value>Data prohlížeče</value>
+  </data>
+  <data name="CapabilityBrowserDiagnostics" xml:space="preserve">
+    <value>Diagnostika prohlížeče</value>
+  </data>
+  <data name="CapabilityBrowserInteraction" xml:space="preserve">
+    <value>Interakce s prohlížečem</value>
+  </data>
+  <data name="CapabilityBrowserNavigation" xml:space="preserve">
+    <value>Navigace v prohlížeči</value>
+  </data>
+  <data name="CapabilityBrowserScripting" xml:space="preserve">
+    <value>Skriptování v prohlížeči</value>
+  </data>
+  <data name="CapabilityCheck" xml:space="preserve">
+    <value>Kontrola oprávnění</value>
+  </data>
+  <data name="CapabilityDatabaseRead" xml:space="preserve">
+    <value>Čtení z databáze</value>
+  </data>
+  <data name="CapabilityDatabaseWrite" xml:space="preserve">
+    <value>Zápis do databáze</value>
+  </data>
+  <data name="CapabilityDescriptionArtifactTransfer" xml:space="preserve">
+    <value>Přenášet schválené artefakty prohlížeče a mezi panely.</value>
+  </data>
+  <data name="CapabilityDescriptionBrowserData" xml:space="preserve">
+    <value>Číst stav stránky v prohlížeči.</value>
+  </data>
+  <data name="CapabilityDescriptionBrowserDiagnostics" xml:space="preserve">
+    <value>Používat konzoli prohlížeče, síť a schválenou diagnostiku DevTools.</value>
+  </data>
+  <data name="CapabilityDescriptionBrowserInteraction" xml:space="preserve">
+    <value>Pracovat s ovládacími prvky stránky.</value>
+  </data>
+  <data name="CapabilityDescriptionBrowserNavigation" xml:space="preserve">
+    <value>Navigovat v panelech prohlížeče.</value>
+  </data>
+  <data name="CapabilityDescriptionBrowserScripting" xml:space="preserve">
+    <value>Vyhodnocovat JavaScript v konkrétním dokumentu prohlížeče.</value>
+  </data>
+  <data name="CapabilityDescriptionDatabaseRead" xml:space="preserve">
+    <value>Číst omezená data z relačních databází a Redis.</value>
+  </data>
+  <data name="CapabilityDescriptionDatabaseWrite" xml:space="preserve">
+    <value>Upravovat data v relačních databázích a Redis.</value>
+  </data>
+  <data name="CapabilityDescriptionDesktopControl" xml:space="preserve">
+    <value>Otevírat a ukončovat jiné aplikace, přepínat na ně a stiskávat v nich klávesy.</value>
+  </data>
+  <data name="CapabilityDescriptionDesktopData" xml:space="preserve">
+    <value>Číst ovládací prvky jiných aplikací v tomto počítači prostřednictvím zpřístupnění.</value>
+  </data>
+  <data name="CapabilityDescriptionDesktopInteraction" xml:space="preserve">
+    <value>Klikat, psát a posouvat ovládací prvky v jiných aplikacích bez pohybu ukazatele.</value>
+  </data>
+  <data name="CapabilityDescriptionDestructiveTerminalActions" xml:space="preserve">
+    <value>Spouštět terminálové akce klasifikované jako destruktivní.</value>
+  </data>
+  <data name="CapabilityDescriptionDocker" xml:space="preserve">
+    <value>Spravovat životní cyklus úloh Docker.</value>
+  </data>
+  <data name="CapabilityDescriptionDockerData" xml:space="preserve">
+    <value>Kontrolovat úlohy Docker bez řízení jejich životního cyklu.</value>
+  </data>
+  <data name="CapabilityDescriptionEditFiles" xml:space="preserve">
+    <value>Vytvářet, upravovat a odstraňovat soubory.</value>
+  </data>
+  <data name="CapabilityDescriptionGit" xml:space="preserve">
+    <value>Upravovat repozitáře Git.</value>
+  </data>
+  <data name="CapabilityDescriptionGitData" xml:space="preserve">
+    <value>Prohlížet repozitáře Git bez jejich úpravy.</value>
+  </data>
+  <data name="CapabilityDescriptionKubernetesControl" xml:space="preserve">
+    <value>Provádět zkušební běhy a potvrzovat zkontrolované změny zdrojů.</value>
+  </data>
+  <data name="CapabilityDescriptionKubernetesData" xml:space="preserve">
+    <value>Číst zdroje Kubernetes a omezené protokoly bez úpravy clusteru.</value>
+  </data>
+  <data name="CapabilityDescriptionKubernetesExec" xml:space="preserve">
+    <value>Posílat vstup do explicitně otevřených terminálů podů.</value>
+  </data>
+  <data name="CapabilityDescriptionMcpTools" xml:space="preserve">
+    <value>Používat nástroje zpřístupněné nakonfigurovanými servery MCP.</value>
+  </data>
+  <data name="CapabilityDescriptionProcessControl" xml:space="preserve">
+    <value>Ovládat místní procesy, když jsou k dispozici nástroje pro úpravy.</value>
+  </data>
+  <data name="CapabilityDescriptionProcessData" xml:space="preserve">
+    <value>Číst omezené informace o místních procesech.</value>
+  </data>
+  <data name="CapabilityDescriptionReadFiles" xml:space="preserve">
+    <value>Číst soubory a vypisovat složky.</value>
+  </data>
+  <data name="CapabilityDescriptionRunCommands" xml:space="preserve">
+    <value>Odesílat příkazy do terminálových relací.</value>
+  </data>
+  <data name="CapabilityDescriptionSearch" xml:space="preserve">
+    <value>Prohledávat obsah souborů a cesty.</value>
+  </data>
+  <data name="CapabilityDescriptionSecretUse" xml:space="preserve">
+    <value>Překládat schválené odkazy na tajné údaje pro nástroje.</value>
+  </data>
+  <data name="CapabilityDescriptionSystemData" xml:space="preserve">
+    <value>Číst souhrnné statistiky místního systému.</value>
+  </data>
+  <data name="CapabilityDescriptionTerminalRead" xml:space="preserve">
+    <value>Číst viditelný výstup terminálu.</value>
+  </data>
+  <data name="CapabilityDescriptionWebFetch" xml:space="preserve">
+    <value>Vyhledávat a stahovat internetové zdroje.</value>
+  </data>
+  <data name="CapabilityDescriptionWorkspaceLayout" xml:space="preserve">
+    <value>Vytvářet, rozdělovat a zavírat karty a panely v tomto pracovním prostoru.</value>
+  </data>
+  <data name="CapabilityDesktopControl" xml:space="preserve">
+    <value>Ovládání desktopových aplikací</value>
+  </data>
+  <data name="CapabilityDesktopData" xml:space="preserve">
+    <value>Data desktopových aplikací</value>
+  </data>
+  <data name="CapabilityDesktopInteraction" xml:space="preserve">
+    <value>Interakce s desktopovými aplikacemi</value>
+  </data>
+  <data name="CapabilityDestructiveTerminalActions" xml:space="preserve">
+    <value>Destruktivní terminálové akce</value>
+  </data>
+  <data name="CapabilityDockerData" xml:space="preserve">
+    <value>Data Dockeru</value>
+  </data>
+  <data name="CapabilityEditFiles" xml:space="preserve">
+    <value>Úprava souborů</value>
+  </data>
+  <data name="CapabilityEnableAskButton" xml:space="preserve">
+    <value>Povolit Dotázat se pro tento běh</value>
+  </data>
+  <data name="CapabilityEnableAskHelp" xml:space="preserve">
+    <value>Změní toto oprávnění pro aktuální běh z Vypnuto na Dotázat se, aniž by schválilo jakoukoli akci</value>
+  </data>
+  <data name="CapabilityEnableAskName" xml:space="preserve">
+    <value>Povolit Dotázat se pro toto oprávnění v tomto běhu</value>
+  </data>
+  <data name="CapabilityGitData" xml:space="preserve">
+    <value>Data Gitu</value>
+  </data>
+  <data name="CapabilityGrantWarning" xml:space="preserve">
+    <value>Povolení možnosti Dotázat se neschvaluje žádnou akci. Každá akce terminálu, souboru, prohlížeče nebo procesu stále vyžaduje vlastní schválení.</value>
+  </data>
+  <data name="CapabilityKeepOffButton" xml:space="preserve">
+    <value>Ponechat vypnuté</value>
+  </data>
+  <data name="CapabilityKeepOffHelp" xml:space="preserve">
+    <value>Odmítnout tuto žádost</value>
+  </data>
+  <data name="CapabilityKeepOffName" xml:space="preserve">
+    <value>Ponechat toto oprávnění AI agenta vypnuté</value>
+  </data>
+  <data name="CapabilityKubernetesControl" xml:space="preserve">
+    <value>Změny v Kubernetes</value>
+  </data>
+  <data name="CapabilityKubernetesData" xml:space="preserve">
+    <value>Data Kubernetes</value>
+  </data>
+  <data name="CapabilityKubernetesExec" xml:space="preserve">
+    <value>Příkazy podů Kubernetes</value>
+  </data>
+  <data name="CapabilityMcpTools" xml:space="preserve">
+    <value>Nástroje MCP</value>
+  </data>
+  <data name="CapabilityProcessControl" xml:space="preserve">
+    <value>Řízení procesů</value>
+  </data>
+  <data name="CapabilityProcessData" xml:space="preserve">
+    <value>Data procesů</value>
+  </data>
+  <data name="CapabilityReadFiles" xml:space="preserve">
+    <value>Čtení souborů</value>
+  </data>
+  <data name="CapabilityRequestAllowsLabel" xml:space="preserve">
+    <value>Umožňuje žádat o:</value>
+  </data>
+  <data name="CapabilityRequestChange" xml:space="preserve">
+    <value>Vypnuto → Dotázat se</value>
+  </data>
+  <data name="CapabilityRequestDetailsName" xml:space="preserve">
+    <value>Podrobnosti žádosti</value>
+  </data>
+  <data name="CapabilityRequestExpires" xml:space="preserve">
+    <value>Vyprší {time}</value>
+  </data>
+  <data name="CapabilityRequestHeading" xml:space="preserve">
+    <value>Žádost o oprávnění</value>
+  </data>
+  <data name="CapabilityRequestName" xml:space="preserve">
+    <value>Žádost o oprávnění AI agenta · {title} · z Vypnuto na Dotázat se pro tento běh · cíl {target} · vyprší {time}</value>
+  </data>
+  <data name="CapabilityRunCommands" xml:space="preserve">
+    <value>Spouštění příkazů</value>
+  </data>
+  <data name="CapabilitySearch" xml:space="preserve">
+    <value>Vyhledávání</value>
+  </data>
+  <data name="CapabilitySecretUse" xml:space="preserve">
+    <value>Použití tajných údajů</value>
+  </data>
+  <data name="CapabilitySystemData" xml:space="preserve">
+    <value>Systémová data</value>
+  </data>
+  <data name="CapabilityTerminalAccess" xml:space="preserve">
+    <value>Přístup k terminálu</value>
+  </data>
+  <data name="CapabilityTerminalRead" xml:space="preserve">
+    <value>Čtení terminálu</value>
+  </data>
+  <data name="CapabilityWebFetch" xml:space="preserve">
+    <value>Vyhledávání a stahování z webu</value>
+  </data>
+  <data name="CapabilityWorkspaceLayout" xml:space="preserve">
+    <value>Rozvržení pracovního prostoru</value>
+  </data>
+  <data name="CatalogPolicyProviderMissing" xml:space="preserve">
+    <value>Nastavení agenta vyžaduje poskytovatele AI, který existuje a je zapnutý.</value>
+  </data>
+  <data name="CatalogProviderInUseDelete" xml:space="preserve">
+    <value>Uložená obrazovka nebo pracovní prostor používá tohoto poskytovatele AI pro svého agenta, takže jej nelze odstranit.</value>
+  </data>
+  <data name="CatalogProviderInUseDisable" xml:space="preserve">
+    <value>Uložená obrazovka nebo pracovní prostor používá tohoto poskytovatele AI pro svého agenta, takže jej nelze vypnout.</value>
+  </data>
+  <data name="CatalogProviderOrderTaken" xml:space="preserve">
+    <value>Každý poskytovatel AI musí mít v seznamu vlastní pozici.</value>
+  </data>
+  <data name="ChatSecretPlaceholder" xml:space="preserve">
+    <value>&lt;tajný údaj&gt;</value>
+  </data>
+  <data name="ChooseProviderStatus" xml:space="preserve">
+    <value>Vyberte poskytovatele</value>
+  </data>
+  <data name="ClearAgentSessionButton" xml:space="preserve">
+    <value>Vymazat relaci agenta</value>
+  </data>
+  <data name="ClearAgentSessionName" xml:space="preserve">
+    <value>Vymazat relaci agenta</value>
+  </data>
+  <data name="ClearFailedRunButton" xml:space="preserve">
+    <value>Vymazat neúspěšný běh</value>
+  </data>
+  <data name="ClearFailedRunHelp" xml:space="preserve">
+    <value>Zahodí tento běh, abyste mohli zprávu odeslat znovu.</value>
+  </data>
+  <data name="ClearFailedRunName" xml:space="preserve">
+    <value>Vymazat neúspěšný běh AI agenta</value>
+  </data>
+  <data name="ClearWhileWorking" xml:space="preserve">
+    <value>Běh nemůžete vymazat, dokud agent pracuje. Nejprve jej zastavte.</value>
+  </data>
+  <data name="CloseImagePreview" xml:space="preserve">
+    <value>Zavřít náhled obrázku</value>
+  </data>
+  <data name="CompactContextName" xml:space="preserve">
+    <value>Zhustit kontext konverzace nyní</value>
+  </data>
+  <data name="CompactContextTooltip" xml:space="preserve">
+    <value>Shrne starší kontext a zároveň zachová poslední krok i historii chatu</value>
+  </data>
+  <data name="CompactNowLabel" xml:space="preserve">
+    <value>Zhustit nyní</value>
+  </data>
+  <data name="CompactUnavailableBusy" xml:space="preserve">
+    <value>Zhuštění můžete provést, jakmile agent dokončí tento běh.</value>
+  </data>
+  <data name="CompactUnavailableTooShort" xml:space="preserve">
+    <value>Konverzace zatím není dostatečně dlouhá pro zhuštění.</value>
+  </data>
+  <data name="CompactingLabel" xml:space="preserve">
+    <value>Zhušťování…</value>
+  </data>
+  <data name="CompactionCanceled" xml:space="preserve">
+    <value>Zhuštění zrušeno.</value>
+  </data>
+  <data name="CompactionFailed" xml:space="preserve">
+    <value>Asura nemohla konverzaci zkrátit. Zkuste to znovu.</value>
+  </data>
+  <data name="CompactionSummarizing" xml:space="preserve">
+    <value>Shrnování staršího kontextu. Vaše historie chatu zůstává k dispozici.</value>
+  </data>
+  <data name="ConnectProviderBody" xml:space="preserve">
+    <value>Chcete-li začít používat AI agenta, přidejte poskytovatele modelů.</value>
+  </data>
+  <data name="ConnectProviderHeading" xml:space="preserve">
+    <value>Připojit poskytovatele AI</value>
+  </data>
+  <data name="ContextActiveWork" xml:space="preserve">
+    <value>aktivní práce</value>
+  </data>
+  <data name="ContextBrowserAvailable" xml:space="preserve">
+    <value>Nástroje prohlížeče jsou k dispozici</value>
+  </data>
+  <data name="ContextFilesRoot" xml:space="preserve">
+    <value>{profile} · důvěryhodný kořen {root}</value>
+  </data>
+  <data name="ContextInspectorName" xml:space="preserve">
+    <value>Prozkoumat kontext agenta · {summary}</value>
+  </data>
+  <data name="ContextItemName" xml:space="preserve">
+    <value>{title}; karta {tab}; {state}; přesná identita {identity}; kontext {context}; operace {operations}</value>
+  </data>
+  <data name="ContextNoFiles" xml:space="preserve">
+    <value>Žádný panel Soubory není k dispozici</value>
+  </data>
+  <data name="ContextNoOperations" xml:space="preserve">
+    <value>Žádné operace panelu {kind}</value>
+  </data>
+  <data name="ContextNotReported" xml:space="preserve">
+    <value>Připojení a pracovní adresář nebyly nahlášeny</value>
+  </data>
+  <data name="ContextOverBudget" xml:space="preserve">
+    <value>Využito {used} tokenů. Pracovní rozpočet je {budget}.</value>
+  </data>
+  <data name="ContextProcessesAvailable" xml:space="preserve">
+    <value>Místní procesy jsou k dispozici</value>
+  </data>
+  <data name="ContextStatisticsAvailable" xml:space="preserve">
+    <value>Statistiky místních prostředků jsou k dispozici</value>
+  </data>
+  <data name="ContextUsage" xml:space="preserve">
+    <value>Využito {used} / {budget} tokenů. Starší kontext se zhušťuje automaticky.</value>
+  </data>
+  <data name="ContextUsageLocalBudget" xml:space="preserve">
+    <value>Využito {used} / {budget} tokenů · Místní pracovní rozpočet; limit modelu není k dispozici. Starší kontext se zhušťuje automaticky.</value>
+  </data>
+  <data name="ContextWindowLabel" xml:space="preserve">
+    <value>Kontextové okno</value>
+  </data>
+  <data name="ContextWindowName" xml:space="preserve">
+    <value>Kontext: využito {percent}</value>
+  </data>
+  <data name="ConversationDamaged" xml:space="preserve">
+    <value>Poškozeno — nelze otevřít ani exportovat · {updated}</value>
+  </data>
+  <data name="ConversationDeleteHelp" xml:space="preserve">
+    <value>Stisknutím klávesy Delete tuto konverzaci odstraníte.</value>
+  </data>
+  <data name="ConversationDeleted" xml:space="preserve">
+    <value>Konverzace a její historie auditu byly odstraněny.</value>
+  </data>
+  <data name="ConversationFilterName" xml:space="preserve">
+    <value>Filtrovat uložené konverzace AI</value>
+  </data>
+  <data name="ConversationFilterWatermark" xml:space="preserve">
+    <value>Filtrovat konverzace</value>
+  </data>
+  <data name="ConversationPartial" xml:space="preserve">
+    <value>Částečná metadata · {updated}</value>
+  </data>
+  <data name="ConversationProviderDisabled" xml:space="preserve">
+    <value>Poskytovatel této konverzace již není povolen. Chcete-li pokračovat, vyberte jiného poskytovatele.</value>
+  </data>
+  <data name="ConversationTemporarilyUnavailable" xml:space="preserve">
+    <value>Dočasně nedostupné · {updated}</value>
+  </data>
+  <data name="ConversationUnavailable" xml:space="preserve">
+    <value>Nedostupné · {updated}</value>
+  </data>
+  <data name="ConversationsButtonName" xml:space="preserve">
+    <value>Otevřít uložené konverzace AI</value>
+  </data>
+  <data name="ConversationsEmpty" xml:space="preserve">
+    <value>Zatím žádné uložené konverzace</value>
+  </data>
+  <data name="ConversationsNoMatches" xml:space="preserve">
+    <value>Žádné odpovídající konverzace</value>
+  </data>
+  <data name="ConversationsTooltip" xml:space="preserve">
+    <value>Konverzace</value>
+  </data>
+  <data name="CopyConversationFailed" xml:space="preserve">
+    <value>Asura nemohla konverzaci zkopírovat. Zkuste to znovu.</value>
+  </data>
+  <data name="CopyMessageName" xml:space="preserve">
+    <value>Zkopírovat tuto zprávu</value>
+  </data>
+  <data name="CopyMessageTooltip" xml:space="preserve">
+    <value>Zkopírovat zprávu</value>
+  </data>
+  <data name="CopyQuestionName" xml:space="preserve">
+    <value>Zkopírovat otázku</value>
+  </data>
+  <data name="CopyRevealedContent" xml:space="preserve">
+    <value>Zkopírovat zobrazený obsah</value>
+  </data>
+  <data name="CopyYourAnswerName" xml:space="preserve">
+    <value>Zkopírovat vaši odpověď</value>
+  </data>
+  <data name="CurrentModelStatus" xml:space="preserve">
+    <value>Aktuální model</value>
+  </data>
+  <data name="DefaultPolicyCannotTurnOff" xml:space="preserve">
+    <value>Výchozí nastavení AI nelze vypnout. Nejprve vyberte jiné výchozí nastavení.</value>
+  </data>
+  <data name="DefaultPolicyLoadBusy" xml:space="preserve">
+    <value>Asura nemohla přečíst výchozí nastavení AI, protože úložiště nastavení je zaneprázdněno, takže schopnosti agenta jsou vypnuté. Restartujte Asuru nebo zkontrolujte nastavení a uložte je, abyste schopnosti agenta znovu zapnuli.</value>
+  </data>
+  <data name="DefaultPolicyLoadFailed" xml:space="preserve">
+    <value>Asura nemohla přečíst uložená výchozí nastavení AI, takže schopnosti agenta jsou vypnuté. Zkontrolujte nastavení a uložte je, abyste schopnosti agenta znovu zapnuli.</value>
+  </data>
+  <data name="DefaultPolicySaveBusy" xml:space="preserve">
+    <value>Asura nemohla uložit výchozí nastavení AI, protože úložiště nastavení je zaneprázdněno. Zkuste to za chvíli znovu.</value>
+  </data>
+  <data name="DefaultPolicySaveCanceled" xml:space="preserve">
+    <value>Ukládání výchozího nastavení AI bylo zrušeno. Vaše změny jsou stále zde; chcete-li je zachovat, uložte je znovu.</value>
+  </data>
+  <data name="DefaultPolicySaveFailed" xml:space="preserve">
+    <value>Asura nemohla uložit výchozí nastavení AI. Zkuste to znovu.</value>
+  </data>
+  <data name="DefaultPolicySaveRefused" xml:space="preserve">
+    <value>Vyberte dostupného poskytovatele AI, zadejte model a poté uložte znovu.</value>
+  </data>
+  <data name="DefaultPolicyStorageUnavailable" xml:space="preserve">
+    <value>Úložiště výchozí konfigurace AI není k dispozici.</value>
+  </data>
+  <data name="DeleteConversationButton" xml:space="preserve">
+    <value>Odstranit konverzaci…</value>
+  </data>
+  <data name="DeleteConversationFailed" xml:space="preserve">
+    <value>Asura nemohla uloženou konverzaci odstranit. Zkuste to znovu.</value>
+  </data>
+  <data name="DeleteConversationHelp" xml:space="preserve">
+    <value>Po potvrzení odstraní uloženou konverzaci včetně jejího neúspěšného běhu.</value>
+  </data>
+  <data name="DeleteConversationWithFailedRunName" xml:space="preserve">
+    <value>Odstranit konverzaci „{title}“ s jejím neúspěšným během</value>
+  </data>
+  <data name="DesktopAccessAccessNotGranted" xml:space="preserve">
+    <value>Přístup nebyl udělen</value>
+  </data>
+  <data name="DesktopAccessChecking" xml:space="preserve">
+    <value>Kontrola…</value>
+  </data>
+  <data name="DesktopAccessCheckingDetail" xml:space="preserve">
+    <value>Asura čte systémové nastavení zpřístupnění.</value>
+  </data>
+  <data name="DesktopAccessGrantedDetail" xml:space="preserve">
+    <value>Systém umožňuje Asuře ovládat jiné aplikace. Agent potřebuje také oprávnění pro desktopové aplikace v části Oprávnění nástrojů.</value>
+  </data>
+  <data name="DesktopAccessHeading" xml:space="preserve">
+    <value>Systémové oprávnění</value>
+  </data>
+  <data name="DesktopAccessInstructionsMac" xml:space="preserve">
+    <value>Agent potřebuje použít jinou aplikaci. Zapněte Asuru v Nastavení systému › Soukromí a zabezpečení › {list}. Agent bude pokračovat, jakmile ji zapnete.</value>
+  </data>
+  <data name="DesktopAccessInstructionsOther" xml:space="preserve">
+    <value>Agent potřebuje použít jinou aplikaci, ale systém zatím Asuře neumožňuje ovládat jiné aplikace. Zapněte podporu zpřístupnění na svém počítači a agent bude pokračovat, jakmile bude k dispozici.</value>
+  </data>
+  <data name="DesktopAccessNotGrantedDetail" xml:space="preserve">
+    <value>Systém zatím Asuře neudělil přístup ke zpřístupnění. Agent vás o něj požádá, když bude potřebovat jinou aplikaci.</value>
+  </data>
+  <data name="DesktopAccessNotNowButton" xml:space="preserve">
+    <value>Nyní ne</value>
+  </data>
+  <data name="DesktopAccessNotNowHelp" xml:space="preserve">
+    <value>Ukončí čekání; agentovi bude sděleno, že přístup nebyl udělen</value>
+  </data>
+  <data name="DesktopAccessNotNowName" xml:space="preserve">
+    <value>Nyní nepovolovat Asuře ovládat jiné aplikace</value>
+  </data>
+  <data name="DesktopAccessOpenListName" xml:space="preserve">
+    <value>Otevřít {list} v Nastavení systému</value>
+  </data>
+  <data name="DesktopAccessOpenSettingsButton" xml:space="preserve">
+    <value>Otevřít Nastavení systému</value>
+  </data>
+  <data name="DesktopAccessOpenSettingsHelp" xml:space="preserve">
+    <value>Otevře seznam v Nastavení systému, kde se Asura zapíná</value>
+  </data>
+  <data name="DesktopAccessReassurance" xml:space="preserve">
+    <value>Tím umožníte Asuře vidět a používat jiné aplikace. Agent se stále zeptá před každou akcí, která cokoli mění.</value>
+  </data>
+  <data name="DesktopAccessSettingsDidNotOpen" xml:space="preserve">
+    <value>Nastavení systému se neotevřelo. Otevřete jej ručně a přejděte do části Soukromí a zabezpečení.</value>
+  </data>
+  <data name="DesktopAccessSettingsFailedDetail" xml:space="preserve">
+    <value>Asura nemohla otevřít Nastavení systému. Otevřete jej, přejděte do části Soukromí a zabezpečení › {list} a zapněte Asuru.</value>
+  </data>
+  <data name="DesktopAccessTitle" xml:space="preserve">
+    <value>Povolit Asuře ovládat jiné aplikace</value>
+  </data>
+  <data name="DesktopAccessTurnOnDetail" xml:space="preserve">
+    <value>Zapněte Asuru v Nastavení systému v části Soukromí a zabezpečení › {list}. Do té doby vás o to agent požádá, když bude potřebovat jinou aplikaci.</value>
+  </data>
+  <data name="DesktopAccessUnavailableDetail" xml:space="preserve">
+    <value>Tato kopie Asury nemůže v tomto počítači ovládat jiné aplikace, takže agent nemá k dispozici nástroje pro desktopové aplikace.</value>
+  </data>
+  <data name="DesktopAccessWaitingChip" xml:space="preserve">
+    <value>Čekání</value>
+  </data>
+  <data name="EnabledToolCount" xml:space="preserve">
+    <value>{count, plural, =0 {Žádné povolené nástroje} one {# povolený nástroj} few {# povolené nástroje} other {# povolených nástrojů}}</value>
+  </data>
+  <data name="ExportHistoryTitle" xml:space="preserve">
+    <value>Exportovat historii agenta</value>
+  </data>
+  <data name="FailureHeadingGeneric" xml:space="preserve">
+    <value>Odpověď selhala</value>
+  </data>
+  <data name="FailureHeadingModel" xml:space="preserve">
+    <value>Model {model} nemohl odpovědět</value>
+  </data>
+  <data name="FavoriteAddName" xml:space="preserve">
+    <value>Přidat model {model} mezi oblíbené</value>
+  </data>
+  <data name="FavoriteRemoveName" xml:space="preserve">
+    <value>Odebrat model {model} z oblíbených</value>
+  </data>
+  <data name="FavoriteSaveFailed" xml:space="preserve">
+    <value>Asura nemohla uložit oblíbený model. Zkuste to znovu.</value>
+  </data>
+  <data name="FileAttachmentsUnavailable" xml:space="preserve">
+    <value>Přílohy souborů nejsou v tomto pracovním prostoru k dispozici.</value>
+  </data>
+  <data name="FileToolsScopeNotice" xml:space="preserve">
+    <value>Nástroje pro práci se soubory mají přístup pouze ke složce otevřené ve vybraném panelu Soubory.</value>
+  </data>
+  <data name="ForkConversationName" xml:space="preserve">
+    <value>Rozvětvit konverzaci od této zprávy</value>
+  </data>
+  <data name="ForkConversationTooltip" xml:space="preserve">
+    <value>Rozvětvit konverzaci zde</value>
+  </data>
+  <data name="HideRevealedContentName" xml:space="preserve">
+    <value>Skrýt zobrazený obsah</value>
+  </data>
+  <data name="HistoryControlsCorrupt" xml:space="preserve">
+    <value>Ovládací prvky historie agenta nejsou k dispozici, protože uchovávaná metadata jsou poškozená.</value>
+  </data>
+  <data name="HistoryControlsUnavailable" xml:space="preserve">
+    <value>Ovládací prvky historie agenta jsou dočasně nedostupné.</value>
+  </data>
+  <data name="HistoryExportCanceled" xml:space="preserve">
+    <value>Export historie agenta byl zrušen.</value>
+  </data>
+  <data name="HistoryExportChooseFolder" xml:space="preserve">
+    <value>Vyberte složku pro export.</value>
+  </data>
+  <data name="HistoryExportCleanupFailed" xml:space="preserve">
+    <value>Asura nemohla exportovat historii agenta a nepodařilo se jí odstranit dočasný soubor. Zkuste to znovu.</value>
+  </data>
+  <data name="HistoryExportFailedNoFile" xml:space="preserve">
+    <value>Export historie agenta selhal. Nebyl vytvořen žádný soubor.</value>
+  </data>
+  <data name="HistoryExportFailedPreserved" xml:space="preserve">
+    <value>Export historie agenta selhal. Stávající soubor nebyl změněn.</value>
+  </data>
+  <data name="HistoryExportSaveFailed" xml:space="preserve">
+    <value>Asura nemohla uložit soubor s historií agenta. Vyberte jiné umístění a zkuste to znovu.</value>
+  </data>
+  <data name="HistoryExportStoppedCorrupt" xml:space="preserve">
+    <value>Export zastaven: uchovávaný záznam auditu je neúplný nebo poškozený.</value>
+  </data>
+  <data name="HistoryExported" xml:space="preserve">
+    <value>{count, plural, one {Exportován # běh agenta pouze s metadaty.} few {Exportovány # běhy agenta pouze s metadaty.} other {Exportováno # běhů agenta pouze s metadaty.}}</value>
+  </data>
+  <data name="HistoryFileType" xml:space="preserve">
+    <value>Historie agenta Asura</value>
+  </data>
+  <data name="HistoryOperationActive" xml:space="preserve">
+    <value>Právě probíhá jiná operace s historií agenta.</value>
+  </data>
+  <data name="HistoryRetentionApplied" xml:space="preserve">
+    <value>Pravidla uchovávání byla použita a starší běhy odstraněny.</value>
+  </data>
+  <data name="HistoryRetentionBalanced" xml:space="preserve">
+    <value>Vyvážené</value>
+  </data>
+  <data name="HistoryRetentionCompact" xml:space="preserve">
+    <value>Kompaktní</value>
+  </data>
+  <data name="HistoryRetentionConflict" xml:space="preserve">
+    <value>Nastavení uchovávání historie agenta se změnilo jinde. Znovu jej načtěte a zkuste to znovu.</value>
+  </data>
+  <data name="HistoryRetentionCorrupt" xml:space="preserve">
+    <value>Nastavení uchovávání historie agenta je poškozené a nebylo změněno.</value>
+  </data>
+  <data name="HistoryRetentionDescription" xml:space="preserve">
+    <value>{runs, plural, one {# běh} few {# běhy} other {# běhů}} · {days, plural, one {# den} few {# dny} other {# dnů}}</value>
+  </data>
+  <data name="HistoryRetentionEffect" xml:space="preserve">
+    <value>Použitím tohoto nastavení se okamžitě odstraní starší uložené konverzace přesahující {runs, plural, one {# běh} few {# běhy} other {# běhů}} nebo {days, plural, one {# den} few {# dny} other {# dnů}}. Aktuálně aktivní běh je chráněn.</value>
+  </data>
+  <data name="HistoryRetentionExtended" xml:space="preserve">
+    <value>Rozšířené</value>
+  </data>
+  <data name="HistoryRetentionFailed" xml:space="preserve">
+    <value>Asura nemohla změnit dobu uchovávání historie agenta. Zkuste to znovu.</value>
+  </data>
+  <data name="HistoryRetentionKeeping" xml:space="preserve">
+    <value>Uchovává se až {runs, plural, one {# běh} few {# běhy} other {# běhů}} po dobu {days, plural, one {# dne} few {# dnů} other {# dnů}}.</value>
+  </data>
+  <data name="ImageDefaultName" xml:space="preserve">
+    <value>Obrázek</value>
+  </data>
+  <data name="ImageFallback" xml:space="preserve">
+    <value>Obrázek · {name}</value>
+  </data>
+  <data name="ImageLimit" xml:space="preserve">
+    <value>K jedné výzvě můžete připojit až čtyři obrázky.</value>
+  </data>
+  <data name="ImageLoading" xml:space="preserve">
+    <value>Načítání obrázku…</value>
+  </data>
+  <data name="ImagePreviewUnavailable" xml:space="preserve">
+    <value>Náhled obrázku není k dispozici</value>
+  </data>
+  <data name="ImagePreviewUnavailableNamed" xml:space="preserve">
+    <value>Náhled obrázku není k dispozici · {name}</value>
+  </data>
+  <data name="ImageSizeLimit" xml:space="preserve">
+    <value>Obrázky připojené k jedné výzvě překračují limit 8 MiB.</value>
+  </data>
+  <data name="InputYieldWarning" xml:space="preserve">
+    <value>Schválení dočasně předá vstup terminálu agentovi pouze pro tuto jednu akci. Váš další fyzický vstup jej přeruší.</value>
+  </data>
+  <data name="LocalMcpAccepting" xml:space="preserve">
+    <value>Přijímání připojení od agentů na tomto počítači.</value>
+  </data>
+  <data name="LocalMcpActionFailed" xml:space="preserve">
+    <value>Asura to nemohla dokončit. Zkuste to znovu.</value>
+  </data>
+  <data name="LocalMcpApplyPortName" xml:space="preserve">
+    <value>Použít port serveru Asura MCP nebo akci opakovat</value>
+  </data>
+  <data name="LocalMcpApplying" xml:space="preserve">
+    <value>Používání nastavení MCP…</value>
+  </data>
+  <data name="LocalMcpApplyingDetail" xml:space="preserve">
+    <value>Používání nastavení…</value>
+  </data>
+  <data name="LocalMcpCopyTokenButton" xml:space="preserve">
+    <value>Zkopírovat token</value>
+  </data>
+  <data name="LocalMcpCopyTokenName" xml:space="preserve">
+    <value>Zkopírovat ověřovací token serveru Asura MCP</value>
+  </data>
+  <data name="LocalMcpCopyUrlName" xml:space="preserve">
+    <value>Zkopírovat URL serveru Asura MCP</value>
+  </data>
+  <data name="LocalMcpCopyUrlTooltip" xml:space="preserve">
+    <value>Zkopírovat URL serveru</value>
+  </data>
+  <data name="LocalMcpDescription" xml:space="preserve">
+    <value>Umožněte agentovi na tomto počítači volat nástroje Asury přes MCP. Oprávnění pracovního prostoru a výzvy ke schválení platí i nadále.</value>
+  </data>
+  <data name="LocalMcpErrorTitle" xml:space="preserve">
+    <value>Chyba serveru MCP</value>
+  </data>
+  <data name="LocalMcpHeading" xml:space="preserve">
+    <value>Používat Asuru z jiného agenta</value>
+  </data>
+  <data name="LocalMcpListenFailed" xml:space="preserve">
+    <value>Server MCP se nepodařilo spustit. Port může být obsazený nebo jeho token nemusí být čitelný. Vyberte jiný port nebo nahraďte token a zkuste to znovu.</value>
+  </data>
+  <data name="LocalMcpMessageName" xml:space="preserve">
+    <value>Zpráva serveru Asura MCP</value>
+  </data>
+  <data name="LocalMcpNotListening" xml:space="preserve">
+    <value>Nenaslouchá. Zapněte jej, aby mohl agent na tomto počítači volat nástroje Asury.</value>
+  </data>
+  <data name="LocalMcpPortDescription" xml:space="preserve">
+    <value>Naslouchá pouze na tomto počítači. Změna portu server restartuje.</value>
+  </data>
+  <data name="LocalMcpPortInvalid" xml:space="preserve">
+    <value>Zadejte port od 1024 do 65535.</value>
+  </data>
+  <data name="LocalMcpPortName" xml:space="preserve">
+    <value>Port serveru Asura MCP</value>
+  </data>
+  <data name="LocalMcpReplaceTokenButton" xml:space="preserve">
+    <value>Nahradit token</value>
+  </data>
+  <data name="LocalMcpReplaceTokenName" xml:space="preserve">
+    <value>Nahradit ověřovací token serveru Asura MCP</value>
+  </data>
+  <data name="LocalMcpRunningStatus" xml:space="preserve">
+    <value>Běží · přijímá připojení na tomto počítači</value>
+  </data>
+  <data name="LocalMcpServerLabel" xml:space="preserve">
+    <value>Server MCP</value>
+  </data>
+  <data name="LocalMcpSettingsNotApplied" xml:space="preserve">
+    <value>Nastavení MCP se nepodařilo použít. Zkontrolujte port a zkuste to znovu.</value>
+  </data>
+  <data name="LocalMcpStartFailed" xml:space="preserve">
+    <value>Server MCP se nepodařilo spustit. Zkontrolujte jeho nastavení a zkuste to znovu.</value>
+  </data>
+  <data name="LocalMcpStateApplying" xml:space="preserve">
+    <value>Používá se</value>
+  </data>
+  <data name="LocalMcpStateRunning" xml:space="preserve">
+    <value>Běží</value>
+  </data>
+  <data name="LocalMcpStatusName" xml:space="preserve">
+    <value>Stav serveru Asura MCP</value>
+  </data>
+  <data name="LocalMcpToggleName" xml:space="preserve">
+    <value>Povolit server Asura MCP</value>
+  </data>
+  <data name="LocalMcpTokenCopied" xml:space="preserve">
+    <value>Token zkopírován. Vložte jej do nastavení ověřování MCP svého agenta.</value>
+  </data>
+  <data name="LocalMcpTokenDescription" xml:space="preserve">
+    <value>Odesílá se s každým požadavkem jako bearer token. Jeho nahrazením se odpojí každý připojený agent, dokud nepoužije nový.</value>
+  </data>
+  <data name="LocalMcpTokenLabel" xml:space="preserve">
+    <value>Přístupový token</value>
+  </data>
+  <data name="LocalMcpTokenNotReplaced" xml:space="preserve">
+    <value>Token MCP se nepodařilo nahradit. Zkuste to znovu.</value>
+  </data>
+  <data name="LocalMcpTokenReplaced" xml:space="preserve">
+    <value>Token nahrazen. Zkopírujte nový token pro opětovné připojení agentů.</value>
+  </data>
+  <data name="LocalMcpUnavailable" xml:space="preserve">
+    <value>Server MCP není k dispozici.</value>
+  </data>
+  <data name="LocalMcpUrlCopied" xml:space="preserve">
+    <value>URL serveru zkopírováno.</value>
+  </data>
+  <data name="LocalMcpUrlDescription" xml:space="preserve">
+    <value>V nastavení MCP agenta vyberte Streamable HTTP a vložte tuto adresu.</value>
+  </data>
+  <data name="LocalMcpUrlLabel" xml:space="preserve">
+    <value>URL serveru</value>
+  </data>
+  <data name="LocalMcpUrlName" xml:space="preserve">
+    <value>URL serveru Asura MCP</value>
+  </data>
+  <data name="MacAccessibilityListName" xml:space="preserve">
+    <value>Zpřístupnění</value>
+  </data>
+  <data name="MacDeviceControlListName" xml:space="preserve">
+    <value>Ovládání zařízení a přístup k datům</value>
+  </data>
+  <data name="McpAddArgumentButton" xml:space="preserve">
+    <value>Přidat argument</value>
+  </data>
+  <data name="McpAddArgumentName" xml:space="preserve">
+    <value>Přidat argument serveru MCP</value>
+  </data>
+  <data name="McpAddBindingButton" xml:space="preserve">
+    <value>Přidat vazbu</value>
+  </data>
+  <data name="McpAddBindingName" xml:space="preserve">
+    <value>Přidat vazbu prostředí MCP</value>
+  </data>
+  <data name="McpAddHeaderButton" xml:space="preserve">
+    <value>Přidat hlavičku</value>
+  </data>
+  <data name="McpAddHeaderName" xml:space="preserve">
+    <value>Přidat vazbu HTTP hlavičky MCP</value>
+  </data>
+  <data name="McpAddToolButton" xml:space="preserve">
+    <value>Přidat nástroj</value>
+  </data>
+  <data name="McpAddToolName" xml:space="preserve">
+    <value>Přidat povolený nástroj MCP</value>
+  </data>
+  <data name="McpArgumentLimit" xml:space="preserve">
+    <value>{maximum, plural, one {Server MCP nemůže mít více než # argument. Před přidáním dalšího jeden odeberte.} few {Server MCP nemůže mít více než # argumenty. Před přidáním dalšího jeden odeberte.} other {Server MCP nemůže mít více než # argumentů. Před přidáním dalšího jeden odeberte.}}</value>
+  </data>
+  <data name="McpArgumentName" xml:space="preserve">
+    <value>Argument {position, number}</value>
+  </data>
+  <data name="McpArgumentWatermark" xml:space="preserve">
+    <value>Jeden argument</value>
+  </data>
+  <data name="McpArgumentsHeading" xml:space="preserve">
+    <value>Seřazené argumenty</value>
+  </data>
+  <data name="McpArgumentsInvalid" xml:space="preserve">
+    <value>Server odmítl argumenty nástroje.</value>
+  </data>
+  <data name="McpArgumentsNote" xml:space="preserve">
+    <value>Každý řádek se serveru předá jako jeden argument přesně tak, jak je zapsán. Řádky se nikdy nespojují do příkazu shellu.</value>
+  </data>
+  <data name="McpChangeAddLocal" xml:space="preserve">
+    <value>Přidat nový proces místního serveru MCP</value>
+  </data>
+  <data name="McpChangeAddRemote" xml:space="preserve">
+    <value>Přidat nový vzdálený server MCP se Streamable HTTP</value>
+  </data>
+  <data name="McpChangeArguments" xml:space="preserve">
+    <value>Změnit seřazený seznam argumentů</value>
+  </data>
+  <data name="McpChangeEnable" xml:space="preserve">
+    <value>Povolit tento server</value>
+  </data>
+  <data name="McpChangeEnableTool" xml:space="preserve">
+    <value>Povolit nástroj MCP „{tool}“</value>
+  </data>
+  <data name="McpChangeEnableTools" xml:space="preserve">
+    <value>{count, plural, one {Povolit # další nástroj MCP} few {Povolit # další nástroje MCP} other {Povolit # dalších nástrojů MCP}}</value>
+  </data>
+  <data name="McpChangeEndpoint" xml:space="preserve">
+    <value>Změnit vzdálený koncový bod</value>
+  </data>
+  <data name="McpChangeEnvironment" xml:space="preserve">
+    <value>Změnit proměnné prostředí, které používají uložené přihlašovací údaje</value>
+  </data>
+  <data name="McpChangeExecutable" xml:space="preserve">
+    <value>Změnit spustitelný soubor</value>
+  </data>
+  <data name="McpChangeHeaders" xml:space="preserve">
+    <value>Změnit hlavičky HTTP, které používají uložené přihlašovací údaje</value>
+  </data>
+  <data name="McpChangeRefused" xml:space="preserve">
+    <value>Asura nemohla tuto změnu serveru MCP provést. Zkuste to znovu.</value>
+  </data>
+  <data name="McpChangeTransport" xml:space="preserve">
+    <value>Změnit přenos serveru MCP</value>
+  </data>
+  <data name="McpChangeTrustImported" xml:space="preserve">
+    <value>Důvěřovat tomuto importovanému serveru</value>
+  </data>
+  <data name="McpChangeWorkingDirectory" xml:space="preserve">
+    <value>Změnit pracovní adresář</value>
+  </data>
+  <data name="McpCleanupUncertain" xml:space="preserve">
+    <value>Asura nemohla potvrdit ukončení procesu serveru. Před dalším pokusem Asuru restartujte.</value>
+  </data>
+  <data name="McpConfirmTrustBeforeSaving" xml:space="preserve">
+    <value>Před uložením tohoto profilu potvrďte důvěryhodné podrobnosti přenosu MCP.</value>
+  </data>
+  <data name="McpConnectedLoadedTools" xml:space="preserve">
+    <value>Připojeno a nástroje byly načteny.</value>
+  </data>
+  <data name="McpCredentialAutomationName" xml:space="preserve">
+    <value>{binding} uložený přihlašovací údaj: {metadata}; {state}</value>
+  </data>
+  <data name="McpCredentialAvailable" xml:space="preserve">
+    <value>K dispozici pro tento profil serveru MCP</value>
+  </data>
+  <data name="McpCredentialIdWatermark" xml:space="preserve">
+    <value>ID uloženého přihlašovacího údaje</value>
+  </data>
+  <data name="McpCredentialMetadataNotFound" xml:space="preserve">
+    <value>Metadata přihlašovacího údaje nebyla nalezena</value>
+  </data>
+  <data name="McpCredentialMissing" xml:space="preserve">
+    <value>Chybějící přihlašovací údaj</value>
+  </data>
+  <data name="McpCredentialNotFound" xml:space="preserve">
+    <value>Nenalezeno</value>
+  </data>
+  <data name="McpCredentialWrongScope" xml:space="preserve">
+    <value>Nesprávný rozsah · nedostupné pro tento profil serveru MCP</value>
+  </data>
+  <data name="McpDegraded" xml:space="preserve">
+    <value>Volání nástroje selhalo. Server stále běží.</value>
+  </data>
+  <data name="McpDiscoveryFailed" xml:space="preserve">
+    <value>Server selhal při spouštění nebo načítání svých nástrojů.</value>
+  </data>
+  <data name="McpEditTitle" xml:space="preserve">
+    <value>Upravit server MCP</value>
+  </data>
+  <data name="McpEditorCancelName" xml:space="preserve">
+    <value>Zrušit změny serveru MCP</value>
+  </data>
+  <data name="McpEditorErrorsName" xml:space="preserve">
+    <value>Chyby ověření serveru MCP</value>
+  </data>
+  <data name="McpEditorFooterHint" xml:space="preserve">
+    <value>Nastavení serveru a uložené přihlašovací údaje se spravují samostatně.</value>
+  </data>
+  <data name="McpEditorReviewAndSaveButton" xml:space="preserve">
+    <value>Zkontrolovat a uložit…</value>
+  </data>
+  <data name="McpEditorReviewAndSaveName" xml:space="preserve">
+    <value>Zkontrolovat a uložit server MCP</value>
+  </data>
+  <data name="McpEmptyArgument" xml:space="preserve">
+    <value>(prázdný argument)</value>
+  </data>
+  <data name="McpEnableCheckBox" xml:space="preserve">
+    <value>Povolit tento server</value>
+  </data>
+  <data name="McpEnabledToolsHeading" xml:space="preserve">
+    <value>Povolené nástroje</value>
+  </data>
+  <data name="McpEnabledToolsMatched" xml:space="preserve">
+    <value>{count, plural, =0 {Žádný povolený nástroj se neshodoval.} one {Shodoval se # povolený nástroj.} few {Shodovaly se # povolené nástroje.} other {Shodovalo se # povolených nástrojů.}}</value>
+  </data>
+  <data name="McpEnabledToolsNote" xml:space="preserve">
+    <value>Agentovi jsou nabízeny pouze zde uvedené nástroje, přesně tak, jak jsou napsány, včetně velikosti písmen.</value>
+  </data>
+  <data name="McpEndpointFieldName" xml:space="preserve">
+    <value>Koncový bod Streamable HTTP pro MCP</value>
+  </data>
+  <data name="McpEndpointHint" xml:space="preserve">
+    <value>Použijte HTTPS. Nešifrovaný protokol HTTP je přijímán pouze pro localhost nebo přesnou IP adresu loopback.</value>
+  </data>
+  <data name="McpEndpointLabel" xml:space="preserve">
+    <value>Koncový bod Streamable HTTP</value>
+  </data>
+  <data name="McpEndpointNotAbsolute" xml:space="preserve">
+    <value>Koncový bod Streamable HTTP musí být absolutní URI s HTTPS.</value>
+  </data>
+  <data name="McpEndpointNotHttps" xml:space="preserve">
+    <value>Koncový bod Streamable HTTP musí používat HTTPS; nešifrovaný HTTP je povolen pouze pro přesného hostitele loopback.</value>
+  </data>
+  <data name="McpEndpointRequired" xml:space="preserve">
+    <value>Koncový bod Streamable HTTP je povinný.</value>
+  </data>
+  <data name="McpEnvironmentCredentialHelp" xml:space="preserve">
+    <value>Vyberte uložený přihlašovací údaj. Nezadávejte tajnou hodnotu.</value>
+  </data>
+  <data name="McpEnvironmentHeading" xml:space="preserve">
+    <value>Vazby prostředí</value>
+  </data>
+  <data name="McpEnvironmentLimit" xml:space="preserve">
+    <value>{maximum, plural, one {Server MCP nemůže mít více než # vazbu prostředí. Před přidáním další jednu odeberte.} few {Server MCP nemůže mít více než # vazby prostředí. Před přidáním další jednu odeberte.} other {Server MCP nemůže mít více než # vazeb prostředí. Před přidáním další jednu odeberte.}}</value>
+  </data>
+  <data name="McpEnvironmentNameField" xml:space="preserve">
+    <value>Název proměnné pro vazbu prostředí {position, number}</value>
+  </data>
+  <data name="McpEnvironmentNameRequired" xml:space="preserve">
+    <value>Název proměnné prostředí je povinný.</value>
+  </data>
+  <data name="McpEnvironmentNote" xml:space="preserve">
+    <value>Zvolte název proměnné prostředí a uložený přihlašovací údaj, který má použít.</value>
+  </data>
+  <data name="McpEnvironmentReferenceField" xml:space="preserve">
+    <value>Odkaz na tajný údaj pro vazbu prostředí {position, number}</value>
+  </data>
+  <data name="McpEnvironmentReferenceRequired" xml:space="preserve">
+    <value>Odkaz na tajný údaj prostředí je povinný.</value>
+  </data>
+  <data name="McpEnvironmentRemove" xml:space="preserve">
+    <value>Odebrat vazbu prostředí {position, number}</value>
+  </data>
+  <data name="McpEnvironmentVariableNamePlaceholder" xml:space="preserve">
+    <value>NAZEV_PROMENNE</value>
+  </data>
+  <data name="McpExecutableFieldName" xml:space="preserve">
+    <value>Cesta ke spustitelnému souboru serveru MCP</value>
+  </data>
+  <data name="McpExecutableHint" xml:space="preserve">
+    <value>Zadejte jednu úplnou cestu ke spustitelnému souboru. Asura jej spouští přímo; toto pole není příkaz shellu.</value>
+  </data>
+  <data name="McpExecutableLabel" xml:space="preserve">
+    <value>Spustitelný soubor</value>
+  </data>
+  <data name="McpExecutableNotFullPath" xml:space="preserve">
+    <value>Spustitelný soubor musí být úplná místní cesta.</value>
+  </data>
+  <data name="McpExecutableRequired" xml:space="preserve">
+    <value>Spustitelný soubor je povinný.</value>
+  </data>
+  <data name="McpExecutableWatermark" xml:space="preserve">
+    <value>/absolutni/cesta/k/serveru</value>
+  </data>
+  <data name="McpHeaderCredentialHelp" xml:space="preserve">
+    <value>Vyberte uložený přihlašovací údaj. Nezadávejte hodnotu hlavičky HTTP.</value>
+  </data>
+  <data name="McpHeaderLimit" xml:space="preserve">
+    <value>{maximum, plural, one {Server MCP nemůže mít více než # vazbu hlavičky HTTP. Před přidáním další jednu odeberte.} few {Server MCP nemůže mít více než # vazby hlaviček HTTP. Před přidáním další jednu odeberte.} other {Server MCP nemůže mít více než # vazeb hlaviček HTTP. Před přidáním další jednu odeberte.}}</value>
+  </data>
+  <data name="McpHeaderNameField" xml:space="preserve">
+    <value>Název pro vazbu hlavičky HTTP {position, number}</value>
+  </data>
+  <data name="McpHeaderNameRequired" xml:space="preserve">
+    <value>Název hlavičky HTTP je povinný.</value>
+  </data>
+  <data name="McpHeaderReferenceField" xml:space="preserve">
+    <value>Odkaz na tajný údaj pro vazbu hlavičky HTTP {position, number}</value>
+  </data>
+  <data name="McpHeaderReferenceRequired" xml:space="preserve">
+    <value>Odkaz na tajný údaj hlavičky HTTP je povinný.</value>
+  </data>
+  <data name="McpHeaderRemove" xml:space="preserve">
+    <value>Odebrat vazbu hlavičky HTTP {position, number}</value>
+  </data>
+  <data name="McpHeadersHeading" xml:space="preserve">
+    <value>Tajné hlavičky HTTP</value>
+  </data>
+  <data name="McpHeadersNote" xml:space="preserve">
+    <value>Zvolte název hlavičky HTTP a uložený přihlašovací údaj, který má použít.</value>
+  </data>
+  <data name="McpLaunchFailed" xml:space="preserve">
+    <value>Server se nepodařilo spustit. Zkontrolujte jeho příkaz a argumenty.</value>
+  </data>
+  <data name="McpLaunchPathInvalid" xml:space="preserve">
+    <value>Příkaz serveru a pracovní složka musí být úplné cesty.</value>
+  </data>
+  <data name="McpLimitExceeded" xml:space="preserve">
+    <value>Server překročil limit, který Asura nastavuje pro jeho odpovědi.</value>
+  </data>
+  <data name="McpMessageInvalid" xml:space="preserve">
+    <value>Server odeslal odpověď, kterou Asura nedokázala přečíst.</value>
+  </data>
+  <data name="McpMessageTooLarge" xml:space="preserve">
+    <value>Server odeslal odpověď větší, než Asura přijímá.</value>
+  </data>
+  <data name="McpMoveArgumentDownTooltip" xml:space="preserve">
+    <value>Posunout argument dolů</value>
+  </data>
+  <data name="McpMoveArgumentUpTooltip" xml:space="preserve">
+    <value>Posunout argument nahoru</value>
+  </data>
+  <data name="McpMoveRowDownName" xml:space="preserve">
+    <value>Posunout {row} dolů</value>
+  </data>
+  <data name="McpMoveRowUpName" xml:space="preserve">
+    <value>Posunout {row} nahoru</value>
+  </data>
+  <data name="McpNameFieldName" xml:space="preserve">
+    <value>Název serveru MCP</value>
+  </data>
+  <data name="McpNameRequired" xml:space="preserve">
+    <value>Název serveru je povinný.</value>
+  </data>
+  <data name="McpNameWatermark" xml:space="preserve">
+    <value>Místní nástroje</value>
+  </data>
+  <data name="McpNetworkKillSwitch" xml:space="preserve">
+    <value>Nouzový síťový vypínač pracovního prostoru blokuje server.</value>
+  </data>
+  <data name="McpNewTitle" xml:space="preserve">
+    <value>Nový server MCP</value>
+  </data>
+  <data name="McpProfileNotFound" xml:space="preserve">
+    <value>Tento server byl odebrán.</value>
+  </data>
+  <data name="McpProfileRevisionMismatch" xml:space="preserve">
+    <value>Nastavení serveru se během testu změnilo. Otestujte jej znovu.</value>
+  </data>
+  <data name="McpProgramFolder" xml:space="preserve">
+    <value>Složka programu</value>
+  </data>
+  <data name="McpProtocolUnsupported" xml:space="preserve">
+    <value>Server používá verzi MCP, kterou Asura nepodporuje.</value>
+  </data>
+  <data name="McpRemoteError" xml:space="preserve">
+    <value>Server nahlásil chybu.</value>
+  </data>
+  <data name="McpRemoveArgumentTooltip" xml:space="preserve">
+    <value>Odebrat argument</value>
+  </data>
+  <data name="McpRemoveBindingTooltip" xml:space="preserve">
+    <value>Odebrat vazbu prostředí</value>
+  </data>
+  <data name="McpRemoveHeaderTooltip" xml:space="preserve">
+    <value>Odebrat vazbu hlavičky HTTP</value>
+  </data>
+  <data name="McpRemoveRowName" xml:space="preserve">
+    <value>Odebrat {row}</value>
+  </data>
+  <data name="McpRemoveToolTooltip" xml:space="preserve">
+    <value>Odebrat povolený nástroj</value>
+  </data>
+  <data name="McpRequestCanceled" xml:space="preserve">
+    <value>Požadavek byl zrušen.</value>
+  </data>
+  <data name="McpRunningForAgentRun" xml:space="preserve">
+    <value>Běží pro spuštění agenta.</value>
+  </data>
+  <data name="McpSaveRefused" xml:space="preserve">
+    <value>Asura nemůže server MCP s tímto nastavením uložit. Zkontrolujte každou hodnotu a zkuste to znovu.</value>
+  </data>
+  <data name="McpSecretInvalid" xml:space="preserve">
+    <value>Přihlašovací údaj, který tento server používá, není ve formátu, který by šlo odeslat.</value>
+  </data>
+  <data name="McpSecretLimitExceeded" xml:space="preserve">
+    <value>Přihlašovací údaje tohoto serveru jsou příliš velké na odeslání.</value>
+  </data>
+  <data name="McpSecretUnavailable" xml:space="preserve">
+    <value>Přihlašovací údaj, který tento server používá, není k dispozici.</value>
+  </data>
+  <data name="McpServerDisabled" xml:space="preserve">
+    <value>Tento server je pro běhy agenta vypnutý.</value>
+  </data>
+  <data name="McpServerExited" xml:space="preserve">
+    <value>Server byl neočekávaně ukončen.</value>
+  </data>
+  <data name="McpServerFailed" xml:space="preserve">
+    <value>Server přestal fungovat. Otestujte jej znovu.</value>
+  </data>
+  <data name="McpServerNoLongerExists" xml:space="preserve">
+    <value>Tento server MCP již neexistuje.</value>
+  </data>
+  <data name="McpServerPickerTitle" xml:space="preserve">
+    <value>Vybrat server MCP</value>
+  </data>
+  <data name="McpServerStillRunning" xml:space="preserve">
+    <value>Server stále běží.</value>
+  </data>
+  <data name="McpServerStopped" xml:space="preserve">
+    <value>Server se zastavil.</value>
+  </data>
+  <data name="McpServerStoppedWithErrors" xml:space="preserve">
+    <value>Server se zastavil po zápisu do svého chybového výstupu.</value>
+  </data>
+  <data name="McpStartingForAgentRun" xml:space="preserve">
+    <value>Spouštění serveru pro běh agenta…</value>
+  </data>
+  <data name="McpStartingServer" xml:space="preserve">
+    <value>Spouštění serveru…</value>
+  </data>
+  <data name="McpTestCanceled" xml:space="preserve">
+    <value>Test byl zrušen.</value>
+  </data>
+  <data name="McpTestTimedOut" xml:space="preserve">
+    <value>Server nedokončil načítání svých nástrojů včas.</value>
+  </data>
+  <data name="McpTestUnfinished" xml:space="preserve">
+    <value>Test nebyl dokončen. Zkuste to znovu.</value>
+  </data>
+  <data name="McpTestingConnection" xml:space="preserve">
+    <value>Testování připojení a načítání nástrojů…</value>
+  </data>
+  <data name="McpToolCallFailed" xml:space="preserve">
+    <value>Volání nástroje selhalo.</value>
+  </data>
+  <data name="McpToolCapacityExceeded" xml:space="preserve">
+    <value>Pro jeden běh je povoleno příliš mnoho nástrojů. Některé vypněte.</value>
+  </data>
+  <data name="McpToolCount" xml:space="preserve">
+    <value>{count, plural, =0 {Žádné nástroje} one {# nástroj} few {# nástroje} other {# nástrojů}}</value>
+  </data>
+  <data name="McpToolLimit" xml:space="preserve">
+    <value>{maximum, plural, one {Server MCP nemůže mít více než # povolený nástroj. Před přidáním dalšího jeden odeberte.} few {Server MCP nemůže mít více než # povolené nástroje. Před přidáním dalšího jeden odeberte.} other {Server MCP nemůže mít více než # povolených nástrojů. Před přidáním dalšího jeden odeberte.}}</value>
+  </data>
+  <data name="McpToolNameField" xml:space="preserve">
+    <value>Název povoleného nástroje MCP {position, number}</value>
+  </data>
+  <data name="McpToolNamePlaceholder" xml:space="preserve">
+    <value>presny.nazev.nastroje</value>
+  </data>
+  <data name="McpToolNameRequired" xml:space="preserve">
+    <value>Název povoleného nástroje je povinný.</value>
+  </data>
+  <data name="McpToolOutcomeUnknown" xml:space="preserve">
+    <value>Asura nemohla potvrdit, zda poslední volání nástroje skončilo.</value>
+  </data>
+  <data name="McpToolRemove" xml:space="preserve">
+    <value>Odebrat povolený nástroj MCP {position, number}</value>
+  </data>
+  <data name="McpToolsChanged" xml:space="preserve">
+    <value>Nástroje serveru se změnily. Otestujte server znovu a zkontrolujte je.</value>
+  </data>
+  <data name="McpToolsUnsupported" xml:space="preserve">
+    <value>Server nenabízí žádné nástroje.</value>
+  </data>
+  <data name="McpTransportClosed" xml:space="preserve">
+    <value>Připojení k serveru bylo ztraceno.</value>
+  </data>
+  <data name="McpTransportComboName" xml:space="preserve">
+    <value>Přenos serveru MCP</value>
+  </data>
+  <data name="McpTransportHint" xml:space="preserve">
+    <value>Vyberte přímo spouštěný místní proces nebo jeden vzdálený koncový bod Streamable HTTP.</value>
+  </data>
+  <data name="McpTransportHttp" xml:space="preserve">
+    <value>Vzdálený server (Streamable HTTP)</value>
+  </data>
+  <data name="McpTransportHttpDetail" xml:space="preserve">
+    <value>Připojit k jednomu koncovému bodu HTTPS; nešifrovaný přenos je omezen na loopback.</value>
+  </data>
+  <data name="McpTransportLabel" xml:space="preserve">
+    <value>Přenos</value>
+  </data>
+  <data name="McpTransportSecurityLocal" xml:space="preserve">
+    <value>Místní proces</value>
+  </data>
+  <data name="McpTransportSecurityPlaintext" xml:space="preserve">
+    <value>Nešifrovaný loopback · výslovně potvrzeno</value>
+  </data>
+  <data name="McpTransportSecurityTls" xml:space="preserve">
+    <value>HTTPS · vyžadováno TLS</value>
+  </data>
+  <data name="McpTransportStdio" xml:space="preserve">
+    <value>Místní proces (stdio)</value>
+  </data>
+  <data name="McpTransportStdioDetail" xml:space="preserve">
+    <value>Spustit přímo jeden spustitelný soubor s úplnou cestou.</value>
+  </data>
+  <data name="McpTransportUnsupported" xml:space="preserve">
+    <value>Asura se nemůže připojit k tomuto typu serveru.</value>
+  </data>
+  <data name="McpTrustAcknowledgeHelp" xml:space="preserve">
+    <value>Vyžadováno před uložením těchto změn serveru MCP</value>
+  </data>
+  <data name="McpTrustAcknowledgeName" xml:space="preserve">
+    <value>Zkontroloval(a) jsem tento server MCP, jeho přihlašovací údaje a povolené nástroje</value>
+  </data>
+  <data name="McpTrustAcknowledgeText" xml:space="preserve">
+    <value>Zkontroloval(a) jsem tento server MCP, jeho přihlašovací údaje a povolené nástroje.</value>
+  </data>
+  <data name="McpTrustBeforeTesting" xml:space="preserve">
+    <value>Před testováním tomuto serveru důvěřujte.</value>
+  </data>
+  <data name="McpTrustBeforeUsing" xml:space="preserve">
+    <value>Před použitím tomuto serveru důvěřujte.</value>
+  </data>
+  <data name="McpTrustCancelName" xml:space="preserve">
+    <value>Zrušit potvrzení důvěryhodnosti MCP</value>
+  </data>
+  <data name="McpTrustChangesHeading" xml:space="preserve">
+    <value>Změny</value>
+  </data>
+  <data name="McpTrustCredentialReference" xml:space="preserve">
+    <value>Přihlašovací údaj · {reference}</value>
+  </data>
+  <data name="McpTrustCredentialValuesHidden" xml:space="preserve">
+    <value>Hodnoty přihlašovacích údajů se nikdy nezobrazují.</value>
+  </data>
+  <data name="McpTrustDirectLaunch" xml:space="preserve">
+    <value>Přímé spuštění</value>
+  </data>
+  <data name="McpTrustEndpointLabel" xml:space="preserve">
+    <value>Koncový bod</value>
+  </data>
+  <data name="McpTrustEndpointName" xml:space="preserve">
+    <value>Důvěryhodný koncový bod Streamable HTTP pro MCP</value>
+  </data>
+  <data name="McpTrustEnvironmentCredentials" xml:space="preserve">
+    <value>Přihlašovací údaje prostředí</value>
+  </data>
+  <data name="McpTrustExecutableName" xml:space="preserve">
+    <value>Důvěryhodný spustitelný soubor MCP</value>
+  </data>
+  <data name="McpTrustHeaderCredentials" xml:space="preserve">
+    <value>Přihlašovací údaje hlaviček HTTP</value>
+  </data>
+  <data name="McpTrustHeaderValuesHidden" xml:space="preserve">
+    <value>Hodnoty hlaviček se nikdy nezobrazují.</value>
+  </data>
+  <data name="McpTrustLocalFootnote" xml:space="preserve">
+    <value>Před povolením zkontrolujte spustitelný soubor, argumenty a názvy proměnných.</value>
+  </data>
+  <data name="McpTrustLocalText" xml:space="preserve">
+    <value>Asura spustí tento spustitelný soubor a předá vybrané proměnné prostředí.</value>
+  </data>
+  <data name="McpTrustLocalTitle" xml:space="preserve">
+    <value>Spustit místní server</value>
+  </data>
+  <data name="McpTrustNoArguments" xml:space="preserve">
+    <value>Žádné argumenty</value>
+  </data>
+  <data name="McpTrustNoEnvironmentBindings" xml:space="preserve">
+    <value>Žádné vazby prostředí</value>
+  </data>
+  <data name="McpTrustNoHeaders" xml:space="preserve">
+    <value>Žádné tajné hlavičky HTTP</value>
+  </data>
+  <data name="McpTrustNoToolsEnabled" xml:space="preserve">
+    <value>Žádné povolené nástroje</value>
+  </data>
+  <data name="McpTrustRemoteEndpoint" xml:space="preserve">
+    <value>Vzdálený koncový bod</value>
+  </data>
+  <data name="McpTrustRemoteFootnote" xml:space="preserve">
+    <value>Před povolením zkontrolujte adresu a názvy hlaviček.</value>
+  </data>
+  <data name="McpTrustRemoteText" xml:space="preserve">
+    <value>Asura se připojí k této adrese a odešle vybrané hlavičky HTTP.</value>
+  </data>
+  <data name="McpTrustRemoteTitle" xml:space="preserve">
+    <value>Připojit ke vzdálenému serveru</value>
+  </data>
+  <data name="McpTrustSaveButton" xml:space="preserve">
+    <value>Důvěřovat a uložit</value>
+  </data>
+  <data name="McpTrustSaveName" xml:space="preserve">
+    <value>Důvěřovat a uložit změny serveru MCP</value>
+  </data>
+  <data name="McpTrustSubtitle" xml:space="preserve">
+    <value>Před uložením zkontrolujte změny serveru „{server}“.</value>
+  </data>
+  <data name="McpTrustTitle" xml:space="preserve">
+    <value>Důvěřovat těmto změnám serveru MCP?</value>
+  </data>
+  <data name="McpTrustTransportSecurityLabel" xml:space="preserve">
+    <value>Zabezpečení přenosu</value>
+  </data>
+  <data name="McpTrustTransportSecurityName" xml:space="preserve">
+    <value>Důvěryhodné zabezpečení přenosu MCP</value>
+  </data>
+  <data name="McpTrustWorkingDirectoryName" xml:space="preserve">
+    <value>Důvěryhodná pracovní složka MCP</value>
+  </data>
+  <data name="McpWorkingDirectoryFieldName" xml:space="preserve">
+    <value>Pracovní složka serveru MCP</value>
+  </data>
+  <data name="McpWorkingDirectoryLabel" xml:space="preserve">
+    <value>Pracovní složka</value>
+  </data>
+  <data name="McpWorkingDirectoryNotFullPath" xml:space="preserve">
+    <value>Zadejte pracovní složku jako úplnou cestu na tomto počítači.</value>
+  </data>
+  <data name="McpWorkingDirectoryPickerTitle" xml:space="preserve">
+    <value>Vybrat pracovní složku</value>
+  </data>
+  <data name="McpWorkingDirectoryRequired" xml:space="preserve">
+    <value>Pracovní složka je povinná.</value>
+  </data>
+  <data name="McpWorkingDirectoryWatermark" xml:space="preserve">
+    <value>Volitelná absolutní cesta</value>
+  </data>
+  <data name="McpWorkspaceRouteUnavailable" xml:space="preserve">
+    <value>Server se nemohl spojit s prostředím pracovního prostoru.</value>
+  </data>
+  <data name="MessageFiles" xml:space="preserve">
+    <value>Soubory · {files}</value>
+  </data>
+  <data name="ModelFilterName" xml:space="preserve">
+    <value>Filtrovat dostupné modely AI</value>
+  </data>
+  <data name="ModelFilterWatermark" xml:space="preserve">
+    <value>Filtrovat modely</value>
+  </data>
+  <data name="ModelListName" xml:space="preserve">
+    <value>Modely</value>
+  </data>
+  <data name="ModelPickerButtonName" xml:space="preserve">
+    <value>Vybrat poskytovatele AI a model</value>
+  </data>
+  <data name="ModelRowCurrentName" xml:space="preserve">
+    <value>{model}, {provider}, aktuální model</value>
+  </data>
+  <data name="ModelUnavailable" xml:space="preserve">
+    <value>Model není k dispozici</value>
+  </data>
+  <data name="ModelsAvailable" xml:space="preserve">
+    <value>{count, plural, one {K dispozici je # model.} few {K dispozici jsou # modely.} other {K dispozici je # modelů.}}</value>
+  </data>
+  <data name="ModelsNoMatches" xml:space="preserve">
+    <value>Žádné odpovídající modely</value>
+  </data>
+  <data name="NewConversationButton" xml:space="preserve">
+    <value>Nová konverzace</value>
+  </data>
+  <data name="NewConversationButtonName" xml:space="preserve">
+    <value>Zahájit novou konverzaci s AI</value>
+  </data>
+  <data name="NewConversationWhileWorking" xml:space="preserve">
+    <value>Nelze zahájit novou konverzaci, dokud agent pracuje. Nejprve jej zastavte.</value>
+  </data>
+  <data name="NoModel" xml:space="preserve">
+    <value>Žádný model</value>
+  </data>
+  <data name="NoPanelSelected" xml:space="preserve">
+    <value>Není vybrán žádný panel</value>
+  </data>
+  <data name="NotReported" xml:space="preserve">
+    <value>Neuvedeno</value>
+  </data>
+  <data name="OpenConversationFailed" xml:space="preserve">
+    <value>Asura nemohla otevřít uloženou konverzaci. Zkuste to znovu.</value>
+  </data>
+  <data name="OpenConversationName" xml:space="preserve">
+    <value>Otevřít konverzaci {title}</value>
+  </data>
+  <data name="OpenImagePreviewName" xml:space="preserve">
+    <value>Otevřít náhled obrázku {name}</value>
+  </data>
+  <data name="PastedImageTooBig" xml:space="preserve">
+    <value>Vložený obrázek přesahuje 4 MiB. Změňte jeho velikost nebo jej přiložte jako soubor.</value>
+  </data>
+  <data name="PastedImageTooLarge" xml:space="preserve">
+    <value>Vložený obrázek je příliš velký. Před dalším vložením změňte jeho velikost.</value>
+  </data>
+  <data name="PendingCapabilityNotice" xml:space="preserve">
+    <value>Možnosti se při odeslání ověří vůči rozsahu vybraného panelu.</value>
+  </data>
+  <data name="PendingImagesCount" xml:space="preserve">
+    <value>{count, plural, one {# přiložený obrázek} few {# přiložené obrázky} other {# přiložených obrázků}}</value>
+  </data>
+  <data name="PermissionAsk" xml:space="preserve">
+    <value>Zeptat se</value>
+  </data>
+  <data name="PermissionAuto" xml:space="preserve">
+    <value>Automaticky</value>
+  </data>
+  <data name="PermissionOff" xml:space="preserve">
+    <value>Vypnuto</value>
+  </data>
+  <data name="PersistenceConversationNotSaved" xml:space="preserve">
+    <value>Konverzace nebyla uložena</value>
+  </data>
+  <data name="PersistenceHiddenNotSaved" xml:space="preserve">
+    <value>Skrytý obsah nebyl uložen</value>
+  </data>
+  <data name="PinAgentPanelName" xml:space="preserve">
+    <value>Připnout nebo odepnout panel agenta AI</value>
+  </data>
+  <data name="PlaceAnotherWindow" xml:space="preserve">
+    <value>Jiné okno</value>
+  </data>
+  <data name="PlacePanel" xml:space="preserve">
+    <value>Panel</value>
+  </data>
+  <data name="PlacePanels" xml:space="preserve">
+    <value>Panely</value>
+  </data>
+  <data name="PlaceTab" xml:space="preserve">
+    <value>Karta</value>
+  </data>
+  <data name="PlaceThisWindow" xml:space="preserve">
+    <value>Toto okno</value>
+  </data>
+  <data name="PlaceUntitledPanel" xml:space="preserve">
+    <value>Nepojmenovaný panel</value>
+  </data>
+  <data name="PlaceWindow" xml:space="preserve">
+    <value>Okno</value>
+  </data>
+  <data name="PolicyAppDefault" xml:space="preserve">
+    <value>Výchozí v aplikaci: {permission}</value>
+  </data>
+  <data name="PolicyComparisonName" xml:space="preserve">
+    <value>{capability} · výchozí {baseline} · běh {run} · platné {effective}</value>
+  </data>
+  <data name="PolicyComparisonSummary" xml:space="preserve">
+    <value>Výchozí → běh → platné · generace {generation}</value>
+  </data>
+  <data name="PolicyModeFullAccess" xml:space="preserve">
+    <value>Úplný přístup</value>
+  </data>
+  <data name="PolicyPermissionsDiffer" xml:space="preserve">
+    <value>{count, plural, =0 {Všechna oprávnění odpovídají výchozímu nastavení aplikace.} one {# oprávnění se liší od výchozího nastavení aplikace, označeno tečkou.} few {# oprávnění se liší od výchozího nastavení aplikace, označena tečkou.} other {# oprávnění se liší od výchozího nastavení aplikace, označeno tečkou.}}</value>
+  </data>
+  <data name="PolicyProviderDisabled" xml:space="preserve">
+    <value>Zakázáno · {name}</value>
+  </data>
+  <data name="PolicyProviderUnavailable" xml:space="preserve">
+    <value>Nedostupné · {id}</value>
+  </data>
+  <data name="PolicyTransitionUpdated" xml:space="preserve">
+    <value>Oprávnění změněna</value>
+  </data>
+  <data name="PolicyTransitionYoloDisabled" xml:space="preserve">
+    <value>Úplný přístup vypnut</value>
+  </data>
+  <data name="PolicyTransitionYoloEnabled" xml:space="preserve">
+    <value>Úplný přístup zapnut</value>
+  </data>
+  <data name="PolicyTransitionYoloExpired" xml:space="preserve">
+    <value>Úplný přístup vypršel</value>
+  </data>
+  <data name="PresenceBackground" xml:space="preserve">
+    <value>Na pozadí</value>
+  </data>
+  <data name="PresenceFocused" xml:space="preserve">
+    <value>Aktivní</value>
+  </data>
+  <data name="PresenceVisible" xml:space="preserve">
+    <value>Viditelný</value>
+  </data>
+  <data name="ProcessAvailableNotice" xml:space="preserve">
+    <value>Informace o místních procesech jsou k dispozici.</value>
+  </data>
+  <data name="ProcessDisabledNotice" xml:space="preserve">
+    <value>Nástroje pro procesy jsou v tomto pracovním prostoru zakázány.</value>
+  </data>
+  <data name="ProgressNameInProgress" xml:space="preserve">
+    <value>Průběh agenta AI · {message} · probíhá</value>
+  </data>
+  <data name="ProgressNamePercent" xml:space="preserve">
+    <value>Průběh agenta AI · {message} · {percent}</value>
+  </data>
+  <data name="PromptBoxName" xml:space="preserve">
+    <value>Výzva pro agenta AI</value>
+  </data>
+  <data name="PromptPlaceholder" xml:space="preserve">
+    <value>Zeptejte se Asury…</value>
+  </data>
+  <data name="PromptPlaceholderFailed" xml:space="preserve">
+    <value>Chcete-li napsat novou zprávu, vymažte neúspěšný běh</value>
+  </data>
+  <data name="ProviderAccessDenied" xml:space="preserve">
+    <value>Poskytovatel AI odepřel přístup k této operaci.</value>
+  </data>
+  <data name="ProviderAddApiKeyBelow" xml:space="preserve">
+    <value>Přidat klíč API níže</value>
+  </data>
+  <data name="ProviderAddNewApiKeyBelow" xml:space="preserve">
+    <value>Přidat nový klíč API níže</value>
+  </data>
+  <data name="ProviderApiKeyWatermark" xml:space="preserve">
+    <value>Vložte klíč API</value>
+  </data>
+  <data name="ProviderAuthApiKey" xml:space="preserve">
+    <value>Klíč API</value>
+  </data>
+  <data name="ProviderAuthApiKeyDetail" xml:space="preserve">
+    <value>Použít klíč API uložený v úložišti {store}.</value>
+  </data>
+  <data name="ProviderAuthAws" xml:space="preserve">
+    <value>Řetězec přihlašovacích údajů AWS</value>
+  </data>
+  <data name="ProviderAuthAwsDetail" xml:space="preserve">
+    <value>Pouze typovaná konfigurace; požadavky Bedrock budou bezpečně zamítány, dokud nebude k dispozici SigV4.</value>
+  </data>
+  <data name="ProviderAuthBrowser" xml:space="preserve">
+    <value>OAuth v prohlížeči</value>
+  </data>
+  <data name="ProviderAuthBrowserDetail" xml:space="preserve">
+    <value>Přihlaste se přes prohlížeč. Asura uchovává relaci v úložišti {store}.</value>
+  </data>
+  <data name="ProviderAuthDevice" xml:space="preserve">
+    <value>Autorizace zařízení</value>
+  </data>
+  <data name="ProviderAuthDeviceDetail" xml:space="preserve">
+    <value>Zadejte krátký kód v postupu v prohlížeči poskytovatele.</value>
+  </data>
+  <data name="ProviderAuthNone" xml:space="preserve">
+    <value>Bez ověření</value>
+  </data>
+  <data name="ProviderAuthNoneDetail" xml:space="preserve">
+    <value>Povoleno pouze pro přesné koncové body loopback.</value>
+  </data>
+  <data name="ProviderAuthenticationCanceled" xml:space="preserve">
+    <value>Ověření bylo zrušeno.</value>
+  </data>
+  <data name="ProviderAuthenticationDenied" xml:space="preserve">
+    <value>Ověření bylo odepřeno.</value>
+  </data>
+  <data name="ProviderAuthenticationFailed" xml:space="preserve">
+    <value>Ověření se nezdařilo.</value>
+  </data>
+  <data name="ProviderAuthenticationFlowUnsupported" xml:space="preserve">
+    <value>Tento poskytovatel nepodporuje vybraný postup ověření.</value>
+  </data>
+  <data name="ProviderAuthenticationLabel" xml:space="preserve">
+    <value>Ověření</value>
+  </data>
+  <data name="ProviderAuthenticationPrompt" xml:space="preserve">
+    <value>Zvolte, jak Asura tohoto poskytovatele ověřuje.</value>
+  </data>
+  <data name="ProviderAvailable" xml:space="preserve">
+    <value>Tento poskytovatel je k dispozici.</value>
+  </data>
+  <data name="ProviderCategoryDirect" xml:space="preserve">
+    <value>Přímý</value>
+  </data>
+  <data name="ProviderCategoryGateway" xml:space="preserve">
+    <value>Brána</value>
+  </data>
+  <data name="ProviderCategoryLocal" xml:space="preserve">
+    <value>Místní</value>
+  </data>
+  <data name="ProviderChatAlreadyRunning" xml:space="preserve">
+    <value>Nativní agent již zpracovává odpověď.</value>
+  </data>
+  <data name="ProviderChatBusy" xml:space="preserve">
+    <value>Počkejte na aktuální odpověď nebo ji zrušte.</value>
+  </data>
+  <data name="ProviderChatCanceledStatus" xml:space="preserve">
+    <value>Odpověď zrušena.</value>
+  </data>
+  <data name="ProviderChatCancelingStatus" xml:space="preserve">
+    <value>Rušení odpovědi…</value>
+  </data>
+  <data name="ProviderChatChooseProvider" xml:space="preserve">
+    <value>Zvolte poskytovatele pro zahájení relace pouze pro chat.</value>
+  </data>
+  <data name="ProviderChatClearBeforeSwitching" xml:space="preserve">
+    <value>Před přepnutím poskytovatele vymažte aktuální chat.</value>
+  </data>
+  <data name="ProviderChatInvalidStream" xml:space="preserve">
+    <value>Poskytovatel vrátil neplatnou streamovanou odpověď.</value>
+  </data>
+  <data name="ProviderChatLimitExceeded" xml:space="preserve">
+    <value>Odpověď překročila bezpečnostní limity nativního agenta.</value>
+  </data>
+  <data name="ProviderChatNotCompleted" xml:space="preserve">
+    <value>Nativní odpověď chatu se nepodařilo dokončit.</value>
+  </data>
+  <data name="ProviderChatPromptTooLarge" xml:space="preserve">
+    <value>Výzva překračuje limit vstupu chatu.</value>
+  </data>
+  <data name="ProviderChatReady" xml:space="preserve">
+    <value>Připraveno · {name}</value>
+  </data>
+  <data name="ProviderChatRequestFailed" xml:space="preserve">
+    <value>Požadavek na poskytovatele selhal. Zkontrolujte jeho koncový bod a přihlašovací údaj.</value>
+  </data>
+  <data name="ProviderChatResponseCanceled" xml:space="preserve">
+    <value>Odpověď chatu byla zrušena.</value>
+  </data>
+  <data name="ProviderChatResponseCompleted" xml:space="preserve">
+    <value>Odpověď byla dokončena.</value>
+  </data>
+  <data name="ProviderChatWaiting" xml:space="preserve">
+    <value>Čekání na {name}…</value>
+  </data>
+  <data name="ProviderChooseAuthentication" xml:space="preserve">
+    <value>Vyberte metodu ověření.</value>
+  </data>
+  <data name="ProviderCodexVersionUnavailable" xml:space="preserve">
+    <value>Nepodařilo se přečíst nainstalovanou verzi Codex. Nainstalujte Codex, přidejte jej do PATH a zkuste to znovu.</value>
+  </data>
+  <data name="ProviderComboName" xml:space="preserve">
+    <value>Poskytovatel AI</value>
+  </data>
+  <data name="ProviderComingSoon" xml:space="preserve">
+    <value>{category} · Již brzy</value>
+  </data>
+  <data name="ProviderCompleteInBrowser" xml:space="preserve">
+    <value>Dokončete ověření v prohlížeči.</value>
+  </data>
+  <data name="ProviderConfigurationInvalid" xml:space="preserve">
+    <value>Konfigurace poskytovatele AI je neplatná.</value>
+  </data>
+  <data name="ProviderConfigurationValid" xml:space="preserve">
+    <value>Konfigurace je platná</value>
+  </data>
+  <data name="ProviderConnectBeforeSaving" xml:space="preserve">
+    <value>Před uložením metody ověření OAuth tohoto poskytovatele připojte.</value>
+  </data>
+  <data name="ProviderConnectInBrowser" xml:space="preserve">
+    <value>Připojit v prohlížeči</value>
+  </data>
+  <data name="ProviderConnectWithDeviceCode" xml:space="preserve">
+    <value>Připojit pomocí kódu zařízení</value>
+  </data>
+  <data name="ProviderConnected" xml:space="preserve">
+    <value>Poskytovatel připojen</value>
+  </data>
+  <data name="ProviderConnectedModels" xml:space="preserve">
+    <value>Připojeno k {name}. {count, plural, one {K dispozici je # model.} few {K dispozici jsou # modely.} other {K dispozici je # modelů.}}</value>
+  </data>
+  <data name="ProviderConnectionDropped" xml:space="preserve">
+    <value>Připojení k poskytovateli AI bylo přerušeno před dokončením odpovědi. Odešlete zprávu znovu.</value>
+  </data>
+  <data name="ProviderCredentialLabel" xml:space="preserve">
+    <value>Přihlašovací údaj</value>
+  </data>
+  <data name="ProviderCredentialMissing" xml:space="preserve">
+    <value>Chybí · {reference}</value>
+  </data>
+  <data name="ProviderCredentialMissingStatus" xml:space="preserve">
+    <value>Chybí přihlašovací údaj</value>
+  </data>
+  <data name="ProviderCredentialRejected" xml:space="preserve">
+    <value>Poskytovatel AI odmítl svůj přihlašovací údaj.</value>
+  </data>
+  <data name="ProviderCredentialUnavailable" xml:space="preserve">
+    <value>Přihlašovací údaj poskytovatele AI není k dispozici.</value>
+  </data>
+  <data name="ProviderDefaultModelLabel" xml:space="preserve">
+    <value>Výchozí model</value>
+  </data>
+  <data name="ProviderDefaultModelNotReturned" xml:space="preserve">
+    <value>Koncový bod je dostupný, ale nevrátil nakonfigurovaný výchozí model.</value>
+  </data>
+  <data name="ProviderDefaultModelRequired" xml:space="preserve">
+    <value>Výchozí model je povinný.</value>
+  </data>
+  <data name="ProviderDefaultModelWatermark" xml:space="preserve">
+    <value>Kliknutím na Otestovat vyhledejte modely, nebo zadejte ID modelu</value>
+  </data>
+  <data name="ProviderDeviceCodeExpired" xml:space="preserve">
+    <value>Platnost kódu zařízení vypršela.</value>
+  </data>
+  <data name="ProviderDeviceCodeLabel" xml:space="preserve">
+    <value>Kód zařízení</value>
+  </data>
+  <data name="ProviderDisabledDetail" xml:space="preserve">
+    <value>Tento poskytovatel je zakázán.</value>
+  </data>
+  <data name="ProviderDisplayOrderLabel" xml:space="preserve">
+    <value>Pořadí zobrazení</value>
+  </data>
+  <data name="ProviderEditTitle" xml:space="preserve">
+    <value>Upravit poskytovatele AI</value>
+  </data>
+  <data name="ProviderEditorFooterHint" xml:space="preserve">
+    <value>Testy načtou seznam modelů poskytovatele.</value>
+  </data>
+  <data name="ProviderEnableCheckBox" xml:space="preserve">
+    <value>Povolit tohoto poskytovatele pro budoucí výběr agentem</value>
+  </data>
+  <data name="ProviderEndedWithoutReason" xml:space="preserve">
+    <value>Poskytovatel AI ukončil odpověď s chybou a neuvedl důvod. Odešlete zprávu znovu.</value>
+  </data>
+  <data name="ProviderEndpointInvalid" xml:space="preserve">
+    <value>Koncový bod musí být absolutní URI HTTP(S).</value>
+  </data>
+  <data name="ProviderEndpointLabel" xml:space="preserve">
+    <value>Základní koncový bod API</value>
+  </data>
+  <data name="ProviderEndpointPolicy" xml:space="preserve">
+    <value>Vyžaduje se HTTPS s výjimkou přesného koncového bodu loopback. Přesměrování, vložené přihlašovací údaje, dotazy a fragmenty jsou odmítány.</value>
+  </data>
+  <data name="ProviderEndpointPolicyOAuth" xml:space="preserve">
+    <value>Cíle požadavků OAuth jsou pevně svázány s oficiálním koncovým bodem poskytovatele.</value>
+  </data>
+  <data name="ProviderEndpointRequired" xml:space="preserve">
+    <value>Koncový bod je povinný.</value>
+  </data>
+  <data name="ProviderEnterApiKeyFirst" xml:space="preserve">
+    <value>Před uložením zadejte klíč API.</value>
+  </data>
+  <data name="ProviderEnterDeviceCode" xml:space="preserve">
+    <value>Zadejte kód zařízení v prohlížeči a pak se vraťte sem.</value>
+  </data>
+  <data name="ProviderFieldLabel" xml:space="preserve">
+    <value>Poskytovatel</value>
+  </data>
+  <data name="ProviderInteractiveUnavailableBuild" xml:space="preserve">
+    <value>Interaktivní ověření není v tomto sestavení k dispozici.</value>
+  </data>
+  <data name="ProviderInvalidResponse" xml:space="preserve">
+    <value>Poskytovatel AI vrátil nepodporovanou nebo neplatnou odpověď.</value>
+  </data>
+  <data name="ProviderKeyStored" xml:space="preserve">
+    <value>Klíč API je uložen v úložišti {store} a je vybrán pro tohoto poskytovatele.</value>
+  </data>
+  <data name="ProviderLastModelsLabel" xml:space="preserve">
+    <value>Naposledy nalezené modely</value>
+  </data>
+  <data name="ProviderLimitReached" xml:space="preserve">
+    <value>Asura nemůže přidat další poskytovatele AI. Odstraňte některého, kterého nepoužíváte, a pak přidejte nového.</value>
+  </data>
+  <data name="ProviderLoadingModels" xml:space="preserve">
+    <value>Načítání seznamu modelů poskytovatele…</value>
+  </data>
+  <data name="ProviderMalformedResponse" xml:space="preserve">
+    <value>Poskytovatel AI vrátil odpověď, kterou Asura nedokázala přečíst ({site}).</value>
+  </data>
+  <data name="ProviderMissingCredential" xml:space="preserve">
+    <value>Chybějící přihlašovací údaj</value>
+  </data>
+  <data name="ProviderModelUnavailable" xml:space="preserve">
+    <value>Nakonfigurovaný model AI není k dispozici.</value>
+  </data>
+  <data name="ProviderModelsNotLoaded" xml:space="preserve">
+    <value>Od tohoto poskytovatele se nepodařilo načíst modely.</value>
+  </data>
+  <data name="ProviderNameRequired" xml:space="preserve">
+    <value>Název poskytovatele je povinný.</value>
+  </data>
+  <data name="ProviderNameWatermark" xml:space="preserve">
+    <value>Produkční OpenAI</value>
+  </data>
+  <data name="ProviderNewApiKeyLabel" xml:space="preserve">
+    <value>Nový klíč API</value>
+  </data>
+  <data name="ProviderNewApiKeyName" xml:space="preserve">
+    <value>Nový klíč API poskytovatele</value>
+  </data>
+  <data name="ProviderNewTitle" xml:space="preserve">
+    <value>Nový poskytovatel AI</value>
+  </data>
+  <data name="ProviderNoAuthenticationNotAllowed" xml:space="preserve">
+    <value>Bez ověření může fungovat pouze poskytovatel kompatibilní s OpenAI běžící na tomto počítači. Zvolte metodu ověření.</value>
+  </data>
+  <data name="ProviderNoImageInput" xml:space="preserve">
+    <value>Vybraný poskytovatel AI nepodporuje vstup obrázků.</value>
+  </data>
+  <data name="ProviderNoLongerExists" xml:space="preserve">
+    <value>Tento poskytovatel AI již neexistuje.</value>
+  </data>
+  <data name="ProviderNotSupported" xml:space="preserve">
+    <value>Asura tohoto poskytovatele AI zatím nepodporuje, takže jej nemůžete uložit ani otestovat.</value>
+  </data>
+  <data name="ProviderOAuthExchangeRejected" xml:space="preserve">
+    <value>OpenAI odmítlo výměnu tokenu OAuth. Spusťte ověření znovu.</value>
+  </data>
+  <data name="ProviderOAuthExchangeUnavailable" xml:space="preserve">
+    <value>Výměna tokenu OAuth u OpenAI je dočasně nedostupná.</value>
+  </data>
+  <data name="ProviderOAuthInvalidExpiry" xml:space="preserve">
+    <value>Odpověď OAuth od OpenAI obsahovala neplatnou dobu platnosti tokenu.</value>
+  </data>
+  <data name="ProviderOAuthInvalidResponse" xml:space="preserve">
+    <value>OpenAI vrátilo neplatnou odpověď tokenu OAuth.</value>
+  </data>
+  <data name="ProviderOAuthMissingAccessToken" xml:space="preserve">
+    <value>Odpověď OAuth od OpenAI neobsahovala platný přístupový token.</value>
+  </data>
+  <data name="ProviderOAuthMissingRefreshToken" xml:space="preserve">
+    <value>Odpověď OAuth od OpenAI neobsahovala obnovovací token.</value>
+  </data>
+  <data name="ProviderOAuthPageComplete" xml:space="preserve">
+    <value>Ověření dokončeno. Vraťte se do aplikace Asura.</value>
+  </data>
+  <data name="ProviderOAuthPageFailed" xml:space="preserve">
+    <value>{reason} Vraťte se do aplikace Asura.</value>
+  </data>
+  <data name="ProviderOAuthResponseMissingAccessToken" xml:space="preserve">
+    <value>Odpověď OAuth od OpenAI neobsahovala platný přístupový token.</value>
+  </data>
+  <data name="ProviderOAuthResponseMissingRefreshToken" xml:space="preserve">
+    <value>Odpověď OAuth od OpenAI neobsahovala obnovovací token.</value>
+  </data>
+  <data name="ProviderOAuthSessionStored" xml:space="preserve">
+    <value>Relace OAuth je uložena v úložišti {store}.</value>
+  </data>
+  <data name="ProviderOAuthStoreFailed" xml:space="preserve">
+    <value>Asura nemohla uložit relaci OAuth do úložiště {store}. Zkontrolujte, zda je odemčeno, a zkuste to znovu.</value>
+  </data>
+  <data name="ProviderProfileDisabledNotSelected" xml:space="preserve">
+    <value>Tento profil poskytovatele AI je zakázán a nebude vybrán.</value>
+  </data>
+  <data name="ProviderProtocolNotImplemented" xml:space="preserve">
+    <value>Tento protokol poskytovatele AI není implementován a nebude vybrán.</value>
+  </data>
+  <data name="ProviderQuotaExceeded" xml:space="preserve">
+    <value>Účet poskytovatele AI nemá k dispozici žádnou kvótu.</value>
+  </data>
+  <data name="ProviderRateLimited" xml:space="preserve">
+    <value>Poskytovatel AI dočasně omezil frekvenci požadavků.</value>
+  </data>
+  <data name="ProviderReadyDetail" xml:space="preserve">
+    <value>Připraveno.</value>
+  </data>
+  <data name="ProviderReadyToAuthenticate" xml:space="preserve">
+    <value>Připraveno ke spuštění interaktivního ověření.</value>
+  </data>
+  <data name="ProviderRejectedWithCode" xml:space="preserve">
+    <value>Poskytovatel AI požadavek odmítl ({code}).</value>
+  </data>
+  <data name="ProviderRequestCanceled" xml:space="preserve">
+    <value>Požadavek na poskytovatele AI byl zrušen.</value>
+  </data>
+  <data name="ProviderRequestRejected" xml:space="preserve">
+    <value>Poskytovatel AI požadavek odmítl.</value>
+  </data>
+  <data name="ProviderRequestTimedOut" xml:space="preserve">
+    <value>Vypršel časový limit požadavku na poskytovatele AI.</value>
+  </data>
+  <data name="ProviderRequestTooLarge" xml:space="preserve">
+    <value>Konverzace a přílohy jsou příliš velké na odeslání. Začněte nový chat nebo použijte menší přílohy.</value>
+  </data>
+  <data name="ProviderResponseTooLarge" xml:space="preserve">
+    <value>Odpověď poskytovatele AI překročila bezpečnostní limit.</value>
+  </data>
+  <data name="ProviderSaveButton" xml:space="preserve">
+    <value>Uložit poskytovatele</value>
+  </data>
+  <data name="ProviderSaveRefused" xml:space="preserve">
+    <value>Asura nemůže poskytovatele s tímto nastavením uložit. Zkontrolujte každou hodnotu a zkuste to znovu.</value>
+  </data>
+  <data name="ProviderSecretKindApiKey" xml:space="preserve">
+    <value>Klíč API</value>
+  </data>
+  <data name="ProviderSelectedProfileUnavailable" xml:space="preserve">
+    <value>Vybraný profil poskytovatele AI není k dispozici.</value>
+  </data>
+  <data name="ProviderSignInPageFailed" xml:space="preserve">
+    <value>Nepodařilo se otevřít přihlašovací stránku. Zkuste to znovu.</value>
+  </data>
+  <data name="ProviderSignInSessionStored" xml:space="preserve">
+    <value>Připojeno. Přihlašovací relace je uložena v úložišti {store}.</value>
+  </data>
+  <data name="ProviderSignInStartFailed" xml:space="preserve">
+    <value>Asura nemohla spustit přihlašování. Zkuste to znovu.</value>
+  </data>
+  <data name="ProviderStartingAuthentication" xml:space="preserve">
+    <value>Spouštění ověření…</value>
+  </data>
+  <data name="ProviderStoreApiKeyButton" xml:space="preserve">
+    <value>Uložit klíč API</value>
+  </data>
+  <data name="ProviderStoreApiKeyName" xml:space="preserve">
+    <value>Uložit klíč API do úložiště {store}</value>
+  </data>
+  <data name="ProviderStoreApiKeyNote" xml:space="preserve">
+    <value>Tlačítka Uložit klíč API, Otestovat nebo Uložit zapíší zadaný klíč do úložiště {store} a vyberou jej zde. Uložený klíč zůstane v úložišti {store}, pokud akci zrušíte; stávající klíče se nepřepíší.</value>
+  </data>
+  <data name="ProviderStoreKeyBeforeSaving" xml:space="preserve">
+    <value>Před uložením poskytovatele uložte zadaný klíč API.</value>
+  </data>
+  <data name="ProviderStoreKeyBeforeTesting" xml:space="preserve">
+    <value>Před testováním uložte klíč API do úložiště {store}.</value>
+  </data>
+  <data name="ProviderStoreKeyCanceled" xml:space="preserve">
+    <value>Ukládání klíče API bylo zrušeno.</value>
+  </data>
+  <data name="ProviderStoreKeyFailed" xml:space="preserve">
+    <value>Asura nemohla klíč API uložit. Zadejte název poskytovatele a klíč a zkuste to znovu.</value>
+  </data>
+  <data name="ProviderStoreKeyFailedLocked" xml:space="preserve">
+    <value>Asura nemohla klíč API uložit. Zkontrolujte, zda je úložiště {store} odemčeno, a zkuste to znovu.</value>
+  </data>
+  <data name="ProviderTestButton" xml:space="preserve">
+    <value>Otestovat</value>
+  </data>
+  <data name="ProviderTestCanceledDetail" xml:space="preserve">
+    <value>Test poskytovatele byl zrušen.</value>
+  </data>
+  <data name="ProviderTestCanceledStatus" xml:space="preserve">
+    <value>Test zrušen</value>
+  </data>
+  <data name="ProviderTestCannotStart" xml:space="preserve">
+    <value>Asura nemůže s tímto nastavením poskytovatele otestovat. Zkontrolujte koncový bod a ověření a testujte znovu.</value>
+  </data>
+  <data name="ProviderTestDetailInitial" xml:space="preserve">
+    <value>Testy používají uložený přihlašovací údaj k načtení seznamu modelů poskytovatele.</value>
+  </data>
+  <data name="ProviderTestFailed" xml:space="preserve">
+    <value>Test se nezdařil</value>
+  </data>
+  <data name="ProviderTestUnfinished" xml:space="preserve">
+    <value>Asura nemohla testování poskytovatele AI dokončit. Zkuste to znovu.</value>
+  </data>
+  <data name="ProviderTesting" xml:space="preserve">
+    <value>Testování poskytovatele</value>
+  </data>
+  <data name="ProviderUnavailable" xml:space="preserve">
+    <value>Poskytovatel AI není k dispozici.</value>
+  </data>
+  <data name="ProviderUnavailableName" xml:space="preserve">
+    <value>Poskytovatel není k dispozici</value>
+  </data>
+  <data name="ProviderUnavailableSend" xml:space="preserve">
+    <value>Poskytovatel AI není k dispozici. Vyberte povoleného poskytovatele ve výběru modelu a odešlete znovu.</value>
+  </data>
+  <data name="ProviderUnavailableStatus" xml:space="preserve">
+    <value>Poskytovatel není k dispozici</value>
+  </data>
+  <data name="ProviderUnavailableWithCode" xml:space="preserve">
+    <value>Poskytovatel AI není k dispozici ({code}). Odešlete zprávu znovu.</value>
+  </data>
+  <data name="ProviderUnreachable" xml:space="preserve">
+    <value>Asura se nemohla spojit s poskytovatelem AI. Zkontrolujte síťové připojení a odešlete znovu.</value>
+  </data>
+  <data name="ProviderUnsupportedResponsePart" xml:space="preserve">
+    <value>{kind, select, output {Poskytovatel AI odeslal typ výstupu, který Asura zatím neumí přečíst („{identifier}“). Aktualizujte aplikaci Asura, nebo vyberte jiný model.} stop {Poskytovatel AI odeslal důvod předčasného zastavení, který Asura zatím neumí přečíst („{identifier}“). Aktualizujte aplikaci Asura, nebo vyberte jiný model.} other {Poskytovatel AI odeslal odpověď, kterou Asura zatím neumí přečíst („{identifier}“). Aktualizujte aplikaci Asura, nebo vyberte jiný model.}}</value>
+  </data>
+  <data name="ProviderUsesProtocol" xml:space="preserve">
+    <value>Používá {protocol}.</value>
+  </data>
+  <data name="ProvidersUnavailable" xml:space="preserve">
+    <value>Poskytovatelé AI nejsou v této verzi aplikace Asura k dispozici.</value>
+  </data>
+  <data name="ProvisionalThought" xml:space="preserve">
+    <value>Promyšleno</value>
+  </data>
+  <data name="QuestionAnswerBoxName" xml:space="preserve">
+    <value>Odpovědět na otázku agenta AI</value>
+  </data>
+  <data name="QuestionAnswerInvalid" xml:space="preserve">
+    <value>Zadejte tisknutelnou jednořádkovou odpověď bez hesel, tokenů, soukromých klíčů či jiných přihlašovacích údajů.</value>
+  </data>
+  <data name="QuestionAnswerLabel" xml:space="preserve">
+    <value>Vaše odpověď</value>
+  </data>
+  <data name="QuestionCardHeading" xml:space="preserve">
+    <value>Je vyžadován vstup</value>
+  </data>
+  <data name="QuestionCardName" xml:space="preserve">
+    <value>Otázka agenta AI · {question} · vyprší {time}</value>
+  </data>
+  <data name="QuestionExpires" xml:space="preserve">
+    <value>Vyprší · {time}</value>
+  </data>
+  <data name="QuestionLabel" xml:space="preserve">
+    <value>Otázka</value>
+  </data>
+  <data name="QuestionSendButton" xml:space="preserve">
+    <value>Odeslat odpověď</value>
+  </data>
+  <data name="QuestionSendName" xml:space="preserve">
+    <value>Odeslat odpověď agentovi AI</value>
+  </data>
+  <data name="QuestionSkipButton" xml:space="preserve">
+    <value>Přeskočit</value>
+  </data>
+  <data name="QuestionSkipHelp" xml:space="preserve">
+    <value>Pokračovat bez odpovědi</value>
+  </data>
+  <data name="QuestionSkipName" xml:space="preserve">
+    <value>Přeskočit otázku agenta AI</value>
+  </data>
+  <data name="QueueBlockedBySecrets" xml:space="preserve">
+    <value>Chcete-li zprávu zařadit do fronty, uzamkněte tajné údaje zprávy a vypněte Odesílat nezpracované tajné údaje, nebo před odesláním počkejte, až agent skončí.</value>
+  </data>
+  <data name="QueueMessageButton" xml:space="preserve">
+    <value>Zařadit zprávu do fronty</value>
+  </data>
+  <data name="QueueMessageName" xml:space="preserve">
+    <value>Zařadit zprávu do fronty pro agenta AI</value>
+  </data>
+  <data name="QueuedFollowUps" xml:space="preserve">
+    <value>{count, plural, one {# navazující zpráva ve frontě} few {# navazující zprávy ve frontě} other {# navazujících zpráv ve frontě}}</value>
+  </data>
+  <data name="QueuedMessageDeleteName" xml:space="preserve">
+    <value>Smazat zprávu agenta ve frontě</value>
+  </data>
+  <data name="QueuedMessageDeleteTooltip" xml:space="preserve">
+    <value>Smazat zprávu ve frontě</value>
+  </data>
+  <data name="QueuedMessageDragName" xml:space="preserve">
+    <value>Přetáhněte zprávu agenta ve frontě pro změnu pořadí</value>
+  </data>
+  <data name="QueuedMessageDragTooltip" xml:space="preserve">
+    <value>Přetažením změňte pořadí</value>
+  </data>
+  <data name="QueuedMessageEditMenu" xml:space="preserve">
+    <value>Upravit zprávu</value>
+  </data>
+  <data name="QueuedMessageEditName" xml:space="preserve">
+    <value>Upravit zprávu agenta ve frontě</value>
+  </data>
+  <data name="QueuedMessageOptionsName" xml:space="preserve">
+    <value>Možnosti zprávy agenta ve frontě</value>
+  </data>
+  <data name="QueuedMessageOptionsTooltip" xml:space="preserve">
+    <value>Možnosti zprávy ve frontě</value>
+  </data>
+  <data name="QueuedMessageSendNextName" xml:space="preserve">
+    <value>Odeslat tuto zprávu ve frontě při nejbližším bezpečném bodě</value>
+  </data>
+  <data name="QueuedNextLabel" xml:space="preserve">
+    <value>Další</value>
+  </data>
+  <data name="QueuedSteerLabel" xml:space="preserve">
+    <value>Usměrnit</value>
+  </data>
+  <data name="ReasonedEffort" xml:space="preserve">
+    <value>Uvažováno · {effort}</value>
+  </data>
+  <data name="ReasonedTokens" xml:space="preserve">
+    <value>Uvažováno · {tokens} tokenů</value>
+  </data>
+  <data name="ReasoningEffortAutomatic" xml:space="preserve">
+    <value>Automatická</value>
+  </data>
+  <data name="ReasoningEffortExtraHigh" xml:space="preserve">
+    <value>Extra vysoká</value>
+  </data>
+  <data name="ReasoningEffortHigh" xml:space="preserve">
+    <value>Vysoká</value>
+  </data>
+  <data name="ReasoningEffortLow" xml:space="preserve">
+    <value>Nízká</value>
+  </data>
+  <data name="ReasoningEffortMax" xml:space="preserve">
+    <value>Maximální</value>
+  </data>
+  <data name="ReasoningEffortMedium" xml:space="preserve">
+    <value>Střední</value>
+  </data>
+  <data name="ReasoningEffortMinimal" xml:space="preserve">
+    <value>Minimální</value>
+  </data>
+  <data name="ReasoningEffortName" xml:space="preserve">
+    <value>Úroveň uvažování AI</value>
+  </data>
+  <data name="ReasoningEffortOptionExtraHigh" xml:space="preserve">
+    <value>Extra vysoká</value>
+  </data>
+  <data name="ReasoningEffortTooltip" xml:space="preserve">
+    <value>Úroveň uvažování</value>
+  </data>
+  <data name="ReasoningInProgressName" xml:space="preserve">
+    <value>Probíhá uvažování</value>
+  </data>
+  <data name="ReasoningInProgressSummaryName" xml:space="preserve">
+    <value>Probíhající souhrn uvažování AI</value>
+  </data>
+  <data name="ReasoningInProgressToggleName" xml:space="preserve">
+    <value>Zobrazit nebo skrýt probíhající uvažování</value>
+  </data>
+  <data name="ReasoningOff" xml:space="preserve">
+    <value>Uvažování vypnuto</value>
+  </data>
+  <data name="ReasoningRequested" xml:space="preserve">
+    <value>{effort, select, automatic {Požadováno automatické uvažování} minimal {Požadováno minimální uvažování} low {Požadováno nízké uvažování} medium {Požadováno střední uvažování} high {Požadováno vysoké uvažování} extraHigh {Požadováno extra vysoké uvažování} max {Požadováno maximální uvažování} other {Požadováno uvažování}}</value>
+  </data>
+  <data name="ReasoningRequestedReported" xml:space="preserve">
+    <value>{effort, select, automatic {Požadováno automatické uvažování} minimal {Požadováno minimální uvažování} low {Požadováno nízké uvažování} medium {Požadováno střední uvažování} high {Požadováno vysoké uvažování} extraHigh {Požadováno extra vysoké uvažování} max {Požadováno maximální uvažování} other {Požadováno uvažování}} · poskytovatel nahlásil {tokens} tokenů uvažování</value>
+  </data>
+  <data name="ReasoningStatusName" xml:space="preserve">
+    <value>Stav uvažování</value>
+  </data>
+  <data name="ReasoningSummaryName" xml:space="preserve">
+    <value>Souhrn uvažování AI</value>
+  </data>
+  <data name="ReasoningSummaryToggleName" xml:space="preserve">
+    <value>Zobrazit nebo skrýt souhrn uvažování AI</value>
+  </data>
+  <data name="ReasoningTitle" xml:space="preserve">
+    <value>Uvažování</value>
+  </data>
+  <data name="RefreshModelsTooltip" xml:space="preserve">
+    <value>Obnovit modely od poskytovatele</value>
+  </data>
+  <data name="RemoveAttachedFileName" xml:space="preserve">
+    <value>Odebrat přiložený soubor {file}</value>
+  </data>
+  <data name="RemoveAttachedImageName" xml:space="preserve">
+    <value>Odebrat přiložený obrázek {file}</value>
+  </data>
+  <data name="RemoveFileTooltip" xml:space="preserve">
+    <value>Odebrat soubor</value>
+  </data>
+  <data name="RemoveImageTooltip" xml:space="preserve">
+    <value>Odebrat obrázek</value>
+  </data>
+  <data name="ResizeFloatingPanelHeightName" xml:space="preserve">
+    <value>Změnit výšku plovoucího panelu agenta</value>
+  </data>
+  <data name="ResizePanelHeightTooltip" xml:space="preserve">
+    <value>Změnit výšku</value>
+  </data>
+  <data name="ResizePanelName" xml:space="preserve">
+    <value>Změnit velikost panelu agenta</value>
+  </data>
+  <data name="ResizePanelTooltip" xml:space="preserve">
+    <value>Změnit velikost</value>
+  </data>
+  <data name="ResponseInProgressName" xml:space="preserve">
+    <value>Probíhá odpověď AI</value>
+  </data>
+  <data name="ResultCount" xml:space="preserve">
+    <value>{count, plural, one {# výsledek} few {# výsledky} other {# výsledků}}</value>
+  </data>
+  <data name="RevealHiddenContentName" xml:space="preserve">
+    <value>Zobrazit skrytý obsah {reference}</value>
+  </data>
+  <data name="RiskDestructive" xml:space="preserve">
+    <value>Může odstranit data</value>
+  </data>
+  <data name="RiskMutation" xml:space="preserve">
+    <value>Provádí změny</value>
+  </data>
+  <data name="RiskObservation" xml:space="preserve">
+    <value>Pouze pro čtení</value>
+  </data>
+  <data name="RiskPrivileged" xml:space="preserve">
+    <value>Vyžaduje zvýšená oprávnění</value>
+  </data>
+  <data name="RiskRoutine" xml:space="preserve">
+    <value>Rutinní</value>
+  </data>
+  <data name="RuntimeActionApprovedOnce" xml:space="preserve">
+    <value>Přesná akce byla jednou schválena.</value>
+  </data>
+  <data name="RuntimeActionDenied" xml:space="preserve">
+    <value>Přesná akce byla zamítnuta.</value>
+  </data>
+  <data name="RuntimeActionDeniedReturning" xml:space="preserve">
+    <value>Akce zamítnuta; výsledek se vrací poskytovateli…</value>
+  </data>
+  <data name="RuntimeActionStillNeedsApproval" xml:space="preserve">
+    <value>Akce stále vyžaduje schválení.</value>
+  </data>
+  <data name="RuntimeAlreadyClearing" xml:space="preserve">
+    <value>Běh agenta se již maže.</value>
+  </data>
+  <data name="RuntimeAnswerAccepted" xml:space="preserve">
+    <value>Odpověď byla přijata; agent pokračuje.</value>
+  </data>
+  <data name="RuntimeAnswerAcceptedChecking" xml:space="preserve">
+    <value>Odpověď přijata; kontroluje se cíl běhu…</value>
+  </data>
+  <data name="RuntimeAnswerAcceptedReturning" xml:space="preserve">
+    <value>Odpověď přijata; vrací se poskytovateli…</value>
+  </data>
+  <data name="RuntimeApplyingQueuedSteering" xml:space="preserve">
+    <value>Používá se zařazené usměrnění…</value>
+  </data>
+  <data name="RuntimeApplyingSteering" xml:space="preserve">
+    <value>Používá se usměrnění…</value>
+  </data>
+  <data name="RuntimeApprovalAcceptedPreparing" xml:space="preserve">
+    <value>Schválení přijato; připravuje se přesná akce…</value>
+  </data>
+  <data name="RuntimeApprovalCanceled" xml:space="preserve">
+    <value>Rozhodnutí o schválení bylo zrušeno.</value>
+  </data>
+  <data name="RuntimeApprovalCouldNotApply" xml:space="preserve">
+    <value>Schválení se nepodařilo použít.</value>
+  </data>
+  <data name="RuntimeApprovalExpiredPreparing" xml:space="preserve">
+    <value>Platnost schválení vypršela; připravuje se nový požadavek…</value>
+  </data>
+  <data name="RuntimeApprovalInProgress" xml:space="preserve">
+    <value>Rozhodnutí o schválení se již uplatňuje.</value>
+  </data>
+  <data name="RuntimeApprovalModeRetry" xml:space="preserve">
+    <value>Nepodařilo se potvrdit změnu režimu schvalování. Zkuste to znovu.</value>
+  </data>
+  <data name="RuntimeApprovalNotApplied" xml:space="preserve">
+    <value>Schválení se nepodařilo použít.</value>
+  </data>
+  <data name="RuntimeApprovalNotPending" xml:space="preserve">
+    <value>Toto schválení již nečeká na vyřízení.</value>
+  </data>
+  <data name="RuntimeApprovalServiceUnavailable" xml:space="preserve">
+    <value>Služba schvalování je dočasně nedostupná.</value>
+  </data>
+  <data name="RuntimeAuditOutcomeUnresolved" xml:space="preserve">
+    <value>Akce možná proběhla, ale její výsledek auditu není vyřešen. Běh byl umístěn do karantény a před dalším použitím musí být vymazán.</value>
+  </data>
+  <data name="RuntimeCancelAlreadyRequested" xml:space="preserve">
+    <value>Zrušení této akce agenta již bylo vyžádáno.</value>
+  </data>
+  <data name="RuntimeCancelRequested" xml:space="preserve">
+    <value>Bylo vyžádáno zrušení této akce agenta.</value>
+  </data>
+  <data name="RuntimeCancelingAction" xml:space="preserve">
+    <value>Rušení této akce…</value>
+  </data>
+  <data name="RuntimeCapabilityAllowedContinuing" xml:space="preserve">
+    <value>Povoleno pro tento běh. Každá akce si stále nejprve vyžádá potvrzení. Pokračuje se…</value>
+  </data>
+  <data name="RuntimeCapabilityArtifactTransfer" xml:space="preserve">
+    <value>Přenosy artefaktů</value>
+  </data>
+  <data name="RuntimeCapabilityAskGranted" xml:space="preserve">
+    <value>Oprávnění nyní pro tento běh používá běžné schvalování jednotlivých akcí.</value>
+  </data>
+  <data name="RuntimeCapabilityAuditNotPersisted" xml:space="preserve">
+    <value>Audit žádosti o oprávnění se nepodařilo uložit.</value>
+  </data>
+  <data name="RuntimeCapabilityAuditUnconfirmed" xml:space="preserve">
+    <value>Audit rozhodnutí o oprávnění se nepodařilo potvrdit.</value>
+  </data>
+  <data name="RuntimeCapabilityDatabaseRead" xml:space="preserve">
+    <value>Čtení databáze</value>
+  </data>
+  <data name="RuntimeCapabilityDatabaseWrite" xml:space="preserve">
+    <value>Změny v databázi</value>
+  </data>
+  <data name="RuntimeCapabilityDecisionChecking" xml:space="preserve">
+    <value>Rozhodnutí o oprávnění přijato; kontrola cíle běhu a zásad…</value>
+  </data>
+  <data name="RuntimeCapabilityDecisionDiscarded" xml:space="preserve">
+    <value>Cíl běhu se změnil; rozhodnutí o oprávnění bylo zahozeno.</value>
+  </data>
+  <data name="RuntimeCapabilityDecisionInProgress" xml:space="preserve">
+    <value>Rozhodnutí pro tuto žádost o oprávnění se již uplatňuje.</value>
+  </data>
+  <data name="RuntimeCapabilityDocker" xml:space="preserve">
+    <value>Ovládání Dockeru</value>
+  </data>
+  <data name="RuntimeCapabilityDockerData" xml:space="preserve">
+    <value>Kontrola Dockeru</value>
+  </data>
+  <data name="RuntimeCapabilityEditFiles" xml:space="preserve">
+    <value>Změny souborů</value>
+  </data>
+  <data name="RuntimeCapabilityExpiredBeforeDecision" xml:space="preserve">
+    <value>Platnost této žádosti o oprávnění vypršela před přijetím rozhodnutí.</value>
+  </data>
+  <data name="RuntimeCapabilityExpiredReturning" xml:space="preserve">
+    <value>Platnost žádosti o oprávnění vypršela; výsledek se vrací poskytovateli…</value>
+  </data>
+  <data name="RuntimeCapabilityGit" xml:space="preserve">
+    <value>Změny v Gitu</value>
+  </data>
+  <data name="RuntimeCapabilityKeptOffContinuing" xml:space="preserve">
+    <value>Oprávnění zůstává vypnuté; pokračuje kolo poskytovatele…</value>
+  </data>
+  <data name="RuntimeCapabilityKeptOffReturning" xml:space="preserve">
+    <value>Oprávnění zůstává vypnuté; výsledek se vrací poskytovateli…</value>
+  </data>
+  <data name="RuntimeCapabilityNoLongerAvailable" xml:space="preserve">
+    <value>Toto oprávnění již není pro tento běh dostupné.</value>
+  </data>
+  <data name="RuntimeCapabilityPolicyChanged" xml:space="preserve">
+    <value>Zásady běhu se změnily dříve, než bylo možné rozhodnutí uplatnit.</value>
+  </data>
+  <data name="RuntimeCapabilityPolicyChangedDiscarded" xml:space="preserve">
+    <value>Zásady běhu se změnily; rozhodnutí o oprávnění bylo zahozeno.</value>
+  </data>
+  <data name="RuntimeCapabilityProcessData" xml:space="preserve">
+    <value>Kontrola procesů</value>
+  </data>
+  <data name="RuntimeCapabilityQuarantined" xml:space="preserve">
+    <value>Aktualizace zásad oprávnění selhala v režimu fail-closed. Běh byl umístěn do karantény a jeho pravomoc byla odvolána.</value>
+  </data>
+  <data name="RuntimeCapabilityQuarantinedClear" xml:space="preserve">
+    <value>Aktualizace zásad oprávnění selhala v režimu fail-closed. Před pokračováním vymažte běh v karanténě.</value>
+  </data>
+  <data name="RuntimeCapabilityReadFiles" xml:space="preserve">
+    <value>Čtení souborů</value>
+  </data>
+  <data name="RuntimeCapabilityRemainsOff" xml:space="preserve">
+    <value>Oprávnění zůstává vypnuté.</value>
+  </data>
+  <data name="RuntimeCapabilityRequestCanceled" xml:space="preserve">
+    <value>Žádost o oprávnění byla zrušena.</value>
+  </data>
+  <data name="RuntimeCapabilityRequestExpired" xml:space="preserve">
+    <value>Platnost této žádosti o oprávnění vypršela.</value>
+  </data>
+  <data name="RuntimeCapabilityRequestNotPending" xml:space="preserve">
+    <value>Tato žádost o oprávnění již nečeká na vyřízení.</value>
+  </data>
+  <data name="RuntimeCapabilityRunCommands" xml:space="preserve">
+    <value>Příkazy terminálu</value>
+  </data>
+  <data name="RuntimeCapabilitySearch" xml:space="preserve">
+    <value>Vyhledávání v pracovním prostoru</value>
+  </data>
+  <data name="RuntimeCapabilitySetToAsk" xml:space="preserve">
+    <value>Oprávnění bylo pro tento běh nastaveno na Dotázat se; další akce budou stále vyžadovat schválení.</value>
+  </data>
+  <data name="RuntimeCapabilitySystemData" xml:space="preserve">
+    <value>Systémové statistiky</value>
+  </data>
+  <data name="RuntimeCapabilityTargetChanged" xml:space="preserve">
+    <value>Cíl běhu se změnil dříve, než bylo možné rozhodnutí uplatnit.</value>
+  </data>
+  <data name="RuntimeCapabilityTerminalRead" xml:space="preserve">
+    <value>Čtení terminálu</value>
+  </data>
+  <data name="RuntimeCapabilityUnavailableDiscarded" xml:space="preserve">
+    <value>Oprávnění již není dostupné; rozhodnutí bylo zahozeno.</value>
+  </data>
+  <data name="RuntimeCapabilityUpdateFailedClosed" xml:space="preserve">
+    <value>Aktualizace oprávnění selhala v režimu fail-closed; běh byl zastaven.</value>
+  </data>
+  <data name="RuntimeCapabilityUpdateUnconfirmed" xml:space="preserve">
+    <value>Aktualizaci zásad oprávnění se nepodařilo potvrdit.</value>
+  </data>
+  <data name="RuntimeCapabilityWebFetch" xml:space="preserve">
+    <value>Přístup k webu</value>
+  </data>
+  <data name="RuntimeChooseProvider" xml:space="preserve">
+    <value>Vyberte povolený profil poskytovatele AI.</value>
+  </data>
+  <data name="RuntimeChooseProviderAndTerminal" xml:space="preserve">
+    <value>Vyberte poskytovatele AI a aktivní terminál.</value>
+  </data>
+  <data name="RuntimeClearBeforePolicyChange" xml:space="preserve">
+    <value>Před změnou důvěryhodných zásad vymažte aktuální běh.</value>
+  </data>
+  <data name="RuntimeClearBeforeScopeChange" xml:space="preserve">
+    <value>Před změnou rozsahu panelu vymažte aktuální běh.</value>
+  </data>
+  <data name="RuntimeClearExternalRunFirst" xml:space="preserve">
+    <value>Před spuštěním interního agenta vymažte externí běh MCP.</value>
+  </data>
+  <data name="RuntimeClearFailedRunFirst" xml:space="preserve">
+    <value>Před spuštěním dalšího běhu vymažte neúspěšný běh.</value>
+  </data>
+  <data name="RuntimeCompactingStatus" xml:space="preserve">
+    <value>Komprimace konverzace…</value>
+  </data>
+  <data name="RuntimeCompactionBeforeRequestReasonRetry" xml:space="preserve">
+    <value>Konverzaci se před dalším požadavkem na poskytovatele nepodařilo zkomprimovat. {reason} Zkuste to znovu.</value>
+  </data>
+  <data name="RuntimeCompactionBeforeRequestRetry" xml:space="preserve">
+    <value>Konverzaci se před dalším požadavkem na poskytovatele nepodařilo zkomprimovat. Zkuste to znovu.</value>
+  </data>
+  <data name="RuntimeCompactionCanceledUnchanged" xml:space="preserve">
+    <value>Komprimace byla zrušena. Konverzace zůstala nezměněna.</value>
+  </data>
+  <data name="RuntimeCompactionCompleted" xml:space="preserve">
+    <value>Kontext byl zkomprimován. Historie chatu zůstala zachována.</value>
+  </data>
+  <data name="RuntimeCompactionFailedReasonUnchanged" xml:space="preserve">
+    <value>Konverzaci se nepodařilo zkomprimovat. {reason} Konverzace zůstala nezměněna.</value>
+  </data>
+  <data name="RuntimeCompactionFailedTryAgain" xml:space="preserve">
+    <value>Konverzaci se nepodařilo zkomprimovat. Zkuste to znovu.</value>
+  </data>
+  <data name="RuntimeCompactionFailedUnchanged" xml:space="preserve">
+    <value>Konverzaci se nepodařilo zkomprimovat. Konverzace zůstala nezměněna.</value>
+  </data>
+  <data name="RuntimeCompactionNeedsIdle" xml:space="preserve">
+    <value>Komprimace vyžaduje nečinnou konverzaci s historií ke shrnutí.</value>
+  </data>
+  <data name="RuntimeCompactionSaveFailed" xml:space="preserve">
+    <value>Kontext byl zkomprimován, ale aktualizovanou konverzaci se nepodařilo uložit.</value>
+  </data>
+  <data name="RuntimeCompactionToFitReasonStartNew" xml:space="preserve">
+    <value>Konverzaci se nepodařilo zkomprimovat tak, aby se vešla do limitu modelu. {reason} Začněte nový chat.</value>
+  </data>
+  <data name="RuntimeCompactionToFitStartNew" xml:space="preserve">
+    <value>Konverzaci se nepodařilo zkomprimovat tak, aby se vešla do limitu modelu. Začněte nový chat.</value>
+  </data>
+  <data name="RuntimeContextOverflowCompacting" xml:space="preserve">
+    <value>Konverzace překročila kontext modelu. Komprimují se starší zprávy…</value>
+  </data>
+  <data name="RuntimeContextTerminalConnections" xml:space="preserve">
+    <value>{count, plural, one {# připojení terminálu} few {# připojení terminálu} other {# připojení terminálu}}</value>
+  </data>
+  <data name="RuntimeContextUnavailableRetry" xml:space="preserve">
+    <value>Vybraný kontext pracovního prostoru je dočasně nedostupný. Zkuste to znovu.</value>
+  </data>
+  <data name="RuntimeContextWorkingDirectories" xml:space="preserve">
+    <value>{count, plural, one {# pracovní adresář} few {# pracovní adresáře} other {# pracovních adresářů}}</value>
+  </data>
+  <data name="RuntimeConversationOtherWorkspace" xml:space="preserve">
+    <value>Konverzace s agentem patří do jiného pracovního prostoru.</value>
+  </data>
+  <data name="RuntimeConversationTitleCorrupt" xml:space="preserve">
+    <value>Poškozená konverzace</value>
+  </data>
+  <data name="RuntimeConversationTitleCorruptMetadata" xml:space="preserve">
+    <value>Poškozená metadata konverzace</value>
+  </data>
+  <data name="RuntimeConversationTitleImage" xml:space="preserve">
+    <value>Konverzace s obrázkem</value>
+  </data>
+  <data name="RuntimeConversationTitleUnavailable" xml:space="preserve">
+    <value>Nedostupná konverzace</value>
+  </data>
+  <data name="RuntimeConversationTitleUntitled" xml:space="preserve">
+    <value>Nepojmenovaná konverzace</value>
+  </data>
+  <data name="RuntimeDesktopFaultedRevocationUnconfirmed" xml:space="preserve">
+    <value>Automatizace plochy selhala interně. Běh byl zastaven, ale odvolání pravomoci agenta se nepodařilo potvrdit.</value>
+  </data>
+  <data name="RuntimeDesktopFaultedRevoked" xml:space="preserve">
+    <value>Automatizace plochy selhala interně. Běh byl zastaven a jeho pravomoc odvolána; před pokračováním zkontrolujte druhou aplikaci.</value>
+  </data>
+  <data name="RuntimeDisposed" xml:space="preserve">
+    <value>Běhové prostředí agenta bylo uvolněno.</value>
+  </data>
+  <data name="RuntimeDisposedAuthorityDiscarded" xml:space="preserve">
+    <value>Běhové prostředí agenta bylo uvolněno; místní pravomoc pro běh byla zahozena.</value>
+  </data>
+  <data name="RuntimeExternalActionFinished" xml:space="preserve">
+    <value>Externí akce MCP byla dokončena.</value>
+  </data>
+  <data name="RuntimeExternalOutcomeUncertain" xml:space="preserve">
+    <value>Externí akce má nejistý výsledek. Před pokračováním zkontrolujte pracovní prostor a vymažte běh.</value>
+  </data>
+  <data name="RuntimeExternalPolicyRetry" xml:space="preserve">
+    <value>Zásady externích akcí se nepodařilo obnovit. Zkuste akci znovu.</value>
+  </data>
+  <data name="RuntimeFailureRevocationUnconfirmed" xml:space="preserve">
+    <value>{message} Odvolání pravomoci agenta se nepodařilo potvrdit.</value>
+  </data>
+  <data name="RuntimeFollowUpEditTooLarge" xml:space="preserve">
+    <value>Upravená zpráva překračuje omezenou velikost fronty.</value>
+  </data>
+  <data name="RuntimeFollowUpMoved" xml:space="preserve">
+    <value>Zpráva ve frontě byla přesunuta.</value>
+  </data>
+  <data name="RuntimeFollowUpNotFound" xml:space="preserve">
+    <value>Zpráva ve frontě již není dostupná.</value>
+  </data>
+  <data name="RuntimeFollowUpPositionUnavailable" xml:space="preserve">
+    <value>Požadovaná pozice ve frontě již není dostupná.</value>
+  </data>
+  <data name="RuntimeFollowUpQueueFull" xml:space="preserve">
+    <value>Omezená fronta navazujících zpráv je plná.</value>
+  </data>
+  <data name="RuntimeFollowUpQueued" xml:space="preserve">
+    <value>Navazující zpráva se spustí, jakmile by se agent jinak zastavil.</value>
+  </data>
+  <data name="RuntimeFollowUpRemoved" xml:space="preserve">
+    <value>Zpráva ve frontě byla odebrána.</value>
+  </data>
+  <data name="RuntimeFollowUpSteeringAhead" xml:space="preserve">
+    <value>Směrovací zprávy zůstávají před běžnými navazujícími zprávami.</value>
+  </data>
+  <data name="RuntimeFollowUpSteeringQueued" xml:space="preserve">
+    <value>Zpráva bude odeslána při nejbližším bezpečném bodě práce agenta.</value>
+  </data>
+  <data name="RuntimeFollowUpTargetRefreshFailed" xml:space="preserve">
+    <value>Cíl navazující zprávy ve frontě se nepodařilo obnovit a odvolání pravomoci agenta se nepodařilo potvrdit.</value>
+  </data>
+  <data name="RuntimeFollowUpUnavailable" xml:space="preserve">
+    <value>Zprávy lze zařadit do fronty pouze během aktivního řízeného kola.</value>
+  </data>
+  <data name="RuntimeFollowUpUpdated" xml:space="preserve">
+    <value>Zpráva ve frontě byla aktualizována.</value>
+  </data>
+  <data name="RuntimeFullAccessAlreadyOn" xml:space="preserve">
+    <value>Plný přístup je pro tento běh již povolen.</value>
+  </data>
+  <data name="RuntimeFullAccessEnabled" xml:space="preserve">
+    <value>Plný přístup je pro akce agenta v tomto běhu povolen.</value>
+  </data>
+  <data name="RuntimeFullAccessEnabledStatus" xml:space="preserve">
+    <value>Plný přístup je pro akce agenta v tomto běhu povolen. Můžete jej kdykoli vypnout nebo běh zastavit.</value>
+  </data>
+  <data name="RuntimeFullAccessExpiredRetry" xml:space="preserve">
+    <value>Platnost plného přístupu vypršela, ale změnu zásad se nepodařilo potvrdit. Zkuste to znovu.</value>
+  </data>
+  <data name="RuntimeFullAccessRetry" xml:space="preserve">
+    <value>Plný přístup se nepodařilo potvrdit. Zkuste režim změnit znovu.</value>
+  </data>
+  <data name="RuntimeHiddenContentOtherConversation" xml:space="preserve">
+    <value>Před odesláním vyberte skrytý obsah z této konverzace pracovního prostoru.</value>
+  </data>
+  <data name="RuntimeHiddenContentUnlock" xml:space="preserve">
+    <value>Vybraný skrytý obsah není dostupný. Odemkněte {secretStore}, nebo odešlete bez původních hodnot.</value>
+  </data>
+  <data name="RuntimeHiddenOriginalsNotStored" xml:space="preserve">
+    <value>Konverzace byla uložena se skrytým obsahem, ale některé původní hodnoty se nepodařilo uložit do úložiště {secretStore}. Po restartu Asury nebudou dostupné.</value>
+  </data>
+  <data name="RuntimeManifestNotFrozen" xml:space="preserve">
+    <value>Nakonfigurovaný manifest nástrojů MCP se nepodařilo bezpečně zmrazit.</value>
+  </data>
+  <data name="RuntimeMcpManifestChangedQuarantined" xml:space="preserve">
+    <value>Manifest MCP se během běhu změnil. Relace MCP byla uzavřena a běh byl umístěn do karantény až do vymazání.</value>
+  </data>
+  <data name="RuntimeMcpManifestChangedRevocationUnconfirmed" xml:space="preserve">
+    <value>Manifest MCP se během běhu změnil. Relace MCP byla uzavřena, ale odvolání pravomoci agenta se nepodařilo potvrdit.</value>
+  </data>
+  <data name="RuntimeNamingConversation" xml:space="preserve">
+    <value>Pojmenování konverzace…</value>
+  </data>
+  <data name="RuntimeNoActionToCancel" xml:space="preserve">
+    <value>Neexistuje žádná akce agenta ke zrušení.</value>
+  </data>
+  <data name="RuntimeNoLiveRun" xml:space="preserve">
+    <value>Neexistuje žádný aktivní běh k aktualizaci; editor použije vybraný režim pro další prompt.</value>
+  </data>
+  <data name="RuntimeNoRunToStop" xml:space="preserve">
+    <value>Neexistuje žádný běh agenta k zastavení.</value>
+  </data>
+  <data name="RuntimePanelMembershipChanged" xml:space="preserve">
+    <value>Přesné složení panelů tohoto běhu se změnilo. Před pokračováním jej vymažte.</value>
+  </data>
+  <data name="RuntimePolicyAlreadyChanging" xml:space="preserve">
+    <value>Již probíhá jiná změna zásad agenta.</value>
+  </data>
+  <data name="RuntimePolicyChangeInProgress" xml:space="preserve">
+    <value>Již probíhá jiná změna životního cyklu nebo zásad agenta.</value>
+  </data>
+  <data name="RuntimePolicyProviderMismatch" xml:space="preserve">
+    <value>Důvěryhodné zásady agenta neodpovídají dostupnému profilu poskytovatele a modelu.</value>
+  </data>
+  <data name="RuntimePreparingFollowUp" xml:space="preserve">
+    <value>Příprava navazující zprávy ve frontě…</value>
+  </data>
+  <data name="RuntimeProviderChangedSendAgain" xml:space="preserve">
+    <value>Profil poskytovatele AI se během přípravy požadavku změnil. Odešlete jej znovu.</value>
+  </data>
+  <data name="RuntimeProviderMismatch" xml:space="preserve">
+    <value>Vyhodnocený profil poskytovatele AI neodpovídá vybranému profilu.</value>
+  </data>
+  <data name="RuntimeProviderNotPrepared" xml:space="preserve">
+    <value>Vybraného poskytovatele AI nebo model se nepodařilo připravit. Zkontrolujte výběr a odešlete znovu.</value>
+  </data>
+  <data name="RuntimeProviderRequestFailed" xml:space="preserve">
+    <value>Požadavek na poskytovatele selhal před dokončením odpovědi.</value>
+  </data>
+  <data name="RuntimeQuestionCanceled" xml:space="preserve">
+    <value>Dotaz agenta byl zrušen.</value>
+  </data>
+  <data name="RuntimeQuestionExpired" xml:space="preserve">
+    <value>Platnost tohoto dotazu agenta vypršela.</value>
+  </data>
+  <data name="RuntimeQuestionExpiredBeforeResponse" xml:space="preserve">
+    <value>Platnost tohoto dotazu vypršela před přijetím odpovědi.</value>
+  </data>
+  <data name="RuntimeQuestionExpiredReturning" xml:space="preserve">
+    <value>Platnost dotazu vypršela; výsledek se vrací poskytovateli…</value>
+  </data>
+  <data name="RuntimeQuestionNotPending" xml:space="preserve">
+    <value>Tento dotaz agenta již nečeká na odpověď.</value>
+  </data>
+  <data name="RuntimeQuestionResponseDiscarded" xml:space="preserve">
+    <value>Cíl běhu se změnil; odpověď byla zahozena.</value>
+  </data>
+  <data name="RuntimeQuestionResponseInProgress" xml:space="preserve">
+    <value>Odpověď na tento dotaz agenta se již uplatňuje.</value>
+  </data>
+  <data name="RuntimeQuestionSkipped" xml:space="preserve">
+    <value>Dotaz byl přeskočen.</value>
+  </data>
+  <data name="RuntimeQuestionSkippedContinuing" xml:space="preserve">
+    <value>Dotaz přeskočen; pokračuje kolo poskytovatele…</value>
+  </data>
+  <data name="RuntimeQuestionSkippedReturning" xml:space="preserve">
+    <value>Dotaz přeskočen; výsledek se vrací poskytovateli…</value>
+  </data>
+  <data name="RuntimeQuestionTargetChanged" xml:space="preserve">
+    <value>Cíl běhu se změnil dříve, než bylo možné odpověď uplatnit.</value>
+  </data>
+  <data name="RuntimeRecentMessagesNotSaved" xml:space="preserve">
+    <value>Nedávné zprávy se nepodařilo uložit.</value>
+  </data>
+  <data name="RuntimeResolvingScope" xml:space="preserve">
+    <value>Vyhodnocování vybraného rozsahu panelu…</value>
+  </data>
+  <data name="RuntimeResumingConversation" xml:space="preserve">
+    <value>Obnovování konverzace…</value>
+  </data>
+  <data name="RuntimeReturningToolResult" xml:space="preserve">
+    <value>Výsledek řízeného nástroje se vrací poskytovateli…</value>
+  </data>
+  <data name="RuntimeReturningToolResults" xml:space="preserve">
+    <value>Výsledky řízených nástrojů se vracejí poskytovateli…</value>
+  </data>
+  <data name="RuntimeRouteNotUpdated" xml:space="preserve">
+    <value>Trasování konverzace se nepodařilo bezpečně aktualizovat.</value>
+  </data>
+  <data name="RuntimeRunNotRegistered" xml:space="preserve">
+    <value>Řízený běh agenta se nepodařilo zaregistrovat.</value>
+  </data>
+  <data name="RuntimeRunningTool" xml:space="preserve">
+    <value>Běží {tool}…</value>
+  </data>
+  <data name="RuntimeSaveBlockedByCredentialFilter" xml:space="preserve">
+    <value>Filtr přihlašovacích údajů zablokoval uložení části této konverzace.</value>
+  </data>
+  <data name="RuntimeSaveDataInvalid" xml:space="preserve">
+    <value>Místní data konverzace se nepodařilo ověřit.</value>
+  </data>
+  <data name="RuntimeSaveDatabaseFailed" xml:space="preserve">
+    <value>Místní databáze nemohla tuto konverzaci uložit.</value>
+  </data>
+  <data name="RuntimeSaveFailedKeepOpen" xml:space="preserve">
+    <value>{reason} Ponechte tento pracovní prostor otevřený a před restartem si zkopírujte všechny zprávy, které potřebujete.</value>
+  </data>
+  <data name="RuntimeSaveFailedStatus" xml:space="preserve">
+    <value>Tuto konverzaci se nepodařilo uložit místně.</value>
+  </data>
+  <data name="RuntimeSaveInterrupted" xml:space="preserve">
+    <value>Ukládání konverzace bylo přerušeno.</value>
+  </data>
+  <data name="RuntimeSaveNotReady" xml:space="preserve">
+    <value>Konverzace nebyla připravena k uložení.</value>
+  </data>
+  <data name="RuntimeSaveOverLimits" xml:space="preserve">
+    <value>Konverzaci se nepodařilo připravit v rámci místních limitů ukládání.</value>
+  </data>
+  <data name="RuntimeSaveRevisionConflict" xml:space="preserve">
+    <value>Konfliktní uložená verze zabránila aktualizaci této konverzace.</value>
+  </data>
+  <data name="RuntimeSavedContextNotRefreshed" xml:space="preserve">
+    <value>Systémový kontext uložené konverzace se nepodařilo bezpečně obnovit.</value>
+  </data>
+  <data name="RuntimeSavedNotResumable" xml:space="preserve">
+    <value>Uloženou konverzaci se nepodařilo bezpečně obnovit.</value>
+  </data>
+  <data name="RuntimeSetupConversationRetry" xml:space="preserve">
+    <value>Konverzaci se pro toto kolo nepodařilo připravit. Zkuste to znovu.</value>
+  </data>
+  <data name="RuntimeSetupManifestRetry" xml:space="preserve">
+    <value>Agent nemohl inicializovat manifest nástrojů. Zkuste to znovu.</value>
+  </data>
+  <data name="RuntimeSetupProviderRetry" xml:space="preserve">
+    <value>Vybraného poskytovatele AI se nepodařilo inicializovat. Zkuste to znovu.</value>
+  </data>
+  <data name="RuntimeSetupRegisterRetry" xml:space="preserve">
+    <value>Agent nemohl tento běh zaregistrovat. Zkuste to znovu.</value>
+  </data>
+  <data name="RuntimeSetupTurnRetry" xml:space="preserve">
+    <value>Agent nemohl toto kolo spustit. Zkuste to znovu.</value>
+  </data>
+  <data name="RuntimeSteeringAlreadyChecking" xml:space="preserve">
+    <value>Již se kontroluje jiná směrovací aktualizace.</value>
+  </data>
+  <data name="RuntimeSteeringApplied" xml:space="preserve">
+    <value>Směrovací aktualizace byla použita na tuto odpověď poskytovatele.</value>
+  </data>
+  <data name="RuntimeSteeringAppliedWaiting" xml:space="preserve">
+    <value>Směrování použito · čeká se na upravenou odpověď poskytovatele…</value>
+  </data>
+  <data name="RuntimeSteeringCanceled" xml:space="preserve">
+    <value>Směrovací aktualizace byla zrušena.</value>
+  </data>
+  <data name="RuntimeSteeringCannotRestart" xml:space="preserve">
+    <value>Poskytovatel nemůže spustit upravenou odpověď.</value>
+  </data>
+  <data name="RuntimeSteeringChecking" xml:space="preserve">
+    <value>Kontrola směrovací aktualizace vůči aktuálnímu běhu…</value>
+  </data>
+  <data name="RuntimeSteeringEarlierResponse" xml:space="preserve">
+    <value>Tato směrovací aktualizace patří ke starší odpovědi poskytovatele.</value>
+  </data>
+  <data name="RuntimeSteeringInputTooLarge" xml:space="preserve">
+    <value>Kombinovaný uživatelský vstup překračuje limit kola poskytovatele.</value>
+  </data>
+  <data name="RuntimeSteeringLifecycleChanged" xml:space="preserve">
+    <value>Životní cyklus běhu se změnil dříve, než bylo možné směrování použít.</value>
+  </data>
+  <data name="RuntimeSteeringOnlyWhileStreaming" xml:space="preserve">
+    <value>Směrování je dostupné pouze během streamování počáteční odpovědi poskytovatele.</value>
+  </data>
+  <data name="RuntimeSteeringPolicyChanged" xml:space="preserve">
+    <value>Zásady řízeného běhu se změnily dříve, než bylo možné směrování použít.</value>
+  </data>
+  <data name="RuntimeSteeringProviderChanged" xml:space="preserve">
+    <value>Připnutý profil poskytovatele AI se změnil dříve, než bylo možné směrování použít.</value>
+  </data>
+  <data name="RuntimeSteeringResponseFinished" xml:space="preserve">
+    <value>Počáteční odpověď poskytovatele skončila dříve, než bylo možné směrování použít.</value>
+  </data>
+  <data name="RuntimeSteeringRunInactive" xml:space="preserve">
+    <value>Tento běh agenta již není aktivní.</value>
+  </data>
+  <data name="RuntimeSteeringTargetChanged" xml:space="preserve">
+    <value>Cíl agenta se změnil dříve, než bylo možné směrování použít.</value>
+  </data>
+  <data name="RuntimeSteeringTargetNotRechecked" xml:space="preserve">
+    <value>Přesný cíl agenta se nepodařilo znovu zkontrolovat.</value>
+  </data>
+  <data name="RuntimeSteeringTargetUnavailable" xml:space="preserve">
+    <value>Přesný cíl agenta již není dostupný.</value>
+  </data>
+  <data name="RuntimeSteeringTranscriptChanged" xml:space="preserve">
+    <value>Přepis běhu se změnil dříve, než bylo možné směrování použít.</value>
+  </data>
+  <data name="RuntimeStopped" xml:space="preserve">
+    <value>Agent byl zastaven.</value>
+  </data>
+  <data name="RuntimeStoppedBeforeYolo" xml:space="preserve">
+    <value>Běh se zastavil dříve, než se mohl aktivovat režim YOLO.</value>
+  </data>
+  <data name="RuntimeStoppedNotResumable" xml:space="preserve">
+    <value>Zastavenou konverzaci se nepodařilo bezpečně obnovit.</value>
+  </data>
+  <data name="RuntimeStoppedRevocationUnconfirmed" xml:space="preserve">
+    <value>Agent byl místně zastaven; odvolání pravomoci se nepodařilo potvrdit.</value>
+  </data>
+  <data name="RuntimeStoppedRevocationUnconfirmedResult" xml:space="preserve">
+    <value>Agent byl zastaven, ale odvolání pravomoci se nepodařilo potvrdit.</value>
+  </data>
+  <data name="RuntimeStoppedRevoked" xml:space="preserve">
+    <value>Agent byl zastaven. Jeho pravomoc k panelům byla odvolána.</value>
+  </data>
+  <data name="RuntimeStopping" xml:space="preserve">
+    <value>Zastavování agenta a odvolávání jeho pravomoci…</value>
+  </data>
+  <data name="RuntimeTerminalsPartlyWritable" xml:space="preserve">
+    <value>Řízený vstup je dostupný v {available, number} z {total, number} terminálů; ostatní zůstávají pouze pro čtení a čekání.</value>
+  </data>
+  <data name="RuntimeTerminalsReadOnly" xml:space="preserve">
+    <value>{count, plural, =1 {Tento renderer terminálu aktuálně podporuje pouze řízené čtení a čekání. Vstup agenta zůstává zakázán, dokud jej fyzický vstup člověka nebude moci bezpečně přerušit.} one {Tento # terminál aktuálně podporuje pouze řízené čtení a čekání. Vstup agenta zůstává zakázán, dokud jej fyzický vstup člověka nebude moci bezpečně přerušit.} few {Všechny # terminály aktuálně podporují pouze řízené čtení a čekání. Vstup agenta zůstává zakázán, dokud jej fyzický vstup člověka nebude moci bezpečně přerušit.} other {Všech # terminálů aktuálně podporuje pouze řízené čtení a čekání. Vstup agenta zůstává zakázán, dokud jej fyzický vstup člověka nebude moci bezpečně přerušit.}}</value>
+  </data>
+  <data name="RuntimeTopologyRefreshFailed" xml:space="preserve">
+    <value>Topologii pracovního prostoru se nepodařilo obnovit a odvolání pravomoci agenta se nepodařilo potvrdit.</value>
+  </data>
+  <data name="RuntimeTurnCanceled" xml:space="preserve">
+    <value>Řízené kolo agenta bylo zrušeno.</value>
+  </data>
+  <data name="RuntimeTurnCompleted" xml:space="preserve">
+    <value>Řízené kolo agenta bylo dokončeno.</value>
+  </data>
+  <data name="RuntimeTurnStoppedInternally" xml:space="preserve">
+    <value>Něco uvnitř Asury zastavilo kolo agenta. Zkuste zprávu odeslat znovu.</value>
+  </data>
+  <data name="RuntimeWaitForCurrentWork" xml:space="preserve">
+    <value>Počkejte na dokončení aktuálního požadavku poskytovatele, akce panelu nebo změny zásad.</value>
+  </data>
+  <data name="RuntimeWaitingForApproval" xml:space="preserve">
+    <value>Čeká se na vaše jednorázové schválení akce…</value>
+  </data>
+  <data name="RuntimeWaitingForCapability" xml:space="preserve">
+    <value>Čeká se, až povolíte nebo ponecháte vypnuté: {title}…</value>
+  </data>
+  <data name="RuntimeWaitingForClarification" xml:space="preserve">
+    <value>Čeká se na vaše upřesnění necitlivých údajů…</value>
+  </data>
+  <data name="RuntimeWaitingForDesktopAccess" xml:space="preserve">
+    <value>Čeká se, až Asuře povolíte ovládat další aplikace…</value>
+  </data>
+  <data name="RuntimeWorkspaceIdentityChanged" xml:space="preserve">
+    <value>Identita pracovního prostoru tohoto běhu se změnila. Před pokračováním jej vymažte.</value>
+  </data>
+  <data name="RuntimeYoloDisabled" xml:space="preserve">
+    <value>Režim YOLO byl vypnut.</value>
+  </data>
+  <data name="RuntimeYoloDisabledStatus" xml:space="preserve">
+    <value>Režim YOLO vypnut. Zásady terminálu pro jednotlivé akce jsou opět aktivní.</value>
+  </data>
+  <data name="RuntimeYoloExpired" xml:space="preserve">
+    <value>Časové okno YOLO vypršelo.</value>
+  </data>
+  <data name="RuntimeYoloExpiredStatus" xml:space="preserve">
+    <value>Platnost YOLO vypršela. Zásady terminálu pro jednotlivé akce jsou opět aktivní.</value>
+  </data>
+  <data name="RuntimeYoloNotEnabled" xml:space="preserve">
+    <value>Režim YOLO není pro tento běh povolen.</value>
+  </data>
+  <data name="RuntimeYoloNotExpired" xml:space="preserve">
+    <value>Platnost časového okna YOLO nevypršela.</value>
+  </data>
+  <data name="ScopeActingIn" xml:space="preserve">
+    <value>působí v · {target}</value>
+  </data>
+  <data name="ScopeActivePanel" xml:space="preserve">
+    <value>Aktivní panel</value>
+  </data>
+  <data name="ScopeChooseTerminals" xml:space="preserve">
+    <value>{maximum, plural, one {Vyberte 1 až # aktivní terminál z tohoto pracovního prostoru.} few {Vyberte 1 až # aktivní terminály z tohoto pracovního prostoru.} other {Vyberte 1 až # aktivních terminálů z tohoto pracovního prostoru.}}</value>
+  </data>
+  <data name="ScopeCurrentTab" xml:space="preserve">
+    <value>Aktuální karta</value>
+  </data>
+  <data name="ScopeNoLiveTerminals" xml:space="preserve">
+    <value>V tomto pracovním prostoru nejsou dostupné žádné aktivní relace terminálu.</value>
+  </data>
+  <data name="ScopeNoPanelOpen" xml:space="preserve">
+    <value>Než agentovi odešlete požadavek, otevřete panel Terminál, Prohlížeč, Soubory, Statistiky nebo Procesy.</value>
+  </data>
+  <data name="ScopeSelectAtLeastOne" xml:space="preserve">
+    <value>Před odesláním vyberte alespoň jeden aktivní terminál.</value>
+  </data>
+  <data name="ScopeSelectCapablePanel" xml:space="preserve">
+    <value>Vyberte panel Terminál, Prohlížeč, Soubory, Statistiky nebo Procesy, nebo zvolte širší rozsah agenta.</value>
+  </data>
+  <data name="ScopeSelectNoMore" xml:space="preserve">
+    <value>{maximum, plural, one {Vyberte nejvýše # terminál.} few {Vyberte nejvýše # terminály.} other {Vyberte nejvýše # terminálů.}}</value>
+  </data>
+  <data name="ScopeSelectPanel" xml:space="preserve">
+    <value>Vyberte aktivní panel</value>
+  </data>
+  <data name="ScopeSelectedCount" xml:space="preserve">
+    <value>{count, plural, one {# vybrán} few {# vybrány} other {# vybráno}}</value>
+  </data>
+  <data name="ScopeSelectedTerminals" xml:space="preserve">
+    <value>Vybrané terminály</value>
+  </data>
+  <data name="ScopeTerminalNotLive" xml:space="preserve">
+    <value>Vybraný terminál již není aktivní. Před odesláním zkontrolujte vybrané terminály.</value>
+  </data>
+  <data name="ScopeTerminalsSelected" xml:space="preserve">
+    <value>{count, plural, one {Vybrán # terminál. Výběr se při spuštění běhu uzamkne.} few {Vybrány # terminály. Výběr se při spuštění běhu uzamkne.} other {Vybráno # terminálů. Výběr se při spuštění běhu uzamkne.}}</value>
+  </data>
+  <data name="SecretsPreviouslySent" xml:space="preserve">
+    <value>Nezakryté tajné údaje byly dříve odeslány do {destination}.</value>
+  </data>
+  <data name="SecretsWillBeSent" xml:space="preserve">
+    <value>Tajné údaje v této zprávě budou při dalším požadavku odeslány do {destination}. Kliknutím je ponecháte skryté.</value>
+  </data>
+  <data name="SecretsWillStayHidden" xml:space="preserve">
+    <value>Tajné údaje v této zprávě zůstanou při dalším požadavku skryté. Kliknutím je jednou odešlete.</value>
+  </data>
+  <data name="SelectedProviderFallback" xml:space="preserve">
+    <value>vybraného poskytovatele</value>
+  </data>
+  <data name="SendButton" xml:space="preserve">
+    <value>Odeslat</value>
+  </data>
+  <data name="SendFailed" xml:space="preserve">
+    <value>Asura nemohla tuto zprávu odeslat. Zkuste to znovu.</value>
+  </data>
+  <data name="SendPromptName" xml:space="preserve">
+    <value>Odeslat prompt AI agentovi</value>
+  </data>
+  <data name="SendRawSecretsCheckBox" xml:space="preserve">
+    <value>Odeslat nezakryté tajné údaje</value>
+  </data>
+  <data name="SendRawSecretsExplanation" xml:space="preserve">
+    <value>Odešle tajné údaje v této nové zprávě do {provider} / {model}. Po odeslání se vypne. Pomocí tlačítka zámku u zprávy odešlete její tajné údaje při dalším požadavku. Zobrazení tajného údaje jej ukáže pouze místně.</value>
+  </data>
+  <data name="SendRawSecretsHelpOff" xml:space="preserve">
+    <value>Tajné údaje v této zprávě zůstanou před modelem skryté.</value>
+  </data>
+  <data name="SendRawSecretsHelpOn" xml:space="preserve">
+    <value>Tajné údaje v této zprávě půjdou do {provider} / {model}. Po odeslání se vypne.</value>
+  </data>
+  <data name="ServiceTierComboName" xml:space="preserve">
+    <value>Úroveň služby AI</value>
+  </data>
+  <data name="ServiceTierFlex" xml:space="preserve">
+    <value>Flex</value>
+  </data>
+  <data name="ServiceTierLabel" xml:space="preserve">
+    <value>Rychlost</value>
+  </data>
+  <data name="ServiceTierPriority" xml:space="preserve">
+    <value>Prioritní</value>
+  </data>
+  <data name="ServiceTierStandard" xml:space="preserve">
+    <value>Standardní</value>
+  </data>
+  <data name="SessionClosed" xml:space="preserve">
+    <value>Uzavřeno</value>
+  </data>
+  <data name="SessionClosing" xml:space="preserve">
+    <value>Zavírání</value>
+  </data>
+  <data name="SessionConnecting" xml:space="preserve">
+    <value>Připojování</value>
+  </data>
+  <data name="SessionDegraded" xml:space="preserve">
+    <value>Degradováno</value>
+  </data>
+  <data name="SessionEnded" xml:space="preserve">
+    <value>Ukončeno</value>
+  </data>
+  <data name="SessionFailed" xml:space="preserve">
+    <value>Selhalo</value>
+  </data>
+  <data name="SessionHealthy" xml:space="preserve">
+    <value>V pořádku</value>
+  </data>
+  <data name="SessionNotResponding" xml:space="preserve">
+    <value>Neodpovídá</value>
+  </data>
+  <data name="SessionRunning" xml:space="preserve">
+    <value>Běží</value>
+  </data>
+  <data name="SessionStarting" xml:space="preserve">
+    <value>Spouštění</value>
+  </data>
+  <data name="SetupCredentialsHelp" xml:space="preserve">
+    <value>Vyberte výchozí nastavení agenta a připojte poskytovatele AI. Přihlašovací údaje zůstávají v úložišti {store}.</value>
+  </data>
+  <data name="SetupRequiredBody" xml:space="preserve">
+    <value>Vyberte modely, které agent používá, v Nastavení AI.</value>
+  </data>
+  <data name="SetupRequiredHeading" xml:space="preserve">
+    <value>Vyžadováno nastavení AI</value>
+  </data>
+  <data name="StateApproval" xml:space="preserve">
+    <value>Schválení</value>
+  </data>
+  <data name="StateCapabilityRequest" xml:space="preserve">
+    <value>Žádost o oprávnění</value>
+  </data>
+  <data name="StateFailed" xml:space="preserve">
+    <value>Selhalo</value>
+  </data>
+  <data name="StateInputNeeded" xml:space="preserve">
+    <value>Vyžadován vstup</value>
+  </data>
+  <data name="StateStopped" xml:space="preserve">
+    <value>Zastaveno</value>
+  </data>
+  <data name="StateStopping" xml:space="preserve">
+    <value>Zastavování</value>
+  </data>
+  <data name="StateThinking" xml:space="preserve">
+    <value>Přemýšlí</value>
+  </data>
+  <data name="StateToolActive" xml:space="preserve">
+    <value>Nástroj je aktivní</value>
+  </data>
+  <data name="StatisticsAvailableNotice" xml:space="preserve">
+    <value>Místní statistiky prostředků jsou k dispozici.</value>
+  </data>
+  <data name="StatisticsDisabledNotice" xml:space="preserve">
+    <value>Místní statistiky prostředků jsou v tomto pracovním prostoru zakázány.</value>
+  </data>
+  <data name="StopRunName" xml:space="preserve">
+    <value>Zastavit běh AI agenta</value>
+  </data>
+  <data name="StopRunTooltip" xml:space="preserve">
+    <value>Zastavte tento běh, chcete-li změnit model nebo odeslat novou zprávu</value>
+  </data>
+  <data name="StoredCredentialCount" xml:space="preserve">
+    <value>{count, plural, one {# uložený přihlašovací údaj} few {# uložené přihlašovací údaje} other {# uložených přihlašovacích údajů}}</value>
+  </data>
+  <data name="TargetNounDatabase" xml:space="preserve">
+    <value>databázi</value>
+  </data>
+  <data name="TargetNounGitRepository" xml:space="preserve">
+    <value>repozitáři Git</value>
+  </data>
+  <data name="TargetNounWeb" xml:space="preserve">
+    <value>internetu</value>
+  </data>
+  <data name="TargetSelectedPanels" xml:space="preserve">
+    <value>vybraných panelech</value>
+  </data>
+  <data name="TargetSelectedPanelsIn" xml:space="preserve">
+    <value>vybraných panelech v {workspace}</value>
+  </data>
+  <data name="TargetThisConnection" xml:space="preserve">
+    <value>tomto připojení</value>
+  </data>
+  <data name="TargetThisPanel" xml:space="preserve">
+    <value>tomto panelu</value>
+  </data>
+  <data name="TargetThisTab" xml:space="preserve">
+    <value>této kartě</value>
+  </data>
+  <data name="TargetThisWorkspace" xml:space="preserve">
+    <value>tomto pracovním prostoru</value>
+  </data>
+  <data name="TerminalSelectionHelp" xml:space="preserve">
+    <value>Popisky terminálu a karty nejsou důvěryhodné. Přesná identita: {identity}.</value>
+  </data>
+  <data name="TerminalSelectionName" xml:space="preserve">
+    <value>Zahrnout terminál {panel} z karty {tab} do rozsahu AI agenta</value>
+  </data>
+  <data name="TerminalToolsAvailableNotice" xml:space="preserve">
+    <value>Nástroje terminálu jsou k dispozici.</value>
+  </data>
+  <data name="ThinkingEllipsis" xml:space="preserve">
+    <value>Přemýšlí…</value>
+  </data>
+  <data name="TokenCount" xml:space="preserve">
+    <value>{count, plural, one {# token} few {# tokeny} other {# tokenů}}</value>
+  </data>
+  <data name="TokenUsageName" xml:space="preserve">
+    <value>Využití tokenů AI · {usage}</value>
+  </data>
+  <data name="ToolActivityName" xml:space="preserve">
+    <value>Aktivita nástrojů AI agenta</value>
+  </data>
+  <data name="ToolDetailsExpanderName" xml:space="preserve">
+    <value>Zobrazit podrobnosti nástroje AI agenta</value>
+  </data>
+  <data name="UntitledPanel" xml:space="preserve">
+    <value>Nepojmenovaný panel {kind}</value>
+  </data>
+  <data name="UntitledTab" xml:space="preserve">
+    <value>Nepojmenovaná karta</value>
+  </data>
+  <data name="UsageCached" xml:space="preserve">
+    <value>{tokens} z mezipaměti</value>
+  </data>
+  <data name="UsageReasoning" xml:space="preserve">
+    <value>{tokens} pro uvažování</value>
+  </data>
+  <data name="UsageTotals" xml:space="preserve">
+    <value>{total} · {inputTokens} vstup / {outputTokens} výstup</value>
+  </data>
+  <data name="YoloMinutesWindow" xml:space="preserve">
+    <value>Časové okno {minutes} min</value>
+  </data>
+  <data name="YoloUntilChanged" xml:space="preserve">
+    <value>Do změny nebo ukončení běhu</value>
+  </data>
+  <data name="YoloWarning" xml:space="preserve">
+    <value>Akce agenta mohou probíhat bez schvalování každé akce. Vybraný rozsah běhu, typové ochrany hostitele, přednost zásahu člověka, zastavení a audit zůstávají aktivní.</value>
+  </data>
+  <data name="YourAnswerLabel" xml:space="preserve">
+    <value>Vaše odpověď</value>
+  </data>
+</root>

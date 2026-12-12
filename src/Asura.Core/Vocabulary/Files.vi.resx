@@ -1,0 +1,2691 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="AccessControlExecuteColumn" xml:space="preserve">
+    <value>Thực thi</value>
+  </data>
+  <data name="AccessControlPrivilegeColumn" xml:space="preserve">
+    <value>Quyền hạn</value>
+  </data>
+  <data name="AccessListOn" xml:space="preserve">
+    <value>Danh sách kiểm soát truy cập trên {connection}</value>
+  </data>
+  <data name="AccessReadOnlyReason" xml:space="preserve">
+    <value>Kết nối này báo cáo đối tượng có quyền truy cập nhưng không cho phép thay đổi tại đây.</value>
+  </data>
+  <data name="AccountCanRunName" xml:space="preserve">
+    <value>{name} có thể chạy mục này</value>
+  </data>
+  <data name="ActionCopyDescription" xml:space="preserve">
+    <value>Sao chép các mục đã chọn để dán vào thư mục khác</value>
+  </data>
+  <data name="ActionCopyNameDescription" xml:space="preserve">
+    <value>Sao chép tên của mục đã chọn</value>
+  </data>
+  <data name="ActionCopyPath" xml:space="preserve">
+    <value>Sao chép đường dẫn</value>
+  </data>
+  <data name="ActionCopyPathDescription" xml:space="preserve">
+    <value>Sao chép đường dẫn của mục đã chọn</value>
+  </data>
+  <data name="ActionCutDescription" xml:space="preserve">
+    <value>Cắt các mục đã chọn để di chuyển sang thư mục khác</value>
+  </data>
+  <data name="ActionDelete" xml:space="preserve">
+    <value>Xóa…</value>
+  </data>
+  <data name="ActionDeleteDescription" xml:space="preserve">
+    <value>Xóa vĩnh viễn mục đã chọn</value>
+  </data>
+  <data name="ActionDownload" xml:space="preserve">
+    <value>Tải xuống…</value>
+  </data>
+  <data name="ActionDownloadDescription" xml:space="preserve">
+    <value>Tải các mục đã chọn xuống một thư mục</value>
+  </data>
+  <data name="ActionMoveToTrash" xml:space="preserve">
+    <value>Chuyển vào Thùng rác</value>
+  </data>
+  <data name="ActionMoveToTrashDescription" xml:space="preserve">
+    <value>Chuyển các mục đã chọn vào Thùng rác</value>
+  </data>
+  <data name="ActionNewFolder" xml:space="preserve">
+    <value>Thư mục mới…</value>
+  </data>
+  <data name="ActionNewFolderDescription" xml:space="preserve">
+    <value>Tạo thư mục tại đây</value>
+  </data>
+  <data name="ActionOpenDescription" xml:space="preserve">
+    <value>Mở mục đã chọn</value>
+  </data>
+  <data name="ActionOpenExternally" xml:space="preserve">
+    <value>Mở bằng ứng dụng mặc định</value>
+  </data>
+  <data name="ActionOpenExternallyDescription" xml:space="preserve">
+    <value>Mở tệp đã chọn bằng ứng dụng mặc định</value>
+  </data>
+  <data name="ActionPasteDescription" xml:space="preserve">
+    <value>Dán nội dung đã sao chép hoặc cắt vào thư mục này</value>
+  </data>
+  <data name="ActionPermissions" xml:space="preserve">
+    <value>Quyền…</value>
+  </data>
+  <data name="ActionPermissionsDescription" xml:space="preserve">
+    <value>Hiển thị ai có thể đọc hoặc thay đổi mục đã chọn</value>
+  </data>
+  <data name="ActionRefreshDescription" xml:space="preserve">
+    <value>Đọc lại thư mục này</value>
+  </data>
+  <data name="ActionRename" xml:space="preserve">
+    <value>Đổi tên…</value>
+  </data>
+  <data name="ActionRenameDescription" xml:space="preserve">
+    <value>Đổi tên mục đã chọn</value>
+  </data>
+  <data name="ActionTransfer" xml:space="preserve">
+    <value>Truyền…</value>
+  </data>
+  <data name="ActionTransferDescription" xml:space="preserve">
+    <value>Truyền mục đã chọn</value>
+  </data>
+  <data name="ActionUpload" xml:space="preserve">
+    <value>Tải lên…</value>
+  </data>
+  <data name="ActionUploadDescription" xml:space="preserve">
+    <value>Tải tệp lên từ máy này</value>
+  </data>
+  <data name="AdapterLoaded" xml:space="preserve">
+    <value>Đã tải adapter; thông tin xác thực chỉ được phân giải khi sử dụng nhà cung cấp.</value>
+  </data>
+  <data name="AddProviderFirst" xml:space="preserve">
+    <value>Thêm hồ sơ nhà cung cấp tệp trước khi mở bảng Tệp.</value>
+  </data>
+  <data name="ApplyPermissionChangesName" xml:space="preserve">
+    <value>Áp dụng thay đổi quyền</value>
+  </data>
+  <data name="ArchiveFileCount" xml:space="preserve">
+    <value>{count, plural, other {# tệp}}</value>
+  </data>
+  <data name="ArchivePageSummary" xml:space="preserve">
+    <value>Trang {page, number} · {summary}</value>
+  </data>
+  <data name="ArchivePermissionDenied" xml:space="preserve">
+    <value>Bạn không có quyền đọc tệp lưu trữ này.</value>
+  </data>
+  <data name="ArchivePreviewUnavailable" xml:space="preserve">
+    <value>Tính năng xem trước tệp lưu trữ không khả dụng trên máy tính này.</value>
+  </data>
+  <data name="ArchiveReadFailed" xml:space="preserve">
+    <value>Asura không thể đọc tệp lưu trữ này. Tệp có thể bị hỏng hoặc đã thay đổi. Hãy thử lại.</value>
+  </data>
+  <data name="ArchiveSummaryUnpacked" xml:space="preserve">
+    <value>{files}, {size} khi giải nén</value>
+  </data>
+  <data name="ArchiveUnreadable" xml:space="preserve">
+    <value>Asura không thể đọc tệp này dưới dạng tệp lưu trữ. Tệp có thể bị hỏng hoặc ở định dạng Asura không hỗ trợ.</value>
+  </data>
+  <data name="AutoPreviewName" xml:space="preserve">
+    <value>Tự động xem trước tệp dưới ngưỡng kích thước</value>
+  </data>
+  <data name="AutoPreviewThreshold" xml:space="preserve">
+    <value>Tự động xem trước tệp &lt; {size}</value>
+  </data>
+  <data name="BrowserPreviewFailed" xml:space="preserve">
+    <value>Không thể khởi chạy bản xem trước trình duyệt.</value>
+  </data>
+  <data name="BucketNameRequired" xml:space="preserve">
+    <value>Tên bucket là bắt buộc.</value>
+  </data>
+  <data name="CannotCreateFolderHere" xml:space="preserve">
+    <value>Bạn không thể tạo thư mục tại đây. Hãy chọn vị trí khác.</value>
+  </data>
+  <data name="CannotUploadHere" xml:space="preserve">
+    <value>Bạn không thể tải tệp lên tại đây. Hãy chọn vị trí khác.</value>
+  </data>
+  <data name="CatalogPanelProviderMissing" xml:space="preserve">
+    <value>Một bảng đang dùng nhà cung cấp tệp không còn tồn tại. Hãy chọn nhà cung cấp tệp khác.</value>
+  </data>
+  <data name="CatalogSftpNeedsSsh" xml:space="preserve">
+    <value>Nhà cung cấp tệp SFTP cần một kết nối SSH. Hãy chọn kết nối rồi lưu lại.</value>
+  </data>
+  <data name="ChooseAnotherLocation" xml:space="preserve">
+    <value>Chọn vị trí khác.</value>
+  </data>
+  <data name="ChooseDeletableItem" xml:space="preserve">
+    <value>Chọn một mục mà nhà cung cấp này có thể xóa.</value>
+  </data>
+  <data name="ChooseProviderFirst" xml:space="preserve">
+    <value>Chọn hồ sơ nhà cung cấp tệp trước.</value>
+  </data>
+  <data name="ChooseRegularFileForDownload" xml:space="preserve">
+    <value>Chọn một tệp thông thường trước khi tạo tác vụ tải xuống.</value>
+  </data>
+  <data name="ChooseRenamableItem" xml:space="preserve">
+    <value>Chọn một mục mà nhà cung cấp này có thể đổi tên.</value>
+  </data>
+  <data name="ChooseSftpConnection" xml:space="preserve">
+    <value>Chọn kết nối SSH để SFTP sử dụng.</value>
+  </data>
+  <data name="ChooseSmbCredential" xml:space="preserve">
+    <value>Chọn thông tin xác thực đã lưu chứa mật khẩu SMB.</value>
+  </data>
+  <data name="ChooseTransferSource" xml:space="preserve">
+    <value>Chọn một tệp hoặc thư mục trước khi tạo tác vụ truyền.</value>
+  </data>
+  <data name="ChooseTrashableItem" xml:space="preserve">
+    <value>Chọn một mục có thể chuyển vào Thùng rác.</value>
+  </data>
+  <data name="ClearFilterAction" xml:space="preserve">
+    <value>Xóa hoặc thay đổi bộ lọc để xem các mục tại vị trí này.</value>
+  </data>
+  <data name="ClosePanel" xml:space="preserve">
+    <value>Đóng bảng Tệp</value>
+  </data>
+  <data name="CompareFingerprints" xml:space="preserve">
+    <value>So sánh cả hai dấu vân tay trước khi thay thế rõ ràng khóa đáng tin cậy.</value>
+  </data>
+  <data name="ConfirmFingerprint" xml:space="preserve">
+    <value>Xác nhận dấu vân tay này qua một kênh đáng tin cậy riêng biệt trước khi chấp nhận.</value>
+  </data>
+  <data name="ConflictKeepBoth" xml:space="preserve">
+    <value>Giữ cả hai</value>
+  </data>
+  <data name="ConflictReplace" xml:space="preserve">
+    <value>Thay thế</value>
+  </data>
+  <data name="ConflictSkip" xml:space="preserve">
+    <value>Bỏ qua mục</value>
+  </data>
+  <data name="ConflictStop" xml:space="preserve">
+    <value>Dừng truyền</value>
+  </data>
+  <data name="ConnectedTo" xml:space="preserve">
+    <value>Đã kết nối với {connection}</value>
+  </data>
+  <data name="ConnectingToStatus" xml:space="preserve">
+    <value>Đang kết nối tới {connection}</value>
+  </data>
+  <data name="ConnectionGone" xml:space="preserve">
+    <value>Kết nối tệp đó không còn tồn tại.</value>
+  </data>
+  <data name="ConnectionTrustChanged" xml:space="preserve">
+    <value>{detail} Độ tin cậy kết nối đã thay đổi; hãy chạy lại kiểm tra.</value>
+  </data>
+  <data name="ConnectionUnavailable" xml:space="preserve">
+    <value>{connection} không khả dụng</value>
+  </data>
+  <data name="ConnectionsUnavailable" xml:space="preserve">
+    <value>Kết nối tệp không khả dụng trong phiên bản Asura này.</value>
+  </data>
+  <data name="DatabaseOpenFailed" xml:space="preserve">
+    <value>Asura không thể mở cơ sở dữ liệu. Tệp có thể bị hỏng hoặc đang được sử dụng.</value>
+  </data>
+  <data name="DatabasePreviewReadOnly" xml:space="preserve">
+    <value>Bản xem trước tệp cơ sở dữ liệu chỉ ở chế độ đọc.</value>
+  </data>
+  <data name="DatabasePreviewUnavailable" xml:space="preserve">
+    <value>Tính năng xem trước cơ sở dữ liệu không khả dụng trong phiên bản Asura này.</value>
+  </data>
+  <data name="DestinationCannotHold" xml:space="preserve">
+    <value>Đích này không thể chứa tệp hoặc thư mục. Hãy chọn đích khác.</value>
+  </data>
+  <data name="DestinationCannotHoldItem" xml:space="preserve">
+    <value>Đích đó không thể chứa loại mục này. Hãy chọn đích khác.</value>
+  </data>
+  <data name="DestinationIsItself" xml:space="preserve">
+    <value>Đích chính là mục đó. Hãy chọn đích khác.</value>
+  </data>
+  <data name="DownloadAndPreviewName" xml:space="preserve">
+    <value>Tải tệp này xuống và xem trước</value>
+  </data>
+  <data name="DownloadAndPreviewTooltip" xml:space="preserve">
+    <value>Tải xuống và xem trước (Space)</value>
+  </data>
+  <data name="DownloadItemsToFolder" xml:space="preserve">
+    <value>{count, plural, other {Tải # mục xuống thư mục}}</value>
+  </data>
+  <data name="DownloadNamedToFolder" xml:space="preserve">
+    <value>Tải “{name}” xuống thư mục</value>
+  </data>
+  <data name="DownloadPickerTitle" xml:space="preserve">
+    <value>Tải xuống thư mục</value>
+  </data>
+  <data name="DownloadSelectedItems" xml:space="preserve">
+    <value>Tải xuống các mục đã chọn</value>
+  </data>
+  <data name="DragFrom" xml:space="preserve">
+    <value>Từ {source}</value>
+  </data>
+  <data name="DropFolderOutsideDestination" xml:space="preserve">
+    <value>Thư mục thả không thuộc đích đã chọn.</value>
+  </data>
+  <data name="EditConnectionTitle" xml:space="preserve">
+    <value>Chỉnh sửa kết nối tệp</value>
+  </data>
+  <data name="EditableLocationName" xml:space="preserve">
+    <value>Vị trí tệp có thể chỉnh sửa</value>
+  </data>
+  <data name="EmptyLocationBody" xml:space="preserve">
+    <value>Không có tệp hoặc thư mục nào được lưu tại đây.</value>
+  </data>
+  <data name="EmptyLocationCreateAction" xml:space="preserve">
+    <value>Tạo thư mục tại đây hoặc chọn vị trí khác.</value>
+  </data>
+  <data name="EmptyLocationName" xml:space="preserve">
+    <value>Vị trí trống trong Tệp</value>
+  </data>
+  <data name="EnterName" xml:space="preserve">
+    <value>Nhập tên.</value>
+  </data>
+  <data name="EntriesCompactListName" xml:space="preserve">
+    <value>Tệp và thư mục, danh sách thu gọn</value>
+  </data>
+  <data name="EntriesGridName" xml:space="preserve">
+    <value>Tệp và thư mục, lưới</value>
+  </data>
+  <data name="EntriesListName" xml:space="preserve">
+    <value>Tệp và thư mục</value>
+  </data>
+  <data name="EnvironmentCommandFailed" xml:space="preserve">
+    <value>Môi trường không gian làm việc không thể hoàn tất thao tác tệp.</value>
+  </data>
+  <data name="EnvironmentInvalidMetadata" xml:space="preserve">
+    <value>Môi trường đã trả về siêu dữ liệu tệp không hợp lệ.</value>
+  </data>
+  <data name="EnvironmentOutsideLocation" xml:space="preserve">
+    <value>Vị trí này không thuộc môi trường không gian làm việc.</value>
+  </data>
+  <data name="EnvironmentPreviewFailed" xml:space="preserve">
+    <value>Không thể đọc tệp từ môi trường không gian làm việc.</value>
+  </data>
+  <data name="EnvironmentRootFixed" xml:space="preserve">
+    <value>Không thể thay đổi thư mục gốc của môi trường không gian làm việc.</value>
+  </data>
+  <data name="FallbackThisProvider" xml:space="preserve">
+    <value>nhà cung cấp này</value>
+  </data>
+  <data name="FileAccessControlUnsupported" xml:space="preserve">
+    <value>Kết nối này không mô tả ai có thể đọc hoặc thay đổi tệp của nó.</value>
+  </data>
+  <data name="FileBackendListingExpired" xml:space="preserve">
+    <value>Danh sách tệp đã hết hạn khi kết nối đóng. Hãy làm mới thư mục để tiếp tục.</value>
+  </data>
+  <data name="FileBackendListingStale" xml:space="preserve">
+    <value>Danh sách tệp thuộc về kết nối trước đó. Hãy làm mới thư mục để tiếp tục.</value>
+  </data>
+  <data name="FileBackendMutationUnconfirmed" xml:space="preserve">
+    <value>Backend tệp đã dừng trước khi xác nhận thay đổi. Thay đổi có thể đã hoàn tất. Hãy làm mới và kiểm tra trước khi thử lại.</value>
+  </data>
+  <data name="FileBackendReadFailed" xml:space="preserve">
+    <value>Backend tệp không thể hoàn tất thao tác đọc.</value>
+  </data>
+  <data name="FileBrowserViewModeDetails" xml:space="preserve">
+    <value>Chi tiết</value>
+  </data>
+  <data name="FileBrowserViewModeGrid" xml:space="preserve">
+    <value>Lưới</value>
+  </data>
+  <data name="FileBrowserViewModeList" xml:space="preserve">
+    <value>Danh sách</value>
+  </data>
+  <data name="FileCountOrNone" xml:space="preserve">
+    <value>{count, plural, =0 {Không có tệp nào} other {# tệp}}</value>
+  </data>
+  <data name="FileEntrySortDirectionAscending" xml:space="preserve">
+    <value>Tăng dần</value>
+  </data>
+  <data name="FileEntrySortDirectionDescending" xml:space="preserve">
+    <value>Giảm dần</value>
+  </data>
+  <data name="FileEntrySortFieldKind" xml:space="preserve">
+    <value>Loại</value>
+  </data>
+  <data name="FileEntrySortFieldModified" xml:space="preserve">
+    <value>Ngày sửa đổi</value>
+  </data>
+  <data name="FileEntrySortFieldName" xml:space="preserve">
+    <value>Tên</value>
+  </data>
+  <data name="FileEntrySortFieldSize" xml:space="preserve">
+    <value>Kích thước</value>
+  </data>
+  <data name="FileKindAacAudio" xml:space="preserve">
+    <value>Âm thanh AAC</value>
+  </data>
+  <data name="FileKindAiffAudio" xml:space="preserve">
+    <value>Âm thanh AIFF</value>
+  </data>
+  <data name="FileKindAviVideo" xml:space="preserve">
+    <value>Video AVI</value>
+  </data>
+  <data name="FileKindBinaryData" xml:space="preserve">
+    <value>Dữ liệu nhị phân</value>
+  </data>
+  <data name="FileKindBmpImage" xml:space="preserve">
+    <value>Hình ảnh BMP</value>
+  </data>
+  <data name="FileKindByExtension" xml:space="preserve">
+    <value>Tệp {extension}</value>
+  </data>
+  <data name="FileKindBzip2Archive" xml:space="preserve">
+    <value>Tệp lưu trữ Bzip2</value>
+  </data>
+  <data name="FileKindCSharpSource" xml:space="preserve">
+    <value>Mã nguồn C#</value>
+  </data>
+  <data name="FileKindCSource" xml:space="preserve">
+    <value>Mã nguồn C</value>
+  </data>
+  <data name="FileKindCppSource" xml:space="preserve">
+    <value>Mã nguồn C++</value>
+  </data>
+  <data name="FileKindCssStyleSheet" xml:space="preserve">
+    <value>Bảng định kiểu CSS</value>
+  </data>
+  <data name="FileKindCsvDocument" xml:space="preserve">
+    <value>Tài liệu CSV</value>
+  </data>
+  <data name="FileKindDiskImage" xml:space="preserve">
+    <value>Ảnh đĩa</value>
+  </data>
+  <data name="FileKindDocument" xml:space="preserve">
+    <value>Tài liệu</value>
+  </data>
+  <data name="FileKindDynamicLibrary" xml:space="preserve">
+    <value>Thư viện động</value>
+  </data>
+  <data name="FileKindExcelSpreadsheet" xml:space="preserve">
+    <value>Bảng tính Excel</value>
+  </data>
+  <data name="FileKindExecutable" xml:space="preserve">
+    <value>Tệp thực thi</value>
+  </data>
+  <data name="FileKindFigmaDocument" xml:space="preserve">
+    <value>Tài liệu Figma</value>
+  </data>
+  <data name="FileKindFlacAudio" xml:space="preserve">
+    <value>Âm thanh FLAC</value>
+  </data>
+  <data name="FileKindGifImage" xml:space="preserve">
+    <value>Hình ảnh GIF</value>
+  </data>
+  <data name="FileKindGimpImage" xml:space="preserve">
+    <value>Hình ảnh GIMP</value>
+  </data>
+  <data name="FileKindGitPack" xml:space="preserve">
+    <value>Gói Git</value>
+  </data>
+  <data name="FileKindGoSource" xml:space="preserve">
+    <value>Mã nguồn Go</value>
+  </data>
+  <data name="FileKindGzipArchive" xml:space="preserve">
+    <value>Tệp lưu trữ Gzip</value>
+  </data>
+  <data name="FileKindGzippedTarArchive" xml:space="preserve">
+    <value>Tệp lưu trữ tar nén Gzip</value>
+  </data>
+  <data name="FileKindHeicImage" xml:space="preserve">
+    <value>Hình ảnh HEIC</value>
+  </data>
+  <data name="FileKindHtmlDocument" xml:space="preserve">
+    <value>Tài liệu HTML</value>
+  </data>
+  <data name="FileKindIcon" xml:space="preserve">
+    <value>Biểu tượng</value>
+  </data>
+  <data name="FileKindIllustratorDocument" xml:space="preserve">
+    <value>Tài liệu Illustrator</value>
+  </data>
+  <data name="FileKindJavaArchive" xml:space="preserve">
+    <value>Tệp lưu trữ Java</value>
+  </data>
+  <data name="FileKindJavaScript" xml:space="preserve">
+    <value>JavaScript</value>
+  </data>
+  <data name="FileKindJavaSource" xml:space="preserve">
+    <value>Mã nguồn Java</value>
+  </data>
+  <data name="FileKindJpegImage" xml:space="preserve">
+    <value>Hình ảnh JPEG</value>
+  </data>
+  <data name="FileKindJsonDocument" xml:space="preserve">
+    <value>Tài liệu JSON</value>
+  </data>
+  <data name="FileKindMSBuildProject" xml:space="preserve">
+    <value>Dự án MSBuild</value>
+  </data>
+  <data name="FileKindMarkdownDocument" xml:space="preserve">
+    <value>Tài liệu Markdown</value>
+  </data>
+  <data name="FileKindMatroskaVideo" xml:space="preserve">
+    <value>Video Matroska</value>
+  </data>
+  <data name="FileKindMp3Audio" xml:space="preserve">
+    <value>Âm thanh MP3</value>
+  </data>
+  <data name="FileKindMpeg4Movie" xml:space="preserve">
+    <value>Phim MPEG-4</value>
+  </data>
+  <data name="FileKindObjectFile" xml:space="preserve">
+    <value>Tệp đối tượng</value>
+  </data>
+  <data name="FileKindObjectiveCSource" xml:space="preserve">
+    <value>Mã nguồn Objective-C</value>
+  </data>
+  <data name="FileKindOggAudio" xml:space="preserve">
+    <value>Âm thanh Ogg</value>
+  </data>
+  <data name="FileKindOpenDocumentSpreadsheet" xml:space="preserve">
+    <value>Bảng tính OpenDocument</value>
+  </data>
+  <data name="FileKindOpenDocumentText" xml:space="preserve">
+    <value>Văn bản OpenDocument</value>
+  </data>
+  <data name="FileKindOpenTypeFont" xml:space="preserve">
+    <value>Phông chữ OpenType</value>
+  </data>
+  <data name="FileKindPdfDocument" xml:space="preserve">
+    <value>Tài liệu PDF</value>
+  </data>
+  <data name="FileKindPhotoshopDocument" xml:space="preserve">
+    <value>Tài liệu Photoshop</value>
+  </data>
+  <data name="FileKindPlainTextDocument" xml:space="preserve">
+    <value>Tài liệu văn bản thuần</value>
+  </data>
+  <data name="FileKindPngImage" xml:space="preserve">
+    <value>Hình ảnh PNG</value>
+  </data>
+  <data name="FileKindPowerPointPresentation" xml:space="preserve">
+    <value>Bản trình bày PowerPoint</value>
+  </data>
+  <data name="FileKindPythonScript" xml:space="preserve">
+    <value>Tập lệnh Python</value>
+  </data>
+  <data name="FileKindQuickTimeMovie" xml:space="preserve">
+    <value>Phim QuickTime</value>
+  </data>
+  <data name="FileKindRarArchive" xml:space="preserve">
+    <value>Tệp lưu trữ RAR</value>
+  </data>
+  <data name="FileKindRichTextDocument" xml:space="preserve">
+    <value>Tài liệu văn bản có định dạng</value>
+  </data>
+  <data name="FileKindRustSource" xml:space="preserve">
+    <value>Mã nguồn Rust</value>
+  </data>
+  <data name="FileKindSQLiteDatabase" xml:space="preserve">
+    <value>Cơ sở dữ liệu SQLite</value>
+  </data>
+  <data name="FileKindSevenZipArchive" xml:space="preserve">
+    <value>Tệp lưu trữ 7-Zip</value>
+  </data>
+  <data name="FileKindShellScript" xml:space="preserve">
+    <value>Tập lệnh shell</value>
+  </data>
+  <data name="FileKindSketchDocument" xml:space="preserve">
+    <value>Tài liệu Sketch</value>
+  </data>
+  <data name="FileKindSqlFile" xml:space="preserve">
+    <value>Tệp SQL</value>
+  </data>
+  <data name="FileKindStaticLibrary" xml:space="preserve">
+    <value>Thư viện tĩnh</value>
+  </data>
+  <data name="FileKindSvgImage" xml:space="preserve">
+    <value>Hình ảnh SVG</value>
+  </data>
+  <data name="FileKindSwiftSource" xml:space="preserve">
+    <value>Mã nguồn Swift</value>
+  </data>
+  <data name="FileKindTarArchive" xml:space="preserve">
+    <value>Tệp lưu trữ Tar</value>
+  </data>
+  <data name="FileKindTiffImage" xml:space="preserve">
+    <value>Hình ảnh TIFF</value>
+  </data>
+  <data name="FileKindTomlDocument" xml:space="preserve">
+    <value>Tài liệu TOML</value>
+  </data>
+  <data name="FileKindTrueTypeFont" xml:space="preserve">
+    <value>Phông chữ TrueType</value>
+  </data>
+  <data name="FileKindTsvDocument" xml:space="preserve">
+    <value>Tài liệu TSV</value>
+  </data>
+  <data name="FileKindTypeScript" xml:space="preserve">
+    <value>TypeScript</value>
+  </data>
+  <data name="FileKindWavAudio" xml:space="preserve">
+    <value>Âm thanh WAV</value>
+  </data>
+  <data name="FileKindWebAssemblyModule" xml:space="preserve">
+    <value>Mô-đun WebAssembly</value>
+  </data>
+  <data name="FileKindWebFont" xml:space="preserve">
+    <value>Phông chữ web</value>
+  </data>
+  <data name="FileKindWebMVideo" xml:space="preserve">
+    <value>Video WebM</value>
+  </data>
+  <data name="FileKindWebPImage" xml:space="preserve">
+    <value>Hình ảnh WebP</value>
+  </data>
+  <data name="FileKindWindowsMediaVideo" xml:space="preserve">
+    <value>Video Windows Media</value>
+  </data>
+  <data name="FileKindWordDocument" xml:space="preserve">
+    <value>Tài liệu Word</value>
+  </data>
+  <data name="FileKindXmlDocument" xml:space="preserve">
+    <value>Tài liệu XML</value>
+  </data>
+  <data name="FileKindXzArchive" xml:space="preserve">
+    <value>Tệp lưu trữ XZ</value>
+  </data>
+  <data name="FileKindYamlDocument" xml:space="preserve">
+    <value>Tài liệu YAML</value>
+  </data>
+  <data name="FileKindZipArchive" xml:space="preserve">
+    <value>Tệp lưu trữ ZIP</value>
+  </data>
+  <data name="FileListContinuationRepeated" xml:space="preserve">
+    <value>Nhà cung cấp tệp đã lặp lại token tiếp tục khi duyệt vị trí này.</value>
+  </data>
+  <data name="FileMutationUnsupported" xml:space="preserve">
+    <value>Kết nối này không hỗ trợ thao tác tệp này.</value>
+  </data>
+  <data name="FileNameDialogSubtitle" xml:space="preserve">
+    <value>Vị trí sẽ kiểm tra tên trước khi có bất kỳ thay đổi nào.</value>
+  </data>
+  <data name="FileOperationFailedTitle" xml:space="preserve">
+    <value>Thao tác tệp thất bại</value>
+  </data>
+  <data name="FilePreviewBinaryFile" xml:space="preserve">
+    <value>Tệp nhị phân</value>
+  </data>
+  <data name="FilePreviewHexFirstPart" xml:space="preserve">
+    <value>{size} đầu tiên của tệp</value>
+  </data>
+  <data name="FilePreviewNoPreview" xml:space="preserve">
+    <value>Không có bản xem trước cho loại tệp này</value>
+  </data>
+  <data name="FilterFolderName" xml:space="preserve">
+    <value>Lọc thư mục này</value>
+  </data>
+  <data name="FilterWatermark" xml:space="preserve">
+    <value>Lọc</value>
+  </data>
+  <data name="FolderIntoItself" xml:space="preserve">
+    <value>Không thể sao chép hoặc di chuyển một thư mục vào chính nó. Hãy chọn đích khác.</value>
+  </data>
+  <data name="FtpHostRequired" xml:space="preserve">
+    <value>Máy chủ FTP là bắt buộc.</value>
+  </data>
+  <data name="FtpSessionAdapterFailed" xml:space="preserve">
+    <value>Adapter FTP gặp lỗi.</value>
+  </data>
+  <data name="FtpSessionAmbiguousRejection" xml:space="preserve">
+    <value>Máy chủ FTP đã từ chối thao tác tệp với lý do không rõ ràng.</value>
+  </data>
+  <data name="FtpSessionAuthenticationFailed" xml:space="preserve">
+    <value>Xác thực FTP thất bại.</value>
+  </data>
+  <data name="FtpSessionAuthenticationRejected" xml:space="preserve">
+    <value>Máy chủ FTP đã từ chối xác thực.</value>
+  </data>
+  <data name="FtpSessionCertificateRejected" xml:space="preserve">
+    <value>Chứng chỉ FTPS đã bị từ chối.</value>
+  </data>
+  <data name="FtpSessionCreateFolderFailed" xml:space="preserve">
+    <value>Không thể tạo thư mục FTP.</value>
+  </data>
+  <data name="FtpSessionCredentialEncoding" xml:space="preserve">
+    <value>Thông tin xác thực FTP không tương thích với bảng mã kênh điều khiển đã cấu hình.</value>
+  </data>
+  <data name="FtpSessionCredentialUnresolved" xml:space="preserve">
+    <value>Không thể phân giải thông tin xác thực FTP.</value>
+  </data>
+  <data name="FtpSessionHandshakeFailed" xml:space="preserve">
+    <value>Bắt tay FTPS thất bại.</value>
+  </data>
+  <data name="FtpSessionNetworkFailed" xml:space="preserve">
+    <value>Kết nối mạng FTP thất bại.</value>
+  </data>
+  <data name="FtpSessionNoTls" xml:space="preserve">
+    <value>Máy chủ FTP không thiết lập được truyền tải TLS bắt buộc.</value>
+  </data>
+  <data name="FtpSessionPathNotFound" xml:space="preserve">
+    <value>Không tìm thấy đường dẫn FTP.</value>
+  </data>
+  <data name="FtpSessionRangeOffset" xml:space="preserve">
+    <value>Máy chủ FTP không thể đáp ứng hiệu quả vị trí phạm vi được yêu cầu.</value>
+  </data>
+  <data name="FtpSessionRejected" xml:space="preserve">
+    <value>Máy chủ FTP đã từ chối thao tác.</value>
+  </data>
+  <data name="FtpSessionRemoveFolderRefused" xml:space="preserve">
+    <value>Máy chủ FTP đã từ chối xóa thư mục trống.</value>
+  </data>
+  <data name="FtpSessionScanLimit" xml:space="preserve">
+    <value>Thư mục FTP vượt quá giới hạn quét siêu dữ liệu cho phép.</value>
+  </data>
+  <data name="FtpSessionStreamFailed" xml:space="preserve">
+    <value>Luồng FTP gặp lỗi.</value>
+  </data>
+  <data name="FtpSessionTemporaryRejection" xml:space="preserve">
+    <value>Máy chủ FTP tạm thời từ chối thao tác.</value>
+  </data>
+  <data name="FtpSessionTimedOut" xml:space="preserve">
+    <value>Thao tác FTP đã hết thời gian chờ.</value>
+  </data>
+  <data name="FtpSessionTlsModeUnsupported" xml:space="preserve">
+    <value>Máy chủ FTP không hỗ trợ chế độ TLS bắt buộc.</value>
+  </data>
+  <data name="FtpSessionUnsupported" xml:space="preserve">
+    <value>Máy chủ FTP không hỗ trợ thao tác này.</value>
+  </data>
+  <data name="HexBytesListName" xml:space="preserve">
+    <value>Các byte của tệp</value>
+  </data>
+  <data name="HostActionUnsupported" xml:space="preserve">
+    <value>Vị trí này không hỗ trợ hành động đó.</value>
+  </data>
+  <data name="HostCanceled" xml:space="preserve">
+    <value>Thao tác tệp đã bị hủy.</value>
+  </data>
+  <data name="HostConnectionClosed" xml:space="preserve">
+    <value>Kết nối tới các tệp này đã đóng.</value>
+  </data>
+  <data name="HostFailed" xml:space="preserve">
+    <value>Asura không thể hoàn tất làm việc với các tệp này.</value>
+  </data>
+  <data name="HostFilesChanged" xml:space="preserve">
+    <value>Các tệp đã thay đổi trong khi Asura đang làm việc với chúng.</value>
+  </data>
+  <data name="HostInvalidLocation" xml:space="preserve">
+    <value>Asura không thể mở vị trí đó trên kết nối này.</value>
+  </data>
+  <data name="HostKeyChangedTitle" xml:space="preserve">
+    <value>Khóa máy chủ SSH đã thay đổi</value>
+  </data>
+  <data name="HostKeyCheckFailed" xml:space="preserve">
+    <value>{detail} Asura không thể kiểm tra khóa máy chủ. {reason}</value>
+  </data>
+  <data name="HostKeyReviewCanceled" xml:space="preserve">
+    <value>Khóa máy chủ chưa được tin cậy vì quá trình xem xét đã bị hủy.</value>
+  </data>
+  <data name="HostKeyReviewTitle" xml:space="preserve">
+    <value>Xem xét khóa máy chủ SSH</value>
+  </data>
+  <data name="HostKeyTrustRefused" xml:space="preserve">
+    <value>Asura không thể tin cậy khóa máy chủ cho đến khi hoàn tất cài đặt của nhà cung cấp. Hãy kiểm tra từng giá trị rồi thử lại.</value>
+  </data>
+  <data name="HostKeyTrusted" xml:space="preserve">
+    <value>Khóa máy chủ đã được tin cậy</value>
+  </data>
+  <data name="HostKeyTrustedDetail" xml:space="preserve">
+    <value>Khóa máy chủ đã được tin cậy. Đang kiểm tra lại vị trí tệp…</value>
+  </data>
+  <data name="HostKeyUnknownTitle" xml:space="preserve">
+    <value>Khóa máy chủ SSH không xác định</value>
+  </data>
+  <data name="HostNotAllowed" xml:space="preserve">
+    <value>Asura hiện không được phép thay đổi các tệp này.</value>
+  </data>
+  <data name="HostTimedOut" xml:space="preserve">
+    <value>Thao tác tệp không hoàn tất kịp thời gian.</value>
+  </data>
+  <data name="ImageOpenFailed" xml:space="preserve">
+    <value>Asura không thể mở hình ảnh. Hãy thử lại.</value>
+  </data>
+  <data name="ImagePreviewUnavailable" xml:space="preserve">
+    <value>Tính năng xem trước hình ảnh không khả dụng cho vị trí này.</value>
+  </data>
+  <data name="ImageUnreadable" xml:space="preserve">
+    <value>Asura không thể hiển thị hình ảnh này. Hình ảnh có thể bị hỏng hoặc ở định dạng Asura không hỗ trợ.</value>
+  </data>
+  <data name="IssueAlreadyExists" xml:space="preserve">
+    <value>Đích đã tồn tại</value>
+  </data>
+  <data name="IssueAlreadyExistsAction" xml:space="preserve">
+    <value>Chọn Bỏ qua, Thay thế hoặc Giữ cả hai, rồi thử lại.</value>
+  </data>
+  <data name="IssueAuthenticationFailed" xml:space="preserve">
+    <value>Xác thực thất bại</value>
+  </data>
+  <data name="IssueAuthenticationFailedAction" xml:space="preserve">
+    <value>Kiểm tra cách kết nối này đăng nhập, rồi thử lại.</value>
+  </data>
+  <data name="IssueCanceledAction" xml:space="preserve">
+    <value>Hãy thử lại khi bạn sẵn sàng.</value>
+  </data>
+  <data name="IssueChanged" xml:space="preserve">
+    <value>Mục đã thay đổi</value>
+  </data>
+  <data name="IssueChangedAction" xml:space="preserve">
+    <value>Làm mới rồi thử lại.</value>
+  </data>
+  <data name="IssueConfiguration" xml:space="preserve">
+    <value>Vị trí tệp không khả dụng</value>
+  </data>
+  <data name="IssueConfigurationAction" xml:space="preserve">
+    <value>Chọn một vị trí tệp hoặc thiết lập trong Cài đặt.</value>
+  </data>
+  <data name="IssueConflict" xml:space="preserve">
+    <value>Xung đột tệp</value>
+  </data>
+  <data name="IssueConflictAction" xml:space="preserve">
+    <value>Làm mới rồi chọn thay thế, đổi tên hoặc bỏ qua.</value>
+  </data>
+  <data name="IssueFolderNotEmpty" xml:space="preserve">
+    <value>Thư mục không trống</value>
+  </data>
+  <data name="IssueFolderNotEmptyAction" xml:space="preserve">
+    <value>Hãy xóa nội dung bên trong thư mục trước hoặc chọn xóa đệ quy để xóa luôn cả nội dung.</value>
+  </data>
+  <data name="IssueInUse" xml:space="preserve">
+    <value>Tệp đang được sử dụng</value>
+  </data>
+  <data name="IssueInUseAction" xml:space="preserve">
+    <value>Thoát ứng dụng hoặc dừng tiến trình đang sử dụng mục này, rồi thử lại.</value>
+  </data>
+  <data name="IssueInvalidLocation" xml:space="preserve">
+    <value>Vị trí không khả dụng</value>
+  </data>
+  <data name="IssueInvalidLocationAction" xml:space="preserve">
+    <value>Kiểm tra đường dẫn hoặc đi lên thư mục chứa và chọn mục tại đó.</value>
+  </data>
+  <data name="IssueInvalidName" xml:space="preserve">
+    <value>Tên không được phép</value>
+  </data>
+  <data name="IssueInvalidNameAction" xml:space="preserve">
+    <value>Chọn tên ngắn hơn, không chứa dấu gạch chéo hoặc ký tự mà vị trí này không chấp nhận.</value>
+  </data>
+  <data name="IssueNotFound" xml:space="preserve">
+    <value>Không tìm thấy mục</value>
+  </data>
+  <data name="IssueNotFoundAction" xml:space="preserve">
+    <value>Mục có thể đã bị di chuyển hoặc xóa. Hãy làm mới để xem nội dung hiện tại trong thư mục.</value>
+  </data>
+  <data name="IssueOffline" xml:space="preserve">
+    <value>Kết nối ngoại tuyến</value>
+  </data>
+  <data name="IssueOfflineAction" xml:space="preserve">
+    <value>Kiểm tra kết nối rồi thử lại.</value>
+  </data>
+  <data name="IssueOutsideRoot" xml:space="preserve">
+    <value>Ngoài phạm vi kết nối này</value>
+  </data>
+  <data name="IssueOutsideRootAction" xml:space="preserve">
+    <value>Chọn vị trí bên trong thư mục gốc của kết nối hoặc chỉnh sửa thư mục gốc của kết nối.</value>
+  </data>
+  <data name="IssuePartial" xml:space="preserve">
+    <value>Chưa hoàn tất</value>
+  </data>
+  <data name="IssuePartialAction" xml:space="preserve">
+    <value>Thử lại, sau đó kiểm tra đích trước khi tiếp tục.</value>
+  </data>
+  <data name="IssuePermissionDenied" xml:space="preserve">
+    <value>Không có quyền truy cập</value>
+  </data>
+  <data name="IssuePermissionDeniedAction" xml:space="preserve">
+    <value>Kiểm tra quyền của mục hoặc chọn vị trí khác.</value>
+  </data>
+  <data name="IssueQuotaExceeded" xml:space="preserve">
+    <value>Đã đạt giới hạn lưu trữ</value>
+  </data>
+  <data name="IssueQuotaExceededAction" xml:space="preserve">
+    <value>Giải phóng dung lượng hoặc chọn đích khác.</value>
+  </data>
+  <data name="IssueTooLarge" xml:space="preserve">
+    <value>Quá lớn</value>
+  </data>
+  <data name="IssueTooLargeAction" xml:space="preserve">
+    <value>Chọn ít mục hơn hoặc các mục nhỏ hơn, rồi thử lại.</value>
+  </data>
+  <data name="IssueTrustRequired" xml:space="preserve">
+    <value>Cần xác nhận tin cậy</value>
+  </data>
+  <data name="IssueTrustRequiredAction" xml:space="preserve">
+    <value>Xem xét chứng chỉ hoặc khóa máy chủ của kết nối, rồi thử lại.</value>
+  </data>
+  <data name="IssueUnexpectedAction" xml:space="preserve">
+    <value>Kiểm tra kết nối trong Cài đặt, rồi thử lại.</value>
+  </data>
+  <data name="IssueUnexpectedRetryAction" xml:space="preserve">
+    <value>Thử lại. Nếu vẫn thất bại, hãy kiểm tra kết nối trong Cài đặt.</value>
+  </data>
+  <data name="IssueUnknownProfile" xml:space="preserve">
+    <value>Không tìm thấy vị trí tệp</value>
+  </data>
+  <data name="IssueUnknownProfileAction" xml:space="preserve">
+    <value>Chọn vị trí tệp khác hoặc thiết lập trong Cài đặt.</value>
+  </data>
+  <data name="IssueUnsupported" xml:space="preserve">
+    <value>Không được hỗ trợ tại đây</value>
+  </data>
+  <data name="IssueUnsupportedAction" xml:space="preserve">
+    <value>Thử hành động hoặc vị trí khác.</value>
+  </data>
+  <data name="IssueValidation" xml:space="preserve">
+    <value>Kiểm tra chi tiết tệp</value>
+  </data>
+  <data name="IssueValidationAction" xml:space="preserve">
+    <value>Sửa giá trị được tô sáng rồi thử lại.</value>
+  </data>
+  <data name="ItemAlreadyInDestination" xml:space="preserve">
+    <value>Mục này đã ở trong đích này rồi.</value>
+  </data>
+  <data name="ItemCountAtLeast" xml:space="preserve">
+    <value>{count, plural, other {#+ mục}}</value>
+  </data>
+  <data name="ItemCountName" xml:space="preserve">
+    <value>Số lượng mục trong Tệp</value>
+  </data>
+  <data name="ItemsLoaded" xml:space="preserve">
+    <value>{count, plural, other {Đã tải # mục…}}</value>
+  </data>
+  <data name="ItemsLoadedSoFar" xml:space="preserve">
+    <value>{count, plural, other {Đã tải # mục}}</value>
+  </data>
+  <data name="KindAlias" xml:space="preserve">
+    <value>Bí danh</value>
+  </data>
+  <data name="LayoutLabel" xml:space="preserve">
+    <value>Bố cục</value>
+  </data>
+  <data name="ListingFailed" xml:space="preserve">
+    <value>Nhà cung cấp tệp gặp lỗi không mong muốn khi liệt kê vị trí này.</value>
+  </data>
+  <data name="LoadingFilesBody" xml:space="preserve">
+    <value>Đang đọc vị trí này từ nhà cung cấp đã chọn.</value>
+  </data>
+  <data name="LoadingFilesHeading" xml:space="preserve">
+    <value>Đang tải tệp</value>
+  </data>
+  <data name="LoadingFolder" xml:space="preserve">
+    <value>Đang tải thư mục…</value>
+  </data>
+  <data name="LoadingFolderName" xml:space="preserve">
+    <value>Đang tải thư mục trong Tệp</value>
+  </data>
+  <data name="LoadingName" xml:space="preserve">
+    <value>Đang tải Tệp</value>
+  </data>
+  <data name="LocalProviderAccessDenied" xml:space="preserve">
+    <value>Bạn không có quyền thực hiện thao tác đó với mục này.</value>
+  </data>
+  <data name="LocalProviderAtomicFolderReplace" xml:space="preserve">
+    <value>Không hỗ trợ thay thế thư mục nguyên tử.</value>
+  </data>
+  <data name="LocalProviderBufferTooLarge" xml:space="preserve">
+    <value>Bộ đệm được yêu cầu vượt quá giới hạn của nhà cung cấp.</value>
+  </data>
+  <data name="LocalProviderCanceled" xml:space="preserve">
+    <value>Thao tác tệp đã bị hủy.</value>
+  </data>
+  <data name="LocalProviderChangePermissionsFailed" xml:space="preserve">
+    <value>Không thể thay đổi quyền.</value>
+  </data>
+  <data name="LocalProviderContinuationInvalid" xml:space="preserve">
+    <value>Token tiếp tục danh sách không hợp lệ.</value>
+  </data>
+  <data name="LocalProviderCreateFolderFailed" xml:space="preserve">
+    <value>Không thể tạo thư mục.</value>
+  </data>
+  <data name="LocalProviderDeleteFailed" xml:space="preserve">
+    <value>Không thể xóa mục.</value>
+  </data>
+  <data name="LocalProviderDestinationExists" xml:space="preserve">
+    <value>Đích đã tồn tại.</value>
+  </data>
+  <data name="LocalProviderDestinationMissing" xml:space="preserve">
+    <value>Đích không tồn tại.</value>
+  </data>
+  <data name="LocalProviderDestinationVersionMissing" xml:space="preserve">
+    <value>Phiên bản đích không thể khớp vì đích không tồn tại.</value>
+  </data>
+  <data name="LocalProviderDestinationVersionStale" xml:space="preserve">
+    <value>Phiên bản đích đã cũ.</value>
+  </data>
+  <data name="LocalProviderDiskFull" xml:space="preserve">
+    <value>Không đủ dung lượng trống.</value>
+  </data>
+  <data name="LocalProviderFolderGone" xml:space="preserve">
+    <value>Thư mục không còn tồn tại. Thư mục có thể đã bị di chuyển hoặc xóa.</value>
+  </data>
+  <data name="LocalProviderFolderNotEmpty" xml:space="preserve">
+    <value>Thư mục không trống.</value>
+  </data>
+  <data name="LocalProviderFolderOverLink" xml:space="preserve">
+    <value>Thư mục không thể thay thế liên kết hoặc reparse point.</value>
+  </data>
+  <data name="LocalProviderFolderReplaceFile" xml:space="preserve">
+    <value>Không thể thay thế thư mục bằng tệp.</value>
+  </data>
+  <data name="LocalProviderIoFailed" xml:space="preserve">
+    <value>Asura không thể hoàn tất làm việc với mục này.</value>
+  </data>
+  <data name="LocalProviderItemGone" xml:space="preserve">
+    <value>Mục không còn tồn tại. Mục có thể đã bị di chuyển hoặc xóa.</value>
+  </data>
+  <data name="LocalProviderLinksNotFollowed" xml:space="preserve">
+    <value>Nhà cung cấp này không cho phép đi theo liên kết tượng trưng hoặc reparse point.</value>
+  </data>
+  <data name="LocalProviderListFoldersOnly" xml:space="preserve">
+    <value>Chỉ có thể liệt kê thư mục.</value>
+  </data>
+  <data name="LocalProviderMoveDeleteCanceled" xml:space="preserve">
+    <value>Các mục đã được sao chép tới đích, nhưng việc xóa bản gốc đã bị hủy. Hãy tự xóa bản gốc nếu bạn không còn cần chúng.</value>
+  </data>
+  <data name="LocalProviderMoveDeleteDenied" xml:space="preserve">
+    <value>Các mục đã được sao chép tới đích, nhưng bạn không có quyền xóa bản gốc.</value>
+  </data>
+  <data name="LocalProviderMoveDeleteFailed" xml:space="preserve">
+    <value>Các mục đã được sao chép tới đích, nhưng Asura không thể xóa bản gốc. Hãy kiểm tra xem chúng có đang mở trong ứng dụng khác không, rồi xóa chúng.</value>
+  </data>
+  <data name="LocalProviderNameExists" xml:space="preserve">
+    <value>Đã tồn tại một mục có tên đó.</value>
+  </data>
+  <data name="LocalProviderNonFolderExists" xml:space="preserve">
+    <value>Một mục không phải thư mục đã tồn tại tại đích.</value>
+  </data>
+  <data name="LocalProviderOpenParentFailed" xml:space="preserve">
+    <value>Không thể mở thư mục chứa.</value>
+  </data>
+  <data name="LocalProviderOpenRootFailed" xml:space="preserve">
+    <value>Không thể mở thư mục gốc của vị trí.</value>
+  </data>
+  <data name="LocalProviderOtherProfile" xml:space="preserve">
+    <value>Vị trí thuộc về hồ sơ nhà cung cấp tệp hoặc thẩm quyền khác.</value>
+  </data>
+  <data name="LocalProviderOutsideRoot" xml:space="preserve">
+    <value>Vị trí đã phân giải nằm ngoài thư mục gốc đã cấu hình của nhà cung cấp.</value>
+  </data>
+  <data name="LocalProviderPageTooLarge" xml:space="preserve">
+    <value>Kích thước trang được yêu cầu vượt quá giới hạn của nhà cung cấp.</value>
+  </data>
+  <data name="LocalProviderParentNotFolder" xml:space="preserve">
+    <value>Thư mục cha của đích không phải là thư mục.</value>
+  </data>
+  <data name="LocalProviderPathRequired" xml:space="preserve">
+    <value>Nhà cung cấp tệp cục bộ yêu cầu vị trí đường dẫn phân cấp.</value>
+  </data>
+  <data name="LocalProviderPathTooLong" xml:space="preserve">
+    <value>Đường dẫn quá dài. Hãy dùng tên ngắn hơn hoặc thư mục gần cấp trên hơn.</value>
+  </data>
+  <data name="LocalProviderPermissionBitsOnly" xml:space="preserve">
+    <value>Hệ thống tệp cục bộ được mô tả bằng các bit quyền, không phải bằng danh sách quyền được cấp.</value>
+  </data>
+  <data name="LocalProviderPermissionsDenied" xml:space="preserve">
+    <value>Tài khoản này không được phép thay đổi quyền của mục này.</value>
+  </data>
+  <data name="LocalProviderPermissionsFailed" xml:space="preserve">
+    <value>Hệ thống tệp đã từ chối đọc hoặc thay đổi quyền của mục này.</value>
+  </data>
+  <data name="LocalProviderPermissionsItemGone" xml:space="preserve">
+    <value>Mục này không còn ở đó nữa.</value>
+  </data>
+  <data name="LocalProviderPermissionsUnsupported" xml:space="preserve">
+    <value>Hệ thống tệp này không lưu giữ quyền.</value>
+  </data>
+  <data name="LocalProviderReadFolder" xml:space="preserve">
+    <value>Không thể đọc thư mục như một tệp.</value>
+  </data>
+  <data name="LocalProviderReadOffset" xml:space="preserve">
+    <value>Vị trí đọc được yêu cầu vượt quá phần cuối của tệp.</value>
+  </data>
+  <data name="LocalProviderReadSpecial" xml:space="preserve">
+    <value>Nhà cung cấp này không thể mở liên kết hoặc tệp đặc biệt.</value>
+  </data>
+  <data name="LocalProviderReadTooLarge" xml:space="preserve">
+    <value>Yêu cầu đọc vượt quá giới hạn đọc hoặc bộ đệm của nhà cung cấp.</value>
+  </data>
+  <data name="LocalProviderRenameIntoDescendant" xml:space="preserve">
+    <value>Không thể đổi tên thư mục thành một trong các thư mục con của nó.</value>
+  </data>
+  <data name="LocalProviderRenameOverLink" xml:space="preserve">
+    <value>Thao tác đổi tên không thể thay thế liên kết hoặc reparse point.</value>
+  </data>
+  <data name="LocalProviderRenameSame" xml:space="preserve">
+    <value>Nguồn và đích đổi tên là cùng một vị trí.</value>
+  </data>
+  <data name="LocalProviderRootCreate" xml:space="preserve">
+    <value>Không thể tạo hoặc thay thế thư mục gốc của nhà cung cấp.</value>
+  </data>
+  <data name="LocalProviderRootDelete" xml:space="preserve">
+    <value>Không thể xóa thư mục gốc đã cấu hình của nhà cung cấp.</value>
+  </data>
+  <data name="LocalProviderRootRename" xml:space="preserve">
+    <value>Không thể đổi tên hoặc thay thế thư mục gốc của nhà cung cấp.</value>
+  </data>
+  <data name="LocalProviderRootReplaceFile" xml:space="preserve">
+    <value>Không thể thay thế thư mục gốc của nhà cung cấp bằng tệp.</value>
+  </data>
+  <data name="LocalProviderRootUnchangeable" xml:space="preserve">
+    <value>Không thể thay đổi thư mục gốc của vị trí này.</value>
+  </data>
+  <data name="LocalProviderSharingViolation" xml:space="preserve">
+    <value>Một ứng dụng khác đang sử dụng mục này.</value>
+  </data>
+  <data name="LocalProviderSourceChanged" xml:space="preserve">
+    <value>Nguồn đã thay đổi trong khi đang được đọc.</value>
+  </data>
+  <data name="LocalProviderSourceEnded" xml:space="preserve">
+    <value>Nguồn đã kết thúc trước độ dài nội dung được khai báo.</value>
+  </data>
+  <data name="LocalProviderTransferFolderWithLink" xml:space="preserve">
+    <value>Không thể truyền thư mục có chứa liên kết hoặc reparse point.</value>
+  </data>
+  <data name="LocalProviderTransferIntoDescendant" xml:space="preserve">
+    <value>Không thể truyền thư mục vào một trong các thư mục con của nó.</value>
+  </data>
+  <data name="LocalProviderTransferOverFolder" xml:space="preserve">
+    <value>Thao tác truyền tệp không thể thay thế một thư mục.</value>
+  </data>
+  <data name="LocalProviderTransferOverLink" xml:space="preserve">
+    <value>Thao tác truyền không thể thay thế liên kết hoặc reparse point.</value>
+  </data>
+  <data name="LocalProviderTransferRoot" xml:space="preserve">
+    <value>Thao tác truyền không thể di chuyển hoặc thay thế thư mục gốc đã cấu hình của nhà cung cấp.</value>
+  </data>
+  <data name="LocalProviderTransferSame" xml:space="preserve">
+    <value>Nguồn và đích truyền là cùng một vị trí.</value>
+  </data>
+  <data name="LocalProviderTransferSizeChanged" xml:space="preserve">
+    <value>Nguồn đã thay đổi kích thước trong khi đang được truyền.</value>
+  </data>
+  <data name="LocalProviderTransferSourceChanged" xml:space="preserve">
+    <value>Nguồn truyền đã thay đổi trước khi đích có thể được ghi nhận.</value>
+  </data>
+  <data name="LocalProviderTransferSpecial" xml:space="preserve">
+    <value>Không thể truyền liên kết, reparse point và tệp đặc biệt.</value>
+  </data>
+  <data name="LocalProviderVersionStale" xml:space="preserve">
+    <value>Phiên bản vị trí được yêu cầu đã cũ.</value>
+  </data>
+  <data name="LocalProviderVersionedDestination" xml:space="preserve">
+    <value>Đích có quản lý phiên bản yêu cầu cùng điều kiện tiên quyết khớp phiên bản.</value>
+  </data>
+  <data name="LocalProviderWindowsInvalidName" xml:space="preserve">
+    <value>Vị trí chứa tên không hợp lệ trên Windows.</value>
+  </data>
+  <data name="LocalProviderWriteOverLink" xml:space="preserve">
+    <value>Không thể thay thế liên kết hoặc reparse point thông qua thao tác ghi.</value>
+  </data>
+  <data name="LocalProviderWriteOverSpecial" xml:space="preserve">
+    <value>Đích là một tệp đặc biệt mà nhà cung cấp này không thể thay thế.</value>
+  </data>
+  <data name="LocalRootRequired" xml:space="preserve">
+    <value>Thư mục gốc cục bộ là bắt buộc.</value>
+  </data>
+  <data name="LocationConnected" xml:space="preserve">
+    <value>Đã kết nối vị trí tệp</value>
+  </data>
+  <data name="LocationEmpty" xml:space="preserve">
+    <value>Vị trí này trống</value>
+  </data>
+  <data name="LocationNotTypeable" xml:space="preserve">
+    <value>Không thể nhập trực tiếp vị trí cho nhà cung cấp này. Hãy chọn một thư mục trong danh sách.</value>
+  </data>
+  <data name="LocationRefused" xml:space="preserve">
+    <value>Asura không thể mở vị trí đó. Thư mục bên trong không được đặt tên là “.” hoặc “..” hay chứa ký tự null. Hãy kiểm tra vị trí rồi thử lại.</value>
+  </data>
+  <data name="LocationUnavailableBody" xml:space="preserve">
+    <value>Dùng Thử lại để đọc lại vị trí này.</value>
+  </data>
+  <data name="LocationUnavailableHeading" xml:space="preserve">
+    <value>Vị trí không khả dụng</value>
+  </data>
+  <data name="LocationUnavailableStatus" xml:space="preserve">
+    <value>Vị trí không khả dụng</value>
+  </data>
+  <data name="MarkdownCopyAll" xml:space="preserve">
+    <value>Sao chép toàn bộ Markdown</value>
+  </data>
+  <data name="MarkdownDocumentName" xml:space="preserve">
+    <value>Tài liệu Markdown, cuộn để đọc tất cả các khối</value>
+  </data>
+  <data name="MarkdownLargeBlock" xml:space="preserve">
+    <value>Khối lớn được hiển thị dưới dạng mã nguồn có thể cuộn. Toàn bộ văn bản được giữ nguyên.</value>
+  </data>
+  <data name="MarkdownNextColumns" xml:space="preserve">
+    <value>Các cột tiếp theo</value>
+  </data>
+  <data name="MarkdownNextRows" xml:space="preserve">
+    <value>Các hàng tiếp theo</value>
+  </data>
+  <data name="MarkdownPlainTextName" xml:space="preserve">
+    <value>Thông báo được hiển thị dưới dạng văn bản thuần</value>
+  </data>
+  <data name="MarkdownPreviousColumns" xml:space="preserve">
+    <value>Các cột trước</value>
+  </data>
+  <data name="MarkdownPreviousRows" xml:space="preserve">
+    <value>Các hàng trước</value>
+  </data>
+  <data name="MarkdownRendering" xml:space="preserve">
+    <value>Đang kết xuất thông báo…</value>
+  </data>
+  <data name="MarkdownRenderingName" xml:space="preserve">
+    <value>Đang kết xuất thông báo Markdown</value>
+  </data>
+  <data name="MarkdownTableHelp" xml:space="preserve">
+    <value>Cuộn ngang để đọc mọi cột của bảng.</value>
+  </data>
+  <data name="MarkdownTableName" xml:space="preserve">
+    <value>Bảng Markdown có thể cuộn</value>
+  </data>
+  <data name="MarkdownTableRange" xml:space="preserve">
+    <value>Hàng {firstRow, number}–{lastRow, number} trên {rowCount, number} hàng; cột {firstColumn, number}–{lastColumn, number} trên {columnCount, number} cột.</value>
+  </data>
+  <data name="MermaidDiagramName" xml:space="preserve">
+    <value>Sơ đồ Mermaid đã kết xuất</value>
+  </data>
+  <data name="MetadataFailed" xml:space="preserve">
+    <value>Nhà cung cấp gặp lỗi không mong muốn khi đọc siêu dữ liệu của mục.</value>
+  </data>
+  <data name="MissingCredential" xml:space="preserve">
+    <value>Thiếu thông tin xác thực</value>
+  </data>
+  <data name="MissingReference" xml:space="preserve">
+    <value>Thiếu · {reference}</value>
+  </data>
+  <data name="MoreActionsTooltip" xml:space="preserve">
+    <value>Thêm thao tác tệp</value>
+  </data>
+  <data name="MoveToTrashDenied" xml:space="preserve">
+    <value>Không thể chuyển “{name}” vào Thùng rác vì bạn không có quyền thay đổi mục này.</value>
+  </data>
+  <data name="MoveToTrashFailed" xml:space="preserve">
+    <value>Không thể chuyển “{name}” vào Thùng rác. Hãy kiểm tra xem mục này có đang mở trong ứng dụng khác không, rồi thử lại.</value>
+  </data>
+  <data name="MoveToTrashFailedAction" xml:space="preserve">
+    <value>Kiểm tra xem bạn có thể thay đổi thư mục này không, rồi thử lại.</value>
+  </data>
+  <data name="MoveToTrashFailedTitle" xml:space="preserve">
+    <value>Không thể chuyển vào Thùng rác</value>
+  </data>
+  <data name="MustBindStartupLocation" xml:space="preserve">
+    <value>Bảng Tệp này phải gắn đúng vị trí khởi động đã lưu trước khi điều hướng sang nơi khác.</value>
+  </data>
+  <data name="NameRefused" xml:space="preserve">
+    <value>Không thể sử dụng tên đó. Tên không được là “.” hoặc “..” hay chứa “/” hoặc ký tự null. Hãy chọn tên khác.</value>
+  </data>
+  <data name="NewConnectionTitle" xml:space="preserve">
+    <value>Kết nối tệp mới</value>
+  </data>
+  <data name="NewFolderButton" xml:space="preserve">
+    <value>Tạo</value>
+  </data>
+  <data name="NewFolderTitle" xml:space="preserve">
+    <value>Thư mục mới</value>
+  </data>
+  <data name="NextArchivePageName" xml:space="preserve">
+    <value>Trang tệp lưu trữ tiếp theo</value>
+  </data>
+  <data name="NextPage" xml:space="preserve">
+    <value>Trang tiếp theo</value>
+  </data>
+  <data name="NextPageTooltip" xml:space="preserve">
+    <value>Trang tiếp theo</value>
+  </data>
+  <data name="NextPdfPageName" xml:space="preserve">
+    <value>Trang PDF tiếp theo</value>
+  </data>
+  <data name="NoHostedSession" xml:space="preserve">
+    <value>Không có phiên nhà cung cấp tệp được lưu trữ nào khả dụng cho bảng này.</value>
+  </data>
+  <data name="NoItems" xml:space="preserve">
+    <value>Không có mục nào</value>
+  </data>
+  <data name="NoLocalProviderForDownload" xml:space="preserve">
+    <value>Phiên này không có nhà cung cấp cục bộ để tải xuống.</value>
+  </data>
+  <data name="NoLongerInTrash" xml:space="preserve">
+    <value>“{name}” không còn trong Thùng rác.</value>
+  </data>
+  <data name="NoMatchesForFilter" xml:space="preserve">
+    <value>Không có tệp hoặc thư mục nào khớp với “{filter}”.</value>
+  </data>
+  <data name="NoMatchingItems" xml:space="preserve">
+    <value>Không có mục nào khớp</value>
+  </data>
+  <data name="NoProvidersConfigured" xml:space="preserve">
+    <value>Chưa cấu hình nhà cung cấp tệp nào</value>
+  </data>
+  <data name="NoSearchResultsName" xml:space="preserve">
+    <value>Tìm kiếm Tệp không có kết quả</value>
+  </data>
+  <data name="NoStoredCredential" xml:space="preserve">
+    <value>Không có thông tin xác thực được lưu</value>
+  </data>
+  <data name="OnlyRegularItemsTransfer" xml:space="preserve">
+    <value>Chỉ có thể truyền các tệp và thư mục thông thường.</value>
+  </data>
+  <data name="OpenExternallyFailed" xml:space="preserve">
+    <value>Không thể mở tệp bằng ứng dụng mặc định.</value>
+  </data>
+  <data name="OpenMoreActionsName" xml:space="preserve">
+    <value>Mở thêm thao tác tệp</value>
+  </data>
+  <data name="OpenSortAndViewOptionsName" xml:space="preserve">
+    <value>Mở tùy chọn sắp xếp và hiển thị tệp</value>
+  </data>
+  <data name="OpenSshConnectionToReview" xml:space="preserve">
+    <value>{detail} Hãy mở kết nối SSH được tham chiếu để xem xét khóa máy chủ.</value>
+  </data>
+  <data name="OpeningSavedConnection" xml:space="preserve">
+    <value>Đang mở kết nối đã lưu…</value>
+  </data>
+  <data name="PanelAccessRequiredName" xml:space="preserve">
+    <value>Cần quyền truy cập bảng Tệp</value>
+  </data>
+  <data name="PanelClientContainerRoot" xml:space="preserve">
+    <value>Thư mục gốc container</value>
+  </data>
+  <data name="PanelClientFileTooLargeToOpen" xml:space="preserve">
+    <value>Tệp này có kích thước {size} byte; việc mở tệp tại đây giới hạn ở {limit} byte.</value>
+  </data>
+  <data name="PanelClientItem" xml:space="preserve">
+    <value>Mục</value>
+  </data>
+  <data name="PanelClientLocationGone" xml:space="preserve">
+    <value>Vị trí tệp đó không còn tồn tại.</value>
+  </data>
+  <data name="PanelClientLocationUnavailable" xml:space="preserve">
+    <value>Asura không thể mở vị trí đó trên kết nối này.</value>
+  </data>
+  <data name="PanelClientLostPlace" xml:space="preserve">
+    <value>Asura đã mất vị trí trong danh sách mục của thư mục.</value>
+  </data>
+  <data name="PanelClientOpenLimit" xml:space="preserve">
+    <value>Việc mở tệp này tại đây giới hạn ở {limit} byte.</value>
+  </data>
+  <data name="PanelClientPageTooLarge" xml:space="preserve">
+    <value>Kích thước trang được yêu cầu vượt quá giới hạn của nhà cung cấp này.</value>
+  </data>
+  <data name="PanelClientPreviewCacheFailed" xml:space="preserve">
+    <value>Không thể giữ tệp trong bộ nhớ đệm xem trước.</value>
+  </data>
+  <data name="PanelClientPreviewTooLarge" xml:space="preserve">
+    <value>Bản xem trước lớn hơn mức vị trí này cho phép.</value>
+  </data>
+  <data name="PanelClientPreviewUnconfirmed" xml:space="preserve">
+    <value>Vị trí đã trả về bản xem trước mà Asura không thể xác nhận.</value>
+  </data>
+  <data name="PanelClientRenameSameLocation" xml:space="preserve">
+    <value>Chỉ có thể đổi tên mục trong chính vị trí của nó.</value>
+  </data>
+  <data name="PanelClientVersionUnknown" xml:space="preserve">
+    <value>Asura không thể xác định cần thay đổi phiên bản nào của mục.</value>
+  </data>
+  <data name="PanelContentsName" xml:space="preserve">
+    <value>Nội dung bảng Tệp</value>
+  </data>
+  <data name="PanelEmptyLocationName" xml:space="preserve">
+    <value>Vị trí trống của bảng Tệp</value>
+  </data>
+  <data name="PanelLoadingName" xml:space="preserve">
+    <value>Đang tải bảng Tệp</value>
+  </data>
+  <data name="PanelNoSearchResultsName" xml:space="preserve">
+    <value>Tìm kiếm trên bảng Tệp không có kết quả</value>
+  </data>
+  <data name="PanelRecoverableErrorName" xml:space="preserve">
+    <value>Lỗi có thể khôi phục trên bảng Tệp</value>
+  </data>
+  <data name="PanelSessionClosed" xml:space="preserve">
+    <value>Phiên bảng tệp đã đóng.</value>
+  </data>
+  <data name="PanelSessionTransferNotOwned" xml:space="preserve">
+    <value>Tác vụ truyền này không thuộc phiên bảng tệp này.</value>
+  </data>
+  <data name="PanelUnavailableName" xml:space="preserve">
+    <value>Bảng Tệp không khả dụng</value>
+  </data>
+  <data name="PanelUnsupportedName" xml:space="preserve">
+    <value>Vị trí bảng Tệp không được hỗ trợ</value>
+  </data>
+  <data name="ParentFolder" xml:space="preserve">
+    <value>Thư mục cha</value>
+  </data>
+  <data name="PartiesOn" xml:space="preserve">
+    <value>{parties} trên {connection}</value>
+  </data>
+  <data name="PartyAuthenticatedUsers" xml:space="preserve">
+    <value>Người dùng đã xác thực</value>
+  </data>
+  <data name="PartyEveryone" xml:space="preserve">
+    <value>Mọi người</value>
+  </data>
+  <data name="PartyGroup" xml:space="preserve">
+    <value>Nhóm</value>
+  </data>
+  <data name="PartyLogDelivery" xml:space="preserve">
+    <value>Phân phối nhật ký</value>
+  </data>
+  <data name="PartyOwner" xml:space="preserve">
+    <value>Chủ sở hữu</value>
+  </data>
+  <data name="PasteNothing" xml:space="preserve">
+    <value>Hãy sao chép hoặc cắt một tệp hoặc thư mục trước.</value>
+  </data>
+  <data name="PdfOpenFailed" xml:space="preserve">
+    <value>Asura không thể mở tệp PDF. Hãy thử lại.</value>
+  </data>
+  <data name="PdfPageFailed" xml:space="preserve">
+    <value>Asura không thể hiển thị trang đó. Hãy thử trang khác.</value>
+  </data>
+  <data name="PdfPageStatus" xml:space="preserve">
+    <value>Trang {page, number} / {count, number}</value>
+  </data>
+  <data name="PdfPreviewUnavailable" xml:space="preserve">
+    <value>Tính năng xem trước PDF không khả dụng trong phiên bản Asura này.</value>
+  </data>
+  <data name="PdfUnreadable" xml:space="preserve">
+    <value>Asura không thể mở tệp PDF này. Tệp có thể bị hỏng hoặc được bảo vệ bằng mật khẩu.</value>
+  </data>
+  <data name="PermissionBitsName" xml:space="preserve">
+    <value>Các bit quyền</value>
+  </data>
+  <data name="PermissionBitsOn" xml:space="preserve">
+    <value>Các bit quyền trên {connection}</value>
+  </data>
+  <data name="PermissionsTitle" xml:space="preserve">
+    <value>Quyền đối với “{name}”</value>
+  </data>
+  <data name="PreparingPreviewName" xml:space="preserve">
+    <value>Đang chuẩn bị bản xem trước</value>
+  </data>
+  <data name="PreparingProvider" xml:space="preserve">
+    <value>Đang chuẩn bị nhà cung cấp tệp</value>
+  </data>
+  <data name="PressSpaceToPreview" xml:space="preserve">
+    <value>Nhấn Space để xem trước</value>
+  </data>
+  <data name="PreviewCacheOnDisk" xml:space="preserve">
+    <value>Hiện đang chiếm {size} trên ổ đĩa.</value>
+  </data>
+  <data name="PreviewDownloadFile" xml:space="preserve">
+    <value>Chức năng xem trước sẽ tải tệp này xuống một vị trí tạm thời.</value>
+  </data>
+  <data name="PreviewDownloadSize" xml:space="preserve">
+    <value>Chức năng xem trước sẽ tải xuống {size} vào một vị trí tạm thời.</value>
+  </data>
+  <data name="PreviewFailed" xml:space="preserve">
+    <value>Xem trước thất bại ngoài ý muốn.</value>
+  </data>
+  <data name="PreviewHidden" xml:space="preserve">
+    <value>Đã ẩn bản xem trước</value>
+  </data>
+  <data name="PreviewOrHexName" xml:space="preserve">
+    <value>Hiển thị bản xem trước hoặc hex</value>
+  </data>
+  <data name="PreviewOrOtherName" xml:space="preserve">
+    <value>Hiển thị bản xem trước hoặc {label}</value>
+  </data>
+  <data name="PreviewOrSourceName" xml:space="preserve">
+    <value>Hiển thị bản xem trước hoặc mã nguồn</value>
+  </data>
+  <data name="PreviewSegment" xml:space="preserve">
+    <value>Xem trước</value>
+  </data>
+  <data name="PreviewSegmentHex" xml:space="preserve">
+    <value>Hex</value>
+  </data>
+  <data name="PreviewSegmentSource" xml:space="preserve">
+    <value>Mã nguồn</value>
+  </data>
+  <data name="PreviewTableColumn" xml:space="preserve">
+    <value>Cột {number, number}</value>
+  </data>
+  <data name="PreviewTableRowsName" xml:space="preserve">
+    <value>Hàng</value>
+  </data>
+  <data name="PreviewTitle" xml:space="preserve">
+    <value>Xem trước</value>
+  </data>
+  <data name="PreviewVisible" xml:space="preserve">
+    <value>Đang hiện bản xem trước</value>
+  </data>
+  <data name="PreviewsNotCached" xml:space="preserve">
+    <value>Các bản xem trước không được lưu vào bộ nhớ đệm.</value>
+  </data>
+  <data name="PreviousArchivePageName" xml:space="preserve">
+    <value>Trang tệp nén trước</value>
+  </data>
+  <data name="PreviousPage" xml:space="preserve">
+    <value>Trang trước</value>
+  </data>
+  <data name="PreviousPageTooltip" xml:space="preserve">
+    <value>Trang trước</value>
+  </data>
+  <data name="PreviousPdfPageName" xml:space="preserve">
+    <value>Trang PDF trước</value>
+  </data>
+  <data name="PrivilegeFullControl" xml:space="preserve">
+    <value>Toàn quyền</value>
+  </data>
+  <data name="PrivilegeNone" xml:space="preserve">
+    <value>Không có quyền truy cập</value>
+  </data>
+  <data name="PrivilegeOfParty" xml:space="preserve">
+    <value>Quyền được phép của {name}</value>
+  </data>
+  <data name="PrivilegeReadOnly" xml:space="preserve">
+    <value>Chỉ đọc</value>
+  </data>
+  <data name="PrivilegeReadWrite" xml:space="preserve">
+    <value>Đọc &amp; Ghi</value>
+  </data>
+  <data name="PrivilegeWriteOnly" xml:space="preserve">
+    <value>Chỉ ghi</value>
+  </data>
+  <data name="ProviderAccessControlUnsupported" xml:space="preserve">
+    <value>Kết nối này không mô tả ai có thể đọc hoặc thay đổi tệp của nó.</value>
+  </data>
+  <data name="ProviderConfigCredentialEncoding" xml:space="preserve">
+    <value>Thông tin xác thực của nhà cung cấp phải chứa văn bản UTF-8 hợp lệ.</value>
+  </data>
+  <data name="ProviderConfigCredentialReadFailed" xml:space="preserve">
+    <value>Asura không thể đọc thông tin xác thực của nhà cung cấp từ {store}. Hãy kiểm tra xem kho này đã được mở khóa chưa rồi thử lại.</value>
+  </data>
+  <data name="ProviderConfigFtpDataMode" xml:space="preserve">
+    <value>Chế độ kết nối dữ liệu FTP không hợp lệ.</value>
+  </data>
+  <data name="ProviderConfigFtpSecurity" xml:space="preserve">
+    <value>Chế độ bảo mật truyền tải FTP không hợp lệ.</value>
+  </data>
+  <data name="ProviderConfigKindUnsupported" xml:space="preserve">
+    <value>Loại nhà cung cấp tệp này không được hỗ trợ.</value>
+  </data>
+  <data name="ProviderConfigLocalRootAbsolute" xml:space="preserve">
+    <value>Thư mục gốc của nhà cung cấp cục bộ phải là một đường dẫn tuyệt đối.</value>
+  </data>
+  <data name="ProviderConfigS3CredentialMissing" xml:space="preserve">
+    <value>Thông tin xác thực S3 bị thiếu ''{property}''.</value>
+  </data>
+  <data name="ProviderConfigS3CredentialShape" xml:space="preserve">
+    <value>Thông tin xác thực S3 phải là một đối tượng JSON chứa accessKeyId và secretAccessKey.</value>
+  </data>
+  <data name="ProviderConfigS3PrefixEmptySegment" xml:space="preserve">
+    <value>Tiền tố ban đầu của S3 không thể chứa các phân đoạn phân cấp trống.</value>
+  </data>
+  <data name="ProviderConfigS3PrefixSlash" xml:space="preserve">
+    <value>Tiền tố ban đầu của S3 không thể bắt đầu bằng '/'; các khóa có dấu gạch chéo ở đầu không phải là gốc duyệt phân cấp.</value>
+  </data>
+  <data name="ProviderConfigSftpConnection" xml:space="preserve">
+    <value>Nhà cung cấp SFTP tham chiếu đến một hồ sơ kết nối không khả dụng hoặc không phải SSH.</value>
+  </data>
+  <data name="ProviderConfigSmbAuthentication" xml:space="preserve">
+    <value>Chế độ xác thực SMB không hợp lệ.</value>
+  </data>
+  <data name="ProviderDeferredCanceled" xml:space="preserve">
+    <value>Thao tác của nhà cung cấp đã bị hủy.</value>
+  </data>
+  <data name="ProviderDeferredInitFailed" xml:space="preserve">
+    <value>Không thể khởi tạo nhà cung cấp. Hãy kiểm tra lại điểm cuối và thông tin xác thực.</value>
+  </data>
+  <data name="ProviderDeferredUnreachable" xml:space="preserve">
+    <value>Không thể khởi tạo hoặc kết nối đến nhà cung cấp.</value>
+  </data>
+  <data name="ProviderNameRequired" xml:space="preserve">
+    <value>Cần nhập tên nhà cung cấp.</value>
+  </data>
+  <data name="ProviderProfileMissing" xml:space="preserve">
+    <value>Hồ sơ nhà cung cấp tệp đã chọn không còn tồn tại.</value>
+  </data>
+  <data name="ProviderRepeatedToken" xml:space="preserve">
+    <value>Nhà cung cấp tệp đã lặp lại một token tiếp tục.</value>
+  </data>
+  <data name="ProviderRuntimeFtpPlaintext" xml:space="preserve">
+    <value>Thông tin xác thực FTP và nội dung tệp được truyền không có TLS.</value>
+  </data>
+  <data name="ProviderRuntimeIdReserved" xml:space="preserve">
+    <value>ID hồ sơ 'builtin.files.home' được dành riêng cho nhà cung cấp Thư mục chính tích hợp sẵn.</value>
+  </data>
+  <data name="ProviderRuntimeOpenFailed" xml:space="preserve">
+    <value>Asura không thể mở vị trí tệp này. Hãy kiểm tra cài đặt của vị trí rồi thử lại.</value>
+  </data>
+  <data name="ProviderRuntimeReloadFailed" xml:space="preserve">
+    <value>Asura không thể tải lại các vị trí tệp đã lưu, nên ứng dụng vẫn đang sử dụng các vị trí đã tải trước đó.</value>
+  </data>
+  <data name="ProviderRuntimeRootDenied" xml:space="preserve">
+    <value>Asura không có quyền mở thư mục gốc của vị trí này. Hãy kiểm tra quyền hoặc chọn thư mục khác.</value>
+  </data>
+  <data name="ProviderRuntimeRootMissing" xml:space="preserve">
+    <value>Thư mục gốc của vị trí không tồn tại. Hãy chọn thư mục khác trong Cài đặt.</value>
+  </data>
+  <data name="ProviderRuntimeS3Prefix" xml:space="preserve">
+    <value>Tiền tố gốc S3 chọn vị trí trình duyệt ban đầu; quyền truy cập cấp bucket do chính sách của thông tin xác thực quy định.</value>
+  </data>
+  <data name="ProviderRuntimeSettingsInvalid" xml:space="preserve">
+    <value>Một số cài đặt của vị trí tệp này chưa hoàn tất hoặc không hợp lệ. Hãy kiểm tra lại rồi thử lại.</value>
+  </data>
+  <data name="ProviderRuntimeTestCanceled" xml:space="preserve">
+    <value>Quá trình kiểm tra đã bị hủy.</value>
+  </data>
+  <data name="ProviderRuntimeTestSucceeded" xml:space="preserve">
+    <value>Đã kết nối tới {location} và liệt kê thư mục gốc đã cấu hình.</value>
+  </data>
+  <data name="ProviderRuntimeUnreachable" xml:space="preserve">
+    <value>Asura không thể kết nối đến vị trí tệp này. Hãy kiểm tra địa chỉ và thông tin đăng nhập rồi thử lại.</value>
+  </data>
+  <data name="ProviderTestCanceled" xml:space="preserve">
+    <value>Quá trình kiểm tra nhà cung cấp đã bị hủy.</value>
+  </data>
+  <data name="ProviderTestFailed" xml:space="preserve">
+    <value>Asura không thể hoàn tất việc kiểm tra nhà cung cấp tệp. Hãy thử lại.</value>
+  </data>
+  <data name="ProviderTestHint" xml:space="preserve">
+    <value>Bạn có thể lưu mà không cần kiểm tra.</value>
+  </data>
+  <data name="ProviderTestRefused" xml:space="preserve">
+    <value>Asura không thể kiểm tra nhà cung cấp tệp với các cài đặt này. Hãy kiểm tra từng giá trị rồi thử lại.</value>
+  </data>
+  <data name="PutBackByHandAction" xml:space="preserve">
+    <value>Dùng lệnh Khôi phục trong Thùng rác hoặc tự di chuyển mục trở lại.</value>
+  </data>
+  <data name="PutBackDenied" xml:space="preserve">
+    <value>Không thể khôi phục “{name}” vì bạn không có quyền thay đổi thư mục ban đầu của mục này. Hãy kiểm tra quyền của thư mục rồi chọn Hoàn tác lại.</value>
+  </data>
+  <data name="PutBackFailed" xml:space="preserve">
+    <value>Không thể khôi phục “{name}” từ Thùng rác. Hãy chọn Hoàn tác lại hoặc mở Thùng rác để khôi phục từ đó.</value>
+  </data>
+  <data name="PutBackFailedTitle" xml:space="preserve">
+    <value>Không thể khôi phục từ Thùng rác</value>
+  </data>
+  <data name="PutBackNameTaken" xml:space="preserve">
+    <value>Không thể khôi phục “{name}” vì đã có một mục cùng tên trong thư mục ban đầu. Hãy đổi tên hoặc di chuyển mục đó rồi chọn Hoàn tác lại.</value>
+  </data>
+  <data name="PutBackNotInTrash" xml:space="preserve">
+    <value>Không thể khôi phục “{name}” vì mục này không còn trong Thùng rác. Hãy làm mới thư mục để kiểm tra xem mục đã được khôi phục chưa.</value>
+  </data>
+  <data name="PutBackRestAction" xml:space="preserve">
+    <value>Chọn Hoàn tác lại để khôi phục các mục còn lại hoặc dùng lệnh Khôi phục trong Thùng rác.</value>
+  </data>
+  <data name="QueueTransfer" xml:space="preserve">
+    <value>Thêm vào hàng đợi chuyển</value>
+  </data>
+  <data name="ReadingPreviewHeading" xml:space="preserve">
+    <value>Đang đọc bản xem trước…</value>
+  </data>
+  <data name="RefreshFilesName" xml:space="preserve">
+    <value>Làm mới danh sách tệp</value>
+  </data>
+  <data name="RefreshLocationTooltip" xml:space="preserve">
+    <value>Làm mới vị trí</value>
+  </data>
+  <data name="RemoteDatabasePreviewUnavailable" xml:space="preserve">
+    <value>Tính năng xem trước tệp cơ sở dữ liệu trên máy tính khác không khả dụng trong phiên bản Asura này.</value>
+  </data>
+  <data name="RemoteProviderBufferLimit" xml:space="preserve">
+    <value>Bộ đệm được yêu cầu vượt quá giới hạn {limit} byte của nhà cung cấp.</value>
+  </data>
+  <data name="RemoteProviderCanceled" xml:space="preserve">
+    <value>Thao tác {protocol} đã bị hủy.</value>
+  </data>
+  <data name="RemoteProviderCommittedFileMissing" xml:space="preserve">
+    <value>Máy chủ từ xa không hiển thị tệp đã ghi nhận.</value>
+  </data>
+  <data name="RemoteProviderComponentLink" xml:space="preserve">
+    <value>Một thành phần đường dẫn từ xa là liên kết tượng trưng.</value>
+  </data>
+  <data name="RemoteProviderComponentMissing" xml:space="preserve">
+    <value>Không tìm thấy một thành phần đường dẫn từ xa.</value>
+  </data>
+  <data name="RemoteProviderComponentNotFolder" xml:space="preserve">
+    <value>Một thành phần đường dẫn từ xa không phải là thư mục.</value>
+  </data>
+  <data name="RemoteProviderContinuationInvalid" xml:space="preserve">
+    <value>Token tiếp tục {protocol} không hợp lệ đối với thư mục này.</value>
+  </data>
+  <data name="RemoteProviderCopyLink" xml:space="preserve">
+    <value>Không thể sao chép liên kết tượng trưng qua ranh giới nhà cung cấp tệp.</value>
+  </data>
+  <data name="RemoteProviderCopySpecial" xml:space="preserve">
+    <value>Không thể sao chép các mục từ xa đặc biệt qua ranh giới nhà cung cấp tệp.</value>
+  </data>
+  <data name="RemoteProviderCreatedFolderMissing" xml:space="preserve">
+    <value>Máy chủ từ xa không hiển thị thư mục đã tạo.</value>
+  </data>
+  <data name="RemoteProviderDeleteLink" xml:space="preserve">
+    <value>Nhà cung cấp này không hỗ trợ xóa liên kết tượng trưng.</value>
+  </data>
+  <data name="RemoteProviderDeleteSpecial" xml:space="preserve">
+    <value>Nhà cung cấp này không hỗ trợ xóa các mục từ xa đặc biệt.</value>
+  </data>
+  <data name="RemoteProviderDestinationExists" xml:space="preserve">
+    <value>Đích từ xa đã tồn tại.</value>
+  </data>
+  <data name="RemoteProviderDestinationFolder" xml:space="preserve">
+    <value>Đích là một thư mục.</value>
+  </data>
+  <data name="RemoteProviderDestinationMissing" xml:space="preserve">
+    <value>Đích từ xa không tồn tại.</value>
+  </data>
+  <data name="RemoteProviderDestinationNotWritable" xml:space="preserve">
+    <value>Luồng đích không thể ghi.</value>
+  </data>
+  <data name="RemoteProviderDestinationVersionStale" xml:space="preserve">
+    <value>Phiên bản của đích từ xa đã cũ.</value>
+  </data>
+  <data name="RemoteProviderEntryNotFound" xml:space="preserve">
+    <value>Không tìm thấy mục từ xa.</value>
+  </data>
+  <data name="RemoteProviderFileChanged" xml:space="preserve">
+    <value>Tệp từ xa đã thay đổi hoặc kết thúc trong quá trình đọc giới hạn.</value>
+  </data>
+  <data name="RemoteProviderFileNotFound" xml:space="preserve">
+    <value>Không tìm thấy tệp từ xa.</value>
+  </data>
+  <data name="RemoteProviderFilesystemRootLink" xml:space="preserve">
+    <value>Thư mục gốc của hệ thống tệp từ xa là một liên kết tượng trưng.</value>
+  </data>
+  <data name="RemoteProviderFilesystemRootMissing" xml:space="preserve">
+    <value>Không tìm thấy thư mục gốc của hệ thống tệp từ xa.</value>
+  </data>
+  <data name="RemoteProviderFilesystemRootNotFolder" xml:space="preserve">
+    <value>Thư mục gốc của hệ thống tệp từ xa không phải là thư mục.</value>
+  </data>
+  <data name="RemoteProviderFolderNotEmpty" xml:space="preserve">
+    <value>Thư mục từ xa không trống.</value>
+  </data>
+  <data name="RemoteProviderFolderNotFound" xml:space="preserve">
+    <value>Không tìm thấy thư mục từ xa.</value>
+  </data>
+  <data name="RemoteProviderFolderTransfer" xml:space="preserve">
+    <value>Nhà cung cấp này không hỗ trợ truyền thư mục.</value>
+  </data>
+  <data name="RemoteProviderInvalidRevision" xml:space="preserve">
+    <value>Máy chủ {protocol} đã trả về bản sửa đổi siêu dữ liệu không hợp lệ.</value>
+  </data>
+  <data name="RemoteProviderLocationIsFolder" xml:space="preserve">
+    <value>Vị trí từ xa là một thư mục.</value>
+  </data>
+  <data name="RemoteProviderMoveDeleteCanceled" xml:space="preserve">
+    <value>Đích đã được ghi nhận, nhưng việc xóa nguồn từ xa đã bị hủy.</value>
+  </data>
+  <data name="RemoteProviderMoveDeleteFailed" xml:space="preserve">
+    <value>Đích đã được ghi nhận, nhưng không thể xóa nguồn từ xa.</value>
+  </data>
+  <data name="RemoteProviderNoFileSize" xml:space="preserve">
+    <value>Máy chủ {protocol} không báo cáo kích thước tệp giới hạn.</value>
+  </data>
+  <data name="RemoteProviderNoPermissions" xml:space="preserve">
+    <value>Máy chủ {protocol} không báo cáo quyền cho mục này.</value>
+  </data>
+  <data name="RemoteProviderNoSourceSize" xml:space="preserve">
+    <value>Máy chủ {protocol} không báo cáo kích thước nguồn giới hạn.</value>
+  </data>
+  <data name="RemoteProviderNonFolderExists" xml:space="preserve">
+    <value>Một mục không phải thư mục đã tồn tại ở đích.</value>
+  </data>
+  <data name="RemoteProviderNotFolder" xml:space="preserve">
+    <value>Vị trí từ xa không phải là thư mục.</value>
+  </data>
+  <data name="RemoteProviderOffsetBeyondEnd" xml:space="preserve">
+    <value>Vị trí lệch được yêu cầu vượt quá phạm vi tệp từ xa.</value>
+  </data>
+  <data name="RemoteProviderOtherLocation" xml:space="preserve">
+    <value>Vị trí này không thuộc về nhà cung cấp {protocol} này.</value>
+  </data>
+  <data name="RemoteProviderPageTooLarge" xml:space="preserve">
+    <value>Trang danh sách {protocol} được yêu cầu quá lớn.</value>
+  </data>
+  <data name="RemoteProviderPermissionBitsOnly" xml:space="preserve">
+    <value>Hệ thống tệp {protocol} được mô tả bằng các bit quyền, không phải bằng danh sách cấp quyền.</value>
+  </data>
+  <data name="RemoteProviderReadLink" xml:space="preserve">
+    <value>Không thể đọc liên kết tượng trưng qua ranh giới nhà cung cấp tệp.</value>
+  </data>
+  <data name="RemoteProviderReadSpecial" xml:space="preserve">
+    <value>Không thể đọc các mục từ xa đặc biệt qua ranh giới nhà cung cấp tệp.</value>
+  </data>
+  <data name="RemoteProviderReadTooLarge" xml:space="preserve">
+    <value>Yêu cầu đọc vượt quá giới hạn đọc của nhà cung cấp.</value>
+  </data>
+  <data name="RemoteProviderRecursiveLink" xml:space="preserve">
+    <value>Quá trình xóa đệ quy đã dừng tại một liên kết tượng trưng.</value>
+  </data>
+  <data name="RemoteProviderRecursiveSpecial" xml:space="preserve">
+    <value>Quá trình xóa đệ quy đã dừng tại một mục từ xa đặc biệt.</value>
+  </data>
+  <data name="RemoteProviderRecursiveUnsafeName" xml:space="preserve">
+    <value>Máy chủ từ xa đã trả về một tên xóa đệ quy không an toàn.</value>
+  </data>
+  <data name="RemoteProviderRenameIntoDescendant" xml:space="preserve">
+    <value>Không thể đổi tên một mục từ xa thành mục con của chính nó.</value>
+  </data>
+  <data name="RemoteProviderRenameLink" xml:space="preserve">
+    <value>Không thể đổi tên liên kết tượng trưng qua nhà cung cấp này.</value>
+  </data>
+  <data name="RemoteProviderRenameOverFolder" xml:space="preserve">
+    <value>Không thể thay thế thư mục từ xa bằng thao tác đổi tên.</value>
+  </data>
+  <data name="RemoteProviderRenameOverLink" xml:space="preserve">
+    <value>Không thể thay thế liên kết tượng trưng bằng thao tác đổi tên.</value>
+  </data>
+  <data name="RemoteProviderRenameOverSpecial" xml:space="preserve">
+    <value>Không thể thay thế mục từ xa đặc biệt bằng thao tác đổi tên.</value>
+  </data>
+  <data name="RemoteProviderRenameSame" xml:space="preserve">
+    <value>Nguồn và đích đổi tên từ xa có thể trỏ tới cùng một mục.</value>
+  </data>
+  <data name="RemoteProviderRenameSpecial" xml:space="preserve">
+    <value>Không thể đổi tên mục từ xa đặc biệt qua nhà cung cấp này.</value>
+  </data>
+  <data name="RemoteProviderRenamedEntryMissing" xml:space="preserve">
+    <value>Máy chủ từ xa không hiển thị mục đã đổi tên.</value>
+  </data>
+  <data name="RemoteProviderRootCreate" xml:space="preserve">
+    <value>Không thể tạo hoặc thay thế thư mục gốc từ xa đã cấu hình.</value>
+  </data>
+  <data name="RemoteProviderRootDelete" xml:space="preserve">
+    <value>Không thể xóa thư mục gốc từ xa đã cấu hình.</value>
+  </data>
+  <data name="RemoteProviderRootMissing" xml:space="preserve">
+    <value>Không tìm thấy thư mục gốc từ xa đã cấu hình.</value>
+  </data>
+  <data name="RemoteProviderRootRename" xml:space="preserve">
+    <value>Không thể đổi tên hoặc thay thế thư mục gốc từ xa đã cấu hình.</value>
+  </data>
+  <data name="RemoteProviderRootReplaceFile" xml:space="preserve">
+    <value>Không thể thay thế thư mục gốc từ xa đã cấu hình bằng một tệp.</value>
+  </data>
+  <data name="RemoteProviderSnapshotLimit" xml:space="preserve">
+    <value>Thư mục từ xa vượt quá giới hạn ảnh chụp là {entries} mục hoặc {bytes} byte tên UTF-8.</value>
+  </data>
+  <data name="RemoteProviderSourceChanged" xml:space="preserve">
+    <value>Nguồn từ xa đã thay đổi trước khi đích có thể được ghi nhận.</value>
+  </data>
+  <data name="RemoteProviderSourceNotFound" xml:space="preserve">
+    <value>Không tìm thấy nguồn từ xa.</value>
+  </data>
+  <data name="RemoteProviderSourceNotReadable" xml:space="preserve">
+    <value>Luồng nguồn không thể đọc.</value>
+  </data>
+  <data name="RemoteProviderStreamEnded" xml:space="preserve">
+    <value>Luồng {protocol} đã kết thúc trước số byte đã khai báo.</value>
+  </data>
+  <data name="RemoteProviderTransferOverLink" xml:space="preserve">
+    <value>Không thể thay thế liên kết tượng trưng bằng thao tác truyền.</value>
+  </data>
+  <data name="RemoteProviderTransferOverLinkStream" xml:space="preserve">
+    <value>Không thể thay thế liên kết tượng trưng bằng thao tác truyền.</value>
+  </data>
+  <data name="RemoteProviderTransferOverSpecial" xml:space="preserve">
+    <value>Không thể thay thế mục từ xa đặc biệt bằng thao tác truyền.</value>
+  </data>
+  <data name="RemoteProviderTransferOverSpecialStream" xml:space="preserve">
+    <value>Không thể thay thế mục từ xa đặc biệt bằng thao tác truyền.</value>
+  </data>
+  <data name="RemoteProviderTransferRoot" xml:space="preserve">
+    <value>Không thể truyền hoặc thay thế thư mục gốc từ xa đã cấu hình.</value>
+  </data>
+  <data name="RemoteProviderTransferSame" xml:space="preserve">
+    <value>Nguồn và đích truyền từ xa phải là các đường dẫn khác nhau.</value>
+  </data>
+  <data name="RemoteProviderTransportFailed" xml:space="preserve">
+    <value>Truyền tải {protocol} thất bại.</value>
+  </data>
+  <data name="RemoteProviderUnrepresentableName" xml:space="preserve">
+    <value>Máy chủ {protocol} đã trả về tên tệp không thể biểu diễn.</value>
+  </data>
+  <data name="RemoteProviderUnsafeName" xml:space="preserve">
+    <value>Máy chủ {protocol} đã trả về tên tệp không an toàn.</value>
+  </data>
+  <data name="RemoteProviderUnsupportedName" xml:space="preserve">
+    <value>Đường dẫn chứa tên không được nhà cung cấp {protocol} này hỗ trợ.</value>
+  </data>
+  <data name="RemoteProviderVersionStale" xml:space="preserve">
+    <value>Phiên bản của vị trí từ xa đã cũ.</value>
+  </data>
+  <data name="RemoteProviderVersionedDestination" xml:space="preserve">
+    <value>Đích có phiên bản yêu cầu cùng điều kiện tiên quyết khớp phiên bản.</value>
+  </data>
+  <data name="RemoteProviderWriteOverLink" xml:space="preserve">
+    <value>Không thể thay thế liên kết tượng trưng thông qua thao tác ghi.</value>
+  </data>
+  <data name="RemoteProviderWriteOverSpecial" xml:space="preserve">
+    <value>Không thể thay thế mục từ xa đặc biệt thông qua thao tác ghi.</value>
+  </data>
+  <data name="RemoteRootRequired" xml:space="preserve">
+    <value>Cần nhập thư mục gốc từ xa.</value>
+  </data>
+  <data name="RemoteServiceBadRequest" xml:space="preserve">
+    <value>{service, select, s3 {Dịch vụ S3 không chấp nhận vị trí hoặc yêu cầu này.} other {Máy chủ WebDAV không chấp nhận vị trí hoặc yêu cầu này.}}</value>
+  </data>
+  <data name="RemoteServiceBusy" xml:space="preserve">
+    <value>{service, select, s3 {Dịch vụ S3 đang bận và yêu cầu Asura chờ.} other {Máy chủ WebDAV đang bận và yêu cầu Asura chờ.}}</value>
+  </data>
+  <data name="RemoteServiceClosedEarly" xml:space="preserve">
+    <value>{service, select, s3 {Kết nối tới dịch vụ S3 đã đóng trước khi quá trình truyền hoàn tất.} other {Kết nối tới máy chủ WebDAV đã đóng trước khi quá trình truyền hoàn tất.}}</value>
+  </data>
+  <data name="RemoteServiceConflict" xml:space="preserve">
+    <value>{service, select, s3 {Dịch vụ S3 không thể thực hiện thay đổi vì có thứ khác đã thay đổi cùng lúc hoặc thiếu thư mục cha.} other {Máy chủ WebDAV không thể thực hiện thay đổi vì có thứ khác đã thay đổi cùng lúc hoặc thiếu thư mục cha.}}</value>
+  </data>
+  <data name="RemoteServiceFailed" xml:space="preserve">
+    <value>{service, select, s3 {Dịch vụ S3 không thể hoàn tất yêu cầu.} other {Máy chủ WebDAV không thể hoàn tất yêu cầu.}}</value>
+  </data>
+  <data name="RemoteServiceForbidden" xml:space="preserve">
+    <value>{service, select, s3 {Dịch vụ S3 không cho phép hành động này đối với tài khoản này.} other {Máy chủ WebDAV không cho phép hành động này đối với tài khoản này.}}</value>
+  </data>
+  <data name="RemoteServiceInterrupted" xml:space="preserve">
+    <value>{service, select, s3 {Kết nối tới dịch vụ S3 đã bị gián đoạn.} other {Kết nối tới máy chủ WebDAV đã bị gián đoạn.}}</value>
+  </data>
+  <data name="RemoteServiceItemChanged" xml:space="preserve">
+    <value>{service, select, s3 {Mục đã thay đổi trên dịch vụ S3 sau lần đọc gần nhất của Asura.} other {Mục đã thay đổi trên máy chủ WebDAV sau lần đọc gần nhất của Asura.}}</value>
+  </data>
+  <data name="RemoteServiceItemGone" xml:space="preserve">
+    <value>{service, select, s3 {Mục không còn trên dịch vụ S3 nữa.} other {Mục không còn trên máy chủ WebDAV nữa.}}</value>
+  </data>
+  <data name="RemoteServiceItemLocked" xml:space="preserve">
+    <value>{service, select, s3 {Mục đang bị khóa trên dịch vụ S3.} other {Mục đang bị khóa trên máy chủ WebDAV.}}</value>
+  </data>
+  <data name="RemoteServiceNameExists" xml:space="preserve">
+    <value>{service, select, s3 {Đã có một mục cùng tên trên dịch vụ S3.} other {Đã có một mục cùng tên trên máy chủ WebDAV.}}</value>
+  </data>
+  <data name="RemoteServicePartial" xml:space="preserve">
+    <value>{service, select, s3 {Dịch vụ S3 chỉ hoàn tất một phần của thay đổi.} other {Máy chủ WebDAV chỉ hoàn tất một phần của thay đổi.}}</value>
+  </data>
+  <data name="RemoteServiceRangeUnavailable" xml:space="preserve">
+    <value>{service, select, s3 {Dịch vụ S3 không thể trả về phần đó của tệp.} other {Máy chủ WebDAV không thể trả về phần đó của tệp.}}</value>
+  </data>
+  <data name="RemoteServiceServerError" xml:space="preserve">
+    <value>{service, select, s3 {Dịch vụ S3 gặp sự cố và không thể hoàn tất yêu cầu.} other {Máy chủ WebDAV gặp sự cố và không thể hoàn tất yêu cầu.}}</value>
+  </data>
+  <data name="RemoteServiceSignInRejected" xml:space="preserve">
+    <value>{service, select, s3 {Dịch vụ S3 không chấp nhận thông tin đăng nhập.} other {Máy chủ WebDAV không chấp nhận thông tin đăng nhập.}}</value>
+  </data>
+  <data name="RemoteServiceStorageFull" xml:space="preserve">
+    <value>{service, select, s3 {Dịch vụ S3 đã hết dung lượng lưu trữ.} other {Máy chủ WebDAV đã hết dung lượng lưu trữ.}}</value>
+  </data>
+  <data name="RemoteServiceTimedOut" xml:space="preserve">
+    <value>{service, select, s3 {Dịch vụ S3 không phản hồi kịp thời.} other {Máy chủ WebDAV không phản hồi kịp thời.}}</value>
+  </data>
+  <data name="RemoteServiceUnreachable" xml:space="preserve">
+    <value>{service, select, s3 {Asura không thể kết nối đến dịch vụ S3.} other {Asura không thể kết nối đến máy chủ WebDAV.}}</value>
+  </data>
+  <data name="RemoteServiceUnreadableReply" xml:space="preserve">
+    <value>{service, select, s3 {Dịch vụ S3 đã gửi phản hồi mà Asura không thể đọc được.} other {Máy chủ WebDAV đã gửi phản hồi mà Asura không thể đọc được.}}</value>
+  </data>
+  <data name="RemoteServiceUnsupported" xml:space="preserve">
+    <value>{service, select, s3 {Dịch vụ S3 không hỗ trợ hành động này.} other {Máy chủ WebDAV không hỗ trợ hành động này.}}</value>
+  </data>
+  <data name="RenameTitle" xml:space="preserve">
+    <value>Đổi tên mục</value>
+  </data>
+  <data name="ReplaceTrustedKey" xml:space="preserve">
+    <value>Thay thế khóa tin cậy…</value>
+  </data>
+  <data name="ReplacingHostKey" xml:space="preserve">
+    <value>Đang thay thế chính xác khóa máy chủ đã xem xét…</value>
+  </data>
+  <data name="ResizeNameSizeColumnsName" xml:space="preserve">
+    <value>Đổi kích thước cột tên và kích thước tệp</value>
+  </data>
+  <data name="ResizePreviewName" xml:space="preserve">
+    <value>Đổi kích thước bản xem trước tệp</value>
+  </data>
+  <data name="ResizeSizeModifiedColumnsName" xml:space="preserve">
+    <value>Đổi kích thước cột kích thước và ngày sửa đổi tệp</value>
+  </data>
+  <data name="RestoreNameTaken" xml:space="preserve">
+    <value>Đã có một mục tên “{name}” trong thư mục đó.</value>
+  </data>
+  <data name="ResultCount" xml:space="preserve">
+    <value>{count, plural, other {# kết quả}}</value>
+  </data>
+  <data name="ResultCountAtLeast" xml:space="preserve">
+    <value>{count, plural, other {#+ kết quả}}</value>
+  </data>
+  <data name="RetryLocationName" xml:space="preserve">
+    <value>Thử đọc lại vị trí này</value>
+  </data>
+  <data name="S3ProviderBucketRoot" xml:space="preserve">
+    <value>Gốc bucket S3 không phải là một đối tượng.</value>
+  </data>
+  <data name="S3ProviderCanceled" xml:space="preserve">
+    <value>Thao tác S3 đã bị hủy.</value>
+  </data>
+  <data name="S3ProviderContinuationInvalid" xml:space="preserve">
+    <value>Token tiếp tục S3 không hợp lệ cho tiền tố này.</value>
+  </data>
+  <data name="S3ProviderCopySame" xml:space="preserve">
+    <value>Nguồn và đích sao chép S3 có cùng khóa đối tượng.</value>
+  </data>
+  <data name="S3ProviderDeleteExists" xml:space="preserve">
+    <value>Đối tượng S3 đang tồn tại nhưng thao tác xóa yêu cầu đối tượng đó không được tồn tại.</value>
+  </data>
+  <data name="S3ProviderGrantsOnly" xml:space="preserve">
+    <value>Kho đối tượng được mô tả bằng quyền cấp cho từng đối tượng truy cập, không phải bằng các bit quyền.</value>
+  </data>
+  <data name="S3ProviderInvalidETag" xml:space="preserve">
+    <value>Dịch vụ S3 đã trả về ETag không hợp lệ hoặc bị thiếu.</value>
+  </data>
+  <data name="S3ProviderKeyEncoding" xml:space="preserve">
+    <value>Khóa đối tượng S3 phải là văn bản Unicode hợp lệ có biểu diễn UTF-8 chính xác.</value>
+  </data>
+  <data name="S3ProviderKeyLength" xml:space="preserve">
+    <value>Khóa đối tượng S3 phải chứa từ 1 đến 1.024 byte UTF-8.</value>
+  </data>
+  <data name="S3ProviderKeyNotPrefix" xml:space="preserve">
+    <value>Khóa đối tượng S3 chính xác không phải là tiền tố có thể điều hướng.</value>
+  </data>
+  <data name="S3ProviderNoFolders" xml:space="preserve">
+    <value>Các bucket S3 không hỗ trợ tạo thư mục.</value>
+  </data>
+  <data name="S3ProviderNoMove" xml:space="preserve">
+    <value>S3 không hỗ trợ di chuyển trực tiếp vì thao tác sao chép rồi xóa có thể chỉ hoàn tất một phía.</value>
+  </data>
+  <data name="S3ProviderNoPrefixCopy" xml:space="preserve">
+    <value>Không hỗ trợ sao chép các tiền tố S3.</value>
+  </data>
+  <data name="S3ProviderNoPrefixDelete" xml:space="preserve">
+    <value>Việc xóa một tiền tố S3 sẽ đòi hỏi thao tác đa đối tượng không giới hạn.</value>
+  </data>
+  <data name="S3ProviderNoRename" xml:space="preserve">
+    <value>Tính năng đổi tên S3 khả chuyển không khả dụng trên các dịch vụ tương thích S3.</value>
+  </data>
+  <data name="S3ProviderObjectChanged" xml:space="preserve">
+    <value>Đối tượng S3 đã thay đổi trước khi đọc xong phạm vi được yêu cầu.</value>
+  </data>
+  <data name="S3ProviderOtherLocation" xml:space="preserve">
+    <value>Vị trí này thuộc về một hồ sơ S3 hoặc thẩm quyền bucket khác.</value>
+  </data>
+  <data name="S3ProviderPageTooLarge" xml:space="preserve">
+    <value>Trang danh sách S3 được yêu cầu quá lớn.</value>
+  </data>
+  <data name="S3ProviderPrefixEmpty" xml:space="preserve">
+    <value>Tiền tố S3 không chứa đối tượng nào.</value>
+  </data>
+  <data name="S3ProviderPrefixVersionInvalid" xml:space="preserve">
+    <value>Phiên bản vị trí tiền tố S3 không hợp lệ.</value>
+  </data>
+  <data name="S3ProviderRangeEnded" xml:space="preserve">
+    <value>Phản hồi phạm vi S3 đã kết thúc trước khi nhận đủ tất cả các byte đã khai báo.</value>
+  </data>
+  <data name="S3ProviderReadOffset" xml:space="preserve">
+    <value>Vị trí đọc được yêu cầu vượt quá phần cuối của đối tượng S3.</value>
+  </data>
+  <data name="S3ProviderReadPrefix" xml:space="preserve">
+    <value>Không thể đọc tiền tố S3 như một đối tượng.</value>
+  </data>
+  <data name="S3ProviderReadTooLarge" xml:space="preserve">
+    <value>Yêu cầu đọc vượt quá giới hạn đọc của nhà cung cấp.</value>
+  </data>
+  <data name="S3ProviderRepeatedToken" xml:space="preserve">
+    <value>Dịch vụ S3 đã lặp lại token tiếp tục khi liệt kê tiền tố này.</value>
+  </data>
+  <data name="S3ProviderTooLarge" xml:space="preserve">
+    <value>Dịch vụ S3 không chấp nhận yêu cầu vì mục quá lớn hoặc yêu cầu vượt quá giới hạn dịch vụ.</value>
+  </data>
+  <data name="S3ProviderTooManyEntries" xml:space="preserve">
+    <value>Dịch vụ S3 đã trả về nhiều mục hơn số lượng được yêu cầu.</value>
+  </data>
+  <data name="S3ProviderTruncatedList" xml:space="preserve">
+    <value>Dịch vụ S3 đã cắt ngắn phản hồi danh sách mà không có token tiếp tục.</value>
+  </data>
+  <data name="S3ProviderUploadIncomplete" xml:space="preserve">
+    <value>Quá trình truyền tải S3 đã không tiêu thụ hết nội dung đối tượng đã khai báo.</value>
+  </data>
+  <data name="S3ProviderVersionStale" xml:space="preserve">
+    <value>Phiên bản đối tượng S3 được yêu cầu đã cũ.</value>
+  </data>
+  <data name="SavedProviderNotAvailableNow" xml:space="preserve">
+    <value>Nhà cung cấp tệp của bảng này hiện không khả dụng.</value>
+  </data>
+  <data name="SavedProviderUnavailable" xml:space="preserve">
+    <value>Nhà cung cấp tệp đã lưu không khả dụng</value>
+  </data>
+  <data name="SavedProviderUnavailableDetail" xml:space="preserve">
+    <value>Nhà cung cấp tệp của bảng này không khả dụng. Hãy chọn nhà cung cấp tệp khác cho màn hình đã lưu trong Cài đặt, hoặc kiểm tra cài đặt của nhà cung cấp tệp.</value>
+  </data>
+  <data name="SavedStartupLocationInvalid" xml:space="preserve">
+    <value>Vị trí khởi động đã lưu không hợp lệ</value>
+  </data>
+  <data name="SavedStartupLocationInvalidDetail" xml:space="preserve">
+    <value>Thư mục bắt đầu của bảng này không tồn tại trên nhà cung cấp tệp của nó. Hãy chọn thư mục bắt đầu khác cho màn hình đã lưu trong Cài đặt, rồi mở lại.</value>
+  </data>
+  <data name="SearchFailed" xml:space="preserve">
+    <value>Nhà cung cấp tệp gặp lỗi ngoài ý muốn khi tìm kiếm vị trí này.</value>
+  </data>
+  <data name="SearchLocationName" xml:space="preserve">
+    <value>Tìm kiếm vị trí này</value>
+  </data>
+  <data name="SearchResultCount" xml:space="preserve">
+    <value>{count, plural, other {# kết quả tìm kiếm}}</value>
+  </data>
+  <data name="SearchResultsFound" xml:space="preserve">
+    <value>{count, plural, other {Đã tìm thấy # kết quả tìm kiếm…}}</value>
+  </data>
+  <data name="SearchWatermark" xml:space="preserve">
+    <value>Tìm kiếm</value>
+  </data>
+  <data name="SelectFileToPreview" xml:space="preserve">
+    <value>Chọn một tệp để xem trước.</value>
+  </data>
+  <data name="SelectItemToDownload" xml:space="preserve">
+    <value>Chọn một tệp hoặc thư mục để tải xuống.</value>
+  </data>
+  <data name="SelectedFileGone" xml:space="preserve">
+    <value>Tệp đã chọn không còn tồn tại. Hãy chọn lại.</value>
+  </data>
+  <data name="SelectionOutsideComputer" xml:space="preserve">
+    <value>Vùng chọn bao gồm một mục nằm ngoài các tệp của máy tính này.</value>
+  </data>
+  <data name="ServiceUriAbsolute" xml:space="preserve">
+    <value>URI dịch vụ phải là một URI tuyệt đối.</value>
+  </data>
+  <data name="ServiceUriRequired" xml:space="preserve">
+    <value>Cần nhập URI dịch vụ.</value>
+  </data>
+  <data name="SftpEndpoint" xml:space="preserve">
+    <value>Kết nối SSH {connection} · {root}</value>
+  </data>
+  <data name="SftpSessionAdapterFailed" xml:space="preserve">
+    <value>Bộ điều hợp SFTP gặp lỗi.</value>
+  </data>
+  <data name="SftpSessionAuthenticationFailed" xml:space="preserve">
+    <value>Xác thực SFTP thất bại.</value>
+  </data>
+  <data name="SftpSessionConnectionFailed" xml:space="preserve">
+    <value>Kết nối SFTP thất bại.</value>
+  </data>
+  <data name="SftpSessionCredentialUnresolved" xml:space="preserve">
+    <value>Không thể phân giải thông tin xác thực SFTP.</value>
+  </data>
+  <data name="SftpSessionDenied" xml:space="preserve">
+    <value>Máy chủ SFTP đã từ chối thao tác.</value>
+  </data>
+  <data name="SftpSessionHostKeyChanged" xml:space="preserve">
+    <value>Khóa máy chủ SFTP đã thay đổi. Hãy xem xét nhà cung cấp SFTP trước khi kết nối lại.</value>
+  </data>
+  <data name="SftpSessionHostKeyStoreInvalid" xml:space="preserve">
+    <value>Kho lưu trữ khóa máy chủ SSH tin cậy không khả dụng hoặc sai định dạng.</value>
+  </data>
+  <data name="SftpSessionHostKeyUntrusted" xml:space="preserve">
+    <value>Khóa máy chủ SFTP không đáng tin cậy. Hãy xem xét nhà cung cấp SFTP trước khi kết nối lại.</value>
+  </data>
+  <data name="SftpSessionIsFolder" xml:space="preserve">
+    <value>Mục đó là một thư mục.</value>
+  </data>
+  <data name="SftpSessionNetworkFailed" xml:space="preserve">
+    <value>Kết nối mạng SFTP thất bại.</value>
+  </data>
+  <data name="SftpSessionNoIdentity" xml:space="preserve">
+    <value>Không có danh tính SSH nào khả dụng cho phương thức truyền tải kết nối dùng chung.</value>
+  </data>
+  <data name="SftpSessionNotFolder" xml:space="preserve">
+    <value>Mục đó không phải là thư mục.</value>
+  </data>
+  <data name="SftpSessionPathNotFound" xml:space="preserve">
+    <value>Không tìm thấy đường dẫn SFTP.</value>
+  </data>
+  <data name="SftpSessionRejected" xml:space="preserve">
+    <value>Máy chủ SFTP đã bác bỏ thao tác.</value>
+  </data>
+  <data name="SftpSessionStreamFailed" xml:space="preserve">
+    <value>Luồng SFTP gặp lỗi.</value>
+  </data>
+  <data name="SftpSessionTimedOut" xml:space="preserve">
+    <value>Thao tác SFTP đã hết thời gian chờ.</value>
+  </data>
+  <data name="SftpSessionTooManyItems" xml:space="preserve">
+    <value>Thư mục có quá nhiều mục để Asura kiểm tra.</value>
+  </data>
+  <data name="SftpSessionUnsupported" xml:space="preserve">
+    <value>Máy chủ SFTP không hỗ trợ thao tác này.</value>
+  </data>
+  <data name="SftpSessionUsernameRequired" xml:space="preserve">
+    <value>Hồ sơ SSH yêu cầu tên người dùng rõ ràng cho SFTP.</value>
+  </data>
+  <data name="ShowHiddenFiles" xml:space="preserve">
+    <value>Hiện tệp ẩn</value>
+  </data>
+  <data name="ShownOfTotal" xml:space="preserve">
+    <value>{shown, number} trên {total}</value>
+  </data>
+  <data name="SmbServerRequired" xml:space="preserve">
+    <value>Cần nhập máy chủ SMB.</value>
+  </data>
+  <data name="SmbSessionAdapterFailed" xml:space="preserve">
+    <value>Bộ điều hợp SMB gặp lỗi.</value>
+  </data>
+  <data name="SmbSessionAuthenticationRejected" xml:space="preserve">
+    <value>Máy chủ SMB đã từ chối xác thực.</value>
+  </data>
+  <data name="SmbSessionCredentialUnavailable" xml:space="preserve">
+    <value>Asura không thể lấy thông tin đăng nhập cho kết nối SMB này.</value>
+  </data>
+  <data name="SmbSessionExtraBytes" xml:space="preserve">
+    <value>Máy chủ SMB đã trả về nhiều byte hơn mức được yêu cầu.</value>
+  </data>
+  <data name="SmbSessionInvalidTransferSize" xml:space="preserve">
+    <value>Máy chủ SMB đã thương lượng kích thước truyền không hợp lệ.</value>
+  </data>
+  <data name="SmbSessionInvalidWriteLength" xml:space="preserve">
+    <value>Máy chủ SMB đã báo cáo độ dài ghi không hợp lệ.</value>
+  </data>
+  <data name="SmbSessionNetworkFailed" xml:space="preserve">
+    <value>Kết nối mạng SMB thất bại.</value>
+  </data>
+  <data name="SmbSessionOpenFailed" xml:space="preserve">
+    <value>Bộ điều hợp SMB không thể mở phiên.</value>
+  </data>
+  <data name="SmbSessionPasswordEncoding" xml:space="preserve">
+    <value>Mật khẩu SMB phải được lưu dưới dạng văn bản UTF-8 hợp lệ.</value>
+  </data>
+  <data name="SmbSessionPathInvalid" xml:space="preserve">
+    <value>Đường dẫn SMB không hợp lệ.</value>
+  </data>
+  <data name="SmbSessionPathTooLong" xml:space="preserve">
+    <value>Đường dẫn SMB vượt quá độ dài được hỗ trợ.</value>
+  </data>
+  <data name="SmbSessionTransportFailed" xml:space="preserve">
+    <value>Truyền tải SMB thất bại.</value>
+  </data>
+  <data name="SmbSessionUnavailable" xml:space="preserve">
+    <value>Kết nối SMB không còn khả dụng.</value>
+  </data>
+  <data name="SmbSessionUnreachable" xml:space="preserve">
+    <value>Asura không thể kết nối đến máy chủ SMB.</value>
+  </data>
+  <data name="SmbSessionUnsupportedIdentity" xml:space="preserve">
+    <value>Máy chủ SMB đã trả về danh tính mục không được hỗ trợ.</value>
+  </data>
+  <data name="SmbSessionUnsupportedMetadata" xml:space="preserve">
+    <value>Máy chủ SMB đã trả về siêu dữ liệu không được hỗ trợ.</value>
+  </data>
+  <data name="SmbSessionUnsupportedName" xml:space="preserve">
+    <value>Đường dẫn SMB chứa tên không được hỗ trợ.</value>
+  </data>
+  <data name="SmbShareRequired" xml:space="preserve">
+    <value>Cần nhập thư mục chia sẻ SMB.</value>
+  </data>
+  <data name="SmbUsernameRequired" xml:space="preserve">
+    <value>Cần nhập tên người dùng SMB.</value>
+  </data>
+  <data name="SortAndViewOptionsTooltip" xml:space="preserve">
+    <value>Tùy chọn sắp xếp và hiển thị</value>
+  </data>
+  <data name="SortByLabel" xml:space="preserve">
+    <value>Sắp xếp theo</value>
+  </data>
+  <data name="SortByModifiedName" xml:space="preserve">
+    <value>Sắp xếp tệp theo ngày sửa đổi</value>
+  </data>
+  <data name="SortByNameName" xml:space="preserve">
+    <value>Sắp xếp tệp theo tên</value>
+  </data>
+  <data name="SortBySizeName" xml:space="preserve">
+    <value>Sắp xếp tệp theo kích thước</value>
+  </data>
+  <data name="SortDirectionName" xml:space="preserve">
+    <value>Hướng sắp xếp tệp</value>
+  </data>
+  <data name="SortFieldName" xml:space="preserve">
+    <value>Trường sắp xếp tệp</value>
+  </data>
+  <data name="SortOrderLabel" xml:space="preserve">
+    <value>Thứ tự</value>
+  </data>
+  <data name="SortedAscending" xml:space="preserve">
+    <value>Đã sắp xếp tăng dần</value>
+  </data>
+  <data name="SortedDescending" xml:space="preserve">
+    <value>Đã sắp xếp giảm dần</value>
+  </data>
+  <data name="SshAgentUnavailable" xml:space="preserve">
+    <value>SSH agent của hệ thống không khả dụng.</value>
+  </data>
+  <data name="SshBridgeAuthenticationFailed" xml:space="preserve">
+    <value>Phương thức truyền tải kết nối dùng chung không thể xác thực kết nối SSH này.</value>
+  </data>
+  <data name="SshBridgeHostKeyChanged" xml:space="preserve">
+    <value>Khóa máy chủ SSH đã thay đổi.</value>
+  </data>
+  <data name="SshBridgeHostKeyUntrusted" xml:space="preserve">
+    <value>Khóa máy chủ SSH không đáng tin cậy.</value>
+  </data>
+  <data name="SshBridgeUnavailable" xml:space="preserve">
+    <value>Phương thức truyền tải kết nối SSH dùng chung không khả dụng.</value>
+  </data>
+  <data name="SshBridgeUnreachable" xml:space="preserve">
+    <value>Phương thức truyền tải kết nối dùng chung không thể kết nối đến máy chủ SSH.</value>
+  </data>
+  <data name="TestingLocation" xml:space="preserve">
+    <value>Đang kiểm tra vị trí tệp</value>
+  </data>
+  <data name="TestingLocationDetail" xml:space="preserve">
+    <value>Đang kết nối và liệt kê thư mục bắt đầu…</value>
+  </data>
+  <data name="TogglePreviewName" xml:space="preserve">
+    <value>Hiện hoặc ẩn bản xem trước tệp</value>
+  </data>
+  <data name="TogglePreviewTooltip" xml:space="preserve">
+    <value>Hiện hoặc ẩn bản xem trước</value>
+  </data>
+  <data name="TrackedFileCountOrNone" xml:space="preserve">
+    <value>{count, plural, =0 {Không có tệp nào được theo dõi} other {# tệp được theo dõi}}</value>
+  </data>
+  <data name="TransferCompletedNotification" xml:space="preserve">
+    <value>Truyền tệp hoàn tất</value>
+  </data>
+  <data name="TransferConflictLabel" xml:space="preserve">
+    <value>Khi đích đã tồn tại</value>
+  </data>
+  <data name="TransferCount" xml:space="preserve">
+    <value>{count, plural, other {# lượt truyền}}</value>
+  </data>
+  <data name="TransferDestinationLocationHint" xml:space="preserve">
+    <value>Asura đọc giá trị này như một vị trí trên đích, không bao giờ coi là một phần của câu lệnh.</value>
+  </data>
+  <data name="TransferDestinationLocationLabel" xml:space="preserve">
+    <value>Vị trí đích</value>
+  </data>
+  <data name="TransferDestinationProviderLabel" xml:space="preserve">
+    <value>Nhà cung cấp đích</value>
+  </data>
+  <data name="TransferDialogSubtitle" xml:space="preserve">
+    <value>Xem lại và quản lý các lượt truyền tệp.</value>
+  </data>
+  <data name="TransferDialogTitle" xml:space="preserve">
+    <value>Thêm lượt truyền tệp vào hàng đợi</value>
+  </data>
+  <data name="TransferDropTargetName" xml:space="preserve">
+    <value>Vùng thả để truyền tệp</value>
+  </data>
+  <data name="TransferFailedNotification" xml:space="preserve">
+    <value>Truyền tệp thất bại</value>
+  </data>
+  <data name="TransferInProgress" xml:space="preserve">
+    <value>Đang truyền tệp</value>
+  </data>
+  <data name="TransferOperationCopy" xml:space="preserve">
+    <value>Sao chép</value>
+  </data>
+  <data name="TransferOperationLabel" xml:space="preserve">
+    <value>Thao tác</value>
+  </data>
+  <data name="TransferOperationMove" xml:space="preserve">
+    <value>Di chuyển</value>
+  </data>
+  <data name="TransferProgress" xml:space="preserve">
+    <value>Truyền · {percent}</value>
+  </data>
+  <data name="TransferQueueAlreadyFinished" xml:space="preserve">
+    <value>Lượt truyền này đã hoàn tất.</value>
+  </data>
+  <data name="TransferQueueCanceled" xml:space="preserve">
+    <value>Lượt truyền đã bị hủy.</value>
+  </data>
+  <data name="TransferQueueDestinationFailed" xml:space="preserve">
+    <value>Luồng đích gặp lỗi trước khi quá trình truyền hoàn tất.</value>
+  </data>
+  <data name="TransferQueueFolderTooLarge" xml:space="preserve">
+    <value>Thư mục chứa quá nhiều mục cho một lượt truyền trong hàng đợi.</value>
+  </data>
+  <data name="TransferQueueFolderUnsupported" xml:space="preserve">
+    <value>Việc truyền thư mục đòi hỏi khả năng liệt kê và đọc ở nguồn, cùng với khả năng tạo thư mục và ghi luồng ở đích.</value>
+  </data>
+  <data name="TransferQueueIncompatible" xml:space="preserve">
+    <value>Asura không thể truyền tệp giữa hai vị trí này.</value>
+  </data>
+  <data name="TransferQueueIntoDescendant" xml:space="preserve">
+    <value>Không thể truyền một thư mục vào một trong các thư mục con của chính nó.</value>
+  </data>
+  <data name="TransferQueueKeepBothExhausted" xml:space="preserve">
+    <value>Không thể tìm thấy tên khả dụng để giữ lại cả hai mục.</value>
+  </data>
+  <data name="TransferQueueKeepBothUnavailable" xml:space="preserve">
+    <value>Đích này không thể tạo tên an toàn để giữ lại cả hai mục.</value>
+  </data>
+  <data name="TransferQueueNameless" xml:space="preserve">
+    <value>Một mục trong thư mục này không có tên có thể truyền được.</value>
+  </data>
+  <data name="TransferQueueNoLongerActive" xml:space="preserve">
+    <value>Lượt truyền được yêu cầu không còn hoạt động.</value>
+  </data>
+  <data name="TransferQueueNotInQueue" xml:space="preserve">
+    <value>Lượt truyền được yêu cầu không còn trong hàng đợi.</value>
+  </data>
+  <data name="TransferQueueNotRetryable" xml:space="preserve">
+    <value>Chỉ có thể thử lại các lượt truyền đã thất bại hoặc bị hủy.</value>
+  </data>
+  <data name="TransferQueueOperationCanceled" xml:space="preserve">
+    <value>Thao tác tệp đã bị hủy.</value>
+  </data>
+  <data name="TransferQueueSizeMissing" xml:space="preserve">
+    <value>Vị trí nguồn không báo cáo kích thước của tệp nên Asura không thể truyền tệp này.</value>
+  </data>
+  <data name="TransferQueueSizeRequired" xml:space="preserve">
+    <value>Giữa hai vị trí này, Asura chỉ có thể truyền các tệp đã biết kích thước.</value>
+  </data>
+  <data name="TransferQueueSourceEnded" xml:space="preserve">
+    <value>Luồng nguồn đã kết thúc trước kích thước tệp được báo cáo.</value>
+  </data>
+  <data name="TransferQueueSourceFailed" xml:space="preserve">
+    <value>Luồng nguồn gặp lỗi trước khi quá trình truyền hoàn tất.</value>
+  </data>
+  <data name="TransferQueueSourceFolderNotDeleted" xml:space="preserve">
+    <value>Đã ghi xong vào đích, nhưng không thể xóa an toàn thư mục nguồn.</value>
+  </data>
+  <data name="TransferQueueSourceNotDeleted" xml:space="preserve">
+    <value>Đã ghi xong vào đích, nhưng không thể xóa an toàn nguồn.</value>
+  </data>
+  <data name="TransferQueueSpecialEntries" xml:space="preserve">
+    <value>Truyền thư mục chỉ hỗ trợ các tệp và thư mục thông thường.</value>
+  </data>
+  <data name="TransferQueueUnavailable" xml:space="preserve">
+    <value>Hàng đợi truyền không khả dụng.</value>
+  </data>
+  <data name="TransferQueueUnexpected" xml:space="preserve">
+    <value>Quá trình truyền đã dừng do sự cố ngoài ý muốn.</value>
+  </data>
+  <data name="TransferQueueUnsupported" xml:space="preserve">
+    <value>Vị trí này không hỗ trợ lượt truyền đó.</value>
+  </data>
+  <data name="TransferQueued" xml:space="preserve">
+    <value>Đã thêm lượt truyền vào hàng đợi</value>
+  </data>
+  <data name="TransferSkippedExists" xml:space="preserve">
+    <value>Đã bỏ qua lượt truyền vì đích đã tồn tại</value>
+  </data>
+  <data name="TransferSourceHeading" xml:space="preserve">
+    <value>Nguồn</value>
+  </data>
+  <data name="TransferStageCanceled" xml:space="preserve">
+    <value>Đã hủy</value>
+  </data>
+  <data name="TransferStageCanceling" xml:space="preserve">
+    <value>Đang hủy</value>
+  </data>
+  <data name="TransferStageCompleted" xml:space="preserve">
+    <value>Đã hoàn tất</value>
+  </data>
+  <data name="TransferStageCreatingFolders" xml:space="preserve">
+    <value>Đang tạo thư mục</value>
+  </data>
+  <data name="TransferStageDeletingSource" xml:space="preserve">
+    <value>Đang xóa nguồn</value>
+  </data>
+  <data name="TransferStageFailed" xml:space="preserve">
+    <value>Thất bại</value>
+  </data>
+  <data name="TransferStageFinishing" xml:space="preserve">
+    <value>Đang hoàn tất</value>
+  </data>
+  <data name="TransferStagePreparing" xml:space="preserve">
+    <value>Đang chuẩn bị truyền</value>
+  </data>
+  <data name="TransferStageQueued" xml:space="preserve">
+    <value>Trong hàng đợi</value>
+  </data>
+  <data name="TransferStageReading" xml:space="preserve">
+    <value>Đang đọc nguồn</value>
+  </data>
+  <data name="TransferStageSkipped" xml:space="preserve">
+    <value>Đã bỏ qua đích đã tồn tại</value>
+  </data>
+  <data name="TransferStageWriting" xml:space="preserve">
+    <value>Đang ghi đích</value>
+  </data>
+  <data name="TransferStateDone" xml:space="preserve">
+    <value>Xong</value>
+  </data>
+  <data name="TransferStateFailed" xml:space="preserve">
+    <value>Thất bại</value>
+  </data>
+  <data name="TransferStateQueued" xml:space="preserve">
+    <value>Trong hàng đợi</value>
+  </data>
+  <data name="TransferStateRunning" xml:space="preserve">
+    <value>Đang thực hiện</value>
+  </data>
+  <data name="TransferStateSkipped" xml:space="preserve">
+    <value>Đã bỏ qua</value>
+  </data>
+  <data name="TransferredBytes" xml:space="preserve">
+    <value>{transferred, plural, other {# byte}}</value>
+  </data>
+  <data name="TransferredOfTotal" xml:space="preserve">
+    <value>{transferred, number} / {total, plural, other {# byte}}</value>
+  </data>
+  <data name="TransfersActive" xml:space="preserve">
+    <value>{count, plural, other {# lượt truyền tệp đang hoạt động.}}</value>
+  </data>
+  <data name="TransfersComplete" xml:space="preserve">
+    <value>Đã truyền xong</value>
+  </data>
+  <data name="TransfersFailed" xml:space="preserve">
+    <value>{count, plural, other {# lượt truyền thất bại}}</value>
+  </data>
+  <data name="TrashFolderAction" xml:space="preserve">
+    <value>Hãy chuyển thư mục Thùng rác sang quyền sở hữu riêng của bạn rồi thử lại. Thư mục này thường nằm trong .local/share thuộc thư mục chính của bạn.</value>
+  </data>
+  <data name="TrashLostItem" xml:space="preserve">
+    <value>Thùng rác không ghi nhận nơi “{name}” đã được chuyển tới.</value>
+  </data>
+  <data name="TrashMoveFailed" xml:space="preserve">
+    <value>Không thể chuyển “{name}” vào Thùng rác. Hãy thử lại.</value>
+  </data>
+  <data name="TrashNoFreeName" xml:space="preserve">
+    <value>Thùng rác không còn tên trống nào cho “{name}”.</value>
+  </data>
+  <data name="TrashOtherDisk" xml:space="preserve">
+    <value>“{name}” nằm trên một ổ đĩa khác với Thùng rác nên không thể di chuyển. Hãy xóa trực tiếp mục này.</value>
+  </data>
+  <data name="TrashOwnedByOther" xml:space="preserve">
+    <value>Thùng rác thuộc về người dùng khác nên không có mục nào được chuyển vào đó.</value>
+  </data>
+  <data name="TrashPermissionDenied" xml:space="preserve">
+    <value>Không thể chuyển “{name}” vào Thùng rác. Hãy kiểm tra quyền của mục rồi thử lại.</value>
+  </data>
+  <data name="TrashRefused" xml:space="preserve">
+    <value>Thùng rác đã từ chối “{name}”.</value>
+  </data>
+  <data name="TrashWritableByOthers" xml:space="preserve">
+    <value>Những người dùng khác trên máy tính này có thể thay đổi Thùng rác nên không có mục nào được chuyển vào đó.</value>
+  </data>
+  <data name="TrustThisKey" xml:space="preserve">
+    <value>Tin cậy khóa này…</value>
+  </data>
+  <data name="TrustingHostKey" xml:space="preserve">
+    <value>Đang đánh dấu tin cậy chính xác khóa máy chủ đã xem xét…</value>
+  </data>
+  <data name="UnsupportedProvider" xml:space="preserve">
+    <value>Nhà cung cấp không được hỗ trợ</value>
+  </data>
+  <data name="UploadPickerTitle" xml:space="preserve">
+    <value>Tải tệp lên</value>
+  </data>
+  <data name="VersionHeader" xml:space="preserve">
+    <value>Phiên bản</value>
+  </data>
+  <data name="ViewModeName" xml:space="preserve">
+    <value>Chế độ xem tệp</value>
+  </data>
+  <data name="ViewOptionsHeading" xml:space="preserve">
+    <value>Tùy chọn hiển thị</value>
+  </data>
+  <data name="WaitForDestinationLoad" xml:space="preserve">
+    <value>Hãy đợi thư mục đích tải xong.</value>
+  </data>
+  <data name="WaitingForSavedProvider" xml:space="preserve">
+    <value>Đang chờ nhà cung cấp tệp đã lưu</value>
+  </data>
+  <data name="WaitingForSavedProviderDetail" xml:space="preserve">
+    <value>Bảng Tệp này vẫn đang chờ nhà cung cấp tệp đã lưu của mình. Bảng sẽ không chuyển sang nhà cung cấp tệp khác trong lúc chờ.</value>
+  </data>
+  <data name="WatchStopped" xml:space="preserve">
+    <value>Tính năng tự động cập nhật tệp đã dừng ngoài ý muốn. Hãy làm mới vị trí để thử lại.</value>
+  </data>
+  <data name="WebDavProviderCanceled" xml:space="preserve">
+    <value>Thao tác WebDAV đã bị hủy.</value>
+  </data>
+  <data name="WebDavProviderCollectionMissing" xml:space="preserve">
+    <value>Bộ sưu tập WebDAV theo yêu cầu của điều kiện tiên quyết không tồn tại.</value>
+  </data>
+  <data name="WebDavProviderCollectionVersionMismatch" xml:space="preserve">
+    <value>Bộ sưu tập WebDAV hiện có không khớp với phiên bản được yêu cầu.</value>
+  </data>
+  <data name="WebDavProviderCollectionVersionMissing" xml:space="preserve">
+    <value>Phiên bản bộ sưu tập WebDAV không thể khớp vì nó không tồn tại.</value>
+  </data>
+  <data name="WebDavProviderCollectionVersionStale" xml:space="preserve">
+    <value>Phiên bản bộ sưu tập WebDAV được yêu cầu đã cũ.</value>
+  </data>
+  <data name="WebDavProviderContinuationInvalid" xml:space="preserve">
+    <value>Token tiếp tục WebDAV không hợp lệ cho bộ sưu tập này.</value>
+  </data>
+  <data name="WebDavProviderDeleteExists" xml:space="preserve">
+    <value>Tài nguyên WebDAV đang tồn tại nhưng thao tác xóa yêu cầu tài nguyên đó không được tồn tại.</value>
+  </data>
+  <data name="WebDavProviderHrefBasePath" xml:space="preserve">
+    <value>Một href phản hồi WebDAV đã thoát ra ngoài đường dẫn cơ sở đã cấu hình.</value>
+  </data>
+  <data name="WebDavProviderHrefOrigin" xml:space="preserve">
+    <value>Một href phản hồi WebDAV đã thoát ra ngoài nguồn gốc đã cấu hình.</value>
+  </data>
+  <data name="WebDavProviderInvalidLength" xml:space="preserve">
+    <value>Một tệp WebDAV đã trả về độ dài nội dung không hợp lệ.</value>
+  </data>
+  <data name="WebDavProviderNoHref" xml:space="preserve">
+    <value>Một phản hồi thuộc tính WebDAV đã bỏ sót href của nó.</value>
+  </data>
+  <data name="WebDavProviderNoRecursiveTransfer" xml:space="preserve">
+    <value>Các lượt truyền WebDAV không hỗ trợ COPY hoặc MOVE bộ sưu tập đệ quy.</value>
+  </data>
+  <data name="WebDavProviderNoSelfDescription" xml:space="preserve">
+    <value>Bộ sưu tập WebDAV đã không tự mô tả.</value>
+  </data>
+  <data name="WebDavProviderNoShallowDelete" xml:space="preserve">
+    <value>RFC 4918 DELETE có tính đệ quy đối với các bộ sưu tập; không thể xóa nông mà không có xung đột đồng thời.</value>
+  </data>
+  <data name="WebDavProviderNoStrongETag" xml:space="preserve">
+    <value>Tài nguyên WebDAV không cung cấp ETag mạnh cần thiết cho các thay đổi an toàn.</value>
+  </data>
+  <data name="WebDavProviderNonCollectionExists" xml:space="preserve">
+    <value>Một tài nguyên không phải bộ sưu tập đã tồn tại tại đích WebDAV.</value>
+  </data>
+  <data name="WebDavProviderNotCollection" xml:space="preserve">
+    <value>Vị trí WebDAV không phải là một bộ sưu tập.</value>
+  </data>
+  <data name="WebDavProviderOtherLocation" xml:space="preserve">
+    <value>Vị trí này thuộc về một hồ sơ hoặc thẩm quyền WebDAV khác.</value>
+  </data>
+  <data name="WebDavProviderPageTooLarge" xml:space="preserve">
+    <value>Trang danh sách WebDAV được yêu cầu quá lớn.</value>
+  </data>
+  <data name="WebDavProviderPathRequired" xml:space="preserve">
+    <value>WebDAV yêu cầu địa chỉ vị trí có cấu trúc phân cấp.</value>
+  </data>
+  <data name="WebDavProviderRangeIgnored" xml:space="preserve">
+    <value>Máy chủ WebDAV đã bỏ qua một phạm vi byte khác 0; việc đọc toàn bộ phần đầu sẽ vi phạm giới hạn đọc.</value>
+  </data>
+  <data name="WebDavProviderRangeMismatch" xml:space="preserve">
+    <value>Máy chủ WebDAV đã trả về phản hồi một phần cho một phạm vi byte khác.</value>
+  </data>
+  <data name="WebDavProviderReadCollection" xml:space="preserve">
+    <value>Không thể đọc một bộ sưu tập WebDAV như một tệp.</value>
+  </data>
+  <data name="WebDavProviderReadOffset" xml:space="preserve">
+    <value>Vị trí lệch được yêu cầu vượt quá phần cuối của tài nguyên WebDAV.</value>
+  </data>
+  <data name="WebDavProviderReadTooLarge" xml:space="preserve">
+    <value>Yêu cầu đọc vượt quá giới hạn đọc của nhà cung cấp.</value>
+  </data>
+  <data name="WebDavProviderRedirectBasePath" xml:space="preserve">
+    <value>Yêu cầu WebDAV đã bị chuyển hướng ra ngoài đường dẫn cơ sở đã cấu hình.</value>
+  </data>
+  <data name="WebDavProviderRedirectOrigin" xml:space="preserve">
+    <value>Yêu cầu WebDAV đã bị chuyển hướng ra ngoài nguồn gốc đã cấu hình.</value>
+  </data>
+  <data name="WebDavProviderRenameSame" xml:space="preserve">
+    <value>Nguồn và đích đổi tên WebDAV giống hệt nhau.</value>
+  </data>
+  <data name="WebDavProviderResourceChanged" xml:space="preserve">
+    <value>Tài nguyên WebDAV đã thay đổi trước khi đọc xong phạm vi được yêu cầu.</value>
+  </data>
+  <data name="WebDavProviderResourceMissing" xml:space="preserve">
+    <value>Không tìm thấy tài nguyên WebDAV trong phản hồi thuộc tính của nó.</value>
+  </data>
+  <data name="WebDavProviderResourceVersionStale" xml:space="preserve">
+    <value>Phiên bản tài nguyên WebDAV được yêu cầu đã cũ.</value>
+  </data>
+  <data name="WebDavProviderResponseEnded" xml:space="preserve">
+    <value>Phản hồi WebDAV đã kết thúc trước khi nhận đủ tất cả các byte được yêu cầu.</value>
+  </data>
+  <data name="WebDavProviderResponseTooLarge" xml:space="preserve">
+    <value>Phản hồi thuộc tính WebDAV vượt quá giới hạn đã cấu hình.</value>
+  </data>
+  <data name="WebDavProviderResponseTooManyEntries" xml:space="preserve">
+    <value>Phản hồi thuộc tính WebDAV chứa quá nhiều mục.</value>
+  </data>
+  <data name="WebDavProviderRootCreate" xml:space="preserve">
+    <value>Không thể tạo hoặc thay thế thư mục gốc của nhà cung cấp WebDAV.</value>
+  </data>
+  <data name="WebDavProviderRootDelete" xml:space="preserve">
+    <value>Không thể xóa thư mục gốc của nhà cung cấp WebDAV.</value>
+  </data>
+  <data name="WebDavProviderRootRename" xml:space="preserve">
+    <value>Không thể đổi tên hoặc thay thế thư mục gốc của nhà cung cấp WebDAV.</value>
+  </data>
+  <data name="WebDavProviderRootReplaceFile" xml:space="preserve">
+    <value>Không thể thay thế thư mục gốc của nhà cung cấp WebDAV bằng một tệp.</value>
+  </data>
+  <data name="WebDavProviderRootTransfer" xml:space="preserve">
+    <value>Không thể truyền hoặc thay thế thư mục gốc của nhà cung cấp WebDAV.</value>
+  </data>
+  <data name="WebDavProviderTooManyEntries" xml:space="preserve">
+    <value>Bộ sưu tập WebDAV chứa nhiều hơn {count} mục giới hạn.</value>
+  </data>
+  <data name="WebDavProviderTransferSame" xml:space="preserve">
+    <value>Nguồn và đích truyền WebDAV giống hệt nhau.</value>
+  </data>
+  <data name="WebDavProviderUnencodablePath" xml:space="preserve">
+    <value>Đường dẫn WebDAV chứa văn bản không thể mã hóa thành một phân đoạn URI.</value>
+  </data>
+  <data name="WebDavProviderUnreadableVersion" xml:space="preserve">
+    <value>Máy chủ WebDAV đã gửi thẻ phiên bản mà Asura không thể đọc được. Hãy làm mới rồi thử lại.</value>
+  </data>
+  <data name="WebDavProviderUnsafeName" xml:space="preserve">
+    <value>Một href WebDAV chứa tên không thể biểu diễn an toàn.</value>
+  </data>
+  <data name="WebDavProviderUploadIncomplete" xml:space="preserve">
+    <value>Quá trình truyền tải WebDAV đã không tiêu thụ hết nội dung tải lên đã khai báo.</value>
+  </data>
+  <data name="WebDavUriAbsolute" xml:space="preserve">
+    <value>URI cơ sở WebDAV phải là một URI tuyệt đối.</value>
+  </data>
+  <data name="WebDavUriRequired" xml:space="preserve">
+    <value>Cần nhập URI cơ sở WebDAV.</value>
+  </data>
+  <data name="WebPageOpenFailed" xml:space="preserve">
+    <value>Asura không thể mở trang web. Hãy thử lại.</value>
+  </data>
+  <data name="WebPagePreviewUnavailable" xml:space="preserve">
+    <value>Tính năng xem trước trang web không khả dụng cho vị trí này.</value>
+  </data>
+  <data name="WebPreviewUnavailable" xml:space="preserve">
+    <value>Không thể xem trước các trang web trên máy tính này.</value>
+  </data>
+  <data name="WholeFileUnsupported" xml:space="preserve">
+    <value>Không thể mở toàn bộ tệp từ vị trí này.</value>
+  </data>
+</root>

@@ -1,0 +1,2286 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="AddAnyConnectPasswordTitle" xml:space="preserve">
+    <value>Dodaj hasło AnyConnect</value>
+  </data>
+  <data name="AddClientCertificateTitle" xml:space="preserve">
+    <value>Dodaj certyfikat klienta</value>
+  </data>
+  <data name="AddCredentialTitle" xml:space="preserve">
+    <value>Dodaj poświadczenie</value>
+  </data>
+  <data name="AddCredentialToRouteButton" xml:space="preserve">
+    <value>Dodaj do trasy</value>
+  </data>
+  <data name="AddCredentialToRouteButtonName" xml:space="preserve">
+    <value>Dodaj poświadczenie do trasy</value>
+  </data>
+  <data name="AddEllipsis" xml:space="preserve">
+    <value>Dodaj…</value>
+  </data>
+  <data name="AddNewCredentialName" xml:space="preserve">
+    <value>Dodaj nowe poświadczenie: {label}</value>
+  </data>
+  <data name="AddOpenVpnPasswordTitle" xml:space="preserve">
+    <value>Dodaj hasło OpenVPN</value>
+  </data>
+  <data name="AddOpenVpnProfileTitle" xml:space="preserve">
+    <value>Dodaj profil OpenVPN</value>
+  </data>
+  <data name="AddPrivateKeyTitle" xml:space="preserve">
+    <value>Dodaj klucz prywatny</value>
+  </data>
+  <data name="AddProxyPasswordTitle" xml:space="preserve">
+    <value>Dodaj hasło proxy</value>
+  </data>
+  <data name="AddTailscaleAuthKeyTitle" xml:space="preserve">
+    <value>Dodaj klucz uwierzytelniania Tailscale</value>
+  </data>
+  <data name="AddWireGuardConfigurationTitle" xml:space="preserve">
+    <value>Dodaj konfigurację WireGuard</value>
+  </data>
+  <data name="AiProviderUnauthenticated" xml:space="preserve">
+    <value>Ten dostawca jest skonfigurowany do lokalnego dostępu bez uwierzytelniania.</value>
+  </data>
+  <data name="AllowUnencryptedHttpCheckBox" xml:space="preserve">
+    <value>Zezwól na nieszyfrowane połączenia HTTP</value>
+  </data>
+  <data name="AnyConnectAuthenticationGroupFieldName" xml:space="preserve">
+    <value>Grupa uwierzytelniania AnyConnect</value>
+  </data>
+  <data name="AnyConnectAuthenticationGroupHint" xml:space="preserve">
+    <value>Opcjonalna grupa bramy.</value>
+  </data>
+  <data name="AnyConnectAuthenticationGroupLabel" xml:space="preserve">
+    <value>Grupa uwierzytelniania</value>
+  </data>
+  <data name="AnyConnectClientCertificateLabel" xml:space="preserve">
+    <value>Certyfikat klienta</value>
+  </data>
+  <data name="AnyConnectGatewayFieldName" xml:space="preserve">
+    <value>Brama AnyConnect</value>
+  </data>
+  <data name="AnyConnectGatewayHint" xml:space="preserve">
+    <value>Bezwzględny adres URL HTTPS.</value>
+  </data>
+  <data name="AnyConnectGatewayLabel" xml:space="preserve">
+    <value>Brama</value>
+  </data>
+  <data name="AnyConnectUsernameFieldName" xml:space="preserve">
+    <value>Nazwa użytkownika AnyConnect</value>
+  </data>
+  <data name="AuthenticationLabel" xml:space="preserve">
+    <value>Uwierzytelnianie</value>
+  </data>
+  <data name="CancelCredentialDraftButtonName" xml:space="preserve">
+    <value>Anuluj dodawanie poświadczenia</value>
+  </data>
+  <data name="CancelTestBeforeAddingRoute" xml:space="preserve">
+    <value>Anuluj test przed dodaniem kolejnej trasy.</value>
+  </data>
+  <data name="CancelTestBeforeChangingCredentials" xml:space="preserve">
+    <value>Anuluj test przed zmianą poświadczeń.</value>
+  </data>
+  <data name="CancelTestBeforeDeletingRoute" xml:space="preserve">
+    <value>Anuluj test przed usunięciem trasy.</value>
+  </data>
+  <data name="CancelTestBeforeEditingRoute" xml:space="preserve">
+    <value>Anuluj test przed edycją kolejnej trasy.</value>
+  </data>
+  <data name="CancelTestBeforeSavingRoute" xml:space="preserve">
+    <value>Anuluj test przed zapisaniem trasy.</value>
+  </data>
+  <data name="CancelTestButton" xml:space="preserve">
+    <value>Anuluj test</value>
+  </data>
+  <data name="CatalogConnectsThroughOwned" xml:space="preserve">
+    <value>To połączenie korzysta z połączenia „{connection}”, którego może używać tylko przestrzeń robocza „{workspace}”. Najpierw przenieś „{connection}” lub wybierz inne połączenie.</value>
+  </data>
+  <data name="CatalogNetworkRouteMissing" xml:space="preserve">
+    <value>Ustawienia sieciowe korzystają z trasy, która już nie istnieje. Wybierz inną trasę.</value>
+  </data>
+  <data name="CatalogNetworkSettingsDamaged" xml:space="preserve">
+    <value>Ustawienia sieciowe aplikacji Asura są uszkodzone i nie można ich odczytać.</value>
+  </data>
+  <data name="CatalogNetworkSettingsUndeletable" xml:space="preserve">
+    <value>Ustawienia sieciowe aplikacji Asura zawsze istnieją i nie można ich usunąć.</value>
+  </data>
+  <data name="CatalogOnlyConnectionsAndRoutes" xml:space="preserve">
+    <value>Do przestrzeni roboczej mogą należeć tylko połączenia i trasy.</value>
+  </data>
+  <data name="CatalogRouteInUse" xml:space="preserve">
+    <value>Ta trasa jest używana przez trasę domyślną lub ustawienia sieciowe przestrzeni roboczej, więc nie można jej usunąć.</value>
+  </data>
+  <data name="CatalogRouteOfferedElsewhere" xml:space="preserve">
+    <value>Przestrzeń robocza „{workspace}” udostępnia trasę „{route}”. Najpierw odznacz ją w ustawieniach sieciowych tej przestrzeni roboczej.</value>
+  </data>
+  <data name="CatalogRouteOwnedElsewhere" xml:space="preserve">
+    <value>Tylko przestrzeń robocza „{workspace}” może używać trasy „{route}”. Wybierz inną trasę lub udostępnij trasę „{route}” wszystkim przestrzeniom roboczym.</value>
+  </data>
+  <data name="CatalogTunnelMissing" xml:space="preserve">
+    <value>Połączenie tunelowe już nie istnieje. Wybierz inne połączenie.</value>
+  </data>
+  <data name="CheckingSecretStore" xml:space="preserve">
+    <value>Sprawdzanie magazynu {store}…</value>
+  </data>
+  <data name="CheckingStoredCredentialOption" xml:space="preserve">
+    <value>Sprawdzanie zapisanego poświadczenia…</value>
+  </data>
+  <data name="ChooseCredentialOption" xml:space="preserve">
+    <value>Wybierz poświadczenie</value>
+  </data>
+  <data name="ChooseDatabaseFileButtonName" xml:space="preserve">
+    <value>Wybierz plik bazy danych</value>
+  </data>
+  <data name="ChooseDatabaseFilePickerTitle" xml:space="preserve">
+    <value>Wybierz bazę danych {driver}</value>
+  </data>
+  <data name="ChooseExistingAiProviderForCredential" xml:space="preserve">
+    <value>Wybierz istniejący profil dostawcy AI dla tego poświadczenia.</value>
+  </data>
+  <data name="ChooseExistingConnectionForCredential" xml:space="preserve">
+    <value>Wybierz istniejące połączenie dla tego poświadczenia.</value>
+  </data>
+  <data name="ChooseExistingFileProviderForCredential" xml:space="preserve">
+    <value>Wybierz istniejący profil dostawcy plików dla tego poświadczenia.</value>
+  </data>
+  <data name="ChooseKubeconfigFilePickerTitle" xml:space="preserve">
+    <value>Wybierz plik kubeconfig</value>
+  </data>
+  <data name="ChooseRepositoryPickerTitle" xml:space="preserve">
+    <value>Wybierz repozytorium</value>
+  </data>
+  <data name="ChooseRouteOrDirect" xml:space="preserve">
+    <value>Wybierz trasę lub połączenie bezpośrednie.</value>
+  </data>
+  <data name="ChooseShellPickerTitle" xml:space="preserve">
+    <value>Wybierz powłokę</value>
+  </data>
+  <data name="ChooseWorkingDirectoryPickerTitle" xml:space="preserve">
+    <value>Wybierz katalog roboczy</value>
+  </data>
+  <data name="CloseFolderBrowserButtonName" xml:space="preserve">
+    <value>Zamknij przeglądarkę folderów</value>
+  </data>
+  <data name="ConfigurationValidatedStatus" xml:space="preserve">
+    <value>Konfiguracja zweryfikowana</value>
+  </data>
+  <data name="ConnectInWorkspaceFirstDetail" xml:space="preserve">
+    <value>Żadna przestrzeń robocza nie jest połączona przez trasę o tych ustawieniach. Zapisz trasę i połącz się z poziomu przestrzeni roboczej, aby się zalogować, a następnie przetestuj tutaj. Testowanie nie utworzy kolejnego urządzenia Tailscale.</value>
+  </data>
+  <data name="ConnectInWorkspaceFirstStatus" xml:space="preserve">
+    <value>Najpierw połącz się w przestrzeni roboczej</value>
+  </data>
+  <data name="ConnectWorkspaceRouteName" xml:space="preserve">
+    <value>Połącz trasę przestrzeni roboczej</value>
+  </data>
+  <data name="ConnectionActionsName" xml:space="preserve">
+    <value>Akcje dla {name}</value>
+  </data>
+  <data name="ConnectionActionsTooltip" xml:space="preserve">
+    <value>Akcje połączenia</value>
+  </data>
+  <data name="ConnectionAuthenticationChoicePassword" xml:space="preserve">
+    <value>Hasło</value>
+  </data>
+  <data name="ConnectionAuthenticationChoicePrivateKey" xml:space="preserve">
+    <value>Klucz prywatny</value>
+  </data>
+  <data name="ConnectionAuthenticationChoiceSshAgent" xml:space="preserve">
+    <value>Agent SSH</value>
+  </data>
+  <data name="ConnectionAuthenticationChoiceSystemConfiguration" xml:space="preserve">
+    <value>Konfiguracja systemu</value>
+  </data>
+  <data name="ConnectionCredentialPickerName" xml:space="preserve">
+    <value>Poświadczenie połączenia</value>
+  </data>
+  <data name="ConnectionCredentialStorageHint" xml:space="preserve">
+    <value>Zapisane poświadczenia pozostają w magazynie {store}, jeśli anulujesz tworzenie połączenia. Zarządzaj nimi w Ustawienia › Bezpieczeństwo i sekrety lub w ustawieniach przestrzeni roboczej, gdy połączenie do niej należy.</value>
+  </data>
+  <data name="ConnectionEditorSubtitle" xml:space="preserve">
+    <value>Skonfiguruj połączenie i jego poświadczenia.</value>
+  </data>
+  <data name="ConnectionErrorAdapterUnavailable" xml:space="preserve">
+    <value>Asura nie może otworzyć tego typu połączenia. Wybierz inny typ połączenia.</value>
+  </data>
+  <data name="ConnectionErrorAuthenticationFailed" xml:space="preserve">
+    <value>Serwer nie zaakceptował nazwy użytkownika, hasła lub klucza.</value>
+  </data>
+  <data name="ConnectionErrorAuthenticationRequired" xml:space="preserve">
+    <value>To połączenie wymaga zalogowania.</value>
+  </data>
+  <data name="ConnectionErrorCancelled" xml:space="preserve">
+    <value>Połączenie zostało anulowane.</value>
+  </data>
+  <data name="ConnectionErrorContainerNotFound" xml:space="preserve">
+    <value>Wybrany kontener nie istnieje lub nie jest uruchomiony.</value>
+  </data>
+  <data name="ConnectionErrorDistributionNotFound" xml:space="preserve">
+    <value>Wybrana dystrybucja WSL nie jest zainstalowana.</value>
+  </data>
+  <data name="ConnectionErrorHostKeyChanged" xml:space="preserve">
+    <value>Klucz hosta serwera zmienił się od czasu ostatniego połączenia.</value>
+  </data>
+  <data name="ConnectionErrorHostKeyReviewExpired" xml:space="preserve">
+    <value>Upłynął limit czasu weryfikacji klucza hosta.</value>
+  </data>
+  <data name="ConnectionErrorInvalidProfile" xml:space="preserve">
+    <value>Niektóre ustawienia tego połączenia są niekompletne lub nieprawidłowe.</value>
+  </data>
+  <data name="ConnectionErrorMultiplexerMissing" xml:space="preserve">
+    <value>Połączenie SSH zostało nawiązane, ale zachowanie ciągłości sesji terminala wymaga narzędzia tmux lub GNU Screen na zdalnym hoście.</value>
+  </data>
+  <data name="ConnectionErrorMultiplexerSessionMissing" xml:space="preserve">
+    <value>Połączenie SSH zostało nawiązane, ale Asura nie mogła znaleźć zapisanej sesji tmux lub GNU Screen. Mogła zostać zakończona lub serwer mógł zostać uruchomiony ponownie.</value>
+  </data>
+  <data name="ConnectionErrorOffline" xml:space="preserve">
+    <value>Asura nie mogła połączyć się z serwerem. Może być niedostępny lub adres może być nieprawidłowy.</value>
+  </data>
+  <data name="ConnectionErrorPermissionDenied" xml:space="preserve">
+    <value>Asura nie ma uprawnień do otwarcia tego połączenia.</value>
+  </data>
+  <data name="ConnectionErrorProcessFailed" xml:space="preserve">
+    <value>Połączenie zostało nieoczekiwanie przerwane.</value>
+  </data>
+  <data name="ConnectionErrorRuntimeMissing" xml:space="preserve">
+    <value>Program wymagany przez to połączenie nie jest zainstalowany lub nie można go uruchomić.</value>
+  </data>
+  <data name="ConnectionErrorSecretAccessDenied" xml:space="preserve">
+    <value>{store} nie zezwolił aplikacji Asura na odczytanie hasła lub klucza wymaganego przez to połączenie.</value>
+  </data>
+  <data name="ConnectionErrorSecretInvalid" xml:space="preserve">
+    <value>Hasło lub klucz wymagany przez to połączenie jest uszkodzony albo ma nieprawidłowy format.</value>
+  </data>
+  <data name="ConnectionErrorSecretNotFound" xml:space="preserve">
+    <value>Brakuje hasła lub klucza wymaganego przez to połączenie.</value>
+  </data>
+  <data name="ConnectionErrorSecretStoreFailure" xml:space="preserve">
+    <value>{store} nie mógł zrealizować żądania.</value>
+  </data>
+  <data name="ConnectionErrorSecretStoreUnavailable" xml:space="preserve">
+    <value>Asura nie mogła połączyć się z magazynem {store}.</value>
+  </data>
+  <data name="ConnectionErrorTimeout" xml:space="preserve">
+    <value>Serwer nie odpowiedział na czas.</value>
+  </data>
+  <data name="ConnectionErrorUnknownHostKey" xml:space="preserve">
+    <value>Asura nie rozpoznaje jeszcze klucza hosta serwera.</value>
+  </data>
+  <data name="ConnectionErrorUnsupportedPlatform" xml:space="preserve">
+    <value>Ten typ połączenia nie jest dostępny na tym komputerze. Wybierz inny typ połączenia.</value>
+  </data>
+  <data name="ConnectionFamilyDatabase" xml:space="preserve">
+    <value>Baza danych</value>
+  </data>
+  <data name="ConnectionFamilyFiles" xml:space="preserve">
+    <value>Pliki</value>
+  </data>
+  <data name="ConnectionFamilyTerminal" xml:space="preserve">
+    <value>Terminal</value>
+  </data>
+  <data name="ConnectionNameFieldName" xml:space="preserve">
+    <value>Nazwa połączenia</value>
+  </data>
+  <data name="ConnectionNameRequired" xml:space="preserve">
+    <value>Nazwa połączenia jest wymagana.</value>
+  </data>
+  <data name="ConnectionNoLongerExists" xml:space="preserve">
+    <value>To połączenie już nie istnieje.</value>
+  </data>
+  <data name="ConnectionProgressAuthenticating" xml:space="preserve">
+    <value>Uwierzytelnianie w punkcie końcowym.</value>
+  </data>
+  <data name="ConnectionProgressBuildingPlan" xml:space="preserve">
+    <value>Przygotowywanie połączenia.</value>
+  </data>
+  <data name="ConnectionProgressCompleted" xml:space="preserve">
+    <value>Połączono.</value>
+  </data>
+  <data name="ConnectionProgressDetectingRuntime" xml:space="preserve">
+    <value>Wykrywanie środowiska uruchomieniowego połączenia.</value>
+  </data>
+  <data name="ConnectionProgressInspectingHostKey" xml:space="preserve">
+    <value>Sprawdzanie klucza zdalnego hosta SSH.</value>
+  </data>
+  <data name="ConnectionProgressProbing" xml:space="preserve">
+    <value>Testowanie punktu końcowego połączenia.</value>
+  </data>
+  <data name="ConnectionProgressReconnecting" xml:space="preserve">
+    <value>Ponowne łączenie z punktem końcowym.</value>
+  </data>
+  <data name="ConnectionProgressResolvingCredentials" xml:space="preserve">
+    <value>Rozpoznawanie poświadczeń.</value>
+  </data>
+  <data name="ConnectionProgressValidating" xml:space="preserve">
+    <value>Weryfikowanie profilu połączenia.</value>
+  </data>
+  <data name="ConnectionSaveRefusedFallback" xml:space="preserve">
+    <value>Asura nie może zapisać połączenia z tymi ustawieniami. Sprawdź wszystkie wartości i spróbuj ponownie.</value>
+  </data>
+  <data name="ConnectionSucceededStatus" xml:space="preserve">
+    <value>Połączenie powiodło się</value>
+  </data>
+  <data name="ConnectionTestCanceledDetail" xml:space="preserve">
+    <value>Test połączenia został anulowany.</value>
+  </data>
+  <data name="ConnectionTestCouldNotFinish" xml:space="preserve">
+    <value>Asura nie mogła ukończyć testowania połączenia. Spróbuj ponownie.</value>
+  </data>
+  <data name="ConnectionTestCredentialsAvailable" xml:space="preserve">
+    <value>Wszystkie wymagane poświadczenia są dostępne dla tego połączenia.</value>
+  </data>
+  <data name="ConnectionTestHostKeyCheckOff" xml:space="preserve">
+    <value>Weryfikacja klucza hosta jest jawnie wyłączona dla tego profilu.</value>
+  </data>
+  <data name="ConnectionTestHostKeyTrusted" xml:space="preserve">
+    <value>Zaufany klucz hosta SSH jest przypięty i wymuszany dla tego połączenia.</value>
+  </data>
+  <data name="ConnectionTestNoCredentialNeeded" xml:space="preserve">
+    <value>Ten profil nie wymaga zapisanego poświadczenia.</value>
+  </data>
+  <data name="ConnectionTestNotTestedDetail" xml:space="preserve">
+    <value>Możesz zapisać bez testowania.</value>
+  </data>
+  <data name="ConnectionTestProfileValid" xml:space="preserve">
+    <value>Profil połączenia jest prawidłowy.</value>
+  </data>
+  <data name="ConnectionTestRefusedFallback" xml:space="preserve">
+    <value>Asura nie może przetestować połączenia z tymi ustawieniami. Sprawdź wszystkie wartości i przetestuj ponownie.</value>
+  </data>
+  <data name="ConnectionTestRuntimeAvailable" xml:space="preserve">
+    <value>Wymagane środowisko uruchomieniowe połączenia jest dostępne.</value>
+  </data>
+  <data name="ConnectionTestVerifiedConfiguration" xml:space="preserve">
+    <value>Konfiguracja połączenia jest prawidłowa.</value>
+  </data>
+  <data name="ConnectionTestVerifiedDocker" xml:space="preserve">
+    <value>Kontener Docker jest osiągalny.</value>
+  </data>
+  <data name="ConnectionTestVerifiedRuntime" xml:space="preserve">
+    <value>Wymagane środowisko uruchomieniowe jest dostępne.</value>
+  </data>
+  <data name="ConnectionTestVerifiedSsh" xml:space="preserve">
+    <value>Punkt końcowy SSH zaakceptował uwierzytelnianie.</value>
+  </data>
+  <data name="ConnectionTestVerifiedWsl" xml:space="preserve">
+    <value>Dystrybucja WSL jest osiągalna.</value>
+  </data>
+  <data name="ConnectionTypeKubeconfigContext" xml:space="preserve">
+    <value>Kontekst kubeconfig</value>
+  </data>
+  <data name="ConnectionTypeLocal" xml:space="preserve">
+    <value>Lokalne</value>
+  </data>
+  <data name="ConnectionTypeLocalFolder" xml:space="preserve">
+    <value>Folder lokalny</value>
+  </data>
+  <data name="ConnectionTypeLocalRepository" xml:space="preserve">
+    <value>Repozytorium lokalne</value>
+  </data>
+  <data name="ControlServerInvalid" xml:space="preserve">
+    <value>Wpisz adres serwera sterującego jako pełny adres HTTPS, np. https://login.example.com, lub pozostaw to pole puste.</value>
+  </data>
+  <data name="CredentialAvailableDetail" xml:space="preserve">
+    <value>{kind} · {storage} · Aktualizacja: {updated}</value>
+  </data>
+  <data name="CredentialDependentAiProvider" xml:space="preserve">
+    <value>dostawca AI {name}</value>
+  </data>
+  <data name="CredentialDependentBrowserProfile" xml:space="preserve">
+    <value>profil przeglądarki {name}</value>
+  </data>
+  <data name="CredentialDependentConnection" xml:space="preserve">
+    <value>połączenie {name}</value>
+  </data>
+  <data name="CredentialDependentDatabase" xml:space="preserve">
+    <value>baza danych {name}</value>
+  </data>
+  <data name="CredentialDependentFileProvider" xml:space="preserve">
+    <value>dostawca plików {name}</value>
+  </data>
+  <data name="CredentialDependentKubernetesConnection" xml:space="preserve">
+    <value>połączenie Kubernetes {name}</value>
+  </data>
+  <data name="CredentialDependentMcpServer" xml:space="preserve">
+    <value>serwer MCP {name}</value>
+  </data>
+  <data name="CredentialDependentRoute" xml:space="preserve">
+    <value>trasa {name}</value>
+  </data>
+  <data name="CredentialDetailsUnavailableDetail" xml:space="preserve">
+    <value>Szczegóły niedostępne</value>
+  </data>
+  <data name="CredentialDetailsUnavailableProblem" xml:space="preserve">
+    <value>{store} nie mógł udostępnić szczegółów tego poświadczenia.</value>
+  </data>
+  <data name="CredentialDraftCancelButtonName" xml:space="preserve">
+    <value>Anuluj nowe poświadczenie</value>
+  </data>
+  <data name="CredentialDraftDescription" xml:space="preserve">
+    <value>Wartość pozostaje w pamięci do czasu zapisania połączenia, a następnie zostaje przeniesiona do magazynu {store} i usunięta z tego formularza.</value>
+  </data>
+  <data name="CredentialDraftDocumentFieldName" xml:space="preserve">
+    <value>Dokument poświadczenia</value>
+  </data>
+  <data name="CredentialDraftDocumentPlaceholder" xml:space="preserve">
+    <value>Wklej zawartość pliku</value>
+  </data>
+  <data name="CredentialDraftIncomplete" xml:space="preserve">
+    <value>Wybierz typ poświadczenia, nadaj mu etykietę i wprowadź jego wartość.</value>
+  </data>
+  <data name="CredentialDraftLabelFieldName" xml:space="preserve">
+    <value>Etykieta poświadczenia</value>
+  </data>
+  <data name="CredentialDraftLabelHint" xml:space="preserve">
+    <value>Nazwa, pod jaką to poświadczenie jest wyświetlane tutaj oraz w Ustawienia › Bezpieczeństwo i sekrety.</value>
+  </data>
+  <data name="CredentialDraftLabelPlaceholder" xml:space="preserve">
+    <value>Hasło firmowego VPN</value>
+  </data>
+  <data name="CredentialDraftNewValueFieldName" xml:space="preserve">
+    <value>Nowa wartość poświadczenia</value>
+  </data>
+  <data name="CredentialDraftSecretValueLabel" xml:space="preserve">
+    <value>Wartość sekretu</value>
+  </data>
+  <data name="CredentialDraftValueFieldName" xml:space="preserve">
+    <value>Wartość poświadczenia</value>
+  </data>
+  <data name="CredentialHint" xml:space="preserve">
+    <value>Wybierz zapisane poświadczenie dla tego połączenia lub dodaj nowe.</value>
+  </data>
+  <data name="CredentialKindApiKey" xml:space="preserve">
+    <value>Klucz API</value>
+  </data>
+  <data name="CredentialKindCertificate" xml:space="preserve">
+    <value>Certyfikat</value>
+  </data>
+  <data name="CredentialKindConfiguration" xml:space="preserve">
+    <value>Konfiguracja</value>
+  </data>
+  <data name="CredentialKindCredential" xml:space="preserve">
+    <value>Poświadczenie</value>
+  </data>
+  <data name="CredentialKindOther" xml:space="preserve">
+    <value>Inne</value>
+  </data>
+  <data name="CredentialKindPassphrase" xml:space="preserve">
+    <value>Fraza dostępu</value>
+  </data>
+  <data name="CredentialKindPrivateKey" xml:space="preserve">
+    <value>Klucz prywatny</value>
+  </data>
+  <data name="CredentialKindToken" xml:space="preserve">
+    <value>Token</value>
+  </data>
+  <data name="CredentialLabel" xml:space="preserve">
+    <value>Poświadczenie</value>
+  </data>
+  <data name="CredentialLabelAndValueRequired" xml:space="preserve">
+    <value>Wprowadź etykietę oraz wartość poświadczenia.</value>
+  </data>
+  <data name="CredentialLabelAndValueRequiredShort" xml:space="preserve">
+    <value>Etykieta i wartość poświadczenia są wymagane.</value>
+  </data>
+  <data name="CredentialLabelRequired" xml:space="preserve">
+    <value>Wprowadź etykietę poświadczenia.</value>
+  </data>
+  <data name="CredentialLabelRequiredTryAgain" xml:space="preserve">
+    <value>Wprowadź etykietę poświadczenia i spróbuj ponownie.</value>
+  </data>
+  <data name="CredentialLabelTooLong" xml:space="preserve">
+    <value>Ta etykieta jest za długa. Użyj maksymalnie 256 znaków i spróbuj ponownie.</value>
+  </data>
+  <data name="CredentialMetadataUnavailableOption" xml:space="preserve">
+    <value>Metadane poświadczenia są niedostępne</value>
+  </data>
+  <data name="CredentialMissingDetail" xml:space="preserve">
+    <value>Brak</value>
+  </data>
+  <data name="CredentialNeverUsed" xml:space="preserve">
+    <value>Nigdy</value>
+  </data>
+  <data name="CredentialNoLongerInStore" xml:space="preserve">
+    <value>Tego poświadczenia nie ma już w magazynie {store}. Wybierz inne lub dodaj nowe.</value>
+  </data>
+  <data name="CredentialNotAddedDetail" xml:space="preserve">
+    <value>Przed testowaniem dodaj wprowadzone poświadczenie do wersji roboczej trasy.</value>
+  </data>
+  <data name="CredentialNotAddedStatus" xml:space="preserve">
+    <value>Nie dodano poświadczenia</value>
+  </data>
+  <data name="CredentialNotUsedBySavedItem" xml:space="preserve">
+    <value>Nieużywane przez żaden zapisany element</value>
+  </data>
+  <data name="CredentialOptionPending" xml:space="preserve">
+    <value>{label} · Gotowe do zapisania</value>
+  </data>
+  <data name="CredentialPendingDetail" xml:space="preserve">
+    <value>{kind} · Zostanie zapisane po zapisaniu trasy</value>
+  </data>
+  <data name="CredentialSaveFailed" xml:space="preserve">
+    <value>Asura nie mogła zapisać poświadczenia. Sprawdź, czy magazyn {store} jest odblokowany, i spróbuj ponownie.</value>
+  </data>
+  <data name="CredentialScopeAiProvider" xml:space="preserve">
+    <value>Dla dostawcy AI</value>
+  </data>
+  <data name="CredentialScopeBrowserProfile" xml:space="preserve">
+    <value>Dla profilu przeglądarki</value>
+  </data>
+  <data name="CredentialScopeConnection" xml:space="preserve">
+    <value>Dla połączenia</value>
+  </data>
+  <data name="CredentialScopeDatabaseConnection" xml:space="preserve">
+    <value>Dla połączenia z bazą danych</value>
+  </data>
+  <data name="CredentialScopeDatabaseRecovery" xml:space="preserve">
+    <value>Do odzyskiwania bazy danych</value>
+  </data>
+  <data name="CredentialScopeFileProvider" xml:space="preserve">
+    <value>Dla połączenia plikowego</value>
+  </data>
+  <data name="CredentialScopeGlobal" xml:space="preserve">
+    <value>Globalne</value>
+  </data>
+  <data name="CredentialScopeKubernetesConnection" xml:space="preserve">
+    <value>Dla połączenia Kubernetes</value>
+  </data>
+  <data name="CredentialScopeMcpServer" xml:space="preserve">
+    <value>Dla serwera MCP</value>
+  </data>
+  <data name="CredentialScopeNetworkConnection" xml:space="preserve">
+    <value>Dla trasy</value>
+  </data>
+  <data name="CredentialScopeOther" xml:space="preserve">
+    <value>Dla innego elementu</value>
+  </data>
+  <data name="CredentialScopeWorkspaceChat" xml:space="preserve">
+    <value>Dla czatu przestrzeni roboczej</value>
+  </data>
+  <data name="CredentialStillReferenced" xml:space="preserve">
+    <value>To poświadczenie jest nadal używane przez: {items}. Zastąp je przed usunięciem.</value>
+  </data>
+  <data name="CredentialStoragePassphraseVault" xml:space="preserve">
+    <value>Sejf chroniony hasłem</value>
+  </data>
+  <data name="CredentialStorageThisSession" xml:space="preserve">
+    <value>Ta sesja</value>
+  </data>
+  <data name="CredentialStorageUnavailable" xml:space="preserve">
+    <value>Magazyn niedostępny</value>
+  </data>
+  <data name="CredentialStoreUnavailableFallback" xml:space="preserve">
+    <value>Asura nie może teraz zapisać poświadczenia dla tego połączenia. Spróbuj ponownie.</value>
+  </data>
+  <data name="CredentialTargetAnyConnectPassword" xml:space="preserve">
+    <value>Hasło AnyConnect</value>
+  </data>
+  <data name="CredentialTargetOpenVpnPassword" xml:space="preserve">
+    <value>Hasło OpenVPN</value>
+  </data>
+  <data name="CredentialTargetOpenVpnProfile" xml:space="preserve">
+    <value>Profil OpenVPN</value>
+  </data>
+  <data name="CredentialTargetProxyPassword" xml:space="preserve">
+    <value>Hasło proxy</value>
+  </data>
+  <data name="CredentialTargetTailscaleAuthKey" xml:space="preserve">
+    <value>Klucz uwierzytelniania Tailscale</value>
+  </data>
+  <data name="CredentialTargetWireGuardConfiguration" xml:space="preserve">
+    <value>Konfiguracja WireGuard</value>
+  </data>
+  <data name="CredentialUnavailableOption" xml:space="preserve">
+    <value>Poświadczenie niedostępne</value>
+  </data>
+  <data name="CredentialUnavailableStatus" xml:space="preserve">
+    <value>Poświadczenie niedostępne</value>
+  </data>
+  <data name="CredentialUpdateRefusedFallback" xml:space="preserve">
+    <value>Asura nie mogła zaktualizować poświadczenia. Sprawdź etykietę i wartość, a następnie spróbuj ponownie.</value>
+  </data>
+  <data name="CredentialUpdatedUnknown" xml:space="preserve">
+    <value>nieznana</value>
+  </data>
+  <data name="CredentialUsedBy" xml:space="preserve">
+    <value>Używane przez: {items}</value>
+  </data>
+  <data name="CurrentLocalUserPlaceholder" xml:space="preserve">
+    <value>Bieżący użytkownik lokalny</value>
+  </data>
+  <data name="DatabaseConnectionStringFieldName" xml:space="preserve">
+    <value>Ciąg połączenia lub URL bazy danych</value>
+  </data>
+  <data name="DatabaseConnectionStringHint" xml:space="preserve">
+    <value>Adres URL (postgresql://…, mysql://…) lub ciąg parametrów klucz-wartość. Po zapisaniu hasło zawarte w ciągu trafia do magazynu {store}, nigdy do zapisanego połączenia.</value>
+  </data>
+  <data name="DatabaseFilePathFieldName" xml:space="preserve">
+    <value>Ścieżka pliku bazy danych</value>
+  </data>
+  <data name="DatabaseFileType" xml:space="preserve">
+    <value>Bazy danych {driver}</value>
+  </data>
+  <data name="DatabaseHostFieldName" xml:space="preserve">
+    <value>Host bazy danych</value>
+  </data>
+  <data name="DatabaseInputModeConnectionString" xml:space="preserve">
+    <value>Ciąg połączenia</value>
+  </data>
+  <data name="DatabaseInputModeConnectionStringName" xml:space="preserve">
+    <value>Opisz połączenie jednym ciągiem</value>
+  </data>
+  <data name="DatabaseInputModeParameters" xml:space="preserve">
+    <value>Parametry</value>
+  </data>
+  <data name="DatabaseInputModeParametersName" xml:space="preserve">
+    <value>Opisz połączenie za pomocą pól</value>
+  </data>
+  <data name="DatabaseNameFieldName" xml:space="preserve">
+    <value>Nazwa bazy danych</value>
+  </data>
+  <data name="DatabaseNamePlaceholder" xml:space="preserve">
+    <value>Nazwa bazy danych</value>
+  </data>
+  <data name="DatabaseOptionsFieldName" xml:space="preserve">
+    <value>Dodatkowe opcje połączenia</value>
+  </data>
+  <data name="DatabaseOptionsLabel" xml:space="preserve">
+    <value>Opcje</value>
+  </data>
+  <data name="DatabasePasswordFieldName" xml:space="preserve">
+    <value>Hasło bazy danych</value>
+  </data>
+  <data name="DatabasePasswordNote" xml:space="preserve">
+    <value>Zapisane połączenie nigdy nie zawiera hasła. Jeśli nie jest ono przechowywane, Asura pyta o nie przy każdym połączeniu.</value>
+  </data>
+  <data name="DatabasePortFieldName" xml:space="preserve">
+    <value>Port bazy danych</value>
+  </data>
+  <data name="DatabaseUsernameFieldName" xml:space="preserve">
+    <value>Nazwa użytkownika bazy danych</value>
+  </data>
+  <data name="DefaultRouteDeleted" xml:space="preserve">
+    <value>Domyślna trasa została usunięta. Wybierz inną trasę lub połączenie bezpośrednie.</value>
+  </data>
+  <data name="DefaultRouteSaved" xml:space="preserve">
+    <value>Zapisano trasę domyślną.</value>
+  </data>
+  <data name="DeleteConnectionMenuItem" xml:space="preserve">
+    <value>Usuń połączenie</value>
+  </data>
+  <data name="DeleteEllipsis" xml:space="preserve">
+    <value>Usuń…</value>
+  </data>
+  <data name="DockerContainerLabel" xml:space="preserve">
+    <value>Kontener</value>
+  </data>
+  <data name="DockerContainerRequired" xml:space="preserve">
+    <value>Kontener Docker jest wymagany.</value>
+  </data>
+  <data name="DockerContextOptionalLabel" xml:space="preserve">
+    <value>Kontekst Docker (opcjonalnie)</value>
+  </data>
+  <data name="EditConnectionMenuItem" xml:space="preserve">
+    <value>Edytuj połączenie…</value>
+  </data>
+  <data name="EditConnectionTitle" xml:space="preserve">
+    <value>Edytuj połączenie</value>
+  </data>
+  <data name="EditConnectionTooltip" xml:space="preserve">
+    <value>Edytuj połączenie…</value>
+  </data>
+  <data name="EditNamedItemName" xml:space="preserve">
+    <value>Edytuj {name}</value>
+  </data>
+  <data name="EditRouteTitle" xml:space="preserve">
+    <value>Edytuj trasę</value>
+  </data>
+  <data name="EditorEndpointSummary" xml:space="preserve">
+    <value>{endpoint} · port {port}</value>
+  </data>
+  <data name="ExitNodeRequired" xml:space="preserve">
+    <value>Wprowadź nazwę lub adres węzła wyjściowego.</value>
+  </data>
+  <data name="FailureAuthenticationFailed" xml:space="preserve">
+    <value>Uwierzytelnianie nie powiodło się</value>
+  </data>
+  <data name="FailureAuthenticationRequired" xml:space="preserve">
+    <value>Wymagane uwierzytelnianie</value>
+  </data>
+  <data name="FailureHostKeyChanged" xml:space="preserve">
+    <value>Klucz hosta uległ zmianie</value>
+  </data>
+  <data name="FailureOffline" xml:space="preserve">
+    <value>Połączenie niedostępne</value>
+  </data>
+  <data name="FailureOther" xml:space="preserve">
+    <value>Test wykrył problem</value>
+  </data>
+  <data name="FailurePermissionDenied" xml:space="preserve">
+    <value>Odmowa dostępu</value>
+  </data>
+  <data name="FailureTimeout" xml:space="preserve">
+    <value>Upłynął limit czasu połączenia</value>
+  </data>
+  <data name="FailureUnknownHostKey" xml:space="preserve">
+    <value>Nieznany klucz hosta</value>
+  </data>
+  <data name="FileCredentialDescription" xml:space="preserve">
+    <value>Wybierz poświadczenie zapisane dla tego połączenia. Poświadczenie S3 to obiekt JSON zawierający pola accessKeyId, secretAccessKey oraz opcjonalne pole sessionToken.</value>
+  </data>
+  <data name="FileTransferFailedTitle" xml:space="preserve">
+    <value>Przesyłanie pliku nie powiodło się</value>
+  </data>
+  <data name="FinishRouteBeforeAdding" xml:space="preserve">
+    <value>Zapisz lub anuluj otwartą trasę przed dodaniem kolejnej.</value>
+  </data>
+  <data name="FinishRouteBeforeEditing" xml:space="preserve">
+    <value>Zapisz lub anuluj otwartą trasę przed edycją kolejnej.</value>
+  </data>
+  <data name="FromSavedConnectionLabel" xml:space="preserve">
+    <value>Z zapisanego połączenia</value>
+  </data>
+  <data name="FtpAllowPlaintextCheckBox" xml:space="preserve">
+    <value>Rozumiem, że nieszyfrowany FTP naraża poświadczenia i pliki</value>
+  </data>
+  <data name="FtpConnectionModeActive" xml:space="preserve">
+    <value>Aktywny</value>
+  </data>
+  <data name="FtpConnectionModeAutoPassive" xml:space="preserve">
+    <value>Automatyczny pasywny</value>
+  </data>
+  <data name="FtpConnectionModePassive" xml:space="preserve">
+    <value>Pasywny</value>
+  </data>
+  <data name="FtpDataConnectionLabel" xml:space="preserve">
+    <value>Połączenie danych</value>
+  </data>
+  <data name="FtpSecurityModeExplicitTls" xml:space="preserve">
+    <value>Jawny TLS</value>
+  </data>
+  <data name="FtpSecurityModeImplicitTls" xml:space="preserve">
+    <value>Niejawny TLS</value>
+  </data>
+  <data name="FtpSecurityModePlaintext" xml:space="preserve">
+    <value>Nieszyfrowany</value>
+  </data>
+  <data name="FtpTlsModeLabel" xml:space="preserve">
+    <value>Tryb TLS</value>
+  </data>
+  <data name="FtpUsernamePlaceholder" xml:space="preserve">
+    <value>Puste dla dostępu anonimowego</value>
+  </data>
+  <data name="GatewayInvalid" xml:space="preserve">
+    <value>Wprowadź bramę jako pełny adres HTTPS, np. https://vpn.example.com.</value>
+  </data>
+  <data name="GitUnavailableForBrowsing" xml:space="preserve">
+    <value>Git nie jest dostępny w tej wersji aplikacji Asura, dlatego nie można przeglądać repozytoriów.</value>
+  </data>
+  <data name="HostKeyAlgorithmHeading" xml:space="preserve">
+    <value>Algorytm</value>
+  </data>
+  <data name="HostKeyChangedDialogTitle" xml:space="preserve">
+    <value>Klucz hosta SSH uległ zmianie</value>
+  </data>
+  <data name="HostKeyChangedExplanation" xml:space="preserve">
+    <value>Serwer przedstawił inną tożsamość niż ta, której wcześniej zaufałeś. Może to oznaczać przebudowany serwer, zmianę punktu końcowego lub próbę przechwycenia ruchu.</value>
+  </data>
+  <data name="HostKeyCurrentlyTrustedHeading" xml:space="preserve">
+    <value>Obecnie zaufany</value>
+  </data>
+  <data name="HostKeyFirstSeenExplanation" xml:space="preserve">
+    <value>To pierwszy klucz hosta, jaki Asura napotkała dla tego zapisanego połączenia.</value>
+  </data>
+  <data name="HostKeyNotTrustedStatus" xml:space="preserve">
+    <value>Klucz hosta nie jest zaufany</value>
+  </data>
+  <data name="HostKeyPolicyLabel" xml:space="preserve">
+    <value>Zasady klucza hosta</value>
+  </data>
+  <data name="HostKeyPresentedHeading" xml:space="preserve">
+    <value>Przedstawiony</value>
+  </data>
+  <data name="HostKeyPreviousHeading" xml:space="preserve">
+    <value>Poprzedni</value>
+  </data>
+  <data name="HostKeyReviewCanceledDetail" xml:space="preserve">
+    <value>Zaufany klucz hosta nie został zmieniony.</value>
+  </data>
+  <data name="HostKeyReviewCanceledStatus" xml:space="preserve">
+    <value>Anulowano weryfikację klucza hosta</value>
+  </data>
+  <data name="HostKeyReviewChangedTitle" xml:space="preserve">
+    <value>Klucz hosta SSH uległ zmianie</value>
+  </data>
+  <data name="HostKeyReviewEndpointLabel" xml:space="preserve">
+    <value>Punkt końcowy</value>
+  </data>
+  <data name="HostKeyReviewPresentedLabel" xml:space="preserve">
+    <value>Przedstawiony klucz hosta</value>
+  </data>
+  <data name="HostKeyReviewPreviouslyTrustedLabel" xml:space="preserve">
+    <value>Wcześniej zaufany</value>
+  </data>
+  <data name="HostKeyReviewTrustedTitle" xml:space="preserve">
+    <value>Zaufano kluczowi hosta SSH</value>
+  </data>
+  <data name="HostKeyReviewUnknownTitle" xml:space="preserve">
+    <value>Nieznany klucz hosta SSH</value>
+  </data>
+  <data name="HostKeyReviewVerificationDisabledTitle" xml:space="preserve">
+    <value>Wyłączono weryfikację klucza hosta SSH</value>
+  </data>
+  <data name="HostKeyReviewVerifyNotice" xml:space="preserve">
+    <value>Zweryfikuj ten odcisk klucza przez osobny, zaufany kanał przed kontynuowaniem. Asura nigdy nie zastąpi zmienionego klucza automatycznie.</value>
+  </data>
+  <data name="HostKeyTrustCouldNotSave" xml:space="preserve">
+    <value>Asura nie mogła zapisać decyzji o zaufaniu temu kluczowi hosta. Spróbuj ponownie.</value>
+  </data>
+  <data name="HostKeyTrustedDetail" xml:space="preserve">
+    <value>Klucz hosta jest zaufany. Przetestuj ponownie, aby sprawdzić połączenie.</value>
+  </data>
+  <data name="HostKeyTrustedStatus" xml:space="preserve">
+    <value>Klucz hosta zaufany</value>
+  </data>
+  <data name="HostProviderReadyStatus" xml:space="preserve">
+    <value>Dostawca na hoście gotowy</value>
+  </data>
+  <data name="HostVpnReadyDetail" xml:space="preserve">
+    <value>Sesja VPN na hoście jest gotowa. Podłączenie do izolowanej przestrzeni roboczej jest weryfikowane po wybraniu trasy w przestrzeni roboczej.</value>
+  </data>
+  <data name="IsolatedConnectionKindUnsupported" xml:space="preserve">
+    <value>Połączenie typu {kind} nie może działać wewnątrz tej izolowanej przestrzeni roboczej. Otwórz je z przestrzeni roboczej bez izolacji.</value>
+  </data>
+  <data name="IsolatedConnectionTestUnavailable" xml:space="preserve">
+    <value>Testy połączenia są niedostępne, dopóki nie będą mogły działać wewnątrz izolowanej przestrzeni roboczej.</value>
+  </data>
+  <data name="IsolationBindingMissing" xml:space="preserve">
+    <value>Powiązanie izolacji przestrzeni roboczej jest niedostępne. Zamknij i otwórz ponownie przestrzeń roboczą przed uruchomieniem kolejnego terminala.</value>
+  </data>
+  <data name="IsolationScopeChanged" xml:space="preserve">
+    <value>Izolacja przestrzeni roboczej zmieniła się, gdy ta przestrzeń była otwarta. Zamknij ją i otwórz ponownie przed uruchomieniem kolejnego terminala.</value>
+  </data>
+  <data name="KeepAliveCheckBox" xml:space="preserve">
+    <value>Podtrzymuj połączenie</value>
+  </data>
+  <data name="KeepAliveDescription" xml:space="preserve">
+    <value>Asura sprawdza połączenie w tym odstępie czasu i rozłącza je po określonej liczbie nieudanych prób.</value>
+  </data>
+  <data name="KeepAliveIntervalLabel" xml:space="preserve">
+    <value>Interwał (sekundy)</value>
+  </data>
+  <data name="KeepAliveMaxFailuresLabel" xml:space="preserve">
+    <value>Maks. liczba niepowodzeń</value>
+  </data>
+  <data name="KillSwitchBlockingTraffic" xml:space="preserve">
+    <value>Wyłącznik awaryjny sieci (kill switch) przestrzeni roboczej blokuje ruch.</value>
+  </data>
+  <data name="KillSwitchOnMenuItem" xml:space="preserve">
+    <value>Kill switch włączony</value>
+  </data>
+  <data name="KillSwitchOnTooltip" xml:space="preserve">
+    <value>Ruch pozostaje zablokowany w przypadku awarii trasy.</value>
+  </data>
+  <data name="KubeconfigFileLabel" xml:space="preserve">
+    <value>Plik kubeconfig</value>
+  </data>
+  <data name="KubernetesContextFieldName" xml:space="preserve">
+    <value>Kontekst Kubernetes</value>
+  </data>
+  <data name="KubernetesContextLabel" xml:space="preserve">
+    <value>Kontekst</value>
+  </data>
+  <data name="KubernetesContextPlaceholder" xml:space="preserve">
+    <value>Dokładna nazwa kontekstu kubeconfig</value>
+  </data>
+  <data name="KubernetesContextsPickerName" xml:space="preserve">
+    <value>Wykryte konteksty Kubernetes</value>
+  </data>
+  <data name="KubernetesDefaultNamespaceFieldName" xml:space="preserve">
+    <value>Domyślna przestrzeń nazw Kubernetes</value>
+  </data>
+  <data name="KubernetesDefaultNamespaceLabel" xml:space="preserve">
+    <value>Domyślna przestrzeń nazw</value>
+  </data>
+  <data name="KubernetesReviewConfigurationButton" xml:space="preserve">
+    <value>Przejrzyj konfigurację</value>
+  </data>
+  <data name="KubernetesSavingDescription" xml:space="preserve">
+    <value>Zapisanie nie nawiązuje połączenia ani nie uruchamia wtyczek poświadczeń. Wybrany kontekst jest powiązany z tym połączeniem; kubectl current-context pozostaje bez zmian.</value>
+  </data>
+  <data name="KubernetesTrustConfigurationCheckBox" xml:space="preserve">
+    <value>Zaufaj temu punktowi końcowemu, konfiguracji TLS oraz źródłom poświadczeń</value>
+  </data>
+  <data name="KubernetesTrustConfigurationDescription" xml:space="preserve">
+    <value>Bez izolacji przestrzeni roboczej pliki i polecenia poświadczeń korzystają z tego komputera. Izolowane przestrzenie robocze uzyskują poświadczenia wewnątrz przestrzeni roboczej.</value>
+  </data>
+  <data name="KubernetesTrustCredentialCommandCheckBox" xml:space="preserve">
+    <value>Zaufaj dokładnie temu poleceniu poświadczeń podczas łączenia</value>
+  </data>
+  <data name="KubernetesTrustCredentialCommandDescription" xml:space="preserve">
+    <value>Bez izolacji przestrzeni roboczej uwierzytelnianie odbywa się na tym komputerze przy użyciu zainstalowanych na nim narzędzi, plików logowania i sieci. Ruch Kubernetes korzysta z połączenia sieciowego przestrzeni roboczej. W izolowanych przestrzeniach roboczych uwierzytelnianie odbywa się wewnątrz przestrzeni roboczej.</value>
+  </data>
+  <data name="LocalFolderHint" xml:space="preserve">
+    <value>Asura pozostaje wewnątrz tego folderu i nie podąża za dowiązaniami prowadzącymi poza niego.</value>
+  </data>
+  <data name="McpCredentialBindingChanged" xml:space="preserve">
+    <value>Powiązanie poświadczenia MCP uległo zmianie. Otwórz ponownie ustawienia serwera.</value>
+  </data>
+  <data name="NamePlaceholderDevelopmentContainer" xml:space="preserve">
+    <value>Kontener deweloperski</value>
+  </data>
+  <data name="NamePlaceholderLocalShell" xml:space="preserve">
+    <value>Powłoka lokalna</value>
+  </data>
+  <data name="NamePlaceholderProductionCluster" xml:space="preserve">
+    <value>Klaster produkcyjny</value>
+  </data>
+  <data name="NamePlaceholderProductionDatabase" xml:space="preserve">
+    <value>Produkcyjna baza danych</value>
+  </data>
+  <data name="NamePlaceholderProductionServer" xml:space="preserve">
+    <value>Serwer produkcyjny</value>
+  </data>
+  <data name="NamePlaceholderProjectFiles" xml:space="preserve">
+    <value>Pliki projektu</value>
+  </data>
+  <data name="NamePlaceholderProjectRepository" xml:space="preserve">
+    <value>Repozytorium projektu</value>
+  </data>
+  <data name="NamePlaceholderSharedFiles" xml:space="preserve">
+    <value>Udostępnione pliki</value>
+  </data>
+  <data name="NetworkAnyConnectConnectingProgress" xml:space="preserve">
+    <value>Łączenie Cisco AnyConnect przez proxy SOCKS5 o zasięgu aplikacji…</value>
+  </data>
+  <data name="NetworkAnyConnectEngineMissing" xml:space="preserve">
+    <value>Wbudowany silnik połączeń Cisco AnyConnect jest nieobecny lub uszkodzony. Zainstaluj ponownie lub zaktualizuj aplikację Asura, aby go przywrócić.</value>
+  </data>
+  <data name="NetworkAnyConnectIsolatedRuntimeMissing" xml:space="preserve">
+    <value>Izolowana trasa Cisco AnyConnect wymaga programu OpenConnect oraz wbudowanego pomocnika sieciowego przestrzeni roboczej na hoście.</value>
+  </data>
+  <data name="NetworkAnyConnectWindowsUnavailable" xml:space="preserve">
+    <value>Cisco AnyConnect o zasięgu aplikacji wymaga funkcji script-tun w OpenConnect oraz wbudowanego pomocnika pakietowego, którego transport gniazd przestrzeni użytkownika nie jest dostępny w systemie Windows.</value>
+  </data>
+  <data name="NetworkGatewayAlreadyActive" xml:space="preserve">
+    <value>To środowisko przestrzeni roboczej ma już aktywną bramę pakietów hosta.</value>
+  </data>
+  <data name="NetworkGatewayAnyConnectAdapterMissing" xml:space="preserve">
+    <value>Cisco AnyConnect udostępnia obecnie tylko trasę SOCKS na hoście. Izolowane przestrzenie robocze wymagają adaptera surowych pakietów OpenConnect, którego ta kompilacja nie zawiera.</value>
+  </data>
+  <data name="NetworkGatewayConnectingProgress" xml:space="preserve">
+    <value>Łączenie bramy pakietów hosta…</value>
+  </data>
+  <data name="NetworkGatewayHelperFailed" xml:space="preserve">
+    <value>Nie udało się uruchomić trasy sieciowej przestrzeni roboczej. Uruchom ponownie przestrzeń roboczą i spróbuj jeszcze raz.</value>
+  </data>
+  <data name="NetworkGatewayHelperFailedWithGuest" xml:space="preserve">
+    <value>Nie udało się uruchomić trasy sieciowej przestrzeni roboczej. Uruchom ponownie przestrzeń roboczą i spróbuj jeszcze raz. Router gościa: {detail}</value>
+  </data>
+  <data name="NetworkGatewayHelperMissing" xml:space="preserve">
+    <value>W tej instalacji aplikacji Asura brakuje pomocnika sieciowego przestrzeni roboczej.</value>
+  </data>
+  <data name="NetworkGatewayHostDnsMissing" xml:space="preserve">
+    <value>Asura nie mogła odczytać ustawień DNS hosta dla izolowanej przestrzeni roboczej.</value>
+  </data>
+  <data name="NetworkGatewayHostOnlyMissing" xml:space="preserve">
+    <value>Środowisko przestrzeni roboczej nie ma sieci host-only dla swojej bramy pakietów.</value>
+  </data>
+  <data name="NetworkGatewayProcessStopped" xml:space="preserve">
+    <value>{component, select, router {Router pakietów przestrzeni roboczej zatrzymał się nieoczekiwanie.} anyconnect {Cisco AnyConnect zatrzymał się nieoczekiwanie.} other {Brama pakietów hosta zatrzymała się nieoczekiwanie.}}</value>
+  </data>
+  <data name="NetworkGatewayProcessStoppedExitCode" xml:space="preserve">
+    <value>{component, select, router {Router pakietów przestrzeni roboczej zatrzymał się nieoczekiwanie. Kod wyjścia: {exitCode}.} anyconnect {Cisco AnyConnect zatrzymał się nieoczekiwanie. Kod wyjścia: {exitCode}.} other {Brama pakietów hosta zatrzymała się nieoczekiwanie. Kod wyjścia: {exitCode}.}}</value>
+  </data>
+  <data name="NetworkGatewayProviderDnsMissing" xml:space="preserve">
+    <value>Wybrane połączenie nie dostarczyło ustawień DNS dla izolowanej przestrzeni roboczej.</value>
+  </data>
+  <data name="NetworkGatewayProviderRouteUnsupported" xml:space="preserve">
+    <value>Wybrane połączenie nie udostępnia trasy hosta, z której mogłaby skorzystać brama przestrzeni roboczej.</value>
+  </data>
+  <data name="NetworkGatewayProviderStopped" xml:space="preserve">
+    <value>Wybrane połączenie sieciowe przestrzeni roboczej zatrzymało się nieoczekiwanie.</value>
+  </data>
+  <data name="NetworkGatewayProviderUnavailable" xml:space="preserve">
+    <value>Dostawca sieciowy {kind} jest niedostępny.</value>
+  </data>
+  <data name="NetworkGatewayReasonChannelAuthentication" xml:space="preserve">
+    <value>Uwierzytelnianie kanału pakietów nie powiodło się.</value>
+  </data>
+  <data name="NetworkGatewayReasonChannelMalformed" xml:space="preserve">
+    <value>Kanał pakietów odebrał uszkodzony pakiet.</value>
+  </data>
+  <data name="NetworkGatewayReasonChannelSequence" xml:space="preserve">
+    <value>Kanał pakietów utracił kolejność pakietów.</value>
+  </data>
+  <data name="NetworkGatewayReasonGatewayCrashed" xml:space="preserve">
+    <value>Brama Ethernet hosta uległa awarii.</value>
+  </data>
+  <data name="NetworkGatewayReasonGuestNicUnresponsive" xml:space="preserve">
+    <value>Interfejs sieciowy gościa przestał odpowiadać.</value>
+  </data>
+  <data name="NetworkGatewayReasonGuestRejectedPacket" xml:space="preserve">
+    <value>Gość odrzucił przychodzący pakiet sieciowy.</value>
+  </data>
+  <data name="NetworkGatewayReasonHostChannelClosed" xml:space="preserve">
+    <value>Kanał pakietów między hostem a przestrzenią roboczą został zamknięty.</value>
+  </data>
+  <data name="NetworkGatewayReasonNicCongestion" xml:space="preserve">
+    <value>Zabrakło miejsca w buforze interfejsu sieciowego przestrzeni roboczej na hoście.</value>
+  </data>
+  <data name="NetworkGatewayReasonNicFailed" xml:space="preserve">
+    <value>Wystąpiła awaria interfejsu sieciowego przestrzeni roboczej na hoście.</value>
+  </data>
+  <data name="NetworkGatewayReasonShortBuffer" xml:space="preserve">
+    <value>Pakiet sieciowy przekroczył rozmiar bufora trasy.</value>
+  </data>
+  <data name="NetworkGatewayReasonVpnChannelClosed" xml:space="preserve">
+    <value>Kanał pakietów między VPN a przestrzenią roboczą został zamknięty.</value>
+  </data>
+  <data name="NetworkGatewayReasonVpnChannelFailed" xml:space="preserve">
+    <value>Wystąpiła awaria kanału pakietów między VPN a przestrzenią roboczą.</value>
+  </data>
+  <data name="NetworkGatewayReasonVpnHandshakeFailed" xml:space="preserve">
+    <value>Nie udało się ustanowić kanału pakietów VPN.</value>
+  </data>
+  <data name="NetworkGatewayReasonVpnSocketCongestion" xml:space="preserve">
+    <value>Zabrakło miejsca w buforze gniazda pakietów VPN.</value>
+  </data>
+  <data name="NetworkGatewayReasonVpnSocketUnresponsive" xml:space="preserve">
+    <value>Gniazdo pakietów VPN przestało odpowiadać.</value>
+  </data>
+  <data name="NetworkGatewayRouteIncomplete" xml:space="preserve">
+    <value>Trasa hosta musi przenosić ruch TCP dla każdej wynegocjowanej rodziny adresów przestrzeni roboczej.</value>
+  </data>
+  <data name="NetworkGatewayRouteStartCanceled" xml:space="preserve">
+    <value>Uruchamianie trasy pakietów przestrzeni roboczej zostało anulowane.</value>
+  </data>
+  <data name="NetworkGatewaySocketMissing" xml:space="preserve">
+    <value>Środowisko przestrzeni roboczej nie udostępnia gniazda swojej bramy pakietów.</value>
+  </data>
+  <data name="NetworkGatewayStartCanceled" xml:space="preserve">
+    <value>Uruchamianie bramy pakietów hosta zostało anulowane.</value>
+  </data>
+  <data name="NetworkGatewayStartFailed" xml:space="preserve">
+    <value>Nie udało się uruchomić bramy pakietów hosta. Nie otwarto żadnej trasy pakietów.</value>
+  </data>
+  <data name="NetworkGatewayStartRace" xml:space="preserve">
+    <value>Trasa pakietów przestrzeni roboczej zatrzymała się podczas uruchamiania.</value>
+  </data>
+  <data name="NetworkGatewayStartingProgress" xml:space="preserve">
+    <value>Uruchamianie bramy pakietów hosta…</value>
+  </data>
+  <data name="NetworkGuardHttpsProxyHostInvalid" xml:space="preserve">
+    <value>Proxy HTTPS używane przez izolowaną przestrzeń roboczą musi mieć nazwę DNS lub adres IPv4.</value>
+  </data>
+  <data name="NetworkGuardHttpsProxyToolsMissing" xml:space="preserve">
+    <value>Obraz przestrzeni roboczej wymaga pakietów iproute2, nftables, procps, redsocks, socat oraz ca-certificates do wymuszenia tego proxy HTTPS.</value>
+  </data>
+  <data name="NetworkGuardProxyCanceled" xml:space="preserve">
+    <value>Włączanie proxy izolowanej przestrzeni roboczej zostało anulowane po uruchomieniu. Ruch bezpośredni na zewnątrz jest traktowany jako zablokowany, ponieważ nie udało się potwierdzić stanu ochrony.</value>
+  </data>
+  <data name="NetworkGuardProxyDnsBlocked" xml:space="preserve">
+    <value>Zapytania DNS nie mogły przejść przez proxy. Proxy musi zezwalać na połączenia TCP do resolvera DNS na porcie 53. Ruch bezpośredni na zewnątrz pozostaje zablokowany.</value>
+  </data>
+  <data name="NetworkGuardProxyDnsConfigFailed" xml:space="preserve">
+    <value>Izolowana przestrzeń robocza nie mogła skonfigurować DNS przez proxy. Ruch bezpośredni na zewnątrz pozostaje zablokowany.</value>
+  </data>
+  <data name="NetworkGuardProxyPasswordControlCharacters" xml:space="preserve">
+    <value>Hasło proxy nie może zawierać znaków sterujących.</value>
+  </data>
+  <data name="NetworkGuardProxyPasswordNotUtf8" xml:space="preserve">
+    <value>Hasło proxy musi być prawidłowym tekstem UTF-8.</value>
+  </data>
+  <data name="NetworkGuardProxyPrivilegesMissing" xml:space="preserve">
+    <value>Użytkownik przestrzeni roboczej nie ma uprawnień do administrowania izolowaną granicą sieciową wymaganą przez trasę proxy.</value>
+  </data>
+  <data name="NetworkGuardProxyResolveFailed" xml:space="preserve">
+    <value>Izolowana przestrzeń robocza nie mogła rozpoznać serwera proxy jako adresu IPv4. Ruch bezpośredni na zewnątrz pozostaje zablokowany.</value>
+  </data>
+  <data name="NetworkGuardProxyRouteFailed" xml:space="preserve">
+    <value>Izolowana przestrzeń robocza nie mogła wymusić trasy proxy. Ruch bezpośredni na zewnątrz pozostaje zablokowany.</value>
+  </data>
+  <data name="NetworkGuardProxyServiceFailed" xml:space="preserve">
+    <value>Izolowana przestrzeń robocza nie mogła uruchomić swojej usługi przezroczystego proxy. Ruch bezpośredni na zewnątrz pozostaje zablokowany.</value>
+  </data>
+  <data name="NetworkGuardProxyStartUnconfirmed" xml:space="preserve">
+    <value>Proxy izolowanej przestrzeni roboczej nie zakończyło uruchamiania. Ruch bezpośredni na zewnątrz jest traktowany jako zablokowany, ponieważ nie udało się potwierdzić stanu ochrony.</value>
+  </data>
+  <data name="NetworkGuardProxyToolsMissing" xml:space="preserve">
+    <value>Obraz przestrzeni roboczej wymaga pakietów iproute2, nftables, procps oraz redsocks do wymuszenia tego proxy.</value>
+  </data>
+  <data name="NetworkGuardStateUnconfirmed" xml:space="preserve">
+    <value>{reason} Ruch bezpośredni na zewnątrz jest traktowany jako zablokowany, ponieważ nie udało się potwierdzić stanu ochrony.</value>
+  </data>
+  <data name="NetworkKillSwitchArmFailed" xml:space="preserve">
+    <value>Nie udało się włączyć wyłącznika awaryjnego sieci przestrzeni roboczej wewnątrz izolacji.</value>
+  </data>
+  <data name="NetworkKillSwitchCanceled" xml:space="preserve">
+    <value>Zmiana wyłącznika awaryjnego sieci przestrzeni roboczej została anulowana.</value>
+  </data>
+  <data name="NetworkKillSwitchCanceledAfterLaunch" xml:space="preserve">
+    <value>Zmiana wyłącznika awaryjnego sieci przestrzeni roboczej została anulowana po uruchomieniu. Ruch bezpośredni na zewnątrz jest traktowany jako zablokowany, ponieważ nie udało się potwierdzić stanu ochrony.</value>
+  </data>
+  <data name="NetworkKillSwitchDisarmFailed" xml:space="preserve">
+    <value>Wyłącznik awaryjny sieci przestrzeni roboczej nie mógł przywrócić bezpośredniego ruchu wyjściowego z izolacji.</value>
+  </data>
+  <data name="NetworkKillSwitchNeedsIsolation" xml:space="preserve">
+    <value>Wyłącznik awaryjny VPN wymaga izolacji przestrzeni roboczej; routing całego hosta nigdy nie jest zmieniany.</value>
+  </data>
+  <data name="NetworkKillSwitchPrivilegesMissing" xml:space="preserve">
+    <value>Użytkownik przestrzeni roboczej nie ma uprawnień do administrowania izolowaną przestrzenią nazw sieciowych wymaganą przez wyłącznik awaryjny.</value>
+  </data>
+  <data name="NetworkKillSwitchToolsMissing" xml:space="preserve">
+    <value>Izolowana przestrzeń robocza wymaga pakietów iproute2, nftables oraz procps do wymuszenia wyłącznika awaryjnego sieci.</value>
+  </data>
+  <data name="NetworkKillSwitchUnsupported" xml:space="preserve">
+    <value>To środowisko izolacji przestrzeni roboczej nie może wymusić wyłącznika awaryjnego VPN.</value>
+  </data>
+  <data name="NetworkPasswordNeeded" xml:space="preserve">
+    <value>Trasa „{name}” wymaga hasła, aby się połączyć.</value>
+  </data>
+  <data name="NetworkProxyAdapterStartFailed" xml:space="preserve">
+    <value>Nie udało się uruchomić lokalnego adaptera proxy.</value>
+  </data>
+  <data name="NetworkProxyConfigurationInvalid" xml:space="preserve">
+    <value>Wybrane połączenie sieciowe nie jest konfiguracją proxy.</value>
+  </data>
+  <data name="NetworkProxyCredentialAuthenticationRequired" xml:space="preserve">
+    <value>Wymagane jest uwierzytelnienie, aby uzyskać dostęp do poświadczenia proxy.</value>
+  </data>
+  <data name="NetworkProxyCredentialCanceled" xml:space="preserve">
+    <value>Anulowano dostęp do poświadczenia proxy.</value>
+  </data>
+  <data name="NetworkProxyCredentialUnavailable" xml:space="preserve">
+    <value>Poświadczenie proxy jest niedostępne.</value>
+  </data>
+  <data name="NetworkProxyEnabledStatus" xml:space="preserve">
+    <value>Proxy włączone</value>
+  </data>
+  <data name="NetworkProxyEnforcedInWorkspace" xml:space="preserve">
+    <value>Proxy jest wymuszane wewnątrz środowiska przestrzeni roboczej.</value>
+  </data>
+  <data name="NetworkProxyIsolatedUnavailable" xml:space="preserve">
+    <value>Trasowanie przez proxy nie może jeszcze objąć całego ruchu z izolowanej przestrzeni roboczej.</value>
+  </data>
+  <data name="NetworkProxyPasswordRejected" xml:space="preserve">
+    <value>Serwer proxy odrzucił podane hasło.</value>
+  </data>
+  <data name="NetworkProxyPreparingProgress" xml:space="preserve">
+    <value>Przygotowywanie adaptera proxy…</value>
+  </data>
+  <data name="NetworkProxyProbeDestinationRejected" xml:space="preserve">
+    <value>Serwer proxy odrzucił połączenia z publicznymi węzłami testowymi. Sprawdź dozwolone miejsca docelowe oraz zasady dostępu.</value>
+  </data>
+  <data name="NetworkProxyProbeFailed" xml:space="preserve">
+    <value>Serwer proxy nie mógł obsłużyć publicznego testu łączności. Sprawdź jego adres, poświadczenia, dozwolone miejsca docelowe i zaporę sieciową.</value>
+  </data>
+  <data name="NetworkProxyProbeHandshakeRejected" xml:space="preserve">
+    <value>Serwer proxy odrzucił test łączności SOCKS5 aplikacji Asura.</value>
+  </data>
+  <data name="NetworkProxyProbeInvalidResponse" xml:space="preserve">
+    <value>Ruch przeszedł przez proxy, ale publiczny węzeł testowy zwrócił nieprawidłową odpowiedź.</value>
+  </data>
+  <data name="NetworkProxyProbeListenerUnavailable" xml:space="preserve">
+    <value>Lokalny adapter proxy zatrzymał się, zanim Asura zdążyła go przetestować.</value>
+  </data>
+  <data name="NetworkProxyProbeTimedOut" xml:space="preserve">
+    <value>Upłynął limit czasu proxy podczas łączenia z publicznymi węzłami testowymi. Sprawdź jego adres, zaporę sieciową i zasady dostępu.</value>
+  </data>
+  <data name="NetworkProxyProbeTlsRejected" xml:space="preserve">
+    <value>Ruch przeszedł przez proxy, ale weryfikacja TLS nie powiodła się. Sprawdź, czy na trasie nie dochodzi do przechwytywania TLS.</value>
+  </data>
+  <data name="NetworkProxyTestCanceled" xml:space="preserve">
+    <value>Testowanie trasy proxy zostało anulowane.</value>
+  </data>
+  <data name="NetworkProxyVerifyingProgress" xml:space="preserve">
+    <value>Sprawdzanie osiągalności trasy proxy…</value>
+  </data>
+  <data name="NetworkReconnectingAutomatically" xml:space="preserve">
+    <value>{reason} Automatyczne ponowne łączenie.</value>
+  </data>
+  <data name="NetworkRouteCleanupFailed" xml:space="preserve">
+    <value>Nie udało się bezpiecznie zamknąć poprzedniej trasy.</value>
+  </data>
+  <data name="NetworkRouteConnectCanceled" xml:space="preserve">
+    <value>Łączenie trasy zostało anulowane.</value>
+  </data>
+  <data name="NetworkRouteConnectionLost" xml:space="preserve">
+    <value>Trasa utraciła połączenie.</value>
+  </data>
+  <data name="NetworkRouteGatewayNotReady" xml:space="preserve">
+    <value>Brama sieciowa izolowanej przestrzeni roboczej nie osiągnęła gotowości.</value>
+  </data>
+  <data name="NetworkRouteGatewayUnavailable" xml:space="preserve">
+    <value>Ta instalacja nie może uruchomić bramy sieciowej izolowanej przestrzeni roboczej.</value>
+  </data>
+  <data name="NetworkRoutePasswordRejectedWaiting" xml:space="preserve">
+    <value>Zapisane hasło zostało odrzucone. Oczekiwanie na nowe hasło…</value>
+  </data>
+  <data name="NetworkRouteProviderNotAvailable" xml:space="preserve">
+    <value>Dostawca sieciowy {kind} nie jest dostępny.</value>
+  </data>
+  <data name="NetworkRouteProviderUnusable" xml:space="preserve">
+    <value>Dostawca sieciowy nie zwrócił trasy nadającej się do użycia w przestrzeni roboczej.</value>
+  </data>
+  <data name="NetworkRouteReconnectStopped" xml:space="preserve">
+    <value>Automatyczne ponowne łączenie sieci zostało nieoczekiwanie zatrzymane. Wybierz trasę ponownie, aby ponowić próbę.</value>
+  </data>
+  <data name="NetworkRouteWaitingForPassword" xml:space="preserve">
+    <value>Oczekiwanie na hasło…</value>
+  </data>
+  <data name="NetworkRouterHelperMissing" xml:space="preserve">
+    <value>Nie udało się uruchomić routera pakietów przestrzeni roboczej, ponieważ brakuje wymaganego programu pomocniczego.</value>
+  </data>
+  <data name="NetworkRouterStartingProgress" xml:space="preserve">
+    <value>Uruchamianie routera pakietów przestrzeni roboczej…</value>
+  </data>
+  <data name="NetworkSecretAccessCanceled" xml:space="preserve">
+    <value>Anulowano dostęp do sekretu „{secret}”.</value>
+  </data>
+  <data name="NetworkSecretAnyConnectCertificate" xml:space="preserve">
+    <value>certyfikat klienta Cisco AnyConnect</value>
+  </data>
+  <data name="NetworkSecretAnyConnectPassword" xml:space="preserve">
+    <value>hasło Cisco AnyConnect</value>
+  </data>
+  <data name="NetworkSecretAuthenticationRequired" xml:space="preserve">
+    <value>Wymagane jest uwierzytelnienie, aby uzyskać dostęp do sekretu „{secret}”.</value>
+  </data>
+  <data name="NetworkSecretOpenVpnPassword" xml:space="preserve">
+    <value>hasło OpenVPN</value>
+  </data>
+  <data name="NetworkSecretTailscaleAuthKey" xml:space="preserve">
+    <value>klucz uwierzytelniania Tailscale</value>
+  </data>
+  <data name="NetworkSecretUnavailable" xml:space="preserve">
+    <value>Sekret „{secret}” jest niedostępny lub nieprawidłowy.</value>
+  </data>
+  <data name="NetworkSecretVpnConfiguration" xml:space="preserve">
+    <value>konfiguracja {name}</value>
+  </data>
+  <data name="NetworkSelectRouteToReconnect" xml:space="preserve">
+    <value>{reason} Wybierz trasę ponownie, aby połączyć się jeszcze raz.</value>
+  </data>
+  <data name="NetworkSettingsMenuItem" xml:space="preserve">
+    <value>Ustawienia sieciowe…</value>
+  </data>
+  <data name="NetworkSettingsSaveFailed" xml:space="preserve">
+    <value>Asura nie mogła zapisać ustawień sieciowych. Spróbuj ponownie.</value>
+  </data>
+  <data name="NetworkSettingsSaveRefusedFallback" xml:space="preserve">
+    <value>Asura nie może jeszcze zapisać ustawień sieciowych. Wybierz dostępną trasę i spróbuj ponownie.</value>
+  </data>
+  <data name="NetworkTailscaleApprovalTimedOut" xml:space="preserve">
+    <value>Tailscale nie zatwierdził tego urządzenia w ciągu pięciu minut. Sprawdź, czy na stronie logowania użyto konta właściwego dla tego tailnetu oraz czy plan tailnetu jest aktywny, a następnie połącz się ponownie. Klucz uwierzytelniania w ustawieniach połączenia pozwala zalogować się bez przeglądarki.</value>
+  </data>
+  <data name="NetworkTailscaleAuthenticatingProgress" xml:space="preserve">
+    <value>Uwierzytelnianie prywatnej sieci Tailscale…</value>
+  </data>
+  <data name="NetworkTailscaleAwaitingApproval" xml:space="preserve">
+    <value>Zatwierdź to urządzenie w konsoli administracyjnej Tailscale. Oczekiwanie na zatwierdzenie urządzenia…</value>
+  </data>
+  <data name="NetworkTailscaleAwaitingSignIn" xml:space="preserve">
+    <value>Dokończ logowanie do Tailscale w przeglądarce. Oczekiwanie na uwierzytelnienie…</value>
+  </data>
+  <data name="NetworkTailscaleBrowserUnavailable" xml:space="preserve">
+    <value>Asura nie mogła otworzyć strony logowania Tailscale. Sprawdź domyślną przeglądarkę i spróbuj ponownie lub dodaj klucz uwierzytelniania w ustawieniach połączenia.</value>
+  </data>
+  <data name="NetworkTailscaleControlSocketMissing" xml:space="preserve">
+    <value>Prywatny demon Tailscale nie utworzył swojego lokalnego gniazda sterującego.</value>
+  </data>
+  <data name="NetworkTailscaleEngineMissing" xml:space="preserve">
+    <value>Wbudowany silnik połączeń Tailscale jest nieobecny lub uszkodzony. Zainstaluj ponownie lub zaktualizuj aplikację Asura, aby go przywrócić.</value>
+  </data>
+  <data name="NetworkTailscaleExitNodeAmbiguous" xml:space="preserve">
+    <value>Więcej niż jedno widoczne urządzenie pasuje do tej nazwy węzła wyjściowego. Użyj jego adresu IP Tailscale lub pełnej nazwy MagicDNS.</value>
+  </data>
+  <data name="NetworkTailscaleExitNodeCheckName" xml:space="preserve">
+    <value>Sprawdź, czy jego nazwa odpowiada widocznemu, zatwierdzonemu węzłowi wyjściowemu w tailnecie tego klienta.</value>
+  </data>
+  <data name="NetworkTailscaleExitNodeFailed" xml:space="preserve">
+    <value>Tailscale zalogował się, ale nie mógł wybrać węzła wyjściowego (kod wyjścia: {exitCode}). {reason}</value>
+  </data>
+  <data name="NetworkTailscaleExitNodeIsSelf" xml:space="preserve">
+    <value>Wybrany adres należy do samego prywatnego klienta Tailscale aplikacji Asura. Wybierz inne urządzenie Tailscale jako węzeł wyjściowy.</value>
+  </data>
+  <data name="NetworkTailscaleExitNodeNotAdvertised" xml:space="preserve">
+    <value>Tailscale znalazł urządzenie, ale nie udostępnia ono węzła wyjściowego temu klientowi. Sprawdź ogłaszanie węzła wyjściowego i zatwierdzenie trasy.</value>
+  </data>
+  <data name="NetworkTailscaleExitNodeNotVisible" xml:space="preserve">
+    <value>Wybrana nazwa lub adres IP nie znajduje się na mapie peerów tego klienta. Sprawdź widoczność urządzenia i dostęp do węzła wyjściowego w zasadach tailnetu albo użyj adresu IP Tailscale tego węzła.</value>
+  </data>
+  <data name="NetworkTailscaleExitNodeTimedOut" xml:space="preserve">
+    <value>Wybór węzła wyjściowego Tailscale nie zakończył bieżącego etapu połączenia na czas.</value>
+  </data>
+  <data name="NetworkTailscaleLoginFailed" xml:space="preserve">
+    <value>Prywatny klient Tailscale nie mógł się zalogować (kod wyjścia: {exitCode}). Sprawdź klucz uwierzytelniania, serwer sterujący oraz zatwierdzenie urządzenia.</value>
+  </data>
+  <data name="NetworkTailscaleNotRunning" xml:space="preserve">
+    <value>Tailscale nie zgłosił działającej sesji. Sprawdź zatwierdzenie urządzenia w konsoli administracyjnej tailnetu i spróbuj ponownie.</value>
+  </data>
+  <data name="NetworkTailscaleSelectingExitNodeProgress" xml:space="preserve">
+    <value>Wybieranie węzła wyjściowego Tailscale…</value>
+  </data>
+  <data name="NetworkTailscaleSignInLinkInvalid" xml:space="preserve">
+    <value>Tailscale zwrócił nieprawidłowy link logowania. Sprawdź serwer sterujący w ustawieniach trasy.</value>
+  </data>
+  <data name="NetworkTailscaleSignInProcessFailed" xml:space="preserve">
+    <value>Nie udało się uruchomić procesu logowania Tailscale. Spróbuj połączyć się ponownie.</value>
+  </data>
+  <data name="NetworkTailscaleSignedIn" xml:space="preserve">
+    <value>Zalogowano do tailnetu „{tailnet}”.</value>
+  </data>
+  <data name="NetworkTailscaleSignedInDifferent" xml:space="preserve">
+    <value>Zalogowano do tailnetu „{tailnet}”, a nie „{previous}”, którego ta trasa używała wcześniej.</value>
+  </data>
+  <data name="NetworkTailscaleSocksUnavailable" xml:space="preserve">
+    <value>Tailscale zgłasza działającą sesję, ale jego lokalny nasłuch SOCKS jest niedostępny.</value>
+  </data>
+  <data name="NetworkTailscaleStartingProgress" xml:space="preserve">
+    <value>Uruchamianie prywatnej sieci Tailscale w przestrzeni użytkownika…</value>
+  </data>
+  <data name="NetworkTailscaleStatusUnreadable" xml:space="preserve">
+    <value>Konfiguracja Tailscale została zakończona, ale nie udało się odczytać jego lokalnego stanu.</value>
+  </data>
+  <data name="NetworkTailscaleStillAwaitingSignIn" xml:space="preserve">
+    <value>Nadal trwa oczekiwanie na zatwierdzenie tego urządzenia przez Tailscale. Jeśli na stronie logowania użyto innego konta Tailscale lub tailnetu, którego plan wygasł, Tailscale nie zatwierdzi urządzenia. Przełącz konto na stronie i zaloguj się ponownie.</value>
+  </data>
+  <data name="NetworkTailscaleWindowsUnavailable" xml:space="preserve">
+    <value>Prywatne gniazdo sterujące tailscaled o zasięgu aplikacji nie jest jeszcze dostępne w systemie Windows w tej kompilacji. Asura nie użyje ponownie ogólnosystemowej usługi Tailscale.</value>
+  </data>
+  <data name="NetworkVpnAuthenticationRejected" xml:space="preserve">
+    <value>{name} odrzucił podane uwierzytelnienie.</value>
+  </data>
+  <data name="NetworkVpnConfigurationMissing" xml:space="preserve">
+    <value>Wybrane połączenie nie zawiera konfiguracji {name}.</value>
+  </data>
+  <data name="NetworkVpnConnectCanceled" xml:space="preserve">
+    <value>Łączenie przez {name} zostało anulowane.</value>
+  </data>
+  <data name="NetworkVpnConnectingPacketRouteProgress" xml:space="preserve">
+    <value>Łączenie {name} z trasą pakietów obszaru roboczego…</value>
+  </data>
+  <data name="NetworkVpnConnectingUserspaceProgress" xml:space="preserve">
+    <value>Łączenie {name} przez sieć w przestrzeni użytkownika w zakresie aplikacji…</value>
+  </data>
+  <data name="NetworkVpnEngineMissing" xml:space="preserve">
+    <value>Brak wbudowanego silnika {name}. Zainstaluj ponownie lub zaktualizuj aplikację Asura.</value>
+  </data>
+  <data name="NetworkVpnEngineMissingOrInvalid" xml:space="preserve">
+    <value>Wbudowany silnik {name} jest uszkodzony lub go brakuje. Zainstaluj ponownie lub zaktualizuj aplikację Asura.</value>
+  </data>
+  <data name="NetworkVpnIsolatedNeedsGateway" xml:space="preserve">
+    <value>Połączenia izolowanego obszaru roboczego muszą korzystać z bramy pakietów hosta. Wewnątrz obrazu obszaru roboczego nie jest wymagane żadne oprogramowanie VPN.</value>
+  </data>
+  <data name="NetworkVpnKillSwitchDisarmFailed" xml:space="preserve">
+    <value>Wyłącznik awaryjny VPN obszaru roboczego nie mógł przywrócić bezpośredniego ruchu wychodzącego izolacji.</value>
+  </data>
+  <data name="NetworkVpnPacketRouteFailed" xml:space="preserve">
+    <value>{name} nie mógł ustanowić trasy pakietów obszaru roboczego.</value>
+  </data>
+  <data name="NetworkVpnProcessStartFailed" xml:space="preserve">
+    <value>Nie udało się uruchomić procesu {name} w przestrzeni użytkownika.</value>
+  </data>
+  <data name="NetworkVpnProcessStopped" xml:space="preserve">
+    <value>Proces VPN w zakresie aplikacji zatrzymał się nieoczekiwanie. Kod wyjścia: {exitCode}.</value>
+  </data>
+  <data name="NetworkVpnProcessStoppedRejected" xml:space="preserve">
+    <value>Proces VPN w zakresie aplikacji zatrzymał się nieoczekiwanie. Kod wyjścia: {exitCode}. Serwer VPN odrzucił uwierzytelnienie.</value>
+  </data>
+  <data name="NetworkVpnProcessUnmonitored" xml:space="preserve">
+    <value>Nie można już monitorować procesu VPN w zakresie aplikacji.</value>
+  </data>
+  <data name="NetworkVpnSessionEstablished" xml:space="preserve">
+    <value>{name} ustanowił sesję VPN w zakresie aplikacji.</value>
+  </data>
+  <data name="NetworkVpnSocksRouteNotReady" xml:space="preserve">
+    <value>{name} nie udostępnił gotowej trasy SOCKS5 w zakresie aplikacji.</value>
+  </data>
+  <data name="NetworkVpnStepTimedOut" xml:space="preserve">
+    <value>{name} nie ukończył bieżącego etapu łączenia na czas.</value>
+  </data>
+  <data name="NetworkingAddRouteButtonName" xml:space="preserve">
+    <value>Dodaj trasę</value>
+  </data>
+  <data name="NetworkingDefaultGroupDescription" xml:space="preserve">
+    <value>Każdy obszar roboczy korzysta z tych ustawień, chyba że własne ustawienia je zastępują.</value>
+  </data>
+  <data name="NetworkingDefaultGroupHeading" xml:space="preserve">
+    <value>Domyślne dla obszarów roboczych</value>
+  </data>
+  <data name="NetworkingDefaultRouteDescription" xml:space="preserve">
+    <value>Trasa bezpośrednia korzysta z własnej sieci tego komputera.</value>
+  </data>
+  <data name="NetworkingDefaultRouteLabel" xml:space="preserve">
+    <value>Trasa</value>
+  </data>
+  <data name="NetworkingDefaultRouteName" xml:space="preserve">
+    <value>Domyślna trasa</value>
+  </data>
+  <data name="NetworkingDefaultRouteProblemName" xml:space="preserve">
+    <value>Problem z domyślną trasą</value>
+  </data>
+  <data name="NetworkingDeleteRouteButtonName" xml:space="preserve">
+    <value>Usuń wybraną trasę</value>
+  </data>
+  <data name="NetworkingDeleteRouteTooltip" xml:space="preserve">
+    <value>Usuń trasę…</value>
+  </data>
+  <data name="NetworkingDescription" xml:space="preserve">
+    <value>Kieruj ruch obszaru roboczego przez zapisane proxy lub VPN. Każdy obszar roboczy korzysta z poniższego ustawienia domyślnego albo wybiera własną trasę.</value>
+  </data>
+  <data name="NetworkingHeading" xml:space="preserve">
+    <value>Sieć</value>
+  </data>
+  <data name="NetworkingKillSwitchDescription" xml:space="preserve">
+    <value>Blokuj kierowany ruch w razie awarii trasy zamiast łączyć bezpośrednio. Programy ignorujące ustawienia proxy nie są wstrzymywane; odizoluj obszar roboczy, jeśli musi to dotyczyć każdego procesu.</value>
+  </data>
+  <data name="NetworkingKillSwitchLabel" xml:space="preserve">
+    <value>Wyłącznik awaryjny</value>
+  </data>
+  <data name="NetworkingKillSwitchName" xml:space="preserve">
+    <value>Domyślny wyłącznik awaryjny</value>
+  </data>
+  <data name="NetworkingMoveRouteToWorkspace" xml:space="preserve">
+    <value>Przenieś do obszaru roboczego</value>
+  </data>
+  <data name="NetworkingNewRouteTooltip" xml:space="preserve">
+    <value>Nowa trasa…</value>
+  </data>
+  <data name="NetworkingNoRoutesText" xml:space="preserve">
+    <value>Dodaj proxy lub VPN, a następnie wybierz je jako domyślne albo udostępnij obszarowi roboczemu.</value>
+  </data>
+  <data name="NetworkingNoRoutesTitle" xml:space="preserve">
+    <value>Brak tras</value>
+  </data>
+  <data name="NetworkingOwnRoutesWorkspacesDescription" xml:space="preserve">
+    <value>Mają trasy, z których mogą korzystać tylko one. Otwórz ustawienia sieci obszaru roboczego, aby je zobaczyć.</value>
+  </data>
+  <data name="NetworkingOwnRoutesWorkspacesLabel" xml:space="preserve">
+    <value>Obszary robocze z własnymi trasami</value>
+  </data>
+  <data name="NetworkingOwnSettingsWorkspacesDescription" xml:space="preserve">
+    <value>Mają własne ustawienia sieci, więc zmiany wprowadzone tutaj ich nie dotyczą.</value>
+  </data>
+  <data name="NetworkingOwnSettingsWorkspacesLabel" xml:space="preserve">
+    <value>Obszary robocze z własnymi ustawieniami</value>
+  </data>
+  <data name="NetworkingRoutesDescription" xml:space="preserve">
+    <value>Zapisane serwery proxy i sieci VPN, które można udostępnić każdemu obszarowi roboczemu. Poświadczenia przechowuje {store}.</value>
+  </data>
+  <data name="NetworkingRoutesHeading" xml:space="preserve">
+    <value>Trasy</value>
+  </data>
+  <data name="NewConnectionCredentialButtonName" xml:space="preserve">
+    <value>Nowe poświadczenie połączenia</value>
+  </data>
+  <data name="NewConnectionEllipsis" xml:space="preserve">
+    <value>Nowe połączenie…</value>
+  </data>
+  <data name="NewConnectionTitle" xml:space="preserve">
+    <value>Nowe połączenie</value>
+  </data>
+  <data name="NewCredentialButton" xml:space="preserve">
+    <value>Nowe poświadczenie…</value>
+  </data>
+  <data name="NewFileCredentialButtonName" xml:space="preserve">
+    <value>Nowe poświadczenie połączenia plikowego</value>
+  </data>
+  <data name="NewPassphraseButton" xml:space="preserve">
+    <value>Nowa fraza hasła…</value>
+  </data>
+  <data name="NewPassphraseButtonName" xml:space="preserve">
+    <value>Nowa fraza hasła klucza prywatnego</value>
+  </data>
+  <data name="NewRouteDefaultName" xml:space="preserve">
+    <value>Nowa trasa</value>
+  </data>
+  <data name="NewRouteTitle" xml:space="preserve">
+    <value>Nowa trasa</value>
+  </data>
+  <data name="NoCredentialDetail" xml:space="preserve">
+    <value>Nie używaj poświadczenia dla tego pola.</value>
+  </data>
+  <data name="NoPassphraseOption" xml:space="preserve">
+    <value>Brak frazy hasła</value>
+  </data>
+  <data name="NoPreviouslyTrustedKey" xml:space="preserve">
+    <value>Brak wcześniej zaufanego klucza</value>
+  </data>
+  <data name="NoRoutesOfferedMenuItem" xml:space="preserve">
+    <value>Brak udostępnionych tras</value>
+  </data>
+  <data name="NoStoredCredentialOption" xml:space="preserve">
+    <value>Brak zapisanego poświadczenia</value>
+  </data>
+  <data name="OpenNetworkingSettingsName" xml:space="preserve">
+    <value>Otwórz ustawienia sieci</value>
+  </data>
+  <data name="OpenRouteBeforeSaving" xml:space="preserve">
+    <value>Otwórz trasę przed jej zapisaniem.</value>
+  </data>
+  <data name="OpenRouteBeforeTesting" xml:space="preserve">
+    <value>Otwórz trasę przed jej przetestowaniem.</value>
+  </data>
+  <data name="OpenVpnConfigurationHint" xml:space="preserve">
+    <value>Plik konfiguracji klienta; przechowuje go {store}.</value>
+  </data>
+  <data name="OpenVpnPasswordHint" xml:space="preserve">
+    <value>Opcjonalne. Bez zapisanego hasła będziesz pytany przy każdym połączeniu z trasą.</value>
+  </data>
+  <data name="OpenVpnProfileCredentialLabel" xml:space="preserve">
+    <value>Poświadczenie profilu OpenVPN</value>
+  </data>
+  <data name="OpenVpnProfileReferenceRequired" xml:space="preserve">
+    <value>Wprowadź odwołanie do poświadczenia profilu OpenVPN.</value>
+  </data>
+  <data name="OpenVpnUsernameFieldName" xml:space="preserve">
+    <value>Nazwa użytkownika OpenVPN</value>
+  </data>
+  <data name="OpenVpnUsernameHint" xml:space="preserve">
+    <value>Do uwierzytelniania hasłem, np. w Proton VPN. Pozostaw puste dla profili korzystających wyłącznie z certyfikatu.</value>
+  </data>
+  <data name="OpeningRepositoryStatus" xml:space="preserve">
+    <value>Otwieranie repozytorium</value>
+  </data>
+  <data name="OptionalHint" xml:space="preserve">
+    <value>Opcjonalne.</value>
+  </data>
+  <data name="OptionalPlaceholder" xml:space="preserve">
+    <value>Opcjonalnie</value>
+  </data>
+  <data name="PanelConnectionFilterName" xml:space="preserve">
+    <value>Filtruj zapisane połączenia</value>
+  </data>
+  <data name="PanelConnectionFilterPlaceholder" xml:space="preserve">
+    <value>Filtruj połączenia</value>
+  </data>
+  <data name="PanelConnectionNewButtonName" xml:space="preserve">
+    <value>Utwórz nowe połączenie i połącz</value>
+  </data>
+  <data name="PanelConnectionNoMatches" xml:space="preserve">
+    <value>Brak pasujących zapisanych połączeń.</value>
+  </data>
+  <data name="PanelConnectionSelectorName" xml:space="preserve">
+    <value>Połączenie: {name}</value>
+  </data>
+  <data name="PassphraseOptionalLabel" xml:space="preserve">
+    <value>Fraza hasła (opcjonalnie)</value>
+  </data>
+  <data name="PassphraseValueHint" xml:space="preserve">
+    <value>Wprowadź frazę hasła odblokowującą klucz prywatny.</value>
+  </data>
+  <data name="PasswordNeedsUsername" xml:space="preserve">
+    <value>Hasło wymaga nazwy użytkownika. Wprowadź nazwę użytkownika lub usuń hasło.</value>
+  </data>
+  <data name="PasswordPromptCanceled" xml:space="preserve">
+    <value>Okno wprowadzania hasła zostało anulowane.</value>
+  </data>
+  <data name="PasswordPromptFailed" xml:space="preserve">
+    <value>Asura nie mogła wyświetlić okna wprowadzania hasła. Spróbuj połączyć się ponownie.</value>
+  </data>
+  <data name="PasswordPromptNoWindow" xml:space="preserve">
+    <value>Połączenie „{name}” wymaga hasła, ale żadne okno aplikacji Asura nie jest otwarte, aby o nie zapytać. Otwórz okno i połącz się ponownie.</value>
+  </data>
+  <data name="PasswordRequiredToConnect" xml:space="preserve">
+    <value>Wprowadź hasło, aby połączyć się z „{name}”.</value>
+  </data>
+  <data name="PasswordSecretReferenceRequired" xml:space="preserve">
+    <value>Wymagane jest odwołanie do sekretu hasła.</value>
+  </data>
+  <data name="PasswordValueHint" xml:space="preserve">
+    <value>Wprowadź hasło dla tego połączenia.</value>
+  </data>
+  <data name="PreparingCredentialsDetail" xml:space="preserve">
+    <value>Przygotowywanie poświadczeń…</value>
+  </data>
+  <data name="PreviousCredentialNotReplaced" xml:space="preserve">
+    <value>Poprzedniego poświadczenia nie udało się zastąpić, ponieważ {store} go nie usunął. Spróbuj ponownie.</value>
+  </data>
+  <data name="PrivateKeyPassphrasePickerName" xml:space="preserve">
+    <value>Fraza hasła klucza prywatnego</value>
+  </data>
+  <data name="PrivateKeySecretReferenceRequired" xml:space="preserve">
+    <value>Wymagane jest odwołanie do sekretu klucza prywatnego.</value>
+  </data>
+  <data name="PrivateKeyValueHint" xml:space="preserve">
+    <value>Wklej cały klucz prywatny, włącznie z wierszami BEGIN i END.</value>
+  </data>
+  <data name="ProgressAuthenticating" xml:space="preserve">
+    <value>Uwierzytelnianie</value>
+  </data>
+  <data name="ProgressBuildingLaunchPlan" xml:space="preserve">
+    <value>Tworzenie planu uruchomienia</value>
+  </data>
+  <data name="ProgressCheckingCredentials" xml:space="preserve">
+    <value>Sprawdzanie poświadczeń</value>
+  </data>
+  <data name="ProgressDetectingRuntime" xml:space="preserve">
+    <value>Wykrywanie środowiska uruchomieniowego</value>
+  </data>
+  <data name="ProgressInspectingHostKey" xml:space="preserve">
+    <value>Sprawdzanie klucza hosta</value>
+  </data>
+  <data name="ProgressProbingEndpoint" xml:space="preserve">
+    <value>Sprawdzanie punktu końcowego</value>
+  </data>
+  <data name="ProgressReconnecting" xml:space="preserve">
+    <value>Ponowne łączenie</value>
+  </data>
+  <data name="ProgressTestComplete" xml:space="preserve">
+    <value>Test zakończony</value>
+  </data>
+  <data name="ProgressValidatingProfile" xml:space="preserve">
+    <value>Sprawdzanie poprawności profilu</value>
+  </data>
+  <data name="PromptCredentialDetail" xml:space="preserve">
+    <value>Hasło jest używane tylko dla tego połączenia i nie jest zapisywane.</value>
+  </data>
+  <data name="PromptOnEachConnectionOption" xml:space="preserve">
+    <value>Pytaj przy każdym połączeniu</value>
+  </data>
+  <data name="ProxyHostFieldName" xml:space="preserve">
+    <value>Host proxy</value>
+  </data>
+  <data name="ProxyHostInvalid" xml:space="preserve">
+    <value>Wprowadź nazwę hosta lub adres IP serwera proxy bez spacji, ukośników ani schematu takiego jak http://.</value>
+  </data>
+  <data name="ProxyPortFieldName" xml:space="preserve">
+    <value>Port proxy</value>
+  </data>
+  <data name="ProxyPortInvalid" xml:space="preserve">
+    <value>Wprowadź port proxy z zakresu od 1 do 65535.</value>
+  </data>
+  <data name="ProxyProtocolLabel" xml:space="preserve">
+    <value>Protokół</value>
+  </data>
+  <data name="ProxyProtocolPickerName" xml:space="preserve">
+    <value>Protokół proxy</value>
+  </data>
+  <data name="ProxyReadyDetail" xml:space="preserve">
+    <value>Serwer proxy przeszedł pomyślnie test na tym komputerze. Podłączenie izolowanego obszaru roboczego jest weryfikowane po wybraniu trasy w obszarze roboczym.</value>
+  </data>
+  <data name="ProxyUsernameFieldName" xml:space="preserve">
+    <value>Nazwa użytkownika proxy</value>
+  </data>
+  <data name="ProxyUsernameHint" xml:space="preserve">
+    <value>Wymagana przy użyciu hasła.</value>
+  </data>
+  <data name="ReadingRouteCredentialsDetail" xml:space="preserve">
+    <value>Odczytywanie poświadczeń tej trasy z: {store}…</value>
+  </data>
+  <data name="RecoveryEditProfile" xml:space="preserve">
+    <value>Edytuj połączenie, a następnie spróbuj ponownie.</value>
+  </data>
+  <data name="RecoveryGrantPermission" xml:space="preserve">
+    <value>Zezwól na dostęp w ustawieniach systemu, a następnie spróbuj ponownie.</value>
+  </data>
+  <data name="RecoveryInstallRuntime" xml:space="preserve">
+    <value>Zainstaluj je, a następnie spróbuj ponownie.</value>
+  </data>
+  <data name="RecoveryProvideAuthentication" xml:space="preserve">
+    <value>Sprawdź ustawienia logowania, a następnie spróbuj ponownie.</value>
+  </data>
+  <data name="RecoveryReviewHostKey" xml:space="preserve">
+    <value>Sprawdź klucz hosta, a następnie połącz się ponownie.</value>
+  </data>
+  <data name="RecoverySelectContainer" xml:space="preserve">
+    <value>Wybierz uruchomiony kontener, a następnie spróbuj ponownie.</value>
+  </data>
+  <data name="RecoverySelectDistribution" xml:space="preserve">
+    <value>Wybierz zainstalowaną dystrybucję WSL, a następnie spróbuj ponownie.</value>
+  </data>
+  <data name="RecoveryUnlockSecretStore" xml:space="preserve">
+    <value>Odblokuj {store}, a następnie spróbuj ponownie.</value>
+  </data>
+  <data name="ReferencedConnectionMissingDetail" xml:space="preserve">
+    <value>Zapisane połączenie SSH, do którego odwoływał się ten profil, już nie istnieje. Wprowadź punkt końcowy ręcznie lub wybierz inne zapisane połączenie.</value>
+  </data>
+  <data name="ReferencedConnectionMissingStatus" xml:space="preserve">
+    <value>Brak wskazanego połączenia</value>
+  </data>
+  <data name="ReferencedConnectionNoLongerExists" xml:space="preserve">
+    <value>Wskazane połączenie już nie istnieje.</value>
+  </data>
+  <data name="RemoteRootLabel" xml:space="preserve">
+    <value>Zdalny katalog główny</value>
+  </data>
+  <data name="ReopenSignInMenuItem" xml:space="preserve">
+    <value>Otwórz stronę logowania ponownie</value>
+  </data>
+  <data name="ReopenSignInName" xml:space="preserve">
+    <value>Otwórz ponownie stronę logowania do sieci</value>
+  </data>
+  <data name="ReplaceTrustedKeyButton" xml:space="preserve">
+    <value>Zastąp zaufany klucz…</value>
+  </data>
+  <data name="ReplaceTrustedKeyConfirm" xml:space="preserve">
+    <value>Zastąp zaufany klucz</value>
+  </data>
+  <data name="ReplacementValueRequired" xml:space="preserve">
+    <value>Wprowadź nową wartość przed rotacją poświadczenia.</value>
+  </data>
+  <data name="RepositoryBrowseRefusedFallback" xml:space="preserve">
+    <value>Asura nie może przeglądać repozytorium przy tych ustawieniach. Sprawdź dane hosta i logowania, a następnie spróbuj ponownie.</value>
+  </data>
+  <data name="RepositoryNotOpenedStatus" xml:space="preserve">
+    <value>Nie otwarto repozytorium</value>
+  </data>
+  <data name="RepositoryOpenedDetail" xml:space="preserve">
+    <value>Repozytorium Git w {path}.</value>
+  </data>
+  <data name="RepositoryOpenedStatus" xml:space="preserve">
+    <value>Otwarto repozytorium</value>
+  </data>
+  <data name="RepositoryPathFieldName" xml:space="preserve">
+    <value>Ścieżka repozytorium Git</value>
+  </data>
+  <data name="RepositoryPathHint" xml:space="preserve">
+    <value>Połączenie otwiera się w tym repozytorium.</value>
+  </data>
+  <data name="RepositoryPathLabel" xml:space="preserve">
+    <value>Ścieżka repozytorium</value>
+  </data>
+  <data name="RepositoryPathRequired" xml:space="preserve">
+    <value>Ścieżka repozytorium jest wymagana.</value>
+  </data>
+  <data name="ResolvingRepositoryDetail" xml:space="preserve">
+    <value>Rozpoznawanie ścieżki {path} na hoście docelowym…</value>
+  </data>
+  <data name="ReviewHostKeyButton" xml:space="preserve">
+    <value>Sprawdź klucz hosta…</value>
+  </data>
+  <data name="RouteAlreadyConnectedDetail" xml:space="preserve">
+    <value>Obszar roboczy jest połączony przy użyciu tych ustawień Tailscale. Jego uwierzytelniona sesja jest aktywna; dodatkowe logowanie nie jest potrzebne.</value>
+  </data>
+  <data name="RouteAlreadyConnectedStatus" xml:space="preserve">
+    <value>Trasa jest już połączona</value>
+  </data>
+  <data name="RouteConnectFailed" xml:space="preserve">
+    <value>Asura nie mogła nawiązać połączenia. Sprawdź ustawienia trasy, a następnie spróbuj ponownie.</value>
+  </data>
+  <data name="RouteConnectionTestUnavailable" xml:space="preserve">
+    <value>Testy połączenia są niedostępne, dopóki nie będą mogły używać aktywnej trasy sieciowej obszaru roboczego.</value>
+  </data>
+  <data name="RouteCredentialDetailsUnavailable" xml:space="preserve">
+    <value>{store} nie mógł udostępnić szczegółów poświadczenia dla tej trasy.</value>
+  </data>
+  <data name="RouteDeleteFailed" xml:space="preserve">
+    <value>Asura nie mogła usunąć trasy. Spróbuj ponownie.</value>
+  </data>
+  <data name="RouteDeleted" xml:space="preserve">
+    <value>Usunięto {name}.</value>
+  </data>
+  <data name="RouteDeletedCredentialNotRemoved" xml:space="preserve">
+    <value>Usunięto „{name}”, ale nie udało się usunąć poświadczenia z: {store}. Usuń je w Ustawienia › Bezpieczeństwo i sekrety.</value>
+  </data>
+  <data name="RouteDraftDiscardedCredentialNotRemoved" xml:space="preserve">
+    <value>Szkic trasy został odrzucony, ale nie udało się usunąć nieużywanego poświadczenia z: {store}. Usuń je w Ustawienia › Bezpieczeństwo i sekrety.</value>
+  </data>
+  <data name="RouteEditorSubtitle" xml:space="preserve">
+    <value>Połączenie zapisuje odwołania do poświadczeń; ich wartości przechowuje {store}.</value>
+  </data>
+  <data name="RouteKindAnyConnectDescription" xml:space="preserve">
+    <value>Brama zgodna z Cisco AnyConnect przez OpenConnect.</value>
+  </data>
+  <data name="RouteKindOpenVpnDescription" xml:space="preserve">
+    <value>Profil klienta OpenVPN; przechowuje go {store}.</value>
+  </data>
+  <data name="RouteKindProxy" xml:space="preserve">
+    <value>Proxy</value>
+  </data>
+  <data name="RouteKindProxyDescription" xml:space="preserve">
+    <value>Proxy SOCKS5, HTTP lub HTTPS.</value>
+  </data>
+  <data name="RouteKindTailscaleDescription" xml:space="preserve">
+    <value>Węzeł wyjściowy Tailscale dla ruchu obszaru roboczego.</value>
+  </data>
+  <data name="RouteKindWireGuardDescription" xml:space="preserve">
+    <value>Konfiguracja klienta WireGuard; przechowuje ją {store}.</value>
+  </data>
+  <data name="RouteNameFieldName" xml:space="preserve">
+    <value>Nazwa trasy</value>
+  </data>
+  <data name="RouteNamePlaceholder" xml:space="preserve">
+    <value>Firmowy VPN</value>
+  </data>
+  <data name="RouteNameRequired" xml:space="preserve">
+    <value>Wprowadź nazwę tej trasy.</value>
+  </data>
+  <data name="RouteNoLongerExists" xml:space="preserve">
+    <value>Ta trasa już nie istnieje.</value>
+  </data>
+  <data name="RoutePasswordHint" xml:space="preserve">
+    <value>Zapisane hasło lub pytanie przy każdym połączeniu z trasą.</value>
+  </data>
+  <data name="RouteSaveFailed" xml:space="preserve">
+    <value>Asura nie mogła zapisać trasy. Spróbuj ponownie.</value>
+  </data>
+  <data name="RouteSaveFailedCredentialNotRemoved" xml:space="preserve">
+    <value>{message} Nie udało się usunąć nieużywanego poświadczenia z: {store}.</value>
+  </data>
+  <data name="RouteSaveRefusedFallback" xml:space="preserve">
+    <value>Asura nie może zapisać trasy z tymi ustawieniami. Sprawdź wszystkie wartości i zapisz ponownie.</value>
+  </data>
+  <data name="RouteSaved" xml:space="preserve">
+    <value>Zapisano {name}.</value>
+  </data>
+  <data name="RouteSavedCredentialNotRemoved" xml:space="preserve">
+    <value>Zapisano „{name}”, ale nie udało się usunąć starego poświadczenia z: {store}. Usuń je w Ustawienia › Bezpieczeństwo i sekrety.</value>
+  </data>
+  <data name="RouteSettingsControlCharacters" xml:space="preserve">
+    <value>Usuń podziały wiersza i inne znaki sterujące z ustawień trasy.</value>
+  </data>
+  <data name="RouteSettingsNeedAttentionStatus" xml:space="preserve">
+    <value>Ustawienia wymagają uwagi</value>
+  </data>
+  <data name="RouteSettingsUnusable" xml:space="preserve">
+    <value>Asura nie może użyć tych ustawień trasy. Sprawdź każde pole i spróbuj ponownie.</value>
+  </data>
+  <data name="RouteSettingsValid" xml:space="preserve">
+    <value>Ustawienia trasy są prawidłowe.</value>
+  </data>
+  <data name="RouteStatusValid" xml:space="preserve">
+    <value>Prawidłowe</value>
+  </data>
+  <data name="RouteTestCanceledDetail" xml:space="preserve">
+    <value>Test został anulowany, a jego tymczasowe połączenie zostało zamknięte.</value>
+  </data>
+  <data name="RouteTestCleanupFailedDetail" xml:space="preserve">
+    <value>Asura nie mogła całkowicie zamknąć połączenia testowego. Uruchom ponownie aplikację Asura przed użyciem tej trasy.</value>
+  </data>
+  <data name="RouteTestCleanupFailedStatus" xml:space="preserve">
+    <value>Czyszczenie nie powiodło się</value>
+  </data>
+  <data name="RouteTestCouldNotFinish" xml:space="preserve">
+    <value>Asura nie mogła dokończyć testowania trasy. Spróbuj ponownie.</value>
+  </data>
+  <data name="RouteTestCredentialCleanupFailedDetail" xml:space="preserve">
+    <value>Nie udało się usunąć tymczasowego poświadczenia testowego z: {store}. Anuluj szkic, aby spróbować ponownie.</value>
+  </data>
+  <data name="RouteTestCredentialCleanupFailedStatus" xml:space="preserve">
+    <value>Czyszczenie poświadczeń nie powiodło się</value>
+  </data>
+  <data name="RouteTestNotTestedDetail" xml:space="preserve">
+    <value>Testuje bieżący szkic bez jego zapisywania.</value>
+  </data>
+  <data name="RouteTestRefusedFallback" xml:space="preserve">
+    <value>Asura nie może przetestować trasy z tymi ustawieniami. Sprawdź wszystkie wartości i przetestuj ponownie.</value>
+  </data>
+  <data name="RouteTestResultName" xml:space="preserve">
+    <value>Wynik testu trasy</value>
+  </data>
+  <data name="RouteTestUnavailableDetail" xml:space="preserve">
+    <value>Testowanie trasy nie jest dostępne w tej wersji aplikacji Asura.</value>
+  </data>
+  <data name="RouteTestUnavailableStatus" xml:space="preserve">
+    <value>Test niedostępny</value>
+  </data>
+  <data name="RouteTypePickerName" xml:space="preserve">
+    <value>Typ trasy</value>
+  </data>
+  <data name="RouteUsageDefaultRoute" xml:space="preserve">
+    <value>Domyślna trasa</value>
+  </data>
+  <data name="RouteUsageUsedBy" xml:space="preserve">
+    <value>Używana przez: {names}</value>
+  </data>
+  <data name="S3BucketLabel" xml:space="preserve">
+    <value>Bucket</value>
+  </data>
+  <data name="S3CredentialValueHint" xml:space="preserve">
+    <value>Dla S3 wprowadź JSON z polami accessKeyId, secretAccessKey i opcjonalnym sessionToken.</value>
+  </data>
+  <data name="S3ForcePathStyleCheckBox" xml:space="preserve">
+    <value>Wymuś żądania path-style</value>
+  </data>
+  <data name="S3Heading" xml:space="preserve">
+    <value>S3 / zgodne z S3</value>
+  </data>
+  <data name="S3InitialPrefixLabel" xml:space="preserve">
+    <value>Prefiks początkowy</value>
+  </data>
+  <data name="S3InitialPrefixPlaceholder" xml:space="preserve">
+    <value>Opcjonalny/prefiks/ścieżki</value>
+  </data>
+  <data name="S3RegionLabel" xml:space="preserve">
+    <value>Region</value>
+  </data>
+  <data name="S3ServiceUriLabel" xml:space="preserve">
+    <value>URI usługi</value>
+  </data>
+  <data name="S3ServiceUriPlaceholder" xml:space="preserve">
+    <value>Opcjonalny punkt końcowy HTTPS dla zgodnych usług</value>
+  </data>
+  <data name="SaveConnectionCheckBox" xml:space="preserve">
+    <value>Zapisz połączenie</value>
+  </data>
+  <data name="SaveConnectionCheckBoxName" xml:space="preserve">
+    <value>Zapisz to połączenie na później</value>
+  </data>
+  <data name="SaveRouteButton" xml:space="preserve">
+    <value>Zapisz trasę</value>
+  </data>
+  <data name="SavedCredentialHeading" xml:space="preserve">
+    <value>Zapisane poświadczenie</value>
+  </data>
+  <data name="SavedCredentialUnavailableOption" xml:space="preserve">
+    <value>Zapisane poświadczenie niedostępne</value>
+  </data>
+  <data name="SavedSshConnectionPickerName" xml:space="preserve">
+    <value>Użyj zapisanego połączenia SSH</value>
+  </data>
+  <data name="SavedSshSourceManual" xml:space="preserve">
+    <value>Wprowadź ręcznie</value>
+  </data>
+  <data name="SavedSshSourceManualHint" xml:space="preserve">
+    <value>Wprowadź poniżej hosta i poświadczenia.</value>
+  </data>
+  <data name="SavedSshSourceReferenceHint" xml:space="preserve">
+    <value>Używa hosta i poświadczeń tego połączenia. Wprowadzone w nim zmiany dotyczą również tego miejsca.</value>
+  </data>
+  <data name="SecretEditorCredentialIdLabel" xml:space="preserve">
+    <value>ID poświadczenia</value>
+  </data>
+  <data name="SecretEditorLabelHint" xml:space="preserve">
+    <value>Zmiana etykiety nie zmienia miejsc, w których to poświadczenie jest używane.</value>
+  </data>
+  <data name="SecretEditorReplacementValueHint" xml:space="preserve">
+    <value>Rotacja zastępuje zapisaną wartość w miejscu, więc zależności nie wymagają edycji.</value>
+  </data>
+  <data name="SecretEditorReplacementValueLabel" xml:space="preserve">
+    <value>Nowa wartość</value>
+  </data>
+  <data name="SecretEditorReplacementValuePlaceholder" xml:space="preserve">
+    <value>Wprowadź nową wartość do rotacji</value>
+  </data>
+  <data name="SecretEditorRotateValueButton" xml:space="preserve">
+    <value>Rotuj wartość</value>
+  </data>
+  <data name="SecretEditorSaveLabelButton" xml:space="preserve">
+    <value>Zapisz etykietę</value>
+  </data>
+  <data name="SecretEditorSubtitle" xml:space="preserve">
+    <value>Wartości przechowuje {store} i nigdy nie są wyświetlane.</value>
+  </data>
+  <data name="SecretEditorTitle" xml:space="preserve">
+    <value>Zarządzaj poświadczeniem</value>
+  </data>
+  <data name="SecretStoreLocalVault" xml:space="preserve">
+    <value>lokalny sejf</value>
+  </data>
+  <data name="SecretStoreReadFailed" xml:space="preserve">
+    <value>Asura nie mogła odczytać danych z: {store}. Sprawdź, czy jest odblokowany, i spróbuj ponownie.</value>
+  </data>
+  <data name="SecretStoreSaveIn" xml:space="preserve">
+    <value>Zapisz w: {store}</value>
+  </data>
+  <data name="SecretStoreStoredIn" xml:space="preserve">
+    <value>Zapisano w: {store}</value>
+  </data>
+  <data name="SecretStoreUnreachable" xml:space="preserve">
+    <value>{store} jest nieosiągalny dla aplikacji Asura, więc nie może zapisać poświadczenia. Spróbuj ponownie później.</value>
+  </data>
+  <data name="SftpDescription" xml:space="preserve">
+    <value>SFTP korzysta z tego samego połączenia SSH i tych samych poświadczeń co terminal.</value>
+  </data>
+  <data name="ShellExecutableHint" xml:space="preserve">
+    <value>Pozostaw puste, aby użyć domyślnej powłoki hosta.</value>
+  </data>
+  <data name="ShellExecutableLabel" xml:space="preserve">
+    <value>Plik wykonywalny powłoki</value>
+  </data>
+  <data name="SmbCredentialModeGuest" xml:space="preserve">
+    <value>Gość</value>
+  </data>
+  <data name="SmbCredentialModeUsernamePassword" xml:space="preserve">
+    <value>Nazwa użytkownika i hasło</value>
+  </data>
+  <data name="SmbDomainLabel" xml:space="preserve">
+    <value>Domena</value>
+  </data>
+  <data name="SmbServerLabel" xml:space="preserve">
+    <value>Serwer</value>
+  </data>
+  <data name="SmbShareLabel" xml:space="preserve">
+    <value>Udział</value>
+  </data>
+  <data name="SshConnectionLabel" xml:space="preserve">
+    <value>Połączenie SSH</value>
+  </data>
+  <data name="SshHostKeyPolicyAcceptNew" xml:space="preserve">
+    <value>Akceptuj nowe</value>
+  </data>
+  <data name="SshHostKeyPolicyInsecureIgnore" xml:space="preserve">
+    <value>Ignoruj (niebezpieczne)</value>
+  </data>
+  <data name="SshHostKeyPolicyNotApplicable" xml:space="preserve">
+    <value>Nie dotyczy</value>
+  </data>
+  <data name="SshHostKeyPolicyStrict" xml:space="preserve">
+    <value>Ścisłe</value>
+  </data>
+  <data name="SshHostRequired" xml:space="preserve">
+    <value>Host SSH jest wymagany.</value>
+  </data>
+  <data name="SshServerIdentityNeedsReview" xml:space="preserve">
+    <value>Tożsamość serwera SSH wymaga weryfikacji</value>
+  </data>
+  <data name="SshTunnelBrowserHostKeyChanged" xml:space="preserve">
+    <value>Klucz hosta serwera SSH uległ zmianie. Sprawdź połączenie przed przekierowaniem ruchu przeglądarki.</value>
+  </data>
+  <data name="SshTunnelBrowserHostKeyUntrusted" xml:space="preserve">
+    <value>Klucz hosta serwera SSH nie jest zaufany. Sprawdź połączenie przed przekierowaniem ruchu przeglądarki.</value>
+  </data>
+  <data name="SshTunnelBrowserIdentityUnverified" xml:space="preserve">
+    <value>Tożsamość serwera SSH nie została zweryfikowana.</value>
+  </data>
+  <data name="SshTunnelBrowserNoIdentity" xml:space="preserve">
+    <value>Brak dostępnej tożsamości SSH do przekierowania ruchu przeglądarki.</value>
+  </data>
+  <data name="SshTunnelBrowserNotSsh" xml:space="preserve">
+    <value>„{connection}” nie jest połączeniem SSH, więc przeglądarka nie może z niego korzystać.</value>
+  </data>
+  <data name="SshTunnelBrowserUsernameRequired" xml:space="preserve">
+    <value>Profil SSH wymaga jawnej nazwy użytkownika do przekierowania ruchu przeglądarki.</value>
+  </data>
+  <data name="SshTunnelCredentialReadFailed" xml:space="preserve">
+    <value>Asura nie mogła odczytać poświadczenia SSH z: {store}. Sprawdź, czy jest odblokowany, i spróbuj ponownie.</value>
+  </data>
+  <data name="SshTunnelCredentialsRejected" xml:space="preserve">
+    <value>Serwer nie zaakceptował poświadczeń. Sprawdź nazwę użytkownika oraz hasło lub klucz w połączeniu, a następnie spróbuj ponownie.</value>
+  </data>
+  <data name="SshTunnelDatabaseHostKeyChanged" xml:space="preserve">
+    <value>Klucz hosta serwera SSH uległ zmianie. Sprawdź połączenie przed utworzeniem tunelu.</value>
+  </data>
+  <data name="SshTunnelDatabaseHostKeyUntrusted" xml:space="preserve">
+    <value>Klucz hosta serwera SSH nie jest zaufany. Sprawdź połączenie przed utworzeniem tunelu.</value>
+  </data>
+  <data name="SshTunnelDatabaseNoIdentity" xml:space="preserve">
+    <value>Brak dostępnej tożsamości SSH do tunelowania tego połączenia.</value>
+  </data>
+  <data name="SshTunnelDatabaseUsernameRequired" xml:space="preserve">
+    <value>Profil SSH wymaga jawnej nazwy użytkownika do tunelowania bazy danych.</value>
+  </data>
+  <data name="SshTunnelHostKeyStoreInvalid" xml:space="preserve">
+    <value>Magazyn zaufanych kluczy hostów SSH jest niedostępny lub uszkodzony.</value>
+  </data>
+  <data name="SshTunnelLabel" xml:space="preserve">
+    <value>Tunel SSH</value>
+  </data>
+  <data name="SshTunnelNoResponse" xml:space="preserve">
+    <value>Serwer nie odpowiedział. Sprawdź, czy host jest osiągalny, i spróbuj ponownie.</value>
+  </data>
+  <data name="SshTunnelOpenFailed" xml:space="preserve">
+    <value>{target, select, browser {Asura nie mogła otworzyć trasy przeglądarki przez „{connection}”.} other {Asura nie mogła otworzyć tunelu SSH przez „{connection}”.}}</value>
+  </data>
+  <data name="SshTunnelPickerName" xml:space="preserve">
+    <value>Połączenie tunelu SSH</value>
+  </data>
+  <data name="SshTunnelRetry" xml:space="preserve">
+    <value>Spróbuj ponownie. Jeśli błąd będzie się powtarzał, przetestuj połączenie w Ustawieniach.</value>
+  </data>
+  <data name="StartupCommandLabel" xml:space="preserve">
+    <value>Polecenie startowe</value>
+  </data>
+  <data name="StartupCommandPlaceholder" xml:space="preserve">
+    <value>Opcjonalne polecenie uruchamiane w powłoce</value>
+  </data>
+  <data name="StartupCommandSingleLine" xml:space="preserve">
+    <value>Polecenie startowe musi mieścić się w jednym wierszu. Usuń z niego podziały wiersza i tabulatory.</value>
+  </data>
+  <data name="StorePasswordInSecretStore" xml:space="preserve">
+    <value>Zapisz hasło w: {store}</value>
+  </data>
+  <data name="StoredPasswordNotUpdatedDetail" xml:space="preserve">
+    <value>Asura nie mogła zaktualizować hasła dla „{name}”. Trasa mogła się zmienić, gdy to okno było otwarte, lub {store} może być zablokowany.</value>
+  </data>
+  <data name="StoredPasswordNotUpdatedHeading" xml:space="preserve">
+    <value>Nie zaktualizowano zapisanego hasła</value>
+  </data>
+  <data name="StoredPasswordNotUpdatedNotice" xml:space="preserve">
+    <value>Trasa pozostaje połączona. Zapisane hasło możesz zastąpić w Ustawienia › Sieć.</value>
+  </data>
+  <data name="StoredPasswordNote" xml:space="preserve">
+    <value>Dla tego połączenia zapisano hasło. Pozostawienie pustego pola zachowuje je; zapisanie nowego je zastępuje.</value>
+  </data>
+  <data name="StoredPasswordRejected" xml:space="preserve">
+    <value>Zapisane hasło zostało odrzucone. Wprowadź nowe, aby ponowić próbę. Gdy zadziała, będziesz móc zdecydować, czy zaktualizować zapisane hasło.</value>
+  </data>
+  <data name="StoredTunnelPasswordNote" xml:space="preserve">
+    <value>Dla tego połączenia zapisano hasło tunelu. Pozostawienie pustego pola zachowuje je; zapisanie nowego je zastępuje.</value>
+  </data>
+  <data name="TailscaleAuthKeyHint" xml:space="preserve">
+    <value>Opcjonalny. Bez zapisanego klucza zalogujesz się za pomocą domyślnej przeglądarki podczas łączenia.</value>
+  </data>
+  <data name="TailscaleAuthKeyLabel" xml:space="preserve">
+    <value>Klucz uwierzytelniania</value>
+  </data>
+  <data name="TailscaleControlServerFieldName" xml:space="preserve">
+    <value>Serwer sterujący Tailscale</value>
+  </data>
+  <data name="TailscaleControlServerHint" xml:space="preserve">
+    <value>Opcjonalny adres URL HTTPS dla Headscale lub innego serwera sterującego.</value>
+  </data>
+  <data name="TailscaleControlServerLabel" xml:space="preserve">
+    <value>Serwer sterujący</value>
+  </data>
+  <data name="TailscaleExitNodeFieldName" xml:space="preserve">
+    <value>Węzeł wyjściowy Tailscale</value>
+  </data>
+  <data name="TailscaleExitNodeLabel" xml:space="preserve">
+    <value>Węzeł wyjściowy</value>
+  </data>
+  <data name="TailscaleExitNodePlaceholder" xml:space="preserve">
+    <value>nazwa-wezla-wyjsciowego</value>
+  </data>
+  <data name="TestButton" xml:space="preserve">
+    <value>Testuj</value>
+  </data>
+  <data name="TestFailureDetailsName" xml:space="preserve">
+    <value>Szczegóły błędu testu</value>
+  </data>
+  <data name="TestPassedStatus" xml:space="preserve">
+    <value>Test zakończony pomyślnie</value>
+  </data>
+  <data name="TestRouteButton" xml:space="preserve">
+    <value>Testuj trasę</value>
+  </data>
+  <data name="TestRouteButtonName" xml:space="preserve">
+    <value>Przetestuj trasę</value>
+  </data>
+  <data name="TestingConnectionStatus" xml:space="preserve">
+    <value>Testowanie połączenia</value>
+  </data>
+  <data name="TestingEllipsis" xml:space="preserve">
+    <value>Testowanie…</value>
+  </data>
+  <data name="TestingRouteStatus" xml:space="preserve">
+    <value>Testowanie trasy</value>
+  </data>
+  <data name="TrustHostKeyButton" xml:space="preserve">
+    <value>Zaufaj kluczowi hosta…</value>
+  </data>
+  <data name="TrustHostKeyConfirm" xml:space="preserve">
+    <value>Zaufaj kluczowi hosta</value>
+  </data>
+  <data name="TrustHostKeyDialogTitle" xml:space="preserve">
+    <value>Zaufać temu kluczowi hosta SSH?</value>
+  </data>
+  <data name="TunnelAuthenticationChoicePassword" xml:space="preserve">
+    <value>Hasło</value>
+  </data>
+  <data name="TunnelAuthenticationChoiceSshAgent" xml:space="preserve">
+    <value>Agent SSH</value>
+  </data>
+  <data name="TunnelAuthenticationPickerName" xml:space="preserve">
+    <value>Uwierzytelnianie tunelu</value>
+  </data>
+  <data name="TunnelHostFieldName" xml:space="preserve">
+    <value>Host tunelu</value>
+  </data>
+  <data name="TunnelPasswordFieldName" xml:space="preserve">
+    <value>Hasło tunelu</value>
+  </data>
+  <data name="TunnelPortFieldName" xml:space="preserve">
+    <value>Port tunelu</value>
+  </data>
+  <data name="TunnelUsernameFieldName" xml:space="preserve">
+    <value>Nazwa użytkownika tunelu</value>
+  </data>
+  <data name="TurnOffWorkspaceRouteName" xml:space="preserve">
+    <value>Wyłącz trasę obszaru roboczego</value>
+  </data>
+  <data name="UnsupportedUrlParameterUnnamed" xml:space="preserve">
+    <value>Sterownik {engine} w tej kompilacji nie może użyć parametru w adresie URL. Zapisz zamiast tego połączenie jako pary klucz=wartość.</value>
+  </data>
+  <data name="UnsupportedUrlParameters" xml:space="preserve">
+    <value>Sterownik {engine} w tej kompilacji nie obsługuje {names}. Usuń {count, plural, one {ten parametr} few {te parametry} many {te parametry} other {te parametry}} z adresu URL lub zapisz połączenie jako pary klucz=wartość.</value>
+  </data>
+  <data name="UpdatePasswordButton" xml:space="preserve">
+    <value>Aktualizuj hasło</value>
+  </data>
+  <data name="UpdateStoredPasswordDetail" xml:space="preserve">
+    <value>Nowe hasło zadziałało.</value>
+  </data>
+  <data name="UpdateStoredPasswordHeading" xml:space="preserve">
+    <value>Zaktualizować zapisane hasło dla „{name}”?</value>
+  </data>
+  <data name="UpdateStoredPasswordNotice" xml:space="preserve">
+    <value>W przeciwnym razie zapisane hasło pozostanie bez zmian, a ta trasa będzie używać nowego hasła do momentu rozłączenia.</value>
+  </data>
+  <data name="UseConnectionName" xml:space="preserve">
+    <value>Użyj połączenia {name}</value>
+  </data>
+  <data name="UseFolderButton" xml:space="preserve">
+    <value>Użyj folderu</value>
+  </data>
+  <data name="UseRouteName" xml:space="preserve">
+    <value>Użyj trasy {name}</value>
+  </data>
+  <data name="UsernameOptionalLabel" xml:space="preserve">
+    <value>Nazwa użytkownika (opcjonalnie)</value>
+  </data>
+  <data name="ValidatingProfileDetail" xml:space="preserve">
+    <value>Sprawdzanie poprawności profilu…</value>
+  </data>
+  <data name="VerificationAllChecksPassed" xml:space="preserve">
+    <value>Wszystkie przeprowadzone testy zakończyły się pomyślnie.</value>
+  </data>
+  <data name="VerificationConfigurationValid" xml:space="preserve">
+    <value>Konfiguracja połączenia jest prawidłowa.</value>
+  </data>
+  <data name="VerificationConfigurationValidatedTerminal" xml:space="preserve">
+    <value>Odwołania do środowiska uruchomieniowego i poświadczeń są prawidłowe. Zapisane poświadczenie jest pobierane dopiero przy uruchomieniu terminala.</value>
+  </data>
+  <data name="VerificationContainerReachable" xml:space="preserve">
+    <value>Kontener Docker jest osiągalny.</value>
+  </data>
+  <data name="VerificationDistributionReachable" xml:space="preserve">
+    <value>Dystrybucja WSL jest osiągalna.</value>
+  </data>
+  <data name="VerificationEndpointAuthenticated" xml:space="preserve">
+    <value>Punkt końcowy SSH zaakceptował uwierzytelnienie.</value>
+  </data>
+  <data name="VerificationRuntimeAvailable" xml:space="preserve">
+    <value>Wymagane lokalne środowisko uruchomieniowe jest dostępne.</value>
+  </data>
+  <data name="WebDavBaseUriLabel" xml:space="preserve">
+    <value>Bazowy URI</value>
+  </data>
+  <data name="WebDavUsernamePlaceholder" xml:space="preserve">
+    <value>Puste, gdy uwierzytelnianie nie jest wymagane</value>
+  </data>
+  <data name="WireGuardConfigurationCredentialLabel" xml:space="preserve">
+    <value>Poświadczenie konfiguracji WireGuard</value>
+  </data>
+  <data name="WireGuardConfigurationReferenceRequired" xml:space="preserve">
+    <value>Wprowadź odwołanie do poświadczenia konfiguracji WireGuard.</value>
+  </data>
+  <data name="WorkingDirectoryLabel" xml:space="preserve">
+    <value>Katalog roboczy</value>
+  </data>
+  <data name="WorkspaceNetworkStatusName" xml:space="preserve">
+    <value>Stan sieci obszaru roboczego: {status}</value>
+  </data>
+  <data name="WslDistributionLabel" xml:space="preserve">
+    <value>Dystrybucja</value>
+  </data>
+  <data name="WslDistributionRequired" xml:space="preserve">
+    <value>Dystrybucja WSL jest wymagana.</value>
+  </data>
+</root>

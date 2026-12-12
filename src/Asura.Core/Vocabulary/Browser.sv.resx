@@ -1,0 +1,651 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="ActionCanceled" xml:space="preserve">
+    <value>Webbläsaråtgärden avbröts.</value>
+  </data>
+  <data name="ActionFailed" xml:space="preserve">
+    <value>Webbläsaren kunde inte slutföra åtgärden.</value>
+  </data>
+  <data name="ActionFailedTryAgain" xml:space="preserve">
+    <value>Webbläsaren kunde inte slutföra åtgärden. Försök igen.</value>
+  </data>
+  <data name="ActionTimedOut" xml:space="preserve">
+    <value>Webbläsaren slutförde inte åtgärden i tid. Försök igen.</value>
+  </data>
+  <data name="ActionsMenu" xml:space="preserve">
+    <value>Webbläsaråtgärder</value>
+  </data>
+  <data name="AddressName" xml:space="preserve">
+    <value>Webbläsaradress</value>
+  </data>
+  <data name="AddressSuggestionsName" xml:space="preserve">
+    <value>Adressförslag i webbläsaren</value>
+  </data>
+  <data name="AuthenticationAdded" xml:space="preserve">
+    <value>HTTP-autentisering har lagts till. Lösenordet lagras endast i {store}.</value>
+  </data>
+  <data name="AuthenticationDetached" xml:space="preserve">
+    <value>HTTP-autentisering har kopplats bort från den här profilen.</value>
+  </data>
+  <data name="AuthenticationPasswordRequired" xml:space="preserve">
+    <value>Ange ett lösenord innan du kopplar HTTP-autentisering.</value>
+  </data>
+  <data name="AuthenticationPasswordTooLong" xml:space="preserve">
+    <value>{max, plural, one {Lösenord för HTTP-autentisering får inte vara längre än # UTF-8-byte.} other {Lösenord för HTTP-autentisering får inte vara längre än # UTF-8-byte.}}</value>
+  </data>
+  <data name="AuthenticationPortInvalid" xml:space="preserve">
+    <value>Porten för HTTP-autentisering måste vara tom eller ett tal från 1 till 65535.</value>
+  </data>
+  <data name="AuthenticationRefused" xml:space="preserve">
+    <value>Asura kan inte spara inloggningen med de här värdena. Kontrollera värd, port, realm och användarnamn och spara sedan igen.</value>
+  </data>
+  <data name="AuthenticationRemovedSecretKept" xml:space="preserve">
+    <value>HTTP-autentiseringen togs bort, men lösenordet kunde inte tas bort från {store}. Ta bort det under Inställningar › Säkerhet &amp; hemligheter.</value>
+  </data>
+  <data name="AuthenticationRouteRequired" xml:space="preserve">
+    <value>Välj den nätverksrutt som har behörighet att använda det här lösenordet.</value>
+  </data>
+  <data name="AuthenticationUpdated" xml:space="preserve">
+    <value>HTTP-autentiseringen har uppdaterats. Öppna webbläsarpaneler behåller sin fästa profilrevision.</value>
+  </data>
+  <data name="AuthenticationUpdatedSecretKept" xml:space="preserve">
+    <value>HTTP-autentiseringen uppdaterades, men det tidigare lösenordet kunde inte tas bort från {store}. Ta bort det under Inställningar › Säkerhet &amp; hemligheter.</value>
+  </data>
+  <data name="AutomationPausedNewTab" xml:space="preserve">
+    <value>Webbläsarautomatiseringen har pausats efter en osäker eller otillåten åtgärd. Sidan har bevarats; öppna en ny flik för att fortsätta automatiseringen.</value>
+  </data>
+  <data name="BrowserAuthenticationSchemeBasic" xml:space="preserve">
+    <value>Basic</value>
+  </data>
+  <data name="BrowserAuthenticationSchemeDigest" xml:space="preserve">
+    <value>Digest</value>
+  </data>
+  <data name="BrowserCouldNotStart" xml:space="preserve">
+    <value>Webbläsaren kunde inte starta.</value>
+  </data>
+  <data name="BrowserStateUnavailable" xml:space="preserve">
+    <value>Webbläsarens tillstånd är inte tillgängligt.</value>
+  </data>
+  <data name="BrowserStopped" xml:space="preserve">
+    <value>Webbläsaren stoppades.</value>
+  </data>
+  <data name="BuiltInProfilePerWorkspace" xml:space="preserve">
+    <value>Den inbyggda profilen har en krypterad webbläsarsession per arbetsyta. Inställningar rensar inte data mellan arbetsytor.</value>
+  </data>
+  <data name="CatalogDefaultProfileRules" xml:space="preserve">
+    <value>Standardwebbläsarprofilen måste förbli aktiverad och kan inte använda sparade autentiseringsuppgifter.</value>
+  </data>
+  <data name="CatalogDefaultProfileUndeletable" xml:space="preserve">
+    <value>Standardwebbläsarprofilen kan inte tas bort.</value>
+  </data>
+  <data name="CertificateRejectedBody" xml:space="preserve">
+    <value>Asura litar inte på certifikatet för {address}.</value>
+  </data>
+  <data name="CertificateRejectedTitle" xml:space="preserve">
+    <value>Certifikatet avvisades</value>
+  </data>
+  <data name="ChooseDownloadLocationBody" xml:space="preserve">
+    <value>Välj var {fileName} ska sparas. Den sparade filen ligger utanför den krypterade webbläsarprofilen.</value>
+  </data>
+  <data name="ChooseDownloadLocationTitle" xml:space="preserve">
+    <value>Välj hämtningsplats</value>
+  </data>
+  <data name="ClearCategoriesDone" xml:space="preserve">
+    <value>De valda kategorierna av webbläsardata rensades från denna exakta profilrevision.</value>
+  </data>
+  <data name="ClearCloseTabsFirst" xml:space="preserve">
+    <value>Stäng webbläsarflikar som använder denna exakta profil och återställ sedan dess sparade webbinnehåll.</value>
+  </data>
+  <data name="ClearCookiesDone" xml:space="preserve">
+    <value>Cookies rensades från denna exakta profilrevision.</value>
+  </data>
+  <data name="ClearDataCanceled" xml:space="preserve">
+    <value>Rensning av webbläsardata avbröts.</value>
+  </data>
+  <data name="ClearDataKeptWhileRecoveryPending" xml:space="preserve">
+    <value>Sparade webbläsardata behålls medan återställning väntar. Försök återställa igen innan du rensar dem.</value>
+  </data>
+  <data name="ClearDataUnavailable" xml:space="preserve">
+    <value>Rensning av webbläsardata är inte tillgänglig i den här versionen av Asura.</value>
+  </data>
+  <data name="ClearEncryptedStateDeleted" xml:space="preserve">
+    <value>Den valda profilens krypterade webbläsartillstånd togs bort.</value>
+  </data>
+  <data name="ClearHistory" xml:space="preserve">
+    <value>Rensa webbhistorik</value>
+  </data>
+  <data name="ClearHistoryCanceled" xml:space="preserve">
+    <value>Webbläsardata rensades; rensningen av webbhistorik avbröts.</value>
+  </data>
+  <data name="ClearHistoryFailed" xml:space="preserve">
+    <value>Webbläsardata rensades, men Asura kunde inte rensa webbhistoriken. Försök rensa den igen.</value>
+  </data>
+  <data name="ClearHttpAuthenticationDone" xml:space="preserve">
+    <value>HTTP-autentisering rensades från denna exakta profilrevision.</value>
+  </data>
+  <data name="ClearNoData" xml:space="preserve">
+    <value>Denna exakta profilrevision har inga webbläsardata.</value>
+  </data>
+  <data name="ClearNotConfirmed" xml:space="preserve">
+    <value>Den inbyggda webbläsaren bekräftade inte att profildata rensades.</value>
+  </data>
+  <data name="ClearOtherRevisionOpen" xml:space="preserve">
+    <value>En öppen webbläsare använder fortfarande en annan revision av den här profilen. Stäng den innan du rensar data.</value>
+  </data>
+  <data name="ClearProfileCanceled" xml:space="preserve">
+    <value>Rensning av webbläsarprofilen avbröts.</value>
+  </data>
+  <data name="ClearProfileNotOpened" xml:space="preserve">
+    <value>Det gick inte att öppna den krypterade webbläsarprofilen för att rensa den.</value>
+  </data>
+  <data name="ClearRevisionFailed" xml:space="preserve">
+    <value>Den inbyggda webbläsaren kunde inte rensa denna exakta profilrevision.</value>
+  </data>
+  <data name="CloseFindName" xml:space="preserve">
+    <value>Stäng sökning på sidan</value>
+  </data>
+  <data name="CloseFindTooltip" xml:space="preserve">
+    <value>Stäng sök</value>
+  </data>
+  <data name="ClosePanel" xml:space="preserve">
+    <value>Stäng webbläsarpanel</value>
+  </data>
+  <data name="ConnectionFailedTitle" xml:space="preserve">
+    <value>Webbläsaranslutningen misslyckades</value>
+  </data>
+  <data name="ContextCopyImageAddress" xml:space="preserve">
+    <value>Kopiera bildadress</value>
+  </data>
+  <data name="ContextCopyLinkAddress" xml:space="preserve">
+    <value>Kopiera länkadress</value>
+  </data>
+  <data name="ContextDeveloperTools" xml:space="preserve">
+    <value>Utvecklarverktyg</value>
+  </data>
+  <data name="ContextOpenImageInNewTab" xml:space="preserve">
+    <value>Öppna bild i ny flik</value>
+  </data>
+  <data name="ContextOpenLinkInNewPanel" xml:space="preserve">
+    <value>Öppna länk i ny panel</value>
+  </data>
+  <data name="DataKeptWhileUnavailable" xml:space="preserve">
+    <value>Sparade webbläsardata behålls medan webbläsaren är otillgänglig. Använd Försök igen med webbläsaren för att återställa dem.</value>
+  </data>
+  <data name="DevToolsTooltip" xml:space="preserve">
+    <value>Utvecklarverktyg</value>
+  </data>
+  <data name="DevToolsUnavailable" xml:space="preserve">
+    <value>Utvecklarverktyg är inte tillgängliga förrän webbläsaren är redo.</value>
+  </data>
+  <data name="DialogBlockedBody" xml:space="preserve">
+    <value>Den här sidan försökte avbryta webbläsaren med en dialogruta.</value>
+  </data>
+  <data name="DialogBlockedTitle" xml:space="preserve">
+    <value>Siddialogruta blockerad</value>
+  </data>
+  <data name="DismissEventNoticeName" xml:space="preserve">
+    <value>Avfärda händelsemeddelande från webbläsaren</value>
+  </data>
+  <data name="DocumentChangedAfterNavigation" xml:space="preserve">
+    <value>Webbläsardokumentet ändrades efter att navigeringen godkänts.</value>
+  </data>
+  <data name="DownloadCanceledBody" xml:space="preserve">
+    <value>Ingen fil sparades.</value>
+  </data>
+  <data name="DownloadCanceledTitle" xml:space="preserve">
+    <value>Hämtning avbruten</value>
+  </data>
+  <data name="DownloadCompleteBody" xml:space="preserve">
+    <value>Filen sparades på platsen du valde.</value>
+  </data>
+  <data name="DownloadCompleteNamedBody" xml:space="preserve">
+    <value>{fileName} sparades på platsen du valde.</value>
+  </data>
+  <data name="DownloadCompleteTitle" xml:space="preserve">
+    <value>Hämtningen är klar</value>
+  </data>
+  <data name="DownloadProgressName" xml:space="preserve">
+    <value>Hämtningsförlopp</value>
+  </data>
+  <data name="DownloadReceived" xml:space="preserve">
+    <value>Tog emot {received}.</value>
+  </data>
+  <data name="DownloadReceivedOfTotal" xml:space="preserve">
+    <value>Tog emot {received} av {total}.</value>
+  </data>
+  <data name="DownloadingTitle" xml:space="preserve">
+    <value>Hämtar {fileName}</value>
+  </data>
+  <data name="DurableDataEncrypted" xml:space="preserve">
+    <value>Beständiga webbläsarsessionsdata krypteras mellan appkörningar.</value>
+  </data>
+  <data name="EngineFailed" xml:space="preserve">
+    <value>Ett fel uppstod i den inbyggda webbläsarmotorn.</value>
+  </data>
+  <data name="EnterCompleteAddress" xml:space="preserve">
+    <value>Ange en fullständig HTTP- eller HTTPS-adress, till exempel https://example.com.</value>
+  </data>
+  <data name="EventNoticeName" xml:space="preserve">
+    <value>Händelsemeddelande från webbläsaren</value>
+  </data>
+  <data name="FileTypeAudio" xml:space="preserve">
+    <value>Ljud</value>
+  </data>
+  <data name="FileTypeVideos" xml:space="preserve">
+    <value>Videor</value>
+  </data>
+  <data name="FindInPage" xml:space="preserve">
+    <value>Sök på sidan</value>
+  </data>
+  <data name="FindInPageWatermark" xml:space="preserve">
+    <value>Sök på sidan</value>
+  </data>
+  <data name="FindMatchOrdinal" xml:space="preserve">
+    <value>{ordinal, number} av {count, number}</value>
+  </data>
+  <data name="FindNoMatches" xml:space="preserve">
+    <value>Inga träffar</value>
+  </data>
+  <data name="FindResultCountName" xml:space="preserve">
+    <value>Antal sökträffar</value>
+  </data>
+  <data name="FindSearching" xml:space="preserve">
+    <value>Söker…</value>
+  </data>
+  <data name="FindTextInPageName" xml:space="preserve">
+    <value>Sök text på sidan</value>
+  </data>
+  <data name="ForwardTooltip" xml:space="preserve">
+    <value>Framåt</value>
+  </data>
+  <data name="GoBackName" xml:space="preserve">
+    <value>Gå bakåt</value>
+  </data>
+  <data name="GoForwardName" xml:space="preserve">
+    <value>Gå framåt</value>
+  </data>
+  <data name="HistoryClearFailed" xml:space="preserve">
+    <value>Asura kunde inte rensa webbhistoriken. Försök igen.</value>
+  </data>
+  <data name="HistoryNoNext" xml:space="preserve">
+    <value>Det finns ingen nästa post i webbläsarhistoriken.</value>
+  </data>
+  <data name="HistoryNoPrevious" xml:space="preserve">
+    <value>Det finns ingen föregående post i webbläsarhistoriken.</value>
+  </data>
+  <data name="HistoryUnavailableNotSaving" xml:space="preserve">
+    <value>Webbhistoriken är inte tillgänglig just nu. Sidor du besöker sparas inte i den.</value>
+  </data>
+  <data name="HistoryUnavailableRetry" xml:space="preserve">
+    <value>Webbhistoriken är inte tillgänglig just nu. Försök igen.</value>
+  </data>
+  <data name="NavigateNotReady" xml:space="preserve">
+    <value>Webbläsaren kan inte navigera innan dess inbyggda renderare är redo.</value>
+  </data>
+  <data name="NavigationAddressMissing" xml:space="preserve">
+    <value>Webbläsaren rapporterade inte den slutförda toppnivåadressen.</value>
+  </data>
+  <data name="NavigationAlreadyInProgress" xml:space="preserve">
+    <value>Webbläsaren har redan en pågående toppnivånavigering.</value>
+  </data>
+  <data name="NavigationCertificateRejected" xml:space="preserve">
+    <value>Sidan blockerades eftersom dess certifikat inte är betrott.</value>
+  </data>
+  <data name="NavigationLoadFailed" xml:space="preserve">
+    <value>Webbläsaren kunde inte läsa in den begärda sidan.</value>
+  </data>
+  <data name="NavigationNetworkUnavailable" xml:space="preserve">
+    <value>Sidan är inte tillgänglig eftersom nätverket inte gick att nå.</value>
+  </data>
+  <data name="NavigationPolicyBlocked" xml:space="preserve">
+    <value>Webbläsaren blockerade en toppnivånavigering utanför den godkända målpolicyn.</value>
+  </data>
+  <data name="NavigationTimedOut" xml:space="preserve">
+    <value>Sidan tog för lång tid på sig att svara.</value>
+  </data>
+  <data name="NavigationUnsupportedAddress" xml:space="preserve">
+    <value>Webbläsaren blockerade en toppnivåadress som inte stöds.</value>
+  </data>
+  <data name="NextFindMatchName" xml:space="preserve">
+    <value>Nästa sökträff</value>
+  </data>
+  <data name="NextMatchTooltip" xml:space="preserve">
+    <value>Nästa träff</value>
+  </data>
+  <data name="NoWebData" xml:space="preserve">
+    <value>Inga sparade eller aktiva webbdata för den här profilen.</value>
+  </data>
+  <data name="OpenDevToolsName" xml:space="preserve">
+    <value>Öppna webbläsarens utvecklarverktyg</value>
+  </data>
+  <data name="OpenInSystemBrowserName" xml:space="preserve">
+    <value>Öppna aktuell sida i systemets webbläsare</value>
+  </data>
+  <data name="OpenInSystemBrowserTooltip" xml:space="preserve">
+    <value>Öppna i systemets webbläsare för inloggning</value>
+  </data>
+  <data name="OperationCanceled" xml:space="preserve">
+    <value>Webbläsaråtgärden avbröts.</value>
+  </data>
+  <data name="OverflowFindInPage" xml:space="preserve">
+    <value>Sök på sidan…</value>
+  </data>
+  <data name="OverflowOpenInSystemBrowser" xml:space="preserve">
+    <value>Öppna i systemets webbläsare</value>
+  </data>
+  <data name="PageRestartedBody" xml:space="preserve">
+    <value>Sidan stoppades oväntat och startades om. Cookies och sparade webbplatsdata finns kvar, men osparad formulärinmatning och annat sidtillstånd gick förlorat.</value>
+  </data>
+  <data name="PageRestartedTitle" xml:space="preserve">
+    <value>Sidan startades om</value>
+  </data>
+  <data name="PageStoppedBody" xml:space="preserve">
+    <value>Webbläsaren kunde inte starta om sidan. Osparat sidtillstånd gick förlorat.</value>
+  </data>
+  <data name="PageStoppedTitle" xml:space="preserve">
+    <value>Sidan stoppades</value>
+  </data>
+  <data name="PanelClosed" xml:space="preserve">
+    <value>Den här webbläsarpanelen stängdes. Öppna en ny webbläsarpanel och försök igen.</value>
+  </data>
+  <data name="PanelStatusDescription" xml:space="preserve">
+    <value>Webbläsare: {status}</value>
+  </data>
+  <data name="PermissionAny" xml:space="preserve">
+    <value>en webbläsarbehörighet</value>
+  </data>
+  <data name="PermissionCamera" xml:space="preserve">
+    <value>kameran</value>
+  </data>
+  <data name="PermissionClipboard" xml:space="preserve">
+    <value>urklipp</value>
+  </data>
+  <data name="PermissionDeniedBody" xml:space="preserve">
+    <value>{origin} bad om att få använda {permissions}. Asura tillät det inte.</value>
+  </data>
+  <data name="PermissionDeniedTitle" xml:space="preserve">
+    <value>Behörighet nekad</value>
+  </data>
+  <data name="PermissionDevice" xml:space="preserve">
+    <value>en ansluten enhet</value>
+  </data>
+  <data name="PermissionFileSystem" xml:space="preserve">
+    <value>filer på den här datorn</value>
+  </data>
+  <data name="PermissionLocation" xml:space="preserve">
+    <value>din plats</value>
+  </data>
+  <data name="PermissionMicrophone" xml:space="preserve">
+    <value>mikrofonen</value>
+  </data>
+  <data name="PermissionNotifications" xml:space="preserve">
+    <value>aviseringar</value>
+  </data>
+  <data name="PermissionOther" xml:space="preserve">
+    <value>en annan webbläsarfunktion</value>
+  </data>
+  <data name="PermissionScreenCapture" xml:space="preserve">
+    <value>skärminspelning</value>
+  </data>
+  <data name="PermissionStorage" xml:space="preserve">
+    <value>webbplatslagring</value>
+  </data>
+  <data name="PersistenceDurable" xml:space="preserve">
+    <value>Krypterad session, återställs mellan körningar</value>
+  </data>
+  <data name="PersistencePrivate" xml:space="preserve">
+    <value>Privat session, kasseras när panelen stängs</value>
+  </data>
+  <data name="PersistenceUnsupported" xml:space="preserve">
+    <value>Policy som inte stöds</value>
+  </data>
+  <data name="PinnedProfileLabel" xml:space="preserve">
+    <value>Profil: {profile}</value>
+  </data>
+  <data name="PinnedProfileName" xml:space="preserve">
+    <value>Fäst webbläsarprofil</value>
+  </data>
+  <data name="PopupClose" xml:space="preserve">
+    <value>Stäng popup-fönster</value>
+  </data>
+  <data name="PopupOrigin" xml:space="preserve">
+    <value>Popup-fönster · {origin}</value>
+  </data>
+  <data name="PreviousFindMatchName" xml:space="preserve">
+    <value>Föregående sökträff</value>
+  </data>
+  <data name="PreviousMatchTooltip" xml:space="preserve">
+    <value>Föregående träff</value>
+  </data>
+  <data name="PrivatePanelsOwnContext" xml:space="preserve">
+    <value>Varje privat panel använder sin egen session i minnet. Stäng panelen för att rensa dess cookies, cache och webbplatsdata.</value>
+  </data>
+  <data name="PrivateProfileCreated" xml:space="preserve">
+    <value>Privat webbläsarprofil skapad. Dess session kasseras när panelen stängs.</value>
+  </data>
+  <data name="ProcessStoppedUnexpectedly" xml:space="preserve">
+    <value>Den inbyggda webbläsarprocessen stoppades oväntat.</value>
+  </data>
+  <data name="ProfileChoiceDurable" xml:space="preserve">
+    <value>Krypterad session som återställs mellan körningar</value>
+  </data>
+  <data name="ProfileChoicePrivate" xml:space="preserve">
+    <value>Privat för den här nya webbläsarpanelen</value>
+  </data>
+  <data name="ProfileChoiceUnsupported" xml:space="preserve">
+    <value>Webbläsarpolicy som inte stöds</value>
+  </data>
+  <data name="ProfileCreated" xml:space="preserve">
+    <value>Webbläsarprofil skapad. Dess session kommer att återställas från krypterad lagring.</value>
+  </data>
+  <data name="ProfileDataState" xml:space="preserve">
+    <value>{sessions, plural, one {# öppen webbläsarsession} other {# öppna webbläsarsessioner}}, {panels, plural, one {# panel använder den} other {# paneler använder den}}, {bytes, plural, one {# krypterad byte sparad} other {# krypterade byte sparade}} mellan körningar.</value>
+  </data>
+  <data name="ProfileDeleted" xml:space="preserve">
+    <value>Metadata för webbläsarprofilen har tagits bort. Öppna paneler behåller sin fästa revision tills de stängs.</value>
+  </data>
+  <data name="ProfileDeletedSecretKept" xml:space="preserve">
+    <value>Webbläsarprofilen togs bort, men dess gamla lösenord kunde inte tas bort från {store}. Ta bort det under Inställningar › Säkerhet &amp; hemligheter.</value>
+  </data>
+  <data name="ProfileDisabled" xml:space="preserve">
+    <value>Webbläsarprofilen inaktiverades. Öppna paneler behåller sin fästa revision.</value>
+  </data>
+  <data name="ProfileEnabled" xml:space="preserve">
+    <value>Webbläsarprofilen aktiverades för nya paneler.</value>
+  </data>
+  <data name="ProfileGone" xml:space="preserve">
+    <value>Den webbläsarprofilen finns inte längre.</value>
+  </data>
+  <data name="ProfileIsolatedWorkspace" xml:space="preserve">
+    <value>{profile} · Isolerad arbetsyta</value>
+  </data>
+  <data name="ProfileNameInvalid" xml:space="preserve">
+    <value>{max, plural, one {Ange ett profilnamn på högst # tecken utan radbrytningar och skapa den sedan igen.} other {Ange ett profilnamn på högst # tecken utan radbrytningar och skapa den sedan igen.}}</value>
+  </data>
+  <data name="ProfilePinDisabled" xml:space="preserve">
+    <value>Webbläsarprofilen ”{name}” är avstängd. Aktivera den eller välj en annan profil och öppna sedan panelen igen.</value>
+  </data>
+  <data name="ProfilePinMissing" xml:space="preserve">
+    <value>Den valda webbläsarprofilen finns inte längre. Välj en annan profil i webbläsarinställningarna och öppna sedan panelen igen.</value>
+  </data>
+  <data name="RecoveringFromSnapshot" xml:space="preserve">
+    <value>Den inbyggda webbläsarens renderare återhämtar sig från en ögonblicksbild av dokumentet som överskred tidsgränsen.</value>
+  </data>
+  <data name="ReloadNotReady" xml:space="preserve">
+    <value>Webbläsaren kan inte läsa om innan dess inbyggda renderare är redo.</value>
+  </data>
+  <data name="ReloadPage" xml:space="preserve">
+    <value>Läs om sida</value>
+  </data>
+  <data name="ReloadPageName" xml:space="preserve">
+    <value>Läs om sida</value>
+  </data>
+  <data name="ReloadTooltip" xml:space="preserve">
+    <value>Läs om</value>
+  </data>
+  <data name="RendererDetached" xml:space="preserve">
+    <value>Webbläsarens renderare är frånkopplad.</value>
+  </data>
+  <data name="RendererFailed" xml:space="preserve">
+    <value>Ett fel uppstod i webbläsarens renderare.</value>
+  </data>
+  <data name="RestartAsura" xml:space="preserve">
+    <value>Starta om Asura</value>
+  </data>
+  <data name="Retrying" xml:space="preserve">
+    <value>Försöker igen…</value>
+  </data>
+  <data name="RouteDirect" xml:space="preserve">
+    <value>Direkt</value>
+  </data>
+  <data name="RouteSsh" xml:space="preserve">
+    <value>SSH · {connection}</value>
+  </data>
+  <data name="RouteWorkspaceNetwork" xml:space="preserve">
+    <value>Arbetsytans nätverk · {route}</value>
+  </data>
+  <data name="RunRecoveryActionName" xml:space="preserve">
+    <value>Kör återställningsåtgärd för webbläsaren</value>
+  </data>
+  <data name="SandboxHelperNotSetUp" xml:space="preserve">
+    <value>Webbläsarens sandlådehjälpare är inte konfigurerad och det här systemet tillåter inte oprivilegierade användarnamnrymder. Sätt root som ägare för {path} med läget 4755, eller tillåt användarnamnrymder för Asura; Linux-avsnittet i README beskriver båda.</value>
+  </data>
+  <data name="SandboxNoUserNamespaces" xml:space="preserve">
+    <value>Webbläsaren kräver oprivilegierade användarnamnrymder, vilket det här systemet inte tillåter. Installera .deb- eller .rpm-paketet i stället, eller tillåt användarnamnrymder för Asura; Linux-avsnittet i README beskriver båda.</value>
+  </data>
+  <data name="SandboxRunningAsRoot" xml:space="preserve">
+    <value>Webbläsaren kan inte köras medan Asura körs som root. Starta Asura som en vanlig användare.</value>
+  </data>
+  <data name="SessionClosed" xml:space="preserve">
+    <value>Webbläsarsessionen är stängd.</value>
+  </data>
+  <data name="SessionStatusName" xml:space="preserve">
+    <value>Status för webbläsarsession</value>
+  </data>
+  <data name="SharingPerWorkspace" xml:space="preserve">
+    <value>Separera per arbetsyta</value>
+  </data>
+  <data name="SharingPerWorkspaceDescription" xml:space="preserve">
+    <value>Äldre standardpaneler behåller en separat krypterad webbläsarsession för varje arbetsyta.</value>
+  </data>
+  <data name="SharingShared" xml:space="preserve">
+    <value>Delad mellan arbetsytor</value>
+  </data>
+  <data name="SharingSharedDescription" xml:space="preserve">
+    <value>Äldre standardpaneler delar en krypterad webbläsarsession.</value>
+  </data>
+  <data name="SocksProxyUnsupported" xml:space="preserve">
+    <value>Den här webbläsaren kan inte använda en SOCKS-proxy. Välj en annan rutt.</value>
+  </data>
+  <data name="StartFailed" xml:space="preserve">
+    <value>Asura kunde inte starta webbläsaren på den här anslutningen. Försök igen eller välj en annan anslutning från anslutningsmenyn.</value>
+  </data>
+  <data name="StartTimedOut" xml:space="preserve">
+    <value>Webbläsaren startade inte i tid. Försök igen eller välj en annan anslutning från anslutningsmenyn.</value>
+  </data>
+  <data name="StartingBrowser" xml:space="preserve">
+    <value>Startar webbläsaren…</value>
+  </data>
+  <data name="StartupClosing" xml:space="preserve">
+    <value>Webbläsaren stängs.</value>
+  </data>
+  <data name="StartupCouldNotStart" xml:space="preserve">
+    <value>Webbläsaren kunde inte starta.</value>
+  </data>
+  <data name="StartupCouldNotStartRestart" xml:space="preserve">
+    <value>Webbläsaren kunde inte starta. Du kan använda de andra verktygen och starta om Asura för att prova webbläsaren igen.</value>
+  </data>
+  <data name="StartupFailedTitle" xml:space="preserve">
+    <value>Start av webbläsaren misslyckades</value>
+  </data>
+  <data name="StartupProfileRecoveryUnfinished" xml:space="preserve">
+    <value>Återställningen av webbläsarprofilen har inte slutförts.</value>
+  </data>
+  <data name="StartupSavedDataUnavailable" xml:space="preserve">
+    <value>Sparade webbläsardata är inte tillgängliga.</value>
+  </data>
+  <data name="StartupSessionsNeedRecovery" xml:space="preserve">
+    <value>Sparade webbläsarsessioner måste återställas. Försök med webbläsaren igen när den här arbetsytan har öppnats klart.</value>
+  </data>
+  <data name="StartupStarting" xml:space="preserve">
+    <value>Webbläsaren startar. Försök öppna den här panelen igen.</value>
+  </data>
+  <data name="StartupStillUnavailable" xml:space="preserve">
+    <value>Webbläsaren är fortfarande otillgänglig. Du kan använda de andra verktygen och försöka igen.</value>
+  </data>
+  <data name="StartupUnavailableRetry" xml:space="preserve">
+    <value>Webbläsaren är otillgänglig. Du kan använda de andra verktygen och försöka igen efter att ha kontrollerat tillgängligt diskutrymme.</value>
+  </data>
+  <data name="StartupWebsiteDataNotRestored" xml:space="preserve">
+    <value>Det gick inte att återställa sparade webbplatsdata. Du kan behöva logga in igen.</value>
+  </data>
+  <data name="StatusBlocked" xml:space="preserve">
+    <value>Blockerad</value>
+  </data>
+  <data name="StatusFailed" xml:space="preserve">
+    <value>Misslyckades</value>
+  </data>
+  <data name="StatusOffline" xml:space="preserve">
+    <value>Offline</value>
+  </data>
+  <data name="StatusProcessStopped" xml:space="preserve">
+    <value>Processen stoppades</value>
+  </data>
+  <data name="StatusStarting" xml:space="preserve">
+    <value>Startar</value>
+  </data>
+  <data name="StatusStopped" xml:space="preserve">
+    <value>Stoppad</value>
+  </data>
+  <data name="StatusTimedOut" xml:space="preserve">
+    <value>Tidsgränsen överskreds</value>
+  </data>
+  <data name="StatusWaiting" xml:space="preserve">
+    <value>Väntar</value>
+  </data>
+  <data name="StopLoadingPageName" xml:space="preserve">
+    <value>Sluta läsa in sidan</value>
+  </data>
+  <data name="StopLoadingTooltip" xml:space="preserve">
+    <value>Sluta läsa in</value>
+  </data>
+  <data name="StopNotReady" xml:space="preserve">
+    <value>Webbläsaren kan inte stoppas innan dess inbyggda renderare är redo.</value>
+  </data>
+  <data name="SurfaceDisposedBeforeNavigation" xml:space="preserve">
+    <value>Den inbyggda webbläsarytan kasserades innan navigeringen slutfördes.</value>
+  </data>
+  <data name="SurfaceHelpText" xml:space="preserve">
+    <value>Inbäddat Chromium-innehåll för den aktiva webbläsarpanelen.</value>
+  </data>
+  <data name="SystemBrowserFailed" xml:space="preserve">
+    <value>Det gick inte att öppna systemets webbläsare.</value>
+  </data>
+  <data name="SystemBrowserNeedsWebPage" xml:space="preserve">
+    <value>Navigera den här panelen till en HTTP- eller HTTPS-sida innan du öppnar den i systemets webbläsare.</value>
+  </data>
+  <data name="UnavailableHeading" xml:space="preserve">
+    <value>Webbläsaren är otillgänglig</value>
+  </data>
+  <data name="WaitingForBrowserStart" xml:space="preserve">
+    <value>Väntar på att webbläsaren ska starta…</value>
+  </data>
+  <data name="WebBrowserHelp" xml:space="preserve">
+    <value>Webbinnehåll för den här webbläsarpanelen.</value>
+  </data>
+  <data name="WebBrowserName" xml:space="preserve">
+    <value>Webbläsare</value>
+  </data>
+</root>

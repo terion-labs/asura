@@ -1076,8 +1076,8 @@ public sealed partial class AgentChatViewModelTests
         Assert.Equal(request.AffectedToolTitles, pending.AffectedToolTitles);
         Assert.Contains("2026", pending.ExpiresAt, StringComparison.Ordinal);
         Assert.Contains("Off to Ask for this run", pending.AccessibleName);
-        Assert.Contains("grants no action", pending.GrantWarning);
-        Assert.Contains("ordinary exact approval", pending.GrantWarning);
+        Assert.Contains("doesn't approve any action", pending.GrantWarning);
+        Assert.Contains("requires its own approval", pending.GrantWarning);
 
         Assert.Equal("Capability request", viewModel.StateLabel);
         Assert.Equal("Capability request", viewModel.ConnectionStatus);

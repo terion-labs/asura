@@ -1,0 +1,3152 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="AbortOperationConfirm" xml:space="preserve">
+    <value>Ματαίωση λειτουργίας</value>
+  </data>
+  <data name="AbortOperationDetail" xml:space="preserve">
+    <value>Το Git θα επαναφέρει την κατάσταση πριν από αυτή τη λειτουργία. Τυχόν επεξεργασίες επίλυσης ενδέχεται να χαθούν.</value>
+  </data>
+  <data name="AbortOperationHeading" xml:space="preserve">
+    <value>{kind, select, Merge {Ματαίωση συγχώνευσης;} Rebase {Ματαίωση rebase;} CherryPick {Ματαίωση cherry-pick;} Revert {Ματαίωση revert;} Bisect {Ματαίωση bisect;} other {Ματαίωση λειτουργίας;}}</value>
+  </data>
+  <data name="ActivityFailureOutcome" xml:space="preserve">
+    <value>{code, select, Unsupported {Unsupported} GitUnavailable {GitUnavailable} NotARepository {NotARepository} CommandFailed {CommandFailed} InvalidResponse {InvalidResponse} ConnectionFailed {ConnectionFailed} TimedOut {TimedOut} Cancelled {Cancelled} OwnershipUntrusted {OwnershipUntrusted} CredentialStorageFailed {CredentialStorageFailed} AuthenticationRequired {AuthenticationRequired} other {{identifier}}}</value>
+  </data>
+  <data name="ActivityLogEmpty" xml:space="preserve">
+    <value>Δεν υπάρχουν ακόμη λειτουργίες σε αυτόν τον πίνακα.</value>
+  </data>
+  <data name="ActivityLogTitle" xml:space="preserve">
+    <value>Δραστηριότητα Git</value>
+  </data>
+  <data name="ActivityRefreshed" xml:space="preserve">
+    <value>Η κατάσταση του αποθετηρίου ανανεώθηκε.</value>
+  </data>
+  <data name="ActivitySucceeded" xml:space="preserve">
+    <value>Επιτυχία</value>
+  </data>
+  <data name="AddRemoteAction" xml:space="preserve">
+    <value>Προσθήκη remote</value>
+  </data>
+  <data name="AddRemoteTitle" xml:space="preserve">
+    <value>Προσθήκη remote</value>
+  </data>
+  <data name="AddWorktreeAction" xml:space="preserve">
+    <value>Προσθήκη worktree</value>
+  </data>
+  <data name="AddWorktreeDetail" xml:space="preserve">
+    <value>Το Git δημιουργεί ένα συνδεδεμένο worktree σε αυτή τη διαδρομή και κάνει checkout την αρχική αναθεώρηση εκεί.</value>
+  </data>
+  <data name="AddWorktreeTitle" xml:space="preserve">
+    <value>Προσθήκη worktree</value>
+  </data>
+  <data name="AuthorEmailField" xml:space="preserve">
+    <value>Email συντάκτη</value>
+  </data>
+  <data name="AuthorNameField" xml:space="preserve">
+    <value>Όνομα συντάκτη</value>
+  </data>
+  <data name="BaseRevisionField" xml:space="preserve">
+    <value>Αναθεώρηση βάσης</value>
+  </data>
+  <data name="BisectBadRevisionField" xml:space="preserve">
+    <value>Γνωστή ελαττωματική αναθεώρηση</value>
+  </data>
+  <data name="BisectCandidate" xml:space="preserve">
+    <value>Υποψήφιο bisect: {sha}</value>
+  </data>
+  <data name="BisectFirstBad" xml:space="preserve">
+    <value>Το bisect εντόπισε το πρώτο ελαττωματικό commit: {sha}</value>
+  </data>
+  <data name="BisectGoodRevisionField" xml:space="preserve">
+    <value>Γνωστή έγκυρη αναθεώρηση</value>
+  </data>
+  <data name="BranchNameField" xml:space="preserve">
+    <value>Όνομα κλάδου</value>
+  </data>
+  <data name="ChangeAccessibleSummary" xml:space="preserve">
+    <value>{kind, select, Modified {Τροποποιήθηκε {path}} Added {Προστέθηκε {path}} Deleted {Διαγράφηκε {path}} Renamed {Μετονομάστηκε {path}} Copied {Αντιγράφηκε {path}} TypeChanged {Άλλαξε τύπος {path}} Untracked {Χωρίς παρακολούθηση {path}} Conflicted {Με διένεξη {path}} other {Άλλαξε {path}}}</value>
+  </data>
+  <data name="ChangeCount" xml:space="preserve">
+    <value>{count, plural, =0 {Καμία αλλαγή} one {# αλλαγή} other {# αλλαγές}}</value>
+  </data>
+  <data name="ChangeKindAdded" xml:space="preserve">
+    <value>Προστέθηκε</value>
+  </data>
+  <data name="ChangeKindChanged" xml:space="preserve">
+    <value>Άλλαξε</value>
+  </data>
+  <data name="ChangeKindConflicted" xml:space="preserve">
+    <value>Με διένεξη</value>
+  </data>
+  <data name="ChangeKindCopied" xml:space="preserve">
+    <value>Αντιγράφηκε</value>
+  </data>
+  <data name="ChangeKindDeleted" xml:space="preserve">
+    <value>Διαγράφηκε</value>
+  </data>
+  <data name="ChangeKindModified" xml:space="preserve">
+    <value>Τροποποιήθηκε</value>
+  </data>
+  <data name="ChangeKindRenamed" xml:space="preserve">
+    <value>Μετονομάστηκε</value>
+  </data>
+  <data name="ChangeKindTypeChanged" xml:space="preserve">
+    <value>Αλλαγή τύπου</value>
+  </data>
+  <data name="ChangeKindUntracked" xml:space="preserve">
+    <value>Χωρίς παρακολούθηση</value>
+  </data>
+  <data name="ChangeOriginDetail" xml:space="preserve">
+    <value>από {path}</value>
+  </data>
+  <data name="CheckoutWorktreeAction" xml:space="preserve">
+    <value>Δημιουργία worktree</value>
+  </data>
+  <data name="CheckoutWorktreeDescription" xml:space="preserve">
+    <value>Γίνεται checkout του «{branch}» σε ένα νέο συνδεδεμένο worktree σε αυτή τη διαδρομή.</value>
+  </data>
+  <data name="CheckoutWorktreeTitle" xml:space="preserve">
+    <value>Checkout ως worktree</value>
+  </data>
+  <data name="ClientAuthenticationFailed" xml:space="preserve">
+    <value>Το Git δεν μπόρεσε να ολοκληρώσει τη λειτουργία με έλεγχο ταυτότητας. Ελέγξτε τα διαπιστευτήριά σας και την πρόσβαση στο αποθετήριο.</value>
+  </data>
+  <data name="ClientCanceled" xml:space="preserve">
+    <value>Η λειτουργία ακυρώθηκε.</value>
+  </data>
+  <data name="ClientComparisonCommitInvalid" xml:space="preserve">
+    <value>Το Git επέστρεψε μη έγκυρο commit σύγκρισης.</value>
+  </data>
+  <data name="ClientConflictChanged" xml:space="preserve">
+    <value>Η διένεξη άλλαξε μετά το άνοιγμα του επιλυτή. Ανοίξτε τον ξανά πριν αποθηκεύσετε μια επίλυση.</value>
+  </data>
+  <data name="ClientConflictResolved" xml:space="preserve">
+    <value>Αυτό το αρχείο δεν έχει πλέον ανεπίλυτη διένεξη.</value>
+  </data>
+  <data name="ClientConflictTooLarge" xml:space="preserve">
+    <value>Αυτή η επίλυση υπερβαίνει το όριο επεξεργάσιμου περιεχομένου του 1 MiB. Χρησιμοποιήστε ένα εξωτερικό εργαλείο συγχώνευσης.</value>
+  </data>
+  <data name="ClientConflictUnreadable" xml:space="preserve">
+    <value>Δεν ήταν δυνατή η ανάγνωση των καταχωρίσεων ευρετηρίου της διένεξης.</value>
+  </data>
+  <data name="ClientConnectionFailed" xml:space="preserve">
+    <value>Η σύνδεση απέτυχε.</value>
+  </data>
+  <data name="ClientCredentialsNotSaved" xml:space="preserve">
+    <value>Η λειτουργία Git πέτυχε, αλλά δεν ήταν δυνατή η αποθήκευση των διαπιστευτηρίων.</value>
+  </data>
+  <data name="ClientExitCode" xml:space="preserve">
+    <value>Το Git τερματίστηκε με κωδικό εξόδου {code}.</value>
+  </data>
+  <data name="ClientFlowFinishPending" xml:space="preserve">
+    <value>Εκκρεμεί μια άλλη ολοκλήρωση Git Flow σε αυτό το worktree. Συνεχίστε εκείνη την ολοκλήρωση ή απορρίψτε πρώτα το πλάνο της.</value>
+  </data>
+  <data name="ClientFlowFinishStopped" xml:space="preserve">
+    <value>Η ολοκλήρωση Git Flow σταμάτησε μετά από {count, plural, one {# ολοκληρωμένο βήμα} other {# ολοκληρωμένα βήματα}}. Συνεχίστε την ίδια ολοκλήρωση αφού επιλύσετε το πρόβλημα. {reason}</value>
+  </data>
+  <data name="ClientFlowPlanInvalid" xml:space="preserve">
+    <value>Το αποθηκευμένο πλάνο ολοκλήρωσης Git Flow δεν είναι έγκυρο.</value>
+  </data>
+  <data name="ClientFlowPlanUnreadable" xml:space="preserve">
+    <value>Δεν ήταν δυνατή η ανάγνωση του αποθηκευμένου πλάνου ολοκλήρωσης Git Flow.</value>
+  </data>
+  <data name="ClientFlowRequestInvalid" xml:space="preserve">
+    <value>Το αποθηκευμένο αίτημα ολοκλήρωσης Git Flow δεν είναι έγκυρο.</value>
+  </data>
+  <data name="ClientFlowResolveFirst" xml:space="preserve">
+    <value>Επιλύστε και συνεχίστε ή ματαιώστε την τρέχουσα λειτουργία Git πριν συνεχίσετε αυτή την ολοκλήρωση Git Flow.</value>
+  </data>
+  <data name="ClientFlowSourceInvalid" xml:space="preserve">
+    <value>Το αποθηκευμένο commit προέλευσης Git Flow δεν είναι έγκυρο.</value>
+  </data>
+  <data name="ClientFlowSourceMoved" xml:space="preserve">
+    <value>Ο κλάδος προέλευσης Git Flow μετακινήθηκε αφού ξεκίνησε η ολοκλήρωση. Διατηρήθηκε.</value>
+  </data>
+  <data name="ClientFlowStopped" xml:space="preserve">
+    <value>Το Git Flow σταμάτησε μετά από {count, plural, one {# ολοκληρωμένο βήμα} other {# ολοκληρωμένα βήματα}}. {reason}</value>
+  </data>
+  <data name="ClientFlowTagMoved" xml:space="preserve">
+    <value>Η ετικέτα έκδοσης δείχνει ήδη σε διαφορετικό commit. Διατηρήθηκε.</value>
+  </data>
+  <data name="ClientFlowTargetInvalid" xml:space="preserve">
+    <value>Το αποθηκευμένο commit προορισμού Git Flow δεν είναι έγκυρο.</value>
+  </data>
+  <data name="ClientFlowTargetMoved" xml:space="preserve">
+    <value>Ο κλάδος προορισμού Git Flow μετακινήθηκε εκτός της εκκρεμούς συγχώνευσης. Απορρίψτε το πλάνο ολοκλήρωσης και ελέγξτε μια νέα ολοκλήρωση πριν συνεχίσετε.</value>
+  </data>
+  <data name="ClientFlowTopicBranchSame" xml:space="preserve">
+    <value>Ένας κλάδος θέματος Git Flow πρέπει να διαφέρει από τον κύριο κλάδο και τον κλάδο ανάπτυξης.</value>
+  </data>
+  <data name="ClientFlowVersionTargetInvalid" xml:space="preserve">
+    <value>Ο αποθηκευμένος προορισμός έκδοσης Git Flow δεν είναι έγκυρος.</value>
+  </data>
+  <data name="ClientFolderUnavailable" xml:space="preserve">
+    <value>Αυτός ο φάκελος δεν μπορεί να ανοιχτεί σε αυτή τη σύνδεση.</value>
+  </data>
+  <data name="ClientFolderUnreadable" xml:space="preserve">
+    <value>Το Asura δεν μπόρεσε να διαβάσει αυτόν τον φάκελο. Δοκιμάστε ξανά.</value>
+  </data>
+  <data name="ClientForcePushNeedsBranch" xml:space="preserve">
+    <value>Επιλέξτε έναν κλάδο προορισμού για force push.</value>
+  </data>
+  <data name="ClientForcePushNeedsReview" xml:space="preserve">
+    <value>Ένα force push απαιτεί έναν κλάδο προορισμού και το ελεγμένο απομακρυσμένο commit του. Ανανεώστε και ελέγξτε πρώτα τον προορισμό.</value>
+  </data>
+  <data name="ClientHostingAccountNotSaved" xml:space="preserve">
+    <value>Η σύνδεση πέτυχε, αλλά δεν ήταν δυνατή η αποθήκευση του λογαριασμού.</value>
+  </data>
+  <data name="ClientHostingAccountUnavailable" xml:space="preserve">
+    <value>Αυτός ο λογαριασμός δεν είναι διαθέσιμος σε αυτόν τον χώρο εργασίας.</value>
+  </data>
+  <data name="ClientHostingAccountsUnreadable" xml:space="preserve">
+    <value>Το Asura δεν μπόρεσε να διαβάσει τους λογαριασμούς φιλοξενίας σας από το {store}. Βεβαιωθείτε ότι είναι ξεκλείδωτο και δοκιμάστε ξανά.</value>
+  </data>
+  <data name="ClientHostingApiAddress" xml:space="preserve">
+    <value>Χρησιμοποιήστε ένα βασικό URL API HTTPS χωρίς διαπιστευτήρια, παράμετρο ερωτήματος ή τμήμα fragment.</value>
+  </data>
+  <data name="ClientHostingCloneMismatch" xml:space="preserve">
+    <value>Η διεύθυνση κλωνοποίησης δεν ανήκει στον επιλεγμένο λογαριασμό φιλοξενίας.</value>
+  </data>
+  <data name="ClientHostingCredentialsInvalid" xml:space="preserve">
+    <value>Τα αποθηκευμένα διαπιστευτήρια λογαριασμού δεν είναι έγκυρα.</value>
+  </data>
+  <data name="ClientHostingHttpStatus" xml:space="preserve">
+    <value>Ο πάροχος φιλοξενίας επέστρεψε HTTP {status}.</value>
+  </data>
+  <data name="ClientHostingListUnreadable" xml:space="preserve">
+    <value>Δεν ήταν δυνατή η ανάγνωση της λίστας αποθετηρίων φιλοξενίας. Ελέγξτε τη σύνδεση και τη διεύθυνση API.</value>
+  </data>
+  <data name="ClientHostingRemoveFailed" xml:space="preserve">
+    <value>Δεν ήταν δυνατή η αφαίρεση των διαπιστευτηρίων φιλοξενίας.</value>
+  </data>
+  <data name="ClientHostingResponseTooLarge" xml:space="preserve">
+    <value>Η απόκριση του παρόχου υπερβαίνει το όριο του προγράμματος περιήγησης αποθετηρίων.</value>
+  </data>
+  <data name="ClientHostingSignInCanceled" xml:space="preserve">
+    <value>Η σύνδεση φιλοξενίας ακυρώθηκε.</value>
+  </data>
+  <data name="ClientHostingSignInFailed" xml:space="preserve">
+    <value>Η σύνδεση φιλοξενίας απέτυχε.</value>
+  </data>
+  <data name="ClientHostingTokenRejected" xml:space="preserve">
+    <value>Ο πάροχος φιλοξενίας απέρριψε αυτό το διακριτικό (token). Ελέγξτε τα δικαιώματα ανάγνωσης αποθετηρίων του.</value>
+  </data>
+  <data name="ClientHostingUnavailable" xml:space="preserve">
+    <value>Η πρόσβαση φιλοξενίας δεν είναι διαθέσιμη σε αυτή τη σύνδεση.</value>
+  </data>
+  <data name="ClientIdentityPartlySaved" xml:space="preserve">
+    <value>Δεν ήταν δυνατή η αποθήκευση του {setting}· προηγούμενα πεδία ενδέχεται να έχουν αποθηκευτεί. {reason}</value>
+  </data>
+  <data name="ClientIdentityRequired" xml:space="preserve">
+    <value>Απαιτούνται όνομα και email.</value>
+  </data>
+  <data name="ClientImageIndex" xml:space="preserve">
+    <value>Ευρετήριο</value>
+  </data>
+  <data name="ClientImageTooLarge" xml:space="preserve">
+    <value>Η εικόνα υπερβαίνει το όριο προεπισκόπησης των 16 MiB.</value>
+  </data>
+  <data name="ClientImageWorkingTree" xml:space="preserve">
+    <value>Δέντρο εργασίας</value>
+  </data>
+  <data name="ClientLfsForceReviewedOnly" xml:space="preserve">
+    <value>Η αναγκαστική εκτέλεση ισχύει μόνο για το ξεκλείδωμα ενός ελεγμένου κλειδώματος.</value>
+  </data>
+  <data name="ClientLfsLockChanged" xml:space="preserve">
+    <value>Το ελεγμένο κλείδωμα άλλαξε. Ανανεώστε τα κλειδώματα πριν το ξεκλειδώσετε.</value>
+  </data>
+  <data name="ClientLfsLockOwned" xml:space="preserve">
+    <value>Το κλείδωμα ανήκει στον χρήστη {owner}. Ελέγξτε ένα αναγκαστικό ξεκλείδωμα για να το αφαιρέσετε.</value>
+  </data>
+  <data name="ClientLfsLocksInvalid" xml:space="preserve">
+    <value>Το Git LFS επέστρεψε μη έγκυρη λίστα κλειδωμάτων.</value>
+  </data>
+  <data name="ClientLfsNoRemote" xml:space="preserve">
+    <value>Δεν έχει ρυθμιστεί κανένα Git remote για LFS. Προσθέστε ένα remote πριν κατεβάσετε αντικείμενα ή διαχειριστείτε κλειδώματα.</value>
+  </data>
+  <data name="ClientLfsRemoteAmbiguous" xml:space="preserve">
+    <value>Το remote LFS είναι ασαφές. Επιλέξτε ένα remote ή ρυθμίστε το remote.lfsdefault.</value>
+  </data>
+  <data name="ClientLfsRemoteGone" xml:space="preserve">
+    <value>Το επιλεγμένο remote LFS δεν υπάρχει πλέον.</value>
+  </data>
+  <data name="ClientLfsReviewLock" xml:space="preserve">
+    <value>Επιλέξτε και ελέγξτε το τρέχον κλείδωμα πριν το ξεκλειδώσετε.</value>
+  </data>
+  <data name="ClientLfsStatusInvalid" xml:space="preserve">
+    <value>Το Git LFS επέστρεψε μη έγκυρη λίστα κατάστασης.</value>
+  </data>
+  <data name="ClientLfsUnknownOwner" xml:space="preserve">
+    <value>Άγνωστος κάτοχος</value>
+  </data>
+  <data name="ClientNotSigned" xml:space="preserve">
+    <value>Χωρίς υπογραφή</value>
+  </data>
+  <data name="ClientOperationChanged" xml:space="preserve">
+    <value>Η λειτουργία Git άλλαξε. Ανανεώστε πριν συνεχίσετε.</value>
+  </data>
+  <data name="ClientOperationUnreadable" xml:space="preserve">
+    <value>Δεν ήταν δυνατή η ανάγνωση της κατάστασης της λειτουργίας Git.</value>
+  </data>
+  <data name="ClientOutputTooLarge" xml:space="preserve">
+    <value>Το Git παρήγαγε περισσότερη έξοδο από όση μπορεί να διαβάσει ο πίνακας.</value>
+  </data>
+  <data name="ClientOutputUnreadable" xml:space="preserve">
+    <value>Το Git απάντησε με έξοδο που το Asura δεν μπόρεσε να διαβάσει. Ανανεώστε και δοκιμάστε ξανά.</value>
+  </data>
+  <data name="ClientPanelConnectionUnsupported" xml:space="preserve">
+    <value>Οι πίνακες Git υποστηρίζουν τοπικές συνδέσεις και συνδέσεις SSH.</value>
+  </data>
+  <data name="ClientPatchDiffChanged" xml:space="preserve">
+    <value>Το diff άλλαξε ή δεν μπορεί να εφαρμοστεί μερικώς. Ανανεώστε και επιλέξτε ξανά τις γραμμές.</value>
+  </data>
+  <data name="ClientPatchNeedsCanonicalDiff" xml:space="preserve">
+    <value>Οι μερικές ενέργειες απαιτούν το κανονικό diff εργασίας. Εμφανίστε πρώτα τις αλλαγές κενών χαρακτήρων.</value>
+  </data>
+  <data name="ClientPatchTooLarge" xml:space="preserve">
+    <value>Το επιλεγμένο patch υπερβαίνει το όριο εισόδου του 1 MiB. Χρησιμοποιήστε ενέργειες ολόκληρου αρχείου για αυτή την αλλαγή.</value>
+  </data>
+  <data name="ClientPatchWrongSide" xml:space="preserve">
+    <value>Αυτή η ενέργεια δεν εφαρμόζεται στην επιλεγμένη πλευρά του diff.</value>
+  </data>
+  <data name="ClientRebaseHeadChanged" xml:space="preserve">
+    <value>Το HEAD άλλαξε μετά το άνοιγμα του πλάνου rebase. Ανοίξτε ξανά το πλάνο πριν το εφαρμόσετε.</value>
+  </data>
+  <data name="ClientRebaseRangeChanged" xml:space="preserve">
+    <value>Το εύρος του rebase άλλαξε μετά το άνοιγμα του πλάνου. Ανοίξτε ξανά το πλάνο πριν το εφαρμόσετε.</value>
+  </data>
+  <data name="ClientReflogMalformed" xml:space="preserve">
+    <value>Κακοσχηματισμένη καταχώριση reflog.</value>
+  </data>
+  <data name="ClientRepositoryConnectionUnsupported" xml:space="preserve">
+    <value>Τα αποθετήρια Git απαιτούν τοπική σύνδεση ή σύνδεση SSH.</value>
+  </data>
+  <data name="ClientSignInCanceled" xml:space="preserve">
+    <value>Η σύνδεση Git ακυρώθηκε.</value>
+  </data>
+  <data name="ClientSignatureExpired" xml:space="preserve">
+    <value>Η υπογραφή έληξε</value>
+  </data>
+  <data name="ClientSignatureInvalid" xml:space="preserve">
+    <value>Μη έγκυρη υπογραφή</value>
+  </data>
+  <data name="ClientSignatureUnavailable" xml:space="preserve">
+    <value>Η κατάσταση υπογραφής δεν είναι διαθέσιμη</value>
+  </data>
+  <data name="ClientSignatureUntrusted" xml:space="preserve">
+    <value>Έγκυρη υπογραφή· άγνωστη αξιοπιστία κλειδιού</value>
+  </data>
+  <data name="ClientSignatureUnverified" xml:space="preserve">
+    <value>Δεν ήταν δυνατή η επαλήθευση της υπογραφής</value>
+  </data>
+  <data name="ClientSignatureValid" xml:space="preserve">
+    <value>Έγκυρη υπογραφή</value>
+  </data>
+  <data name="ClientSigningKeyExpired" xml:space="preserve">
+    <value>Το κλειδί υπογραφής έληξε</value>
+  </data>
+  <data name="ClientSigningKeyRevoked" xml:space="preserve">
+    <value>Το κλειδί υπογραφής ανακλήθηκε</value>
+  </data>
+  <data name="ClientSubmoduleGone" xml:space="preserve">
+    <value>Η επιλεγμένη διαδρομή δεν είναι πλέον καταγεγραμμένο submodule.</value>
+  </data>
+  <data name="ClientSubmoduleIndexInvalid" xml:space="preserve">
+    <value>Το Git επέστρεψε μη έγκυρη καταχώριση ευρετηρίου submodule.</value>
+  </data>
+  <data name="ClientSubmoduleIndexTooLarge" xml:space="preserve">
+    <value>Το ευρετήριο submodule υπερέβη το όριο εξόδου του.</value>
+  </data>
+  <data name="ClientSubmoduleNotInitialized" xml:space="preserve">
+    <value>Αρχικοποιήστε το submodule πριν ανοίξετε ή συγκρίνετε τις αναθεωρήσεις του.</value>
+  </data>
+  <data name="ClientSubmoduleReplaced" xml:space="preserve">
+    <value>Ο φάκελος του submodule αντικαταστάθηκε ή είναι συμβολικός σύνδεσμος. Ανανεώστε πριν τον ανοίξετε.</value>
+  </data>
+  <data name="ClientTaskAuthenticated" xml:space="preserve">
+    <value>Το Git ολοκλήρωσε τη λειτουργία με έλεγχο ταυτότητας.</value>
+  </data>
+  <data name="ClientTaskOneIgnorePattern" xml:space="preserve">
+    <value>Εισαγάγετε ένα μοτίβο παράβλεψης.</value>
+  </data>
+  <data name="ClientTaskPastePatch" xml:space="preserve">
+    <value>Επικολλήστε πρώτα ένα patch.</value>
+  </data>
+  <data name="ClientTaskPatchTooLarge" xml:space="preserve">
+    <value>Αυτό το patch υπερβαίνει το όριο εισόδου του 1 MiB.</value>
+  </data>
+  <data name="ClientTaskStatusTiming" xml:space="preserve">
+    <value>Ανάγνωση κατάστασης: {milliseconds} ms</value>
+  </data>
+  <data name="ClientTimedOut" xml:space="preserve">
+    <value>Το Git δεν αποκρίθηκε εγκαίρως.</value>
+  </data>
+  <data name="ClientTreeEntryMalformed" xml:space="preserve">
+    <value>Κακοσχηματισμένη καταχώριση δέντρου.</value>
+  </data>
+  <data name="ClientUnavailable" xml:space="preserve">
+    <value>Δεν ήταν δυνατή η εκκίνηση του Git σε αυτή τη σύνδεση.</value>
+  </data>
+  <data name="CloneAction" xml:space="preserve">
+    <value>Κλωνοποίηση</value>
+  </data>
+  <data name="CloneChooseFolderTitle" xml:space="preserve">
+    <value>Επιλογή φακέλου για την κλωνοποίηση</value>
+  </data>
+  <data name="CloneDestinationField" xml:space="preserve">
+    <value>Διαδρομή προορισμού</value>
+  </data>
+  <data name="CloneDestinationNotEmpty" xml:space="preserve">
+    <value>Αυτός ο φάκελος δεν είναι κενός. Επιλέξτε έναν κενό φάκελο ή ένα νέο όνομα φακέλου.</value>
+  </data>
+  <data name="CloneDestinationNotEmptyUseFolder" xml:space="preserve">
+    <value>Αυτός ο φάκελος δεν είναι κενός. Για να κάνετε κλωνοποίηση σε έναν νέο φάκελο μέσα σε αυτόν, χρησιμοποιήστε το {path}.</value>
+  </data>
+  <data name="CloneFormTitle" xml:space="preserve">
+    <value>Κλωνοποίηση αποθετηρίου</value>
+  </data>
+  <data name="CloneProtocolField" xml:space="preserve">
+    <value>Πρωτόκολλο</value>
+  </data>
+  <data name="CommitAccessibleSummary" xml:space="preserve">
+    <value>{subject} από {author}, {date}, {sha}</value>
+  </data>
+  <data name="CommitCountInSentence" xml:space="preserve">
+    <value>{count, plural, =0 {κανένα commit} one {# commit} other {# commits}}</value>
+  </data>
+  <data name="CommitNoSubject" xml:space="preserve">
+    <value>(χωρίς θέμα)</value>
+  </data>
+  <data name="CommitSpellingTitle" xml:space="preserve">
+    <value>Ορθογραφία commit</value>
+  </data>
+  <data name="CommitSubjectGuide" xml:space="preserve">
+    <value>{length}/{guide} χαρακτήρες · μόνο ενδεικτικά</value>
+  </data>
+  <data name="CompareAction" xml:space="preserve">
+    <value>Σύγκριση</value>
+  </data>
+  <data name="CompareFormDetail" xml:space="preserve">
+    <value>Η προβολή αλλαγών θα εμφανίζει τον προορισμό σε σχέση με τη βάση.</value>
+  </data>
+  <data name="CompareFormTitle" xml:space="preserve">
+    <value>Σύγκριση αναθεωρήσεων</value>
+  </data>
+  <data name="ComparisonLabel" xml:space="preserve">
+    <value>Σύγκριση {baseRevision} → {target}</value>
+  </data>
+  <data name="ComparisonLocalChanges" xml:space="preserve">
+    <value>τοπικές αλλαγές</value>
+  </data>
+  <data name="ConflictAcceptCurrentDeletionButton" xml:space="preserve">
+    <value>Αποδοχή τρέχουσας διαγραφής</value>
+  </data>
+  <data name="ConflictAcceptIncomingDeletionButton" xml:space="preserve">
+    <value>Αποδοχή εισερχόμενης διαγραφής</value>
+  </data>
+  <data name="ConflictBaseIdentity" xml:space="preserve">
+    <value>Αντικείμενο αρχείου κοινού προγόνου, στάδιο 1: {fileObject}</value>
+  </data>
+  <data name="ConflictBaseMissing" xml:space="preserve">
+    <value>Αυτό το αρχείο δεν υπήρχε στον κοινό πρόγονο.</value>
+  </data>
+  <data name="ConflictBaseName" xml:space="preserve">
+    <value>Βάση</value>
+  </data>
+  <data name="ConflictBaseSegment" xml:space="preserve">
+    <value>Βάση</value>
+  </data>
+  <data name="ConflictBaseTab" xml:space="preserve">
+    <value>Βάση</value>
+  </data>
+  <data name="ConflictBinaryPath" xml:space="preserve">
+    <value>{path} · δυαδικό αρχείο· διατηρήστε μία έκδοση ή διαγράψτε το</value>
+  </data>
+  <data name="ConflictCombineCurrentAndIncomingButton" xml:space="preserve">
+    <value>Συνδυασμός τρέχουσας και εισερχόμενης</value>
+  </data>
+  <data name="ConflictCombineTooltip" xml:space="preserve">
+    <value>Αντικατάσταση του αποτελέσματος με την τρέχουσα έκδοση ακολουθούμενη από την εισερχόμενη</value>
+  </data>
+  <data name="ConflictCommonAncestorFileObjectName" xml:space="preserve">
+    <value>Αντικείμενο αρχείου κοινού προγόνου</value>
+  </data>
+  <data name="ConflictCommonAncestorName" xml:space="preserve">
+    <value>Κοινός πρόγονος</value>
+  </data>
+  <data name="ConflictConflictVersionName" xml:space="preserve">
+    <value>Έκδοση διένεξης</value>
+  </data>
+  <data name="ConflictCurrentDeleted" xml:space="preserve">
+    <value>Αυτό το αρχείο διαγράφηκε στην τρέχουσα έκδοση.</value>
+  </data>
+  <data name="ConflictCurrentIdentity" xml:space="preserve">
+    <value>Αναθεώρηση: {revision}
+Αντικείμενο αρχείου, στάδιο 2: {fileObject}</value>
+  </data>
+  <data name="ConflictCurrentName" xml:space="preserve">
+    <value>Τρέχουσα</value>
+  </data>
+  <data name="ConflictCurrentRebaseTip" xml:space="preserve">
+    <value>Ο κλάδος στον οποίο γίνεται rebase του «{branch}»</value>
+  </data>
+  <data name="ConflictCurrentRebaseTipNoBranch" xml:space="preserve">
+    <value>Ο κλάδος στον οποίο γίνεται rebase του ενεργού κλάδου</value>
+  </data>
+  <data name="ConflictCurrentRevisionAndFileObjectName" xml:space="preserve">
+    <value>Τρέχουσα αναθεώρηση και αντικείμενο αρχείου</value>
+  </data>
+  <data name="ConflictCurrentSegment" xml:space="preserve">
+    <value>Τρέχουσα</value>
+  </data>
+  <data name="ConflictCurrentTab" xml:space="preserve">
+    <value>Τρέχουσα</value>
+  </data>
+  <data name="ConflictCurrentTip" xml:space="preserve">
+    <value>Η έκδοση στον κλάδο «{branch}»</value>
+  </data>
+  <data name="ConflictCurrentTipNoBranch" xml:space="preserve">
+    <value>Η έκδοση στον ενεργό κλάδο</value>
+  </data>
+  <data name="ConflictCurrentVersionName" xml:space="preserve">
+    <value>Τρέχουσα έκδοση</value>
+  </data>
+  <data name="ConflictDeleteConfirm" xml:space="preserve">
+    <value>Διαγραφή αρχείου</value>
+  </data>
+  <data name="ConflictDeleteDetail" xml:space="preserve">
+    <value>Το αρχείο αφαιρείται από το δέντρο εργασίας και η διαγραφή επισημαίνεται ως επίλυση.</value>
+  </data>
+  <data name="ConflictDeleteFileButton" xml:space="preserve">
+    <value>Διαγραφή αρχείου…</value>
+  </data>
+  <data name="ConflictDeleteHeading" xml:space="preserve">
+    <value>Διαγραφή του «{name}»;</value>
+  </data>
+  <data name="ConflictDeleteNotice" xml:space="preserve">
+    <value>Και οι δύο εκδόσεις παραμένουν στο ιστορικό του αποθετηρίου.</value>
+  </data>
+  <data name="ConflictIncomingDeleted" xml:space="preserve">
+    <value>Αυτό το αρχείο διαγράφηκε στην εισερχόμενη έκδοση.</value>
+  </data>
+  <data name="ConflictIncomingIdentity" xml:space="preserve">
+    <value>Αναθεώρηση: {revision}
+Αντικείμενο αρχείου, στάδιο 3: {fileObject}</value>
+  </data>
+  <data name="ConflictIncomingName" xml:space="preserve">
+    <value>Εισερχόμενη</value>
+  </data>
+  <data name="ConflictIncomingRebaseTip" xml:space="preserve">
+    <value>Το commit που εφαρμόζεται εκ νέου</value>
+  </data>
+  <data name="ConflictIncomingRevisionAndFileObjectName" xml:space="preserve">
+    <value>Εισερχόμενη αναθεώρηση και αντικείμενο αρχείου</value>
+  </data>
+  <data name="ConflictIncomingSegment" xml:space="preserve">
+    <value>Εισερχόμενη</value>
+  </data>
+  <data name="ConflictIncomingTab" xml:space="preserve">
+    <value>Εισερχόμενη</value>
+  </data>
+  <data name="ConflictIncomingTip" xml:space="preserve">
+    <value>Η έκδοση από την άλλη πλευρά της διένεξης</value>
+  </data>
+  <data name="ConflictIncomingVersionName" xml:space="preserve">
+    <value>Εισερχόμενη έκδοση</value>
+  </data>
+  <data name="ConflictKeepCurrentButton" xml:space="preserve">
+    <value>Διατήρηση τρέχουσας</value>
+  </data>
+  <data name="ConflictKeepIncomingButton" xml:space="preserve">
+    <value>Διατήρηση εισερχόμενης</value>
+  </data>
+  <data name="ConflictNoIncomingCommit" xml:space="preserve">
+    <value>δεν συσχετίζεται με γνωστό εισερχόμενο commit</value>
+  </data>
+  <data name="ConflictNotAvailable" xml:space="preserve">
+    <value>μη διαθέσιμο</value>
+  </data>
+  <data name="ConflictObjectAbsent" xml:space="preserve">
+    <value>απόν</value>
+  </data>
+  <data name="ConflictResolveConflictTitle" xml:space="preserve">
+    <value>Επίλυση διένεξης</value>
+  </data>
+  <data name="ConflictResolvedFileContentName" xml:space="preserve">
+    <value>Επιλυμένο περιεχόμενο αρχείου</value>
+  </data>
+  <data name="ConflictResultName" xml:space="preserve">
+    <value>Αποτέλεσμα</value>
+  </data>
+  <data name="ConflictResultSegment" xml:space="preserve">
+    <value>Αποτέλεσμα</value>
+  </data>
+  <data name="ConflictResultTab" xml:space="preserve">
+    <value>Αποτέλεσμα</value>
+  </data>
+  <data name="ConflictSaveAndMarkResolvedButton" xml:space="preserve">
+    <value>Αποθήκευση και επισήμανση ως επιλυμένο</value>
+  </data>
+  <data name="ConflictTheFileAsItWasWhereTooltip" xml:space="preserve">
+    <value>Το αρχείο όπως ήταν στο σημείο διαχωρισμού των δύο πλευρών</value>
+  </data>
+  <data name="CreateBranchAction" xml:space="preserve">
+    <value>Δημιουργία κλάδου</value>
+  </data>
+  <data name="CreateBranchFormDetail" xml:space="preserve">
+    <value>Δημιουργία κλάδου στην επιλεγμένη αναθεώρηση, με προαιρετικό checkout.</value>
+  </data>
+  <data name="CreateBranchFormTitle" xml:space="preserve">
+    <value>Δημιουργία κλάδου στην αναθεώρηση</value>
+  </data>
+  <data name="CreateRepositoryConnectionDetail" xml:space="preserve">
+    <value>Σύνδεση: {name}</value>
+  </data>
+  <data name="CredentialGitPasswordOrAccessTokenName" xml:space="preserve">
+    <value>Κωδικός πρόσβασης Git ή διακριτικό πρόσβασης</value>
+  </data>
+  <data name="CredentialGitUsernameName" xml:space="preserve">
+    <value>Όνομα χρήστη Git</value>
+  </data>
+  <data name="CredentialPasswordEmpty" xml:space="preserve">
+    <value>Εισαγάγετε κωδικό πρόσβασης ή διακριτικό.</value>
+  </data>
+  <data name="CredentialPasswordLineBreak" xml:space="preserve">
+    <value>Εισαγάγετε κωδικό πρόσβασης ή διακριτικό χωρίς αλλαγές γραμμής.</value>
+  </data>
+  <data name="CredentialPasswordOrAccessTokenLabel" xml:space="preserve">
+    <value>Κωδικός πρόσβασης ή διακριτικό πρόσβασης</value>
+  </data>
+  <data name="CredentialRejectedSubtitle" xml:space="preserve">
+    <value>Τα αποθηκευμένα διαπιστευτήρια για το {host} δεν λειτούργησαν. Εισαγάγετε όνομα χρήστη και κωδικό πρόσβασης ή διακριτικό πρόσβασης για να δοκιμάσετε ξανά.</value>
+  </data>
+  <data name="CredentialSignInButton" xml:space="preserve">
+    <value>Σύνδεση</value>
+  </data>
+  <data name="CredentialSignInToGitTitle" xml:space="preserve">
+    <value>Σύνδεση στο Git</value>
+  </data>
+  <data name="CredentialSubtitle" xml:space="preserve">
+    <value>Εισαγάγετε το όνομα χρήστη και τον κωδικό πρόσβασης ή το προσωπικό διακριτικό πρόσβασης για το {host} για να συνεχίσετε.</value>
+  </data>
+  <data name="CredentialUsernameEmpty" xml:space="preserve">
+    <value>Εισαγάγετε όνομα χρήστη.</value>
+  </data>
+  <data name="CredentialUsernameLineBreak" xml:space="preserve">
+    <value>Εισαγάγετε όνομα χρήστη χωρίς αλλαγές γραμμής.</value>
+  </data>
+  <data name="CurrentRevisionField" xml:space="preserve">
+    <value>Τρέχουσα αναθεώρηση</value>
+  </data>
+  <data name="CustomCommandArgumentsField" xml:space="preserve">
+    <value>Ορίσματα, ένα ανά γραμμή</value>
+  </data>
+  <data name="CustomCommandDeleteAction" xml:space="preserve">
+    <value>Διαγραφή εντολής</value>
+  </data>
+  <data name="CustomCommandDeleteChoice" xml:space="preserve">
+    <value>Διαγραφή αποθηκευμένης εντολής</value>
+  </data>
+  <data name="CustomCommandExecutableField" xml:space="preserve">
+    <value>Εκτελέσιμο</value>
+  </data>
+  <data name="CustomCommandField" xml:space="preserve">
+    <value>Εντολή</value>
+  </data>
+  <data name="CustomCommandFormDetail" xml:space="preserve">
+    <value>Σύνδεση: {name}. Αποθετήριο: {path}. Κάθε όρισμα είναι σε ξεχωριστή γραμμή. Σύμβολα κράτησης θέσης: '{repository}', '{path}', '{revision}'. Εκτελείται απευθείας στον φάκελο του αποθετηρίου. Ελέγξτε την πριν από την εκτέλεση.</value>
+  </data>
+  <data name="CustomCommandFormTitle" xml:space="preserve">
+    <value>Εκτέλεση εντολής αποθετηρίου</value>
+  </data>
+  <data name="CustomCommandNewChoice" xml:space="preserve">
+    <value>Νέα εντολή</value>
+  </data>
+  <data name="CustomCommandOutputTitle" xml:space="preserve">
+    <value>Έξοδος εντολής αποθετηρίου</value>
+  </data>
+  <data name="CustomCommandPickAction" xml:space="preserve">
+    <value>Συνέχεια…</value>
+  </data>
+  <data name="CustomCommandPickDetail" xml:space="preserve">
+    <value>Επιλέξτε μια αποθηκευμένη εντολή ή ρυθμίστε μια νέα.</value>
+  </data>
+  <data name="CustomCommandPickTitle" xml:space="preserve">
+    <value>Εντολές αποθετηρίου</value>
+  </data>
+  <data name="CustomCommandRunAction" xml:space="preserve">
+    <value>Εκτέλεση</value>
+  </data>
+  <data name="CustomCommandRunChoice" xml:space="preserve">
+    <value>Εκτέλεση</value>
+  </data>
+  <data name="CustomCommandSaveAsField" xml:space="preserve">
+    <value>Αποθήκευση ως (προαιρετικό)</value>
+  </data>
+  <data name="CustomCommandSaveChoice" xml:space="preserve">
+    <value>Αποθήκευση χωρίς εκτέλεση</value>
+  </data>
+  <data name="CustomCommandWhenDoneField" xml:space="preserve">
+    <value>Μετά την ολοκλήρωση</value>
+  </data>
+  <data name="DiffAddedLineSummary" xml:space="preserve">
+    <value>Προστέθηκε γραμμή {line}: {text}</value>
+  </data>
+  <data name="DiffBinaryFileDetail" xml:space="preserve">
+    <value>Αυτή η αλλαγή δεν διαθέτει σύγκριση γραμμή προς γραμμή.</value>
+  </data>
+  <data name="DiffBinaryFileTitle" xml:space="preserve">
+    <value>Δυαδικό αρχείο</value>
+  </data>
+  <data name="DiffContextLineSummary" xml:space="preserve">
+    <value>Περιβάλλον, παλιά γραμμή {oldLine}, νέα γραμμή {newLine}: {text}</value>
+  </data>
+  <data name="DiffDiffLinesName" xml:space="preserve">
+    <value>Γραμμές diff</value>
+  </data>
+  <data name="DiffDiscardLinesConfirm" xml:space="preserve">
+    <value>Απόρριψη επιλογής</value>
+  </data>
+  <data name="DiffDiscardLinesDetail" xml:space="preserve">
+    <value>Οι επιλεγμένες επεξεργασίες στο «{name}» επιστρέφουν στο τελευταίο περιεχόμενο που έχει γίνει stage ή commit.</value>
+  </data>
+  <data name="DiffDiscardLinesDetailNoName" xml:space="preserve">
+    <value>Οι επιλεγμένες επεξεργασίες σε αυτό το αρχείο επιστρέφουν στο τελευταίο περιεχόμενο που έχει γίνει stage ή commit.</value>
+  </data>
+  <data name="DiffDiscardLinesHeading" xml:space="preserve">
+    <value>Απόρριψη επιλεγμένων γραμμών;</value>
+  </data>
+  <data name="DiffDiscardLinesNotice" xml:space="preserve">
+    <value>Δεν μπορείτε να αναιρέσετε αυτή την ενέργεια.</value>
+  </data>
+  <data name="DiffDiscardSelectionButton" xml:space="preserve">
+    <value>Απόρριψη επιλογής…</value>
+  </data>
+  <data name="DiffFindInDiffName" xml:space="preserve">
+    <value>Εύρεση στο diff</value>
+  </data>
+  <data name="DiffFindInDiffWatermark" xml:space="preserve">
+    <value>Εύρεση στο diff</value>
+  </data>
+  <data name="DiffHighlightWordChangesMenu" xml:space="preserve">
+    <value>Επισήμανση αλλαγών λέξεων</value>
+  </data>
+  <data name="DiffHowTheComparisonIsDrawnTooltip" xml:space="preserve">
+    <value>Τρόπος σχεδίασης της σύγκρισης</value>
+  </data>
+  <data name="DiffHunkHeaderSummary" xml:space="preserve">
+    <value>Κεφαλίδα hunk: {text}</value>
+  </data>
+  <data name="DiffHunkSummary" xml:space="preserve">
+    <value>Hunk {number, number}: {text}</value>
+  </data>
+  <data name="DiffIgnoreWhitespaceChangesName" xml:space="preserve">
+    <value>Παράβλεψη αλλαγών κενών χαρακτήρων</value>
+  </data>
+  <data name="DiffIgnoreWhitespaceChangesTooltip" xml:space="preserve">
+    <value>Παράβλεψη αλλαγών κενών χαρακτήρων</value>
+  </data>
+  <data name="DiffNextChangeName" xml:space="preserve">
+    <value>Επόμενη αλλαγή</value>
+  </data>
+  <data name="DiffNextFileName" xml:space="preserve">
+    <value>Επόμενο αρχείο</value>
+  </data>
+  <data name="DiffNextMatchName" xml:space="preserve">
+    <value>Επόμενη αντιστοιχία</value>
+  </data>
+  <data name="DiffNoDiffSelectedBody" xml:space="preserve">
+    <value>Επιλέξτε μια αλλαγή για να συγκρίνετε τις εκδόσεις της.</value>
+  </data>
+  <data name="DiffNoDiffSelectedHeading" xml:space="preserve">
+    <value>Δεν έχει επιλεγεί diff</value>
+  </data>
+  <data name="DiffPreviousChangeName" xml:space="preserve">
+    <value>Προηγούμενη αλλαγή</value>
+  </data>
+  <data name="DiffPreviousFileName" xml:space="preserve">
+    <value>Προηγούμενο αρχείο</value>
+  </data>
+  <data name="DiffPreviousMatchName" xml:space="preserve">
+    <value>Προηγούμενη αντιστοιχία</value>
+  </data>
+  <data name="DiffReadingDiffHeading" xml:space="preserve">
+    <value>Ανάγνωση diff…</value>
+  </data>
+  <data name="DiffRemovedLineSummary" xml:space="preserve">
+    <value>Αφαιρέθηκε γραμμή {line}: {text}</value>
+  </data>
+  <data name="DiffShowInvisibleCharactersMenu" xml:space="preserve">
+    <value>Εμφάνιση αόρατων χαρακτήρων</value>
+  </data>
+  <data name="DiffShowWholeFileMenu" xml:space="preserve">
+    <value>Εμφάνιση ολόκληρου αρχείου</value>
+  </data>
+  <data name="DiffSideAddedNewLine" xml:space="preserve">
+    <value>Προστέθηκε νέα γραμμή {line}: {text}</value>
+  </data>
+  <data name="DiffSideBySideComparisonName" xml:space="preserve">
+    <value>Σύγκριση δίπλα-δίπλα</value>
+  </data>
+  <data name="DiffSideBySideComparisonTooltip" xml:space="preserve">
+    <value>Σύγκριση δίπλα-δίπλα</value>
+  </data>
+  <data name="DiffSideBySideDiffLinesName" xml:space="preserve">
+    <value>Γραμμές diff δίπλα-δίπλα</value>
+  </data>
+  <data name="DiffSideContextNewLine" xml:space="preserve">
+    <value>Νέα γραμμή περιβάλλοντος {line}: {text}</value>
+  </data>
+  <data name="DiffSideContextOldLine" xml:space="preserve">
+    <value>Παλιά γραμμή περιβάλλοντος {line}: {text}</value>
+  </data>
+  <data name="DiffSideRemovedOldLine" xml:space="preserve">
+    <value>Αφαιρέθηκε παλιά γραμμή {line}: {text}</value>
+  </data>
+  <data name="DiffStageSelectionButton" xml:space="preserve">
+    <value>Stage επιλογής</value>
+  </data>
+  <data name="DiffTruncatedChip" xml:space="preserve">
+    <value>Περικομμένο</value>
+  </data>
+  <data name="DiffUnstageSelectionButton" xml:space="preserve">
+    <value>Unstage επιλογής</value>
+  </data>
+  <data name="DiffViewLabel" xml:space="preserve">
+    <value>Προβολή</value>
+  </data>
+  <data name="DiffViewName" xml:space="preserve">
+    <value>Προβολή</value>
+  </data>
+  <data name="DiffWrapLinesMenu" xml:space="preserve">
+    <value>Αναδίπλωση γραμμών</value>
+  </data>
+  <data name="DiscardChangesButton" xml:space="preserve">
+    <value>{count, plural, one {Απόρριψη αλλαγής} other {Απόρριψη αλλαγών}}</value>
+  </data>
+  <data name="DiscardChangesDetail" xml:space="preserve">
+    <value>{count, plural, one {Το «{path}» επιστρέφει στο τελευταίο περιεχόμενο που έχει γίνει stage ή commit· ένα αρχείο χωρίς παρακολούθηση διαγράφεται.} other {Το «{path}» και {more, number} ακόμη επιστρέφουν στο τελευταίο περιεχόμενο που έχει γίνει stage ή commit· τα αρχεία χωρίς παρακολούθηση διαγράφονται.}}</value>
+  </data>
+  <data name="DiscardChangesHeading" xml:space="preserve">
+    <value>{count, plural, one {Απόρριψη αυτής της αλλαγής;} other {Απόρριψη # αλλαγών;}}</value>
+  </data>
+  <data name="DraftRestoreFailed" xml:space="preserve">
+    <value>Το Asura δεν μπόρεσε να επαναφέρει το μήνυμα commit που γράφατε.</value>
+  </data>
+  <data name="DraftSaveFailed" xml:space="preserve">
+    <value>Το μήνυμα commit σας βρίσκεται ακόμα σε αυτόν τον πίνακα, αλλά το Asura δεν μπόρεσε να αποθηκεύσει ένα αντίγραφό του. Κάντε commit ή αντιγράψτε το πριν κλείσετε τον πίνακα.</value>
+  </data>
+  <data name="EditRemoteTitle" xml:space="preserve">
+    <value>Επεξεργασία remote</value>
+  </data>
+  <data name="ExecutableEmpty" xml:space="preserve">
+    <value>Εισαγάγετε ένα όνομα εντολής, όπως git, ή μια πλήρη διαδρομή.</value>
+  </data>
+  <data name="ExecutableHyphen" xml:space="preserve">
+    <value>Εισαγάγετε ένα όνομα εντολής ή διαδρομή. Δεν μπορεί να ξεκινά με παύλα.</value>
+  </data>
+  <data name="ExecutableLineBreak" xml:space="preserve">
+    <value>Εισαγάγετε ένα όνομα εντολής ή διαδρομή σε μία γραμμή.</value>
+  </data>
+  <data name="FetchPruneOption" xml:space="preserve">
+    <value>Εκκαθάριση διαγραμμένων απομακρυσμένων κλάδων</value>
+  </data>
+  <data name="FileHistoryAction" xml:space="preserve">
+    <value>Εμφάνιση ιστορικού</value>
+  </data>
+  <data name="FileHistoryBinary" xml:space="preserve">
+    <value>Δυαδικό αρχείο. Χρησιμοποιήστε τη σύγκριση εικόνων ή αποθηκεύστε αυτή την αναθεώρηση.</value>
+  </data>
+  <data name="FileHistoryBlameName" xml:space="preserve">
+    <value>Blame</value>
+  </data>
+  <data name="FileHistoryBlameSegment" xml:space="preserve">
+    <value>Blame</value>
+  </data>
+  <data name="FileHistoryBlameTab" xml:space="preserve">
+    <value>Blame</value>
+  </data>
+  <data name="FileHistoryChangesName" xml:space="preserve">
+    <value>Αλλαγές</value>
+  </data>
+  <data name="FileHistoryChangesSegment" xml:space="preserve">
+    <value>Αλλαγές</value>
+  </data>
+  <data name="FileHistoryChangesTab" xml:space="preserve">
+    <value>Αλλαγές</value>
+  </data>
+  <data name="FileHistoryCopyPatchButton" xml:space="preserve">
+    <value>Αντιγραφή patch</value>
+  </data>
+  <data name="FileHistoryFileHistoryTitle" xml:space="preserve">
+    <value>Ιστορικό αρχείου</value>
+  </data>
+  <data name="FileHistoryFileName" xml:space="preserve">
+    <value>Αρχείο</value>
+  </data>
+  <data name="FileHistoryFileRevisionsName" xml:space="preserve">
+    <value>Αναθεωρήσεις αρχείου</value>
+  </data>
+  <data name="FileHistoryFileSegment" xml:space="preserve">
+    <value>Αρχείο</value>
+  </data>
+  <data name="FileHistoryFileTab" xml:space="preserve">
+    <value>Αρχείο</value>
+  </data>
+  <data name="FileHistoryFolder" xml:space="preserve">
+    <value>Ιστορικό φακέλου. Επιλέξτε ένα αρχείο στο δέντρο Git για να ελέγξετε το καταγεγραμμένο περιεχόμενο ή το blame του.</value>
+  </data>
+  <data name="FileHistoryFormDetail" xml:space="preserve">
+    <value>Παρακολούθηση ενός παρακολουθούμενου αρχείου μέσα από μετονομασίες.</value>
+  </data>
+  <data name="FileHistoryFormTitle" xml:space="preserve">
+    <value>Ιστορικό αρχείου</value>
+  </data>
+  <data name="FileHistoryHistoryOfSelectedLinesButton" xml:space="preserve">
+    <value>Ιστορικό επιλεγμένων γραμμών…</value>
+  </data>
+  <data name="FileHistoryLineAttributionName" xml:space="preserve">
+    <value>Απόδοση γραμμών</value>
+  </data>
+  <data name="FileHistoryLoadMoreRevisionsButton" xml:space="preserve">
+    <value>Φόρτωση περισσότερων αναθεωρήσεων</value>
+  </data>
+  <data name="FileHistoryOpenResponsibleCommitName" xml:space="preserve">
+    <value>Άνοιγμα υπεύθυνου commit</value>
+  </data>
+  <data name="FileHistoryRevisionViewName" xml:space="preserve">
+    <value>Προβολή αναθεώρησης</value>
+  </data>
+  <data name="FileHistorySaveRevisionButton" xml:space="preserve">
+    <value>Αποθήκευση αναθεώρησης…</value>
+  </data>
+  <data name="FileHistoryShowCommitInPanelButton" xml:space="preserve">
+    <value>Εμφάνιση commit στον πίνακα</value>
+  </data>
+  <data name="FileHistoryStartingRevisionName" xml:space="preserve">
+    <value>Αρχική αναθεώρηση ιστορικού αρχείου</value>
+  </data>
+  <data name="FileHistorySubtitle" xml:space="preserve">
+    <value>Παρακολουθήστε αναθεωρήσεις, συγκρίνετε αλλαγές και εντοπίστε τις γραμμές στα commits τους.</value>
+  </data>
+  <data name="FilePathField" xml:space="preserve">
+    <value>Διαδρομή αρχείου</value>
+  </data>
+  <data name="FirstLineField" xml:space="preserve">
+    <value>Πρώτη γραμμή</value>
+  </data>
+  <data name="FolderPickerChooseButton" xml:space="preserve">
+    <value>Επιλογή</value>
+  </data>
+  <data name="FolderSummaryCollapsed" xml:space="preserve">
+    <value>Φάκελος {path}, συμπτυγμένος</value>
+  </data>
+  <data name="FolderSummaryExpanded" xml:space="preserve">
+    <value>Φάκελος {path}, ανεπτυγμένος</value>
+  </data>
+  <data name="ForcePushConfirm" xml:space="preserve">
+    <value>Force push</value>
+  </data>
+  <data name="ForcePushDetail" xml:space="preserve">
+    <value>Το {source} αντικαθιστά τον απομακρυσμένο κλάδο. Τα commits στο remote που δεν περιέχονται σε αυτόν απορρίπτονται από τον κλάδο.</value>
+  </data>
+  <data name="ForcePushEllipsisAction" xml:space="preserve">
+    <value>Force push…</value>
+  </data>
+  <data name="ForcePushExpectedNotice" xml:space="preserve">
+    <value>Αναμενόμενη απομακρυσμένη αναθεώρηση: {sha}. Το Git απορρίπτει το push αν αυτή η αναθεώρηση αλλάξει.</value>
+  </data>
+  <data name="ForcePushHeading" xml:space="preserve">
+    <value>Force push στο «{remote}/{branch}»;</value>
+  </data>
+  <data name="ForcePushNeedsDestination" xml:space="preserve">
+    <value>Το force with lease απαιτεί έναν κλάδο προορισμού ώστε να μπορείτε να ελέγξετε την αναμενόμενη απομακρυσμένη αναθεώρηση.</value>
+  </data>
+  <data name="ForcePushNewBranchNotice" xml:space="preserve">
+    <value>Ο κλάδος δεν υπάρχει ακόμα στο remote. Το Git απορρίπτει το push αν εμφανιστεί μέχρι τότε.</value>
+  </data>
+  <data name="GitFlowActionContinue" xml:space="preserve">
+    <value>Συνέχεια</value>
+  </data>
+  <data name="GitFlowActionDiscardFinish" xml:space="preserve">
+    <value>Απόρριψη ολοκλήρωσης</value>
+  </data>
+  <data name="GitFlowActionFinish" xml:space="preserve">
+    <value>Ολοκλήρωση</value>
+  </data>
+  <data name="GitFlowActionHeading" xml:space="preserve">
+    <value>{action, select, Initialize {Αρχικοποίηση του {topic};} Start {Έναρξη του {topic};} Finish {Ολοκλήρωση του {topic};} Publish {Δημοσίευση του {topic};} CancelFinish {Απόρριψη ολοκλήρωσης για το {topic};} other {Συνέχεια του {topic};}}</value>
+  </data>
+  <data name="GitFlowActionInitialize" xml:space="preserve">
+    <value>Αρχικοποίηση</value>
+  </data>
+  <data name="GitFlowActionPublish" xml:space="preserve">
+    <value>Δημοσίευση</value>
+  </data>
+  <data name="GitFlowActionStart" xml:space="preserve">
+    <value>Έναρξη</value>
+  </data>
+  <data name="GitFlowBranchKindField" xml:space="preserve">
+    <value>Είδος κλάδου</value>
+  </data>
+  <data name="GitFlowCompletedSteps" xml:space="preserve">
+    <value>{total, plural, one {{completed, number} από # βήμα έχει ήδη ολοκληρωθεί.} other {{completed, number} από # βήματα έχουν ήδη ολοκληρωθεί.}}</value>
+  </data>
+  <data name="GitFlowDevelopBranchField" xml:space="preserve">
+    <value>Κλάδος ανάπτυξης</value>
+  </data>
+  <data name="GitFlowDiscardPendingHeading" xml:space="preserve">
+    <value>{kind, select, Feature {Απόρριψη της εκκρεμούς ολοκλήρωσης του feature «{name}»;} Release {Απόρριψη της εκκρεμούς ολοκλήρωσης του release «{name}»;} Hotfix {Απόρριψη της εκκρεμούς ολοκλήρωσης του hotfix «{name}»;} other {Απόρριψη της εκκρεμούς ολοκλήρωσης του κλάδου «{name}»;}}</value>
+  </data>
+  <data name="GitFlowDiscardPendingNotice" xml:space="preserve">
+    <value>Αυτό απορρίπτει το αποθηκευμένο πλάνο ολοκλήρωσης. Οι ολοκληρωμένες συγχωνεύσεις και οι ετικέτες παραμένουν. Ματαιώστε τυχόν ενεργή λειτουργία Git ξεχωριστά.</value>
+  </data>
+  <data name="GitFlowDiscardPlanConfirm" xml:space="preserve">
+    <value>Απόρριψη πλάνου</value>
+  </data>
+  <data name="GitFlowFeaturePrefixField" xml:space="preserve">
+    <value>Πρόθεμα feature</value>
+  </data>
+  <data name="GitFlowFormDetail" xml:space="preserve">
+    <value>Η ολοκλήρωση συγχωνεύει τους κλάδους feature στον develop. Η ολοκλήρωση ενός release ή hotfix συγχωνεύει επίσης στον main και δημιουργεί μια ετικέτα έκδοσης. Κάθε βήμα σταματά σε αποτυχία· επιλύστε τις διενέξεις πριν συνεχίσετε.</value>
+  </data>
+  <data name="GitFlowFormTitle" xml:space="preserve">
+    <value>{action, select, Initialize {Git Flow · Αρχικοποίηση} Start {Git Flow · Έναρξη} Finish {Git Flow · Ολοκλήρωση} Publish {Git Flow · Δημοσίευση} CancelFinish {Git Flow · Απόρριψη ολοκλήρωσης} other {Git Flow · Συνέχεια}}</value>
+  </data>
+  <data name="GitFlowHotfixPrefixField" xml:space="preserve">
+    <value>Πρόθεμα hotfix</value>
+  </data>
+  <data name="GitFlowKindFeature" xml:space="preserve">
+    <value>Feature</value>
+  </data>
+  <data name="GitFlowKindHotfix" xml:space="preserve">
+    <value>Hotfix</value>
+  </data>
+  <data name="GitFlowKindRelease" xml:space="preserve">
+    <value>Release</value>
+  </data>
+  <data name="GitFlowMainBranchField" xml:space="preserve">
+    <value>Κύριος κλάδος</value>
+  </data>
+  <data name="GitFlowNameField" xml:space="preserve">
+    <value>Όνομα / έκδοση</value>
+  </data>
+  <data name="GitFlowPendingLabel" xml:space="preserve">
+    <value>{kind, select, Feature {Ολοκλήρωση Git Flow · Feature {name} · {completed}/{total} βήματα ολοκληρώθηκαν} Release {Ολοκλήρωση Git Flow · Release {name} · {completed}/{total} βήματα ολοκληρώθηκαν} Hotfix {Ολοκλήρωση Git Flow · Hotfix {name} · {completed}/{total} βήματα ολοκληρώθηκαν} other {Ολοκλήρωση Git Flow · {identifier} {name} · {completed}/{total} βήματα ολοκληρώθηκαν}}</value>
+  </data>
+  <data name="GitFlowPendingReadFailed" xml:space="preserve">
+    <value>Δεν ήταν δυνατή η ανάγνωση της ολοκλήρωσης Git Flow</value>
+  </data>
+  <data name="GitFlowPreviewNotice" xml:space="preserve">
+    <value>Αποθετήριο: {path}
+Το Git Flow σταματά σε αποτυχία. Επιλύστε και συνεχίστε μια ενεργή συγχώνευση πριν συνεχίσετε αυτό το αποθηκευμένο πλάνο.</value>
+  </data>
+  <data name="GitFlowReleasePrefixField" xml:space="preserve">
+    <value>Πρόθεμα release</value>
+  </data>
+  <data name="GitFlowRemoteField" xml:space="preserve">
+    <value>Remote δημοσίευσης</value>
+  </data>
+  <data name="GitFlowResumeFinishConfirm" xml:space="preserve">
+    <value>Συνέχιση ολοκλήρωσης</value>
+  </data>
+  <data name="GitFlowResumeHeading" xml:space="preserve">
+    <value>{kind, select, Feature {Συνέχιση ολοκλήρωσης του feature «{name}»;} Release {Συνέχιση ολοκλήρωσης του release «{name}»;} Hotfix {Συνέχιση ολοκλήρωσης του hotfix «{name}»;} other {Συνέχιση ολοκλήρωσης του κλάδου «{name}»;}}</value>
+  </data>
+  <data name="GitFlowReviewAction" xml:space="preserve">
+    <value>Έλεγχος βημάτων…</value>
+  </data>
+  <data name="GitFlowReviewedSource" xml:space="preserve">
+    <value>Ελεγμένη προέλευση: {revision}</value>
+  </data>
+  <data name="GitFlowStepCheckOut" xml:space="preserve">
+    <value>Checkout του {branch}</value>
+  </data>
+  <data name="GitFlowStepCompleted" xml:space="preserve">
+    <value>Ολοκληρώθηκε · {step}</value>
+  </data>
+  <data name="GitFlowStepConfigure" xml:space="preserve">
+    <value>Ρύθμιση Git Flow: κύριος {main}, ανάπτυξης {develop}</value>
+  </data>
+  <data name="GitFlowStepCreateDevelop" xml:space="preserve">
+    <value>Δημιουργία του {develop} από τον {main} αν δεν υπάρχει</value>
+  </data>
+  <data name="GitFlowStepCreateTopic" xml:space="preserve">
+    <value>Δημιουργία και checkout του {topic} από τον {start}</value>
+  </data>
+  <data name="GitFlowStepDeleteBranch" xml:space="preserve">
+    <value>Διαγραφή τοπικού κλάδου {topic}</value>
+  </data>
+  <data name="GitFlowStepMerge" xml:space="preserve">
+    <value>Συγχώνευση του {topic} στον {branch} με commit συγχώνευσης</value>
+  </data>
+  <data name="GitFlowStepPublish" xml:space="preserve">
+    <value>Push του {topic} στο {remote} και ορισμός του upstream του</value>
+  </data>
+  <data name="GitFlowStepTag" xml:space="preserve">
+    <value>Δημιουργία σχολιασμένης ετικέτας {name} στην ολοκληρωμένη συγχώνευση στον main</value>
+  </data>
+  <data name="GitHostingProviderGitHub" xml:space="preserve">
+    <value>GitHub</value>
+  </data>
+  <data name="GitHostingProviderGitLab" xml:space="preserve">
+    <value>GitLab</value>
+  </data>
+  <data name="GitRebaseActionDrop" xml:space="preserve">
+    <value>Drop</value>
+  </data>
+  <data name="GitRebaseActionEdit" xml:space="preserve">
+    <value>Edit</value>
+  </data>
+  <data name="GitRebaseActionFixup" xml:space="preserve">
+    <value>Fixup</value>
+  </data>
+  <data name="GitRebaseActionPick" xml:space="preserve">
+    <value>Pick</value>
+  </data>
+  <data name="GitRebaseActionReword" xml:space="preserve">
+    <value>Reword</value>
+  </data>
+  <data name="GitRebaseActionSquash" xml:space="preserve">
+    <value>Squash</value>
+  </data>
+  <data name="HistoryActionNotice" xml:space="preserve">
+    <value>Αυτή η ενέργεια εφαρμόζεται στον τρέχοντα κλάδο, {branch}. Τυχόν διενέξεις παραμένουν στον πίνακα για να τις επιλύσετε.</value>
+  </data>
+  <data name="HistoryConfirmHeading" xml:space="preserve">
+    <value>{action, select, SoftReset {{count, plural, =1 {Soft reset στο {sha};} other {Soft reset # commits;}}} MixedReset {{count, plural, =1 {Mixed reset στο {sha};} other {Mixed reset # commits;}}} HardReset {{count, plural, =1 {Hard reset στο {sha};} other {Hard reset # commits;}}} CherryPick {{count, plural, =1 {Cherry-pick το {sha};} other {Cherry-pick # commits;}}} Checkout {{count, plural, =1 {Checkout το {sha};} other {Checkout # commits;}}} other {{count, plural, =1 {Revert το {sha};} other {Revert # commits;}}}}</value>
+  </data>
+  <data name="HistoryConfirmVerb" xml:space="preserve">
+    <value>{action, select, SoftReset {Soft reset} MixedReset {Mixed reset} HardReset {Hard reset} CherryPick {Cherry-pick} Checkout {Checkout} other {Revert}}</value>
+  </data>
+  <data name="HostingAccountRemoved" xml:space="preserve">
+    <value>Ο λογαριασμός αφαιρέθηκε από το Asura.</value>
+  </data>
+  <data name="HostingCloneRepositoryButton" xml:space="preserve">
+    <value>Κλωνοποίηση αποθετηρίου…</value>
+  </data>
+  <data name="HostingCloneTitle" xml:space="preserve">
+    <value>Κλωνοποίηση {name}</value>
+  </data>
+  <data name="HostingEnterApiAddress" xml:space="preserve">
+    <value>Εισαγάγετε το βασικό URL API HTTPS του παρόχου.</value>
+  </data>
+  <data name="HostingFilterHostingRepositoriesName" xml:space="preserve">
+    <value>Φιλτράρισμα αποθετηρίων φιλοξενίας</value>
+  </data>
+  <data name="HostingFilterRepositoriesWatermark" xml:space="preserve">
+    <value>Φιλτράρισμα αποθετηρίων</value>
+  </data>
+  <data name="HostingHostingAccountName" xml:space="preserve">
+    <value>Λογαριασμός φιλοξενίας</value>
+  </data>
+  <data name="HostingHostingProviderName" xml:space="preserve">
+    <value>Πάροχος φιλοξενίας</value>
+  </data>
+  <data name="HostingHostingRepositoriesName" xml:space="preserve">
+    <value>Αποθετήρια φιλοξενίας</value>
+  </data>
+  <data name="HostingLoadHint" xml:space="preserve">
+    <value>Επιλέξτε Φόρτωση αποθετηρίων για να εμφανίσετε τα αποθετήρια αυτού του λογαριασμού.</value>
+  </data>
+  <data name="HostingLoadMoreButton" xml:space="preserve">
+    <value>Φόρτωση περισσότερων</value>
+  </data>
+  <data name="HostingLoadRepositoriesButton" xml:space="preserve">
+    <value>Φόρτωση αποθετηρίων</value>
+  </data>
+  <data name="HostingLoadStarredHint" xml:space="preserve">
+    <value>Επιλέξτε Φόρτωση αποθετηρίων για να εμφανίσετε τα αποθετήρια με αστέρι αυτού του λογαριασμού.</value>
+  </data>
+  <data name="HostingNoMatches" xml:space="preserve">
+    <value>Κανένα αποθετήριο δεν ταιριάζει με το «{filter}».</value>
+  </data>
+  <data name="HostingNoRepositories" xml:space="preserve">
+    <value>Αυτός ο λογαριασμός δεν έχει αποθετήρια.</value>
+  </data>
+  <data name="HostingNoStarred" xml:space="preserve">
+    <value>Αυτός ο λογαριασμός δεν έχει επισημάνει αποθετήρια με αστέρι.</value>
+  </data>
+  <data name="HostingPrivateLabel" xml:space="preserve">
+    <value>Ιδιωτικό</value>
+  </data>
+  <data name="HostingProviderAPIBaseURLName" xml:space="preserve">
+    <value>Βασικό URL API παρόχου</value>
+  </data>
+  <data name="HostingRemoveAccountButton" xml:space="preserve">
+    <value>Αφαίρεση λογαριασμού…</value>
+  </data>
+  <data name="HostingRemoveAccountConfirm" xml:space="preserve">
+    <value>Αφαίρεση λογαριασμού</value>
+  </data>
+  <data name="HostingRemoveAccountDetail" xml:space="preserve">
+    <value>Το Asura διαγράφει αυτόν τον λογαριασμό {provider} και αφαιρεί το διακριτικό του από το {store}.</value>
+  </data>
+  <data name="HostingRemoveAccountHeading" xml:space="preserve">
+    <value>Αφαίρεση του «{username}» από το Asura;</value>
+  </data>
+  <data name="HostingRemoveAccountNotice" xml:space="preserve">
+    <value>Ο λογαριασμός στον πάροχο φιλοξενίας δεν αλλάζει. Συνδεθείτε ξανά για να τον προσθέσετε πάλι.</value>
+  </data>
+  <data name="HostingRepositoriesMoreAvailable" xml:space="preserve">
+    <value>{repositories} · υπάρχουν περισσότερα διαθέσιμα</value>
+  </data>
+  <data name="HostingRequestCanceled" xml:space="preserve">
+    <value>Το αίτημα αποθετηρίου ακυρώθηκε ή έληξε το χρονικό όριο.</value>
+  </data>
+  <data name="HostingSavedHostingAccountWatermark" xml:space="preserve">
+    <value>Αποθηκευμένος λογαριασμός φιλοξενίας</value>
+  </data>
+  <data name="HostingSignInButton" xml:space="preserve">
+    <value>Σύνδεση…</value>
+  </data>
+  <data name="HostingSignInHint" xml:space="preserve">
+    <value>Συνδεθείτε σε έναν λογαριασμό φιλοξενίας για να εμφανίσετε τα αποθετήριά του.</value>
+  </data>
+  <data name="HostingStarredOnlyOption" xml:space="preserve">
+    <value>Μόνο με αστέρι</value>
+  </data>
+  <data name="HostingSubtitle" xml:space="preserve">
+    <value>Περιηγηθείτε στα αποθετήρια και τα έργα με αστέρι του λογαριασμού σας. Τα διαπιστευτήρια παραμένουν στο {store} και τα αιτήματα χρησιμοποιούν τη διαδρομή δικτύου της σύνδεσης.</value>
+  </data>
+  <data name="HostingTitle" xml:space="preserve">
+    <value>Λογαριασμοί φιλοξενίας και αποθετήρια</value>
+  </data>
+  <data name="IdentityFormDetail" xml:space="preserve">
+    <value>Αυτές είναι οι ρυθμίσεις Git που ισχύουν, συμπεριλαμβανομένων των καθολικών τιμών. Οι παρακάμψεις αποθετηρίου ισχύουν μόνο για αυτό το αποθετήριο. Αν η υπογραφή αποτύχει, το μήνυμα commit διατηρείται.</value>
+  </data>
+  <data name="IdentityFormTitle" xml:space="preserve">
+    <value>Ταυτότητα και υπογραφή αποθετηρίου</value>
+  </data>
+  <data name="IdentityInheritGlobal" xml:space="preserve">
+    <value>Κληρονόμηση καθολικών ρυθμίσεων</value>
+  </data>
+  <data name="IdentityRepositoryOverrides" xml:space="preserve">
+    <value>Παρακάμψεις αποθετηρίου</value>
+  </data>
+  <data name="IdentitySourceField" xml:space="preserve">
+    <value>Προέλευση ρυθμίσεων</value>
+  </data>
+  <data name="IgnoreFilesAction" xml:space="preserve">
+    <value>Προσθήκη στο .gitignore</value>
+  </data>
+  <data name="IgnoreFilesFormDetail" xml:space="preserve">
+    <value>Προσθήκη αυτού του μοτίβου στο τέλος του .gitignore. Τα αρχεία που παρακολουθούνται ήδη συνεχίζουν να παρακολουθούνται.</value>
+  </data>
+  <data name="IgnoreFilesFormTitle" xml:space="preserve">
+    <value>Παράβλεψη αρχείων εργασίας</value>
+  </data>
+  <data name="IgnorePatternField" xml:space="preserve">
+    <value>Μοτίβο παράβλεψης</value>
+  </data>
+  <data name="ImageDiffChangedPixels" xml:space="preserve">
+    <value>Αλλαγμένα pixel στην εμφανιζόμενη προεπισκόπηση, συμπεριλαμβανομένης της διαφάνειας</value>
+  </data>
+  <data name="ImageDiffComparing" xml:space="preserve">
+    <value>Σύγκριση pixel προεπισκόπησης…</value>
+  </data>
+  <data name="ImageDiffComparisonUnavailable" xml:space="preserve">
+    <value>Η σύγκριση pixel απαιτεί ίδιες διαστάσεις και το πολύ τέσσερα εκατομμύρια pixel.</value>
+  </data>
+  <data name="ImageDiffDescription" xml:space="preserve">
+    <value>{width} × {height}, {bytes, plural, one {# byte} other {# bytes}} · {format}</value>
+  </data>
+  <data name="ImageDiffDownloadLFSObjectsButton" xml:space="preserve">
+    <value>Λήψη αντικειμένων LFS</value>
+  </data>
+  <data name="ImageDiffFormatFallback" xml:space="preserve">
+    <value>εικόνα</value>
+  </data>
+  <data name="ImageDiffImageComparisonModeName" xml:space="preserve">
+    <value>Λειτουργία σύγκρισης εικόνων</value>
+  </data>
+  <data name="ImageDiffImageOverlayOpacityName" xml:space="preserve">
+    <value>Αδιαφάνεια επικάλυψης εικόνας</value>
+  </data>
+  <data name="ImageDiffImageZoomName" xml:space="preserve">
+    <value>Εστίαση εικόνας</value>
+  </data>
+  <data name="ImageDiffInfo" xml:space="preserve">
+    <value>Πριν: {before} · Μετά: {after}</value>
+  </data>
+  <data name="ImageDiffLfsPointer" xml:space="preserve">
+    <value>στο Git LFS, δεν έχει γίνει λήψη</value>
+  </data>
+  <data name="ImageDiffModeOnionSkin" xml:space="preserve">
+    <value>Ημιδιαφανής επικάλυψη</value>
+  </data>
+  <data name="ImageDiffModePixelDifference" xml:space="preserve">
+    <value>Διαφορά pixel</value>
+  </data>
+  <data name="ImageDiffModeSideBySide" xml:space="preserve">
+    <value>Δίπλα-δίπλα</value>
+  </data>
+  <data name="ImageDiffModeSwipe" xml:space="preserve">
+    <value>Σύγκριση με διαχωριστικό</value>
+  </data>
+  <data name="ImageDiffNoPreview" xml:space="preserve">
+    <value>πολύ μεγάλη για προεπισκόπηση ή μη υποστηριζόμενη εικόνα</value>
+  </data>
+  <data name="ImageDiffNone" xml:space="preserve">
+    <value>καμία</value>
+  </data>
+  <data name="ImageDiffUnreadable" xml:space="preserve">
+    <value>Αυτό το αρχείο δεν μπορεί να εμφανιστεί ως εικόνα. Αν είναι αποθηκευμένο στο Git LFS, κατεβάστε το από το Εργαλεία › Git LFS › Λήψη αντικειμένων checkout.</value>
+  </data>
+  <data name="IncomingRevisionField" xml:space="preserve">
+    <value>Εισερχόμενη αναθεώρηση</value>
+  </data>
+  <data name="InitAction" xml:space="preserve">
+    <value>Αρχικοποίηση</value>
+  </data>
+  <data name="InitChooseFolderTitle" xml:space="preserve">
+    <value>Επιλογή φακέλου για αρχικοποίηση</value>
+  </data>
+  <data name="InitFormTitle" xml:space="preserve">
+    <value>Αρχικοποίηση αποθετηρίου</value>
+  </data>
+  <data name="InitialBranchField" xml:space="preserve">
+    <value>Αρχικός κλάδος</value>
+  </data>
+  <data name="IssueActionNotStarted" xml:space="preserve">
+    <value>Η ενέργεια Git δεν ξεκίνησε</value>
+  </data>
+  <data name="IssueBrowseRepositories" xml:space="preserve">
+    <value>Δεν ήταν δυνατή η περιήγηση στα αποθετήρια</value>
+  </data>
+  <data name="IssueChooseLines" xml:space="preserve">
+    <value>Επιλογή γραμμών</value>
+  </data>
+  <data name="IssueCloneCredentialsNotSaved" xml:space="preserve">
+    <value>Το αποθετήριο κλωνοποιήθηκε, αλλά δεν ήταν δυνατή η αποθήκευση των διαπιστευτηρίων</value>
+  </data>
+  <data name="IssueCloneRepository" xml:space="preserve">
+    <value>Δεν ήταν δυνατή η κλωνοποίηση του αποθετηρίου</value>
+  </data>
+  <data name="IssueCommitSavedPushFailed" xml:space="preserve">
+    <value>Το commit αποθηκεύτηκε· το push απέτυχε</value>
+  </data>
+  <data name="IssueCompareRevisions" xml:space="preserve">
+    <value>Δεν ήταν δυνατή η σύγκριση αναθεωρήσεων</value>
+  </data>
+  <data name="IssueCreateRepository" xml:space="preserve">
+    <value>Δεν ήταν δυνατή η δημιουργία αποθετηρίου</value>
+  </data>
+  <data name="IssueDraftStorage" xml:space="preserve">
+    <value>Μη διαθέσιμος χώρος αποθήκευσης προχείρων</value>
+  </data>
+  <data name="IssueExportStash" xml:space="preserve">
+    <value>Δεν ήταν δυνατή η εξαγωγή του stash</value>
+  </data>
+  <data name="IssueFindCommit" xml:space="preserve">
+    <value>Δεν ήταν δυνατή η εύρεση του commit</value>
+  </data>
+  <data name="IssueGitUnavailable" xml:space="preserve">
+    <value>Το Git δεν είναι διαθέσιμο</value>
+  </data>
+  <data name="IssueInitializeRepository" xml:space="preserve">
+    <value>Δεν ήταν δυνατή η αρχικοποίηση του αποθετηρίου</value>
+  </data>
+  <data name="IssueInspectStash" xml:space="preserve">
+    <value>Δεν ήταν δυνατή η επιθεώρηση του stash</value>
+  </data>
+  <data name="IssueOpenRepository" xml:space="preserve">
+    <value>Δεν ήταν δυνατό το άνοιγμα του αποθετηρίου</value>
+  </data>
+  <data name="IssueOperationCanceled" xml:space="preserve">
+    <value>Η λειτουργία Git ακυρώθηκε</value>
+  </data>
+  <data name="IssueOperationCanceledDetail" xml:space="preserve">
+    <value>Η λειτουργία ακυρώθηκε. Το αποθετήριο ανανεώθηκε· ελέγξτε την κατάστασή του πριν προσπαθήσετε ξανά.</value>
+  </data>
+  <data name="IssueOperationFailed" xml:space="preserve">
+    <value>Η λειτουργία Git απέτυχε</value>
+  </data>
+  <data name="IssuePatchIncomplete" xml:space="preserve">
+    <value>Το patch είναι ελλιπές</value>
+  </data>
+  <data name="IssuePlanRebase" xml:space="preserve">
+    <value>Αδυναμία σχεδίασης rebase</value>
+  </data>
+  <data name="IssuePrepareRebase" xml:space="preserve">
+    <value>Αδυναμία προετοιμασίας rebase</value>
+  </data>
+  <data name="IssueReadCommit" xml:space="preserve">
+    <value>Αδυναμία ανάγνωσης commit</value>
+  </data>
+  <data name="IssueReadConflict" xml:space="preserve">
+    <value>Αδυναμία ανάγνωσης διένεξης</value>
+  </data>
+  <data name="IssueReadDiff" xml:space="preserve">
+    <value>Αδυναμία ανάγνωσης diff</value>
+  </data>
+  <data name="IssueReadFile" xml:space="preserve">
+    <value>Αδυναμία ανάγνωσης αρχείου</value>
+  </data>
+  <data name="IssueReadGitFlowSettings" xml:space="preserve">
+    <value>Αδυναμία ανάγνωσης ρυθμίσεων Git Flow</value>
+  </data>
+  <data name="IssueReadHistory" xml:space="preserve">
+    <value>Αδυναμία ανάγνωσης ιστορικού</value>
+  </data>
+  <data name="IssueReadIdentity" xml:space="preserve">
+    <value>Αδυναμία ανάγνωσης ταυτότητας Git</value>
+  </data>
+  <data name="IssueReadOperationState" xml:space="preserve">
+    <value>Αδυναμία ανάγνωσης κατάστασης λειτουργίας</value>
+  </data>
+  <data name="IssueReadPatch" xml:space="preserve">
+    <value>Αδυναμία ανάγνωσης patch</value>
+  </data>
+  <data name="IssueReadRebaseHead" xml:space="preserve">
+    <value>Αδυναμία ανάγνωσης HEAD του rebase</value>
+  </data>
+  <data name="IssueReadRebaseMessage" xml:space="preserve">
+    <value>Αδυναμία ανάγνωσης μηνύματος commit του rebase</value>
+  </data>
+  <data name="IssueReadRebaseRange" xml:space="preserve">
+    <value>Αδυναμία ανάγνωσης εύρους rebase</value>
+  </data>
+  <data name="IssueReadReflog" xml:space="preserve">
+    <value>Αδυναμία ανάγνωσης reflog</value>
+  </data>
+  <data name="IssueReadStagedChanges" xml:space="preserve">
+    <value>Αδυναμία ανάγνωσης αλλαγών σε stage</value>
+  </data>
+  <data name="IssueReadStatistics" xml:space="preserve">
+    <value>Αδυναμία ανάγνωσης στατιστικών</value>
+  </data>
+  <data name="IssueReadTree" xml:space="preserve">
+    <value>Αδυναμία ανάγνωσης δέντρου</value>
+  </data>
+  <data name="IssueRecentRepositories" xml:space="preserve">
+    <value>Τα πρόσφατα αποθετήρια δεν είναι διαθέσιμα</value>
+  </data>
+  <data name="IssueRepositoryCreationCanceled" xml:space="preserve">
+    <value>Η δημιουργία αποθετηρίου ακυρώθηκε</value>
+  </data>
+  <data name="IssueSearchHistory" xml:space="preserve">
+    <value>Αδυναμία αναζήτησης στο ιστορικό</value>
+  </data>
+  <data name="IssueStagedDiffTooLarge" xml:space="preserve">
+    <value>Το diff σε stage είναι πολύ μεγάλο</value>
+  </data>
+  <data name="IssueStashNoNewFiles" xml:space="preserve">
+    <value>Αυτό το stash δεν έχει αναθεώρηση νέων αρχείων</value>
+  </data>
+  <data name="IssueTrustRepository" xml:space="preserve">
+    <value>Αδυναμία ορισμού αξιοπιστίας αποθετηρίου</value>
+  </data>
+  <data name="LastLineField" xml:space="preserve">
+    <value>Τελευταία γραμμή</value>
+  </data>
+  <data name="LfsChangedFilesSegment" xml:space="preserve">
+    <value>Αλλαγμένα αρχεία</value>
+  </data>
+  <data name="LfsChangedLFSFilesName" xml:space="preserve">
+    <value>Αλλαγμένα αρχεία LFS</value>
+  </data>
+  <data name="LfsChangedLFSFilesTab" xml:space="preserve">
+    <value>Αλλαγμένα αρχεία LFS</value>
+  </data>
+  <data name="LfsEnterPath" xml:space="preserve">
+    <value>Εισαγάγετε τη διαδρομή του αρχείου προς κλείδωμα.</value>
+  </data>
+  <data name="LfsFilePathToLockName" xml:space="preserve">
+    <value>Διαδρομή αρχείου προς κλείδωμα</value>
+  </data>
+  <data name="LfsFilePathToLockWatermark" xml:space="preserve">
+    <value>Διαδρομή αρχείου προς κλείδωμα</value>
+  </data>
+  <data name="LfsForceUnlockConfirm" xml:space="preserve">
+    <value>Αναγκαστικό ξεκλείδωμα</value>
+  </data>
+  <data name="LfsForceUnlockDetail" xml:space="preserve">
+    <value>Κάτοχος: {owner}\nΑναγνωριστικό κλειδώματος: {id}\nΑπομακρυσμένο: {remote}</value>
+  </data>
+  <data name="LfsForceUnlockHeading" xml:space="preserve">
+    <value>Αναγκαστικό ξεκλείδωμα του «{path}»;</value>
+  </data>
+  <data name="LfsForceUnlockNotice" xml:space="preserve">
+    <value>Αυτό αφαιρεί το κλείδωμα ακόμα και όταν ανήκει σε άλλο λογαριασμό, και η εργασία αυτού του ατόμου στο αρχείο δεν προστατεύεται πλέον.</value>
+  </data>
+  <data name="LfsForceUnlockSelectedButton" xml:space="preserve">
+    <value>Αναγκαστικό ξεκλείδωμα επιλεγμένων…</value>
+  </data>
+  <data name="LfsLFSRemoteName" xml:space="preserve">
+    <value>Απομακρυσμένο LFS</value>
+  </data>
+  <data name="LfsLFSStatusAndPendingUploadsName" xml:space="preserve">
+    <value>Κατάσταση LFS και εκκρεμείς μεταφορτώσεις</value>
+  </data>
+  <data name="LfsLFSViewName" xml:space="preserve">
+    <value>Προβολή LFS</value>
+  </data>
+  <data name="LfsLockChangeFailed" xml:space="preserve">
+    <value>Δεν ήταν δυνατή η αλλαγή του κλειδώματος. Ανανεώστε και δοκιμάστε ξανά.</value>
+  </data>
+  <data name="LfsLockFileButton" xml:space="preserve">
+    <value>Κλείδωμα αρχείου</value>
+  </data>
+  <data name="LfsLockIdTooltip" xml:space="preserve">
+    <value>Αναγνωριστικό κλειδώματος {id}</value>
+  </data>
+  <data name="LfsLockOther" xml:space="preserve">
+    <value>Κλείδωμα άλλου λογαριασμού</value>
+  </data>
+  <data name="LfsLockOwnerUnknown" xml:space="preserve">
+    <value>Άγνωστος κάτοχος</value>
+  </data>
+  <data name="LfsLockYours" xml:space="preserve">
+    <value>Το κλείδωμά σας</value>
+  </data>
+  <data name="LfsLocksName" xml:space="preserve">
+    <value>Κλειδώματα</value>
+  </data>
+  <data name="LfsLocksSegment" xml:space="preserve">
+    <value>Κλειδώματα</value>
+  </data>
+  <data name="LfsLocksTab" xml:space="preserve">
+    <value>Κλειδώματα</value>
+  </data>
+  <data name="LfsNoLocks" xml:space="preserve">
+    <value>Δεν υπάρχουν κλειδώματα σε αυτό το απομακρυσμένο αποθετήριο.</value>
+  </data>
+  <data name="LfsPendingUploadsAndSummaryName" xml:space="preserve">
+    <value>Εκκρεμείς μεταφορτώσεις και σύνοψη</value>
+  </data>
+  <data name="LfsPendingUploadsAndSummaryTab" xml:space="preserve">
+    <value>Εκκρεμείς μεταφορτώσεις και σύνοψη</value>
+  </data>
+  <data name="LfsSubtitle" xml:space="preserve">
+    <value>Τα κλειδώματα επαληθεύονται στο απομακρυσμένο αποθετήριο. Μπορείτε να ξεκλειδώσετε μόνο αρχεία που ανήκουν στον λογαριασμό σας.</value>
+  </data>
+  <data name="LfsSummarySegment" xml:space="preserve">
+    <value>Σύνοψη</value>
+  </data>
+  <data name="LfsTitle" xml:space="preserve">
+    <value>Git LFS</value>
+  </data>
+  <data name="LfsUnlockSelectedButton" xml:space="preserve">
+    <value>Ξεκλείδωμα επιλεγμένων</value>
+  </data>
+  <data name="LfsVerifiedLFSLocksName" xml:space="preserve">
+    <value>Επαληθευμένα κλειδώματα LFS</value>
+  </data>
+  <data name="LineHistoryFormDetail" xml:space="preserve">
+    <value>Ιχνηλατήστε αυτές τις γραμμές στο {path} από την επιλεγμένη αναθεώρηση.</value>
+  </data>
+  <data name="LineHistoryFormTitle" xml:space="preserve">
+    <value>Ιστορικό γραμμών</value>
+  </data>
+  <data name="LineNumberTooSmall" xml:space="preserve">
+    <value>Εισαγάγετε αριθμό γραμμής 1 ή μεγαλύτερο.</value>
+  </data>
+  <data name="LineRangePathEmpty" xml:space="preserve">
+    <value>Εισαγάγετε τη διαδρομή ενός αρχείου στο αποθετήριο.</value>
+  </data>
+  <data name="LineRangePathOutside" xml:space="preserve">
+    <value>Εισαγάγετε τη διαδρομή του αρχείου μέσα στο αποθετήριο, όπως src/app.cs.</value>
+  </data>
+  <data name="LineRangeReversed" xml:space="preserve">
+    <value>Εισαγάγετε μια τελευταία γραμμή στην πρώτη γραμμή ή μετά από αυτήν.</value>
+  </data>
+  <data name="LinesNotSelectedDetail" xml:space="preserve">
+    <value>Επιλέξτε πρώτα αλλαγμένες γραμμές ή μια κεφαλίδα hunk.</value>
+  </data>
+  <data name="LocalBranchField" xml:space="preserve">
+    <value>Τοπικός κλάδος</value>
+  </data>
+  <data name="LocalConnectionName" xml:space="preserve">
+    <value>Τοπική</value>
+  </data>
+  <data name="MainlineAction" xml:space="preserve">
+    <value>Χρήση γονέα</value>
+  </data>
+  <data name="MainlineField" xml:space="preserve">
+    <value>Κύριος γονέας</value>
+  </data>
+  <data name="MainlineFormDetail" xml:space="preserve">
+    <value>Οι αλλαγές υπολογίζονται σε σχέση με αυτόν τον γονέα κάθε επιλεγμένου commit συγχώνευσης. Ο γονέας 1 ακολουθεί τον κλάδο που δέχτηκε τη συγχώνευση. Τα επιλεγμένα commit εκτελούνται ως μία ακολουθία και σταματούν σε διενέξεις.</value>
+  </data>
+  <data name="MainlineFormTitle" xml:space="preserve">
+    <value>Επιλογή γονέα συγχώνευσης</value>
+  </data>
+  <data name="MainlineRootCommitDetail" xml:space="preserve">
+    <value>Ένα ριζικό commit και commit συγχώνευσης δεν μπορούν να μοιράζονται την ίδια επιλογή κύριου γονέα. Εφαρμόστε το ριζικό commit ξεχωριστά.</value>
+  </data>
+  <data name="MainlineRootCommitTitle" xml:space="preserve">
+    <value>Επιλέξτε διαφορετική ακολουθία commit</value>
+  </data>
+  <data name="MergeAction" xml:space="preserve">
+    <value>Συγχώνευση</value>
+  </data>
+  <data name="MergeBranchField" xml:space="preserve">
+    <value>Κλάδος προς συγχώνευση</value>
+  </data>
+  <data name="MergeFormDetail" xml:space="preserve">
+    <value>Αυτό συγχωνεύει στον τρέχοντα κλάδο και ξαναγράφει το δέντρο εργασίας. Τα αρχεία με διενέξεις παραμένουν επισημασμένα ως διενέξεις μέχρι να τις επιλύσετε και να κάνετε commit.</value>
+  </data>
+  <data name="MergeFormTitle" xml:space="preserve">
+    <value>Συγχώνευση στον κλάδο «{branch}»</value>
+  </data>
+  <data name="MessageField" xml:space="preserve">
+    <value>Μήνυμα</value>
+  </data>
+  <data name="NetworkAction" xml:space="preserve">
+    <value>{action, select, Fetch {Fetch} Pull {Pull} other {Push}}</value>
+  </data>
+  <data name="NetworkFormDetail" xml:space="preserve">
+    <value>Αποθετήριο: {path}. Ελέγξτε την προέλευση και τον προορισμό πριν συνεχίσετε.</value>
+  </data>
+  <data name="NetworkIncludeTagsOption" xml:space="preserve">
+    <value>Συμπερίληψη ετικετών</value>
+  </data>
+  <data name="NewBranchDescription" xml:space="preserve">
+    <value>Ο κλάδος δημιουργείται στο HEAD και γίνεται checkout. Το Git επικυρώνει το όνομα.</value>
+  </data>
+  <data name="NewBranchNameField" xml:space="preserve">
+    <value>Όνομα νέου κλάδου (προαιρετικό)</value>
+  </data>
+  <data name="NewBranchTitle" xml:space="preserve">
+    <value>Νέος κλάδος</value>
+  </data>
+  <data name="NoLinkedWorktreesDetail" xml:space="preserve">
+    <value>Αυτό το αποθετήριο διαθέτει μόνο το κύριο worktree του, το οποίο το Git δεν κλειδώνει ούτε αφαιρεί. Προσθέστε πρώτα ένα worktree.</value>
+  </data>
+  <data name="NoLinkedWorktreesTitle" xml:space="preserve">
+    <value>Κανένα συνδεδεμένο worktree</value>
+  </data>
+  <data name="OpenContextFileMissing" xml:space="preserve">
+    <value>Το επιλεγμένο αρχείο δεν βρίσκεται στο τρέχον δέντρο εργασίας.</value>
+  </data>
+  <data name="OpenContextNoRepository" xml:space="preserve">
+    <value>Ανοίξτε ένα αποθετήριο Git πριν ανοίξετε τα αρχεία ή το τερματικό του.</value>
+  </data>
+  <data name="OpenRepositoryPickerTitle" xml:space="preserve">
+    <value>Άνοιγμα αποθετηρίου</value>
+  </data>
+  <data name="OperationInProgress" xml:space="preserve">
+    <value>{kind, select, Normal {Normal σε εξέλιξη · {files}} Merge {Merge σε εξέλιξη · {files}} Rebase {Rebase σε εξέλιξη · {files}} CherryPick {CherryPick σε εξέλιξη · {files}} Revert {Revert σε εξέλιξη · {files}} other {Bisect σε εξέλιξη · {files}}}</value>
+  </data>
+  <data name="OutputGitOperationOutputName" xml:space="preserve">
+    <value>Έξοδος λειτουργίας Git</value>
+  </data>
+  <data name="OutputSaveButton" xml:space="preserve">
+    <value>Αποθήκευση…</value>
+  </data>
+  <data name="OutputSavePickerTitle" xml:space="preserve">
+    <value>Αποθήκευση εξόδου Git</value>
+  </data>
+  <data name="PanelAbortButton" xml:space="preserve">
+    <value>Ματαίωση…</value>
+  </data>
+  <data name="PanelAccountsAndRepositoriesButton" xml:space="preserve">
+    <value>Λογαριασμοί και αποθετήρια…</value>
+  </data>
+  <data name="PanelAccountsAndRepositoriesMenu" xml:space="preserve">
+    <value>Λογαριασμοί και αποθετήρια…</value>
+  </data>
+  <data name="PanelActivityLogMenu" xml:space="preserve">
+    <value>Αρχείο καταγραφής δραστηριότητας…</value>
+  </data>
+  <data name="PanelAddIgnorePatternMenu" xml:space="preserve">
+    <value>Προσθήκη μοτίβου παράβλεψης…</value>
+  </data>
+  <data name="PanelAddRemoteName" xml:space="preserve">
+    <value>Προσθήκη απομακρυσμένου</value>
+  </data>
+  <data name="PanelAddRemoteTooltip" xml:space="preserve">
+    <value>Προσθήκη απομακρυσμένου…</value>
+  </data>
+  <data name="PanelAddSubmoduleMenu" xml:space="preserve">
+    <value>Προσθήκη submodule…</value>
+  </data>
+  <data name="PanelAddWorktreeMenu" xml:space="preserve">
+    <value>Προσθήκη worktree…</value>
+  </data>
+  <data name="PanelAllCommitsLabel" xml:space="preserve">
+    <value>Όλα τα commit</value>
+  </data>
+  <data name="PanelAllCommitsName" xml:space="preserve">
+    <value>Όλα τα commit</value>
+  </data>
+  <data name="PanelAllCommitsSegment" xml:space="preserve">
+    <value>Όλα τα commit</value>
+  </data>
+  <data name="PanelAmendOption" xml:space="preserve">
+    <value>Τροποποίηση (amend)</value>
+  </data>
+  <data name="PanelApplyPatchMenu" xml:space="preserve">
+    <value>Εφαρμογή patch…</value>
+  </data>
+  <data name="PanelAuthorLabel" xml:space="preserve">
+    <value>Συντάκτης</value>
+  </data>
+  <data name="PanelBadButton" xml:space="preserve">
+    <value>Κακό</value>
+  </data>
+  <data name="PanelBinaryFileDetail" xml:space="preserve">
+    <value>Αυτό το αρχείο δεν έχει προεπισκόπηση κειμένου.</value>
+  </data>
+  <data name="PanelBinaryFileTitle" xml:space="preserve">
+    <value>Δυαδικό αρχείο</value>
+  </data>
+  <data name="PanelBranchLabel" xml:space="preserve">
+    <value>Κλάδος</value>
+  </data>
+  <data name="PanelBranchMenuTooltip" xml:space="preserve">
+    <value>Εντολές κλάδου, ιστορικού και worktree</value>
+  </data>
+  <data name="PanelBranchName" xml:space="preserve">
+    <value>Κλάδος</value>
+  </data>
+  <data name="PanelBranchesLabel" xml:space="preserve">
+    <value>Κλάδοι</value>
+  </data>
+  <data name="PanelBranchesName" xml:space="preserve">
+    <value>Κλάδοι</value>
+  </data>
+  <data name="PanelCancelOperationButton" xml:space="preserve">
+    <value>Ακύρωση λειτουργίας</value>
+  </data>
+  <data name="PanelChangesSegment" xml:space="preserve">
+    <value>Αλλαγές</value>
+  </data>
+  <data name="PanelChooseRepositoryFolderName" xml:space="preserve">
+    <value>Επιλογή φακέλου αποθετηρίου</value>
+  </data>
+  <data name="PanelCloneButton" xml:space="preserve">
+    <value>Κλωνοποίηση…</value>
+  </data>
+  <data name="PanelCloseGitPanelCloseName" xml:space="preserve">
+    <value>Κλείσιμο πίνακα Git</value>
+  </data>
+  <data name="PanelCommitButton" xml:space="preserve">
+    <value>Commit</value>
+  </data>
+  <data name="PanelCommitChangesName" xml:space="preserve">
+    <value>Αλλαγές commit</value>
+  </data>
+  <data name="PanelCommitDescriptionName" xml:space="preserve">
+    <value>Περιγραφή commit</value>
+  </data>
+  <data name="PanelCommitDetailViewName" xml:space="preserve">
+    <value>Προβολή λεπτομερειών commit</value>
+  </data>
+  <data name="PanelCommitFileTreeName" xml:space="preserve">
+    <value>Δέντρο αρχείων commit</value>
+  </data>
+  <data name="PanelCommitHistoryName" xml:space="preserve">
+    <value>Ιστορικό commit</value>
+  </data>
+  <data name="PanelCommitSegment" xml:space="preserve">
+    <value>Commit</value>
+  </data>
+  <data name="PanelCommitSignatureMenu" xml:space="preserve">
+    <value>Υπογραφή commit…</value>
+  </data>
+  <data name="PanelCommitSubjectName" xml:space="preserve">
+    <value>Θέμα commit</value>
+  </data>
+  <data name="PanelCommitSubjectWatermark" xml:space="preserve">
+    <value>Θέμα commit</value>
+  </data>
+  <data name="PanelCompareRevisionsMenu" xml:space="preserve">
+    <value>Σύγκριση αναθεωρήσεων…</value>
+  </data>
+  <data name="PanelCopySelectedPatchMenu" xml:space="preserve">
+    <value>Αντιγραφή επιλεγμένου patch</value>
+  </data>
+  <data name="PanelCreateTagName" xml:space="preserve">
+    <value>Δημιουργία ετικέτας</value>
+  </data>
+  <data name="PanelCreateTagTooltip" xml:space="preserve">
+    <value>Δημιουργία ετικέτας…</value>
+  </data>
+  <data name="PanelCurrentBranchTooltip" xml:space="preserve">
+    <value>Τρέχων κλάδος</value>
+  </data>
+  <data name="PanelDescriptionOptionalWatermark" xml:space="preserve">
+    <value>Περιγραφή (προαιρετικό)</value>
+  </data>
+  <data name="PanelDiffToolMenu" xml:space="preserve">
+    <value>Εργαλείο diff…</value>
+  </data>
+  <data name="PanelDiffToolTooltip" xml:space="preserve">
+    <value>Σύγκριση της επιλογής στο ρυθμισμένο εργαλείο diff</value>
+  </data>
+  <data name="PanelDiscardPendingFinishMenu" xml:space="preserve">
+    <value>Απόρριψη εκκρεμούς ολοκλήρωσης…</value>
+  </data>
+  <data name="PanelDiscardPendingPlanButton" xml:space="preserve">
+    <value>Απόρριψη εκκρεμούς σχεδίου…</value>
+  </data>
+  <data name="PanelDiscardSelectedChangesName" xml:space="preserve">
+    <value>Απόρριψη επιλεγμένων αλλαγών</value>
+  </data>
+  <data name="PanelDiscardSelectedChangesTooltip" xml:space="preserve">
+    <value>Απόρριψη επιλεγμένων αλλαγών</value>
+  </data>
+  <data name="PanelDownloadCheckoutObjectsMenu" xml:space="preserve">
+    <value>Λήψη αντικειμένων checkout</value>
+  </data>
+  <data name="PanelExpandFolderName" xml:space="preserve">
+    <value>Ανάπτυξη φακέλου</value>
+  </data>
+  <data name="PanelExportPatchMenu" xml:space="preserve">
+    <value>Εξαγωγή patch…</value>
+  </data>
+  <data name="PanelFetchMenu" xml:space="preserve">
+    <value>Fetch…</value>
+  </data>
+  <data name="PanelFetchObjectsMenu" xml:space="preserve">
+    <value>Fetch αντικειμένων</value>
+  </data>
+  <data name="PanelFileHistoryAndBlameMenu" xml:space="preserve">
+    <value>Ιστορικό αρχείου και blame…</value>
+  </data>
+  <data name="PanelFileTreeSegment" xml:space="preserve">
+    <value>Δέντρο αρχείων</value>
+  </data>
+  <data name="PanelFilesMenu" xml:space="preserve">
+    <value>Αρχεία</value>
+  </data>
+  <data name="PanelFilterBranchesAndTagsName" xml:space="preserve">
+    <value>Φιλτράρισμα κλάδων και ετικετών</value>
+  </data>
+  <data name="PanelFilterBranchesAndTagsWatermark" xml:space="preserve">
+    <value>Φιλτράρισμα κλάδων και ετικετών</value>
+  </data>
+  <data name="PanelFinishMenu" xml:space="preserve">
+    <value>Ολοκλήρωση…</value>
+  </data>
+  <data name="PanelFooterConnection" xml:space="preserve">
+    <value>Σύνδεση · {name}</value>
+  </data>
+  <data name="PanelFooterGitUser" xml:space="preserve">
+    <value>· git ως {user}</value>
+  </data>
+  <data name="PanelGitFlowMenu" xml:space="preserve">
+    <value>Git Flow</value>
+  </data>
+  <data name="PanelGitLFSMenu" xml:space="preserve">
+    <value>Git LFS</value>
+  </data>
+  <data name="PanelGitPanelName" xml:space="preserve">
+    <value>Πίνακας Git</value>
+  </data>
+  <data name="PanelGitSettingsMenu" xml:space="preserve">
+    <value>Ρυθμίσεις Git…</value>
+  </data>
+  <data name="PanelGitSettingsTooltip" xml:space="preserve">
+    <value>Ρυθμίσεις Git κοινές για όλους τους πίνακες Git</value>
+  </data>
+  <data name="PanelGoodButton" xml:space="preserve">
+    <value>Καλό</value>
+  </data>
+  <data name="PanelInitializeButton" xml:space="preserve">
+    <value>Αρχικοποίηση…</value>
+  </data>
+  <data name="PanelInitializeMenu" xml:space="preserve">
+    <value>Αρχικοποίηση…</value>
+  </data>
+  <data name="PanelInitializeSubmodulesMenu" xml:space="preserve">
+    <value>Αρχικοποίηση submodules…</value>
+  </data>
+  <data name="PanelInteractiveRebaseMenu" xml:space="preserve">
+    <value>Διαδραστικό rebase…</value>
+  </data>
+  <data name="PanelInvestigateMenu" xml:space="preserve">
+    <value>Διερεύνηση</value>
+  </data>
+  <data name="PanelLineHistoryMenu" xml:space="preserve">
+    <value>Ιστορικό γραμμών…</value>
+  </data>
+  <data name="PanelLoadMoreCommitsButton" xml:space="preserve">
+    <value>Φόρτωση περισσότερων commit</value>
+  </data>
+  <data name="PanelLocalChangesLabel" xml:space="preserve">
+    <value>Τοπικές αλλαγές</value>
+  </data>
+  <data name="PanelLocalChangesName" xml:space="preserve">
+    <value>Τοπικές αλλαγές</value>
+  </data>
+  <data name="PanelLocalChangesSegment" xml:space="preserve">
+    <value>Τοπικές αλλαγές</value>
+  </data>
+  <data name="PanelLockFileMenu" xml:space="preserve">
+    <value>Κλείδωμα αρχείου…</value>
+  </data>
+  <data name="PanelLockWorktreeMenu" xml:space="preserve">
+    <value>Κλείδωμα worktree…</value>
+  </data>
+  <data name="PanelMeasureStatusReadTimeMenu" xml:space="preserve">
+    <value>Μέτρηση χρόνου ανάγνωσης κατάστασης…</value>
+  </data>
+  <data name="PanelMergeToolMenu" xml:space="preserve">
+    <value>Εργαλείο συγχώνευσης…</value>
+  </data>
+  <data name="PanelMergeToolTooltip" xml:space="preserve">
+    <value>Επίλυση της επιλεγμένης διένεξης στο ρυθμισμένο εργαλείο συγχώνευσης</value>
+  </data>
+  <data name="PanelNewBranchAtRevisionMenu" xml:space="preserve">
+    <value>Νέος κλάδος στην αναθεώρηση…</value>
+  </data>
+  <data name="PanelNextConflictName" xml:space="preserve">
+    <value>Επόμενη διένεξη</value>
+  </data>
+  <data name="PanelNextConflictTooltip" xml:space="preserve">
+    <value>Επόμενη διένεξη</value>
+  </data>
+  <data name="PanelNoFileSelectedBody" xml:space="preserve">
+    <value>Επιλέξτε ένα αρχείο για να δείτε τα περιεχόμενά του σε αυτό το commit.</value>
+  </data>
+  <data name="PanelNoFileSelectedHeading" xml:space="preserve">
+    <value>Δεν έχει επιλεγεί αρχείο</value>
+  </data>
+  <data name="PanelOpenARecentlyUsedRepositoryTooltip" xml:space="preserve">
+    <value>Άνοιγμα πρόσφατου αποθετηρίου</value>
+  </data>
+  <data name="PanelOpenARepositoryLabel" xml:space="preserve">
+    <value>Άνοιγμα αποθετηρίου</value>
+  </data>
+  <data name="PanelOpenCurrentBranchOnHostMenu" xml:space="preserve">
+    <value>Άνοιγμα τρέχοντος κλάδου στην υπηρεσία φιλοξενίας</value>
+  </data>
+  <data name="PanelOpenInMenu" xml:space="preserve">
+    <value>Άνοιγμα σε</value>
+  </data>
+  <data name="PanelOpenNotificationsMenu" xml:space="preserve">
+    <value>Άνοιγμα ειδοποιήσεων</value>
+  </data>
+  <data name="PanelOpenPullRequestMenu" xml:space="preserve">
+    <value>Άνοιγμα Pull Request…</value>
+  </data>
+  <data name="PanelOpenRecentLabel" xml:space="preserve">
+    <value>Άνοιγμα πρόσφατου</value>
+  </data>
+  <data name="PanelOpenRecentName" xml:space="preserve">
+    <value>Άνοιγμα πρόσφατου</value>
+  </data>
+  <data name="PanelOpenRepositoryButton" xml:space="preserve">
+    <value>Άνοιγμα αποθετηρίου</value>
+  </data>
+  <data name="PanelOpenRepositoryDescription" xml:space="preserve">
+    <value>Επιλέξτε έναν φάκελο αποθετηρίου σε αυτή τη σύνδεση. Το Asura χρησιμοποιεί το Git που είναι εγκατεστημένο εκεί.</value>
+  </data>
+  <data name="PanelOpenRepositoryOnHostMenu" xml:space="preserve">
+    <value>Άνοιγμα αποθετηρίου στην υπηρεσία φιλοξενίας</value>
+  </data>
+  <data name="PanelOpenSelectedCommitOnHostMenu" xml:space="preserve">
+    <value>Άνοιγμα επιλεγμένου commit στην υπηρεσία φιλοξενίας</value>
+  </data>
+  <data name="PanelParentsLabel" xml:space="preserve">
+    <value>Γονείς</value>
+  </data>
+  <data name="PanelPatchesMenu" xml:space="preserve">
+    <value>Patches</value>
+  </data>
+  <data name="PanelPreviewMergeConflictsMenu" xml:space="preserve">
+    <value>Προεπισκόπηση διενέξεων συγχώνευσης…</value>
+  </data>
+  <data name="PanelPreviousConflictName" xml:space="preserve">
+    <value>Προηγούμενη διένεξη</value>
+  </data>
+  <data name="PanelPreviousConflictTooltip" xml:space="preserve">
+    <value>Προηγούμενη διένεξη</value>
+  </data>
+  <data name="PanelPruneStaleRemoteBranchesMenu" xml:space="preserve">
+    <value>Εκκαθάριση ανενεργών απομακρυσμένων κλάδων…</value>
+  </data>
+  <data name="PanelPublishMenu" xml:space="preserve">
+    <value>Δημοσίευση…</value>
+  </data>
+  <data name="PanelPullMenu" xml:space="preserve">
+    <value>Pull…</value>
+  </data>
+  <data name="PanelPullName" xml:space="preserve">
+    <value>Pull</value>
+  </data>
+  <data name="PanelPullThenPushName" xml:space="preserve">
+    <value>Pull και μετά push</value>
+  </data>
+  <data name="PanelPullThenPushTooltip" xml:space="preserve">
+    <value>Pull και μετά push</value>
+  </data>
+  <data name="PanelPullTooltip" xml:space="preserve">
+    <value>Pull</value>
+  </data>
+  <data name="PanelPushMenu" xml:space="preserve">
+    <value>Push…</value>
+  </data>
+  <data name="PanelPushName" xml:space="preserve">
+    <value>Push</value>
+  </data>
+  <data name="PanelPushTooltip" xml:space="preserve">
+    <value>Push</value>
+  </data>
+  <data name="PanelReadingFileHeading" xml:space="preserve">
+    <value>Ανάγνωση αρχείου…</value>
+  </data>
+  <data name="PanelRecoverFromReflogMenu" xml:space="preserve">
+    <value>Ανάκτηση από reflog…</value>
+  </data>
+  <data name="PanelRefreshRepositoryStateName" xml:space="preserve">
+    <value>Ανανέωση κατάστασης αποθετηρίου</value>
+  </data>
+  <data name="PanelRefreshRepositoryStateTooltip" xml:space="preserve">
+    <value>Ανανέωση κατάστασης αποθετηρίου</value>
+  </data>
+  <data name="PanelRefsLabel" xml:space="preserve">
+    <value>Refs</value>
+  </data>
+  <data name="PanelRemoteLabel" xml:space="preserve">
+    <value>Απομακρυσμένο</value>
+  </data>
+  <data name="PanelRemoteMenuTooltip" xml:space="preserve">
+    <value>Εντολές απομακρυσμένων και υπηρεσιών φιλοξενίας</value>
+  </data>
+  <data name="PanelRemoteName" xml:space="preserve">
+    <value>Απομακρυσμένο</value>
+  </data>
+  <data name="PanelRemotesLabel" xml:space="preserve">
+    <value>Απομακρυσμένα</value>
+  </data>
+  <data name="PanelRemotesName" xml:space="preserve">
+    <value>Απομακρυσμένα</value>
+  </data>
+  <data name="PanelRemoveSubmoduleMenu" xml:space="preserve">
+    <value>Αφαίρεση submodule…</value>
+  </data>
+  <data name="PanelRemoveUpstreamMenu" xml:space="preserve">
+    <value>Αφαίρεση upstream…</value>
+  </data>
+  <data name="PanelRemoveWorktreeMenu" xml:space="preserve">
+    <value>Αφαίρεση worktree…</value>
+  </data>
+  <data name="PanelRepositoryIdentityAndSigningMenu" xml:space="preserve">
+    <value>Ταυτότητα και υπογραφή αποθετηρίου…</value>
+  </data>
+  <data name="PanelRepositoryMenu" xml:space="preserve">
+    <value>Αποθετήριο</value>
+  </data>
+  <data name="PanelRepositoryPathLabel" xml:space="preserve">
+    <value>Διαδρομή αποθετηρίου</value>
+  </data>
+  <data name="PanelRepositoryPathName" xml:space="preserve">
+    <value>Διαδρομή αποθετηρίου</value>
+  </data>
+  <data name="PanelRepositoryPathPlaceholder" xml:space="preserve">
+    <value>/διαδρομή/προς/αποθετήριο</value>
+  </data>
+  <data name="PanelRepositorySectionName" xml:space="preserve">
+    <value>Ενότητα αποθετηρίου</value>
+  </data>
+  <data name="PanelRepositorySectionsName" xml:space="preserve">
+    <value>Ενότητες αποθετηρίου</value>
+  </data>
+  <data name="PanelRepositoryStatisticsMenu" xml:space="preserve">
+    <value>Στατιστικά αποθετηρίου…</value>
+  </data>
+  <data name="PanelResetBisectButton" xml:space="preserve">
+    <value>Επαναφορά bisect</value>
+  </data>
+  <data name="PanelResizeCommitDetailsName" xml:space="preserve">
+    <value>Αλλαγή μεγέθους λεπτομερειών commit</value>
+  </data>
+  <data name="PanelResizeCommitDiffName" xml:space="preserve">
+    <value>Αλλαγή μεγέθους diff commit</value>
+  </data>
+  <data name="PanelResizeDiffName" xml:space="preserve">
+    <value>Αλλαγή μεγέθους diff</value>
+  </data>
+  <data name="PanelResizeRepositorySidebarName" xml:space="preserve">
+    <value>Αλλαγή μεγέθους πλευρικής στήλης αποθετηρίου</value>
+  </data>
+  <data name="PanelResolveConflictButton" xml:space="preserve">
+    <value>Επίλυση διένεξης…</value>
+  </data>
+  <data name="PanelRestoreFileFromRevisionMenu" xml:space="preserve">
+    <value>Επαναφορά αρχείου από αναθεώρηση…</value>
+  </data>
+  <data name="PanelResumePendingFinishMenu" xml:space="preserve">
+    <value>Συνέχιση εκκρεμούς ολοκλήρωσης…</value>
+  </data>
+  <data name="PanelReviewAndResumeFinishButton" xml:space="preserve">
+    <value>Έλεγχος και συνέχιση ολοκλήρωσης…</value>
+  </data>
+  <data name="PanelReviewSelectionWithAgentMenu" xml:space="preserve">
+    <value>Έλεγχος επιλογής με πράκτορα</value>
+  </data>
+  <data name="PanelRunCustomCommandMenu" xml:space="preserve">
+    <value>Εκτέλεση προσαρμοσμένης εντολής…</value>
+  </data>
+  <data name="PanelSHALabel" xml:space="preserve">
+    <value>SHA</value>
+  </data>
+  <data name="PanelSaveSelectedPatchMenu" xml:space="preserve">
+    <value>Αποθήκευση επιλεγμένου patch…</value>
+  </data>
+  <data name="PanelSelectedFileMenu" xml:space="preserve">
+    <value>Επιλεγμένο αρχείο</value>
+  </data>
+  <data name="PanelSetUpForRepositoryMenu" xml:space="preserve">
+    <value>Ρύθμιση για αποθετήριο</value>
+  </data>
+  <data name="PanelSetUpstreamMenu" xml:space="preserve">
+    <value>Ορισμός upstream…</value>
+  </data>
+  <data name="PanelShowOrHideThisFoldersChangesTooltip" xml:space="preserve">
+    <value>Εμφάνιση ή απόκρυψη των αλλαγών αυτού του φακέλου</value>
+  </data>
+  <data name="PanelShowOrHideThisFoldersFilesTooltip" xml:space="preserve">
+    <value>Εμφάνιση ή απόκρυψη των αρχείων αυτού του φακέλου</value>
+  </data>
+  <data name="PanelShowOrHideThisFoldersRefsTooltip" xml:space="preserve">
+    <value>Εμφάνιση ή απόκρυψη των refs αυτού του φακέλου</value>
+  </data>
+  <data name="PanelSkipButton" xml:space="preserve">
+    <value>Παράλειψη</value>
+  </data>
+  <data name="PanelSkipCandidateButton" xml:space="preserve">
+    <value>Παράλειψη υποψηφίου</value>
+  </data>
+  <data name="PanelStageAllButton" xml:space="preserve">
+    <value>Stage όλων</value>
+  </data>
+  <data name="PanelStageAllName" xml:space="preserve">
+    <value>Stage όλων</value>
+  </data>
+  <data name="PanelStageButton" xml:space="preserve">
+    <value>Stage</value>
+  </data>
+  <data name="PanelStageEveryUnstagedChangeTooltip" xml:space="preserve">
+    <value>Stage όλων των αλλαγών εκτός stage</value>
+  </data>
+  <data name="PanelStageSelectedChangesName" xml:space="preserve">
+    <value>Stage επιλεγμένων αλλαγών</value>
+  </data>
+  <data name="PanelStageSelectedChangesTooltip" xml:space="preserve">
+    <value>Stage επιλεγμένων αλλαγών</value>
+  </data>
+  <data name="PanelStagedChangesName" xml:space="preserve">
+    <value>Αλλαγές σε stage</value>
+  </data>
+  <data name="PanelStagedChangesTreeName" xml:space="preserve">
+    <value>Δέντρο αλλαγών σε stage</value>
+  </data>
+  <data name="PanelStagedLabel" xml:space="preserve">
+    <value>Σε stage</value>
+  </data>
+  <data name="PanelStartBisectMenu" xml:space="preserve">
+    <value>Έναρξη bisect…</value>
+  </data>
+  <data name="PanelStartMenu" xml:space="preserve">
+    <value>Έναρξη…</value>
+  </data>
+  <data name="PanelStashSelectedFilesMenu" xml:space="preserve">
+    <value>Αποθήκευση επιλεγμένων αρχείων στο stash…</value>
+  </data>
+  <data name="PanelStashWorkingChangesName" xml:space="preserve">
+    <value>Αποθήκευση αλλαγών εργασίας στο stash</value>
+  </data>
+  <data name="PanelStashWorkingChangesTooltip" xml:space="preserve">
+    <value>Αποθήκευση αλλαγών εργασίας στο stash</value>
+  </data>
+  <data name="PanelStashesLabel" xml:space="preserve">
+    <value>Stashes</value>
+  </data>
+  <data name="PanelStashesName" xml:space="preserve">
+    <value>Stashes</value>
+  </data>
+  <data name="PanelStatusAndLocksMenu" xml:space="preserve">
+    <value>Κατάσταση και κλειδώματα…</value>
+  </data>
+  <data name="PanelStatusNoRepository" xml:space="preserve">
+    <value>Ανοίξτε ένα αποθετήριο</value>
+  </data>
+  <data name="PanelSubmodulesLabel" xml:space="preserve">
+    <value>Submodules</value>
+  </data>
+  <data name="PanelSubmodulesMenu" xml:space="preserve">
+    <value>Submodules</value>
+  </data>
+  <data name="PanelSubmodulesName" xml:space="preserve">
+    <value>Submodules</value>
+  </data>
+  <data name="PanelSyncSubmodulesMenu" xml:space="preserve">
+    <value>Συγχρονισμός submodules…</value>
+  </data>
+  <data name="PanelTagsLabel" xml:space="preserve">
+    <value>Ετικέτες</value>
+  </data>
+  <data name="PanelTagsName" xml:space="preserve">
+    <value>Ετικέτες</value>
+  </data>
+  <data name="PanelTerminalMenu" xml:space="preserve">
+    <value>Τερματικό</value>
+  </data>
+  <data name="PanelToolsLabel" xml:space="preserve">
+    <value>Εργαλεία</value>
+  </data>
+  <data name="PanelToolsMenuTooltip" xml:space="preserve">
+    <value>Εργαλεία επιθεώρησης, patch και αποθετηρίου</value>
+  </data>
+  <data name="PanelToolsName" xml:space="preserve">
+    <value>Εργαλεία</value>
+  </data>
+  <data name="PanelTrackPatternMenu" xml:space="preserve">
+    <value>Παρακολούθηση μοτίβου…</value>
+  </data>
+  <data name="PanelTrackingMenu" xml:space="preserve">
+    <value>Παρακολούθηση</value>
+  </data>
+  <data name="PanelTrustRepositoryButton" xml:space="preserve">
+    <value>Εμπιστοσύνη αποθετηρίου…</value>
+  </data>
+  <data name="PanelUnlockFileMenu" xml:space="preserve">
+    <value>Ξεκλείδωμα αρχείου…</value>
+  </data>
+  <data name="PanelUnlockWorktreeMenu" xml:space="preserve">
+    <value>Ξεκλείδωμα worktree…</value>
+  </data>
+  <data name="PanelUnstageAllButton" xml:space="preserve">
+    <value>Unstage όλων</value>
+  </data>
+  <data name="PanelUnstageAllName" xml:space="preserve">
+    <value>Unstage όλων</value>
+  </data>
+  <data name="PanelUnstageButton" xml:space="preserve">
+    <value>Unstage</value>
+  </data>
+  <data name="PanelUnstageEveryStagedChangeTooltip" xml:space="preserve">
+    <value>Unstage όλων των αλλαγών σε stage</value>
+  </data>
+  <data name="PanelUnstageSelectedChangesName" xml:space="preserve">
+    <value>Unstage επιλεγμένων αλλαγών</value>
+  </data>
+  <data name="PanelUnstageSelectedChangesTooltip" xml:space="preserve">
+    <value>Unstage επιλεγμένων αλλαγών</value>
+  </data>
+  <data name="PanelUnstagedChangesName" xml:space="preserve">
+    <value>Αλλαγές εκτός stage</value>
+  </data>
+  <data name="PanelUnstagedChangesTreeName" xml:space="preserve">
+    <value>Δέντρο αλλαγών εκτός stage</value>
+  </data>
+  <data name="PanelUnstagedLabel" xml:space="preserve">
+    <value>Εκτός stage</value>
+  </data>
+  <data name="PanelUntrackPatternMenu" xml:space="preserve">
+    <value>Διακοπή παρακολούθησης μοτίβου…</value>
+  </data>
+  <data name="PanelUpdateSubmodulesMenu" xml:space="preserve">
+    <value>Ενημέρωση submodules…</value>
+  </data>
+  <data name="PanelWorktreesLabel" xml:space="preserve">
+    <value>Worktrees</value>
+  </data>
+  <data name="PanelWorktreesMenu" xml:space="preserve">
+    <value>Worktrees</value>
+  </data>
+  <data name="PanelWorktreesName" xml:space="preserve">
+    <value>Worktrees</value>
+  </data>
+  <data name="PatchContentField" xml:space="preserve">
+    <value>Περιεχόμενο patch</value>
+  </data>
+  <data name="PatchTooLargeDetail" xml:space="preserve">
+    <value>Αυτό το patch υπερβαίνει το όριο προεπισκόπησης. Εξαγάγετε αντ' αυτού το εύρος commit.</value>
+  </data>
+  <data name="PathPatternField" xml:space="preserve">
+    <value>Μοτίβο διαδρομής</value>
+  </data>
+  <data name="PickerBrowsingConnection" xml:space="preserve">
+    <value>Περιήγηση στο «{name}».</value>
+  </data>
+  <data name="PickerBrowsingThisComputer" xml:space="preserve">
+    <value>Περιήγηση σε αυτόν τον υπολογιστή.</value>
+  </data>
+  <data name="PickerBrowsingThisMac" xml:space="preserve">
+    <value>Περιήγηση σε αυτό το Mac.</value>
+  </data>
+  <data name="PickerFolderRow" xml:space="preserve">
+    <value>Φάκελος {name}</value>
+  </data>
+  <data name="PickerNewFolderNote" xml:space="preserve">
+    <value>Ένας νέος φάκελος με όνομα «{name}» θα δημιουργηθεί μέσα στον φάκελο που θα επιλέξετε.</value>
+  </data>
+  <data name="PickerRepositoriesMarked" xml:space="preserve">
+    <value>Οι φάκελοι που περιέχουν αποθετήριο είναι επισημασμένοι.</value>
+  </data>
+  <data name="PickerRepositoryRow" xml:space="preserve">
+    <value>Αποθετήριο {name}</value>
+  </data>
+  <data name="PullAutostashOption" xml:space="preserve">
+    <value>Αποθήκευση τοπικών επεξεργασιών στο stash πρώτα και επαναφορά τους μετά</value>
+  </data>
+  <data name="PullRequestAction" xml:space="preserve">
+    <value>Άνοιγμα Pull Request</value>
+  </data>
+  <data name="PullRequestFormDetail" xml:space="preserve">
+    <value>Ο ιστότοπος φιλοξενίας ανοίγει με αυτούς τους κλάδους. Ελέγξτε και υποβάλετε το pull request εκεί.</value>
+  </data>
+  <data name="PullRequestFormTitle" xml:space="preserve">
+    <value>Άνοιγμα Pull Request</value>
+  </data>
+  <data name="PullRequestSourceField" xml:space="preserve">
+    <value>Κλάδος προέλευσης</value>
+  </data>
+  <data name="PullRequestTargetField" xml:space="preserve">
+    <value>Κλάδος προορισμού</value>
+  </data>
+  <data name="PullSourceField" xml:space="preserve">
+    <value>Απομακρυσμένος κλάδος (προαιρετικό)</value>
+  </data>
+  <data name="PullStrategyFastForward" xml:space="preserve">
+    <value>Μόνο Fast-Forward</value>
+  </data>
+  <data name="PullStrategyField" xml:space="preserve">
+    <value>Στρατηγική pull</value>
+  </data>
+  <data name="PullStrategyMerge" xml:space="preserve">
+    <value>Συγχώνευση</value>
+  </data>
+  <data name="PullStrategyRebase" xml:space="preserve">
+    <value>Rebase</value>
+  </data>
+  <data name="PushDestinationField" xml:space="preserve">
+    <value>Κλάδος προορισμού (προαιρετικό)</value>
+  </data>
+  <data name="PushForceOption" xml:space="preserve">
+    <value>Force with lease</value>
+  </data>
+  <data name="PushSourceField" xml:space="preserve">
+    <value>Κλάδος προέλευσης ή αναθεώρηση (προαιρετικό)</value>
+  </data>
+  <data name="RebaseAction" xml:space="preserve">
+    <value>Rebase</value>
+  </data>
+  <data name="RebaseDialogAutostashOption" xml:space="preserve">
+    <value>Αποθήκευση τοπικών επεξεργασιών στο stash και επαναφορά μετά</value>
+  </data>
+  <data name="RebaseDialogBaseLabel" xml:space="preserve">
+    <value>Rebase πάνω στο {revision}</value>
+  </data>
+  <data name="RebaseDialogCommitMessageName" xml:space="preserve">
+    <value>Μήνυμα commit</value>
+  </data>
+  <data name="RebaseDialogDragHandleTooltip" xml:space="preserve">
+    <value>Σύρετε για αναδιάταξη αυτού του commit ή χρησιμοποιήστε τα κουμπιά βέλους.</value>
+  </data>
+  <data name="RebaseDialogDragHint" xml:space="preserve">
+    <value>Μετακίνηση του «{subject}» στο «{target}». Αφήστε για ενημέρωση του σχεδίου.</value>
+  </data>
+  <data name="RebaseDialogInteractiveRebaseTitle" xml:space="preserve">
+    <value>Διαδραστικό rebase</value>
+  </data>
+  <data name="RebaseDialogInvalidPlan" xml:space="preserve">
+    <value>Τα squash και fixup χρειάζονται προηγούμενο commit. Το reword χρειάζεται μήνυμα.</value>
+  </data>
+  <data name="RebaseDialogMoveEarlierTooltip" xml:space="preserve">
+    <value>Μετακίνηση νωρίτερα</value>
+  </data>
+  <data name="RebaseDialogMoveLaterTooltip" xml:space="preserve">
+    <value>Μετακίνηση αργότερα</value>
+  </data>
+  <data name="RebaseDialogRebaseActionName" xml:space="preserve">
+    <value>Ενέργεια rebase</value>
+  </data>
+  <data name="RebaseDialogRebaseButton" xml:space="preserve">
+    <value>Rebase</value>
+  </data>
+  <data name="RebaseDialogRebaseStepsName" xml:space="preserve">
+    <value>Βήματα rebase</value>
+  </data>
+  <data name="RebaseDialogSubtitle" xml:space="preserve">
+    <value>Τα commit εκτελούνται από πάνω προς τα κάτω. Αυτό ξαναγράφει το ιστορικό· τα δημοσιευμένα commit ενδέχεται να απαιτούν push με force-with-lease.</value>
+  </data>
+  <data name="RebaseDialogUpdateAffectedBranchesOption" xml:space="preserve">
+    <value>Ενημέρωση επηρεαζόμενων κλάδων</value>
+  </data>
+  <data name="RebaseFormDetail" xml:space="preserve">
+    <value>Τα commit που είναι μοναδικά για τον κλάδο «{branch}» επαναλαμβάνονται πάνω από τον επιλεγμένο κλάδο, ξαναγράφοντας τις ταυτότητές τους. Ένα rebase που συναντά διενέξεις ματαιώνεται, αφήνοντας τον κλάδο όπως ήταν.</value>
+  </data>
+  <data name="RebaseFormTitle" xml:space="preserve">
+    <value>Rebase του «{branch}»</value>
+  </data>
+  <data name="RebaseMoveEarlierName" xml:space="preserve">
+    <value>Μετακίνηση του «{subject}» νωρίτερα</value>
+  </data>
+  <data name="RebaseMoveLaterName" xml:space="preserve">
+    <value>Μετακίνηση του «{subject}» αργότερα</value>
+  </data>
+  <data name="RebaseOntoField" xml:space="preserve">
+    <value>Πάνω στον κλάδο</value>
+  </data>
+  <data name="RebaseRangeAction" xml:space="preserve">
+    <value>Επεξεργασία σχεδίου rebase…</value>
+  </data>
+  <data name="RebaseRangeDetail" xml:space="preserve">
+    <value>Τα commit μετά από αυτή τη βάση, έως και το HEAD, ανοίγουν στον επεξεργαστή σχεδίου rebase.</value>
+  </data>
+  <data name="RebaseRangeTitle" xml:space="preserve">
+    <value>Επιλογή εύρους rebase</value>
+  </data>
+  <data name="RebaseRangeUnsupported" xml:space="preserve">
+    <value>Επιλέξτε έως 1.000 commit χωρίς commit συγχώνευσης μεταξύ τους. Για rebase σε commit συγχώνευσης, εκτελέστε το rebase στο Τερματικό.</value>
+  </data>
+  <data name="RecoveryBranchField" xml:space="preserve">
+    <value>Όνομα κλάδου ανάκτησης</value>
+  </data>
+  <data name="RefCurrentBranch" xml:space="preserve">
+    <value>Τρέχων κλάδος</value>
+  </data>
+  <data name="ReflogCreateBranchAction" xml:space="preserve">
+    <value>Δημιουργία κλάδου</value>
+  </data>
+  <data name="ReflogEntryField" xml:space="preserve">
+    <value>Καταχώρηση reflog</value>
+  </data>
+  <data name="ReflogFormDetail" xml:space="preserve">
+    <value>Επιλέξτε μια καταχώρηση για διατήρηση ως νέο κλάδο.</value>
+  </data>
+  <data name="ReflogFormTitle" xml:space="preserve">
+    <value>Ανάκτηση από reflog</value>
+  </data>
+  <data name="RefusalCommit" xml:space="preserve">
+    <value>Το Asura δεν μπορεί να βρει αυτό το commit. Ελέγξτε το αναγνωριστικό του και δοκιμάστε ξανά.</value>
+  </data>
+  <data name="RefusalComparison" xml:space="preserve">
+    <value>Το Asura δεν μπορεί να συγκρίνει αυτές τις αναθεωρήσεις. Επιλέξτε τες ξανά και δοκιμάστε πάλι.</value>
+  </data>
+  <data name="RefusalFileHistory" xml:space="preserve">
+    <value>Το Asura δεν μπορεί να διαβάσει το ιστορικό αυτού του αρχείου σε εκείνη την αναθεώρηση. Επιλέξτε άλλη αναθεώρηση και δοκιμάστε ξανά.</value>
+  </data>
+  <data name="RefusalHistoryFilter" xml:space="preserve">
+    <value>Το Asura δεν μπορεί να αναζητήσει στο ιστορικό με αυτό το φίλτρο. Ελέγξτε τον κλάδο, τον συντάκτη, τη διαδρομή και το κείμενο και δοκιμάστε ξανά.</value>
+  </data>
+  <data name="RefusalHostedRepositories" xml:space="preserve">
+    <value>Το Asura δεν μπόρεσε να παραθέσει τα αποθετήρια για αυτόν τον λογαριασμό. Ελέγξτε τη διεύθυνση HTTPS API και τον λογαριασμό και δοκιμάστε ξανά.</value>
+  </data>
+  <data name="RefusalOpenRepository" xml:space="preserve">
+    <value>Το Asura δεν μπορεί να ανοίξει αποθετήριο σε αυτή τη διαδρομή. Επιλέξτε τον φάκελο του αποθετηρίου και δοκιμάστε ξανά.</value>
+  </data>
+  <data name="RefusalOperation" xml:space="preserve">
+    <value>Το Asura δεν ξεκίνησε αυτή την ενέργεια Git επειδή μέρος της δεν ταιριάζει πλέον με το αποθετήριο. Ανανεώστε, ελέγξτε τους κλάδους, τα commit ή τα αρχεία που επιλέξατε και δοκιμάστε ξανά.</value>
+  </data>
+  <data name="RefusalRebaseRange" xml:space="preserve">
+    <value>Το Asura δεν μπορεί να σχεδιάσει rebase για αυτά τα commit. Επιλέξτε τα commit ξανά και δοκιμάστε πάλι.</value>
+  </data>
+  <data name="RefusalRecentRepositories" xml:space="preserve">
+    <value>Το Asura δεν μπόρεσε να διαβάσει τη λίστα των πρόσφατων αποθετηρίων. Ανοίξτε ένα αποθετήριο επιλέγοντας τον φάκελό του αντ' αυτού.</value>
+  </data>
+  <data name="RefusalRepositoryDestination" xml:space="preserve">
+    <value>Το Asura δεν μπορεί να δημιουργήσει αποθετήριο εκεί. Επιλέξτε έναν κενό φάκελο στον οποίο μπορείτε να γράψετε και ένα έγκυρο όνομα κλάδου και δοκιμάστε ξανά.</value>
+  </data>
+  <data name="RefusalSpecialist" xml:space="preserve">
+    <value>Το Asura δεν μπορεί να φορτώσει αυτή την προβολή για την τρέχουσα επιλογή. Ανανεώστε και επιλέξτε την ξανά.</value>
+  </data>
+  <data name="RemoteEditorNameEmpty" xml:space="preserve">
+    <value>Εισαγάγετε ένα όνομα για το απομακρυσμένο.</value>
+  </data>
+  <data name="RemoteEditorNameName" xml:space="preserve">
+    <value>Όνομα απομακρυσμένου</value>
+  </data>
+  <data name="RemoteEditorRemoteURLName" xml:space="preserve">
+    <value>URL απομακρυσμένου</value>
+  </data>
+  <data name="RemoteEditorSubtitle" xml:space="preserve">
+    <value>Το Git ελέγχει αν το URL του απομακρυσμένου είναι προσβάσιμο την επόμενη φορά που θα χρησιμοποιηθεί.</value>
+  </data>
+  <data name="RemoteEditorURLLabel" xml:space="preserve">
+    <value>URL</value>
+  </data>
+  <data name="RemoteEditorUrlEmpty" xml:space="preserve">
+    <value>Εισαγάγετε το URL του απομακρυσμένου.</value>
+  </data>
+  <data name="RemoteField" xml:space="preserve">
+    <value>Απομακρυσμένο</value>
+  </data>
+  <data name="RenameBranchAction" xml:space="preserve">
+    <value>Μετονομασία</value>
+  </data>
+  <data name="RenameBranchDescription" xml:space="preserve">
+    <value>Αλλάζει μόνο το ίδιο το όνομα του κλάδου· το upstream του συνεχίζει να δείχνει εκεί όπου έδειχνε.</value>
+  </data>
+  <data name="RenameBranchTitle" xml:space="preserve">
+    <value>Μετονομασία κλάδου</value>
+  </data>
+  <data name="RepositoryBrowserEmptyBody" xml:space="preserve">
+    <value>Ανοίξτε αυτόν τον φάκελο ως αποθετήριο ή μεταβείτε ένα επίπεδο επάνω.</value>
+  </data>
+  <data name="RepositoryBrowserFolderPathName" xml:space="preserve">
+    <value>Διαδρομή φακέλου</value>
+  </data>
+  <data name="RepositoryBrowserFoldersName" xml:space="preserve">
+    <value>Φάκελοι</value>
+  </data>
+  <data name="RepositoryBrowserGoToParentFolderName" xml:space="preserve">
+    <value>Μετάβαση στον γονικό φάκελο</value>
+  </data>
+  <data name="RepositoryBrowserNoFoldersHereHeading" xml:space="preserve">
+    <value>Δεν υπάρχουν φάκελοι εδώ</value>
+  </data>
+  <data name="RepositoryBrowserParentFolderTooltip" xml:space="preserve">
+    <value>Γονικός φάκελος</value>
+  </data>
+  <data name="RepositoryBrowserReadingFolderHeading" xml:space="preserve">
+    <value>Ανάγνωση φακέλου…</value>
+  </data>
+  <data name="RepositoryBrowserRepositoryChip" xml:space="preserve">
+    <value>Αποθετήριο</value>
+  </data>
+  <data name="RepositoryCount" xml:space="preserve">
+    <value>{count, plural, =0 {Κανένα αποθετήριο} one {# αποθετήριο} other {# αποθετήρια}}</value>
+  </data>
+  <data name="RepositoryCreationCanceledDetail" xml:space="preserve">
+    <value>Η δημιουργία αποθετηρίου ακυρώθηκε. Ελέγξτε τον προορισμό πριν προσπαθήσετε ξανά.</value>
+  </data>
+  <data name="RepositoryFilesTitle" xml:space="preserve">
+    <value>Αρχεία αποθετηρίου</value>
+  </data>
+  <data name="RepositoryPickerOpenGitRepositoryTitle" xml:space="preserve">
+    <value>Άνοιγμα αποθετηρίου Git</value>
+  </data>
+  <data name="RepositoryStatusAccessibleName" xml:space="preserve">
+    <value>Κατάσταση αποθετηρίου: {status}</value>
+  </data>
+  <data name="RepositoryStatusConflicts" xml:space="preserve">
+    <value>Ανεπίλυτες διενέξεις</value>
+  </data>
+  <data name="RepositoryStatusNone" xml:space="preserve">
+    <value>Κανένα ανοιχτό αποθετήριο</value>
+  </data>
+  <data name="RepositoryStatusOpening" xml:space="preserve">
+    <value>Άνοιγμα αποθετηρίου</value>
+  </data>
+  <data name="RepositoryStatusReady" xml:space="preserve">
+    <value>Αποθετήριο έτοιμο</value>
+  </data>
+  <data name="RepositoryStatusRunning" xml:space="preserve">
+    <value>Εκτέλεση λειτουργίας Git</value>
+  </data>
+  <data name="RepositoryStatusUnavailable" xml:space="preserve">
+    <value>Το αποθετήριο δεν είναι διαθέσιμο</value>
+  </data>
+  <data name="RepositoryTerminalTitle" xml:space="preserve">
+    <value>Τερματικό αποθετηρίου</value>
+  </data>
+  <data name="RepositoryUrlField" xml:space="preserve">
+    <value>URL αποθετηρίου</value>
+  </data>
+  <data name="ResetNotice" xml:space="preserve">
+    <value>{mode, select, Soft {Η επαναφορά Soft μετακινεί το {branch}. Η επαναφορά Hard απορρίπτει επίσης τις επεξεργασίες παρακολουθούμενων αρχείων. Το δημοσιευμένο ιστορικό ενδέχεται να χρειαστεί push με force-with-lease.} Mixed {Η επαναφορά Mixed μετακινεί το {branch}. Η επαναφορά Hard απορρίπτει επίσης τις επεξεργασίες παρακολουθούμενων αρχείων. Το δημοσιευμένο ιστορικό ενδέχεται να χρειαστεί push με force-with-lease.} other {Η επαναφορά Hard μετακινεί το {branch} και απορρίπτει τις επεξεργασίες παρακολουθούμενων αρχείων. Το δημοσιευμένο ιστορικό ενδέχεται να χρειαστεί push με force-with-lease.}}</value>
+  </data>
+  <data name="RestoreFileAction" xml:space="preserve">
+    <value>Επαναφορά αρχείου</value>
+  </data>
+  <data name="RestoreFileFormDetail" xml:space="preserve">
+    <value>Αυτό αντικαθιστά το αρχείο στο δέντρο εργασίας σας με την καταγεγραμμένη έκδοσή του. Το index δεν αλλάζει.</value>
+  </data>
+  <data name="RestoreFileFormTitle" xml:space="preserve">
+    <value>Επαναφορά αρχείου από αναθεώρηση</value>
+  </data>
+  <data name="RevisionCount" xml:space="preserve">
+    <value>{count, plural, =0 {Καμία αναθεώρηση} one {# αναθεώρηση} other {# αναθεωρήσεις}}</value>
+  </data>
+  <data name="RevisionField" xml:space="preserve">
+    <value>Αναθεώρηση</value>
+  </data>
+  <data name="RevisionRangeField" xml:space="preserve">
+    <value>Εύρος αναθεωρήσεων</value>
+  </data>
+  <data name="RevisionsMoreAvailable" xml:space="preserve">
+    <value>{revisions} · διαθέσιμες περισσότερες</value>
+  </data>
+  <data name="SavePatchFailed" xml:space="preserve">
+    <value>Αδυναμία αποθήκευσης του patch</value>
+  </data>
+  <data name="SavePatchPickerTitle" xml:space="preserve">
+    <value>Αποθήκευση patch</value>
+  </data>
+  <data name="SaveRevisionFailed" xml:space="preserve">
+    <value>Αδυναμία αποθήκευσης της αναθεώρησης</value>
+  </data>
+  <data name="SaveRevisionPickerTitle" xml:space="preserve">
+    <value>Αποθήκευση αναθεώρησης</value>
+  </data>
+  <data name="SaveStashAction" xml:space="preserve">
+    <value>Αποθήκευση stash</value>
+  </data>
+  <data name="SaveStashDetail" xml:space="preserve">
+    <value>{count, plural, =0 {Αποθήκευση όλων των αλλαγών εργασίας στο stash.} one {Αποθήκευση # επιλεγμένου αρχείου στο stash.} other {Αποθήκευση # επιλεγμένων αρχείων στο stash.}}</value>
+  </data>
+  <data name="SaveStashTitle" xml:space="preserve">
+    <value>Αποθήκευση stash</value>
+  </data>
+  <data name="SettingsBackgroundFetchDescription" xml:space="preserve">
+    <value>Εκτελεί fetch από κάθε απομακρυσμένο αποθετήριο κάθε πέντε λεπτά όσο ένα αποθετήριο είναι ανοιχτό.</value>
+  </data>
+  <data name="SettingsCharactersLabel" xml:space="preserve">
+    <value>χαρακτήρες</value>
+  </data>
+  <data name="SettingsChooseSpellingDictionaryFileName" xml:space="preserve">
+    <value>Επιλογή αρχείου λεξικού ορθογραφίας</value>
+  </data>
+  <data name="SettingsCommitMessagesHeading" xml:space="preserve">
+    <value>Μηνύματα commit</value>
+  </data>
+  <data name="SettingsDeleteCommandTooltip" xml:space="preserve">
+    <value>Διαγραφή εντολής</value>
+  </data>
+  <data name="SettingsDeleteSelectedCommandName" xml:space="preserve">
+    <value>Διαγραφή επιλεγμένης εντολής</value>
+  </data>
+  <data name="SettingsDiffsDescription" xml:space="preserve">
+    <value>Πώς οι πίνακες Git εμφανίζουν τις αλλαγές. Το μενού «Προβολή» ενός πίνακα ενημερώνει τις ίδιες ρυθμίσεις.</value>
+  </data>
+  <data name="SettingsDiffsHeading" xml:space="preserve">
+    <value>Diffs</value>
+  </data>
+  <data name="SettingsFetchInTheBackgroundLabel" xml:space="preserve">
+    <value>Fetch στο παρασκήνιο</value>
+  </data>
+  <data name="SettingsFetchInTheBackgroundName" xml:space="preserve">
+    <value>Fetch στο παρασκήνιο</value>
+  </data>
+  <data name="SettingsGitCommandDescription" xml:space="preserve">
+    <value>Οι επιλογές εδώ ισχύουν για κάθε πίνακα Git. Η ταυτότητα και η υπογραφή ενός αποθετηρίου ορίζονται στον πίνακά του, από Εργαλεία ▸ Αποθετήριο.</value>
+  </data>
+  <data name="SettingsGitCommandHeading" xml:space="preserve">
+    <value>Εντολή Git</value>
+  </data>
+  <data name="SettingsGitExecutableDescription" xml:space="preserve">
+    <value>Το πρόγραμμα που εκτελεί κάθε πίνακας Git, στη δική του σύνδεση: ένα όνομα εντολής όπως git ή μια πλήρης διαδρομή.</value>
+  </data>
+  <data name="SettingsGitExecutableLabel" xml:space="preserve">
+    <value>Εκτελέσιμο Git</value>
+  </data>
+  <data name="SettingsGitExecutableName" xml:space="preserve">
+    <value>Εκτελέσιμο Git</value>
+  </data>
+  <data name="SettingsHighlightChangedWordsInDiffsName" xml:space="preserve">
+    <value>Επισήμανση αλλαγμένων λέξεων στα diffs</value>
+  </data>
+  <data name="SettingsHighlightChangedWordsLabel" xml:space="preserve">
+    <value>Επισήμανση αλλαγμένων λέξεων</value>
+  </data>
+  <data name="SettingsIgnoreWhitespaceChangesInDiffsName" xml:space="preserve">
+    <value>Παράβλεψη αλλαγών κενών διαστημάτων στα diffs</value>
+  </data>
+  <data name="SettingsIgnoreWhitespaceChangesLabel" xml:space="preserve">
+    <value>Παράβλεψη αλλαγών κενών διαστημάτων</value>
+  </data>
+  <data name="SettingsNoSavedCommandsLabel" xml:space="preserve">
+    <value>Δεν υπάρχουν αποθηκευμένες εντολές.</value>
+  </data>
+  <data name="SettingsPageDescription" xml:space="preserve">
+    <value>Επιλογές που ισχύουν για κάθε πίνακα Git. Η ταυτότητα και η υπογραφή ενός αποθετηρίου ορίζονται στον πίνακά του, από Εργαλεία ▸ Αποθετήριο.</value>
+  </data>
+  <data name="SettingsSavedCommandsDescription" xml:space="preserve">
+    <value>Εντολές που αποθηκεύτηκαν από το «Εκτέλεση προσαρμοσμένης εντολής…» σε έναν πίνακα Git. Κάθε πίνακας Git τις προσφέρει.</value>
+  </data>
+  <data name="SettingsSavedCommandsHeading" xml:space="preserve">
+    <value>Αποθηκευμένες εντολές</value>
+  </data>
+  <data name="SettingsSavedCommandsName" xml:space="preserve">
+    <value>Αποθηκευμένες εντολές</value>
+  </data>
+  <data name="SettingsShowDiffsSideBySideName" xml:space="preserve">
+    <value>Εμφάνιση diffs δίπλα-δίπλα</value>
+  </data>
+  <data name="SettingsShowSideBySideLabel" xml:space="preserve">
+    <value>Εμφάνιση δίπλα-δίπλα</value>
+  </data>
+  <data name="SettingsShowWhitespaceCharactersInDiffsName" xml:space="preserve">
+    <value>Εμφάνιση χαρακτήρων κενού στα diffs</value>
+  </data>
+  <data name="SettingsShowWhitespaceCharactersLabel" xml:space="preserve">
+    <value>Εμφάνιση χαρακτήρων κενού</value>
+  </data>
+  <data name="SettingsSpellingDictionaryDescription" xml:space="preserve">
+    <value>Ένα αρχείο κειμένου UTF-8 σε αυτόν τον υπολογιστή με μία λέξη ανά γραμμή. Ο έλεγχος ορθογραφίας αναζητά σε αυτό τις λέξεις ενός μηνύματος commit.</value>
+  </data>
+  <data name="SettingsSpellingDictionaryFileName" xml:space="preserve">
+    <value>Αρχείο λεξικού ορθογραφίας</value>
+  </data>
+  <data name="SettingsSpellingDictionaryLabel" xml:space="preserve">
+    <value>Λεξικό ορθογραφίας</value>
+  </data>
+  <data name="SettingsSubjectLengthGuideDescription" xml:space="preserve">
+    <value>Το πλήθος που εμφανίζεται καθώς πληκτρολογείτε ένα θέμα. Αποτελεί μόνο οδηγό· δεν εμποδίζει ποτέ ένα commit.</value>
+  </data>
+  <data name="SettingsSubjectLengthGuideInCharactersName" xml:space="preserve">
+    <value>Οδηγός μήκους θέματος σε χαρακτήρες</value>
+  </data>
+  <data name="SettingsSubjectLengthGuideLabel" xml:space="preserve">
+    <value>Οδηγός μήκους θέματος</value>
+  </data>
+  <data name="SettingsWrapLongLinesInDiffsName" xml:space="preserve">
+    <value>Αναδίπλωση μεγάλων γραμμών στα diffs</value>
+  </data>
+  <data name="SettingsWrapLongLinesLabel" xml:space="preserve">
+    <value>Αναδίπλωση μεγάλων γραμμών</value>
+  </data>
+  <data name="SignCommitsOption" xml:space="preserve">
+    <value>Υπογραφή commit</value>
+  </data>
+  <data name="SignatureUnavailable" xml:space="preserve">
+    <value>Η επαλήθευση υπογραφής δεν είναι διαθέσιμη</value>
+  </data>
+  <data name="SigningKeyField" xml:space="preserve">
+    <value>Αποτύπωμα ή αναγνωριστικό κλειδιού υπογραφής</value>
+  </data>
+  <data name="SigningKeyManualChoice" xml:space="preserve">
+    <value>Εισαγωγή κλειδιού παρακάτω</value>
+  </data>
+  <data name="SigningKeysField" xml:space="preserve">
+    <value>Διαθέσιμα κλειδιά υπογραφής</value>
+  </data>
+  <data name="SourceRevisionField" xml:space="preserve">
+    <value>Αναθεώρηση προέλευσης</value>
+  </data>
+  <data name="SpecialistLoadingCanceled" xml:space="preserve">
+    <value>Η φόρτωση ακυρώθηκε.</value>
+  </data>
+  <data name="SpecialistRepositoryChanged" xml:space="preserve">
+    <value>Το αποθετήριο άλλαξε κατά τη φόρτωση. Ανανεώστε αυτή την προβολή.</value>
+  </data>
+  <data name="SpecialistRepositoryClosed" xml:space="preserve">
+    <value>Το αποθετήριο δεν είναι πλέον ανοιχτό.</value>
+  </data>
+  <data name="SpellingAllFound" xml:space="preserve">
+    <value>Κάθε λέξη βρέθηκε σε αυτό το λεξικό.</value>
+  </data>
+  <data name="SpellingDictionaryMissing" xml:space="preserve">
+    <value>Δεν βρέθηκε αρχείο σε αυτή τη διαδρομή. Επιλέξτε ένα αρχείο κειμένου UTF-8 με μία λέξη ανά γραμμή.</value>
+  </data>
+  <data name="SpellingDictionaryPickerTitle" xml:space="preserve">
+    <value>Επιλογή λεξικού ορθογραφίας</value>
+  </data>
+  <data name="SpellingDictionaryTooLarge" xml:space="preserve">
+    <value>Επιλέξτε ένα λεξικό ορθογραφίας μικρότερο από 8 MiB.</value>
+  </data>
+  <data name="SpellingNoDictionary" xml:space="preserve">
+    <value>Επιλέξτε ένα λεξικό ορθογραφίας στις Ρυθμίσεις ▸ Git. Χρησιμοποιήστε ένα αρχείο UTF-8 με μία λέξη ανά γραμμή.</value>
+  </data>
+  <data name="SpellingReadFailed" xml:space="preserve">
+    <value>Το Asura δεν μπόρεσε να διαβάσει το λεξικό ορθογραφίας. Βεβαιωθείτε ότι το αρχείο λεξικού εξακολουθεί να υπάρχει και δοκιμάστε ξανά.</value>
+  </data>
+  <data name="SpellingWordsToReview" xml:space="preserve">
+    <value>Λέξεις προς έλεγχο (κύρια ονόματα και αναγνωριστικά κώδικα ενδέχεται να είναι σκόπιμα):
+
+{words}</value>
+  </data>
+  <data name="StagedDiffTooLargeDetail" xml:space="preserve">
+    <value>Οι προετοιμασμένες αλλαγές υπερβαίνουν το όριο υποβοήθησης. Επιλέξτε ένα μικρότερο commit.</value>
+  </data>
+  <data name="StagedShowListTooltip" xml:space="preserve">
+    <value>Προβολή προετοιμασμένων ως λίστα</value>
+  </data>
+  <data name="StagedShowTreeTooltip" xml:space="preserve">
+    <value>Προβολή προετοιμασμένων ως δέντρο</value>
+  </data>
+  <data name="StartingBranchField" xml:space="preserve">
+    <value>Αρχικός κλάδος ή αναθεώρηση</value>
+  </data>
+  <data name="StartingRevisionField" xml:space="preserve">
+    <value>Αρχική αναθεώρηση</value>
+  </data>
+  <data name="StashIncludeNewFilesOption" xml:space="preserve">
+    <value>Συμπερίληψη νέων αρχείων</value>
+  </data>
+  <data name="StashKeepStagedOption" xml:space="preserve">
+    <value>Διατήρηση προετοιμασμένων αλλαγών</value>
+  </data>
+  <data name="StashPatchTitle" xml:space="preserve">
+    <value>Patch του stash · {reference}</value>
+  </data>
+  <data name="StashPushMessageOptionalLabel" xml:space="preserve">
+    <value>Μήνυμα (προαιρετικό)</value>
+  </data>
+  <data name="StashPushStashButton" xml:space="preserve">
+    <value>Μεταφορά στο stash</value>
+  </data>
+  <data name="StashPushStashChangesTitle" xml:space="preserve">
+    <value>Μεταφορά αλλαγών στο stash</value>
+  </data>
+  <data name="StashPushStashMessageName" xml:space="preserve">
+    <value>Μήνυμα stash</value>
+  </data>
+  <data name="StashPushSubtitle" xml:space="preserve">
+    <value>Οι αλλαγές εργασίας μεταφέρονται στη λίστα stash και το δέντρο εργασίας επιστρέφει στο HEAD.</value>
+  </data>
+  <data name="StatisticsCommitsLabel" xml:space="preserve">
+    <value>Commits</value>
+  </data>
+  <data name="StatisticsContributorLabel" xml:space="preserve">
+    <value>Συνεισφέρων</value>
+  </data>
+  <data name="StatisticsContributorsByCommitCountName" xml:space="preserve">
+    <value>Συνεισφέροντες ανά πλήθος commits</value>
+  </data>
+  <data name="StatisticsNoCommitsYetLabel" xml:space="preserve">
+    <value>Δεν υπάρχουν commits ακόμη.</value>
+  </data>
+  <data name="StatisticsRepositorySizeTreemapName" xml:space="preserve">
+    <value>Δενδροδιάγραμμα μεγέθους αποθετηρίου</value>
+  </data>
+  <data name="StatisticsRepositoryStatisticsTitle" xml:space="preserve">
+    <value>Στατιστικά αποθετηρίου</value>
+  </data>
+  <data name="StatisticsSubtitle" xml:space="preserve">
+    <value>Μεγέθη παρακολουθούμενων blobs στο HEAD. Κάθε ορθογώνιο αντιπροσωπεύει έναν φάκελο ανώτατου επιπέδου· τα περιεχόμενα των υπομονάδων υπολογίζονται στο δικό τους αποθετήριο.</value>
+  </data>
+  <data name="SubjectGuideRange" xml:space="preserve">
+    <value>Εισαγάγετε έναν ακέραιο αριθμό από {minimum} έως {maximum}.</value>
+  </data>
+  <data name="SubmoduleAction" xml:space="preserve">
+    <value>{action, select, Add {Προσθήκη} Initialize {Αρχικοποίηση} Update {Ενημέρωση} Sync {Συγχρονισμός} other {Αφαίρεση}}</value>
+  </data>
+  <data name="SubmoduleActionFailed" xml:space="preserve">
+    <value>Η ενέργεια υπομονάδας δεν μπόρεσε να ολοκληρωθεί. Ανανεώστε και δοκιμάστε ξανά.</value>
+  </data>
+  <data name="SubmoduleActionsLabel" xml:space="preserve">
+    <value>Ενέργειες</value>
+  </data>
+  <data name="SubmoduleActionsName" xml:space="preserve">
+    <value>Ενέργειες</value>
+  </data>
+  <data name="SubmoduleActionsTooltip" xml:space="preserve">
+    <value>Ανανέωση, ενημέρωση ή σύγκριση αυτής της υπομονάδας</value>
+  </data>
+  <data name="SubmoduleCheckedOutRevisionLabel" xml:space="preserve">
+    <value>Αναθεώρηση checkout</value>
+  </data>
+  <data name="SubmoduleCheckoutRevisionName" xml:space="preserve">
+    <value>Αναθεώρηση checkout υπομονάδας</value>
+  </data>
+  <data name="SubmoduleCompareHint" xml:space="preserve">
+    <value>Επιλέξτε «Σύγκριση καταγεγραμμένης και checkout» από τις Ενέργειες για να εμφανιστούν τα αρχεία που διαφέρουν.</value>
+  </data>
+  <data name="SubmoduleCompareRecordedAndCheckoutMenu" xml:space="preserve">
+    <value>Σύγκριση καταγεγραμμένης και checkout</value>
+  </data>
+  <data name="SubmoduleComparisonNote" xml:space="preserve">
+    <value>Εμφάνιση της αναθεώρησης checkout σε σύγκριση με την καταγεγραμμένη αναθεώρηση. Οι τοπικές μη υποβληθείσες αλλαγές εμφανίζονται στον πίνακα της ανοιχτής υπομονάδας.</value>
+  </data>
+  <data name="SubmoduleConfirmHeading" xml:space="preserve">
+    <value>{action, select, Add {Προσθήκη υπομονάδας «{path}»;} Initialize {Αρχικοποίηση υπομονάδας «{path}»;} Update {Ενημέρωση υπομονάδας «{path}»;} Sync {Συγχρονισμός υπομονάδας «{path}»;} other {Αφαίρεση υπομονάδας «{path}»;}}</value>
+  </data>
+  <data name="SubmoduleDialogTitle" xml:space="preserve">
+    <value>Υπομονάδα {path}</value>
+  </data>
+  <data name="SubmoduleDirtyNotice" xml:space="preserve">
+    <value>Αυτή η υπομονάδα έχει τοπικές επεξεργασίες. Το Git ενδέχεται να αρνηθεί τη μετακίνηση του checkout μέχρι να αποθηκευτούν.</value>
+  </data>
+  <data name="SubmoduleField" xml:space="preserve">
+    <value>Υπομονάδα</value>
+  </data>
+  <data name="SubmoduleFormDetail" xml:space="preserve">
+    <value>Η ενημέρωση και η αρχικοποίηση εκτελούνται αναδρομικά. Η αφαίρεση μιας υπομονάδας προετοιμάζει (stage) τη διαγραφή της στο γονικό αποθετήριο.</value>
+  </data>
+  <data name="SubmoduleFormTitle" xml:space="preserve">
+    <value>{action, select, Add {Προσθήκη υπομονάδας} Initialize {Αρχικοποίηση υπομονάδας} Update {Ενημέρωση υπομονάδας} Sync {Συγχρονισμός υπομονάδας} other {Αφαίρεση υπομονάδας}}</value>
+  </data>
+  <data name="SubmoduleInitializeMenu" xml:space="preserve">
+    <value>Αρχικοποίηση…</value>
+  </data>
+  <data name="SubmoduleNoLongerRecorded" xml:space="preserve">
+    <value>Αυτή η υπομονάδα δεν είναι πλέον καταγεγραμμένη στο αποθετήριο.</value>
+  </data>
+  <data name="SubmoduleNotCheckedOut" xml:space="preserve">
+    <value>Χωρίς checkout</value>
+  </data>
+  <data name="SubmoduleOpenFailed" xml:space="preserve">
+    <value>Αδυναμία ανοίγματος της υπομονάδας</value>
+  </data>
+  <data name="SubmoduleOpenSubmoduleButton" xml:space="preserve">
+    <value>Άνοιγμα υπομονάδας</value>
+  </data>
+  <data name="SubmodulePathField" xml:space="preserve">
+    <value>Διαδρομή υπομονάδας</value>
+  </data>
+  <data name="SubmoduleRecordedRevisionDetail" xml:space="preserve">
+    <value>Καταγεγραμμένη αναθεώρηση: {revision}</value>
+  </data>
+  <data name="SubmoduleRecordedRevisionLabel" xml:space="preserve">
+    <value>Καταγεγραμμένη αναθεώρηση</value>
+  </data>
+  <data name="SubmoduleRecordedRevisionName" xml:space="preserve">
+    <value>Αναθεώρηση υπομονάδας καταγεγραμμένη στο γονικό ευρετήριο</value>
+  </data>
+  <data name="SubmoduleRecursiveNotice" xml:space="preserve">
+    <value>Η ενέργεια εφαρμόζεται αναδρομικά σε αυτή την υπομονάδα.</value>
+  </data>
+  <data name="SubmoduleSameFiles" xml:space="preserve">
+    <value>Η καταγεγραμμένη αναθεώρηση και η αναθεώρηση checkout περιέχουν τα ίδια αρχεία.</value>
+  </data>
+  <data name="SubmoduleSelectFileHint" xml:space="preserve">
+    <value>Επιλέξτε ένα αρχείο για να δείτε πώς άλλαξε.</value>
+  </data>
+  <data name="SubmoduleSelectedSubmoduleFilePatchName" xml:space="preserve">
+    <value>Patch επιλεγμένου αρχείου υπομονάδας</value>
+  </data>
+  <data name="SubmoduleStateClean" xml:space="preserve">
+    <value>Αρχικοποιημένη · καθαρή</value>
+  </data>
+  <data name="SubmoduleStateCleanMoved" xml:space="preserve">
+    <value>Αρχικοποιημένη · καθαρή · το checkout διαφέρει από την καταγεγραμμένη αναθεώρηση</value>
+  </data>
+  <data name="SubmoduleStateDirty" xml:space="preserve">
+    <value>Αρχικοποιημένη · υπάρχουν τοπικές αλλαγές</value>
+  </data>
+  <data name="SubmoduleStateDirtyMoved" xml:space="preserve">
+    <value>Αρχικοποιημένη · υπάρχουν τοπικές αλλαγές · το checkout διαφέρει από την καταγεγραμμένη αναθεώρηση</value>
+  </data>
+  <data name="SubmoduleStateNotInitialized" xml:space="preserve">
+    <value>Μη αρχικοποιημένη</value>
+  </data>
+  <data name="SubmoduleSubmoduleRevisionChangesName" xml:space="preserve">
+    <value>Αλλαγές αναθεώρησης υπομονάδας</value>
+  </data>
+  <data name="SubmoduleSubmoduleTitle" xml:space="preserve">
+    <value>Υπομονάδα</value>
+  </data>
+  <data name="SubmoduleSyncConfiguredURLMenu" xml:space="preserve">
+    <value>Συγχρονισμός ρυθμισμένου URL…</value>
+  </data>
+  <data name="SubmoduleUpdateCheckoutMenu" xml:space="preserve">
+    <value>Ενημέρωση checkout…</value>
+  </data>
+  <data name="SwitchToNewBranchOption" xml:space="preserve">
+    <value>Μετάβαση στον νέο κλάδο</value>
+  </data>
+  <data name="TagCreateCreateTagButton" xml:space="preserve">
+    <value>Δημιουργία ετικέτας</value>
+  </data>
+  <data name="TagCreateCreateTagTitle" xml:space="preserve">
+    <value>Δημιουργία ετικέτας</value>
+  </data>
+  <data name="TagCreateMessageOptionalLabel" xml:space="preserve">
+    <value>Μήνυμα (προαιρετικό)</value>
+  </data>
+  <data name="TagCreateNameEmpty" xml:space="preserve">
+    <value>Εισαγάγετε ένα όνομα για την ετικέτα.</value>
+  </data>
+  <data name="TagCreateSubtitle" xml:space="preserve">
+    <value>Η ετικέτα επισημαίνει το τρέχον commit HEAD. Η προσθήκη μηνύματος τη μετατρέπει σε σχολιασμένη ετικέτα.</value>
+  </data>
+  <data name="TagCreateTagMessageName" xml:space="preserve">
+    <value>Μήνυμα ετικέτας</value>
+  </data>
+  <data name="TagCreateTagNameName" xml:space="preserve">
+    <value>Όνομα ετικέτας</value>
+  </data>
+  <data name="TagDeleteAlsoDeleteTheTagOnRemotesName" xml:space="preserve">
+    <value>Διαγραφή της ετικέτας και στα απομακρυσμένα αποθετήρια</value>
+  </data>
+  <data name="TagDeleteConfirmDeleteTagName" xml:space="preserve">
+    <value>Επιβεβαίωση διαγραφής ετικέτας</value>
+  </data>
+  <data name="TagDeleteDeleteTagButton" xml:space="preserve">
+    <value>Διαγραφή ετικέτας</value>
+  </data>
+  <data name="TagDeleteDetail" xml:space="preserve">
+    <value>Αφαιρεί την ετικέτα από αυτό το αποθετήριο χωρίς να επηρεάζει τα commits στα οποία δείχνει.</value>
+  </data>
+  <data name="TagDeleteRemotesOption" xml:space="preserve">
+    <value>Διαγραφή και στα απομακρυσμένα αποθετήρια ({remotes})</value>
+  </data>
+  <data name="TagDeleteTitle" xml:space="preserve">
+    <value>Διαγραφή ετικέτας «{name}»;</value>
+  </data>
+  <data name="TargetRevisionField" xml:space="preserve">
+    <value>Αναθεώρηση προορισμού</value>
+  </data>
+  <data name="TaskAddPatternAction" xml:space="preserve">
+    <value>Προσθήκη μοτίβου</value>
+  </data>
+  <data name="TaskApplyPatchAction" xml:space="preserve">
+    <value>Εφαρμογή patch</value>
+  </data>
+  <data name="TaskApplyPatchDetail" xml:space="preserve">
+    <value>Εφαρμογή ενός ενοποιημένου patch στο δέντρο εργασίας. Το Git ελέγχει το περιβάλλον του πριν γράψει αρχεία.</value>
+  </data>
+  <data name="TaskApplyPatchTitle" xml:space="preserve">
+    <value>Εφαρμογή patch</value>
+  </data>
+  <data name="TaskBenchmarkTitle" xml:space="preserve">
+    <value>Χρόνος ανάγνωσης κατάστασης</value>
+  </data>
+  <data name="TaskBisectStartAction" xml:space="preserve">
+    <value>Έναρξη bisect</value>
+  </data>
+  <data name="TaskBisectStartDetail" xml:space="preserve">
+    <value>Το Git κάνει checkout τα υποψήφια commits μεταξύ αυτών των αναθεωρήσεων. Επισημάνετε καθένα ως καλό, κακό ή παραλειφθέν στα στοιχεία ελέγχου λειτουργίας.</value>
+  </data>
+  <data name="TaskBisectStartTitle" xml:space="preserve">
+    <value>Έναρξη bisect</value>
+  </data>
+  <data name="TaskBlameAction" xml:space="preserve">
+    <value>Εμφάνιση blame</value>
+  </data>
+  <data name="TaskBlameTitle" xml:space="preserve">
+    <value>Blame αρχείου</value>
+  </data>
+  <data name="TaskConflictForecastDetail" xml:space="preserve">
+    <value>Εκτέλεση δοκιμαστικής συγχώνευσης χωρίς μετακίνηση κλάδων ή αλλαγή του ευρετηρίου ή του δέντρου εργασίας.</value>
+  </data>
+  <data name="TaskConflictForecastTitle" xml:space="preserve">
+    <value>Προεπισκόπηση διενέξεων συγχώνευσης</value>
+  </data>
+  <data name="TaskDefaultDetail" xml:space="preserve">
+    <value>Ελέγξτε το εύρος αυτής της λειτουργίας πριν την εκτελέσετε.</value>
+  </data>
+  <data name="TaskExportPatchAction" xml:space="preserve">
+    <value>Εξαγωγή patch</value>
+  </data>
+  <data name="TaskExportPatchTitle" xml:space="preserve">
+    <value>Εξαγωγή patch</value>
+  </data>
+  <data name="TaskExternalDiffAction" xml:space="preserve">
+    <value>Άνοιγμα εργαλείου diff</value>
+  </data>
+  <data name="TaskExternalDiffTitle" xml:space="preserve">
+    <value>Εξωτερικό εργαλείο diff</value>
+  </data>
+  <data name="TaskExternalMergeAction" xml:space="preserve">
+    <value>Άνοιγμα εργαλείου συγχώνευσης</value>
+  </data>
+  <data name="TaskExternalMergeTitle" xml:space="preserve">
+    <value>Εξωτερικό εργαλείο συγχώνευσης</value>
+  </data>
+  <data name="TaskIgnorePatternDetail" xml:space="preserve">
+    <value>Προσθήκη ενός μοτίβου στο τέλος του .gitignore. Τα παρακολουθούμενα αρχεία παραμένουν υπό παρακολούθηση.</value>
+  </data>
+  <data name="TaskIgnorePatternTitle" xml:space="preserve">
+    <value>Προσθήκη μοτίβου παράβλεψης</value>
+  </data>
+  <data name="TaskLfsLockAction" xml:space="preserve">
+    <value>Κλείδωμα</value>
+  </data>
+  <data name="TaskLfsTitle" xml:space="preserve">
+    <value>{task, select, LfsInstall {Git LFS · Εγκατάσταση} LfsFetch {Git LFS · Fetch} LfsPull {Git LFS · Pull} LfsTrack {Git LFS · Παρακολούθηση} LfsUntrack {Git LFS · Διακοπή παρακολούθησης} LfsLock {Git LFS · Κλείδωμα} LfsUnlock {Git LFS · Ξεκλείδωμα} other {Git LFS · Κατάσταση}}</value>
+  </data>
+  <data name="TaskLfsTrackAction" xml:space="preserve">
+    <value>Παρακολούθηση</value>
+  </data>
+  <data name="TaskLfsUnlockAction" xml:space="preserve">
+    <value>Ξεκλείδωμα</value>
+  </data>
+  <data name="TaskLfsUntrackAction" xml:space="preserve">
+    <value>Διακοπή παρακολούθησης</value>
+  </data>
+  <data name="TaskPreviewAction" xml:space="preserve">
+    <value>Προεπισκόπηση</value>
+  </data>
+  <data name="TaskPruneAction" xml:space="preserve">
+    <value>Εκκαθάριση</value>
+  </data>
+  <data name="TaskPruneRemoteTitle" xml:space="preserve">
+    <value>Εκκαθάριση απομακρυσμένων κλάδων</value>
+  </data>
+  <data name="TaskRangeHistoryAction" xml:space="preserve">
+    <value>Εμφάνιση ιστορικού</value>
+  </data>
+  <data name="TaskRangeHistoryTitle" xml:space="preserve">
+    <value>Ιστορικό γραμμών</value>
+  </data>
+  <data name="TaskRunAction" xml:space="preserve">
+    <value>Εκτέλεση</value>
+  </data>
+  <data name="TaskSetUpstreamAction" xml:space="preserve">
+    <value>Ορισμός κλάδου παρακολούθησης</value>
+  </data>
+  <data name="TaskSetUpstreamTitle" xml:space="preserve">
+    <value>Ορισμός κλάδου παρακολούθησης</value>
+  </data>
+  <data name="TaskSignatureAction" xml:space="preserve">
+    <value>Επαλήθευση υπογραφής</value>
+  </data>
+  <data name="TaskSignatureTitle" xml:space="preserve">
+    <value>Υπογραφή commit</value>
+  </data>
+  <data name="TaskStatisticsTitle" xml:space="preserve">
+    <value>Στατιστικά αποθετηρίου</value>
+  </data>
+  <data name="TaskUnsetUpstreamAction" xml:space="preserve">
+    <value>Αφαίρεση κλάδου παρακολούθησης</value>
+  </data>
+  <data name="TaskUnsetUpstreamTitle" xml:space="preserve">
+    <value>Αφαίρεση κλάδου παρακολούθησης</value>
+  </data>
+  <data name="TrackingBranchField" xml:space="preserve">
+    <value>Κλάδος παρακολούθησης</value>
+  </data>
+  <data name="UnbornBranchStatus" xml:space="preserve">
+    <value>{branch} (χωρίς commits)</value>
+  </data>
+  <data name="UnresolvedFileCount" xml:space="preserve">
+    <value>{count, plural, =0 {Κανένα ανεπίλυτο αρχείο} one {# ανεπίλυτο αρχείο} other {# ανεπίλυτα αρχεία}}</value>
+  </data>
+  <data name="UnstagedShowListTooltip" xml:space="preserve">
+    <value>Προβολή μη προετοιμασμένων αλλαγών ως λίστα</value>
+  </data>
+  <data name="UnstagedShowTreeTooltip" xml:space="preserve">
+    <value>Προβολή μη προετοιμασμένων αλλαγών ως δέντρο</value>
+  </data>
+  <data name="WorkflowChooseFieldName" xml:space="preserve">
+    <value>Επιλογή {field}</value>
+  </data>
+  <data name="WorkflowValueRequired" xml:space="preserve">
+    <value>Εισαγάγετε μια τιμή για να συνεχίσετε.</value>
+  </data>
+  <data name="WorktreeChooseFolderForBranchTitle" xml:space="preserve">
+    <value>Επιλογή φακέλου για «{branch}»</value>
+  </data>
+  <data name="WorktreeChooseFolderTitle" xml:space="preserve">
+    <value>Επιλογή φακέλου για το worktree</value>
+  </data>
+  <data name="WorktreeField" xml:space="preserve">
+    <value>Worktree</value>
+  </data>
+  <data name="WorktreeFormTitle" xml:space="preserve">
+    <value>{action, select, Lock {Κλείδωμα worktree} Unlock {Ξεκλείδωμα worktree} other {Αφαίρεση worktree}}</value>
+  </data>
+  <data name="WorktreeLockAction" xml:space="preserve">
+    <value>Κλείδωμα</value>
+  </data>
+  <data name="WorktreeLockDetail" xml:space="preserve">
+    <value>Ένα κλειδωμένο worktree παραμένει καταχωρισμένο ακόμη και όταν ο φάκελός του βρίσκεται σε μονάδα δίσκου που δεν είναι συνδεδεμένη.</value>
+  </data>
+  <data name="WorktreePathField" xml:space="preserve">
+    <value>Διαδρομή worktree</value>
+  </data>
+  <data name="WorktreeRemoveAction" xml:space="preserve">
+    <value>Αφαίρεση worktree</value>
+  </data>
+  <data name="WorktreeRemoveDetail" xml:space="preserve">
+    <value>Το Git αφαιρεί μόνο καθαρά worktrees. Τα worktrees με τοπικές επεξεργασίες ή κλείδωμα δεν αφαιρούνται.</value>
+  </data>
+  <data name="WorktreeRemoveVerb" xml:space="preserve">
+    <value>Αφαίρεση</value>
+  </data>
+  <data name="WorktreeUnlockAction" xml:space="preserve">
+    <value>Ξεκλείδωμα</value>
+  </data>
+</root>

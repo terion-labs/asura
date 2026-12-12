@@ -1,0 +1,3154 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="AbortOperationConfirm" xml:space="preserve">
+    <value>Afbryd handling</value>
+  </data>
+  <data name="AbortOperationDetail" xml:space="preserve">
+    <value>Git gendanner tilstanden fra før denne handling. Redigeringer af konfliktløsninger kan gå tabt.</value>
+  </data>
+  <data name="AbortOperationHeading" xml:space="preserve">
+    <value>{kind, select, Merge {Afbryd merge?} Rebase {Afbryd rebase?} CherryPick {Afbryd cherry-pick?} Revert {Afbryd revert?} Bisect {Afbryd bisect?} other {Afbryd handling?}}</value>
+  </data>
+  <data name="ActivityFailureOutcome" xml:space="preserve">
+    <value>{code, select, Unsupported {Unsupported} GitUnavailable {GitUnavailable} NotARepository {NotARepository} CommandFailed {CommandFailed} InvalidResponse {InvalidResponse} ConnectionFailed {ConnectionFailed} TimedOut {TimedOut} Cancelled {Cancelled} OwnershipUntrusted {OwnershipUntrusted} CredentialStorageFailed {CredentialStorageFailed} AuthenticationRequired {AuthenticationRequired} other {{identifier}}}</value>
+  </data>
+  <data name="ActivityLogEmpty" xml:space="preserve">
+    <value>Ingen handlinger i dette panel endnu.</value>
+  </data>
+  <data name="ActivityLogTitle" xml:space="preserve">
+    <value>Git-aktivitet</value>
+  </data>
+  <data name="ActivityRefreshed" xml:space="preserve">
+    <value>Repository-tilstand opdateret.</value>
+  </data>
+  <data name="ActivitySucceeded" xml:space="preserve">
+    <value>Lykkedes</value>
+  </data>
+  <data name="AddRemoteAction" xml:space="preserve">
+    <value>Tilføj remote</value>
+  </data>
+  <data name="AddRemoteTitle" xml:space="preserve">
+    <value>Tilføj remote</value>
+  </data>
+  <data name="AddWorktreeAction" xml:space="preserve">
+    <value>Tilføj worktree</value>
+  </data>
+  <data name="AddWorktreeDetail" xml:space="preserve">
+    <value>Git opretter et linket worktree på denne sti og tjekker startrevisionen ud der.</value>
+  </data>
+  <data name="AddWorktreeTitle" xml:space="preserve">
+    <value>Tilføj worktree</value>
+  </data>
+  <data name="AuthorEmailField" xml:space="preserve">
+    <value>Forfatters e-mail</value>
+  </data>
+  <data name="AuthorNameField" xml:space="preserve">
+    <value>Forfatters navn</value>
+  </data>
+  <data name="BaseRevisionField" xml:space="preserve">
+    <value>Basisrevision</value>
+  </data>
+  <data name="BisectBadRevisionField" xml:space="preserve">
+    <value>Kendt fejlbehæftet revision</value>
+  </data>
+  <data name="BisectCandidate" xml:space="preserve">
+    <value>Bisect-kandidat: {sha}</value>
+  </data>
+  <data name="BisectFirstBad" xml:space="preserve">
+    <value>Bisect fandt første fejlbehæftede commit: {sha}</value>
+  </data>
+  <data name="BisectGoodRevisionField" xml:space="preserve">
+    <value>Kendt fejlfri revision</value>
+  </data>
+  <data name="BranchNameField" xml:space="preserve">
+    <value>Branchnavn</value>
+  </data>
+  <data name="ChangeAccessibleSummary" xml:space="preserve">
+    <value>{kind, select, Modified {Ændret {path}} Added {Tilføjet {path}} Deleted {Slettet {path}} Renamed {Omdøbt {path}} Copied {Kopieret {path}} TypeChanged {Type ændret {path}} Untracked {Ikke sporet {path}} Conflicted {Konflikt i {path}} other {Ændret {path}}}</value>
+  </data>
+  <data name="ChangeCount" xml:space="preserve">
+    <value>{count, plural, =0 {Ingen ændringer} one {# ændring} other {# ændringer}}</value>
+  </data>
+  <data name="ChangeKindAdded" xml:space="preserve">
+    <value>Tilføjet</value>
+  </data>
+  <data name="ChangeKindChanged" xml:space="preserve">
+    <value>Ændret</value>
+  </data>
+  <data name="ChangeKindConflicted" xml:space="preserve">
+    <value>Konflikt</value>
+  </data>
+  <data name="ChangeKindCopied" xml:space="preserve">
+    <value>Kopieret</value>
+  </data>
+  <data name="ChangeKindDeleted" xml:space="preserve">
+    <value>Slettet</value>
+  </data>
+  <data name="ChangeKindModified" xml:space="preserve">
+    <value>Ændret</value>
+  </data>
+  <data name="ChangeKindRenamed" xml:space="preserve">
+    <value>Omdøbt</value>
+  </data>
+  <data name="ChangeKindTypeChanged" xml:space="preserve">
+    <value>Type ændret</value>
+  </data>
+  <data name="ChangeKindUntracked" xml:space="preserve">
+    <value>Ikke sporet</value>
+  </data>
+  <data name="ChangeOriginDetail" xml:space="preserve">
+    <value>fra {path}</value>
+  </data>
+  <data name="CheckoutWorktreeAction" xml:space="preserve">
+    <value>Opret worktree</value>
+  </data>
+  <data name="CheckoutWorktreeDescription" xml:space="preserve">
+    <value>“{branch}” tjekkes ud i et nyt linket worktree på denne sti.</value>
+  </data>
+  <data name="CheckoutWorktreeTitle" xml:space="preserve">
+    <value>Tjek ud som worktree</value>
+  </data>
+  <data name="ClientAuthenticationFailed" xml:space="preserve">
+    <value>Git kunne ikke fuldføre den godkendte handling. Kontrollér dine legitimationsoplysninger og adgang til repositoriet.</value>
+  </data>
+  <data name="ClientCanceled" xml:space="preserve">
+    <value>Handlingen blev annulleret.</value>
+  </data>
+  <data name="ClientComparisonCommitInvalid" xml:space="preserve">
+    <value>Git returnerede et ugyldigt sammenligningscommit.</value>
+  </data>
+  <data name="ClientConflictChanged" xml:space="preserve">
+    <value>Konflikten blev ændret, efter konfliktløseren blev åbnet. Åbn den igen, før du gemmer en løsning.</value>
+  </data>
+  <data name="ClientConflictResolved" xml:space="preserve">
+    <value>Denne fil har ikke længere en uløst konflikt.</value>
+  </data>
+  <data name="ClientConflictTooLarge" xml:space="preserve">
+    <value>Denne løsning overskrider grænsen på 1 MiB for redigerbart indhold. Brug et eksternt merge-værktøj.</value>
+  </data>
+  <data name="ClientConflictUnreadable" xml:space="preserve">
+    <value>Kunne ikke læse konfliktens indeksposter.</value>
+  </data>
+  <data name="ClientConnectionFailed" xml:space="preserve">
+    <value>Forbindelsen mislykkedes.</value>
+  </data>
+  <data name="ClientCredentialsNotSaved" xml:space="preserve">
+    <value>Git-handlingen lykkedes, men legitimationsoplysningerne kunne ikke gemmes.</value>
+  </data>
+  <data name="ClientExitCode" xml:space="preserve">
+    <value>Git afsluttede med kode {code}.</value>
+  </data>
+  <data name="ClientFlowFinishPending" xml:space="preserve">
+    <value>En anden Git Flow-afslutning afventer i dette worktree. Genoptag den afslutning, eller kassér dens afslutningsplan først.</value>
+  </data>
+  <data name="ClientFlowFinishStopped" xml:space="preserve">
+    <value>Git Flow-afslutningen stoppede efter {count, plural, one {# fuldført trin} other {# fuldførte trin}}. Genoptag den samme afslutning, når problemet er løst. {reason}</value>
+  </data>
+  <data name="ClientFlowPlanInvalid" xml:space="preserve">
+    <value>Den gemte Git Flow-afslutningsplan er ugyldig.</value>
+  </data>
+  <data name="ClientFlowPlanUnreadable" xml:space="preserve">
+    <value>Kunne ikke læse den gemte Git Flow-afslutningsplan.</value>
+  </data>
+  <data name="ClientFlowRequestInvalid" xml:space="preserve">
+    <value>Den gemte Git Flow-afslutningsanmodning er ugyldig.</value>
+  </data>
+  <data name="ClientFlowResolveFirst" xml:space="preserve">
+    <value>Løs og fortsæt eller afbryd den aktuelle Git-handling, før du genoptager denne Git Flow-afslutning.</value>
+  </data>
+  <data name="ClientFlowSourceInvalid" xml:space="preserve">
+    <value>Det gemte Git Flow-kildecommit er ugyldigt.</value>
+  </data>
+  <data name="ClientFlowSourceMoved" xml:space="preserve">
+    <value>Git Flow-kildebranchen flyttede sig, efter afslutningen startede. Den blev bevaret.</value>
+  </data>
+  <data name="ClientFlowStopped" xml:space="preserve">
+    <value>Git Flow stoppede efter {count, plural, one {# fuldført trin} other {# fuldførte trin}}. {reason}</value>
+  </data>
+  <data name="ClientFlowTagMoved" xml:space="preserve">
+    <value>Versionstagget peger allerede på et andet commit. Det blev bevaret.</value>
+  </data>
+  <data name="ClientFlowTargetInvalid" xml:space="preserve">
+    <value>Det gemte Git Flow-målcommit er ugyldigt.</value>
+  </data>
+  <data name="ClientFlowTargetMoved" xml:space="preserve">
+    <value>Git Flow-målbranchen flyttede sig uden for det ventende merge. Kassér afslutningsplanen, og gennemgå en ny afslutning, før du fortsætter.</value>
+  </data>
+  <data name="ClientFlowTopicBranchSame" xml:space="preserve">
+    <value>En Git Flow-emnebranch skal være forskellig fra main- og udviklingsbranchen.</value>
+  </data>
+  <data name="ClientFlowVersionTargetInvalid" xml:space="preserve">
+    <value>Det gemte Git Flow-versionsmål er ugyldigt.</value>
+  </data>
+  <data name="ClientFolderUnavailable" xml:space="preserve">
+    <value>Den mappe kan ikke åbnes på denne forbindelse.</value>
+  </data>
+  <data name="ClientFolderUnreadable" xml:space="preserve">
+    <value>Asura kunne ikke læse den mappe. Prøv igen.</value>
+  </data>
+  <data name="ClientForcePushNeedsBranch" xml:space="preserve">
+    <value>Vælg en destinationsbranch til et force push.</value>
+  </data>
+  <data name="ClientForcePushNeedsReview" xml:space="preserve">
+    <value>Et force push kræver en destinationsbranch og dens gennemgåede remote-commit. Opdater og gennemgå destinationen først.</value>
+  </data>
+  <data name="ClientHostingAccountNotSaved" xml:space="preserve">
+    <value>Log ind lykkedes, men kontoen kunne ikke gemmes.</value>
+  </data>
+  <data name="ClientHostingAccountUnavailable" xml:space="preserve">
+    <value>Denne konto er ikke tilgængelig i dette arbejdsområde.</value>
+  </data>
+  <data name="ClientHostingAccountsUnreadable" xml:space="preserve">
+    <value>Asura kunne ikke læse dine hostingkonti fra {store}. Kontrollér, at den er låst op, og prøv derefter igen.</value>
+  </data>
+  <data name="ClientHostingApiAddress" xml:space="preserve">
+    <value>Brug en HTTPS API-basis-URL uden legitimationsoplysninger, forespørgsel eller fragment.</value>
+  </data>
+  <data name="ClientHostingCloneMismatch" xml:space="preserve">
+    <value>Klonadressen tilhører ikke den valgte hostingkonto.</value>
+  </data>
+  <data name="ClientHostingCredentialsInvalid" xml:space="preserve">
+    <value>De gemte kontooplysninger er ugyldige.</value>
+  </data>
+  <data name="ClientHostingHttpStatus" xml:space="preserve">
+    <value>Hostingudbyderen returnerede HTTP {status}.</value>
+  </data>
+  <data name="ClientHostingListUnreadable" xml:space="preserve">
+    <value>Kunne ikke læse hostingudbyderens repository-liste. Kontrollér forbindelsen og API-adressen.</value>
+  </data>
+  <data name="ClientHostingRemoveFailed" xml:space="preserve">
+    <value>Kunne ikke fjerne hostingoplysninger.</value>
+  </data>
+  <data name="ClientHostingResponseTooLarge" xml:space="preserve">
+    <value>Udbyderens svar overskrider grænsen for repository-browseren.</value>
+  </data>
+  <data name="ClientHostingSignInCanceled" xml:space="preserve">
+    <value>Hosting-login blev annulleret.</value>
+  </data>
+  <data name="ClientHostingSignInFailed" xml:space="preserve">
+    <value>Hosting-login mislykkedes.</value>
+  </data>
+  <data name="ClientHostingTokenRejected" xml:space="preserve">
+    <value>Hostingudbyderen afviste dette token. Kontrollér dets læsetilladelser til repositorier.</value>
+  </data>
+  <data name="ClientHostingUnavailable" xml:space="preserve">
+    <value>Hostingadgang er ikke tilgængelig på denne forbindelse.</value>
+  </data>
+  <data name="ClientIdentityPartlySaved" xml:space="preserve">
+    <value>Kunne ikke gemme {setting}; tidligere felter kan være blevet gemt. {reason}</value>
+  </data>
+  <data name="ClientIdentityRequired" xml:space="preserve">
+    <value>Navn og e-mail er påkrævet.</value>
+  </data>
+  <data name="ClientImageIndex" xml:space="preserve">
+    <value>Indeks</value>
+  </data>
+  <data name="ClientImageTooLarge" xml:space="preserve">
+    <value>Billedet overskrider forhåndsvisningsgrænsen på 16 MiB.</value>
+  </data>
+  <data name="ClientImageWorkingTree" xml:space="preserve">
+    <value>Arbejdstræ</value>
+  </data>
+  <data name="ClientLfsForceReviewedOnly" xml:space="preserve">
+    <value>Tving gælder kun ved oplåsning af en gennemgået lås.</value>
+  </data>
+  <data name="ClientLfsLockChanged" xml:space="preserve">
+    <value>Den gennemgåede lås blev ændret. Opdater låsene, før du låser den op.</value>
+  </data>
+  <data name="ClientLfsLockOwned" xml:space="preserve">
+    <value>Låsen tilhører {owner}. Gennemgå en tvungen oplåsning for at fjerne den.</value>
+  </data>
+  <data name="ClientLfsLocksInvalid" xml:space="preserve">
+    <value>Git LFS returnerede en ugyldig låseliste.</value>
+  </data>
+  <data name="ClientLfsNoRemote" xml:space="preserve">
+    <value>Ingen Git-remote er konfigureret til LFS. Tilføj en remote, før du downloader objekter eller administrerer låse.</value>
+  </data>
+  <data name="ClientLfsRemoteAmbiguous" xml:space="preserve">
+    <value>LFS-remoten er tvetydig. Vælg en remote, eller konfigurer remote.lfsdefault.</value>
+  </data>
+  <data name="ClientLfsRemoteGone" xml:space="preserve">
+    <value>Den valgte LFS-remote findes ikke længere.</value>
+  </data>
+  <data name="ClientLfsReviewLock" xml:space="preserve">
+    <value>Vælg og gennemgå den aktuelle lås, før du låser den op.</value>
+  </data>
+  <data name="ClientLfsStatusInvalid" xml:space="preserve">
+    <value>Git LFS returnerede en ugyldig statusliste.</value>
+  </data>
+  <data name="ClientLfsUnknownOwner" xml:space="preserve">
+    <value>Ukendt ejer</value>
+  </data>
+  <data name="ClientNotSigned" xml:space="preserve">
+    <value>Ikke signeret</value>
+  </data>
+  <data name="ClientOperationChanged" xml:space="preserve">
+    <value>Git-handlingen blev ændret. Opdater, før du fortsætter.</value>
+  </data>
+  <data name="ClientOperationUnreadable" xml:space="preserve">
+    <value>Kunne ikke læse Git-handlingens tilstand.</value>
+  </data>
+  <data name="ClientOutputTooLarge" xml:space="preserve">
+    <value>Git producerede mere output, end panelet kan læse.</value>
+  </data>
+  <data name="ClientOutputUnreadable" xml:space="preserve">
+    <value>Git svarede med output, som Asura ikke kunne læse. Opdater, og prøv derefter igen.</value>
+  </data>
+  <data name="ClientPanelConnectionUnsupported" xml:space="preserve">
+    <value>Git-paneler understøtter lokale forbindelser og SSH-forbindelser.</value>
+  </data>
+  <data name="ClientPatchDiffChanged" xml:space="preserve">
+    <value>Diffen blev ændret eller kan ikke anvendes delvist. Opdater, og vælg linjerne igen.</value>
+  </data>
+  <data name="ClientPatchNeedsCanonicalDiff" xml:space="preserve">
+    <value>Delvise handlinger kræver den kanoniske arbejdsdiff. Vis ændringer i blanktegn først.</value>
+  </data>
+  <data name="ClientPatchTooLarge" xml:space="preserve">
+    <value>Den valgte patch overskrider inputgrænsen på 1 MiB. Brug handlinger for hele filer til denne ændring.</value>
+  </data>
+  <data name="ClientPatchWrongSide" xml:space="preserve">
+    <value>Denne handling gælder ikke for den valgte side af diffen.</value>
+  </data>
+  <data name="ClientRebaseHeadChanged" xml:space="preserve">
+    <value>HEAD blev ændret, efter rebase-planen blev åbnet. Åbn planen igen, før du anvender den.</value>
+  </data>
+  <data name="ClientRebaseRangeChanged" xml:space="preserve">
+    <value>Rebase-intervallet blev ændret, efter planen blev åbnet. Åbn planen igen, før du anvender den.</value>
+  </data>
+  <data name="ClientReflogMalformed" xml:space="preserve">
+    <value>Ugyldig reflog-post.</value>
+  </data>
+  <data name="ClientRepositoryConnectionUnsupported" xml:space="preserve">
+    <value>Git-repositorier kræver en lokal forbindelse eller en SSH-forbindelse.</value>
+  </data>
+  <data name="ClientSignInCanceled" xml:space="preserve">
+    <value>Git-login blev annulleret.</value>
+  </data>
+  <data name="ClientSignatureExpired" xml:space="preserve">
+    <value>Signatur udløbet</value>
+  </data>
+  <data name="ClientSignatureInvalid" xml:space="preserve">
+    <value>Signatur ugyldig</value>
+  </data>
+  <data name="ClientSignatureUnavailable" xml:space="preserve">
+    <value>Signaturstatus utilgængelig</value>
+  </data>
+  <data name="ClientSignatureUntrusted" xml:space="preserve">
+    <value>Signatur gyldig; nøgletillid ukendt</value>
+  </data>
+  <data name="ClientSignatureUnverified" xml:space="preserve">
+    <value>Signaturen kunne ikke bekræftes</value>
+  </data>
+  <data name="ClientSignatureValid" xml:space="preserve">
+    <value>Signatur gyldig</value>
+  </data>
+  <data name="ClientSigningKeyExpired" xml:space="preserve">
+    <value>Signeringsnøgle udløbet</value>
+  </data>
+  <data name="ClientSigningKeyRevoked" xml:space="preserve">
+    <value>Signeringsnøgle tilbagekaldt</value>
+  </data>
+  <data name="ClientSubmoduleGone" xml:space="preserve">
+    <value>Den valgte sti er ikke længere et registreret submodule.</value>
+  </data>
+  <data name="ClientSubmoduleIndexInvalid" xml:space="preserve">
+    <value>Git returnerede en ugyldig submodule-indekspost.</value>
+  </data>
+  <data name="ClientSubmoduleIndexTooLarge" xml:space="preserve">
+    <value>Submodule-indekset overskred sin outputgrænse.</value>
+  </data>
+  <data name="ClientSubmoduleNotInitialized" xml:space="preserve">
+    <value>Initialiser submodulet, før du åbner eller sammenligner dets revisioner.</value>
+  </data>
+  <data name="ClientSubmoduleReplaced" xml:space="preserve">
+    <value>Submodule-mappen blev erstattet eller er et symbolsk link. Opdater, før du åbner den.</value>
+  </data>
+  <data name="ClientTaskAuthenticated" xml:space="preserve">
+    <value>Git fuldførte den godkendte handling.</value>
+  </data>
+  <data name="ClientTaskOneIgnorePattern" xml:space="preserve">
+    <value>Indtast ét ignoreringsmønster.</value>
+  </data>
+  <data name="ClientTaskPastePatch" xml:space="preserve">
+    <value>Indsæt en patch først.</value>
+  </data>
+  <data name="ClientTaskPatchTooLarge" xml:space="preserve">
+    <value>Denne patch overskrider inputgrænsen på 1 MiB.</value>
+  </data>
+  <data name="ClientTaskStatusTiming" xml:space="preserve">
+    <value>Status læst: {milliseconds} ms</value>
+  </data>
+  <data name="ClientTimedOut" xml:space="preserve">
+    <value>Git svarede ikke i tide.</value>
+  </data>
+  <data name="ClientTreeEntryMalformed" xml:space="preserve">
+    <value>Ugyldig træpost.</value>
+  </data>
+  <data name="ClientUnavailable" xml:space="preserve">
+    <value>Kunne ikke starte Git på denne forbindelse.</value>
+  </data>
+  <data name="CloneAction" xml:space="preserve">
+    <value>Klon</value>
+  </data>
+  <data name="CloneChooseFolderTitle" xml:space="preserve">
+    <value>Vælg en mappe til klonen</value>
+  </data>
+  <data name="CloneDestinationField" xml:space="preserve">
+    <value>Destinationssti</value>
+  </data>
+  <data name="CloneDestinationNotEmpty" xml:space="preserve">
+    <value>Denne mappe er ikke tom. Vælg en tom mappe eller et nyt mappenavn.</value>
+  </data>
+  <data name="CloneDestinationNotEmptyUseFolder" xml:space="preserve">
+    <value>Denne mappe er ikke tom. Brug {path} for at klone til en ny mappe indeni den.</value>
+  </data>
+  <data name="CloneFormTitle" xml:space="preserve">
+    <value>Klon repository</value>
+  </data>
+  <data name="CloneProtocolField" xml:space="preserve">
+    <value>Protokol</value>
+  </data>
+  <data name="CommitAccessibleSummary" xml:space="preserve">
+    <value>{subject} af {author}, {date}, {sha}</value>
+  </data>
+  <data name="CommitCountInSentence" xml:space="preserve">
+    <value>{count, plural, =0 {ingen commits} one {# commit} other {# commits}}</value>
+  </data>
+  <data name="CommitNoSubject" xml:space="preserve">
+    <value>(intet emne)</value>
+  </data>
+  <data name="CommitSpellingTitle" xml:space="preserve">
+    <value>Stavekontrol af commit</value>
+  </data>
+  <data name="CommitSubjectGuide" xml:space="preserve">
+    <value>{length}/{guide} tegn · kun vejledende</value>
+  </data>
+  <data name="CompareAction" xml:space="preserve">
+    <value>Sammenlign</value>
+  </data>
+  <data name="CompareFormDetail" xml:space="preserve">
+    <value>Ændringsvisningen viser mål i forhold til basis.</value>
+  </data>
+  <data name="CompareFormTitle" xml:space="preserve">
+    <value>Sammenlign revisioner</value>
+  </data>
+  <data name="ComparisonLabel" xml:space="preserve">
+    <value>Sammenligner {baseRevision} → {target}</value>
+  </data>
+  <data name="ComparisonLocalChanges" xml:space="preserve">
+    <value>lokale ændringer</value>
+  </data>
+  <data name="ConflictAcceptCurrentDeletionButton" xml:space="preserve">
+    <value>Acceptér nuværende sletning</value>
+  </data>
+  <data name="ConflictAcceptIncomingDeletionButton" xml:space="preserve">
+    <value>Acceptér indkommende sletning</value>
+  </data>
+  <data name="ConflictBaseIdentity" xml:space="preserve">
+    <value>Filobjekt for fælles udgangspunkt, stadie 1: {fileObject}</value>
+  </data>
+  <data name="ConflictBaseMissing" xml:space="preserve">
+    <value>Denne fil fandtes ikke i det fælles udgangspunkt.</value>
+  </data>
+  <data name="ConflictBaseName" xml:space="preserve">
+    <value>Base</value>
+  </data>
+  <data name="ConflictBaseSegment" xml:space="preserve">
+    <value>Base</value>
+  </data>
+  <data name="ConflictBaseTab" xml:space="preserve">
+    <value>Base</value>
+  </data>
+  <data name="ConflictBinaryPath" xml:space="preserve">
+    <value>{path} · binær fil; behold én version, eller slet den</value>
+  </data>
+  <data name="ConflictCombineCurrentAndIncomingButton" xml:space="preserve">
+    <value>Kombinér nuværende og indkommende</value>
+  </data>
+  <data name="ConflictCombineTooltip" xml:space="preserve">
+    <value>Erstat resultatet med den nuværende version efterfulgt af den indkommende</value>
+  </data>
+  <data name="ConflictCommonAncestorFileObjectName" xml:space="preserve">
+    <value>Filobjekt for fælles udgangspunkt</value>
+  </data>
+  <data name="ConflictCommonAncestorName" xml:space="preserve">
+    <value>Fælles udgangspunkt</value>
+  </data>
+  <data name="ConflictConflictVersionName" xml:space="preserve">
+    <value>Konfliktversion</value>
+  </data>
+  <data name="ConflictCurrentDeleted" xml:space="preserve">
+    <value>Denne fil blev slettet i den nuværende version.</value>
+  </data>
+  <data name="ConflictCurrentIdentity" xml:space="preserve">
+    <value>Revision: {revision}
+Filobjekt, stadie 2: {fileObject}</value>
+  </data>
+  <data name="ConflictCurrentName" xml:space="preserve">
+    <value>Nuværende</value>
+  </data>
+  <data name="ConflictCurrentRebaseTip" xml:space="preserve">
+    <value>Den branch, “{branch}” bliver rebased oven på</value>
+  </data>
+  <data name="ConflictCurrentRebaseTipNoBranch" xml:space="preserve">
+    <value>Den branch, den tjekkede branch bliver rebased oven på</value>
+  </data>
+  <data name="ConflictCurrentRevisionAndFileObjectName" xml:space="preserve">
+    <value>Nuværende revision og filobjekt</value>
+  </data>
+  <data name="ConflictCurrentSegment" xml:space="preserve">
+    <value>Nuværende</value>
+  </data>
+  <data name="ConflictCurrentTab" xml:space="preserve">
+    <value>Nuværende</value>
+  </data>
+  <data name="ConflictCurrentTip" xml:space="preserve">
+    <value>Versionen på “{branch}”</value>
+  </data>
+  <data name="ConflictCurrentTipNoBranch" xml:space="preserve">
+    <value>Versionen på den tjekkede branch</value>
+  </data>
+  <data name="ConflictCurrentVersionName" xml:space="preserve">
+    <value>Nuværende version</value>
+  </data>
+  <data name="ConflictDeleteConfirm" xml:space="preserve">
+    <value>Slet fil</value>
+  </data>
+  <data name="ConflictDeleteDetail" xml:space="preserve">
+    <value>Filen fjernes fra arbejdstræet, og sletningen markeres som løsningen.</value>
+  </data>
+  <data name="ConflictDeleteFileButton" xml:space="preserve">
+    <value>Slet fil…</value>
+  </data>
+  <data name="ConflictDeleteHeading" xml:space="preserve">
+    <value>Slet “{name}”?</value>
+  </data>
+  <data name="ConflictDeleteNotice" xml:space="preserve">
+    <value>Begge versioner forbliver i repositoriets historik.</value>
+  </data>
+  <data name="ConflictIncomingDeleted" xml:space="preserve">
+    <value>Denne fil blev slettet i den indkommende version.</value>
+  </data>
+  <data name="ConflictIncomingIdentity" xml:space="preserve">
+    <value>Revision: {revision}
+Filobjekt, stadie 3: {fileObject}</value>
+  </data>
+  <data name="ConflictIncomingName" xml:space="preserve">
+    <value>Indkommende</value>
+  </data>
+  <data name="ConflictIncomingRebaseTip" xml:space="preserve">
+    <value>Det commit, der afspilles igen</value>
+  </data>
+  <data name="ConflictIncomingRevisionAndFileObjectName" xml:space="preserve">
+    <value>Indkommende revision og filobjekt</value>
+  </data>
+  <data name="ConflictIncomingSegment" xml:space="preserve">
+    <value>Indkommende</value>
+  </data>
+  <data name="ConflictIncomingTab" xml:space="preserve">
+    <value>Indkommende</value>
+  </data>
+  <data name="ConflictIncomingTip" xml:space="preserve">
+    <value>Versionen fra den anden side af konflikten</value>
+  </data>
+  <data name="ConflictIncomingVersionName" xml:space="preserve">
+    <value>Indkommende version</value>
+  </data>
+  <data name="ConflictKeepCurrentButton" xml:space="preserve">
+    <value>Behold nuværende</value>
+  </data>
+  <data name="ConflictKeepIncomingButton" xml:space="preserve">
+    <value>Behold indkommende</value>
+  </data>
+  <data name="ConflictNoIncomingCommit" xml:space="preserve">
+    <value>ikke knyttet til et kendt indkommende commit</value>
+  </data>
+  <data name="ConflictNotAvailable" xml:space="preserve">
+    <value>ikke tilgængelig</value>
+  </data>
+  <data name="ConflictObjectAbsent" xml:space="preserve">
+    <value>ikke til stede</value>
+  </data>
+  <data name="ConflictResolveConflictTitle" xml:space="preserve">
+    <value>Løs konflikt</value>
+  </data>
+  <data name="ConflictResolvedFileContentName" xml:space="preserve">
+    <value>Løst filindhold</value>
+  </data>
+  <data name="ConflictResultName" xml:space="preserve">
+    <value>Resultat</value>
+  </data>
+  <data name="ConflictResultSegment" xml:space="preserve">
+    <value>Resultat</value>
+  </data>
+  <data name="ConflictResultTab" xml:space="preserve">
+    <value>Resultat</value>
+  </data>
+  <data name="ConflictSaveAndMarkResolvedButton" xml:space="preserve">
+    <value>Gem og markér som løst</value>
+  </data>
+  <data name="ConflictTheFileAsItWasWhereTooltip" xml:space="preserve">
+    <value>Filen, som den så ud, hvor de to sider skiltes</value>
+  </data>
+  <data name="CreateBranchAction" xml:space="preserve">
+    <value>Opret branch</value>
+  </data>
+  <data name="CreateBranchFormDetail" xml:space="preserve">
+    <value>Opret en branch ved den valgte revision med valgfrit checkout.</value>
+  </data>
+  <data name="CreateBranchFormTitle" xml:space="preserve">
+    <value>Opret branch ved revision</value>
+  </data>
+  <data name="CreateRepositoryConnectionDetail" xml:space="preserve">
+    <value>Forbindelse: {name}</value>
+  </data>
+  <data name="CredentialGitPasswordOrAccessTokenName" xml:space="preserve">
+    <value>Git-adgangskode eller adgangstoken</value>
+  </data>
+  <data name="CredentialGitUsernameName" xml:space="preserve">
+    <value>Git-brugernavn</value>
+  </data>
+  <data name="CredentialPasswordEmpty" xml:space="preserve">
+    <value>Indtast en adgangskode eller et token.</value>
+  </data>
+  <data name="CredentialPasswordLineBreak" xml:space="preserve">
+    <value>Indtast en adgangskode eller et token uden linjeskift.</value>
+  </data>
+  <data name="CredentialPasswordOrAccessTokenLabel" xml:space="preserve">
+    <value>Adgangskode eller adgangstoken</value>
+  </data>
+  <data name="CredentialRejectedSubtitle" xml:space="preserve">
+    <value>De gemte legitimationsoplysninger til {host} virkede ikke. Indtast et brugernavn og en adgangskode eller et adgangstoken for at prøve igen.</value>
+  </data>
+  <data name="CredentialSignInButton" xml:space="preserve">
+    <value>Log ind</value>
+  </data>
+  <data name="CredentialSignInToGitTitle" xml:space="preserve">
+    <value>Log ind på Git</value>
+  </data>
+  <data name="CredentialSubtitle" xml:space="preserve">
+    <value>Indtast dit brugernavn og din adgangskode eller dit personlige adgangstoken til {host} for at fortsætte.</value>
+  </data>
+  <data name="CredentialUsernameEmpty" xml:space="preserve">
+    <value>Indtast et brugernavn.</value>
+  </data>
+  <data name="CredentialUsernameLineBreak" xml:space="preserve">
+    <value>Indtast et brugernavn uden linjeskift.</value>
+  </data>
+  <data name="CurrentRevisionField" xml:space="preserve">
+    <value>Nuværende revision</value>
+  </data>
+  <data name="CustomCommandArgumentsField" xml:space="preserve">
+    <value>Argumenter, ét pr. linje</value>
+  </data>
+  <data name="CustomCommandDeleteAction" xml:space="preserve">
+    <value>Slet kommando</value>
+  </data>
+  <data name="CustomCommandDeleteChoice" xml:space="preserve">
+    <value>Slet gemt kommando</value>
+  </data>
+  <data name="CustomCommandExecutableField" xml:space="preserve">
+    <value>Programfil</value>
+  </data>
+  <data name="CustomCommandField" xml:space="preserve">
+    <value>Kommando</value>
+  </data>
+  <data name="CustomCommandFormDetail" xml:space="preserve">
+    <value>Forbindelse: {name}. Repository: {path}. Hvert argument er en separat linje. Pladsholdere: '{repository}', '{path}', '{revision}'. Kører direkte i repository-mappen. Gennemgå før kørsel.</value>
+  </data>
+  <data name="CustomCommandFormTitle" xml:space="preserve">
+    <value>Kør repository-kommando</value>
+  </data>
+  <data name="CustomCommandNewChoice" xml:space="preserve">
+    <value>Ny kommando</value>
+  </data>
+  <data name="CustomCommandOutputTitle" xml:space="preserve">
+    <value>Output fra repository-kommando</value>
+  </data>
+  <data name="CustomCommandPickAction" xml:space="preserve">
+    <value>Fortsæt…</value>
+  </data>
+  <data name="CustomCommandPickDetail" xml:space="preserve">
+    <value>Vælg en gemt kommando, eller konfigurer en ny.</value>
+  </data>
+  <data name="CustomCommandPickTitle" xml:space="preserve">
+    <value>Repository-kommandoer</value>
+  </data>
+  <data name="CustomCommandRunAction" xml:space="preserve">
+    <value>Kør</value>
+  </data>
+  <data name="CustomCommandRunChoice" xml:space="preserve">
+    <value>Kør</value>
+  </data>
+  <data name="CustomCommandSaveAsField" xml:space="preserve">
+    <value>Gem som (valgfrit)</value>
+  </data>
+  <data name="CustomCommandSaveChoice" xml:space="preserve">
+    <value>Gem uden at køre</value>
+  </data>
+  <data name="CustomCommandWhenDoneField" xml:space="preserve">
+    <value>Når færdig</value>
+  </data>
+  <data name="DiffAddedLineSummary" xml:space="preserve">
+    <value>Tilføjet linje {line}: {text}</value>
+  </data>
+  <data name="DiffBinaryFileDetail" xml:space="preserve">
+    <value>Denne ændring har ingen linje-for-linje-sammenligning.</value>
+  </data>
+  <data name="DiffBinaryFileTitle" xml:space="preserve">
+    <value>Binær fil</value>
+  </data>
+  <data name="DiffContextLineSummary" xml:space="preserve">
+    <value>Kontekst, gammel linje {oldLine}, ny linje {newLine}: {text}</value>
+  </data>
+  <data name="DiffDiffLinesName" xml:space="preserve">
+    <value>Diff-linjer</value>
+  </data>
+  <data name="DiffDiscardLinesConfirm" xml:space="preserve">
+    <value>Kassér markering</value>
+  </data>
+  <data name="DiffDiscardLinesDetail" xml:space="preserve">
+    <value>De markerede redigeringer i “{name}” vender tilbage til deres senest staged eller committed indhold.</value>
+  </data>
+  <data name="DiffDiscardLinesDetailNoName" xml:space="preserve">
+    <value>De markerede redigeringer i denne fil vender tilbage til deres senest staged eller committed indhold.</value>
+  </data>
+  <data name="DiffDiscardLinesHeading" xml:space="preserve">
+    <value>Kassér markerede linjer?</value>
+  </data>
+  <data name="DiffDiscardLinesNotice" xml:space="preserve">
+    <value>Du kan ikke fortryde denne handling.</value>
+  </data>
+  <data name="DiffDiscardSelectionButton" xml:space="preserve">
+    <value>Kassér markering…</value>
+  </data>
+  <data name="DiffFindInDiffName" xml:space="preserve">
+    <value>Find i diff</value>
+  </data>
+  <data name="DiffFindInDiffWatermark" xml:space="preserve">
+    <value>Find i diff</value>
+  </data>
+  <data name="DiffHighlightWordChangesMenu" xml:space="preserve">
+    <value>Fremhæv ordændringer</value>
+  </data>
+  <data name="DiffHowTheComparisonIsDrawnTooltip" xml:space="preserve">
+    <value>Hvordan sammenligningen vises</value>
+  </data>
+  <data name="DiffHunkHeaderSummary" xml:space="preserve">
+    <value>Hunk-overskrift: {text}</value>
+  </data>
+  <data name="DiffHunkSummary" xml:space="preserve">
+    <value>Hunk {number, number}: {text}</value>
+  </data>
+  <data name="DiffIgnoreWhitespaceChangesName" xml:space="preserve">
+    <value>Ignorer ændringer i blanktegn</value>
+  </data>
+  <data name="DiffIgnoreWhitespaceChangesTooltip" xml:space="preserve">
+    <value>Ignorer ændringer i blanktegn</value>
+  </data>
+  <data name="DiffNextChangeName" xml:space="preserve">
+    <value>Næste ændring</value>
+  </data>
+  <data name="DiffNextFileName" xml:space="preserve">
+    <value>Næste fil</value>
+  </data>
+  <data name="DiffNextMatchName" xml:space="preserve">
+    <value>Næste forekomst</value>
+  </data>
+  <data name="DiffNoDiffSelectedBody" xml:space="preserve">
+    <value>Vælg en ændring for at sammenligne dens versioner.</value>
+  </data>
+  <data name="DiffNoDiffSelectedHeading" xml:space="preserve">
+    <value>Ingen diff valgt</value>
+  </data>
+  <data name="DiffPreviousChangeName" xml:space="preserve">
+    <value>Forrige ændring</value>
+  </data>
+  <data name="DiffPreviousFileName" xml:space="preserve">
+    <value>Forrige fil</value>
+  </data>
+  <data name="DiffPreviousMatchName" xml:space="preserve">
+    <value>Forrige forekomst</value>
+  </data>
+  <data name="DiffReadingDiffHeading" xml:space="preserve">
+    <value>Indlæser diff…</value>
+  </data>
+  <data name="DiffRemovedLineSummary" xml:space="preserve">
+    <value>Fjernet linje {line}: {text}</value>
+  </data>
+  <data name="DiffShowInvisibleCharactersMenu" xml:space="preserve">
+    <value>Vis usynlige tegn</value>
+  </data>
+  <data name="DiffShowWholeFileMenu" xml:space="preserve">
+    <value>Vis hele filen</value>
+  </data>
+  <data name="DiffSideAddedNewLine" xml:space="preserve">
+    <value>Tilføjet ny linje {line}: {text}</value>
+  </data>
+  <data name="DiffSideBySideComparisonName" xml:space="preserve">
+    <value>Side om side-sammenligning</value>
+  </data>
+  <data name="DiffSideBySideComparisonTooltip" xml:space="preserve">
+    <value>Side om side-sammenligning</value>
+  </data>
+  <data name="DiffSideBySideDiffLinesName" xml:space="preserve">
+    <value>Side om side-diff-linjer</value>
+  </data>
+  <data name="DiffSideContextNewLine" xml:space="preserve">
+    <value>Kontekst, ny linje {line}: {text}</value>
+  </data>
+  <data name="DiffSideContextOldLine" xml:space="preserve">
+    <value>Kontekst, gammel linje {line}: {text}</value>
+  </data>
+  <data name="DiffSideRemovedOldLine" xml:space="preserve">
+    <value>Fjernet gammel linje {line}: {text}</value>
+  </data>
+  <data name="DiffStageSelectionButton" xml:space="preserve">
+    <value>Stage markering</value>
+  </data>
+  <data name="DiffTruncatedChip" xml:space="preserve">
+    <value>Afkortet</value>
+  </data>
+  <data name="DiffUnstageSelectionButton" xml:space="preserve">
+    <value>Unstage markering</value>
+  </data>
+  <data name="DiffViewLabel" xml:space="preserve">
+    <value>Visning</value>
+  </data>
+  <data name="DiffViewName" xml:space="preserve">
+    <value>Visning</value>
+  </data>
+  <data name="DiffWrapLinesMenu" xml:space="preserve">
+    <value>Ombryd linjer</value>
+  </data>
+  <data name="DiscardChangesButton" xml:space="preserve">
+    <value>{count, plural, one {Kassér ændring} other {Kassér ændringer}}</value>
+  </data>
+  <data name="DiscardChangesDetail" xml:space="preserve">
+    <value>{count, plural, one {“{path}” vender tilbage til sit senest staged eller committed indhold; en ikke-sporet fil slettes.} other {“{path}” og {more, number} andre vender tilbage til deres senest staged eller committed indhold; ikke-sporede filer slettes.}}</value>
+  </data>
+  <data name="DiscardChangesHeading" xml:space="preserve">
+    <value>{count, plural, one {Kassér denne ændring?} other {Kassér # ændringer?}}</value>
+  </data>
+  <data name="DraftRestoreFailed" xml:space="preserve">
+    <value>Asura kunne ikke gendanne den commit-besked, du var ved at skrive.</value>
+  </data>
+  <data name="DraftSaveFailed" xml:space="preserve">
+    <value>Din commit-besked er stadig i dette panel, men Asura kunne ikke gemme en kopi af den. Commit eller kopiér den, før du lukker panelet.</value>
+  </data>
+  <data name="EditRemoteTitle" xml:space="preserve">
+    <value>Rediger remote</value>
+  </data>
+  <data name="ExecutableEmpty" xml:space="preserve">
+    <value>Indtast et kommandonavn, f.eks. git, eller en fuld sti.</value>
+  </data>
+  <data name="ExecutableHyphen" xml:space="preserve">
+    <value>Indtast et kommandonavn eller en sti. Den kan ikke starte med en bindestreg.</value>
+  </data>
+  <data name="ExecutableLineBreak" xml:space="preserve">
+    <value>Indtast et kommandonavn eller en sti på én linje.</value>
+  </data>
+  <data name="FetchPruneOption" xml:space="preserve">
+    <value>Fjern slettede remote-branches</value>
+  </data>
+  <data name="FileHistoryAction" xml:space="preserve">
+    <value>Vis historik</value>
+  </data>
+  <data name="FileHistoryBinary" xml:space="preserve">
+    <value>Binær fil. Brug billedsammenligning, eller gem denne revision.</value>
+  </data>
+  <data name="FileHistoryBlameName" xml:space="preserve">
+    <value>Blame</value>
+  </data>
+  <data name="FileHistoryBlameSegment" xml:space="preserve">
+    <value>Blame</value>
+  </data>
+  <data name="FileHistoryBlameTab" xml:space="preserve">
+    <value>Blame</value>
+  </data>
+  <data name="FileHistoryChangesName" xml:space="preserve">
+    <value>Ændringer</value>
+  </data>
+  <data name="FileHistoryChangesSegment" xml:space="preserve">
+    <value>Ændringer</value>
+  </data>
+  <data name="FileHistoryChangesTab" xml:space="preserve">
+    <value>Ændringer</value>
+  </data>
+  <data name="FileHistoryCopyPatchButton" xml:space="preserve">
+    <value>Kopiér patch</value>
+  </data>
+  <data name="FileHistoryFileHistoryTitle" xml:space="preserve">
+    <value>Filhistorik</value>
+  </data>
+  <data name="FileHistoryFileName" xml:space="preserve">
+    <value>Fil</value>
+  </data>
+  <data name="FileHistoryFileRevisionsName" xml:space="preserve">
+    <value>Filrevisioner</value>
+  </data>
+  <data name="FileHistoryFileSegment" xml:space="preserve">
+    <value>Fil</value>
+  </data>
+  <data name="FileHistoryFileTab" xml:space="preserve">
+    <value>Fil</value>
+  </data>
+  <data name="FileHistoryFolder" xml:space="preserve">
+    <value>Mappehistorik. Vælg en fil i Git-træet for at inspicere dens registrerede indhold eller blame.</value>
+  </data>
+  <data name="FileHistoryFormDetail" xml:space="preserve">
+    <value>Følg én sporet fil gennem omdøbninger.</value>
+  </data>
+  <data name="FileHistoryFormTitle" xml:space="preserve">
+    <value>Filhistorik</value>
+  </data>
+  <data name="FileHistoryHistoryOfSelectedLinesButton" xml:space="preserve">
+    <value>Historik for markerede linjer…</value>
+  </data>
+  <data name="FileHistoryLineAttributionName" xml:space="preserve">
+    <value>Linjetilskrivning</value>
+  </data>
+  <data name="FileHistoryLoadMoreRevisionsButton" xml:space="preserve">
+    <value>Indlæs flere revisioner</value>
+  </data>
+  <data name="FileHistoryOpenResponsibleCommitName" xml:space="preserve">
+    <value>Åbn ansvarligt commit</value>
+  </data>
+  <data name="FileHistoryRevisionViewName" xml:space="preserve">
+    <value>Revisionsvisning</value>
+  </data>
+  <data name="FileHistorySaveRevisionButton" xml:space="preserve">
+    <value>Gem revision…</value>
+  </data>
+  <data name="FileHistoryShowCommitInPanelButton" xml:space="preserve">
+    <value>Vis commit i panel</value>
+  </data>
+  <data name="FileHistoryStartingRevisionName" xml:space="preserve">
+    <value>Startrevision for filhistorik</value>
+  </data>
+  <data name="FileHistorySubtitle" xml:space="preserve">
+    <value>Følg revisioner, sammenlign ændringer, og spor linjer til deres commits.</value>
+  </data>
+  <data name="FilePathField" xml:space="preserve">
+    <value>Filsti</value>
+  </data>
+  <data name="FirstLineField" xml:space="preserve">
+    <value>Første linje</value>
+  </data>
+  <data name="FolderPickerChooseButton" xml:space="preserve">
+    <value>Vælg</value>
+  </data>
+  <data name="FolderSummaryCollapsed" xml:space="preserve">
+    <value>Mappe {path}, sammenfoldet</value>
+  </data>
+  <data name="FolderSummaryExpanded" xml:space="preserve">
+    <value>Mappe {path}, udfoldet</value>
+  </data>
+  <data name="ForcePushConfirm" xml:space="preserve">
+    <value>Force push</value>
+  </data>
+  <data name="ForcePushDetail" xml:space="preserve">
+    <value>{source} erstatter remote-branchen. Commits på remoten, som ikke er i den, fjernes fra branchen.</value>
+  </data>
+  <data name="ForcePushEllipsisAction" xml:space="preserve">
+    <value>Force push…</value>
+  </data>
+  <data name="ForcePushExpectedNotice" xml:space="preserve">
+    <value>Forventet remote-revision: {sha}. Git afviser pushet, hvis den revision ændres.</value>
+  </data>
+  <data name="ForcePushHeading" xml:space="preserve">
+    <value>Force push til “{remote}/{branch}”?</value>
+  </data>
+  <data name="ForcePushNeedsDestination" xml:space="preserve">
+    <value>Force with lease kræver en destinationsbranch, så du kan gennemgå den forventede remote-revision.</value>
+  </data>
+  <data name="ForcePushNewBranchNotice" xml:space="preserve">
+    <value>Branchen findes ikke på remoten endnu. Git afviser pushet, hvis den dukker op inden da.</value>
+  </data>
+  <data name="GitFlowActionContinue" xml:space="preserve">
+    <value>Fortsæt</value>
+  </data>
+  <data name="GitFlowActionDiscardFinish" xml:space="preserve">
+    <value>Kassér afslutning</value>
+  </data>
+  <data name="GitFlowActionFinish" xml:space="preserve">
+    <value>Afslut</value>
+  </data>
+  <data name="GitFlowActionHeading" xml:space="preserve">
+    <value>{action, select, Initialize {Initialiser {topic}?} Start {Start {topic}?} Finish {Afslut {topic}?} Publish {Publicer {topic}?} CancelFinish {Kassér afslutning for {topic}?} other {Fortsæt {topic}?}}</value>
+  </data>
+  <data name="GitFlowActionInitialize" xml:space="preserve">
+    <value>Initialiser</value>
+  </data>
+  <data name="GitFlowActionPublish" xml:space="preserve">
+    <value>Publicer</value>
+  </data>
+  <data name="GitFlowActionStart" xml:space="preserve">
+    <value>Start</value>
+  </data>
+  <data name="GitFlowBranchKindField" xml:space="preserve">
+    <value>Branchtype</value>
+  </data>
+  <data name="GitFlowCompletedSteps" xml:space="preserve">
+    <value>{total, plural, one {{completed, number} af # trin er allerede fuldført.} other {{completed, number} af # trin er allerede fuldført.}}</value>
+  </data>
+  <data name="GitFlowDevelopBranchField" xml:space="preserve">
+    <value>Udviklingsbranch</value>
+  </data>
+  <data name="GitFlowDiscardPendingHeading" xml:space="preserve">
+    <value>{kind, select, Feature {Kassér den ventende afslutning af feature “{name}”?} Release {Kassér den ventende afslutning af release “{name}”?} Hotfix {Kassér den ventende afslutning af hotfix “{name}”?} other {Kassér den ventende afslutning af branch “{name}”?}}</value>
+  </data>
+  <data name="GitFlowDiscardPendingNotice" xml:space="preserve">
+    <value>Dette kasserer den gemte afslutningsplan. Fuldførte merges og tags bevares. Afbryd eventuelle aktive Git-handlinger separat.</value>
+  </data>
+  <data name="GitFlowDiscardPlanConfirm" xml:space="preserve">
+    <value>Kassér plan</value>
+  </data>
+  <data name="GitFlowFeaturePrefixField" xml:space="preserve">
+    <value>Feature-præfiks</value>
+  </data>
+  <data name="GitFlowFormDetail" xml:space="preserve">
+    <value>Afslutning merger feature-branches ind i develop. Afslutning af en release eller hotfix merger også ind i main og opretter et versionstag. Hvert trin stopper ved fejl; løs konflikter, før du fortsætter.</value>
+  </data>
+  <data name="GitFlowFormTitle" xml:space="preserve">
+    <value>{action, select, Initialize {Git Flow · Initialiser} Start {Git Flow · Start} Finish {Git Flow · Afslut} Publish {Git Flow · Publicer} CancelFinish {Git Flow · Kassér afslutning} other {Git Flow · Fortsæt}}</value>
+  </data>
+  <data name="GitFlowHotfixPrefixField" xml:space="preserve">
+    <value>Hotfix-præfiks</value>
+  </data>
+  <data name="GitFlowKindFeature" xml:space="preserve">
+    <value>Feature</value>
+  </data>
+  <data name="GitFlowKindHotfix" xml:space="preserve">
+    <value>Hotfix</value>
+  </data>
+  <data name="GitFlowKindRelease" xml:space="preserve">
+    <value>Release</value>
+  </data>
+  <data name="GitFlowMainBranchField" xml:space="preserve">
+    <value>Hovedbranch</value>
+  </data>
+  <data name="GitFlowNameField" xml:space="preserve">
+    <value>Navn / version</value>
+  </data>
+  <data name="GitFlowPendingLabel" xml:space="preserve">
+    <value>{kind, select, Feature {Git Flow-afslutning · Feature {name} · {completed}/{total} trin fuldført} Release {Git Flow-afslutning · Release {name} · {completed}/{total} trin fuldført} Hotfix {Git Flow-afslutning · Hotfix {name} · {completed}/{total} trin fuldført} other {Git Flow-afslutning · {identifier} {name} · {completed}/{total} trin fuldført}}</value>
+  </data>
+  <data name="GitFlowPendingReadFailed" xml:space="preserve">
+    <value>Kunne ikke læse Git Flow-afslutningen</value>
+  </data>
+  <data name="GitFlowPreviewNotice" xml:space="preserve">
+    <value>Repository: {path}
+Git Flow stopper ved fejl. Løs og fortsæt et aktivt merge, før du genoptager denne gemte plan.</value>
+  </data>
+  <data name="GitFlowReleasePrefixField" xml:space="preserve">
+    <value>Release-præfiks</value>
+  </data>
+  <data name="GitFlowRemoteField" xml:space="preserve">
+    <value>Publiceringsremote</value>
+  </data>
+  <data name="GitFlowResumeFinishConfirm" xml:space="preserve">
+    <value>Genoptag afslutning</value>
+  </data>
+  <data name="GitFlowResumeHeading" xml:space="preserve">
+    <value>{kind, select, Feature {Genoptag afslutning af feature “{name}”?} Release {Genoptag afslutning af release “{name}”?} Hotfix {Genoptag afslutning af hotfix “{name}”?} other {Genoptag afslutning af branch “{name}”?}}</value>
+  </data>
+  <data name="GitFlowReviewAction" xml:space="preserve">
+    <value>Gennemgå trin…</value>
+  </data>
+  <data name="GitFlowReviewedSource" xml:space="preserve">
+    <value>Gennemgået kilde: {revision}</value>
+  </data>
+  <data name="GitFlowStepCheckOut" xml:space="preserve">
+    <value>Tjek {branch} ud</value>
+  </data>
+  <data name="GitFlowStepCompleted" xml:space="preserve">
+    <value>Fuldført · {step}</value>
+  </data>
+  <data name="GitFlowStepConfigure" xml:space="preserve">
+    <value>Konfigurer Git Flow: main {main}, udvikling {develop}</value>
+  </data>
+  <data name="GitFlowStepCreateDevelop" xml:space="preserve">
+    <value>Opret {develop} fra {main}, hvis den ikke findes</value>
+  </data>
+  <data name="GitFlowStepCreateTopic" xml:space="preserve">
+    <value>Opret og tjek {topic} ud fra {start}</value>
+  </data>
+  <data name="GitFlowStepDeleteBranch" xml:space="preserve">
+    <value>Slet lokal branch {topic}</value>
+  </data>
+  <data name="GitFlowStepMerge" xml:space="preserve">
+    <value>Merge {topic} ind i {branch} med et merge-commit</value>
+  </data>
+  <data name="GitFlowStepPublish" xml:space="preserve">
+    <value>Push {topic} til {remote}, og indstil dens upstream</value>
+  </data>
+  <data name="GitFlowStepTag" xml:space="preserve">
+    <value>Opret annoteret tag {name} ved det fuldførte main-merge</value>
+  </data>
+  <data name="GitHostingProviderGitHub" xml:space="preserve">
+    <value>GitHub</value>
+  </data>
+  <data name="GitHostingProviderGitLab" xml:space="preserve">
+    <value>GitLab</value>
+  </data>
+  <data name="GitRebaseActionDrop" xml:space="preserve">
+    <value>Drop</value>
+  </data>
+  <data name="GitRebaseActionEdit" xml:space="preserve">
+    <value>Edit</value>
+  </data>
+  <data name="GitRebaseActionFixup" xml:space="preserve">
+    <value>Fixup</value>
+  </data>
+  <data name="GitRebaseActionPick" xml:space="preserve">
+    <value>Pick</value>
+  </data>
+  <data name="GitRebaseActionReword" xml:space="preserve">
+    <value>Reword</value>
+  </data>
+  <data name="GitRebaseActionSquash" xml:space="preserve">
+    <value>Squash</value>
+  </data>
+  <data name="HistoryActionNotice" xml:space="preserve">
+    <value>Denne handling gælder for det nuværende checkout, {branch}. Eventuelle konflikter forbliver i panelet, så du kan løse dem.</value>
+  </data>
+  <data name="HistoryConfirmHeading" xml:space="preserve">
+    <value>{action, select, SoftReset {{count, plural, =1 {Soft reset {sha}?} other {Soft reset # commits?}}} MixedReset {{count, plural, =1 {Mixed reset {sha}?} other {Mixed reset # commits?}}} HardReset {{count, plural, =1 {Hard reset {sha}?} other {Hard reset # commits?}}} CherryPick {{count, plural, =1 {Cherry-pick {sha}?} other {Cherry-pick # commits?}}} Checkout {{count, plural, =1 {Tjek {sha} ud?} other {Tjek # commits ud?}}} other {{count, plural, =1 {Revert {sha}?} other {Revert # commits?}}}}</value>
+  </data>
+  <data name="HistoryConfirmVerb" xml:space="preserve">
+    <value>{action, select, SoftReset {Soft reset} MixedReset {Mixed reset} HardReset {Hard reset} CherryPick {Cherry-pick} Checkout {Tjek ud} other {Revert}}</value>
+  </data>
+  <data name="HostingAccountRemoved" xml:space="preserve">
+    <value>Konto fjernet fra Asura.</value>
+  </data>
+  <data name="HostingCloneRepositoryButton" xml:space="preserve">
+    <value>Klon repository…</value>
+  </data>
+  <data name="HostingCloneTitle" xml:space="preserve">
+    <value>Klon {name}</value>
+  </data>
+  <data name="HostingEnterApiAddress" xml:space="preserve">
+    <value>Indtast udbyderens HTTPS API-basis-URL.</value>
+  </data>
+  <data name="HostingFilterHostingRepositoriesName" xml:space="preserve">
+    <value>Filtrer hosting-repositorier</value>
+  </data>
+  <data name="HostingFilterRepositoriesWatermark" xml:space="preserve">
+    <value>Filtrer repositorier</value>
+  </data>
+  <data name="HostingHostingAccountName" xml:space="preserve">
+    <value>Hostingkonto</value>
+  </data>
+  <data name="HostingHostingProviderName" xml:space="preserve">
+    <value>Hostingudbyder</value>
+  </data>
+  <data name="HostingHostingRepositoriesName" xml:space="preserve">
+    <value>Hosting-repositorier</value>
+  </data>
+  <data name="HostingLoadHint" xml:space="preserve">
+    <value>Vælg Indlæs repositorier for at se denne kontos repositorier.</value>
+  </data>
+  <data name="HostingLoadMoreButton" xml:space="preserve">
+    <value>Indlæs flere</value>
+  </data>
+  <data name="HostingLoadRepositoriesButton" xml:space="preserve">
+    <value>Indlæs repositorier</value>
+  </data>
+  <data name="HostingLoadStarredHint" xml:space="preserve">
+    <value>Vælg Indlæs repositorier for at se denne kontos stjernemarkerede repositorier.</value>
+  </data>
+  <data name="HostingNoMatches" xml:space="preserve">
+    <value>Ingen repositorier matcher “{filter}”.</value>
+  </data>
+  <data name="HostingNoRepositories" xml:space="preserve">
+    <value>Denne konto har ingen repositorier.</value>
+  </data>
+  <data name="HostingNoStarred" xml:space="preserve">
+    <value>Denne konto har ikke stjernemarkeret nogen repositorier.</value>
+  </data>
+  <data name="HostingPrivateLabel" xml:space="preserve">
+    <value>Privat</value>
+  </data>
+  <data name="HostingProviderAPIBaseURLName" xml:space="preserve">
+    <value>Udbyderens API-basis-URL</value>
+  </data>
+  <data name="HostingRemoveAccountButton" xml:space="preserve">
+    <value>Fjern konto…</value>
+  </data>
+  <data name="HostingRemoveAccountConfirm" xml:space="preserve">
+    <value>Fjern konto</value>
+  </data>
+  <data name="HostingRemoveAccountDetail" xml:space="preserve">
+    <value>Asura glemmer denne {provider}-konto og sletter dens token fra {store}.</value>
+  </data>
+  <data name="HostingRemoveAccountHeading" xml:space="preserve">
+    <value>Fjern “{username}” fra Asura?</value>
+  </data>
+  <data name="HostingRemoveAccountNotice" xml:space="preserve">
+    <value>Kontoen hos udbyderen ændres ikke. Log ind igen for at tilføje den tilbage.</value>
+  </data>
+  <data name="HostingRepositoriesMoreAvailable" xml:space="preserve">
+    <value>{repositories} · flere tilgængelige</value>
+  </data>
+  <data name="HostingRequestCanceled" xml:space="preserve">
+    <value>Repository-anmodningen blev annulleret eller fik timeout.</value>
+  </data>
+  <data name="HostingSavedHostingAccountWatermark" xml:space="preserve">
+    <value>Gemt hostingkonto</value>
+  </data>
+  <data name="HostingSignInButton" xml:space="preserve">
+    <value>Log ind…</value>
+  </data>
+  <data name="HostingSignInHint" xml:space="preserve">
+    <value>Log ind på en hostingkonto for at se dens repositorier.</value>
+  </data>
+  <data name="HostingStarredOnlyOption" xml:space="preserve">
+    <value>Kun stjernemarkerede</value>
+  </data>
+  <data name="HostingSubtitle" xml:space="preserve">
+    <value>Gennemse din kontos repositorier og stjernemarkerede projekter. Legitimationsoplysninger forbliver i {store}, og anmodninger bruger forbindelsens netværksrute.</value>
+  </data>
+  <data name="HostingTitle" xml:space="preserve">
+    <value>Hostingkonti og -repositorier</value>
+  </data>
+  <data name="IdentityFormDetail" xml:space="preserve">
+    <value>Dette er de gældende Git-indstillinger, inklusive globale værdier. Tilsidesættelser for repositoriet gælder kun for dette repository. Hvis signering mislykkes, bevares din commit-besked.</value>
+  </data>
+  <data name="IdentityFormTitle" xml:space="preserve">
+    <value>Repository-identitet og -signering</value>
+  </data>
+  <data name="IdentityInheritGlobal" xml:space="preserve">
+    <value>Nedarv globale indstillinger</value>
+  </data>
+  <data name="IdentityRepositoryOverrides" xml:space="preserve">
+    <value>Tilsidesættelser for repository</value>
+  </data>
+  <data name="IdentitySourceField" xml:space="preserve">
+    <value>Indstillingskilde</value>
+  </data>
+  <data name="IgnoreFilesAction" xml:space="preserve">
+    <value>Tilføj til .gitignore</value>
+  </data>
+  <data name="IgnoreFilesFormDetail" xml:space="preserve">
+    <value>Føj dette mønster til .gitignore. Allerede sporede filer forbliver sporet.</value>
+  </data>
+  <data name="IgnoreFilesFormTitle" xml:space="preserve">
+    <value>Ignorer arbejdsfiler</value>
+  </data>
+  <data name="IgnorePatternField" xml:space="preserve">
+    <value>Ignoreringsmønster</value>
+  </data>
+  <data name="ImageDiffChangedPixels" xml:space="preserve">
+    <value>Ændrede pixels i den viste forhåndsvisning, inklusive gennemsigtighed</value>
+  </data>
+  <data name="ImageDiffComparing" xml:space="preserve">
+    <value>Sammenligner forhåndsvisningspixels…</value>
+  </data>
+  <data name="ImageDiffComparisonUnavailable" xml:space="preserve">
+    <value>Pixelsammenligning kræver ens dimensioner og højst fire millioner pixels.</value>
+  </data>
+  <data name="ImageDiffDescription" xml:space="preserve">
+    <value>{width} × {height}, {bytes, plural, one {# byte} other {# bytes}} · {format}</value>
+  </data>
+  <data name="ImageDiffDownloadLFSObjectsButton" xml:space="preserve">
+    <value>Download LFS-objekter</value>
+  </data>
+  <data name="ImageDiffFormatFallback" xml:space="preserve">
+    <value>billede</value>
+  </data>
+  <data name="ImageDiffImageComparisonModeName" xml:space="preserve">
+    <value>Tilstand for billedsammenligning</value>
+  </data>
+  <data name="ImageDiffImageOverlayOpacityName" xml:space="preserve">
+    <value>Gennemsigtighed for billedoverlejring</value>
+  </data>
+  <data name="ImageDiffImageZoomName" xml:space="preserve">
+    <value>Billedzoom</value>
+  </data>
+  <data name="ImageDiffInfo" xml:space="preserve">
+    <value>Før: {before} · Efter: {after}</value>
+  </data>
+  <data name="ImageDiffLfsPointer" xml:space="preserve">
+    <value>i Git LFS, ikke downloadet</value>
+  </data>
+  <data name="ImageDiffModeOnionSkin" xml:space="preserve">
+    <value>Onion skin</value>
+  </data>
+  <data name="ImageDiffModePixelDifference" xml:space="preserve">
+    <value>Pixelforskel</value>
+  </data>
+  <data name="ImageDiffModeSideBySide" xml:space="preserve">
+    <value>Side om side</value>
+  </data>
+  <data name="ImageDiffModeSwipe" xml:space="preserve">
+    <value>Swipe</value>
+  </data>
+  <data name="ImageDiffNoPreview" xml:space="preserve">
+    <value>for stor til forhåndsvisning eller ikke et understøttet billede</value>
+  </data>
+  <data name="ImageDiffNone" xml:space="preserve">
+    <value>ingen</value>
+  </data>
+  <data name="ImageDiffUnreadable" xml:space="preserve">
+    <value>Denne fil kan ikke vises som et billede. Hvis den er gemt i Git LFS, kan du downloade den via Værktøjer › Git LFS › Download checkout-objekter.</value>
+  </data>
+  <data name="IncomingRevisionField" xml:space="preserve">
+    <value>Indkommende revision</value>
+  </data>
+  <data name="InitAction" xml:space="preserve">
+    <value>Initialiser</value>
+  </data>
+  <data name="InitChooseFolderTitle" xml:space="preserve">
+    <value>Vælg en mappe, der skal initialiseres</value>
+  </data>
+  <data name="InitFormTitle" xml:space="preserve">
+    <value>Initialiser repository</value>
+  </data>
+  <data name="InitialBranchField" xml:space="preserve">
+    <value>Startbranch</value>
+  </data>
+  <data name="IssueActionNotStarted" xml:space="preserve">
+    <value>Git-handling ikke startet</value>
+  </data>
+  <data name="IssueBrowseRepositories" xml:space="preserve">
+    <value>Kunne ikke gennemse repositorier</value>
+  </data>
+  <data name="IssueChooseLines" xml:space="preserve">
+    <value>Vælg linjer</value>
+  </data>
+  <data name="IssueCloneCredentialsNotSaved" xml:space="preserve">
+    <value>Repository klonet, men kunne ikke gemme legitimationsoplysninger</value>
+  </data>
+  <data name="IssueCloneRepository" xml:space="preserve">
+    <value>Kunne ikke klone repository</value>
+  </data>
+  <data name="IssueCommitSavedPushFailed" xml:space="preserve">
+    <value>Commit gemt; push mislykkedes</value>
+  </data>
+  <data name="IssueCompareRevisions" xml:space="preserve">
+    <value>Kunne ikke sammenligne revisioner</value>
+  </data>
+  <data name="IssueCreateRepository" xml:space="preserve">
+    <value>Kunne ikke oprette repository</value>
+  </data>
+  <data name="IssueDraftStorage" xml:space="preserve">
+    <value>Kladdelagring utilgængelig</value>
+  </data>
+  <data name="IssueExportStash" xml:space="preserve">
+    <value>Kunne ikke eksportere stash</value>
+  </data>
+  <data name="IssueFindCommit" xml:space="preserve">
+    <value>Kunne ikke finde commit</value>
+  </data>
+  <data name="IssueGitUnavailable" xml:space="preserve">
+    <value>Git utilgængelig</value>
+  </data>
+  <data name="IssueInitializeRepository" xml:space="preserve">
+    <value>Kunne ikke initialisere repository</value>
+  </data>
+  <data name="IssueInspectStash" xml:space="preserve">
+    <value>Kunne ikke inspicere stash</value>
+  </data>
+  <data name="IssueOpenRepository" xml:space="preserve">
+    <value>Kunne ikke åbne repository</value>
+  </data>
+  <data name="IssueOperationCanceled" xml:space="preserve">
+    <value>Git-handling annulleret</value>
+  </data>
+  <data name="IssueOperationCanceledDetail" xml:space="preserve">
+    <value>Handlingen blev annulleret. Repositoryet er blevet opdateret; kontroller dets tilstand, før du prøver igen.</value>
+  </data>
+  <data name="IssueOperationFailed" xml:space="preserve">
+    <value>Git-handling mislykkedes</value>
+  </data>
+  <data name="IssuePatchIncomplete" xml:space="preserve">
+    <value>Patchen er ufuldstændig</value>
+  </data>
+  <data name="IssuePlanRebase" xml:space="preserve">
+    <value>Kunne ikke planlægge rebase</value>
+  </data>
+  <data name="IssuePrepareRebase" xml:space="preserve">
+    <value>Kan ikke forberede rebase</value>
+  </data>
+  <data name="IssueReadCommit" xml:space="preserve">
+    <value>Kunne ikke læse commit</value>
+  </data>
+  <data name="IssueReadConflict" xml:space="preserve">
+    <value>Kunne ikke læse konflikt</value>
+  </data>
+  <data name="IssueReadDiff" xml:space="preserve">
+    <value>Kunne ikke læse diff</value>
+  </data>
+  <data name="IssueReadFile" xml:space="preserve">
+    <value>Kunne ikke læse fil</value>
+  </data>
+  <data name="IssueReadGitFlowSettings" xml:space="preserve">
+    <value>Kunne ikke læse Git Flow-indstillinger</value>
+  </data>
+  <data name="IssueReadHistory" xml:space="preserve">
+    <value>Kunne ikke læse historik</value>
+  </data>
+  <data name="IssueReadIdentity" xml:space="preserve">
+    <value>Kunne ikke læse Git-identitet</value>
+  </data>
+  <data name="IssueReadOperationState" xml:space="preserve">
+    <value>Kunne ikke læse handlingstilstand</value>
+  </data>
+  <data name="IssueReadPatch" xml:space="preserve">
+    <value>Kunne ikke læse patch</value>
+  </data>
+  <data name="IssueReadRebaseHead" xml:space="preserve">
+    <value>Kunne ikke læse rebase-HEAD</value>
+  </data>
+  <data name="IssueReadRebaseMessage" xml:space="preserve">
+    <value>Kunne ikke læse rebase-commitbesked</value>
+  </data>
+  <data name="IssueReadRebaseRange" xml:space="preserve">
+    <value>Kunne ikke læse rebase-interval</value>
+  </data>
+  <data name="IssueReadReflog" xml:space="preserve">
+    <value>Kunne ikke læse reflog</value>
+  </data>
+  <data name="IssueReadStagedChanges" xml:space="preserve">
+    <value>Kunne ikke læse stagede ændringer</value>
+  </data>
+  <data name="IssueReadStatistics" xml:space="preserve">
+    <value>Kunne ikke læse statistik</value>
+  </data>
+  <data name="IssueReadTree" xml:space="preserve">
+    <value>Kunne ikke læse træ</value>
+  </data>
+  <data name="IssueRecentRepositories" xml:space="preserve">
+    <value>Seneste repositories er ikke tilgængelige</value>
+  </data>
+  <data name="IssueRepositoryCreationCanceled" xml:space="preserve">
+    <value>Oprettelse af repository annulleret</value>
+  </data>
+  <data name="IssueSearchHistory" xml:space="preserve">
+    <value>Kunne ikke søge i historikken</value>
+  </data>
+  <data name="IssueStagedDiffTooLarge" xml:space="preserve">
+    <value>Den stagede diff er for stor</value>
+  </data>
+  <data name="IssueStashNoNewFiles" xml:space="preserve">
+    <value>Denne stash har ingen revision med nye filer</value>
+  </data>
+  <data name="IssueTrustRepository" xml:space="preserve">
+    <value>Kunne ikke markere repositoryet som betroet</value>
+  </data>
+  <data name="LastLineField" xml:space="preserve">
+    <value>Sidste linje</value>
+  </data>
+  <data name="LfsChangedFilesSegment" xml:space="preserve">
+    <value>Ændrede filer</value>
+  </data>
+  <data name="LfsChangedLFSFilesName" xml:space="preserve">
+    <value>Ændrede LFS-filer</value>
+  </data>
+  <data name="LfsChangedLFSFilesTab" xml:space="preserve">
+    <value>Ændrede LFS-filer</value>
+  </data>
+  <data name="LfsEnterPath" xml:space="preserve">
+    <value>Indtast stien til den fil, der skal låses.</value>
+  </data>
+  <data name="LfsFilePathToLockName" xml:space="preserve">
+    <value>Filsti, der skal låses</value>
+  </data>
+  <data name="LfsFilePathToLockWatermark" xml:space="preserve">
+    <value>Filsti, der skal låses</value>
+  </data>
+  <data name="LfsForceUnlockConfirm" xml:space="preserve">
+    <value>Tving oplåsning</value>
+  </data>
+  <data name="LfsForceUnlockDetail" xml:space="preserve">
+    <value>Ejer: {owner}
+Lås-ID: {id}
+Remote: {remote}</value>
+  </data>
+  <data name="LfsForceUnlockHeading" xml:space="preserve">
+    <value>Tving oplåsning af “{path}”?</value>
+  </data>
+  <data name="LfsForceUnlockNotice" xml:space="preserve">
+    <value>Dette fjerner låsen, selvom en anden konto ejer den, og den persons arbejde på filen er ikke længere beskyttet.</value>
+  </data>
+  <data name="LfsForceUnlockSelectedButton" xml:space="preserve">
+    <value>Tving oplåsning af valgte…</value>
+  </data>
+  <data name="LfsLFSRemoteName" xml:space="preserve">
+    <value>LFS-remote</value>
+  </data>
+  <data name="LfsLFSStatusAndPendingUploadsName" xml:space="preserve">
+    <value>LFS-status og ventende uploads</value>
+  </data>
+  <data name="LfsLFSViewName" xml:space="preserve">
+    <value>LFS-visning</value>
+  </data>
+  <data name="LfsLockChangeFailed" xml:space="preserve">
+    <value>Kunne ikke ændre låsen. Opdater, og prøv derefter igen.</value>
+  </data>
+  <data name="LfsLockFileButton" xml:space="preserve">
+    <value>Lås fil</value>
+  </data>
+  <data name="LfsLockIdTooltip" xml:space="preserve">
+    <value>Lås-ID {id}</value>
+  </data>
+  <data name="LfsLockOther" xml:space="preserve">
+    <value>En anden kontos lås</value>
+  </data>
+  <data name="LfsLockOwnerUnknown" xml:space="preserve">
+    <value>Ukendt ejer</value>
+  </data>
+  <data name="LfsLockYours" xml:space="preserve">
+    <value>Din lås</value>
+  </data>
+  <data name="LfsLocksName" xml:space="preserve">
+    <value>Låse</value>
+  </data>
+  <data name="LfsLocksSegment" xml:space="preserve">
+    <value>Låse</value>
+  </data>
+  <data name="LfsLocksTab" xml:space="preserve">
+    <value>Låse</value>
+  </data>
+  <data name="LfsNoLocks" xml:space="preserve">
+    <value>Ingen låse på denne remote.</value>
+  </data>
+  <data name="LfsPendingUploadsAndSummaryName" xml:space="preserve">
+    <value>Ventende uploads og oversigt</value>
+  </data>
+  <data name="LfsPendingUploadsAndSummaryTab" xml:space="preserve">
+    <value>Ventende uploads og oversigt</value>
+  </data>
+  <data name="LfsSubtitle" xml:space="preserve">
+    <value>Låse verificeres mod remoten. Du kan kun låse filer op, som ejes af din konto.</value>
+  </data>
+  <data name="LfsSummarySegment" xml:space="preserve">
+    <value>Oversigt</value>
+  </data>
+  <data name="LfsTitle" xml:space="preserve">
+    <value>Git LFS</value>
+  </data>
+  <data name="LfsUnlockSelectedButton" xml:space="preserve">
+    <value>Lås valgte op</value>
+  </data>
+  <data name="LfsVerifiedLFSLocksName" xml:space="preserve">
+    <value>Verificerede LFS-låse</value>
+  </data>
+  <data name="LineHistoryFormDetail" xml:space="preserve">
+    <value>Spor disse linjer i {path} fra den valgte revision.</value>
+  </data>
+  <data name="LineHistoryFormTitle" xml:space="preserve">
+    <value>Linjehistorik</value>
+  </data>
+  <data name="LineNumberTooSmall" xml:space="preserve">
+    <value>Indtast et linjenummer på 1 eller derover.</value>
+  </data>
+  <data name="LineRangePathEmpty" xml:space="preserve">
+    <value>Indtast stien til en fil i repositoryet.</value>
+  </data>
+  <data name="LineRangePathOutside" xml:space="preserve">
+    <value>Indtast filens sti inde i repositoryet, f.eks. src/app.cs.</value>
+  </data>
+  <data name="LineRangeReversed" xml:space="preserve">
+    <value>Indtast en sidste linje på eller efter den første linje.</value>
+  </data>
+  <data name="LinesNotSelectedDetail" xml:space="preserve">
+    <value>Vælg ændrede linjer eller en hunk-header først.</value>
+  </data>
+  <data name="LocalBranchField" xml:space="preserve">
+    <value>Lokal branch</value>
+  </data>
+  <data name="LocalConnectionName" xml:space="preserve">
+    <value>Lokal</value>
+  </data>
+  <data name="MainlineAction" xml:space="preserve">
+    <value>Brug forælder</value>
+  </data>
+  <data name="MainlineField" xml:space="preserve">
+    <value>Mainline-forælder</value>
+  </data>
+  <data name="MainlineFormDetail" xml:space="preserve">
+    <value>Ændringer beregnes i forhold til denne forælder for hvert valgt merge-commit. Forælder 1 følger den branch, der modtog merget. De valgte commits køres som én sekvens og stopper ved konflikter.</value>
+  </data>
+  <data name="MainlineFormTitle" xml:space="preserve">
+    <value>Vælg merge-forælder</value>
+  </data>
+  <data name="MainlineRootCommitDetail" xml:space="preserve">
+    <value>Et rod-commit og merge-commits kan ikke dele et mainline-valg. Anvend rod-committet separat.</value>
+  </data>
+  <data name="MainlineRootCommitTitle" xml:space="preserve">
+    <value>Vælg en anden commit-sekvens</value>
+  </data>
+  <data name="MergeAction" xml:space="preserve">
+    <value>Merge</value>
+  </data>
+  <data name="MergeBranchField" xml:space="preserve">
+    <value>Branch der skal merges</value>
+  </data>
+  <data name="MergeFormDetail" xml:space="preserve">
+    <value>Dette merger ind i den aktuelle branch og omskriver arbejdstræet. Filer med konflikter forbliver markeret som konflikter, indtil du løser og committer dem.</value>
+  </data>
+  <data name="MergeFormTitle" xml:space="preserve">
+    <value>Merge ind i “{branch}”</value>
+  </data>
+  <data name="MessageField" xml:space="preserve">
+    <value>Besked</value>
+  </data>
+  <data name="NetworkAction" xml:space="preserve">
+    <value>{action, select, Fetch {Fetch} Pull {Pull} other {Push}}</value>
+  </data>
+  <data name="NetworkFormDetail" xml:space="preserve">
+    <value>Repository: {path}. Gennemgå kilde og destination, før du fortsætter.</value>
+  </data>
+  <data name="NetworkIncludeTagsOption" xml:space="preserve">
+    <value>Medtag tags</value>
+  </data>
+  <data name="NewBranchDescription" xml:space="preserve">
+    <value>Branchen oprettes ved HEAD og tjekkes ud. Git validerer navnet.</value>
+  </data>
+  <data name="NewBranchNameField" xml:space="preserve">
+    <value>Nyt branchnavn (valgfrit)</value>
+  </data>
+  <data name="NewBranchTitle" xml:space="preserve">
+    <value>Ny branch</value>
+  </data>
+  <data name="NoLinkedWorktreesDetail" xml:space="preserve">
+    <value>Dette repository har kun sit hoved-worktree, som Git ikke låser eller fjerner. Tilføj et worktree først.</value>
+  </data>
+  <data name="NoLinkedWorktreesTitle" xml:space="preserve">
+    <value>Ingen tilknyttede worktrees</value>
+  </data>
+  <data name="OpenContextFileMissing" xml:space="preserve">
+    <value>Den valgte fil findes ikke i det aktuelle arbejdstræ.</value>
+  </data>
+  <data name="OpenContextNoRepository" xml:space="preserve">
+    <value>Åbn et Git-repository, før du åbner dets filer eller terminal.</value>
+  </data>
+  <data name="OpenRepositoryPickerTitle" xml:space="preserve">
+    <value>Åbn repository</value>
+  </data>
+  <data name="OperationInProgress" xml:space="preserve">
+    <value>{kind, select, Normal {Normal i gang · {files}} Merge {Merge i gang · {files}} Rebase {Rebase i gang · {files}} CherryPick {CherryPick i gang · {files}} Revert {Revert i gang · {files}} other {Bisect i gang · {files}}}</value>
+  </data>
+  <data name="OutputGitOperationOutputName" xml:space="preserve">
+    <value>Output fra Git-handling</value>
+  </data>
+  <data name="OutputSaveButton" xml:space="preserve">
+    <value>Gem…</value>
+  </data>
+  <data name="OutputSavePickerTitle" xml:space="preserve">
+    <value>Gem Git-output</value>
+  </data>
+  <data name="PanelAbortButton" xml:space="preserve">
+    <value>Afbryd…</value>
+  </data>
+  <data name="PanelAccountsAndRepositoriesButton" xml:space="preserve">
+    <value>Konti og repositories…</value>
+  </data>
+  <data name="PanelAccountsAndRepositoriesMenu" xml:space="preserve">
+    <value>Konti og repositories…</value>
+  </data>
+  <data name="PanelActivityLogMenu" xml:space="preserve">
+    <value>Aktivitetslog…</value>
+  </data>
+  <data name="PanelAddIgnorePatternMenu" xml:space="preserve">
+    <value>Tilføj ignoreringsmønster…</value>
+  </data>
+  <data name="PanelAddRemoteName" xml:space="preserve">
+    <value>Tilføj remote</value>
+  </data>
+  <data name="PanelAddRemoteTooltip" xml:space="preserve">
+    <value>Tilføj remote…</value>
+  </data>
+  <data name="PanelAddSubmoduleMenu" xml:space="preserve">
+    <value>Tilføj submodul…</value>
+  </data>
+  <data name="PanelAddWorktreeMenu" xml:space="preserve">
+    <value>Tilføj worktree…</value>
+  </data>
+  <data name="PanelAllCommitsLabel" xml:space="preserve">
+    <value>Alle commits</value>
+  </data>
+  <data name="PanelAllCommitsName" xml:space="preserve">
+    <value>Alle commits</value>
+  </data>
+  <data name="PanelAllCommitsSegment" xml:space="preserve">
+    <value>Alle commits</value>
+  </data>
+  <data name="PanelAmendOption" xml:space="preserve">
+    <value>Amend</value>
+  </data>
+  <data name="PanelApplyPatchMenu" xml:space="preserve">
+    <value>Anvend patch…</value>
+  </data>
+  <data name="PanelAuthorLabel" xml:space="preserve">
+    <value>Forfatter</value>
+  </data>
+  <data name="PanelBadButton" xml:space="preserve">
+    <value>Dårlig</value>
+  </data>
+  <data name="PanelBinaryFileDetail" xml:space="preserve">
+    <value>Denne fil har ingen tekstforhåndsvisning.</value>
+  </data>
+  <data name="PanelBinaryFileTitle" xml:space="preserve">
+    <value>Binær fil</value>
+  </data>
+  <data name="PanelBranchLabel" xml:space="preserve">
+    <value>Branch</value>
+  </data>
+  <data name="PanelBranchMenuTooltip" xml:space="preserve">
+    <value>Branch-, historik- og worktree-kommandoer</value>
+  </data>
+  <data name="PanelBranchName" xml:space="preserve">
+    <value>Branch</value>
+  </data>
+  <data name="PanelBranchesLabel" xml:space="preserve">
+    <value>Branches</value>
+  </data>
+  <data name="PanelBranchesName" xml:space="preserve">
+    <value>Branches</value>
+  </data>
+  <data name="PanelCancelOperationButton" xml:space="preserve">
+    <value>Annuller handling</value>
+  </data>
+  <data name="PanelChangesSegment" xml:space="preserve">
+    <value>Ændringer</value>
+  </data>
+  <data name="PanelChooseRepositoryFolderName" xml:space="preserve">
+    <value>Vælg repository-mappe</value>
+  </data>
+  <data name="PanelCloneButton" xml:space="preserve">
+    <value>Klon…</value>
+  </data>
+  <data name="PanelCloseGitPanelCloseName" xml:space="preserve">
+    <value>Luk Git-panel</value>
+  </data>
+  <data name="PanelCommitButton" xml:space="preserve">
+    <value>Commit</value>
+  </data>
+  <data name="PanelCommitChangesName" xml:space="preserve">
+    <value>Commit ændringer</value>
+  </data>
+  <data name="PanelCommitDescriptionName" xml:space="preserve">
+    <value>Commit-beskrivelse</value>
+  </data>
+  <data name="PanelCommitDetailViewName" xml:space="preserve">
+    <value>Visning af commit-detaljer</value>
+  </data>
+  <data name="PanelCommitFileTreeName" xml:space="preserve">
+    <value>Commit-filtræ</value>
+  </data>
+  <data name="PanelCommitHistoryName" xml:space="preserve">
+    <value>Commit-historik</value>
+  </data>
+  <data name="PanelCommitSegment" xml:space="preserve">
+    <value>Commit</value>
+  </data>
+  <data name="PanelCommitSignatureMenu" xml:space="preserve">
+    <value>Commit-signatur…</value>
+  </data>
+  <data name="PanelCommitSubjectName" xml:space="preserve">
+    <value>Commit-emne</value>
+  </data>
+  <data name="PanelCommitSubjectWatermark" xml:space="preserve">
+    <value>Commit-emne</value>
+  </data>
+  <data name="PanelCompareRevisionsMenu" xml:space="preserve">
+    <value>Sammenlign revisioner…</value>
+  </data>
+  <data name="PanelCopySelectedPatchMenu" xml:space="preserve">
+    <value>Kopiér valgt patch</value>
+  </data>
+  <data name="PanelCreateTagName" xml:space="preserve">
+    <value>Opret tag</value>
+  </data>
+  <data name="PanelCreateTagTooltip" xml:space="preserve">
+    <value>Opret tag…</value>
+  </data>
+  <data name="PanelCurrentBranchTooltip" xml:space="preserve">
+    <value>Aktuel branch</value>
+  </data>
+  <data name="PanelDescriptionOptionalWatermark" xml:space="preserve">
+    <value>Beskrivelse (valgfri)</value>
+  </data>
+  <data name="PanelDiffToolMenu" xml:space="preserve">
+    <value>Diff-værktøj…</value>
+  </data>
+  <data name="PanelDiffToolTooltip" xml:space="preserve">
+    <value>Sammenlign markeringen i det konfigurerede diff-værktøj</value>
+  </data>
+  <data name="PanelDiscardPendingFinishMenu" xml:space="preserve">
+    <value>Kassér ventende afslutning…</value>
+  </data>
+  <data name="PanelDiscardPendingPlanButton" xml:space="preserve">
+    <value>Kassér ventende plan…</value>
+  </data>
+  <data name="PanelDiscardSelectedChangesName" xml:space="preserve">
+    <value>Kassér valgte ændringer</value>
+  </data>
+  <data name="PanelDiscardSelectedChangesTooltip" xml:space="preserve">
+    <value>Kassér valgte ændringer</value>
+  </data>
+  <data name="PanelDownloadCheckoutObjectsMenu" xml:space="preserve">
+    <value>Hent checkout-objekter</value>
+  </data>
+  <data name="PanelExpandFolderName" xml:space="preserve">
+    <value>Udvid mappe</value>
+  </data>
+  <data name="PanelExportPatchMenu" xml:space="preserve">
+    <value>Eksportér patch…</value>
+  </data>
+  <data name="PanelFetchMenu" xml:space="preserve">
+    <value>Fetch…</value>
+  </data>
+  <data name="PanelFetchObjectsMenu" xml:space="preserve">
+    <value>Hent objekter</value>
+  </data>
+  <data name="PanelFileHistoryAndBlameMenu" xml:space="preserve">
+    <value>Filhistorik og blame…</value>
+  </data>
+  <data name="PanelFileTreeSegment" xml:space="preserve">
+    <value>Filtræ</value>
+  </data>
+  <data name="PanelFilesMenu" xml:space="preserve">
+    <value>Filer</value>
+  </data>
+  <data name="PanelFilterBranchesAndTagsName" xml:space="preserve">
+    <value>Filtrer branches og tags</value>
+  </data>
+  <data name="PanelFilterBranchesAndTagsWatermark" xml:space="preserve">
+    <value>Filtrer branches og tags</value>
+  </data>
+  <data name="PanelFinishMenu" xml:space="preserve">
+    <value>Afslut…</value>
+  </data>
+  <data name="PanelFooterConnection" xml:space="preserve">
+    <value>Forbindelse · {name}</value>
+  </data>
+  <data name="PanelFooterGitUser" xml:space="preserve">
+    <value>· git som {user}</value>
+  </data>
+  <data name="PanelGitFlowMenu" xml:space="preserve">
+    <value>Git Flow</value>
+  </data>
+  <data name="PanelGitLFSMenu" xml:space="preserve">
+    <value>Git LFS</value>
+  </data>
+  <data name="PanelGitPanelName" xml:space="preserve">
+    <value>Git-panel</value>
+  </data>
+  <data name="PanelGitSettingsMenu" xml:space="preserve">
+    <value>Git-indstillinger…</value>
+  </data>
+  <data name="PanelGitSettingsTooltip" xml:space="preserve">
+    <value>Git-indstillinger delt af alle Git-paneler</value>
+  </data>
+  <data name="PanelGoodButton" xml:space="preserve">
+    <value>God</value>
+  </data>
+  <data name="PanelInitializeButton" xml:space="preserve">
+    <value>Initialiser…</value>
+  </data>
+  <data name="PanelInitializeMenu" xml:space="preserve">
+    <value>Initialiser…</value>
+  </data>
+  <data name="PanelInitializeSubmodulesMenu" xml:space="preserve">
+    <value>Initialiser submoduler…</value>
+  </data>
+  <data name="PanelInteractiveRebaseMenu" xml:space="preserve">
+    <value>Interaktiv rebase…</value>
+  </data>
+  <data name="PanelInvestigateMenu" xml:space="preserve">
+    <value>Undersøg</value>
+  </data>
+  <data name="PanelLineHistoryMenu" xml:space="preserve">
+    <value>Linjehistorik…</value>
+  </data>
+  <data name="PanelLoadMoreCommitsButton" xml:space="preserve">
+    <value>Indlæs flere commits</value>
+  </data>
+  <data name="PanelLocalChangesLabel" xml:space="preserve">
+    <value>Lokale ændringer</value>
+  </data>
+  <data name="PanelLocalChangesName" xml:space="preserve">
+    <value>Lokale ændringer</value>
+  </data>
+  <data name="PanelLocalChangesSegment" xml:space="preserve">
+    <value>Lokale ændringer</value>
+  </data>
+  <data name="PanelLockFileMenu" xml:space="preserve">
+    <value>Lås fil…</value>
+  </data>
+  <data name="PanelLockWorktreeMenu" xml:space="preserve">
+    <value>Lås worktree…</value>
+  </data>
+  <data name="PanelMeasureStatusReadTimeMenu" xml:space="preserve">
+    <value>Mål læsetid for status…</value>
+  </data>
+  <data name="PanelMergeToolMenu" xml:space="preserve">
+    <value>Merge-værktøj…</value>
+  </data>
+  <data name="PanelMergeToolTooltip" xml:space="preserve">
+    <value>Løs den valgte konflikt i det konfigurerede merge-værktøj</value>
+  </data>
+  <data name="PanelNewBranchAtRevisionMenu" xml:space="preserve">
+    <value>Ny branch ved revision…</value>
+  </data>
+  <data name="PanelNextConflictName" xml:space="preserve">
+    <value>Næste konflikt</value>
+  </data>
+  <data name="PanelNextConflictTooltip" xml:space="preserve">
+    <value>Næste konflikt</value>
+  </data>
+  <data name="PanelNoFileSelectedBody" xml:space="preserve">
+    <value>Vælg en fil for at se dens indhold ved dette commit.</value>
+  </data>
+  <data name="PanelNoFileSelectedHeading" xml:space="preserve">
+    <value>Ingen fil valgt</value>
+  </data>
+  <data name="PanelOpenARecentlyUsedRepositoryTooltip" xml:space="preserve">
+    <value>Åbn et senest brugt repository</value>
+  </data>
+  <data name="PanelOpenARepositoryLabel" xml:space="preserve">
+    <value>Åbn et repository</value>
+  </data>
+  <data name="PanelOpenCurrentBranchOnHostMenu" xml:space="preserve">
+    <value>Åbn aktuel branch på vært</value>
+  </data>
+  <data name="PanelOpenInMenu" xml:space="preserve">
+    <value>Åbn i</value>
+  </data>
+  <data name="PanelOpenNotificationsMenu" xml:space="preserve">
+    <value>Åbn notifikationer</value>
+  </data>
+  <data name="PanelOpenPullRequestMenu" xml:space="preserve">
+    <value>Åbn pull request…</value>
+  </data>
+  <data name="PanelOpenRecentLabel" xml:space="preserve">
+    <value>Åbn seneste</value>
+  </data>
+  <data name="PanelOpenRecentName" xml:space="preserve">
+    <value>Åbn seneste</value>
+  </data>
+  <data name="PanelOpenRepositoryButton" xml:space="preserve">
+    <value>Åbn repository</value>
+  </data>
+  <data name="PanelOpenRepositoryDescription" xml:space="preserve">
+    <value>Vælg en repository-mappe på denne forbindelse. Asura bruger den Git, der er installeret der.</value>
+  </data>
+  <data name="PanelOpenRepositoryOnHostMenu" xml:space="preserve">
+    <value>Åbn repository på vært</value>
+  </data>
+  <data name="PanelOpenSelectedCommitOnHostMenu" xml:space="preserve">
+    <value>Åbn valgt commit på vært</value>
+  </data>
+  <data name="PanelParentsLabel" xml:space="preserve">
+    <value>Forældre</value>
+  </data>
+  <data name="PanelPatchesMenu" xml:space="preserve">
+    <value>Patches</value>
+  </data>
+  <data name="PanelPreviewMergeConflictsMenu" xml:space="preserve">
+    <value>Forhåndsvis merge-konflikter…</value>
+  </data>
+  <data name="PanelPreviousConflictName" xml:space="preserve">
+    <value>Forrige konflikt</value>
+  </data>
+  <data name="PanelPreviousConflictTooltip" xml:space="preserve">
+    <value>Forrige konflikt</value>
+  </data>
+  <data name="PanelPruneStaleRemoteBranchesMenu" xml:space="preserve">
+    <value>Fjern forældede remote-branches…</value>
+  </data>
+  <data name="PanelPublishMenu" xml:space="preserve">
+    <value>Publicér…</value>
+  </data>
+  <data name="PanelPullMenu" xml:space="preserve">
+    <value>Pull…</value>
+  </data>
+  <data name="PanelPullName" xml:space="preserve">
+    <value>Pull</value>
+  </data>
+  <data name="PanelPullThenPushName" xml:space="preserve">
+    <value>Pull, og push derefter</value>
+  </data>
+  <data name="PanelPullThenPushTooltip" xml:space="preserve">
+    <value>Pull, og push derefter</value>
+  </data>
+  <data name="PanelPullTooltip" xml:space="preserve">
+    <value>Pull</value>
+  </data>
+  <data name="PanelPushMenu" xml:space="preserve">
+    <value>Push…</value>
+  </data>
+  <data name="PanelPushName" xml:space="preserve">
+    <value>Push</value>
+  </data>
+  <data name="PanelPushTooltip" xml:space="preserve">
+    <value>Push</value>
+  </data>
+  <data name="PanelReadingFileHeading" xml:space="preserve">
+    <value>Læser fil…</value>
+  </data>
+  <data name="PanelRecoverFromReflogMenu" xml:space="preserve">
+    <value>Gendan fra reflog…</value>
+  </data>
+  <data name="PanelRefreshRepositoryStateName" xml:space="preserve">
+    <value>Opdater repository-tilstand</value>
+  </data>
+  <data name="PanelRefreshRepositoryStateTooltip" xml:space="preserve">
+    <value>Opdater repository-tilstand</value>
+  </data>
+  <data name="PanelRefsLabel" xml:space="preserve">
+    <value>Refs</value>
+  </data>
+  <data name="PanelRemoteLabel" xml:space="preserve">
+    <value>Remote</value>
+  </data>
+  <data name="PanelRemoteMenuTooltip" xml:space="preserve">
+    <value>Remote- og hostingkommandoer</value>
+  </data>
+  <data name="PanelRemoteName" xml:space="preserve">
+    <value>Remote</value>
+  </data>
+  <data name="PanelRemotesLabel" xml:space="preserve">
+    <value>Remotes</value>
+  </data>
+  <data name="PanelRemotesName" xml:space="preserve">
+    <value>Remotes</value>
+  </data>
+  <data name="PanelRemoveSubmoduleMenu" xml:space="preserve">
+    <value>Fjern submodul…</value>
+  </data>
+  <data name="PanelRemoveUpstreamMenu" xml:space="preserve">
+    <value>Fjern upstream…</value>
+  </data>
+  <data name="PanelRemoveWorktreeMenu" xml:space="preserve">
+    <value>Fjern worktree…</value>
+  </data>
+  <data name="PanelRepositoryIdentityAndSigningMenu" xml:space="preserve">
+    <value>Repository-identitet og signering…</value>
+  </data>
+  <data name="PanelRepositoryMenu" xml:space="preserve">
+    <value>Repository</value>
+  </data>
+  <data name="PanelRepositoryPathLabel" xml:space="preserve">
+    <value>Repository-sti</value>
+  </data>
+  <data name="PanelRepositoryPathName" xml:space="preserve">
+    <value>Repository-sti</value>
+  </data>
+  <data name="PanelRepositoryPathPlaceholder" xml:space="preserve">
+    <value>/sti/til/repository</value>
+  </data>
+  <data name="PanelRepositorySectionName" xml:space="preserve">
+    <value>Repository-sektion</value>
+  </data>
+  <data name="PanelRepositorySectionsName" xml:space="preserve">
+    <value>Repository-sektioner</value>
+  </data>
+  <data name="PanelRepositoryStatisticsMenu" xml:space="preserve">
+    <value>Repository-statistik…</value>
+  </data>
+  <data name="PanelResetBisectButton" xml:space="preserve">
+    <value>Nulstil bisect</value>
+  </data>
+  <data name="PanelResizeCommitDetailsName" xml:space="preserve">
+    <value>Tilpas størrelse på commit-detaljer</value>
+  </data>
+  <data name="PanelResizeCommitDiffName" xml:space="preserve">
+    <value>Tilpas størrelse på commit-diff</value>
+  </data>
+  <data name="PanelResizeDiffName" xml:space="preserve">
+    <value>Tilpas størrelse på diff</value>
+  </data>
+  <data name="PanelResizeRepositorySidebarName" xml:space="preserve">
+    <value>Tilpas størrelse på repository-sidebjælke</value>
+  </data>
+  <data name="PanelResolveConflictButton" xml:space="preserve">
+    <value>Løs konflikt…</value>
+  </data>
+  <data name="PanelRestoreFileFromRevisionMenu" xml:space="preserve">
+    <value>Gendan fil fra revision…</value>
+  </data>
+  <data name="PanelResumePendingFinishMenu" xml:space="preserve">
+    <value>Genoptag ventende afslutning…</value>
+  </data>
+  <data name="PanelReviewAndResumeFinishButton" xml:space="preserve">
+    <value>Gennemgå og genoptag afslutning…</value>
+  </data>
+  <data name="PanelReviewSelectionWithAgentMenu" xml:space="preserve">
+    <value>Gennemgå markering med agent</value>
+  </data>
+  <data name="PanelRunCustomCommandMenu" xml:space="preserve">
+    <value>Kør brugerdefineret kommando…</value>
+  </data>
+  <data name="PanelSHALabel" xml:space="preserve">
+    <value>SHA</value>
+  </data>
+  <data name="PanelSaveSelectedPatchMenu" xml:space="preserve">
+    <value>Gem valgt patch…</value>
+  </data>
+  <data name="PanelSelectedFileMenu" xml:space="preserve">
+    <value>Valgt fil</value>
+  </data>
+  <data name="PanelSetUpForRepositoryMenu" xml:space="preserve">
+    <value>Konfigurer for repository</value>
+  </data>
+  <data name="PanelSetUpstreamMenu" xml:space="preserve">
+    <value>Angiv upstream…</value>
+  </data>
+  <data name="PanelShowOrHideThisFoldersChangesTooltip" xml:space="preserve">
+    <value>Vis eller skjul denne mappes ændringer</value>
+  </data>
+  <data name="PanelShowOrHideThisFoldersFilesTooltip" xml:space="preserve">
+    <value>Vis eller skjul denne mappes filer</value>
+  </data>
+  <data name="PanelShowOrHideThisFoldersRefsTooltip" xml:space="preserve">
+    <value>Vis eller skjul denne mappes refs</value>
+  </data>
+  <data name="PanelSkipButton" xml:space="preserve">
+    <value>Spring over</value>
+  </data>
+  <data name="PanelSkipCandidateButton" xml:space="preserve">
+    <value>Spring kandidat over</value>
+  </data>
+  <data name="PanelStageAllButton" xml:space="preserve">
+    <value>Stage alle</value>
+  </data>
+  <data name="PanelStageAllName" xml:space="preserve">
+    <value>Stage alle</value>
+  </data>
+  <data name="PanelStageButton" xml:space="preserve">
+    <value>Stage</value>
+  </data>
+  <data name="PanelStageEveryUnstagedChangeTooltip" xml:space="preserve">
+    <value>Stage alle ikke-stagede ændringer</value>
+  </data>
+  <data name="PanelStageSelectedChangesName" xml:space="preserve">
+    <value>Stage valgte ændringer</value>
+  </data>
+  <data name="PanelStageSelectedChangesTooltip" xml:space="preserve">
+    <value>Stage valgte ændringer</value>
+  </data>
+  <data name="PanelStagedChangesName" xml:space="preserve">
+    <value>Stagede ændringer</value>
+  </data>
+  <data name="PanelStagedChangesTreeName" xml:space="preserve">
+    <value>Træ med stagede ændringer</value>
+  </data>
+  <data name="PanelStagedLabel" xml:space="preserve">
+    <value>Staged</value>
+  </data>
+  <data name="PanelStartBisectMenu" xml:space="preserve">
+    <value>Start bisect…</value>
+  </data>
+  <data name="PanelStartMenu" xml:space="preserve">
+    <value>Start…</value>
+  </data>
+  <data name="PanelStashSelectedFilesMenu" xml:space="preserve">
+    <value>Stash valgte filer…</value>
+  </data>
+  <data name="PanelStashWorkingChangesName" xml:space="preserve">
+    <value>Stash arbejdsændringer</value>
+  </data>
+  <data name="PanelStashWorkingChangesTooltip" xml:space="preserve">
+    <value>Stash arbejdsændringer</value>
+  </data>
+  <data name="PanelStashesLabel" xml:space="preserve">
+    <value>Stashes</value>
+  </data>
+  <data name="PanelStashesName" xml:space="preserve">
+    <value>Stashes</value>
+  </data>
+  <data name="PanelStatusAndLocksMenu" xml:space="preserve">
+    <value>Status og låse…</value>
+  </data>
+  <data name="PanelStatusNoRepository" xml:space="preserve">
+    <value>Åbn et repository</value>
+  </data>
+  <data name="PanelSubmodulesLabel" xml:space="preserve">
+    <value>Submoduler</value>
+  </data>
+  <data name="PanelSubmodulesMenu" xml:space="preserve">
+    <value>Submoduler</value>
+  </data>
+  <data name="PanelSubmodulesName" xml:space="preserve">
+    <value>Submoduler</value>
+  </data>
+  <data name="PanelSyncSubmodulesMenu" xml:space="preserve">
+    <value>Synkroniser submoduler…</value>
+  </data>
+  <data name="PanelTagsLabel" xml:space="preserve">
+    <value>Tags</value>
+  </data>
+  <data name="PanelTagsName" xml:space="preserve">
+    <value>Tags</value>
+  </data>
+  <data name="PanelTerminalMenu" xml:space="preserve">
+    <value>Terminal</value>
+  </data>
+  <data name="PanelToolsLabel" xml:space="preserve">
+    <value>Værktøjer</value>
+  </data>
+  <data name="PanelToolsMenuTooltip" xml:space="preserve">
+    <value>Inspektions-, patch- og repository-værktøjer</value>
+  </data>
+  <data name="PanelToolsName" xml:space="preserve">
+    <value>Værktøjer</value>
+  </data>
+  <data name="PanelTrackPatternMenu" xml:space="preserve">
+    <value>Spor mønster…</value>
+  </data>
+  <data name="PanelTrackingMenu" xml:space="preserve">
+    <value>Sporing</value>
+  </data>
+  <data name="PanelTrustRepositoryButton" xml:space="preserve">
+    <value>Stol på repository…</value>
+  </data>
+  <data name="PanelUnlockFileMenu" xml:space="preserve">
+    <value>Lås fil op…</value>
+  </data>
+  <data name="PanelUnlockWorktreeMenu" xml:space="preserve">
+    <value>Lås worktree op…</value>
+  </data>
+  <data name="PanelUnstageAllButton" xml:space="preserve">
+    <value>Unstage alle</value>
+  </data>
+  <data name="PanelUnstageAllName" xml:space="preserve">
+    <value>Unstage alle</value>
+  </data>
+  <data name="PanelUnstageButton" xml:space="preserve">
+    <value>Unstage</value>
+  </data>
+  <data name="PanelUnstageEveryStagedChangeTooltip" xml:space="preserve">
+    <value>Unstage alle stagede ændringer</value>
+  </data>
+  <data name="PanelUnstageSelectedChangesName" xml:space="preserve">
+    <value>Unstage valgte ændringer</value>
+  </data>
+  <data name="PanelUnstageSelectedChangesTooltip" xml:space="preserve">
+    <value>Unstage valgte ændringer</value>
+  </data>
+  <data name="PanelUnstagedChangesName" xml:space="preserve">
+    <value>Ikke-stagede ændringer</value>
+  </data>
+  <data name="PanelUnstagedChangesTreeName" xml:space="preserve">
+    <value>Træ med ikke-stagede ændringer</value>
+  </data>
+  <data name="PanelUnstagedLabel" xml:space="preserve">
+    <value>Ikke staged</value>
+  </data>
+  <data name="PanelUntrackPatternMenu" xml:space="preserve">
+    <value>Fjern sporing af mønster…</value>
+  </data>
+  <data name="PanelUpdateSubmodulesMenu" xml:space="preserve">
+    <value>Opdater submoduler…</value>
+  </data>
+  <data name="PanelWorktreesLabel" xml:space="preserve">
+    <value>Worktrees</value>
+  </data>
+  <data name="PanelWorktreesMenu" xml:space="preserve">
+    <value>Worktrees</value>
+  </data>
+  <data name="PanelWorktreesName" xml:space="preserve">
+    <value>Worktrees</value>
+  </data>
+  <data name="PatchContentField" xml:space="preserve">
+    <value>Patch-indhold</value>
+  </data>
+  <data name="PatchTooLargeDetail" xml:space="preserve">
+    <value>Denne patch overskrider grænsen for forhåndsvisning. Eksportér commit-intervallet i stedet.</value>
+  </data>
+  <data name="PathPatternField" xml:space="preserve">
+    <value>Stimønster</value>
+  </data>
+  <data name="PickerBrowsingConnection" xml:space="preserve">
+    <value>Gennemser “{name}”.</value>
+  </data>
+  <data name="PickerBrowsingThisComputer" xml:space="preserve">
+    <value>Gennemser denne computer.</value>
+  </data>
+  <data name="PickerBrowsingThisMac" xml:space="preserve">
+    <value>Gennemser denne Mac.</value>
+  </data>
+  <data name="PickerFolderRow" xml:space="preserve">
+    <value>Mappe {name}</value>
+  </data>
+  <data name="PickerNewFolderNote" xml:space="preserve">
+    <value>En ny mappe med navnet “{name}” vil blive oprettet i den mappe, du vælger.</value>
+  </data>
+  <data name="PickerRepositoriesMarked" xml:space="preserve">
+    <value>Mapper, der indeholder et repository, er markeret.</value>
+  </data>
+  <data name="PickerRepositoryRow" xml:space="preserve">
+    <value>Repository {name}</value>
+  </data>
+  <data name="PullAutostashOption" xml:space="preserve">
+    <value>Stash lokale ændringer først og gendan dem bagefter</value>
+  </data>
+  <data name="PullRequestAction" xml:space="preserve">
+    <value>Åbn pull request</value>
+  </data>
+  <data name="PullRequestFormDetail" xml:space="preserve">
+    <value>Hosting-siden åbnes med disse branches. Gennemgå og indsend pull requesten der.</value>
+  </data>
+  <data name="PullRequestFormTitle" xml:space="preserve">
+    <value>Åbn pull request</value>
+  </data>
+  <data name="PullRequestSourceField" xml:space="preserve">
+    <value>Kildebranch</value>
+  </data>
+  <data name="PullRequestTargetField" xml:space="preserve">
+    <value>Målbranch</value>
+  </data>
+  <data name="PullSourceField" xml:space="preserve">
+    <value>Remote-branch (valgfri)</value>
+  </data>
+  <data name="PullStrategyFastForward" xml:space="preserve">
+    <value>Kun fast-forward</value>
+  </data>
+  <data name="PullStrategyField" xml:space="preserve">
+    <value>Pull-strategi</value>
+  </data>
+  <data name="PullStrategyMerge" xml:space="preserve">
+    <value>Merge</value>
+  </data>
+  <data name="PullStrategyRebase" xml:space="preserve">
+    <value>Rebase</value>
+  </data>
+  <data name="PushDestinationField" xml:space="preserve">
+    <value>Destinationsbranch (valgfri)</value>
+  </data>
+  <data name="PushForceOption" xml:space="preserve">
+    <value>Force med lease</value>
+  </data>
+  <data name="PushSourceField" xml:space="preserve">
+    <value>Kildebranch eller revision (valgfri)</value>
+  </data>
+  <data name="RebaseAction" xml:space="preserve">
+    <value>Rebase</value>
+  </data>
+  <data name="RebaseDialogAutostashOption" xml:space="preserve">
+    <value>Stash lokale ændringer og gendan bagefter</value>
+  </data>
+  <data name="RebaseDialogBaseLabel" xml:space="preserve">
+    <value>Rebase oven på {revision}</value>
+  </data>
+  <data name="RebaseDialogCommitMessageName" xml:space="preserve">
+    <value>Commit-besked</value>
+  </data>
+  <data name="RebaseDialogDragHandleTooltip" xml:space="preserve">
+    <value>Træk for at ændre rækkefølgen af dette commit, eller brug pileknapperne.</value>
+  </data>
+  <data name="RebaseDialogDragHint" xml:space="preserve">
+    <value>Flyt “{subject}” til “{target}”. Slip for at opdatere planen.</value>
+  </data>
+  <data name="RebaseDialogInteractiveRebaseTitle" xml:space="preserve">
+    <value>Interaktiv rebase</value>
+  </data>
+  <data name="RebaseDialogInvalidPlan" xml:space="preserve">
+    <value>Squash og fixup kræver et foregående commit. Reword kræver en besked.</value>
+  </data>
+  <data name="RebaseDialogMoveEarlierTooltip" xml:space="preserve">
+    <value>Flyt tidligere</value>
+  </data>
+  <data name="RebaseDialogMoveLaterTooltip" xml:space="preserve">
+    <value>Flyt senere</value>
+  </data>
+  <data name="RebaseDialogRebaseActionName" xml:space="preserve">
+    <value>Rebase-handling</value>
+  </data>
+  <data name="RebaseDialogRebaseButton" xml:space="preserve">
+    <value>Rebase</value>
+  </data>
+  <data name="RebaseDialogRebaseStepsName" xml:space="preserve">
+    <value>Rebase-trin</value>
+  </data>
+  <data name="RebaseDialogSubtitle" xml:space="preserve">
+    <value>Commits køres fra top til bund. Dette omskriver historikken; publicerede commits kan kræve et force-with-lease-push.</value>
+  </data>
+  <data name="RebaseDialogUpdateAffectedBranchesOption" xml:space="preserve">
+    <value>Opdater berørte branches</value>
+  </data>
+  <data name="RebaseFormDetail" xml:space="preserve">
+    <value>De commits, der er unikke for “{branch}”, afspilles oven på den valgte branch, hvilket omskriver deres identiteter. En rebase, der støder på konflikter, afbrydes og efterlader branchen, som den var.</value>
+  </data>
+  <data name="RebaseFormTitle" xml:space="preserve">
+    <value>Rebase “{branch}”</value>
+  </data>
+  <data name="RebaseMoveEarlierName" xml:space="preserve">
+    <value>Flyt “{subject}” tidligere</value>
+  </data>
+  <data name="RebaseMoveLaterName" xml:space="preserve">
+    <value>Flyt “{subject}” senere</value>
+  </data>
+  <data name="RebaseOntoField" xml:space="preserve">
+    <value>Oven på branch</value>
+  </data>
+  <data name="RebaseRangeAction" xml:space="preserve">
+    <value>Rediger rebase-plan…</value>
+  </data>
+  <data name="RebaseRangeDetail" xml:space="preserve">
+    <value>Commits efter denne base til og med HEAD åbnes i rebase-planeditoren.</value>
+  </data>
+  <data name="RebaseRangeTitle" xml:space="preserve">
+    <value>Vælg rebase-interval</value>
+  </data>
+  <data name="RebaseRangeUnsupported" xml:space="preserve">
+    <value>Vælg op til 1.000 commits uden merge-commits iblandt. Hvis du vil rebase merge-commits, skal du køre rebasen i Terminal.</value>
+  </data>
+  <data name="RecoveryBranchField" xml:space="preserve">
+    <value>Navn på gendannelsesbranch</value>
+  </data>
+  <data name="RefCurrentBranch" xml:space="preserve">
+    <value>Aktuel branch</value>
+  </data>
+  <data name="ReflogCreateBranchAction" xml:space="preserve">
+    <value>Opret branch</value>
+  </data>
+  <data name="ReflogEntryField" xml:space="preserve">
+    <value>Reflog-post</value>
+  </data>
+  <data name="ReflogFormDetail" xml:space="preserve">
+    <value>Vælg en post, der skal bevares som en ny branch.</value>
+  </data>
+  <data name="ReflogFormTitle" xml:space="preserve">
+    <value>Gendan fra reflog</value>
+  </data>
+  <data name="RefusalCommit" xml:space="preserve">
+    <value>Asura kan ikke finde det commit. Tjek dets ID, og prøv derefter igen.</value>
+  </data>
+  <data name="RefusalComparison" xml:space="preserve">
+    <value>Asura kan ikke sammenligne disse revisioner. Vælg dem igen, og prøv derefter igen.</value>
+  </data>
+  <data name="RefusalFileHistory" xml:space="preserve">
+    <value>Asura kan ikke læse denne fils historik ved den revision. Vælg en anden revision, og prøv derefter igen.</value>
+  </data>
+  <data name="RefusalHistoryFilter" xml:space="preserve">
+    <value>Asura kan ikke søge i historikken med det filter. Tjek branch, forfatter, sti og tekst, og prøv derefter igen.</value>
+  </data>
+  <data name="RefusalHostedRepositories" xml:space="preserve">
+    <value>Asura kunne ikke hente listen over repositories for denne konto. Tjek HTTPS API-adressen og kontoen, og prøv derefter igen.</value>
+  </data>
+  <data name="RefusalOpenRepository" xml:space="preserve">
+    <value>Asura kan ikke åbne et repository på den sti. Vælg repositoryets mappe, og prøv derefter igen.</value>
+  </data>
+  <data name="RefusalOperation" xml:space="preserve">
+    <value>Asura startede ikke den Git-handling, fordi en del af den ikke længere passer til repositoryet. Opdater, tjek de branches, commits eller filer, du valgte, og prøv derefter igen.</value>
+  </data>
+  <data name="RefusalRebaseRange" xml:space="preserve">
+    <value>Asura kan ikke planlægge en rebase for disse commits. Vælg committene igen, og prøv derefter igen.</value>
+  </data>
+  <data name="RefusalRecentRepositories" xml:space="preserve">
+    <value>Asura kunne ikke læse listen over seneste repositories. Åbn et repository ved at vælge dets mappe i stedet.</value>
+  </data>
+  <data name="RefusalRepositoryDestination" xml:space="preserve">
+    <value>Asura kan ikke oprette et repository der. Vælg en tom mappe, du kan skrive til, samt et gyldigt branchnavn, og prøv derefter igen.</value>
+  </data>
+  <data name="RefusalSpecialist" xml:space="preserve">
+    <value>Asura kan ikke indlæse denne visning for det aktuelle valg. Opdater, og vælg den derefter igen.</value>
+  </data>
+  <data name="RemoteEditorNameEmpty" xml:space="preserve">
+    <value>Indtast et navn til remoten.</value>
+  </data>
+  <data name="RemoteEditorNameName" xml:space="preserve">
+    <value>Remote-navn</value>
+  </data>
+  <data name="RemoteEditorRemoteURLName" xml:space="preserve">
+    <value>Remote-URL</value>
+  </data>
+  <data name="RemoteEditorSubtitle" xml:space="preserve">
+    <value>Git tjekker, om remotens URL kan nås, næste gang den bruges.</value>
+  </data>
+  <data name="RemoteEditorURLLabel" xml:space="preserve">
+    <value>URL</value>
+  </data>
+  <data name="RemoteEditorUrlEmpty" xml:space="preserve">
+    <value>Indtast remotens URL.</value>
+  </data>
+  <data name="RemoteField" xml:space="preserve">
+    <value>Remote</value>
+  </data>
+  <data name="RenameBranchAction" xml:space="preserve">
+    <value>Omdøb</value>
+  </data>
+  <data name="RenameBranchDescription" xml:space="preserve">
+    <value>Kun branchens eget navn ændres; dens upstream peger fortsat det samme sted hen.</value>
+  </data>
+  <data name="RenameBranchTitle" xml:space="preserve">
+    <value>Omdøb branch</value>
+  </data>
+  <data name="RepositoryBrowserEmptyBody" xml:space="preserve">
+    <value>Åbn denne mappe som repositoryet, eller gå et niveau op.</value>
+  </data>
+  <data name="RepositoryBrowserFolderPathName" xml:space="preserve">
+    <value>Mappesti</value>
+  </data>
+  <data name="RepositoryBrowserFoldersName" xml:space="preserve">
+    <value>Mapper</value>
+  </data>
+  <data name="RepositoryBrowserGoToParentFolderName" xml:space="preserve">
+    <value>Gå til overordnet mappe</value>
+  </data>
+  <data name="RepositoryBrowserNoFoldersHereHeading" xml:space="preserve">
+    <value>Ingen mapper her</value>
+  </data>
+  <data name="RepositoryBrowserParentFolderTooltip" xml:space="preserve">
+    <value>Overordnet mappe</value>
+  </data>
+  <data name="RepositoryBrowserReadingFolderHeading" xml:space="preserve">
+    <value>Læser mappe…</value>
+  </data>
+  <data name="RepositoryBrowserRepositoryChip" xml:space="preserve">
+    <value>Repository</value>
+  </data>
+  <data name="RepositoryCount" xml:space="preserve">
+    <value>{count, plural, =0 {Ingen repositories} one {# repository} other {# repositories}}</value>
+  </data>
+  <data name="RepositoryCreationCanceledDetail" xml:space="preserve">
+    <value>Oprettelsen af repositoryet blev annulleret. Kontroller destinationen, før du prøver igen.</value>
+  </data>
+  <data name="RepositoryFilesTitle" xml:space="preserve">
+    <value>Repositoryfiler</value>
+  </data>
+  <data name="RepositoryPickerOpenGitRepositoryTitle" xml:space="preserve">
+    <value>Åbn Git-repository</value>
+  </data>
+  <data name="RepositoryStatusAccessibleName" xml:space="preserve">
+    <value>Repository-status: {status}</value>
+  </data>
+  <data name="RepositoryStatusConflicts" xml:space="preserve">
+    <value>Uløste konflikter</value>
+  </data>
+  <data name="RepositoryStatusNone" xml:space="preserve">
+    <value>Intet repository åbent</value>
+  </data>
+  <data name="RepositoryStatusOpening" xml:space="preserve">
+    <value>Åbner repository</value>
+  </data>
+  <data name="RepositoryStatusReady" xml:space="preserve">
+    <value>Repository klar</value>
+  </data>
+  <data name="RepositoryStatusRunning" xml:space="preserve">
+    <value>Kører en Git-handling</value>
+  </data>
+  <data name="RepositoryStatusUnavailable" xml:space="preserve">
+    <value>Repository utilgængeligt</value>
+  </data>
+  <data name="RepositoryTerminalTitle" xml:space="preserve">
+    <value>Repositoryterminal</value>
+  </data>
+  <data name="RepositoryUrlField" xml:space="preserve">
+    <value>Repository-URL</value>
+  </data>
+  <data name="ResetNotice" xml:space="preserve">
+    <value>{mode, select, Soft {Soft reset flytter {branch}. Hard reset kasserer også ændringer i sporede filer. Publiceret historik kan kræve et force-with-lease-push.} Mixed {Mixed reset flytter {branch}. Hard reset kasserer også ændringer i sporede filer. Publiceret historik kan kræve et force-with-lease-push.} other {Hard reset flytter {branch} og kasserer ændringer i sporede filer. Publiceret historik kan kræve et force-with-lease-push.}}</value>
+  </data>
+  <data name="RestoreFileAction" xml:space="preserve">
+    <value>Gendan fil</value>
+  </data>
+  <data name="RestoreFileFormDetail" xml:space="preserve">
+    <value>Dette erstatter filen i dit arbejdstræ med dens registrerede version. Indekset ændres ikke.</value>
+  </data>
+  <data name="RestoreFileFormTitle" xml:space="preserve">
+    <value>Gendan fil fra revision</value>
+  </data>
+  <data name="RevisionCount" xml:space="preserve">
+    <value>{count, plural, =0 {Ingen revisioner} one {# revision} other {# revisioner}}</value>
+  </data>
+  <data name="RevisionField" xml:space="preserve">
+    <value>Revision</value>
+  </data>
+  <data name="RevisionRangeField" xml:space="preserve">
+    <value>Revisionsinterval</value>
+  </data>
+  <data name="RevisionsMoreAvailable" xml:space="preserve">
+    <value>{revisions} · flere tilgængelige</value>
+  </data>
+  <data name="SavePatchFailed" xml:space="preserve">
+    <value>Kunne ikke gemme patchen</value>
+  </data>
+  <data name="SavePatchPickerTitle" xml:space="preserve">
+    <value>Gem patch</value>
+  </data>
+  <data name="SaveRevisionFailed" xml:space="preserve">
+    <value>Kunne ikke gemme revisionen</value>
+  </data>
+  <data name="SaveRevisionPickerTitle" xml:space="preserve">
+    <value>Gem revision</value>
+  </data>
+  <data name="SaveStashAction" xml:space="preserve">
+    <value>Gem stash</value>
+  </data>
+  <data name="SaveStashDetail" xml:space="preserve">
+    <value>{count, plural, =0 {Stash alle arbejdsændringer.} one {Stash # valgt fil.} other {Stash # valgte filer.}}</value>
+  </data>
+  <data name="SaveStashTitle" xml:space="preserve">
+    <value>Gem stash</value>
+  </data>
+  <data name="SettingsBackgroundFetchDescription" xml:space="preserve">
+    <value>Fetcher fra hver remote hvert femte minut, mens et repository er åbent.</value>
+  </data>
+  <data name="SettingsCharactersLabel" xml:space="preserve">
+    <value>tegn</value>
+  </data>
+  <data name="SettingsChooseSpellingDictionaryFileName" xml:space="preserve">
+    <value>Vælg fil med staveordbog</value>
+  </data>
+  <data name="SettingsCommitMessagesHeading" xml:space="preserve">
+    <value>Commit-beskeder</value>
+  </data>
+  <data name="SettingsDeleteCommandTooltip" xml:space="preserve">
+    <value>Slet kommando</value>
+  </data>
+  <data name="SettingsDeleteSelectedCommandName" xml:space="preserve">
+    <value>Slet valgt kommando</value>
+  </data>
+  <data name="SettingsDiffsDescription" xml:space="preserve">
+    <value>Hvordan Git-paneler viser ændringer. Et panels Vis-menu opdaterer de samme indstillinger.</value>
+  </data>
+  <data name="SettingsDiffsHeading" xml:space="preserve">
+    <value>Diffs</value>
+  </data>
+  <data name="SettingsFetchInTheBackgroundLabel" xml:space="preserve">
+    <value>Fetch i baggrunden</value>
+  </data>
+  <data name="SettingsFetchInTheBackgroundName" xml:space="preserve">
+    <value>Fetch i baggrunden</value>
+  </data>
+  <data name="SettingsGitCommandDescription" xml:space="preserve">
+    <value>Valg her gælder for alle Git-paneler. Et repositorys identitet og signering angives i dets panel via Værktøjer ▸ Repository.</value>
+  </data>
+  <data name="SettingsGitCommandHeading" xml:space="preserve">
+    <value>Git-kommando</value>
+  </data>
+  <data name="SettingsGitExecutableDescription" xml:space="preserve">
+    <value>Det program, hvert Git-panel kører på panelets egen forbindelse: et kommandonavn som f.eks. git eller en fuld sti.</value>
+  </data>
+  <data name="SettingsGitExecutableLabel" xml:space="preserve">
+    <value>Eksekverbar Git-fil</value>
+  </data>
+  <data name="SettingsGitExecutableName" xml:space="preserve">
+    <value>Eksekverbar Git-fil</value>
+  </data>
+  <data name="SettingsHighlightChangedWordsInDiffsName" xml:space="preserve">
+    <value>Fremhæv ændrede ord i diffs</value>
+  </data>
+  <data name="SettingsHighlightChangedWordsLabel" xml:space="preserve">
+    <value>Fremhæv ændrede ord</value>
+  </data>
+  <data name="SettingsIgnoreWhitespaceChangesInDiffsName" xml:space="preserve">
+    <value>Ignorer ændringer i blanktegn i diffs</value>
+  </data>
+  <data name="SettingsIgnoreWhitespaceChangesLabel" xml:space="preserve">
+    <value>Ignorer ændringer i blanktegn</value>
+  </data>
+  <data name="SettingsNoSavedCommandsLabel" xml:space="preserve">
+    <value>Ingen gemte kommandoer.</value>
+  </data>
+  <data name="SettingsPageDescription" xml:space="preserve">
+    <value>Valg, der gælder for alle Git-paneler. Et repositorys identitet og signering angives i dets panel via Værktøjer ▸ Repository.</value>
+  </data>
+  <data name="SettingsSavedCommandsDescription" xml:space="preserve">
+    <value>Kommandoer gemt fra Kør brugerdefineret kommando… i et Git-panel. Alle Git-paneler tilbyder dem.</value>
+  </data>
+  <data name="SettingsSavedCommandsHeading" xml:space="preserve">
+    <value>Gemte kommandoer</value>
+  </data>
+  <data name="SettingsSavedCommandsName" xml:space="preserve">
+    <value>Gemte kommandoer</value>
+  </data>
+  <data name="SettingsShowDiffsSideBySideName" xml:space="preserve">
+    <value>Vis diffs side om side</value>
+  </data>
+  <data name="SettingsShowSideBySideLabel" xml:space="preserve">
+    <value>Vis side om side</value>
+  </data>
+  <data name="SettingsShowWhitespaceCharactersInDiffsName" xml:space="preserve">
+    <value>Vis blanktegn i diffs</value>
+  </data>
+  <data name="SettingsShowWhitespaceCharactersLabel" xml:space="preserve">
+    <value>Vis blanktegn</value>
+  </data>
+  <data name="SettingsSpellingDictionaryDescription" xml:space="preserve">
+    <value>En UTF-8-tekstfil på denne computer med ét ord pr. linje. Stavekontrol slår ordene i en commit-besked op i den.</value>
+  </data>
+  <data name="SettingsSpellingDictionaryFileName" xml:space="preserve">
+    <value>Fil med staveordbog</value>
+  </data>
+  <data name="SettingsSpellingDictionaryLabel" xml:space="preserve">
+    <value>Staveordbog</value>
+  </data>
+  <data name="SettingsSubjectLengthGuideDescription" xml:space="preserve">
+    <value>Det antal, der vises, mens du skriver et emne. Kun vejledende; det blokerer aldrig et commit.</value>
+  </data>
+  <data name="SettingsSubjectLengthGuideInCharactersName" xml:space="preserve">
+    <value>Vejledning til emnelængde i tegn</value>
+  </data>
+  <data name="SettingsSubjectLengthGuideLabel" xml:space="preserve">
+    <value>Vejledning til emnelængde</value>
+  </data>
+  <data name="SettingsWrapLongLinesInDiffsName" xml:space="preserve">
+    <value>Ombryd lange linjer i diffs</value>
+  </data>
+  <data name="SettingsWrapLongLinesLabel" xml:space="preserve">
+    <value>Ombryd lange linjer</value>
+  </data>
+  <data name="SignCommitsOption" xml:space="preserve">
+    <value>Signer commits</value>
+  </data>
+  <data name="SignatureUnavailable" xml:space="preserve">
+    <value>Signaturverificering ikke tilgængelig</value>
+  </data>
+  <data name="SigningKeyField" xml:space="preserve">
+    <value>Fingeraftryk eller identifikator for signeringsnøgle</value>
+  </data>
+  <data name="SigningKeyManualChoice" xml:space="preserve">
+    <value>Angiv en nøgle nedenfor</value>
+  </data>
+  <data name="SigningKeysField" xml:space="preserve">
+    <value>Tilgængelige signeringsnøgler</value>
+  </data>
+  <data name="SourceRevisionField" xml:space="preserve">
+    <value>Kilderevision</value>
+  </data>
+  <data name="SpecialistLoadingCanceled" xml:space="preserve">
+    <value>Indlæsning annulleret.</value>
+  </data>
+  <data name="SpecialistRepositoryChanged" xml:space="preserve">
+    <value>Arkivet blev ændret under indlæsningen. Opdater denne visning.</value>
+  </data>
+  <data name="SpecialistRepositoryClosed" xml:space="preserve">
+    <value>Arkivet er ikke længere åbent.</value>
+  </data>
+  <data name="SpellingAllFound" xml:space="preserve">
+    <value>Alle ord blev fundet i denne ordbog.</value>
+  </data>
+  <data name="SpellingDictionaryMissing" xml:space="preserve">
+    <value>Kunne ikke finde en fil på denne sti. Vælg en UTF-8-tekstfil med ét ord pr. linje.</value>
+  </data>
+  <data name="SpellingDictionaryPickerTitle" xml:space="preserve">
+    <value>Vælg staveordbog</value>
+  </data>
+  <data name="SpellingDictionaryTooLarge" xml:space="preserve">
+    <value>Vælg en staveordbog, der er mindre end 8 MiB.</value>
+  </data>
+  <data name="SpellingNoDictionary" xml:space="preserve">
+    <value>Vælg en staveordbog i Indstillinger ▸ Git. Brug en UTF-8-fil med ét ord pr. linje.</value>
+  </data>
+  <data name="SpellingReadFailed" xml:space="preserve">
+    <value>Asura kunne ikke læse staveordbogen. Kontroller, at ordbogsfilen stadig findes, og prøv derefter igen.</value>
+  </data>
+  <data name="SpellingWordsToReview" xml:space="preserve">
+    <value>Ord, der bør gennemgås (egennavne og kodeidentifikatorer kan være tilsigtede):
+
+{words}</value>
+  </data>
+  <data name="StagedDiffTooLargeDetail" xml:space="preserve">
+    <value>Klargjorte ændringer overskrider grænsen for assistance. Vælg et mindre commit.</value>
+  </data>
+  <data name="StagedShowListTooltip" xml:space="preserve">
+    <value>Vis klargjorte som liste</value>
+  </data>
+  <data name="StagedShowTreeTooltip" xml:space="preserve">
+    <value>Vis klargjorte som træ</value>
+  </data>
+  <data name="StartingBranchField" xml:space="preserve">
+    <value>Startgren eller -revision</value>
+  </data>
+  <data name="StartingRevisionField" xml:space="preserve">
+    <value>Startrevision</value>
+  </data>
+  <data name="StashIncludeNewFilesOption" xml:space="preserve">
+    <value>Inkluder nye filer</value>
+  </data>
+  <data name="StashKeepStagedOption" xml:space="preserve">
+    <value>Behold klargjorte ændringer</value>
+  </data>
+  <data name="StashPatchTitle" xml:space="preserve">
+    <value>Stash-patch · {reference}</value>
+  </data>
+  <data name="StashPushMessageOptionalLabel" xml:space="preserve">
+    <value>Meddelelse (valgfri)</value>
+  </data>
+  <data name="StashPushStashButton" xml:space="preserve">
+    <value>Stash</value>
+  </data>
+  <data name="StashPushStashChangesTitle" xml:space="preserve">
+    <value>Stash ændringer</value>
+  </data>
+  <data name="StashPushStashMessageName" xml:space="preserve">
+    <value>Stash-meddelelse</value>
+  </data>
+  <data name="StashPushSubtitle" xml:space="preserve">
+    <value>Arbejdsændringer flyttes til stash-listen, og arbejdstræet vender tilbage til HEAD.</value>
+  </data>
+  <data name="StatisticsCommitsLabel" xml:space="preserve">
+    <value>Commits</value>
+  </data>
+  <data name="StatisticsContributorLabel" xml:space="preserve">
+    <value>Bidragyder</value>
+  </data>
+  <data name="StatisticsContributorsByCommitCountName" xml:space="preserve">
+    <value>Bidragydere efter antal commits</value>
+  </data>
+  <data name="StatisticsNoCommitsYetLabel" xml:space="preserve">
+    <value>Ingen commits endnu.</value>
+  </data>
+  <data name="StatisticsRepositorySizeTreemapName" xml:space="preserve">
+    <value>Trækort over arkivstørrelse</value>
+  </data>
+  <data name="StatisticsRepositoryStatisticsTitle" xml:space="preserve">
+    <value>Arkivstatistik</value>
+  </data>
+  <data name="StatisticsSubtitle" xml:space="preserve">
+    <value>Sporede blob-størrelser ved HEAD. Hvert rektangel repræsenterer en mappe på øverste niveau; indhold i undermoduler tælles med i deres eget arkiv.</value>
+  </data>
+  <data name="SubjectGuideRange" xml:space="preserve">
+    <value>Angiv et heltal fra {minimum} til {maximum}.</value>
+  </data>
+  <data name="SubmoduleAction" xml:space="preserve">
+    <value>{action, select, Add {Tilføj} Initialize {Initialiser} Update {Opdater} Sync {Synkroniser} other {Fjern}}</value>
+  </data>
+  <data name="SubmoduleActionFailed" xml:space="preserve">
+    <value>Undermodulhandlingen kunne ikke fuldføres. Opdater, og prøv derefter igen.</value>
+  </data>
+  <data name="SubmoduleActionsLabel" xml:space="preserve">
+    <value>Handlinger</value>
+  </data>
+  <data name="SubmoduleActionsName" xml:space="preserve">
+    <value>Handlinger</value>
+  </data>
+  <data name="SubmoduleActionsTooltip" xml:space="preserve">
+    <value>Genindlæs, opdater eller sammenlign dette undermodul</value>
+  </data>
+  <data name="SubmoduleCheckedOutRevisionLabel" xml:space="preserve">
+    <value>Udtjekket revision</value>
+  </data>
+  <data name="SubmoduleCheckoutRevisionName" xml:space="preserve">
+    <value>Undermodulets udtjekkede revision</value>
+  </data>
+  <data name="SubmoduleCompareHint" xml:space="preserve">
+    <value>Vælg Sammenlign registreret og udtjekning under Handlinger for at få vist de filer, der afviger.</value>
+  </data>
+  <data name="SubmoduleCompareRecordedAndCheckoutMenu" xml:space="preserve">
+    <value>Sammenlign registreret og udtjekning</value>
+  </data>
+  <data name="SubmoduleComparisonNote" xml:space="preserve">
+    <value>Viser udtjekket revision i forhold til registreret revision. Lokale ændringer, der ikke er committet, vises i det åbnede undermodulpanel.</value>
+  </data>
+  <data name="SubmoduleConfirmHeading" xml:space="preserve">
+    <value>{action, select, Add {Tilføj undermodulet “{path}”?} Initialize {Initialiser undermodulet “{path}”?} Update {Opdater undermodulet “{path}”?} Sync {Synkroniser undermodulet “{path}”?} other {Fjern undermodulet “{path}”?}}</value>
+  </data>
+  <data name="SubmoduleDialogTitle" xml:space="preserve">
+    <value>Undermodul {path}</value>
+  </data>
+  <data name="SubmoduleDirtyNotice" xml:space="preserve">
+    <value>Dette undermodul har lokale ændringer. Git kan nægte at flytte udtjekningen, indtil de er gemt.</value>
+  </data>
+  <data name="SubmoduleField" xml:space="preserve">
+    <value>Undermodul</value>
+  </data>
+  <data name="SubmoduleFormDetail" xml:space="preserve">
+    <value>Opdatering og initialisering kører rekursivt. Fjernelse af et undermodul klargør sletningen i det overordnede arkiv.</value>
+  </data>
+  <data name="SubmoduleFormTitle" xml:space="preserve">
+    <value>{action, select, Add {Tilføj undermodul} Initialize {Initialiser undermodul} Update {Opdater undermodul} Sync {Synkroniser undermodul} other {Fjern undermodul}}</value>
+  </data>
+  <data name="SubmoduleInitializeMenu" xml:space="preserve">
+    <value>Initialiser…</value>
+  </data>
+  <data name="SubmoduleNoLongerRecorded" xml:space="preserve">
+    <value>Dette undermodul er ikke længere registreret i arkivet.</value>
+  </data>
+  <data name="SubmoduleNotCheckedOut" xml:space="preserve">
+    <value>Ikke tjekket ud</value>
+  </data>
+  <data name="SubmoduleOpenFailed" xml:space="preserve">
+    <value>Kunne ikke åbne undermodulet</value>
+  </data>
+  <data name="SubmoduleOpenSubmoduleButton" xml:space="preserve">
+    <value>Åbn undermodul</value>
+  </data>
+  <data name="SubmodulePathField" xml:space="preserve">
+    <value>Sti til undermodul</value>
+  </data>
+  <data name="SubmoduleRecordedRevisionDetail" xml:space="preserve">
+    <value>Registreret revision: {revision}</value>
+  </data>
+  <data name="SubmoduleRecordedRevisionLabel" xml:space="preserve">
+    <value>Registreret revision</value>
+  </data>
+  <data name="SubmoduleRecordedRevisionName" xml:space="preserve">
+    <value>Undermodulrevision registreret i det overordnede indeks</value>
+  </data>
+  <data name="SubmoduleRecursiveNotice" xml:space="preserve">
+    <value>Handlingen gælder rekursivt for dette undermodul.</value>
+  </data>
+  <data name="SubmoduleSameFiles" xml:space="preserve">
+    <value>Den registrerede og den udtjekkede revision indeholder de samme filer.</value>
+  </data>
+  <data name="SubmoduleSelectFileHint" xml:space="preserve">
+    <value>Vælg en fil for at se, hvordan den er ændret.</value>
+  </data>
+  <data name="SubmoduleSelectedSubmoduleFilePatchName" xml:space="preserve">
+    <value>Patch for valgt undermodulfil</value>
+  </data>
+  <data name="SubmoduleStateClean" xml:space="preserve">
+    <value>Initialiseret · ren</value>
+  </data>
+  <data name="SubmoduleStateCleanMoved" xml:space="preserve">
+    <value>Initialiseret · ren · udtjekning afviger fra registreret revision</value>
+  </data>
+  <data name="SubmoduleStateDirty" xml:space="preserve">
+    <value>Initialiseret · lokale ændringer findes</value>
+  </data>
+  <data name="SubmoduleStateDirtyMoved" xml:space="preserve">
+    <value>Initialiseret · lokale ændringer findes · udtjekning afviger fra registreret revision</value>
+  </data>
+  <data name="SubmoduleStateNotInitialized" xml:space="preserve">
+    <value>Ikke initialiseret</value>
+  </data>
+  <data name="SubmoduleSubmoduleRevisionChangesName" xml:space="preserve">
+    <value>Revisionsændringer i undermodul</value>
+  </data>
+  <data name="SubmoduleSubmoduleTitle" xml:space="preserve">
+    <value>Undermodul</value>
+  </data>
+  <data name="SubmoduleSyncConfiguredURLMenu" xml:space="preserve">
+    <value>Synkroniser konfigureret URL…</value>
+  </data>
+  <data name="SubmoduleUpdateCheckoutMenu" xml:space="preserve">
+    <value>Opdater udtjekning…</value>
+  </data>
+  <data name="SwitchToNewBranchOption" xml:space="preserve">
+    <value>Skift til den nye gren</value>
+  </data>
+  <data name="TagCreateCreateTagButton" xml:space="preserve">
+    <value>Opret tag</value>
+  </data>
+  <data name="TagCreateCreateTagTitle" xml:space="preserve">
+    <value>Opret tag</value>
+  </data>
+  <data name="TagCreateMessageOptionalLabel" xml:space="preserve">
+    <value>Meddelelse (valgfri)</value>
+  </data>
+  <data name="TagCreateNameEmpty" xml:space="preserve">
+    <value>Angiv et navn til tagget.</value>
+  </data>
+  <data name="TagCreateSubtitle" xml:space="preserve">
+    <value>Tagget markerer det aktuelle HEAD-commit. En meddelelse gør det til et annoteret tag.</value>
+  </data>
+  <data name="TagCreateTagMessageName" xml:space="preserve">
+    <value>Tagmeddelelse</value>
+  </data>
+  <data name="TagCreateTagNameName" xml:space="preserve">
+    <value>Tagnavn</value>
+  </data>
+  <data name="TagDeleteAlsoDeleteTheTagOnRemotesName" xml:space="preserve">
+    <value>Slet også tagget på fjernarkiver</value>
+  </data>
+  <data name="TagDeleteConfirmDeleteTagName" xml:space="preserve">
+    <value>Bekræft sletning af tag</value>
+  </data>
+  <data name="TagDeleteDeleteTagButton" xml:space="preserve">
+    <value>Slet tag</value>
+  </data>
+  <data name="TagDeleteDetail" xml:space="preserve">
+    <value>Fjerner tagget fra dette arkiv uden at påvirke de commits, det peger på.</value>
+  </data>
+  <data name="TagDeleteRemotesOption" xml:space="preserve">
+    <value>Slet også på fjernarkiver ({remotes})</value>
+  </data>
+  <data name="TagDeleteTitle" xml:space="preserve">
+    <value>Slet tagget “{name}”?</value>
+  </data>
+  <data name="TargetRevisionField" xml:space="preserve">
+    <value>Målrevision</value>
+  </data>
+  <data name="TaskAddPatternAction" xml:space="preserve">
+    <value>Tilføj mønster</value>
+  </data>
+  <data name="TaskApplyPatchAction" xml:space="preserve">
+    <value>Anvend patch</value>
+  </data>
+  <data name="TaskApplyPatchDetail" xml:space="preserve">
+    <value>Anvend en unified patch på arbejdstræet. Git kontrollerer dens kontekst, før filer skrives.</value>
+  </data>
+  <data name="TaskApplyPatchTitle" xml:space="preserve">
+    <value>Anvend patch</value>
+  </data>
+  <data name="TaskBenchmarkTitle" xml:space="preserve">
+    <value>Tid til statuslæsning</value>
+  </data>
+  <data name="TaskBisectStartAction" xml:space="preserve">
+    <value>Start bisect</value>
+  </data>
+  <data name="TaskBisectStartDetail" xml:space="preserve">
+    <value>Git tjekker kandidater ud mellem disse revisioner. Marker hver som god, dårlig eller sprunget over i handlingskontrollerne.</value>
+  </data>
+  <data name="TaskBisectStartTitle" xml:space="preserve">
+    <value>Start bisect</value>
+  </data>
+  <data name="TaskBlameAction" xml:space="preserve">
+    <value>Vis blame</value>
+  </data>
+  <data name="TaskBlameTitle" xml:space="preserve">
+    <value>Fil-blame</value>
+  </data>
+  <data name="TaskConflictForecastDetail" xml:space="preserve">
+    <value>Kør en prøvefletning uden at flytte grene eller ændre indekset eller arbejdstræet.</value>
+  </data>
+  <data name="TaskConflictForecastTitle" xml:space="preserve">
+    <value>Forhåndsvis flettekonflikter</value>
+  </data>
+  <data name="TaskDefaultDetail" xml:space="preserve">
+    <value>Gennemgå omfanget af denne handling, før du kører den.</value>
+  </data>
+  <data name="TaskExportPatchAction" xml:space="preserve">
+    <value>Eksporter patch</value>
+  </data>
+  <data name="TaskExportPatchTitle" xml:space="preserve">
+    <value>Eksporter patch</value>
+  </data>
+  <data name="TaskExternalDiffAction" xml:space="preserve">
+    <value>Åbn diffværktøj</value>
+  </data>
+  <data name="TaskExternalDiffTitle" xml:space="preserve">
+    <value>Eksternt diffværktøj</value>
+  </data>
+  <data name="TaskExternalMergeAction" xml:space="preserve">
+    <value>Åbn fletteværktøj</value>
+  </data>
+  <data name="TaskExternalMergeTitle" xml:space="preserve">
+    <value>Eksternt fletteværktøj</value>
+  </data>
+  <data name="TaskIgnorePatternDetail" xml:space="preserve">
+    <value>Føj ét mønster til .gitignore. Sporede filer forbliver sporede.</value>
+  </data>
+  <data name="TaskIgnorePatternTitle" xml:space="preserve">
+    <value>Tilføj ignoreringsmønster</value>
+  </data>
+  <data name="TaskLfsLockAction" xml:space="preserve">
+    <value>Lås</value>
+  </data>
+  <data name="TaskLfsTitle" xml:space="preserve">
+    <value>{task, select, LfsInstall {Git LFS · Installer} LfsFetch {Git LFS · Hent} LfsPull {Git LFS · Pull} LfsTrack {Git LFS · Spor} LfsUntrack {Git LFS · Stop sporing} LfsLock {Git LFS · Lås} LfsUnlock {Git LFS · Lås op} other {Git LFS · Status}}</value>
+  </data>
+  <data name="TaskLfsTrackAction" xml:space="preserve">
+    <value>Spor</value>
+  </data>
+  <data name="TaskLfsUnlockAction" xml:space="preserve">
+    <value>Lås op</value>
+  </data>
+  <data name="TaskLfsUntrackAction" xml:space="preserve">
+    <value>Stop sporing</value>
+  </data>
+  <data name="TaskPreviewAction" xml:space="preserve">
+    <value>Forhåndsvis</value>
+  </data>
+  <data name="TaskPruneAction" xml:space="preserve">
+    <value>Rens</value>
+  </data>
+  <data name="TaskPruneRemoteTitle" xml:space="preserve">
+    <value>Rens fjerngrene</value>
+  </data>
+  <data name="TaskRangeHistoryAction" xml:space="preserve">
+    <value>Vis historik</value>
+  </data>
+  <data name="TaskRangeHistoryTitle" xml:space="preserve">
+    <value>Linjehistorik</value>
+  </data>
+  <data name="TaskRunAction" xml:space="preserve">
+    <value>Kør</value>
+  </data>
+  <data name="TaskSetUpstreamAction" xml:space="preserve">
+    <value>Angiv sporingsgren</value>
+  </data>
+  <data name="TaskSetUpstreamTitle" xml:space="preserve">
+    <value>Angiv sporingsgren</value>
+  </data>
+  <data name="TaskSignatureAction" xml:space="preserve">
+    <value>Bekræft signatur</value>
+  </data>
+  <data name="TaskSignatureTitle" xml:space="preserve">
+    <value>Commitsignatur</value>
+  </data>
+  <data name="TaskStatisticsTitle" xml:space="preserve">
+    <value>Arkivstatistik</value>
+  </data>
+  <data name="TaskUnsetUpstreamAction" xml:space="preserve">
+    <value>Fjern sporingsgren</value>
+  </data>
+  <data name="TaskUnsetUpstreamTitle" xml:space="preserve">
+    <value>Fjern sporingsgren</value>
+  </data>
+  <data name="TrackingBranchField" xml:space="preserve">
+    <value>Sporingsgren</value>
+  </data>
+  <data name="UnbornBranchStatus" xml:space="preserve">
+    <value>{branch} (ingen commits)</value>
+  </data>
+  <data name="UnresolvedFileCount" xml:space="preserve">
+    <value>{count, plural, =0 {Ingen uløste filer} one {# uløst fil} other {# uløste filer}}</value>
+  </data>
+  <data name="UnstagedShowListTooltip" xml:space="preserve">
+    <value>Vis ikke-klargjorte ændringer som liste</value>
+  </data>
+  <data name="UnstagedShowTreeTooltip" xml:space="preserve">
+    <value>Vis ikke-klargjorte ændringer som træ</value>
+  </data>
+  <data name="WorkflowChooseFieldName" xml:space="preserve">
+    <value>Vælg {field}</value>
+  </data>
+  <data name="WorkflowValueRequired" xml:space="preserve">
+    <value>Angiv en værdi for at fortsætte.</value>
+  </data>
+  <data name="WorktreeChooseFolderForBranchTitle" xml:space="preserve">
+    <value>Vælg en mappe til “{branch}”</value>
+  </data>
+  <data name="WorktreeChooseFolderTitle" xml:space="preserve">
+    <value>Vælg en mappe til arbejdstræet</value>
+  </data>
+  <data name="WorktreeField" xml:space="preserve">
+    <value>Arbejdstræ</value>
+  </data>
+  <data name="WorktreeFormTitle" xml:space="preserve">
+    <value>{action, select, Lock {Lås arbejdstræ} Unlock {Lås arbejdstræ op} other {Fjern arbejdstræ}}</value>
+  </data>
+  <data name="WorktreeLockAction" xml:space="preserve">
+    <value>Lås</value>
+  </data>
+  <data name="WorktreeLockDetail" xml:space="preserve">
+    <value>Et låst arbejdstræ forbliver registreret, selvom dets mappe ligger på et drev, der ikke er tilsluttet.</value>
+  </data>
+  <data name="WorktreePathField" xml:space="preserve">
+    <value>Sti til arbejdstræ</value>
+  </data>
+  <data name="WorktreeRemoveAction" xml:space="preserve">
+    <value>Fjern arbejdstræ</value>
+  </data>
+  <data name="WorktreeRemoveDetail" xml:space="preserve">
+    <value>Git fjerner kun rene arbejdstræer. Arbejdstræer med lokale ændringer eller en lås fjernes ikke.</value>
+  </data>
+  <data name="WorktreeRemoveVerb" xml:space="preserve">
+    <value>Fjern</value>
+  </data>
+  <data name="WorktreeUnlockAction" xml:space="preserve">
+    <value>Lås op</value>
+  </data>
+</root>

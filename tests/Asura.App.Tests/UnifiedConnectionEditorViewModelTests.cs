@@ -935,7 +935,7 @@ public sealed class UnifiedConnectionEditorViewModelTests
                 isFileBased: false),
             StringComparison.Ordinal);
         Assert.Contains(
-            "Check the host and port and that the server is running",
+            "Check the host and port, make sure the server is running",
             DatabaseConnectionEditorViewModel.DescribeTestFailure(
                 new DatabaseProviderFailureException("x", "Failed to connect", DatabaseProviderFailureKind.Unreachable, null, null),
                 isFileBased: false),
@@ -958,7 +958,7 @@ public sealed class UnifiedConnectionEditorViewModelTests
                 isFileBased: false),
             StringComparison.Ordinal);
         Assert.Contains(
-            "didn’t answer in time",
+            "didn't respond in time",
             DatabaseConnectionEditorViewModel.DescribeTestFailure(new TimeoutException("x"), isFileBased: false),
             StringComparison.Ordinal);
         Assert.Contains(

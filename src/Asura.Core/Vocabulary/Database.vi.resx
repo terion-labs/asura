@@ -1,0 +1,1377 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="AddFileFailed" xml:space="preserve">
+    <value>Asura không thể thêm tệp đã chọn. {reason}</value>
+  </data>
+  <data name="AddFilterConditionName" xml:space="preserve">
+    <value>Thêm điều kiện lọc</value>
+  </data>
+  <data name="AddFilterConditionTooltip" xml:space="preserve">
+    <value>Thêm điều kiện</value>
+  </data>
+  <data name="AddRow" xml:space="preserve">
+    <value>Thêm hàng</value>
+  </data>
+  <data name="AddRowMenuName" xml:space="preserve">
+    <value>Thêm hàng cơ sở dữ liệu từ trình đơn ngữ cảnh</value>
+  </data>
+  <data name="AddRowName" xml:space="preserve">
+    <value>Thêm hàng cơ sở dữ liệu</value>
+  </data>
+  <data name="AddRowTooltip" xml:space="preserve">
+    <value>Thêm hàng</value>
+  </data>
+  <data name="ApplyCellEditorName" xml:space="preserve">
+    <value>Áp dụng giá trị trong trình chỉnh sửa ô cơ sở dữ liệu</value>
+  </data>
+  <data name="ApplyFilterName" xml:space="preserve">
+    <value>Áp dụng bộ lọc bảng</value>
+  </data>
+  <data name="CatalogExtractionTimedOut" xml:space="preserve">
+    <value>Quá trình trích xuất danh mục đã dừng sau {seconds} giây.</value>
+  </data>
+  <data name="CatalogFirstObjectsOnly" xml:space="preserve">
+    <value>Chỉ {loaded} trong tổng số {total} đối tượng đầu tiên được tải.</value>
+  </data>
+  <data name="CatalogIntrinsicLimit" xml:space="preserve">
+    <value>Danh mục biểu tượng nội tại đã đạt giới hạn siêu dữ liệu an toàn.</value>
+  </data>
+  <data name="CatalogIntrinsicTimedOut" xml:space="preserve">
+    <value>Quá trình trích xuất biểu tượng nội tại đã dừng sau {seconds} giây.</value>
+  </data>
+  <data name="CatalogIntrinsicUnavailable" xml:space="preserve">
+    <value>Siêu dữ liệu SQL nội tại không khả dụng cho kết nối này.</value>
+  </data>
+  <data name="CatalogParameterCountLimit" xml:space="preserve">
+    <value>Danh mục thủ tục đã đạt giới hạn an toàn về số lượng tham số.</value>
+  </data>
+  <data name="CatalogRoutineArityContradicts" xml:space="preserve">
+    <value>Danh sách thủ tục bỏ qua “{routine}” vì số lượng đối số mâu thuẫn với các tham số của nó.</value>
+  </data>
+  <data name="CatalogRoutineArityInvalid" xml:space="preserve">
+    <value>Danh sách thủ tục bỏ qua “{routine}” vì siêu dữ liệu số lượng đối số không hợp lệ.</value>
+  </data>
+  <data name="CatalogRoutineArityTooLarge" xml:space="preserve">
+    <value>Danh sách thủ tục bỏ qua “{routine}” vì số lượng đối số vượt quá ngưỡng an toàn.</value>
+  </data>
+  <data name="CatalogRoutineBudgetSpent" xml:space="preserve">
+    <value>Danh mục thủ tục đã hết hạn mức siêu dữ liệu.</value>
+  </data>
+  <data name="CatalogRoutineCountLimit" xml:space="preserve">
+    <value>Danh mục thủ tục đã đạt giới hạn an toàn về số lượng thủ tục.</value>
+  </data>
+  <data name="CatalogRoutineLimit" xml:space="preserve">
+    <value>Danh mục thủ tục đã đạt giới hạn siêu dữ liệu an toàn.</value>
+  </data>
+  <data name="CatalogRoutineParametersInconsistent" xml:space="preserve">
+    <value>Danh sách thủ tục bỏ qua “{routine}” vì siêu dữ liệu tham số không nhất quán.</value>
+  </data>
+  <data name="CatalogRoutineSizeLimit" xml:space="preserve">
+    <value>Danh mục thủ tục đã đạt giới hạn an toàn về kích thước siêu dữ liệu.</value>
+  </data>
+  <data name="CatalogRoutineTimedOut" xml:space="preserve">
+    <value>Quá trình trích xuất thủ tục đã dừng sau {seconds} giây.</value>
+  </data>
+  <data name="CatalogRoutinesUnavailable" xml:space="preserve">
+    <value>Siêu dữ liệu thủ tục không khả dụng cho kết nối này.</value>
+  </data>
+  <data name="CatalogSizeLimit" xml:space="preserve">
+    <value>Danh mục đã đạt giới hạn an toàn về kích thước siêu dữ liệu.</value>
+  </data>
+  <data name="CellEditorDialogName" xml:space="preserve">
+    <value>Hộp thoại trình chỉnh sửa ô cơ sở dữ liệu</value>
+  </data>
+  <data name="CellEditorTitle" xml:space="preserve">
+    <value>Trình chỉnh sửa ô</value>
+  </data>
+  <data name="CellEditorValueName" xml:space="preserve">
+    <value>Giá trị trình chỉnh sửa ô cho {column}</value>
+  </data>
+  <data name="ChooseFileForColumnTitle" xml:space="preserve">
+    <value>Chọn tệp cho “{column}”</value>
+  </data>
+  <data name="ChooseFilterColumnAndOperator" xml:space="preserve">
+    <value>Hãy chọn cột và toán tử trước.</value>
+  </data>
+  <data name="ClearFilterName" xml:space="preserve">
+    <value>Xóa bộ lọc bảng</value>
+  </data>
+  <data name="ClipboardCopyTooLarge" xml:space="preserve">
+    <value>Dữ liệu quá lớn đối với bảng nhớ tạm. Hãy xuất trang hiện tại ra tệp thay thế.</value>
+  </data>
+  <data name="ClipboardNoText" xml:space="preserve">
+    <value>Bảng nhớ tạm không chứa văn bản.</value>
+  </data>
+  <data name="ClipboardValueTooLarge" xml:space="preserve">
+    <value>Giá trị trong bảng nhớ tạm lớn hơn 16 MiB.</value>
+  </data>
+  <data name="ClipboardWriteFailed" xml:space="preserve">
+    <value>Asura không thể sao chép vào bảng nhớ tạm. {reason}</value>
+  </data>
+  <data name="CloseCellEditorName" xml:space="preserve">
+    <value>Đóng trình chỉnh sửa ô cơ sở dữ liệu</value>
+  </data>
+  <data name="ClosePanel" xml:space="preserve">
+    <value>Đóng ngăn Cơ sở dữ liệu</value>
+  </data>
+  <data name="CloseRowInspectorName" xml:space="preserve">
+    <value>Đóng trình kiểm tra hàng</value>
+  </data>
+  <data name="CloseRowInspectorTooltip" xml:space="preserve">
+    <value>Đóng trình kiểm tra hàng</value>
+  </data>
+  <data name="ColumnNotEditable" xml:space="preserve">
+    <value>{column} cần một giá trị không thể chỉnh sửa an toàn tại đây. Hãy chỉnh sửa bằng SQL thay thế.</value>
+  </data>
+  <data name="ColumnNotNullable" xml:space="preserve">
+    <value>{column} không cho phép NULL.</value>
+  </data>
+  <data name="ColumnRequiresBoolean" xml:space="preserve">
+    <value>{column} yêu cầu giá trị true hoặc false.</value>
+  </data>
+  <data name="ColumnRequiresFile" xml:space="preserve">
+    <value>{column} yêu cầu giá trị tệp.</value>
+  </data>
+  <data name="ColumnRequiresValue" xml:space="preserve">
+    <value>{column} yêu cầu một giá trị.</value>
+  </data>
+  <data name="ConnectionNameRequired" xml:space="preserve">
+    <value>Cần nhập tên kết nối.</value>
+  </data>
+  <data name="ConnectionStatusConnected" xml:space="preserve">
+    <value>Đã kết nối với {name}</value>
+  </data>
+  <data name="ConnectionStatusConnecting" xml:space="preserve">
+    <value>Đang kết nối với {name}</value>
+  </data>
+  <data name="ConnectionStatusFailed" xml:space="preserve">
+    <value>Không thể kết nối với {name}</value>
+  </data>
+  <data name="ConnectionStatusNone" xml:space="preserve">
+    <value>Không có kết nối</value>
+  </data>
+  <data name="ConnectionStringUnreadable" xml:space="preserve">
+    <value>Asura không thể đọc chuỗi kết nối này cho {driver}. Hãy kiểm tra định dạng, hoặc chọn Tham số và điền vào các trường.</value>
+  </data>
+  <data name="ConnectionSummaryName" xml:space="preserve">
+    <value>Tóm tắt kết nối</value>
+  </data>
+  <data name="CopyCellValue" xml:space="preserve">
+    <value>Sao chép giá trị ô</value>
+  </data>
+  <data name="CopyCellValueName" xml:space="preserve">
+    <value>Sao chép giá trị ô cơ sở dữ liệu đang chọn</value>
+  </data>
+  <data name="CopyColumnValues" xml:space="preserve">
+    <value>Sao chép tất cả giá trị cột</value>
+  </data>
+  <data name="CopyColumnValuesName" xml:space="preserve">
+    <value>Sao chép tất cả giá trị trong cột cơ sở dữ liệu đang chọn</value>
+  </data>
+  <data name="CopyObjectNameName" xml:space="preserve">
+    <value>Sao chép tên đối tượng này</value>
+  </data>
+  <data name="CopyRow" xml:space="preserve">
+    <value>Sao chép hàng</value>
+  </data>
+  <data name="CopyRowAs" xml:space="preserve">
+    <value>Sao chép hàng dưới dạng</value>
+  </data>
+  <data name="CopyRowAsCsvName" xml:space="preserve">
+    <value>Sao chép hàng cơ sở dữ liệu đã chọn dưới dạng CSV</value>
+  </data>
+  <data name="CopyRowAsInsertName" xml:space="preserve">
+    <value>Sao chép hàng cơ sở dữ liệu đã chọn dưới dạng câu lệnh SQL INSERT</value>
+  </data>
+  <data name="CopyRowAsInsertTooltip" xml:space="preserve">
+    <value>Sao chép câu lệnh INSERT có thể thực thi cho cơ sở dữ liệu hiện tại.</value>
+  </data>
+  <data name="CopyRowAsInsertUnavailable" xml:space="preserve">
+    <value>Sao chép dưới dạng INSERT yêu cầu các hàng từ một bảng duy nhất.</value>
+  </data>
+  <data name="CopyRowAsJsonName" xml:space="preserve">
+    <value>Sao chép hàng cơ sở dữ liệu đã chọn dưới dạng JSON</value>
+  </data>
+  <data name="CopyRowAsName" xml:space="preserve">
+    <value>Sao chép hàng cơ sở dữ liệu đã chọn dưới dạng</value>
+  </data>
+  <data name="CopyRowFailed" xml:space="preserve">
+    <value>Asura không thể sao chép hàng đã chọn. {reason}</value>
+  </data>
+  <data name="CopyRowName" xml:space="preserve">
+    <value>Sao chép hàng cơ sở dữ liệu đã chọn</value>
+  </data>
+  <data name="CopyValueFailed" xml:space="preserve">
+    <value>Asura không thể sao chép giá trị đã chọn. {reason}</value>
+  </data>
+  <data name="CsvColumnNameTooLong" xml:space="preserve">
+    <value>Tên cột ở hàng đầu tiên của tệp CSV dài hơn {limit} ký tự. Hãy rút ngắn tên cột rồi nhập lại.</value>
+  </data>
+  <data name="CsvColumnNotText" xml:space="preserve">
+    <value>Cột “{column}” không thể lưu văn bản nên không thể nhập từ CSV.</value>
+  </data>
+  <data name="CsvDuplicateColumns" xml:space="preserve">
+    <value>{count, plural, other {Tên cột trong tệp CSV phải là duy nhất, nhưng {names} xuất hiện nhiều hơn một lần. Hãy đổi tên các cột bị trùng rồi nhập lại.}}</value>
+  </data>
+  <data name="CsvEmpty" xml:space="preserve">
+    <value>Tệp CSV trống. Hãy chọn tệp có hàng đầu tiên chứa tên các cột.</value>
+  </data>
+  <data name="CsvFileTooLarge" xml:space="preserve">
+    <value>Tệp CSV quá lớn để nhập. Hãy nhập tệp tối đa 16 MB hoặc chia thành các tệp nhỏ hơn.</value>
+  </data>
+  <data name="CsvGeneratedColumn" xml:space="preserve">
+    <value>Cột CSV “{column}” do cơ sở dữ liệu tự điền nên không thể nhập.</value>
+  </data>
+  <data name="CsvMissingColumnName" xml:space="preserve">
+    <value>Mỗi cột đều cần có tên ở hàng đầu tiên của tệp CSV. Hãy thêm các tên còn thiếu rồi nhập lại.</value>
+  </data>
+  <data name="CsvNoRows" xml:space="preserve">
+    <value>Tệp CSV không có hàng dữ liệu nào.</value>
+  </data>
+  <data name="CsvQuoteInsideValue" xml:space="preserve">
+    <value>Tệp CSV có dấu ngoặc kép nằm trong một giá trị không được bọc ngoặc kép tại ký tự {position, number}. Hãy đặt giá trị trong dấu ngoặc kép và nhân đôi dấu ngoặc kép bên trong, rồi nhập lại.</value>
+  </data>
+  <data name="CsvReadFailed" xml:space="preserve">
+    <value>Asura không thể đọc tệp CSV. Hãy kiểm tra xem tệp có phải là văn bản phân tách bằng dấu phẩy với tên cột ở hàng đầu tiên không, rồi nhập lại.</value>
+  </data>
+  <data name="CsvRowError" xml:space="preserve">
+    <value>Hàng CSV {row, number}: {error}</value>
+  </data>
+  <data name="CsvRowWidthMismatch" xml:space="preserve">
+    <value>Hàng {row, number} của tệp CSV có {values, plural, other {# giá trị}}, nhưng hàng tiêu đề có {columns, plural, other {# cột}}. Hãy sửa hàng đó rồi nhập lại.</value>
+  </data>
+  <data name="CsvTextAfterQuote" xml:space="preserve">
+    <value>Tệp CSV có văn bản sau dấu ngoặc kép đóng tại ký tự {position, number}. Hãy sửa lại dấu ngoặc kép rồi nhập lại.</value>
+  </data>
+  <data name="CsvTooLargeToStage" xml:space="preserve">
+    <value>Lượng dữ liệu nhập quá lớn để chuẩn bị cùng lúc. Hãy nhập ít hàng hơn mỗi lần.</value>
+  </data>
+  <data name="CsvTooManyCells" xml:space="preserve">
+    <value>Tác vụ nhập sẽ thay đổi hơn {limit} ô. Hãy nhập ít hàng hơn mỗi lần.</value>
+  </data>
+  <data name="CsvTooManyColumns" xml:space="preserve">
+    <value>Một hàng trong tệp CSV có nhiều hơn {count, plural, other {# cột}}. Hãy xóa các cột thừa rồi nhập lại.</value>
+  </data>
+  <data name="CsvTooManyRows" xml:space="preserve">
+    <value>Tệp CSV có nhiều hơn {limit} hàng. Hãy chia thành các tệp có tối đa ngần ấy hàng rồi nhập từng tệp.</value>
+  </data>
+  <data name="CsvUnclosedQuote" xml:space="preserve">
+    <value>Tệp CSV kết thúc bên trong một giá trị được bọc dấu ngoặc kép. Hãy thêm dấu ngoặc kép đóng còn thiếu rồi nhập lại.</value>
+  </data>
+  <data name="CsvUnknownColumn" xml:space="preserve">
+    <value>Cột CSV “{column}” không có trong bảng này.</value>
+  </data>
+  <data name="CurrentDatabaseName" xml:space="preserve">
+    <value>Cơ sở dữ liệu hiện tại</value>
+  </data>
+  <data name="DatabasePerspectiveDiagram" xml:space="preserve">
+    <value>Sơ đồ ER</value>
+  </data>
+  <data name="DatabasePerspectiveDiagramName" xml:space="preserve">
+    <value>Hiển thị sơ đồ ER Mermaid của cơ sở dữ liệu</value>
+  </data>
+  <data name="DatabasePerspectiveName" xml:space="preserve">
+    <value>Chế độ xem cơ sở dữ liệu</value>
+  </data>
+  <data name="DatabasePerspectiveObjects" xml:space="preserve">
+    <value>Đối tượng</value>
+  </data>
+  <data name="DatabasePerspectiveObjectsName" xml:space="preserve">
+    <value>Hiển thị các đối tượng cơ sở dữ liệu</value>
+  </data>
+  <data name="DatabaseProfileValidationConnectionString" xml:space="preserve">
+    <value>Kết nối cơ sở dữ liệu đã lưu cần có chuỗi kết nối.</value>
+  </data>
+  <data name="DatabaseProfileValidationInlineTunnel" xml:space="preserve">
+    <value>Đường hầm cơ sở dữ liệu nội tuyến phải là một điểm cuối SSH.</value>
+  </data>
+  <data name="DatabaseProfileValidationTunnelBoth" xml:space="preserve">
+    <value>Kết nối cơ sở dữ liệu chỉ có thể đi qua đường hầm của một kết nối đã lưu hoặc đường hầm riêng của nó, không thể cả hai.</value>
+  </data>
+  <data name="DeleteRow" xml:space="preserve">
+    <value>Xóa hàng</value>
+  </data>
+  <data name="DeleteRowMenuName" xml:space="preserve">
+    <value>Xóa hàng cơ sở dữ liệu đã chọn từ trình đơn ngữ cảnh</value>
+  </data>
+  <data name="DeleteRowsMenu" xml:space="preserve">
+    <value>{count, plural, other {Xóa # hàng}}</value>
+  </data>
+  <data name="DeleteRowsName" xml:space="preserve">
+    <value>Xóa các hàng cơ sở dữ liệu đã chọn</value>
+  </data>
+  <data name="DeleteRowsTooltip" xml:space="preserve">
+    <value>Xóa các hàng đã chọn</value>
+  </data>
+  <data name="DiagramChangedWhileSaving" xml:space="preserve">
+    <value>Sơ đồ cơ sở dữ liệu đã thay đổi trong khi hộp thoại lưu đang mở. Hãy lưu lại.</value>
+  </data>
+  <data name="DiagramCopyFailed" xml:space="preserve">
+    <value>Asura không thể sao chép sơ đồ. {reason}</value>
+  </data>
+  <data name="DiagramCopySource" xml:space="preserve">
+    <value>Sao chép mã nguồn</value>
+  </data>
+  <data name="DiagramCopySourceName" xml:space="preserve">
+    <value>Sao chép mã nguồn sơ đồ ER Mermaid</value>
+  </data>
+  <data name="DiagramCopySvg" xml:space="preserve">
+    <value>Sao chép SVG</value>
+  </data>
+  <data name="DiagramCopySvgName" xml:space="preserve">
+    <value>Sao chép SVG sơ đồ ER Mermaid đã kết xuất</value>
+  </data>
+  <data name="DiagramFit" xml:space="preserve">
+    <value>Vừa khung</value>
+  </data>
+  <data name="DiagramFitName" xml:space="preserve">
+    <value>Thu phóng vừa sơ đồ ER</value>
+  </data>
+  <data name="DiagramFitTooltip" xml:space="preserve">
+    <value>Thu phóng vừa toàn bộ sơ đồ</value>
+  </data>
+  <data name="DiagramMustRenderForSvg" xml:space="preserve">
+    <value>Sơ đồ phải kết xuất xong trước khi bạn có thể xuất dưới dạng SVG. Hãy chọn Mermaid Markdown để xuất toàn bộ lược đồ mà không cần kết xuất.</value>
+  </data>
+  <data name="DiagramName" xml:space="preserve">
+    <value>Sơ đồ ER Mermaid đã kết xuất</value>
+  </data>
+  <data name="DiagramRenderFailed" xml:space="preserve">
+    <value>Asura không thể vẽ sơ đồ ER. {reason}</value>
+  </data>
+  <data name="DiagramSave" xml:space="preserve">
+    <value>Lưu…</value>
+  </data>
+  <data name="DiagramSaveFailed" xml:space="preserve">
+    <value>Asura không thể lưu sơ đồ. {reason}</value>
+  </data>
+  <data name="DiagramSaveName" xml:space="preserve">
+    <value>Lưu sơ đồ ER Mermaid</value>
+  </data>
+  <data name="DiagramStoppedResponding" xml:space="preserve">
+    <value>Sơ đồ ngừng phản hồi. Hãy mở lại để vẽ lại.</value>
+  </data>
+  <data name="DiagramTooLargeForClipboard" xml:space="preserve">
+    <value>Sơ đồ này quá lớn đối với bảng nhớ tạm. Hãy lưu vào tệp để giữ toàn bộ sơ đồ.</value>
+  </data>
+  <data name="DiagramZoomInName" xml:space="preserve">
+    <value>Phóng to sơ đồ ER</value>
+  </data>
+  <data name="DiagramZoomInTooltip" xml:space="preserve">
+    <value>Phóng to</value>
+  </data>
+  <data name="DiagramZoomOutName" xml:space="preserve">
+    <value>Thu nhỏ sơ đồ ER</value>
+  </data>
+  <data name="DiagramZoomOutTooltip" xml:space="preserve">
+    <value>Thu nhỏ</value>
+  </data>
+  <data name="Disconnect" xml:space="preserve">
+    <value>Ngắt kết nối</value>
+  </data>
+  <data name="DriverDatabasePathLabel" xml:space="preserve">
+    <value>Đường dẫn cơ sở dữ liệu</value>
+  </data>
+  <data name="DriverServiceLabel" xml:space="preserve">
+    <value>Dịch vụ</value>
+  </data>
+  <data name="DuplicateRow" xml:space="preserve">
+    <value>Nhân bản hàng</value>
+  </data>
+  <data name="DuplicateRowName" xml:space="preserve">
+    <value>Nhân bản hàng cơ sở dữ liệu đã chọn</value>
+  </data>
+  <data name="EditConnectionName" xml:space="preserve">
+    <value>Chỉnh sửa kết nối cơ sở dữ liệu này</value>
+  </data>
+  <data name="EditConnectionTooltip" xml:space="preserve">
+    <value>Chỉnh sửa kết nối…</value>
+  </data>
+  <data name="EditingInnoDbOnly" xml:space="preserve">
+    <value>Chỉ các bảng InnoDB hỗ trợ giao dịch mới hỗ trợ chỉnh sửa hàng an toàn.</value>
+  </data>
+  <data name="EditingKeyNotParameterizable" xml:space="preserve">
+    <value>Loại khóa chính này không thể tham số hóa một cách an toàn.</value>
+  </data>
+  <data name="EditingNeedsPrimaryKey" xml:space="preserve">
+    <value>Cần có khóa chính để chỉnh sửa hàng an toàn.</value>
+  </data>
+  <data name="EditingNotAdvertised" xml:space="preserve">
+    <value>Cơ sở dữ liệu này không thông báo hỗ trợ chỉnh sửa hàng an toàn.</value>
+  </data>
+  <data name="EditingRowChanged" xml:space="preserve">
+    <value>Hàng đã thay đổi kể từ khi được tải.</value>
+  </data>
+  <data name="EditingViewsReadOnly" xml:space="preserve">
+    <value>Các khung nhìn chỉ cho phép đọc.</value>
+  </data>
+  <data name="EmptyResultHint" xml:space="preserve">
+    <value>Hãy kết nối, sau đó chạy một câu lệnh hoặc chọn một đối tượng để xem trước các hàng.</value>
+  </data>
+  <data name="EnterConnectionStringFirst" xml:space="preserve">
+    <value>Hãy nhập chuỗi kết nối trước.</value>
+  </data>
+  <data name="EnterConnectionStringOrUrl" xml:space="preserve">
+    <value>Hãy nhập chuỗi kết nối hoặc URL trước.</value>
+  </data>
+  <data name="EnterStatement" xml:space="preserve">
+    <value>Hãy nhập câu lệnh để chạy.</value>
+  </data>
+  <data name="ErrorConnectionLost" xml:space="preserve">
+    <value>Kết nối tới cơ sở dữ liệu đã bị mất.</value>
+  </data>
+  <data name="ErrorNoticeTitle" xml:space="preserve">
+    <value>Lỗi cơ sở dữ liệu</value>
+  </data>
+  <data name="ErrorOutcomeUnknown" xml:space="preserve">
+    <value>Asura đã mất liên lạc với cơ sở dữ liệu trước khi xác nhận được kết quả, nên thay đổi có thể đã được thực hiện hoặc chưa. Hãy tải lại dữ liệu và kiểm tra trước khi thử lại.</value>
+  </data>
+  <data name="ErrorReconnectNextStep" xml:space="preserve">
+    <value>Hãy kết nối lại rồi thử lại.</value>
+  </data>
+  <data name="ErrorSecureConnection" xml:space="preserve">
+    <value>Asura không thể thiết lập kết nối bảo mật. Hãy kiểm tra cài đặt TLS của kết nối rồi thử lại.</value>
+  </data>
+  <data name="ErrorServerSaid" xml:space="preserve">
+    <value>Cơ sở dữ liệu phản hồi: {reason}</value>
+  </data>
+  <data name="ErrorServerUnreachable" xml:space="preserve">
+    <value>Asura không thể kết nối tới máy chủ cơ sở dữ liệu. Hãy kiểm tra máy chủ, cổng và đảm bảo máy chủ đang chạy, rồi kết nối lại.</value>
+  </data>
+  <data name="ErrorStatementsMayHaveRun" xml:space="preserve">
+    <value>Các câu lệnh trước đó có thể đã chạy. Hãy kiểm tra cơ sở dữ liệu trước khi chạy lại.</value>
+  </data>
+  <data name="ErrorTimedOut" xml:space="preserve">
+    <value>Cơ sở dữ liệu không phản hồi kịp thời.</value>
+  </data>
+  <data name="ErrorTimedOutNextStep" xml:space="preserve">
+    <value>Hãy kiểm tra kết nối rồi thử lại.</value>
+  </data>
+  <data name="ExpandedCellEditorName" xml:space="preserve">
+    <value>Trình chỉnh sửa ô mở rộng</value>
+  </data>
+  <data name="ExportChooseFolder" xml:space="preserve">
+    <value>Chọn thư mục để xuất trang.</value>
+  </data>
+  <data name="ExportLocationUnsafe" xml:space="preserve">
+    <value>Không thể thay thế vị trí này một cách an toàn. Hãy chọn một thư mục trên máy tính này để quá trình xuất bị gián đoạn không làm hỏng tệp hiện có.</value>
+  </data>
+  <data name="ExportPage" xml:space="preserve">
+    <value>Xuất trang…</value>
+  </data>
+  <data name="ExportPageChanged" xml:space="preserve">
+    <value>Trang cơ sở dữ liệu đã thay đổi trong khi hộp thoại lưu đang mở. Hãy bắt đầu xuất lại.</value>
+  </data>
+  <data name="ExportPageDialogTitle" xml:space="preserve">
+    <value>Xuất trang</value>
+  </data>
+  <data name="ExportPageFailed" xml:space="preserve">
+    <value>Asura không thể xuất trang. {reason}</value>
+  </data>
+  <data name="ExportPageName" xml:space="preserve">
+    <value>Xuất trang cơ sở dữ liệu hiện tại</value>
+  </data>
+  <data name="ExportUnsupportedExtension" xml:space="preserve">
+    <value>Asura không thể xuất trang dưới dạng tệp “{extension}”. Hãy dùng tên kết thúc bằng .csv hoặc .json.</value>
+  </data>
+  <data name="FailedConnect" xml:space="preserve">
+    <value>Asura không thể kết nối tới cơ sở dữ liệu.</value>
+  </data>
+  <data name="FailedLoadRows" xml:space="preserve">
+    <value>Asura không thể tải các hàng.</value>
+  </data>
+  <data name="FailedOpenDiagram" xml:space="preserve">
+    <value>Asura không thể mở sơ đồ.</value>
+  </data>
+  <data name="FailedOpenValue" xml:space="preserve">
+    <value>Asura không thể mở toàn bộ giá trị.</value>
+  </data>
+  <data name="FailedReloadAfterSave" xml:space="preserve">
+    <value>Các thay đổi đã được lưu, nhưng Asura không thể tải lại các hàng.</value>
+  </data>
+  <data name="FailedRunStatement" xml:space="preserve">
+    <value>Asura không thể chạy câu lệnh.</value>
+  </data>
+  <data name="FailedSaveChanges" xml:space="preserve">
+    <value>Asura không thể lưu các thay đổi.</value>
+  </data>
+  <data name="FieldDatabaseLabel" xml:space="preserve">
+    <value>Cơ sở dữ liệu</value>
+  </data>
+  <data name="FilePathRequired" xml:space="preserve">
+    <value>Cần nhập đường dẫn tệp cơ sở dữ liệu.</value>
+  </data>
+  <data name="FileTypeCsv" xml:space="preserve">
+    <value>Dữ liệu CSV</value>
+  </data>
+  <data name="FileTypeJson" xml:space="preserve">
+    <value>Dữ liệu JSON</value>
+  </data>
+  <data name="FileTypeMermaidMarkdown" xml:space="preserve">
+    <value>Mermaid Markdown</value>
+  </data>
+  <data name="FileTypeSvgDiagram" xml:space="preserve">
+    <value>Sơ đồ SVG</value>
+  </data>
+  <data name="FilterColumnGone" xml:space="preserve">
+    <value>Cột “{column}” không còn khả dụng.</value>
+  </data>
+  <data name="FilterColumnName" xml:space="preserve">
+    <value>Cột lọc</value>
+  </data>
+  <data name="FilterColumnWatermark" xml:space="preserve">
+    <value>Cột</value>
+  </data>
+  <data name="FilterConditionEnabledName" xml:space="preserve">
+    <value>Bao gồm điều kiện lọc này</value>
+  </data>
+  <data name="FilterConditionEnabledTooltip" xml:space="preserve">
+    <value>Bao gồm điều kiện này khi áp dụng bộ lọc</value>
+  </data>
+  <data name="FilterListCount" xml:space="preserve">
+    <value>Bộ lọc IN yêu cầu từ 1 đến {max} giá trị phân tách bằng dấu phẩy.</value>
+  </data>
+  <data name="FilterListTooLong" xml:space="preserve">
+    <value>Danh sách bộ lọc bị giới hạn ở mức 64 KiB văn bản.</value>
+  </data>
+  <data name="FilterOperatorAtLeast" xml:space="preserve">
+    <value>Lớn hơn hoặc bằng</value>
+  </data>
+  <data name="FilterOperatorAtMost" xml:space="preserve">
+    <value>Nhỏ hơn hoặc bằng</value>
+  </data>
+  <data name="FilterOperatorContains" xml:space="preserve">
+    <value>Chứa</value>
+  </data>
+  <data name="FilterOperatorEndsWith" xml:space="preserve">
+    <value>Kết thúc bằng</value>
+  </data>
+  <data name="FilterOperatorEqual" xml:space="preserve">
+    <value>Bằng</value>
+  </data>
+  <data name="FilterOperatorGreaterThan" xml:space="preserve">
+    <value>Lớn hơn</value>
+  </data>
+  <data name="FilterOperatorIn" xml:space="preserve">
+    <value>Thuộc danh sách</value>
+  </data>
+  <data name="FilterOperatorIsNotNull" xml:space="preserve">
+    <value>Không phải NULL</value>
+  </data>
+  <data name="FilterOperatorIsNull" xml:space="preserve">
+    <value>Là NULL</value>
+  </data>
+  <data name="FilterOperatorLessThan" xml:space="preserve">
+    <value>Nhỏ hơn</value>
+  </data>
+  <data name="FilterOperatorName" xml:space="preserve">
+    <value>Toán tử lọc</value>
+  </data>
+  <data name="FilterOperatorNotContains" xml:space="preserve">
+    <value>Không chứa</value>
+  </data>
+  <data name="FilterOperatorNotEqual" xml:space="preserve">
+    <value>Không bằng</value>
+  </data>
+  <data name="FilterOperatorNotIn" xml:space="preserve">
+    <value>Không thuộc danh sách</value>
+  </data>
+  <data name="FilterOperatorStartsWith" xml:space="preserve">
+    <value>Bắt đầu bằng</value>
+  </data>
+  <data name="FilterOperatorWatermark" xml:space="preserve">
+    <value>Toán tử</value>
+  </data>
+  <data name="FilterToggle" xml:space="preserve">
+    <value>Lọc</value>
+  </data>
+  <data name="FilterValueName" xml:space="preserve">
+    <value>Giá trị lọc</value>
+  </data>
+  <data name="ImportBusy" xml:space="preserve">
+    <value>Hiện không thể nhập hàng. Hãy thử lại khi thay đổi hiện tại hoàn tất.</value>
+  </data>
+  <data name="ImportCsv" xml:space="preserve">
+    <value>Nhập CSV…</value>
+  </data>
+  <data name="ImportCsvDialogTitle" xml:space="preserve">
+    <value>Nhập hàng CSV</value>
+  </data>
+  <data name="ImportCsvFailed" xml:space="preserve">
+    <value>Asura không thể nhập tệp CSV. {reason}</value>
+  </data>
+  <data name="ImportCsvName" xml:space="preserve">
+    <value>Nhập các hàng cơ sở dữ liệu từ CSV</value>
+  </data>
+  <data name="ImportPageChangedWhileOpen" xml:space="preserve">
+    <value>Trang cơ sở dữ liệu đã thay đổi trong khi tệp CSV đang mở. Hãy bắt đầu nhập lại.</value>
+  </data>
+  <data name="ImportPageChangedWhileReading" xml:space="preserve">
+    <value>Trang cơ sở dữ liệu đã thay đổi trong khi đang đọc tệp CSV. Hãy bắt đầu nhập lại.</value>
+  </data>
+  <data name="ImportedPanelNeedsConnection" xml:space="preserve">
+    <value>Ngăn cơ sở dữ liệu đã nhập này cần một kết nối. Đích cục bộ trên thiết bị và thông tin xác thực của nó đã không được nhập.</value>
+  </data>
+  <data name="IndexesColumnsHeader" xml:space="preserve">
+    <value>Cột</value>
+  </data>
+  <data name="IndexesGridName" xml:space="preserve">
+    <value>Chỉ mục của đối tượng cơ sở dữ liệu</value>
+  </data>
+  <data name="IndexesNameHeader" xml:space="preserve">
+    <value>Chỉ mục</value>
+  </data>
+  <data name="IndexesPredicateHeader" xml:space="preserve">
+    <value>Vị từ hoặc biểu thức</value>
+  </data>
+  <data name="IndexesStatusHeader" xml:space="preserve">
+    <value>Trạng thái</value>
+  </data>
+  <data name="IndexesUniqueHeader" xml:space="preserve">
+    <value>Duy nhất</value>
+  </data>
+  <data name="InsertValueUnsafe" xml:space="preserve">
+    <value>Giá trị trong “{column}” không thể ghi an toàn vào tập lệnh INSERT. Hãy sao chép các hàng bằng cách khác, chẳng hạn như CSV.</value>
+  </data>
+  <data name="InspectorApplyFieldName" xml:space="preserve">
+    <value>Áp dụng {name}</value>
+  </data>
+  <data name="InspectorApplyValueTooltip" xml:space="preserve">
+    <value>Áp dụng (lưu tạm thay đổi; bấm Lưu để ghi nhận hàng)</value>
+  </data>
+  <data name="InspectorCopyAsCsvName" xml:space="preserve">
+    <value>Sao chép hàng dưới dạng CSV</value>
+  </data>
+  <data name="InspectorCopyAsInsertName" xml:space="preserve">
+    <value>Sao chép hàng dưới dạng câu lệnh SQL INSERT</value>
+  </data>
+  <data name="InspectorCopyAsInsertTooltip" xml:space="preserve">
+    <value>Câu lệnh INSERT có thể thực thi cho cơ sở dữ liệu hiện tại</value>
+  </data>
+  <data name="InspectorCopyAsJsonName" xml:space="preserve">
+    <value>Sao chép hàng dưới dạng JSON</value>
+  </data>
+  <data name="InspectorCopyAsLabel" xml:space="preserve">
+    <value>Sao chép dưới dạng</value>
+  </data>
+  <data name="InspectorCopyAsName" xml:space="preserve">
+    <value>Sao chép hàng ở định dạng khác</value>
+  </data>
+  <data name="InspectorCopyAsTooltip" xml:space="preserve">
+    <value>Sao chép hàng này ở định dạng khác</value>
+  </data>
+  <data name="InspectorDraftValueName" xml:space="preserve">
+    <value>Giá trị nháp cho {name}</value>
+  </data>
+  <data name="InspectorEditFieldName" xml:space="preserve">
+    <value>Chỉnh sửa {name}</value>
+  </data>
+  <data name="InspectorEditValueTooltip" xml:space="preserve">
+    <value>Chỉnh sửa giá trị này</value>
+  </data>
+  <data name="InspectorRevertFieldName" xml:space="preserve">
+    <value>Hoàn tác {name}</value>
+  </data>
+  <data name="InspectorRevertValueTooltip" xml:space="preserve">
+    <value>Hoàn tác chỉnh sửa này</value>
+  </data>
+  <data name="InvalidValueBoolean" xml:space="preserve">
+    <value>“{value}” không phải là true hoặc false.</value>
+  </data>
+  <data name="InvalidValueDate" xml:space="preserve">
+    <value>“{value}” không phải là ngày hợp lệ, ví dụ: 2026-10-08.</value>
+  </data>
+  <data name="InvalidValueDuration" xml:space="preserve">
+    <value>“{value}” không phải là khoảng thời gian hợp lệ, ví dụ: 01:30:00.</value>
+  </data>
+  <data name="InvalidValueGuid" xml:space="preserve">
+    <value>“{value}” không phải là UUID.</value>
+  </data>
+  <data name="InvalidValueInteger" xml:space="preserve">
+    <value>“{value}” không phải là số nguyên.</value>
+  </data>
+  <data name="InvalidValueJson" xml:space="preserve">
+    <value>“{value}” không phải là JSON hợp lệ.</value>
+  </data>
+  <data name="InvalidValueNumber" xml:space="preserve">
+    <value>“{value}” không phải là số.</value>
+  </data>
+  <data name="InvalidValueOther" xml:space="preserve">
+    <value>“{value}” không phải là giá trị mà cột này chấp nhận.</value>
+  </data>
+  <data name="InvalidValueTime" xml:space="preserve">
+    <value>“{value}” không phải là giờ hợp lệ, ví dụ: 14:30:00.</value>
+  </data>
+  <data name="InvalidValueTimestamp" xml:space="preserve">
+    <value>“{value}” không phải là ngày và giờ hợp lệ, ví dụ: 2026-10-08 14:30:00.</value>
+  </data>
+  <data name="InvalidValueTimestampWithZone" xml:space="preserve">
+    <value>“{value}” không phải là ngày và giờ kèm múi giờ hợp lệ, ví dụ: 2026-10-08 14:30:00+02:00.</value>
+  </data>
+  <data name="InvalidValueUnsignedInteger" xml:space="preserve">
+    <value>“{value}” không phải là số nguyên từ 0 trở lên.</value>
+  </data>
+  <data name="JsonExportDuplicateColumn" xml:space="preserve">
+    <value>Xuất JSON yêu cầu tên cột phải là duy nhất, nhưng “{column}” xuất hiện nhiều hơn một lần. Hãy xuất dưới dạng CSV thay thế.</value>
+  </data>
+  <data name="KillSwitchBlocking" xml:space="preserve">
+    <value>Tuyến mạng của không gian làm việc đang ngừng hoạt động và công tắc ngắt kết nối (kill switch) đang chặn lưu lượng cho đến khi kết nối trở lại. Hãy kết nối lại mạng của không gian làm việc hoặc tắt công tắc ngắt kết nối trong Cài đặt không gian làm việc rồi thử lại.</value>
+  </data>
+  <data name="NextPageName" xml:space="preserve">
+    <value>Hiển thị trang cơ sở dữ liệu tiếp theo</value>
+  </data>
+  <data name="NextPageTooltip" xml:space="preserve">
+    <value>Trang tiếp theo</value>
+  </data>
+  <data name="NextStepCheckConnection" xml:space="preserve">
+    <value>Hãy kiểm tra cài đặt kết nối rồi kết nối lại.</value>
+  </data>
+  <data name="NextStepCheckFilters" xml:space="preserve">
+    <value>Hãy kiểm tra bộ lọc và thứ tự sắp xếp rồi thử lại.</value>
+  </data>
+  <data name="NextStepCorrectValues" xml:space="preserve">
+    <value>Các chỉnh sửa của bạn vẫn được giữ lại. Hãy sửa các giá trị rồi lưu lại.</value>
+  </data>
+  <data name="NextStepReloadTable" xml:space="preserve">
+    <value>Hãy tải lại bảng để xem chúng.</value>
+  </data>
+  <data name="NextStepSaveAgain" xml:space="preserve">
+    <value>Các chỉnh sửa của bạn vẫn được giữ lại. Hãy lưu lại; nếu vẫn thất bại, hãy kết nối lại.</value>
+  </data>
+  <data name="NextStepTryAgain" xml:space="preserve">
+    <value>Hãy thử lại; nếu vẫn thất bại, hãy kết nối lại.</value>
+  </data>
+  <data name="NoConnectionHint" xml:space="preserve">
+    <value>Chưa có kết nối — hãy chọn một kết nối từ trình đơn kết nối.</value>
+  </data>
+  <data name="ObjectActionsName" xml:space="preserve">
+    <value>Thao tác đối tượng cơ sở dữ liệu</value>
+  </data>
+  <data name="ObjectCount" xml:space="preserve">
+    <value>{count, plural, =0 {Không có đối tượng} other {# đối tượng}}</value>
+  </data>
+  <data name="ObjectFilterName" xml:space="preserve">
+    <value>Lọc đối tượng cơ sở dữ liệu</value>
+  </data>
+  <data name="ObjectFilterWatermark" xml:space="preserve">
+    <value>Lọc đối tượng</value>
+  </data>
+  <data name="ObjectKindTable" xml:space="preserve">
+    <value>Bảng</value>
+  </data>
+  <data name="ObjectKindView" xml:space="preserve">
+    <value>Khung nhìn</value>
+  </data>
+  <data name="ObjectListSplitterName" xml:space="preserve">
+    <value>Thay đổi kích thước danh sách đối tượng cơ sở dữ liệu</value>
+  </data>
+  <data name="ObjectPerspectiveData" xml:space="preserve">
+    <value>Dữ liệu</value>
+  </data>
+  <data name="ObjectPerspectiveDataName" xml:space="preserve">
+    <value>Hiển thị dữ liệu bảng</value>
+  </data>
+  <data name="ObjectPerspectiveIndexes" xml:space="preserve">
+    <value>Chỉ mục</value>
+  </data>
+  <data name="ObjectPerspectiveIndexesName" xml:space="preserve">
+    <value>Hiển thị chỉ mục bảng</value>
+  </data>
+  <data name="ObjectPerspectiveName" xml:space="preserve">
+    <value>Chế độ xem đối tượng</value>
+  </data>
+  <data name="ObjectPerspectiveStructure" xml:space="preserve">
+    <value>Cấu trúc</value>
+  </data>
+  <data name="ObjectPerspectiveStructureName" xml:space="preserve">
+    <value>Hiển thị cấu trúc bảng</value>
+  </data>
+  <data name="ObjectPickerName" xml:space="preserve">
+    <value>Chọn một đối tượng cơ sở dữ liệu</value>
+  </data>
+  <data name="ObjectPickerPlaceholder" xml:space="preserve">
+    <value>Đối tượng</value>
+  </data>
+  <data name="OpenCellEditor" xml:space="preserve">
+    <value>Mở trình chỉnh sửa ô…</value>
+  </data>
+  <data name="OpenCellEditorName" xml:space="preserve">
+    <value>Mở ô cơ sở dữ liệu đang chọn trong trình chỉnh sửa ô</value>
+  </data>
+  <data name="OpenInNewPanel" xml:space="preserve">
+    <value>Mở trong ngăn mới</value>
+  </data>
+  <data name="OpenInNewPanelName" xml:space="preserve">
+    <value>Mở đối tượng này trong ngăn mới bên cạnh ngăn này</value>
+  </data>
+  <data name="OpenInNewTab" xml:space="preserve">
+    <value>Mở trong thẻ mới</value>
+  </data>
+  <data name="OpenInNewTabName" xml:space="preserve">
+    <value>Mở đối tượng này trong thẻ mới</value>
+  </data>
+  <data name="OpenInViewer" xml:space="preserve">
+    <value>Mở trong trình xem</value>
+  </data>
+  <data name="OpenInViewerName" xml:space="preserve">
+    <value>Mở cơ sở dữ liệu này trong thẻ Cơ sở dữ liệu</value>
+  </data>
+  <data name="OpenInViewerTooltip" xml:space="preserve">
+    <value>Mở cơ sở dữ liệu này trong thẻ trình xem đầy đủ</value>
+  </data>
+  <data name="OpenObjectName" xml:space="preserve">
+    <value>Mở {name}</value>
+  </data>
+  <data name="OpenStructure" xml:space="preserve">
+    <value>Mở cấu trúc</value>
+  </data>
+  <data name="OpenStructureName" xml:space="preserve">
+    <value>Mở cấu trúc của đối tượng này</value>
+  </data>
+  <data name="OracleEmptyText" xml:space="preserve">
+    <value>Oracle lưu văn bản trống dưới dạng NULL. Hãy nhập giá trị cho “{column}” hoặc đặt thành NULL.</value>
+  </data>
+  <data name="OtherCount" xml:space="preserve">
+    <value>{count, plural, other {# mục khác}}</value>
+  </data>
+  <data name="OverviewSchemaHeader" xml:space="preserve">
+    <value>Lược đồ</value>
+  </data>
+  <data name="PageEmptySummary" xml:space="preserve">
+    <value>Không có hàng · {elapsed} ms</value>
+  </data>
+  <data name="PagePosition" xml:space="preserve">
+    <value>Trang {page, number}</value>
+  </data>
+  <data name="PagePositionName" xml:space="preserve">
+    <value>Vị trí trang cơ sở dữ liệu</value>
+  </data>
+  <data name="PagePositionOfTotal" xml:space="preserve">
+    <value>Trang {page, number} / {pages, number}</value>
+  </data>
+  <data name="PageSizeOutOfRange" xml:space="preserve">
+    <value>Kích thước trang phải nằm trong khoảng từ 1 đến {max}.</value>
+  </data>
+  <data name="PageSummary" xml:space="preserve">
+    <value>Hàng {first, number}–{last, number} · {elapsed} ms</value>
+  </data>
+  <data name="PageTruncatedSummary" xml:space="preserve">
+    <value>{count, plural, other {# hàng đầu · phân trang cần khóa chính · {elapsed} ms}}</value>
+  </data>
+  <data name="PanelKindLabel" xml:space="preserve">
+    <value>Cơ sở dữ liệu</value>
+  </data>
+  <data name="PanelName" xml:space="preserve">
+    <value>Ngăn Cơ sở dữ liệu</value>
+  </data>
+  <data name="PasswordPromptBody" xml:space="preserve">
+    <value>Kết nối này được lưu không kèm mật khẩu. Mật khẩu bạn nhập chỉ được dùng cho phiên này.</value>
+  </data>
+  <data name="PasswordPromptCancelName" xml:space="preserve">
+    <value>Hủy lời nhắc nhập mật khẩu</value>
+  </data>
+  <data name="PasswordPromptConnectName" xml:space="preserve">
+    <value>Kết nối bằng mật khẩu này</value>
+  </data>
+  <data name="PasswordPromptFallbackName" xml:space="preserve">
+    <value>Cơ sở dữ liệu</value>
+  </data>
+  <data name="PasswordPromptFieldName" xml:space="preserve">
+    <value>Mật khẩu cơ sở dữ liệu</value>
+  </data>
+  <data name="PasswordPromptFieldNameFor" xml:space="preserve">
+    <value>Mật khẩu {name}</value>
+  </data>
+  <data name="PasswordPromptSaveBody" xml:space="preserve">
+    <value>Dùng mật khẩu này cho phiên hiện tại hoặc lưu an toàn cho các kết nối sau.</value>
+  </data>
+  <data name="PasswordPromptSavePasswordName" xml:space="preserve">
+    <value>Lưu mật khẩu vào {store}</value>
+  </data>
+  <data name="PasswordPromptTitle" xml:space="preserve">
+    <value>Mật khẩu cơ sở dữ liệu</value>
+  </data>
+  <data name="PasswordPromptTitleFor" xml:space="preserve">
+    <value>Mật khẩu {name}</value>
+  </data>
+  <data name="PasteCell" xml:space="preserve">
+    <value>Dán</value>
+  </data>
+  <data name="PasteCellName" xml:space="preserve">
+    <value>Dán giá trị ô cơ sở dữ liệu từ bảng nhớ tạm</value>
+  </data>
+  <data name="PasteFailed" xml:space="preserve">
+    <value>Asura không thể dán từ bảng nhớ tạm. {reason}</value>
+  </data>
+  <data name="PendingChangesBeforeConnectionChange" xml:space="preserve">
+    <value>Hãy lưu hoặc hoàn tác các thay đổi hàng đang chờ trước khi đổi kết nối.</value>
+  </data>
+  <data name="PendingChangesBeforeDatabaseSwitch" xml:space="preserve">
+    <value>Hãy lưu hoặc hoàn tác các thay đổi hàng đang chờ trước khi chuyển cơ sở dữ liệu.</value>
+  </data>
+  <data name="PendingChangesBeforeDisconnect" xml:space="preserve">
+    <value>Hãy lưu hoặc hoàn tác các thay đổi hàng đang chờ trước khi ngắt kết nối.</value>
+  </data>
+  <data name="PendingChangesBeforeDriverChange" xml:space="preserve">
+    <value>Hãy lưu hoặc hoàn tác các thay đổi hàng đang chờ trước khi đổi trình điều khiển cơ sở dữ liệu.</value>
+  </data>
+  <data name="PendingChangesBeforeLeavingObject" xml:space="preserve">
+    <value>Hãy lưu hoặc hoàn tác các thay đổi hàng đang chờ trước khi rời khỏi đối tượng này.</value>
+  </data>
+  <data name="PendingChangesBeforeOpeningObject" xml:space="preserve">
+    <value>Hãy lưu hoặc hoàn tác các thay đổi hàng đang chờ trước khi mở đối tượng khác.</value>
+  </data>
+  <data name="PendingChangesBeforeReconnect" xml:space="preserve">
+    <value>Hãy lưu hoặc hoàn tác các thay đổi hàng đang chờ trước khi kết nối lại.</value>
+  </data>
+  <data name="PendingChangesBeforeRouteChange" xml:space="preserve">
+    <value>Hãy lưu hoặc hoàn tác các thay đổi hàng đang chờ trước khi đổi tuyến kết nối.</value>
+  </data>
+  <data name="PendingChangesBeforeRunningSql" xml:space="preserve">
+    <value>Hãy lưu hoặc hoàn tác các thay đổi hàng đang chờ trước khi chạy SQL.</value>
+  </data>
+  <data name="PendingChangesFirst" xml:space="preserve">
+    <value>Hãy lưu hoặc hoàn tác các thay đổi hàng đang chờ trước.</value>
+  </data>
+  <data name="PortOutOfRange" xml:space="preserve">
+    <value>Cổng phải là số từ 1 đến 65535.</value>
+  </data>
+  <data name="PreviousPageName" xml:space="preserve">
+    <value>Hiển thị trang cơ sở dữ liệu trước</value>
+  </data>
+  <data name="PreviousPageTooltip" xml:space="preserve">
+    <value>Trang trước</value>
+  </data>
+  <data name="QueryResultsTitle" xml:space="preserve">
+    <value>Kết quả truy vấn</value>
+  </data>
+  <data name="QuerySummary" xml:space="preserve">
+    <value>{count, plural, =0 {Không có hàng · {elapsed} ms} other {# hàng · {elapsed} ms}}</value>
+  </data>
+  <data name="QueryTruncatedSummary" xml:space="preserve">
+    <value>{count, plural, other {# hàng đầu (đã cắt bớt) · {elapsed} ms}}</value>
+  </data>
+  <data name="QuickFilter" xml:space="preserve">
+    <value>Lọc nhanh</value>
+  </data>
+  <data name="QuickFilterContains" xml:space="preserve">
+    <value>{column} chứa {value}</value>
+  </data>
+  <data name="QuickFilterHasPrefix" xml:space="preserve">
+    <value>{column} bắt đầu bằng {value}</value>
+  </data>
+  <data name="QuickFilterHasSuffix" xml:space="preserve">
+    <value>{column} kết thúc bằng {value}</value>
+  </data>
+  <data name="QuickFilterItemName" xml:space="preserve">
+    <value>Lọc nhanh {column} bằng {filterOperator}</value>
+  </data>
+  <data name="QuickFilterName" xml:space="preserve">
+    <value>Lọc nhanh ô cơ sở dữ liệu đang chọn</value>
+  </data>
+  <data name="QuickFilterNoValue" xml:space="preserve">
+    <value>{column} không chứa giá trị lọc hợp lệ.</value>
+  </data>
+  <data name="QuickFilterNotContains" xml:space="preserve">
+    <value>{column} không chứa {value}</value>
+  </data>
+  <data name="QuickFilterUnavailable" xml:space="preserve">
+    <value>{filterOperator} không khả dụng cho {column}.</value>
+  </data>
+  <data name="ReadOnlyDisplayOnlyKey" xml:space="preserve">
+    <value>Giá trị khóa chính này không thể chỉnh sửa an toàn tại đây. Hãy chỉnh sửa bằng SQL thay thế.</value>
+  </data>
+  <data name="ReadOnlyQueryNotOneTable" xml:space="preserve">
+    <value>Kết quả truy vấn này không ánh xạ chính xác tới một bảng có thể chỉnh sửa.</value>
+  </data>
+  <data name="ReadOnlyReasonName" xml:space="preserve">
+    <value>Lý do cơ sở dữ liệu chỉ đọc</value>
+  </data>
+  <data name="ReadOnlyRunPreview" xml:space="preserve">
+    <value>Hãy chạy xem trước bảng để chỉnh sửa hàng.</value>
+  </data>
+  <data name="ReadOnlyStatementResult" xml:space="preserve">
+    <value>Kết quả câu lệnh này có thể sao chép hoặc xuất, nhưng không thể chạy lại, lọc, sắp xếp hoặc chỉnh sửa một cách an toàn.</value>
+  </data>
+  <data name="Reconnect" xml:space="preserve">
+    <value>Kết nối lại</value>
+  </data>
+  <data name="RecoveryError" xml:space="preserve">
+    <value>Asura không thể khôi phục kết nối cơ sở dữ liệu. Hãy mở khóa {store} rồi thử lại, hoặc chọn lại kết nối.</value>
+  </data>
+  <data name="RecoveryFailed" xml:space="preserve">
+    <value>Asura không thể khôi phục kết nối cơ sở dữ liệu này từ {store}. Hãy mở khóa {store} rồi thử lại, hoặc chọn lại kết nối.</value>
+  </data>
+  <data name="RecoveryHeading" xml:space="preserve">
+    <value>Kết nối cơ sở dữ liệu</value>
+  </data>
+  <data name="RecoveryRestoring" xml:space="preserve">
+    <value>Đang khôi phục kết nối cơ sở dữ liệu từ {store}…</value>
+  </data>
+  <data name="RefreshPageName" xml:space="preserve">
+    <value>Làm mới trang cơ sở dữ liệu hiện tại</value>
+  </data>
+  <data name="RemoveFilterConditionName" xml:space="preserve">
+    <value>Xóa điều kiện lọc này</value>
+  </data>
+  <data name="RemoveFilterConditionTooltip" xml:space="preserve">
+    <value>Xóa điều kiện này</value>
+  </data>
+  <data name="RevertChanges" xml:space="preserve">
+    <value>Hoàn tác</value>
+  </data>
+  <data name="RevertChangesName" xml:space="preserve">
+    <value>Hoàn tác các thay đổi cơ sở dữ liệu chưa lưu</value>
+  </data>
+  <data name="RevertChangesTooltip" xml:space="preserve">
+    <value>Hoàn tác các thay đổi chưa lưu</value>
+  </data>
+  <data name="RowCountPlain" xml:space="preserve">
+    <value>{count, plural, other {# hàng}}</value>
+  </data>
+  <data name="RowsAffectedSummary" xml:space="preserve">
+    <value>{count, plural, other {# hàng bị ảnh hưởng · {elapsed} ms}}</value>
+  </data>
+  <data name="RowsContextMenuName" xml:space="preserve">
+    <value>Trình đơn ngữ cảnh hàng cơ sở dữ liệu</value>
+  </data>
+  <data name="RowsGridName" xml:space="preserve">
+    <value>Các hàng cơ sở dữ liệu</value>
+  </data>
+  <data name="RowsPerPageHelp" xml:space="preserve">
+    <value>Nhập giá trị từ 1 đến 5000, rồi nhấn Enter</value>
+  </data>
+  <data name="RowsPerPageLabel" xml:space="preserve">
+    <value>Số hàng mỗi trang:</value>
+  </data>
+  <data name="RowsPerPageName" xml:space="preserve">
+    <value>Giới hạn số hàng mỗi trang cơ sở dữ liệu</value>
+  </data>
+  <data name="RowsPerPageTooltip" xml:space="preserve">
+    <value>Số hàng mỗi trang, từ 1 đến 5000</value>
+  </data>
+  <data name="RunSqlName" xml:space="preserve">
+    <value>Chạy câu lệnh SQL</value>
+  </data>
+  <data name="SaveChangesName" xml:space="preserve">
+    <value>Lưu các thay đổi cơ sở dữ liệu</value>
+  </data>
+  <data name="SaveChangesTooltip" xml:space="preserve">
+    <value>Lưu thay đổi</value>
+  </data>
+  <data name="SaveConflict" xml:space="preserve">
+    <value>Hàng đã thay đổi trong cơ sở dữ liệu. Hãy tải lại trước khi lưu lại.</value>
+  </data>
+  <data name="SaveConnectionFailed" xml:space="preserve">
+    <value>Asura không thể lưu kết nối vào {store}. Kết nối đã lưu trước đó vẫn giữ nguyên.</value>
+  </data>
+  <data name="SaveConnectionFailedCleanup" xml:space="preserve">
+    <value>Asura không thể lưu kết nối vào {store}. Kết nối đã lưu trước đó vẫn giữ nguyên. Bạn có thể cần xóa thông tin xác thực khôi phục không còn dùng trong Bảo mật &amp; Bí mật.</value>
+  </data>
+  <data name="SaveDiagramDialogTitle" xml:space="preserve">
+    <value>Lưu sơ đồ ER</value>
+  </data>
+  <data name="SavedChanges" xml:space="preserve">
+    <value>{count, plural, other {Đã lưu # thay đổi}}</value>
+  </data>
+  <data name="SelectConnection" xml:space="preserve">
+    <value>Chọn kết nối</value>
+  </data>
+  <data name="SelectedFileTooLarge" xml:space="preserve">
+    <value>Tệp đã chọn lớn hơn 16 MiB.</value>
+  </data>
+  <data name="SelectedRowTitle" xml:space="preserve">
+    <value>Hàng {row, number}</value>
+  </data>
+  <data name="SelectedRowsTitle" xml:space="preserve">
+    <value>Hàng {row, number} · Đã chọn {count, number}</value>
+  </data>
+  <data name="ServerReasonLine" xml:space="preserve">
+    <value>dòng {line}</value>
+  </data>
+  <data name="ServerReasonPosition" xml:space="preserve">
+    <value>vị trí {position}</value>
+  </data>
+  <data name="SetCellDefaultName" xml:space="preserve">
+    <value>Đặt ô cơ sở dữ liệu đang chọn thành DEFAULT từ trình đơn ngữ cảnh</value>
+  </data>
+  <data name="SetCellEmpty" xml:space="preserve">
+    <value>Trống</value>
+  </data>
+  <data name="SetCellEmptyName" xml:space="preserve">
+    <value>Đặt ô cơ sở dữ liệu đang chọn thành văn bản trống</value>
+  </data>
+  <data name="SetCellFromFile" xml:space="preserve">
+    <value>Chọn tệp…</value>
+  </data>
+  <data name="SetCellFromFileName" xml:space="preserve">
+    <value>Đặt giá trị ô cơ sở dữ liệu đang chọn từ tệp</value>
+  </data>
+  <data name="SetCellNullName" xml:space="preserve">
+    <value>Đặt ô cơ sở dữ liệu đang chọn thành NULL từ trình đơn ngữ cảnh</value>
+  </data>
+  <data name="SetCellValue" xml:space="preserve">
+    <value>Đặt giá trị</value>
+  </data>
+  <data name="SetCellValueName" xml:space="preserve">
+    <value>Đặt giá trị ô cơ sở dữ liệu đang chọn</value>
+  </data>
+  <data name="SettingsConnectionGone" xml:space="preserve">
+    <value>Kết nối cơ sở dữ liệu đó không còn tồn tại.</value>
+  </data>
+  <data name="SettingsConnectionNameRequired" xml:space="preserve">
+    <value>Kết nối cơ sở dữ liệu đã lưu cần có tên.</value>
+  </data>
+  <data name="SettingsDraftAlreadySaved" xml:space="preserve">
+    <value>Bản nháp cơ sở dữ liệu đó đã được lưu rồi. Hãy mở lại trước khi chỉnh sửa.</value>
+  </data>
+  <data name="SettingsEnterPasswordFirst" xml:space="preserve">
+    <value>Hãy nhập mật khẩu trước khi lưu.</value>
+  </data>
+  <data name="SettingsUnusedPasswordNotRemoved" xml:space="preserve">
+    <value>Asura không thể xóa mật khẩu cơ sở dữ liệu không còn dùng khỏi {store}. Hãy xóa trong Cài đặt › Bảo mật &amp; Bí mật.</value>
+  </data>
+  <data name="ShowObjectsTooltip" xml:space="preserve">
+    <value>Hiển thị các đối tượng cơ sở dữ liệu</value>
+  </data>
+  <data name="ShowOverviewName" xml:space="preserve">
+    <value>Hiển thị tổng quan cơ sở dữ liệu</value>
+  </data>
+  <data name="SingleRowOnly" xml:space="preserve">
+    <value>Hãy chọn một hàng duy nhất để sử dụng tùy chọn này.</value>
+  </data>
+  <data name="SortHeaderHelp" xml:space="preserve">
+    <value>{state, select, ascending {{type}; tăng dần} descending {{type}; giảm dần} other {{type}; chưa sắp xếp}}</value>
+  </data>
+  <data name="SortHeaderName" xml:space="preserve">
+    <value>{state, select, ascending {Sắp xếp cột cơ sở dữ liệu {column}, tăng dần} descending {Sắp xếp cột cơ sở dữ liệu {column}, giảm dần} other {Sắp xếp cột cơ sở dữ liệu {column}, chưa sắp xếp}}</value>
+  </data>
+  <data name="SpreadsheetRiskName" xml:space="preserve">
+    <value>Rủi ro công thức bảng tính</value>
+  </data>
+  <data name="SpreadsheetRiskNotice" xml:space="preserve">
+    <value>Dữ liệu này chứa các ô hoặc tiêu đề giống công thức. Ứng dụng bảng tính có thể thực thi chúng khi dán hoặc nhập. Các giá trị vẫn giữ nguyên; hãy kiểm tra kỹ trước khi mở trong bảng tính.</value>
+  </data>
+  <data name="SqlCompletionUnavailable" xml:space="preserve">
+    <value>Tính năng gợi ý hoàn thành SQL không khả dụng.</value>
+  </data>
+  <data name="SqlCoverageNoFunctions" xml:space="preserve">
+    <value>Siêu dữ liệu hàm máy chủ không khả dụng; các hàm dựng sẵn chưa được xác minh đã bị lược bỏ.</value>
+  </data>
+  <data name="SqlCoverageNoIntrinsics" xml:space="preserve">
+    <value>Siêu dữ liệu toán tử nội tại không khả dụng; các thành phần dựng sẵn đơn lẻ chưa được xác minh đã bị lược bỏ.</value>
+  </data>
+  <data name="SqlCoveragePartial" xml:space="preserve">
+    <value>Siêu dữ liệu hàm máy chủ chưa đầy đủ; các hàm dựng sẵn chưa được xác minh đã bị lược bỏ.</value>
+  </data>
+  <data name="SqlCoverageUserRoutinesOnly" xml:space="preserve">
+    <value>Siêu dữ liệu máy chủ chỉ bao gồm các thủ tục do người dùng định nghĩa; các thành phần dựng sẵn chưa được xác minh đã bị lược bỏ.</value>
+  </data>
+  <data name="SqlEditorName" xml:space="preserve">
+    <value>Câu lệnh SQL</value>
+  </data>
+  <data name="SqlErrorCount" xml:space="preserve">
+    <value>{count, plural, other {# lỗi}}</value>
+  </data>
+  <data name="SqlLanguageAvailable" xml:space="preserve">
+    <value>Tính năng gợi ý hoàn thành và kiểm tra SQL đang khả dụng.</value>
+  </data>
+  <data name="SqlLanguageConnectFirst" xml:space="preserve">
+    <value>Hãy kết nối tới cơ sở dữ liệu để bật tính năng gợi ý hoàn thành và kiểm tra SQL.</value>
+  </data>
+  <data name="SqlLanguageFailed" xml:space="preserve">
+    <value>Tính năng gợi ý hoàn thành và kiểm tra SQL không khả dụng cho kết nối này. Hãy kết nối lại để thử lại.</value>
+  </data>
+  <data name="SqlLanguageKnows" xml:space="preserve">
+    <value>Tính năng gợi ý hoàn thành và kiểm tra SQL nhận biết {objects, plural, other {# đối tượng cơ sở dữ liệu}} và {routines, plural, other {# thủ tục máy chủ}}. {coverage}</value>
+  </data>
+  <data name="SqlLanguageKnowsPartial" xml:space="preserve">
+    <value>Tính năng gợi ý hoàn thành và kiểm tra SQL nhận biết {objects, plural, other {# đối tượng cơ sở dữ liệu}} và {routines, plural, other {# thủ tục máy chủ}} từ danh mục giới hạn. {limitation} {coverage}</value>
+  </data>
+  <data name="SqlLanguageLoading" xml:space="preserve">
+    <value>Đang tải danh mục cơ sở dữ liệu cho tính năng gợi ý hoàn thành SQL…</value>
+  </data>
+  <data name="SqlLanguageNotInVersion" xml:space="preserve">
+    <value>Tính năng gợi ý hoàn thành và kiểm tra SQL không khả dụng trong phiên bản Asura này.</value>
+  </data>
+  <data name="SqlLanguageNotInstalled" xml:space="preserve">
+    <value>Tính năng gợi ý hoàn thành và kiểm tra SQL chưa được cài đặt cùng bản Asura này.</value>
+  </data>
+  <data name="SqlLanguageUnavailable" xml:space="preserve">
+    <value>Tính năng gợi ý hoàn thành và kiểm tra SQL không khả dụng.</value>
+  </data>
+  <data name="SqlLanguageWorkerRefused" xml:space="preserve">
+    <value>Tính năng gợi ý hoàn thành và kiểm tra SQL không khả dụng cho kết nối này.</value>
+  </data>
+  <data name="SqlLanguageWorkerStartFailed" xml:space="preserve">
+    <value>Tính năng gợi ý hoàn thành và kiểm tra SQL không thể khởi động. Asura sẽ thử lại ngay.</value>
+  </data>
+  <data name="SqlLanguageWorkerStopped" xml:space="preserve">
+    <value>Tính năng gợi ý hoàn thành và kiểm tra SQL đã ngừng hoạt động. Asura sẽ khởi động lại ngay.</value>
+  </data>
+  <data name="SqlLanguageWorkerTimedOut" xml:space="preserve">
+    <value>Tính năng gợi ý hoàn thành và kiểm tra SQL phản hồi quá lâu. Asura sẽ thử lại ngay.</value>
+  </data>
+  <data name="SqlNoteCount" xml:space="preserve">
+    <value>{count, plural, other {# ghi chú}}</value>
+  </data>
+  <data name="SqlWarningCount" xml:space="preserve">
+    <value>{count, plural, other {# cảnh báo}}</value>
+  </data>
+  <data name="StateName" xml:space="preserve">
+    <value>Trạng thái cơ sở dữ liệu</value>
+  </data>
+  <data name="StatusConnectedObjects" xml:space="preserve">
+    <value>{count, plural, other {Đã kết nối · # đối tượng}}</value>
+  </data>
+  <data name="StatusNotConnected" xml:space="preserve">
+    <value>Chưa kết nối</value>
+  </data>
+  <data name="StatusWorking" xml:space="preserve">
+    <value>Đang xử lý…</value>
+  </data>
+  <data name="StructureColumnHeader" xml:space="preserve">
+    <value>Cột</value>
+  </data>
+  <data name="StructureDefaultHeader" xml:space="preserve">
+    <value>Mặc định</value>
+  </data>
+  <data name="StructureFlagsHeader" xml:space="preserve">
+    <value>Cờ</value>
+  </data>
+  <data name="StructureGridName" xml:space="preserve">
+    <value>Cấu trúc đối tượng cơ sở dữ liệu</value>
+  </data>
+  <data name="StructureKeyHeader" xml:space="preserve">
+    <value>Khóa</value>
+  </data>
+  <data name="StructureNullableHeader" xml:space="preserve">
+    <value>Cho phép NULL</value>
+  </data>
+  <data name="TestCantOpenTunnel" xml:space="preserve">
+    <value>Asura không thể mở đường hầm SSH cho bài kiểm tra này. Hãy kiểm tra cài đặt đường hầm rồi kiểm tra lại.</value>
+  </data>
+  <data name="TestCantTestSettings" xml:space="preserve">
+    <value>Asura không thể kiểm tra kết nối với các cài đặt này. Hãy kiểm tra từng giá trị rồi kiểm tra lại.</value>
+  </data>
+  <data name="TestConnectFailed" xml:space="preserve">
+    <value>Asura không thể kết nối tới cơ sở dữ liệu. Hãy kiểm tra cài đặt kết nối rồi kiểm tra lại.</value>
+  </data>
+  <data name="TestConnected" xml:space="preserve">
+    <value>Đã kết nối</value>
+  </data>
+  <data name="TestFactNoTls" xml:space="preserve">
+    <value>không có TLS</value>
+  </data>
+  <data name="TestFactViaSsh" xml:space="preserve">
+    <value>qua SSH ({name})</value>
+  </data>
+  <data name="TestFileUnavailable" xml:space="preserve">
+    <value>Asura không thể mở tệp cơ sở dữ liệu. Hãy kiểm tra đường dẫn và quyền truy cập rồi kiểm tra lại.</value>
+  </data>
+  <data name="TestHostKeyNotTrusted" xml:space="preserve">
+    <value>Khóa máy chủ không đáng tin cậy</value>
+  </data>
+  <data name="TestHostKeyUnavailable" xml:space="preserve">
+    <value>Khóa máy chủ không khả dụng</value>
+  </data>
+  <data name="TestNotTested" xml:space="preserve">
+    <value>Chưa kiểm tra</value>
+  </data>
+  <data name="TestOpening" xml:space="preserve">
+    <value>Đang mở kết nối và đọc thông tin chi tiết máy chủ…</value>
+  </data>
+  <data name="TestRefused" xml:space="preserve">
+    <value>Máy chủ đã từ chối kết nối. Hãy kiểm tra tên người dùng, mật khẩu và cơ sở dữ liệu rồi kiểm tra lại.</value>
+  </data>
+  <data name="TestReviewHostKey" xml:space="preserve">
+    <value>Xem lại khóa máy chủ SSH</value>
+  </data>
+  <data name="TestSaveWithoutTesting" xml:space="preserve">
+    <value>Bạn có thể lưu mà không cần kiểm tra.</value>
+  </data>
+  <data name="TestSecureConnection" xml:space="preserve">
+    <value>Asura không thể thiết lập kết nối bảo mật. Hãy kiểm tra cài đặt TLS của máy chủ rồi kiểm tra lại.</value>
+  </data>
+  <data name="TestServerTimedOut" xml:space="preserve">
+    <value>Máy chủ không phản hồi kịp thời. Hãy kiểm tra máy chủ và cổng rồi kiểm tra lại.</value>
+  </data>
+  <data name="TestServerUnreachable" xml:space="preserve">
+    <value>Asura không thể kết nối tới máy chủ. Hãy kiểm tra máy chủ và cổng, đảm bảo máy chủ đang chạy rồi kiểm tra lại.</value>
+  </data>
+  <data name="TestTesting" xml:space="preserve">
+    <value>Đang kiểm tra kết nối</value>
+  </data>
+  <data name="TestUnavailable" xml:space="preserve">
+    <value>Không thể kiểm tra</value>
+  </data>
+  <data name="TestValidating" xml:space="preserve">
+    <value>Đang xác thực tham số kết nối…</value>
+  </data>
+  <data name="TestVerifyFingerprint" xml:space="preserve">
+    <value>Hãy xác minh dấu vân tay qua một kênh đáng tin cậy trước khi kết nối.</value>
+  </data>
+  <data name="TotalRowsName" xml:space="preserve">
+    <value>Tổng số hàng cơ sở dữ liệu khớp</value>
+  </data>
+  <data name="TunnelConnectionGone" xml:space="preserve">
+    <value>Kết nối SSH được chọn cho đường hầm không còn tồn tại. Hãy chọn kết nối khác rồi kiểm tra lại.</value>
+  </data>
+  <data name="TunnelCustom" xml:space="preserve">
+    <value>Tùy chỉnh — chỉ cho kết nối này</value>
+  </data>
+  <data name="TunnelHostRequired" xml:space="preserve">
+    <value>Đường hầm SSH cần có máy chủ.</value>
+  </data>
+  <data name="TunnelMissing" xml:space="preserve">
+    <value>Thiếu · {id}</value>
+  </data>
+  <data name="TunnelNoStoredPassword" xml:space="preserve">
+    <value>Đường hầm SSH không có mật khẩu đã lưu để kiểm tra. Hãy nhập mật khẩu của đường hầm, lưu kết nối rồi kiểm tra.</value>
+  </data>
+  <data name="TunnelNone" xml:space="preserve">
+    <value>Không có đường hầm</value>
+  </data>
+  <data name="TunnelPasswordRequired" xml:space="preserve">
+    <value>Hãy nhập mật khẩu cho đường hầm SSH, hoặc chuyển sang dùng SSH agent.</value>
+  </data>
+  <data name="TunnelPasswordSavedOnSave" xml:space="preserve">
+    <value>Mật khẩu đường hầm sẽ được lưu vào {store} khi bạn lưu. Hãy lưu kết nối rồi kiểm tra.</value>
+  </data>
+  <data name="TunnelPortOutOfRange" xml:space="preserve">
+    <value>Cổng đường hầm phải là số từ 1 đến 65535.</value>
+  </data>
+  <data name="UnsupportedParameter" xml:space="preserve">
+    <value>{engine} không thể sử dụng tham số {list} trong URL kết nối. Hãy xóa nó khỏi URL, hoặc viết kết nối dưới dạng các cặp keyword=value.</value>
+  </data>
+  <data name="UnsupportedParameterUnnamed" xml:space="preserve">
+    <value>{engine} không thể sử dụng một trong các tham số của URL kết nối. Hãy viết kết nối dưới dạng các cặp keyword=value.</value>
+  </data>
+  <data name="UnsupportedParameters" xml:space="preserve">
+    <value>{engine} không thể sử dụng các tham số {list} trong URL kết nối. Hãy xóa chúng khỏi URL, hoặc viết kết nối dưới dạng các cặp keyword=value.</value>
+  </data>
+  <data name="UnsupportedParametersAndOthers" xml:space="preserve">
+    <value>{engine} không thể sử dụng một số tham số của URL kết nối ({list} và các tham số khác). Hãy xóa chúng khỏi URL hoặc viết kết nối dưới dạng các cặp keyword=value.</value>
+  </data>
+  <data name="ValueBinaryTooLarge" xml:space="preserve">
+    <value>Giá trị nhị phân vượt quá giới hạn kích thước {limit} byte.</value>
+  </data>
+  <data name="ValueBinaryTooLargeSized" xml:space="preserve">
+    <value>Giá trị nhị phân vượt quá giới hạn kích thước {limit} byte ({size} byte).</value>
+  </data>
+  <data name="ValueTooLargeForEditor" xml:space="preserve">
+    <value>Không đủ bộ nhớ để mở toàn bộ giá trị này trong trình soạn thảo văn bản. Hãy xuất toàn bộ giá trị ra tệp hoặc giải phóng bớt bộ nhớ rồi thử lại.</value>
+  </data>
+</root>

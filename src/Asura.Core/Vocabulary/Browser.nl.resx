@@ -1,0 +1,651 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="ActionCanceled" xml:space="preserve">
+    <value>De browseractie is geannuleerd.</value>
+  </data>
+  <data name="ActionFailed" xml:space="preserve">
+    <value>De browser kon die actie niet voltooien.</value>
+  </data>
+  <data name="ActionFailedTryAgain" xml:space="preserve">
+    <value>De browser kon die actie niet voltooien. Probeer het opnieuw.</value>
+  </data>
+  <data name="ActionTimedOut" xml:space="preserve">
+    <value>De browser heeft die actie niet op tijd voltooid. Probeer het opnieuw.</value>
+  </data>
+  <data name="ActionsMenu" xml:space="preserve">
+    <value>Browseracties</value>
+  </data>
+  <data name="AddressName" xml:space="preserve">
+    <value>Browseradres</value>
+  </data>
+  <data name="AddressSuggestionsName" xml:space="preserve">
+    <value>Suggesties voor browseradres</value>
+  </data>
+  <data name="AuthenticationAdded" xml:space="preserve">
+    <value>HTTP-authenticatie toegevoegd. Het wachtwoord wordt alleen opgeslagen in {store}.</value>
+  </data>
+  <data name="AuthenticationDetached" xml:space="preserve">
+    <value>HTTP-authenticatie losgekoppeld van dit profiel.</value>
+  </data>
+  <data name="AuthenticationPasswordRequired" xml:space="preserve">
+    <value>Voer een wachtwoord in voordat je HTTP-authenticatie koppelt.</value>
+  </data>
+  <data name="AuthenticationPasswordTooLong" xml:space="preserve">
+    <value>{max, plural, one {Wachtwoorden voor HTTP-authenticatie mogen niet langer zijn dan # UTF-8-byte.} other {Wachtwoorden voor HTTP-authenticatie mogen niet langer zijn dan # UTF-8-bytes.}}</value>
+  </data>
+  <data name="AuthenticationPortInvalid" xml:space="preserve">
+    <value>De poort voor HTTP-authenticatie moet leeg zijn of een getal van 1 tot en met 65535.</value>
+  </data>
+  <data name="AuthenticationRefused" xml:space="preserve">
+    <value>Asura kan de inloggegevens niet opslaan met deze waarden. Controleer de host, poort, realm en gebruikersnaam en sla opnieuw op.</value>
+  </data>
+  <data name="AuthenticationRemovedSecretKept" xml:space="preserve">
+    <value>HTTP-authenticatie is verwijderd, maar het wachtwoord kan niet worden verwijderd uit {store}. Verwijder het in Instellingen › Beveiliging &amp; geheimen.</value>
+  </data>
+  <data name="AuthenticationRouteRequired" xml:space="preserve">
+    <value>Selecteer de netwerkroute die gemachtigd is om dit wachtwoord te gebruiken.</value>
+  </data>
+  <data name="AuthenticationUpdated" xml:space="preserve">
+    <value>HTTP-authenticatie bijgewerkt. Geopende browserpanelen behouden hun vastgezette profielrevisie.</value>
+  </data>
+  <data name="AuthenticationUpdatedSecretKept" xml:space="preserve">
+    <value>HTTP-authenticatie is bijgewerkt, maar het vorige wachtwoord kan niet worden verwijderd uit {store}. Verwijder het in Instellingen › Beveiliging &amp; geheimen.</value>
+  </data>
+  <data name="AutomationPausedNewTab" xml:space="preserve">
+    <value>Browserautomatisering is gepauzeerd na een onzekere of niet-toegestane actie. De pagina is behouden; open een nieuw tabblad om door te gaan met automatisering.</value>
+  </data>
+  <data name="BrowserAuthenticationSchemeBasic" xml:space="preserve">
+    <value>Basic</value>
+  </data>
+  <data name="BrowserAuthenticationSchemeDigest" xml:space="preserve">
+    <value>Digest</value>
+  </data>
+  <data name="BrowserCouldNotStart" xml:space="preserve">
+    <value>De browser kon niet worden gestart.</value>
+  </data>
+  <data name="BrowserStateUnavailable" xml:space="preserve">
+    <value>De browserstatus is niet beschikbaar.</value>
+  </data>
+  <data name="BrowserStopped" xml:space="preserve">
+    <value>De browser is gestopt.</value>
+  </data>
+  <data name="BuiltInProfilePerWorkspace" xml:space="preserve">
+    <value>Het ingebouwde profiel heeft één versleutelde browsersessie per werkruimte. Instellingen wissen geen gegevens in andere werkruimten.</value>
+  </data>
+  <data name="CatalogDefaultProfileRules" xml:space="preserve">
+    <value>Het standaard browserprofiel moet ingeschakeld blijven en kan geen opgeslagen inloggegevens gebruiken.</value>
+  </data>
+  <data name="CatalogDefaultProfileUndeletable" xml:space="preserve">
+    <value>Het standaard browserprofiel kan niet worden verwijderd.</value>
+  </data>
+  <data name="CertificateRejectedBody" xml:space="preserve">
+    <value>Asura vertrouwt het certificaat voor {address} niet.</value>
+  </data>
+  <data name="CertificateRejectedTitle" xml:space="preserve">
+    <value>Certificaat geweigerd</value>
+  </data>
+  <data name="ChooseDownloadLocationBody" xml:space="preserve">
+    <value>Selecteer waar je {fileName} wilt opslaan. Het opgeslagen bestand bevindt zich buiten het versleutelde browserprofiel.</value>
+  </data>
+  <data name="ChooseDownloadLocationTitle" xml:space="preserve">
+    <value>Downloadlocatie kiezen</value>
+  </data>
+  <data name="ClearCategoriesDone" xml:space="preserve">
+    <value>De geselecteerde categorieën browsergegevens zijn gewist uit precies deze profielrevisie.</value>
+  </data>
+  <data name="ClearCloseTabsFirst" xml:space="preserve">
+    <value>Sluit browsertabbladen die precies dit profiel gebruiken en stel daarna de opgeslagen webinhoud opnieuw in.</value>
+  </data>
+  <data name="ClearCookiesDone" xml:space="preserve">
+    <value>Cookies zijn gewist uit precies deze revisie van het browserprofiel.</value>
+  </data>
+  <data name="ClearDataCanceled" xml:space="preserve">
+    <value>Het wissen van browsergegevens is geannuleerd.</value>
+  </data>
+  <data name="ClearDataKeptWhileRecoveryPending" xml:space="preserve">
+    <value>Opgeslagen browsergegevens blijven bewaard zolang herstel in behandeling is. Probeer het herstel opnieuw voordat je de gegevens wist.</value>
+  </data>
+  <data name="ClearDataUnavailable" xml:space="preserve">
+    <value>Browsergegevens wissen is niet beschikbaar in deze versie van Asura.</value>
+  </data>
+  <data name="ClearEncryptedStateDeleted" xml:space="preserve">
+    <value>De versleutelde browserstatus van het geselecteerde profiel is verwijderd.</value>
+  </data>
+  <data name="ClearHistory" xml:space="preserve">
+    <value>Browsegeschiedenis wissen</value>
+  </data>
+  <data name="ClearHistoryCanceled" xml:space="preserve">
+    <value>Browsergegevens zijn gewist; het wissen van de browsegeschiedenis is geannuleerd.</value>
+  </data>
+  <data name="ClearHistoryFailed" xml:space="preserve">
+    <value>Browsergegevens zijn gewist, maar Asura kon de browsegeschiedenis niet wissen. Probeer deze opnieuw te wissen.</value>
+  </data>
+  <data name="ClearHttpAuthenticationDone" xml:space="preserve">
+    <value>HTTP-authenticatie is gewist uit precies deze revisie van het browserprofiel.</value>
+  </data>
+  <data name="ClearNoData" xml:space="preserve">
+    <value>Precies deze profielrevisie bevat geen browsergegevens.</value>
+  </data>
+  <data name="ClearNotConfirmed" xml:space="preserve">
+    <value>De geïntegreerde browser heeft niet bevestigd dat de profielgegevens zijn gewist.</value>
+  </data>
+  <data name="ClearOtherRevisionOpen" xml:space="preserve">
+    <value>Een geopende browser gebruikt nog steeds een andere revisie van dit profiel. Sluit deze voordat je gegevens wist.</value>
+  </data>
+  <data name="ClearProfileCanceled" xml:space="preserve">
+    <value>Het wissen van het browserprofiel is geannuleerd.</value>
+  </data>
+  <data name="ClearProfileNotOpened" xml:space="preserve">
+    <value>Kan het versleutelde browserprofiel niet openen om het te wissen.</value>
+  </data>
+  <data name="ClearRevisionFailed" xml:space="preserve">
+    <value>De geïntegreerde browser kon precies deze profielrevisie niet wissen.</value>
+  </data>
+  <data name="CloseFindName" xml:space="preserve">
+    <value>Zoeken op pagina sluiten</value>
+  </data>
+  <data name="CloseFindTooltip" xml:space="preserve">
+    <value>Zoeken sluiten</value>
+  </data>
+  <data name="ClosePanel" xml:space="preserve">
+    <value>Browserpaneel sluiten</value>
+  </data>
+  <data name="ConnectionFailedTitle" xml:space="preserve">
+    <value>Browserverbinding mislukt</value>
+  </data>
+  <data name="ContextCopyImageAddress" xml:space="preserve">
+    <value>Afbeeldingsadres kopiëren</value>
+  </data>
+  <data name="ContextCopyLinkAddress" xml:space="preserve">
+    <value>Linkadres kopiëren</value>
+  </data>
+  <data name="ContextDeveloperTools" xml:space="preserve">
+    <value>Ontwikkelaarstools</value>
+  </data>
+  <data name="ContextOpenImageInNewTab" xml:space="preserve">
+    <value>Afbeelding openen in nieuw tabblad</value>
+  </data>
+  <data name="ContextOpenLinkInNewPanel" xml:space="preserve">
+    <value>Link openen in nieuw paneel</value>
+  </data>
+  <data name="DataKeptWhileUnavailable" xml:space="preserve">
+    <value>Opgeslagen browsergegevens blijven bewaard zolang de browser niet beschikbaar is. Gebruik Browser opnieuw proberen om ze te herstellen.</value>
+  </data>
+  <data name="DevToolsTooltip" xml:space="preserve">
+    <value>Ontwikkelaarstools</value>
+  </data>
+  <data name="DevToolsUnavailable" xml:space="preserve">
+    <value>Ontwikkelaarstools zijn pas beschikbaar wanneer de browser gereed is.</value>
+  </data>
+  <data name="DialogBlockedBody" xml:space="preserve">
+    <value>Deze pagina probeerde de browser te onderbreken met een dialoogvenster.</value>
+  </data>
+  <data name="DialogBlockedTitle" xml:space="preserve">
+    <value>Paginadialoogvenster geblokkeerd</value>
+  </data>
+  <data name="DismissEventNoticeName" xml:space="preserve">
+    <value>Melding van browsergebeurtenis sluiten</value>
+  </data>
+  <data name="DocumentChangedAfterNavigation" xml:space="preserve">
+    <value>Het browserdocument is gewijzigd nadat navigatie was geautoriseerd.</value>
+  </data>
+  <data name="DownloadCanceledBody" xml:space="preserve">
+    <value>Er is geen bestand opgeslagen.</value>
+  </data>
+  <data name="DownloadCanceledTitle" xml:space="preserve">
+    <value>Download geannuleerd</value>
+  </data>
+  <data name="DownloadCompleteBody" xml:space="preserve">
+    <value>Het bestand is opgeslagen op de gekozen locatie.</value>
+  </data>
+  <data name="DownloadCompleteNamedBody" xml:space="preserve">
+    <value>{fileName} is opgeslagen op de gekozen locatie.</value>
+  </data>
+  <data name="DownloadCompleteTitle" xml:space="preserve">
+    <value>Download voltooid</value>
+  </data>
+  <data name="DownloadProgressName" xml:space="preserve">
+    <value>Downloadvoortgang</value>
+  </data>
+  <data name="DownloadReceived" xml:space="preserve">
+    <value>{received} ontvangen.</value>
+  </data>
+  <data name="DownloadReceivedOfTotal" xml:space="preserve">
+    <value>{received} van {total} ontvangen.</value>
+  </data>
+  <data name="DownloadingTitle" xml:space="preserve">
+    <value>{fileName} downloaden</value>
+  </data>
+  <data name="DurableDataEncrypted" xml:space="preserve">
+    <value>Persistente browsersessiegegevens worden versleuteld bewaard tussen appsessies.</value>
+  </data>
+  <data name="EngineFailed" xml:space="preserve">
+    <value>Er is een fout opgetreden in de geïntegreerde browserengine.</value>
+  </data>
+  <data name="EnterCompleteAddress" xml:space="preserve">
+    <value>Voer een volledig HTTP- of HTTPS-adres in, zoals https://example.com.</value>
+  </data>
+  <data name="EventNoticeName" xml:space="preserve">
+    <value>Melding van browsergebeurtenis</value>
+  </data>
+  <data name="FileTypeAudio" xml:space="preserve">
+    <value>Audio</value>
+  </data>
+  <data name="FileTypeVideos" xml:space="preserve">
+    <value>Video's</value>
+  </data>
+  <data name="FindInPage" xml:space="preserve">
+    <value>Zoeken op pagina</value>
+  </data>
+  <data name="FindInPageWatermark" xml:space="preserve">
+    <value>Zoeken op pagina</value>
+  </data>
+  <data name="FindMatchOrdinal" xml:space="preserve">
+    <value>{ordinal, number} van {count, number}</value>
+  </data>
+  <data name="FindNoMatches" xml:space="preserve">
+    <value>Geen resultaten</value>
+  </data>
+  <data name="FindResultCountName" xml:space="preserve">
+    <value>Aantal zoekresultaten</value>
+  </data>
+  <data name="FindSearching" xml:space="preserve">
+    <value>Zoeken…</value>
+  </data>
+  <data name="FindTextInPageName" xml:space="preserve">
+    <value>Tekst zoeken op pagina</value>
+  </data>
+  <data name="ForwardTooltip" xml:space="preserve">
+    <value>Vooruit</value>
+  </data>
+  <data name="GoBackName" xml:space="preserve">
+    <value>Terug</value>
+  </data>
+  <data name="GoForwardName" xml:space="preserve">
+    <value>Vooruit</value>
+  </data>
+  <data name="HistoryClearFailed" xml:space="preserve">
+    <value>Asura kon de browsegeschiedenis niet wissen. Probeer het opnieuw.</value>
+  </data>
+  <data name="HistoryNoNext" xml:space="preserve">
+    <value>Er is geen volgend item in de browsegeschiedenis.</value>
+  </data>
+  <data name="HistoryNoPrevious" xml:space="preserve">
+    <value>Er is geen vorig item in de browsegeschiedenis.</value>
+  </data>
+  <data name="HistoryUnavailableNotSaving" xml:space="preserve">
+    <value>Browsegeschiedenis is momenteel niet beschikbaar. Bezochte pagina's worden er niet in opgeslagen.</value>
+  </data>
+  <data name="HistoryUnavailableRetry" xml:space="preserve">
+    <value>Browsegeschiedenis is momenteel niet beschikbaar. Probeer het opnieuw.</value>
+  </data>
+  <data name="NavigateNotReady" xml:space="preserve">
+    <value>De browser kan niet navigeren voordat de native renderer gereed is.</value>
+  </data>
+  <data name="NavigationAddressMissing" xml:space="preserve">
+    <value>De browser heeft het voltooide hoofdadres niet gerapporteerd.</value>
+  </data>
+  <data name="NavigationAlreadyInProgress" xml:space="preserve">
+    <value>Er is al een hoofdnavigatie actief in de browser.</value>
+  </data>
+  <data name="NavigationCertificateRejected" xml:space="preserve">
+    <value>De pagina is geblokkeerd omdat het certificaat niet wordt vertrouwd.</value>
+  </data>
+  <data name="NavigationLoadFailed" xml:space="preserve">
+    <value>De browser kon de gevraagde pagina niet laden.</value>
+  </data>
+  <data name="NavigationNetworkUnavailable" xml:space="preserve">
+    <value>De pagina is niet beschikbaar omdat het netwerk niet bereikbaar is.</value>
+  </data>
+  <data name="NavigationPolicyBlocked" xml:space="preserve">
+    <value>De browser heeft een hoofdnavigatie buiten het goedgekeurde bestemmingsbeleid geblokkeerd.</value>
+  </data>
+  <data name="NavigationTimedOut" xml:space="preserve">
+    <value>De pagina reageerde niet op tijd.</value>
+  </data>
+  <data name="NavigationUnsupportedAddress" xml:space="preserve">
+    <value>De browser heeft een niet-ondersteund hoofdadres geblokkeerd.</value>
+  </data>
+  <data name="NextFindMatchName" xml:space="preserve">
+    <value>Volgend zoekresultaat</value>
+  </data>
+  <data name="NextMatchTooltip" xml:space="preserve">
+    <value>Volgend resultaat</value>
+  </data>
+  <data name="NoWebData" xml:space="preserve">
+    <value>Geen opgeslagen of actieve webgegevens voor dit profiel.</value>
+  </data>
+  <data name="OpenDevToolsName" xml:space="preserve">
+    <value>Ontwikkelaarstools van browser openen</value>
+  </data>
+  <data name="OpenInSystemBrowserName" xml:space="preserve">
+    <value>Huidige pagina openen in systeembrowser</value>
+  </data>
+  <data name="OpenInSystemBrowserTooltip" xml:space="preserve">
+    <value>Openen in systeembrowser om in te loggen</value>
+  </data>
+  <data name="OperationCanceled" xml:space="preserve">
+    <value>De browserbewerking is geannuleerd.</value>
+  </data>
+  <data name="OverflowFindInPage" xml:space="preserve">
+    <value>Zoeken op pagina…</value>
+  </data>
+  <data name="OverflowOpenInSystemBrowser" xml:space="preserve">
+    <value>Openen in systeembrowser</value>
+  </data>
+  <data name="PageRestartedBody" xml:space="preserve">
+    <value>De pagina is onverwacht gestopt en opnieuw gestart. Cookies en opgeslagen sitegegevens blijven behouden, maar niet-opgeslagen formulierinvoer en andere paginastatus zijn verloren gegaan.</value>
+  </data>
+  <data name="PageRestartedTitle" xml:space="preserve">
+    <value>Pagina opnieuw gestart</value>
+  </data>
+  <data name="PageStoppedBody" xml:space="preserve">
+    <value>De browser kon de pagina niet opnieuw starten. Niet-opgeslagen paginastatus is verloren gegaan.</value>
+  </data>
+  <data name="PageStoppedTitle" xml:space="preserve">
+    <value>Pagina gestopt</value>
+  </data>
+  <data name="PanelClosed" xml:space="preserve">
+    <value>Dit browserpaneel is gesloten. Open een nieuw browserpaneel en probeer het opnieuw.</value>
+  </data>
+  <data name="PanelStatusDescription" xml:space="preserve">
+    <value>Browser: {status}</value>
+  </data>
+  <data name="PermissionAny" xml:space="preserve">
+    <value>een browsermachtiging</value>
+  </data>
+  <data name="PermissionCamera" xml:space="preserve">
+    <value>de camera</value>
+  </data>
+  <data name="PermissionClipboard" xml:space="preserve">
+    <value>het klembord</value>
+  </data>
+  <data name="PermissionDeniedBody" xml:space="preserve">
+    <value>{origin} heeft gevraagd om {permissions} te gebruiken. Asura heeft dit niet toegestaan.</value>
+  </data>
+  <data name="PermissionDeniedTitle" xml:space="preserve">
+    <value>Machtiging geweigerd</value>
+  </data>
+  <data name="PermissionDevice" xml:space="preserve">
+    <value>een verbonden apparaat</value>
+  </data>
+  <data name="PermissionFileSystem" xml:space="preserve">
+    <value>bestanden op deze computer</value>
+  </data>
+  <data name="PermissionLocation" xml:space="preserve">
+    <value>je locatie</value>
+  </data>
+  <data name="PermissionMicrophone" xml:space="preserve">
+    <value>de microfoon</value>
+  </data>
+  <data name="PermissionNotifications" xml:space="preserve">
+    <value>meldingen</value>
+  </data>
+  <data name="PermissionOther" xml:space="preserve">
+    <value>een andere browserfunctie</value>
+  </data>
+  <data name="PermissionScreenCapture" xml:space="preserve">
+    <value>schermopname</value>
+  </data>
+  <data name="PermissionStorage" xml:space="preserve">
+    <value>siteopslag</value>
+  </data>
+  <data name="PersistenceDurable" xml:space="preserve">
+    <value>Versleutelde sessie, hersteld tussen appsessies</value>
+  </data>
+  <data name="PersistencePrivate" xml:space="preserve">
+    <value>Privésessie, gewist wanneer het paneel sluit</value>
+  </data>
+  <data name="PersistenceUnsupported" xml:space="preserve">
+    <value>Niet-ondersteund beleid</value>
+  </data>
+  <data name="PinnedProfileLabel" xml:space="preserve">
+    <value>Profiel: {profile}</value>
+  </data>
+  <data name="PinnedProfileName" xml:space="preserve">
+    <value>Vastgezet browserprofiel</value>
+  </data>
+  <data name="PopupClose" xml:space="preserve">
+    <value>Pop-up sluiten</value>
+  </data>
+  <data name="PopupOrigin" xml:space="preserve">
+    <value>Pop-up · {origin}</value>
+  </data>
+  <data name="PreviousFindMatchName" xml:space="preserve">
+    <value>Vorig zoekresultaat</value>
+  </data>
+  <data name="PreviousMatchTooltip" xml:space="preserve">
+    <value>Vorig resultaat</value>
+  </data>
+  <data name="PrivatePanelsOwnContext" xml:space="preserve">
+    <value>Elk privépaneel gebruikt zijn eigen sessie in het geheugen. Sluit het paneel om de cookies, cache en sitegegevens te wissen.</value>
+  </data>
+  <data name="PrivateProfileCreated" xml:space="preserve">
+    <value>Privébrowserprofiel aangemaakt. De sessie wordt gewist wanneer het bijbehorende paneel sluit.</value>
+  </data>
+  <data name="ProcessStoppedUnexpectedly" xml:space="preserve">
+    <value>Het geïntegreerde browserproces is onverwacht gestopt.</value>
+  </data>
+  <data name="ProfileChoiceDurable" xml:space="preserve">
+    <value>Versleutelde sessie hersteld tussen appsessies</value>
+  </data>
+  <data name="ProfileChoicePrivate" xml:space="preserve">
+    <value>Privé voor dit nieuwe browserpaneel</value>
+  </data>
+  <data name="ProfileChoiceUnsupported" xml:space="preserve">
+    <value>Niet-ondersteund browserbeleid</value>
+  </data>
+  <data name="ProfileCreated" xml:space="preserve">
+    <value>Browserprofiel aangemaakt. De sessie wordt hersteld vanuit versleutelde opslag.</value>
+  </data>
+  <data name="ProfileDataState" xml:space="preserve">
+    <value>{sessions, plural, one {# geopende browsersessie} other {# geopende browsersessies}}, {panels, plural, one {# paneel dat het gebruikt} other {# panelen die het gebruiken}}, {bytes, plural, one {# versleutelde byte} other {# versleutelde bytes}} opgeslagen tussen appsessies.</value>
+  </data>
+  <data name="ProfileDeleted" xml:space="preserve">
+    <value>Metagegevens van browserprofiel verwijderd. Geopende panelen behouden hun vastgezette revisie totdat ze worden gesloten.</value>
+  </data>
+  <data name="ProfileDeletedSecretKept" xml:space="preserve">
+    <value>Het browserprofiel is verwijderd, maar het oude wachtwoord kan niet worden verwijderd uit {store}. Verwijder het in Instellingen › Beveiliging &amp; geheimen.</value>
+  </data>
+  <data name="ProfileDisabled" xml:space="preserve">
+    <value>Browserprofiel uitgeschakeld. Geopende panelen behouden hun vastgezette revisie.</value>
+  </data>
+  <data name="ProfileEnabled" xml:space="preserve">
+    <value>Browserprofiel ingeschakeld voor nieuwe panelen.</value>
+  </data>
+  <data name="ProfileGone" xml:space="preserve">
+    <value>Dat browserprofiel bestaat niet meer.</value>
+  </data>
+  <data name="ProfileIsolatedWorkspace" xml:space="preserve">
+    <value>{profile} · Geïsoleerde werkruimte</value>
+  </data>
+  <data name="ProfileNameInvalid" xml:space="preserve">
+    <value>{max, plural, one {Voer een profielnaam in van maximaal # teken zonder regeleinden en maak het profiel opnieuw aan.} other {Voer een profielnaam in van maximaal # tekens zonder regeleinden en maak het profiel opnieuw aan.}}</value>
+  </data>
+  <data name="ProfilePinDisabled" xml:space="preserve">
+    <value>Het browserprofiel “{name}” is uitgeschakeld. Schakel het in of kies een ander profiel en open dit paneel opnieuw.</value>
+  </data>
+  <data name="ProfilePinMissing" xml:space="preserve">
+    <value>Het geselecteerde browserprofiel bestaat niet meer. Kies een ander profiel in Browserinstellingen en open dit paneel opnieuw.</value>
+  </data>
+  <data name="RecoveringFromSnapshot" xml:space="preserve">
+    <value>De geïntegreerde browserrenderer herstelt van een verlopen momentopname van het document.</value>
+  </data>
+  <data name="ReloadNotReady" xml:space="preserve">
+    <value>De browser kan niet opnieuw laden voordat de native renderer gereed is.</value>
+  </data>
+  <data name="ReloadPage" xml:space="preserve">
+    <value>Pagina opnieuw laden</value>
+  </data>
+  <data name="ReloadPageName" xml:space="preserve">
+    <value>Pagina opnieuw laden</value>
+  </data>
+  <data name="ReloadTooltip" xml:space="preserve">
+    <value>Opnieuw laden</value>
+  </data>
+  <data name="RendererDetached" xml:space="preserve">
+    <value>De browserrenderer is losgekoppeld.</value>
+  </data>
+  <data name="RendererFailed" xml:space="preserve">
+    <value>Er is een fout opgetreden in de browserrenderer.</value>
+  </data>
+  <data name="RestartAsura" xml:space="preserve">
+    <value>Asura opnieuw starten</value>
+  </data>
+  <data name="Retrying" xml:space="preserve">
+    <value>Opnieuw proberen…</value>
+  </data>
+  <data name="RouteDirect" xml:space="preserve">
+    <value>Direct</value>
+  </data>
+  <data name="RouteSsh" xml:space="preserve">
+    <value>SSH · {connection}</value>
+  </data>
+  <data name="RouteWorkspaceNetwork" xml:space="preserve">
+    <value>Werkruimtenetwerk · {route}</value>
+  </data>
+  <data name="RunRecoveryActionName" xml:space="preserve">
+    <value>Herstelactie van browser uitvoeren</value>
+  </data>
+  <data name="SandboxHelperNotSetUp" xml:space="preserve">
+    <value>De sandbox-helper van de browser is niet ingesteld en dit systeem staat geen niet-geprivilegieerde user namespaces toe. Maak root eigenaar van {path} met modus 4755, of sta user namespaces toe voor Asura; beide staan in het Linux-gedeelte van de README.</value>
+  </data>
+  <data name="SandboxNoUserNamespaces" xml:space="preserve">
+    <value>De browser vereist niet-geprivilegieerde user namespaces, wat dit systeem niet toestaat. Installeer in plaats daarvan het .deb- of .rpm-pakket, of sta user namespaces toe voor Asura; beide staan in het Linux-gedeelte van de README.</value>
+  </data>
+  <data name="SandboxRunningAsRoot" xml:space="preserve">
+    <value>De browser kan niet worden uitgevoerd terwijl Asura als root wordt uitgevoerd. Start Asura als gewone gebruiker.</value>
+  </data>
+  <data name="SessionClosed" xml:space="preserve">
+    <value>De browsersessie is gesloten.</value>
+  </data>
+  <data name="SessionStatusName" xml:space="preserve">
+    <value>Status van browsersessie</value>
+  </data>
+  <data name="SharingPerWorkspace" xml:space="preserve">
+    <value>Gescheiden per werkruimte</value>
+  </data>
+  <data name="SharingPerWorkspaceDescription" xml:space="preserve">
+    <value>Verouderde standaardpanelen bewaren een aparte versleutelde browsersessie voor elke werkruimte.</value>
+  </data>
+  <data name="SharingShared" xml:space="preserve">
+    <value>Gedeeld tussen werkruimten</value>
+  </data>
+  <data name="SharingSharedDescription" xml:space="preserve">
+    <value>Verouderde standaardpanelen delen één versleutelde browsersessie.</value>
+  </data>
+  <data name="SocksProxyUnsupported" xml:space="preserve">
+    <value>Deze browser kan geen SOCKS-proxy gebruiken. Kies een andere route.</value>
+  </data>
+  <data name="StartFailed" xml:space="preserve">
+    <value>Asura kon de browser niet starten via deze verbinding. Probeer het opnieuw of kies een andere verbinding in het verbindingsmenu.</value>
+  </data>
+  <data name="StartTimedOut" xml:space="preserve">
+    <value>De browser is niet op tijd gestart. Probeer het opnieuw of kies een andere verbinding in het verbindingsmenu.</value>
+  </data>
+  <data name="StartingBrowser" xml:space="preserve">
+    <value>Browser starten…</value>
+  </data>
+  <data name="StartupClosing" xml:space="preserve">
+    <value>De browser wordt gesloten.</value>
+  </data>
+  <data name="StartupCouldNotStart" xml:space="preserve">
+    <value>De browser kon niet worden gestart.</value>
+  </data>
+  <data name="StartupCouldNotStartRestart" xml:space="preserve">
+    <value>De browser kon niet worden gestart. Je kunt de andere tools gebruiken en Asura opnieuw starten om de browser nogmaals te proberen.</value>
+  </data>
+  <data name="StartupFailedTitle" xml:space="preserve">
+    <value>Browser starten mislukt</value>
+  </data>
+  <data name="StartupProfileRecoveryUnfinished" xml:space="preserve">
+    <value>Het herstel van het browserprofiel is nog niet voltooid.</value>
+  </data>
+  <data name="StartupSavedDataUnavailable" xml:space="preserve">
+    <value>Opgeslagen browsergegevens zijn niet beschikbaar.</value>
+  </data>
+  <data name="StartupSessionsNeedRecovery" xml:space="preserve">
+    <value>Opgeslagen browsersessies moeten worden hersteld. Probeer de browser opnieuw wanneer deze werkruimte volledig is geopend.</value>
+  </data>
+  <data name="StartupStarting" xml:space="preserve">
+    <value>De browser wordt gestart. Probeer dit paneel opnieuw te openen.</value>
+  </data>
+  <data name="StartupStillUnavailable" xml:space="preserve">
+    <value>De browser is nog steeds niet beschikbaar. Je kunt de andere tools gebruiken en het opnieuw proberen.</value>
+  </data>
+  <data name="StartupUnavailableRetry" xml:space="preserve">
+    <value>De browser is niet beschikbaar. Je kunt de andere tools gebruiken en het opnieuw proberen nadat je de beschikbare schijfruimte hebt gecontroleerd.</value>
+  </data>
+  <data name="StartupWebsiteDataNotRestored" xml:space="preserve">
+    <value>Kan opgeslagen websitegegevens niet herstellen. Mogelijk moet je opnieuw inloggen.</value>
+  </data>
+  <data name="StatusBlocked" xml:space="preserve">
+    <value>Geblokkeerd</value>
+  </data>
+  <data name="StatusFailed" xml:space="preserve">
+    <value>Mislukt</value>
+  </data>
+  <data name="StatusOffline" xml:space="preserve">
+    <value>Offline</value>
+  </data>
+  <data name="StatusProcessStopped" xml:space="preserve">
+    <value>Proces gestopt</value>
+  </data>
+  <data name="StatusStarting" xml:space="preserve">
+    <value>Wordt gestart</value>
+  </data>
+  <data name="StatusStopped" xml:space="preserve">
+    <value>Gestopt</value>
+  </data>
+  <data name="StatusTimedOut" xml:space="preserve">
+    <value>Time-out</value>
+  </data>
+  <data name="StatusWaiting" xml:space="preserve">
+    <value>Wachten</value>
+  </data>
+  <data name="StopLoadingPageName" xml:space="preserve">
+    <value>Laden van pagina stoppen</value>
+  </data>
+  <data name="StopLoadingTooltip" xml:space="preserve">
+    <value>Laden stoppen</value>
+  </data>
+  <data name="StopNotReady" xml:space="preserve">
+    <value>De browser kan niet stoppen voordat de native renderer gereed is.</value>
+  </data>
+  <data name="SurfaceDisposedBeforeNavigation" xml:space="preserve">
+    <value>Het geïntegreerde browseroppervlak is vrijgegeven voordat de navigatie was voltooid.</value>
+  </data>
+  <data name="SurfaceHelpText" xml:space="preserve">
+    <value>Geïntegreerde Chromium-inhoud voor het actieve browserpaneel.</value>
+  </data>
+  <data name="SystemBrowserFailed" xml:space="preserve">
+    <value>Kan de systeembrowser niet openen.</value>
+  </data>
+  <data name="SystemBrowserNeedsWebPage" xml:space="preserve">
+    <value>Navigeer in dit paneel naar een HTTP- of HTTPS-pagina voordat je deze in de systeembrowser opent.</value>
+  </data>
+  <data name="UnavailableHeading" xml:space="preserve">
+    <value>Browser niet beschikbaar</value>
+  </data>
+  <data name="WaitingForBrowserStart" xml:space="preserve">
+    <value>Wachten tot de browser is gestart…</value>
+  </data>
+  <data name="WebBrowserHelp" xml:space="preserve">
+    <value>Webinhoud voor dit browserpaneel.</value>
+  </data>
+  <data name="WebBrowserName" xml:space="preserve">
+    <value>Webbrowser</value>
+  </data>
+</root>

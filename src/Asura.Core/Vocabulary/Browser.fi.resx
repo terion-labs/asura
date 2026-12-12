@@ -1,0 +1,651 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="ActionCanceled" xml:space="preserve">
+    <value>Selaimen toiminto peruutettiin.</value>
+  </data>
+  <data name="ActionFailed" xml:space="preserve">
+    <value>Selain ei voinut suorittaa toimintoa loppuun.</value>
+  </data>
+  <data name="ActionFailedTryAgain" xml:space="preserve">
+    <value>Selain ei voinut suorittaa toimintoa loppuun. Yritä uudelleen.</value>
+  </data>
+  <data name="ActionTimedOut" xml:space="preserve">
+    <value>Selain ei suorittanut toimintoa loppuun ajoissa. Yritä uudelleen.</value>
+  </data>
+  <data name="ActionsMenu" xml:space="preserve">
+    <value>Selaimen toiminnot</value>
+  </data>
+  <data name="AddressName" xml:space="preserve">
+    <value>Selaimen osoite</value>
+  </data>
+  <data name="AddressSuggestionsName" xml:space="preserve">
+    <value>Selaimen osoite-ehdotukset</value>
+  </data>
+  <data name="AuthenticationAdded" xml:space="preserve">
+    <value>HTTP-todennus lisättiin. Salasana tallennetaan vain kohteeseen {store}.</value>
+  </data>
+  <data name="AuthenticationDetached" xml:space="preserve">
+    <value>HTTP-todennus irrotettiin tästä profiilista.</value>
+  </data>
+  <data name="AuthenticationPasswordRequired" xml:space="preserve">
+    <value>Anna salasana ennen HTTP-todennuksen liittämistä.</value>
+  </data>
+  <data name="AuthenticationPasswordTooLong" xml:space="preserve">
+    <value>{max, plural, one {HTTP-todennuksen salasana ei voi olla pidempi kuin # UTF-8-tavu.} other {HTTP-todennuksen salasana ei voi olla pidempi kuin # UTF-8-tavua.}}</value>
+  </data>
+  <data name="AuthenticationPortInvalid" xml:space="preserve">
+    <value>HTTP-todennuksen portin on oltava tyhjä tai luku väliltä 1–65535.</value>
+  </data>
+  <data name="AuthenticationRefused" xml:space="preserve">
+    <value>Asura ei voi tallentaa kirjautumistietoja näillä arvoilla. Tarkista isäntä, portti, todennusalue ja käyttäjänimi ja tallenna sitten uudelleen.</value>
+  </data>
+  <data name="AuthenticationRemovedSecretKept" xml:space="preserve">
+    <value>HTTP-todennus poistettiin, mutta sen salasanaa ei voitu poistaa kohteesta {store}. Poista se kohdassa Asetukset › Turvallisuus ja salaisuudet.</value>
+  </data>
+  <data name="AuthenticationRouteRequired" xml:space="preserve">
+    <value>Valitse verkkoreitti, jolla on oikeus käyttää tätä salasanaa.</value>
+  </data>
+  <data name="AuthenticationUpdated" xml:space="preserve">
+    <value>HTTP-todennus päivitettiin. Avoimet selainpaneelit säilyttävät kiinnitetyn profiiliversionsa.</value>
+  </data>
+  <data name="AuthenticationUpdatedSecretKept" xml:space="preserve">
+    <value>HTTP-todennus päivitettiin, mutta edellistä salasanaa ei voitu poistaa kohteesta {store}. Poista se kohdassa Asetukset › Turvallisuus ja salaisuudet.</value>
+  </data>
+  <data name="AutomationPausedNewTab" xml:space="preserve">
+    <value>Selaimen automaatio on keskeytetty epävarman tai kielletyn toiminnon vuoksi. Sivu on säilytetty; jatka automaatiota avaamalla uusi välilehti.</value>
+  </data>
+  <data name="BrowserAuthenticationSchemeBasic" xml:space="preserve">
+    <value>Basic</value>
+  </data>
+  <data name="BrowserAuthenticationSchemeDigest" xml:space="preserve">
+    <value>Digest</value>
+  </data>
+  <data name="BrowserCouldNotStart" xml:space="preserve">
+    <value>Selainta ei voitu käynnistää.</value>
+  </data>
+  <data name="BrowserStateUnavailable" xml:space="preserve">
+    <value>Selaimen tila ei ole käytettävissä.</value>
+  </data>
+  <data name="BrowserStopped" xml:space="preserve">
+    <value>Selain pysähtyi.</value>
+  </data>
+  <data name="BuiltInProfilePerWorkspace" xml:space="preserve">
+    <value>Sisäisellä profiililla on yksi salattu selainistunto työtilaa kohti. Asetukset eivät tyhjennä tietoja muista työtiloista.</value>
+  </data>
+  <data name="CatalogDefaultProfileRules" xml:space="preserve">
+    <value>Selaimen oletusprofiilin on pysyttävä käytössä, eikä se voi käyttää tallennettuja tunnistetietoja.</value>
+  </data>
+  <data name="CatalogDefaultProfileUndeletable" xml:space="preserve">
+    <value>Selaimen oletusprofiilia ei voi poistaa.</value>
+  </data>
+  <data name="CertificateRejectedBody" xml:space="preserve">
+    <value>Asura ei luota osoitteen {address} varmenteeseen.</value>
+  </data>
+  <data name="CertificateRejectedTitle" xml:space="preserve">
+    <value>Varmenne hylätty</value>
+  </data>
+  <data name="ChooseDownloadLocationBody" xml:space="preserve">
+    <value>Valitse tallennuspaikka tiedostolle {fileName}. Tallennettu tiedosto on salatun selainprofiilin ulkopuolella.</value>
+  </data>
+  <data name="ChooseDownloadLocationTitle" xml:space="preserve">
+    <value>Valitse latauspaikka</value>
+  </data>
+  <data name="ClearCategoriesDone" xml:space="preserve">
+    <value>Valitut selaintietojen luokat tyhjennettiin juuri tästä profiiliversiosta.</value>
+  </data>
+  <data name="ClearCloseTabsFirst" xml:space="preserve">
+    <value>Sulje juuri tätä profiilia käyttävät selainvälilehdet ja nollaa sitten sen tallennettu verkkosisältö.</value>
+  </data>
+  <data name="ClearCookiesDone" xml:space="preserve">
+    <value>Evästeet tyhjennettiin juuri tästä selainprofiilin versiosta.</value>
+  </data>
+  <data name="ClearDataCanceled" xml:space="preserve">
+    <value>Selaintietojen tyhjennys peruutettiin.</value>
+  </data>
+  <data name="ClearDataKeptWhileRecoveryPending" xml:space="preserve">
+    <value>Tallennetut selaintiedot säilytetään palautuksen odottaessa. Yritä palautusta uudelleen ennen niiden tyhjentämistä.</value>
+  </data>
+  <data name="ClearDataUnavailable" xml:space="preserve">
+    <value>Selaintietojen tyhjentäminen ei ole käytettävissä tässä Asuran versiossa.</value>
+  </data>
+  <data name="ClearEncryptedStateDeleted" xml:space="preserve">
+    <value>Valitun profiilin salattu selaintila poistettiin.</value>
+  </data>
+  <data name="ClearHistory" xml:space="preserve">
+    <value>Tyhjennä selaushistoria</value>
+  </data>
+  <data name="ClearHistoryCanceled" xml:space="preserve">
+    <value>Selaintiedot tyhjennettiin; selaushistorian tyhjennys peruutettiin.</value>
+  </data>
+  <data name="ClearHistoryFailed" xml:space="preserve">
+    <value>Selaintiedot tyhjennettiin, mutta Asura ei voinut tyhjentää selaushistoriaa. Yritä tyhjentää se uudelleen.</value>
+  </data>
+  <data name="ClearHttpAuthenticationDone" xml:space="preserve">
+    <value>HTTP-todennus tyhjennettiin juuri tästä selainprofiilin versiosta.</value>
+  </data>
+  <data name="ClearNoData" xml:space="preserve">
+    <value>Juuri tässä profiiliversiossa ei ole selaintietoja.</value>
+  </data>
+  <data name="ClearNotConfirmed" xml:space="preserve">
+    <value>Upotettu selain ei vahvistanut, että profiilin tiedot tyhjennettiin.</value>
+  </data>
+  <data name="ClearOtherRevisionOpen" xml:space="preserve">
+    <value>Avoin selain käyttää yhä tämän profiilin toista versiota. Sulje se ennen tietojen tyhjentämistä.</value>
+  </data>
+  <data name="ClearProfileCanceled" xml:space="preserve">
+    <value>Selainprofiilin tyhjennys peruutettiin.</value>
+  </data>
+  <data name="ClearProfileNotOpened" xml:space="preserve">
+    <value>Salattua selainprofiilia ei voitu avata tyhjennystä varten.</value>
+  </data>
+  <data name="ClearRevisionFailed" xml:space="preserve">
+    <value>Upotettu selain ei voinut tyhjentää juuri tätä profiiliversiota.</value>
+  </data>
+  <data name="CloseFindName" xml:space="preserve">
+    <value>Sulje haku sivulta</value>
+  </data>
+  <data name="CloseFindTooltip" xml:space="preserve">
+    <value>Sulje haku</value>
+  </data>
+  <data name="ClosePanel" xml:space="preserve">
+    <value>Sulje selainpaneeli</value>
+  </data>
+  <data name="ConnectionFailedTitle" xml:space="preserve">
+    <value>Selaimen yhteys epäonnistui</value>
+  </data>
+  <data name="ContextCopyImageAddress" xml:space="preserve">
+    <value>Kopioi kuvan osoite</value>
+  </data>
+  <data name="ContextCopyLinkAddress" xml:space="preserve">
+    <value>Kopioi linkin osoite</value>
+  </data>
+  <data name="ContextDeveloperTools" xml:space="preserve">
+    <value>Kehittäjätyökalut</value>
+  </data>
+  <data name="ContextOpenImageInNewTab" xml:space="preserve">
+    <value>Avaa kuva uudessa välilehdessä</value>
+  </data>
+  <data name="ContextOpenLinkInNewPanel" xml:space="preserve">
+    <value>Avaa linkki uudessa paneelissa</value>
+  </data>
+  <data name="DataKeptWhileUnavailable" xml:space="preserve">
+    <value>Tallennetut selaintiedot säilytetään, kun selain ei ole käytettävissä. Palauta ne valitsemalla Yritä selainta uudelleen.</value>
+  </data>
+  <data name="DevToolsTooltip" xml:space="preserve">
+    <value>Kehittäjätyökalut</value>
+  </data>
+  <data name="DevToolsUnavailable" xml:space="preserve">
+    <value>Kehittäjätyökalut eivät ole käytettävissä ennen kuin selain on valmis.</value>
+  </data>
+  <data name="DialogBlockedBody" xml:space="preserve">
+    <value>Tämä sivu yritti keskeyttää selaimen valintaikkunalla.</value>
+  </data>
+  <data name="DialogBlockedTitle" xml:space="preserve">
+    <value>Sivun valintaikkuna estetty</value>
+  </data>
+  <data name="DismissEventNoticeName" xml:space="preserve">
+    <value>Sulje selaimen tapahtumailmoitus</value>
+  </data>
+  <data name="DocumentChangedAfterNavigation" xml:space="preserve">
+    <value>Selaimen dokumentti muuttui navigoinnin valtuuttamisen jälkeen.</value>
+  </data>
+  <data name="DownloadCanceledBody" xml:space="preserve">
+    <value>Tiedostoa ei tallennettu.</value>
+  </data>
+  <data name="DownloadCanceledTitle" xml:space="preserve">
+    <value>Lataus peruutettu</value>
+  </data>
+  <data name="DownloadCompleteBody" xml:space="preserve">
+    <value>Tiedosto tallennettiin valitsemaasi sijaintiin.</value>
+  </data>
+  <data name="DownloadCompleteNamedBody" xml:space="preserve">
+    <value>{fileName} tallennettiin valitsemaasi sijaintiin.</value>
+  </data>
+  <data name="DownloadCompleteTitle" xml:space="preserve">
+    <value>Lataus valmis</value>
+  </data>
+  <data name="DownloadProgressName" xml:space="preserve">
+    <value>Latauksen edistyminen</value>
+  </data>
+  <data name="DownloadReceived" xml:space="preserve">
+    <value>Vastaanotettu {received}.</value>
+  </data>
+  <data name="DownloadReceivedOfTotal" xml:space="preserve">
+    <value>Vastaanotettu {received} / {total}.</value>
+  </data>
+  <data name="DownloadingTitle" xml:space="preserve">
+    <value>Ladataan tiedostoa {fileName}</value>
+  </data>
+  <data name="DurableDataEncrypted" xml:space="preserve">
+    <value>Pysyvän selainistunnon tiedot salataan sovelluksen käynnistysten välillä.</value>
+  </data>
+  <data name="EngineFailed" xml:space="preserve">
+    <value>Upotetussa selainmoottorissa tapahtui virhe.</value>
+  </data>
+  <data name="EnterCompleteAddress" xml:space="preserve">
+    <value>Anna täydellinen HTTP- tai HTTPS-osoite, kuten https://example.com.</value>
+  </data>
+  <data name="EventNoticeName" xml:space="preserve">
+    <value>Selaimen tapahtumailmoitus</value>
+  </data>
+  <data name="FileTypeAudio" xml:space="preserve">
+    <value>Ääni</value>
+  </data>
+  <data name="FileTypeVideos" xml:space="preserve">
+    <value>Videot</value>
+  </data>
+  <data name="FindInPage" xml:space="preserve">
+    <value>Etsi sivulta</value>
+  </data>
+  <data name="FindInPageWatermark" xml:space="preserve">
+    <value>Etsi sivulta</value>
+  </data>
+  <data name="FindMatchOrdinal" xml:space="preserve">
+    <value>{ordinal, number} / {count, number}</value>
+  </data>
+  <data name="FindNoMatches" xml:space="preserve">
+    <value>Ei osumia</value>
+  </data>
+  <data name="FindResultCountName" xml:space="preserve">
+    <value>Hakutulosten määrä</value>
+  </data>
+  <data name="FindSearching" xml:space="preserve">
+    <value>Etsitään…</value>
+  </data>
+  <data name="FindTextInPageName" xml:space="preserve">
+    <value>Etsi tekstiä sivulta</value>
+  </data>
+  <data name="ForwardTooltip" xml:space="preserve">
+    <value>Eteenpäin</value>
+  </data>
+  <data name="GoBackName" xml:space="preserve">
+    <value>Siirry taaksepäin</value>
+  </data>
+  <data name="GoForwardName" xml:space="preserve">
+    <value>Siirry eteenpäin</value>
+  </data>
+  <data name="HistoryClearFailed" xml:space="preserve">
+    <value>Asura ei voinut tyhjentää selaushistoriaa. Yritä uudelleen.</value>
+  </data>
+  <data name="HistoryNoNext" xml:space="preserve">
+    <value>Selainhistoriassa ei ole seuraavaa kohdetta.</value>
+  </data>
+  <data name="HistoryNoPrevious" xml:space="preserve">
+    <value>Selainhistoriassa ei ole edellistä kohdetta.</value>
+  </data>
+  <data name="HistoryUnavailableNotSaving" xml:space="preserve">
+    <value>Selaushistoria ei ole juuri nyt käytettävissä. Avaamiasi sivuja ei tallenneta siihen.</value>
+  </data>
+  <data name="HistoryUnavailableRetry" xml:space="preserve">
+    <value>Selaushistoria ei ole juuri nyt käytettävissä. Yritä uudelleen.</value>
+  </data>
+  <data name="NavigateNotReady" xml:space="preserve">
+    <value>Selain ei voi navigoida ennen kuin sen natiivi renderöijä on valmis.</value>
+  </data>
+  <data name="NavigationAddressMissing" xml:space="preserve">
+    <value>Selain ei ilmoittanut valmistunutta ylätason osoitetta.</value>
+  </data>
+  <data name="NavigationAlreadyInProgress" xml:space="preserve">
+    <value>Selaimessa on jo meneillään ylätason navigointi.</value>
+  </data>
+  <data name="NavigationCertificateRejected" xml:space="preserve">
+    <value>Sivu estettiin, koska sen varmenteeseen ei voitu luottaa.</value>
+  </data>
+  <data name="NavigationLoadFailed" xml:space="preserve">
+    <value>Selain ei voinut ladata pyydettyä sivua.</value>
+  </data>
+  <data name="NavigationNetworkUnavailable" xml:space="preserve">
+    <value>Sivu ei ole käytettävissä, koska verkkoon ei saatu yhteyttä.</value>
+  </data>
+  <data name="NavigationPolicyBlocked" xml:space="preserve">
+    <value>Selain esti ylätason navigoinnin hyväksytyn kohdekäytännön ulkopuolelle.</value>
+  </data>
+  <data name="NavigationTimedOut" xml:space="preserve">
+    <value>Sivun vastaaminen kesti liian kauan.</value>
+  </data>
+  <data name="NavigationUnsupportedAddress" xml:space="preserve">
+    <value>Selain esti tukemattoman ylätason osoitteen.</value>
+  </data>
+  <data name="NextFindMatchName" xml:space="preserve">
+    <value>Seuraava hakutulos</value>
+  </data>
+  <data name="NextMatchTooltip" xml:space="preserve">
+    <value>Seuraava osuma</value>
+  </data>
+  <data name="NoWebData" xml:space="preserve">
+    <value>Tällä profiililla ei ole tallennettuja tai aktiivisia verkkotietoja.</value>
+  </data>
+  <data name="OpenDevToolsName" xml:space="preserve">
+    <value>Avaa selaimen kehittäjätyökalut</value>
+  </data>
+  <data name="OpenInSystemBrowserName" xml:space="preserve">
+    <value>Avaa nykyinen sivu järjestelmän selaimessa</value>
+  </data>
+  <data name="OpenInSystemBrowserTooltip" xml:space="preserve">
+    <value>Avaa järjestelmän selaimessa kirjautumista varten</value>
+  </data>
+  <data name="OperationCanceled" xml:space="preserve">
+    <value>Selaimen toiminto peruutettiin.</value>
+  </data>
+  <data name="OverflowFindInPage" xml:space="preserve">
+    <value>Etsi sivulta…</value>
+  </data>
+  <data name="OverflowOpenInSystemBrowser" xml:space="preserve">
+    <value>Avaa järjestelmän selaimessa</value>
+  </data>
+  <data name="PageRestartedBody" xml:space="preserve">
+    <value>Sivu pysähtyi odottamatta ja käynnistettiin uudelleen. Evästeet ja tallennetut sivustotiedot säilyvät, mutta tallentamattomat lomaketiedot ja muu sivun tila menetettiin.</value>
+  </data>
+  <data name="PageRestartedTitle" xml:space="preserve">
+    <value>Sivu käynnistetty uudelleen</value>
+  </data>
+  <data name="PageStoppedBody" xml:space="preserve">
+    <value>Selain ei voinut käynnistää sivua uudelleen. Sivun tallentamaton tila menetettiin.</value>
+  </data>
+  <data name="PageStoppedTitle" xml:space="preserve">
+    <value>Sivu pysähtyi</value>
+  </data>
+  <data name="PanelClosed" xml:space="preserve">
+    <value>Tämä selainpaneeli suljettiin. Avaa uusi selainpaneeli ja yritä sitten uudelleen.</value>
+  </data>
+  <data name="PanelStatusDescription" xml:space="preserve">
+    <value>Selain: {status}</value>
+  </data>
+  <data name="PermissionAny" xml:space="preserve">
+    <value>selaimen käyttöoikeutta</value>
+  </data>
+  <data name="PermissionCamera" xml:space="preserve">
+    <value>kameraa</value>
+  </data>
+  <data name="PermissionClipboard" xml:space="preserve">
+    <value>leikepöytää</value>
+  </data>
+  <data name="PermissionDeniedBody" xml:space="preserve">
+    <value>{origin} pyysi lupaa käyttää {permissions}. Asura ei sallinut sitä.</value>
+  </data>
+  <data name="PermissionDeniedTitle" xml:space="preserve">
+    <value>Lupa evätty</value>
+  </data>
+  <data name="PermissionDevice" xml:space="preserve">
+    <value>liitettyä laitetta</value>
+  </data>
+  <data name="PermissionFileSystem" xml:space="preserve">
+    <value>tämän tietokoneen tiedostoja</value>
+  </data>
+  <data name="PermissionLocation" xml:space="preserve">
+    <value>sijaintiasi</value>
+  </data>
+  <data name="PermissionMicrophone" xml:space="preserve">
+    <value>mikrofonia</value>
+  </data>
+  <data name="PermissionNotifications" xml:space="preserve">
+    <value>ilmoituksia</value>
+  </data>
+  <data name="PermissionOther" xml:space="preserve">
+    <value>muuta selaimen ominaisuutta</value>
+  </data>
+  <data name="PermissionScreenCapture" xml:space="preserve">
+    <value>näytön tallennusta</value>
+  </data>
+  <data name="PermissionStorage" xml:space="preserve">
+    <value>sivuston tallennustilaa</value>
+  </data>
+  <data name="PersistenceDurable" xml:space="preserve">
+    <value>Salattu istunto, palautetaan käynnistysten välillä</value>
+  </data>
+  <data name="PersistencePrivate" xml:space="preserve">
+    <value>Yksityinen istunto, hylätään paneelin sulkeutuessa</value>
+  </data>
+  <data name="PersistenceUnsupported" xml:space="preserve">
+    <value>Tukematon käytäntö</value>
+  </data>
+  <data name="PinnedProfileLabel" xml:space="preserve">
+    <value>Profiili: {profile}</value>
+  </data>
+  <data name="PinnedProfileName" xml:space="preserve">
+    <value>Kiinnitetty selainprofiili</value>
+  </data>
+  <data name="PopupClose" xml:space="preserve">
+    <value>Sulje ponnahdusikkuna</value>
+  </data>
+  <data name="PopupOrigin" xml:space="preserve">
+    <value>Ponnahdusikkuna · {origin}</value>
+  </data>
+  <data name="PreviousFindMatchName" xml:space="preserve">
+    <value>Edellinen hakutulos</value>
+  </data>
+  <data name="PreviousMatchTooltip" xml:space="preserve">
+    <value>Edellinen osuma</value>
+  </data>
+  <data name="PrivatePanelsOwnContext" xml:space="preserve">
+    <value>Jokainen yksityinen paneeli käyttää omaa muistinvaraista istuntoaan. Tyhjennä sen evästeet, välimuisti ja sivustotiedot sulkemalla paneeli.</value>
+  </data>
+  <data name="PrivateProfileCreated" xml:space="preserve">
+    <value>Yksityinen selainprofiili luotiin. Sen istunto hylätään, kun sen paneeli suljetaan.</value>
+  </data>
+  <data name="ProcessStoppedUnexpectedly" xml:space="preserve">
+    <value>Upotetun selaimen prosessi pysähtyi odottamatta.</value>
+  </data>
+  <data name="ProfileChoiceDurable" xml:space="preserve">
+    <value>Salattu istunto palautetaan käynnistysten välillä</value>
+  </data>
+  <data name="ProfileChoicePrivate" xml:space="preserve">
+    <value>Yksityinen tälle uudelle selainpaneelille</value>
+  </data>
+  <data name="ProfileChoiceUnsupported" xml:space="preserve">
+    <value>Tukematon selainkäytäntö</value>
+  </data>
+  <data name="ProfileCreated" xml:space="preserve">
+    <value>Selainprofiili luotiin. Sen istunto palautetaan salatusta tallennustilasta.</value>
+  </data>
+  <data name="ProfileDataState" xml:space="preserve">
+    <value>{sessions, plural, one {# avoin selainistunto} other {# avointa selainistuntoa}}, {panels, plural, one {# sitä käyttävä paneeli} other {# sitä käyttävää paneelia}}, {bytes, plural, one {# salattu tavu} other {# salattua tavua}} tallennettuna käynnistysten välillä.</value>
+  </data>
+  <data name="ProfileDeleted" xml:space="preserve">
+    <value>Selainprofiilin metatiedot poistettiin. Avoimet paneelit säilyttävät kiinnitetyn versionsa sulkemiseensa saakka.</value>
+  </data>
+  <data name="ProfileDeletedSecretKept" xml:space="preserve">
+    <value>Selainprofiili poistettiin, mutta sen vanhaa salasanaa ei voitu poistaa kohteesta {store}. Poista se kohdassa Asetukset › Turvallisuus ja salaisuudet.</value>
+  </data>
+  <data name="ProfileDisabled" xml:space="preserve">
+    <value>Selainprofiili poistettiin käytöstä. Avoimet paneelit säilyttävät kiinnitetyn versionsa.</value>
+  </data>
+  <data name="ProfileEnabled" xml:space="preserve">
+    <value>Selainprofiili otettiin käyttöön uusille paneeleille.</value>
+  </data>
+  <data name="ProfileGone" xml:space="preserve">
+    <value>Tätä selainprofiilia ei enää ole.</value>
+  </data>
+  <data name="ProfileIsolatedWorkspace" xml:space="preserve">
+    <value>{profile} · Eristetty työtila</value>
+  </data>
+  <data name="ProfileNameInvalid" xml:space="preserve">
+    <value>{max, plural, one {Anna profiilin nimi, jossa on enintään # merkki ilman rivinvaihtoja, ja luo se sitten uudelleen.} other {Anna profiilin nimi, jossa on enintään # merkkiä ilman rivinvaihtoja, ja luo se sitten uudelleen.}}</value>
+  </data>
+  <data name="ProfilePinDisabled" xml:space="preserve">
+    <value>Selainprofiili ”{name}” on pois käytöstä. Ota se käyttöön tai valitse toinen profiili ja avaa tämä paneeli sitten uudelleen.</value>
+  </data>
+  <data name="ProfilePinMissing" xml:space="preserve">
+    <value>Valittua selainprofiilia ei enää ole. Valitse toinen profiili selainasetuksista ja avaa tämä paneeli sitten uudelleen.</value>
+  </data>
+  <data name="RecoveringFromSnapshot" xml:space="preserve">
+    <value>Upotetun selaimen renderöijä palautuu aikakatkaistusta dokumentin tilannevedoksesta.</value>
+  </data>
+  <data name="ReloadNotReady" xml:space="preserve">
+    <value>Selain ei voi ladata sivua uudelleen ennen kuin sen natiivi renderöijä on valmis.</value>
+  </data>
+  <data name="ReloadPage" xml:space="preserve">
+    <value>Lataa sivu uudelleen</value>
+  </data>
+  <data name="ReloadPageName" xml:space="preserve">
+    <value>Lataa sivu uudelleen</value>
+  </data>
+  <data name="ReloadTooltip" xml:space="preserve">
+    <value>Lataa uudelleen</value>
+  </data>
+  <data name="RendererDetached" xml:space="preserve">
+    <value>Selaimen renderöijä on irrotettu.</value>
+  </data>
+  <data name="RendererFailed" xml:space="preserve">
+    <value>Selaimen renderöijässä tapahtui virhe.</value>
+  </data>
+  <data name="RestartAsura" xml:space="preserve">
+    <value>Käynnistä Asura uudelleen</value>
+  </data>
+  <data name="Retrying" xml:space="preserve">
+    <value>Yritetään uudelleen…</value>
+  </data>
+  <data name="RouteDirect" xml:space="preserve">
+    <value>Suora</value>
+  </data>
+  <data name="RouteSsh" xml:space="preserve">
+    <value>SSH · {connection}</value>
+  </data>
+  <data name="RouteWorkspaceNetwork" xml:space="preserve">
+    <value>Työtilan verkko · {route}</value>
+  </data>
+  <data name="RunRecoveryActionName" xml:space="preserve">
+    <value>Suorita selaimen palautustoiminto</value>
+  </data>
+  <data name="SandboxHelperNotSetUp" xml:space="preserve">
+    <value>Selaimen hiekkalaatikon apuohjelmaa ei ole määritetty, eikä tämä järjestelmä salli etuoikeudettomia käyttäjän nimiavaruuksia. Aseta kohteen {path} omistajaksi root ja oikeuksiksi 4755 tai salli käyttäjän nimiavaruudet Asuralle; molemmat ohjeet ovat README-tiedoston Linux-osiossa.</value>
+  </data>
+  <data name="SandboxNoUserNamespaces" xml:space="preserve">
+    <value>Selain tarvitsee etuoikeudettomia käyttäjän nimiavaruuksia, joita tämä järjestelmä ei salli. Asenna sen sijaan .deb- tai .rpm-paketti tai salli käyttäjän nimiavaruudet Asuralle; molemmat ohjeet ovat README-tiedoston Linux-osiossa.</value>
+  </data>
+  <data name="SandboxRunningAsRoot" xml:space="preserve">
+    <value>Selainta ei voi käyttää, kun Asura suoritetaan root-käyttäjänä. Käynnistä Asura tavallisena käyttäjänä.</value>
+  </data>
+  <data name="SessionClosed" xml:space="preserve">
+    <value>Selainistunto on suljettu.</value>
+  </data>
+  <data name="SessionStatusName" xml:space="preserve">
+    <value>Selainistunnon tila</value>
+  </data>
+  <data name="SharingPerWorkspace" xml:space="preserve">
+    <value>Erillinen työtiloittain</value>
+  </data>
+  <data name="SharingPerWorkspaceDescription" xml:space="preserve">
+    <value>Vanhoilla oletuspaneeleilla on erillinen salattu selainistunto kullekin työtilalle.</value>
+  </data>
+  <data name="SharingShared" xml:space="preserve">
+    <value>Jaettu työtilojen kesken</value>
+  </data>
+  <data name="SharingSharedDescription" xml:space="preserve">
+    <value>Vanhat oletuspaneelit jakavat yhden salatun selainistunnon.</value>
+  </data>
+  <data name="SocksProxyUnsupported" xml:space="preserve">
+    <value>Tämä selain ei voi käyttää SOCKS-välityspalvelinta. Valitse toinen reitti.</value>
+  </data>
+  <data name="StartFailed" xml:space="preserve">
+    <value>Asura ei voinut käynnistää selainta tällä yhteydellä. Yritä uudelleen tai valitse toinen yhteys yhteysvalikosta.</value>
+  </data>
+  <data name="StartTimedOut" xml:space="preserve">
+    <value>Selain ei käynnistynyt ajoissa. Yritä uudelleen tai valitse toinen yhteys yhteysvalikosta.</value>
+  </data>
+  <data name="StartingBrowser" xml:space="preserve">
+    <value>Käynnistetään selainta…</value>
+  </data>
+  <data name="StartupClosing" xml:space="preserve">
+    <value>Selain sulkeutuu.</value>
+  </data>
+  <data name="StartupCouldNotStart" xml:space="preserve">
+    <value>Selainta ei voitu käynnistää.</value>
+  </data>
+  <data name="StartupCouldNotStartRestart" xml:space="preserve">
+    <value>Selainta ei voitu käynnistää. Voit käyttää muita työkaluja ja yrittää selainta uudelleen käynnistämällä Asuran uudelleen.</value>
+  </data>
+  <data name="StartupFailedTitle" xml:space="preserve">
+    <value>Selaimen käynnistys epäonnistui</value>
+  </data>
+  <data name="StartupProfileRecoveryUnfinished" xml:space="preserve">
+    <value>Selainprofiilin palautus ei ole vielä valmis.</value>
+  </data>
+  <data name="StartupSavedDataUnavailable" xml:space="preserve">
+    <value>Tallennetut selaintiedot eivät ole käytettävissä.</value>
+  </data>
+  <data name="StartupSessionsNeedRecovery" xml:space="preserve">
+    <value>Tallennetut selainistunnot on palautettava. Yritä selainta uudelleen, kun tämä työtila on avautunut kokonaan.</value>
+  </data>
+  <data name="StartupStarting" xml:space="preserve">
+    <value>Selain käynnistyy. Yritä avata tämä paneeli uudelleen.</value>
+  </data>
+  <data name="StartupStillUnavailable" xml:space="preserve">
+    <value>Selain ei ole vieläkään käytettävissä. Voit käyttää muita työkaluja ja yrittää uudelleen.</value>
+  </data>
+  <data name="StartupUnavailableRetry" xml:space="preserve">
+    <value>Selain ei ole käytettävissä. Voit käyttää muita työkaluja ja yrittää uudelleen tarkistettuasi vapaan levytilan.</value>
+  </data>
+  <data name="StartupWebsiteDataNotRestored" xml:space="preserve">
+    <value>Tallennettuja sivustotietoja ei voitu palauttaa. Saatat joutua kirjautumaan uudelleen.</value>
+  </data>
+  <data name="StatusBlocked" xml:space="preserve">
+    <value>Estetty</value>
+  </data>
+  <data name="StatusFailed" xml:space="preserve">
+    <value>Epäonnistui</value>
+  </data>
+  <data name="StatusOffline" xml:space="preserve">
+    <value>Ei yhteyttä</value>
+  </data>
+  <data name="StatusProcessStopped" xml:space="preserve">
+    <value>Prosessi pysähtynyt</value>
+  </data>
+  <data name="StatusStarting" xml:space="preserve">
+    <value>Käynnistyy</value>
+  </data>
+  <data name="StatusStopped" xml:space="preserve">
+    <value>Pysähtynyt</value>
+  </data>
+  <data name="StatusTimedOut" xml:space="preserve">
+    <value>Aikakatkaistu</value>
+  </data>
+  <data name="StatusWaiting" xml:space="preserve">
+    <value>Odottaa</value>
+  </data>
+  <data name="StopLoadingPageName" xml:space="preserve">
+    <value>Lopeta sivun lataus</value>
+  </data>
+  <data name="StopLoadingTooltip" xml:space="preserve">
+    <value>Lopeta lataus</value>
+  </data>
+  <data name="StopNotReady" xml:space="preserve">
+    <value>Selain ei voi pysäyttää latausta ennen kuin sen natiivi renderöijä on valmis.</value>
+  </data>
+  <data name="SurfaceDisposedBeforeNavigation" xml:space="preserve">
+    <value>Upotetun selaimen pinta vapautettiin ennen navigoinnin valmistumista.</value>
+  </data>
+  <data name="SurfaceHelpText" xml:space="preserve">
+    <value>Aktiivisen selainpaneelin upotettu Chromium-sisältö.</value>
+  </data>
+  <data name="SystemBrowserFailed" xml:space="preserve">
+    <value>Järjestelmän selainta ei voitu avata.</value>
+  </data>
+  <data name="SystemBrowserNeedsWebPage" xml:space="preserve">
+    <value>Siirry tässä paneelissa HTTP- tai HTTPS-sivulle ennen sen avaamista järjestelmän selaimessa.</value>
+  </data>
+  <data name="UnavailableHeading" xml:space="preserve">
+    <value>Selain ei ole käytettävissä</value>
+  </data>
+  <data name="WaitingForBrowserStart" xml:space="preserve">
+    <value>Odotetaan selaimen käynnistymistä…</value>
+  </data>
+  <data name="WebBrowserHelp" xml:space="preserve">
+    <value>Tämän selainpaneelin verkkosisältö.</value>
+  </data>
+  <data name="WebBrowserName" xml:space="preserve">
+    <value>Verkkoselain</value>
+  </data>
+</root>

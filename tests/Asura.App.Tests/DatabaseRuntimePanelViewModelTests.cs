@@ -1283,7 +1283,7 @@ public sealed class DatabaseRuntimePanelViewModelTests
     private static void AssertClipboardLimit(Func<string> build)
     {
         var exception = Assert.Throws<InvalidDataException>(() => build());
-        Assert.Contains("larger than the clipboard can hold", exception.Message, StringComparison.Ordinal);
+        Assert.Contains("too large for the clipboard", exception.Message, StringComparison.Ordinal);
         Assert.Equal(exception.Message, Asura.App.Controls.FailureReason.Describe(exception));
     }
 

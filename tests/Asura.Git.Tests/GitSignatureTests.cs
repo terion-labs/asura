@@ -7,7 +7,7 @@ public sealed class GitSignatureTests
 {
     [Theory]
     [InlineData("G\nAlice λ\nkey-123\nfingerprint-456\n", "Signature valid", "Alice λ", "key-123", "fingerprint-456")]
-    [InlineData("E\n\n\n\n", "Signature could not be verified", "", "", "")]
+    [InlineData("E\n\n\n\n", "Signature couldn't be verified", "", "", "")]
     [InlineData("N\n\n\n\n", "Not signed", "", "", "")]
     public async Task SignatureSeparatesVerificationStatusAndSignerMetadata(string output, string status, string signer, string key, string fingerprint)
     {

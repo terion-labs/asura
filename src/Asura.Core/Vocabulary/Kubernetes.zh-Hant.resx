@@ -1,0 +1,1608 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="ActionsTab" xml:space="preserve">
+    <value>動作</value>
+  </data>
+  <data name="AddConnection" xml:space="preserve">
+    <value>新增 Kubernetes 連線…</value>
+  </data>
+  <data name="AgeColumn" xml:space="preserve">
+    <value>存留時間</value>
+  </data>
+  <data name="AgeJustNow" xml:space="preserve">
+    <value>剛剛</value>
+  </data>
+  <data name="AllNamespaces" xml:space="preserve">
+    <value>所有命名空間</value>
+  </data>
+  <data name="AllowEmptyDirDeletion" xml:space="preserve">
+    <value>允許刪除 emptyDir 資料</value>
+  </data>
+  <data name="AllowUnmanagedPods" xml:space="preserve">
+    <value>允許未受管理的 Pod</value>
+  </data>
+  <data name="AnnotationsToggle" xml:space="preserve">
+    <value>註解</value>
+  </data>
+  <data name="ApplyOrDiscardBeforeNamespace" xml:space="preserve">
+    <value>變更命名空間前，請先套用或捨棄您的資訊清單編輯。</value>
+  </data>
+  <data name="ApplyOrDiscardBeforeNavigating" xml:space="preserve">
+    <value>切換前，請先套用或捨棄您的資訊清單編輯。</value>
+  </data>
+  <data name="BackToResources" xml:space="preserve">
+    <value>返回資源列表</value>
+  </data>
+  <data name="BrowseContainerFiles" xml:space="preserve">
+    <value>瀏覽容器檔案</value>
+  </data>
+  <data name="CatalogPanelConnectionMissing" xml:space="preserve">
+    <value>有個面板使用了已不存在的 Kubernetes 連線。請為其選擇其他連線。</value>
+  </data>
+  <data name="CatalogTunnelInvalid" xml:space="preserve">
+    <value>Kubernetes 的 SSH 通道必須是不經由其他主機的 SSH 連線。</value>
+  </data>
+  <data name="ChangeReleaseTab" xml:space="preserve">
+    <value>變更 Release</value>
+  </data>
+  <data name="ChartReferenceHint" xml:space="preserve">
+    <value>以 @sha256:… 鎖定的 OCI 參照</value>
+  </data>
+  <data name="ChartReferenceLabel" xml:space="preserve">
+    <value>Chart 參照</value>
+  </data>
+  <data name="ChartReferenceName" xml:space="preserve">
+    <value>已鎖定的 Helm OCI chart</value>
+  </data>
+  <data name="ChartVersionHint" xml:space="preserve">
+    <value>要安裝的確切版本。</value>
+  </data>
+  <data name="ChartVersionLabel" xml:space="preserve">
+    <value>Chart 版本</value>
+  </data>
+  <data name="ChartVersionName" xml:space="preserve">
+    <value>Helm chart 版本</value>
+  </data>
+  <data name="ChooseContainerWatermark" xml:space="preserve">
+    <value>選擇容器</value>
+  </data>
+  <data name="ChooseNamespaceTooltip" xml:space="preserve">
+    <value>選擇命名空間</value>
+  </data>
+  <data name="CloseDetailsName" xml:space="preserve">
+    <value>關閉資源詳細資料</value>
+  </data>
+  <data name="CloseDetailsTooltip" xml:space="preserve">
+    <value>關閉詳細資料</value>
+  </data>
+  <data name="ClosePanel" xml:space="preserve">
+    <value>關閉 Kubernetes 面板</value>
+  </data>
+  <data name="ConditionsHeading" xml:space="preserve">
+    <value>狀態條件</value>
+  </data>
+  <data name="ConfirmHelmChange" xml:space="preserve">
+    <value>確認 Helm 變更</value>
+  </data>
+  <data name="ConfirmNodeButton" xml:space="preserve">
+    <value>確認</value>
+  </data>
+  <data name="ConfirmOperationButton" xml:space="preserve">
+    <value>確認</value>
+  </data>
+  <data name="ConflictError" xml:space="preserve">
+    <value>載入該資源後，叢集上的資源已發生變更。請重新整理、檢視變更後再試一次。</value>
+  </data>
+  <data name="ConnectBody" xml:space="preserve">
+    <value>從連線選單中選擇已儲存的連線，或新增明確指定的 kubeconfig context。您目前的 kubectl context 將維持不變。</value>
+  </data>
+  <data name="ConnectHeading" xml:space="preserve">
+    <value>連線至 Kubernetes 叢集</value>
+  </data>
+  <data name="ConnectSettingsError" xml:space="preserve">
+    <value>Asura 無法使用此連線的 Kubernetes 設定進行連線。請編輯連線以檢查其 context、認證資訊與伺服器，然後重新整理。</value>
+  </data>
+  <data name="ConnectionFailedError" xml:space="preserve">
+    <value>Asura 無法連線至叢集。請檢查工作區的網路連線與叢集位址，然後重新整理。</value>
+  </data>
+  <data name="ConnectionFieldsInvalid" xml:space="preserve">
+    <value>請輸入名稱、kubeconfig 路徑、明確指定的 context 與有效的命名空間。</value>
+  </data>
+  <data name="ConnectionGone" xml:space="preserve">
+    <value>該 Kubernetes 連線已不存在。</value>
+  </data>
+  <data name="ContainerLabel" xml:space="preserve">
+    <value>容器</value>
+  </data>
+  <data name="ContainerNotReady" xml:space="preserve">
+    <value>未就緒</value>
+  </data>
+  <data name="ContainerReady" xml:space="preserve">
+    <value>已就緒</value>
+  </data>
+  <data name="ContainerRestarts" xml:space="preserve">
+    <value>重新啟動次數：{count}</value>
+  </data>
+  <data name="ContainerStateExit" xml:space="preserve">
+    <value>{state} · 結束代碼 {code}</value>
+  </data>
+  <data name="ContainersHeading" xml:space="preserve">
+    <value>容器</value>
+  </data>
+  <data name="ContextDescriptionInsecure" xml:space="preserve">
+    <value>{server} · {authentication} · 組態中已停用 TLS 驗證</value>
+  </data>
+  <data name="ContextName" xml:space="preserve">
+    <value>Kubernetes context</value>
+  </data>
+  <data name="ControlledByColumn" xml:space="preserve">
+    <value>控制者</value>
+  </data>
+  <data name="CordonNodeButton" xml:space="preserve">
+    <value>隔離節點</value>
+  </data>
+  <data name="CordonReviewed" xml:space="preserve">
+    <value>隔離 {node}。伺服器端模擬執行成功。</value>
+  </data>
+  <data name="CpuHistoryName" xml:space="preserve">
+    <value>容器 {container} 過去一小時的 CPU 歷史記錄</value>
+  </data>
+  <data name="CredentialCommandDetails" xml:space="preserve">
+    <value>{command}
+環境變數名稱：{names}
+指紋：{fingerprint}</value>
+  </data>
+  <data name="CredentialFilesList" xml:space="preserve">
+    <value>連線時讀取的認證檔案：
+{paths}</value>
+  </data>
+  <data name="CurrentResourceHeading" xml:space="preserve">
+    <value>目前資源</value>
+  </data>
+  <data name="CurrentResourceName" xml:space="preserve">
+    <value>目前 Kubernetes 資源</value>
+  </data>
+  <data name="CurrentUsageUnavailable" xml:space="preserve">
+    <value>無法取得目前用量。{reason}</value>
+  </data>
+  <data name="DeclaredPorts" xml:space="preserve">
+    <value>已宣告通訊埠：{ports}</value>
+  </data>
+  <data name="DefaultContainer" xml:space="preserve">
+    <value>預設容器</value>
+  </data>
+  <data name="DeleteDescription" xml:space="preserve">
+    <value>刪除</value>
+  </data>
+  <data name="DetailsSecretHidden" xml:space="preserve">
+    <value>Secret 值已隱藏。</value>
+  </data>
+  <data name="DetailsSelectPrompt" xml:space="preserve">
+    <value>選取資源以檢視其屬性。</value>
+  </data>
+  <data name="DetailsTooLarge" xml:space="preserve">
+    <value>資源過大，無法在屬性檢視中顯示。</value>
+  </data>
+  <data name="DetailsUnavailable" xml:space="preserve">
+    <value>此資源無法提供結構化屬性。</value>
+  </data>
+  <data name="Discard" xml:space="preserve">
+    <value>捨棄</value>
+  </data>
+  <data name="DiscardBeforeNamespaceChange" xml:space="preserve">
+    <value>變更命名空間前，請先捨棄或套用資訊清單編輯。</value>
+  </data>
+  <data name="DiscardBeforeResourceChange" xml:space="preserve">
+    <value>切換資源前，請先捨棄或套用資訊清單編輯。</value>
+  </data>
+  <data name="DiscardBeforeTypeChange" xml:space="preserve">
+    <value>切換資源類型前，請先捨棄或套用資訊清單編輯。</value>
+  </data>
+  <data name="DiskColumn" xml:space="preserve">
+    <value>磁碟</value>
+  </data>
+  <data name="DiskRootFilesystem" xml:space="preserve">
+    <value>磁碟 · 根檔案系統 (/)</value>
+  </data>
+  <data name="DiskUsageDetail" xml:space="preserve">
+    <value>已使用 {used} / {capacity} · 根檔案系統 (/)</value>
+  </data>
+  <data name="DiskUsageUnavailable" xml:space="preserve">
+    <value>無法取得根檔案系統 (/) 用量</value>
+  </data>
+  <data name="DrainBlockEmptyDir" xml:space="preserve">
+    <value>已阻擋：使用 emptyDir 資料</value>
+  </data>
+  <data name="DrainBlockUnmanaged" xml:space="preserve">
+    <value>已阻擋：未受控制器管理</value>
+  </data>
+  <data name="DrainBlocked" xml:space="preserve">
+    <value>排空未啟動：有部分 Pod 正在阻擋此操作。</value>
+  </data>
+  <data name="DrainCompleted" xml:space="preserve">
+    <value>排空完成。所有 Pod 皆已驅逐或略過。</value>
+  </data>
+  <data name="DrainHeading" xml:space="preserve">
+    <value>排空</value>
+  </data>
+  <data name="DrainNodeButton" xml:space="preserve">
+    <value>排空節點</value>
+  </data>
+  <data name="DrainNotDispatched" xml:space="preserve">
+    <value>排空未啟動：無法隔離該節點。</value>
+  </data>
+  <data name="DrainOutcomeUnknown" xml:space="preserve">
+    <value>排空結果未知。重試前請先檢查該節點。</value>
+  </data>
+  <data name="DrainPartial" xml:space="preserve">
+    <value>排空中途停止。開始其他操作前，請先檢視下方每個 Pod。</value>
+  </data>
+  <data name="DrainPodBlocked" xml:space="preserve">
+    <value>已阻擋</value>
+  </data>
+  <data name="DrainPodEvicted" xml:space="preserve">
+    <value>已驅逐</value>
+  </data>
+  <data name="DrainPodEvictionAccepted" xml:space="preserve">
+    <value>已接受驅逐</value>
+  </data>
+  <data name="DrainPodNotEvicted" xml:space="preserve">
+    <value>未驅逐</value>
+  </data>
+  <data name="DrainPodOutcomeUnknown" xml:space="preserve">
+    <value>結果未知</value>
+  </data>
+  <data name="DrainPodOutcomeWithReason" xml:space="preserve">
+    <value>{outcome}：{reason}</value>
+  </data>
+  <data name="DrainPodSkipped" xml:space="preserve">
+    <value>已略過</value>
+  </data>
+  <data name="DrainReasonBlockers" xml:space="preserve">
+    <value>預覽中包含會阻擋排空的 Pod</value>
+  </data>
+  <data name="DrainReasonBudget" xml:space="preserve">
+    <value>中斷預算或速率限制拒絕了驅逐</value>
+  </data>
+  <data name="DrainReasonCanceled" xml:space="preserve">
+    <value>排空已取消或逾時</value>
+  </data>
+  <data name="DrainReasonConflict" xml:space="preserve">
+    <value>已在伺服器上變更</value>
+  </data>
+  <data name="DrainReasonFinalCheck" xml:space="preserve">
+    <value>無法執行節點的最終檢查</value>
+  </data>
+  <data name="DrainReasonForbidden" xml:space="preserve">
+    <value>存取遭拒</value>
+  </data>
+  <data name="DrainReasonNoAnswer" xml:space="preserve">
+    <value>在叢集回應前連線已結束</value>
+  </data>
+  <data name="DrainReasonNotFound" xml:space="preserve">
+    <value>已不存在</value>
+  </data>
+  <data name="DrainReasonOther" xml:space="preserve">
+    <value>叢集回報錯誤</value>
+  </data>
+  <data name="DrainReasonRateLimited" xml:space="preserve">
+    <value>叢集正在對請求進行速率限制</value>
+  </data>
+  <data name="DrainReasonStillOnNode" xml:space="preserve">
+    <value>仍在節點上執行</value>
+  </data>
+  <data name="DrainReasonUncordoned" xml:space="preserve">
+    <value>排空期間該節點已取消隔離</value>
+  </data>
+  <data name="DrainReasonUnreachable" xml:space="preserve">
+    <value>無法連線至叢集</value>
+  </data>
+  <data name="DrainResultWithReason" xml:space="preserve">
+    <value>{result} 原因：{reason}。</value>
+  </data>
+  <data name="DrainReviewed" xml:space="preserve">
+    <value>排空 {node}。預覽將於 {time} 到期。排空會隔離節點並驅逐 Pod；操作可能僅部分完成，且會遵循中斷預算。</value>
+  </data>
+  <data name="DrainSkipCompleted" xml:space="preserve">
+    <value>已略過（已結束）</value>
+  </data>
+  <data name="DrainSkipDaemonSet" xml:space="preserve">
+    <value>已略過（DaemonSet）</value>
+  </data>
+  <data name="DrainSkipStaticPod" xml:space="preserve">
+    <value>已略過（靜態 Pod）</value>
+  </data>
+  <data name="DrainSummaryWithCordon" xml:space="preserve">
+    <value>{summary} {cordon}</value>
+  </data>
+  <data name="DrainWillEvict" xml:space="preserve">
+    <value>將被驅逐</value>
+  </data>
+  <data name="DryRun" xml:space="preserve">
+    <value>模擬執行</value>
+  </data>
+  <data name="DryRunResultHeading" xml:space="preserve">
+    <value>伺服器端模擬執行結果</value>
+  </data>
+  <data name="EmptyScopeBody" xml:space="preserve">
+    <value>請選擇其他命名空間或清除篩選條件。</value>
+  </data>
+  <data name="EmptyScopeHeading" xml:space="preserve">
+    <value>此範圍內沒有資源</value>
+  </data>
+  <data name="EphemeralContainerName" xml:space="preserve">
+    <value>臨時容器 · {name}</value>
+  </data>
+  <data name="ErrorNoticeTitle" xml:space="preserve">
+    <value>Kubernetes 錯誤</value>
+  </data>
+  <data name="ErrorStatusBusy" xml:space="preserve">
+    <value>叢集忙碌中</value>
+  </data>
+  <data name="ErrorStatusConfiguration" xml:space="preserve">
+    <value>連線設定需要留意</value>
+  </data>
+  <data name="ErrorStatusConflict" xml:space="preserve">
+    <value>已在伺服器上變更</value>
+  </data>
+  <data name="ErrorStatusConnectionFailed" xml:space="preserve">
+    <value>無法連線至叢集</value>
+  </data>
+  <data name="ErrorStatusExpired" xml:space="preserve">
+    <value>已過期</value>
+  </data>
+  <data name="ErrorStatusFailed" xml:space="preserve">
+    <value>請求失敗</value>
+  </data>
+  <data name="ErrorStatusForbidden" xml:space="preserve">
+    <value>存取遭拒</value>
+  </data>
+  <data name="ErrorStatusInvalidResponse" xml:space="preserve">
+    <value>叢集傳回非預期的回應</value>
+  </data>
+  <data name="ErrorStatusNotFound" xml:space="preserve">
+    <value>找不到</value>
+  </data>
+  <data name="ErrorStatusTargetChanged" xml:space="preserve">
+    <value>叢集已變更</value>
+  </data>
+  <data name="ErrorStatusTooLarge" xml:space="preserve">
+    <value>回應過大</value>
+  </data>
+  <data name="ErrorStatusUnauthorized" xml:space="preserve">
+    <value>需要登入</value>
+  </data>
+  <data name="ErrorStatusUnavailable" xml:space="preserve">
+    <value>無法使用叢集</value>
+  </data>
+  <data name="ErrorStatusUnsupported" xml:space="preserve">
+    <value>此叢集不支援</value>
+  </data>
+  <data name="EventsFirstHundred" xml:space="preserve">
+    <value>顯示前 100 個相關事件。</value>
+  </data>
+  <data name="EventsForbidden" xml:space="preserve">
+    <value>您沒有權限讀取此命名空間中的事件。</value>
+  </data>
+  <data name="EventsHeading" xml:space="preserve">
+    <value>事件</value>
+  </data>
+  <data name="EventsLoading" xml:space="preserve">
+    <value>正在載入相關事件…</value>
+  </data>
+  <data name="EventsNeedIdentity" xml:space="preserve">
+    <value>事件需要有效的資源識別。</value>
+  </data>
+  <data name="EventsNotDiscovered" xml:space="preserve">
+    <value>API 探索中無法使用事件。</value>
+  </data>
+  <data name="EventsSelectPrompt" xml:space="preserve">
+    <value>選取資源以檢視其事件。</value>
+  </data>
+  <data name="EventsUnavailable" xml:space="preserve">
+    <value>無法取得相關事件。請重新整理資源後再試一次。</value>
+  </data>
+  <data name="FilesAccessDenied" xml:space="preserve">
+    <value>容器的使用者無法讀取此位置。</value>
+  </data>
+  <data name="FilesCommandFailed" xml:space="preserve">
+    <value>容器檔案命令失敗。請檢查路徑與所需的容器工具。</value>
+  </data>
+  <data name="FilesExecUnavailable" xml:space="preserve">
+    <value>Asura 無法讀取此容器。請確認該 Pod 仍然存在、您有權在其中執行命令，且工作區已連線。</value>
+  </data>
+  <data name="FilesFolderTooLarge" xml:space="preserve">
+    <value>此資料夾超過 10,000 個項目的瀏覽上限。</value>
+  </data>
+  <data name="FilesLocationOutside" xml:space="preserve">
+    <value>檔案位置或回應不屬於此容器。</value>
+  </data>
+  <data name="FilesPathMissing" xml:space="preserve">
+    <value>路徑遺失，或不是一般檔案或資料夾。</value>
+  </data>
+  <data name="FilesReadOnly" xml:space="preserve">
+    <value>Kubernetes 容器瀏覽為唯讀模式。</value>
+  </data>
+  <data name="FilesReadTimedOut" xml:space="preserve">
+    <value>容器檔案讀取逾時。請檢查容器後重試。</value>
+  </data>
+  <data name="FilesStreamFailed" xml:space="preserve">
+    <value>容器檔案串流失敗或超過大小上限。</value>
+  </data>
+  <data name="FilesToolsMissing" xml:space="preserve">
+    <value>容器檔案功能需要所選容器中有 /bin/sh 與 head。</value>
+  </data>
+  <data name="FindBackingPods" xml:space="preserve">
+    <value>尋找就緒的後端 Pod</value>
+  </data>
+  <data name="FollowLogs" xml:space="preserve">
+    <value>追蹤</value>
+  </data>
+  <data name="FollowLogsName" xml:space="preserve">
+    <value>追蹤 Pod 記錄</value>
+  </data>
+  <data name="FollowLogsTooltip" xml:space="preserve">
+    <value>持續顯示新收到的記錄行</value>
+  </data>
+  <data name="ForbiddenError" xml:space="preserve">
+    <value>此範圍的存取遭拒。請輸入允許的命名空間並重新整理，或檢查您的 Kubernetes 權限。</value>
+  </data>
+  <data name="ForceOwnership" xml:space="preserve">
+    <value>強制欄位擁有權</value>
+  </data>
+  <data name="ForceOwnershipTooltip" xml:space="preserve">
+    <value>明確取代衝突的欄位擁有權。必須重新執行模擬執行。</value>
+  </data>
+  <data name="ForwardAddressName" xml:space="preserve">
+    <value>轉發本機位址</value>
+  </data>
+  <data name="ForwardConnectionLostError" xml:space="preserve">
+    <value>由於與叢集的連線中斷，轉發已停止。請重新啟動。</value>
+  </data>
+  <data name="ForwardDatabaseCredentialsInvalid" xml:space="preserve">
+    <value>請檢查此驅動程式的資料庫名稱與使用者名稱。</value>
+  </data>
+  <data name="ForwardDatabaseDriverName" xml:space="preserve">
+    <value>已轉發資料庫驅動程式</value>
+  </data>
+  <data name="ForwardDatabaseName" xml:space="preserve">
+    <value>已轉發資料庫名稱</value>
+  </data>
+  <data name="ForwardDatabaseNote" xml:space="preserve">
+    <value>暫時性連線。重新啟動 Asura 後請重新開啟轉發。系統不會儲存認證資訊。</value>
+  </data>
+  <data name="ForwardDatabaseWatermark" xml:space="preserve">
+    <value>資料庫</value>
+  </data>
+  <data name="ForwardDestinationInvalid" xml:space="preserve">
+    <value>請選擇特定的 Service 目的地，或輸入 1 到 65535 之間的 Pod 通訊埠。</value>
+  </data>
+  <data name="ForwardForbiddenError" xml:space="preserve">
+    <value>由於叢集拒絕存取該 Pod，轉發已停止。請檢查您的權限，然後重新啟動。</value>
+  </data>
+  <data name="ForwardHint" xml:space="preserve">
+    <value>Asura 會選取可用的本機通訊埠。轉發會保持啟用，直到您停止它或關閉工作區。</value>
+  </data>
+  <data name="ForwardOpenFailed" xml:space="preserve">
+    <value>工作區網路無法開啟此轉發。請檢查工作區的網路連線，然後再試一次。</value>
+  </data>
+  <data name="ForwardPasswordName" xml:space="preserve">
+    <value>已轉發資料庫工作階段密碼</value>
+  </data>
+  <data name="ForwardPasswordWatermark" xml:space="preserve">
+    <value>工作階段密碼</value>
+  </data>
+  <data name="ForwardStatusActive" xml:space="preserve">
+    <value>作用中</value>
+  </data>
+  <data name="ForwardStatusConnectionClosed" xml:space="preserve">
+    <value>連線已關閉</value>
+  </data>
+  <data name="ForwardStatusEnded" xml:space="preserve">
+    <value>轉發連線已結束</value>
+  </data>
+  <data name="ForwardStatusStopped" xml:space="preserve">
+    <value>已停止</value>
+  </data>
+  <data name="ForwardStoppedError" xml:space="preserve">
+    <value>轉發已停止。請重新啟動。</value>
+  </data>
+  <data name="ForwardTargetGoneError" xml:space="preserve">
+    <value>由於其 Pod 已被取代或移除，轉發已停止。請啟動新的轉發。</value>
+  </data>
+  <data name="ForwardUsernameName" xml:space="preserve">
+    <value>已轉發資料庫使用者名稱</value>
+  </data>
+  <data name="ForwardedDatabaseTitle" xml:space="preserve">
+    <value>已轉發資料庫</value>
+  </data>
+  <data name="GroupAccessControl" xml:space="preserve">
+    <value>存取控制</value>
+  </data>
+  <data name="GroupCluster" xml:space="preserve">
+    <value>叢集</value>
+  </data>
+  <data name="GroupConfig" xml:space="preserve">
+    <value>組態</value>
+  </data>
+  <data name="GroupCustomResources" xml:space="preserve">
+    <value>自訂資源</value>
+  </data>
+  <data name="GroupNetwork" xml:space="preserve">
+    <value>網路</value>
+  </data>
+  <data name="GroupStorage" xml:space="preserve">
+    <value>儲存空間</value>
+  </data>
+  <data name="GroupWorkloads" xml:space="preserve">
+    <value>工作負載</value>
+  </data>
+  <data name="HelmApplied" xml:space="preserve">
+    <value>已套用 Helm 變更。請重新載入 release 以檢視結果。</value>
+  </data>
+  <data name="HelmChangeInputError" xml:space="preserve">
+    <value>Asura 無法準備此 Helm 變更。若要升級，請輸入以 @sha256 與完整摘要鎖定的 OCI chart 參照、確切的 chart 版本，以及作為單一 YAML 或 JSON 對應的值，然後重新審閱變更。</value>
+  </data>
+  <data name="HelmChangeLabel" xml:space="preserve">
+    <value>變更</value>
+  </data>
+  <data name="HelmChangeName" xml:space="preserve">
+    <value>Helm 變更</value>
+  </data>
+  <data name="HelmChangeOther" xml:space="preserve">
+    <value>Helm 變更</value>
+  </data>
+  <data name="HelmChangeRollBack" xml:space="preserve">
+    <value>回復</value>
+  </data>
+  <data name="HelmChangeStatusInitial" xml:space="preserve">
+    <value>確認前請先審閱確切的 release 變更。</value>
+  </data>
+  <data name="HelmChangeUninstall" xml:space="preserve">
+    <value>解除安裝</value>
+  </data>
+  <data name="HelmChangeUpgrade" xml:space="preserve">
+    <value>升級</value>
+  </data>
+  <data name="HelmCheckedNotApplied" xml:space="preserve">
+    <value>已檢查 Helm 變更，但尚未套用。請重新審閱以套用變更。</value>
+  </data>
+  <data name="HelmForbiddenError" xml:space="preserve">
+    <value>您沒有權限讀取此命名空間中的 Helm release。請選擇其他命名空間，或檢查您的 Kubernetes 權限。</value>
+  </data>
+  <data name="HelmHooksRun" xml:space="preserve">
+    <value>執行 Hook</value>
+  </data>
+  <data name="HelmHooksSkipped" xml:space="preserve">
+    <value>略過 Hook</value>
+  </data>
+  <data name="HelmInputError" xml:space="preserve">
+    <value>Asura 無法讀取此 Helm release。請檢查您輸入的命名空間，然後重新整理。</value>
+  </data>
+  <data name="HelmNoValues" xml:space="preserve">
+    <value>無</value>
+  </data>
+  <data name="HelmNotDispatched" xml:space="preserve">
+    <value>尚未將 Helm 變更傳送至叢集。請重新審閱以重試。</value>
+  </data>
+  <data name="HelmOutcomeUnknown" xml:space="preserve">
+    <value>Helm 結果未知。重試前請先重新載入 release 歷史記錄。</value>
+  </data>
+  <data name="HelmReleaseCount" xml:space="preserve">
+    <value>{count, plural, =0 {沒有 Helm release} other {# 個 Helm release}}</value>
+  </data>
+  <data name="HelmReleasesTitle" xml:space="preserve">
+    <value>Helm Releases</value>
+  </data>
+  <data name="HelmReviewChart" xml:space="preserve">
+    <value>Chart：{chart} · 版本 {version}</value>
+  </data>
+  <data name="HelmReviewChartRollback" xml:space="preserve">
+    <value>Chart：{chart} · 版本 {version} · 回復至修訂版 {revision}</value>
+  </data>
+  <data name="HelmReviewFooter" xml:space="preserve">
+    <value>{hooks} · {values} · 到期時間 {time}。Helm 會在傳送前檢查修訂版；並行變更 release 仍可能發生競爭狀況。</value>
+  </data>
+  <data name="HelmReviewHeader" xml:space="preserve">
+    <value>{change}：{release} · 修訂版 {revision}。</value>
+  </data>
+  <data name="HelmRevisionNumber" xml:space="preserve">
+    <value>修訂版 {number}</value>
+  </data>
+  <data name="HelmRollbackRevisionInvalid" xml:space="preserve">
+    <value>請輸入此 release 歷史記錄中的正數回復修訂版。</value>
+  </data>
+  <data name="HelmUnavailableError" xml:space="preserve">
+    <value>此工作區執行命令的環境中未提供 Helm。請於該處安裝 Helm，然後重新整理。</value>
+  </data>
+  <data name="HelmUnchanged" xml:space="preserve">
+    <value>未變更</value>
+  </data>
+  <data name="HelmValuesHash" xml:space="preserve">
+    <value>值 SHA256：{hash}</value>
+  </data>
+  <data name="HelmValuesKept" xml:space="preserve">
+    <value>保留目前的值</value>
+  </data>
+  <data name="HelmValuesReplaced" xml:space="preserve">
+    <value>取代目前的值</value>
+  </data>
+  <data name="HelmViewName" xml:space="preserve">
+    <value>Helm release 檢視</value>
+  </data>
+  <data name="HistoryCanceled" xml:space="preserve">
+    <value>歷史記錄請求已取消或逾時。</value>
+  </data>
+  <data name="HistoryExpiredFinishEdits" xml:space="preserve">
+    <value>資源歷史記錄已過期。請完成資訊清單編輯後重新整理。</value>
+  </data>
+  <data name="HistoryExpiredReloading" xml:space="preserve">
+    <value>資源歷史記錄已過期。正在重新載入…</value>
+  </data>
+  <data name="HistoryForbidden" xml:space="preserve">
+    <value>此服務的歷史記錄存取遭拒。</value>
+  </data>
+  <data name="HistoryLoading" xml:space="preserve">
+    <value>正在載入過去一小時的資料…</value>
+  </data>
+  <data name="HistoryNone" xml:space="preserve">
+    <value>此服務沒有此 Pod 的歷史記錄。</value>
+  </data>
+  <data name="HistoryRange" xml:space="preserve">
+    <value>{start}–{end} · 1 分鐘取樣 · 可能包含先前同名的 Pod。</value>
+  </data>
+  <data name="HistoryStatusInitial" xml:space="preserve">
+    <value>選擇叢集內的 Prometheus 服務。歷史記錄涵蓋此 Pod 名稱，包含取代後的實例。</value>
+  </data>
+  <data name="InitContainerName" xml:space="preserve">
+    <value>Init · {name}</value>
+  </data>
+  <data name="InspectorViewName" xml:space="preserve">
+    <value>資源詳細資料檢視</value>
+  </data>
+  <data name="InvalidResponseError" xml:space="preserve">
+    <value>叢集傳回 Asura 無法讀取的回應。請重新整理以再試一次。</value>
+  </data>
+  <data name="KubeconfigReviewFailedError" xml:space="preserve">
+    <value>Asura 無法檢視該 kubeconfig 檔案。請再試一次。</value>
+  </data>
+  <data name="KubeconfigReviewUnsupportedError" xml:space="preserve">
+    <value>此工作區執行命令的環境中不支援檢視 kubeconfig 檔案。</value>
+  </data>
+  <data name="KubeconfigUnreadableError" xml:space="preserve">
+    <value>Asura 無法讀取該 kubeconfig 檔案。請確認路徑指向可讀取的 kubeconfig 檔案，然後重新檢視。</value>
+  </data>
+  <data name="KubernetesProfileValidationConfigurationTrust" xml:space="preserve">
+    <value>Kubernetes 組態信任必須為 SHA-256 指紋。</value>
+  </data>
+  <data name="KubernetesProfileValidationCredentialTrust" xml:space="preserve">
+    <value>認證可執行檔信任必須為 SHA-256 指紋。</value>
+  </data>
+  <data name="KubernetesProfileValidationIdentity" xml:space="preserve">
+    <value>Kubernetes 設定檔需要識別碼、名稱與明確指定的 context。</value>
+  </data>
+  <data name="KubernetesProfileValidationKubeconfigPath" xml:space="preserve">
+    <value>連結的 kubeconfig 路徑無效。</value>
+  </data>
+  <data name="KubernetesProfileValidationManagedReference" xml:space="preserve">
+    <value>受管理的組態參照無效。</value>
+  </data>
+  <data name="KubernetesProfileValidationNamespace" xml:space="preserve">
+    <value>Kubernetes 預設命名空間無效。</value>
+  </data>
+  <data name="KubernetesProfileValidationSchema" xml:space="preserve">
+    <value>不支援的 Kubernetes 設定檔結構描述。</value>
+  </data>
+  <data name="KubernetesProfileValidationSource" xml:space="preserve">
+    <value>已啟用的 Kubernetes 設定檔必須剛好有一個連結或受管理的組態來源。</value>
+  </data>
+  <data name="KubernetesProfileValidationSshHop" xml:space="preserve">
+    <value>Kubernetes SSH 跳板參照無效。</value>
+  </data>
+  <data name="KubernetesReviewAuthenticationAnonymous" xml:space="preserve">
+    <value>匿名</value>
+  </data>
+  <data name="KubernetesReviewAuthenticationCertificate" xml:space="preserve">
+    <value>用戶端憑證</value>
+  </data>
+  <data name="KubernetesReviewAuthenticationExec" xml:space="preserve">
+    <value>認證可執行檔</value>
+  </data>
+  <data name="KubernetesReviewAuthenticationToken" xml:space="preserve">
+    <value>Bearer Token</value>
+  </data>
+  <data name="LabelsToggle" xml:space="preserve">
+    <value>標籤</value>
+  </data>
+  <data name="LiveUpdatesStopped" xml:space="preserve">
+    <value>即時更新已停止。請重新整理以重新連線。</value>
+  </data>
+  <data name="LoadMore" xml:space="preserve">
+    <value>載入更多</value>
+  </data>
+  <data name="LoadMoreResources" xml:space="preserve">
+    <value>載入更多資源</value>
+  </data>
+  <data name="LoadRecentLogs" xml:space="preserve">
+    <value>載入最近記錄</value>
+  </data>
+  <data name="LoadReleases" xml:space="preserve">
+    <value>載入 Release</value>
+  </data>
+  <data name="LoadingMetricHistoryName" xml:space="preserve">
+    <value>正在載入指標歷史記錄</value>
+  </data>
+  <data name="LoadingMetricsName" xml:space="preserve">
+    <value>正在載入資源指標</value>
+  </data>
+  <data name="LoadingResourcesName" xml:space="preserve">
+    <value>正在載入 Kubernetes 資源</value>
+  </data>
+  <data name="LogContainerHint" xml:space="preserve">
+    <value>單一容器 Pod 可留空</value>
+  </data>
+  <data name="LogContainerName" xml:space="preserve">
+    <value>Pod 記錄容器</value>
+  </data>
+  <data name="LogsName" xml:space="preserve">
+    <value>Pod 記錄</value>
+  </data>
+  <data name="LogsRecent" xml:space="preserve">
+    <value>顯示最近的記錄行</value>
+  </data>
+  <data name="LogsRecentTruncated" xml:space="preserve">
+    <value>顯示最近的記錄行 · 已省略較早的記錄</value>
+  </data>
+  <data name="LogsTab" xml:space="preserve">
+    <value>記錄</value>
+  </data>
+  <data name="ManifestEditMode" xml:space="preserve">
+    <value>編輯</value>
+  </data>
+  <data name="ManifestEditingUnsupported" xml:space="preserve">
+    <value>此連線不支援編輯資訊清單。</value>
+  </data>
+  <data name="ManifestEditorName" xml:space="preserve">
+    <value>Kubernetes 資源資訊清單，YAML 或 JSON</value>
+  </data>
+  <data name="ManifestInputError" xml:space="preserve">
+    <value>Asura 無法套用此資訊清單。請確認其為所選資源的單一 YAML 或 JSON 文件，且具有相同的 kind、name 與 API 版本。對於 YAML 可能解讀為數字或 true/false 的值（例如 0123 或 yes），請加上引號後重新審閱。</value>
+  </data>
+  <data name="ManifestReviewMode" xml:space="preserve">
+    <value>審閱</value>
+  </data>
+  <data name="ManifestReviewTooltip" xml:space="preserve">
+    <value>在目前資源旁並排顯示伺服器端模擬執行結果</value>
+  </data>
+  <data name="ManifestTab" xml:space="preserve">
+    <value>資訊清單</value>
+  </data>
+  <data name="ManifestTabTooltip" xml:space="preserve">
+    <value>以 YAML 或 JSON 格式檢視資源</value>
+  </data>
+  <data name="ManifestViewName" xml:space="preserve">
+    <value>資訊清單檢視</value>
+  </data>
+  <data name="MemoryHistoryName" xml:space="preserve">
+    <value>容器 {container} 過去一小時的記憶體歷史記錄</value>
+  </data>
+  <data name="MetricHistoryName" xml:space="preserve">
+    <value>指標歷史序列</value>
+  </data>
+  <data name="MetricsCanceled" xml:space="preserve">
+    <value>指標請求已取消或逾時。</value>
+  </data>
+  <data name="MetricsForbidden" xml:space="preserve">
+    <value>指標存取遭拒。資源瀏覽仍可正常使用。</value>
+  </data>
+  <data name="MetricsForbiddenError" xml:space="preserve">
+    <value>您沒有權限讀取資源用量。資源瀏覽仍可正常使用。</value>
+  </data>
+  <data name="MetricsHeading" xml:space="preserve">
+    <value>指標</value>
+  </data>
+  <data name="MetricsInputError" xml:space="preserve">
+    <value>Asura 無法從所選指標服務讀取用量。請選擇其他指標服務，然後重新整理。</value>
+  </data>
+  <data name="MetricsLoading" xml:space="preserve">
+    <value>正在載入目前用量…</value>
+  </data>
+  <data name="MetricsProviderName" xml:space="preserve">
+    <value>Kubernetes 指標提供者</value>
+  </data>
+  <data name="MetricsProviderWatermark" xml:space="preserve">
+    <value>選擇指標提供者</value>
+  </data>
+  <data name="MetricsStatusInitial" xml:space="preserve">
+    <value>從叢集指標 API 載入目前用量。</value>
+  </data>
+  <data name="MetricsTimeUnknown" xml:space="preserve">
+    <value>時間未知</value>
+  </data>
+  <data name="MetricsTimedOut" xml:space="preserve">
+    <value>叢集未及時回報用量。請重新整理以再試一次。</value>
+  </data>
+  <data name="MetricsUnavailableError" xml:space="preserve">
+    <value>此叢集未提供資源用量。請在叢集上安裝 metrics server，或選擇指標服務，然後重新整理。</value>
+  </data>
+  <data name="MutationApplied" xml:space="preserve">
+    <value>已套用變更。</value>
+  </data>
+  <data name="MutationDryRunSucceeded" xml:space="preserve">
+    <value>伺服器端模擬執行成功。套用會將這些確切編輯傳送至此 context。</value>
+  </data>
+  <data name="MutationNotDispatched" xml:space="preserve">
+    <value>未傳送變更。請檢視錯誤並再試一次。</value>
+  </data>
+  <data name="MutationOutcomeUnknown" xml:space="preserve">
+    <value>傳送變更後連線已結束。進行其他變更前，請先檢查該資源。</value>
+  </data>
+  <data name="MutationStatusInitial" xml:space="preserve">
+    <value>編輯 YAML 或 JSON。套用前請先審閱伺服器端模擬執行結果。</value>
+  </data>
+  <data name="NamespaceButtonName" xml:space="preserve">
+    <value>Kubernetes 命名空間</value>
+  </data>
+  <data name="NamespaceFilterName" xml:space="preserve">
+    <value>篩選 Kubernetes 命名空間</value>
+  </data>
+  <data name="NamespaceFilterWatermark" xml:space="preserve">
+    <value>篩選命名空間</value>
+  </data>
+  <data name="NamespaceListName" xml:space="preserve">
+    <value>Kubernetes 命名空間</value>
+  </data>
+  <data name="NewForwardHeading" xml:space="preserve">
+    <value>新增轉發</value>
+  </data>
+  <data name="NoContextSelected" xml:space="preserve">
+    <value>未選取 context</value>
+  </data>
+  <data name="NoCredentialFiles" xml:space="preserve">
+    <value>沒有外部認證檔案。</value>
+  </data>
+  <data name="NoListableTypes" xml:space="preserve">
+    <value>未探索到可列出的資源類型。</value>
+  </data>
+  <data name="NoResourceTypesMatch" xml:space="preserve">
+    <value>沒有符合的資源類型。</value>
+  </data>
+  <data name="NodeAllocatable" xml:space="preserve">
+    <value>可配置 · {resource}</value>
+  </data>
+  <data name="NodeCapacity" xml:space="preserve">
+    <value>容量 · {resource}</value>
+  </data>
+  <data name="NodeChangeInputError" xml:space="preserve">
+    <value>Asura 無法準備此節點變更。請重新整理、選取節點，然後重新審閱變更。</value>
+  </data>
+  <data name="NodeChangeNotSent" xml:space="preserve">
+    <value>未傳送變更。請重新審閱以重試。</value>
+  </data>
+  <data name="NodeColumn" xml:space="preserve">
+    <value>節點</value>
+  </data>
+  <data name="NodeCordoned" xml:space="preserve">
+    <value>已隔離</value>
+  </data>
+  <data name="NodeCordonedNote" xml:space="preserve">
+    <value>該節點已隔離。</value>
+  </data>
+  <data name="NodeCordonedResult" xml:space="preserve">
+    <value>節點已隔離。新的 Pod 將不會排程至該節點。</value>
+  </data>
+  <data name="NodeHintAllowEmptyDir" xml:space="preserve">
+    <value>請允許刪除 emptyDir 資料以繼續。</value>
+  </data>
+  <data name="NodeHintAllowUnmanaged" xml:space="preserve">
+    <value>請允許未受管理的 Pod 以繼續。</value>
+  </data>
+  <data name="NodeHintCordonOrDrain" xml:space="preserve">
+    <value>請審閱「隔離節點」或「預覽排空」以繼續。</value>
+  </data>
+  <data name="NodeHintPreviewExpired" xml:space="preserve">
+    <value>預覽已過期。請重新預覽排空以繼續。</value>
+  </data>
+  <data name="NodeHintUncordonOrDrain" xml:space="preserve">
+    <value>請審閱「取消隔離」或「預覽排空」以繼續。</value>
+  </data>
+  <data name="NodeNotCordonedNote" xml:space="preserve">
+    <value>該節點未隔離。</value>
+  </data>
+  <data name="NodeReady" xml:space="preserve">
+    <value>就緒</value>
+  </data>
+  <data name="NodeReadyCordoned" xml:space="preserve">
+    <value>就緒 / 已隔離</value>
+  </data>
+  <data name="NodeSchedulable" xml:space="preserve">
+    <value>可排程</value>
+  </data>
+  <data name="NodeStatusInitial" xml:space="preserve">
+    <value>確認前請先預覽確切的節點操作。</value>
+  </data>
+  <data name="NodeUncordonedResult" xml:space="preserve">
+    <value>節點已取消隔離。新的 Pod 可以排程至該節點。</value>
+  </data>
+  <data name="NodeUsageUnavailable" xml:space="preserve">
+    <value>無法取得節點用量。指標服務需要與 Kubernetes 節點關聯的 node-exporter 取樣資料。</value>
+  </data>
+  <data name="NotAvailable" xml:space="preserve">
+    <value>N/A</value>
+  </data>
+  <data name="NotFoundError" xml:space="preserve">
+    <value>該資源已不存在於叢集上。請重新整理以查看目前內容。</value>
+  </data>
+  <data name="NotReadyStatus" xml:space="preserve">
+    <value>未就緒</value>
+  </data>
+  <data name="NotReported" xml:space="preserve">
+    <value>未回報</value>
+  </data>
+  <data name="OpenDatabase" xml:space="preserve">
+    <value>開啟資料庫</value>
+  </data>
+  <data name="OpenDatabaseThroughForward" xml:space="preserve">
+    <value>透過此轉發開啟資料庫</value>
+  </data>
+  <data name="OpenInBrowser" xml:space="preserve">
+    <value>在瀏覽器中開啟</value>
+  </data>
+  <data name="OpenPodTerminal" xml:space="preserve">
+    <value>開啟 Pod 終端機</value>
+  </data>
+  <data name="OpenTabFirst" xml:space="preserve">
+    <value>新增 Kubernetes 面板前，請先開啟一個工作區分頁。</value>
+  </data>
+  <data name="OperationCompleted" xml:space="preserve">
+    <value>操作已完成。請重新整理以檢視目前資源。</value>
+  </data>
+  <data name="OperationNotDispatched" xml:space="preserve">
+    <value>未傳送操作。</value>
+  </data>
+  <data name="OperationOutcomeUnknown" xml:space="preserve">
+    <value>傳送操作後連線已結束。嘗試其他操作前，請先檢查該資源。</value>
+  </data>
+  <data name="OperationReviewFailed" xml:space="preserve">
+    <value>Asura 無法準備此變更的審閱，因此無法確認。請再試一次。</value>
+  </data>
+  <data name="OperationReviewed" xml:space="preserve">
+    <value>{operation}：{resource}。伺服器端模擬執行成功。</value>
+  </data>
+  <data name="OperationsHeading" xml:space="preserve">
+    <value>操作</value>
+  </data>
+  <data name="OperationsHint" xml:space="preserve">
+    <value>每項操作在確認前都會執行伺服器端模擬執行。</value>
+  </data>
+  <data name="OptionalHint" xml:space="preserve">
+    <value>選填。</value>
+  </data>
+  <data name="OverviewTab" xml:space="preserve">
+    <value>概覽</value>
+  </data>
+  <data name="PanelName" xml:space="preserve">
+    <value>Kubernetes 面板</value>
+  </data>
+  <data name="PanelOrConnectionGone" xml:space="preserve">
+    <value>此 Kubernetes 面板或連線已無法使用。</value>
+  </data>
+  <data name="PodFilesTitle" xml:space="preserve">
+    <value>{name} 檔案</value>
+  </data>
+  <data name="PodForwardTitle" xml:space="preserve">
+    <value>Pod 轉發</value>
+  </data>
+  <data name="PodRunningNotReady" xml:space="preserve">
+    <value>執行中 / 未就緒</value>
+  </data>
+  <data name="PortsTab" xml:space="preserve">
+    <value>通訊埠</value>
+  </data>
+  <data name="PreviewDrain" xml:space="preserve">
+    <value>預覽排空</value>
+  </data>
+  <data name="PreviousContainerLogs" xml:space="preserve">
+    <value>上一個容器</value>
+  </data>
+  <data name="PrometheusUsageWindow" xml:space="preserve">
+    <value>5 分鐘內的 CPU 使用率；目前記憶體</value>
+  </data>
+  <data name="PropertiesHeading" xml:space="preserve">
+    <value>屬性</value>
+  </data>
+  <data name="PropertyArchitecture" xml:space="preserve">
+    <value>架構</value>
+  </data>
+  <data name="PropertyAvailableReplicas" xml:space="preserve">
+    <value>可用複本數</value>
+  </data>
+  <data name="PropertyClusterIP" xml:space="preserve">
+    <value>Cluster IP</value>
+  </data>
+  <data name="PropertyContainerRuntime" xml:space="preserve">
+    <value>容器執行階段</value>
+  </data>
+  <data name="PropertyControlledBy" xml:space="preserve">
+    <value>控制者</value>
+  </data>
+  <data name="PropertyCreated" xml:space="preserve">
+    <value>建立時間</value>
+  </data>
+  <data name="PropertyDesiredReplicas" xml:space="preserve">
+    <value>預期複本數</value>
+  </data>
+  <data name="PropertyDesiredScheduled" xml:space="preserve">
+    <value>預期排程數</value>
+  </data>
+  <data name="PropertyExternalIPs" xml:space="preserve">
+    <value>外部 IP</value>
+  </data>
+  <data name="PropertyExternalName" xml:space="preserve">
+    <value>外部名稱</value>
+  </data>
+  <data name="PropertyExternalTrafficPolicy" xml:space="preserve">
+    <value>外部流量原則</value>
+  </data>
+  <data name="PropertyHostIP" xml:space="preserve">
+    <value>主機 IP</value>
+  </data>
+  <data name="PropertyKernel" xml:space="preserve">
+    <value>核心</value>
+  </data>
+  <data name="PropertyLoadBalancer" xml:space="preserve">
+    <value>負載平衡器</value>
+  </data>
+  <data name="PropertyNode" xml:space="preserve">
+    <value>節點</value>
+  </data>
+  <data name="PropertyNodeSelector" xml:space="preserve">
+    <value>節點選取器</value>
+  </data>
+  <data name="PropertyOperatingSystem" xml:space="preserve">
+    <value>作業系統</value>
+  </data>
+  <data name="PropertyOwner" xml:space="preserve">
+    <value>擁有者</value>
+  </data>
+  <data name="PropertyPodCIDR" xml:space="preserve">
+    <value>Pod CIDR</value>
+  </data>
+  <data name="PropertyPodIP" xml:space="preserve">
+    <value>Pod IP</value>
+  </data>
+  <data name="PropertyPodIPs" xml:space="preserve">
+    <value>Pod IP</value>
+  </data>
+  <data name="PropertyPorts" xml:space="preserve">
+    <value>通訊埠</value>
+  </data>
+  <data name="PropertyPriority" xml:space="preserve">
+    <value>優先順序</value>
+  </data>
+  <data name="PropertyQoSClass" xml:space="preserve">
+    <value>QoS 類別</value>
+  </data>
+  <data name="PropertyReady" xml:space="preserve">
+    <value>就緒</value>
+  </data>
+  <data name="PropertyReadyReplicas" xml:space="preserve">
+    <value>已就緒複本數</value>
+  </data>
+  <data name="PropertyResourceVersion" xml:space="preserve">
+    <value>資源版本</value>
+  </data>
+  <data name="PropertyRestartPolicy" xml:space="preserve">
+    <value>重新啟動原則</value>
+  </data>
+  <data name="PropertyScheduling" xml:space="preserve">
+    <value>排程</value>
+  </data>
+  <data name="PropertySelector" xml:space="preserve">
+    <value>選取器</value>
+  </data>
+  <data name="PropertyServiceAccount" xml:space="preserve">
+    <value>服務帳戶</value>
+  </data>
+  <data name="PropertySessionAffinity" xml:space="preserve">
+    <value>工作階段親和性</value>
+  </data>
+  <data name="PropertyStatus" xml:space="preserve">
+    <value>狀態</value>
+  </data>
+  <data name="PropertyStrategy" xml:space="preserve">
+    <value>策略</value>
+  </data>
+  <data name="PropertyTaints" xml:space="preserve">
+    <value>污點</value>
+  </data>
+  <data name="PropertyTolerations" xml:space="preserve">
+    <value>容忍度</value>
+  </data>
+  <data name="PropertyUpdatedReplicas" xml:space="preserve">
+    <value>已更新複本數</value>
+  </data>
+  <data name="ProviderChoose" xml:space="preserve">
+    <value>選擇指標服務以允許查詢用量與歷史記錄。</value>
+  </data>
+  <data name="ProviderDiscoveryCanceled" xml:space="preserve">
+    <value>指標提供者探索已取消或逾時。</value>
+  </data>
+  <data name="ProviderDiscoveryForbidden" xml:space="preserve">
+    <value>指標探索需要服務列表與 Proxy 存取權限。</value>
+  </data>
+  <data name="ProviderDiscoveryUnavailable" xml:space="preserve">
+    <value>無法使用指標服務探索。請重新整理以重試。</value>
+  </data>
+  <data name="ProviderLooking" xml:space="preserve">
+    <value>正在尋找叢集內的指標服務。</value>
+  </data>
+  <data name="ProviderNoneFound" xml:space="preserve">
+    <value>找不到 Prometheus 或 VictoriaMetrics 查詢服務。</value>
+  </data>
+  <data name="ProviderWithTenant" xml:space="preserve">
+    <value>{service} · 租戶 {tenant}</value>
+  </data>
+  <data name="QosColumn" xml:space="preserve">
+    <value>QoS</value>
+  </data>
+  <data name="ReadyColumn" xml:space="preserve">
+    <value>就緒</value>
+  </data>
+  <data name="RedactedValue" xml:space="preserve">
+    <value>[已遮罩]</value>
+  </data>
+  <data name="RefreshResourcesName" xml:space="preserve">
+    <value>重新整理 Kubernetes 資源</value>
+  </data>
+  <data name="RefreshResourcesTooltip" xml:space="preserve">
+    <value>重新整理資源</value>
+  </data>
+  <data name="RelatedEventCount" xml:space="preserve">
+    <value>{count, plural, =0 {此資源未回報任何事件。} other {# 個相關事件}}</value>
+  </data>
+  <data name="RelatedResourceReplaced" xml:space="preserve">
+    <value>相關資源已被取代。開啟前請先重新整理。</value>
+  </data>
+  <data name="RemotePortName" xml:space="preserve">
+    <value>遠端 Pod 通訊埠</value>
+  </data>
+  <data name="RemotePortWatermark" xml:space="preserve">
+    <value>遠端 Pod 通訊埠，1–65535</value>
+  </data>
+  <data name="ReplicaCountInvalid" xml:space="preserve">
+    <value>請輸入非負的複本數量。</value>
+  </data>
+  <data name="ReplicasLabel" xml:space="preserve">
+    <value>複本數</value>
+  </data>
+  <data name="ReplicasName" xml:space="preserve">
+    <value>預期複本數</value>
+  </data>
+  <data name="RequestFailedError" xml:space="preserve">
+    <value>叢集請求未完成。請重新整理以再試一次。</value>
+  </data>
+  <data name="RequestInputError" xml:space="preserve">
+    <value>Asura 無法傳送此請求。請檢查您輸入的命名空間與標籤選取器，然後重新整理。</value>
+  </data>
+  <data name="ResizeNavigatorName" xml:space="preserve">
+    <value>調整 Kubernetes 導覽欄大小</value>
+  </data>
+  <data name="ResourceApiUnavailable" xml:space="preserve">
+    <value>目前叢集中無法使用此資源 API。</value>
+  </data>
+  <data name="ResourceChangeInputError" xml:space="preserve">
+    <value>Asura 無法為所選資源準備此變更。請重新整理、選取資源後再試一次。</value>
+  </data>
+  <data name="ResourceChangedDraftKept" xml:space="preserve">
+    <value>該資源已在伺服器上變更。您的草稿仍保留原始版本；如有需要請先複製，然後捨棄編輯以載入目前資源。</value>
+  </data>
+  <data name="ResourceCount" xml:space="preserve">
+    <value>{count, plural, =0 {沒有資源} other {# 個資源}}</value>
+  </data>
+  <data name="ResourceCountMore" xml:space="preserve">
+    <value>{count, plural, other {#+ 個資源}}</value>
+  </data>
+  <data name="ResourceCountOf" xml:space="preserve">
+    <value>{shown, number} / {total, plural, other {# 個資源}}</value>
+  </data>
+  <data name="ResourceDetailsTitle" xml:space="preserve">
+    <value>資源詳細資料</value>
+  </data>
+  <data name="ResourceExpiredError" xml:space="preserve">
+    <value>列表已過期。請重新整理以重新載入。</value>
+  </data>
+  <data name="ResourceFilterName" xml:space="preserve">
+    <value>篩選 Kubernetes 資源</value>
+  </data>
+  <data name="ResourceFilterWatermark" xml:space="preserve">
+    <value>篩選資源</value>
+  </data>
+  <data name="ResourceGridName" xml:space="preserve">
+    <value>Kubernetes 資源</value>
+  </data>
+  <data name="ResourceLimitReached" xml:space="preserve">
+    <value>請縮小命名空間或資源類型範圍以檢視更多內容</value>
+  </data>
+  <data name="ResourceTypeCSIDrivers" xml:space="preserve">
+    <value>CSIDriver</value>
+  </data>
+  <data name="ResourceTypeCSINodes" xml:space="preserve">
+    <value>CSINode</value>
+  </data>
+  <data name="ResourceTypeClusterRoleBindings" xml:space="preserve">
+    <value>ClusterRoleBinding</value>
+  </data>
+  <data name="ResourceTypeClusterRoles" xml:space="preserve">
+    <value>ClusterRole</value>
+  </data>
+  <data name="ResourceTypeConfigMaps" xml:space="preserve">
+    <value>ConfigMap</value>
+  </data>
+  <data name="ResourceTypeCronJobs" xml:space="preserve">
+    <value>CronJob</value>
+  </data>
+  <data name="ResourceTypeDaemonSets" xml:space="preserve">
+    <value>DaemonSet</value>
+  </data>
+  <data name="ResourceTypeDeployments" xml:space="preserve">
+    <value>Deployment</value>
+  </data>
+  <data name="ResourceTypeEndpointSlices" xml:space="preserve">
+    <value>EndpointSlice</value>
+  </data>
+  <data name="ResourceTypeEndpoints" xml:space="preserve">
+    <value>Endpoints</value>
+  </data>
+  <data name="ResourceTypeEvents" xml:space="preserve">
+    <value>Event</value>
+  </data>
+  <data name="ResourceTypeFilterName" xml:space="preserve">
+    <value>篩選 Kubernetes 資源類型</value>
+  </data>
+  <data name="ResourceTypeFilterWatermark" xml:space="preserve">
+    <value>篩選資源類型</value>
+  </data>
+  <data name="ResourceTypeHorizontalPodAutoscalers" xml:space="preserve">
+    <value>HorizontalPodAutoscaler</value>
+  </data>
+  <data name="ResourceTypeIngressClasses" xml:space="preserve">
+    <value>IngressClass</value>
+  </data>
+  <data name="ResourceTypeIngresses" xml:space="preserve">
+    <value>Ingress</value>
+  </data>
+  <data name="ResourceTypeJobs" xml:space="preserve">
+    <value>Job</value>
+  </data>
+  <data name="ResourceTypeLimitRanges" xml:space="preserve">
+    <value>LimitRange</value>
+  </data>
+  <data name="ResourceTypeNamespaces" xml:space="preserve">
+    <value>Namespace</value>
+  </data>
+  <data name="ResourceTypeNetworkPolicies" xml:space="preserve">
+    <value>NetworkPolicy</value>
+  </data>
+  <data name="ResourceTypeNodes" xml:space="preserve">
+    <value>Node</value>
+  </data>
+  <data name="ResourceTypePersistentVolumeClaims" xml:space="preserve">
+    <value>PersistentVolumeClaim</value>
+  </data>
+  <data name="ResourceTypePersistentVolumes" xml:space="preserve">
+    <value>PersistentVolume</value>
+  </data>
+  <data name="ResourceTypePodDisruptionBudgets" xml:space="preserve">
+    <value>PodDisruptionBudget</value>
+  </data>
+  <data name="ResourceTypePods" xml:space="preserve">
+    <value>Pod</value>
+  </data>
+  <data name="ResourceTypeReplicaSets" xml:space="preserve">
+    <value>ReplicaSet</value>
+  </data>
+  <data name="ResourceTypeReplicationControllers" xml:space="preserve">
+    <value>ReplicationController</value>
+  </data>
+  <data name="ResourceTypeResourceQuotas" xml:space="preserve">
+    <value>ResourceQuota</value>
+  </data>
+  <data name="ResourceTypeRoleBindings" xml:space="preserve">
+    <value>RoleBinding</value>
+  </data>
+  <data name="ResourceTypeRoles" xml:space="preserve">
+    <value>Role</value>
+  </data>
+  <data name="ResourceTypeSecrets" xml:space="preserve">
+    <value>Secret</value>
+  </data>
+  <data name="ResourceTypeServiceAccounts" xml:space="preserve">
+    <value>ServiceAccount</value>
+  </data>
+  <data name="ResourceTypeServices" xml:space="preserve">
+    <value>Service</value>
+  </data>
+  <data name="ResourceTypeStatefulSets" xml:space="preserve">
+    <value>StatefulSet</value>
+  </data>
+  <data name="ResourceTypeStorageClasses" xml:space="preserve">
+    <value>StorageClass</value>
+  </data>
+  <data name="ResourceTypeVolumeAttachments" xml:space="preserve">
+    <value>VolumeAttachment</value>
+  </data>
+  <data name="ResourcesTitle" xml:space="preserve">
+    <value>資源</value>
+  </data>
+  <data name="ResponseTooLargeError" xml:space="preserve">
+    <value>叢集傳回的回應過大而無法顯示。請使用命名空間或標籤選取器縮小範圍，然後重新整理。</value>
+  </data>
+  <data name="RestartRolloutButton" xml:space="preserve">
+    <value>重新啟動 Rollout</value>
+  </data>
+  <data name="RestartRolloutDescription" xml:space="preserve">
+    <value>重新啟動 Rollout</value>
+  </data>
+  <data name="RestartsColumn" xml:space="preserve">
+    <value>重新啟動次數</value>
+  </data>
+  <data name="ResultsLimited" xml:space="preserve">
+    <value>結果已受限</value>
+  </data>
+  <data name="ReuseValues" xml:space="preserve">
+    <value>重複使用 release 值</value>
+  </data>
+  <data name="ReviewCordon" xml:space="preserve">
+    <value>檢視隔離 (Cordon)</value>
+  </data>
+  <data name="ReviewDelete" xml:space="preserve">
+    <value>檢視刪除</value>
+  </data>
+  <data name="ReviewHelmChange" xml:space="preserve">
+    <value>檢視 Helm 變更</value>
+  </data>
+  <data name="ReviewRolloutRestart" xml:space="preserve">
+    <value>檢視滾動重啟</value>
+  </data>
+  <data name="ReviewScale" xml:space="preserve">
+    <value>檢視調整規模</value>
+  </data>
+  <data name="ReviewStatusChanged" xml:space="preserve">
+    <value>設定已變更。連線前請先檢視端點、TLS 設定與憑證來源。</value>
+  </data>
+  <data name="ReviewStatusContextsFound" xml:space="preserve">
+    <value>{count, plural, =0 {找不到任何 context} other {找到 # 個 context}}。檢視不會執行憑證命令或進行連線。</value>
+  </data>
+  <data name="ReviewStatusInitial" xml:space="preserve">
+    <value>請檢視此檔案以選擇 context 並檢查其驗證方式。</value>
+  </data>
+  <data name="ReviewUnavailable" xml:space="preserve">
+    <value>在此執行環境中無法檢視設定。</value>
+  </data>
+  <data name="ReviewUncordon" xml:space="preserve">
+    <value>檢視解除隔離 (Uncordon)</value>
+  </data>
+  <data name="RolesColumn" xml:space="preserve">
+    <value>角色</value>
+  </data>
+  <data name="RollbackRevisionLabel" xml:space="preserve">
+    <value>復原修訂版本</value>
+  </data>
+  <data name="RollbackRevisionName" xml:space="preserve">
+    <value>Helm 復原修訂版本</value>
+  </data>
+  <data name="RunChartHooks" xml:space="preserve">
+    <value>執行 Chart Hooks</value>
+  </data>
+  <data name="SampleLine" xml:space="preserve">
+    <value>{time} · 時間窗 {window}</value>
+  </data>
+  <data name="SavedConnectionUnavailable" xml:space="preserve">
+    <value>已儲存的 Kubernetes 連線已無法使用。</value>
+  </data>
+  <data name="ScaleToReplicas" xml:space="preserve">
+    <value>{count, plural, other {調整為 # 個副本}}</value>
+  </data>
+  <data name="ScaleToReplicasTitle" xml:space="preserve">
+    <value>{count, plural, other {調整為 # 個副本}}</value>
+  </data>
+  <data name="SchedulingHeading" xml:space="preserve">
+    <value>排程</value>
+  </data>
+  <data name="SchedulingOutcomeUnknown" xml:space="preserve">
+    <value>排程結果不明。重試前請先檢查該節點。</value>
+  </data>
+  <data name="ScreenConnectionMissing" xml:space="preserve">
+    <value>遺失或已停用 · {name}</value>
+  </data>
+  <data name="SelectConnectionLabel" xml:space="preserve">
+    <value>選擇連線</value>
+  </data>
+  <data name="SelectResourcePrompt" xml:space="preserve">
+    <value>請選擇資源以進行檢查。</value>
+  </data>
+  <data name="SelectedResourceDeleted" xml:space="preserve">
+    <value>所選資源已被刪除。系統已保留您的資訊清單草稿，方便您複製。</value>
+  </data>
+  <data name="ServerUnavailableError" xml:space="preserve">
+    <value>叢集的 API 伺服器未回應。請確認叢集正在執行，然後重新整理。</value>
+  </data>
+  <data name="ServiceForwardChoiceLabel" xml:space="preserve">
+    <value>{pod} · Service {servicePort} → Pod {targetPort}</value>
+  </data>
+  <data name="ServiceForwardChoices" xml:space="preserve">
+    <value>{count, plural, other {# 個就緒的 Pod/連接埠選項}}。請選擇確切的目的地。</value>
+  </data>
+  <data name="ServiceForwardChoicesFirstPage" xml:space="preserve">
+    <value>{count, plural, other {# 個就緒的 Pod/連接埠選項}} · 僅限第一頁。請選擇確切的目的地。</value>
+  </data>
+  <data name="ServiceForwardName" xml:space="preserve">
+    <value>Service 轉發目的地</value>
+  </data>
+  <data name="ServiceForwardWatermark" xml:space="preserve">
+    <value>選擇 Pod 與目標連接埠</value>
+  </data>
+  <data name="ServiceNoPorts" xml:space="preserve">
+    <value>此 Service 未宣告任何連接埠。</value>
+  </data>
+  <data name="ServiceNoReadyPods" xml:space="preserve">
+    <value>沒有就緒的 Pod 為此 Service 公開相符的 TCP 目標連接埠。</value>
+  </data>
+  <data name="ServiceNoSelector" xml:space="preserve">
+    <value>此 Service 沒有 Pod 選取器。請明確選取其後端 Pod 以進行連接埠轉發。</value>
+  </data>
+  <data name="ServicePortWithNodePort" xml:space="preserve">
+    <value>{port} → {target}/{protocol} · 節點 {nodePort}</value>
+  </data>
+  <data name="ShellLabel" xml:space="preserve">
+    <value>Shell</value>
+  </data>
+  <data name="ShellName" xml:space="preserve">
+    <value>Pod Shell 執行檔</value>
+  </data>
+  <data name="ShowDryRunResult" xml:space="preserve">
+    <value>顯示試執行結果</value>
+  </data>
+  <data name="ShowForwardsName" xml:space="preserve">
+    <value>顯示作用中的 Kubernetes 連接埠轉發</value>
+  </data>
+  <data name="ShowForwardsTooltip" xml:space="preserve">
+    <value>顯示作用中的連接埠轉發</value>
+  </data>
+  <data name="ShowNamespaceTooltip" xml:space="preserve">
+    <value>顯示命名空間 {name}</value>
+  </data>
+  <data name="ShowNodeTooltip" xml:space="preserve">
+    <value>顯示節點 {name}</value>
+  </data>
+  <data name="ShowOwnerTooltip" xml:space="preserve">
+    <value>顯示 {owner}</value>
+  </data>
+  <data name="SomeKindsUnlisted" xml:space="preserve">
+    <value>Asura 無法列出部分資源類型。目前僅顯示可用的資源類型。</value>
+  </data>
+  <data name="StartForward" xml:space="preserve">
+    <value>開始轉發</value>
+  </data>
+  <data name="StateName" xml:space="preserve">
+    <value>Kubernetes 狀態</value>
+  </data>
+  <data name="StatusColumn" xml:space="preserve">
+    <value>狀態</value>
+  </data>
+  <data name="StatusConnected" xml:space="preserve">
+    <value>已連線至 {context}</value>
+  </data>
+  <data name="StatusConnectedWithProblem" xml:space="preserve">
+    <value>已連線至 {context}，但發生問題</value>
+  </data>
+  <data name="StatusConnecting" xml:space="preserve">
+    <value>連線中…</value>
+  </data>
+  <data name="StatusConnectingTo" xml:space="preserve">
+    <value>正在連線至 {context}…</value>
+  </data>
+  <data name="StatusLoadingKind" xml:space="preserve">
+    <value>正在載入 {kind}…</value>
+  </data>
+  <data name="StatusNoConnection" xml:space="preserve">
+    <value>沒有 Kubernetes 連線</value>
+  </data>
+  <data name="StatusNotConnected" xml:space="preserve">
+    <value>未連線至 {context}</value>
+  </data>
+  <data name="StatusRequestNotSent" xml:space="preserve">
+    <value>尚未傳送要求</value>
+  </data>
+  <data name="StatusSelectConnection" xml:space="preserve">
+    <value>請選擇已儲存的 Kubernetes 連線。</value>
+  </data>
+  <data name="StatusUnreachable" xml:space="preserve">
+    <value>無法連線至「{context}」</value>
+  </data>
+  <data name="StopForward" xml:space="preserve">
+    <value>停止轉發</value>
+  </data>
+  <data name="TableStatusAllNamespaces" xml:space="preserve">
+    <value>所有命名空間中的 {resources}</value>
+  </data>
+  <data name="TableStatusCluster" xml:space="preserve">
+    <value>整個叢集中的 {resources}</value>
+  </data>
+  <data name="TableStatusInNamespace" xml:space="preserve">
+    <value>{namespaceName} 中的 {resources}</value>
+  </data>
+  <data name="TableStatusLive" xml:space="preserve">
+    <value>即時</value>
+  </data>
+  <data name="TaintsColumn" xml:space="preserve">
+    <value>污點</value>
+  </data>
+  <data name="TargetChangedError" xml:space="preserve">
+    <value>此資源已在叢集上被取代。請重新選取後再繼續。</value>
+  </data>
+  <data name="TerminalContainerName" xml:space="preserve">
+    <value>Pod 終端機容器</value>
+  </data>
+  <data name="TerminalHeading" xml:space="preserve">
+    <value>終端機</value>
+  </data>
+  <data name="TerminalHint" xml:space="preserve">
+    <value>在此 Pod 中開啟終端機。命令會在所選容器中執行。</value>
+  </data>
+  <data name="TimestampUnavailable" xml:space="preserve">
+    <value>無法取得時間戳記</value>
+  </data>
+  <data name="ToggleNavigatorName" xml:space="preserve">
+    <value>顯示或隱藏 Kubernetes 導覽器</value>
+  </data>
+  <data name="ToggleNavigatorTooltip" xml:space="preserve">
+    <value>顯示或隱藏導覽器</value>
+  </data>
+  <data name="TooManyRequestsError" xml:space="preserve">
+    <value>叢集目前忙碌中，並要求 Asura 降低請求頻率。請稍候片刻後再重新整理。</value>
+  </data>
+  <data name="UnauthorizedError" xml:space="preserve">
+    <value>叢集未接受此連線的憑證。請在執行此工作區命令的環境中，使用叢集的命令列工具重新登入，然後重新整理。</value>
+  </data>
+  <data name="UnavailableInEnvironment" xml:space="preserve">
+    <value>此工作區執行環境中無法使用 Kubernetes。</value>
+  </data>
+  <data name="UncordonNodeButton" xml:space="preserve">
+    <value>解除隔離節點 (Uncordon)</value>
+  </data>
+  <data name="UncordonReviewed" xml:space="preserve">
+    <value>解除隔離 {node}。伺服器試執行成功。</value>
+  </data>
+  <data name="UnsupportedError" xml:space="preserve">
+    <value>此叢集或連線不支援該動作。</value>
+  </data>
+  <data name="UsageLine" xml:space="preserve">
+    <value>CPU {cpu} · 記憶體 {memory}</value>
+  </data>
+  <data name="UsageValueUnavailable" xml:space="preserve">
+    <value>無法取得</value>
+  </data>
+  <data name="ValuesYamlLabel" xml:space="preserve">
+    <value>Values YAML</value>
+  </data>
+  <data name="ValuesYamlName" xml:space="preserve">
+    <value>Helm Values YAML</value>
+  </data>
+  <data name="VersionColumn" xml:space="preserve">
+    <value>版本</value>
+  </data>
+</root>

@@ -1,0 +1,651 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="ActionCanceled" xml:space="preserve">
+    <value>ブラウザの操作がキャンセルされました。</value>
+  </data>
+  <data name="ActionFailed" xml:space="preserve">
+    <value>ブラウザでその操作を完了できませんでした。</value>
+  </data>
+  <data name="ActionFailedTryAgain" xml:space="preserve">
+    <value>ブラウザでその操作を完了できませんでした。もう一度お試しください。</value>
+  </data>
+  <data name="ActionTimedOut" xml:space="preserve">
+    <value>ブラウザが時間内にその操作を完了できませんでした。もう一度お試しください。</value>
+  </data>
+  <data name="ActionsMenu" xml:space="preserve">
+    <value>ブラウザの操作</value>
+  </data>
+  <data name="AddressName" xml:space="preserve">
+    <value>ブラウザのアドレス</value>
+  </data>
+  <data name="AddressSuggestionsName" xml:space="preserve">
+    <value>ブラウザのアドレス候補</value>
+  </data>
+  <data name="AuthenticationAdded" xml:space="preserve">
+    <value>HTTP認証が追加されました。パスワードは{store}にのみ保存されます。</value>
+  </data>
+  <data name="AuthenticationDetached" xml:space="preserve">
+    <value>このプロファイルからHTTP認証が解除されました。</value>
+  </data>
+  <data name="AuthenticationPasswordRequired" xml:space="preserve">
+    <value>HTTP認証を設定する前にパスワードを入力してください。</value>
+  </data>
+  <data name="AuthenticationPasswordTooLong" xml:space="preserve">
+    <value>{max, plural, other {HTTP認証パスワードは# UTF-8バイト以下にする必要があります。}}</value>
+  </data>
+  <data name="AuthenticationPortInvalid" xml:space="preserve">
+    <value>HTTP認証ポートは空にするか、1〜65535の数値で指定してください。</value>
+  </data>
+  <data name="AuthenticationRefused" xml:space="preserve">
+    <value>Asuraはこの値でサインイン情報を保存できません。ホスト、ポート、レルム、ユーザー名を確認してから、もう一度保存してください。</value>
+  </data>
+  <data name="AuthenticationRemovedSecretKept" xml:space="preserve">
+    <value>HTTP認証は削除されましたが、パスワードを{store}から削除できませんでした。「設定 › セキュリティとシークレット」で削除してください。</value>
+  </data>
+  <data name="AuthenticationRouteRequired" xml:space="preserve">
+    <value>このパスワードの使用を許可するネットワークルートを選択してください。</value>
+  </data>
+  <data name="AuthenticationUpdated" xml:space="preserve">
+    <value>HTTP認証が更新されました。開いているブラウザパネルは、固定されたプロファイルリビジョンを引き続き使用します。</value>
+  </data>
+  <data name="AuthenticationUpdatedSecretKept" xml:space="preserve">
+    <value>HTTP認証は更新されましたが、以前のパスワードを{store}から削除できませんでした。「設定 › セキュリティとシークレット」で削除してください。</value>
+  </data>
+  <data name="AutomationPausedNewTab" xml:space="preserve">
+    <value>不確定または許可されていない操作のため、ブラウザの自動化が一時停止されました。ページは保持されています。自動化を続行するには新しいタブを開いてください。</value>
+  </data>
+  <data name="BrowserAuthenticationSchemeBasic" xml:space="preserve">
+    <value>Basic</value>
+  </data>
+  <data name="BrowserAuthenticationSchemeDigest" xml:space="preserve">
+    <value>Digest</value>
+  </data>
+  <data name="BrowserCouldNotStart" xml:space="preserve">
+    <value>ブラウザを起動できませんでした。</value>
+  </data>
+  <data name="BrowserStateUnavailable" xml:space="preserve">
+    <value>ブラウザの状態を利用できません。</value>
+  </data>
+  <data name="BrowserStopped" xml:space="preserve">
+    <value>ブラウザが停止しました。</value>
+  </data>
+  <data name="BuiltInProfilePerWorkspace" xml:space="preserve">
+    <value>組み込みプロファイルでは、ワークスペースごとに1つの暗号化されたブラウザセッションが使用されます。設定でワークスペースをまたいでデータが消去されることはありません。</value>
+  </data>
+  <data name="CatalogDefaultProfileRules" xml:space="preserve">
+    <value>デフォルトのブラウザプロファイルは有効のままにする必要があり、保存された認証情報は使用できません。</value>
+  </data>
+  <data name="CatalogDefaultProfileUndeletable" xml:space="preserve">
+    <value>デフォルトのブラウザプロファイルは削除できません。</value>
+  </data>
+  <data name="CertificateRejectedBody" xml:space="preserve">
+    <value>Asuraは{address}の証明書を信頼していません。</value>
+  </data>
+  <data name="CertificateRejectedTitle" xml:space="preserve">
+    <value>証明書が拒否されました</value>
+  </data>
+  <data name="ChooseDownloadLocationBody" xml:space="preserve">
+    <value>{fileName}の保存先を選択してください。保存されたファイルは暗号化されたブラウザプロファイルの外部に置かれます。</value>
+  </data>
+  <data name="ChooseDownloadLocationTitle" xml:space="preserve">
+    <value>ダウンロード先を選択</value>
+  </data>
+  <data name="ClearCategoriesDone" xml:space="preserve">
+    <value>選択したブラウザデータのカテゴリが、このプロファイルリビジョンから消去されました。</value>
+  </data>
+  <data name="ClearCloseTabsFirst" xml:space="preserve">
+    <value>このプロファイルを使用しているブラウザタブを閉じてから、保存されたWebコンテンツをリセットしてください。</value>
+  </data>
+  <data name="ClearCookiesDone" xml:space="preserve">
+    <value>Cookieがこのプロファイルリビジョンから消去されました。</value>
+  </data>
+  <data name="ClearDataCanceled" xml:space="preserve">
+    <value>ブラウザデータの消去がキャンセルされました。</value>
+  </data>
+  <data name="ClearDataKeptWhileRecoveryPending" xml:space="preserve">
+    <value>復旧が保留中の間、保存されたブラウザデータは保持されます。消去する前に復旧を再試行してください。</value>
+  </data>
+  <data name="ClearDataUnavailable" xml:space="preserve">
+    <value>このバージョンのAsuraではブラウザデータの消去は利用できません。</value>
+  </data>
+  <data name="ClearEncryptedStateDeleted" xml:space="preserve">
+    <value>選択したプロファイルの暗号化されたブラウザ状態が削除されました。</value>
+  </data>
+  <data name="ClearHistory" xml:space="preserve">
+    <value>閲覧履歴を消去</value>
+  </data>
+  <data name="ClearHistoryCanceled" xml:space="preserve">
+    <value>ブラウザデータは消去されましたが、閲覧履歴の消去はキャンセルされました。</value>
+  </data>
+  <data name="ClearHistoryFailed" xml:space="preserve">
+    <value>ブラウザデータは消去されましたが、Asuraは閲覧履歴を消去できませんでした。もう一度消去してみてください。</value>
+  </data>
+  <data name="ClearHttpAuthenticationDone" xml:space="preserve">
+    <value>HTTP認証がこのプロファイルリビジョンから消去されました。</value>
+  </data>
+  <data name="ClearNoData" xml:space="preserve">
+    <value>このプロファイルリビジョンにはブラウザデータがありません。</value>
+  </data>
+  <data name="ClearNotConfirmed" xml:space="preserve">
+    <value>組み込みブラウザからプロファイルデータが消去されたことを確認できませんでした。</value>
+  </data>
+  <data name="ClearOtherRevisionOpen" xml:space="preserve">
+    <value>開いているブラウザが、このプロファイルの別のリビジョンを引き続き使用しています。データを消去する前に閉じてください。</value>
+  </data>
+  <data name="ClearProfileCanceled" xml:space="preserve">
+    <value>ブラウザプロファイルの消去がキャンセルされました。</value>
+  </data>
+  <data name="ClearProfileNotOpened" xml:space="preserve">
+    <value>消去するために暗号化されたブラウザプロファイルを開けませんでした。</value>
+  </data>
+  <data name="ClearRevisionFailed" xml:space="preserve">
+    <value>組み込みブラウザはこのプロファイルリビジョンを消去できませんでした。</value>
+  </data>
+  <data name="CloseFindName" xml:space="preserve">
+    <value>ページ内検索を閉じる</value>
+  </data>
+  <data name="CloseFindTooltip" xml:space="preserve">
+    <value>検索を閉じる</value>
+  </data>
+  <data name="ClosePanel" xml:space="preserve">
+    <value>ブラウザパネルを閉じる</value>
+  </data>
+  <data name="ConnectionFailedTitle" xml:space="preserve">
+    <value>ブラウザ接続に失敗しました</value>
+  </data>
+  <data name="ContextCopyImageAddress" xml:space="preserve">
+    <value>画像のアドレスをコピー</value>
+  </data>
+  <data name="ContextCopyLinkAddress" xml:space="preserve">
+    <value>リンクのアドレスをコピー</value>
+  </data>
+  <data name="ContextDeveloperTools" xml:space="preserve">
+    <value>デベロッパーツール</value>
+  </data>
+  <data name="ContextOpenImageInNewTab" xml:space="preserve">
+    <value>新しいタブで画像を開く</value>
+  </data>
+  <data name="ContextOpenLinkInNewPanel" xml:space="preserve">
+    <value>新しいパネルでリンクを開く</value>
+  </data>
+  <data name="DataKeptWhileUnavailable" xml:space="preserve">
+    <value>ブラウザが利用できない間も、保存されたブラウザデータは保持されます。復旧するには「ブラウザを再試行」を使用してください。</value>
+  </data>
+  <data name="DevToolsTooltip" xml:space="preserve">
+    <value>デベロッパーツール</value>
+  </data>
+  <data name="DevToolsUnavailable" xml:space="preserve">
+    <value>ブラウザの準備ができるまでデベロッパーツールは利用できません。</value>
+  </data>
+  <data name="DialogBlockedBody" xml:space="preserve">
+    <value>このページがダイアログでブラウザの操作を中断しようとしました。</value>
+  </data>
+  <data name="DialogBlockedTitle" xml:space="preserve">
+    <value>ページのダイアログをブロックしました</value>
+  </data>
+  <data name="DismissEventNoticeName" xml:space="preserve">
+    <value>ブラウザのイベント通知を閉じる</value>
+  </data>
+  <data name="DocumentChangedAfterNavigation" xml:space="preserve">
+    <value>ナビゲーションが承認された後にブラウザのドキュメントが変更されました。</value>
+  </data>
+  <data name="DownloadCanceledBody" xml:space="preserve">
+    <value>ファイルは保存されませんでした。</value>
+  </data>
+  <data name="DownloadCanceledTitle" xml:space="preserve">
+    <value>ダウンロードがキャンセルされました</value>
+  </data>
+  <data name="DownloadCompleteBody" xml:space="preserve">
+    <value>ファイルは選択した場所に保存されました。</value>
+  </data>
+  <data name="DownloadCompleteNamedBody" xml:space="preserve">
+    <value>{fileName}は選択した場所に保存されました。</value>
+  </data>
+  <data name="DownloadCompleteTitle" xml:space="preserve">
+    <value>ダウンロード完了</value>
+  </data>
+  <data name="DownloadProgressName" xml:space="preserve">
+    <value>ダウンロードの進行状況</value>
+  </data>
+  <data name="DownloadReceived" xml:space="preserve">
+    <value>{received}受信済み。</value>
+  </data>
+  <data name="DownloadReceivedOfTotal" xml:space="preserve">
+    <value>{total}中{received}受信済み。</value>
+  </data>
+  <data name="DownloadingTitle" xml:space="preserve">
+    <value>{fileName}をダウンロード中</value>
+  </data>
+  <data name="DurableDataEncrypted" xml:space="preserve">
+    <value>永続的なブラウザセッションデータは、アプリ実行間で暗号化されます。</value>
+  </data>
+  <data name="EngineFailed" xml:space="preserve">
+    <value>組み込みブラウザエンジンでエラーが発生しました。</value>
+  </data>
+  <data name="EnterCompleteAddress" xml:space="preserve">
+    <value>https://example.com のような完全なHTTPまたはHTTPSアドレスを入力してください。</value>
+  </data>
+  <data name="EventNoticeName" xml:space="preserve">
+    <value>ブラウザのイベント通知</value>
+  </data>
+  <data name="FileTypeAudio" xml:space="preserve">
+    <value>オーディオ</value>
+  </data>
+  <data name="FileTypeVideos" xml:space="preserve">
+    <value>ビデオ</value>
+  </data>
+  <data name="FindInPage" xml:space="preserve">
+    <value>ページ内検索</value>
+  </data>
+  <data name="FindInPageWatermark" xml:space="preserve">
+    <value>ページ内検索</value>
+  </data>
+  <data name="FindMatchOrdinal" xml:space="preserve">
+    <value>{ordinal, number} / {count, number}</value>
+  </data>
+  <data name="FindNoMatches" xml:space="preserve">
+    <value>一致なし</value>
+  </data>
+  <data name="FindResultCountName" xml:space="preserve">
+    <value>検索結果の件数</value>
+  </data>
+  <data name="FindSearching" xml:space="preserve">
+    <value>検索中…</value>
+  </data>
+  <data name="FindTextInPageName" xml:space="preserve">
+    <value>ページ内のテキストを検索</value>
+  </data>
+  <data name="ForwardTooltip" xml:space="preserve">
+    <value>進む</value>
+  </data>
+  <data name="GoBackName" xml:space="preserve">
+    <value>戻る</value>
+  </data>
+  <data name="GoForwardName" xml:space="preserve">
+    <value>進む</value>
+  </data>
+  <data name="HistoryClearFailed" xml:space="preserve">
+    <value>Asuraは閲覧履歴を消去できませんでした。もう一度お試しください。</value>
+  </data>
+  <data name="HistoryNoNext" xml:space="preserve">
+    <value>ブラウザ履歴に次の項目がありません。</value>
+  </data>
+  <data name="HistoryNoPrevious" xml:space="preserve">
+    <value>ブラウザ履歴に前の項目がありません。</value>
+  </data>
+  <data name="HistoryUnavailableNotSaving" xml:space="preserve">
+    <value>現在、閲覧履歴は利用できません。アクセスしたページは履歴に保存されません。</value>
+  </data>
+  <data name="HistoryUnavailableRetry" xml:space="preserve">
+    <value>現在、閲覧履歴は利用できません。もう一度お試しください。</value>
+  </data>
+  <data name="NavigateNotReady" xml:space="preserve">
+    <value>ネイティブレンダラーの準備ができるまでブラウザは移動できません。</value>
+  </data>
+  <data name="NavigationAddressMissing" xml:space="preserve">
+    <value>ブラウザは完了したトップレベルアドレスを報告しませんでした。</value>
+  </data>
+  <data name="NavigationAlreadyInProgress" xml:space="preserve">
+    <value>ブラウザではすでにトップレベルのナビゲーションが進行中です。</value>
+  </data>
+  <data name="NavigationCertificateRejected" xml:space="preserve">
+    <value>証明書を信頼できないため、ページがブロックされました。</value>
+  </data>
+  <data name="NavigationLoadFailed" xml:space="preserve">
+    <value>ブラウザで要求されたページを読み込めませんでした。</value>
+  </data>
+  <data name="NavigationNetworkUnavailable" xml:space="preserve">
+    <value>ネットワークに接続できないため、ページを利用できません。</value>
+  </data>
+  <data name="NavigationPolicyBlocked" xml:space="preserve">
+    <value>ブラウザは、承認された接続先ポリシー外のトップレベルナビゲーションをブロックしました。</value>
+  </data>
+  <data name="NavigationTimedOut" xml:space="preserve">
+    <value>ページの応答に時間がかかりすぎています。</value>
+  </data>
+  <data name="NavigationUnsupportedAddress" xml:space="preserve">
+    <value>ブラウザはサポートされていないトップレベルアドレスをブロックしました。</value>
+  </data>
+  <data name="NextFindMatchName" xml:space="preserve">
+    <value>次の一致項目</value>
+  </data>
+  <data name="NextMatchTooltip" xml:space="preserve">
+    <value>次の一致</value>
+  </data>
+  <data name="NoWebData" xml:space="preserve">
+    <value>このプロファイルには保存されたWebデータやアクティブなWebデータがありません。</value>
+  </data>
+  <data name="OpenDevToolsName" xml:space="preserve">
+    <value>ブラウザのデベロッパーツールを開く</value>
+  </data>
+  <data name="OpenInSystemBrowserName" xml:space="preserve">
+    <value>現在のページをシステムブラウザで開く</value>
+  </data>
+  <data name="OpenInSystemBrowserTooltip" xml:space="preserve">
+    <value>サインイン用にシステムブラウザで開く</value>
+  </data>
+  <data name="OperationCanceled" xml:space="preserve">
+    <value>ブラウザの操作がキャンセルされました。</value>
+  </data>
+  <data name="OverflowFindInPage" xml:space="preserve">
+    <value>ページ内検索…</value>
+  </data>
+  <data name="OverflowOpenInSystemBrowser" xml:space="preserve">
+    <value>システムブラウザで開く</value>
+  </data>
+  <data name="PageRestartedBody" xml:space="preserve">
+    <value>ページが予期せず停止したため再起動されました。Cookieと保存されたサイトデータは残っていますが、未保存のフォーム入力やその他のページ状態は失われました。</value>
+  </data>
+  <data name="PageRestartedTitle" xml:space="preserve">
+    <value>ページが再起動されました</value>
+  </data>
+  <data name="PageStoppedBody" xml:space="preserve">
+    <value>ブラウザでページを再起動できませんでした。未保存のページ状態は失われました。</value>
+  </data>
+  <data name="PageStoppedTitle" xml:space="preserve">
+    <value>ページが停止しました</value>
+  </data>
+  <data name="PanelClosed" xml:space="preserve">
+    <value>このブラウザパネルは閉じられました。新しいブラウザパネルを開いてから、もう一度お試しください。</value>
+  </data>
+  <data name="PanelStatusDescription" xml:space="preserve">
+    <value>ブラウザ: {status}</value>
+  </data>
+  <data name="PermissionAny" xml:space="preserve">
+    <value>ブラウザの権限</value>
+  </data>
+  <data name="PermissionCamera" xml:space="preserve">
+    <value>カメラ</value>
+  </data>
+  <data name="PermissionClipboard" xml:space="preserve">
+    <value>クリップボード</value>
+  </data>
+  <data name="PermissionDeniedBody" xml:space="preserve">
+    <value>{origin}が{permissions}の使用を要求しました。Asuraは許可しませんでした。</value>
+  </data>
+  <data name="PermissionDeniedTitle" xml:space="preserve">
+    <value>権限が拒否されました</value>
+  </data>
+  <data name="PermissionDevice" xml:space="preserve">
+    <value>接続されたデバイス</value>
+  </data>
+  <data name="PermissionFileSystem" xml:space="preserve">
+    <value>このコンピュータ上のファイル</value>
+  </data>
+  <data name="PermissionLocation" xml:space="preserve">
+    <value>位置情報</value>
+  </data>
+  <data name="PermissionMicrophone" xml:space="preserve">
+    <value>マイク</value>
+  </data>
+  <data name="PermissionNotifications" xml:space="preserve">
+    <value>通知</value>
+  </data>
+  <data name="PermissionOther" xml:space="preserve">
+    <value>その他のブラウザ機能</value>
+  </data>
+  <data name="PermissionScreenCapture" xml:space="preserve">
+    <value>画面収録</value>
+  </data>
+  <data name="PermissionStorage" xml:space="preserve">
+    <value>サイトストレージ</value>
+  </data>
+  <data name="PersistenceDurable" xml:space="preserve">
+    <value>暗号化されたセッション（実行間で復元）</value>
+  </data>
+  <data name="PersistencePrivate" xml:space="preserve">
+    <value>プライベートセッション（パネルを閉じると破棄）</value>
+  </data>
+  <data name="PersistenceUnsupported" xml:space="preserve">
+    <value>サポートされていないポリシー</value>
+  </data>
+  <data name="PinnedProfileLabel" xml:space="preserve">
+    <value>プロファイル: {profile}</value>
+  </data>
+  <data name="PinnedProfileName" xml:space="preserve">
+    <value>固定されたブラウザプロファイル</value>
+  </data>
+  <data name="PopupClose" xml:space="preserve">
+    <value>ポップアップを閉じる</value>
+  </data>
+  <data name="PopupOrigin" xml:space="preserve">
+    <value>ポップアップ · {origin}</value>
+  </data>
+  <data name="PreviousFindMatchName" xml:space="preserve">
+    <value>前の一致項目</value>
+  </data>
+  <data name="PreviousMatchTooltip" xml:space="preserve">
+    <value>前の一致</value>
+  </data>
+  <data name="PrivatePanelsOwnContext" xml:space="preserve">
+    <value>各プライベートパネルは独自のメモリ内セッションを使用します。Cookie、キャッシュ、サイトデータを消去するにはパネルを閉じてください。</value>
+  </data>
+  <data name="PrivateProfileCreated" xml:space="preserve">
+    <value>プライベートブラウザプロファイルが作成されました。セッションはパネルを閉じると破棄されます。</value>
+  </data>
+  <data name="ProcessStoppedUnexpectedly" xml:space="preserve">
+    <value>組み込みブラウザプロセスが予期せず停止しました。</value>
+  </data>
+  <data name="ProfileChoiceDurable" xml:space="preserve">
+    <value>実行間で復元される暗号化されたセッション</value>
+  </data>
+  <data name="ProfileChoicePrivate" xml:space="preserve">
+    <value>この新しいブラウザパネル専用</value>
+  </data>
+  <data name="ProfileChoiceUnsupported" xml:space="preserve">
+    <value>サポートされていないブラウザポリシー</value>
+  </data>
+  <data name="ProfileCreated" xml:space="preserve">
+    <value>ブラウザプロファイルが作成されました。セッションは暗号化されたストレージから復元されます。</value>
+  </data>
+  <data name="ProfileDataState" xml:space="preserve">
+    <value>{sessions, plural, other {開いているブラウザセッション #件}}、{panels, plural, other {使用中のパネル #件}}、{bytes, plural, other {実行間で保存された暗号化データ #バイト}}。</value>
+  </data>
+  <data name="ProfileDeleted" xml:space="preserve">
+    <value>ブラウザプロファイルのメタデータが削除されました。開いているパネルは、閉じるまで固定されたリビジョンを引き続き使用します。</value>
+  </data>
+  <data name="ProfileDeletedSecretKept" xml:space="preserve">
+    <value>ブラウザプロファイルは削除されましたが、古いパスワードを{store}から削除できませんでした。「設定 › セキュリティとシークレット」で削除してください。</value>
+  </data>
+  <data name="ProfileDisabled" xml:space="preserve">
+    <value>ブラウザプロファイルが無効になりました。開いているパネルは、固定されたリビジョンを引き続き使用します。</value>
+  </data>
+  <data name="ProfileEnabled" xml:space="preserve">
+    <value>新しいパネルでブラウザプロファイルが有効になりました。</value>
+  </data>
+  <data name="ProfileGone" xml:space="preserve">
+    <value>そのブラウザプロファイルは存在しなくなりました。</value>
+  </data>
+  <data name="ProfileIsolatedWorkspace" xml:space="preserve">
+    <value>{profile} · 分離されたワークスペース</value>
+  </data>
+  <data name="ProfileNameInvalid" xml:space="preserve">
+    <value>{max, plural, other {改行を含まない#文字以内のプロファイル名を入力して、もう一度作成してください。}}</value>
+  </data>
+  <data name="ProfilePinDisabled" xml:space="preserve">
+    <value>ブラウザプロファイル「{name}」はオフになっています。オンにするか別のプロファイルを選択してから、このパネルをもう一度開いてください。</value>
+  </data>
+  <data name="ProfilePinMissing" xml:space="preserve">
+    <value>選択されたブラウザプロファイルは存在しなくなりました。ブラウザ設定で別のプロファイルを選択してから、このパネルをもう一度開いてください。</value>
+  </data>
+  <data name="RecoveringFromSnapshot" xml:space="preserve">
+    <value>組み込みブラウザのレンダラーが、タイムアウトしたドキュメントのスナップショットから復旧しています。</value>
+  </data>
+  <data name="ReloadNotReady" xml:space="preserve">
+    <value>ネイティブレンダラーの準備ができるまでブラウザを再読み込みできません。</value>
+  </data>
+  <data name="ReloadPage" xml:space="preserve">
+    <value>ページを再読み込み</value>
+  </data>
+  <data name="ReloadPageName" xml:space="preserve">
+    <value>ページを再読み込み</value>
+  </data>
+  <data name="ReloadTooltip" xml:space="preserve">
+    <value>再読み込み</value>
+  </data>
+  <data name="RendererDetached" xml:space="preserve">
+    <value>ブラウザのレンダラーがデタッチされました。</value>
+  </data>
+  <data name="RendererFailed" xml:space="preserve">
+    <value>ブラウザのレンダラーでエラーが発生しました。</value>
+  </data>
+  <data name="RestartAsura" xml:space="preserve">
+    <value>Asuraを再起動</value>
+  </data>
+  <data name="Retrying" xml:space="preserve">
+    <value>再試行中…</value>
+  </data>
+  <data name="RouteDirect" xml:space="preserve">
+    <value>直接接続</value>
+  </data>
+  <data name="RouteSsh" xml:space="preserve">
+    <value>SSH · {connection}</value>
+  </data>
+  <data name="RouteWorkspaceNetwork" xml:space="preserve">
+    <value>ワークスペースネットワーク · {route}</value>
+  </data>
+  <data name="RunRecoveryActionName" xml:space="preserve">
+    <value>ブラウザの復旧操作を実行</value>
+  </data>
+  <data name="SandboxHelperNotSetUp" xml:space="preserve">
+    <value>ブラウザのサンドボックスヘルパーがセットアップされておらず、このシステムでは非特権ユーザー名前空間が許可されていません。{path}の所有者をrootにしてモード4755に設定するか、Asuraでユーザー名前空間を許可してください。どちらの手順もREADMEのLinuxセクションに記載されています。</value>
+  </data>
+  <data name="SandboxNoUserNamespaces" xml:space="preserve">
+    <value>ブラウザには非特権ユーザー名前空間が必要ですが、このシステムでは許可されていません。代わりに.debまたは.rpmパッケージをインストールするか、Asuraでユーザー名前空間を許可してください。どちらの手順もREADMEのLinuxセクションに記載されています。</value>
+  </data>
+  <data name="SandboxRunningAsRoot" xml:space="preserve">
+    <value>Asuraがrootとして実行されている間はブラウザを実行できません。一般ユーザーとしてAsuraを起動してください。</value>
+  </data>
+  <data name="SessionClosed" xml:space="preserve">
+    <value>ブラウザセッションが閉じられました。</value>
+  </data>
+  <data name="SessionStatusName" xml:space="preserve">
+    <value>ブラウザセッションの状態</value>
+  </data>
+  <data name="SharingPerWorkspace" xml:space="preserve">
+    <value>ワークスペースごとに分離</value>
+  </data>
+  <data name="SharingPerWorkspaceDescription" xml:space="preserve">
+    <value>従来のデフォルトパネルでは、ワークスペースごとに別々の暗号化されたブラウザセッションを保持します。</value>
+  </data>
+  <data name="SharingShared" xml:space="preserve">
+    <value>ワークスペース間で共有</value>
+  </data>
+  <data name="SharingSharedDescription" xml:space="preserve">
+    <value>従来のデフォルトパネルでは、1つの暗号化されたブラウザセッションを共有します。</value>
+  </data>
+  <data name="SocksProxyUnsupported" xml:space="preserve">
+    <value>このブラウザはSOCKSプロキシを使用できません。別のルートを選択してください。</value>
+  </data>
+  <data name="StartFailed" xml:space="preserve">
+    <value>Asuraはこの接続でブラウザを起動できませんでした。もう一度お試しいただくか、接続メニューから別の接続を選択してください。</value>
+  </data>
+  <data name="StartTimedOut" xml:space="preserve">
+    <value>ブラウザが時間内に起動しませんでした。もう一度お試しいただくか、接続メニューから別の接続を選択してください。</value>
+  </data>
+  <data name="StartingBrowser" xml:space="preserve">
+    <value>ブラウザを起動中…</value>
+  </data>
+  <data name="StartupClosing" xml:space="preserve">
+    <value>ブラウザを終了しています。</value>
+  </data>
+  <data name="StartupCouldNotStart" xml:space="preserve">
+    <value>ブラウザを起動できませんでした。</value>
+  </data>
+  <data name="StartupCouldNotStartRestart" xml:space="preserve">
+    <value>ブラウザを起動できませんでした。他のツールを引き続き使用できます。ブラウザをもう一度試すにはAsuraを再起動してください。</value>
+  </data>
+  <data name="StartupFailedTitle" xml:space="preserve">
+    <value>ブラウザの起動に失敗しました</value>
+  </data>
+  <data name="StartupProfileRecoveryUnfinished" xml:space="preserve">
+    <value>ブラウザプロファイルの復旧が完了していません。</value>
+  </data>
+  <data name="StartupSavedDataUnavailable" xml:space="preserve">
+    <value>保存されたブラウザデータを利用できません。</value>
+  </data>
+  <data name="StartupSessionsNeedRecovery" xml:space="preserve">
+    <value>保存されたブラウザセッションの復旧が必要です。このワークスペースが開き終わったら、ブラウザを再試行してください。</value>
+  </data>
+  <data name="StartupStarting" xml:space="preserve">
+    <value>ブラウザを起動しています。このパネルをもう一度開いてみてください。</value>
+  </data>
+  <data name="StartupStillUnavailable" xml:space="preserve">
+    <value>ブラウザはまだ利用できません。他のツールを引き続き使用して、もう一度お試しください。</value>
+  </data>
+  <data name="StartupUnavailableRetry" xml:space="preserve">
+    <value>ブラウザは利用できません。利用可能なディスク容量を確認してから再試行してください。他のツールは引き続き使用できます。</value>
+  </data>
+  <data name="StartupWebsiteDataNotRestored" xml:space="preserve">
+    <value>保存されたWebサイトデータを復元できませんでした。もう一度サインインする必要がある場合があります。</value>
+  </data>
+  <data name="StatusBlocked" xml:space="preserve">
+    <value>ブロック済み</value>
+  </data>
+  <data name="StatusFailed" xml:space="preserve">
+    <value>失敗</value>
+  </data>
+  <data name="StatusOffline" xml:space="preserve">
+    <value>オフライン</value>
+  </data>
+  <data name="StatusProcessStopped" xml:space="preserve">
+    <value>プロセス停止</value>
+  </data>
+  <data name="StatusStarting" xml:space="preserve">
+    <value>起動中</value>
+  </data>
+  <data name="StatusStopped" xml:space="preserve">
+    <value>停止</value>
+  </data>
+  <data name="StatusTimedOut" xml:space="preserve">
+    <value>タイムアウト</value>
+  </data>
+  <data name="StatusWaiting" xml:space="preserve">
+    <value>待機中</value>
+  </data>
+  <data name="StopLoadingPageName" xml:space="preserve">
+    <value>ページの読み込みを中止</value>
+  </data>
+  <data name="StopLoadingTooltip" xml:space="preserve">
+    <value>読み込みを中止</value>
+  </data>
+  <data name="StopNotReady" xml:space="preserve">
+    <value>ネイティブレンダラーの準備ができるまでブラウザを停止できません。</value>
+  </data>
+  <data name="SurfaceDisposedBeforeNavigation" xml:space="preserve">
+    <value>ナビゲーションが完了する前に、組み込みブラウザのサーフェスが破棄されました。</value>
+  </data>
+  <data name="SurfaceHelpText" xml:space="preserve">
+    <value>アクティブなブラウザパネル用の組み込みChromiumコンテンツ。</value>
+  </data>
+  <data name="SystemBrowserFailed" xml:space="preserve">
+    <value>システムブラウザを開けませんでした。</value>
+  </data>
+  <data name="SystemBrowserNeedsWebPage" xml:space="preserve">
+    <value>システムブラウザで開く前に、このパネルでHTTPまたはHTTPSページに移動してください。</value>
+  </data>
+  <data name="UnavailableHeading" xml:space="preserve">
+    <value>ブラウザを利用できません</value>
+  </data>
+  <data name="WaitingForBrowserStart" xml:space="preserve">
+    <value>ブラウザの起動を待機中…</value>
+  </data>
+  <data name="WebBrowserHelp" xml:space="preserve">
+    <value>このブラウザパネルのWebコンテンツ。</value>
+  </data>
+  <data name="WebBrowserName" xml:space="preserve">
+    <value>Webブラウザ</value>
+  </data>
+</root>

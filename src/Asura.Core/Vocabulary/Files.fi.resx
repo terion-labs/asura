@@ -1,0 +1,2691 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="AccessControlExecuteColumn" xml:space="preserve">
+    <value>Suoritus</value>
+  </data>
+  <data name="AccessControlPrivilegeColumn" xml:space="preserve">
+    <value>Oikeus</value>
+  </data>
+  <data name="AccessListOn" xml:space="preserve">
+    <value>Käyttöoikeusluettelo kohteessa {connection}</value>
+  </data>
+  <data name="AccessReadOnlyReason" xml:space="preserve">
+    <value>Tämä yhteys näyttää käyttöoikeudet, mutta niitä ei voi muuttaa tästä.</value>
+  </data>
+  <data name="AccountCanRunName" xml:space="preserve">
+    <value>{name} voi suorittaa tämän</value>
+  </data>
+  <data name="ActionCopyDescription" xml:space="preserve">
+    <value>Kopioi valitut kohteet toiseen kansioon liitettäväksi</value>
+  </data>
+  <data name="ActionCopyNameDescription" xml:space="preserve">
+    <value>Kopioi valitun kohteen nimi</value>
+  </data>
+  <data name="ActionCopyPath" xml:space="preserve">
+    <value>Kopioi polku</value>
+  </data>
+  <data name="ActionCopyPathDescription" xml:space="preserve">
+    <value>Kopioi valitun kohteen polku</value>
+  </data>
+  <data name="ActionCutDescription" xml:space="preserve">
+    <value>Leikkaa valitut kohteet toiseen kansioon siirrettäväksi</value>
+  </data>
+  <data name="ActionDelete" xml:space="preserve">
+    <value>Poista…</value>
+  </data>
+  <data name="ActionDeleteDescription" xml:space="preserve">
+    <value>Poista valittu kohde pysyvästi</value>
+  </data>
+  <data name="ActionDownload" xml:space="preserve">
+    <value>Lataa…</value>
+  </data>
+  <data name="ActionDownloadDescription" xml:space="preserve">
+    <value>Lataa valitut kohteet kansioon</value>
+  </data>
+  <data name="ActionMoveToTrash" xml:space="preserve">
+    <value>Siirrä roskakoriin</value>
+  </data>
+  <data name="ActionMoveToTrashDescription" xml:space="preserve">
+    <value>Siirrä valitut kohteet roskakoriin</value>
+  </data>
+  <data name="ActionNewFolder" xml:space="preserve">
+    <value>Uusi kansio…</value>
+  </data>
+  <data name="ActionNewFolderDescription" xml:space="preserve">
+    <value>Luo kansio tähän</value>
+  </data>
+  <data name="ActionOpenDescription" xml:space="preserve">
+    <value>Avaa valittu kohde</value>
+  </data>
+  <data name="ActionOpenExternally" xml:space="preserve">
+    <value>Avaa oletussovelluksessa</value>
+  </data>
+  <data name="ActionOpenExternallyDescription" xml:space="preserve">
+    <value>Avaa valittu tiedosto sen oletussovelluksessa</value>
+  </data>
+  <data name="ActionPasteDescription" xml:space="preserve">
+    <value>Liitä kopioitu tai leikattu sisältö tähän kansioon</value>
+  </data>
+  <data name="ActionPermissions" xml:space="preserve">
+    <value>Käyttöoikeudet…</value>
+  </data>
+  <data name="ActionPermissionsDescription" xml:space="preserve">
+    <value>Näytä, kuka voi lukea tai muuttaa valittua kohdetta</value>
+  </data>
+  <data name="ActionRefreshDescription" xml:space="preserve">
+    <value>Lue tämä kansio uudelleen</value>
+  </data>
+  <data name="ActionRename" xml:space="preserve">
+    <value>Nimeä uudelleen…</value>
+  </data>
+  <data name="ActionRenameDescription" xml:space="preserve">
+    <value>Nimeä valittu kohde uudelleen</value>
+  </data>
+  <data name="ActionTransfer" xml:space="preserve">
+    <value>Siirrä…</value>
+  </data>
+  <data name="ActionTransferDescription" xml:space="preserve">
+    <value>Siirrä valittu kohde</value>
+  </data>
+  <data name="ActionUpload" xml:space="preserve">
+    <value>Lähetä…</value>
+  </data>
+  <data name="ActionUploadDescription" xml:space="preserve">
+    <value>Lähetä tiedosto tältä tietokoneelta</value>
+  </data>
+  <data name="AdapterLoaded" xml:space="preserve">
+    <value>Sovitin ladattu; tunnistetiedot haetaan vasta, kun tarjoajaa käytetään.</value>
+  </data>
+  <data name="AddProviderFirst" xml:space="preserve">
+    <value>Lisää tiedostontarjoajan profiili ennen Tiedostot-paneelin avaamista.</value>
+  </data>
+  <data name="ApplyPermissionChangesName" xml:space="preserve">
+    <value>Ota käyttöoikeusmuutokset käyttöön</value>
+  </data>
+  <data name="ArchiveFileCount" xml:space="preserve">
+    <value>{count, plural, one {# tiedosto} other {# tiedostoa}}</value>
+  </data>
+  <data name="ArchivePageSummary" xml:space="preserve">
+    <value>Sivu {page, number} · {summary}</value>
+  </data>
+  <data name="ArchivePermissionDenied" xml:space="preserve">
+    <value>Sinulla ei ole oikeutta lukea tätä arkistoa.</value>
+  </data>
+  <data name="ArchivePreviewUnavailable" xml:space="preserve">
+    <value>Arkistojen esikatselu ei ole käytettävissä tässä tietokoneessa.</value>
+  </data>
+  <data name="ArchiveReadFailed" xml:space="preserve">
+    <value>Asura ei voinut lukea tätä arkistoa. Se voi olla vioittunut tai muuttunut. Yritä uudelleen.</value>
+  </data>
+  <data name="ArchiveSummaryUnpacked" xml:space="preserve">
+    <value>{files}, {size} purettuna</value>
+  </data>
+  <data name="ArchiveUnreadable" xml:space="preserve">
+    <value>Asura ei voinut lukea tätä tiedostoa arkistona. Se voi olla vioittunut tai muodossa, jota Asura ei tue.</value>
+  </data>
+  <data name="AutoPreviewName" xml:space="preserve">
+    <value>Esikatsele kokorajan alittavat tiedostot automaattisesti</value>
+  </data>
+  <data name="AutoPreviewThreshold" xml:space="preserve">
+    <value>Esikatsele tiedostot &lt; {size} automaattisesti</value>
+  </data>
+  <data name="BrowserPreviewFailed" xml:space="preserve">
+    <value>Selainesikatselua ei voitu käynnistää.</value>
+  </data>
+  <data name="BucketNameRequired" xml:space="preserve">
+    <value>Säilön nimi on pakollinen.</value>
+  </data>
+  <data name="CannotCreateFolderHere" xml:space="preserve">
+    <value>Tähän ei voi luoda kansiota. Valitse toinen sijainti.</value>
+  </data>
+  <data name="CannotUploadHere" xml:space="preserve">
+    <value>Tähän ei voi lähettää tiedostoja. Valitse toinen sijainti.</value>
+  </data>
+  <data name="CatalogPanelProviderMissing" xml:space="preserve">
+    <value>Paneeli käyttää tiedostontarjoajaa, jota ei enää ole. Valitse sille toinen tiedostontarjoaja.</value>
+  </data>
+  <data name="CatalogSftpNeedsSsh" xml:space="preserve">
+    <value>SFTP-tiedostontarjoaja tarvitsee SSH-yhteyden. Valitse yhteys ja tallenna sitten uudelleen.</value>
+  </data>
+  <data name="ChooseAnotherLocation" xml:space="preserve">
+    <value>Valitse toinen sijainti.</value>
+  </data>
+  <data name="ChooseDeletableItem" xml:space="preserve">
+    <value>Valitse kohde, jonka tämä tarjoaja voi poistaa.</value>
+  </data>
+  <data name="ChooseProviderFirst" xml:space="preserve">
+    <value>Valitse ensin tiedostontarjoajan profiili.</value>
+  </data>
+  <data name="ChooseRegularFileForDownload" xml:space="preserve">
+    <value>Valitse tavallinen tiedosto ennen latauksen luomista.</value>
+  </data>
+  <data name="ChooseRenamableItem" xml:space="preserve">
+    <value>Valitse kohde, jonka tämä tarjoaja voi nimetä uudelleen.</value>
+  </data>
+  <data name="ChooseSftpConnection" xml:space="preserve">
+    <value>Valitse SFTP:n käyttämä SSH-yhteys.</value>
+  </data>
+  <data name="ChooseSmbCredential" xml:space="preserve">
+    <value>Valitse tallennettu tunnistetieto, joka sisältää SMB-salasanan.</value>
+  </data>
+  <data name="ChooseTransferSource" xml:space="preserve">
+    <value>Valitse tiedosto tai kansio ennen siirron luomista.</value>
+  </data>
+  <data name="ChooseTrashableItem" xml:space="preserve">
+    <value>Valitse kohde, jonka voi siirtää roskakoriin.</value>
+  </data>
+  <data name="ClearFilterAction" xml:space="preserve">
+    <value>Tyhjennä suodatin tai muuta sitä nähdäksesi tämän sijainnin kohteet.</value>
+  </data>
+  <data name="ClosePanel" xml:space="preserve">
+    <value>Sulje Tiedostot-paneeli</value>
+  </data>
+  <data name="CompareFingerprints" xml:space="preserve">
+    <value>Vertaa molempia sormenjälkiä ennen luotetun avaimen korvaamista.</value>
+  </data>
+  <data name="ConfirmFingerprint" xml:space="preserve">
+    <value>Vahvista tämä sormenjälki erillisen luotetun kanavan kautta ennen sen hyväksymistä.</value>
+  </data>
+  <data name="ConflictKeepBoth" xml:space="preserve">
+    <value>Säilytä molemmat</value>
+  </data>
+  <data name="ConflictReplace" xml:space="preserve">
+    <value>Korvaa</value>
+  </data>
+  <data name="ConflictSkip" xml:space="preserve">
+    <value>Ohita kohde</value>
+  </data>
+  <data name="ConflictStop" xml:space="preserve">
+    <value>Pysäytä siirto</value>
+  </data>
+  <data name="ConnectedTo" xml:space="preserve">
+    <value>Yhdistetty kohteeseen {connection}</value>
+  </data>
+  <data name="ConnectingToStatus" xml:space="preserve">
+    <value>Yhdistetään kohteeseen {connection}</value>
+  </data>
+  <data name="ConnectionGone" xml:space="preserve">
+    <value>Kyseistä tiedostoyhteyttä ei enää ole.</value>
+  </data>
+  <data name="ConnectionTrustChanged" xml:space="preserve">
+    <value>{detail} Yhteyden luottamus on muuttunut; suorita testi uudelleen.</value>
+  </data>
+  <data name="ConnectionUnavailable" xml:space="preserve">
+    <value>{connection} ei ole käytettävissä</value>
+  </data>
+  <data name="ConnectionsUnavailable" xml:space="preserve">
+    <value>Tiedostoyhteydet eivät ole käytettävissä tässä Asuran versiossa.</value>
+  </data>
+  <data name="DatabaseOpenFailed" xml:space="preserve">
+    <value>Asura ei voinut avata tietokantaa. Se voi olla vioittunut tai käytössä.</value>
+  </data>
+  <data name="DatabasePreviewReadOnly" xml:space="preserve">
+    <value>Tietokantatiedostojen esikatselut ovat vain luku -tilassa.</value>
+  </data>
+  <data name="DatabasePreviewUnavailable" xml:space="preserve">
+    <value>Tietokantojen esikatselut eivät ole käytettävissä tässä Asuran versiossa.</value>
+  </data>
+  <data name="DestinationCannotHold" xml:space="preserve">
+    <value>Tähän kohteeseen ei voi tallentaa tiedostoja tai kansioita. Valitse toinen kohde.</value>
+  </data>
+  <data name="DestinationCannotHoldItem" xml:space="preserve">
+    <value>Kyseiseen kohteeseen ei voi tallentaa tämän tyyppistä kohdetta. Valitse toinen kohde.</value>
+  </data>
+  <data name="DestinationIsItself" xml:space="preserve">
+    <value>Kohde on sama kuin siirrettävä kohde. Valitse toinen kohde.</value>
+  </data>
+  <data name="DownloadAndPreviewName" xml:space="preserve">
+    <value>Lataa ja esikatsele tämä tiedosto</value>
+  </data>
+  <data name="DownloadAndPreviewTooltip" xml:space="preserve">
+    <value>Lataa ja esikatsele (Välilyönti)</value>
+  </data>
+  <data name="DownloadItemsToFolder" xml:space="preserve">
+    <value>{count, plural, one {Lataa # kohde kansioon} other {Lataa # kohdetta kansioon}}</value>
+  </data>
+  <data name="DownloadNamedToFolder" xml:space="preserve">
+    <value>Lataa ”{name}” kansioon</value>
+  </data>
+  <data name="DownloadPickerTitle" xml:space="preserve">
+    <value>Lataa kansioon</value>
+  </data>
+  <data name="DownloadSelectedItems" xml:space="preserve">
+    <value>Lataa valitut kohteet</value>
+  </data>
+  <data name="DragFrom" xml:space="preserve">
+    <value>Lähteestä {source}</value>
+  </data>
+  <data name="DropFolderOutsideDestination" xml:space="preserve">
+    <value>Pudotuskansio ei kuulu valittuun kohteeseen.</value>
+  </data>
+  <data name="EditConnectionTitle" xml:space="preserve">
+    <value>Muokkaa tiedostoyhteyttä</value>
+  </data>
+  <data name="EditableLocationName" xml:space="preserve">
+    <value>Muokattava tiedostosijainti</value>
+  </data>
+  <data name="EmptyLocationBody" xml:space="preserve">
+    <value>Tähän ei ole tallennettu tiedostoja tai kansioita.</value>
+  </data>
+  <data name="EmptyLocationCreateAction" xml:space="preserve">
+    <value>Luo kansio tähän tai valitse toinen sijainti.</value>
+  </data>
+  <data name="EmptyLocationName" xml:space="preserve">
+    <value>Tiedostojen tyhjä sijainti</value>
+  </data>
+  <data name="EnterName" xml:space="preserve">
+    <value>Anna nimi.</value>
+  </data>
+  <data name="EntriesCompactListName" xml:space="preserve">
+    <value>Tiedostot ja kansiot, tiivis luettelo</value>
+  </data>
+  <data name="EntriesGridName" xml:space="preserve">
+    <value>Tiedostot ja kansiot, ruudukko</value>
+  </data>
+  <data name="EntriesListName" xml:space="preserve">
+    <value>Tiedostot ja kansiot</value>
+  </data>
+  <data name="EnvironmentCommandFailed" xml:space="preserve">
+    <value>Työtilaympäristö ei voinut suorittaa tiedostotoimintoa loppuun.</value>
+  </data>
+  <data name="EnvironmentInvalidMetadata" xml:space="preserve">
+    <value>Ympäristö palautti virheellisiä tiedoston metatietoja.</value>
+  </data>
+  <data name="EnvironmentOutsideLocation" xml:space="preserve">
+    <value>Tämä sijainti ei kuulu työtilaympäristöön.</value>
+  </data>
+  <data name="EnvironmentPreviewFailed" xml:space="preserve">
+    <value>Tiedostoa ei voitu lukea työtilaympäristöstä.</value>
+  </data>
+  <data name="EnvironmentRootFixed" xml:space="preserve">
+    <value>Työtilaympäristön juurikansiota ei voi muuttaa.</value>
+  </data>
+  <data name="FallbackThisProvider" xml:space="preserve">
+    <value>tämä tarjoaja</value>
+  </data>
+  <data name="FileAccessControlUnsupported" xml:space="preserve">
+    <value>Tämä yhteys ei ilmoita, kuka voi lukea tai muuttaa sen tiedostoja.</value>
+  </data>
+  <data name="FileBackendListingExpired" xml:space="preserve">
+    <value>Tiedostoluettelo vanhentui, kun sen yhteys suljettiin. Jatka päivittämällä kansio.</value>
+  </data>
+  <data name="FileBackendListingStale" xml:space="preserve">
+    <value>Tiedostoluettelo kuuluu aiempaan yhteyteen. Jatka päivittämällä kansio.</value>
+  </data>
+  <data name="FileBackendMutationUnconfirmed" xml:space="preserve">
+    <value>Tiedostotaustajärjestelmä pysähtyi ennen muutoksen vahvistamista. Muutokset ovat saattaneet valmistua. Päivitä ja tarkista ennen uutta yritystä.</value>
+  </data>
+  <data name="FileBackendReadFailed" xml:space="preserve">
+    <value>Tiedostotaustajärjestelmä ei voinut suorittaa lukutoimintoa loppuun.</value>
+  </data>
+  <data name="FileBrowserViewModeDetails" xml:space="preserve">
+    <value>Tiedot</value>
+  </data>
+  <data name="FileBrowserViewModeGrid" xml:space="preserve">
+    <value>Ruudukko</value>
+  </data>
+  <data name="FileBrowserViewModeList" xml:space="preserve">
+    <value>Luettelo</value>
+  </data>
+  <data name="FileCountOrNone" xml:space="preserve">
+    <value>{count, plural, =0 {Ei tiedostoja} one {# tiedosto} other {# tiedostoa}}</value>
+  </data>
+  <data name="FileEntrySortDirectionAscending" xml:space="preserve">
+    <value>Nouseva</value>
+  </data>
+  <data name="FileEntrySortDirectionDescending" xml:space="preserve">
+    <value>Laskeva</value>
+  </data>
+  <data name="FileEntrySortFieldKind" xml:space="preserve">
+    <value>Tyyppi</value>
+  </data>
+  <data name="FileEntrySortFieldModified" xml:space="preserve">
+    <value>Muokattu</value>
+  </data>
+  <data name="FileEntrySortFieldName" xml:space="preserve">
+    <value>Nimi</value>
+  </data>
+  <data name="FileEntrySortFieldSize" xml:space="preserve">
+    <value>Koko</value>
+  </data>
+  <data name="FileKindAacAudio" xml:space="preserve">
+    <value>AAC-ääni</value>
+  </data>
+  <data name="FileKindAiffAudio" xml:space="preserve">
+    <value>AIFF-ääni</value>
+  </data>
+  <data name="FileKindAviVideo" xml:space="preserve">
+    <value>AVI-video</value>
+  </data>
+  <data name="FileKindBinaryData" xml:space="preserve">
+    <value>Binääridata</value>
+  </data>
+  <data name="FileKindBmpImage" xml:space="preserve">
+    <value>BMP-kuva</value>
+  </data>
+  <data name="FileKindByExtension" xml:space="preserve">
+    <value>{extension}-tiedosto</value>
+  </data>
+  <data name="FileKindBzip2Archive" xml:space="preserve">
+    <value>Bzip2-arkisto</value>
+  </data>
+  <data name="FileKindCSharpSource" xml:space="preserve">
+    <value>C#-lähdekoodi</value>
+  </data>
+  <data name="FileKindCSource" xml:space="preserve">
+    <value>C-lähdekoodi</value>
+  </data>
+  <data name="FileKindCppSource" xml:space="preserve">
+    <value>C++-lähdekoodi</value>
+  </data>
+  <data name="FileKindCssStyleSheet" xml:space="preserve">
+    <value>CSS-tyylisivu</value>
+  </data>
+  <data name="FileKindCsvDocument" xml:space="preserve">
+    <value>CSV-asiakirja</value>
+  </data>
+  <data name="FileKindDiskImage" xml:space="preserve">
+    <value>Levykuva</value>
+  </data>
+  <data name="FileKindDocument" xml:space="preserve">
+    <value>Asiakirja</value>
+  </data>
+  <data name="FileKindDynamicLibrary" xml:space="preserve">
+    <value>Dynaaminen kirjasto</value>
+  </data>
+  <data name="FileKindExcelSpreadsheet" xml:space="preserve">
+    <value>Excel-laskentataulukko</value>
+  </data>
+  <data name="FileKindExecutable" xml:space="preserve">
+    <value>Suoritettava tiedosto</value>
+  </data>
+  <data name="FileKindFigmaDocument" xml:space="preserve">
+    <value>Figma-asiakirja</value>
+  </data>
+  <data name="FileKindFlacAudio" xml:space="preserve">
+    <value>FLAC-ääni</value>
+  </data>
+  <data name="FileKindGifImage" xml:space="preserve">
+    <value>GIF-kuva</value>
+  </data>
+  <data name="FileKindGimpImage" xml:space="preserve">
+    <value>GIMP-kuva</value>
+  </data>
+  <data name="FileKindGitPack" xml:space="preserve">
+    <value>Git-paketti</value>
+  </data>
+  <data name="FileKindGoSource" xml:space="preserve">
+    <value>Go-lähdekoodi</value>
+  </data>
+  <data name="FileKindGzipArchive" xml:space="preserve">
+    <value>Gzip-arkisto</value>
+  </data>
+  <data name="FileKindGzippedTarArchive" xml:space="preserve">
+    <value>Gzip-pakattu tar-arkisto</value>
+  </data>
+  <data name="FileKindHeicImage" xml:space="preserve">
+    <value>HEIC-kuva</value>
+  </data>
+  <data name="FileKindHtmlDocument" xml:space="preserve">
+    <value>HTML-asiakirja</value>
+  </data>
+  <data name="FileKindIcon" xml:space="preserve">
+    <value>Kuvake</value>
+  </data>
+  <data name="FileKindIllustratorDocument" xml:space="preserve">
+    <value>Illustrator-asiakirja</value>
+  </data>
+  <data name="FileKindJavaArchive" xml:space="preserve">
+    <value>Java-arkisto</value>
+  </data>
+  <data name="FileKindJavaScript" xml:space="preserve">
+    <value>JavaScript</value>
+  </data>
+  <data name="FileKindJavaSource" xml:space="preserve">
+    <value>Java-lähdekoodi</value>
+  </data>
+  <data name="FileKindJpegImage" xml:space="preserve">
+    <value>JPEG-kuva</value>
+  </data>
+  <data name="FileKindJsonDocument" xml:space="preserve">
+    <value>JSON-asiakirja</value>
+  </data>
+  <data name="FileKindMSBuildProject" xml:space="preserve">
+    <value>MSBuild-projekti</value>
+  </data>
+  <data name="FileKindMarkdownDocument" xml:space="preserve">
+    <value>Markdown-asiakirja</value>
+  </data>
+  <data name="FileKindMatroskaVideo" xml:space="preserve">
+    <value>Matroska-video</value>
+  </data>
+  <data name="FileKindMp3Audio" xml:space="preserve">
+    <value>MP3-ääni</value>
+  </data>
+  <data name="FileKindMpeg4Movie" xml:space="preserve">
+    <value>MPEG-4-elokuva</value>
+  </data>
+  <data name="FileKindObjectFile" xml:space="preserve">
+    <value>Objektitiedosto</value>
+  </data>
+  <data name="FileKindObjectiveCSource" xml:space="preserve">
+    <value>Objective-C-lähdekoodi</value>
+  </data>
+  <data name="FileKindOggAudio" xml:space="preserve">
+    <value>Ogg-ääni</value>
+  </data>
+  <data name="FileKindOpenDocumentSpreadsheet" xml:space="preserve">
+    <value>OpenDocument-laskentataulukko</value>
+  </data>
+  <data name="FileKindOpenDocumentText" xml:space="preserve">
+    <value>OpenDocument-tekstiasiakirja</value>
+  </data>
+  <data name="FileKindOpenTypeFont" xml:space="preserve">
+    <value>OpenType-fontti</value>
+  </data>
+  <data name="FileKindPdfDocument" xml:space="preserve">
+    <value>PDF-asiakirja</value>
+  </data>
+  <data name="FileKindPhotoshopDocument" xml:space="preserve">
+    <value>Photoshop-asiakirja</value>
+  </data>
+  <data name="FileKindPlainTextDocument" xml:space="preserve">
+    <value>Tekstitiedosto</value>
+  </data>
+  <data name="FileKindPngImage" xml:space="preserve">
+    <value>PNG-kuva</value>
+  </data>
+  <data name="FileKindPowerPointPresentation" xml:space="preserve">
+    <value>PowerPoint-esitys</value>
+  </data>
+  <data name="FileKindPythonScript" xml:space="preserve">
+    <value>Python-skripti</value>
+  </data>
+  <data name="FileKindQuickTimeMovie" xml:space="preserve">
+    <value>QuickTime-elokuva</value>
+  </data>
+  <data name="FileKindRarArchive" xml:space="preserve">
+    <value>RAR-arkisto</value>
+  </data>
+  <data name="FileKindRichTextDocument" xml:space="preserve">
+    <value>RTF-asiakirja</value>
+  </data>
+  <data name="FileKindRustSource" xml:space="preserve">
+    <value>Rust-lähdekoodi</value>
+  </data>
+  <data name="FileKindSQLiteDatabase" xml:space="preserve">
+    <value>SQLite-tietokanta</value>
+  </data>
+  <data name="FileKindSevenZipArchive" xml:space="preserve">
+    <value>7-Zip-arkisto</value>
+  </data>
+  <data name="FileKindShellScript" xml:space="preserve">
+    <value>Shell-skripti</value>
+  </data>
+  <data name="FileKindSketchDocument" xml:space="preserve">
+    <value>Sketch-asiakirja</value>
+  </data>
+  <data name="FileKindSqlFile" xml:space="preserve">
+    <value>SQL-tiedosto</value>
+  </data>
+  <data name="FileKindStaticLibrary" xml:space="preserve">
+    <value>Staattinen kirjasto</value>
+  </data>
+  <data name="FileKindSvgImage" xml:space="preserve">
+    <value>SVG-kuva</value>
+  </data>
+  <data name="FileKindSwiftSource" xml:space="preserve">
+    <value>Swift-lähdekoodi</value>
+  </data>
+  <data name="FileKindTarArchive" xml:space="preserve">
+    <value>Tar-arkisto</value>
+  </data>
+  <data name="FileKindTiffImage" xml:space="preserve">
+    <value>TIFF-kuva</value>
+  </data>
+  <data name="FileKindTomlDocument" xml:space="preserve">
+    <value>TOML-asiakirja</value>
+  </data>
+  <data name="FileKindTrueTypeFont" xml:space="preserve">
+    <value>TrueType-fontti</value>
+  </data>
+  <data name="FileKindTsvDocument" xml:space="preserve">
+    <value>TSV-asiakirja</value>
+  </data>
+  <data name="FileKindTypeScript" xml:space="preserve">
+    <value>TypeScript</value>
+  </data>
+  <data name="FileKindWavAudio" xml:space="preserve">
+    <value>WAV-ääni</value>
+  </data>
+  <data name="FileKindWebAssemblyModule" xml:space="preserve">
+    <value>WebAssembly-moduuli</value>
+  </data>
+  <data name="FileKindWebFont" xml:space="preserve">
+    <value>Verkkofontti</value>
+  </data>
+  <data name="FileKindWebMVideo" xml:space="preserve">
+    <value>WebM-video</value>
+  </data>
+  <data name="FileKindWebPImage" xml:space="preserve">
+    <value>WebP-kuva</value>
+  </data>
+  <data name="FileKindWindowsMediaVideo" xml:space="preserve">
+    <value>Windows Media -video</value>
+  </data>
+  <data name="FileKindWordDocument" xml:space="preserve">
+    <value>Word-asiakirja</value>
+  </data>
+  <data name="FileKindXmlDocument" xml:space="preserve">
+    <value>XML-asiakirja</value>
+  </data>
+  <data name="FileKindXzArchive" xml:space="preserve">
+    <value>XZ-arkisto</value>
+  </data>
+  <data name="FileKindYamlDocument" xml:space="preserve">
+    <value>YAML-asiakirja</value>
+  </data>
+  <data name="FileKindZipArchive" xml:space="preserve">
+    <value>ZIP-arkisto</value>
+  </data>
+  <data name="FileListContinuationRepeated" xml:space="preserve">
+    <value>Tiedostontarjoaja toisti jatkotunnuksen sijaintia läpikäydessään.</value>
+  </data>
+  <data name="FileMutationUnsupported" xml:space="preserve">
+    <value>Tämä yhteys ei tue tätä tiedostotoimintoa.</value>
+  </data>
+  <data name="FileNameDialogSubtitle" xml:space="preserve">
+    <value>Sijainti tarkistaa nimen ennen muutosten tekemistä.</value>
+  </data>
+  <data name="FileOperationFailedTitle" xml:space="preserve">
+    <value>Tiedostotoiminto epäonnistui</value>
+  </data>
+  <data name="FilePreviewBinaryFile" xml:space="preserve">
+    <value>Binääritiedosto</value>
+  </data>
+  <data name="FilePreviewHexFirstPart" xml:space="preserve">
+    <value>Tiedoston ensimmäiset {size}</value>
+  </data>
+  <data name="FilePreviewNoPreview" xml:space="preserve">
+    <value>Tämän tyyppiselle tiedostolle ei ole esikatselua</value>
+  </data>
+  <data name="FilterFolderName" xml:space="preserve">
+    <value>Suodata tätä kansiota</value>
+  </data>
+  <data name="FilterWatermark" xml:space="preserve">
+    <value>Suodata</value>
+  </data>
+  <data name="FolderIntoItself" xml:space="preserve">
+    <value>Kansiota ei voi kopioida tai siirtää itseensä. Valitse toinen kohde.</value>
+  </data>
+  <data name="FtpHostRequired" xml:space="preserve">
+    <value>FTP-isäntä on pakollinen.</value>
+  </data>
+  <data name="FtpSessionAdapterFailed" xml:space="preserve">
+    <value>FTP-sovitin epäonnistui.</value>
+  </data>
+  <data name="FtpSessionAmbiguousRejection" xml:space="preserve">
+    <value>FTP-palvelin hylkäsi tiedostotoiminnon epäselvästi.</value>
+  </data>
+  <data name="FtpSessionAuthenticationFailed" xml:space="preserve">
+    <value>FTP-todennus epäonnistui.</value>
+  </data>
+  <data name="FtpSessionAuthenticationRejected" xml:space="preserve">
+    <value>FTP-palvelin hylkäsi todennuksen.</value>
+  </data>
+  <data name="FtpSessionCertificateRejected" xml:space="preserve">
+    <value>FTPS-varmenne hylättiin.</value>
+  </data>
+  <data name="FtpSessionCreateFolderFailed" xml:space="preserve">
+    <value>FTP-kansiota ei voitu luoda.</value>
+  </data>
+  <data name="FtpSessionCredentialEncoding" xml:space="preserve">
+    <value>FTP-tunnistetieto ei ole yhteensopiva määritetyn ohjauskanavan merkistökoodauksen kanssa.</value>
+  </data>
+  <data name="FtpSessionCredentialUnresolved" xml:space="preserve">
+    <value>FTP-tunnistetietoa ei voitu hakea.</value>
+  </data>
+  <data name="FtpSessionHandshakeFailed" xml:space="preserve">
+    <value>FTPS-kättely epäonnistui.</value>
+  </data>
+  <data name="FtpSessionNetworkFailed" xml:space="preserve">
+    <value>FTP-verkkoyhteys epäonnistui.</value>
+  </data>
+  <data name="FtpSessionNoTls" xml:space="preserve">
+    <value>FTP-palvelin ei muodostanut vaadittua TLS-yhteyttä.</value>
+  </data>
+  <data name="FtpSessionPathNotFound" xml:space="preserve">
+    <value>FTP-polkua ei löytynyt.</value>
+  </data>
+  <data name="FtpSessionRangeOffset" xml:space="preserve">
+    <value>FTP-palvelin ei pysty tehokkaasti vastaamaan pyydettyyn alueen siirtymään.</value>
+  </data>
+  <data name="FtpSessionRejected" xml:space="preserve">
+    <value>FTP-palvelin hylkäsi toiminnon.</value>
+  </data>
+  <data name="FtpSessionRemoveFolderRefused" xml:space="preserve">
+    <value>FTP-palvelin kieltäytyi poistamasta tyhjää kansiota.</value>
+  </data>
+  <data name="FtpSessionScanLimit" xml:space="preserve">
+    <value>FTP-kansio ylittää metatietojen tarkistuksen enimmäisrajan.</value>
+  </data>
+  <data name="FtpSessionStreamFailed" xml:space="preserve">
+    <value>FTP-tietovirta epäonnistui.</value>
+  </data>
+  <data name="FtpSessionTemporaryRejection" xml:space="preserve">
+    <value>FTP-palvelin hylkäsi toiminnon tilapäisesti.</value>
+  </data>
+  <data name="FtpSessionTimedOut" xml:space="preserve">
+    <value>FTP-toiminto aikakatkaistiin.</value>
+  </data>
+  <data name="FtpSessionTlsModeUnsupported" xml:space="preserve">
+    <value>FTP-palvelin ei tue vaadittua TLS-tilaa.</value>
+  </data>
+  <data name="FtpSessionUnsupported" xml:space="preserve">
+    <value>FTP-palvelin ei tue toimintoa.</value>
+  </data>
+  <data name="HexBytesListName" xml:space="preserve">
+    <value>Tiedoston tavut</value>
+  </data>
+  <data name="HostActionUnsupported" xml:space="preserve">
+    <value>Tämä sijainti ei tue kyseistä toimintoa.</value>
+  </data>
+  <data name="HostCanceled" xml:space="preserve">
+    <value>Tiedostotoiminto peruttiin.</value>
+  </data>
+  <data name="HostConnectionClosed" xml:space="preserve">
+    <value>Yhteys näihin tiedostoihin suljettiin.</value>
+  </data>
+  <data name="HostFailed" xml:space="preserve">
+    <value>Asura ei voinut suorittaa tiedostojen käsittelyä loppuun.</value>
+  </data>
+  <data name="HostFilesChanged" xml:space="preserve">
+    <value>Tiedostot muuttuivat, kun Asura käsitteli niitä.</value>
+  </data>
+  <data name="HostInvalidLocation" xml:space="preserve">
+    <value>Asura ei voi avata kyseistä sijaintia tässä yhteydessä.</value>
+  </data>
+  <data name="HostKeyChangedTitle" xml:space="preserve">
+    <value>SSH-isäntäavain muuttui</value>
+  </data>
+  <data name="HostKeyCheckFailed" xml:space="preserve">
+    <value>{detail} Asura ei voinut tarkistaa palvelimen isäntäavainta. {reason}</value>
+  </data>
+  <data name="HostKeyReviewCanceled" xml:space="preserve">
+    <value>Isäntäavaimeen ei luotettu, koska tarkistus peruttiin.</value>
+  </data>
+  <data name="HostKeyReviewTitle" xml:space="preserve">
+    <value>SSH-isäntäavaimen tarkistus</value>
+  </data>
+  <data name="HostKeyTrustRefused" xml:space="preserve">
+    <value>Asura ei voi luottaa isäntäavaimeen, ennen kuin tarjoajan asetukset ovat täydelliset. Tarkista kaikki arvot ja yritä sitten uudelleen.</value>
+  </data>
+  <data name="HostKeyTrusted" xml:space="preserve">
+    <value>Isäntäavain on luotettu</value>
+  </data>
+  <data name="HostKeyTrustedDetail" xml:space="preserve">
+    <value>Palvelimen isäntäavaimeen luotetaan. Testataan tiedostosijaintia uudelleen…</value>
+  </data>
+  <data name="HostKeyUnknownTitle" xml:space="preserve">
+    <value>Tuntematon SSH-isäntäavain</value>
+  </data>
+  <data name="HostNotAllowed" xml:space="preserve">
+    <value>Asura ei saa muuttaa näitä tiedostoja juuri nyt.</value>
+  </data>
+  <data name="HostTimedOut" xml:space="preserve">
+    <value>Tiedostotoiminto ei valmistunut ajoissa.</value>
+  </data>
+  <data name="ImageOpenFailed" xml:space="preserve">
+    <value>Asura ei voinut avata kuvaa. Yritä uudelleen.</value>
+  </data>
+  <data name="ImagePreviewUnavailable" xml:space="preserve">
+    <value>Kuvien esikatselut eivät ole käytettävissä tässä sijainnissa.</value>
+  </data>
+  <data name="ImageUnreadable" xml:space="preserve">
+    <value>Asura ei voinut näyttää tätä kuvaa. Se voi olla vioittunut tai muodossa, jota Asura ei tue.</value>
+  </data>
+  <data name="IssueAlreadyExists" xml:space="preserve">
+    <value>Kohde on jo olemassa</value>
+  </data>
+  <data name="IssueAlreadyExistsAction" xml:space="preserve">
+    <value>Valitse Ohita, Korvaa tai Säilytä molemmat ja yritä sitten uudelleen.</value>
+  </data>
+  <data name="IssueAuthenticationFailed" xml:space="preserve">
+    <value>Todennus epäonnistui</value>
+  </data>
+  <data name="IssueAuthenticationFailedAction" xml:space="preserve">
+    <value>Tarkista tämän yhteyden kirjautumistapa ja yritä sitten uudelleen.</value>
+  </data>
+  <data name="IssueCanceledAction" xml:space="preserve">
+    <value>Yritä uudelleen, kun olet valmis.</value>
+  </data>
+  <data name="IssueChanged" xml:space="preserve">
+    <value>Kohde muuttui</value>
+  </data>
+  <data name="IssueChangedAction" xml:space="preserve">
+    <value>Päivitä ja yritä sitten uudelleen.</value>
+  </data>
+  <data name="IssueConfiguration" xml:space="preserve">
+    <value>Tiedostosijainti ei ole käytettävissä</value>
+  </data>
+  <data name="IssueConfigurationAction" xml:space="preserve">
+    <value>Valitse tiedostosijainti tai määritä sellainen Asetuksissa.</value>
+  </data>
+  <data name="IssueConflict" xml:space="preserve">
+    <value>Tiedostoristiriita</value>
+  </data>
+  <data name="IssueConflictAction" xml:space="preserve">
+    <value>Päivitä ja valitse sitten, haluatko korvata, nimetä uudelleen vai ohittaa.</value>
+  </data>
+  <data name="IssueFolderNotEmpty" xml:space="preserve">
+    <value>Kansio ei ole tyhjä</value>
+  </data>
+  <data name="IssueFolderNotEmptyAction" xml:space="preserve">
+    <value>Poista ensin kansion sisältö tai valitse rekursiivinen poisto, joka poistaa myös sisällön.</value>
+  </data>
+  <data name="IssueInUse" xml:space="preserve">
+    <value>Tiedosto on käytössä</value>
+  </data>
+  <data name="IssueInUseAction" xml:space="preserve">
+    <value>Sulje sovellus tai pysäytä prosessi, joka käyttää kohdetta, ja yritä sitten uudelleen.</value>
+  </data>
+  <data name="IssueInvalidLocation" xml:space="preserve">
+    <value>Sijainti ei ole käytettävissä</value>
+  </data>
+  <data name="IssueInvalidLocationAction" xml:space="preserve">
+    <value>Tarkista polku tai siirry ylempään kansioon ja valitse kohde sieltä.</value>
+  </data>
+  <data name="IssueInvalidName" xml:space="preserve">
+    <value>Nimi ei ole sallittu</value>
+  </data>
+  <data name="IssueInvalidNameAction" xml:space="preserve">
+    <value>Valitse lyhyempi nimi ilman vinoviivoja tai merkkejä, joita tämä sijainti ei hyväksy.</value>
+  </data>
+  <data name="IssueNotFound" xml:space="preserve">
+    <value>Kohdetta ei löytynyt</value>
+  </data>
+  <data name="IssueNotFoundAction" xml:space="preserve">
+    <value>Se on saatettu siirtää tai poistaa. Päivitä nähdäksesi, mitä kansiossa nyt on.</value>
+  </data>
+  <data name="IssueOffline" xml:space="preserve">
+    <value>Yhteys offline-tilassa</value>
+  </data>
+  <data name="IssueOfflineAction" xml:space="preserve">
+    <value>Tarkista yhteys ja yritä sitten uudelleen.</value>
+  </data>
+  <data name="IssueOutsideRoot" xml:space="preserve">
+    <value>Tämän yhteyden ulkopuolella</value>
+  </data>
+  <data name="IssueOutsideRootAction" xml:space="preserve">
+    <value>Valitse sijainti yhteyden juurikansion sisältä tai muokkaa yhteyden juurikansiota.</value>
+  </data>
+  <data name="IssuePartial" xml:space="preserve">
+    <value>Ei valmistunut</value>
+  </data>
+  <data name="IssuePartialAction" xml:space="preserve">
+    <value>Yritä uudelleen ja tarkista kohde ennen jatkamista.</value>
+  </data>
+  <data name="IssuePermissionDenied" xml:space="preserve">
+    <value>Käyttö estetty</value>
+  </data>
+  <data name="IssuePermissionDeniedAction" xml:space="preserve">
+    <value>Tarkista kohteen käyttöoikeudet tai valitse toinen sijainti.</value>
+  </data>
+  <data name="IssueQuotaExceeded" xml:space="preserve">
+    <value>Tallennusraja saavutettu</value>
+  </data>
+  <data name="IssueQuotaExceededAction" xml:space="preserve">
+    <value>Vapauta tilaa tai valitse toinen kohde.</value>
+  </data>
+  <data name="IssueTooLarge" xml:space="preserve">
+    <value>Liian suuri</value>
+  </data>
+  <data name="IssueTooLargeAction" xml:space="preserve">
+    <value>Valitse vähemmän tai pienempiä kohteita ja yritä sitten uudelleen.</value>
+  </data>
+  <data name="IssueTrustRequired" xml:space="preserve">
+    <value>Luottamus vaaditaan</value>
+  </data>
+  <data name="IssueTrustRequiredAction" xml:space="preserve">
+    <value>Tarkista yhteyden varmenne tai isäntäavain ja yritä sitten uudelleen.</value>
+  </data>
+  <data name="IssueUnexpectedAction" xml:space="preserve">
+    <value>Tarkista yhteys Asetuksissa ja yritä sitten uudelleen.</value>
+  </data>
+  <data name="IssueUnexpectedRetryAction" xml:space="preserve">
+    <value>Yritä uudelleen. Jos se epäonnistuu edelleen, tarkista yhteys Asetuksissa.</value>
+  </data>
+  <data name="IssueUnknownProfile" xml:space="preserve">
+    <value>Tiedostosijaintia ei löytynyt</value>
+  </data>
+  <data name="IssueUnknownProfileAction" xml:space="preserve">
+    <value>Valitse toinen tiedostosijainti tai määritä sellainen Asetuksissa.</value>
+  </data>
+  <data name="IssueUnsupported" xml:space="preserve">
+    <value>Ei tueta tässä</value>
+  </data>
+  <data name="IssueUnsupportedAction" xml:space="preserve">
+    <value>Kokeile toista toimintoa tai sijaintia.</value>
+  </data>
+  <data name="IssueValidation" xml:space="preserve">
+    <value>Tarkista tiedoston tiedot</value>
+  </data>
+  <data name="IssueValidationAction" xml:space="preserve">
+    <value>Korjaa korostettu arvo ja yritä sitten uudelleen.</value>
+  </data>
+  <data name="ItemAlreadyInDestination" xml:space="preserve">
+    <value>Kohde on jo tässä sijainnissa.</value>
+  </data>
+  <data name="ItemCountAtLeast" xml:space="preserve">
+    <value>{count, plural, other {#+ kohdetta}}</value>
+  </data>
+  <data name="ItemCountName" xml:space="preserve">
+    <value>Tiedostojen kohteiden määrä</value>
+  </data>
+  <data name="ItemsLoaded" xml:space="preserve">
+    <value>{count, plural, one {# kohde ladattu…} other {# kohdetta ladattu…}}</value>
+  </data>
+  <data name="ItemsLoadedSoFar" xml:space="preserve">
+    <value>{count, plural, one {# kohde ladattu} other {# kohdetta ladattu}}</value>
+  </data>
+  <data name="KindAlias" xml:space="preserve">
+    <value>Alias</value>
+  </data>
+  <data name="LayoutLabel" xml:space="preserve">
+    <value>Asettelu</value>
+  </data>
+  <data name="ListingFailed" xml:space="preserve">
+    <value>Tiedostontarjoaja epäonnistui odottamattomasti luetteloidessaan tätä sijaintia.</value>
+  </data>
+  <data name="LoadingFilesBody" xml:space="preserve">
+    <value>Luetaan tätä sijaintia valitulta tarjoajalta.</value>
+  </data>
+  <data name="LoadingFilesHeading" xml:space="preserve">
+    <value>Ladataan tiedostoja</value>
+  </data>
+  <data name="LoadingFolder" xml:space="preserve">
+    <value>Ladataan kansiota…</value>
+  </data>
+  <data name="LoadingFolderName" xml:space="preserve">
+    <value>Tiedostot lataa kansiota</value>
+  </data>
+  <data name="LoadingName" xml:space="preserve">
+    <value>Tiedostot latautuu</value>
+  </data>
+  <data name="LocalProviderAccessDenied" xml:space="preserve">
+    <value>Sinulla ei ole oikeutta tehdä tätä tällä kohteella.</value>
+  </data>
+  <data name="LocalProviderAtomicFolderReplace" xml:space="preserve">
+    <value>Kansion atomista korvaamista ei tueta.</value>
+  </data>
+  <data name="LocalProviderBufferTooLarge" xml:space="preserve">
+    <value>Pyydetty puskuri ylittää tarjoajan rajan.</value>
+  </data>
+  <data name="LocalProviderCanceled" xml:space="preserve">
+    <value>Tiedostotoiminto peruttiin.</value>
+  </data>
+  <data name="LocalProviderChangePermissionsFailed" xml:space="preserve">
+    <value>Käyttöoikeuksia ei voitu muuttaa.</value>
+  </data>
+  <data name="LocalProviderContinuationInvalid" xml:space="preserve">
+    <value>Luettelon jatkotunnus on virheellinen.</value>
+  </data>
+  <data name="LocalProviderCreateFolderFailed" xml:space="preserve">
+    <value>Kansiota ei voitu luoda.</value>
+  </data>
+  <data name="LocalProviderDeleteFailed" xml:space="preserve">
+    <value>Kohdetta ei voitu poistaa.</value>
+  </data>
+  <data name="LocalProviderDestinationExists" xml:space="preserve">
+    <value>Kohde on jo olemassa.</value>
+  </data>
+  <data name="LocalProviderDestinationMissing" xml:space="preserve">
+    <value>Kohdetta ei ole olemassa.</value>
+  </data>
+  <data name="LocalProviderDestinationVersionMissing" xml:space="preserve">
+    <value>Kohteen versio ei voi täsmätä, koska kohdetta ei ole olemassa.</value>
+  </data>
+  <data name="LocalProviderDestinationVersionStale" xml:space="preserve">
+    <value>Kohteen versio on vanhentunut.</value>
+  </data>
+  <data name="LocalProviderDiskFull" xml:space="preserve">
+    <value>Vapaata tilaa ei ole tarpeeksi.</value>
+  </data>
+  <data name="LocalProviderFolderGone" xml:space="preserve">
+    <value>Kansiota ei enää ole. Se on saatettu siirtää tai poistaa.</value>
+  </data>
+  <data name="LocalProviderFolderNotEmpty" xml:space="preserve">
+    <value>Kansio ei ole tyhjä.</value>
+  </data>
+  <data name="LocalProviderFolderOverLink" xml:space="preserve">
+    <value>Kansio ei voi korvata linkkiä tai uudelleenjäsennyspistettä.</value>
+  </data>
+  <data name="LocalProviderFolderReplaceFile" xml:space="preserve">
+    <value>Kansiota ei voi korvata tiedostolla.</value>
+  </data>
+  <data name="LocalProviderIoFailed" xml:space="preserve">
+    <value>Asura ei voinut suorittaa kohteen käsittelyä loppuun.</value>
+  </data>
+  <data name="LocalProviderItemGone" xml:space="preserve">
+    <value>Kohdetta ei enää ole. Se on saatettu siirtää tai poistaa.</value>
+  </data>
+  <data name="LocalProviderLinksNotFollowed" xml:space="preserve">
+    <value>Tämä tarjoaja ei salli symbolisten linkkien tai uudelleenjäsennyspisteiden seuraamista.</value>
+  </data>
+  <data name="LocalProviderListFoldersOnly" xml:space="preserve">
+    <value>Vain kansioita voi luetteloida.</value>
+  </data>
+  <data name="LocalProviderMoveDeleteCanceled" xml:space="preserve">
+    <value>Kohteet kopioitiin kohteeseen, mutta alkuperäisten poistaminen peruttiin. Poista alkuperäiset itse, jos et enää tarvitse niitä.</value>
+  </data>
+  <data name="LocalProviderMoveDeleteDenied" xml:space="preserve">
+    <value>Kohteet kopioitiin kohteeseen, mutta sinulla ei ole oikeutta poistaa alkuperäisiä.</value>
+  </data>
+  <data name="LocalProviderMoveDeleteFailed" xml:space="preserve">
+    <value>Kohteet kopioitiin kohteeseen, mutta Asura ei voinut poistaa alkuperäisiä. Tarkista, etteivät ne ole auki toisessa sovelluksessa, ja poista ne sitten.</value>
+  </data>
+  <data name="LocalProviderNameExists" xml:space="preserve">
+    <value>Samanniminen kohde on jo olemassa.</value>
+  </data>
+  <data name="LocalProviderNonFolderExists" xml:space="preserve">
+    <value>Kohteessa on jo olemassa kohde, joka ei ole kansio.</value>
+  </data>
+  <data name="LocalProviderOpenParentFailed" xml:space="preserve">
+    <value>Ylempää kansiota ei voitu avata.</value>
+  </data>
+  <data name="LocalProviderOpenRootFailed" xml:space="preserve">
+    <value>Sijainnin juurikansiota ei voitu avata.</value>
+  </data>
+  <data name="LocalProviderOtherProfile" xml:space="preserve">
+    <value>Sijainti kuuluu eri tiedostontarjoajan profiiliin tai valtuuteen.</value>
+  </data>
+  <data name="LocalProviderOutsideRoot" xml:space="preserve">
+    <value>Selvitetty sijainti on määritetyn tarjoajan juuren ulkopuolella.</value>
+  </data>
+  <data name="LocalProviderPageTooLarge" xml:space="preserve">
+    <value>Pyydetty sivukoko ylittää tarjoajan rajan.</value>
+  </data>
+  <data name="LocalProviderParentNotFolder" xml:space="preserve">
+    <value>Kohteen yläkansio ei ole kansio.</value>
+  </data>
+  <data name="LocalProviderPathRequired" xml:space="preserve">
+    <value>Paikallinen tiedostontarjoaja vaatii hierarkkisen polkusijainnin.</value>
+  </data>
+  <data name="LocalProviderPathTooLong" xml:space="preserve">
+    <value>Polku on liian pitkä. Käytä lyhyempää nimeä tai ylempänä olevaa kansiota.</value>
+  </data>
+  <data name="LocalProviderPermissionBitsOnly" xml:space="preserve">
+    <value>Paikallista tiedostojärjestelmää kuvataan käyttöoikeusbiteillä, ei oikeusluettelolla.</value>
+  </data>
+  <data name="LocalProviderPermissionsDenied" xml:space="preserve">
+    <value>Tällä tilillä ei ole oikeutta muuttaa tämän kohteen käyttöoikeuksia.</value>
+  </data>
+  <data name="LocalProviderPermissionsFailed" xml:space="preserve">
+    <value>Tiedostojärjestelmä kieltäytyi lukemasta tai muuttamasta tämän kohteen käyttöoikeuksia.</value>
+  </data>
+  <data name="LocalProviderPermissionsItemGone" xml:space="preserve">
+    <value>Tätä kohdetta ei enää ole.</value>
+  </data>
+  <data name="LocalProviderPermissionsUnsupported" xml:space="preserve">
+    <value>Tämä tiedostojärjestelmä ei tallenna käyttöoikeuksia.</value>
+  </data>
+  <data name="LocalProviderReadFolder" xml:space="preserve">
+    <value>Kansiota ei voi lukea tiedostona.</value>
+  </data>
+  <data name="LocalProviderReadOffset" xml:space="preserve">
+    <value>Pyydetty lukusiirtymä on tiedoston lopun ulkopuolella.</value>
+  </data>
+  <data name="LocalProviderReadSpecial" xml:space="preserve">
+    <value>Tämä tarjoaja ei voi avata linkkejä tai erikoistiedostoja.</value>
+  </data>
+  <data name="LocalProviderReadTooLarge" xml:space="preserve">
+    <value>Pyydetty luku ylittää tarjoajan luku- tai puskurirajan.</value>
+  </data>
+  <data name="LocalProviderRenameIntoDescendant" xml:space="preserve">
+    <value>Kansiota ei voi nimetä uudelleen sen alikansion sisään.</value>
+  </data>
+  <data name="LocalProviderRenameOverLink" xml:space="preserve">
+    <value>Uudelleennimeäminen ei voi korvata linkkiä tai uudelleenjäsennyspistettä.</value>
+  </data>
+  <data name="LocalProviderRenameSame" xml:space="preserve">
+    <value>Uudelleennimeämisen lähde ja kohde ovat sama sijainti.</value>
+  </data>
+  <data name="LocalProviderRootCreate" xml:space="preserve">
+    <value>Tarjoajan juurta ei voi luoda tai korvata.</value>
+  </data>
+  <data name="LocalProviderRootDelete" xml:space="preserve">
+    <value>Määritettyä tarjoajan juurta ei voi poistaa.</value>
+  </data>
+  <data name="LocalProviderRootRename" xml:space="preserve">
+    <value>Tarjoajan juurta ei voi nimetä uudelleen tai korvata.</value>
+  </data>
+  <data name="LocalProviderRootReplaceFile" xml:space="preserve">
+    <value>Tarjoajan juurta ei voi korvata tiedostolla.</value>
+  </data>
+  <data name="LocalProviderRootUnchangeable" xml:space="preserve">
+    <value>Tämän sijainnin juurikansiota ei voi muuttaa.</value>
+  </data>
+  <data name="LocalProviderSharingViolation" xml:space="preserve">
+    <value>Toinen sovellus käyttää kohdetta.</value>
+  </data>
+  <data name="LocalProviderSourceChanged" xml:space="preserve">
+    <value>Lähde muuttui lukemisen aikana.</value>
+  </data>
+  <data name="LocalProviderSourceEnded" xml:space="preserve">
+    <value>Lähde päättyi ennen ilmoitettua sisällön pituutta.</value>
+  </data>
+  <data name="LocalProviderTransferFolderWithLink" xml:space="preserve">
+    <value>Kansiota, joka sisältää linkin tai uudelleenjäsennyspisteen, ei voi siirtää.</value>
+  </data>
+  <data name="LocalProviderTransferIntoDescendant" xml:space="preserve">
+    <value>Kansiota ei voi siirtää sen alikansioon.</value>
+  </data>
+  <data name="LocalProviderTransferOverFolder" xml:space="preserve">
+    <value>Tiedostosiirto ei voi korvata kansiota.</value>
+  </data>
+  <data name="LocalProviderTransferOverLink" xml:space="preserve">
+    <value>Siirto ei voi korvata linkkiä tai uudelleenjäsennyspistettä.</value>
+  </data>
+  <data name="LocalProviderTransferRoot" xml:space="preserve">
+    <value>Siirto ei voi siirtää tai korvata määritettyä tarjoajan juurta.</value>
+  </data>
+  <data name="LocalProviderTransferSame" xml:space="preserve">
+    <value>Siirron lähde ja kohde ovat sama sijainti.</value>
+  </data>
+  <data name="LocalProviderTransferSizeChanged" xml:space="preserve">
+    <value>Lähteen koko muuttui siirron aikana.</value>
+  </data>
+  <data name="LocalProviderTransferSourceChanged" xml:space="preserve">
+    <value>Siirron lähde muuttui ennen kuin kohde voitiin vahvistaa.</value>
+  </data>
+  <data name="LocalProviderTransferSpecial" xml:space="preserve">
+    <value>Linkkejä, uudelleenjäsennyspisteitä ja erikoistiedostoja ei voi siirtää.</value>
+  </data>
+  <data name="LocalProviderVersionStale" xml:space="preserve">
+    <value>Pyydetty sijaintiversio on vanhentunut.</value>
+  </data>
+  <data name="LocalProviderVersionedDestination" xml:space="preserve">
+    <value>Versioitu kohde vaatii saman versiontäsmäyksen ennakkoehdon.</value>
+  </data>
+  <data name="LocalProviderWindowsInvalidName" xml:space="preserve">
+    <value>Sijainti sisältää nimen, joka ei kelpaa Windowsissa.</value>
+  </data>
+  <data name="LocalProviderWriteOverLink" xml:space="preserve">
+    <value>Linkkiä tai uudelleenjäsennyspistettä ei voi korvata kirjoitustoiminnolla.</value>
+  </data>
+  <data name="LocalProviderWriteOverSpecial" xml:space="preserve">
+    <value>Kohde on erikoistiedosto, jota tämä tarjoaja ei voi korvata.</value>
+  </data>
+  <data name="LocalRootRequired" xml:space="preserve">
+    <value>Paikallinen juuri on pakollinen.</value>
+  </data>
+  <data name="LocationConnected" xml:space="preserve">
+    <value>Tiedostosijainti yhdistetty</value>
+  </data>
+  <data name="LocationEmpty" xml:space="preserve">
+    <value>Tämä sijainti on tyhjä</value>
+  </data>
+  <data name="LocationNotTypeable" xml:space="preserve">
+    <value>Tämän tarjoajan sijainteja ei voi kirjoittaa. Valitse sen sijaan kansio luettelosta.</value>
+  </data>
+  <data name="LocationRefused" xml:space="preserve">
+    <value>Asura ei voi avata kyseistä sijaintia. Siinä olevan kansion nimi ei voi olla ”.” tai ”..” eikä se voi sisältää null-merkkiä. Tarkista sijainti ja yritä sitten uudelleen.</value>
+  </data>
+  <data name="LocationUnavailableBody" xml:space="preserve">
+    <value>Lue tämä sijainti uudelleen valitsemalla Yritä uudelleen.</value>
+  </data>
+  <data name="LocationUnavailableHeading" xml:space="preserve">
+    <value>Sijainti ei ole käytettävissä</value>
+  </data>
+  <data name="LocationUnavailableStatus" xml:space="preserve">
+    <value>Sijainti ei ole käytettävissä</value>
+  </data>
+  <data name="MarkdownCopyAll" xml:space="preserve">
+    <value>Kopioi kaikki Markdown-sisältö</value>
+  </data>
+  <data name="MarkdownDocumentName" xml:space="preserve">
+    <value>Markdown-asiakirja, vieritä lukeaksesi kaikki lohkot</value>
+  </data>
+  <data name="MarkdownLargeBlock" xml:space="preserve">
+    <value>Suuri lohko näytetään vieritettävänä lähdekoodina. Kaikki teksti säilytetään.</value>
+  </data>
+  <data name="MarkdownNextColumns" xml:space="preserve">
+    <value>Seuraavat sarakkeet</value>
+  </data>
+  <data name="MarkdownNextRows" xml:space="preserve">
+    <value>Seuraavat rivit</value>
+  </data>
+  <data name="MarkdownPlainTextName" xml:space="preserve">
+    <value>Viesti näytetään pelkkänä tekstinä</value>
+  </data>
+  <data name="MarkdownPreviousColumns" xml:space="preserve">
+    <value>Edelliset sarakkeet</value>
+  </data>
+  <data name="MarkdownPreviousRows" xml:space="preserve">
+    <value>Edelliset rivit</value>
+  </data>
+  <data name="MarkdownRendering" xml:space="preserve">
+    <value>Hahmonnetaan viestiä…</value>
+  </data>
+  <data name="MarkdownRenderingName" xml:space="preserve">
+    <value>Hahmonnetaan Markdown-viestiä</value>
+  </data>
+  <data name="MarkdownTableHelp" xml:space="preserve">
+    <value>Vieritä vaakasuunnassa nähdäksesi kaikki taulukon sarakkeet.</value>
+  </data>
+  <data name="MarkdownTableName" xml:space="preserve">
+    <value>Vieritettävä Markdown-taulukko</value>
+  </data>
+  <data name="MarkdownTableRange" xml:space="preserve">
+    <value>Taulukon rivit {firstRow, number}–{lastRow, number} / {rowCount, number}; sarakkeet {firstColumn, number}–{lastColumn, number} / {columnCount, number}.</value>
+  </data>
+  <data name="MermaidDiagramName" xml:space="preserve">
+    <value>Hahmonnettu Mermaid-kaavio</value>
+  </data>
+  <data name="MetadataFailed" xml:space="preserve">
+    <value>Tarjoaja epäonnistui odottamattomasti lukiessaan kohteen metatietoja.</value>
+  </data>
+  <data name="MissingCredential" xml:space="preserve">
+    <value>Puuttuva tunnistetieto</value>
+  </data>
+  <data name="MissingReference" xml:space="preserve">
+    <value>Puuttuu · {reference}</value>
+  </data>
+  <data name="MoreActionsTooltip" xml:space="preserve">
+    <value>Lisää tiedostotoimintoja</value>
+  </data>
+  <data name="MoveToTrashDenied" xml:space="preserve">
+    <value>Kohdetta ”{name}” ei voitu siirtää roskakoriin, koska sinulla ei ole oikeutta muuttaa sitä.</value>
+  </data>
+  <data name="MoveToTrashFailed" xml:space="preserve">
+    <value>Kohdetta ”{name}” ei voitu siirtää roskakoriin. Tarkista, ettei se ole auki toisessa sovelluksessa, ja yritä sitten uudelleen.</value>
+  </data>
+  <data name="MoveToTrashFailedAction" xml:space="preserve">
+    <value>Tarkista, että voit muuttaa tätä kansiota, ja yritä sitten uudelleen.</value>
+  </data>
+  <data name="MoveToTrashFailedTitle" xml:space="preserve">
+    <value>Siirto roskakoriin epäonnistui</value>
+  </data>
+  <data name="MustBindStartupLocation" xml:space="preserve">
+    <value>Tämän Tiedostot-paneelin on sidottava tarkka tallennettu aloitussijaintinsa ennen muualle siirtymistä.</value>
+  </data>
+  <data name="NameRefused" xml:space="preserve">
+    <value>Tätä nimeä ei voi käyttää. Nimi ei voi olla ”.” tai ”..” eikä se voi sisältää merkkiä ”/” tai null-merkkiä. Valitse toinen nimi.</value>
+  </data>
+  <data name="NewConnectionTitle" xml:space="preserve">
+    <value>Uusi tiedostoyhteys</value>
+  </data>
+  <data name="NewFolderButton" xml:space="preserve">
+    <value>Luo</value>
+  </data>
+  <data name="NewFolderTitle" xml:space="preserve">
+    <value>Uusi kansio</value>
+  </data>
+  <data name="NextArchivePageName" xml:space="preserve">
+    <value>Seuraava arkistosivu</value>
+  </data>
+  <data name="NextPage" xml:space="preserve">
+    <value>Seuraava sivu</value>
+  </data>
+  <data name="NextPageTooltip" xml:space="preserve">
+    <value>Seuraava sivu</value>
+  </data>
+  <data name="NextPdfPageName" xml:space="preserve">
+    <value>Seuraava PDF-sivu</value>
+  </data>
+  <data name="NoHostedSession" xml:space="preserve">
+    <value>Tälle paneelille ei ole käytettävissä isännöityä tiedostontarjoajan istuntoa.</value>
+  </data>
+  <data name="NoItems" xml:space="preserve">
+    <value>Ei kohteita</value>
+  </data>
+  <data name="NoLocalProviderForDownload" xml:space="preserve">
+    <value>Tässä istunnossa ei ole paikallista tarjoajaa, johon ladata.</value>
+  </data>
+  <data name="NoLongerInTrash" xml:space="preserve">
+    <value>”{name}” ei ole enää roskakorissa.</value>
+  </data>
+  <data name="NoMatchesForFilter" xml:space="preserve">
+    <value>Mikään tiedosto tai kansio ei vastaa suodatinta ”{filter}”.</value>
+  </data>
+  <data name="NoMatchingItems" xml:space="preserve">
+    <value>Ei vastaavia kohteita</value>
+  </data>
+  <data name="NoProvidersConfigured" xml:space="preserve">
+    <value>Tiedostontarjoajia ei ole määritetty</value>
+  </data>
+  <data name="NoSearchResultsName" xml:space="preserve">
+    <value>Tiedostohaulla ei ole tuloksia</value>
+  </data>
+  <data name="NoStoredCredential" xml:space="preserve">
+    <value>Ei tallennettua tunnistetietoa</value>
+  </data>
+  <data name="OnlyRegularItemsTransfer" xml:space="preserve">
+    <value>Vain tavallisia tiedostoja ja kansioita voi siirtää.</value>
+  </data>
+  <data name="OpenExternallyFailed" xml:space="preserve">
+    <value>Tiedostoa ei voitu avata sen oletussovelluksessa.</value>
+  </data>
+  <data name="OpenMoreActionsName" xml:space="preserve">
+    <value>Avaa lisää tiedostotoimintoja</value>
+  </data>
+  <data name="OpenSortAndViewOptionsName" xml:space="preserve">
+    <value>Avaa tiedostojen lajittelu- ja näkymäasetukset</value>
+  </data>
+  <data name="OpenSshConnectionToReview" xml:space="preserve">
+    <value>{detail} Avaa viitattu SSH-yhteys tarkistaaksesi sen isäntäavaimen.</value>
+  </data>
+  <data name="OpeningSavedConnection" xml:space="preserve">
+    <value>Avataan tallennettua yhteyttä…</value>
+  </data>
+  <data name="PanelAccessRequiredName" xml:space="preserve">
+    <value>Tiedostot-paneelin käyttöoikeus vaaditaan</value>
+  </data>
+  <data name="PanelClientContainerRoot" xml:space="preserve">
+    <value>Säilön juuri</value>
+  </data>
+  <data name="PanelClientFileTooLargeToOpen" xml:space="preserve">
+    <value>Tiedoston koko on {size} tavua; avaaminen tässä on rajoitettu {limit} tavuun.</value>
+  </data>
+  <data name="PanelClientItem" xml:space="preserve">
+    <value>Kohde</value>
+  </data>
+  <data name="PanelClientLocationGone" xml:space="preserve">
+    <value>Kyseistä tiedostosijaintia ei enää ole.</value>
+  </data>
+  <data name="PanelClientLocationUnavailable" xml:space="preserve">
+    <value>Asura ei voi avata kyseistä sijaintia tässä yhteydessä.</value>
+  </data>
+  <data name="PanelClientLostPlace" xml:space="preserve">
+    <value>Asura kadotti kohtansa kansion kohdeluettelossa.</value>
+  </data>
+  <data name="PanelClientOpenLimit" xml:space="preserve">
+    <value>Tämän tiedoston avaaminen tässä on rajoitettu {limit} tavuun.</value>
+  </data>
+  <data name="PanelClientPageTooLarge" xml:space="preserve">
+    <value>Pyydetty sivukoko ylittää tämän tarjoajan rajan.</value>
+  </data>
+  <data name="PanelClientPreviewCacheFailed" xml:space="preserve">
+    <value>Tiedostoa ei voitu pitää esikatseluvälimuistissa.</value>
+  </data>
+  <data name="PanelClientPreviewTooLarge" xml:space="preserve">
+    <value>Esikatselu on suurempi kuin tämä sijainti sallii.</value>
+  </data>
+  <data name="PanelClientPreviewUnconfirmed" xml:space="preserve">
+    <value>Sijainti palautti esikatselun, jota Asura ei voinut vahvistaa.</value>
+  </data>
+  <data name="PanelClientRenameSameLocation" xml:space="preserve">
+    <value>Kohteen voi nimetä uudelleen vain sen omassa sijainnissa.</value>
+  </data>
+  <data name="PanelClientVersionUnknown" xml:space="preserve">
+    <value>Asura ei pystynyt päättelemään, mitä kohteen versiota muuttaa.</value>
+  </data>
+  <data name="PanelContentsName" xml:space="preserve">
+    <value>Tiedostot-paneelin sisältö</value>
+  </data>
+  <data name="PanelEmptyLocationName" xml:space="preserve">
+    <value>Tiedostot-paneelin tyhjä sijainti</value>
+  </data>
+  <data name="PanelLoadingName" xml:space="preserve">
+    <value>Tiedostot-paneeli latautuu</value>
+  </data>
+  <data name="PanelNoSearchResultsName" xml:space="preserve">
+    <value>Tiedostot-paneelin haulla ei ole tuloksia</value>
+  </data>
+  <data name="PanelRecoverableErrorName" xml:space="preserve">
+    <value>Tiedostot-paneelin korjattavissa oleva virhe</value>
+  </data>
+  <data name="PanelSessionClosed" xml:space="preserve">
+    <value>Tiedostopaneelin istunto on suljettu.</value>
+  </data>
+  <data name="PanelSessionTransferNotOwned" xml:space="preserve">
+    <value>Siirto ei kuulu tähän tiedostopaneelin istuntoon.</value>
+  </data>
+  <data name="PanelUnavailableName" xml:space="preserve">
+    <value>Tiedostot-paneeli ei ole käytettävissä</value>
+  </data>
+  <data name="PanelUnsupportedName" xml:space="preserve">
+    <value>Tiedostot-paneelin sijaintia ei tueta</value>
+  </data>
+  <data name="ParentFolder" xml:space="preserve">
+    <value>Yläkansio</value>
+  </data>
+  <data name="PartiesOn" xml:space="preserve">
+    <value>{parties} kohteessa {connection}</value>
+  </data>
+  <data name="PartyAuthenticatedUsers" xml:space="preserve">
+    <value>Todennetut käyttäjät</value>
+  </data>
+  <data name="PartyEveryone" xml:space="preserve">
+    <value>Kaikki</value>
+  </data>
+  <data name="PartyGroup" xml:space="preserve">
+    <value>Ryhmä</value>
+  </data>
+  <data name="PartyLogDelivery" xml:space="preserve">
+    <value>Lokitoimitus</value>
+  </data>
+  <data name="PartyOwner" xml:space="preserve">
+    <value>Omistaja</value>
+  </data>
+  <data name="PasteNothing" xml:space="preserve">
+    <value>Kopioi tai leikkaa tiedosto tai kansio ensin.</value>
+  </data>
+  <data name="PdfOpenFailed" xml:space="preserve">
+    <value>Asura ei voinut avata PDF-tiedostoa. Yritä uudelleen.</value>
+  </data>
+  <data name="PdfPageFailed" xml:space="preserve">
+    <value>Asura ei voinut näyttää tätä sivua. Kokeile toista sivua.</value>
+  </data>
+  <data name="PdfPageStatus" xml:space="preserve">
+    <value>Sivu {page, number} / {count, number}</value>
+  </data>
+  <data name="PdfPreviewUnavailable" xml:space="preserve">
+    <value>PDF-esikatselu ei ole käytettävissä tässä Asuran versiossa.</value>
+  </data>
+  <data name="PdfUnreadable" xml:space="preserve">
+    <value>Asura ei voinut avata tätä PDF-tiedostoa. Se saattaa olla vioittunut tai salasanasuojattu.</value>
+  </data>
+  <data name="PermissionBitsName" xml:space="preserve">
+    <value>Käyttöoikeusbitit</value>
+  </data>
+  <data name="PermissionBitsOn" xml:space="preserve">
+    <value>Käyttöoikeusbitit kohteessa {connection}</value>
+  </data>
+  <data name="PermissionsTitle" xml:space="preserve">
+    <value>Kohteen ”{name}” käyttöoikeudet</value>
+  </data>
+  <data name="PreparingPreviewName" xml:space="preserve">
+    <value>Valmistellaan esikatselua</value>
+  </data>
+  <data name="PreparingProvider" xml:space="preserve">
+    <value>Valmistellaan tiedostontarjoajaa</value>
+  </data>
+  <data name="PressSpaceToPreview" xml:space="preserve">
+    <value>Esikatsele painamalla välilyöntiä</value>
+  </data>
+  <data name="PreviewCacheOnDisk" xml:space="preserve">
+    <value>{size} levyllä tällä hetkellä.</value>
+  </data>
+  <data name="PreviewDownloadFile" xml:space="preserve">
+    <value>Esikatselu lataa tämän tiedoston väliaikaiseen sijaintiin.</value>
+  </data>
+  <data name="PreviewDownloadSize" xml:space="preserve">
+    <value>Esikatselu lataa {size} väliaikaiseen sijaintiin.</value>
+  </data>
+  <data name="PreviewFailed" xml:space="preserve">
+    <value>Esikatselu epäonnistui odottamattomasti.</value>
+  </data>
+  <data name="PreviewHidden" xml:space="preserve">
+    <value>Esikatselu piilotettu</value>
+  </data>
+  <data name="PreviewOrHexName" xml:space="preserve">
+    <value>Näytä esikatselu tai hex</value>
+  </data>
+  <data name="PreviewOrOtherName" xml:space="preserve">
+    <value>Näytä esikatselu tai {label}</value>
+  </data>
+  <data name="PreviewOrSourceName" xml:space="preserve">
+    <value>Näytä esikatselu tai lähde</value>
+  </data>
+  <data name="PreviewSegment" xml:space="preserve">
+    <value>Esikatselu</value>
+  </data>
+  <data name="PreviewSegmentHex" xml:space="preserve">
+    <value>Hex</value>
+  </data>
+  <data name="PreviewSegmentSource" xml:space="preserve">
+    <value>Lähde</value>
+  </data>
+  <data name="PreviewTableColumn" xml:space="preserve">
+    <value>Sarake {number, number}</value>
+  </data>
+  <data name="PreviewTableRowsName" xml:space="preserve">
+    <value>Rivit</value>
+  </data>
+  <data name="PreviewTitle" xml:space="preserve">
+    <value>Esikatselu</value>
+  </data>
+  <data name="PreviewVisible" xml:space="preserve">
+    <value>Esikatselu näkyvissä</value>
+  </data>
+  <data name="PreviewsNotCached" xml:space="preserve">
+    <value>Esikatseluja ei tallenneta välimuistiin.</value>
+  </data>
+  <data name="PreviousArchivePageName" xml:space="preserve">
+    <value>Edellinen arkistosivu</value>
+  </data>
+  <data name="PreviousPage" xml:space="preserve">
+    <value>Edellinen sivu</value>
+  </data>
+  <data name="PreviousPageTooltip" xml:space="preserve">
+    <value>Edellinen sivu</value>
+  </data>
+  <data name="PreviousPdfPageName" xml:space="preserve">
+    <value>Edellinen PDF-sivu</value>
+  </data>
+  <data name="PrivilegeFullControl" xml:space="preserve">
+    <value>Täydet oikeudet</value>
+  </data>
+  <data name="PrivilegeNone" xml:space="preserve">
+    <value>Ei käyttöoikeutta</value>
+  </data>
+  <data name="PrivilegeOfParty" xml:space="preserve">
+    <value>Kohteen {name} käyttöoikeudet</value>
+  </data>
+  <data name="PrivilegeReadOnly" xml:space="preserve">
+    <value>Vain luku</value>
+  </data>
+  <data name="PrivilegeReadWrite" xml:space="preserve">
+    <value>Luku ja kirjoitus</value>
+  </data>
+  <data name="PrivilegeWriteOnly" xml:space="preserve">
+    <value>Vain kirjoitus</value>
+  </data>
+  <data name="ProviderAccessControlUnsupported" xml:space="preserve">
+    <value>Tämä yhteys ei kuvaa, kuka voi lukea tai muuttaa sen tiedostoja.</value>
+  </data>
+  <data name="ProviderConfigCredentialEncoding" xml:space="preserve">
+    <value>Tarjoajan tunnistetiedon on oltava kelvollista UTF-8-tekstiä.</value>
+  </data>
+  <data name="ProviderConfigCredentialReadFailed" xml:space="preserve">
+    <value>Asura ei voinut lukea tarjoajan tunnistetietoa kohteesta {store}. Tarkista, että sen lukitus on avattu, ja yritä uudelleen.</value>
+  </data>
+  <data name="ProviderConfigFtpDataMode" xml:space="preserve">
+    <value>FTP-datayhteystila on virheellinen.</value>
+  </data>
+  <data name="ProviderConfigFtpSecurity" xml:space="preserve">
+    <value>FTP-siirtoturvatila on virheellinen.</value>
+  </data>
+  <data name="ProviderConfigKindUnsupported" xml:space="preserve">
+    <value>Tiedostontarjoajan tyyppiä ei tueta.</value>
+  </data>
+  <data name="ProviderConfigLocalRootAbsolute" xml:space="preserve">
+    <value>Paikallisen tarjoajan juuren on oltava absoluuttinen polku.</value>
+  </data>
+  <data name="ProviderConfigS3CredentialMissing" xml:space="preserve">
+    <value>S3-tunnistetiedosta puuttuu ''{property}''.</value>
+  </data>
+  <data name="ProviderConfigS3CredentialShape" xml:space="preserve">
+    <value>S3-tunnistetiedon on oltava JSON-objekti, joka sisältää kentät accessKeyId ja secretAccessKey.</value>
+  </data>
+  <data name="ProviderConfigS3PrefixEmptySegment" xml:space="preserve">
+    <value>S3-alkuetuliite ei voi sisältää tyhjiä hierarkkisia osia.</value>
+  </data>
+  <data name="ProviderConfigS3PrefixSlash" xml:space="preserve">
+    <value>S3-alkuetuliite ei voi alkaa merkillä '/'; tarkat kauttaviivalla alkavat avaimet eivät ole hierarkkisia selausjuuria.</value>
+  </data>
+  <data name="ProviderConfigSftpConnection" xml:space="preserve">
+    <value>SFTP-tarjoaja viittaa yhteysprofiiliin, joka ei ole käytettävissä tai joka ei ole SSH-profiili.</value>
+  </data>
+  <data name="ProviderConfigSmbAuthentication" xml:space="preserve">
+    <value>SMB-todennustila on virheellinen.</value>
+  </data>
+  <data name="ProviderDeferredCanceled" xml:space="preserve">
+    <value>Tarjoajan toiminto peruutettiin.</value>
+  </data>
+  <data name="ProviderDeferredInitFailed" xml:space="preserve">
+    <value>Tarjoajan alustaminen epäonnistui. Tarkista sen päätepiste ja tunnistetiedot.</value>
+  </data>
+  <data name="ProviderDeferredUnreachable" xml:space="preserve">
+    <value>Tarjoajaa ei voitu alustaa tai tavoittaa.</value>
+  </data>
+  <data name="ProviderNameRequired" xml:space="preserve">
+    <value>Tarjoajan nimi on pakollinen.</value>
+  </data>
+  <data name="ProviderProfileMissing" xml:space="preserve">
+    <value>Valittua tiedostontarjoajaprofiilia ei enää ole.</value>
+  </data>
+  <data name="ProviderRepeatedToken" xml:space="preserve">
+    <value>Tiedostontarjoaja toisti jatkotunnuksen.</value>
+  </data>
+  <data name="ProviderRuntimeFtpPlaintext" xml:space="preserve">
+    <value>FTP-tunnistetiedot ja tiedostosisällöt siirretään ilman TLS-salausta.</value>
+  </data>
+  <data name="ProviderRuntimeIdReserved" xml:space="preserve">
+    <value>Profiilitunnus 'builtin.files.home' on varattu sisäänrakennetulle Koti-tarjoajalle.</value>
+  </data>
+  <data name="ProviderRuntimeOpenFailed" xml:space="preserve">
+    <value>Asura ei voinut avata tätä tiedostosijaintia. Tarkista sen asetukset ja yritä uudelleen.</value>
+  </data>
+  <data name="ProviderRuntimeReloadFailed" xml:space="preserve">
+    <value>Asura ei voinut ladata tallennettuja tiedostosijainteja uudelleen, joten se käyttää edelleen aiemmin ladattuja sijainteja.</value>
+  </data>
+  <data name="ProviderRuntimeRootDenied" xml:space="preserve">
+    <value>Asuralla ei ole oikeutta avata sijainnin juurikansiota. Tarkista sen käyttöoikeudet tai valitse toinen kansio.</value>
+  </data>
+  <data name="ProviderRuntimeRootMissing" xml:space="preserve">
+    <value>Sijainnin juurikansiota ei ole olemassa. Valitse toinen kansio asetuksista.</value>
+  </data>
+  <data name="ProviderRuntimeS3Prefix" xml:space="preserve">
+    <value>S3-juurietuliite määrittää aloitussijainnin selaimessa; säilötason käyttöoikeuksia hallitaan tunnistetiedon käytännöllä.</value>
+  </data>
+  <data name="ProviderRuntimeSettingsInvalid" xml:space="preserve">
+    <value>Jotkin tämän tiedostosijainnin asetuksista ovat puutteellisia tai virheellisiä. Tarkista ne ja yritä uudelleen.</value>
+  </data>
+  <data name="ProviderRuntimeTestCanceled" xml:space="preserve">
+    <value>Testi peruutettiin.</value>
+  </data>
+  <data name="ProviderRuntimeTestSucceeded" xml:space="preserve">
+    <value>Yhdistettiin sijaintiin {location} ja luetteloitiin sen määritetty juuri.</value>
+  </data>
+  <data name="ProviderRuntimeUnreachable" xml:space="preserve">
+    <value>Asura ei saanut yhteyttä tähän tiedostosijaintiin. Tarkista sen osoite ja kirjautumistiedot ja testaa uudelleen.</value>
+  </data>
+  <data name="ProviderTestCanceled" xml:space="preserve">
+    <value>Tarjoajan testi peruutettiin.</value>
+  </data>
+  <data name="ProviderTestFailed" xml:space="preserve">
+    <value>Asura ei voinut suorittaa tiedostontarjoajan testausta loppuun. Yritä uudelleen.</value>
+  </data>
+  <data name="ProviderTestHint" xml:space="preserve">
+    <value>Voit tallentaa testaamatta.</value>
+  </data>
+  <data name="ProviderTestRefused" xml:space="preserve">
+    <value>Asura ei voi testata tiedostontarjoajaa näillä asetuksilla. Tarkista jokainen arvo ja testaa uudelleen.</value>
+  </data>
+  <data name="PutBackByHandAction" xml:space="preserve">
+    <value>Käytä roskakorin Palauta-toimintoa tai siirrä kohde takaisin käsin.</value>
+  </data>
+  <data name="PutBackDenied" xml:space="preserve">
+    <value>Kohdetta ”{name}” ei voitu palauttaa, koska sinulla ei ole oikeutta muokata kansiota, josta se tuli. Tarkista kansion käyttöoikeudet ja valitse Kumoa uudelleen.</value>
+  </data>
+  <data name="PutBackFailed" xml:space="preserve">
+    <value>Kohdetta ”{name}” ei voitu palauttaa roskakorista. Valitse Kumoa uudelleen tai avaa roskakori ja palauta se sieltä.</value>
+  </data>
+  <data name="PutBackFailedTitle" xml:space="preserve">
+    <value>Palauttaminen roskakorista epäonnistui</value>
+  </data>
+  <data name="PutBackNameTaken" xml:space="preserve">
+    <value>Kohdetta ”{name}” ei voitu palauttaa, koska sen alkuperäisessä kansiossa on jo samanniminen kohde. Nimeä kyseinen kohde uudelleen tai siirrä se, ja valitse Kumoa uudelleen.</value>
+  </data>
+  <data name="PutBackNotInTrash" xml:space="preserve">
+    <value>Kohdetta ”{name}” ei voitu palauttaa, koska se ei ole enää roskakorissa. Päivitä kansio nähdäksesi, onko se jo palautettu.</value>
+  </data>
+  <data name="PutBackRestAction" xml:space="preserve">
+    <value>Valitse Kumoa uudelleen palauttaaksesi loput, tai käytä roskakorin Palauta-toimintoa.</value>
+  </data>
+  <data name="QueueTransfer" xml:space="preserve">
+    <value>Lisää siirto jonoon</value>
+  </data>
+  <data name="ReadingPreviewHeading" xml:space="preserve">
+    <value>Luetaan esikatselua…</value>
+  </data>
+  <data name="RefreshFilesName" xml:space="preserve">
+    <value>Päivitä tiedostot</value>
+  </data>
+  <data name="RefreshLocationTooltip" xml:space="preserve">
+    <value>Päivitä sijainti</value>
+  </data>
+  <data name="RemoteDatabasePreviewUnavailable" xml:space="preserve">
+    <value>Muilla tietokoneilla olevien tietokantatiedostojen esikatselu ei ole käytettävissä tässä Asuran versiossa.</value>
+  </data>
+  <data name="RemoteProviderBufferLimit" xml:space="preserve">
+    <value>Pyydetty puskuri ylittää tarjoajan {limit} tavun rajan.</value>
+  </data>
+  <data name="RemoteProviderCanceled" xml:space="preserve">
+    <value>{protocol}-toiminto peruutettiin.</value>
+  </data>
+  <data name="RemoteProviderCommittedFileMissing" xml:space="preserve">
+    <value>Etäpalvelin ei tuonut vahvistettua tiedostoa saataville.</value>
+  </data>
+  <data name="RemoteProviderComponentLink" xml:space="preserve">
+    <value>Etäpolun osa on symbolinen linkki.</value>
+  </data>
+  <data name="RemoteProviderComponentMissing" xml:space="preserve">
+    <value>Etäpolun osaa ei löytynyt.</value>
+  </data>
+  <data name="RemoteProviderComponentNotFolder" xml:space="preserve">
+    <value>Etäpolun osa ei ole kansio.</value>
+  </data>
+  <data name="RemoteProviderContinuationInvalid" xml:space="preserve">
+    <value>{protocol}-jatkotunnus ei kelpaa tälle kansiolle.</value>
+  </data>
+  <data name="RemoteProviderCopyLink" xml:space="preserve">
+    <value>Symbolisia linkkejä ei voi kopioida tiedostontarjoajarajan yli.</value>
+  </data>
+  <data name="RemoteProviderCopySpecial" xml:space="preserve">
+    <value>Erityisiä etäkohteita ei voi kopioida tiedostontarjoajarajan yli.</value>
+  </data>
+  <data name="RemoteProviderCreatedFolderMissing" xml:space="preserve">
+    <value>Etäpalvelin ei tuonut luotua kansiota saataville.</value>
+  </data>
+  <data name="RemoteProviderDeleteLink" xml:space="preserve">
+    <value>Tämä tarjoaja ei tue symbolisten linkkien poistamista.</value>
+  </data>
+  <data name="RemoteProviderDeleteSpecial" xml:space="preserve">
+    <value>Tämä tarjoaja ei tue erityisten etäkohteiden poistamista.</value>
+  </data>
+  <data name="RemoteProviderDestinationExists" xml:space="preserve">
+    <value>Etäkohde on jo olemassa.</value>
+  </data>
+  <data name="RemoteProviderDestinationFolder" xml:space="preserve">
+    <value>Kohde on kansio.</value>
+  </data>
+  <data name="RemoteProviderDestinationMissing" xml:space="preserve">
+    <value>Etäkohdetta ei ole olemassa.</value>
+  </data>
+  <data name="RemoteProviderDestinationNotWritable" xml:space="preserve">
+    <value>Kohdevirtaan ei voi kirjoittaa.</value>
+  </data>
+  <data name="RemoteProviderDestinationVersionStale" xml:space="preserve">
+    <value>Etäkohteen versio on vanhentunut.</value>
+  </data>
+  <data name="RemoteProviderEntryNotFound" xml:space="preserve">
+    <value>Etäkohdetta ei löytynyt.</value>
+  </data>
+  <data name="RemoteProviderFileChanged" xml:space="preserve">
+    <value>Etätiedosto muuttui tai päättyi rajatun lukemisen aikana.</value>
+  </data>
+  <data name="RemoteProviderFileNotFound" xml:space="preserve">
+    <value>Etätiedostoa ei löytynyt.</value>
+  </data>
+  <data name="RemoteProviderFilesystemRootLink" xml:space="preserve">
+    <value>Etätiedostojärjestelmän juuri on symbolinen linkki.</value>
+  </data>
+  <data name="RemoteProviderFilesystemRootMissing" xml:space="preserve">
+    <value>Etätiedostojärjestelmän juurta ei löytynyt.</value>
+  </data>
+  <data name="RemoteProviderFilesystemRootNotFolder" xml:space="preserve">
+    <value>Etätiedostojärjestelmän juuri ei ole kansio.</value>
+  </data>
+  <data name="RemoteProviderFolderNotEmpty" xml:space="preserve">
+    <value>Etäkansio ei ole tyhjä.</value>
+  </data>
+  <data name="RemoteProviderFolderNotFound" xml:space="preserve">
+    <value>Etäkansiota ei löytynyt.</value>
+  </data>
+  <data name="RemoteProviderFolderTransfer" xml:space="preserve">
+    <value>Tämä tarjoaja ei tue kansioiden siirtoja.</value>
+  </data>
+  <data name="RemoteProviderInvalidRevision" xml:space="preserve">
+    <value>{protocol}-palvelin palautti virheellisen metatietoversion.</value>
+  </data>
+  <data name="RemoteProviderLocationIsFolder" xml:space="preserve">
+    <value>Etäsijainti on kansio.</value>
+  </data>
+  <data name="RemoteProviderMoveDeleteCanceled" xml:space="preserve">
+    <value>Kohde vahvistettiin, mutta etälähteen poisto peruutettiin.</value>
+  </data>
+  <data name="RemoteProviderMoveDeleteFailed" xml:space="preserve">
+    <value>Kohde vahvistettiin, mutta etälähdettä ei voitu poistaa.</value>
+  </data>
+  <data name="RemoteProviderNoFileSize" xml:space="preserve">
+    <value>{protocol}-palvelin ei ilmoittanut rajattua tiedostokokoa.</value>
+  </data>
+  <data name="RemoteProviderNoPermissions" xml:space="preserve">
+    <value>{protocol}-palvelin ei ilmoittanut tämän kohteen käyttöoikeuksia.</value>
+  </data>
+  <data name="RemoteProviderNoSourceSize" xml:space="preserve">
+    <value>{protocol}-palvelin ei ilmoittanut rajattua lähdekokoa.</value>
+  </data>
+  <data name="RemoteProviderNonFolderExists" xml:space="preserve">
+    <value>Kohteessa on jo kohde, joka ei ole kansio.</value>
+  </data>
+  <data name="RemoteProviderNotFolder" xml:space="preserve">
+    <value>Etäsijainti ei ole kansio.</value>
+  </data>
+  <data name="RemoteProviderOffsetBeyondEnd" xml:space="preserve">
+    <value>Pyydetty siirtymä ylittää etätiedoston lopun.</value>
+  </data>
+  <data name="RemoteProviderOtherLocation" xml:space="preserve">
+    <value>Sijainti ei kuulu tälle {protocol}-tarjoajalle.</value>
+  </data>
+  <data name="RemoteProviderPageTooLarge" xml:space="preserve">
+    <value>Pyydetty {protocol}-luettelosivu on liian suuri.</value>
+  </data>
+  <data name="RemoteProviderPermissionBitsOnly" xml:space="preserve">
+    <value>{protocol}-tiedostojärjestelmä kuvataan käyttöoikeusbiteillä, ei oikeusluettelolla.</value>
+  </data>
+  <data name="RemoteProviderReadLink" xml:space="preserve">
+    <value>Symbolisia linkkejä ei voi lukea tiedostontarjoajarajan yli.</value>
+  </data>
+  <data name="RemoteProviderReadSpecial" xml:space="preserve">
+    <value>Erityisiä etäkohteita ei voi lukea tiedostontarjoajarajan yli.</value>
+  </data>
+  <data name="RemoteProviderReadTooLarge" xml:space="preserve">
+    <value>Pyydetty luku ylittää tarjoajan rajatun lukemisen rajan.</value>
+  </data>
+  <data name="RemoteProviderRecursiveLink" xml:space="preserve">
+    <value>Rekursiivinen poisto pysähtyi symboliseen linkkiin.</value>
+  </data>
+  <data name="RemoteProviderRecursiveSpecial" xml:space="preserve">
+    <value>Rekursiivinen poisto pysähtyi erityiseen etäkohteeseen.</value>
+  </data>
+  <data name="RemoteProviderRecursiveUnsafeName" xml:space="preserve">
+    <value>Etäpalvelin palautti turvattoman nimen rekursiivista poistoa varten.</value>
+  </data>
+  <data name="RemoteProviderRenameIntoDescendant" xml:space="preserve">
+    <value>Etäkohdetta ei voi nimetä uudelleen oman alakohteensa sisään.</value>
+  </data>
+  <data name="RemoteProviderRenameLink" xml:space="preserve">
+    <value>Symbolista linkkiä ei voi nimetä uudelleen tämän tarjoajan kautta.</value>
+  </data>
+  <data name="RemoteProviderRenameOverFolder" xml:space="preserve">
+    <value>Etäkansiota ei voi korvata uudelleennimeämisellä.</value>
+  </data>
+  <data name="RemoteProviderRenameOverLink" xml:space="preserve">
+    <value>Symbolista linkkiä ei voi korvata uudelleennimeämisellä.</value>
+  </data>
+  <data name="RemoteProviderRenameOverSpecial" xml:space="preserve">
+    <value>Erityistä etäkohdetta ei voi korvata uudelleennimeämisellä.</value>
+  </data>
+  <data name="RemoteProviderRenameSame" xml:space="preserve">
+    <value>Etäkohteen uudelleennimeämisen lähde ja kohde saattavat viitata samaan kohteeseen.</value>
+  </data>
+  <data name="RemoteProviderRenameSpecial" xml:space="preserve">
+    <value>Erityistä etäkohdetta ei voi nimetä uudelleen tämän tarjoajan kautta.</value>
+  </data>
+  <data name="RemoteProviderRenamedEntryMissing" xml:space="preserve">
+    <value>Etäpalvelin ei tuonut uudelleennimettyä kohdetta saataville.</value>
+  </data>
+  <data name="RemoteProviderRootCreate" xml:space="preserve">
+    <value>Määritettyä etäjuurta ei voi luoda tai korvata.</value>
+  </data>
+  <data name="RemoteProviderRootDelete" xml:space="preserve">
+    <value>Määritettyä etäjuurta ei voi poistaa.</value>
+  </data>
+  <data name="RemoteProviderRootMissing" xml:space="preserve">
+    <value>Määritettyä etäjuurta ei löytynyt.</value>
+  </data>
+  <data name="RemoteProviderRootRename" xml:space="preserve">
+    <value>Määritettyä etäjuurta ei voi nimetä uudelleen tai korvata.</value>
+  </data>
+  <data name="RemoteProviderRootReplaceFile" xml:space="preserve">
+    <value>Määritettyä etäjuurta ei voi korvata tiedostolla.</value>
+  </data>
+  <data name="RemoteProviderSnapshotLimit" xml:space="preserve">
+    <value>Etäkansio ylittää rajatun tilannevedosrajan, joka on {entries} kohdetta tai {bytes} nimen UTF-8-tavua.</value>
+  </data>
+  <data name="RemoteProviderSourceChanged" xml:space="preserve">
+    <value>Etälähde muuttui ennen kuin kohde voitiin vahvistaa.</value>
+  </data>
+  <data name="RemoteProviderSourceNotFound" xml:space="preserve">
+    <value>Etälähdettä ei löytynyt.</value>
+  </data>
+  <data name="RemoteProviderSourceNotReadable" xml:space="preserve">
+    <value>Lähdevirta ei ole luettavissa.</value>
+  </data>
+  <data name="RemoteProviderStreamEnded" xml:space="preserve">
+    <value>{protocol}-virta päättyi ennen ilmoitettua tavumäärää.</value>
+  </data>
+  <data name="RemoteProviderTransferOverLink" xml:space="preserve">
+    <value>Symbolista linkkiä ei voi korvata siirrolla.</value>
+  </data>
+  <data name="RemoteProviderTransferOverLinkStream" xml:space="preserve">
+    <value>Symbolista linkkiä ei voi korvata siirrolla.</value>
+  </data>
+  <data name="RemoteProviderTransferOverSpecial" xml:space="preserve">
+    <value>Erityistä etäkohdetta ei voi korvata siirrolla.</value>
+  </data>
+  <data name="RemoteProviderTransferOverSpecialStream" xml:space="preserve">
+    <value>Erityistä etäkohdetta ei voi korvata siirrolla.</value>
+  </data>
+  <data name="RemoteProviderTransferRoot" xml:space="preserve">
+    <value>Määritettyä etäjuurta ei voi siirtää tai korvata.</value>
+  </data>
+  <data name="RemoteProviderTransferSame" xml:space="preserve">
+    <value>Etäsiirron lähde ja kohde on oltava eri polkuja.</value>
+  </data>
+  <data name="RemoteProviderTransportFailed" xml:space="preserve">
+    <value>{protocol}-siirtoyhteys epäonnistui.</value>
+  </data>
+  <data name="RemoteProviderUnrepresentableName" xml:space="preserve">
+    <value>{protocol}-palvelin palautti tiedostonimen, jota ei voi esittää.</value>
+  </data>
+  <data name="RemoteProviderUnsafeName" xml:space="preserve">
+    <value>{protocol}-palvelin palautti turvattoman tiedostonimen.</value>
+  </data>
+  <data name="RemoteProviderUnsupportedName" xml:space="preserve">
+    <value>Polku sisältää nimen, jota tämä {protocol}-tarjoaja ei tue.</value>
+  </data>
+  <data name="RemoteProviderVersionStale" xml:space="preserve">
+    <value>Etäsijainnin versio on vanhentunut.</value>
+  </data>
+  <data name="RemoteProviderVersionedDestination" xml:space="preserve">
+    <value>Versioitu kohde edellyttää samaa version täsmäytyksen ennakkoehtoa.</value>
+  </data>
+  <data name="RemoteProviderWriteOverLink" xml:space="preserve">
+    <value>Symbolista linkkiä ei voi korvata kirjoittamalla.</value>
+  </data>
+  <data name="RemoteProviderWriteOverSpecial" xml:space="preserve">
+    <value>Erityistä etäkohdetta ei voi korvata kirjoittamalla.</value>
+  </data>
+  <data name="RemoteRootRequired" xml:space="preserve">
+    <value>Etäjuuri on pakollinen.</value>
+  </data>
+  <data name="RemoteServiceBadRequest" xml:space="preserve">
+    <value>{service, select, s3 {S3-palvelu ei hyväksynyt tätä sijaintia tai pyyntöä.} other {WebDAV-palvelin ei hyväksynyt tätä sijaintia tai pyyntöä.}}</value>
+  </data>
+  <data name="RemoteServiceBusy" xml:space="preserve">
+    <value>{service, select, s3 {S3-palvelu on varattu ja pyysi Asuraa odottamaan.} other {WebDAV-palvelin on varattu ja pyysi Asuraa odottamaan.}}</value>
+  </data>
+  <data name="RemoteServiceClosedEarly" xml:space="preserve">
+    <value>{service, select, s3 {Yhteys S3-palveluun sulkeutui ennen siirron valmistumista.} other {Yhteys WebDAV-palvelimeen sulkeutui ennen siirron valmistumista.}}</value>
+  </data>
+  <data name="RemoteServiceConflict" xml:space="preserve">
+    <value>{service, select, s3 {S3-palvelu ei voinut tehdä muutosta, koska jokin muu muuttui samaan aikaan tai pääkansio puuttuu.} other {WebDAV-palvelin ei voinut tehdä muutosta, koska jokin muu muuttui samaan aikaan tai pääkansio puuttuu.}}</value>
+  </data>
+  <data name="RemoteServiceFailed" xml:space="preserve">
+    <value>{service, select, s3 {S3-palvelu ei voinut suorittaa pyyntöä.} other {WebDAV-palvelin ei voinut suorittaa pyyntöä.}}</value>
+  </data>
+  <data name="RemoteServiceForbidden" xml:space="preserve">
+    <value>{service, select, s3 {S3-palvelu ei salli tätä toimintoa tälle tilille.} other {WebDAV-palvelin ei salli tätä toimintoa tälle tilille.}}</value>
+  </data>
+  <data name="RemoteServiceInterrupted" xml:space="preserve">
+    <value>{service, select, s3 {Yhteys S3-palveluun keskeytyi.} other {Yhteys WebDAV-palvelimeen keskeytyi.}}</value>
+  </data>
+  <data name="RemoteServiceItemChanged" xml:space="preserve">
+    <value>{service, select, s3 {Kohde muuttui S3-palvelussa sen jälkeen, kun Asura luki sen viimeksi.} other {Kohde muuttui WebDAV-palvelimessa sen jälkeen, kun Asura luki sen viimeksi.}}</value>
+  </data>
+  <data name="RemoteServiceItemGone" xml:space="preserve">
+    <value>{service, select, s3 {Kohdetta ei ole enää S3-palvelussa.} other {Kohdetta ei ole enää WebDAV-palvelimessa.}}</value>
+  </data>
+  <data name="RemoteServiceItemLocked" xml:space="preserve">
+    <value>{service, select, s3 {Kohde on lukittu S3-palvelussa.} other {Kohde on lukittu WebDAV-palvelimessa.}}</value>
+  </data>
+  <data name="RemoteServiceNameExists" xml:space="preserve">
+    <value>{service, select, s3 {Samanniminen kohde on jo S3-palvelussa.} other {Samanniminen kohde on jo WebDAV-palvelimessa.}}</value>
+  </data>
+  <data name="RemoteServicePartial" xml:space="preserve">
+    <value>{service, select, s3 {S3-palvelu suoritti muutoksesta vain osan.} other {WebDAV-palvelin suoritti muutoksesta vain osan.}}</value>
+  </data>
+  <data name="RemoteServiceRangeUnavailable" xml:space="preserve">
+    <value>{service, select, s3 {S3-palvelu ei voinut palauttaa kyseistä tiedoston osaa.} other {WebDAV-palvelin ei voinut palauttaa kyseistä tiedoston osaa.}}</value>
+  </data>
+  <data name="RemoteServiceServerError" xml:space="preserve">
+    <value>{service, select, s3 {S3-palvelussa ilmeni virhe, eikä se voinut suorittaa pyyntöä.} other {WebDAV-palvelimessa ilmeni virhe, eikä se voinut suorittaa pyyntöä.}}</value>
+  </data>
+  <data name="RemoteServiceSignInRejected" xml:space="preserve">
+    <value>{service, select, s3 {S3-palvelu ei hyväksynyt kirjautumistietoja.} other {WebDAV-palvelin ei hyväksynyt kirjautumistietoja.}}</value>
+  </data>
+  <data name="RemoteServiceStorageFull" xml:space="preserve">
+    <value>{service, select, s3 {S3-palvelun tallennustila on täynnä.} other {WebDAV-palvelimen tallennustila on täynnä.}}</value>
+  </data>
+  <data name="RemoteServiceTimedOut" xml:space="preserve">
+    <value>{service, select, s3 {S3-palvelu ei vastannut ajoissa.} other {WebDAV-palvelin ei vastannut ajoissa.}}</value>
+  </data>
+  <data name="RemoteServiceUnreachable" xml:space="preserve">
+    <value>{service, select, s3 {Asura ei saanut yhteyttä S3-palveluun.} other {Asura ei saanut yhteyttä WebDAV-palvelimeen.}}</value>
+  </data>
+  <data name="RemoteServiceUnreadableReply" xml:space="preserve">
+    <value>{service, select, s3 {S3-palvelu lähetti vastauksen, jota Asura ei voinut lukea.} other {WebDAV-palvelin lähetti vastauksen, jota Asura ei voinut lukea.}}</value>
+  </data>
+  <data name="RemoteServiceUnsupported" xml:space="preserve">
+    <value>{service, select, s3 {S3-palvelu ei tue tätä toimintoa.} other {WebDAV-palvelin ei tue tätä toimintoa.}}</value>
+  </data>
+  <data name="RenameTitle" xml:space="preserve">
+    <value>Nimeä kohde uudelleen</value>
+  </data>
+  <data name="ReplaceTrustedKey" xml:space="preserve">
+    <value>Korvaa luotettu avain…</value>
+  </data>
+  <data name="ReplacingHostKey" xml:space="preserve">
+    <value>Korvataan tarkka tarkistettu palvelinavain…</value>
+  </data>
+  <data name="ResizeNameSizeColumnsName" xml:space="preserve">
+    <value>Muuta tiedoston nimi- ja kokosarakkeiden leveyttä</value>
+  </data>
+  <data name="ResizePreviewName" xml:space="preserve">
+    <value>Muuta tiedoston esikatselun kokoa</value>
+  </data>
+  <data name="ResizeSizeModifiedColumnsName" xml:space="preserve">
+    <value>Muuta tiedoston koko- ja muokkausaikasarakkeiden leveyttä</value>
+  </data>
+  <data name="RestoreNameTaken" xml:space="preserve">
+    <value>Kyseisessä kansiossa on jo kohde nimeltä ”{name}”.</value>
+  </data>
+  <data name="ResultCount" xml:space="preserve">
+    <value>{count, plural, one {# tulos} other {# tulosta}}</value>
+  </data>
+  <data name="ResultCountAtLeast" xml:space="preserve">
+    <value>{count, plural, other {#+ tulosta}}</value>
+  </data>
+  <data name="RetryLocationName" xml:space="preserve">
+    <value>Yritä lukea tämä sijainti uudelleen</value>
+  </data>
+  <data name="S3ProviderBucketRoot" xml:space="preserve">
+    <value>S3-säilön juuri ei ole objekti.</value>
+  </data>
+  <data name="S3ProviderCanceled" xml:space="preserve">
+    <value>S3-toiminto peruutettiin.</value>
+  </data>
+  <data name="S3ProviderContinuationInvalid" xml:space="preserve">
+    <value>S3-jatkotunnus ei kelpaa tälle etuliitteelle.</value>
+  </data>
+  <data name="S3ProviderCopySame" xml:space="preserve">
+    <value>S3-kopioinnin lähde ja kohde ovat sama objektiavain.</value>
+  </data>
+  <data name="S3ProviderDeleteExists" xml:space="preserve">
+    <value>S3-objekti on olemassa, mutta poisto edellytti, ettei sitä ole olemassa.</value>
+  </data>
+  <data name="S3ProviderGrantsOnly" xml:space="preserve">
+    <value>Objektitallennustila kuvataan sillä, kenelle on myönnetty mitäkin, ei käyttöoikeusbiteillä.</value>
+  </data>
+  <data name="S3ProviderInvalidETag" xml:space="preserve">
+    <value>S3-palvelu palautti virheellisen tai puuttuvan ETag-tunnisteen.</value>
+  </data>
+  <data name="S3ProviderKeyEncoding" xml:space="preserve">
+    <value>S3-objektiavaimen on oltava kelvollista Unicode-tekstiä, jolla on tarkka UTF-8-esitys.</value>
+  </data>
+  <data name="S3ProviderKeyLength" xml:space="preserve">
+    <value>S3-objektiavaimessa on oltava 1–1 024 UTF-8-tavua.</value>
+  </data>
+  <data name="S3ProviderKeyNotPrefix" xml:space="preserve">
+    <value>Tarkka S3-objektiavain ei ole selattava etuliite.</value>
+  </data>
+  <data name="S3ProviderNoFolders" xml:space="preserve">
+    <value>S3-säilöt eivät tue kansioiden luomista.</value>
+  </data>
+  <data name="S3ProviderNoMove" xml:space="preserve">
+    <value>S3 ei tue suoria siirtoja, koska kopioi-ja-poista-toiminto saattaa toteutua vain toiselta puolelta.</value>
+  </data>
+  <data name="S3ProviderNoPrefixCopy" xml:space="preserve">
+    <value>S3-etuliitteiden kopiointia ei tueta.</value>
+  </data>
+  <data name="S3ProviderNoPrefixDelete" xml:space="preserve">
+    <value>S3-etuliitteen poistaminen edellyttäisi rajaamatonta usean objektin toimintoa.</value>
+  </data>
+  <data name="S3ProviderNoRename" xml:space="preserve">
+    <value>Siirrettävä S3-uudelleennimeäminen ei ole käytettävissä eri S3-yhteensopivissa palveluissa.</value>
+  </data>
+  <data name="S3ProviderObjectChanged" xml:space="preserve">
+    <value>S3-objekti muuttui ennen kuin sen pyydetty alue luettiin.</value>
+  </data>
+  <data name="S3ProviderOtherLocation" xml:space="preserve">
+    <value>Sijainti kuuluu toiselle S3-profiilille tai säilön auktoriteetille.</value>
+  </data>
+  <data name="S3ProviderPageTooLarge" xml:space="preserve">
+    <value>Pyydetty S3-luettelosivu on liian suuri.</value>
+  </data>
+  <data name="S3ProviderPrefixEmpty" xml:space="preserve">
+    <value>S3-etuliite ei sisällä yhtään objektia.</value>
+  </data>
+  <data name="S3ProviderPrefixVersionInvalid" xml:space="preserve">
+    <value>S3-etuliitesijainnin versio on virheellinen.</value>
+  </data>
+  <data name="S3ProviderRangeEnded" xml:space="preserve">
+    <value>S3-aluevastaus päättyi ennen kuin kaikki ilmoitetut tavut vastaanotettiin.</value>
+  </data>
+  <data name="S3ProviderReadOffset" xml:space="preserve">
+    <value>Pyydetty lukusiirtymä ylittää S3-objektin lopun.</value>
+  </data>
+  <data name="S3ProviderReadPrefix" xml:space="preserve">
+    <value>S3-etuliitettä ei voi lukea objektina.</value>
+  </data>
+  <data name="S3ProviderReadTooLarge" xml:space="preserve">
+    <value>Pyydetty luku ylittää tarjoajan rajatun lukemisen rajan.</value>
+  </data>
+  <data name="S3ProviderRepeatedToken" xml:space="preserve">
+    <value>S3-palvelu toisti jatkotunnuksen luetteloidessaan tätä etuliitettä.</value>
+  </data>
+  <data name="S3ProviderTooLarge" xml:space="preserve">
+    <value>S3-palvelu ei hyväksynyt pyyntöä, koska kohde on liian suuri tai pyyntö ylittää palvelun rajan.</value>
+  </data>
+  <data name="S3ProviderTooManyEntries" xml:space="preserve">
+    <value>S3-palvelu palautti pyydettyä enemmän kohteita.</value>
+  </data>
+  <data name="S3ProviderTruncatedList" xml:space="preserve">
+    <value>S3-palvelu katkaisi luettelovastauksen ilman jatkotunnusta.</value>
+  </data>
+  <data name="S3ProviderUploadIncomplete" xml:space="preserve">
+    <value>S3-siirtokerros ei lukenut kaikkea ilmoitettua objektisisältöä.</value>
+  </data>
+  <data name="S3ProviderVersionStale" xml:space="preserve">
+    <value>Pyydetty S3-objektin versio on vanhentunut.</value>
+  </data>
+  <data name="SavedProviderNotAvailableNow" xml:space="preserve">
+    <value>Tämän paneelin tiedostontarjoaja ei ole juuri nyt käytettävissä.</value>
+  </data>
+  <data name="SavedProviderUnavailable" xml:space="preserve">
+    <value>Tallennettu tiedostontarjoaja ei ole käytettävissä</value>
+  </data>
+  <data name="SavedProviderUnavailableDetail" xml:space="preserve">
+    <value>Tämän paneelin tiedostontarjoaja ei ole käytettävissä. Valitse tallennetulle näkymälle toinen tiedostontarjoaja asetuksista tai tarkista tiedostontarjoajan asetukset.</value>
+  </data>
+  <data name="SavedStartupLocationInvalid" xml:space="preserve">
+    <value>Tallennettu aloitussijainti on virheellinen</value>
+  </data>
+  <data name="SavedStartupLocationInvalidDetail" xml:space="preserve">
+    <value>Tämän paneelin aloituskansiota ei ole sen tiedostontarjoajassa. Valitse tallennetulle näkymälle toinen aloituskansio asetuksista ja avaa se uudelleen.</value>
+  </data>
+  <data name="SearchFailed" xml:space="preserve">
+    <value>Tiedostontarjoaja epäonnistui odottamattomasti tätä sijaintia haettaessa.</value>
+  </data>
+  <data name="SearchLocationName" xml:space="preserve">
+    <value>Hae tästä sijainnista</value>
+  </data>
+  <data name="SearchResultCount" xml:space="preserve">
+    <value>{count, plural, one {# hakutulos} other {# hakutulosta}}</value>
+  </data>
+  <data name="SearchResultsFound" xml:space="preserve">
+    <value>{count, plural, one {# hakutulos löytyi…} other {# hakutulosta löytyi…}}</value>
+  </data>
+  <data name="SearchWatermark" xml:space="preserve">
+    <value>Hae</value>
+  </data>
+  <data name="SelectFileToPreview" xml:space="preserve">
+    <value>Valitse tiedosto esikatsellaksesi sitä.</value>
+  </data>
+  <data name="SelectItemToDownload" xml:space="preserve">
+    <value>Valitse ladattava tiedosto tai kansio.</value>
+  </data>
+  <data name="SelectedFileGone" xml:space="preserve">
+    <value>Valittua tiedostoa ei enää ole. Valitse se uudelleen.</value>
+  </data>
+  <data name="SelectionOutsideComputer" xml:space="preserve">
+    <value>Valinta sisältää kohteen, joka on tämän tietokoneen tiedostojen ulkopuolella.</value>
+  </data>
+  <data name="ServiceUriAbsolute" xml:space="preserve">
+    <value>Palvelun URI-osoitteen on oltava absoluuttinen URI.</value>
+  </data>
+  <data name="ServiceUriRequired" xml:space="preserve">
+    <value>Palvelun URI on pakollinen.</value>
+  </data>
+  <data name="SftpEndpoint" xml:space="preserve">
+    <value>SSH-yhteys {connection} · {root}</value>
+  </data>
+  <data name="SftpSessionAdapterFailed" xml:space="preserve">
+    <value>SFTP-sovitin epäonnistui.</value>
+  </data>
+  <data name="SftpSessionAuthenticationFailed" xml:space="preserve">
+    <value>SFTP-todennus epäonnistui.</value>
+  </data>
+  <data name="SftpSessionConnectionFailed" xml:space="preserve">
+    <value>SFTP-yhteys epäonnistui.</value>
+  </data>
+  <data name="SftpSessionCredentialUnresolved" xml:space="preserve">
+    <value>SFTP-tunnistetietoa ei voitu selvittää.</value>
+  </data>
+  <data name="SftpSessionDenied" xml:space="preserve">
+    <value>SFTP-palvelin esti toiminnon.</value>
+  </data>
+  <data name="SftpSessionHostKeyChanged" xml:space="preserve">
+    <value>SFTP-palvelimen palvelinavain on muuttunut. Tarkista SFTP-tarjoaja ennen uudelleenyhdistämistä.</value>
+  </data>
+  <data name="SftpSessionHostKeyStoreInvalid" xml:space="preserve">
+    <value>Luotettujen SSH-palvelinavainten säilö ei ole käytettävissä tai se on virheellisen muotoinen.</value>
+  </data>
+  <data name="SftpSessionHostKeyUntrusted" xml:space="preserve">
+    <value>SFTP-palvelimen palvelinavain ei ole luotettu. Tarkista SFTP-tarjoaja ennen uudelleenyhdistämistä.</value>
+  </data>
+  <data name="SftpSessionIsFolder" xml:space="preserve">
+    <value>Kyseinen kohde on kansio.</value>
+  </data>
+  <data name="SftpSessionNetworkFailed" xml:space="preserve">
+    <value>SFTP-verkkoyhteys epäonnistui.</value>
+  </data>
+  <data name="SftpSessionNoIdentity" xml:space="preserve">
+    <value>Jaetulle yhteyssiirtokerrokselle ei ole saatavilla SSH-identiteettiä.</value>
+  </data>
+  <data name="SftpSessionNotFolder" xml:space="preserve">
+    <value>Kyseinen kohde ei ole kansio.</value>
+  </data>
+  <data name="SftpSessionPathNotFound" xml:space="preserve">
+    <value>SFTP-polkua ei löytynyt.</value>
+  </data>
+  <data name="SftpSessionRejected" xml:space="preserve">
+    <value>SFTP-palvelin hylkäsi toiminnon.</value>
+  </data>
+  <data name="SftpSessionStreamFailed" xml:space="preserve">
+    <value>SFTP-tietovirta epäonnistui.</value>
+  </data>
+  <data name="SftpSessionTimedOut" xml:space="preserve">
+    <value>SFTP-toiminto aikakatkaistiin.</value>
+  </data>
+  <data name="SftpSessionTooManyItems" xml:space="preserve">
+    <value>Kansiossa on liikaa kohteita, jotta Asura voisi tarkistaa ne.</value>
+  </data>
+  <data name="SftpSessionUnsupported" xml:space="preserve">
+    <value>SFTP-palvelin ei tue tätä toimintoa.</value>
+  </data>
+  <data name="SftpSessionUsernameRequired" xml:space="preserve">
+    <value>SSH-profiili edellyttää eksplisiittistä käyttäjänimeä SFTP-yhteyttä varten.</value>
+  </data>
+  <data name="ShowHiddenFiles" xml:space="preserve">
+    <value>Näytä piilotetut tiedostot</value>
+  </data>
+  <data name="ShownOfTotal" xml:space="preserve">
+    <value>{shown, number} / {total}</value>
+  </data>
+  <data name="SmbServerRequired" xml:space="preserve">
+    <value>SMB-palvelin on pakollinen.</value>
+  </data>
+  <data name="SmbSessionAdapterFailed" xml:space="preserve">
+    <value>SMB-sovitin epäonnistui.</value>
+  </data>
+  <data name="SmbSessionAuthenticationRejected" xml:space="preserve">
+    <value>SMB-palvelin hylkäsi todennuksen.</value>
+  </data>
+  <data name="SmbSessionCredentialUnavailable" xml:space="preserve">
+    <value>Asura ei saanut tämän SMB-yhteyden kirjautumistietoja.</value>
+  </data>
+  <data name="SmbSessionExtraBytes" xml:space="preserve">
+    <value>SMB-palvelin palautti pyydettyä enemmän tavuja.</value>
+  </data>
+  <data name="SmbSessionInvalidTransferSize" xml:space="preserve">
+    <value>SMB-palvelin neuvotteli virheellisen siirtokoon.</value>
+  </data>
+  <data name="SmbSessionInvalidWriteLength" xml:space="preserve">
+    <value>SMB-palvelin ilmoitti virheellisen kirjoituspituuden.</value>
+  </data>
+  <data name="SmbSessionNetworkFailed" xml:space="preserve">
+    <value>SMB-verkkoyhteys epäonnistui.</value>
+  </data>
+  <data name="SmbSessionOpenFailed" xml:space="preserve">
+    <value>SMB-sovitin ei voinut avata istuntoa.</value>
+  </data>
+  <data name="SmbSessionPasswordEncoding" xml:space="preserve">
+    <value>SMB-salasana on tallennettava kelvollisena UTF-8-tekstinä.</value>
+  </data>
+  <data name="SmbSessionPathInvalid" xml:space="preserve">
+    <value>SMB-polku on virheellinen.</value>
+  </data>
+  <data name="SmbSessionPathTooLong" xml:space="preserve">
+    <value>SMB-polku ylittää tuetun pituuden.</value>
+  </data>
+  <data name="SmbSessionTransportFailed" xml:space="preserve">
+    <value>SMB-siirtoyhteys epäonnistui.</value>
+  </data>
+  <data name="SmbSessionUnavailable" xml:space="preserve">
+    <value>SMB-yhteys ei ole enää käytettävissä.</value>
+  </data>
+  <data name="SmbSessionUnreachable" xml:space="preserve">
+    <value>Asura ei saanut yhteyttä SMB-palvelimeen.</value>
+  </data>
+  <data name="SmbSessionUnsupportedIdentity" xml:space="preserve">
+    <value>SMB-palvelin palautti kohteen tunnisteen, jota ei tueta.</value>
+  </data>
+  <data name="SmbSessionUnsupportedMetadata" xml:space="preserve">
+    <value>SMB-palvelin palautti metatietoja, joita ei tueta.</value>
+  </data>
+  <data name="SmbSessionUnsupportedName" xml:space="preserve">
+    <value>SMB-polku sisältää nimen, jota ei tueta.</value>
+  </data>
+  <data name="SmbShareRequired" xml:space="preserve">
+    <value>SMB-jako on pakollinen.</value>
+  </data>
+  <data name="SmbUsernameRequired" xml:space="preserve">
+    <value>SMB-käyttäjänimi on pakollinen.</value>
+  </data>
+  <data name="SortAndViewOptionsTooltip" xml:space="preserve">
+    <value>Lajittelu- ja näkymäasetukset</value>
+  </data>
+  <data name="SortByLabel" xml:space="preserve">
+    <value>Lajitteluperuste</value>
+  </data>
+  <data name="SortByModifiedName" xml:space="preserve">
+    <value>Lajittele tiedostot muokkauspäivämäärän mukaan</value>
+  </data>
+  <data name="SortByNameName" xml:space="preserve">
+    <value>Lajittele tiedostot nimen mukaan</value>
+  </data>
+  <data name="SortBySizeName" xml:space="preserve">
+    <value>Lajittele tiedostot koon mukaan</value>
+  </data>
+  <data name="SortDirectionName" xml:space="preserve">
+    <value>Tiedostojen lajittelusuunta</value>
+  </data>
+  <data name="SortFieldName" xml:space="preserve">
+    <value>Tiedostojen lajittelukenttä</value>
+  </data>
+  <data name="SortOrderLabel" xml:space="preserve">
+    <value>Järjestys</value>
+  </data>
+  <data name="SortedAscending" xml:space="preserve">
+    <value>Lajiteltu nousevasti</value>
+  </data>
+  <data name="SortedDescending" xml:space="preserve">
+    <value>Lajiteltu laskevasti</value>
+  </data>
+  <data name="SshAgentUnavailable" xml:space="preserve">
+    <value>Järjestelmän SSH-agentti ei ole käytettävissä.</value>
+  </data>
+  <data name="SshBridgeAuthenticationFailed" xml:space="preserve">
+    <value>Jaettu yhteyssiirtokerros ei voinut todentaa tätä SSH-yhteyttä.</value>
+  </data>
+  <data name="SshBridgeHostKeyChanged" xml:space="preserve">
+    <value>SSH-palvelimen palvelinavain on muuttunut.</value>
+  </data>
+  <data name="SshBridgeHostKeyUntrusted" xml:space="preserve">
+    <value>SSH-palvelimen palvelinavain ei ole luotettu.</value>
+  </data>
+  <data name="SshBridgeUnavailable" xml:space="preserve">
+    <value>Jaettu SSH-yhteyssiirtokerros ei ole käytettävissä.</value>
+  </data>
+  <data name="SshBridgeUnreachable" xml:space="preserve">
+    <value>Jaettu yhteyssiirtokerros ei saanut yhteyttä SSH-palvelimeen.</value>
+  </data>
+  <data name="TestingLocation" xml:space="preserve">
+    <value>Testataan tiedostosijaintia</value>
+  </data>
+  <data name="TestingLocationDetail" xml:space="preserve">
+    <value>Yhdistetään ja luetteloidaan aloituskansiota…</value>
+  </data>
+  <data name="TogglePreviewName" xml:space="preserve">
+    <value>Näytä tai piilota tiedoston esikatselu</value>
+  </data>
+  <data name="TogglePreviewTooltip" xml:space="preserve">
+    <value>Näytä tai piilota esikatselu</value>
+  </data>
+  <data name="TrackedFileCountOrNone" xml:space="preserve">
+    <value>{count, plural, =0 {Ei seurattuja tiedostoja} one {# seurattu tiedosto} other {# seurattua tiedostoa}}</value>
+  </data>
+  <data name="TransferCompletedNotification" xml:space="preserve">
+    <value>Tiedostosiirto valmis</value>
+  </data>
+  <data name="TransferConflictLabel" xml:space="preserve">
+    <value>Kun kohde on jo olemassa</value>
+  </data>
+  <data name="TransferCount" xml:space="preserve">
+    <value>{count, plural, one {# siirto} other {# siirtoa}}</value>
+  </data>
+  <data name="TransferDestinationLocationHint" xml:space="preserve">
+    <value>Asura tulkitsee tämän aina sijaintina kohteessa, ei koskaan osana komentoa.</value>
+  </data>
+  <data name="TransferDestinationLocationLabel" xml:space="preserve">
+    <value>Kohdesijainti</value>
+  </data>
+  <data name="TransferDestinationProviderLabel" xml:space="preserve">
+    <value>Kohdetarjoaja</value>
+  </data>
+  <data name="TransferDialogSubtitle" xml:space="preserve">
+    <value>Tarkastele ja hallitse tiedostosiirtoja.</value>
+  </data>
+  <data name="TransferDialogTitle" xml:space="preserve">
+    <value>Lisää tiedostosiirto jonoon</value>
+  </data>
+  <data name="TransferDropTargetName" xml:space="preserve">
+    <value>Tiedostosiirron pudotusalue</value>
+  </data>
+  <data name="TransferFailedNotification" xml:space="preserve">
+    <value>Tiedostosiirto epäonnistui</value>
+  </data>
+  <data name="TransferInProgress" xml:space="preserve">
+    <value>Siirto käynnissä</value>
+  </data>
+  <data name="TransferOperationCopy" xml:space="preserve">
+    <value>Kopioi</value>
+  </data>
+  <data name="TransferOperationLabel" xml:space="preserve">
+    <value>Toiminto</value>
+  </data>
+  <data name="TransferOperationMove" xml:space="preserve">
+    <value>Siirrä</value>
+  </data>
+  <data name="TransferProgress" xml:space="preserve">
+    <value>Siirto · {percent}</value>
+  </data>
+  <data name="TransferQueueAlreadyFinished" xml:space="preserve">
+    <value>Tämä siirto on jo päättynyt.</value>
+  </data>
+  <data name="TransferQueueCanceled" xml:space="preserve">
+    <value>Siirto peruutettiin.</value>
+  </data>
+  <data name="TransferQueueDestinationFailed" xml:space="preserve">
+    <value>Kohdetietovirta epäonnistui ennen siirron valmistumista.</value>
+  </data>
+  <data name="TransferQueueFolderTooLarge" xml:space="preserve">
+    <value>Kansio sisältää liikaa kohteita yhtä jonosiirtoa varten.</value>
+  </data>
+  <data name="TransferQueueFolderUnsupported" xml:space="preserve">
+    <value>Kansion siirto edellyttää luettelointia ja lukemista lähteessä sekä kansioiden luontia ja virtauskirjoitusta kohteessa.</value>
+  </data>
+  <data name="TransferQueueIncompatible" xml:space="preserve">
+    <value>Asura ei voi siirtää tiedostoja näiden kahden sijainnin välillä.</value>
+  </data>
+  <data name="TransferQueueIntoDescendant" xml:space="preserve">
+    <value>Kansiota ei voi siirtää johonkin omaan alikansioonsa.</value>
+  </data>
+  <data name="TransferQueueKeepBothExhausted" xml:space="preserve">
+    <value>Vapaata nimeä molempien kohteiden säilyttämiseksi ei löytynyt.</value>
+  </data>
+  <data name="TransferQueueKeepBothUnavailable" xml:space="preserve">
+    <value>Tämä kohde ei voi luoda turvallista nimeä molempien kohteiden säilyttämiseksi.</value>
+  </data>
+  <data name="TransferQueueNameless" xml:space="preserve">
+    <value>Tämän kansion kohteella ei ole siirrettävää nimeä.</value>
+  </data>
+  <data name="TransferQueueNoLongerActive" xml:space="preserve">
+    <value>Pyydetty siirto ei ole enää aktiivinen.</value>
+  </data>
+  <data name="TransferQueueNotInQueue" xml:space="preserve">
+    <value>Pyydetty siirto ei ole enää jonossa.</value>
+  </data>
+  <data name="TransferQueueNotRetryable" xml:space="preserve">
+    <value>Vain epäonnistuneita tai peruutettuja siirtoja voi yrittää uudelleen.</value>
+  </data>
+  <data name="TransferQueueOperationCanceled" xml:space="preserve">
+    <value>Tiedostotoiminto peruutettiin.</value>
+  </data>
+  <data name="TransferQueueSizeMissing" xml:space="preserve">
+    <value>Lähdesijainti ei ilmoittanut tiedoston kokoa, joten Asura ei voi siirtää sitä.</value>
+  </data>
+  <data name="TransferQueueSizeRequired" xml:space="preserve">
+    <value>Näiden sijaintien välillä Asura voi siirtää vain tiedostoja, joiden koko on tiedossa.</value>
+  </data>
+  <data name="TransferQueueSourceEnded" xml:space="preserve">
+    <value>Lähdevirta päättyi ennen ilmoitettua tiedostokokoa.</value>
+  </data>
+  <data name="TransferQueueSourceFailed" xml:space="preserve">
+    <value>Lähdevirta epäonnistui ennen siirron valmistumista.</value>
+  </data>
+  <data name="TransferQueueSourceFolderNotDeleted" xml:space="preserve">
+    <value>Kohde kirjoitettiin, mutta lähdekansiota ei voitu poistaa turvallisesti.</value>
+  </data>
+  <data name="TransferQueueSourceNotDeleted" xml:space="preserve">
+    <value>Kohde kirjoitettiin, mutta lähdettä ei voitu poistaa turvallisesti.</value>
+  </data>
+  <data name="TransferQueueSpecialEntries" xml:space="preserve">
+    <value>Kansion siirto tukee vain tavallisia tiedostoja ja kansioita.</value>
+  </data>
+  <data name="TransferQueueUnavailable" xml:space="preserve">
+    <value>Siirtojono ei ole käytettävissä.</value>
+  </data>
+  <data name="TransferQueueUnexpected" xml:space="preserve">
+    <value>Siirto pysähtyi odottamattoman ongelman vuoksi.</value>
+  </data>
+  <data name="TransferQueueUnsupported" xml:space="preserve">
+    <value>Tämä sijainti ei tue kyseistä siirtoa.</value>
+  </data>
+  <data name="TransferQueued" xml:space="preserve">
+    <value>Siirto jonossa</value>
+  </data>
+  <data name="TransferSkippedExists" xml:space="preserve">
+    <value>Siirto ohitettiin, koska kohde on jo olemassa</value>
+  </data>
+  <data name="TransferSourceHeading" xml:space="preserve">
+    <value>Lähde</value>
+  </data>
+  <data name="TransferStageCanceled" xml:space="preserve">
+    <value>Peruutettu</value>
+  </data>
+  <data name="TransferStageCanceling" xml:space="preserve">
+    <value>Peruutetaan</value>
+  </data>
+  <data name="TransferStageCompleted" xml:space="preserve">
+    <value>Valmis</value>
+  </data>
+  <data name="TransferStageCreatingFolders" xml:space="preserve">
+    <value>Luodaan kansioita</value>
+  </data>
+  <data name="TransferStageDeletingSource" xml:space="preserve">
+    <value>Poistetaan lähdettä</value>
+  </data>
+  <data name="TransferStageFailed" xml:space="preserve">
+    <value>Epäonnistui</value>
+  </data>
+  <data name="TransferStageFinishing" xml:space="preserve">
+    <value>Viimeistellään</value>
+  </data>
+  <data name="TransferStagePreparing" xml:space="preserve">
+    <value>Valmistellaan siirtoa</value>
+  </data>
+  <data name="TransferStageQueued" xml:space="preserve">
+    <value>Jonossa</value>
+  </data>
+  <data name="TransferStageReading" xml:space="preserve">
+    <value>Luetaan lähdettä</value>
+  </data>
+  <data name="TransferStageSkipped" xml:space="preserve">
+    <value>Ohitettu olemassa oleva kohde</value>
+  </data>
+  <data name="TransferStageWriting" xml:space="preserve">
+    <value>Kirjoitetaan kohteeseen</value>
+  </data>
+  <data name="TransferStateDone" xml:space="preserve">
+    <value>Valmis</value>
+  </data>
+  <data name="TransferStateFailed" xml:space="preserve">
+    <value>Epäonnistui</value>
+  </data>
+  <data name="TransferStateQueued" xml:space="preserve">
+    <value>Jonossa</value>
+  </data>
+  <data name="TransferStateRunning" xml:space="preserve">
+    <value>Käynnissä</value>
+  </data>
+  <data name="TransferStateSkipped" xml:space="preserve">
+    <value>Ohitettu</value>
+  </data>
+  <data name="TransferredBytes" xml:space="preserve">
+    <value>{transferred, plural, one {# tavu} other {# tavua}}</value>
+  </data>
+  <data name="TransferredOfTotal" xml:space="preserve">
+    <value>{transferred, number} / {total, plural, one {# tavu} other {# tavua}}</value>
+  </data>
+  <data name="TransfersActive" xml:space="preserve">
+    <value>{count, plural, one {# tiedostosiirto on käynnissä.} other {# tiedostosiirtoa on käynnissä.}}</value>
+  </data>
+  <data name="TransfersComplete" xml:space="preserve">
+    <value>Siirrot valmiit</value>
+  </data>
+  <data name="TransfersFailed" xml:space="preserve">
+    <value>{count, plural, one {# siirto epäonnistui} other {# siirtoa epäonnistui}}</value>
+  </data>
+  <data name="TrashFolderAction" xml:space="preserve">
+    <value>Muuta roskakorikansio omaksesi ja vain sinulle yksityiseksi ja yritä uudelleen. Se sijaitsee yleensä kotikansiosi hakemistossa .local/share.</value>
+  </data>
+  <data name="TrashLostItem" xml:space="preserve">
+    <value>Roskakori ei ilmoittanut, mihin ”{name}” meni.</value>
+  </data>
+  <data name="TrashMoveFailed" xml:space="preserve">
+    <value>Kohdetta ”{name}” ei voitu siirtää roskakoriin. Yritä uudelleen.</value>
+  </data>
+  <data name="TrashNoFreeName" xml:space="preserve">
+    <value>Roskakorissa ei ole vapaata nimeä kohteelle ”{name}”.</value>
+  </data>
+  <data name="TrashOtherDisk" xml:space="preserve">
+    <value>”{name}” on eri levyllä kuin roskakori, joten sitä ei siirretty. Poista se sen sijaan.</value>
+  </data>
+  <data name="TrashOwnedByOther" xml:space="preserve">
+    <value>Roskakori kuuluu toiselle käyttäjälle, joten sinne ei siirretty mitään.</value>
+  </data>
+  <data name="TrashPermissionDenied" xml:space="preserve">
+    <value>Kohdetta ”{name}” ei voitu siirtää roskakoriin. Tarkista sen käyttöoikeudet ja yritä uudelleen.</value>
+  </data>
+  <data name="TrashRefused" xml:space="preserve">
+    <value>Roskakori hylkäsi kohteen ”{name}”.</value>
+  </data>
+  <data name="TrashWritableByOthers" xml:space="preserve">
+    <value>Muut tämän tietokoneen käyttäjät voivat muuttaa roskakoria, joten sinne ei siirretty mitään.</value>
+  </data>
+  <data name="TrustThisKey" xml:space="preserve">
+    <value>Luota tähän avaimeen…</value>
+  </data>
+  <data name="TrustingHostKey" xml:space="preserve">
+    <value>Merkitään tarkka tarkistettu palvelinavain luotetuksi…</value>
+  </data>
+  <data name="UnsupportedProvider" xml:space="preserve">
+    <value>Tarjoajaa ei tueta</value>
+  </data>
+  <data name="UploadPickerTitle" xml:space="preserve">
+    <value>Lähetä tiedosto</value>
+  </data>
+  <data name="VersionHeader" xml:space="preserve">
+    <value>Versio</value>
+  </data>
+  <data name="ViewModeName" xml:space="preserve">
+    <value>Tiedostonäkymätila</value>
+  </data>
+  <data name="ViewOptionsHeading" xml:space="preserve">
+    <value>Näkymäasetukset</value>
+  </data>
+  <data name="WaitForDestinationLoad" xml:space="preserve">
+    <value>Odota, että kohdekansion lataus valmistuu.</value>
+  </data>
+  <data name="WaitingForSavedProvider" xml:space="preserve">
+    <value>Odotetaan tallennettua tiedostontarjoajaa</value>
+  </data>
+  <data name="WaitingForSavedProviderDetail" xml:space="preserve">
+    <value>Tämä Tiedostot-paneeli odottaa edelleen tallennettua tiedostontarjoajaansa. Se ei vaihda toiseen tiedostontarjoajaan odottaessaan.</value>
+  </data>
+  <data name="WatchStopped" xml:space="preserve">
+    <value>Automaattiset tiedostopäivitykset pysähtyivät odottamattomasti. Yritä uudelleen päivittämällä sijainti.</value>
+  </data>
+  <data name="WebDavProviderCanceled" xml:space="preserve">
+    <value>WebDAV-toiminto peruutettiin.</value>
+  </data>
+  <data name="WebDavProviderCollectionMissing" xml:space="preserve">
+    <value>Ennakkoehdon vaatimaa WebDAV-kokoelmaa ei ole olemassa.</value>
+  </data>
+  <data name="WebDavProviderCollectionVersionMismatch" xml:space="preserve">
+    <value>Olemassa oleva WebDAV-kokoelma ei vastaa pyydettyä versiota.</value>
+  </data>
+  <data name="WebDavProviderCollectionVersionMissing" xml:space="preserve">
+    <value>WebDAV-kokoelman versio ei voi täsmätä, koska sitä ei ole olemassa.</value>
+  </data>
+  <data name="WebDavProviderCollectionVersionStale" xml:space="preserve">
+    <value>Pyydetty WebDAV-kokoelman versio on vanhentunut.</value>
+  </data>
+  <data name="WebDavProviderContinuationInvalid" xml:space="preserve">
+    <value>WebDAV-jatkotunnus ei kelpaa tälle kokoelmalle.</value>
+  </data>
+  <data name="WebDavProviderDeleteExists" xml:space="preserve">
+    <value>WebDAV-resurssi on olemassa, mutta poisto edellytti, ettei sitä ole olemassa.</value>
+  </data>
+  <data name="WebDavProviderHrefBasePath" xml:space="preserve">
+    <value>WebDAV-vastauksen href osoitti määritetyn peruspolun ulkopuolelle.</value>
+  </data>
+  <data name="WebDavProviderHrefOrigin" xml:space="preserve">
+    <value>WebDAV-vastauksen href osoitti määritetyn alkuperän ulkopuolelle.</value>
+  </data>
+  <data name="WebDavProviderInvalidLength" xml:space="preserve">
+    <value>WebDAV-tiedosto palautti virheellisen sisällön pituuden.</value>
+  </data>
+  <data name="WebDavProviderNoHref" xml:space="preserve">
+    <value>WebDAV-ominaisuusvastauksesta puuttui href.</value>
+  </data>
+  <data name="WebDavProviderNoRecursiveTransfer" xml:space="preserve">
+    <value>WebDAV-siirrot eivät tue rekursiivisia kokoelmien COPY- tai MOVE-toimintoja.</value>
+  </data>
+  <data name="WebDavProviderNoSelfDescription" xml:space="preserve">
+    <value>WebDAV-kokoelma ei kuvannut itseään.</value>
+  </data>
+  <data name="WebDavProviderNoShallowDelete" xml:space="preserve">
+    <value>RFC 4918 DELETE on kokoelmille rekursiivinen; kilpailutilanteeton matala poisto ei ole käytettävissä.</value>
+  </data>
+  <data name="WebDavProviderNoStrongETag" xml:space="preserve">
+    <value>WebDAV-resurssi ei antanut turvallisten muutosten edellyttämää vahvaa ETag-tunnistetta.</value>
+  </data>
+  <data name="WebDavProviderNonCollectionExists" xml:space="preserve">
+    <value>WebDAV-kohteessa on jo resurssi, joka ei ole kokoelma.</value>
+  </data>
+  <data name="WebDavProviderNotCollection" xml:space="preserve">
+    <value>WebDAV-sijainti ei ole kokoelma.</value>
+  </data>
+  <data name="WebDavProviderOtherLocation" xml:space="preserve">
+    <value>Sijainti kuuluu toiselle WebDAV-profiilille tai -auktoriteetille.</value>
+  </data>
+  <data name="WebDavProviderPageTooLarge" xml:space="preserve">
+    <value>Pyydetty WebDAV-luettelosivu on liian suuri.</value>
+  </data>
+  <data name="WebDavProviderPathRequired" xml:space="preserve">
+    <value>WebDAV edellyttää hierarkkista sijaintiosoitetta.</value>
+  </data>
+  <data name="WebDavProviderRangeIgnored" xml:space="preserve">
+    <value>WebDAV-palvelin ohitti nollasta poikkeavan tavuvälin; koko alkuosan lukeminen ylittäisi lukurajan.</value>
+  </data>
+  <data name="WebDavProviderRangeMismatch" xml:space="preserve">
+    <value>WebDAV-palvelin palautti osittaisen vastauksen eri tavuvälille.</value>
+  </data>
+  <data name="WebDavProviderReadCollection" xml:space="preserve">
+    <value>WebDAV-kokoelmaa ei voi lukea tiedostona.</value>
+  </data>
+  <data name="WebDavProviderReadOffset" xml:space="preserve">
+    <value>Pyydetty siirtymä ylittää WebDAV-resurssin lopun.</value>
+  </data>
+  <data name="WebDavProviderReadTooLarge" xml:space="preserve">
+    <value>Pyydetty luku ylittää tarjoajan rajatun lukemisen rajan.</value>
+  </data>
+  <data name="WebDavProviderRedirectBasePath" xml:space="preserve">
+    <value>WebDAV-pyyntö ohjattiin määritetyn peruspolun ulkopuolelle.</value>
+  </data>
+  <data name="WebDavProviderRedirectOrigin" xml:space="preserve">
+    <value>WebDAV-pyyntö ohjattiin määritetyn alkuperän ulkopuolelle.</value>
+  </data>
+  <data name="WebDavProviderRenameSame" xml:space="preserve">
+    <value>WebDAV-uudelleennimeämisen lähde ja kohde ovat identtiset.</value>
+  </data>
+  <data name="WebDavProviderResourceChanged" xml:space="preserve">
+    <value>WebDAV-resurssi muuttui ennen kuin sen pyydetty alue luettiin.</value>
+  </data>
+  <data name="WebDavProviderResourceMissing" xml:space="preserve">
+    <value>WebDAV-resurssia ei löytynyt sen ominaisuusvastauksesta.</value>
+  </data>
+  <data name="WebDavProviderResourceVersionStale" xml:space="preserve">
+    <value>Pyydetty WebDAV-resurssin versio on vanhentunut.</value>
+  </data>
+  <data name="WebDavProviderResponseEnded" xml:space="preserve">
+    <value>WebDAV-vastaus päättyi ennen kuin kaikki pyydetyt tavut vastaanotettiin.</value>
+  </data>
+  <data name="WebDavProviderResponseTooLarge" xml:space="preserve">
+    <value>WebDAV-ominaisuusvastaus ylittää määritetyn rajan.</value>
+  </data>
+  <data name="WebDavProviderResponseTooManyEntries" xml:space="preserve">
+    <value>WebDAV-ominaisuusvastaus sisältää liikaa kohteita.</value>
+  </data>
+  <data name="WebDavProviderRootCreate" xml:space="preserve">
+    <value>WebDAV-tarjoajan juurta ei voi luoda tai korvata.</value>
+  </data>
+  <data name="WebDavProviderRootDelete" xml:space="preserve">
+    <value>WebDAV-tarjoajan juurta ei voi poistaa.</value>
+  </data>
+  <data name="WebDavProviderRootRename" xml:space="preserve">
+    <value>WebDAV-tarjoajan juurta ei voi nimetä uudelleen tai korvata.</value>
+  </data>
+  <data name="WebDavProviderRootReplaceFile" xml:space="preserve">
+    <value>WebDAV-tarjoajan juurta ei voi korvata tiedostolla.</value>
+  </data>
+  <data name="WebDavProviderRootTransfer" xml:space="preserve">
+    <value>WebDAV-tarjoajan juurta ei voi siirtää tai korvata.</value>
+  </data>
+  <data name="WebDavProviderTooManyEntries" xml:space="preserve">
+    <value>WebDAV-kokoelma sisältää yli {count} rajattua kohdetta.</value>
+  </data>
+  <data name="WebDavProviderTransferSame" xml:space="preserve">
+    <value>WebDAV-siirron lähde ja kohde ovat identtiset.</value>
+  </data>
+  <data name="WebDavProviderUnencodablePath" xml:space="preserve">
+    <value>WebDAV-polku sisältää tekstiä, jota ei voi koodata URI-segmentiksi.</value>
+  </data>
+  <data name="WebDavProviderUnreadableVersion" xml:space="preserve">
+    <value>WebDAV-palvelin lähetti versiotunnisteen, jota Asura ei voinut lukea. Päivitä ja yritä uudelleen.</value>
+  </data>
+  <data name="WebDavProviderUnsafeName" xml:space="preserve">
+    <value>WebDAV-href sisältää nimen, jota ei voi esittää turvallisesti.</value>
+  </data>
+  <data name="WebDavProviderUploadIncomplete" xml:space="preserve">
+    <value>WebDAV-siirtokerros ei lukenut kaikkea ilmoitettua lähetyssisältöä.</value>
+  </data>
+  <data name="WebDavUriAbsolute" xml:space="preserve">
+    <value>WebDAV-perus-URI:n on oltava absoluuttinen URI.</value>
+  </data>
+  <data name="WebDavUriRequired" xml:space="preserve">
+    <value>WebDAV-perus-URI on pakollinen.</value>
+  </data>
+  <data name="WebPageOpenFailed" xml:space="preserve">
+    <value>Asura ei voinut avata verkkosivua. Yritä uudelleen.</value>
+  </data>
+  <data name="WebPagePreviewUnavailable" xml:space="preserve">
+    <value>Verkkosivujen esikatselu ei ole käytettävissä tässä sijainnissa.</value>
+  </data>
+  <data name="WebPreviewUnavailable" xml:space="preserve">
+    <value>Verkkosivuja ei voi esikatsella tällä tietokoneella.</value>
+  </data>
+  <data name="WholeFileUnsupported" xml:space="preserve">
+    <value>Kokonaisia tiedostoja ei voi avata tästä sijainnista.</value>
+  </data>
+</root>

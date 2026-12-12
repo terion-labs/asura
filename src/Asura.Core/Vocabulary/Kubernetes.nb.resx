@@ -1,0 +1,1608 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="ActionsTab" xml:space="preserve">
+    <value>Handlinger</value>
+  </data>
+  <data name="AddConnection" xml:space="preserve">
+    <value>Legg til Kubernetes-tilkobling…</value>
+  </data>
+  <data name="AgeColumn" xml:space="preserve">
+    <value>Alder</value>
+  </data>
+  <data name="AgeJustNow" xml:space="preserve">
+    <value>akkurat nå</value>
+  </data>
+  <data name="AllNamespaces" xml:space="preserve">
+    <value>Alle navnerom</value>
+  </data>
+  <data name="AllowEmptyDirDeletion" xml:space="preserve">
+    <value>Tillat sletting av emptyDir-data</value>
+  </data>
+  <data name="AllowUnmanagedPods" xml:space="preserve">
+    <value>Tillat uadministrerte poder</value>
+  </data>
+  <data name="AnnotationsToggle" xml:space="preserve">
+    <value>Annotasjoner</value>
+  </data>
+  <data name="ApplyOrDiscardBeforeNamespace" xml:space="preserve">
+    <value>Bruk eller forkast manifestendringene dine før du bytter navnerom.</value>
+  </data>
+  <data name="ApplyOrDiscardBeforeNavigating" xml:space="preserve">
+    <value>Bruk eller forkast manifestendringene dine før du navigerer.</value>
+  </data>
+  <data name="BackToResources" xml:space="preserve">
+    <value>Tilbake til ressurser</value>
+  </data>
+  <data name="BrowseContainerFiles" xml:space="preserve">
+    <value>Bla gjennom containerfiler</value>
+  </data>
+  <data name="CatalogPanelConnectionMissing" xml:space="preserve">
+    <value>Et panel bruker en Kubernetes-tilkobling som ikke lenger finnes. Velg en annen tilkobling for det.</value>
+  </data>
+  <data name="CatalogTunnelInvalid" xml:space="preserve">
+    <value>SSH-tunnelen for Kubernetes må være en SSH-tilkobling som ikke går gjennom en annen vert.</value>
+  </data>
+  <data name="ChangeReleaseTab" xml:space="preserve">
+    <value>Endre utgivelse</value>
+  </data>
+  <data name="ChartReferenceHint" xml:space="preserve">
+    <value>En OCI-referanse festet med @sha256:…</value>
+  </data>
+  <data name="ChartReferenceLabel" xml:space="preserve">
+    <value>Chart-referanse</value>
+  </data>
+  <data name="ChartReferenceName" xml:space="preserve">
+    <value>Festet Helm OCI-chart</value>
+  </data>
+  <data name="ChartVersionHint" xml:space="preserve">
+    <value>Den nøyaktige versjonen som skal installeres.</value>
+  </data>
+  <data name="ChartVersionLabel" xml:space="preserve">
+    <value>Chart-versjon</value>
+  </data>
+  <data name="ChartVersionName" xml:space="preserve">
+    <value>Helm chart-versjon</value>
+  </data>
+  <data name="ChooseContainerWatermark" xml:space="preserve">
+    <value>Velg container</value>
+  </data>
+  <data name="ChooseNamespaceTooltip" xml:space="preserve">
+    <value>Velg navnerom</value>
+  </data>
+  <data name="CloseDetailsName" xml:space="preserve">
+    <value>Lukk ressursdetaljer</value>
+  </data>
+  <data name="CloseDetailsTooltip" xml:space="preserve">
+    <value>Lukk detaljer</value>
+  </data>
+  <data name="ClosePanel" xml:space="preserve">
+    <value>Lukk Kubernetes-panel</value>
+  </data>
+  <data name="ConditionsHeading" xml:space="preserve">
+    <value>Tilstander</value>
+  </data>
+  <data name="ConfirmHelmChange" xml:space="preserve">
+    <value>Bekreft Helm-endring</value>
+  </data>
+  <data name="ConfirmNodeButton" xml:space="preserve">
+    <value>Bekreft</value>
+  </data>
+  <data name="ConfirmOperationButton" xml:space="preserve">
+    <value>Bekreft</value>
+  </data>
+  <data name="ConflictError" xml:space="preserve">
+    <value>Ressursen ble endret på klyngen etter at du lastet den inn. Oppdater, se gjennom den og prøv igjen.</value>
+  </data>
+  <data name="ConnectBody" xml:space="preserve">
+    <value>Velg en lagret tilkobling fra tilkoblingsmenyen, eller legg til en eksplisitt kubeconfig-kontekst. Den gjeldende kubectl-konteksten din forblir uendret.</value>
+  </data>
+  <data name="ConnectHeading" xml:space="preserve">
+    <value>Koble til en Kubernetes-klynge</value>
+  </data>
+  <data name="ConnectSettingsError" xml:space="preserve">
+    <value>Asura kan ikke koble til med denne tilkoblingens Kubernetes-innstillinger. Rediger tilkoblingen for å sjekke kontekst, legitimasjon og server, og oppdater deretter.</value>
+  </data>
+  <data name="ConnectionFailedError" xml:space="preserve">
+    <value>Asura kunne ikke nå klyngen. Sjekk arbeidsområdets nettverkstilkobling og klyngens adresse, og oppdater deretter.</value>
+  </data>
+  <data name="ConnectionFieldsInvalid" xml:space="preserve">
+    <value>Angi et navn, en kubeconfig-bane, en eksplisitt kontekst og et gyldig navnerom.</value>
+  </data>
+  <data name="ConnectionGone" xml:space="preserve">
+    <value>Den Kubernetes-tilkoblingen finnes ikke lenger.</value>
+  </data>
+  <data name="ContainerLabel" xml:space="preserve">
+    <value>Container</value>
+  </data>
+  <data name="ContainerNotReady" xml:space="preserve">
+    <value>Ikke klar</value>
+  </data>
+  <data name="ContainerReady" xml:space="preserve">
+    <value>Klar</value>
+  </data>
+  <data name="ContainerRestarts" xml:space="preserve">
+    <value>Omstarter: {count}</value>
+  </data>
+  <data name="ContainerStateExit" xml:space="preserve">
+    <value>{state} · Avslutningskode {code}</value>
+  </data>
+  <data name="ContainersHeading" xml:space="preserve">
+    <value>Containere</value>
+  </data>
+  <data name="ContextDescriptionInsecure" xml:space="preserve">
+    <value>{server} · {authentication} · TLS-verifisering deaktivert i konfigurasjonen</value>
+  </data>
+  <data name="ContextName" xml:space="preserve">
+    <value>Kubernetes-kontekst</value>
+  </data>
+  <data name="ControlledByColumn" xml:space="preserve">
+    <value>Kontrollert av</value>
+  </data>
+  <data name="CordonNodeButton" xml:space="preserve">
+    <value>Sperr node</value>
+  </data>
+  <data name="CordonReviewed" xml:space="preserve">
+    <value>Sperr {node}. Servertørrkjøringen var vellykket.</value>
+  </data>
+  <data name="CpuHistoryName" xml:space="preserve">
+    <value>CPU-historikk for containeren {container} den siste timen</value>
+  </data>
+  <data name="CredentialCommandDetails" xml:space="preserve">
+    <value>{command}
+Miljøvariabelnavn: {names}
+Fingeravtrykk: {fingerprint}</value>
+  </data>
+  <data name="CredentialFilesList" xml:space="preserve">
+    <value>Legitimasjonsfiler som leses ved tilkobling:
+{paths}</value>
+  </data>
+  <data name="CurrentResourceHeading" xml:space="preserve">
+    <value>Gjeldende ressurs</value>
+  </data>
+  <data name="CurrentResourceName" xml:space="preserve">
+    <value>Gjeldende Kubernetes-ressurs</value>
+  </data>
+  <data name="CurrentUsageUnavailable" xml:space="preserve">
+    <value>Gjeldende bruk er ikke tilgjengelig. {reason}</value>
+  </data>
+  <data name="DeclaredPorts" xml:space="preserve">
+    <value>Deklarerte porter: {ports}</value>
+  </data>
+  <data name="DefaultContainer" xml:space="preserve">
+    <value>standardcontainer</value>
+  </data>
+  <data name="DeleteDescription" xml:space="preserve">
+    <value>Slett</value>
+  </data>
+  <data name="DetailsSecretHidden" xml:space="preserve">
+    <value>Hemmelige verdier er skjult.</value>
+  </data>
+  <data name="DetailsSelectPrompt" xml:space="preserve">
+    <value>Velg en ressurs for å inspisere egenskapene.</value>
+  </data>
+  <data name="DetailsTooLarge" xml:space="preserve">
+    <value>Ressursen er for stor for egenskapsvisningen.</value>
+  </data>
+  <data name="DetailsUnavailable" xml:space="preserve">
+    <value>Strukturerte egenskaper er ikke tilgjengelige for denne ressursen.</value>
+  </data>
+  <data name="Discard" xml:space="preserve">
+    <value>Forkast</value>
+  </data>
+  <data name="DiscardBeforeNamespaceChange" xml:space="preserve">
+    <value>Forkast eller bruk manifestendringene før du bytter navnerom.</value>
+  </data>
+  <data name="DiscardBeforeResourceChange" xml:space="preserve">
+    <value>Forkast eller bruk manifestendringene før du bytter ressurs.</value>
+  </data>
+  <data name="DiscardBeforeTypeChange" xml:space="preserve">
+    <value>Forkast eller bruk manifestendringene før du bytter ressurstype.</value>
+  </data>
+  <data name="DiskColumn" xml:space="preserve">
+    <value>Disk</value>
+  </data>
+  <data name="DiskRootFilesystem" xml:space="preserve">
+    <value>Disk · rotfilsystem (/)</value>
+  </data>
+  <data name="DiskUsageDetail" xml:space="preserve">
+    <value>{used} / {capacity} brukt · Rotfilsystem (/)</value>
+  </data>
+  <data name="DiskUsageUnavailable" xml:space="preserve">
+    <value>Bruk av rotfilsystem (/) er ikke tilgjengelig</value>
+  </data>
+  <data name="DrainBlockEmptyDir" xml:space="preserve">
+    <value>Blokkert: bruker emptyDir-data</value>
+  </data>
+  <data name="DrainBlockUnmanaged" xml:space="preserve">
+    <value>Blokkert: ikke administrert av en kontroller</value>
+  </data>
+  <data name="DrainBlocked" xml:space="preserve">
+    <value>Tømmingen startet ikke: noen poder blokkerer den.</value>
+  </data>
+  <data name="DrainCompleted" xml:space="preserve">
+    <value>Tømming fullført. Alle poder ble evakuert eller hoppet over.</value>
+  </data>
+  <data name="DrainHeading" xml:space="preserve">
+    <value>Tømming</value>
+  </data>
+  <data name="DrainNodeButton" xml:space="preserve">
+    <value>Tøm node</value>
+  </data>
+  <data name="DrainNotDispatched" xml:space="preserve">
+    <value>Tømmingen startet ikke: kunne ikke sperre noden.</value>
+  </data>
+  <data name="DrainOutcomeUnknown" xml:space="preserve">
+    <value>Ukjent resultat av tømmingen. Inspiser noden før du prøver på nytt.</value>
+  </data>
+  <data name="DrainPartial" xml:space="preserve">
+    <value>Tømmingen stoppet halvveis. Gå gjennom hver pod nedenfor før du starter en ny operasjon.</value>
+  </data>
+  <data name="DrainPodBlocked" xml:space="preserve">
+    <value>Blokkert</value>
+  </data>
+  <data name="DrainPodEvicted" xml:space="preserve">
+    <value>Evakuert</value>
+  </data>
+  <data name="DrainPodEvictionAccepted" xml:space="preserve">
+    <value>Evakuering godtatt</value>
+  </data>
+  <data name="DrainPodNotEvicted" xml:space="preserve">
+    <value>Ikke evakuert</value>
+  </data>
+  <data name="DrainPodOutcomeUnknown" xml:space="preserve">
+    <value>Ukjent resultat</value>
+  </data>
+  <data name="DrainPodOutcomeWithReason" xml:space="preserve">
+    <value>{outcome}: {reason}</value>
+  </data>
+  <data name="DrainPodSkipped" xml:space="preserve">
+    <value>Hoppet over</value>
+  </data>
+  <data name="DrainReasonBlockers" xml:space="preserve">
+    <value>forhåndsvisningen har poder som blokkerer tømmingen</value>
+  </data>
+  <data name="DrainReasonBudget" xml:space="preserve">
+    <value>et forstyrrelsesbudsjett eller en hastighetsgrense avviste evakueringen</value>
+  </data>
+  <data name="DrainReasonCanceled" xml:space="preserve">
+    <value>tømmingen ble avbrutt eller fikk tidsavbrudd</value>
+  </data>
+  <data name="DrainReasonConflict" xml:space="preserve">
+    <value>endret på serveren</value>
+  </data>
+  <data name="DrainReasonFinalCheck" xml:space="preserve">
+    <value>den endelige kontrollen av noden kunne ikke kjøres</value>
+  </data>
+  <data name="DrainReasonForbidden" xml:space="preserve">
+    <value>tilgang nektet</value>
+  </data>
+  <data name="DrainReasonNoAnswer" xml:space="preserve">
+    <value>tilkoblingen ble avsluttet før klyngen svarte</value>
+  </data>
+  <data name="DrainReasonNotFound" xml:space="preserve">
+    <value>finnes ikke lenger</value>
+  </data>
+  <data name="DrainReasonOther" xml:space="preserve">
+    <value>klyngen rapporterte en feil</value>
+  </data>
+  <data name="DrainReasonRateLimited" xml:space="preserve">
+    <value>klyngen begrenser hastigheten på forespørsler</value>
+  </data>
+  <data name="DrainReasonStillOnNode" xml:space="preserve">
+    <value>kjører fortsatt på noden</value>
+  </data>
+  <data name="DrainReasonUncordoned" xml:space="preserve">
+    <value>sperren på noden ble opphevet under tømmingen</value>
+  </data>
+  <data name="DrainReasonUnreachable" xml:space="preserve">
+    <value>kunne ikke nå klyngen</value>
+  </data>
+  <data name="DrainResultWithReason" xml:space="preserve">
+    <value>{result} Årsak: {reason}.</value>
+  </data>
+  <data name="DrainReviewed" xml:space="preserve">
+    <value>Tøm {node}. Forhåndsvisningen utløper kl. {time}. Tømming sperrer noden og evakuerer poder; den kan fullføres delvis og respekterer forstyrrelsesbudsjetter.</value>
+  </data>
+  <data name="DrainSkipCompleted" xml:space="preserve">
+    <value>Hoppet over (allerede fullført)</value>
+  </data>
+  <data name="DrainSkipDaemonSet" xml:space="preserve">
+    <value>Hoppet over (DaemonSet)</value>
+  </data>
+  <data name="DrainSkipStaticPod" xml:space="preserve">
+    <value>Hoppet over (statisk pod)</value>
+  </data>
+  <data name="DrainSummaryWithCordon" xml:space="preserve">
+    <value>{summary} {cordon}</value>
+  </data>
+  <data name="DrainWillEvict" xml:space="preserve">
+    <value>Blir evakuert</value>
+  </data>
+  <data name="DryRun" xml:space="preserve">
+    <value>Tørrkjøring</value>
+  </data>
+  <data name="DryRunResultHeading" xml:space="preserve">
+    <value>Resultat av servertørrkjøring</value>
+  </data>
+  <data name="EmptyScopeBody" xml:space="preserve">
+    <value>Velg et annet navnerom eller tøm filteret.</value>
+  </data>
+  <data name="EmptyScopeHeading" xml:space="preserve">
+    <value>Ingen ressurser i dette omfanget</value>
+  </data>
+  <data name="EphemeralContainerName" xml:space="preserve">
+    <value>Midlertidig · {name}</value>
+  </data>
+  <data name="ErrorNoticeTitle" xml:space="preserve">
+    <value>Kubernetes-feil</value>
+  </data>
+  <data name="ErrorStatusBusy" xml:space="preserve">
+    <value>Klyngen er opptatt</value>
+  </data>
+  <data name="ErrorStatusConfiguration" xml:space="preserve">
+    <value>Tilkoblingsinnstillinger må sjekkes</value>
+  </data>
+  <data name="ErrorStatusConflict" xml:space="preserve">
+    <value>Endret på serveren</value>
+  </data>
+  <data name="ErrorStatusConnectionFailed" xml:space="preserve">
+    <value>Kan ikke koble til klyngen</value>
+  </data>
+  <data name="ErrorStatusExpired" xml:space="preserve">
+    <value>Utdatert</value>
+  </data>
+  <data name="ErrorStatusFailed" xml:space="preserve">
+    <value>Forespørselen mislyktes</value>
+  </data>
+  <data name="ErrorStatusForbidden" xml:space="preserve">
+    <value>Tilgang nektet</value>
+  </data>
+  <data name="ErrorStatusInvalidResponse" xml:space="preserve">
+    <value>Uventet svar fra klyngen</value>
+  </data>
+  <data name="ErrorStatusNotFound" xml:space="preserve">
+    <value>Ikke funnet</value>
+  </data>
+  <data name="ErrorStatusTargetChanged" xml:space="preserve">
+    <value>Klyngen ble endret</value>
+  </data>
+  <data name="ErrorStatusTooLarge" xml:space="preserve">
+    <value>Svaret er for stort</value>
+  </data>
+  <data name="ErrorStatusUnauthorized" xml:space="preserve">
+    <value>Innlogging kreves</value>
+  </data>
+  <data name="ErrorStatusUnavailable" xml:space="preserve">
+    <value>Klynge utilgjengelig</value>
+  </data>
+  <data name="ErrorStatusUnsupported" xml:space="preserve">
+    <value>Støttes ikke av denne klyngen</value>
+  </data>
+  <data name="EventsFirstHundred" xml:space="preserve">
+    <value>Viser de første 100 relaterte hendelsene.</value>
+  </data>
+  <data name="EventsForbidden" xml:space="preserve">
+    <value>Du har ikke tillatelse til å lese hendelser i dette navnerommet.</value>
+  </data>
+  <data name="EventsHeading" xml:space="preserve">
+    <value>Hendelser</value>
+  </data>
+  <data name="EventsLoading" xml:space="preserve">
+    <value>Laster inn relaterte hendelser…</value>
+  </data>
+  <data name="EventsNeedIdentity" xml:space="preserve">
+    <value>Hendelser krever en gyldig ressursidentitet.</value>
+  </data>
+  <data name="EventsNotDiscovered" xml:space="preserve">
+    <value>Hendelser er ikke tilgjengelige i API-oppdagelsen.</value>
+  </data>
+  <data name="EventsSelectPrompt" xml:space="preserve">
+    <value>Velg en ressurs for å inspisere hendelsene.</value>
+  </data>
+  <data name="EventsUnavailable" xml:space="preserve">
+    <value>Relaterte hendelser er ikke tilgjengelige. Oppdater ressursen for å prøve igjen.</value>
+  </data>
+  <data name="FilesAccessDenied" xml:space="preserve">
+    <value>Containerens bruker kan ikke lese denne plasseringen.</value>
+  </data>
+  <data name="FilesCommandFailed" xml:space="preserve">
+    <value>Filkommandoen for containeren mislyktes. Sjekk banen og nødvendige containerverktøy.</value>
+  </data>
+  <data name="FilesExecUnavailable" xml:space="preserve">
+    <value>Asura kan ikke lese denne containeren. Sjekk at poden fortsatt finnes, at du har tillatelse til å kjøre kommandoer i den, og at arbeidsområdet er tilkoblet.</value>
+  </data>
+  <data name="FilesFolderTooLarge" xml:space="preserve">
+    <value>Denne mappen overskrider grensen på 10 000 oppføringer for blaing.</value>
+  </data>
+  <data name="FilesLocationOutside" xml:space="preserve">
+    <value>Filplasseringen eller svaret tilhører ikke denne containeren.</value>
+  </data>
+  <data name="FilesPathMissing" xml:space="preserve">
+    <value>Banen mangler eller er ikke en vanlig fil eller mappe.</value>
+  </data>
+  <data name="FilesReadOnly" xml:space="preserve">
+    <value>Blaing i Kubernetes-containere er skrivebeskyttet.</value>
+  </data>
+  <data name="FilesReadTimedOut" xml:space="preserve">
+    <value>Lesing av containerfil fikk tidsavbrudd. Sjekk containeren og prøv igjen.</value>
+  </data>
+  <data name="FilesStreamFailed" xml:space="preserve">
+    <value>Filstrømmen fra containeren mislyktes eller overskred størrelsesgrensen.</value>
+  </data>
+  <data name="FilesToolsMissing" xml:space="preserve">
+    <value>Containerfiler krever /bin/sh og head i den valgte containeren.</value>
+  </data>
+  <data name="FindBackingPods" xml:space="preserve">
+    <value>Finn klare underliggende poder</value>
+  </data>
+  <data name="FollowLogs" xml:space="preserve">
+    <value>Følg</value>
+  </data>
+  <data name="FollowLogsName" xml:space="preserve">
+    <value>Følg pod-logger</value>
+  </data>
+  <data name="FollowLogsTooltip" xml:space="preserve">
+    <value>Fortsett å vise nye logglinjer etter hvert som de kommer inn</value>
+  </data>
+  <data name="ForbiddenError" xml:space="preserve">
+    <value>Tilgang nektet for dette omfanget. Angi et tillatt navnerom og oppdater, eller gå gjennom Kubernetes-tillatelsene dine.</value>
+  </data>
+  <data name="ForceOwnership" xml:space="preserve">
+    <value>Tving felteierskap</value>
+  </data>
+  <data name="ForceOwnershipTooltip" xml:space="preserve">
+    <value>Erstatt motstridende felteierskap eksplisitt. En ny tørrkjøring kreves.</value>
+  </data>
+  <data name="ForwardAddressName" xml:space="preserve">
+    <value>Lokal adresse for videresending</value>
+  </data>
+  <data name="ForwardConnectionLostError" xml:space="preserve">
+    <value>Videresendingen stoppet fordi tilkoblingen til klyngen ble brutt. Start den på nytt.</value>
+  </data>
+  <data name="ForwardDatabaseCredentialsInvalid" xml:space="preserve">
+    <value>Gå gjennom databasenavn og brukernavn for denne driveren.</value>
+  </data>
+  <data name="ForwardDatabaseDriverName" xml:space="preserve">
+    <value>Videresendt databasedriver</value>
+  </data>
+  <data name="ForwardDatabaseName" xml:space="preserve">
+    <value>Videresendt databasenavn</value>
+  </data>
+  <data name="ForwardDatabaseNote" xml:space="preserve">
+    <value>Midlertidig tilkobling. Åpne videresendingen på nytt etter omstart av Asura. Legitimasjon lagres ikke.</value>
+  </data>
+  <data name="ForwardDatabaseWatermark" xml:space="preserve">
+    <value>Database</value>
+  </data>
+  <data name="ForwardDestinationInvalid" xml:space="preserve">
+    <value>Velg et bestemt Service-mål eller angi en podport mellom 1 og 65535.</value>
+  </data>
+  <data name="ForwardForbiddenError" xml:space="preserve">
+    <value>Videresendingen stoppet fordi klyngen nektet tilgang til poden. Sjekk tillatelsene dine, og start den på nytt.</value>
+  </data>
+  <data name="ForwardHint" xml:space="preserve">
+    <value>Asura velger en ledig lokal port. Videresendinger forblir aktive til du stopper dem eller lukker arbeidsområdet.</value>
+  </data>
+  <data name="ForwardOpenFailed" xml:space="preserve">
+    <value>Arbeidsområdets nettverk kunne ikke åpne denne videresendingen. Sjekk arbeidsområdets nettverkstilkobling, og prøv igjen.</value>
+  </data>
+  <data name="ForwardPasswordName" xml:space="preserve">
+    <value>Øktpassord for videresendt database</value>
+  </data>
+  <data name="ForwardPasswordWatermark" xml:space="preserve">
+    <value>Øktpassord</value>
+  </data>
+  <data name="ForwardStatusActive" xml:space="preserve">
+    <value>Aktiv</value>
+  </data>
+  <data name="ForwardStatusConnectionClosed" xml:space="preserve">
+    <value>Tilkobling lukket</value>
+  </data>
+  <data name="ForwardStatusEnded" xml:space="preserve">
+    <value>Videresendingstilkobling avsluttet</value>
+  </data>
+  <data name="ForwardStatusStopped" xml:space="preserve">
+    <value>Stoppet</value>
+  </data>
+  <data name="ForwardStoppedError" xml:space="preserve">
+    <value>Videresendingen stoppet. Start den på nytt.</value>
+  </data>
+  <data name="ForwardTargetGoneError" xml:space="preserve">
+    <value>Videresendingen stoppet fordi poden ble erstattet eller fjernet. Start en ny videresending.</value>
+  </data>
+  <data name="ForwardUsernameName" xml:space="preserve">
+    <value>Brukernavn for videresendt database</value>
+  </data>
+  <data name="ForwardedDatabaseTitle" xml:space="preserve">
+    <value>Videresendt database</value>
+  </data>
+  <data name="GroupAccessControl" xml:space="preserve">
+    <value>Tilgangskontroll</value>
+  </data>
+  <data name="GroupCluster" xml:space="preserve">
+    <value>Klynge</value>
+  </data>
+  <data name="GroupConfig" xml:space="preserve">
+    <value>Konfigurasjon</value>
+  </data>
+  <data name="GroupCustomResources" xml:space="preserve">
+    <value>Egendefinerte ressurser</value>
+  </data>
+  <data name="GroupNetwork" xml:space="preserve">
+    <value>Nettverk</value>
+  </data>
+  <data name="GroupStorage" xml:space="preserve">
+    <value>Lagring</value>
+  </data>
+  <data name="GroupWorkloads" xml:space="preserve">
+    <value>Arbeidsbelastninger</value>
+  </data>
+  <data name="HelmApplied" xml:space="preserve">
+    <value>Helm-endringen ble brukt. Last inn utgivelser på nytt for å inspisere resultatet.</value>
+  </data>
+  <data name="HelmChangeInputError" xml:space="preserve">
+    <value>Asura kan ikke klargjøre denne Helm-endringen. For en oppgradering må du angi en OCI chart-referanse festet med @sha256 og fullstendig sjekksum, en nøyaktig chart-versjon og verdier som én YAML- eller JSON-tilordning. Se deretter gjennom endringen på nytt.</value>
+  </data>
+  <data name="HelmChangeLabel" xml:space="preserve">
+    <value>Endring</value>
+  </data>
+  <data name="HelmChangeName" xml:space="preserve">
+    <value>Helm-endring</value>
+  </data>
+  <data name="HelmChangeOther" xml:space="preserve">
+    <value>Helm-endring</value>
+  </data>
+  <data name="HelmChangeRollBack" xml:space="preserve">
+    <value>Rull tilbake</value>
+  </data>
+  <data name="HelmChangeStatusInitial" xml:space="preserve">
+    <value>Se gjennom den nøyaktige utgivelsesendringen før du bekrefter.</value>
+  </data>
+  <data name="HelmChangeUninstall" xml:space="preserve">
+    <value>Avinstaller</value>
+  </data>
+  <data name="HelmChangeUpgrade" xml:space="preserve">
+    <value>Oppgrader</value>
+  </data>
+  <data name="HelmCheckedNotApplied" xml:space="preserve">
+    <value>Helm-endringen ble kontrollert, men ikke brukt. Se gjennom den på nytt for å bruke den.</value>
+  </data>
+  <data name="HelmForbiddenError" xml:space="preserve">
+    <value>Du har ikke tillatelse til å lese Helm-utgivelser i dette navnerommet. Velg et annet navnerom, eller gå gjennom Kubernetes-tillatelsene dine.</value>
+  </data>
+  <data name="HelmHooksRun" xml:space="preserve">
+    <value>Hooks kjøres</value>
+  </data>
+  <data name="HelmHooksSkipped" xml:space="preserve">
+    <value>Hooks hoppes over</value>
+  </data>
+  <data name="HelmInputError" xml:space="preserve">
+    <value>Asura kan ikke lese denne Helm-utgivelsen. Sjekk navnerommet du oppga, og oppdater deretter.</value>
+  </data>
+  <data name="HelmNoValues" xml:space="preserve">
+    <value>ingen</value>
+  </data>
+  <data name="HelmNotDispatched" xml:space="preserve">
+    <value>Helm-endringen ble ikke sendt til klyngen. Se gjennom den på nytt for å prøve igjen.</value>
+  </data>
+  <data name="HelmOutcomeUnknown" xml:space="preserve">
+    <value>Ukjent Helm-resultat. Last inn utgivelseshistorikken på nytt før du prøver igjen.</value>
+  </data>
+  <data name="HelmReleaseCount" xml:space="preserve">
+    <value>{count, plural, =0 {Ingen Helm-utgivelser} one {# Helm-utgivelse} other {# Helm-utgivelser}}</value>
+  </data>
+  <data name="HelmReleasesTitle" xml:space="preserve">
+    <value>Helm-utgivelser</value>
+  </data>
+  <data name="HelmReviewChart" xml:space="preserve">
+    <value>Chart: {chart} · versjon {version}</value>
+  </data>
+  <data name="HelmReviewChartRollback" xml:space="preserve">
+    <value>Chart: {chart} · versjon {version} · Rull tilbake til revisjon {revision}</value>
+  </data>
+  <data name="HelmReviewFooter" xml:space="preserve">
+    <value>{hooks} · {values} · Utløper {time}. Helm kontrollerer revisjonen før sending; samtidige endringer i utgivelsen kan fortsatt skape kappløp.</value>
+  </data>
+  <data name="HelmReviewHeader" xml:space="preserve">
+    <value>{change}: {release} · revisjon {revision}.</value>
+  </data>
+  <data name="HelmRevisionNumber" xml:space="preserve">
+    <value>Revisjon {number}</value>
+  </data>
+  <data name="HelmRollbackRevisionInvalid" xml:space="preserve">
+    <value>Angi en positiv tilbakerullingsrevisjon fra denne utgivelseshistorikken.</value>
+  </data>
+  <data name="HelmUnavailableError" xml:space="preserve">
+    <value>Helm er ikke tilgjengelig der dette arbeidsområdet kjører kommandoer. Installer Helm der, og oppdater deretter.</value>
+  </data>
+  <data name="HelmUnchanged" xml:space="preserve">
+    <value>uendret</value>
+  </data>
+  <data name="HelmValuesHash" xml:space="preserve">
+    <value>Verdier SHA256: {hash}</value>
+  </data>
+  <data name="HelmValuesKept" xml:space="preserve">
+    <value>Gjeldende verdier beholdes</value>
+  </data>
+  <data name="HelmValuesReplaced" xml:space="preserve">
+    <value>Gjeldende verdier erstattes</value>
+  </data>
+  <data name="HelmViewName" xml:space="preserve">
+    <value>Visning av Helm-utgivelse</value>
+  </data>
+  <data name="HistoryCanceled" xml:space="preserve">
+    <value>Historikkforespørselen ble avbrutt eller fikk tidsavbrudd.</value>
+  </data>
+  <data name="HistoryExpiredFinishEdits" xml:space="preserve">
+    <value>Ressurshistorikken utløp. Fullfør manifestredigeringene dine, og oppdater deretter.</value>
+  </data>
+  <data name="HistoryExpiredReloading" xml:space="preserve">
+    <value>Ressurshistorikken utløp. Laster inn på nytt…</value>
+  </data>
+  <data name="HistoryForbidden" xml:space="preserve">
+    <value>Tilgang til historikk er nektet for denne tjenesten.</value>
+  </data>
+  <data name="HistoryLoading" xml:space="preserve">
+    <value>Laster inn den siste timen…</value>
+  </data>
+  <data name="HistoryNone" xml:space="preserve">
+    <value>Ingen historikk tilgjengelig fra denne tjenesten for denne poden.</value>
+  </data>
+  <data name="HistoryRange" xml:space="preserve">
+    <value>{start}–{end} · 1-minutts målinger · Kan inkludere tidligere poder med dette navnet.</value>
+  </data>
+  <data name="HistoryStatusInitial" xml:space="preserve">
+    <value>Velg en Prometheus-tjeneste i klyngen. Historikken dekker dette podnavnet, inkludert erstatninger.</value>
+  </data>
+  <data name="InitContainerName" xml:space="preserve">
+    <value>Init · {name}</value>
+  </data>
+  <data name="InspectorViewName" xml:space="preserve">
+    <value>Ressursdetaljvisning</value>
+  </data>
+  <data name="InvalidResponseError" xml:space="preserve">
+    <value>Klyngen sendte et svar Asura ikke kunne lese. Oppdater for å prøve igjen.</value>
+  </data>
+  <data name="KubeconfigReviewFailedError" xml:space="preserve">
+    <value>Asura kunne ikke se gjennom den kubeconfig-filen. Prøv igjen.</value>
+  </data>
+  <data name="KubeconfigReviewUnsupportedError" xml:space="preserve">
+    <value>Gjennomgang av en kubeconfig-fil er ikke tilgjengelig der dette arbeidsområdet kjører kommandoer.</value>
+  </data>
+  <data name="KubeconfigUnreadableError" xml:space="preserve">
+    <value>Asura kunne ikke lese den kubeconfig-filen. Sjekk at banen peker til en lesbar kubeconfig-fil, og se gjennom den på nytt.</value>
+  </data>
+  <data name="KubernetesProfileValidationConfigurationTrust" xml:space="preserve">
+    <value>Tillit til Kubernetes-konfigurasjon må være et SHA-256-fingeravtrykk.</value>
+  </data>
+  <data name="KubernetesProfileValidationCredentialTrust" xml:space="preserve">
+    <value>Tillit til legitimasjonsprogram må være et SHA-256-fingeravtrykk.</value>
+  </data>
+  <data name="KubernetesProfileValidationIdentity" xml:space="preserve">
+    <value>En Kubernetes-profil krever en identitet, et navn og en eksplisitt kontekst.</value>
+  </data>
+  <data name="KubernetesProfileValidationKubeconfigPath" xml:space="preserve">
+    <value>Den koblede kubeconfig-banen er ugyldig.</value>
+  </data>
+  <data name="KubernetesProfileValidationManagedReference" xml:space="preserve">
+    <value>Den administrerte konfigurasjonsreferansen er ugyldig.</value>
+  </data>
+  <data name="KubernetesProfileValidationNamespace" xml:space="preserve">
+    <value>Standardnavnerommet for Kubernetes er ugyldig.</value>
+  </data>
+  <data name="KubernetesProfileValidationSchema" xml:space="preserve">
+    <value>Skjemaet for Kubernetes-profilen støttes ikke.</value>
+  </data>
+  <data name="KubernetesProfileValidationSource" xml:space="preserve">
+    <value>En aktivert Kubernetes-profil krever nøyaktig én koblet eller administrert konfigurasjonskilde.</value>
+  </data>
+  <data name="KubernetesProfileValidationSshHop" xml:space="preserve">
+    <value>SSH-hoppreferansen for Kubernetes er ugyldig.</value>
+  </data>
+  <data name="KubernetesReviewAuthenticationAnonymous" xml:space="preserve">
+    <value>Anonym</value>
+  </data>
+  <data name="KubernetesReviewAuthenticationCertificate" xml:space="preserve">
+    <value>Klientsertifikat</value>
+  </data>
+  <data name="KubernetesReviewAuthenticationExec" xml:space="preserve">
+    <value>Legitimasjonsprogram</value>
+  </data>
+  <data name="KubernetesReviewAuthenticationToken" xml:space="preserve">
+    <value>Bearer-token</value>
+  </data>
+  <data name="LabelsToggle" xml:space="preserve">
+    <value>Etiketter</value>
+  </data>
+  <data name="LiveUpdatesStopped" xml:space="preserve">
+    <value>Direkteoppdateringer stoppet. Oppdater for å koble til på nytt.</value>
+  </data>
+  <data name="LoadMore" xml:space="preserve">
+    <value>Last inn mer</value>
+  </data>
+  <data name="LoadMoreResources" xml:space="preserve">
+    <value>Last inn flere ressurser</value>
+  </data>
+  <data name="LoadRecentLogs" xml:space="preserve">
+    <value>Last inn nylige</value>
+  </data>
+  <data name="LoadReleases" xml:space="preserve">
+    <value>Last inn utgivelser</value>
+  </data>
+  <data name="LoadingMetricHistoryName" xml:space="preserve">
+    <value>Laster inn metrikkhistorikk</value>
+  </data>
+  <data name="LoadingMetricsName" xml:space="preserve">
+    <value>Laster inn ressursmetrikker</value>
+  </data>
+  <data name="LoadingResourcesName" xml:space="preserve">
+    <value>Laster inn Kubernetes-ressurser</value>
+  </data>
+  <data name="LogContainerHint" xml:space="preserve">
+    <value>Valgfritt for poder med én container</value>
+  </data>
+  <data name="LogContainerName" xml:space="preserve">
+    <value>Container for pod-logg</value>
+  </data>
+  <data name="LogsName" xml:space="preserve">
+    <value>Pod-logger</value>
+  </data>
+  <data name="LogsRecent" xml:space="preserve">
+    <value>Viser de nyeste logglinjene</value>
+  </data>
+  <data name="LogsRecentTruncated" xml:space="preserve">
+    <value>Viser de nyeste logglinjene · Eldre linjer utelatt</value>
+  </data>
+  <data name="LogsTab" xml:space="preserve">
+    <value>Logger</value>
+  </data>
+  <data name="ManifestEditMode" xml:space="preserve">
+    <value>Redigering</value>
+  </data>
+  <data name="ManifestEditingUnsupported" xml:space="preserve">
+    <value>Redigering av manifester er ikke tilgjengelig for denne tilkoblingen.</value>
+  </data>
+  <data name="ManifestEditorName" xml:space="preserve">
+    <value>Kubernetes-ressursmanifest, YAML eller JSON</value>
+  </data>
+  <data name="ManifestInputError" xml:space="preserve">
+    <value>Asura kan ikke bruke dette manifestet. Sjekk at det er ett YAML- eller JSON-dokument for den valgte ressursen, med samme type (kind), navn og API-versjon. Sett anførselstegn rundt verdier som 0123 eller yes som YAML kan tolke som et tall eller true/false, og se gjennom det på nytt.</value>
+  </data>
+  <data name="ManifestReviewMode" xml:space="preserve">
+    <value>Gjennomgang</value>
+  </data>
+  <data name="ManifestReviewTooltip" xml:space="preserve">
+    <value>Servertørrkjøringen ved siden av gjeldende ressurs</value>
+  </data>
+  <data name="ManifestTab" xml:space="preserve">
+    <value>Manifest</value>
+  </data>
+  <data name="ManifestTabTooltip" xml:space="preserve">
+    <value>Ressursen som YAML eller JSON</value>
+  </data>
+  <data name="ManifestViewName" xml:space="preserve">
+    <value>Manifestvisning</value>
+  </data>
+  <data name="MemoryHistoryName" xml:space="preserve">
+    <value>Minnehistorikk for containeren {container} den siste timen</value>
+  </data>
+  <data name="MetricHistoryName" xml:space="preserve">
+    <value>Metrikkhistorikkserie</value>
+  </data>
+  <data name="MetricsCanceled" xml:space="preserve">
+    <value>Metrikkforespørselen ble avbrutt eller fikk tidsavbrudd.</value>
+  </data>
+  <data name="MetricsForbidden" xml:space="preserve">
+    <value>Ingen tilgang til metrikker. Ressursutforsking fungerer fortsatt.</value>
+  </data>
+  <data name="MetricsForbiddenError" xml:space="preserve">
+    <value>Du har ikke tillatelse til å lese ressursbruk. Ressursutforsking fungerer fortsatt.</value>
+  </data>
+  <data name="MetricsHeading" xml:space="preserve">
+    <value>Metrikker</value>
+  </data>
+  <data name="MetricsInputError" xml:space="preserve">
+    <value>Asura kan ikke lese bruk fra den valgte metrikktjenesten. Velg en annen metrikktjeneste, og oppdater deretter.</value>
+  </data>
+  <data name="MetricsLoading" xml:space="preserve">
+    <value>Laster inn gjeldende bruk…</value>
+  </data>
+  <data name="MetricsProviderName" xml:space="preserve">
+    <value>Metrikkleverandør for Kubernetes</value>
+  </data>
+  <data name="MetricsProviderWatermark" xml:space="preserve">
+    <value>Velg metrikkleverandør</value>
+  </data>
+  <data name="MetricsStatusInitial" xml:space="preserve">
+    <value>Last inn gjeldende bruk fra klyngens metrikk-API.</value>
+  </data>
+  <data name="MetricsTimeUnknown" xml:space="preserve">
+    <value>Ukjent tidspunkt</value>
+  </data>
+  <data name="MetricsTimedOut" xml:space="preserve">
+    <value>Klyngen rapporterte ikke bruk i tide. Oppdater for å prøve igjen.</value>
+  </data>
+  <data name="MetricsUnavailableError" xml:space="preserve">
+    <value>Denne klyngen leverer ikke ressursbruk. Installer en metrikkserver på klyngen, eller velg en metrikktjeneste, og oppdater deretter.</value>
+  </data>
+  <data name="MutationApplied" xml:space="preserve">
+    <value>Endringer brukt.</value>
+  </data>
+  <data name="MutationDryRunSucceeded" xml:space="preserve">
+    <value>Servertørrkjøringen var vellykket. Bruk sender disse nøyaktige endringene til denne konteksten.</value>
+  </data>
+  <data name="MutationNotDispatched" xml:space="preserve">
+    <value>Endringen ble ikke sendt. Gå gjennom feilen og prøv igjen.</value>
+  </data>
+  <data name="MutationOutcomeUnknown" xml:space="preserve">
+    <value>Tilkoblingen ble avsluttet etter at endringen ble sendt. Sjekk ressursen før du gjør en ny endring.</value>
+  </data>
+  <data name="MutationStatusInitial" xml:space="preserve">
+    <value>Rediger YAML eller JSON. Se gjennom servertørrkjøringen før du bruker endringene.</value>
+  </data>
+  <data name="NamespaceButtonName" xml:space="preserve">
+    <value>Kubernetes-navnerom</value>
+  </data>
+  <data name="NamespaceFilterName" xml:space="preserve">
+    <value>Filtrer Kubernetes-navnerom</value>
+  </data>
+  <data name="NamespaceFilterWatermark" xml:space="preserve">
+    <value>Filtrer navnerom</value>
+  </data>
+  <data name="NamespaceListName" xml:space="preserve">
+    <value>Kubernetes-navnerom</value>
+  </data>
+  <data name="NewForwardHeading" xml:space="preserve">
+    <value>Ny videresending</value>
+  </data>
+  <data name="NoContextSelected" xml:space="preserve">
+    <value>Ingen kontekst valgt</value>
+  </data>
+  <data name="NoCredentialFiles" xml:space="preserve">
+    <value>Ingen eksterne legitimasjonsfiler.</value>
+  </data>
+  <data name="NoListableTypes" xml:space="preserve">
+    <value>Ingen listbare ressurstyper ble oppdaget.</value>
+  </data>
+  <data name="NoResourceTypesMatch" xml:space="preserve">
+    <value>Ingen ressurstyper samsvarer.</value>
+  </data>
+  <data name="NodeAllocatable" xml:space="preserve">
+    <value>Allokerbar · {resource}</value>
+  </data>
+  <data name="NodeCapacity" xml:space="preserve">
+    <value>Kapasitet · {resource}</value>
+  </data>
+  <data name="NodeChangeInputError" xml:space="preserve">
+    <value>Asura kan ikke klargjøre denne nodeendringen. Oppdater, velg noden, og se gjennom endringen på nytt.</value>
+  </data>
+  <data name="NodeChangeNotSent" xml:space="preserve">
+    <value>Endringen ble ikke sendt. Se gjennom den på nytt for å prøve igjen.</value>
+  </data>
+  <data name="NodeColumn" xml:space="preserve">
+    <value>Node</value>
+  </data>
+  <data name="NodeCordoned" xml:space="preserve">
+    <value>Sperret</value>
+  </data>
+  <data name="NodeCordonedNote" xml:space="preserve">
+    <value>Noden er sperret for planlegging.</value>
+  </data>
+  <data name="NodeCordonedResult" xml:space="preserve">
+    <value>Noden er sperret. Nye poder blir ikke planlagt på den.</value>
+  </data>
+  <data name="NodeHintAllowEmptyDir" xml:space="preserve">
+    <value>Tillat sletting av emptyDir-data for å fortsette.</value>
+  </data>
+  <data name="NodeHintAllowUnmanaged" xml:space="preserve">
+    <value>Tillat uadministrerte poder for å fortsette.</value>
+  </data>
+  <data name="NodeHintCordonOrDrain" xml:space="preserve">
+    <value>Se gjennom Sperr eller Forhåndsvis tømming for å fortsette.</value>
+  </data>
+  <data name="NodeHintPreviewExpired" xml:space="preserve">
+    <value>Forhåndsvisningen utløp. Forhåndsvis tømmingen på nytt for å fortsette.</value>
+  </data>
+  <data name="NodeHintUncordonOrDrain" xml:space="preserve">
+    <value>Se gjennom Opphev sperre eller Forhåndsvis tømming for å fortsette.</value>
+  </data>
+  <data name="NodeNotCordonedNote" xml:space="preserve">
+    <value>Noden er ikke sperret for planlegging.</value>
+  </data>
+  <data name="NodeReady" xml:space="preserve">
+    <value>Klar</value>
+  </data>
+  <data name="NodeReadyCordoned" xml:space="preserve">
+    <value>Klar / Sperret</value>
+  </data>
+  <data name="NodeSchedulable" xml:space="preserve">
+    <value>Kan planlegges</value>
+  </data>
+  <data name="NodeStatusInitial" xml:space="preserve">
+    <value>Forhåndsvis den nøyaktige nodeoperasjonen før bekreftelse.</value>
+  </data>
+  <data name="NodeUncordonedResult" xml:space="preserve">
+    <value>Sperren på noden er opphevet. Nye poder kan planlegges på den.</value>
+  </data>
+  <data name="NodeUsageUnavailable" xml:space="preserve">
+    <value>Nodebruk er ikke tilgjengelig. Metrikktjenesten trenger node-exporter-målinger knyttet til Kubernetes-noder.</value>
+  </data>
+  <data name="NotAvailable" xml:space="preserve">
+    <value>I/T</value>
+  </data>
+  <data name="NotFoundError" xml:space="preserve">
+    <value>Ressursen finnes ikke lenger på klyngen. Oppdater for å se hva som finnes der nå.</value>
+  </data>
+  <data name="NotReadyStatus" xml:space="preserve">
+    <value>Ikke klar</value>
+  </data>
+  <data name="NotReported" xml:space="preserve">
+    <value>Ikke rapportert</value>
+  </data>
+  <data name="OpenDatabase" xml:space="preserve">
+    <value>Åpne database</value>
+  </data>
+  <data name="OpenDatabaseThroughForward" xml:space="preserve">
+    <value>Åpne database via denne videresendingen</value>
+  </data>
+  <data name="OpenInBrowser" xml:space="preserve">
+    <value>Åpne i nettleser</value>
+  </data>
+  <data name="OpenPodTerminal" xml:space="preserve">
+    <value>Åpne pod-terminal</value>
+  </data>
+  <data name="OpenTabFirst" xml:space="preserve">
+    <value>Åpne en fane i arbeidsområdet før du legger til et Kubernetes-panel.</value>
+  </data>
+  <data name="OperationCompleted" xml:space="preserve">
+    <value>Operasjonen er fullført. Oppdater for å inspisere gjeldende ressurs.</value>
+  </data>
+  <data name="OperationNotDispatched" xml:space="preserve">
+    <value>Operasjonen ble ikke sendt.</value>
+  </data>
+  <data name="OperationOutcomeUnknown" xml:space="preserve">
+    <value>Tilkoblingen ble avsluttet etter at operasjonen ble sendt. Inspiser ressursen før du prøver en ny operasjon.</value>
+  </data>
+  <data name="OperationReviewFailed" xml:space="preserve">
+    <value>Asura kunne ikke klargjøre en gjennomgang av denne endringen, så den kan ikke bekreftes. Prøv igjen.</value>
+  </data>
+  <data name="OperationReviewed" xml:space="preserve">
+    <value>{operation}: {resource}. Servertørrkjøringen var vellykket.</value>
+  </data>
+  <data name="OperationsHeading" xml:space="preserve">
+    <value>Operasjoner</value>
+  </data>
+  <data name="OperationsHint" xml:space="preserve">
+    <value>Hver operasjon utfører en servertørrkjøring før bekreftelse.</value>
+  </data>
+  <data name="OptionalHint" xml:space="preserve">
+    <value>Valgfritt.</value>
+  </data>
+  <data name="OverviewTab" xml:space="preserve">
+    <value>Oversikt</value>
+  </data>
+  <data name="PanelName" xml:space="preserve">
+    <value>Kubernetes-panel</value>
+  </data>
+  <data name="PanelOrConnectionGone" xml:space="preserve">
+    <value>Kubernetes-panelet eller tilkoblingen er ikke lenger tilgjengelig.</value>
+  </data>
+  <data name="PodFilesTitle" xml:space="preserve">
+    <value>Filer for {name}</value>
+  </data>
+  <data name="PodForwardTitle" xml:space="preserve">
+    <value>Pod-videresending</value>
+  </data>
+  <data name="PodRunningNotReady" xml:space="preserve">
+    <value>Kjører / Ikke klar</value>
+  </data>
+  <data name="PortsTab" xml:space="preserve">
+    <value>Porter</value>
+  </data>
+  <data name="PreviewDrain" xml:space="preserve">
+    <value>Forhåndsvis tømming</value>
+  </data>
+  <data name="PreviousContainerLogs" xml:space="preserve">
+    <value>Forrige container</value>
+  </data>
+  <data name="PrometheusUsageWindow" xml:space="preserve">
+    <value>CPU-rate over 5 min; gjeldende minne</value>
+  </data>
+  <data name="PropertiesHeading" xml:space="preserve">
+    <value>Egenskaper</value>
+  </data>
+  <data name="PropertyArchitecture" xml:space="preserve">
+    <value>Arkitektur</value>
+  </data>
+  <data name="PropertyAvailableReplicas" xml:space="preserve">
+    <value>Tilgjengelige replikaer</value>
+  </data>
+  <data name="PropertyClusterIP" xml:space="preserve">
+    <value>Cluster-IP</value>
+  </data>
+  <data name="PropertyContainerRuntime" xml:space="preserve">
+    <value>Container-runtime</value>
+  </data>
+  <data name="PropertyControlledBy" xml:space="preserve">
+    <value>Kontrollert av</value>
+  </data>
+  <data name="PropertyCreated" xml:space="preserve">
+    <value>Opprettet</value>
+  </data>
+  <data name="PropertyDesiredReplicas" xml:space="preserve">
+    <value>Ønskede replikaer</value>
+  </data>
+  <data name="PropertyDesiredScheduled" xml:space="preserve">
+    <value>Ønsket planlagt</value>
+  </data>
+  <data name="PropertyExternalIPs" xml:space="preserve">
+    <value>Eksterne IP-er</value>
+  </data>
+  <data name="PropertyExternalName" xml:space="preserve">
+    <value>Eksternt navn</value>
+  </data>
+  <data name="PropertyExternalTrafficPolicy" xml:space="preserve">
+    <value>Policy for ekstern trafikk</value>
+  </data>
+  <data name="PropertyHostIP" xml:space="preserve">
+    <value>Verts-IP</value>
+  </data>
+  <data name="PropertyKernel" xml:space="preserve">
+    <value>Kjerne</value>
+  </data>
+  <data name="PropertyLoadBalancer" xml:space="preserve">
+    <value>Lastbalanserer</value>
+  </data>
+  <data name="PropertyNode" xml:space="preserve">
+    <value>Node</value>
+  </data>
+  <data name="PropertyNodeSelector" xml:space="preserve">
+    <value>Nodevelger</value>
+  </data>
+  <data name="PropertyOperatingSystem" xml:space="preserve">
+    <value>Operativsystem</value>
+  </data>
+  <data name="PropertyOwner" xml:space="preserve">
+    <value>Eier</value>
+  </data>
+  <data name="PropertyPodCIDR" xml:space="preserve">
+    <value>Pod-CIDR</value>
+  </data>
+  <data name="PropertyPodIP" xml:space="preserve">
+    <value>Pod-IP</value>
+  </data>
+  <data name="PropertyPodIPs" xml:space="preserve">
+    <value>Pod-IP-er</value>
+  </data>
+  <data name="PropertyPorts" xml:space="preserve">
+    <value>Porter</value>
+  </data>
+  <data name="PropertyPriority" xml:space="preserve">
+    <value>Prioritet</value>
+  </data>
+  <data name="PropertyQoSClass" xml:space="preserve">
+    <value>QoS-klasse</value>
+  </data>
+  <data name="PropertyReady" xml:space="preserve">
+    <value>Klar</value>
+  </data>
+  <data name="PropertyReadyReplicas" xml:space="preserve">
+    <value>Klare replikaer</value>
+  </data>
+  <data name="PropertyResourceVersion" xml:space="preserve">
+    <value>Ressursversjon</value>
+  </data>
+  <data name="PropertyRestartPolicy" xml:space="preserve">
+    <value>Omstartspolicy</value>
+  </data>
+  <data name="PropertyScheduling" xml:space="preserve">
+    <value>Planlegging</value>
+  </data>
+  <data name="PropertySelector" xml:space="preserve">
+    <value>Velger</value>
+  </data>
+  <data name="PropertyServiceAccount" xml:space="preserve">
+    <value>Tjenestekonto</value>
+  </data>
+  <data name="PropertySessionAffinity" xml:space="preserve">
+    <value>Økttilhørighet</value>
+  </data>
+  <data name="PropertyStatus" xml:space="preserve">
+    <value>Status</value>
+  </data>
+  <data name="PropertyStrategy" xml:space="preserve">
+    <value>Strategi</value>
+  </data>
+  <data name="PropertyTaints" xml:space="preserve">
+    <value>Taints</value>
+  </data>
+  <data name="PropertyTolerations" xml:space="preserve">
+    <value>Tolerations</value>
+  </data>
+  <data name="PropertyUpdatedReplicas" xml:space="preserve">
+    <value>Oppdaterte replikaer</value>
+  </data>
+  <data name="ProviderChoose" xml:space="preserve">
+    <value>Velg en metrikktjeneste for å tillate bruks- og historikkspørringer.</value>
+  </data>
+  <data name="ProviderDiscoveryCanceled" xml:space="preserve">
+    <value>Oppdagelse av metrikkleverandør ble avbrutt eller fikk tidsavbrudd.</value>
+  </data>
+  <data name="ProviderDiscoveryForbidden" xml:space="preserve">
+    <value>Oppdagelse av metrikker krever tilgang til tjenestelisting og proxy.</value>
+  </data>
+  <data name="ProviderDiscoveryUnavailable" xml:space="preserve">
+    <value>Oppdagelse av metrikktjenester er ikke tilgjengelig. Oppdater for å prøve igjen.</value>
+  </data>
+  <data name="ProviderLooking" xml:space="preserve">
+    <value>Leter etter en metrikktjeneste i klyngen.</value>
+  </data>
+  <data name="ProviderNoneFound" xml:space="preserve">
+    <value>Ingen Prometheus- eller VictoriaMetrics-spørretjeneste funnet.</value>
+  </data>
+  <data name="ProviderWithTenant" xml:space="preserve">
+    <value>{service} · leietaker {tenant}</value>
+  </data>
+  <data name="QosColumn" xml:space="preserve">
+    <value>QoS</value>
+  </data>
+  <data name="ReadyColumn" xml:space="preserve">
+    <value>Klar</value>
+  </data>
+  <data name="RedactedValue" xml:space="preserve">
+    <value>[sensurert]</value>
+  </data>
+  <data name="RefreshResourcesName" xml:space="preserve">
+    <value>Oppdater Kubernetes-ressurser</value>
+  </data>
+  <data name="RefreshResourcesTooltip" xml:space="preserve">
+    <value>Oppdater ressurser</value>
+  </data>
+  <data name="RelatedEventCount" xml:space="preserve">
+    <value>{count, plural, =0 {Ingen hendelser rapportert for denne ressursen.} one {# relatert hendelse} other {# relaterte hendelser}}</value>
+  </data>
+  <data name="RelatedResourceReplaced" xml:space="preserve">
+    <value>Den relaterte ressursen ble erstattet. Oppdater før du åpner den.</value>
+  </data>
+  <data name="RemotePortName" xml:space="preserve">
+    <value>Ekstern podport</value>
+  </data>
+  <data name="RemotePortWatermark" xml:space="preserve">
+    <value>Ekstern podport, 1–65535</value>
+  </data>
+  <data name="ReplicaCountInvalid" xml:space="preserve">
+    <value>Angi et ikke-negativt antall replikaer.</value>
+  </data>
+  <data name="ReplicasLabel" xml:space="preserve">
+    <value>Replikaer</value>
+  </data>
+  <data name="ReplicasName" xml:space="preserve">
+    <value>Ønsket antall replikaer</value>
+  </data>
+  <data name="RequestFailedError" xml:space="preserve">
+    <value>Klyngeforespørselen ble ikke fullført. Oppdater for å prøve igjen.</value>
+  </data>
+  <data name="RequestInputError" xml:space="preserve">
+    <value>Asura kan ikke sende denne forespørselen. Sjekk navnerommet og etikettvelgeren du oppga, og oppdater deretter.</value>
+  </data>
+  <data name="ResizeNavigatorName" xml:space="preserve">
+    <value>Endre størrelse på Kubernetes-navigatøren</value>
+  </data>
+  <data name="ResourceApiUnavailable" xml:space="preserve">
+    <value>Dette ressurs-API-et er ikke tilgjengelig i gjeldende klynge.</value>
+  </data>
+  <data name="ResourceChangeInputError" xml:space="preserve">
+    <value>Asura kan ikke klargjøre denne endringen for den valgte ressursen. Oppdater, velg ressursen, og prøv igjen.</value>
+  </data>
+  <data name="ResourceChangedDraftKept" xml:space="preserve">
+    <value>Ressursen ble endret på serveren. Utkastet ditt har fortsatt den opprinnelige versjonen; kopier det om nødvendig, og forkast deretter endringene dine for å laste inn gjeldende ressurs.</value>
+  </data>
+  <data name="ResourceCount" xml:space="preserve">
+    <value>{count, plural, =0 {Ingen ressurser} one {# ressurs} other {# ressurser}}</value>
+  </data>
+  <data name="ResourceCountMore" xml:space="preserve">
+    <value>{count, plural, other {#+ ressurser}}</value>
+  </data>
+  <data name="ResourceCountOf" xml:space="preserve">
+    <value>{shown, number} av {total, plural, one {# ressurs} other {# ressurser}}</value>
+  </data>
+  <data name="ResourceDetailsTitle" xml:space="preserve">
+    <value>Ressursdetaljer</value>
+  </data>
+  <data name="ResourceExpiredError" xml:space="preserve">
+    <value>Listen er utdatert. Oppdater for å laste den inn på nytt.</value>
+  </data>
+  <data name="ResourceFilterName" xml:space="preserve">
+    <value>Filtrer Kubernetes-ressurser</value>
+  </data>
+  <data name="ResourceFilterWatermark" xml:space="preserve">
+    <value>Filtrer ressurser</value>
+  </data>
+  <data name="ResourceGridName" xml:space="preserve">
+    <value>Kubernetes-ressurser</value>
+  </data>
+  <data name="ResourceLimitReached" xml:space="preserve">
+    <value>Avgrens navnerommet eller ressurstypen for å se mer</value>
+  </data>
+  <data name="ResourceTypeCSIDrivers" xml:space="preserve">
+    <value>CSI-drivere</value>
+  </data>
+  <data name="ResourceTypeCSINodes" xml:space="preserve">
+    <value>CSI-noder</value>
+  </data>
+  <data name="ResourceTypeClusterRoleBindings" xml:space="preserve">
+    <value>Klyngerollebindinger</value>
+  </data>
+  <data name="ResourceTypeClusterRoles" xml:space="preserve">
+    <value>Klyngeroller</value>
+  </data>
+  <data name="ResourceTypeConfigMaps" xml:space="preserve">
+    <value>ConfigMaps</value>
+  </data>
+  <data name="ResourceTypeCronJobs" xml:space="preserve">
+    <value>Cron-jobber</value>
+  </data>
+  <data name="ResourceTypeDaemonSets" xml:space="preserve">
+    <value>DaemonSets</value>
+  </data>
+  <data name="ResourceTypeDeployments" xml:space="preserve">
+    <value>Deployments</value>
+  </data>
+  <data name="ResourceTypeEndpointSlices" xml:space="preserve">
+    <value>EndpointSlices</value>
+  </data>
+  <data name="ResourceTypeEndpoints" xml:space="preserve">
+    <value>Endepunkter</value>
+  </data>
+  <data name="ResourceTypeEvents" xml:space="preserve">
+    <value>Hendelser</value>
+  </data>
+  <data name="ResourceTypeFilterName" xml:space="preserve">
+    <value>Filtrer Kubernetes-ressurstyper</value>
+  </data>
+  <data name="ResourceTypeFilterWatermark" xml:space="preserve">
+    <value>Filtrer ressurstyper</value>
+  </data>
+  <data name="ResourceTypeHorizontalPodAutoscalers" xml:space="preserve">
+    <value>Horisontale pod-autoskalere</value>
+  </data>
+  <data name="ResourceTypeIngressClasses" xml:space="preserve">
+    <value>Ingress-klasser</value>
+  </data>
+  <data name="ResourceTypeIngresses" xml:space="preserve">
+    <value>Ingresser</value>
+  </data>
+  <data name="ResourceTypeJobs" xml:space="preserve">
+    <value>Jobber</value>
+  </data>
+  <data name="ResourceTypeLimitRanges" xml:space="preserve">
+    <value>LimitRanges</value>
+  </data>
+  <data name="ResourceTypeNamespaces" xml:space="preserve">
+    <value>Navnerom</value>
+  </data>
+  <data name="ResourceTypeNetworkPolicies" xml:space="preserve">
+    <value>Nettverkspolicyer</value>
+  </data>
+  <data name="ResourceTypeNodes" xml:space="preserve">
+    <value>Noder</value>
+  </data>
+  <data name="ResourceTypePersistentVolumeClaims" xml:space="preserve">
+    <value>Vedvarende volumkrav</value>
+  </data>
+  <data name="ResourceTypePersistentVolumes" xml:space="preserve">
+    <value>Vedvarende volumer</value>
+  </data>
+  <data name="ResourceTypePodDisruptionBudgets" xml:space="preserve">
+    <value>Forstyrrelsesbudsjetter for poder</value>
+  </data>
+  <data name="ResourceTypePods" xml:space="preserve">
+    <value>Poder</value>
+  </data>
+  <data name="ResourceTypeReplicaSets" xml:space="preserve">
+    <value>ReplicaSets</value>
+  </data>
+  <data name="ResourceTypeReplicationControllers" xml:space="preserve">
+    <value>Replikasjonskontrollere</value>
+  </data>
+  <data name="ResourceTypeResourceQuotas" xml:space="preserve">
+    <value>Ressurskvoter</value>
+  </data>
+  <data name="ResourceTypeRoleBindings" xml:space="preserve">
+    <value>Rollebindinger</value>
+  </data>
+  <data name="ResourceTypeRoles" xml:space="preserve">
+    <value>Roller</value>
+  </data>
+  <data name="ResourceTypeSecrets" xml:space="preserve">
+    <value>Hemmeligheter</value>
+  </data>
+  <data name="ResourceTypeServiceAccounts" xml:space="preserve">
+    <value>Tjenestekontoer</value>
+  </data>
+  <data name="ResourceTypeServices" xml:space="preserve">
+    <value>Tjenester</value>
+  </data>
+  <data name="ResourceTypeStatefulSets" xml:space="preserve">
+    <value>StatefulSets</value>
+  </data>
+  <data name="ResourceTypeStorageClasses" xml:space="preserve">
+    <value>Lagringsklasser</value>
+  </data>
+  <data name="ResourceTypeVolumeAttachments" xml:space="preserve">
+    <value>Volumtilknytninger</value>
+  </data>
+  <data name="ResourcesTitle" xml:space="preserve">
+    <value>Ressurser</value>
+  </data>
+  <data name="ResponseTooLargeError" xml:space="preserve">
+    <value>Svaret fra klyngen er for stort til å vises. Avgrens med et navnerom eller en etikettvelger, og oppdater deretter.</value>
+  </data>
+  <data name="RestartRolloutButton" xml:space="preserve">
+    <value>Start utrulling på nytt</value>
+  </data>
+  <data name="RestartRolloutDescription" xml:space="preserve">
+    <value>Start utrulling på nytt</value>
+  </data>
+  <data name="RestartsColumn" xml:space="preserve">
+    <value>Omstarter</value>
+  </data>
+  <data name="ResultsLimited" xml:space="preserve">
+    <value>Begrensede resultater</value>
+  </data>
+  <data name="ReuseValues" xml:space="preserve">
+    <value>Bruk utgivelsesverdiene på nytt</value>
+  </data>
+  <data name="ReviewCordon" xml:space="preserve">
+    <value>Gå gjennom cordon</value>
+  </data>
+  <data name="ReviewDelete" xml:space="preserve">
+    <value>Gå gjennom sletting</value>
+  </data>
+  <data name="ReviewHelmChange" xml:space="preserve">
+    <value>Gå gjennom Helm-endring</value>
+  </data>
+  <data name="ReviewRolloutRestart" xml:space="preserve">
+    <value>Gå gjennom omstart av utrulling</value>
+  </data>
+  <data name="ReviewScale" xml:space="preserve">
+    <value>Gå gjennom skalering</value>
+  </data>
+  <data name="ReviewStatusChanged" xml:space="preserve">
+    <value>Konfigurasjonen er endret. Gå gjennom endepunktet, TLS-innstillingene og legitimasjonskildene før du kobler til.</value>
+  </data>
+  <data name="ReviewStatusContextsFound" xml:space="preserve">
+    <value>{count, plural, =0 {Ingen kontekster funnet} one {# kontekst funnet} other {# kontekster funnet}}. Gjennomgang kjører ikke legitimasjonskommandoer og kobler ikke til.</value>
+  </data>
+  <data name="ReviewStatusInitial" xml:space="preserve">
+    <value>Gå gjennom filen for å velge en kontekst og inspisere autentiseringen.</value>
+  </data>
+  <data name="ReviewUnavailable" xml:space="preserve">
+    <value>Konfigurasjonsgjennomgang er ikke tilgjengelig i dette kjøringsmiljøet.</value>
+  </data>
+  <data name="ReviewUncordon" xml:space="preserve">
+    <value>Gå gjennom uncordon</value>
+  </data>
+  <data name="RolesColumn" xml:space="preserve">
+    <value>Roller</value>
+  </data>
+  <data name="RollbackRevisionLabel" xml:space="preserve">
+    <value>Revisjon for tilbakerulling</value>
+  </data>
+  <data name="RollbackRevisionName" xml:space="preserve">
+    <value>Helm-revisjon for tilbakerulling</value>
+  </data>
+  <data name="RunChartHooks" xml:space="preserve">
+    <value>Kjør chart-hooks</value>
+  </data>
+  <data name="SampleLine" xml:space="preserve">
+    <value>{time} · Vindu {window}</value>
+  </data>
+  <data name="SavedConnectionUnavailable" xml:space="preserve">
+    <value>Den lagrede Kubernetes-tilkoblingen er ikke lenger tilgjengelig.</value>
+  </data>
+  <data name="ScaleToReplicas" xml:space="preserve">
+    <value>{count, plural, one {Skaler til # replika} other {Skaler til # replikaer}}</value>
+  </data>
+  <data name="ScaleToReplicasTitle" xml:space="preserve">
+    <value>{count, plural, one {Skaler til # replika} other {Skaler til # replikaer}}</value>
+  </data>
+  <data name="SchedulingHeading" xml:space="preserve">
+    <value>Planlegging</value>
+  </data>
+  <data name="SchedulingOutcomeUnknown" xml:space="preserve">
+    <value>Ukjent resultat for planlegging. Inspiser noden før du prøver på nytt.</value>
+  </data>
+  <data name="ScreenConnectionMissing" xml:space="preserve">
+    <value>Mangler eller er deaktivert · {name}</value>
+  </data>
+  <data name="SelectConnectionLabel" xml:space="preserve">
+    <value>Velg tilkobling</value>
+  </data>
+  <data name="SelectResourcePrompt" xml:space="preserve">
+    <value>Velg en ressurs for å inspisere den.</value>
+  </data>
+  <data name="SelectedResourceDeleted" xml:space="preserve">
+    <value>Den valgte ressursen ble slettet. Manifestutkastet ditt er beholdt slik at du kan kopiere det.</value>
+  </data>
+  <data name="ServerUnavailableError" xml:space="preserve">
+    <value>Klyngens API-server svarte ikke. Kontroller at klyngen kjører, og oppdater deretter.</value>
+  </data>
+  <data name="ServiceForwardChoiceLabel" xml:space="preserve">
+    <value>{pod} · Service {servicePort} → Pod {targetPort}</value>
+  </data>
+  <data name="ServiceForwardChoices" xml:space="preserve">
+    <value>{count, plural, one {# klart pod-/portvalg} other {# klare pod-/portvalg}}. Velg nøyaktig mål.</value>
+  </data>
+  <data name="ServiceForwardChoicesFirstPage" xml:space="preserve">
+    <value>{count, plural, one {# klart pod-/portvalg} other {# klare pod-/portvalg}} · Bare første side. Velg nøyaktig mål.</value>
+  </data>
+  <data name="ServiceForwardName" xml:space="preserve">
+    <value>Mål for Service-videresending</value>
+  </data>
+  <data name="ServiceForwardWatermark" xml:space="preserve">
+    <value>Velg pod og målport</value>
+  </data>
+  <data name="ServiceNoPorts" xml:space="preserve">
+    <value>Denne Service-ressursen deklarerer ingen porter.</value>
+  </data>
+  <data name="ServiceNoReadyPods" xml:space="preserve">
+    <value>Ingen klar pod eksponerer en samsvarende TCP-målport for denne Service-ressursen.</value>
+  </data>
+  <data name="ServiceNoSelector" xml:space="preserve">
+    <value>Denne Service-ressursen har ingen pod-velger. Velg den underliggende poden eksplisitt for å videresende en port.</value>
+  </data>
+  <data name="ServicePortWithNodePort" xml:space="preserve">
+    <value>{port} → {target}/{protocol} · Node {nodePort}</value>
+  </data>
+  <data name="ShellLabel" xml:space="preserve">
+    <value>Skall</value>
+  </data>
+  <data name="ShellName" xml:space="preserve">
+    <value>Skallprogram for pod</value>
+  </data>
+  <data name="ShowDryRunResult" xml:space="preserve">
+    <value>Vis resultat av tørrkjøring</value>
+  </data>
+  <data name="ShowForwardsName" xml:space="preserve">
+    <value>Vis aktive Kubernetes-portvideresendinger</value>
+  </data>
+  <data name="ShowForwardsTooltip" xml:space="preserve">
+    <value>Vis aktive portvideresendinger</value>
+  </data>
+  <data name="ShowNamespaceTooltip" xml:space="preserve">
+    <value>Vis navneområde {name}</value>
+  </data>
+  <data name="ShowNodeTooltip" xml:space="preserve">
+    <value>Vis node {name}</value>
+  </data>
+  <data name="ShowOwnerTooltip" xml:space="preserve">
+    <value>Vis {owner}</value>
+  </data>
+  <data name="SomeKindsUnlisted" xml:space="preserve">
+    <value>Asura kunne ikke liste opp enkelte ressurstyper. Viser de tilgjengelige.</value>
+  </data>
+  <data name="StartForward" xml:space="preserve">
+    <value>Start videresending</value>
+  </data>
+  <data name="StateName" xml:space="preserve">
+    <value>Kubernetes-tilstand</value>
+  </data>
+  <data name="StatusColumn" xml:space="preserve">
+    <value>Status</value>
+  </data>
+  <data name="StatusConnected" xml:space="preserve">
+    <value>Koblet til {context}</value>
+  </data>
+  <data name="StatusConnectedWithProblem" xml:space="preserve">
+    <value>Koblet til {context} med et problem</value>
+  </data>
+  <data name="StatusConnecting" xml:space="preserve">
+    <value>Kobler til…</value>
+  </data>
+  <data name="StatusConnectingTo" xml:space="preserve">
+    <value>Kobler til {context}…</value>
+  </data>
+  <data name="StatusLoadingKind" xml:space="preserve">
+    <value>Laster inn {kind}…</value>
+  </data>
+  <data name="StatusNoConnection" xml:space="preserve">
+    <value>Ingen Kubernetes-tilkobling</value>
+  </data>
+  <data name="StatusNotConnected" xml:space="preserve">
+    <value>Ikke koblet til {context}</value>
+  </data>
+  <data name="StatusRequestNotSent" xml:space="preserve">
+    <value>Forespørsel ikke sendt</value>
+  </data>
+  <data name="StatusSelectConnection" xml:space="preserve">
+    <value>Velg en lagret Kubernetes-tilkobling.</value>
+  </data>
+  <data name="StatusUnreachable" xml:space="preserve">
+    <value>Kan ikke nå «{context}»</value>
+  </data>
+  <data name="StopForward" xml:space="preserve">
+    <value>Stopp videresending</value>
+  </data>
+  <data name="TableStatusAllNamespaces" xml:space="preserve">
+    <value>{resources} i alle navneområder</value>
+  </data>
+  <data name="TableStatusCluster" xml:space="preserve">
+    <value>{resources} på tvers av klyngen</value>
+  </data>
+  <data name="TableStatusInNamespace" xml:space="preserve">
+    <value>{resources} i {namespaceName}</value>
+  </data>
+  <data name="TableStatusLive" xml:space="preserve">
+    <value>Sanntid</value>
+  </data>
+  <data name="TaintsColumn" xml:space="preserve">
+    <value>Taints</value>
+  </data>
+  <data name="TargetChangedError" xml:space="preserve">
+    <value>Ressursen ble erstattet i klyngen. Velg den på nytt før du fortsetter.</value>
+  </data>
+  <data name="TerminalContainerName" xml:space="preserve">
+    <value>Container for pod-terminal</value>
+  </data>
+  <data name="TerminalHeading" xml:space="preserve">
+    <value>Terminal</value>
+  </data>
+  <data name="TerminalHint" xml:space="preserve">
+    <value>Åpner en terminal i denne poden. Kommandoer kjøres i den valgte containeren.</value>
+  </data>
+  <data name="TimestampUnavailable" xml:space="preserve">
+    <value>Tidsstempel utilgjengelig</value>
+  </data>
+  <data name="ToggleNavigatorName" xml:space="preserve">
+    <value>Vis eller skjul Kubernetes-navigatoren</value>
+  </data>
+  <data name="ToggleNavigatorTooltip" xml:space="preserve">
+    <value>Vis eller skjul navigatoren</value>
+  </data>
+  <data name="TooManyRequestsError" xml:space="preserve">
+    <value>Klyngen er opptatt og ba Asura om å senke tempoet. Vent et øyeblikk, og oppdater deretter.</value>
+  </data>
+  <data name="UnauthorizedError" xml:space="preserve">
+    <value>Klyngen godtok ikke tilkoblingens legitimasjon. Logg inn på nytt med klyngens kommandolinjeverktøy der dette arbeidsområdet kjører kommandoer, og oppdater deretter.</value>
+  </data>
+  <data name="UnavailableInEnvironment" xml:space="preserve">
+    <value>Kubernetes er ikke tilgjengelig i dette kjøringsmiljøet for arbeidsområdet.</value>
+  </data>
+  <data name="UncordonNodeButton" xml:space="preserve">
+    <value>Uncordon node</value>
+  </data>
+  <data name="UncordonReviewed" xml:space="preserve">
+    <value>Uncordon {node}. Tørrkjøring på serveren lyktes.</value>
+  </data>
+  <data name="UnsupportedError" xml:space="preserve">
+    <value>Denne klyngen eller tilkoblingen støtter ikke denne handlingen.</value>
+  </data>
+  <data name="UsageLine" xml:space="preserve">
+    <value>CPU {cpu} · Minne {memory}</value>
+  </data>
+  <data name="UsageValueUnavailable" xml:space="preserve">
+    <value>utilgjengelig</value>
+  </data>
+  <data name="ValuesYamlLabel" xml:space="preserve">
+    <value>Values-YAML</value>
+  </data>
+  <data name="ValuesYamlName" xml:space="preserve">
+    <value>Helm values-YAML</value>
+  </data>
+  <data name="VersionColumn" xml:space="preserve">
+    <value>Versjon</value>
+  </data>
+</root>

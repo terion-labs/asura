@@ -1,0 +1,684 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="AddFields" xml:space="preserve">
+    <value>Добавить поля</value>
+  </data>
+  <data name="AddHeadingEntry" xml:space="preserve">
+    <value>Новая запись</value>
+  </data>
+  <data name="AddHeadingFields" xml:space="preserve">
+    <value>Новые поля</value>
+  </data>
+  <data name="AddHeadingJson" xml:space="preserve">
+    <value>Новый json</value>
+  </data>
+  <data name="AddHeadingMembers" xml:space="preserve">
+    <value>Новые элементы</value>
+  </data>
+  <data name="AddHeadingSample" xml:space="preserve">
+    <value>Новый замер</value>
+  </data>
+  <data name="AddHeadingValue" xml:space="preserve">
+    <value>Новое значение</value>
+  </data>
+  <data name="AddHeadingValues" xml:space="preserve">
+    <value>Новые значения</value>
+  </data>
+  <data name="AddMembers" xml:space="preserve">
+    <value>Добавить элементы</value>
+  </data>
+  <data name="AddRow" xml:space="preserve">
+    <value>Добавить строку</value>
+  </data>
+  <data name="AddRowName" xml:space="preserve">
+    <value>Добавить ещё одну запись</value>
+  </data>
+  <data name="AddSample" xml:space="preserve">
+    <value>Добавить замер</value>
+  </data>
+  <data name="AddValueName" xml:space="preserve">
+    <value>Добавляемое значение Redis</value>
+  </data>
+  <data name="Append" xml:space="preserve">
+    <value>Добавить в конец</value>
+  </data>
+  <data name="AppendEntry" xml:space="preserve">
+    <value>Добавить запись</value>
+  </data>
+  <data name="ApplyTtlName" xml:space="preserve">
+    <value>Применить время жизни (TTL) Redis</value>
+  </data>
+  <data name="ClosePanel" xml:space="preserve">
+    <value>Закрыть панель Redis</value>
+  </data>
+  <data name="ClusterDatabaseZeroOnly" xml:space="preserve">
+    <value>В Redis Cluster есть только база данных 0. Выберите базу данных 0, чтобы продолжить.</value>
+  </data>
+  <data name="CommandFailed" xml:space="preserve">
+    <value>Asura не удалось выполнить эту команду Redis. Повторите попытку; если ошибка сохранится, переподключитесь.</value>
+  </data>
+  <data name="CommandOutOfMemory" xml:space="preserve">
+    <value>На сервере Redis закончилась память, и он отклонил запись. Освободите память на сервере и повторите попытку.</value>
+  </data>
+  <data name="CommandPermission" xml:space="preserve">
+    <value>Этому пользователю Redis не разрешено выполнять данную команду. Запросите доступ у администратора сервера или подключитесь от имени другого пользователя.</value>
+  </data>
+  <data name="CommandReadOnly" xml:space="preserve">
+    <value>Этот сервер Redis доступен только для чтения. Чтобы внести изменения, подключитесь к основному узлу.</value>
+  </data>
+  <data name="CommandRefused" xml:space="preserve">
+    <value>Redis отклонил команду. Проверьте введённые значения и повторите попытку.</value>
+  </data>
+  <data name="CommandTimedOut" xml:space="preserve">
+    <value>Сервер Redis не ответил вовремя. Повторите попытку или сузьте запрос.</value>
+  </data>
+  <data name="CommandTls" xml:space="preserve">
+    <value>Сбой защищённого подключения к серверу Redis. Переподключитесь и повторите попытку.</value>
+  </data>
+  <data name="CommandUnreachable" xml:space="preserve">
+    <value>Подключение к серверу Redis потеряно. Переподключитесь и повторите попытку.</value>
+  </data>
+  <data name="CommandWrongType" xml:space="preserve">
+    <value>Этот ключ теперь хранит значение другого типа. Обновите ключ и повторите попытку.</value>
+  </data>
+  <data name="ConfirmDelete" xml:space="preserve">
+    <value>Подтвердить удаление</value>
+  </data>
+  <data name="ConnectDescription" xml:space="preserve">
+    <value>Подключиться к Redis</value>
+  </data>
+  <data name="ConnectFailed" xml:space="preserve">
+    <value>Asura не удалось подключиться к серверу Redis. Проверьте параметры подключения и повторите попытку.</value>
+  </data>
+  <data name="ConnectPermission" xml:space="preserve">
+    <value>Этому пользователю Redis не разрешено подключаться. Проверьте имя пользователя или запросите доступ у администратора сервера.</value>
+  </data>
+  <data name="ConnectRefused" xml:space="preserve">
+    <value>Сервер Redis отклонил подключение. Проверьте параметры подключения и повторите попытку.</value>
+  </data>
+  <data name="ConnectTimedOut" xml:space="preserve">
+    <value>Сервер Redis не ответил вовремя. Проверьте подключение и повторите попытку.</value>
+  </data>
+  <data name="ConnectTls" xml:space="preserve">
+    <value>Asura не удалось установить защищённое подключение к серверу Redis. Проверьте параметры TLS для подключения и повторите попытку.</value>
+  </data>
+  <data name="ConnectUnreachable" xml:space="preserve">
+    <value>Asura не удалось связаться с сервером Redis. Убедитесь, что он запущен, а хост и порт указаны верно, и повторите попытку.</value>
+  </data>
+  <data name="ConnectionStatusConnected" xml:space="preserve">
+    <value>Подключено к {name}</value>
+  </data>
+  <data name="ConnectionStatusConnecting" xml:space="preserve">
+    <value>Подключение к {name}</value>
+  </data>
+  <data name="ConnectionStatusFailed" xml:space="preserve">
+    <value>Не удалось подключиться к {name}</value>
+  </data>
+  <data name="ConnectionStatusNone" xml:space="preserve">
+    <value>Нет подключения</value>
+  </data>
+  <data name="ConnectionStatusNotConnected" xml:space="preserve">
+    <value>Не подключено</value>
+  </data>
+  <data name="ConnectionStatusPasswordRequired" xml:space="preserve">
+    <value>Для {name} требуется пароль</value>
+  </data>
+  <data name="CreateKey" xml:space="preserve">
+    <value>Создать ключ</value>
+  </data>
+  <data name="CreateKeySubmitName" xml:space="preserve">
+    <value>Создать ключ Redis</value>
+  </data>
+  <data name="DatabaseOutOfRange" xml:space="preserve">
+    <value>На этом сервере Redis доступны базы данных с 0 по {last}. Выберите одну из них, чтобы продолжить.</value>
+  </data>
+  <data name="DeleteKey" xml:space="preserve">
+    <value>Удалить ключ</value>
+  </data>
+  <data name="DeleteKeyName" xml:space="preserve">
+    <value>Удалить выбранный ключ Redis</value>
+  </data>
+  <data name="Disconnect" xml:space="preserve">
+    <value>Отключиться</value>
+  </data>
+  <data name="DisconnectDescription" xml:space="preserve">
+    <value>Отключиться от Redis</value>
+  </data>
+  <data name="DriverDatabaseLabel" xml:space="preserve">
+    <value>Логическая база данных</value>
+  </data>
+  <data name="EditConnectionName" xml:space="preserve">
+    <value>Изменить подключение Redis</value>
+  </data>
+  <data name="EditConnectionTooltip" xml:space="preserve">
+    <value>Изменить подключение…</value>
+  </data>
+  <data name="EditJsonName" xml:space="preserve">
+    <value>JSON-документ Redis для записи</value>
+  </data>
+  <data name="EditValueName" xml:space="preserve">
+    <value>Значение Redis для записи</value>
+  </data>
+  <data name="EnterAtLeastOneEntry" xml:space="preserve">
+    <value>Введите хотя бы одну запись.</value>
+  </data>
+  <data name="EnterConnectionString" xml:space="preserve">
+    <value>Введите строку подключения или URL для Redis, затем подключитесь снова.</value>
+  </data>
+  <data name="EnterDatabaseNumber" xml:space="preserve">
+    <value>Введите номер базы данных (0 или больше), затем подключитесь снова.</value>
+  </data>
+  <data name="EnterFieldName" xml:space="preserve">
+    <value>Введите имя поля.</value>
+  </data>
+  <data name="EnterFieldNameEveryRow" xml:space="preserve">
+    <value>Введите имя поля для каждой строки.</value>
+  </data>
+  <data name="EnterHost" xml:space="preserve">
+    <value>Введите имя хоста или адрес сервера Redis, затем подключитесь снова.</value>
+  </data>
+  <data name="EnterKeyName" xml:space="preserve">
+    <value>Введите имя ключа.</value>
+  </data>
+  <data name="EnterNewKeyFieldName" xml:space="preserve">
+    <value>Введите имя поля для нового ключа.</value>
+  </data>
+  <data name="EnterSampleValue" xml:space="preserve">
+    <value>Введите корректное значение замера временного ряда.</value>
+  </data>
+  <data name="EnterScoreEveryRow" xml:space="preserve">
+    <value>Введите корректную оценку сортированного множества для каждой строки.</value>
+  </data>
+  <data name="EnterSortedSetScore" xml:space="preserve">
+    <value>Введите корректную оценку сортированного множества.</value>
+  </data>
+  <data name="EntriesFields" xml:space="preserve">
+    <value>Поля</value>
+  </data>
+  <data name="EntriesMembers" xml:space="preserve">
+    <value>Элементы</value>
+  </data>
+  <data name="EntriesNotRemovable" xml:space="preserve">
+    <value>Записи этого типа нельзя удалять по одной. Вместо этого удалите ключ целиком.</value>
+  </data>
+  <data name="EntriesValues" xml:space="preserve">
+    <value>Значения</value>
+  </data>
+  <data name="EntryChanged" xml:space="preserve">
+    <value>Запись Redis изменилась после отображения. Asura обновила значение вместо его удаления.</value>
+  </data>
+  <data name="EntryHeadingDocument" xml:space="preserve">
+    <value>Документ</value>
+  </data>
+  <data name="EntryHeadingSelected" xml:space="preserve">
+    <value>Выбранная запись</value>
+  </data>
+  <data name="EntryHeadingValue" xml:space="preserve">
+    <value>Значение</value>
+  </data>
+  <data name="EntryNotEditable" xml:space="preserve">
+    <value>Эту запись нельзя изменить на месте. Удалите её и добавьте заново.</value>
+  </data>
+  <data name="ErrorNoticeTitle" xml:space="preserve">
+    <value>Ошибка Redis</value>
+  </data>
+  <data name="ExpiryNotPositive" xml:space="preserve">
+    <value>Срок действия должен быть положительным числом секунд.</value>
+  </data>
+  <data name="FieldHeader" xml:space="preserve">
+    <value>Поле</value>
+  </data>
+  <data name="FormFieldLabel" xml:space="preserve">
+    <value>Поле</value>
+  </data>
+  <data name="FormMemberLabel" xml:space="preserve">
+    <value>Элемент</value>
+  </data>
+  <data name="FormSampleLabel" xml:space="preserve">
+    <value>Замер</value>
+  </data>
+  <data name="FormScoreLabel" xml:space="preserve">
+    <value>Оценка</value>
+  </data>
+  <data name="FormValueLabel" xml:space="preserve">
+    <value>Значение</value>
+  </data>
+  <data name="IdentityEntry" xml:space="preserve">
+    <value>Запись</value>
+  </data>
+  <data name="IdentityField" xml:space="preserve">
+    <value>Поле</value>
+  </data>
+  <data name="IdentityHeader" xml:space="preserve">
+    <value>Идентификатор</value>
+  </data>
+  <data name="IdentityMember" xml:space="preserve">
+    <value>Элемент</value>
+  </data>
+  <data name="IdentityPosition" xml:space="preserve">
+    <value>Позиция</value>
+  </data>
+  <data name="KeyCount" xml:space="preserve">
+    <value>{count, plural, one {# ключ} few {# ключа} many {# ключей} other {# ключей}}</value>
+  </data>
+  <data name="KeyFilterName" xml:space="preserve">
+    <value>Фильтр ключей Redis</value>
+  </data>
+  <data name="KeyFilterTooltip" xml:space="preserve">
+    <value>Glob-шаблон; нажмите Enter, чтобы отфильтровать список ключей</value>
+  </data>
+  <data name="KeyFilterWatermark" xml:space="preserve">
+    <value>Фильтр ключей, например user:*</value>
+  </data>
+  <data name="KeyListSplitterName" xml:space="preserve">
+    <value>Изменить ширину списка ключей Redis</value>
+  </data>
+  <data name="KeyPersistent" xml:space="preserve">
+    <value>бессрочный</value>
+  </data>
+  <data name="KeyRowName" xml:space="preserve">
+    <value>Ключ Redis {name}</value>
+  </data>
+  <data name="KeySizeUnknown" xml:space="preserve">
+    <value>размер неизвестен</value>
+  </data>
+  <data name="KeySnapshotGone" xml:space="preserve">
+    <value>Ключ больше не существует.</value>
+  </data>
+  <data name="KeySnapshotJsonLimit" xml:space="preserve">
+    <value>Предпросмотр JSON ограничен {limit} символами.</value>
+  </data>
+  <data name="KeyTimeToLive" xml:space="preserve">
+    <value>TTL {remaining}</value>
+  </data>
+  <data name="KeyValueName" xml:space="preserve">
+    <value>Значение ключа Redis</value>
+  </data>
+  <data name="KeysListName" xml:space="preserve">
+    <value>Ключи Redis</value>
+  </data>
+  <data name="KeysView" xml:space="preserve">
+    <value>Ключи</value>
+  </data>
+  <data name="KeysViewName" xml:space="preserve">
+    <value>Просмотр ключей Redis</value>
+  </data>
+  <data name="ListElementByPosition" xml:space="preserve">
+    <value>Элемент списка определяется по его позиции.</value>
+  </data>
+  <data name="LoadMoreKeys" xml:space="preserve">
+    <value>Загрузить ещё ключи</value>
+  </data>
+  <data name="LoadMoreKeysName" xml:space="preserve">
+    <value>Загрузить ещё ключи Redis</value>
+  </data>
+  <data name="LogicalDatabaseName" xml:space="preserve">
+    <value>Логическая база данных Redis</value>
+  </data>
+  <data name="LogicalDatabaseOption" xml:space="preserve">
+    <value>DB {index}</value>
+  </data>
+  <data name="MessageChannelHeader" xml:space="preserve">
+    <value>Канал</value>
+  </data>
+  <data name="MessagePayloadHeader" xml:space="preserve">
+    <value>Содержимое</value>
+  </data>
+  <data name="MessageTimeHeader" xml:space="preserve">
+    <value>Время</value>
+  </data>
+  <data name="MessagesListName" xml:space="preserve">
+    <value>Сообщения Redis</value>
+  </data>
+  <data name="NewKeyAddRowName" xml:space="preserve">
+    <value>Добавить ещё одну запись нового ключа</value>
+  </data>
+  <data name="NewKeyJsonName" xml:space="preserve">
+    <value>Новый JSON-документ Redis</value>
+  </data>
+  <data name="NewKeyName" xml:space="preserve">
+    <value>Создать ключ Redis</value>
+  </data>
+  <data name="NewKeyNameLabel" xml:space="preserve">
+    <value>Ключ</value>
+  </data>
+  <data name="NewKeyNameName" xml:space="preserve">
+    <value>Имя нового ключа Redis</value>
+  </data>
+  <data name="NewKeyRemoveRowName" xml:space="preserve">
+    <value>Удалить эту запись нового ключа</value>
+  </data>
+  <data name="NewKeyTitle" xml:space="preserve">
+    <value>Новый ключ</value>
+  </data>
+  <data name="NewKeyTooltip" xml:space="preserve">
+    <value>Новый ключ…</value>
+  </data>
+  <data name="NewKeyTtlHint" xml:space="preserve">
+    <value>Оставьте пустым для бессрочного хранения.</value>
+  </data>
+  <data name="NewKeyTtlName" xml:space="preserve">
+    <value>Время жизни (TTL) нового ключа Redis в секундах</value>
+  </data>
+  <data name="NewKeyTypeName" xml:space="preserve">
+    <value>Тип нового ключа Redis</value>
+  </data>
+  <data name="NewKeyValueName" xml:space="preserve">
+    <value>Значение нового ключа Redis</value>
+  </data>
+  <data name="NoConnectionHint" xml:space="preserve">
+    <value>Нет подключения — выберите его в меню подключений.</value>
+  </data>
+  <data name="NoEntriesBody" xml:space="preserve">
+    <value>У этого ключа нет записей для показа на этой странице.</value>
+  </data>
+  <data name="NoEntriesHeading" xml:space="preserve">
+    <value>Нет записей</value>
+  </data>
+  <data name="NoKeySelectedBody" xml:space="preserve">
+    <value>Значения загружаются постранично, а редактор подстраивается под тип каждого ключа.</value>
+  </data>
+  <data name="NoKeySelectedHeading" xml:space="preserve">
+    <value>Выберите ключ Redis</value>
+  </data>
+  <data name="NoKeysBody" xml:space="preserve">
+    <value>Подключитесь, затем запустите сканирование. Будут прочитаны только ключи, соответствующие шаблону выше.</value>
+  </data>
+  <data name="NoKeysHeading" xml:space="preserve">
+    <value>Ключей пока нет</value>
+  </data>
+  <data name="NoMessagesBody" xml:space="preserve">
+    <value>Сначала новые. Панель хранит последние 500 полученных сообщений.</value>
+  </data>
+  <data name="NoMessagesHeading" xml:space="preserve">
+    <value>Нет сообщений</value>
+  </data>
+  <data name="NoResultsBody" xml:space="preserve">
+    <value>Выберите индекс и выполните запрос.</value>
+  </data>
+  <data name="NoResultsHeading" xml:space="preserve">
+    <value>Нет результатов</value>
+  </data>
+  <data name="NoSshTunnels" xml:space="preserve">
+    <value>Эта сборка Asura не поддерживает SSH-туннели. Выберите прямое подключение к серверу Redis.</value>
+  </data>
+  <data name="PanelName" xml:space="preserve">
+    <value>Панель Redis</value>
+  </data>
+  <data name="PubSubDeliveryNote" xml:space="preserve">
+    <value>Доставка не более одного раза: сообщения, отправленные без активной подписки, не сохраняются.</value>
+  </data>
+  <data name="PubSubView" xml:space="preserve">
+    <value>Pub/Sub</value>
+  </data>
+  <data name="PubSubViewName" xml:space="preserve">
+    <value>Показать публикации и подписки (Pub/Sub) Redis</value>
+  </data>
+  <data name="Publish" xml:space="preserve">
+    <value>Опубликовать</value>
+  </data>
+  <data name="PublishChannelName" xml:space="preserve">
+    <value>Канал Redis для публикации</value>
+  </data>
+  <data name="PublishChannelWatermark" xml:space="preserve">
+    <value>Канал</value>
+  </data>
+  <data name="PublishHeading" xml:space="preserve">
+    <value>Публикация</value>
+  </data>
+  <data name="PublishName" xml:space="preserve">
+    <value>Опубликовать сообщение Redis</value>
+  </data>
+  <data name="PublishPayloadName" xml:space="preserve">
+    <value>Содержимое сообщения Redis</value>
+  </data>
+  <data name="PublishPayloadWatermark" xml:space="preserve">
+    <value>Содержимое</value>
+  </data>
+  <data name="PublishSharded" xml:space="preserve">
+    <value>В шард-канал</value>
+  </data>
+  <data name="PublishShardedName" xml:space="preserve">
+    <value>Опубликовать в шард-канал</value>
+  </data>
+  <data name="RedisSubscriptionKindChannel" xml:space="preserve">
+    <value>Канал</value>
+  </data>
+  <data name="RedisSubscriptionKindPattern" xml:space="preserve">
+    <value>Шаблон</value>
+  </data>
+  <data name="RedisSubscriptionKindShard" xml:space="preserve">
+    <value>Шард</value>
+  </data>
+  <data name="RefreshIndexes" xml:space="preserve">
+    <value>Обновить индексы</value>
+  </data>
+  <data name="RefreshIndexesName" xml:space="preserve">
+    <value>Обновить поисковые индексы Redis</value>
+  </data>
+  <data name="RemoveEntry" xml:space="preserve">
+    <value>Удалить запись</value>
+  </data>
+  <data name="RemoveEntryName" xml:space="preserve">
+    <value>Удалить выбранную запись Redis</value>
+  </data>
+  <data name="RemoveField" xml:space="preserve">
+    <value>Удалить поле</value>
+  </data>
+  <data name="RemoveMember" xml:space="preserve">
+    <value>Удалить элемент</value>
+  </data>
+  <data name="RemoveRowName" xml:space="preserve">
+    <value>Удалить эту запись</value>
+  </data>
+  <data name="RemoveRowTooltip" xml:space="preserve">
+    <value>Удалить эту строку</value>
+  </data>
+  <data name="RemoveValue" xml:space="preserve">
+    <value>Удалить значение</value>
+  </data>
+  <data name="ReplaceDocument" xml:space="preserve">
+    <value>Заменить документ</value>
+  </data>
+  <data name="ReplaceMember" xml:space="preserve">
+    <value>Заменить элемент</value>
+  </data>
+  <data name="RestartScanName" xml:space="preserve">
+    <value>Перезапустить сканирование ключей Redis</value>
+  </data>
+  <data name="RestartScanTooltip" xml:space="preserve">
+    <value>Перезапустить сканирование</value>
+  </data>
+  <data name="RunSearchName" xml:space="preserve">
+    <value>Выполнить поиск Redis</value>
+  </data>
+  <data name="SaveConnectionFailed" xml:space="preserve">
+    <value>Asura не удалось сохранить подключение в {store}. Ранее сохранённое подключение не изменено.</value>
+  </data>
+  <data name="SaveConnectionFailedCleanup" xml:space="preserve">
+    <value>Asura не удалось сохранить подключение в {store}. Ранее сохранённое подключение не изменено. Возможно, потребуется удалить неиспользуемые учётные данные восстановления в разделе «Безопасность и секреты».</value>
+  </data>
+  <data name="SaveField" xml:space="preserve">
+    <value>Сохранить поле</value>
+  </data>
+  <data name="SaveMember" xml:space="preserve">
+    <value>Сохранить элемент</value>
+  </data>
+  <data name="SaveValue" xml:space="preserve">
+    <value>Сохранить значение</value>
+  </data>
+  <data name="ScanComplete" xml:space="preserve">
+    <value>{count, plural, one {Сканирование завершено · загружен # ключ} few {Сканирование завершено · загружено # ключа} many {Сканирование завершено · загружено # ключей} other {Сканирование завершено · загружено # ключей}}</value>
+  </data>
+  <data name="ScanLive" xml:space="preserve">
+    <value>{count, plural, one {Загружен # ключ · идёт SCAN} few {Загружено # ключа · идёт SCAN} many {Загружено # ключей · идёт SCAN} other {Загружено # ключей · идёт SCAN}}</value>
+  </data>
+  <data name="ScanProgressName" xml:space="preserve">
+    <value>Прогресс сканирования ключей Redis</value>
+  </data>
+  <data name="ScoreHeader" xml:space="preserve">
+    <value>Оценка</value>
+  </data>
+  <data name="SearchDocumentHeader" xml:space="preserve">
+    <value>Документ</value>
+  </data>
+  <data name="SearchIndexLabel" xml:space="preserve">
+    <value>Индекс</value>
+  </data>
+  <data name="SearchIndexName" xml:space="preserve">
+    <value>Поисковый индекс Redis</value>
+  </data>
+  <data name="SearchMatched" xml:space="preserve">
+    <value>Найдено: {total, number}</value>
+  </data>
+  <data name="SearchMatchedTruncated" xml:space="preserve">
+    <value>Найдено: {total, number}; показаны первые 200</value>
+  </data>
+  <data name="SearchQueryLabel" xml:space="preserve">
+    <value>Запрос</value>
+  </data>
+  <data name="SearchQueryName" xml:space="preserve">
+    <value>Поисковый запрос Redis</value>
+  </data>
+  <data name="SearchResultHeader" xml:space="preserve">
+    <value>Результат</value>
+  </data>
+  <data name="SearchResultsName" xml:space="preserve">
+    <value>Результаты поиска Redis</value>
+  </data>
+  <data name="SearchUnavailableBody" xml:space="preserve">
+    <value>Этот сервер не поддерживает FT.SEARCH, либо у вашего пользователя Redis нет прав на проверку поддерживаемых команд.</value>
+  </data>
+  <data name="SearchUnavailableHeading" xml:space="preserve">
+    <value>Redis Search недоступен</value>
+  </data>
+  <data name="SearchView" xml:space="preserve">
+    <value>Поиск</value>
+  </data>
+  <data name="SearchViewName" xml:space="preserve">
+    <value>Поиск по индексу Redis</value>
+  </data>
+  <data name="SelectConnection" xml:space="preserve">
+    <value>Выбрать подключение</value>
+  </data>
+  <data name="SelectKeyHint" xml:space="preserve">
+    <value>Выберите ключ, чтобы просмотреть его значение.</value>
+  </data>
+  <data name="SelectRowHint" xml:space="preserve">
+    <value>Выберите строку выше, чтобы изменить её.</value>
+  </data>
+  <data name="SelectedEntryName" xml:space="preserve">
+    <value>Выбранная запись Redis</value>
+  </data>
+  <data name="SelectedKeyName" xml:space="preserve">
+    <value>Выбранный ключ Redis</value>
+  </data>
+  <data name="ServerFacts" xml:space="preserve">
+    <value>Redis {version} · {topology} · DB {database}</value>
+  </data>
+  <data name="ServerSummaryName" xml:space="preserve">
+    <value>Сводка по серверу Redis</value>
+  </data>
+  <data name="SetValue" xml:space="preserve">
+    <value>Задать значение</value>
+  </data>
+  <data name="StateName" xml:space="preserve">
+    <value>Состояние Redis</value>
+  </data>
+  <data name="StatusConnected" xml:space="preserve">
+    <value>Подключено</value>
+  </data>
+  <data name="StatusConnecting" xml:space="preserve">
+    <value>Подключение</value>
+  </data>
+  <data name="StatusConnectionFailed" xml:space="preserve">
+    <value>Ошибка подключения</value>
+  </data>
+  <data name="StatusDisconnected" xml:space="preserve">
+    <value>Отключено</value>
+  </data>
+  <data name="StatusPasswordRequired" xml:space="preserve">
+    <value>Требуется пароль</value>
+  </data>
+  <data name="Subscribe" xml:space="preserve">
+    <value>Подписаться</value>
+  </data>
+  <data name="SubscribeHeading" xml:space="preserve">
+    <value>Подписка</value>
+  </data>
+  <data name="SubscribeName" xml:space="preserve">
+    <value>Подписаться на канал Redis</value>
+  </data>
+  <data name="SubscribeTargetName" xml:space="preserve">
+    <value>Канал или шаблон Redis</value>
+  </data>
+  <data name="SubscribeTargetWatermark" xml:space="preserve">
+    <value>Канал или шаблон</value>
+  </data>
+  <data name="SubscriptionKindName" xml:space="preserve">
+    <value>Тип подписки Redis</value>
+  </data>
+  <data name="SubscriptionsListName" xml:space="preserve">
+    <value>Подписки Redis</value>
+  </data>
+  <data name="TcpOnly" xml:space="preserve">
+    <value>Asura подключается к Redis только по TCP. Укажите хост и порт сервера.</value>
+  </data>
+  <data name="TopologyCluster" xml:space="preserve">
+    <value>Кластер</value>
+  </data>
+  <data name="TopologySentinel" xml:space="preserve">
+    <value>Sentinel</value>
+  </data>
+  <data name="TopologyStandalone" xml:space="preserve">
+    <value>Одиночный</value>
+  </data>
+  <data name="TopologyUnknown" xml:space="preserve">
+    <value>Неизвестно</value>
+  </data>
+  <data name="TtlName" xml:space="preserve">
+    <value>Время жизни (TTL) Redis в секундах</value>
+  </data>
+  <data name="TtlSecondsLabel" xml:space="preserve">
+    <value>TTL, сек.</value>
+  </data>
+  <data name="TtlTooltip" xml:space="preserve">
+    <value>Количество секунд до истечения срока действия ключа. Оставьте пустым, чтобы убрать срок действия.</value>
+  </data>
+  <data name="UnknownVersion" xml:space="preserve">
+    <value>неизвестной версии</value>
+  </data>
+  <data name="Unsubscribe" xml:space="preserve">
+    <value>Отписаться</value>
+  </data>
+  <data name="UnsubscribeName" xml:space="preserve">
+    <value>Отписаться от выбранной подписки Redis</value>
+  </data>
+  <data name="UnsupportedNewKeyType" xml:space="preserve">
+    <value>Asura не может создать ключ этого типа. Выберите другой тип.</value>
+  </data>
+  <data name="ViewPickerName" xml:space="preserve">
+    <value>Представление Redis</value>
+  </data>
+  <data name="WithServerReply" xml:space="preserve">
+    <value>{message} Ответ Redis: {reply}</value>
+  </data>
+  <data name="WriteBackName" xml:space="preserve">
+    <value>Записать изменённое значение Redis</value>
+  </data>
+  <data name="WriteValueName" xml:space="preserve">
+    <value>Записать значение Redis</value>
+  </data>
+</root>

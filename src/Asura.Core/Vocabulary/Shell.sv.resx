@@ -1,0 +1,3132 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="AboutComponentChromium" xml:space="preserve">
+    <value>Medföljande inbäddad Chromium-körtidsmiljö</value>
+  </data>
+  <data name="AboutComponentChromiumBinding" xml:space="preserve">
+    <value>Avalonia off-screen-bindning för Chromium</value>
+  </data>
+  <data name="AboutComponentDesktopUi" xml:space="preserve">
+    <value>Plattformsoberoende skrivbordsgränssnitt</value>
+  </data>
+  <data name="AboutComponentIcons" xml:space="preserve">
+    <value>Gränssnittsikoner</value>
+  </data>
+  <data name="AboutComponentRuntime" xml:space="preserve">
+    <value>Hanterad körtidsmiljö</value>
+  </data>
+  <data name="AboutComponentSsh" xml:space="preserve">
+    <value>SSH- och SFTP-anslutning</value>
+  </data>
+  <data name="AboutComponentStorage" xml:space="preserve">
+    <value>Krypterad lokal beständig lagring</value>
+  </data>
+  <data name="AboutComponentTerminal" xml:space="preserve">
+    <value>Inbyggd terminalrendering och skalintegration</value>
+  </data>
+  <data name="ActivePanelNotTerminal" xml:space="preserve">
+    <value>Den aktiva panelen tar inte emot terminalinmatning.</value>
+  </data>
+  <data name="ActivePanelNotTerminalShort" xml:space="preserve">
+    <value>Den aktiva panelen är inte en terminal.</value>
+  </data>
+  <data name="AddPanelNoTab" xml:space="preserve">
+    <value>Öppna en flik i arbetsytan innan du lägger till en panel.</value>
+  </data>
+  <data name="AppMenuQuit" xml:space="preserve">
+    <value>Avsluta {app}</value>
+  </data>
+  <data name="AppearanceMaterialWithTerminal" xml:space="preserve">
+    <value>{status}, genomskinlig terminal</value>
+  </data>
+  <data name="BrowserRecoveryName" xml:space="preserve">
+    <value>Webbläsaråterställning</value>
+  </data>
+  <data name="BundleExportLocalOnly" xml:space="preserve">
+    <value>Välj en plats på den här datorn för att spara exporten.</value>
+  </data>
+  <data name="BundleExportPickerTitle" xml:space="preserve">
+    <value>Exportera Asura-konfiguration</value>
+  </data>
+  <data name="BundleImportLocalOnly" xml:space="preserve">
+    <value>Välj en fil på den här datorn att importera.</value>
+  </data>
+  <data name="BundleImportPickerTitle" xml:space="preserve">
+    <value>Importera Asura-konfiguration</value>
+  </data>
+  <data name="BundlePickerFileType" xml:space="preserve">
+    <value>Asura-konfiguration</value>
+  </data>
+  <data name="CatalogDeleteConflict" xml:space="preserve">
+    <value>Objektet ändrades på annat håll innan det kunde tas bort. Öppna det igen och försök på nytt.</value>
+  </data>
+  <data name="CatalogItemGone" xml:space="preserve">
+    <value>Det objektet finns inte längre.</value>
+  </data>
+  <data name="CatalogItemUndeletable" xml:space="preserve">
+    <value>Det här objektet kan inte tas bort.</value>
+  </data>
+  <data name="CatalogNameTaken" xml:space="preserve">
+    <value>Det finns redan något med det här namnet. Välj ett annat namn.</value>
+  </data>
+  <data name="CatalogSaveConflict" xml:space="preserve">
+    <value>Objektet ändrades på annat håll innan det kunde sparas. Öppna det igen och försök på nytt.</value>
+  </data>
+  <data name="CensusNothingRunning" xml:space="preserve">
+    <value>Ingenting körs.</value>
+  </data>
+  <data name="CensusQuitEnds" xml:space="preserve">
+    <value>{coverage, select, partial {Andra kunde inte kontrolleras. } other {}}Om du avslutar stoppas {target, select, it {den} other {de}}.</value>
+  </data>
+  <data name="CensusUnconfirmed" xml:space="preserve">
+    <value>Asura kunde inte bekräfta att alla sessioner är inaktiva. Om du avslutar stoppas alla som fortfarande körs.</value>
+  </data>
+  <data name="ChartLatest" xml:space="preserve">
+    <value>Senaste {value}</value>
+  </data>
+  <data name="ChartNoSample" xml:space="preserve">
+    <value>Inget mätvärde</value>
+  </data>
+  <data name="ChartNoSamples" xml:space="preserve">
+    <value>Inga mätvärden ännu</value>
+  </data>
+  <data name="ChartReadoutAgo" xml:space="preserve">
+    <value>{value} · {age}</value>
+  </data>
+  <data name="ChartReadoutNow" xml:space="preserve">
+    <value>{value} · nu</value>
+  </data>
+  <data name="ChartScaleHelp" xml:space="preserve">
+    <value>Skala från 0 till {ceiling}</value>
+  </data>
+  <data name="ChartSummary" xml:space="preserve">
+    <value>Senaste {latest}, lägsta {lowest}, högsta {highest}, {trend, select, rising {stigande} falling {fallande} other {stabil}}</value>
+  </data>
+  <data name="CliInstallFailedReason" xml:space="preserve">
+    <value>Det gick inte att installera kommandoradsverktyget: {reason}</value>
+  </data>
+  <data name="CliInstallFailedTitle" xml:space="preserve">
+    <value>Det gick inte att installera kommandoradsverktyget</value>
+  </data>
+  <data name="CliInstallMacOnly" xml:space="preserve">
+    <value>Kommandoradsverktyget kan bara installeras från Asura-appen på en Mac.</value>
+  </data>
+  <data name="CliInstallNeedsAdministrator" xml:space="preserve">
+    <value>Kommandoradsverktyget installerades inte. Administratörsbehörighet krävs för att skriva till /usr/local/bin.</value>
+  </data>
+  <data name="CliInstalledDetail" xml:space="preserve">
+    <value>Kör ”{command}” i en terminal för att öppna en mapp i Asura som en terminal där, eller lägg till ”{filesOption}” eller ”{gitOption}”.</value>
+  </data>
+  <data name="CliInstalledTitle" xml:space="preserve">
+    <value>Kommandoradsverktyget har installerats</value>
+  </data>
+  <data name="CloseConfirmationSaveFailed" xml:space="preserve">
+    <value>Asura kunde inte spara den inställningen, så appen fortsätter att fråga innan stängning.</value>
+  </data>
+  <data name="CloseFailedDeadline" xml:space="preserve">
+    <value>En session stängdes inte i tid och är därför fortfarande öppen. Försök stänga den igen.</value>
+  </data>
+  <data name="CloseFailedSessions" xml:space="preserve">
+    <value>Asura kunde inte stänga sessionerna, så de är fortfarande öppna. Försök stänga dem igen.</value>
+  </data>
+  <data name="CloseFailedUnconfirmed" xml:space="preserve">
+    <value>Asura kunde inte bekräfta att alla sessioner stängdes. Försök stänga igen.</value>
+  </data>
+  <data name="CloseNeedsConfirmation" xml:space="preserve">
+    <value>En session kräver fortfarande din bekräftelse innan den kan stängas.</value>
+  </data>
+  <data name="ClosedTabNone" xml:space="preserve">
+    <value>Det finns ingen stängd flik att öppna igen i den här arbetsytan.</value>
+  </data>
+  <data name="CodeEditorSqlDiagnosticsName" xml:space="preserve">
+    <value>SQL-diagnostik</value>
+  </data>
+  <data name="CommandCannotRunHere" xml:space="preserve">
+    <value>”{command}” kan inte köras härifrån.</value>
+  </data>
+  <data name="CommandCategoryAgent" xml:space="preserve">
+    <value>Agent</value>
+  </data>
+  <data name="CommandCategoryApplication" xml:space="preserve">
+    <value>Program</value>
+  </data>
+  <data name="CommandCategoryBrowser" xml:space="preserve">
+    <value>Webbläsare</value>
+  </data>
+  <data name="CommandCategoryDatabase" xml:space="preserve">
+    <value>Databas</value>
+  </data>
+  <data name="CommandCategoryDocker" xml:space="preserve">
+    <value>Docker</value>
+  </data>
+  <data name="CommandCategoryEdit" xml:space="preserve">
+    <value>Redigera</value>
+  </data>
+  <data name="CommandCategoryFiles" xml:space="preserve">
+    <value>Filer</value>
+  </data>
+  <data name="CommandCategoryGit" xml:space="preserve">
+    <value>Git</value>
+  </data>
+  <data name="CommandCategoryHelp" xml:space="preserve">
+    <value>Hjälp</value>
+  </data>
+  <data name="CommandCategoryKubernetes" xml:space="preserve">
+    <value>Kubernetes</value>
+  </data>
+  <data name="CommandCategoryPanels" xml:space="preserve">
+    <value>Paneler</value>
+  </data>
+  <data name="CommandCategoryProcesses" xml:space="preserve">
+    <value>Processer</value>
+  </data>
+  <data name="CommandCategoryRedis" xml:space="preserve">
+    <value>Redis</value>
+  </data>
+  <data name="CommandCategoryTabs" xml:space="preserve">
+    <value>Flikar</value>
+  </data>
+  <data name="CommandCategoryTerminal" xml:space="preserve">
+    <value>Terminal</value>
+  </data>
+  <data name="CommandCategoryView" xml:space="preserve">
+    <value>Visa</value>
+  </data>
+  <data name="CommandCategoryWindow" xml:space="preserve">
+    <value>Fönster</value>
+  </data>
+  <data name="CommandCategoryWorkspaces" xml:space="preserve">
+    <value>Arbetsytor</value>
+  </data>
+  <data name="CommandFocusDirectionUnsupported" xml:space="preserve">
+    <value>Riktningen för panelfokus stöds inte.</value>
+  </data>
+  <data name="CommandOpenWorkspacePositionOutOfRange" xml:space="preserve">
+    <value>Positionen för öppen arbetsyta måste vara mellan 0 och 8.</value>
+  </data>
+  <data name="CommandResourceUnavailable" xml:space="preserve">
+    <value>Asura kunde inte slutföra det kommandot eftersom en fil eller session som behövdes inte var tillgänglig. Försök igen.</value>
+  </data>
+  <data name="CommandSplitOrientationUnsupported" xml:space="preserve">
+    <value>Delningsorienteringen stöds inte.</value>
+  </data>
+  <data name="CommandTabNotOpen" xml:space="preserve">
+    <value>Flikposition {position} är inte öppen.</value>
+  </data>
+  <data name="CommandTabPositionOutOfRange" xml:space="preserve">
+    <value>Flikpositionen måste vara mellan 0 och 9.</value>
+  </data>
+  <data name="CommandUnavailable" xml:space="preserve">
+    <value>Det kommandot är inte tillgängligt.</value>
+  </data>
+  <data name="CommandUnavailableHere" xml:space="preserve">
+    <value>”{command}” är inte tillgängligt här.</value>
+  </data>
+  <data name="CommandUnknown" xml:space="preserve">
+    <value>Asura har inte det kommandot.</value>
+  </data>
+  <data name="CommandWorkspacePositionOutOfRange" xml:space="preserve">
+    <value>Positionen för arbetsyta måste vara mellan 0 och 8.</value>
+  </data>
+  <data name="ConfirmAgentConversationDeleteAccessibleName" xml:space="preserve">
+    <value>Bekräfta borttagning av agentkonversation</value>
+  </data>
+  <data name="ConfirmAgentConversationDeleteButton" xml:space="preserve">
+    <value>Ta bort konversation</value>
+  </data>
+  <data name="ConfirmAgentConversationDeleteDetail" xml:space="preserve">
+    <value>”{title}” och dess aktivitetshistorik kommer att tas bort.</value>
+  </data>
+  <data name="ConfirmAgentConversationDeleteHeading" xml:space="preserve">
+    <value>Ta bort den här konversationen?</value>
+  </data>
+  <data name="ConfirmAgentConversationDeleteNotice" xml:space="preserve">
+    <value>En konversation kan inte tas bort medan den körs. Asura kan inte ångra borttagningen.</value>
+  </data>
+  <data name="ConfirmAgentRetentionAccessibleName" xml:space="preserve">
+    <value>Bekräfta ändring av lagringstid för agenthistorik</value>
+  </data>
+  <data name="ConfirmAgentRetentionHeading" xml:space="preserve">
+    <value>Verkställa och rensa agenthistorik?</value>
+  </data>
+  <data name="ConfirmAgentRetentionNotice" xml:space="preserve">
+    <value>Sparade konversationer och deras aktivitetshistorik utanför den nya gränsen tas bort direkt. Den pågående körningen behålls. Exporter innehåller aldrig prompter eller verktygsinnehåll.</value>
+  </data>
+  <data name="ConfirmAgentTabAccessibleName" xml:space="preserve">
+    <value>Tillåt att agenten använder den här öppna fliken</value>
+  </data>
+  <data name="ConfirmAgentTabButton" xml:space="preserve">
+    <value>Tillåt den här fliken</value>
+  </data>
+  <data name="ConfirmAgentTabDetail" xml:space="preserve">
+    <value>Den här öppna fliken har {panels} i ”{workspace}”. Den öppnades från den sparade skärmen ”{screen}” (version {version}).</value>
+  </data>
+  <data name="ConfirmAgentTabHeading" xml:space="preserve">
+    <value>Låta agenten använda fliken ”{tab}”?</value>
+  </data>
+  <data name="ConfirmAgentTabNotice" xml:space="preserve">
+    <value>Endast den här öppna fliken tillåts. Den sparade skärmen ger inte behörighet i sig själv, och senare ändringar i den kan inte rikta den här behörigheten mot en annan flik.</value>
+  </data>
+  <data name="ConfirmApplyAndPruneButton" xml:space="preserve">
+    <value>Verkställ och rensa</value>
+  </data>
+  <data name="ConfirmCancelAgentConversationDeleteAccessibleName" xml:space="preserve">
+    <value>Avbryt borttagning av agentkonversation</value>
+  </data>
+  <data name="ConfirmCancelAgentRetentionAccessibleName" xml:space="preserve">
+    <value>Avbryt ändring av lagringstid för agenthistorik</value>
+  </data>
+  <data name="ConfirmCancelAgentTabAccessibleName" xml:space="preserve">
+    <value>Tillåt inte att agenten använder den här fliken ännu</value>
+  </data>
+  <data name="ConfirmCancelClearArtifactAccessibleName" xml:space="preserve">
+    <value>Avbryt rensning av apphanterad lagring</value>
+  </data>
+  <data name="ConfirmCancelCloseAccessibleName" xml:space="preserve">
+    <value>Avbryt stängning</value>
+  </data>
+  <data name="ConfirmCancelDeleteAccessibleName" xml:space="preserve">
+    <value>Avbryt borttagning</value>
+  </data>
+  <data name="ConfirmCancelGitDeleteBranchAccessibleName" xml:space="preserve">
+    <value>Avbryt borttagning av gren</value>
+  </data>
+  <data name="ConfirmCancelGitDiscardAccessibleName" xml:space="preserve">
+    <value>Avbryt att kasta ändring</value>
+  </data>
+  <data name="ConfirmCancelGitDropStashAccessibleName" xml:space="preserve">
+    <value>Avbryt att kasta stash</value>
+  </data>
+  <data name="ConfirmCancelGitMergeAccessibleName" xml:space="preserve">
+    <value>Avbryt sammanslagning av gren</value>
+  </data>
+  <data name="ConfirmCancelGitPushAccessibleName" xml:space="preserve">
+    <value>Avbryt push av gren</value>
+  </data>
+  <data name="ConfirmCancelGitRebaseAccessibleName" xml:space="preserve">
+    <value>Avbryt rebase av gren</value>
+  </data>
+  <data name="ConfirmCancelGitRemoveRemoteAccessibleName" xml:space="preserve">
+    <value>Avbryt borttagning av fjärrarkiv</value>
+  </data>
+  <data name="ConfirmCancelGitTrustAccessibleName" xml:space="preserve">
+    <value>Avbryt att lita på arkiv</value>
+  </data>
+  <data name="ConfirmCancelHistoryClearAccessibleName" xml:space="preserve">
+    <value>Avbryt rensning av historik</value>
+  </data>
+  <data name="ConfirmCancelHistoryResetAccessibleName" xml:space="preserve">
+    <value>Avbryt återställning av historik</value>
+  </data>
+  <data name="ConfirmCancelHistoryRetentionAccessibleName" xml:space="preserve">
+    <value>Avbryt ändring av lagringstid för historik</value>
+  </data>
+  <data name="ConfirmCancelQuitAccessibleName" xml:space="preserve">
+    <value>Avbryt avslutning</value>
+  </data>
+  <data name="ConfirmCancelRecoveryClearAccessibleName" xml:space="preserve">
+    <value>Avbryt rensning av kraschåterställningsdata</value>
+  </data>
+  <data name="ConfirmCancelRecreateEnvironmentAccessibleName" xml:space="preserve">
+    <value>Avbryt återskapande av arbetsytemiljö</value>
+  </data>
+  <data name="ConfirmCancelTerminateWorkspaceAccessibleName" xml:space="preserve">
+    <value>Avbryt avslutande av arbetsyta</value>
+  </data>
+  <data name="ConfirmCancelWorkspaceRestartAccessibleName" xml:space="preserve">
+    <value>Avbryt omstart av arbetsyta</value>
+  </data>
+  <data name="ConfirmClearArtifactDetail" xml:space="preserve">
+    <value>Nu: {files}, {size}. Alla filer i den här kategorin när rensningen startar tas bort permanent från Asuras egen lagringsmapp.</value>
+  </data>
+  <data name="ConfirmClearArtifactNotice" xml:space="preserve">
+    <value>Sparade arbetsytor, skärmar, anslutningar, hemligheter, historik, återställningsögonblicksbilder, terminalinnehåll, systemhanterade data och aktiva sessioner påverkas inte.</value>
+  </data>
+  <data name="ConfirmClearCacheAccessibleName" xml:space="preserve">
+    <value>Bekräfta rensning av Asuras apphanterade cache</value>
+  </data>
+  <data name="ConfirmClearCacheHeading" xml:space="preserve">
+    <value>Rensa apphanterad cache?</value>
+  </data>
+  <data name="ConfirmClearFilesButton" xml:space="preserve">
+    <value>Rensa filer</value>
+  </data>
+  <data name="ConfirmClearFilesHeading" xml:space="preserve">
+    <value>Rensa de här filerna?</value>
+  </data>
+  <data name="ConfirmClearLogsAccessibleName" xml:space="preserve">
+    <value>Bekräfta rensning av inaktiva Asura-programloggar</value>
+  </data>
+  <data name="ConfirmClearLogsHeading" xml:space="preserve">
+    <value>Rensa inaktiva programloggar?</value>
+  </data>
+  <data name="ConfirmClearSelectedAccessibleName" xml:space="preserve">
+    <value>Bekräfta rensning av markerade apphanterade filer</value>
+  </data>
+  <data name="ConfirmClearSelectedDetail" xml:space="preserve">
+    <value>De markerade filerna tas bort permanent.</value>
+  </data>
+  <data name="ConfirmClearSelectedHeading" xml:space="preserve">
+    <value>Rensa markerade apphanterade filer?</value>
+  </data>
+  <data name="ConfirmCloseAnywayButton" xml:space="preserve">
+    <value>Stäng ändå</value>
+  </data>
+  <data name="ConfirmCloseDetail" xml:space="preserve">
+    <value>{sessions, plural, =0 {Stängning avslutar aktiva sessioner. Osparade ändringar kan gå förlorade.} one {Asura kunde inte bekräfta att den här sessionen är inaktiv. Om du stänger den avslutas sessionen.} other {Asura kunde inte bekräfta att # sessioner är inaktiva. Om du stänger dem avslutas de.}}</value>
+  </data>
+  <data name="ConfirmCloseErrorHeading" xml:space="preserve">
+    <value>Kunde inte slutföra stängningen</value>
+  </data>
+  <data name="ConfirmClosePanelHeading" xml:space="preserve">
+    <value>Stänga den här panelen?</value>
+  </data>
+  <data name="ConfirmCloseSessionHeading" xml:space="preserve">
+    <value>Stänga den här sessionen?</value>
+  </data>
+  <data name="ConfirmCloseSessionsHeading" xml:space="preserve">
+    <value>Stänga aktiva sessioner?</value>
+  </data>
+  <data name="ConfirmCloseTabHeading" xml:space="preserve">
+    <value>Stänga den här fliken?</value>
+  </data>
+  <data name="ConfirmCloseWindowButton" xml:space="preserve">
+    <value>Stäng fönster</value>
+  </data>
+  <data name="ConfirmCloseWindowHeading" xml:space="preserve">
+    <value>Stänga det här fönstret?</value>
+  </data>
+  <data name="ConfirmDefinitionDeleteDetail" xml:space="preserve">
+    <value>”{name}” tas bort permanent. Asura kan inte ångra det här.</value>
+  </data>
+  <data name="ConfirmDefinitionDeleteNotice" xml:space="preserve">
+    <value>Allt som fortfarande används på annat håll behålls.</value>
+  </data>
+  <data name="ConfirmDeleteAccessibleName" xml:space="preserve">
+    <value>Bekräfta borttagning</value>
+  </data>
+  <data name="ConfirmDeleteAiProviderHeading" xml:space="preserve">
+    <value>Ta bort AI-leverantör?</value>
+  </data>
+  <data name="ConfirmDeleteBrowserProfileHeading" xml:space="preserve">
+    <value>Ta bort webbläsarprofil?</value>
+  </data>
+  <data name="ConfirmDeleteCredentialHeading" xml:space="preserve">
+    <value>Ta bort inloggningsuppgift?</value>
+  </data>
+  <data name="ConfirmDeleteFileHeading" xml:space="preserve">
+    <value>Ta bort fil?</value>
+  </data>
+  <data name="ConfirmDeleteFolderHeading" xml:space="preserve">
+    <value>Ta bort mapp?</value>
+  </data>
+  <data name="ConfirmDeleteMcpServerHeading" xml:space="preserve">
+    <value>Ta bort MCP-server?</value>
+  </data>
+  <data name="ConfirmDeleteRouteHeading" xml:space="preserve">
+    <value>Ta bort rutt?</value>
+  </data>
+  <data name="ConfirmDiscardAccessibleName" xml:space="preserve">
+    <value>Kasta osparade ändringar</value>
+  </data>
+  <data name="ConfirmDiscardLayoutDetail" xml:space="preserve">
+    <value>Osparade ändringar av rutnätet, panelstorlekar, ordning och minsta storlekar kommer att gå förlorade.</value>
+  </data>
+  <data name="ConfirmDiscardLayoutHeading" xml:space="preserve">
+    <value>Kasta layoutändringar?</value>
+  </data>
+  <data name="ConfirmDismissErrorAccessibleName" xml:space="preserve">
+    <value>Avfärda fel</value>
+  </data>
+  <data name="ConfirmDontAskAgain" xml:space="preserve">
+    <value>Fråga inte igen</value>
+  </data>
+  <data name="ConfirmDontSave" xml:space="preserve">
+    <value>Spara inte</value>
+  </data>
+  <data name="ConfirmFileDeleteButton" xml:space="preserve">
+    <value>Ta bort permanent</value>
+  </data>
+  <data name="ConfirmFileDeleteDetail" xml:space="preserve">
+    <value>”{name}” tas bort från {provider}.</value>
+  </data>
+  <data name="ConfirmFileDeleteNoticePermanent" xml:space="preserve">
+    <value>Den här platsen har ingen papperskorg eller versionshistorik, så borttagningen är permanent. Asura kan inte ångra den.</value>
+  </data>
+  <data name="ConfirmFileDeleteNoticeVersioned" xml:space="preserve">
+    <value>Asura kan inte ångra det här. Platsen sparar versionshistorik, så en administratör kan eventuellt återställa en äldre version.</value>
+  </data>
+  <data name="ConfirmForceCloseAccessibleName" xml:space="preserve">
+    <value>Bekräfta tvingad stängning</value>
+  </data>
+  <data name="ConfirmGitDeleteBranchAccessibleName" xml:space="preserve">
+    <value>Bekräfta borttagning av gren</value>
+  </data>
+  <data name="ConfirmGitDeleteBranchButton" xml:space="preserve">
+    <value>Ta bort gren</value>
+  </data>
+  <data name="ConfirmGitDeleteBranchDetail" xml:space="preserve">
+    <value>Grenen tas bort även om den inte är sammanslagen, så commits som bara kan nås från den lämnas kvar.</value>
+  </data>
+  <data name="ConfirmGitDeleteBranchHeading" xml:space="preserve">
+    <value>Ta bort grenen ”{name}”?</value>
+  </data>
+  <data name="ConfirmGitDeleteBranchNotice" xml:space="preserve">
+    <value>Asura kan inte ångra den här borttagningen; en ej sammanslagen grenspets finns bara kvar i reflog tills Git rensar den.</value>
+  </data>
+  <data name="ConfirmGitDiscardAccessibleName" xml:space="preserve">
+    <value>Bekräfta att ändring kastas</value>
+  </data>
+  <data name="ConfirmGitDiscardNotice" xml:space="preserve">
+    <value>Asura kan inte ångra en ändring som har kastats från arbetsträdet.</value>
+  </data>
+  <data name="ConfirmGitDropStashAccessibleName" xml:space="preserve">
+    <value>Bekräfta att stash kastas</value>
+  </data>
+  <data name="ConfirmGitDropStashButton" xml:space="preserve">
+    <value>Kasta stash</value>
+  </data>
+  <data name="ConfirmGitDropStashDetail" xml:space="preserve">
+    <value>”{subject}” tas bort från stash-listan utan att tillämpas.</value>
+  </data>
+  <data name="ConfirmGitDropStashHeading" xml:space="preserve">
+    <value>Kasta den här stashen?</value>
+  </data>
+  <data name="ConfirmGitDropStashNotice" xml:space="preserve">
+    <value>Asura kan inte ångra en kastad stash; dess post finns bara kvar tills Git rensar den.</value>
+  </data>
+  <data name="ConfirmGitMergeAccessibleName" xml:space="preserve">
+    <value>Bekräfta sammanslagning av gren</value>
+  </data>
+  <data name="ConfirmGitMergeButton" xml:space="preserve">
+    <value>Slå samman</value>
+  </data>
+  <data name="ConfirmGitMergeDetail" xml:space="preserve">
+    <value>Sammanslagningen skapar en commit i den aktuella grenen och skriver om arbetsträdet.</value>
+  </data>
+  <data name="ConfirmGitMergeHeading" xml:space="preserve">
+    <value>Slå samman ”{source}” i ”{target}”?</value>
+  </data>
+  <data name="ConfirmGitMergeNotice" xml:space="preserve">
+    <value>Filer med konflikter finns kvar i arbetsuppsättningen markerade som konflikter tills de har lösts och committats.</value>
+  </data>
+  <data name="ConfirmGitPushAccessibleName" xml:space="preserve">
+    <value>Bekräfta push av gren</value>
+  </data>
+  <data name="ConfirmGitPushButton" xml:space="preserve">
+    <value>Pusha</value>
+  </data>
+  <data name="ConfirmGitPushDetail" xml:space="preserve">
+    <value>Grenens lokala commits laddas upp till fjärrarkivet och dess fjärrspårande referens flyttas med dem.</value>
+  </data>
+  <data name="ConfirmGitPushHeading" xml:space="preserve">
+    <value>Pusha ”{branch}” till ”{remote}”?</value>
+  </data>
+  <data name="ConfirmGitRebaseAccessibleName" xml:space="preserve">
+    <value>Bekräfta rebase av gren</value>
+  </data>
+  <data name="ConfirmGitRebaseButton" xml:space="preserve">
+    <value>Rebasea</value>
+  </data>
+  <data name="ConfirmGitRebaseDetail" xml:space="preserve">
+    <value>De commits som är unika för ”{current}” spelas upp ovanpå ”{onto}”, vilket skriver om deras identiteter.</value>
+  </data>
+  <data name="ConfirmGitRebaseHeading" xml:space="preserve">
+    <value>Rebasea ”{current}” på ”{onto}”?</value>
+  </data>
+  <data name="ConfirmGitRebaseNotice" xml:space="preserve">
+    <value>En rebase som stöter på konflikter avbryts automatiskt och lämnar grenen som den var.</value>
+  </data>
+  <data name="ConfirmGitRemoveRemoteAccessibleName" xml:space="preserve">
+    <value>Bekräfta borttagning av fjärrarkiv</value>
+  </data>
+  <data name="ConfirmGitRemoveRemoteButton" xml:space="preserve">
+    <value>Ta bort fjärrarkiv</value>
+  </data>
+  <data name="ConfirmGitRemoveRemoteDetail" xml:space="preserve">
+    <value>Fjärrarkivet och dess fjärrspårande grenar tas bort från det här arkivet.</value>
+  </data>
+  <data name="ConfirmGitRemoveRemoteHeading" xml:space="preserve">
+    <value>Ta bort fjärrarkivet ”{name}”?</value>
+  </data>
+  <data name="ConfirmGitRemoveRemoteNotice" xml:space="preserve">
+    <value>Ingenting på själva fjärrservern rörs; om du lägger till fjärrarkivet igen återställs det.</value>
+  </data>
+  <data name="ConfirmGitTrustAccessibleName" xml:space="preserve">
+    <value>Bekräfta att arkivet är betrott</value>
+  </data>
+  <data name="ConfirmGitTrustButton" xml:space="preserve">
+    <value>Lita på arkiv</value>
+  </data>
+  <data name="ConfirmGitTrustDetail" xml:space="preserve">
+    <value>”{path}” tillhör en annan användare än den som den här anslutningen loggar in som, så Git vägrar att öppna det. Asura kör git config --global --add safe.directory {path} för den inloggade användaren på den datorn.</value>
+  </data>
+  <data name="ConfirmGitTrustHeading" xml:space="preserve">
+    <value>Lita på det här arkivet?</value>
+  </data>
+  <data name="ConfirmGitTrustNotice" xml:space="preserve">
+    <value>Git kommer då att lita på arkivets lokala konfiguration. Lita bara på arkiv som du kontrollerar.</value>
+  </data>
+  <data name="ConfirmHistoryClearAccessibleName" xml:space="preserve">
+    <value>Bekräfta rensning av historik</value>
+  </data>
+  <data name="ConfirmHistoryClearDetail" xml:space="preserve">
+    <value>Listan över senast öppnade arbetsytor, skärmar och anslutningar kommer att rensas.</value>
+  </data>
+  <data name="ConfirmHistoryClearHeading" xml:space="preserve">
+    <value>Rensa senaste sessioner?</value>
+  </data>
+  <data name="ConfirmHistoryClearNotice" xml:space="preserve">
+    <value>Det här stänger inte aktiva sessioner och tar inte bort sparade anslutningar, skärmar eller arbetsytor. Terminalinnehåll och kommandon har aldrig lagrats här.</value>
+  </data>
+  <data name="ConfirmHistoryResetAccessibleName" xml:space="preserve">
+    <value>Bekräfta återställning av oläsbar historik</value>
+  </data>
+  <data name="ConfirmHistoryResetButton" xml:space="preserve">
+    <value>Återställ historik</value>
+  </data>
+  <data name="ConfirmHistoryResetDetail" xml:space="preserve">
+    <value>Asura kunde inte läsa den sparade sessionshistoriken. Återställning tar bort allt, inklusive de skadade posterna, så att historiken kan börja om från början.</value>
+  </data>
+  <data name="ConfirmHistoryResetHeading" xml:space="preserve">
+    <value>Återställa oläsbar historik?</value>
+  </data>
+  <data name="ConfirmHistoryResetNotice" xml:space="preserve">
+    <value>Det här stänger inte aktiva sessioner och tar inte bort sparade anslutningar, skärmar eller arbetsytor. Det kan inte begränsas till de poster som visas, eftersom de skadade posterna inte kan visas.</value>
+  </data>
+  <data name="ConfirmHistoryRetentionAccessibleName" xml:space="preserve">
+    <value>Bekräfta ändring av lagringstid för historik</value>
+  </data>
+  <data name="ConfirmHistoryRetentionHeading" xml:space="preserve">
+    <value>Verkställa striktare lagringstid för historik?</value>
+  </data>
+  <data name="ConfirmHistoryRetentionNotice" xml:space="preserve">
+    <value>Historik utanför den nya gränsen tas bort direkt och kan inte återställas. Aktiva sessioner förblir öppna, och sparade anslutningar, skärmar och arbetsytor ändras inte.</value>
+  </data>
+  <data name="ConfirmKeepEditingAccessibleName" xml:space="preserve">
+    <value>Fortsätt redigera</value>
+  </data>
+  <data name="ConfirmQuitAccessibleName" xml:space="preserve">
+    <value>Avsluta Asura och avsluta pågående sessioner</value>
+  </data>
+  <data name="ConfirmQuitButton" xml:space="preserve">
+    <value>Avsluta</value>
+  </data>
+  <data name="ConfirmQuitHeading" xml:space="preserve">
+    <value>Avsluta Asura?</value>
+  </data>
+  <data name="ConfirmRecoveryClearAccessibleName" xml:space="preserve">
+    <value>Bekräfta rensning av kraschåterställningsdata</value>
+  </data>
+  <data name="ConfirmRecoveryClearButton" xml:space="preserve">
+    <value>Rensa återställningsdata</value>
+  </data>
+  <data name="ConfirmRecoveryClearDetail" xml:space="preserve">
+    <value>Återställningsögonblicksbilder från tidigare körningar tas bort permanent.</value>
+  </data>
+  <data name="ConfirmRecoveryClearHeading" xml:space="preserve">
+    <value>Rensa sparade kraschåterställningsdata?</value>
+  </data>
+  <data name="ConfirmRecoveryClearNotice" xml:space="preserve">
+    <value>Sparade anslutningar, skärmar, arbetsytor, hemligheter, sessionshistorik, aktiva sessioner och den här körningens egen återställningsögonblicksbild påverkas inte.</value>
+  </data>
+  <data name="ConfirmRecreateEnvironmentAccessibleName" xml:space="preserve">
+    <value>Bekräfta återskapande av arbetsytemiljö</value>
+  </data>
+  <data name="ConfirmRecreateEnvironmentButton" xml:space="preserve">
+    <value>Återskapa miljö</value>
+  </data>
+  <data name="ConfirmRecreateEnvironmentDetail" xml:space="preserve">
+    <value>Arbetsytan stängs och startas om i en ny miljö.</value>
+  </data>
+  <data name="ConfirmRecreateEnvironmentHeading" xml:space="preserve">
+    <value>Återskapa miljön för ”{workspace}”?</value>
+  </data>
+  <data name="ConfirmRecreateEnvironmentNotice" xml:space="preserve">
+    <value>Installerade paket och filer som bara finns i gästen tas bort permanent. Värdmonterade filer tas inte bort.</value>
+  </data>
+  <data name="ConfirmSaveChangesAccessibleName" xml:space="preserve">
+    <value>Spara ändringar</value>
+  </data>
+  <data name="ConfirmSaveLayoutHeading" xml:space="preserve">
+    <value>Vill du spara ändringarna i layouten ”{name}”?</value>
+  </data>
+  <data name="ConfirmSaveNewLayoutHeading" xml:space="preserve">
+    <value>Vill du spara ändringarna i den nya layouten?</value>
+  </data>
+  <data name="ConfirmSaveNewWorkspaceHeading" xml:space="preserve">
+    <value>Vill du spara ändringarna i den nya arbetsytan?</value>
+  </data>
+  <data name="ConfirmSaveWorkspaceHeading" xml:space="preserve">
+    <value>Vill du spara ändringarna i arbetsytan ”{name}”?</value>
+  </data>
+  <data name="ConfirmTerminateButton" xml:space="preserve">
+    <value>Avsluta</value>
+  </data>
+  <data name="ConfirmTerminateThisWorkspaceHeading" xml:space="preserve">
+    <value>Avsluta den här arbetsytan?</value>
+  </data>
+  <data name="ConfirmTerminateWorkspaceAccessibleName" xml:space="preserve">
+    <value>Bekräfta avslutande av arbetsyta</value>
+  </data>
+  <data name="ConfirmTerminateWorkspaceDetail" xml:space="preserve">
+    <value>{tabs, plural, =0 {Arbetsytan stoppas.} one {Dess flik stängs och alla sessioner som körs i den avslutas.} other {Dess # flikar stängs och alla sessioner som körs i dem avslutas.}} Arbetsytan finns kvar i sidofältet och kan öppnas igen.</value>
+  </data>
+  <data name="ConfirmTerminateWorkspaceHeading" xml:space="preserve">
+    <value>Avsluta ”{workspace}”?</value>
+  </data>
+  <data name="ConfirmWorkspaceRestartAccessibleName" xml:space="preserve">
+    <value>Bekräfta omstart av arbetsyta</value>
+  </data>
+  <data name="ConfirmWorkspaceRestartButton" xml:space="preserve">
+    <value>Starta om arbetsyta</value>
+  </data>
+  <data name="ConfirmWorkspaceRestartDetail" xml:space="preserve">
+    <value>Arbetsytan startas om för att tillämpa de nya isoleringsinställningarna.</value>
+  </data>
+  <data name="ConfirmWorkspaceRestartHeading" xml:space="preserve">
+    <value>Starta om ”{workspace}”?</value>
+  </data>
+  <data name="ConfirmWorkspaceRestartNotice" xml:space="preserve">
+    <value>Alla anslutningar och lokala terminaler som körs i den här arbetsytan kommer att stoppas. Arbetsytan öppnas igen med sina sparade inställningar.</value>
+  </data>
+  <data name="ConfirmWorkspaceRestartNoticeRebuild" xml:space="preserve">
+    <value>Alla anslutningar i arbetsytan kommer att stoppas. Om du byter körtidsavbildning tas installerade paket och filer som bara finns i gästen bort innan arbetsytan öppnas igen. Värdmonterade filer tas inte bort.</value>
+  </data>
+  <data name="ConfirmationDefaultDetail" xml:space="preserve">
+    <value>Den här åtgärden behöver kontrolleras innan den körs.</value>
+  </data>
+  <data name="ConfirmationDefaultHeading" xml:space="preserve">
+    <value>Är du säker?</value>
+  </data>
+  <data name="DatabaseDiscardManyMessage" xml:space="preserve">
+    <value>{count, plural, one {Osparade radändringar i # databaspanel kommer att gå förlorade.} other {Osparade radändringar i # databaspaneler kommer att gå förlorade.}}</value>
+  </data>
+  <data name="DatabaseDiscardOneMessage" xml:space="preserve">
+    <value>De osparade radändringarna i {name} kommer att gå förlorade.</value>
+  </data>
+  <data name="DatabaseDiscardTitle" xml:space="preserve">
+    <value>Kasta databasändringar?</value>
+  </data>
+  <data name="DefinitionBundleAiProviderDetached" xml:space="preserve">
+    <value>Den importerade AI-leverantören inaktiverades och dess koppling till API-nyckel eller OAuth kopplades bort. Granska dess slutpunkt, modell, funktioner och autentisering i Inställningar innan du aktiverar den.</value>
+  </data>
+  <data name="DefinitionBundleAppNetworkingDisabled" xml:space="preserve">
+    <value>Importerade nätverksinställningar för programmet inaktiverades. Granska vald anslutning och inloggningsuppgifter i Inställningar innan du aktiverar dem.</value>
+  </data>
+  <data name="DefinitionBundleApprovalRequired" xml:space="preserve">
+    <value>Granska och godkänn uttryckligen den här importens körbara innehåll och anslutningsbehörighet innan du tillämpar den.</value>
+  </data>
+  <data name="DefinitionBundleBrowserProfileDetached" xml:space="preserve">
+    <value>Den importerade webbläsarprofilen inaktiverades och dess lokala koppling till inloggningsuppgifter kopplades bort. Webbinnehåll ingår aldrig i en konfigurationsexport.</value>
+  </data>
+  <data name="DefinitionBundleCheckFailed" xml:space="preserve">
+    <value>Asura kunde inte kontrollera den här importen. Försök igen.</value>
+  </data>
+  <data name="DefinitionBundleDatabaseSessionsLocal" xml:space="preserve">
+    <value>Den här arbetsytan innehåller enhetslokala databassessioner. Deras konfidentiella mål och inloggningsuppgifter importeras inte; välj de databasanslutningarna igen efter att du har öppnat den.</value>
+  </data>
+  <data name="DefinitionBundleDuplicateItem" xml:space="preserve">
+    <value>Filen innehåller samma objekt mer än en gång.</value>
+  </data>
+  <data name="DefinitionBundleEmptyItem" xml:space="preserve">
+    <value>Filen innehåller ett tomt objekt.</value>
+  </data>
+  <data name="DefinitionBundleFileChanged" xml:space="preserve">
+    <value>Filen ändrades medan Asura läste den. Försök igen.</value>
+  </data>
+  <data name="DefinitionBundleImportFailed" xml:space="preserve">
+    <value>Asura kunde inte slutföra importen, så ingenting ändrades. Försök igen.</value>
+  </data>
+  <data name="DefinitionBundleItemCount" xml:space="preserve">
+    <value>Filen innehåller inga objekt, eller fler objekt än Asura kan importera på en gång.</value>
+  </data>
+  <data name="DefinitionBundleItemsExist" xml:space="preserve">
+    <value>Vissa objekt finns redan, så ingenting importerades.</value>
+  </data>
+  <data name="DefinitionBundleKubernetesDetached" xml:space="preserve">
+    <value>Den importerade Kubernetes-profilen inaktiverades; hanterade inloggningsuppgifter och förtroende för körbara filer kopplades bort. Granska den länkade filen, uttrycklig kontext och hjälpare för inloggningsuppgifter innan du ansluter.</value>
+  </data>
+  <data name="DefinitionBundleLegacyDatabaseTarget" xml:space="preserve">
+    <value>Ett äldre databasmål kan inte kontrolleras för säker export. Öppna och återanslut den panelen innan du exporterar; ingen export skapades.</value>
+  </data>
+  <data name="DefinitionBundleLinkedScreenCaptured" xml:space="preserve">
+    <value>En länkad lokal skärm fångades som en separat ögonblicksbild. Dess databassessioner kräver återanslutning och den följer inte längre uppdateringar av den ursprungliga sparade skärmen.</value>
+  </data>
+  <data name="DefinitionBundleMcpServerDisabled" xml:space="preserve">
+    <value>Den importerade MCP-servern inaktiverades. Granska dess program, argument, hemligheter och tillåtna verktyg i Inställningar innan du aktiverar den.</value>
+  </data>
+  <data name="DefinitionBundleModeRefused" xml:space="preserve">
+    <value>Asura kan inte importera filen på det sättet.</value>
+  </data>
+  <data name="DefinitionBundleRouteDetached" xml:space="preserve">
+    <value>Den importerade ruttens lokala kopplingar till inloggningsuppgifter kopplades bort. Lägg till dess inloggningsuppgifter i Inställningar innan du använder den.</value>
+  </data>
+  <data name="DefinitionBundleSetupChanged" xml:space="preserve">
+    <value>Din konfiguration ändrades efter att du granskade importen. Importera filen igen för att granska ändringarna.</value>
+  </data>
+  <data name="DefinitionBundleTooManyScreens" xml:space="preserve">
+    <value>Importen skulle skapa fler skärmar än Asura kan lagra. Importera färre arbetsytor åt gången.</value>
+  </data>
+  <data name="DefinitionBundleUnknownFormat" xml:space="preserve">
+    <value>Filen använder ett format som den här versionen av Asura inte kan läsa.</value>
+  </data>
+  <data name="DefinitionBundleUnreadable" xml:space="preserve">
+    <value>Asura kunde inte läsa filen. Den kan vara skadad.</value>
+  </data>
+  <data name="DefinitionBundleWorkspaceNetworkingDisabled" xml:space="preserve">
+    <value>Importerade nätverksinställningar för arbetsytan inaktiverades. Granska vald anslutning och inloggningsuppgifter i Inställningar innan du aktiverar dem.</value>
+  </data>
+  <data name="DefinitionBundlesUnavailable" xml:space="preserve">
+    <value>Export och import är inte tillgängliga i den här versionen av Asura.</value>
+  </data>
+  <data name="DefinitionDeleteDismissName" xml:space="preserve">
+    <value>Avfärda borttagningsmeddelande</value>
+  </data>
+  <data name="DefinitionDeleteUndoHelp" xml:space="preserve">
+    <value>Återställ exakt det som nyss togs bort.</value>
+  </data>
+  <data name="DefinitionDeleteUndoName" xml:space="preserve">
+    <value>Ångra borttagning</value>
+  </data>
+  <data name="DefinitionDeleteUndoNoticeHelp" xml:space="preserve">
+    <value>Ångra återställer exakt det som togs bort.</value>
+  </data>
+  <data name="DefinitionExportBadLocation" xml:space="preserve">
+    <value>Asura kan inte spara på den platsen. Välj ett annat filnamn eller en annan mapp.</value>
+  </data>
+  <data name="DefinitionExportCanceled" xml:space="preserve">
+    <value>Exporten avbröts.</value>
+  </data>
+  <data name="DefinitionExportDone" xml:space="preserve">
+    <value>Exporterade {count, plural, =0 {inga objekt} one {# objekt} other {# objekt}} till ”{file}”.</value>
+  </data>
+  <data name="DefinitionExportPrepareFailed" xml:space="preserve">
+    <value>Asura kunde inte förbereda exporten. Försök igen.</value>
+  </data>
+  <data name="DefinitionExportReconnectWarning" xml:space="preserve">
+    <value>{count, plural, one {# äldre databaspanel i den här exporten behöver få sin anslutning vald igen} other {# äldre databaspaneler i den här exporten behöver få sina anslutningar valda igen}} eftersom deras sparade anslutningar innehåller inloggningsuppgifter. Dina sparade anslutningar på den här datorn är oförändrade.</value>
+  </data>
+  <data name="DefinitionExportUnwritableValue" xml:space="preserve">
+    <value>Din konfiguration innehåller ett värde som Asura inte kan skriva till en exportfil.</value>
+  </data>
+  <data name="DefinitionExportWriteFailed" xml:space="preserve">
+    <value>Asura kunde inte skriva exportfilen. Kontrollera att du kan spara i den mappen och försök sedan igen.</value>
+  </data>
+  <data name="DefinitionGraphAgentProviderMissing" xml:space="preserve">
+    <value>Agentinställningarna för {item} använder en AI-leverantör som inte längre finns. Välj en annan AI-leverantör och spara igen.</value>
+  </data>
+  <data name="DefinitionGraphAgentProviderOff" xml:space="preserve">
+    <value>Agentinställningarna för {item} använder AI-leverantören ”{provider}”, som är avstängd. Aktivera den eller välj en annan AI-leverantör.</value>
+  </data>
+  <data name="DefinitionGraphAiProviderDamaged" xml:space="preserve">
+    <value>En sparad AI-leverantör är skadad och kan inte läsas. Ta bort den under Inställningar › AI-leverantörer och lägg sedan till den igen.</value>
+  </data>
+  <data name="DefinitionGraphAiProviderOrder" xml:space="preserve">
+    <value>AI-leverantörerna ”{first}” och ”{second}” har samma plats i listan. Flytta en av dem och spara igen.</value>
+  </data>
+  <data name="DefinitionGraphFileProviderNeedsSsh" xml:space="preserve">
+    <value>{item} kräver en SSH-anslutning, men använder {connection}. Välj en SSH-anslutning och spara igen.</value>
+  </data>
+  <data name="DefinitionGraphHopNested" xml:space="preserve">
+    <value>{item}, som i sin tur går via en annan värd</value>
+  </data>
+  <data name="DefinitionGraphHopNotSsh" xml:space="preserve">
+    <value>{item}, som inte är en SSH-anslutning</value>
+  </data>
+  <data name="DefinitionGraphHostHop" xml:space="preserve">
+    <value>{item} går via {hop}. Välj en SSH-anslutning som ansluter direkt som värd.</value>
+  </data>
+  <data name="DefinitionGraphKeymapBaseKind" xml:space="preserve">
+    <value>{item} kan bara baseras på ett tangentschema av samma slag, och det är inte ”{keymap}”. Välj ett annat bastangentschema.</value>
+  </data>
+  <data name="DefinitionGraphKeymapBaseMissing" xml:space="preserve">
+    <value>{item} baseras på ett tangentschema som inte längre finns. Välj ett annat bastangentschema.</value>
+  </data>
+  <data name="DefinitionGraphKeymapCycle" xml:space="preserve">
+    <value>{item} kan inte baseras på sig själv, varken direkt eller via ett annat tangentschema. Välj ett annat bastangentschema.</value>
+  </data>
+  <data name="DefinitionGraphMissingConnection" xml:space="preserve">
+    <value>en anslutning som inte längre finns</value>
+  </data>
+  <data name="DefinitionGraphMissingReference" xml:space="preserve">
+    <value>{item} använder {target} som inte längre finns. Välj {noun} på nytt och spara igen.</value>
+  </data>
+  <data name="DefinitionGraphOwnerMissing" xml:space="preserve">
+    <value>Asura kunde inte hitta {item} som använder det här objektet. Försök igen. Starta om Asura om problemet kvarstår.</value>
+  </data>
+  <data name="DefinitionGraphScreenLayoutMissing" xml:space="preserve">
+    <value>{item} använder en layout som inte längre finns. Välj en annan layout.</value>
+  </data>
+  <data name="DefinitionGraphTabLayoutMissing" xml:space="preserve">
+    <value>Fliken ”{tab}” i {workspace} använder en layout som inte längre finns. Välj en annan layout.</value>
+  </data>
+  <data name="DefinitionGraphTerminalNeedsKeymap" xml:space="preserve">
+    <value>{item} kräver ett terminaltangentschema. Välj ett och spara igen.</value>
+  </data>
+  <data name="DefinitionGraphTunnelHop" xml:space="preserve">
+    <value>{item} tunnlar via {hop}. Välj en SSH-anslutning som ansluter direkt som tunnel.</value>
+  </data>
+  <data name="DefinitionGraphUsesItself" xml:space="preserve">
+    <value>{item} kan inte använda sig själv.</value>
+  </data>
+  <data name="DefinitionGraphWouldBreak" xml:space="preserve">
+    <value>Den här ändringen skulle bryta {item}, som använder det här objektet. {reason}</value>
+  </data>
+  <data name="DefinitionImportBadLayout" xml:space="preserve">
+    <value>Den valda filen innehåller en layout som är för stor eller skadad.</value>
+  </data>
+  <data name="DefinitionImportBadLocation" xml:space="preserve">
+    <value>Asura kan inte öppna den platsen. Välj en annan fil.</value>
+  </data>
+  <data name="DefinitionImportBlockedHint" xml:space="preserve">
+    <value>Åtgärda de blockerande problemen eller välj en annan fil. Den här filen kan inte importeras.</value>
+  </data>
+  <data name="DefinitionImportCanceled" xml:space="preserve">
+    <value>Importen avbröts.</value>
+  </data>
+  <data name="DefinitionImportCanceledUnchanged" xml:space="preserve">
+    <value>Importen avbröts. Ingenting ändrades.</value>
+  </data>
+  <data name="DefinitionImportChooseFile" xml:space="preserve">
+    <value>Välj fil…</value>
+  </data>
+  <data name="DefinitionImportCloseWorkspaces" xml:space="preserve">
+    <value>Stäng de arbetsytor som den här importen ändrar och importera sedan igen.</value>
+  </data>
+  <data name="DefinitionImportCommandsHeading" xml:space="preserve">
+    <value>Kommandon och anslutningar</value>
+  </data>
+  <data name="DefinitionImportDefaultFileName" xml:space="preserve">
+    <value>Asura-konfiguration</value>
+  </data>
+  <data name="DefinitionImportModeSubtitle" xml:space="preserve">
+    <value>Välj vad som händer med objekt du redan har. Asura kontrollerar filen innan något ändras.</value>
+  </data>
+  <data name="DefinitionImportModeTitle" xml:space="preserve">
+    <value>Importera konfiguration</value>
+  </data>
+  <data name="DefinitionImportNeedsReview" xml:space="preserve">
+    <value>Granska och godkänn kommandona och anslutningarna i den här importen innan du importerar den.</value>
+  </data>
+  <data name="DefinitionImportNoIssues" xml:space="preserve">
+    <value>Inga konflikter eller kompatibilitetsproblem hittades.</value>
+  </data>
+  <data name="DefinitionImportNotAnExport" xml:space="preserve">
+    <value>Den valda filen är inte en Asura-konfigurationsexport.</value>
+  </data>
+  <data name="DefinitionImportReadFailed" xml:space="preserve">
+    <value>Asura kunde inte läsa den valda filen. Kontrollera att den fortfarande finns och försök igen.</value>
+  </data>
+  <data name="DefinitionImportRefreshFailed" xml:space="preserve">
+    <value>Din konfiguration importerades, men Asura kunde inte uppdatera sina listor.</value>
+  </data>
+  <data name="DefinitionImportReplaceHint" xml:space="preserve">
+    <value>Matchande objekt ersätts alla på en gång. Importer innehåller aldrig hemliga värden: AI-inloggningsuppgifter lämnas otilldelade, och AI-leverantörer och MCP-servrar förblir avstängda tills du granskar dem.</value>
+  </data>
+  <data name="DefinitionImportReplaceMatching" xml:space="preserve">
+    <value>Ersätt matchande objekt</value>
+  </data>
+  <data name="DefinitionImportReplaceMatchingDescription" xml:space="preserve">
+    <value>Objekt du redan har ersätts av de importerade efter att du har granskat importen.</value>
+  </data>
+  <data name="DefinitionImportResult" xml:space="preserve">
+    <value>{inserted, plural, =0 {{replaced, plural, =0 {Ingenting importerades} one {Ersatte # objekt} other {Ersatte # objekt}}} one {Importerade # nytt objekt{replaced, plural, =0 {} one { och ersatte # objekt} other { och ersatte # objekt}}} other {Importerade # nya objekt{replaced, plural, =0 {} one { och ersatte # objekt} other { och ersatte # objekt}}}}{outcome, select, reloaded {.} unavailable {, men Asura kunde inte läsa in sina inställningar igen. Importerade arbetsytor förblir otillgängliga tills Asura läser in dem igen eller startar om.} failed {, men Asura kunde inte läsa in sina inställningar igen.} other {}}</value>
+  </data>
+  <data name="DefinitionImportReviewSubtitle" xml:space="preserve">
+    <value>Asura kontrollerade filen. Ingenting har importerats ännu.</value>
+  </data>
+  <data name="DefinitionImportReviewTitle" xml:space="preserve">
+    <value>Granska import</value>
+  </data>
+  <data name="DefinitionImportStopHint" xml:space="preserve">
+    <value>Allt importeras på en gång, och objekt du redan har förblir som de är. AI-inloggningsuppgifter lämnas otilldelade, och AI-leverantörer och MCP-servrar förblir avstängda tills du granskar dem.</value>
+  </data>
+  <data name="DefinitionImportStopOnConflicts" xml:space="preserve">
+    <value>Stoppa vid konflikter</value>
+  </data>
+  <data name="DefinitionImportStopOnConflictsDescription" xml:space="preserve">
+    <value>Säkrast. Objekt du redan har ersätts aldrig.</value>
+  </data>
+  <data name="DefinitionImportTrustConfirmation" xml:space="preserve">
+    <value>Jag har granskat och litar på dessa kommandon, avbildningar, värdmonteringar och anslutningsmål. Att öppna en importerad arbetsyta eller panel kan köra den här koden eller ansluta med dessa inställningar.</value>
+  </data>
+  <data name="DefinitionImportUnknownFormat" xml:space="preserve">
+    <value>Den valda filen använder ett format som den här versionen av Asura inte kan läsa.</value>
+  </data>
+  <data name="DefinitionImportWorkspacesAfterRestart" xml:space="preserve">
+    <value>{reason} De importerade arbetsytorna öppnas när Asura har startat om.</value>
+  </data>
+  <data name="DefinitionIssueAiProviderDisabled" xml:space="preserve">
+    <value>AI-leverantör inaktiverad för granskning</value>
+  </data>
+  <data name="DefinitionIssueBlocking" xml:space="preserve">
+    <value>Blockerande</value>
+  </data>
+  <data name="DefinitionIssueDamagedFile" xml:space="preserve">
+    <value>Skadad fil</value>
+  </data>
+  <data name="DefinitionIssueDuplicateIdentity" xml:space="preserve">
+    <value>Dubblettobjekt</value>
+  </data>
+  <data name="DefinitionIssueExistingIdentity" xml:space="preserve">
+    <value>Finns redan</value>
+  </data>
+  <data name="DefinitionIssueInvalidPayload" xml:space="preserve">
+    <value>Skadat objekt</value>
+  </data>
+  <data name="DefinitionIssueMcpDisabled" xml:space="preserve">
+    <value>MCP-server inaktiverad för granskning</value>
+  </data>
+  <data name="DefinitionIssueMissingDependency" xml:space="preserve">
+    <value>Saknat beroende</value>
+  </data>
+  <data name="DefinitionIssueNotice" xml:space="preserve">
+    <value>Meddelande</value>
+  </data>
+  <data name="DefinitionIssueUnsafePayload" xml:space="preserve">
+    <value>Osäkert innehåll avvisades</value>
+  </data>
+  <data name="DefinitionIssueUnsupportedKind" xml:space="preserve">
+    <value>Objekttyp som inte stöds</value>
+  </data>
+  <data name="DefinitionIssueUnsupportedSchema" xml:space="preserve">
+    <value>Filversion som inte stöds</value>
+  </data>
+  <data name="DefinitionItemAgentPermissionsUnknown" xml:space="preserve">
+    <value>Agentinställningarna använder behörigheter som den här versionen av Asura inte känner igen.</value>
+  </data>
+  <data name="DefinitionItemBrowserDefaultUnusable" xml:space="preserve">
+    <value>Standardwebbläsarprofilen har inställningar som den här versionen av Asura inte kan använda.</value>
+  </data>
+  <data name="DefinitionItemDamaged" xml:space="preserve">
+    <value>Ett objekt är skadat och kan inte läsas.</value>
+  </data>
+  <data name="DefinitionItemEnterName" xml:space="preserve">
+    <value>Ange ett namn.</value>
+  </data>
+  <data name="DefinitionItemHasSecret" xml:space="preserve">
+    <value>Ett objekt innehåller hemliga data, vilket Asura aldrig importerar eller exporterar.</value>
+  </data>
+  <data name="DefinitionItemKeymapUnusable" xml:space="preserve">
+    <value>Tangentschemat har ett kortkommando eller bastangentschema som den här versionen av Asura inte kan använda.</value>
+  </data>
+  <data name="DefinitionItemNamed" xml:space="preserve">
+    <value>{kind, select, connection {anslutningen ”{name}”} layout {layouten ”{name}”} screen {skärmen ”{name}”} workspace {arbetsytan ”{name}”} theme {temat ”{name}”} terminalProfile {terminalprofilen ”{name}”} keymap {tangentschemat ”{name}”} fileProvider {filleverantören ”{name}”} aiProvider {AI-leverantören ”{name}”} mcpServer {MCP-servern ”{name}”} browserProfile {webbläsarprofilen ”{name}”} kubernetesConnection {Kubernetes-anslutningen ”{name}”} databaseConnection {databasanslutningen ”{name}”} quickTerminal {snabbterminalinställningen ”{name}”} route {rutten ”{name}”} networkSettings {nätverksinställningen ”{name}”} other {objektet ”{name}”}}</value>
+  </data>
+  <data name="DefinitionItemNamedAtStart" xml:space="preserve">
+    <value>{kind, select, connection {Anslutningen ”{name}”} layout {Layouten ”{name}”} screen {Skärmen ”{name}”} workspace {Arbetsytan ”{name}”} theme {Temat ”{name}”} terminalProfile {Terminalprofilen ”{name}”} keymap {Tangentschemat ”{name}”} fileProvider {Filleverantören ”{name}”} aiProvider {AI-leverantören ”{name}”} mcpServer {MCP-servern ”{name}”} browserProfile {Webbläsarprofilen ”{name}”} kubernetesConnection {Kubernetes-anslutningen ”{name}”} databaseConnection {Databasanslutningen ”{name}”} quickTerminal {Snabbterminalinställningen ”{name}”} route {Rutten ”{name}”} networkSettings {Nätverksinställningen ”{name}”} other {Objektet ”{name}”}}</value>
+  </data>
+  <data name="DefinitionItemNeedsUpdate" xml:space="preserve">
+    <value>Den här versionen av Asura kan inte läsa ett av objekten. Uppdatera Asura och försök sedan igen.</value>
+  </data>
+  <data name="DefinitionItemNoun" xml:space="preserve">
+    <value>{kind, select, connection {anslutning} layout {layout} screen {skärm} workspace {arbetsyta} theme {tema} terminalProfile {terminalprofil} keymap {tangentschema} fileProvider {filleverantör} aiProvider {AI-leverantör} mcpServer {MCP-server} browserProfile {webbläsarprofil} kubernetesConnection {Kubernetes-anslutning} databaseConnection {databasanslutning} quickTerminal {snabbterminalinställning} route {rutt} networkSettings {nätverksinställning} other {objekt}}</value>
+  </data>
+  <data name="DefinitionItemScreenIncomplete" xml:space="preserve">
+    <value>Skärmen använder en layout, panel eller anslutning som inte är tillgänglig.</value>
+  </data>
+  <data name="DefinitionItemSettingsConflict" xml:space="preserve">
+    <value>Vissa av dess inställningar passar inte ihop. Kontrollera dem och spara igen.</value>
+  </data>
+  <data name="DefinitionItemTerminalNeedsKeymap" xml:space="preserve">
+    <value>Terminalprofilen kräver ett tangentschema. Välj ett och spara igen.</value>
+  </data>
+  <data name="DefinitionItemThis" xml:space="preserve">
+    <value>{kind, select, connection {Den här anslutningen} layout {Den här layouten} screen {Den här skärmen} workspace {Den här arbetsytan} theme {Det här temat} terminalProfile {Den här terminalprofilen} keymap {Det här tangentschemat} fileProvider {Den här filleverantören} aiProvider {Den här AI-leverantören} mcpServer {Den här MCP-servern} browserProfile {Den här webbläsarprofilen} kubernetesConnection {Den här Kubernetes-anslutningen} databaseConnection {Den här databasanslutningen} quickTerminal {Den här snabbterminalinställningen} route {Den här rutten} networkSettings {Den här nätverksinställningen} other {Det här objektet}}</value>
+  </data>
+  <data name="DefinitionItemTooLarge" xml:space="preserve">
+    <value>Ett objekt är för stort för att importeras eller exporteras.</value>
+  </data>
+  <data name="DefinitionItemUnknownSetting" xml:space="preserve">
+    <value>Det använder en inställning som den här versionen av Asura inte känner igen.</value>
+  </data>
+  <data name="DefinitionItemWithArticle" xml:space="preserve">
+    <value>{kind, select, connection {en anslutning} layout {en layout} screen {en skärm} workspace {en arbetsyta} theme {ett tema} terminalProfile {en terminalprofil} keymap {ett tangentschema} fileProvider {en filleverantör} aiProvider {en AI-leverantör} mcpServer {en MCP-server} browserProfile {en webbläsarprofil} kubernetesConnection {en Kubernetes-anslutning} databaseConnection {en databasanslutning} quickTerminal {en snabbterminalinställning} route {en rutt} networkSettings {en nätverksinställning} other {ett objekt}}</value>
+  </data>
+  <data name="DefinitionItemWithArticleAtStart" xml:space="preserve">
+    <value>{kind, select, connection {En anslutning} layout {En layout} screen {En skärm} workspace {En arbetsyta} theme {Ett tema} terminalProfile {En terminalprofil} keymap {Ett tangentschema} fileProvider {En filleverantör} aiProvider {En AI-leverantör} mcpServer {En MCP-server} browserProfile {En webbläsarprofil} kubernetesConnection {En Kubernetes-anslutning} databaseConnection {En databasanslutning} quickTerminal {En snabbterminalinställning} route {En rutt} networkSettings {En nätverksinställning} other {Ett objekt}}</value>
+  </data>
+  <data name="DefinitionItemYoloNotSaved" xml:space="preserve">
+    <value>YOLO-läget gäller bara för en enstaka körning och kan inte sparas i en agentpolicy.</value>
+  </data>
+  <data name="DefinitionReviewAuthenticationAgent" xml:space="preserve">
+    <value>värdens SSH-agent (kan autentisera med inlästa nycklar)</value>
+  </data>
+  <data name="DefinitionReviewAuthenticationKey" xml:space="preserve">
+    <value>lagrad referens till privat nyckel {reference}</value>
+  </data>
+  <data name="DefinitionReviewAuthenticationNone" xml:space="preserve">
+    <value>ingen lagrad inloggningsuppgift</value>
+  </data>
+  <data name="DefinitionReviewAuthenticationPassword" xml:space="preserve">
+    <value>lagrad lösenordsreferens {reference}</value>
+  </data>
+  <data name="DefinitionReviewAuthenticationUnknown" xml:space="preserve">
+    <value>okänd autentisering</value>
+  </data>
+  <data name="DefinitionReviewBootsImage" xml:space="preserve">
+    <value>När den här arbetsytan öppnas startas kod från den avbildningen.</value>
+  </data>
+  <data name="DefinitionReviewBrowserStartupDetails" xml:space="preserve">
+    <value>Panel: {panelId}; anslutning: {connection}\nMål: {address}\nNär den här arbetsytan eller skärmen öppnas läses den här adressen in automatiskt, även i bakgrundsflikar innan de väljs.</value>
+  </data>
+  <data name="DefinitionReviewBrowserStartupHeading" xml:space="preserve">
+    <value>Webbläsarstart — {owner} / {panel}</value>
+  </data>
+  <data name="DefinitionReviewConnectionHeading" xml:space="preserve">
+    <value>Anslutningsbehörighet och start — {name}</value>
+  </data>
+  <data name="DefinitionReviewConnectionLine" xml:space="preserve">
+    <value>Anslutning: {id}</value>
+  </data>
+  <data name="DefinitionReviewCredentialLine" xml:space="preserve">
+    <value>Lagrad referens till inloggningsuppgift: {reference}</value>
+  </data>
+  <data name="DefinitionReviewDatabaseAutoConnectDetails" xml:space="preserve">
+    <value>Mål/alternativ: {target}\nNär den här panelen öppnas ansluts den automatiskt; integrerad autentisering kan använda den här datorns kontobehörighet.</value>
+  </data>
+  <data name="DefinitionReviewDatabaseAutoConnectHeading" xml:space="preserve">
+    <value>Automatisk databasanslutning — {owner} / {panel}</value>
+  </data>
+  <data name="DefinitionReviewDatabaseConnects" xml:space="preserve">
+    <value>Att öppna en databaspanel kan ansluta automatiskt. Integrerad autentisering använder den här datorns kontobehörighet när den är konfigurerad.</value>
+  </data>
+  <data name="DefinitionReviewDatabaseHeading" xml:space="preserve">
+    <value>Databasanslutning — {name}</value>
+  </data>
+  <data name="DefinitionReviewDatabaseReconnectDetails" xml:space="preserve">
+    <value>Det enhetslokala konfidentiella målet importeras inte. Välj den här databasanslutningen igen efter att du har öppnat arbetsytan. Den här importerade panelen kommer inte åt några lagrade databas- eller SSH-inloggningsuppgifter.</value>
+  </data>
+  <data name="DefinitionReviewDatabaseReconnectHeading" xml:space="preserve">
+    <value>Återanslutning till databas krävs — {owner} / {panel}</value>
+  </data>
+  <data name="DefinitionReviewDriverLine" xml:space="preserve">
+    <value>Drivrutin: {driver}</value>
+  </data>
+  <data name="DefinitionReviewEndpointLine" xml:space="preserve">
+    <value>Slutpunkt: {endpoint}; autentisering: {authentication}</value>
+  </data>
+  <data name="DefinitionReviewEndpointLocal" xml:space="preserve">
+    <value>Lokalt skal {shell}</value>
+  </data>
+  <data name="DefinitionReviewEnvironmentLine" xml:space="preserve">
+    <value>Miljö: {name}={value}</value>
+  </data>
+  <data name="DefinitionReviewGuestImageLine" xml:space="preserve">
+    <value>Gästavbildning: {image}</value>
+  </data>
+  <data name="DefinitionReviewInlineSshEndpointLine" xml:space="preserve">
+    <value>Inbyggd SSH-slutpunkt: {endpoint}; autentisering: {authentication}</value>
+  </data>
+  <data name="DefinitionReviewIsolatedHeading" xml:space="preserve">
+    <value>Isolerad arbetsyta — {name}</value>
+  </data>
+  <data name="DefinitionReviewKubernetesDetails" xml:space="preserve">
+    <value>Kontext: {context}\nKonfiguration: {configuration}\nImporterade profiler förblir inaktiverade. Granska körbara program för inloggningsuppgifter och lokal filåtkomst innan du ansluter.</value>
+  </data>
+  <data name="DefinitionReviewKubernetesHeading" xml:space="preserve">
+    <value>Kubernetes-anslutning — {name}</value>
+  </data>
+  <data name="DefinitionReviewKubernetesManagedConfiguration" xml:space="preserve">
+    <value>hanterad konfiguration måste anges</value>
+  </data>
+  <data name="DefinitionReviewLocalConnection" xml:space="preserve">
+    <value>lokal</value>
+  </data>
+  <data name="DefinitionReviewMountReadOnly" xml:space="preserve">
+    <value>Skrivskyddad värdmontering: {hostPath} → {guestPath}</value>
+  </data>
+  <data name="DefinitionReviewMountWritable" xml:space="preserve">
+    <value>SKRIVBAR värdmontering: {hostPath} → {guestPath}</value>
+  </data>
+  <data name="DefinitionReviewPanelStartupDetails" xml:space="preserve">
+    <value>Panel: {panelId}; anslutning: {connection}\nKörs automatiskt:\n{commands}</value>
+  </data>
+  <data name="DefinitionReviewPanelStartupHeading" xml:space="preserve">
+    <value>Panelstart — {owner} / {panel}</value>
+  </data>
+  <data name="DefinitionReviewRunsLine" xml:space="preserve">
+    <value>Körs automatiskt: {command}</value>
+  </data>
+  <data name="DefinitionReviewScreenCopyDetails" xml:space="preserve">
+    <value>Den här importerade posten använder en separat kopia av den sparade skärmen, frikopplad från framtida uppdateringar av originalskärmen. Kopian behåller sin skärmspecifika agentpolicy och layout, men dess enhetslokala databassessioner kräver återanslutning; den ursprungliga sparade skärmen är oförändrad.</value>
+  </data>
+  <data name="DefinitionReviewScreenSnapshotDetails" xml:space="preserve">
+    <value>Den här importerade posten blir en lokal ögonblicksbild för arbetsytan, frikopplad från framtida uppdateringar av den länkade sparade skärmen. Dess enhetslokala databassessioner kräver återanslutning; den ursprungliga sparade skärmen är oförändrad.</value>
+  </data>
+  <data name="DefinitionReviewScreenSnapshotHeading" xml:space="preserve">
+    <value>Lokal ögonblicksbild av skärm — {workspace} / {screen}</value>
+  </data>
+  <data name="DefinitionReviewSshEndpointLine" xml:space="preserve">
+    <value>SSH-slutpunkt: {endpoint}; autentisering: {authentication}</value>
+  </data>
+  <data name="DefinitionReviewSshRouteLine" xml:space="preserve">
+    <value>Använder sparad SSH-rutt: {route}</value>
+  </data>
+  <data name="DefinitionReviewSystemDefaultShell" xml:space="preserve">
+    <value>(systemstandard)</value>
+  </data>
+  <data name="DefinitionReviewTargetLine" xml:space="preserve">
+    <value>Mål/alternativ: {target}</value>
+  </data>
+  <data name="DefinitionStillUsedFrom" xml:space="preserve">
+    <value>”{target}” används fortfarande av {owner}. Ta bort referensen från ”{ownerName}” först och ta sedan bort ”{target}”.</value>
+  </data>
+  <data name="DefinitionStillUsedThere" xml:space="preserve">
+    <value>”{target}” används fortfarande av {owner}. Ta bort referensen där först och ta sedan bort ”{target}”.</value>
+  </data>
+  <data name="DefinitionStoreAlreadyExists" xml:space="preserve">
+    <value>Objektet finns redan. Öppna det igen och försök på nytt.</value>
+  </data>
+  <data name="DefinitionStoreDeleteCanceled" xml:space="preserve">
+    <value>Borttagningen avbröts.</value>
+  </data>
+  <data name="DefinitionStoreDeleteFailed" xml:space="preserve">
+    <value>Asura kunde inte ta bort objektet. Försök igen.</value>
+  </data>
+  <data name="DefinitionStoreDeleteFailedReopen" xml:space="preserve">
+    <value>Asura kunde inte ta bort objektet. Öppna det igen och försök på nytt.</value>
+  </data>
+  <data name="DefinitionStoreDependenciesCorrupt" xml:space="preserve">
+    <value>Lagrad beroendemetadata är skadad.</value>
+  </data>
+  <data name="DefinitionStoreGraphSaveCanceled" xml:space="preserve">
+    <value>Sparandet av layouten och dess relaterade objekt avbröts och återställdes.</value>
+  </data>
+  <data name="DefinitionStoreItemDamaged" xml:space="preserve">
+    <value>Ett sparat objekt är skadat och kan inte läsas.</value>
+  </data>
+  <data name="DefinitionStoreLayoutSaveCanceled" xml:space="preserve">
+    <value>Sparandet av layouten avbröts och återställdes.</value>
+  </data>
+  <data name="DefinitionStoreLayoutSaveFailed" xml:space="preserve">
+    <value>Asura kunde inte spara layouten. Försök igen.</value>
+  </data>
+  <data name="DefinitionStoreLayoutUnwritable" xml:space="preserve">
+    <value>Den här versionen av Asura kan inte spara den här layouten.</value>
+  </data>
+  <data name="DefinitionStoreLoadCanceled" xml:space="preserve">
+    <value>Inläsningen avbröts.</value>
+  </data>
+  <data name="DefinitionStoreReadFailed" xml:space="preserve">
+    <value>Asura kunde inte läsa sina sparade inställningar. Försök igen.</value>
+  </data>
+  <data name="DefinitionStoreSaveCanceled" xml:space="preserve">
+    <value>Sparandet avbröts.</value>
+  </data>
+  <data name="DefinitionStoreSaveFailed" xml:space="preserve">
+    <value>Asura kunde inte spara ändringen. Försök igen.</value>
+  </data>
+  <data name="DefinitionStoreSaveFailedReopen" xml:space="preserve">
+    <value>Asura kunde inte spara ändringen. Öppna objektet igen och försök på nytt.</value>
+  </data>
+  <data name="DefinitionStoreScreenUnwritable" xml:space="preserve">
+    <value>Den här versionen av Asura kan inte spara en av skärmarna som använder den här layouten.</value>
+  </data>
+  <data name="DefinitionStoreUnsupportedKind" xml:space="preserve">
+    <value>Asura kan inte lagra den här typen av objekt.</value>
+  </data>
+  <data name="DefinitionStoreVersionCantSave" xml:space="preserve">
+    <value>Den här versionen av Asura kan inte spara det här objektet.</value>
+  </data>
+  <data name="DefinitionThisStillUsedFrom" xml:space="preserve">
+    <value>{item} används fortfarande av {owner}. Ta bort referensen från ”{ownerName}” först och ta sedan bort objektet.</value>
+  </data>
+  <data name="DefinitionThisStillUsedThere" xml:space="preserve">
+    <value>{item} används fortfarande av {owner}. Ta bort referensen där först och ta sedan bort objektet.</value>
+  </data>
+  <data name="DeleteChangedMeanwhile" xml:space="preserve">
+    <value>”{name}” ändrades innan det kunde tas bort.</value>
+  </data>
+  <data name="DeleteUndoAlreadyRestoring" xml:space="preserve">
+    <value>Det borttagna objektet håller redan på att återställas.</value>
+  </data>
+  <data name="DeleteUndoConnectionGone" xml:space="preserve">
+    <value>Den anslutningen finns inte längre.</value>
+  </data>
+  <data name="DeleteUndoDeleted" xml:space="preserve">
+    <value>Tog bort ”{name}”.</value>
+  </data>
+  <data name="DeleteUndoIsolateKept" xml:space="preserve">
+    <value>Dess isolerade miljö och installerade paket behålls; ta bort dem med plattformens körtidsmiljö.</value>
+  </data>
+  <data name="DeleteUndoNothing" xml:space="preserve">
+    <value>Det finns ingen borttagning att ångra.</value>
+  </data>
+  <data name="DeleteUndoRestoreCanceled" xml:space="preserve">
+    <value>Återställningen av ”{name}” avbröts. Försök igen, eller avfärda den här ångra-åtgärden.</value>
+  </data>
+  <data name="DeleteUndoRestoreFailed" xml:space="preserve">
+    <value>Asura kunde inte återställa ”{name}”. Försök igen, eller avfärda den här ångra-åtgärden.</value>
+  </data>
+  <data name="DeleteUndoRestored" xml:space="preserve">
+    <value>Återställde ”{name}”.</value>
+  </data>
+  <data name="DeleteUndoRestoring" xml:space="preserve">
+    <value>Återställer ”{name}”…</value>
+  </data>
+  <data name="DeleteUndoTabsKeepRunning" xml:space="preserve">
+    <value>Dess öppna flikar fortsätter att köras tills de stängs.</value>
+  </data>
+  <data name="DeleteUndoWorkspaceGone" xml:space="preserve">
+    <value>Den arbetsytan finns inte längre.</value>
+  </data>
+  <data name="DeleteWaitForRestore" xml:space="preserve">
+    <value>Vänta tills föregående objekt har återställts innan du tar bort ett annat.</value>
+  </data>
+  <data name="DraggedItemName" xml:space="preserve">
+    <value>Draget objekt</value>
+  </data>
+  <data name="EditSessionNotEditable" xml:space="preserve">
+    <value>Det här objektet kan inte redigeras här.</value>
+  </data>
+  <data name="EditSessionNothingChosen" xml:space="preserve">
+    <value>Välj en arbetsyta eller sparad skärm att redigera.</value>
+  </data>
+  <data name="EditSessionScreenGone" xml:space="preserve">
+    <value>Den sparade skärmen finns inte längre.</value>
+  </data>
+  <data name="EditorTitleEditSavedScreen" xml:space="preserve">
+    <value>Redigera sparad skärm</value>
+  </data>
+  <data name="EditorTitleLayout" xml:space="preserve">
+    <value>Layout</value>
+  </data>
+  <data name="EditorTitleLayoutDesigner" xml:space="preserve">
+    <value>Layoutdesigner</value>
+  </data>
+  <data name="EditorTitleNewLayout" xml:space="preserve">
+    <value>Ny layout</value>
+  </data>
+  <data name="EditorTitleNewWorkspace" xml:space="preserve">
+    <value>Ny arbetsyta</value>
+  </data>
+  <data name="EditorTitleWorkspace" xml:space="preserve">
+    <value>Arbetsyta</value>
+  </data>
+  <data name="EditorTitleWorkspaceSettings" xml:space="preserve">
+    <value>Inställningar för arbetsyta</value>
+  </data>
+  <data name="EncryptionChangeFailed" xml:space="preserve">
+    <value>Asura kunde inte ändra programkrypteringen. Dina data är oförändrade. Försök igen.</value>
+  </data>
+  <data name="EncryptionDecrypting" xml:space="preserve">
+    <value>Dekrypterar konfigurationsdatabasen…</value>
+  </data>
+  <data name="EncryptionEncrypting" xml:space="preserve">
+    <value>Krypterar konfigurationsdatabasen…</value>
+  </data>
+  <data name="EncryptionKeysKeptIn" xml:space="preserve">
+    <value>Krypteringsnycklarna sparas i {store}, aldrig bredvid data.</value>
+  </data>
+  <data name="EncryptionNeedsPin" xml:space="preserve">
+    <value>Ange din nuvarande PIN-kod under Skydda start först: de nya nycklarna förseglas under den.</value>
+  </data>
+  <data name="EncryptionUnavailable" xml:space="preserve">
+    <value>Programkryptering är inte tillgänglig i den här versionen av Asura.</value>
+  </data>
+  <data name="EncryptionVaultKeys" xml:space="preserve">
+    <value>Din lösenfras för valvet skyddar krypteringsnycklarna. Startskydd och kryptering krävs för den här arbetsytan.</value>
+  </data>
+  <data name="ErrorNoticeDismiss" xml:space="preserve">
+    <value>Avfärda fel</value>
+  </data>
+  <data name="FailureAiProviderEditor" xml:space="preserve">
+    <value>Asura kunde inte öppna eller spara AI-leverantören. Försök igen.</value>
+  </data>
+  <data name="FailureBrowserNavigation" xml:space="preserve">
+    <value>Webbläsaren kunde inte göra det just nu. Vänta tills sidan har laddats klart och försök sedan igen.</value>
+  </data>
+  <data name="FailureCommand" xml:space="preserve">
+    <value>Asura kunde inte slutföra det kommandot. Försök igen.</value>
+  </data>
+  <data name="FailureConnectionEditor" xml:space="preserve">
+    <value>Asura kunde inte slutföra redigeringen av anslutningen. Kontrollera inställningarna och försök igen.</value>
+  </data>
+  <data name="FailureFileGone" xml:space="preserve">
+    <value>Filen eller mappen finns inte längre. Välj den igen.</value>
+  </data>
+  <data name="FailureFileIo" xml:space="preserve">
+    <value>Filen kunde inte läsas eller skrivas. Kontrollera att disken är tillgänglig och försök sedan igen.</value>
+  </data>
+  <data name="FailureFileTransfer" xml:space="preserve">
+    <value>Asura kunde inte köa överföringen. Kontrollera destinationen och försök igen.</value>
+  </data>
+  <data name="FailureMcpServerEditor" xml:space="preserve">
+    <value>Asura kunde inte öppna eller spara MCP-servern. Försök igen.</value>
+  </data>
+  <data name="FailureNoPermission" xml:space="preserve">
+    <value>Asura saknar behörighet att använda den filen. Välj en annan plats eller kontrollera filens behörigheter.</value>
+  </data>
+  <data name="FailureNotUtf8" xml:space="preserve">
+    <value>Filen är inte UTF-8-text.</value>
+  </data>
+  <data name="FailurePanelConnection" xml:space="preserve">
+    <value>Asura kunde inte växla panelen till den anslutningen. Välj anslutningen igen från panelens anslutningsmeny.</value>
+  </data>
+  <data name="FailurePathTooLong" xml:space="preserve">
+    <value>Filens sökväg är för lång. Välj en plats med en kortare sökväg.</value>
+  </data>
+  <data name="FailureSavedScreenEditor" xml:space="preserve">
+    <value>Asura kunde inte öppna skärmen. Försök igen.</value>
+  </data>
+  <data name="FailureUnexpected" xml:space="preserve">
+    <value>Något oväntat gick fel. Försök igen.</value>
+  </data>
+  <data name="FailureWorkspaceSave" xml:space="preserve">
+    <value>Asura kunde inte spara arbetsytan. Kontrollera dess inställningar och spara igen.</value>
+  </data>
+  <data name="HistoryChangeAlreadyRunning" xml:space="preserve">
+    <value>En annan ändring av sessionshistoriken körs redan.</value>
+  </data>
+  <data name="HistoryExportCanceled" xml:space="preserve">
+    <value>Exporten av sessionshistorik avbröts.</value>
+  </data>
+  <data name="HistoryExportCleanupFailed" xml:space="preserve">
+    <value>Sessionshistoriken exporterades inte, och en temporär fil lämnades kvar i mappen du valde. Ta bort den och försök igen.</value>
+  </data>
+  <data name="HistoryExportDamaged" xml:space="preserve">
+    <value>Sessionshistoriken kunde inte exporteras eftersom en post är skadad.</value>
+  </data>
+  <data name="HistoryExportDone" xml:space="preserve">
+    <value>Exporterade {count, plural, =0 {inga poster från sessionshistoriken} one {# post från sessionshistoriken} other {# poster från sessionshistoriken}} till ”{file}”.</value>
+  </data>
+  <data name="HistoryExportFailed" xml:space="preserve">
+    <value>Sessionshistoriken kunde inte exporteras. Välj en annan destination och försök igen.</value>
+  </data>
+  <data name="HistoryExportLocalOnly" xml:space="preserve">
+    <value>Sessionshistoriken måste exporteras till en lokal filsystemsökväg.</value>
+  </data>
+  <data name="HistoryExportNothing" xml:space="preserve">
+    <value>Det finns ingen sessionshistorik att exportera.</value>
+  </data>
+  <data name="HistoryExportPreparing" xml:space="preserve">
+    <value>Förbereder historikexport med endast metadata…</value>
+  </data>
+  <data name="HistoryExportPrivacyNote" xml:space="preserve">
+    <value>Historikexporter innehåller endast namn, tider och liknande uppgifter. Terminalkommandon och utdata utelämnas.</value>
+  </data>
+  <data name="HistoryExportTooMany" xml:space="preserve">
+    <value>Det finns mer sessionshistorik än vad en export kan rymma.</value>
+  </data>
+  <data name="HistoryExportUnavailable" xml:space="preserve">
+    <value>Export av sessionshistorik är inte tillgänglig.</value>
+  </data>
+  <data name="HistoryFileCleanupFailed" xml:space="preserve">
+    <value>Exporten slutfördes inte och Asura kunde inte ta bort den temporära filen ”{file}”. Ta bort den från mappen du valde och försök igen.</value>
+  </data>
+  <data name="HistoryFileExportCanceled" xml:space="preserve">
+    <value>Exporten av sessionshistorik avbröts.</value>
+  </data>
+  <data name="HistoryFileSaveFailed" xml:space="preserve">
+    <value>Asura kunde inte spara historikfilen. Välj en annan plats och försök igen.</value>
+  </data>
+  <data name="HistoryInProgress" xml:space="preserve">
+    <value>Pågår</value>
+  </data>
+  <data name="HistoryOutcomeActive" xml:space="preserve">
+    <value>Aktiv</value>
+  </data>
+  <data name="HistoryOutcomeCanceled" xml:space="preserve">
+    <value>Avbruten</value>
+  </data>
+  <data name="HistoryOutcomeClosed" xml:space="preserve">
+    <value>Stängd</value>
+  </data>
+  <data name="HistoryOutcomeFailed" xml:space="preserve">
+    <value>Misslyckades</value>
+  </data>
+  <data name="HistoryOutcomeForceTerminated" xml:space="preserve">
+    <value>Tvångsavslutad</value>
+  </data>
+  <data name="HistoryOutcomeInterrupted" xml:space="preserve">
+    <value>Avbruten i förtid</value>
+  </data>
+  <data name="HistoryPersistenceFailed" xml:space="preserve">
+    <value>Asura kunde inte slutföra sparningen av den senaste historiken. Försök igen.</value>
+  </data>
+  <data name="HistoryPersistenceWaitCanceled" xml:space="preserve">
+    <value>Väntan på att spara senaste sessioner avbröts.</value>
+  </data>
+  <data name="HistoryPickerFileType" xml:space="preserve">
+    <value>Asura-sessionshistorik</value>
+  </data>
+  <data name="HistoryReconcileCanceled" xml:space="preserve">
+    <value>Avstämningen av avbrutna senaste sessioner avbröts.</value>
+  </data>
+  <data name="HistoryReopenAvailable" xml:space="preserve">
+    <value>Om du öppnar igen öppnas arbetsytan eller skärmen som den är sparad nu. Historiken sparar namn och tider, inte det som visades på skärmen.</value>
+  </data>
+  <data name="HistoryReopenUnavailable" xml:space="preserve">
+    <value>Arbetsytan eller skärmen som sessionen kom från finns inte längre eller är inte tillgänglig på den här datorn. Dess uppgifter finns kvar här för granskning.</value>
+  </data>
+  <data name="HistoryResultCountMatched" xml:space="preserve">
+    <value>{count, number} matchande</value>
+  </data>
+  <data name="HistoryResultCountRetained" xml:space="preserve">
+    <value>{count, number} sparade</value>
+  </data>
+  <data name="HistoryRetentionChangedElsewhere" xml:space="preserve">
+    <value>Sekretessinställningarna för historik ändrades på annat håll; den aktuella policyn lästes in på nytt.</value>
+  </data>
+  <data name="HistoryRetentionCustom" xml:space="preserve">
+    <value>Anpassad · {entries, number} / {days} dagar</value>
+  </data>
+  <data name="HistoryRetentionCustomDescription" xml:space="preserve">
+    <value>Spara högst {entries, number} poster i upp till {days} dagar.</value>
+  </data>
+  <data name="HistoryRetentionDisabledSummary" xml:space="preserve">
+    <value>Sessionshistorik är inaktiverad; nyöppnade sessioner sparas inte.</value>
+  </data>
+  <data name="HistoryRetentionExtended" xml:space="preserve">
+    <value>Utökad · 500 / 90 dagar</value>
+  </data>
+  <data name="HistoryRetentionExtendedDescription" xml:space="preserve">
+    <value>Spara högst 500 poster i upp till 90 dagar.</value>
+  </data>
+  <data name="HistoryRetentionLoading" xml:space="preserve">
+    <value>Läser in lokala sekretessinställningar för historik…</value>
+  </data>
+  <data name="HistoryRetentionMaximum" xml:space="preserve">
+    <value>Maximal · 1 000 / 365 dagar</value>
+  </data>
+  <data name="HistoryRetentionMaximumDescription" xml:space="preserve">
+    <value>Spara högst 1 000 poster i upp till 365 dagar.</value>
+  </data>
+  <data name="HistoryRetentionOffDescription" xml:space="preserve">
+    <value>Spara inte sessionsmetadata. Befintlig historik tas bort.</value>
+  </data>
+  <data name="HistoryRetentionPrivate" xml:space="preserve">
+    <value>Privat · 20 / 7 dagar</value>
+  </data>
+  <data name="HistoryRetentionPrivateDescription" xml:space="preserve">
+    <value>Spara högst 20 poster i upp till 7 dagar.</value>
+  </data>
+  <data name="HistoryRetentionSaveCanceled" xml:space="preserve">
+    <value>Sparandet av lagringsinställningar för senaste sessioner avbröts.</value>
+  </data>
+  <data name="HistoryRetentionSaveFailed" xml:space="preserve">
+    <value>Asura kunde inte spara sekretessinställningarna för historik. Försök igen.</value>
+  </data>
+  <data name="HistoryRetentionSaved" xml:space="preserve">
+    <value>Sekretessinställningarna för historik har sparats.</value>
+  </data>
+  <data name="HistoryRetentionSavedPruned" xml:space="preserve">
+    <value>Sekretessinställningarna för historik har sparats; {count, plural, one {# sparad post} other {# sparade poster}} togs bort.</value>
+  </data>
+  <data name="HistoryRetentionSettingsUnavailable" xml:space="preserve">
+    <value>Lagringsinställningarna för senaste sessioner är inte tillgängliga.</value>
+  </data>
+  <data name="HistoryRetentionStandard" xml:space="preserve">
+    <value>Standard · 100 / 30 dagar</value>
+  </data>
+  <data name="HistoryRetentionStandardDescription" xml:space="preserve">
+    <value>Spara högst 100 poster i upp till 30 dagar.</value>
+  </data>
+  <data name="HistoryRetentionSummary" xml:space="preserve">
+    <value>Lokal lagring av metadata: upp till {entries, number} poster i {days} dagar.</value>
+  </data>
+  <data name="HistoryRetentionUnavailable" xml:space="preserve">
+    <value>Sekretessinställningarna för historik är inte tillgängliga ({code}).</value>
+  </data>
+  <data name="HistorySaveListFailed" xml:space="preserve">
+    <value>Asura kunde inte spara listan över senaste sessioner. {reason}</value>
+  </data>
+  <data name="HistorySearchNoMatch" xml:space="preserve">
+    <value>Inga sparade sessioner matchar ”{query}”.</value>
+  </data>
+  <data name="HistorySourceConnection" xml:space="preserve">
+    <value>Anslutning</value>
+  </data>
+  <data name="HistorySourceScreen" xml:space="preserve">
+    <value>Skärm</value>
+  </data>
+  <data name="HistorySourceWorkspace" xml:space="preserve">
+    <value>Arbetsyta</value>
+  </data>
+  <data name="HistoryStatusDisabled" xml:space="preserve">
+    <value>Sessionshistorik är inaktiverad i de lokala sekretessinställningarna.</value>
+  </data>
+  <data name="HistoryStatusEmpty" xml:space="preserve">
+    <value>Sessioner du öppnar visas här utan att terminalinnehåll eller kommandon sparas.</value>
+  </data>
+  <data name="HistoryStatusListed" xml:space="preserve">
+    <value>Senaste sessioner sparar endast namn, tider och liknande uppgifter. Terminalkommandon och utdata lagras inte.</value>
+  </data>
+  <data name="HistoryTemporarilyUnavailable" xml:space="preserve">
+    <value>Metadata för senaste sessioner är tillfälligt inte tillgänglig ({code}).</value>
+  </data>
+  <data name="HistoryUnavailable" xml:space="preserve">
+    <value>Metadata för senaste sessioner är inte tillgänglig ({code}).</value>
+  </data>
+  <data name="HostRefusedCanceled" xml:space="preserve">
+    <value>Åtgärden avbröts.</value>
+  </data>
+  <data name="HostRefusedChangedMeanwhile" xml:space="preserve">
+    <value>Arbetsytan ändrades medan Asura arbetade med den. Försök igen.</value>
+  </data>
+  <data name="HostRefusedDeadline" xml:space="preserve">
+    <value>Åtgärden hann inte slutföras i tid. Försök igen.</value>
+  </data>
+  <data name="HostRefusedInUse" xml:space="preserve">
+    <value>Något annat använder den delen av arbetsytan. Försök igen om en stund.</value>
+  </data>
+  <data name="HostRefusedNoLongerOpen" xml:space="preserve">
+    <value>En del av arbetsytan är inte längre öppen. Kontrollera vad som är öppet och försök igen.</value>
+  </data>
+  <data name="HostRefusedUnsupported" xml:space="preserve">
+    <value>Arbetsytan kan inte göra den ändringen.</value>
+  </data>
+  <data name="ImageFitName" xml:space="preserve">
+    <value>Anpassa bilden till förhandsgranskningsytan</value>
+  </data>
+  <data name="ImageFitTooltip" xml:space="preserve">
+    <value>Anpassa till förhandsgranskningsytan</value>
+  </data>
+  <data name="ImageRotateLeft" xml:space="preserve">
+    <value>Rotera åt vänster</value>
+  </data>
+  <data name="ImageRotateRight" xml:space="preserve">
+    <value>Rotera åt höger</value>
+  </data>
+  <data name="ImageZoomIn" xml:space="preserve">
+    <value>Zooma in</value>
+  </data>
+  <data name="ImageZoomOut" xml:space="preserve">
+    <value>Zooma ut</value>
+  </data>
+  <data name="KeySequenceSendFailed" xml:space="preserve">
+    <value>Asura kunde inte skicka den genvägen till panelen. Försök igen.</value>
+  </data>
+  <data name="KeySequenceStatusName" xml:space="preserve">
+    <value>Status för programmets tangentsekvens</value>
+  </data>
+  <data name="KeySequenceUnbound" xml:space="preserve">
+    <value>Den tangenten är inte bunden efter programprefixet.</value>
+  </data>
+  <data name="KeySequenceWaiting" xml:space="preserve">
+    <value>{prefix} — väntar på ett kommando · {profile}</value>
+  </data>
+  <data name="KindBadgeLocal" xml:space="preserve">
+    <value>Lokal</value>
+  </data>
+  <data name="KindBadgeNewPanel" xml:space="preserve">
+    <value>Ny panel</value>
+  </data>
+  <data name="KubernetesDiscardMessage" xml:space="preserve">
+    <value>{count, plural, one {Osparade manifeständringar i # Kubernetes-panel kommer att gå förlorade.} other {Osparade manifeständringar i # Kubernetes-paneler kommer att gå förlorade.}}</value>
+  </data>
+  <data name="KubernetesDiscardTitle" xml:space="preserve">
+    <value>Förkasta ändringar i Kubernetes-manifest?</value>
+  </data>
+  <data name="LauncherAddConnection" xml:space="preserve">
+    <value>Lägg till anslutning…</value>
+  </data>
+  <data name="LauncherCloseName" xml:space="preserve">
+    <value>Stäng startvyn för ny flik eller session</value>
+  </data>
+  <data name="LauncherCloseTooltip" xml:space="preserve">
+    <value>Stäng startvyn</value>
+  </data>
+  <data name="LauncherDefaultTerminal" xml:space="preserve">
+    <value>Standardterminal</value>
+  </data>
+  <data name="LauncherGettingStartedName" xml:space="preserve">
+    <value>Kom igång</value>
+  </data>
+  <data name="LauncherGettingStartedStatusName" xml:space="preserve">
+    <value>Status för kom igång</value>
+  </data>
+  <data name="LauncherHistoryFilterHelp" xml:space="preserve">
+    <value>Matchar titel, källa, typ, utfall eller sessions-ID.</value>
+  </data>
+  <data name="LauncherHistoryFilterName" xml:space="preserve">
+    <value>Filtrera sessionshistorik</value>
+  </data>
+  <data name="LauncherHistoryFilterTooltip" xml:space="preserve">
+    <value>Filtrera efter titel, källa, typ, utfall eller sessions-ID</value>
+  </data>
+  <data name="LauncherHistoryFilterWatermark" xml:space="preserve">
+    <value>Filtrera historik</value>
+  </data>
+  <data name="LauncherLayoutDesigner" xml:space="preserve">
+    <value>Layoutdesigner…</value>
+  </data>
+  <data name="LauncherManageConnections" xml:space="preserve">
+    <value>Hantera anslutningar…</value>
+  </data>
+  <data name="LauncherNoHistoryResults" xml:space="preserve">
+    <value>Inga historikresultat</value>
+  </data>
+  <data name="LauncherNoSavedWorkspaces" xml:space="preserve">
+    <value>Inga sparade arbetsytor ännu.</value>
+  </data>
+  <data name="LauncherOpenSavedScreenName" xml:space="preserve">
+    <value>Öppna den sparade skärmen {name} i en flik</value>
+  </data>
+  <data name="LauncherReopenSessionName" xml:space="preserve">
+    <value>Öppna sessionen {title} igen</value>
+  </data>
+  <data name="LauncherSavedConnectionsHeading" xml:space="preserve">
+    <value>Sparade anslutningar</value>
+  </data>
+  <data name="LauncherSavedScreensHeading" xml:space="preserve">
+    <value>Sparade skärmar</value>
+  </data>
+  <data name="LauncherSavedWorkspacesName" xml:space="preserve">
+    <value>Sparade arbetsytor</value>
+  </data>
+  <data name="LauncherSearchName" xml:space="preserve">
+    <value>Sök bland kommandon, anslutningar, skärmar, arbetsytor och sessionshistorik</value>
+  </data>
+  <data name="LauncherSearchPrompt" xml:space="preserve">
+    <value>Sök…</value>
+  </data>
+  <data name="LauncherSecurePasswordStorage" xml:space="preserve">
+    <value>Säker lösenordslagring</value>
+  </data>
+  <data name="LauncherSetupCheckFailed" xml:space="preserve">
+    <value>Installationskontrollen misslyckades</value>
+  </data>
+  <data name="LauncherStartSomethingNew" xml:space="preserve">
+    <value>Starta något nytt</value>
+  </data>
+  <data name="LauncherWorkspacesHeading" xml:space="preserve">
+    <value>Arbetsytor</value>
+  </data>
+  <data name="LockBiometricReason" xml:space="preserve">
+    <value>låsa upp Asura</value>
+  </data>
+  <data name="LockEnrollAction" xml:space="preserve">
+    <value>Skapa krypterat valv</value>
+  </data>
+  <data name="LockEnrollHeading" xml:space="preserve">
+    <value>Skydda ditt lokala valv</value>
+  </data>
+  <data name="LockEnrollPrompt" xml:space="preserve">
+    <value>Asura kunde inte nå {store}. Välj en lösenfras på minst {length, number} tecken för att kryptera den här arbetsytans inloggningsuppgifter. Om du tappar bort den kan de inte återställas.</value>
+  </data>
+  <data name="LockHeading" xml:space="preserve">
+    <value>Asura är låst</value>
+  </data>
+  <data name="LockPassphraseLabel" xml:space="preserve">
+    <value>Valvets lösenfras</value>
+  </data>
+  <data name="LockPassphraseMismatch" xml:space="preserve">
+    <value>Lösenfraserna stämmer inte överens.</value>
+  </data>
+  <data name="LockPassphrasePrompt" xml:space="preserve">
+    <value>Ange din lösenfras för att låsa upp det lokala valvet.</value>
+  </data>
+  <data name="LockPinLabel" xml:space="preserve">
+    <value>PIN-kod för upplåsning</value>
+  </data>
+  <data name="LockPinMismatch" xml:space="preserve">
+    <value>De två PIN-koderna stämmer inte överens.</value>
+  </data>
+  <data name="LockPinPrompt" xml:space="preserve">
+    <value>Ange din PIN-kod för att fortsätta.</value>
+  </data>
+  <data name="LockPinRefused" xml:space="preserve">
+    <value>Den PIN-koden godtogs inte.</value>
+  </data>
+  <data name="LockRepeatPassphraseName" xml:space="preserve">
+    <value>Upprepa valvets lösenfras</value>
+  </data>
+  <data name="LockRepeatPassphraseWatermark" xml:space="preserve">
+    <value>Upprepa lösenfras</value>
+  </data>
+  <data name="LockRetryWait" xml:space="preserve">
+    <value>Vänta {seconds, number} s innan nästa försök.</value>
+  </data>
+  <data name="LockTimeoutFifteenMinutes" xml:space="preserve">
+    <value>Efter 15 minuter</value>
+  </data>
+  <data name="LockTimeoutFiveMinutes" xml:space="preserve">
+    <value>Efter 5 minuter</value>
+  </data>
+  <data name="LockTimeoutNever" xml:space="preserve">
+    <value>Aldrig</value>
+  </data>
+  <data name="LockTimeoutOneHour" xml:space="preserve">
+    <value>Efter 1 timme</value>
+  </data>
+  <data name="LockTimeoutOneMinute" xml:space="preserve">
+    <value>Efter 1 minut</value>
+  </data>
+  <data name="LockUnlockAction" xml:space="preserve">
+    <value>Lås upp</value>
+  </data>
+  <data name="LockUnlockBiometricsName" xml:space="preserve">
+    <value>Lås upp med biometri</value>
+  </data>
+  <data name="LockUnlockName" xml:space="preserve">
+    <value>Lås upp Asura</value>
+  </data>
+  <data name="LockUnlockWith" xml:space="preserve">
+    <value>Lås upp med {method}</value>
+  </data>
+  <data name="LockVaultFileFailed" xml:space="preserve">
+    <value>Asura kunde inte öppna eller spara valvet. Kontrollera profilfilerna och försök igen.</value>
+  </data>
+  <data name="LockedDiscardMessage" xml:space="preserve">
+    <value>Osparade ändringar kommer att gå förlorade.</value>
+  </data>
+  <data name="LockedDiscardTitle" xml:space="preserve">
+    <value>Förkasta osparade ändringar?</value>
+  </data>
+  <data name="LockedErrorHidden" xml:space="preserve">
+    <value>Lås upp Asura för att se varför.</value>
+  </data>
+  <data name="MainAgentChooseModels" xml:space="preserve">
+    <value>Välj vilka modeller agenten ska använda i AI-inställningar och skicka igen.</value>
+  </data>
+  <data name="MainAgentFinishedBody" xml:space="preserve">
+    <value>Agenten i ”{workspace}” har slutfört sin körning och är redo att granskas.</value>
+  </data>
+  <data name="MainAgentFinishedTitle" xml:space="preserve">
+    <value>Agenten är klar</value>
+  </data>
+  <data name="MainAgentMixedPolicies" xml:space="preserve">
+    <value>Vissa flikar här följer en sparad skärms egen agentpolicy medan andra följer AI-inställningarna, så agenten kan inte arbeta i alla samtidigt. Stäng de flikar du inte behöver den för, eller ge deras sparade skärmar samma agentpolicy.</value>
+  </data>
+  <data name="MainAgentNoTabs" xml:space="preserve">
+    <value>Det finns inga öppna flikar för agenten att arbeta i. Öppna en flik och skicka igen.</value>
+  </data>
+  <data name="MainAgentPanelPinTip" xml:space="preserve">
+    <value>Fäst i arbetsytans layout</value>
+  </data>
+  <data name="MainAgentPanelUnpinTip" xml:space="preserve">
+    <value>Lossa — flyt över arbetsytan</value>
+  </data>
+  <data name="MainAgentPanelsClosed" xml:space="preserve">
+    <value>Vissa paneler som agenten var inställd på att arbeta i har stängts. Välj var den ska arbeta och skicka igen.</value>
+  </data>
+  <data name="MainAgentPoliciesConflict" xml:space="preserve">
+    <value>Agentpolicyerna för de sparade skärmar som är öppna här kan inte kombineras. Stäng de flikar du inte behöver agenten för, eller redigera deras sparade skärmars agentpolicy.</value>
+  </data>
+  <data name="MainAgentPolicyModelsDiffer" xml:space="preserve">
+    <value>Flikarna här kommer från sparade skärmar vars agentpolicyer använder olika AI-leverantörer eller modeller. Stäng de flikar du inte behöver agenten för, eller välj samma leverantör och modell för dessa sparade skärmar.</value>
+  </data>
+  <data name="MainAgentRunFailedBody" xml:space="preserve">
+    <value>Agenten i ”{workspace}” stoppade med ett fel. Öppna agentpanelen för att se vad som gick fel.</value>
+  </data>
+  <data name="MainAgentRunFailedTitle" xml:space="preserve">
+    <value>Agentkörningen misslyckades</value>
+  </data>
+  <data name="MainAgentRunning" xml:space="preserve">
+    <value>Körs</value>
+  </data>
+  <data name="MainAgentScreenAllowBeforeSending" xml:space="preserve">
+    <value>Öppna den sparade skärmen i en flik, granska den och ge agenten åtkomst innan du skickar.</value>
+  </data>
+  <data name="MainAgentScreenAllowed" xml:space="preserve">
+    <value>Agenten kan använda ”{tab}” och dess {panels}. Senare ändringar av den sparade skärmen ändrar inte vilken flik agenten använder.</value>
+  </data>
+  <data name="MainAgentScreenChanged" xml:space="preserve">
+    <value>Den sparade skärmen ändrades eller togs bort. Välj den igen och granska den.</value>
+  </data>
+  <data name="MainAgentScreenChangedBeforeOpening" xml:space="preserve">
+    <value>Den sparade skärmen ändrades eller togs bort. Välj den igen innan du öppnar den i en flik.</value>
+  </data>
+  <data name="MainAgentScreenMismatch" xml:space="preserve">
+    <value>Den nya fliken matchar inte den sparade skärmen längre, så agenten saknar åtkomst. Välj den sparade skärmen igen.</value>
+  </data>
+  <data name="MainAgentScreenNoAccess" xml:space="preserve">
+    <value>Att välja en sparad skärm ger inte agenten åtkomst. Öppna den i en flik, granska fliken och tillåt sedan agenten att använda den.</value>
+  </data>
+  <data name="MainAgentScreenOpenCanceled" xml:space="preserve">
+    <value>Öppningen av den sparade skärmen avbröts. Agenten har ingen åtkomst.</value>
+  </data>
+  <data name="MainAgentScreenOpenFailed" xml:space="preserve">
+    <value>Asura kunde inte öppna den sparade skärmen i en flik, så agenten har ingen åtkomst. Försök igen.</value>
+  </data>
+  <data name="MainAgentScreenOpenFailedWithReason" xml:space="preserve">
+    <value>Asura kunde inte öppna den sparade skärmen i en flik, så agenten har ingen åtkomst. {reason}</value>
+  </data>
+  <data name="MainAgentScreenOpenFirst" xml:space="preserve">
+    <value>Öppna den sparade skärmen i en flik innan du tillåter agenten att använda den.</value>
+  </data>
+  <data name="MainAgentScreenOpened" xml:space="preserve">
+    <value>Öppnade ”{tab}” med {panels}. Granska fliken och tillåt sedan agenten att använda den.</value>
+  </data>
+  <data name="MainAgentScreenOpening" xml:space="preserve">
+    <value>Öppnar ”{screen}” i en ny flik. Agenten har ingen åtkomst ännu.</value>
+  </data>
+  <data name="MainAgentScreenSelected" xml:space="preserve">
+    <value>Valde ”{screen}”. Agenten har ingen åtkomst ännu. Öppna den i en flik, granska fliken och tillåt sedan agenten att använda den.</value>
+  </data>
+  <data name="MainAgentScreenTabClosed" xml:space="preserve">
+    <value>Fliken som agenten hade tillstånd att använda är inte öppen längre. Öppna den sparade skärmen igen och granska den.</value>
+  </data>
+  <data name="MainAgentScreenTabNotVisible" xml:space="preserve">
+    <value>Fliken du granskade är inte den synliga fliken längre. Gå tillbaka till den eller öppna den sparade skärmen igen.</value>
+  </data>
+  <data name="MainAgentScreenUnavailable" xml:space="preserve">
+    <value>Den sparade skärmen är inte tillgänglig längre. Välj en annan.</value>
+  </data>
+  <data name="MainAgentTabClosed" xml:space="preserve">
+    <value>Fliken som agenten var inställd på att arbeta i har stängts. Välj var den ska arbeta och skicka igen.</value>
+  </data>
+  <data name="MainAgentWaitingForAnswer" xml:space="preserve">
+    <value>Väntar på ditt svar</value>
+  </data>
+  <data name="MainAgentWaitingForApproval" xml:space="preserve">
+    <value>Väntar på godkännande</value>
+  </data>
+  <data name="MainAgentWaitingForPermission" xml:space="preserve">
+    <value>Väntar på systembehörighet</value>
+  </data>
+  <data name="MainAgentWorkingInPanel" xml:space="preserve">
+    <value>AI-agent arbetar i den här panelen</value>
+  </data>
+  <data name="MainAppearanceAppPreviewActive" xml:space="preserve">
+    <value>Förhandsgranskning av programutseende är aktiv.</value>
+  </data>
+  <data name="MainAppearanceAppRestored" xml:space="preserve">
+    <value>Sparat programutseende har återställts.</value>
+  </data>
+  <data name="MainAppearanceAppSaved" xml:space="preserve">
+    <value>Programutseendet har sparats.</value>
+  </data>
+  <data name="MainAppearanceAppSavedAutomatically" xml:space="preserve">
+    <value>Programutseendet sparades automatiskt.</value>
+  </data>
+  <data name="MainAppearancePreviewIntro" xml:space="preserve">
+    <value>Förhandsgranska ändringar och verkställ eller avbryt sedan varje avsnitt för sig.</value>
+  </data>
+  <data name="MainAppearanceSavesAutomatically" xml:space="preserve">
+    <value>Utseendet sparas automatiskt.</value>
+  </data>
+  <data name="MainAppearanceTerminalPreviewActive" xml:space="preserve">
+    <value>Förhandsgranskning av terminalutseende är aktiv.</value>
+  </data>
+  <data name="MainAppearanceTerminalRestored" xml:space="preserve">
+    <value>Sparat terminalutseende har återställts.</value>
+  </data>
+  <data name="MainBrowserConnectionNotInCatalog" xml:space="preserve">
+    <value>Webbläsaranslutningen finns inte längre i katalogen. Reparera den sparade skärmen med en lokal anslutning eller en SSH-anslutning.</value>
+  </data>
+  <data name="MainBrowserEngineMissing" xml:space="preserve">
+    <value>Det här bygget av Asura innehåller inte webbläsarmotorn. Installera det fullständiga bygget för att lägga till webbläsarpaneler.</value>
+  </data>
+  <data name="MainBrowserLinkFailed" xml:space="preserve">
+    <value>Webbläsaren kunde inte öppna länken. Försök öppna den igen.</value>
+  </data>
+  <data name="MainBrowserNeedsLocalOrSsh" xml:space="preserve">
+    <value>En webbläsare kan endast använda en lokal anslutning eller en SSH-anslutning.</value>
+  </data>
+  <data name="MainBrowserNeedsTab" xml:space="preserve">
+    <value>Öppna en flik först och lägg sedan till en webbläsarpanel i den.</value>
+  </data>
+  <data name="MainBrowserRouteGone" xml:space="preserve">
+    <value>Webbläsarrutten som används av den här sidan är inte längre tillgänglig.</value>
+  </data>
+  <data name="MainBrowserRouteNotLocalOrSsh" xml:space="preserve">
+    <value>Den här webbläsarrutten är inte en lokal anslutning eller en SSH-anslutning.</value>
+  </data>
+  <data name="MainBrowserStartFailedReopen" xml:space="preserve">
+    <value>Webbläsaren kunde inte starta. Stäng panelen och öppna den igen.</value>
+  </data>
+  <data name="MainBrowserStartFailedRestart" xml:space="preserve">
+    <value>Webbläsaren kunde inte starta. Starta om Asura och försök igen.</value>
+  </data>
+  <data name="MainBrowserTitle" xml:space="preserve">
+    <value>Webbläsare</value>
+  </data>
+  <data name="MainBrowserUnavailable" xml:space="preserve">
+    <value>Den inbäddade webbläsaren är inte tillgänglig i det här bygget.</value>
+  </data>
+  <data name="MainBuildLacksDatabase" xml:space="preserve">
+    <value>Det här bygget av Asura innehåller inte databasdrivrutinerna.</value>
+  </data>
+  <data name="MainBuildLacksDocker" xml:space="preserve">
+    <value>Det här bygget av Asura innehåller inte stöd för Docker.</value>
+  </data>
+  <data name="MainBuildLacksGit" xml:space="preserve">
+    <value>Det här bygget av Asura innehåller inte stöd för Git.</value>
+  </data>
+  <data name="MainChooseDatabaseConnection" xml:space="preserve">
+    <value>Välj en databasanslutning från panelväljaren.</value>
+  </data>
+  <data name="MainChooseIsolatedWorkspace" xml:space="preserve">
+    <value>Välj en sparad isolerad arbetsyta för att återskapa dess miljö.</value>
+  </data>
+  <data name="MainCloseEditorBeforeSavedTab" xml:space="preserve">
+    <value>Stäng den aktuella redigeraren innan du lägger till en sparad flik.</value>
+  </data>
+  <data name="MainCloseOverlayBeforeChangingTabs" xml:space="preserve">
+    <value>Stäng det aktuella överlägget innan du byter flik.</value>
+  </data>
+  <data name="MainCloseOverlayBeforeCreatingTab" xml:space="preserve">
+    <value>Stäng det aktuella överlägget innan du skapar en flik.</value>
+  </data>
+  <data name="MainCloseOverlayBeforeTerminalTab" xml:space="preserve">
+    <value>Stäng det aktuella överlägget innan du skapar en terminalflik.</value>
+  </data>
+  <data name="MainCommandNotAvailableHere" xml:space="preserve">
+    <value>Inte tillgängligt här</value>
+  </data>
+  <data name="MainCommandPaletteAction" xml:space="preserve">
+    <value>{shortcut}  Sök</value>
+  </data>
+  <data name="MainCommandPaletteSettingsAction" xml:space="preserve">
+    <value>{shortcut}  Sök och kommandon</value>
+  </data>
+  <data name="MainConfiguredRoot" xml:space="preserve">
+    <value>Konfigurerad rot</value>
+  </data>
+  <data name="MainConnectionCannotOpenPanel" xml:space="preserve">
+    <value>”{connection}” kan inte öppna {panel}. Välj en annan anslutning.</value>
+  </data>
+  <data name="MainConnectionCantOpenFiles" xml:space="preserve">
+    <value>Den anslutningen kan inte öppna en Filer-panel. Välj en filanslutning från panelväljaren.</value>
+  </data>
+  <data name="MainConnectionMissing" xml:space="preserve">
+    <value>Den anslutningen finns inte längre.</value>
+  </data>
+  <data name="MainConnectionStillStarting" xml:space="preserve">
+    <value>Anslutningen håller fortfarande på att starta.</value>
+  </data>
+  <data name="MainConnectionUnavailableOnPlatform" xml:space="preserve">
+    <value>Den anslutningen är inte tillgänglig på den här plattformen.</value>
+  </data>
+  <data name="MainDatabaseConnectionMissing" xml:space="preserve">
+    <value>Den databasanslutningen finns inte längre.</value>
+  </data>
+  <data name="MainDatabaseDriversUnavailable" xml:space="preserve">
+    <value>Databasdrivrutinerna är inte tillgängliga i det här bygget.</value>
+  </data>
+  <data name="MainDatabaseDriversUnavailableStatus" xml:space="preserve">
+    <value>Databasdrivrutinerna är inte tillgängliga i det här bygget</value>
+  </data>
+  <data name="MainDatabasePanelChangedBeforeSwitch" xml:space="preserve">
+    <value>Databaspanelen ändrades innan dess anslutning kunde växlas.</value>
+  </data>
+  <data name="MainDatabasePanelClosed" xml:space="preserve">
+    <value>Den databaspanelen är inte öppen längre.</value>
+  </data>
+  <data name="MainDatabaseTitle" xml:space="preserve">
+    <value>Databas</value>
+  </data>
+  <data name="MainDefaultLocalShell" xml:space="preserve">
+    <value>Lokalt standardskal</value>
+  </data>
+  <data name="MainDefinitionBundleIntro" xml:space="preserve">
+    <value>Exporter innehåller sparade inställningar men inte inloggningsuppgifter eller terminalinnehåll.</value>
+  </data>
+  <data name="MainDockerContainerDetail" xml:space="preserve">
+    <value>Container {container}</value>
+  </data>
+  <data name="MainDockerNeedsLocalOrSsh" xml:space="preserve">
+    <value>En Docker-panel kan endast använda en lokal anslutning eller en SSH-anslutning.</value>
+  </data>
+  <data name="MainDockerPanelClosed" xml:space="preserve">
+    <value>Den Docker-panelen är inte öppen längre.</value>
+  </data>
+  <data name="MainDockerPanelConnectionUnavailable" xml:space="preserve">
+    <value>Anslutningen för Docker-panelen är inte längre tillgänglig.</value>
+  </data>
+  <data name="MainDockerPanelsNeedLocalOrSsh" xml:space="preserve">
+    <value>Docker-paneler kan endast använda en lokal anslutning eller en SSH-anslutning.</value>
+  </data>
+  <data name="MainDockerUnavailable" xml:space="preserve">
+    <value>Stöd för Docker är inte tillgängligt i det här bygget.</value>
+  </data>
+  <data name="MainEnvironmentRecreateCanceled" xml:space="preserve">
+    <value>Återskapandet av arbetsytans miljö avbröts.</value>
+  </data>
+  <data name="MainEnvironmentRecreateFailed" xml:space="preserve">
+    <value>Asura kunde inte konfigurera arbetsytan igen. Stäng arbetsytan och öppna den igen.</value>
+  </data>
+  <data name="MainFileConnectionMissing" xml:space="preserve">
+    <value>Den filanslutningen finns inte längre.</value>
+  </data>
+  <data name="MainFileConnectionNotReady" xml:space="preserve">
+    <value>Den filanslutningen är inte redo ännu.</value>
+  </data>
+  <data name="MainFileConnectionsUnavailable" xml:space="preserve">
+    <value>Filanslutningar är inte tillgängliga i det här bygget</value>
+  </data>
+  <data name="MainFilesNeedWorkspaceOrConnection" xml:space="preserve">
+    <value>Öppna en arbetsyta eller spara en anslutning först.</value>
+  </data>
+  <data name="MainFilesPanelChangedBeforeSwitch" xml:space="preserve">
+    <value>Filer-panelen ändrades innan dess anslutning kunde växlas.</value>
+  </data>
+  <data name="MainFilesPanelClosed" xml:space="preserve">
+    <value>Den Filer-panelen är inte öppen längre.</value>
+  </data>
+  <data name="MainFilesPanelNoSession" xml:space="preserve">
+    <value>Den här Filer-panelen har ingen värdbaserad session att stänga.</value>
+  </data>
+  <data name="MainGitHostConnectionMissing" xml:space="preserve">
+    <value>Den sparade anslutningen som den här Git-anslutningen använder finns inte längre. Redigera Git-anslutningen och välj dess SSH-anslutning igen.</value>
+  </data>
+  <data name="MainGitNeedsLocalOrSsh" xml:space="preserve">
+    <value>En Git-panel kan endast använda en lokal anslutning eller en SSH-anslutning.</value>
+  </data>
+  <data name="MainGitPanelConnectionUnavailable" xml:space="preserve">
+    <value>Anslutningen för Git-panelen är inte längre tillgänglig.</value>
+  </data>
+  <data name="MainGitPanelsNeedLocalOrSsh" xml:space="preserve">
+    <value>Git-paneler kan endast använda en lokal anslutning eller en SSH-anslutning.</value>
+  </data>
+  <data name="MainGitUnavailable" xml:space="preserve">
+    <value>Stöd för Git är inte tillgängligt i det här bygget.</value>
+  </data>
+  <data name="MainInvalidStartupLocation" xml:space="preserve">
+    <value>Den här panelen har en ogiltig startplats. Reparera den sparade skärmen med en plats som stöds av dess filleverantör.</value>
+  </data>
+  <data name="MainInvalidStartupUrl" xml:space="preserve">
+    <value>Den här panelen har en ogiltig start-URL. Reparera den sparade skärmen med en fullständig HTTP- eller HTTPS-adress.</value>
+  </data>
+  <data name="MainIsolationChangedWhileOpen" xml:space="preserve">
+    <value>Arbetsytans isolering ändrades medan arbetsytan var öppen. Stäng och öppna den igen för att tillämpa den nya isoleringsinställningen.</value>
+  </data>
+  <data name="MainIsolationChangedWhileOpening" xml:space="preserve">
+    <value>Arbetsytans isolering eller värdmonteringar ändrades medan arbetsytan öppnades. Öppna den igen för att använda den sparade konfigurationen.</value>
+  </data>
+  <data name="MainIsolationChangedWhileRecovering" xml:space="preserve">
+    <value>Arbetsytans isolering eller värdmonteringar ändrades medan återställningen förbereddes. Förkasta återställningsögonblicksbilden eller återställ den igen med den sparade konfigurationen.</value>
+  </data>
+  <data name="MainIsolationChangedWhileRestoring" xml:space="preserve">
+    <value>Arbetsytans isolering eller värdmonteringar ändrades medan arbetsytan återställdes. Återställ den igen för att använda den sparade konfigurationen.</value>
+  </data>
+  <data name="MainIsolationRestartFailed" xml:space="preserve">
+    <value>Asura kunde inte starta om arbetsytan för att tillämpa dess nya isoleringsinställningar. Stäng arbetsytan och öppna den igen.</value>
+  </data>
+  <data name="MainIsolationServicesUnavailable" xml:space="preserve">
+    <value>Tjänster för arbetsyteisolering är inte tillgängliga i det här appbygget. Ingen process startades på värden.</value>
+  </data>
+  <data name="MainIsolationUnavailableOnHost" xml:space="preserve">
+    <value>Arbetsyteisolering är inte tillgänglig på den här värden.</value>
+  </data>
+  <data name="MainLauncherShortcutSummary" xml:space="preserve">
+    <value>{workspaces} arbetsytor   {settings} inställningar   {search} sök</value>
+  </data>
+  <data name="MainLayoutSaveFailed" xml:space="preserve">
+    <value>Asura kunde inte spara arbetsytans layout. Försök igen.</value>
+  </data>
+  <data name="MainLocalConnectionMissing" xml:space="preserve">
+    <value>Den lokala anslutningen finns inte längre.</value>
+  </data>
+  <data name="MainLocalSystemWorkspaceName" xml:space="preserve">
+    <value>Lokalt system</value>
+  </data>
+  <data name="MainMcpAddMissingCredentials" xml:space="preserve">
+    <value>{count, plural, one {Lägg till den saknade inloggningsuppgiften.} other {Lägg till # saknade inloggningsuppgifter.}}</value>
+  </data>
+  <data name="MainMcpChangedBeforeTest" xml:space="preserve">
+    <value>MCP-servern ändrades innan testet kunde starta.</value>
+  </data>
+  <data name="MainMcpChooseTool" xml:space="preserve">
+    <value>Välj minst ett verktyg innan du aktiverar den här servern.</value>
+  </data>
+  <data name="MainMcpCleanupUncertain" xml:space="preserve">
+    <value>Osäker rensning</value>
+  </data>
+  <data name="MainMcpCleanupUncertainDetail" xml:space="preserve">
+    <value>En tidigare MCP-process kan fortfarande köras. Starta om Asura innan du försöker igen.</value>
+  </data>
+  <data name="MainMcpCredentialMissing" xml:space="preserve">
+    <value>Inloggningsuppgift saknas</value>
+  </data>
+  <data name="MainMcpDegraded" xml:space="preserve">
+    <value>Nedsatt</value>
+  </data>
+  <data name="MainMcpEnabledForRuns" xml:space="preserve">
+    <value>Aktiverad för nya körningar</value>
+  </data>
+  <data name="MainMcpFailed" xml:space="preserve">
+    <value>Misslyckades</value>
+  </data>
+  <data name="MainMcpHealthy" xml:space="preserve">
+    <value>Felfri</value>
+  </data>
+  <data name="MainMcpLastTestPassed" xml:space="preserve">
+    <value>Senaste testet godkänt</value>
+  </data>
+  <data name="MainMcpNoTools" xml:space="preserve">
+    <value>Inga verktyg aktiverade</value>
+  </data>
+  <data name="MainMcpReady" xml:space="preserve">
+    <value>Redo.</value>
+  </data>
+  <data name="MainMcpReviewSettings" xml:space="preserve">
+    <value>Granska den här serverns inställningar innan du testar eller aktiverar den.</value>
+  </data>
+  <data name="MainMcpStarting" xml:space="preserve">
+    <value>Startar</value>
+  </data>
+  <data name="MainMcpStopped" xml:space="preserve">
+    <value>Stoppad</value>
+  </data>
+  <data name="MainMcpTestCanceled" xml:space="preserve">
+    <value>Testet av MCP-servern avbröts.</value>
+  </data>
+  <data name="MainMcpTestFailed" xml:space="preserve">
+    <value>Asura kunde inte slutföra testet av MCP-servern. Försök igen.</value>
+  </data>
+  <data name="MainMcpTestMismatch" xml:space="preserve">
+    <value>Testresultatet matchade inte de sparade serverinställningarna.</value>
+  </data>
+  <data name="MainMcpTestOnly" xml:space="preserve">
+    <value>Du kan testa den här servern, men agenten kan inte använda den.</value>
+  </data>
+  <data name="MainMcpTestPassedDetail" xml:space="preserve">
+    <value>Testad {completed}. Hittade {discovered}; {enabled}</value>
+  </data>
+  <data name="MainMcpTestPassedDetailNoTools" xml:space="preserve">
+    <value>Testad {completed}. Hittade {discovered}; {enabled} Inga verktyg är aktiverade för agentkörningar.</value>
+  </data>
+  <data name="MainMcpTestUnavailable" xml:space="preserve">
+    <value>Test ej tillgängligt</value>
+  </data>
+  <data name="MainMcpTesting" xml:space="preserve">
+    <value>Testar</value>
+  </data>
+  <data name="MainMcpTestingDetail" xml:space="preserve">
+    <value>Testar anslutningen och läser in dess verktyg…</value>
+  </data>
+  <data name="MainMcpTrustedDisabled" xml:space="preserve">
+    <value>Betrodd · inaktiverad för körningar</value>
+  </data>
+  <data name="MainMcpUntrusted" xml:space="preserve">
+    <value>Ej betrodd</value>
+  </data>
+  <data name="MainMonitoredConnectionNotInCatalog" xml:space="preserve">
+    <value>Anslutningen som den här panelen övervakar finns inte längre i katalogen. Reparera den sparade skärmen med en anslutning som fortfarande finns, eller ta bort den från panelen för att övervaka den lokala värden.</value>
+  </data>
+  <data name="MainNewWorkspace" xml:space="preserve">
+    <value>Ny arbetsyta</value>
+  </data>
+  <data name="MainOpenDocker" xml:space="preserve">
+    <value>Öppna Docker</value>
+  </data>
+  <data name="MainOpenFiles" xml:space="preserve">
+    <value>Öppna Filer</value>
+  </data>
+  <data name="MainOpenGit" xml:space="preserve">
+    <value>Öppna Git</value>
+  </data>
+  <data name="MainOpenKubernetes" xml:space="preserve">
+    <value>Öppna Kubernetes</value>
+  </data>
+  <data name="MainOpenLocalWorkspaceBeforeCreatingTab" xml:space="preserve">
+    <value>Öppna en arbetsyta med en lokal anslutning innan du skapar en flik.</value>
+  </data>
+  <data name="MainOpenProcesses" xml:space="preserve">
+    <value>Öppna Processer</value>
+  </data>
+  <data name="MainOpenStatistics" xml:space="preserve">
+    <value>Öppna Statistik</value>
+  </data>
+  <data name="MainOpenTabBeforeAddingBrowser" xml:space="preserve">
+    <value>Öppna en arbetsyteflik innan du lägger till en webbläsarpanel.</value>
+  </data>
+  <data name="MainOpenTabBeforeAddingDatabase" xml:space="preserve">
+    <value>Öppna en arbetsyteflik innan du lägger till en databaspanel.</value>
+  </data>
+  <data name="MainOpenTabBeforeAddingDocker" xml:space="preserve">
+    <value>Öppna en arbetsyteflik innan du lägger till en Docker-panel.</value>
+  </data>
+  <data name="MainOpenTabBeforeAddingFiles" xml:space="preserve">
+    <value>Öppna en arbetsyteflik innan du lägger till en Filer-panel.</value>
+  </data>
+  <data name="MainOpenTabBeforeAddingGit" xml:space="preserve">
+    <value>Öppna en arbetsyteflik innan du lägger till en Git-panel.</value>
+  </data>
+  <data name="MainOpenTabBeforeAddingPanel" xml:space="preserve">
+    <value>Öppna en arbetsyteflik innan du lägger till en panel.</value>
+  </data>
+  <data name="MainOpenTabBeforeAddingProcesses" xml:space="preserve">
+    <value>Öppna en arbetsyteflik innan du lägger till en Processer-panel.</value>
+  </data>
+  <data name="MainOpenTabBeforeAddingStatistics" xml:space="preserve">
+    <value>Öppna en arbetsyteflik innan du lägger till en Statistik-panel.</value>
+  </data>
+  <data name="MainOpenTabBeforeSplittingPanel" xml:space="preserve">
+    <value>Öppna en arbetsyteflik innan du delar en panel.</value>
+  </data>
+  <data name="MainOpenTerminal" xml:space="preserve">
+    <value>Öppna Terminal</value>
+  </data>
+  <data name="MainOpenWorkspaceBeforeAddingPanel" xml:space="preserve">
+    <value>Öppna en arbetsyta innan du lägger till en panel.</value>
+  </data>
+  <data name="MainOpenWorkspaceBeforeConnectionTab" xml:space="preserve">
+    <value>Öppna en arbetsyta innan du lägger till en sparad anslutning som en flik.</value>
+  </data>
+  <data name="MainOpenWorkspaceBeforeCreatingTab" xml:space="preserve">
+    <value>Öppna en arbetsyta innan du skapar en flik.</value>
+  </data>
+  <data name="MainOpenWorkspaceBeforeDatabaseTab" xml:space="preserve">
+    <value>Öppna en arbetsyta innan du öppnar en databasflik.</value>
+  </data>
+  <data name="MainOpenWorkspaceBeforeObjectPanel" xml:space="preserve">
+    <value>Öppna en arbetsyta innan du öppnar ett objekt i en panel.</value>
+  </data>
+  <data name="MainOpenWorkspaceBeforeObjectTab" xml:space="preserve">
+    <value>Öppna en arbetsyta innan du öppnar ett objekt i en flik.</value>
+  </data>
+  <data name="MainOpenWorkspaceBeforeScreenTab" xml:space="preserve">
+    <value>Öppna en arbetsyta innan du lägger till en sparad skärm som en flik.</value>
+  </data>
+  <data name="MainPanelCantSwitchConnection" xml:space="preserve">
+    <value>Den här paneltypen stöder inte anslutningsväxling.</value>
+  </data>
+  <data name="MainPanelChangedBeforeSwitch" xml:space="preserve">
+    <value>Panelen ändrades innan dess anslutning kunde växlas.</value>
+  </data>
+  <data name="MainPanelClosed" xml:space="preserve">
+    <value>Den panelen är inte öppen längre.</value>
+  </data>
+  <data name="MainPanelConnectionUnavailable" xml:space="preserve">
+    <value>Den här panelen refererar till en anslutning som inte är tillgänglig. Reparera den sparade skärmen i Inställningar.</value>
+  </data>
+  <data name="MainPanelFallbackTitle" xml:space="preserve">
+    <value>Panel</value>
+  </data>
+  <data name="MainPanelTypeUnavailableInBuild" xml:space="preserve">
+    <value>{panel}-paneler är inte tillgängliga i den här versionen av Asura.</value>
+  </data>
+  <data name="MainRecentKindUnsupported" xml:space="preserve">
+    <value>Den typen av senaste session kan inte öppnas igen här.</value>
+  </data>
+  <data name="MainRecentSourceUnavailable" xml:space="preserve">
+    <value>Arbetsytan eller skärmen som sessionen kom från finns inte längre eller är inte tillgänglig på den här datorn.</value>
+  </data>
+  <data name="MainRecoveredBrowserAddressInvalid" xml:space="preserve">
+    <value>Den återställda webbläsaradressen är ogiltig.</value>
+  </data>
+  <data name="MainRecoveredBrowserConnectionUnavailable" xml:space="preserve">
+    <value>Den återställda webbläsaranslutningen är inte längre tillgänglig.</value>
+  </data>
+  <data name="MainRecoveredBrowserProfileUnavailable" xml:space="preserve">
+    <value>Den återställda webbläsarprofilen är inte tillgänglig. {reason}</value>
+  </data>
+  <data name="MainRecoveredDockerUnavailable" xml:space="preserve">
+    <value>Den återställda Docker-anslutningen är inte längre tillgänglig.</value>
+  </data>
+  <data name="MainRecoveredGitUnavailable" xml:space="preserve">
+    <value>Den återställda Git-anslutningen är inte längre tillgänglig.</value>
+  </data>
+  <data name="MainRecoveredLayoutName" xml:space="preserve">
+    <value>Återställd körtidslayout</value>
+  </data>
+  <data name="MainRecoveredMonitorUnavailable" xml:space="preserve">
+    <value>Den återställda övervakningsanslutningen är inte längre tillgänglig.</value>
+  </data>
+  <data name="MainRecoveredPanelTypeUnavailable" xml:space="preserve">
+    <value>Den här återställda paneltypen är inte tillgänglig i det aktuella bygget.</value>
+  </data>
+  <data name="MainRecoveredTerminalUnavailable" xml:space="preserve">
+    <value>Den återställda terminalanslutningen är inte längre tillgänglig. Reparera eller återskapa anslutningen och öppna panelen igen.</value>
+  </data>
+  <data name="MainRecoveryInvalidTarget" xml:space="preserve">
+    <value>Återställningstillståndet innehåller ett ogiltigt mål.</value>
+  </data>
+  <data name="MainRecoveryReopenFailed" xml:space="preserve">
+    <value>Asura kunde inte öppna det som var öppet tidigare igen. Öppna dina arbetsytor igen från sidopanelen.</value>
+  </data>
+  <data name="MainRedisUnavailable" xml:space="preserve">
+    <value>Stöd för Redis är inte tillgängligt i det här bygget.</value>
+  </data>
+  <data name="MainRestorePreferenceLoadFailed" xml:space="preserve">
+    <value>Asura kunde inte läsa in inställningen för att återställa fönster. Kontrollera den i Inställningar.</value>
+  </data>
+  <data name="MainRestorePreferenceSaveFailed" xml:space="preserve">
+    <value>Asura kunde inte spara inställningen för att återställa fönster. Försök igen.</value>
+  </data>
+  <data name="MainRestoreReadFailed" xml:space="preserve">
+    <value>Asura kunde inte läsa vad som var öppet tidigare. Öppna dina arbetsytor igen från sidopanelen.</value>
+  </data>
+  <data name="MainRestoreWindowsFailed" xml:space="preserve">
+    <value>Asura kunde inte återställa dina tidigare fönster. Öppna dina arbetsytor igen från sidopanelen.</value>
+  </data>
+  <data name="MainRestoringWorkspace" xml:space="preserve">
+    <value>Återställer arbetsytans paneler och anslutningar…</value>
+  </data>
+  <data name="MainRouteMissing" xml:space="preserve">
+    <value>Den rutten finns inte längre.</value>
+  </data>
+  <data name="MainSavedDatabaseConnectionMissing" xml:space="preserve">
+    <value>Den sparade databasanslutningen finns inte längre.</value>
+  </data>
+  <data name="MainScreenDefaultDescription" xml:space="preserve">
+    <value>Återanvändbar skärm</value>
+  </data>
+  <data name="MainScreenMissing" xml:space="preserve">
+    <value>Den sparade skärmen finns inte längre.</value>
+  </data>
+  <data name="MainScreenMissingLayout" xml:space="preserve">
+    <value>Saknad layout</value>
+  </data>
+  <data name="MainSearchConnectionCategory" xml:space="preserve">
+    <value>Anslutning · {kind}</value>
+  </data>
+  <data name="MainSearchRecentCategory" xml:space="preserve">
+    <value>Senaste session · {kind}</value>
+  </data>
+  <data name="MainSearchScreenCategory" xml:space="preserve">
+    <value>Sparad skärm · {layout}</value>
+  </data>
+  <data name="MainSelectRunningContainer" xml:space="preserve">
+    <value>Välj en container som körs innan du öppnar ett skal.</value>
+  </data>
+  <data name="MainSftpDetail" xml:space="preserve">
+    <value>SSH-anslutning {connection} · {root}</value>
+  </data>
+  <data name="MainSshTunnelMissing" xml:space="preserve">
+    <value>Den SSH-tunnelanslutningen finns inte längre.</value>
+  </data>
+  <data name="MainTabMoved" xml:space="preserve">
+    <value>Flyttade fliken ”{tab}” till position {position, number} av {count, number}.</value>
+  </data>
+  <data name="MainTerminalAddNeedsLocal" xml:space="preserve">
+    <value>Öppna en arbetsyta med en lokal anslutning innan du lägger till en terminalpanel.</value>
+  </data>
+  <data name="MainTerminalChangedBeforeSwitch" xml:space="preserve">
+    <value>Terminalen ändrades innan dess anslutning kunde växlas.</value>
+  </data>
+  <data name="MainTerminalPanelClosed" xml:space="preserve">
+    <value>Den terminalpanelen är inte öppen längre.</value>
+  </data>
+  <data name="MainTerminalSplitNeedsLocal" xml:space="preserve">
+    <value>Öppna en arbetsyta med en lokal anslutning innan du delar en terminalpanel.</value>
+  </data>
+  <data name="MainTerminalTitle" xml:space="preserve">
+    <value>Terminal</value>
+  </data>
+  <data name="MainTunnelPasswordNeedsSave" xml:space="preserve">
+    <value>Tunnellösenord sparas i {store}. Spara anslutningen för att använda en lösenordstunnel.</value>
+  </data>
+  <data name="MainTurnedOffInSettings" xml:space="preserve">
+    <value>Avstängd i Inställningar</value>
+  </data>
+  <data name="MainUnavailableOnPlatform" xml:space="preserve">
+    <value>Inte tillgänglig på den här plattformen</value>
+  </data>
+  <data name="MainUnknownPlatform" xml:space="preserve">
+    <value>Okänd plattform</value>
+  </data>
+  <data name="MainUnsupportedEndpoint" xml:space="preserve">
+    <value>Slutpunkt som inte stöds</value>
+  </data>
+  <data name="MainUnsupportedProvider" xml:space="preserve">
+    <value>Leverantör som inte stöds</value>
+  </data>
+  <data name="MainValidatedOnConnect" xml:space="preserve">
+    <value>Valideras vid anslutning</value>
+  </data>
+  <data name="MainValidatedOnOpen" xml:space="preserve">
+    <value>Valideras vid öppning</value>
+  </data>
+  <data name="MainVersion" xml:space="preserve">
+    <value>Version {version}</value>
+  </data>
+  <data name="MainVersionWithBuild" xml:space="preserve">
+    <value>Version {version} ({build})</value>
+  </data>
+  <data name="MainWorkspaceBusyRestoreAgain" xml:space="preserve">
+    <value>Den här arbetsytan öppnas redan i det här fönstret, eller så sparas dess isoleringsinställningar. Vänta tills åtgärden är klar och återställ sedan igen.</value>
+  </data>
+  <data name="MainWorkspaceBusyTryAgain" xml:space="preserve">
+    <value>Den här arbetsytan öppnas redan i det här fönstret, eller så sparas dess isoleringsinställningar. Vänta tills åtgärden är klar och försök sedan igen.</value>
+  </data>
+  <data name="MainWorkspaceConnectionName" xml:space="preserve">
+    <value>Arbetsyta</value>
+  </data>
+  <data name="MainWorkspaceEnvironmentName" xml:space="preserve">
+    <value>Arbetsytans miljö</value>
+  </data>
+  <data name="MainWorkspaceMissing" xml:space="preserve">
+    <value>Den arbetsytan finns inte längre.</value>
+  </data>
+  <data name="MainWorkspaceNoDescription" xml:space="preserve">
+    <value>Ingen beskrivning</value>
+  </data>
+  <data name="MainWorkspacePanelLimit" xml:space="preserve">
+    <value>{count, plural, one {En arbetsyta kan innehålla högst # panel.} other {En arbetsyta kan innehålla högst # paneler.}}</value>
+  </data>
+  <data name="MainWorkspacePositionUnavailable" xml:space="preserve">
+    <value>Arbetsyteposition {position, number} är inte tillgänglig.</value>
+  </data>
+  <data name="MainWorkspaceSettingsChangedWhileOpening" xml:space="preserve">
+    <value>Arbetsytans inställningar ändrades medan den öppnades. Försök öppna den igen.</value>
+  </data>
+  <data name="MainWorkspacesMenuName" xml:space="preserve">
+    <value>Arbetsytor</value>
+  </data>
+  <data name="MainWslDistributionDetail" xml:space="preserve">
+    <value>Distribution {distribution}</value>
+  </data>
+  <data name="MarkdownCopyLink" xml:space="preserve">
+    <value>Kopiera länk</value>
+  </data>
+  <data name="MarkdownOpenLink" xml:space="preserve">
+    <value>Öppna länk</value>
+  </data>
+  <data name="McpBindingEnvironment" xml:space="preserve">
+    <value>Miljövariabel</value>
+  </data>
+  <data name="McpBindingHttpHeader" xml:space="preserve">
+    <value>HTTP-header</value>
+  </data>
+  <data name="McpTestButton" xml:space="preserve">
+    <value>Testa</value>
+  </data>
+  <data name="McpTestingButton" xml:space="preserve">
+    <value>Testar…</value>
+  </data>
+  <data name="McpTransportStdio" xml:space="preserve">
+    <value>Lokal stdio</value>
+  </data>
+  <data name="McpTransportStreamableHttp" xml:space="preserve">
+    <value>Streamable HTTP</value>
+  </data>
+  <data name="NeedsAttentionCount" xml:space="preserve">
+    <value>{count, plural, one {{name}, # kräver uppmärksamhet} other {{name}, # kräver uppmärksamhet}}</value>
+  </data>
+  <data name="OpenFolderAsFilesDescription" xml:space="preserve">
+    <value>Bläddra i den här mappen</value>
+  </data>
+  <data name="OpenFolderAsListName" xml:space="preserve">
+    <value>Öppna mappen som</value>
+  </data>
+  <data name="OpenFolderAsNamedTitle" xml:space="preserve">
+    <value>Öppna ”{name}” som</value>
+  </data>
+  <data name="OpenFolderAsNotRepository" xml:space="preserve">
+    <value>Inte i ett Git-arkiv</value>
+  </data>
+  <data name="OpenFolderAsRepositoryAt" xml:space="preserve">
+    <value>Arkivet på {path}</value>
+  </data>
+  <data name="OpenFolderAsTerminalDescription" xml:space="preserve">
+    <value>Ett skal i den här mappen</value>
+  </data>
+  <data name="OpenFolderAsTitle" xml:space="preserve">
+    <value>Öppna mapp som</value>
+  </data>
+  <data name="OpenFolderCreateWorkspace" xml:space="preserve">
+    <value>Skapa en arbetsyta innan du öppnar en mapp.</value>
+  </data>
+  <data name="OpenFolderMissing" xml:space="preserve">
+    <value>Det finns ingen mapp på {path}.</value>
+  </data>
+  <data name="OpenFolderNoWorkspace" xml:space="preserve">
+    <value>Öppna en arbetsyta innan du öppnar en mapp.</value>
+  </data>
+  <data name="OpenFolderNotRepository" xml:space="preserve">
+    <value>{path} ligger inte i ett Git-arkiv.</value>
+  </data>
+  <data name="PaletteCloseName" xml:space="preserve">
+    <value>Stäng kommandopaletten</value>
+  </data>
+  <data name="PaletteDimmedResultsHint" xml:space="preserve">
+    <value>Nedtonade resultat kan inte användas just nu.</value>
+  </data>
+  <data name="PaletteKeyHint" xml:space="preserve">
+    <value>{choose} för att välja · {open} för att öppna · {close} för att stänga</value>
+  </data>
+  <data name="PaletteListName" xml:space="preserve">
+    <value>Kommandon och startmål</value>
+  </data>
+  <data name="PaletteNoMatch" xml:space="preserve">
+    <value>Inga kommandon eller startmål matchar ”{query}”.</value>
+  </data>
+  <data name="PaletteNoResults" xml:space="preserve">
+    <value>Inga resultat</value>
+  </data>
+  <data name="PaletteNoResultsName" xml:space="preserve">
+    <value>Sökningen i startvyn gav inga resultat</value>
+  </data>
+  <data name="PaletteNoTargets" xml:space="preserve">
+    <value>Inga kommandon eller sparade startmål är tillgängliga.</value>
+  </data>
+  <data name="PaletteSearchName" xml:space="preserve">
+    <value>Sök kommandon och startmål</value>
+  </data>
+  <data name="PaletteSearchWatermark" xml:space="preserve">
+    <value>Sök bland kommandon, anslutningar, skärmar, arbetsytor och sessioner</value>
+  </data>
+  <data name="PanelCloseName" xml:space="preserve">
+    <value>Stäng panel</value>
+  </data>
+  <data name="PanelCollapseMenuItem" xml:space="preserve">
+    <value>Fäll ihop panel</value>
+  </data>
+  <data name="PanelCollapseName" xml:space="preserve">
+    <value>Fäll ihop den här panelen</value>
+  </data>
+  <data name="PanelCollapseTooltip" xml:space="preserve">
+    <value>Fäll ihop panel</value>
+  </data>
+  <data name="PanelDockBackMenuItem" xml:space="preserve">
+    <value>Lägg tillbaka i arbetsytan</value>
+  </data>
+  <data name="PanelDockBackName" xml:space="preserve">
+    <value>Lägg tillbaka den här panelen i arbetsytan</value>
+  </data>
+  <data name="PanelDockBackTooltip" xml:space="preserve">
+    <value>Lägg tillbaka i arbetsytan</value>
+  </data>
+  <data name="PanelDockHandleName" xml:space="preserve">
+    <value>Ordna om panel</value>
+  </data>
+  <data name="PanelDockHandleTooltip" xml:space="preserve">
+    <value>Dra för att ordna om</value>
+  </data>
+  <data name="PanelExpandMenuItem" xml:space="preserve">
+    <value>Expandera panel</value>
+  </data>
+  <data name="PanelExpandName" xml:space="preserve">
+    <value>Expandera den här panelen</value>
+  </data>
+  <data name="PanelMoreActions" xml:space="preserve">
+    <value>Fler panelåtgärder</value>
+  </data>
+  <data name="PanelMoveChangedMeanwhile" xml:space="preserve">
+    <value>Arbetsytan ändrades innan panelen kunde flyttas. Försök dra den igen.</value>
+  </data>
+  <data name="PanelMoveToTabFailed" xml:space="preserve">
+    <value>Det gick inte att flytta panelen till den fliken. Försök igen.</value>
+  </data>
+  <data name="PanelPopOutMenuItem" xml:space="preserve">
+    <value>Flytta till eget fönster</value>
+  </data>
+  <data name="PanelPopOutName" xml:space="preserve">
+    <value>Flytta den här panelen till ett eget fönster</value>
+  </data>
+  <data name="PanelPopOutTooltip" xml:space="preserve">
+    <value>Flytta till eget fönster</value>
+  </data>
+  <data name="PanelResizeName" xml:space="preserve">
+    <value>Ändra storlek på den här panelen</value>
+  </data>
+  <data name="PanelRestoreAllMenuItem" xml:space="preserve">
+    <value>Återställ alla paneler</value>
+  </data>
+  <data name="PanelRestoreAllName" xml:space="preserve">
+    <value>Återställ alla paneler</value>
+  </data>
+  <data name="PanelSplitHorizontalMenuItem" xml:space="preserve">
+    <value>Dela åt vänster och höger</value>
+  </data>
+  <data name="PanelSplitHorizontalName" xml:space="preserve">
+    <value>Dela den här panelen åt vänster och höger</value>
+  </data>
+  <data name="PanelSplitHorizontalTooltip" xml:space="preserve">
+    <value>Dela vänster/höger</value>
+  </data>
+  <data name="PanelSplitVerticalMenuItem" xml:space="preserve">
+    <value>Dela upptill och nedtill</value>
+  </data>
+  <data name="PanelSplitVerticalName" xml:space="preserve">
+    <value>Dela den här panelen upptill och nedtill</value>
+  </data>
+  <data name="PanelSplitVerticalTooltip" xml:space="preserve">
+    <value>Dela upptill/nedtill</value>
+  </data>
+  <data name="PanelTypeBrowser" xml:space="preserve">
+    <value>Webbläsare</value>
+  </data>
+  <data name="PanelTypeBrowserDescription" xml:space="preserve">
+    <value>Webbsidor i en panel bredvid ditt arbete</value>
+  </data>
+  <data name="PanelTypeDatabase" xml:space="preserve">
+    <value>Databas</value>
+  </data>
+  <data name="PanelTypeDatabaseDescription" xml:space="preserve">
+    <value>Ställ frågor mot SQLite, PostgreSQL eller MySQL</value>
+  </data>
+  <data name="PanelTypeDockerDescription" xml:space="preserve">
+    <value>Containrar, avbildningar, volymer och nätverk</value>
+  </data>
+  <data name="PanelTypeFiles" xml:space="preserve">
+    <value>Filer</value>
+  </data>
+  <data name="PanelTypeFilesDescription" xml:space="preserve">
+    <value>Bläddra bland filer här eller på en sparad anslutning</value>
+  </data>
+  <data name="PanelTypeGitDescription" xml:space="preserve">
+    <value>Förbered, committa och bläddra i historiken</value>
+  </data>
+  <data name="PanelTypeKubernetesDescription" xml:space="preserve">
+    <value>Klusterresurser, manifest och poddloggar</value>
+  </data>
+  <data name="PanelTypeProcesses" xml:space="preserve">
+    <value>Processer</value>
+  </data>
+  <data name="PanelTypeProcessesDescription" xml:space="preserve">
+    <value>Övervaka processerna som körs på den här datorn</value>
+  </data>
+  <data name="PanelTypeStatistics" xml:space="preserve">
+    <value>Statistik</value>
+  </data>
+  <data name="PanelTypeStatisticsDescription" xml:space="preserve">
+    <value>Realtidsanvändning av CPU, minne, disk och nätverk</value>
+  </data>
+  <data name="PanelTypeTerminal" xml:space="preserve">
+    <value>Terminal</value>
+  </data>
+  <data name="PanelTypeTerminalDescription" xml:space="preserve">
+    <value>Ditt standardskal på den här datorn</value>
+  </data>
+  <data name="PanelUnreadNotificationTooltip" xml:space="preserve">
+    <value>Den här panelen har en oläst avisering</value>
+  </data>
+  <data name="PathFieldChooseFileName" xml:space="preserve">
+    <value>Välj en fil</value>
+  </data>
+  <data name="PathFieldChooseFolderName" xml:space="preserve">
+    <value>Välj en mapp</value>
+  </data>
+  <data name="PathFieldChooseNamed" xml:space="preserve">
+    <value>Välj {name}</value>
+  </data>
+  <data name="PathFieldFilePickerTitle" xml:space="preserve">
+    <value>Välj fil</value>
+  </data>
+  <data name="PathFieldFolderPickerTitle" xml:space="preserve">
+    <value>Välj mapp</value>
+  </data>
+  <data name="PlaceholderPanelCloseName" xml:space="preserve">
+    <value>Stäng ny panel</value>
+  </data>
+  <data name="PlaceholderPanelName" xml:space="preserve">
+    <value>Ny panel</value>
+  </data>
+  <data name="PortRequirement" xml:space="preserve">
+    <value>Porten måste vara ett tal från 1 till 65535.</value>
+  </data>
+  <data name="RecentSessionGone" xml:space="preserve">
+    <value>Den tidigare sessionen är inte längre tillgänglig.</value>
+  </data>
+  <data name="RecoveryAlreadyRemoved" xml:space="preserve">
+    <value>{subject, select, run {Den sparade återställningen} other {De sparade återställningsdata}} hade redan tagits bort.</value>
+  </data>
+  <data name="RecoveryClearAllButton" xml:space="preserve">
+    <value>Rensa alla…</value>
+  </data>
+  <data name="RecoveryClearAllName" xml:space="preserve">
+    <value>Rensa alla tidigare kraschåterställningsdata</value>
+  </data>
+  <data name="RecoveryClearFailed" xml:space="preserve">
+    <value>Asura kunde inte rensa {subject, select, run {den sparade återställningen} other {de sparade återställningsdata}}. Försök igen.</value>
+  </data>
+  <data name="RecoveryClearSnapshotButton" xml:space="preserve">
+    <value>Rensa…</value>
+  </data>
+  <data name="RecoveryClearSnapshotButton2" xml:space="preserve">
+    <value>Rensa ögonblicksbild</value>
+  </data>
+  <data name="RecoveryClearSnapshotDetail" xml:space="preserve">
+    <value>{count, plural, one {# ögonblicksbild från en tidigare körning tas bort permanent.} other {# ögonblicksbilder från en tidigare körning tas bort permanent.}}</value>
+  </data>
+  <data name="RecoveryClearSnapshotTitle" xml:space="preserve">
+    <value>Rensa den här återställningsögonblicksbilden?</value>
+  </data>
+  <data name="RecoveryClearedReloadFailed" xml:space="preserve">
+    <value>{status} Asura kunde inte läsa in information om återstående återställningsdata. Uppdatera för att försöka igen.</value>
+  </data>
+  <data name="RecoveryClearedReloading" xml:space="preserve">
+    <value>{status} Läser in återstående återställningsmetadata…</value>
+  </data>
+  <data name="RecoveryClearing" xml:space="preserve">
+    <value>Rensar {subject, select, run {sparad återställning} other {sparade återställningsdata}}…</value>
+  </data>
+  <data name="RecoveryDescription" xml:space="preserve">
+    <value>Granska återställningsögonblicksbilder från tidigare körningar.</value>
+  </data>
+  <data name="RecoveryEmptyBody" xml:space="preserve">
+    <value>Den här körningens egen ögonblicksbild är skyddad och visas därför inte i listan.</value>
+  </data>
+  <data name="RecoveryEmptyHeading" xml:space="preserve">
+    <value>Inga ögonblicksbilder från tidigare körningar</value>
+  </data>
+  <data name="RecoveryFootnote" xml:space="preserve">
+    <value>Asura behåller dessa för att kunna öppna ditt arbete igen efter en krasch. Den här körningens egen ögonblicksbild visas inte i listan.</value>
+  </data>
+  <data name="RecoveryHeading" xml:space="preserve">
+    <value>Kraschåterställningsdata</value>
+  </data>
+  <data name="RecoveryInventory" xml:space="preserve">
+    <value>{snapshots, plural, one {# ögonblicksbild} other {# ögonblicksbilder}} från {runs, plural, one {# tidigare körning} other {# tidigare körningar}}.</value>
+  </data>
+  <data name="RecoveryInventoryPartial" xml:space="preserve">
+    <value>Visar {snapshots, plural, one {# ögonblicksbild} other {# ögonblicksbilder}} från {runs, plural, one {den nyaste tidigare körningen} other {de # nyaste tidigare körningarna}}. Äldre återställningskörningar finns också lagrade.</value>
+  </data>
+  <data name="RecoveryLoadFailed" xml:space="preserve">
+    <value>Asura kunde inte läsa in information om sina kraschåterställningsdata. Försök igen.</value>
+  </data>
+  <data name="RecoveryLoadFailedBody" xml:space="preserve">
+    <value>Ingenting togs bort. Klicka på Uppdatera för att försöka igen.</value>
+  </data>
+  <data name="RecoveryLoadFailedHeading" xml:space="preserve">
+    <value>Kunde inte läsa in återställningsögonblicksbilder</value>
+  </data>
+  <data name="RecoveryLoadingBody" xml:space="preserve">
+    <value>Den här körningens egen ögonblicksbild förblir skyddad medan tidigare läses in.</value>
+  </data>
+  <data name="RecoveryLoadingHeading" xml:space="preserve">
+    <value>Läser in återställningsögonblicksbilder…</value>
+  </data>
+  <data name="RecoveryLoadingMetadata" xml:space="preserve">
+    <value>Läser in sparad återställningsmetadata…</value>
+  </data>
+  <data name="RecoveryMetadataUnavailable" xml:space="preserve">
+    <value>Metadata för kraschåterställning är inte tillgänglig. Inga återställningsdata ändrades.</value>
+  </data>
+  <data name="RecoveryNoData" xml:space="preserve">
+    <value>Inga sparade kraschåterställningsdata från tidigare körningar.</value>
+  </data>
+  <data name="RecoveryOperationCanceled" xml:space="preserve">
+    <value>Åtgärden för återställningsdata avbröts.</value>
+  </data>
+  <data name="RecoveryRefreshName" xml:space="preserve">
+    <value>Uppdatera kraschåterställningsdata</value>
+  </data>
+  <data name="RecoveryRunClearName" xml:space="preserve">
+    <value>Rensa sparad återställning {number}</value>
+  </data>
+  <data name="RecoveryRunLastSaved" xml:space="preserve">
+    <value>Senast sparad {date}</value>
+  </data>
+  <data name="RecoveryRunTitle" xml:space="preserve">
+    <value>Sparad återställning {number}</value>
+  </data>
+  <data name="RecoveryStatusName" xml:space="preserve">
+    <value>Status för kraschåterställningsdata: {status}</value>
+  </data>
+  <data name="RouteDirect" xml:space="preserve">
+    <value>Direkt</value>
+  </data>
+  <data name="RouteKindMissing" xml:space="preserve">
+    <value>Saknas</value>
+  </data>
+  <data name="RouteKindProxy" xml:space="preserve">
+    <value>Proxy</value>
+  </data>
+  <data name="RouteMissingDetail" xml:space="preserve">
+    <value>Ta bort den här otillgängliga rutten innan du sparar.</value>
+  </data>
+  <data name="RouteMissingName" xml:space="preserve">
+    <value>Saknad rutt ({id})</value>
+  </data>
+  <data name="RouteOpenVpnSummary" xml:space="preserve">
+    <value>OpenVPN-profil från {store}</value>
+  </data>
+  <data name="RouteRemoveMissingFirst" xml:space="preserve">
+    <value>Ta bort de saknade rutterna och välj sedan en tillgänglig rutt innan du sparar.</value>
+  </data>
+  <data name="RouteSummaryDirect" xml:space="preserve">
+    <value>Trafiken ansluter direkt.</value>
+  </data>
+  <data name="RouteSummaryUses" xml:space="preserve">
+    <value>Trafiken använder {name}.</value>
+  </data>
+  <data name="RouteTailscaleSummary" xml:space="preserve">
+    <value>Utgångsnod {node}</value>
+  </data>
+  <data name="RouteWireGuardSummary" xml:space="preserve">
+    <value>WireGuard-konfiguration från {store}</value>
+  </data>
+  <data name="RunningInQuickTerminal" xml:space="preserve">
+    <value> i snabbterminalen</value>
+  </data>
+  <data name="RunningInWindows" xml:space="preserve">
+    <value>{count, plural, one { i # fönster} other { i # fönster}}</value>
+  </data>
+  <data name="RunningInWindowsAndQuickTerminal" xml:space="preserve">
+    <value>{count, plural, one { i # fönster och snabbterminalen} other { i # fönster och snabbterminalen}}</value>
+  </data>
+  <data name="SaveChangesInvalidDetail" xml:space="preserve">
+    <value>De här ändringarna kan inte sparas ännu: {problems}</value>
+  </data>
+  <data name="SaveChangesLostDetail" xml:space="preserve">
+    <value>Dina ändringar går förlorade om du inte sparar dem.</value>
+  </data>
+  <data name="SaveFailureNoPermission" xml:space="preserve">
+    <value>Asura har inte behörighet att spara där. Välj en annan mapp.</value>
+  </data>
+  <data name="SaveFailureUnsupportedLocation" xml:space="preserve">
+    <value>Asura kan inte spara på den platsen. Välj en mapp på den här datorn.</value>
+  </data>
+  <data name="SaveFailureWriteFailed" xml:space="preserve">
+    <value>Kunde inte skriva filen. Kontrollera att det finns ledigt utrymme på disken och försök igen.</value>
+  </data>
+  <data name="SearchFieldClearName" xml:space="preserve">
+    <value>Rensa sökning</value>
+  </data>
+  <data name="SessionCloseFailed" xml:space="preserve">
+    <value>Kunde inte stänga en session, så den är fortfarande öppen. Försök stänga den igen.</value>
+  </data>
+  <data name="SessionCloseNeedsConfirmation" xml:space="preserve">
+    <value>En session har fortfarande pågående arbete, så den stängdes inte. Stäng den igen för att bekräfta.</value>
+  </data>
+  <data name="SessionsStillRunning" xml:space="preserve">
+    <value>{count, plural, one {# session{place} körs fortfarande.} other {# sessioner{place} körs fortfarande.}}</value>
+  </data>
+  <data name="ShortcutsDiscardOnClose" xml:space="preserve">
+    <value>Osparade kortkommandon, prefix och konfliktlösningar går förlorade när {closing, select, quit {Asura avslutas} other {det här fönstret stängs}}.</value>
+  </data>
+  <data name="ShortcutsDiscardTitle" xml:space="preserve">
+    <value>Ignorera ändringar av kortkommandon?</value>
+  </data>
+  <data name="SingleInstanceActivationCanceled" xml:space="preserve">
+    <value>Aktiveringen av programmet avbröts.</value>
+  </data>
+  <data name="SingleInstanceActivationUnavailable" xml:space="preserve">
+    <value>En annan Asura-process har fortfarande din profil öppen och svarar inte. Avsluta den i Aktivitetskontroll och försök igen.</value>
+  </data>
+  <data name="SingleInstanceProfileUnavailable" xml:space="preserve">
+    <value>Asura kunde inte öppna mappen som innehåller din profil. Kontrollera att disken är tillgänglig och försök igen.</value>
+  </data>
+  <data name="SliderRangeHelp" xml:space="preserve">
+    <value>Från {start} till {end}</value>
+  </data>
+  <data name="StartupAuditTrailUnavailable" xml:space="preserve">
+    <value>Den lokala agentens granskningslogg är otillgänglig eller ogiltig.</value>
+  </data>
+  <data name="StartupCatalogUnavailable" xml:space="preserve">
+    <value>Sparade anslutningar och arbetsytor är otillgängliga ({code}).</value>
+  </data>
+  <data name="StartupChooseRecoveryTitle" xml:space="preserve">
+    <value>Välj en arbetsyta att återställa</value>
+  </data>
+  <data name="StartupLocalDataUnavailable" xml:space="preserve">
+    <value>Lokala programdata är otillgängliga ({code}).</value>
+  </data>
+  <data name="StartupLocalVaultUnreadable" xml:space="preserve">
+    <value>Asura kunde inte läsa det här lokala valvet. Kontrollera profilfilerna eller återställ dem från en säkerhetskopia och öppna sedan Asura igen.</value>
+  </data>
+  <data name="StartupOpenFolderFailed" xml:space="preserve">
+    <value>Kunde inte starta Asura för att öppna mappen.</value>
+  </data>
+  <data name="StartupOpenRecoveryAutomationName" xml:space="preserve">
+    <value>Öppna en separat återställningsarbetsyta</value>
+  </data>
+  <data name="StartupOpenRecoveryButton" xml:space="preserve">
+    <value>Öppna återställningsarbetsyta</value>
+  </data>
+  <data name="StartupProfileFailedTitle" xml:space="preserve">
+    <value>Asura kunde inte öppna den här profilen</value>
+  </data>
+  <data name="StartupProfileKeptDetail" xml:space="preserve">
+    <value>Din sparade profil behålls. Du kan försöka igen eller använda en separat återställningsarbetsyta. Arbete som utförs där sparas separat.</value>
+  </data>
+  <data name="StartupQuitAutomationName" xml:space="preserve">
+    <value>Avsluta Asura</value>
+  </data>
+  <data name="StartupRecoverTitle" xml:space="preserve">
+    <value>Asura behöver återställas</value>
+  </data>
+  <data name="StartupRecoveryLaunchFailed" xml:space="preserve">
+    <value>Asura kunde inte starta ett nytt fönster. Kontrollera tillgängligt diskutrymme och åtkomst till appen och försök igen.</value>
+  </data>
+  <data name="StartupRecoveryWindowQualifier" xml:space="preserve">
+    <value>Återställningsarbetsyta</value>
+  </data>
+  <data name="StartupSavedDataFailed" xml:space="preserve">
+    <value>Kunde inte öppna sparade data. Din profil behålls. Försök igen eller använd en separat återställningsarbetsyta.</value>
+  </data>
+  <data name="StartupSelectedWorkspaceFailedDetail" xml:space="preserve">
+    <value>Kunde inte öppna den valda arbetsytan. Dina sparade data behålls.</value>
+  </data>
+  <data name="StartupTryAgainAutomationName" xml:space="preserve">
+    <value>Försök öppna den sparade profilen igen</value>
+  </data>
+  <data name="StartupWorkspaceFailed" xml:space="preserve">
+    <value>Kunde inte öppna arbetsytan. Försök igen eller använd en separat återställningsarbetsyta.</value>
+  </data>
+  <data name="StartupWorkspaceHasSavedData" xml:space="preserve">
+    <value>Den här arbetsytan har redan sparade data. Återställ dess ursprungliga hemlighetslager eller lokala valvhuvud och öppna sedan Asura igen.</value>
+  </data>
+  <data name="StartupWorkspaceStoppedDetail" xml:space="preserve">
+    <value>Arbetsytan stoppades oväntat. Din sparade profil behålls.</value>
+  </data>
+  <data name="StateConflict" xml:space="preserve">
+    <value>Konflikt</value>
+  </data>
+  <data name="StateDestructive" xml:space="preserve">
+    <value>Destruktiv åtgärd</value>
+  </data>
+  <data name="StateEmpty" xml:space="preserve">
+    <value>Tom</value>
+  </data>
+  <data name="StateFailed" xml:space="preserve">
+    <value>Misslyckades</value>
+  </data>
+  <data name="StateNoResults" xml:space="preserve">
+    <value>Inga resultat</value>
+  </data>
+  <data name="StateOffline" xml:space="preserve">
+    <value>Offline</value>
+  </data>
+  <data name="StatePartial" xml:space="preserve">
+    <value>Delvis slutförd</value>
+  </data>
+  <data name="StatePermissionRequired" xml:space="preserve">
+    <value>Behörighet krävs</value>
+  </data>
+  <data name="StateRetry" xml:space="preserve">
+    <value>Nytt försök tillgängligt</value>
+  </data>
+  <data name="StateStale" xml:space="preserve">
+    <value>Inaktuell</value>
+  </data>
+  <data name="StateUnsupported" xml:space="preserve">
+    <value>Stöds inte</value>
+  </data>
+  <data name="SwatchPickerOtherColorGenericName" xml:space="preserve">
+    <value>Valfri annan färg</value>
+  </data>
+  <data name="SwatchPickerOtherColorTooltip" xml:space="preserve">
+    <value>Valfri annan färg</value>
+  </data>
+  <data name="SwatchPickerOtherWorkspaceColorName" xml:space="preserve">
+    <value>Valfri annan färg för arbetsyta</value>
+  </data>
+  <data name="SwatchPickerSampleColorGenericName" xml:space="preserve">
+    <value>Hämta färgen från skärmen</value>
+  </data>
+  <data name="SwatchPickerSampleColorTooltip" xml:space="preserve">
+    <value>Hämta en färg från skärmen</value>
+  </data>
+  <data name="SwatchPickerSampleWorkspaceColorName" xml:space="preserve">
+    <value>Hämta arbetsytans färg från skärmen</value>
+  </data>
+  <data name="TabButtonHelp" xml:space="preserve">
+    <value>Dra för att ändra ordning eller mellanklicka för att stänga. Öppna snabbmenyn för att byta namn, ändra ikon, flytta eller stänga fliken.</value>
+  </data>
+  <data name="TabCloseButtonHelp" xml:space="preserve">
+    <value>Stänger den här fliken. En flik med pågående sessioner frågar först.</value>
+  </data>
+  <data name="TabCloseName" xml:space="preserve">
+    <value>Stäng {title}</value>
+  </data>
+  <data name="TabDragGhostAction" xml:space="preserve">
+    <value>Flytta flik</value>
+  </data>
+  <data name="TabIconNeedsTabBar" xml:space="preserve">
+    <value>Visa flikfältet för att ändra en fliks ikon.</value>
+  </data>
+  <data name="TabIconTooltip" xml:space="preserve">
+    <value>Dubbelklicka för att ändra ikon</value>
+  </data>
+  <data name="TabMenuChangeIcon" xml:space="preserve">
+    <value>Ändra ikon…</value>
+  </data>
+  <data name="TabMenuClose" xml:space="preserve">
+    <value>Stäng flik</value>
+  </data>
+  <data name="TabMenuCloseOthers" xml:space="preserve">
+    <value>Stäng andra flikar</value>
+  </data>
+  <data name="TabMenuLastTabHint" xml:space="preserve">
+    <value>En arbetsyta behåller sin sista flik</value>
+  </data>
+  <data name="TabMenuLastTabTooltip" xml:space="preserve">
+    <value>En arbetsyta behåller sin sista flik</value>
+  </data>
+  <data name="TabMenuMoveToNewWindow" xml:space="preserve">
+    <value>Flytta till nytt fönster</value>
+  </data>
+  <data name="TabMenuMoveToWorkspace" xml:space="preserve">
+    <value>Flytta till arbetsyta</value>
+  </data>
+  <data name="TabMenuNoOtherWorkspaces" xml:space="preserve">
+    <value>Inga andra öppna arbetsytor</value>
+  </data>
+  <data name="TabMenuRename" xml:space="preserve">
+    <value>Byt namn på flik…</value>
+  </data>
+  <data name="TabMoveFailed" xml:space="preserve">
+    <value>Kunde inte flytta fliken dit. Försök igen.</value>
+  </data>
+  <data name="TabMoveToNewWindowFailed" xml:space="preserve">
+    <value>Asura kunde inte flytta fliken till ett nytt fönster. Försök igen.</value>
+  </data>
+  <data name="TabNameEditorName" xml:space="preserve">
+    <value>Fliknamn</value>
+  </data>
+  <data name="TabStripOpenTabsName" xml:space="preserve">
+    <value>Öppna flikar</value>
+  </data>
+  <data name="TabStripShowAllTabs" xml:space="preserve">
+    <value>Visa alla flikar</value>
+  </data>
+  <data name="TabStripTabsName" xml:space="preserve">
+    <value>Flikar</value>
+  </data>
+  <data name="TerminalTranslucencyEnabled" xml:space="preserve">
+    <value>Låt fönstrets material synas igenom terminaler, med bakgrundens opacitet.</value>
+  </data>
+  <data name="TerminalTranslucencyHighContrast" xml:space="preserve">
+    <value>Otillgängligt medan Öka kontrast är aktiverat.</value>
+  </data>
+  <data name="TerminalTranslucencyNotRequested" xml:space="preserve">
+    <value>Otillgängligt medan fönstergenomskinlighet är avstängt.</value>
+  </data>
+  <data name="TerminalTranslucencyReducedTransparency" xml:space="preserve">
+    <value>Otillgängligt medan Minska genomskinlighet är aktiverat.</value>
+  </data>
+  <data name="TerminalTranslucencyUnsupported" xml:space="preserve">
+    <value>Otillgängligt eftersom det här systemet inte stöder fönstergenomskinlighet.</value>
+  </data>
+  <data name="WorkspaceCardAgentActive" xml:space="preserve">
+    <value>AI-agent aktiv i den här arbetsytan</value>
+  </data>
+  <data name="WorkspaceCardIsolationEnabled" xml:space="preserve">
+    <value>Isolering av arbetsyta aktiverad</value>
+  </data>
+  <data name="WorkspaceCardOpenName" xml:space="preserve">
+    <value>Öppna den här arbetsytan</value>
+  </data>
+  <data name="WorkspaceCardSaveLayout" xml:space="preserve">
+    <value>Spara arbetsytans layout</value>
+  </data>
+  <data name="WorkspaceCardTerminateName" xml:space="preserve">
+    <value>Avsluta den här arbetsytan</value>
+  </data>
+  <data name="WorkspaceCardTerminateTooltip" xml:space="preserve">
+    <value>Avsluta den här arbetsytan och allt som körs i den</value>
+  </data>
+  <data name="WorkspaceDiscardChangesMessage" xml:space="preserve">
+    <value>Osparad ordning för arbetsytor samt osparade flikar, paneler och startinställningar går förlorade.</value>
+  </data>
+  <data name="WorkspaceDiscardChangesTitle" xml:space="preserve">
+    <value>Ignorera ändringar av arbetsytan?</value>
+  </data>
+  <data name="WorkspaceDiscardInvalidChanges" xml:space="preserve">
+    <value>De här ändringarna kan inte sparas ännu och går förlorade om du byter arbetsyta.\n\n{problems}</value>
+  </data>
+  <data name="WorkspaceDiscardOnClose" xml:space="preserve">
+    <value>Osparad ordning för arbetsytor samt osparade flikar, paneler och startinställningar går förlorade när {closing, select, quit {Asura avslutas} other {det här fönstret stängs}}.</value>
+  </data>
+  <data name="WorkspaceIsolationChangeCanceled" xml:space="preserve">
+    <value>Ändringen av arbetsytans isolering avbröts.</value>
+  </data>
+  <data name="WorkspaceSaveBeforeRecreate" xml:space="preserve">
+    <value>Spara ändringarna i arbetsytan innan du återskapar dess miljö.</value>
+  </data>
+  <data name="WorkspaceStartCancelName" xml:space="preserve">
+    <value>Avbryt start av arbetsytan</value>
+  </data>
+</root>

@@ -1,0 +1,3139 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="AboutComponentChromium" xml:space="preserve">
+    <value>Integrovaný modul runtime Chromium</value>
+  </data>
+  <data name="AboutComponentChromiumBinding" xml:space="preserve">
+    <value>Vazba Avalonia pro vykreslování Chromium mimo obrazovku</value>
+  </data>
+  <data name="AboutComponentDesktopUi" xml:space="preserve">
+    <value>Multiplatformní desktopové rozhraní</value>
+  </data>
+  <data name="AboutComponentIcons" xml:space="preserve">
+    <value>Ikony uživatelského rozhraní</value>
+  </data>
+  <data name="AboutComponentRuntime" xml:space="preserve">
+    <value>Spravovaný runtime</value>
+  </data>
+  <data name="AboutComponentSsh" xml:space="preserve">
+    <value>Připojení přes SSH a SFTP</value>
+  </data>
+  <data name="AboutComponentStorage" xml:space="preserve">
+    <value>Šifrované místní trvalé úložiště</value>
+  </data>
+  <data name="AboutComponentTerminal" xml:space="preserve">
+    <value>Nativní vykreslování terminálu a integrace shellu</value>
+  </data>
+  <data name="ActivePanelNotTerminal" xml:space="preserve">
+    <value>Aktivní panel nepřijímá vstup terminálu.</value>
+  </data>
+  <data name="ActivePanelNotTerminalShort" xml:space="preserve">
+    <value>Aktivní panel není terminál.</value>
+  </data>
+  <data name="AddPanelNoTab" xml:space="preserve">
+    <value>Před přidáním panelu otevřete kartu pracovního prostoru.</value>
+  </data>
+  <data name="AppMenuQuit" xml:space="preserve">
+    <value>Ukončit {app}</value>
+  </data>
+  <data name="AppearanceMaterialWithTerminal" xml:space="preserve">
+    <value>{status}, terminál průsvitný</value>
+  </data>
+  <data name="BrowserRecoveryName" xml:space="preserve">
+    <value>Obnovení prohlížeče</value>
+  </data>
+  <data name="BundleExportLocalOnly" xml:space="preserve">
+    <value>Vyberte umístění v tomto počítači, kam se export uloží.</value>
+  </data>
+  <data name="BundleExportPickerTitle" xml:space="preserve">
+    <value>Exportovat nastavení Asury</value>
+  </data>
+  <data name="BundleImportLocalOnly" xml:space="preserve">
+    <value>Vyberte soubor v tomto počítači, který chcete importovat.</value>
+  </data>
+  <data name="BundleImportPickerTitle" xml:space="preserve">
+    <value>Importovat nastavení Asury</value>
+  </data>
+  <data name="BundlePickerFileType" xml:space="preserve">
+    <value>Nastavení Asury</value>
+  </data>
+  <data name="CatalogDeleteConflict" xml:space="preserve">
+    <value>Položka se před smazáním změnila na jiném místě. Znovu ji otevřete a zkuste to znovu.</value>
+  </data>
+  <data name="CatalogItemGone" xml:space="preserve">
+    <value>Tato položka už neexistuje.</value>
+  </data>
+  <data name="CatalogItemUndeletable" xml:space="preserve">
+    <value>Tuto položku nelze smazat.</value>
+  </data>
+  <data name="CatalogNameTaken" xml:space="preserve">
+    <value>Položka s tímto názvem už existuje. Zvolte jiný název.</value>
+  </data>
+  <data name="CatalogSaveConflict" xml:space="preserve">
+    <value>Položka se před uložením změnila na jiném místě. Znovu ji otevřete a zkuste to znovu.</value>
+  </data>
+  <data name="CensusNothingRunning" xml:space="preserve">
+    <value>Nic není spuštěno.</value>
+  </data>
+  <data name="CensusQuitEnds" xml:space="preserve">
+    <value>{coverage, select, partial {Ostatní nešlo zkontrolovat. } other {}}Pokud aplikaci ukončíte, {target, select, it {skončí i tato relace} other {skončí i tyto relace}}.</value>
+  </data>
+  <data name="CensusUnconfirmed" xml:space="preserve">
+    <value>Asura nemohla ověřit, že jsou všechny relace nečinné. Ukončením aplikace skončí všechny, které stále běží.</value>
+  </data>
+  <data name="ChartLatest" xml:space="preserve">
+    <value>Nejnovější {value}</value>
+  </data>
+  <data name="ChartNoSample" xml:space="preserve">
+    <value>Žádná hodnota</value>
+  </data>
+  <data name="ChartNoSamples" xml:space="preserve">
+    <value>Zatím žádné hodnoty</value>
+  </data>
+  <data name="ChartReadoutAgo" xml:space="preserve">
+    <value>{value} · {age}</value>
+  </data>
+  <data name="ChartReadoutNow" xml:space="preserve">
+    <value>{value} · nyní</value>
+  </data>
+  <data name="ChartScaleHelp" xml:space="preserve">
+    <value>Měřítko od 0 do {ceiling}</value>
+  </data>
+  <data name="ChartSummary" xml:space="preserve">
+    <value>Nejnovější {latest}, nejnižší {lowest}, nejvyšší {highest}, {trend, select, rising {stoupá} falling {klesá} other {beze změny}}</value>
+  </data>
+  <data name="CliInstallFailedReason" xml:space="preserve">
+    <value>Nástroj příkazového řádku se nepodařilo nainstalovat: {reason}</value>
+  </data>
+  <data name="CliInstallFailedTitle" xml:space="preserve">
+    <value>Nástroj příkazového řádku se nepodařilo nainstalovat</value>
+  </data>
+  <data name="CliInstallMacOnly" xml:space="preserve">
+    <value>Nástroj příkazového řádku lze nainstalovat pouze z aplikace Asura na Macu.</value>
+  </data>
+  <data name="CliInstallNeedsAdministrator" xml:space="preserve">
+    <value>Nástroj příkazového řádku nebyl nainstalován. K zápisu do /usr/local/bin je potřeba oprávnění správce.</value>
+  </data>
+  <data name="CliInstalledDetail" xml:space="preserve">
+    <value>Spusťte v terminálu „{command}“, abyste složku otevřeli v Asuře jako terminál v daném místě, nebo přidejte „{filesOption}“ či „{gitOption}“.</value>
+  </data>
+  <data name="CliInstalledTitle" xml:space="preserve">
+    <value>Nástroj příkazového řádku nainstalován</value>
+  </data>
+  <data name="CloseConfirmationSaveFailed" xml:space="preserve">
+    <value>Asura nemohla toto nastavení uložit, takže se před zavřením bude dál ptát.</value>
+  </data>
+  <data name="CloseFailedDeadline" xml:space="preserve">
+    <value>Relace se včas neuzavřela, takže je stále otevřená. Zkuste ji zavřít znovu.</value>
+  </data>
+  <data name="CloseFailedSessions" xml:space="preserve">
+    <value>Asura nemohla relace zavřít, takže jsou stále otevřené. Zkuste je zavřít znovu.</value>
+  </data>
+  <data name="CloseFailedUnconfirmed" xml:space="preserve">
+    <value>Asura nemohla ověřit, že se všechny relace zavřely. Zkuste je zavřít znovu.</value>
+  </data>
+  <data name="CloseNeedsConfirmation" xml:space="preserve">
+    <value>Před zavřením relace je stále potřeba vaše potvrzení.</value>
+  </data>
+  <data name="ClosedTabNone" xml:space="preserve">
+    <value>V tomto pracovním prostoru není žádná zavřená karta, kterou by šlo znovu otevřít.</value>
+  </data>
+  <data name="CodeEditorSqlDiagnosticsName" xml:space="preserve">
+    <value>Diagnostika SQL</value>
+  </data>
+  <data name="CommandCannotRunHere" xml:space="preserve">
+    <value>Příkaz „{command}“ odsud nelze spustit.</value>
+  </data>
+  <data name="CommandCategoryAgent" xml:space="preserve">
+    <value>Agent</value>
+  </data>
+  <data name="CommandCategoryApplication" xml:space="preserve">
+    <value>Aplikace</value>
+  </data>
+  <data name="CommandCategoryBrowser" xml:space="preserve">
+    <value>Prohlížeč</value>
+  </data>
+  <data name="CommandCategoryDatabase" xml:space="preserve">
+    <value>Databáze</value>
+  </data>
+  <data name="CommandCategoryDocker" xml:space="preserve">
+    <value>Docker</value>
+  </data>
+  <data name="CommandCategoryEdit" xml:space="preserve">
+    <value>Úpravy</value>
+  </data>
+  <data name="CommandCategoryFiles" xml:space="preserve">
+    <value>Soubory</value>
+  </data>
+  <data name="CommandCategoryGit" xml:space="preserve">
+    <value>Git</value>
+  </data>
+  <data name="CommandCategoryHelp" xml:space="preserve">
+    <value>Nápověda</value>
+  </data>
+  <data name="CommandCategoryKubernetes" xml:space="preserve">
+    <value>Kubernetes</value>
+  </data>
+  <data name="CommandCategoryPanels" xml:space="preserve">
+    <value>Panely</value>
+  </data>
+  <data name="CommandCategoryProcesses" xml:space="preserve">
+    <value>Procesy</value>
+  </data>
+  <data name="CommandCategoryRedis" xml:space="preserve">
+    <value>Redis</value>
+  </data>
+  <data name="CommandCategoryTabs" xml:space="preserve">
+    <value>Karty</value>
+  </data>
+  <data name="CommandCategoryTerminal" xml:space="preserve">
+    <value>Terminál</value>
+  </data>
+  <data name="CommandCategoryView" xml:space="preserve">
+    <value>Zobrazení</value>
+  </data>
+  <data name="CommandCategoryWindow" xml:space="preserve">
+    <value>Okno</value>
+  </data>
+  <data name="CommandCategoryWorkspaces" xml:space="preserve">
+    <value>Pracovní prostory</value>
+  </data>
+  <data name="CommandFocusDirectionUnsupported" xml:space="preserve">
+    <value>Tento směr přesunutí fokusu panelu není podporován.</value>
+  </data>
+  <data name="CommandOpenWorkspacePositionOutOfRange" xml:space="preserve">
+    <value>Pozice otevřeného pracovního prostoru musí být od 0 do 8.</value>
+  </data>
+  <data name="CommandResourceUnavailable" xml:space="preserve">
+    <value>Asura nemohla tento příkaz dokončit, protože potřebný soubor nebo relace nebyly k dispozici. Zkuste to znovu.</value>
+  </data>
+  <data name="CommandSplitOrientationUnsupported" xml:space="preserve">
+    <value>Tento směr rozdělení není podporován.</value>
+  </data>
+  <data name="CommandTabNotOpen" xml:space="preserve">
+    <value>Karta na pozici {position} není otevřená.</value>
+  </data>
+  <data name="CommandTabPositionOutOfRange" xml:space="preserve">
+    <value>Pozice karty musí být od 0 do 9.</value>
+  </data>
+  <data name="CommandUnavailable" xml:space="preserve">
+    <value>Tento příkaz není k dispozici.</value>
+  </data>
+  <data name="CommandUnavailableHere" xml:space="preserve">
+    <value>Příkaz „{command}“ zde není k dispozici.</value>
+  </data>
+  <data name="CommandUnknown" xml:space="preserve">
+    <value>Asura tento příkaz nezná.</value>
+  </data>
+  <data name="CommandWorkspacePositionOutOfRange" xml:space="preserve">
+    <value>Pozice pracovního prostoru musí být od 0 do 8.</value>
+  </data>
+  <data name="ConfirmAgentConversationDeleteAccessibleName" xml:space="preserve">
+    <value>Potvrdit smazání konverzace agenta</value>
+  </data>
+  <data name="ConfirmAgentConversationDeleteButton" xml:space="preserve">
+    <value>Smazat konverzaci</value>
+  </data>
+  <data name="ConfirmAgentConversationDeleteDetail" xml:space="preserve">
+    <value>Konverzace „{title}“ a její záznam aktivity budou smazány.</value>
+  </data>
+  <data name="ConfirmAgentConversationDeleteHeading" xml:space="preserve">
+    <value>Smazat tuto konverzaci?</value>
+  </data>
+  <data name="ConfirmAgentConversationDeleteNotice" xml:space="preserve">
+    <value>Konverzaci nelze smazat, dokud běží. Smazání nelze vrátit zpět.</value>
+  </data>
+  <data name="ConfirmAgentRetentionAccessibleName" xml:space="preserve">
+    <value>Potvrdit změnu uchovávání historie agenta</value>
+  </data>
+  <data name="ConfirmAgentRetentionHeading" xml:space="preserve">
+    <value>Použít a zkrátit historii agenta?</value>
+  </data>
+  <data name="ConfirmAgentRetentionNotice" xml:space="preserve">
+    <value>Uložené konverzace a jejich záznamy aktivity mimo nový limit se ihned odstraní. Probíhající běh zůstane zachován. Exporty nikdy neobsahují prompty ani obsah nástrojů.</value>
+  </data>
+  <data name="ConfirmAgentTabAccessibleName" xml:space="preserve">
+    <value>Povolit agentovi používat tuto otevřenou kartu</value>
+  </data>
+  <data name="ConfirmAgentTabButton" xml:space="preserve">
+    <value>Povolit tuto kartu</value>
+  </data>
+  <data name="ConfirmAgentTabDetail" xml:space="preserve">
+    <value>Tato otevřená karta obsahuje {panels} v pracovním prostoru „{workspace}“. Byla otevřena z uložené obrazovky „{screen}“ (verze {version}).</value>
+  </data>
+  <data name="ConfirmAgentTabHeading" xml:space="preserve">
+    <value>Povolit agentovi používat kartu „{tab}“?</value>
+  </data>
+  <data name="ConfirmAgentTabNotice" xml:space="preserve">
+    <value>Povolena je pouze tato otevřená karta. Uložená obrazovka sama o sobě oprávnění neuděluje a její pozdější úpravy toto oprávnění nepřesměrují na jinou kartu.</value>
+  </data>
+  <data name="ConfirmApplyAndPruneButton" xml:space="preserve">
+    <value>Použít a zkrátit</value>
+  </data>
+  <data name="ConfirmCancelAgentConversationDeleteAccessibleName" xml:space="preserve">
+    <value>Zrušit smazání konverzace agenta</value>
+  </data>
+  <data name="ConfirmCancelAgentRetentionAccessibleName" xml:space="preserve">
+    <value>Zrušit změnu uchovávání historie agenta</value>
+  </data>
+  <data name="ConfirmCancelAgentTabAccessibleName" xml:space="preserve">
+    <value>Zatím agentovi nepovolovat používání této karty</value>
+  </data>
+  <data name="ConfirmCancelClearArtifactAccessibleName" xml:space="preserve">
+    <value>Zrušit vymazání úložiště spravovaného aplikací</value>
+  </data>
+  <data name="ConfirmCancelCloseAccessibleName" xml:space="preserve">
+    <value>Zrušit zavření</value>
+  </data>
+  <data name="ConfirmCancelDeleteAccessibleName" xml:space="preserve">
+    <value>Zrušit smazání</value>
+  </data>
+  <data name="ConfirmCancelGitDeleteBranchAccessibleName" xml:space="preserve">
+    <value>Zrušit smazání větve</value>
+  </data>
+  <data name="ConfirmCancelGitDiscardAccessibleName" xml:space="preserve">
+    <value>Zrušit zahození změn</value>
+  </data>
+  <data name="ConfirmCancelGitDropStashAccessibleName" xml:space="preserve">
+    <value>Zrušit zahození stashe</value>
+  </data>
+  <data name="ConfirmCancelGitMergeAccessibleName" xml:space="preserve">
+    <value>Zrušit sloučení větve</value>
+  </data>
+  <data name="ConfirmCancelGitPushAccessibleName" xml:space="preserve">
+    <value>Zrušit odeslání větve</value>
+  </data>
+  <data name="ConfirmCancelGitRebaseAccessibleName" xml:space="preserve">
+    <value>Zrušit rebase větve</value>
+  </data>
+  <data name="ConfirmCancelGitRemoveRemoteAccessibleName" xml:space="preserve">
+    <value>Zrušit odebrání vzdáleného repozitáře</value>
+  </data>
+  <data name="ConfirmCancelGitTrustAccessibleName" xml:space="preserve">
+    <value>Zrušit důvěru repozitáři</value>
+  </data>
+  <data name="ConfirmCancelHistoryClearAccessibleName" xml:space="preserve">
+    <value>Zrušit vymazání historie</value>
+  </data>
+  <data name="ConfirmCancelHistoryResetAccessibleName" xml:space="preserve">
+    <value>Zrušit resetování historie</value>
+  </data>
+  <data name="ConfirmCancelHistoryRetentionAccessibleName" xml:space="preserve">
+    <value>Zrušit změnu uchovávání historie</value>
+  </data>
+  <data name="ConfirmCancelQuitAccessibleName" xml:space="preserve">
+    <value>Zrušit ukončení</value>
+  </data>
+  <data name="ConfirmCancelRecoveryClearAccessibleName" xml:space="preserve">
+    <value>Zrušit vymazání dat pro obnovení po pádu</value>
+  </data>
+  <data name="ConfirmCancelRecreateEnvironmentAccessibleName" xml:space="preserve">
+    <value>Zrušit znovuvytvoření prostředí pracovního prostoru</value>
+  </data>
+  <data name="ConfirmCancelTerminateWorkspaceAccessibleName" xml:space="preserve">
+    <value>Zrušit ukončení pracovního prostoru</value>
+  </data>
+  <data name="ConfirmCancelWorkspaceRestartAccessibleName" xml:space="preserve">
+    <value>Zrušit restart pracovního prostoru</value>
+  </data>
+  <data name="ConfirmClearArtifactDetail" xml:space="preserve">
+    <value>Aktuálně: {files}, {size}. Každý soubor v této kategorii při spuštění čištění bude trvale smazán z vlastní složky úložiště Asury.</value>
+  </data>
+  <data name="ConfirmClearArtifactNotice" xml:space="preserve">
+    <value>Uložené pracovní prostory, obrazovky, připojení, tajné údaje, historie, snímky pro obnovení, obsah terminálů, data spravovaná systémem ani aktivní relace nebudou ovlivněny.</value>
+  </data>
+  <data name="ConfirmClearCacheAccessibleName" xml:space="preserve">
+    <value>Potvrdit vymazání mezipaměti spravované Asurou</value>
+  </data>
+  <data name="ConfirmClearCacheHeading" xml:space="preserve">
+    <value>Vymazat mezipaměť spravovanou aplikací?</value>
+  </data>
+  <data name="ConfirmClearFilesButton" xml:space="preserve">
+    <value>Vymazat soubory</value>
+  </data>
+  <data name="ConfirmClearFilesHeading" xml:space="preserve">
+    <value>Vymazat tyto soubory?</value>
+  </data>
+  <data name="ConfirmClearLogsAccessibleName" xml:space="preserve">
+    <value>Potvrdit vymazání neaktivních protokolů aplikace Asura</value>
+  </data>
+  <data name="ConfirmClearLogsHeading" xml:space="preserve">
+    <value>Vymazat neaktivní protokoly aplikace?</value>
+  </data>
+  <data name="ConfirmClearSelectedAccessibleName" xml:space="preserve">
+    <value>Potvrdit vymazání vybraných souborů spravovaných aplikací</value>
+  </data>
+  <data name="ConfirmClearSelectedDetail" xml:space="preserve">
+    <value>Vybrané soubory budou trvale odstraněny.</value>
+  </data>
+  <data name="ConfirmClearSelectedHeading" xml:space="preserve">
+    <value>Vymazat vybrané soubory spravované aplikací?</value>
+  </data>
+  <data name="ConfirmCloseAnywayButton" xml:space="preserve">
+    <value>Přesto zavřít</value>
+  </data>
+  <data name="ConfirmCloseDetail" xml:space="preserve">
+    <value>{sessions, plural, =0 {Zavření ukončí aktivní relace. Neuložená práce může být ztracena.} one {Asura nemohla ověřit, že je tato relace nečinná. Zavřením ji ukončíte.} few {Asura nemohla ověřit, že jsou # relace nečinné. Zavřením je ukončíte.} other {Asura nemohla ověřit, že je # relací nečinných. Zavřením je ukončíte.}}</value>
+  </data>
+  <data name="ConfirmCloseErrorHeading" xml:space="preserve">
+    <value>Zavření se nepodařilo dokončit</value>
+  </data>
+  <data name="ConfirmClosePanelHeading" xml:space="preserve">
+    <value>Zavřít tento panel?</value>
+  </data>
+  <data name="ConfirmCloseSessionHeading" xml:space="preserve">
+    <value>Zavřít tuto relaci?</value>
+  </data>
+  <data name="ConfirmCloseSessionsHeading" xml:space="preserve">
+    <value>Zavřít aktivní relace?</value>
+  </data>
+  <data name="ConfirmCloseTabHeading" xml:space="preserve">
+    <value>Zavřít tuto kartu?</value>
+  </data>
+  <data name="ConfirmCloseWindowButton" xml:space="preserve">
+    <value>Zavřít okno</value>
+  </data>
+  <data name="ConfirmCloseWindowHeading" xml:space="preserve">
+    <value>Zavřít toto okno?</value>
+  </data>
+  <data name="ConfirmDefinitionDeleteDetail" xml:space="preserve">
+    <value>Položka „{name}“ bude trvale smazána. Asura tuto akci nemůže vrátit zpět.</value>
+  </data>
+  <data name="ConfirmDefinitionDeleteNotice" xml:space="preserve">
+    <value>Vše, co se stále používá jinde, zůstane zachováno.</value>
+  </data>
+  <data name="ConfirmDeleteAccessibleName" xml:space="preserve">
+    <value>Potvrdit smazání</value>
+  </data>
+  <data name="ConfirmDeleteAiProviderHeading" xml:space="preserve">
+    <value>Smazat poskytovatele AI?</value>
+  </data>
+  <data name="ConfirmDeleteBrowserProfileHeading" xml:space="preserve">
+    <value>Smazat profil prohlížeče?</value>
+  </data>
+  <data name="ConfirmDeleteCredentialHeading" xml:space="preserve">
+    <value>Smazat přihlašovací údaj?</value>
+  </data>
+  <data name="ConfirmDeleteFileHeading" xml:space="preserve">
+    <value>Smazat soubor?</value>
+  </data>
+  <data name="ConfirmDeleteFolderHeading" xml:space="preserve">
+    <value>Smazat složku?</value>
+  </data>
+  <data name="ConfirmDeleteMcpServerHeading" xml:space="preserve">
+    <value>Smazat server MCP?</value>
+  </data>
+  <data name="ConfirmDeleteRouteHeading" xml:space="preserve">
+    <value>Smazat trasu?</value>
+  </data>
+  <data name="ConfirmDiscardAccessibleName" xml:space="preserve">
+    <value>Zahodit neuložené změny</value>
+  </data>
+  <data name="ConfirmDiscardLayoutDetail" xml:space="preserve">
+    <value>Neuložené změny mřížky, velikostí panelů, pořadí a minimálních velikostí budou ztraceny.</value>
+  </data>
+  <data name="ConfirmDiscardLayoutHeading" xml:space="preserve">
+    <value>Zahodit změny rozložení?</value>
+  </data>
+  <data name="ConfirmDismissErrorAccessibleName" xml:space="preserve">
+    <value>Zavřít chybu</value>
+  </data>
+  <data name="ConfirmDontAskAgain" xml:space="preserve">
+    <value>Příště se neptat</value>
+  </data>
+  <data name="ConfirmDontSave" xml:space="preserve">
+    <value>Neukládat</value>
+  </data>
+  <data name="ConfirmFileDeleteButton" xml:space="preserve">
+    <value>Trvale smazat</value>
+  </data>
+  <data name="ConfirmFileDeleteDetail" xml:space="preserve">
+    <value>Položka „{name}“ bude odstraněna z {provider}.</value>
+  </data>
+  <data name="ConfirmFileDeleteNoticePermanent" xml:space="preserve">
+    <value>Toto umístění nemá koš ani historii verzí, takže smazání je trvalé. Asura ho nemůže vrátit zpět.</value>
+  </data>
+  <data name="ConfirmFileDeleteNoticeVersioned" xml:space="preserve">
+    <value>Asura tuto akci nemůže vrátit zpět. Toto umístění ale uchovává historii verzí, takže správce může být schopen obnovit starší verzi.</value>
+  </data>
+  <data name="ConfirmForceCloseAccessibleName" xml:space="preserve">
+    <value>Potvrdit vynucené zavření</value>
+  </data>
+  <data name="ConfirmGitDeleteBranchAccessibleName" xml:space="preserve">
+    <value>Potvrdit smazání větve</value>
+  </data>
+  <data name="ConfirmGitDeleteBranchButton" xml:space="preserve">
+    <value>Smazat větev</value>
+  </data>
+  <data name="ConfirmGitDeleteBranchDetail" xml:space="preserve">
+    <value>Větev bude smazána i v případě, že není sloučená, takže commity dostupné pouze z ní zůstanou mimo hlavní historii.</value>
+  </data>
+  <data name="ConfirmGitDeleteBranchHeading" xml:space="preserve">
+    <value>Smazat větev „{name}“?</value>
+  </data>
+  <data name="ConfirmGitDeleteBranchNotice" xml:space="preserve">
+    <value>Asura toto smazání nemůže vrátit zpět; nesloučený konec větve zůstane jen v reflogu, dokud ho Git nepročistí.</value>
+  </data>
+  <data name="ConfirmGitDiscardAccessibleName" xml:space="preserve">
+    <value>Potvrdit zahození změn</value>
+  </data>
+  <data name="ConfirmGitDiscardNotice" xml:space="preserve">
+    <value>Asura nemůže zahozené změny v pracovním adresáři vrátit zpět.</value>
+  </data>
+  <data name="ConfirmGitDropStashAccessibleName" xml:space="preserve">
+    <value>Potvrdit zahození stashe</value>
+  </data>
+  <data name="ConfirmGitDropStashButton" xml:space="preserve">
+    <value>Zahodit stash</value>
+  </data>
+  <data name="ConfirmGitDropStashDetail" xml:space="preserve">
+    <value>Položka „{subject}“ bude odstraněna ze seznamu stashe bez použití změn.</value>
+  </data>
+  <data name="ConfirmGitDropStashHeading" xml:space="preserve">
+    <value>Zahodit tento stash?</value>
+  </data>
+  <data name="ConfirmGitDropStashNotice" xml:space="preserve">
+    <value>Asura nemůže zahozený stash vrátit zpět; jeho záznam zůstane jen do té doby, než ho Git pročistí.</value>
+  </data>
+  <data name="ConfirmGitMergeAccessibleName" xml:space="preserve">
+    <value>Potvrdit sloučení větve</value>
+  </data>
+  <data name="ConfirmGitMergeButton" xml:space="preserve">
+    <value>Sloučit</value>
+  </data>
+  <data name="ConfirmGitMergeDetail" xml:space="preserve">
+    <value>Sloučení vytvoří commit v aktuální větvi a přepíše pracovní adresář.</value>
+  </data>
+  <data name="ConfirmGitMergeHeading" xml:space="preserve">
+    <value>Sloučit „{source}“ do „{target}“?</value>
+  </data>
+  <data name="ConfirmGitMergeNotice" xml:space="preserve">
+    <value>Konfliktní soubory zůstanou v pracovní sadě označeny jako konflikty, dokud je nevyřešíte a necommitnete.</value>
+  </data>
+  <data name="ConfirmGitPushAccessibleName" xml:space="preserve">
+    <value>Potvrdit odeslání větve</value>
+  </data>
+  <data name="ConfirmGitPushButton" xml:space="preserve">
+    <value>Odeslat</value>
+  </data>
+  <data name="ConfirmGitPushDetail" xml:space="preserve">
+    <value>Místní commity větve se nahrají do vzdáleného repozitáře a vzdáleně sledovaná reference se posune s nimi.</value>
+  </data>
+  <data name="ConfirmGitPushHeading" xml:space="preserve">
+    <value>Odeslat „{branch}“ do „{remote}“?</value>
+  </data>
+  <data name="ConfirmGitRebaseAccessibleName" xml:space="preserve">
+    <value>Potvrdit rebase větve</value>
+  </data>
+  <data name="ConfirmGitRebaseButton" xml:space="preserve">
+    <value>Provést rebase</value>
+  </data>
+  <data name="ConfirmGitRebaseDetail" xml:space="preserve">
+    <value>Commity specifické pro větev „{current}“ se znovu aplikují nad „{onto}“, čímž se přepíšou jejich identifikátory.</value>
+  </data>
+  <data name="ConfirmGitRebaseHeading" xml:space="preserve">
+    <value>Provést rebase „{current}“ na „{onto}“?</value>
+  </data>
+  <data name="ConfirmGitRebaseNotice" xml:space="preserve">
+    <value>Pokud rebase narazí na konflikty, automaticky se přeruší a větev zůstane v původním stavu.</value>
+  </data>
+  <data name="ConfirmGitRemoveRemoteAccessibleName" xml:space="preserve">
+    <value>Potvrdit odebrání vzdáleného repozitáře</value>
+  </data>
+  <data name="ConfirmGitRemoveRemoteButton" xml:space="preserve">
+    <value>Odebrat vzdálený repozitář</value>
+  </data>
+  <data name="ConfirmGitRemoveRemoteDetail" xml:space="preserve">
+    <value>Vzdálený repozitář a jeho sledované větve budou z tohoto repozitáře odebrány.</value>
+  </data>
+  <data name="ConfirmGitRemoveRemoteHeading" xml:space="preserve">
+    <value>Odebrat vzdálený repozitář „{name}“?</value>
+  </data>
+  <data name="ConfirmGitRemoveRemoteNotice" xml:space="preserve">
+    <value>Na samotném vzdáleném serveru se nic nezmění; opětovným přidáním vzdáleného repozitáře ho obnovíte.</value>
+  </data>
+  <data name="ConfirmGitTrustAccessibleName" xml:space="preserve">
+    <value>Potvrdit důvěru repozitáři</value>
+  </data>
+  <data name="ConfirmGitTrustButton" xml:space="preserve">
+    <value>Důvěřovat repozitáři</value>
+  </data>
+  <data name="ConfirmGitTrustDetail" xml:space="preserve">
+    <value>Cesta „{path}“ patří jinému uživateli, než pod jakým se toto připojení přihlašuje, takže ji Git odmítá otevřít. Asura pro přihlášeného uživatele na daném počítači spustí git config --global --add safe.directory {path}.</value>
+  </data>
+  <data name="ConfirmGitTrustHeading" xml:space="preserve">
+    <value>Důvěřovat tomuto repozitáři?</value>
+  </data>
+  <data name="ConfirmGitTrustNotice" xml:space="preserve">
+    <value>Git pak bude důvěřovat místní konfiguraci repozitáře. Důvěřujte pouze repozitářům, které máte pod kontrolou.</value>
+  </data>
+  <data name="ConfirmHistoryClearAccessibleName" xml:space="preserve">
+    <value>Potvrdit vymazání historie</value>
+  </data>
+  <data name="ConfirmHistoryClearDetail" xml:space="preserve">
+    <value>Seznam naposledy otevřených pracovních prostorů, obrazovek a připojení bude vymazán.</value>
+  </data>
+  <data name="ConfirmHistoryClearHeading" xml:space="preserve">
+    <value>Vymazat nedávné relace?</value>
+  </data>
+  <data name="ConfirmHistoryClearNotice" xml:space="preserve">
+    <value>Aktivní relace se tím nezavřou a uložená připojení, obrazovky ani pracovní prostory se nesmažou. Obsah terminálů a příkazy se zde nikdy neukládaly.</value>
+  </data>
+  <data name="ConfirmHistoryResetAccessibleName" xml:space="preserve">
+    <value>Potvrdit resetování nečitelné historie</value>
+  </data>
+  <data name="ConfirmHistoryResetButton" xml:space="preserve">
+    <value>Resetovat historii</value>
+  </data>
+  <data name="ConfirmHistoryResetDetail" xml:space="preserve">
+    <value>Asura nemohla načíst uloženou historii relací. Resetování odstraní celou historii včetně poškozených záznamů, aby mohla začít znovu načisto.</value>
+  </data>
+  <data name="ConfirmHistoryResetHeading" xml:space="preserve">
+    <value>Resetovat nečitelnou historii?</value>
+  </data>
+  <data name="ConfirmHistoryResetNotice" xml:space="preserve">
+    <value>Aktivní relace se tím nezavřou a uložená připojení, obrazovky ani pracovní prostory se nesmažou. Akci nelze omezit jen na zobrazené položky, protože poškozené záznamy nelze zobrazit.</value>
+  </data>
+  <data name="ConfirmHistoryRetentionAccessibleName" xml:space="preserve">
+    <value>Potvrdit změnu uchovávání historie</value>
+  </data>
+  <data name="ConfirmHistoryRetentionHeading" xml:space="preserve">
+    <value>Použít přísnější omezení uchovávání historie?</value>
+  </data>
+  <data name="ConfirmHistoryRetentionNotice" xml:space="preserve">
+    <value>Historie mimo nový limit se ihned odstraní a nelze ji obnovit. Aktivní relace zůstanou otevřené a uložená připojení, obrazovky ani pracovní prostory se nezmění.</value>
+  </data>
+  <data name="ConfirmKeepEditingAccessibleName" xml:space="preserve">
+    <value>Pokračovat v úpravách</value>
+  </data>
+  <data name="ConfirmQuitAccessibleName" xml:space="preserve">
+    <value>Ukončit Asuru a běžící relace</value>
+  </data>
+  <data name="ConfirmQuitButton" xml:space="preserve">
+    <value>Ukončit</value>
+  </data>
+  <data name="ConfirmQuitHeading" xml:space="preserve">
+    <value>Ukončit Asuru?</value>
+  </data>
+  <data name="ConfirmRecoveryClearAccessibleName" xml:space="preserve">
+    <value>Potvrdit vymazání dat pro obnovení po pádu</value>
+  </data>
+  <data name="ConfirmRecoveryClearButton" xml:space="preserve">
+    <value>Vymazat data pro obnovení</value>
+  </data>
+  <data name="ConfirmRecoveryClearDetail" xml:space="preserve">
+    <value>Snímky pro obnovení z předchozích spuštění budou trvale smazány.</value>
+  </data>
+  <data name="ConfirmRecoveryClearHeading" xml:space="preserve">
+    <value>Vymazat uložená data pro obnovení po pádu?</value>
+  </data>
+  <data name="ConfirmRecoveryClearNotice" xml:space="preserve">
+    <value>Uložená připojení, obrazovky, pracovní prostory, tajné údaje, historie relací, aktivní relace ani snímek pro obnovení z aktuálního běhu nebudou ovlivněny.</value>
+  </data>
+  <data name="ConfirmRecreateEnvironmentAccessibleName" xml:space="preserve">
+    <value>Potvrdit znovuvytvoření prostředí pracovního prostoru</value>
+  </data>
+  <data name="ConfirmRecreateEnvironmentButton" xml:space="preserve">
+    <value>Znovu vytvořit prostředí</value>
+  </data>
+  <data name="ConfirmRecreateEnvironmentDetail" xml:space="preserve">
+    <value>Pracovní prostor se zavře a znovu spustí v novém prostředí.</value>
+  </data>
+  <data name="ConfirmRecreateEnvironmentHeading" xml:space="preserve">
+    <value>Znovu vytvořit prostředí „{workspace}“?</value>
+  </data>
+  <data name="ConfirmRecreateEnvironmentNotice" xml:space="preserve">
+    <value>Nainstalované balíčky a soubory uložené pouze v izolovaném prostředí budou trvale odstraněny. Soubory připojené z hostitele zůstanou zachovány.</value>
+  </data>
+  <data name="ConfirmSaveChangesAccessibleName" xml:space="preserve">
+    <value>Uložit změny</value>
+  </data>
+  <data name="ConfirmSaveLayoutHeading" xml:space="preserve">
+    <value>Chcete uložit změny rozložení „{name}“?</value>
+  </data>
+  <data name="ConfirmSaveNewLayoutHeading" xml:space="preserve">
+    <value>Chcete uložit změny nového rozložení?</value>
+  </data>
+  <data name="ConfirmSaveNewWorkspaceHeading" xml:space="preserve">
+    <value>Chcete uložit změny nového pracovního prostoru?</value>
+  </data>
+  <data name="ConfirmSaveWorkspaceHeading" xml:space="preserve">
+    <value>Chcete uložit změny pracovního prostoru „{name}“?</value>
+  </data>
+  <data name="ConfirmTerminateButton" xml:space="preserve">
+    <value>Ukončit</value>
+  </data>
+  <data name="ConfirmTerminateThisWorkspaceHeading" xml:space="preserve">
+    <value>Ukončit tento pracovní prostor?</value>
+  </data>
+  <data name="ConfirmTerminateWorkspaceAccessibleName" xml:space="preserve">
+    <value>Potvrdit ukončení pracovního prostoru</value>
+  </data>
+  <data name="ConfirmTerminateWorkspaceDetail" xml:space="preserve">
+    <value>{tabs, plural, =0 {Pracovní prostor se zastaví.} one {Jeho karta se zavře a všechny relace, které v ní běží, skončí.} few {Jeho # karty se zavřou a všechny relace, které v nich běží, skončí.} other {Jeho # karet se zavře a všechny relace, které v nich běží, skončí.}} Pracovní prostor zůstane v bočním panelu a lze ho znovu otevřít.</value>
+  </data>
+  <data name="ConfirmTerminateWorkspaceHeading" xml:space="preserve">
+    <value>Ukončit „{workspace}“?</value>
+  </data>
+  <data name="ConfirmWorkspaceRestartAccessibleName" xml:space="preserve">
+    <value>Potvrdit restart pracovního prostoru</value>
+  </data>
+  <data name="ConfirmWorkspaceRestartButton" xml:space="preserve">
+    <value>Restartovat pracovní prostor</value>
+  </data>
+  <data name="ConfirmWorkspaceRestartDetail" xml:space="preserve">
+    <value>Pracovní prostor se restartuje, aby se použila nová nastavení izolace.</value>
+  </data>
+  <data name="ConfirmWorkspaceRestartHeading" xml:space="preserve">
+    <value>Restartovat „{workspace}“?</value>
+  </data>
+  <data name="ConfirmWorkspaceRestartNotice" xml:space="preserve">
+    <value>Všechna připojení a místní terminály běžící v tomto pracovním prostoru se zastaví. Pracovní prostor se znovu otevře s uloženým nastavením.</value>
+  </data>
+  <data name="ConfirmWorkspaceRestartNoticeRebuild" xml:space="preserve">
+    <value>Všechna připojení pracovního prostoru se zastaví. Změna obrazu runtime před znovuotevřením pracovního prostoru odstraní nainstalované balíčky a soubory uložené pouze v izolovaném prostředí. Soubory připojené z hostitele zůstanou zachovány.</value>
+  </data>
+  <data name="ConfirmationDefaultDetail" xml:space="preserve">
+    <value>Před spuštěním této akce je potřeba potvrzení.</value>
+  </data>
+  <data name="ConfirmationDefaultHeading" xml:space="preserve">
+    <value>Opravdu pokračovat?</value>
+  </data>
+  <data name="DatabaseDiscardManyMessage" xml:space="preserve">
+    <value>{count, plural, one {Neuložené změny řádků v # databázovém panelu budou ztraceny.} few {Neuložené změny řádků ve # databázových panelech budou ztraceny.} other {Neuložené změny řádků v # databázových panelech budou ztraceny.}}</value>
+  </data>
+  <data name="DatabaseDiscardOneMessage" xml:space="preserve">
+    <value>Neuložené změny řádků v {name} budou ztraceny.</value>
+  </data>
+  <data name="DatabaseDiscardTitle" xml:space="preserve">
+    <value>Zahodit změny v databázi?</value>
+  </data>
+  <data name="DefinitionBundleAiProviderDetached" xml:space="preserve">
+    <value>Importovaný poskytovatel AI byl vypnut a jeho vazba na API klíč nebo OAuth byla odpojena. Před jeho zapnutím zkontrolujte v Nastavení koncový bod, model, funkce a ověřování.</value>
+  </data>
+  <data name="DefinitionBundleAppNetworkingDisabled" xml:space="preserve">
+    <value>Importované síťové nastavení aplikace bylo vypnuto. Před zapnutím zkontrolujte v Nastavení vybrané připojení a přihlašovací údaje.</value>
+  </data>
+  <data name="DefinitionBundleApprovalRequired" xml:space="preserve">
+    <value>Před použitím tohoto importu zkontrolujte a výslovně schvalte jeho spustitelný obsah a oprávnění připojení.</value>
+  </data>
+  <data name="DefinitionBundleBrowserProfileDetached" xml:space="preserve">
+    <value>Importovaný profil prohlížeče byl vypnut a jeho místní vazba na přihlašovací údaje byla odpojena. Webový obsah není nikdy součástí exportu nastavení.</value>
+  </data>
+  <data name="DefinitionBundleCheckFailed" xml:space="preserve">
+    <value>Asura nemohla tento import zkontrolovat. Zkuste to znovu.</value>
+  </data>
+  <data name="DefinitionBundleDatabaseSessionsLocal" xml:space="preserve">
+    <value>Tento pracovní prostor obsahuje místní databázové relace vázané na zařízení. Jejich důvěrné cíle a přihlašovací údaje se neimportují; po otevření tato databázová připojení vyberte znovu.</value>
+  </data>
+  <data name="DefinitionBundleDuplicateItem" xml:space="preserve">
+    <value>Soubor obsahuje stejnou položku vícekrát.</value>
+  </data>
+  <data name="DefinitionBundleEmptyItem" xml:space="preserve">
+    <value>Soubor obsahuje prázdnou položku.</value>
+  </data>
+  <data name="DefinitionBundleFileChanged" xml:space="preserve">
+    <value>Soubor se změnil během čtení. Zkuste to znovu.</value>
+  </data>
+  <data name="DefinitionBundleImportFailed" xml:space="preserve">
+    <value>Asura nemohla import dokončit, takže se nic nezměnilo. Zkuste to znovu.</value>
+  </data>
+  <data name="DefinitionBundleItemCount" xml:space="preserve">
+    <value>Soubor neobsahuje žádné položky nebo jich obsahuje více, než kolik dokáže Asura importovat najednou.</value>
+  </data>
+  <data name="DefinitionBundleItemsExist" xml:space="preserve">
+    <value>Některé položky už existují, takže se nic neimportovalo.</value>
+  </data>
+  <data name="DefinitionBundleKubernetesDetached" xml:space="preserve">
+    <value>Importovaný profil Kubernetes byl vypnut; spravované přihlašovací údaje a důvěra spustitelným souborům byly odpojeny. Před připojením zkontrolujte připojený soubor, explicitní kontext a pomocný program pro přihlašování.</value>
+  </data>
+  <data name="DefinitionBundleLegacyDatabaseTarget" xml:space="preserve">
+    <value>Starší cíl databáze nelze zkontrolovat pro bezpečný export. Před exportem tento panel otevřete a znovu připojte; export nebyl vytvořen.</value>
+  </data>
+  <data name="DefinitionBundleLinkedScreenCaptured" xml:space="preserve">
+    <value>Propojená místní obrazovka byla uložena jako samostatný snímek. Její databázové relace vyžadují opětovné připojení a už nepřebírá aktualizace původní uložené obrazovky.</value>
+  </data>
+  <data name="DefinitionBundleMcpServerDisabled" xml:space="preserve">
+    <value>Importovaný server MCP byl vypnut. Před jeho zapnutím zkontrolujte v Nastavení program, argumenty, tajné údaje a povolené nástroje.</value>
+  </data>
+  <data name="DefinitionBundleModeRefused" xml:space="preserve">
+    <value>Asura nemůže soubor tímto způsobem importovat.</value>
+  </data>
+  <data name="DefinitionBundleRouteDetached" xml:space="preserve">
+    <value>Místní vazby na přihlašovací údaje u importované trasy byly odpojeny. Před použitím přidejte její přihlašovací údaje v Nastavení.</value>
+  </data>
+  <data name="DefinitionBundleSetupChanged" xml:space="preserve">
+    <value>Vaše nastavení se změnilo poté, co jste import zkontrolovali. Importujte soubor znovu a změny zkontrolujte.</value>
+  </data>
+  <data name="DefinitionBundleTooManyScreens" xml:space="preserve">
+    <value>Import by vytvořil více obrazovek, než kolik dokáže Asura pojmout. Importujte najednou méně pracovních prostorů.</value>
+  </data>
+  <data name="DefinitionBundleUnknownFormat" xml:space="preserve">
+    <value>Soubor používá formát, který tato verze Asury nedokáže přečíst.</value>
+  </data>
+  <data name="DefinitionBundleUnreadable" xml:space="preserve">
+    <value>Asura nemohla soubor přečíst. Může být poškozený.</value>
+  </data>
+  <data name="DefinitionBundleWorkspaceNetworkingDisabled" xml:space="preserve">
+    <value>Importované síťové nastavení pracovního prostoru bylo vypnuto. Před zapnutím zkontrolujte v Nastavení vybrané připojení a přihlašovací údaje.</value>
+  </data>
+  <data name="DefinitionBundlesUnavailable" xml:space="preserve">
+    <value>Export a import nejsou v této verzi Asury k dispozici.</value>
+  </data>
+  <data name="DefinitionDeleteDismissName" xml:space="preserve">
+    <value>Zavřít oznámení o smazání</value>
+  </data>
+  <data name="DefinitionDeleteUndoHelp" xml:space="preserve">
+    <value>Obnovit přesně to, co bylo právě smazáno.</value>
+  </data>
+  <data name="DefinitionDeleteUndoName" xml:space="preserve">
+    <value>Vrátit smazání zpět</value>
+  </data>
+  <data name="DefinitionDeleteUndoNoticeHelp" xml:space="preserve">
+    <value>Vrácením zpět obnovíte přesně to, co bylo smazáno.</value>
+  </data>
+  <data name="DefinitionExportBadLocation" xml:space="preserve">
+    <value>Asura do tohoto umístění nemůže ukládat. Zvolte jiný název souboru nebo složku.</value>
+  </data>
+  <data name="DefinitionExportCanceled" xml:space="preserve">
+    <value>Export byl zrušen.</value>
+  </data>
+  <data name="DefinitionExportDone" xml:space="preserve">
+    <value>Do souboru „{file}“ {count, plural, =0 {nebyla exportována žádná položka} one {byla exportována # položka} few {byly exportovány # položky} other {bylo exportováno # položek}}.</value>
+  </data>
+  <data name="DefinitionExportPrepareFailed" xml:space="preserve">
+    <value>Asura nemohla export připravit. Zkuste to znovu.</value>
+  </data>
+  <data name="DefinitionExportReconnectWarning" xml:space="preserve">
+    <value>{count, plural, one {# starší databázový panel v tomto exportu vyžaduje opětovný výběr připojení} few {# starší databázové panely v tomto exportu vyžadují opětovný výběr připojení} other {# starších databázových panelů v tomto exportu vyžaduje opětovný výběr připojení}}, protože jejich uložená připojení obsahují přihlašovací údaje. Vaše uložená připojení v tomto počítači zůstávají beze změny.</value>
+  </data>
+  <data name="DefinitionExportUnwritableValue" xml:space="preserve">
+    <value>Vaše nastavení obsahuje hodnotu, kterou Asura nemůže zapsat do souboru exportu.</value>
+  </data>
+  <data name="DefinitionExportWriteFailed" xml:space="preserve">
+    <value>Asura nemohla zapsat soubor exportu. Zkontrolujte, zda do této složky můžete ukládat, a zkuste to znovu.</value>
+  </data>
+  <data name="DefinitionGraphAgentProviderMissing" xml:space="preserve">
+    <value>Nastavení agenta ({item}) používá poskytovatele AI, který už neexistuje. Vyberte jiného poskytovatele AI a uložte změny znovu.</value>
+  </data>
+  <data name="DefinitionGraphAgentProviderOff" xml:space="preserve">
+    <value>Nastavení agenta ({item}) používá poskytovatele AI „{provider}“, který je vypnutý. Zapněte ho, nebo vyberte jiného poskytovatele AI.</value>
+  </data>
+  <data name="DefinitionGraphAiProviderDamaged" xml:space="preserve">
+    <value>Uložený poskytovatel AI je poškozený a nelze ho přečíst. Odeberte ho v Nastavení › Poskytovatelé AI a pak ho přidejte znovu.</value>
+  </data>
+  <data name="DefinitionGraphAiProviderOrder" xml:space="preserve">
+    <value>Poskytovatelé AI „{first}“ a „{second}“ mají v seznamu stejnou pozici. Jednoho z nich přesuňte a uložte změny znovu.</value>
+  </data>
+  <data name="DefinitionGraphFileProviderNeedsSsh" xml:space="preserve">
+    <value>{item} vyžaduje připojení SSH, ale aktuálně používá: {connection}. Vyberte připojení SSH a uložte změny znovu.</value>
+  </data>
+  <data name="DefinitionGraphHopNested" xml:space="preserve">
+    <value>{item} (vede přes dalšího hostitele)</value>
+  </data>
+  <data name="DefinitionGraphHopNotSsh" xml:space="preserve">
+    <value>{item} (není připojení SSH)</value>
+  </data>
+  <data name="DefinitionGraphHostHop" xml:space="preserve">
+    <value>{item} prochází přes uzel: {hop}. Vyberte připojení SSH, které se připojuje přímo jako hostitel.</value>
+  </data>
+  <data name="DefinitionGraphKeymapBaseKind" xml:space="preserve">
+    <value>{item} může vycházet pouze z mapy kláves stejného typu, což „{keymap}“ není. Vyberte jinou výchozí mapu kláves.</value>
+  </data>
+  <data name="DefinitionGraphKeymapBaseMissing" xml:space="preserve">
+    <value>{item} vychází z mapy kláves, která už neexistuje. Vyberte jinou výchozí mapu kláves.</value>
+  </data>
+  <data name="DefinitionGraphKeymapCycle" xml:space="preserve">
+    <value>{item} nemůže vycházet ze sebe přímo ani přes jinou mapu kláves. Vyberte jinou výchozí mapu kláves.</value>
+  </data>
+  <data name="DefinitionGraphMissingConnection" xml:space="preserve">
+    <value>připojení, které už neexistuje</value>
+  </data>
+  <data name="DefinitionGraphMissingReference" xml:space="preserve">
+    <value>{item} má neplatný odkaz: {target} už neexistuje. Vyberte jinou položku ({noun}) a uložte změny znovu.</value>
+  </data>
+  <data name="DefinitionGraphOwnerMissing" xml:space="preserve">
+    <value>Asura nenašla nadřazenou položku ({item}), která tuto položku používá. Zkuste to znovu. Pokud potíže potrvají, restartujte Asuru.</value>
+  </data>
+  <data name="DefinitionGraphScreenLayoutMissing" xml:space="preserve">
+    <value>{item} používá rozložení, které už neexistuje. Vyberte jiné rozložení.</value>
+  </data>
+  <data name="DefinitionGraphTabLayoutMissing" xml:space="preserve">
+    <value>Karta „{tab}“ ({workspace}) používá rozložení, které už neexistuje. Vyberte jiné rozložení.</value>
+  </data>
+  <data name="DefinitionGraphTerminalNeedsKeymap" xml:space="preserve">
+    <value>{item} vyžaduje mapu kláves terminálu. Vyberte ji a uložte změny znovu.</value>
+  </data>
+  <data name="DefinitionGraphTunnelHop" xml:space="preserve">
+    <value>{item} tuneluje přes uzel: {hop}. Vyberte připojení SSH, které se připojuje přímo jako tunel.</value>
+  </data>
+  <data name="DefinitionGraphUsesItself" xml:space="preserve">
+    <value>{item} nemůže odkazovat na sebe.</value>
+  </data>
+  <data name="DefinitionGraphWouldBreak" xml:space="preserve">
+    <value>Tato změna by poškodila závislou položku ({item}), která ji používá. {reason}</value>
+  </data>
+  <data name="DefinitionImportBadLayout" xml:space="preserve">
+    <value>Vybraný soubor obsahuje rozložení, které je příliš velké nebo poškozené.</value>
+  </data>
+  <data name="DefinitionImportBadLocation" xml:space="preserve">
+    <value>Asura toto umístění nemůže otevřít. Vyberte jiný soubor.</value>
+  </data>
+  <data name="DefinitionImportBlockedHint" xml:space="preserve">
+    <value>Opravte blokující problémy nebo vyberte jiný soubor. Tento soubor nelze importovat.</value>
+  </data>
+  <data name="DefinitionImportCanceled" xml:space="preserve">
+    <value>Import byl zrušen.</value>
+  </data>
+  <data name="DefinitionImportCanceledUnchanged" xml:space="preserve">
+    <value>Import byl zrušen. Nic se nezměnilo.</value>
+  </data>
+  <data name="DefinitionImportChooseFile" xml:space="preserve">
+    <value>Vybrat soubor…</value>
+  </data>
+  <data name="DefinitionImportCloseWorkspaces" xml:space="preserve">
+    <value>Zavřete pracovní prostory, které tento import mění, a pak importujte znovu.</value>
+  </data>
+  <data name="DefinitionImportCommandsHeading" xml:space="preserve">
+    <value>Příkazy a připojení</value>
+  </data>
+  <data name="DefinitionImportDefaultFileName" xml:space="preserve">
+    <value>Nastavení Asury</value>
+  </data>
+  <data name="DefinitionImportModeSubtitle" xml:space="preserve">
+    <value>Vyberte, co se stane s položkami, které už máte. Asura soubor před jakýmikoli změnami zkontroluje.</value>
+  </data>
+  <data name="DefinitionImportModeTitle" xml:space="preserve">
+    <value>Importovat nastavení</value>
+  </data>
+  <data name="DefinitionImportNeedsReview" xml:space="preserve">
+    <value>Před importem zkontrolujte a schvalte příkazy a připojení v tomto importu.</value>
+  </data>
+  <data name="DefinitionImportNoIssues" xml:space="preserve">
+    <value>Nebyly nalezeny žádné konflikty ani problémy s kompatibilitou.</value>
+  </data>
+  <data name="DefinitionImportNotAnExport" xml:space="preserve">
+    <value>Vybraný soubor není exportem nastavení Asury.</value>
+  </data>
+  <data name="DefinitionImportReadFailed" xml:space="preserve">
+    <value>Asura nemohla vybraný soubor přečíst. Zkontrolujte, zda stále existuje, a zkuste to znovu.</value>
+  </data>
+  <data name="DefinitionImportRefreshFailed" xml:space="preserve">
+    <value>Nastavení bylo importováno, ale Asura nemohla aktualizovat své seznamy.</value>
+  </data>
+  <data name="DefinitionImportReplaceHint" xml:space="preserve">
+    <value>Shodné položky se nahradí najednou. Importy nikdy neobsahují tajné hodnoty: přihlašovací údaje pro AI zůstanou nepřiřazené a poskytovatelé AI i servery MCP zůstanou vypnutí, dokud je nezkontrolujete.</value>
+  </data>
+  <data name="DefinitionImportReplaceMatching" xml:space="preserve">
+    <value>Nahradit shodné položky</value>
+  </data>
+  <data name="DefinitionImportReplaceMatchingDescription" xml:space="preserve">
+    <value>Položky, které už máte, se po kontrole importu nahradí importovanými položkami.</value>
+  </data>
+  <data name="DefinitionImportResult" xml:space="preserve">
+    <value>{inserted, plural, =0 {{replaced, plural, =0 {Nic nebylo importováno} one {Nahrazena # položka} few {Nahrazeny # položky} other {Nahrazeno # položek}}} one {Importována # nová položka{replaced, plural, =0 {} one { a nahrazena # položka} few { a nahrazeny # položky} other { a nahrazeno # položek}}} few {Importovány # nové položky{replaced, plural, =0 {} one { a nahrazena # položka} few { a nahrazeny # položky} other { a nahrazeno # položek}}} other {Importováno # nových položek{replaced, plural, =0 {} one { a nahrazena # položka} few { a nahrazeny # položky} other { a nahrazeno # položek}}}}{outcome, select, reloaded {.} unavailable {, ale Asura nemohla znovu načíst své nastavení. Importované pracovní prostory zůstanou nedostupné, dokud je Asura znovu nenačte nebo se nerestartuje.} failed {, ale Asura nemohla znovu načíst své nastavení.} other {}}</value>
+  </data>
+  <data name="DefinitionImportReviewSubtitle" xml:space="preserve">
+    <value>Asura soubor zkontrolovala. Zatím se nic neimportovalo.</value>
+  </data>
+  <data name="DefinitionImportReviewTitle" xml:space="preserve">
+    <value>Zkontrolovat import</value>
+  </data>
+  <data name="DefinitionImportStopHint" xml:space="preserve">
+    <value>Vše se importuje najednou a položky, které už máte, zůstanou beze změny. Přihlašovací údaje pro AI zůstanou nepřiřazené a poskytovatelé AI i servery MCP zůstanou vypnutí, dokud je nezkontrolujete.</value>
+  </data>
+  <data name="DefinitionImportStopOnConflicts" xml:space="preserve">
+    <value>Zastavit při konfliktech</value>
+  </data>
+  <data name="DefinitionImportStopOnConflictsDescription" xml:space="preserve">
+    <value>Nejbezpečnější volba. Položky, které už máte, se nikdy nenahradí.</value>
+  </data>
+  <data name="DefinitionImportTrustConfirmation" xml:space="preserve">
+    <value>Zkontroloval(a) jsem tyto příkazy, obrazy, připojení z hostitele i cíle připojení a důvěřuji jim. Otevření importovaného pracovního prostoru nebo panelu může tento kód spustit nebo se připojit s těmito nastaveními.</value>
+  </data>
+  <data name="DefinitionImportUnknownFormat" xml:space="preserve">
+    <value>Vybraný soubor používá formát, který tato verze Asury nedokáže přečíst.</value>
+  </data>
+  <data name="DefinitionImportWorkspacesAfterRestart" xml:space="preserve">
+    <value>{reason} Importované pracovní prostory se otevřou po restartu Asury.</value>
+  </data>
+  <data name="DefinitionIssueAiProviderDisabled" xml:space="preserve">
+    <value>Poskytovatel AI vypnut ke kontrole</value>
+  </data>
+  <data name="DefinitionIssueBlocking" xml:space="preserve">
+    <value>Blokující</value>
+  </data>
+  <data name="DefinitionIssueDamagedFile" xml:space="preserve">
+    <value>Poškozený soubor</value>
+  </data>
+  <data name="DefinitionIssueDuplicateIdentity" xml:space="preserve">
+    <value>Duplicitní položka</value>
+  </data>
+  <data name="DefinitionIssueExistingIdentity" xml:space="preserve">
+    <value>Již existuje</value>
+  </data>
+  <data name="DefinitionIssueInvalidPayload" xml:space="preserve">
+    <value>Poškozená položka</value>
+  </data>
+  <data name="DefinitionIssueMcpDisabled" xml:space="preserve">
+    <value>Server MCP vypnut ke kontrole</value>
+  </data>
+  <data name="DefinitionIssueMissingDependency" xml:space="preserve">
+    <value>Chybějící závislost</value>
+  </data>
+  <data name="DefinitionIssueNotice" xml:space="preserve">
+    <value>Upozornění</value>
+  </data>
+  <data name="DefinitionIssueUnsafePayload" xml:space="preserve">
+    <value>Nebezpečný obsah odmítnut</value>
+  </data>
+  <data name="DefinitionIssueUnsupportedKind" xml:space="preserve">
+    <value>Nepodporovaný typ položky</value>
+  </data>
+  <data name="DefinitionIssueUnsupportedSchema" xml:space="preserve">
+    <value>Nepodporovaná verze souboru</value>
+  </data>
+  <data name="DefinitionItemAgentPermissionsUnknown" xml:space="preserve">
+    <value>Nastavení agenta používá oprávnění, která tato verze Asury nerozpoznává.</value>
+  </data>
+  <data name="DefinitionItemBrowserDefaultUnusable" xml:space="preserve">
+    <value>Výchozí profil prohlížeče má nastavení, které tato verze Asury nemůže použít.</value>
+  </data>
+  <data name="DefinitionItemDamaged" xml:space="preserve">
+    <value>Položka je poškozená a nelze ji přečíst.</value>
+  </data>
+  <data name="DefinitionItemEnterName" xml:space="preserve">
+    <value>Zadejte název.</value>
+  </data>
+  <data name="DefinitionItemHasSecret" xml:space="preserve">
+    <value>Položka obsahuje tajná data, která Asura nikdy neimportuje ani neexportuje.</value>
+  </data>
+  <data name="DefinitionItemKeymapUnusable" xml:space="preserve">
+    <value>Mapa kláves obsahuje zkratku nebo výchozí mapu kláves, kterou tato verze Asury nemůže použít.</value>
+  </data>
+  <data name="DefinitionItemNamed" xml:space="preserve">
+    <value>{kind, select, connection {připojení „{name}“} layout {rozložení „{name}“} screen {obrazovka „{name}“} workspace {pracovní prostor „{name}“} theme {motiv „{name}“} terminalProfile {profil terminálu „{name}“} keymap {mapa kláves „{name}“} fileProvider {poskytovatel souborů „{name}“} aiProvider {poskytovatel AI „{name}“} mcpServer {server MCP „{name}“} browserProfile {profil prohlížeče „{name}“} kubernetesConnection {připojení Kubernetes „{name}“} databaseConnection {databázové připojení „{name}“} quickTerminal {nastavení Rychlého terminálu „{name}“} route {trasa „{name}“} networkSettings {nastavení sítě „{name}“} other {položka „{name}“}}</value>
+  </data>
+  <data name="DefinitionItemNamedAtStart" xml:space="preserve">
+    <value>{kind, select, connection {Připojení „{name}“} layout {Rozložení „{name}“} screen {Obrazovka „{name}“} workspace {Pracovní prostor „{name}“} theme {Motiv „{name}“} terminalProfile {Profil terminálu „{name}“} keymap {Mapa kláves „{name}“} fileProvider {Poskytovatel souborů „{name}“} aiProvider {Poskytovatel AI „{name}“} mcpServer {Server MCP „{name}“} browserProfile {Profil prohlížeče „{name}“} kubernetesConnection {Připojení Kubernetes „{name}“} databaseConnection {Databázové připojení „{name}“} quickTerminal {Nastavení Rychlého terminálu „{name}“} route {Trasa „{name}“} networkSettings {Nastavení sítě „{name}“} other {Položka „{name}“}}</value>
+  </data>
+  <data name="DefinitionItemNeedsUpdate" xml:space="preserve">
+    <value>Tato verze Asury nedokáže přečíst jednu z položek. Aktualizujte Asuru a zkuste to znovu.</value>
+  </data>
+  <data name="DefinitionItemNoun" xml:space="preserve">
+    <value>{kind, select, connection {připojení} layout {rozložení} screen {obrazovka} workspace {pracovní prostor} theme {motiv} terminalProfile {profil terminálu} keymap {mapa kláves} fileProvider {poskytovatel souborů} aiProvider {poskytovatel AI} mcpServer {server MCP} browserProfile {profil prohlížeče} kubernetesConnection {připojení Kubernetes} databaseConnection {databázové připojení} quickTerminal {nastavení Rychlého terminálu} route {trasa} networkSettings {nastavení sítě} other {položka}}</value>
+  </data>
+  <data name="DefinitionItemScreenIncomplete" xml:space="preserve">
+    <value>Obrazovka používá rozložení, panel nebo připojení, které není k dispozici.</value>
+  </data>
+  <data name="DefinitionItemSettingsConflict" xml:space="preserve">
+    <value>Některá nastavení si vzájemně odporují. Zkontrolujte je a uložte změny znovu.</value>
+  </data>
+  <data name="DefinitionItemTerminalNeedsKeymap" xml:space="preserve">
+    <value>Profil terminálu vyžaduje mapu kláves. Vyberte ji a uložte změny znovu.</value>
+  </data>
+  <data name="DefinitionItemThis" xml:space="preserve">
+    <value>{kind, select, connection {Toto připojení} layout {Toto rozložení} screen {Tato obrazovka} workspace {Tento pracovní prostor} theme {Tento motiv} terminalProfile {Tento profil terminálu} keymap {Tato mapa kláves} fileProvider {Tento poskytovatel souborů} aiProvider {Tento poskytovatel AI} mcpServer {Tento server MCP} browserProfile {Tento profil prohlížeče} kubernetesConnection {Toto připojení Kubernetes} databaseConnection {Toto databázové připojení} quickTerminal {Toto nastavení Rychlého terminálu} route {Tato trasa} networkSettings {Toto nastavení sítě} other {Tato položka}}</value>
+  </data>
+  <data name="DefinitionItemTooLarge" xml:space="preserve">
+    <value>Položka je příliš velká pro import nebo export.</value>
+  </data>
+  <data name="DefinitionItemUnknownSetting" xml:space="preserve">
+    <value>Používá nastavení, které tato verze Asury nerozpoznává.</value>
+  </data>
+  <data name="DefinitionItemWithArticle" xml:space="preserve">
+    <value>{kind, select, connection {připojení} layout {rozložení} screen {obrazovka} workspace {pracovní prostor} theme {motiv} terminalProfile {profil terminálu} keymap {mapa kláves} fileProvider {poskytovatel souborů} aiProvider {poskytovatel AI} mcpServer {server MCP} browserProfile {profil prohlížeče} kubernetesConnection {připojení Kubernetes} databaseConnection {databázové připojení} quickTerminal {nastavení Rychlého terminálu} route {trasa} networkSettings {nastavení sítě} other {položka}}</value>
+  </data>
+  <data name="DefinitionItemWithArticleAtStart" xml:space="preserve">
+    <value>{kind, select, connection {Připojení} layout {Rozložení} screen {Obrazovka} workspace {Pracovní prostor} theme {Motiv} terminalProfile {Profil terminálu} keymap {Mapa kláves} fileProvider {Poskytovatel souborů} aiProvider {Poskytovatel AI} mcpServer {Server MCP} browserProfile {Profil prohlížeče} kubernetesConnection {Připojení Kubernetes} databaseConnection {Databázové připojení} quickTerminal {Nastavení Rychlého terminálu} route {Trasa} networkSettings {Nastavení sítě} other {Položka}}</value>
+  </data>
+  <data name="DefinitionItemYoloNotSaved" xml:space="preserve">
+    <value>Režim YOLO platí pouze pro jedno spuštění a nelze ho uložit v zásadách agenta.</value>
+  </data>
+  <data name="DefinitionReviewAuthenticationAgent" xml:space="preserve">
+    <value>hostitelský agent SSH (může ověřovat pomocí načtených klíčů)</value>
+  </data>
+  <data name="DefinitionReviewAuthenticationKey" xml:space="preserve">
+    <value>odkaz na uložený soukromý klíč {reference}</value>
+  </data>
+  <data name="DefinitionReviewAuthenticationNone" xml:space="preserve">
+    <value>bez uložených přihlašovacích údajů</value>
+  </data>
+  <data name="DefinitionReviewAuthenticationPassword" xml:space="preserve">
+    <value>odkaz na uložené heslo {reference}</value>
+  </data>
+  <data name="DefinitionReviewAuthenticationUnknown" xml:space="preserve">
+    <value>neznámé ověřování</value>
+  </data>
+  <data name="DefinitionReviewBootsImage" xml:space="preserve">
+    <value>Otevřením tohoto pracovního prostoru se spustí kód z tohoto obrazu.</value>
+  </data>
+  <data name="DefinitionReviewBrowserStartupDetails" xml:space="preserve">
+    <value>Panel: {panelId}; připojení: {connection}
+Cíl: {address}
+Otevřením tohoto pracovního prostoru nebo obrazovky se tato adresa automaticky načte, a to i na kartách na pozadí ještě před jejich výběrem.</value>
+  </data>
+  <data name="DefinitionReviewBrowserStartupHeading" xml:space="preserve">
+    <value>Spuštění prohlížeče — {owner} / {panel}</value>
+  </data>
+  <data name="DefinitionReviewConnectionHeading" xml:space="preserve">
+    <value>Oprávnění a spuštění připojení — {name}</value>
+  </data>
+  <data name="DefinitionReviewConnectionLine" xml:space="preserve">
+    <value>Připojení: {id}</value>
+  </data>
+  <data name="DefinitionReviewCredentialLine" xml:space="preserve">
+    <value>Odkaz na uložené přihlašovací údaje: {reference}</value>
+  </data>
+  <data name="DefinitionReviewDatabaseAutoConnectDetails" xml:space="preserve">
+    <value>Cíl/možnosti: {target}
+Otevřením tohoto panelu se automaticky naváže připojení; integrované ověřování může použít oprávnění účtu v tomto počítači.</value>
+  </data>
+  <data name="DefinitionReviewDatabaseAutoConnectHeading" xml:space="preserve">
+    <value>Automatické připojení k databázi — {owner} / {panel}</value>
+  </data>
+  <data name="DefinitionReviewDatabaseConnects" xml:space="preserve">
+    <value>Otevření databázového panelu může automaticky navázat připojení. Pokud je nakonfigurováno integrované ověřování, použije oprávnění účtu v tomto počítači.</value>
+  </data>
+  <data name="DefinitionReviewDatabaseHeading" xml:space="preserve">
+    <value>Databázové připojení — {name}</value>
+  </data>
+  <data name="DefinitionReviewDatabaseReconnectDetails" xml:space="preserve">
+    <value>Místní důvěrný cíl vázaný na zařízení se neimportuje. Po otevření pracovního prostoru toto databázové připojení vyberte znovu. Tento importovaný panel nemá přístup k žádným uloženým přihlašovacím údajům pro databázi ani SSH.</value>
+  </data>
+  <data name="DefinitionReviewDatabaseReconnectHeading" xml:space="preserve">
+    <value>Vyžadováno opětovné připojení k databázi — {owner} / {panel}</value>
+  </data>
+  <data name="DefinitionReviewDriverLine" xml:space="preserve">
+    <value>Ovladač: {driver}</value>
+  </data>
+  <data name="DefinitionReviewEndpointLine" xml:space="preserve">
+    <value>Koncový bod: {endpoint}; ověřování: {authentication}</value>
+  </data>
+  <data name="DefinitionReviewEndpointLocal" xml:space="preserve">
+    <value>Místní shell {shell}</value>
+  </data>
+  <data name="DefinitionReviewEnvironmentLine" xml:space="preserve">
+    <value>Prostředí: {name}={value}</value>
+  </data>
+  <data name="DefinitionReviewGuestImageLine" xml:space="preserve">
+    <value>Obraz prostředí: {image}</value>
+  </data>
+  <data name="DefinitionReviewInlineSshEndpointLine" xml:space="preserve">
+    <value>Vnořený koncový bod SSH: {endpoint}; ověřování: {authentication}</value>
+  </data>
+  <data name="DefinitionReviewIsolatedHeading" xml:space="preserve">
+    <value>Izolovaný pracovní prostor — {name}</value>
+  </data>
+  <data name="DefinitionReviewKubernetesDetails" xml:space="preserve">
+    <value>Kontext: {context}
+Konfigurace: {configuration}
+Importované profily zůstanou vypnuté. Před připojením zkontrolujte spustitelné soubory pro přihlašování a přístup k místním souborům.</value>
+  </data>
+  <data name="DefinitionReviewKubernetesHeading" xml:space="preserve">
+    <value>Připojení Kubernetes — {name}</value>
+  </data>
+  <data name="DefinitionReviewKubernetesManagedConfiguration" xml:space="preserve">
+    <value>je nutné dodat spravovanou konfiguraci</value>
+  </data>
+  <data name="DefinitionReviewLocalConnection" xml:space="preserve">
+    <value>místní</value>
+  </data>
+  <data name="DefinitionReviewMountReadOnly" xml:space="preserve">
+    <value>Připojení z hostitele (jen pro čtení): {hostPath} → {guestPath}</value>
+  </data>
+  <data name="DefinitionReviewMountWritable" xml:space="preserve">
+    <value>ZAPISOVATELNÉ připojení z hostitele: {hostPath} → {guestPath}</value>
+  </data>
+  <data name="DefinitionReviewPanelStartupDetails" xml:space="preserve">
+    <value>Panel: {panelId}; připojení: {connection}
+Automaticky spouští:
+{commands}</value>
+  </data>
+  <data name="DefinitionReviewPanelStartupHeading" xml:space="preserve">
+    <value>Spuštění panelu — {owner} / {panel}</value>
+  </data>
+  <data name="DefinitionReviewRunsLine" xml:space="preserve">
+    <value>Automaticky spouští: {command}</value>
+  </data>
+  <data name="DefinitionReviewScreenCopyDetails" xml:space="preserve">
+    <value>Tato importovaná položka používá samostatnou kopii uložené obrazovky, odpojenou od budoucích aktualizací původní obrazovky. Kopie si zachovává zásady agenta a rozložení specifické pro tuto obrazovku, ale místní databázové relace vázané na zařízení vyžadují opětovné připojení; původní uložená obrazovka zůstává beze změny.</value>
+  </data>
+  <data name="DefinitionReviewScreenSnapshotDetails" xml:space="preserve">
+    <value>Tato importovaná položka se stane snímkem místním pro pracovní prostor, odpojeným od budoucích aktualizací propojené uložené obrazovky. Její místní databázové relace vázané na zařízení vyžadují opětovné připojení; původní uložená obrazovka zůstává beze změny.</value>
+  </data>
+  <data name="DefinitionReviewScreenSnapshotHeading" xml:space="preserve">
+    <value>Místní snímek obrazovky — {workspace} / {screen}</value>
+  </data>
+  <data name="DefinitionReviewSshEndpointLine" xml:space="preserve">
+    <value>Koncový bod SSH: {endpoint}; ověřování: {authentication}</value>
+  </data>
+  <data name="DefinitionReviewSshRouteLine" xml:space="preserve">
+    <value>Používá uloženou trasu SSH: {route}</value>
+  </data>
+  <data name="DefinitionReviewSystemDefaultShell" xml:space="preserve">
+    <value>(výchozí systémový)</value>
+  </data>
+  <data name="DefinitionReviewTargetLine" xml:space="preserve">
+    <value>Cíl/možnosti: {target}</value>
+  </data>
+  <data name="DefinitionStillUsedFrom" xml:space="preserve">
+    <value>Položku „{target}“ stále používá {owner}. Nejprve ji odstraňte z „{ownerName}“ a pak ji smažte.</value>
+  </data>
+  <data name="DefinitionStillUsedThere" xml:space="preserve">
+    <value>Položku „{target}“ stále používá {owner}. Nejprve ji odstraňte tam a pak ji smažte.</value>
+  </data>
+  <data name="DefinitionStoreAlreadyExists" xml:space="preserve">
+    <value>Položka už existuje. Znovu ji otevřete a zkuste to znovu.</value>
+  </data>
+  <data name="DefinitionStoreDeleteCanceled" xml:space="preserve">
+    <value>Mazání bylo zrušeno.</value>
+  </data>
+  <data name="DefinitionStoreDeleteFailed" xml:space="preserve">
+    <value>Asura ji nemohla smazat. Zkuste to znovu.</value>
+  </data>
+  <data name="DefinitionStoreDeleteFailedReopen" xml:space="preserve">
+    <value>Asura ji nemohla smazat. Znovu ji otevřete a zkuste to znovu.</value>
+  </data>
+  <data name="DefinitionStoreDependenciesCorrupt" xml:space="preserve">
+    <value>Uložená metadata závislostí jsou poškozená.</value>
+  </data>
+  <data name="DefinitionStoreGraphSaveCanceled" xml:space="preserve">
+    <value>Uložení rozložení a souvisejících položek bylo zrušeno a vráceno zpět.</value>
+  </data>
+  <data name="DefinitionStoreItemDamaged" xml:space="preserve">
+    <value>Uložená položka je poškozená a nelze ji přečíst.</value>
+  </data>
+  <data name="DefinitionStoreLayoutSaveCanceled" xml:space="preserve">
+    <value>Uložení rozložení bylo zrušeno a vráceno zpět.</value>
+  </data>
+  <data name="DefinitionStoreLayoutSaveFailed" xml:space="preserve">
+    <value>Asura nemohla rozložení uložit. Zkuste to znovu.</value>
+  </data>
+  <data name="DefinitionStoreLayoutUnwritable" xml:space="preserve">
+    <value>Tato verze Asury nemůže toto rozložení uložit.</value>
+  </data>
+  <data name="DefinitionStoreLoadCanceled" xml:space="preserve">
+    <value>Načítání bylo zrušeno.</value>
+  </data>
+  <data name="DefinitionStoreReadFailed" xml:space="preserve">
+    <value>Asura nemohla přečíst své uložené nastavení. Zkuste to znovu.</value>
+  </data>
+  <data name="DefinitionStoreSaveCanceled" xml:space="preserve">
+    <value>Ukládání bylo zrušeno.</value>
+  </data>
+  <data name="DefinitionStoreSaveFailed" xml:space="preserve">
+    <value>Asura nemohla změnu uložit. Zkuste to znovu.</value>
+  </data>
+  <data name="DefinitionStoreSaveFailedReopen" xml:space="preserve">
+    <value>Asura nemohla změnu uložit. Znovu ji otevřete a zkuste to znovu.</value>
+  </data>
+  <data name="DefinitionStoreScreenUnwritable" xml:space="preserve">
+    <value>Tato verze Asury nemůže uložit jednu z obrazovek, které toto rozložení používají.</value>
+  </data>
+  <data name="DefinitionStoreUnsupportedKind" xml:space="preserve">
+    <value>Asura nemůže tento typ položky uložit.</value>
+  </data>
+  <data name="DefinitionStoreVersionCantSave" xml:space="preserve">
+    <value>Tato verze Asury nemůže tuto položku uložit.</value>
+  </data>
+  <data name="DefinitionThisStillUsedFrom" xml:space="preserve">
+    <value>{item} se stále používá ({owner}). Nejprve odkaz odstraňte z „{ownerName}“ a pak položku smažte.</value>
+  </data>
+  <data name="DefinitionThisStillUsedThere" xml:space="preserve">
+    <value>{item} se stále používá ({owner}). Nejprve odkaz odstraňte tam a pak položku smažte.</value>
+  </data>
+  <data name="DeleteChangedMeanwhile" xml:space="preserve">
+    <value>Položka „{name}“ se před smazáním změnila.</value>
+  </data>
+  <data name="DeleteUndoAlreadyRestoring" xml:space="preserve">
+    <value>Smazaná položka se už obnovuje.</value>
+  </data>
+  <data name="DeleteUndoConnectionGone" xml:space="preserve">
+    <value>Toto připojení už neexistuje.</value>
+  </data>
+  <data name="DeleteUndoDeleted" xml:space="preserve">
+    <value>Smazáno „{name}“.</value>
+  </data>
+  <data name="DeleteUndoIsolateKept" xml:space="preserve">
+    <value>Jeho izolované prostředí a nainstalované balíčky zůstaly zachovány; odstraňte je pomocí modulu runtime platformy.</value>
+  </data>
+  <data name="DeleteUndoNothing" xml:space="preserve">
+    <value>Není žádné smazání, které by šlo vrátit zpět.</value>
+  </data>
+  <data name="DeleteUndoRestoreCanceled" xml:space="preserve">
+    <value>Obnovení položky „{name}“ bylo zrušeno. Zkuste to znovu, nebo toto vrácení zpět zavřete.</value>
+  </data>
+  <data name="DeleteUndoRestoreFailed" xml:space="preserve">
+    <value>Asura nemohla obnovit položku „{name}“. Zkuste to znovu, nebo toto vrácení zpět zavřete.</value>
+  </data>
+  <data name="DeleteUndoRestored" xml:space="preserve">
+    <value>Obnoveno „{name}“.</value>
+  </data>
+  <data name="DeleteUndoRestoring" xml:space="preserve">
+    <value>Obnovování „{name}“…</value>
+  </data>
+  <data name="DeleteUndoTabsKeepRunning" xml:space="preserve">
+    <value>Jeho otevřené karty běží dál, dokud je nezavřete.</value>
+  </data>
+  <data name="DeleteUndoWorkspaceGone" xml:space="preserve">
+    <value>Tento pracovní prostor už neexistuje.</value>
+  </data>
+  <data name="DeleteWaitForRestore" xml:space="preserve">
+    <value>Před smazáním další položky počkejte, až se předchozí položka obnoví.</value>
+  </data>
+  <data name="DraggedItemName" xml:space="preserve">
+    <value>Přetahovaná položka</value>
+  </data>
+  <data name="EditSessionNotEditable" xml:space="preserve">
+    <value>Tuto položku zde nelze upravovat.</value>
+  </data>
+  <data name="EditSessionNothingChosen" xml:space="preserve">
+    <value>Vyberte pracovní prostor nebo uloženou obrazovku k úpravě.</value>
+  </data>
+  <data name="EditSessionScreenGone" xml:space="preserve">
+    <value>Tato uložená obrazovka už neexistuje.</value>
+  </data>
+  <data name="EditorTitleEditSavedScreen" xml:space="preserve">
+    <value>Upravit uloženou obrazovku</value>
+  </data>
+  <data name="EditorTitleLayout" xml:space="preserve">
+    <value>Rozložení</value>
+  </data>
+  <data name="EditorTitleLayoutDesigner" xml:space="preserve">
+    <value>Návrhář rozložení</value>
+  </data>
+  <data name="EditorTitleNewLayout" xml:space="preserve">
+    <value>Nové rozložení</value>
+  </data>
+  <data name="EditorTitleNewWorkspace" xml:space="preserve">
+    <value>Nový pracovní prostor</value>
+  </data>
+  <data name="EditorTitleWorkspace" xml:space="preserve">
+    <value>Pracovní prostor</value>
+  </data>
+  <data name="EditorTitleWorkspaceSettings" xml:space="preserve">
+    <value>Nastavení pracovního prostoru</value>
+  </data>
+  <data name="EncryptionChangeFailed" xml:space="preserve">
+    <value>Asura nemohla změnit šifrování aplikace. Vaše data zůstala beze změny. Zkuste to znovu.</value>
+  </data>
+  <data name="EncryptionDecrypting" xml:space="preserve">
+    <value>Dešifrování konfigurační databáze…</value>
+  </data>
+  <data name="EncryptionEncrypting" xml:space="preserve">
+    <value>Šifrování konfigurační databáze…</value>
+  </data>
+  <data name="EncryptionKeysKeptIn" xml:space="preserve">
+    <value>Šifrovací klíče jsou uloženy v {store}, nikdy ne vedle dat.</value>
+  </data>
+  <data name="EncryptionNeedsPin" xml:space="preserve">
+    <value>Nejprve zadejte svůj aktuální PIN v sekci Ochrana spuštění: nové klíče se pod ním zapečetí.</value>
+  </data>
+  <data name="EncryptionUnavailable" xml:space="preserve">
+    <value>Šifrování aplikace není v této verzi Asury k dispozici.</value>
+  </data>
+  <data name="EncryptionVaultKeys" xml:space="preserve">
+    <value>Šifrovací klíče chrání vaše přístupová fráze trezoru. Tento pracovní prostor vyžaduje ochranu spuštění a šifrování.</value>
+  </data>
+  <data name="ErrorNoticeDismiss" xml:space="preserve">
+    <value>Zavřít chybu</value>
+  </data>
+  <data name="FailureAiProviderEditor" xml:space="preserve">
+    <value>Asura nemohla otevřít nebo uložit poskytovatele AI. Zkuste to znovu.</value>
+  </data>
+  <data name="FailureBrowserNavigation" xml:space="preserve">
+    <value>Prohlížeč to teď nemohl provést. Počkejte, až se stránka načte, a zkuste to znovu.</value>
+  </data>
+  <data name="FailureCommand" xml:space="preserve">
+    <value>Asura nemohla tento příkaz dokončit. Zkuste to znovu.</value>
+  </data>
+  <data name="FailureConnectionEditor" xml:space="preserve">
+    <value>Asura nemohla dokončit úpravu připojení. Zkontrolujte jeho nastavení a zkuste to znovu.</value>
+  </data>
+  <data name="FailureFileGone" xml:space="preserve">
+    <value>Soubor nebo složka už neexistuje. Vyberte ji znovu.</value>
+  </data>
+  <data name="FailureFileIo" xml:space="preserve">
+    <value>Soubor nebylo možné přečíst ani zapsat. Zkontrolujte, zda je disk dostupný, a zkuste to znovu.</value>
+  </data>
+  <data name="FailureFileTransfer" xml:space="preserve">
+    <value>Asura nemohla zařadit přenos do fronty. Zkontrolujte cíl a zkuste to znovu.</value>
+  </data>
+  <data name="FailureMcpServerEditor" xml:space="preserve">
+    <value>Asura nemohla otevřít ani uložit server MCP. Zkuste to znovu.</value>
+  </data>
+  <data name="FailureNoPermission" xml:space="preserve">
+    <value>Asura nemá oprávnění tento soubor použít. Zvolte jiné umístění nebo zkontrolujte oprávnění souboru.</value>
+  </data>
+  <data name="FailureNotUtf8" xml:space="preserve">
+    <value>Soubor není text v kódování UTF-8.</value>
+  </data>
+  <data name="FailurePanelConnection" xml:space="preserve">
+    <value>Asura nemohla přepnout panel na toto připojení. Zvolte připojení znovu v nabídce připojení panelu.</value>
+  </data>
+  <data name="FailurePathTooLong" xml:space="preserve">
+    <value>Cesta k souboru je příliš dlouhá. Zvolte umístění s kratší cestou.</value>
+  </data>
+  <data name="FailureSavedScreenEditor" xml:space="preserve">
+    <value>Asura nemohla obrazovku otevřít. Zkuste to znovu.</value>
+  </data>
+  <data name="FailureUnexpected" xml:space="preserve">
+    <value>Došlo k neočekávané chybě. Zkuste to znovu.</value>
+  </data>
+  <data name="FailureWorkspaceSave" xml:space="preserve">
+    <value>Asura nemohla uložit pracovní prostor. Zkontrolujte jeho nastavení a uložte jej znovu.</value>
+  </data>
+  <data name="HistoryChangeAlreadyRunning" xml:space="preserve">
+    <value>Jiná změna historie relací již probíhá.</value>
+  </data>
+  <data name="HistoryExportCanceled" xml:space="preserve">
+    <value>Export historie relací byl zrušen.</value>
+  </data>
+  <data name="HistoryExportCleanupFailed" xml:space="preserve">
+    <value>Historie relací nebyla exportována a ve zvolené složce zůstal dočasný soubor. Odstraňte jej a zkuste to znovu.</value>
+  </data>
+  <data name="HistoryExportDamaged" xml:space="preserve">
+    <value>Historii relací nebylo možné exportovat, protože některý záznam je poškozen.</value>
+  </data>
+  <data name="HistoryExportDone" xml:space="preserve">
+    <value>Do souboru „{file}“ {count, plural, =0 {nebyly exportovány žádné záznamy historie relací} one {byl exportován # záznam historie relací} few {byly exportovány # záznamy historie relací} other {bylo exportováno # záznamů historie relací}}.</value>
+  </data>
+  <data name="HistoryExportFailed" xml:space="preserve">
+    <value>Historii relací nebylo možné exportovat. Zvolte jiný cíl a zkuste to znovu.</value>
+  </data>
+  <data name="HistoryExportLocalOnly" xml:space="preserve">
+    <value>Historii relací lze exportovat pouze do cesty v místním souborovém systému.</value>
+  </data>
+  <data name="HistoryExportNothing" xml:space="preserve">
+    <value>K exportu není žádná historie relací.</value>
+  </data>
+  <data name="HistoryExportPreparing" xml:space="preserve">
+    <value>Příprava exportu historie pouze s metadaty…</value>
+  </data>
+  <data name="HistoryExportPrivacyNote" xml:space="preserve">
+    <value>Exporty historie obsahují pouze názvy, časy a podobné údaje. Příkazy a výstup terminálu jsou vynechány.</value>
+  </data>
+  <data name="HistoryExportTooMany" xml:space="preserve">
+    <value>Historie relací je rozsáhlejší, než kolik pojme jeden export.</value>
+  </data>
+  <data name="HistoryExportUnavailable" xml:space="preserve">
+    <value>Export historie relací není k dispozici.</value>
+  </data>
+  <data name="HistoryFileCleanupFailed" xml:space="preserve">
+    <value>Export se nedokončil a Asura nemohla odstranit dočasný soubor „{file}“. Odstraňte jej ze zvolené složky a zkuste to znovu.</value>
+  </data>
+  <data name="HistoryFileExportCanceled" xml:space="preserve">
+    <value>Export historie relací byl zrušen.</value>
+  </data>
+  <data name="HistoryFileSaveFailed" xml:space="preserve">
+    <value>Asura nemohla uložit soubor historie. Zvolte jiné umístění a zkuste to znovu.</value>
+  </data>
+  <data name="HistoryInProgress" xml:space="preserve">
+    <value>Probíhá</value>
+  </data>
+  <data name="HistoryOutcomeActive" xml:space="preserve">
+    <value>Aktivní</value>
+  </data>
+  <data name="HistoryOutcomeCanceled" xml:space="preserve">
+    <value>Zrušeno</value>
+  </data>
+  <data name="HistoryOutcomeClosed" xml:space="preserve">
+    <value>Zavřeno</value>
+  </data>
+  <data name="HistoryOutcomeFailed" xml:space="preserve">
+    <value>Selhalo</value>
+  </data>
+  <data name="HistoryOutcomeForceTerminated" xml:space="preserve">
+    <value>Vynuceně ukončeno</value>
+  </data>
+  <data name="HistoryOutcomeInterrupted" xml:space="preserve">
+    <value>Přerušeno</value>
+  </data>
+  <data name="HistoryPersistenceFailed" xml:space="preserve">
+    <value>Asura nemohla dokončit ukládání nedávné historie. Zkuste to znovu.</value>
+  </data>
+  <data name="HistoryPersistenceWaitCanceled" xml:space="preserve">
+    <value>Čekání na uložení nedávných relací bylo zrušeno.</value>
+  </data>
+  <data name="HistoryPickerFileType" xml:space="preserve">
+    <value>Historie relací Asura</value>
+  </data>
+  <data name="HistoryReconcileCanceled" xml:space="preserve">
+    <value>Vyrovnání přerušených nedávných relací bylo zrušeno.</value>
+  </data>
+  <data name="HistoryReopenAvailable" xml:space="preserve">
+    <value>Opětovné otevření otevře pracovní prostor nebo obrazovku v aktuálně uložené podobě. Historie uchovává názvy a časy, nikoli obsah obrazovky.</value>
+  </data>
+  <data name="HistoryReopenUnavailable" xml:space="preserve">
+    <value>Pracovní prostor nebo obrazovka, ze které tato relace pochází, již neexistuje nebo není v tomto počítači dostupná. Její podrobnosti zde zůstávají k nahlédnutí.</value>
+  </data>
+  <data name="HistoryResultCountMatched" xml:space="preserve">
+    <value>Odpovídá: {count, number}</value>
+  </data>
+  <data name="HistoryResultCountRetained" xml:space="preserve">
+    <value>Uchováno: {count, number}</value>
+  </data>
+  <data name="HistoryRetentionChangedElsewhere" xml:space="preserve">
+    <value>Nastavení soukromí historie bylo změněno jinde; aktuální zásady byly znovu načteny.</value>
+  </data>
+  <data name="HistoryRetentionCustom" xml:space="preserve">
+    <value>Vlastní · {entries, number} / {days} dní</value>
+  </data>
+  <data name="HistoryRetentionCustomDescription" xml:space="preserve">
+    <value>Uchovávat nejvýše {entries, number} záznamů po dobu až {days} dní.</value>
+  </data>
+  <data name="HistoryRetentionDisabledSummary" xml:space="preserve">
+    <value>Historie relací je zakázána; nově otevřené relace se nebudou uchovávat.</value>
+  </data>
+  <data name="HistoryRetentionExtended" xml:space="preserve">
+    <value>Rozšířené · 500 / 90 dní</value>
+  </data>
+  <data name="HistoryRetentionExtendedDescription" xml:space="preserve">
+    <value>Uchovávat nejvýše 500 záznamů po dobu až 90 dní.</value>
+  </data>
+  <data name="HistoryRetentionLoading" xml:space="preserve">
+    <value>Načítání místního nastavení soukromí historie…</value>
+  </data>
+  <data name="HistoryRetentionMaximum" xml:space="preserve">
+    <value>Maximální · 1 000 / 365 dní</value>
+  </data>
+  <data name="HistoryRetentionMaximumDescription" xml:space="preserve">
+    <value>Uchovávat nejvýše 1 000 záznamů po dobu až 365 dní.</value>
+  </data>
+  <data name="HistoryRetentionOffDescription" xml:space="preserve">
+    <value>Neuchovávat metadata relací. Stávající historie bude odstraněna.</value>
+  </data>
+  <data name="HistoryRetentionPrivate" xml:space="preserve">
+    <value>Soukromé · 20 / 7 dní</value>
+  </data>
+  <data name="HistoryRetentionPrivateDescription" xml:space="preserve">
+    <value>Uchovávat nejvýše 20 záznamů po dobu až 7 dní.</value>
+  </data>
+  <data name="HistoryRetentionSaveCanceled" xml:space="preserve">
+    <value>Ukládání doby uchovávání nedávných relací bylo zrušeno.</value>
+  </data>
+  <data name="HistoryRetentionSaveFailed" xml:space="preserve">
+    <value>Asura nemohla uložit nastavení soukromí historie. Zkuste to znovu.</value>
+  </data>
+  <data name="HistoryRetentionSaved" xml:space="preserve">
+    <value>Nastavení soukromí historie bylo uloženo.</value>
+  </data>
+  <data name="HistoryRetentionSavedPruned" xml:space="preserve">
+    <value>Nastavení soukromí historie bylo uloženo; {count, plural, one {byl odstraněn # uchovaný záznam} few {byly odstraněny # uchované záznamy} other {bylo odstraněno # uchovaných záznamů}}.</value>
+  </data>
+  <data name="HistoryRetentionSettingsUnavailable" xml:space="preserve">
+    <value>Nastavení uchovávání nedávných relací není k dispozici.</value>
+  </data>
+  <data name="HistoryRetentionStandard" xml:space="preserve">
+    <value>Standardní · 100 / 30 dní</value>
+  </data>
+  <data name="HistoryRetentionStandardDescription" xml:space="preserve">
+    <value>Uchovávat nejvýše 100 záznamů po dobu až 30 dní.</value>
+  </data>
+  <data name="HistoryRetentionSummary" xml:space="preserve">
+    <value>Místní uchovávání metadat: až {entries, number} záznamů po dobu {days} dní.</value>
+  </data>
+  <data name="HistoryRetentionUnavailable" xml:space="preserve">
+    <value>Nastavení soukromí historie není k dispozici ({code}).</value>
+  </data>
+  <data name="HistorySaveListFailed" xml:space="preserve">
+    <value>Asura nemohla uložit seznam nedávných relací. {reason}</value>
+  </data>
+  <data name="HistorySearchNoMatch" xml:space="preserve">
+    <value>Dotazu „{query}“ neodpovídají žádné uchované relace.</value>
+  </data>
+  <data name="HistorySourceConnection" xml:space="preserve">
+    <value>Připojení</value>
+  </data>
+  <data name="HistorySourceScreen" xml:space="preserve">
+    <value>Obrazovka</value>
+  </data>
+  <data name="HistorySourceWorkspace" xml:space="preserve">
+    <value>Pracovní prostor</value>
+  </data>
+  <data name="HistoryStatusDisabled" xml:space="preserve">
+    <value>Historie relací je zakázána v místním nastavení soukromí.</value>
+  </data>
+  <data name="HistoryStatusEmpty" xml:space="preserve">
+    <value>Otevřené relace se zobrazí zde bez ukládání obsahu nebo příkazů terminálu.</value>
+  </data>
+  <data name="HistoryStatusListed" xml:space="preserve">
+    <value>Nedávné relace uchovávají pouze názvy, časy a podobné údaje. Příkazy ani výstup terminálu se neukládají.</value>
+  </data>
+  <data name="HistoryTemporarilyUnavailable" xml:space="preserve">
+    <value>Metadata nedávných relací jsou dočasně nedostupná ({code}).</value>
+  </data>
+  <data name="HistoryUnavailable" xml:space="preserve">
+    <value>Metadata nedávných relací nejsou k dispozici ({code}).</value>
+  </data>
+  <data name="HostRefusedCanceled" xml:space="preserve">
+    <value>Akce byla zrušena.</value>
+  </data>
+  <data name="HostRefusedChangedMeanwhile" xml:space="preserve">
+    <value>Pracovní prostor se změnil, zatímco na něm Asura pracovala. Zkuste to znovu.</value>
+  </data>
+  <data name="HostRefusedDeadline" xml:space="preserve">
+    <value>Operace se nedokončila včas. Zkuste to znovu.</value>
+  </data>
+  <data name="HostRefusedInUse" xml:space="preserve">
+    <value>Tuto část pracovního prostoru právě používá něco jiného. Zkuste to znovu za okamžik.</value>
+  </data>
+  <data name="HostRefusedNoLongerOpen" xml:space="preserve">
+    <value>Část pracovního prostoru již není otevřená. Zkontrolujte, co je otevřeno, a zkuste to znovu.</value>
+  </data>
+  <data name="HostRefusedUnsupported" xml:space="preserve">
+    <value>Pracovní prostor nemůže tuto změnu provést.</value>
+  </data>
+  <data name="ImageFitName" xml:space="preserve">
+    <value>Přizpůsobit obrázek oblasti náhledu</value>
+  </data>
+  <data name="ImageFitTooltip" xml:space="preserve">
+    <value>Přizpůsobit oblasti náhledu</value>
+  </data>
+  <data name="ImageRotateLeft" xml:space="preserve">
+    <value>Otočit doleva</value>
+  </data>
+  <data name="ImageRotateRight" xml:space="preserve">
+    <value>Otočit doprava</value>
+  </data>
+  <data name="ImageZoomIn" xml:space="preserve">
+    <value>Přiblížit</value>
+  </data>
+  <data name="ImageZoomOut" xml:space="preserve">
+    <value>Oddálit</value>
+  </data>
+  <data name="KeySequenceSendFailed" xml:space="preserve">
+    <value>Asura nemohla tuto zkratku odeslat do panelu. Zkuste to znovu.</value>
+  </data>
+  <data name="KeySequenceStatusName" xml:space="preserve">
+    <value>Stav sekvence kláves aplikace</value>
+  </data>
+  <data name="KeySequenceUnbound" xml:space="preserve">
+    <value>Tato klávesa není po prefixu aplikace přiřazena.</value>
+  </data>
+  <data name="KeySequenceWaiting" xml:space="preserve">
+    <value>{prefix} — čekání na příkaz · {profile}</value>
+  </data>
+  <data name="KindBadgeLocal" xml:space="preserve">
+    <value>Místní</value>
+  </data>
+  <data name="KindBadgeNewPanel" xml:space="preserve">
+    <value>Nový panel</value>
+  </data>
+  <data name="KubernetesDiscardMessage" xml:space="preserve">
+    <value>{count, plural, one {Neuložené úpravy manifestu v # panelu Kubernetes budou ztraceny.} few {Neuložené úpravy manifestů ve # panelech Kubernetes budou ztraceny.} other {Neuložené úpravy manifestů v # panelech Kubernetes budou ztraceny.}}</value>
+  </data>
+  <data name="KubernetesDiscardTitle" xml:space="preserve">
+    <value>Zahodit úpravy manifestů Kubernetes?</value>
+  </data>
+  <data name="LauncherAddConnection" xml:space="preserve">
+    <value>Přidat připojení…</value>
+  </data>
+  <data name="LauncherCloseName" xml:space="preserve">
+    <value>Zavřít spouštěč nové karty nebo relace</value>
+  </data>
+  <data name="LauncherCloseTooltip" xml:space="preserve">
+    <value>Zavřít spouštěč</value>
+  </data>
+  <data name="LauncherDefaultTerminal" xml:space="preserve">
+    <value>Výchozí terminál</value>
+  </data>
+  <data name="LauncherGettingStartedName" xml:space="preserve">
+    <value>Začínáme</value>
+  </data>
+  <data name="LauncherGettingStartedStatusName" xml:space="preserve">
+    <value>Stav úvodního průvodce</value>
+  </data>
+  <data name="LauncherHistoryFilterHelp" xml:space="preserve">
+    <value>Vyhledává v názvu, zdroji, druhu, výsledku nebo ID relace.</value>
+  </data>
+  <data name="LauncherHistoryFilterName" xml:space="preserve">
+    <value>Filtrovat historii relací</value>
+  </data>
+  <data name="LauncherHistoryFilterTooltip" xml:space="preserve">
+    <value>Filtrovat podle názvu, zdroje, druhu, výsledku nebo ID relace</value>
+  </data>
+  <data name="LauncherHistoryFilterWatermark" xml:space="preserve">
+    <value>Filtrovat historii</value>
+  </data>
+  <data name="LauncherLayoutDesigner" xml:space="preserve">
+    <value>Návrhář rozvržení…</value>
+  </data>
+  <data name="LauncherManageConnections" xml:space="preserve">
+    <value>Spravovat připojení…</value>
+  </data>
+  <data name="LauncherNoHistoryResults" xml:space="preserve">
+    <value>Žádné výsledky v historii</value>
+  </data>
+  <data name="LauncherNoSavedWorkspaces" xml:space="preserve">
+    <value>Zatím žádné uložené pracovní prostory.</value>
+  </data>
+  <data name="LauncherOpenSavedScreenName" xml:space="preserve">
+    <value>Otevřít uloženou obrazovku {name} na kartě</value>
+  </data>
+  <data name="LauncherReopenSessionName" xml:space="preserve">
+    <value>Znovu otevřít relaci {title}</value>
+  </data>
+  <data name="LauncherSavedConnectionsHeading" xml:space="preserve">
+    <value>Uložená připojení</value>
+  </data>
+  <data name="LauncherSavedScreensHeading" xml:space="preserve">
+    <value>Uložené obrazovky</value>
+  </data>
+  <data name="LauncherSavedWorkspacesName" xml:space="preserve">
+    <value>Uložené pracovní prostory</value>
+  </data>
+  <data name="LauncherSearchName" xml:space="preserve">
+    <value>Hledat příkazy, připojení, obrazovky, pracovní prostory a historii relací</value>
+  </data>
+  <data name="LauncherSearchPrompt" xml:space="preserve">
+    <value>Hledat…</value>
+  </data>
+  <data name="LauncherSecurePasswordStorage" xml:space="preserve">
+    <value>Zabezpečené úložiště hesel</value>
+  </data>
+  <data name="LauncherSetupCheckFailed" xml:space="preserve">
+    <value>Kontrola nastavení selhala</value>
+  </data>
+  <data name="LauncherStartSomethingNew" xml:space="preserve">
+    <value>Začít něco nového</value>
+  </data>
+  <data name="LauncherWorkspacesHeading" xml:space="preserve">
+    <value>Pracovní prostory</value>
+  </data>
+  <data name="LockBiometricReason" xml:space="preserve">
+    <value>odemknout Asuru</value>
+  </data>
+  <data name="LockEnrollAction" xml:space="preserve">
+    <value>Vytvořit šifrovaný trezor</value>
+  </data>
+  <data name="LockEnrollHeading" xml:space="preserve">
+    <value>Chraňte svůj místní trezor</value>
+  </data>
+  <data name="LockEnrollPrompt" xml:space="preserve">
+    <value>Asura se nemohla spojit s úložištěm {store}. Zvolte přístupovou frázi o délce alespoň {length, number} znaků pro šifrování přihlašovacích údajů tohoto pracovního prostoru. Pokud ji ztratíte, nebude možné je obnovit.</value>
+  </data>
+  <data name="LockHeading" xml:space="preserve">
+    <value>Asura je uzamčena</value>
+  </data>
+  <data name="LockPassphraseLabel" xml:space="preserve">
+    <value>Přístupová fráze trezoru</value>
+  </data>
+  <data name="LockPassphraseMismatch" xml:space="preserve">
+    <value>Přístupové fráze se neshodují.</value>
+  </data>
+  <data name="LockPassphrasePrompt" xml:space="preserve">
+    <value>Zadejte přístupovou frázi pro odemčení místního trezoru.</value>
+  </data>
+  <data name="LockPinLabel" xml:space="preserve">
+    <value>PIN pro odemčení</value>
+  </data>
+  <data name="LockPinMismatch" xml:space="preserve">
+    <value>Zadané kódy PIN se neshodují.</value>
+  </data>
+  <data name="LockPinPrompt" xml:space="preserve">
+    <value>Pokračujte zadáním kódu PIN.</value>
+  </data>
+  <data name="LockPinRefused" xml:space="preserve">
+    <value>Tento kód PIN nebyl přijat.</value>
+  </data>
+  <data name="LockRepeatPassphraseName" xml:space="preserve">
+    <value>Zopakovat přístupovou frázi trezoru</value>
+  </data>
+  <data name="LockRepeatPassphraseWatermark" xml:space="preserve">
+    <value>Zopakujte přístupovou frázi</value>
+  </data>
+  <data name="LockRetryWait" xml:space="preserve">
+    <value>Před dalším pokusem počkejte {seconds, number} s.</value>
+  </data>
+  <data name="LockTimeoutFifteenMinutes" xml:space="preserve">
+    <value>Po 15 minutách</value>
+  </data>
+  <data name="LockTimeoutFiveMinutes" xml:space="preserve">
+    <value>Po 5 minutách</value>
+  </data>
+  <data name="LockTimeoutNever" xml:space="preserve">
+    <value>Nikdy</value>
+  </data>
+  <data name="LockTimeoutOneHour" xml:space="preserve">
+    <value>Po 1 hodině</value>
+  </data>
+  <data name="LockTimeoutOneMinute" xml:space="preserve">
+    <value>Po 1 minutě</value>
+  </data>
+  <data name="LockUnlockAction" xml:space="preserve">
+    <value>Odemknout</value>
+  </data>
+  <data name="LockUnlockBiometricsName" xml:space="preserve">
+    <value>Odemknout biometrií</value>
+  </data>
+  <data name="LockUnlockName" xml:space="preserve">
+    <value>Odemknout Asuru</value>
+  </data>
+  <data name="LockUnlockWith" xml:space="preserve">
+    <value>Odemknout pomocí {method}</value>
+  </data>
+  <data name="LockVaultFileFailed" xml:space="preserve">
+    <value>Asura nemohla otevřít ani uložit trezor. Zkontrolujte soubory profilu a zkuste to znovu.</value>
+  </data>
+  <data name="LockedDiscardMessage" xml:space="preserve">
+    <value>Neuložené změny budou ztraceny.</value>
+  </data>
+  <data name="LockedDiscardTitle" xml:space="preserve">
+    <value>Zahodit neuložené změny?</value>
+  </data>
+  <data name="LockedErrorHidden" xml:space="preserve">
+    <value>Odemkněte Asuru, abyste viděli důvod.</value>
+  </data>
+  <data name="MainAgentChooseModels" xml:space="preserve">
+    <value>V nastavení AI vyberte modely, které agent používá, a poté zprávu odešlete znovu.</value>
+  </data>
+  <data name="MainAgentFinishedBody" xml:space="preserve">
+    <value>Agent v pracovním prostoru „{workspace}“ dokončil svou práci a výsledek je připraven ke kontrole.</value>
+  </data>
+  <data name="MainAgentFinishedTitle" xml:space="preserve">
+    <value>Agent dokončil práci</value>
+  </data>
+  <data name="MainAgentMixedPolicies" xml:space="preserve">
+    <value>Některé karty zde používají vlastní zásady agenta uložené obrazovky a jiné se řídí nastavením AI, takže agent na nich nemůže pracovat současně. Zavřete karty, kde jej nepotřebujete, nebo jejich uloženým obrazovkám nastavte stejné zásady agenta.</value>
+  </data>
+  <data name="MainAgentNoTabs" xml:space="preserve">
+    <value>Nejsou otevřeny žádné karty, ve kterých by agent mohl pracovat. Otevřete kartu a odešlete zprávu znovu.</value>
+  </data>
+  <data name="MainAgentPanelPinTip" xml:space="preserve">
+    <value>Připnout k rozvržení pracovního prostoru</value>
+  </data>
+  <data name="MainAgentPanelUnpinTip" xml:space="preserve">
+    <value>Odepnout — plovoucí okno nad pracovním prostorem</value>
+  </data>
+  <data name="MainAgentPanelsClosed" xml:space="preserve">
+    <value>Některé panely, ve kterých měl agent pracovat, byly zavřeny. Vyberte, kde má pracovat, a odešlete zprávu znovu.</value>
+  </data>
+  <data name="MainAgentPoliciesConflict" xml:space="preserve">
+    <value>Zásady agenta zde otevřených uložených obrazovek nelze kombinovat. Zavřete karty, pro které agenta nepotřebujete, nebo upravte zásady agenta jejich uložených obrazovek.</value>
+  </data>
+  <data name="MainAgentPolicyModelsDiffer" xml:space="preserve">
+    <value>Zdejší karty pocházejí z uložených obrazovek, jejichž zásady agenta používají různé poskytovatele AI nebo modely. Zavřete karty, pro které agenta nepotřebujete, nebo pro tyto uložené obrazovky vyberte stejného poskytovatele a model.</value>
+  </data>
+  <data name="MainAgentRunFailedBody" xml:space="preserve">
+    <value>Agent v pracovním prostoru „{workspace}“ se zastavil s chybou. Otevřete panel agenta a podívejte se, co se pokazilo.</value>
+  </data>
+  <data name="MainAgentRunFailedTitle" xml:space="preserve">
+    <value>Spuštění agenta selhalo</value>
+  </data>
+  <data name="MainAgentRunning" xml:space="preserve">
+    <value>Spuštěno</value>
+  </data>
+  <data name="MainAgentScreenAllowBeforeSending" xml:space="preserve">
+    <value>Před odesláním otevřete uloženou obrazovku na kartě, zkontrolujte ji a povolte agentovi její používání.</value>
+  </data>
+  <data name="MainAgentScreenAllowed" xml:space="preserve">
+    <value>Agent může používat kartu „{tab}“ ({panels}). Pozdější změny uložené obrazovky nezmění, kterou kartu agent používá.</value>
+  </data>
+  <data name="MainAgentScreenChanged" xml:space="preserve">
+    <value>Uložená obrazovka se změnila nebo byla odstraněna. Vyberte ji znovu a zkontrolujte ji.</value>
+  </data>
+  <data name="MainAgentScreenChangedBeforeOpening" xml:space="preserve">
+    <value>Uložená obrazovka se změnila nebo byla odstraněna. Před otevřením na kartě ji vyberte znovu.</value>
+  </data>
+  <data name="MainAgentScreenMismatch" xml:space="preserve">
+    <value>Nová karta již neodpovídá uložené obrazovce, takže agent nemá přístup. Vyberte uloženou obrazovku znovu.</value>
+  </data>
+  <data name="MainAgentScreenNoAccess" xml:space="preserve">
+    <value>Výběr uložené obrazovky agentovi přístup nedává. Otevřete ji na kartě, zkontrolujte kartu a poté agentovi povolte její používání.</value>
+  </data>
+  <data name="MainAgentScreenOpenCanceled" xml:space="preserve">
+    <value>Otevírání uložené obrazovky bylo zrušeno. Agent nemá přístup.</value>
+  </data>
+  <data name="MainAgentScreenOpenFailed" xml:space="preserve">
+    <value>Asura nemohla otevřít uloženou obrazovku na kartě, takže agent nemá přístup. Zkuste to znovu.</value>
+  </data>
+  <data name="MainAgentScreenOpenFailedWithReason" xml:space="preserve">
+    <value>Asura nemohla otevřít uloženou obrazovku na kartě, takže agent nemá přístup. {reason}</value>
+  </data>
+  <data name="MainAgentScreenOpenFirst" xml:space="preserve">
+    <value>Než agentovi povolíte používat uloženou obrazovku, otevřete ji na kartě.</value>
+  </data>
+  <data name="MainAgentScreenOpened" xml:space="preserve">
+    <value>Otevřena karta „{tab}“ ({panels}). Zkontrolujte kartu a poté agentovi povolte její používání.</value>
+  </data>
+  <data name="MainAgentScreenOpening" xml:space="preserve">
+    <value>Otevírání obrazovky „{screen}“ na nové kartě. Agent zatím nemá přístup.</value>
+  </data>
+  <data name="MainAgentScreenSelected" xml:space="preserve">
+    <value>Vybrána obrazovka „{screen}“. Agent zatím nemá přístup. Otevřete ji na kartě, zkontrolujte kartu a poté agentovi povolte její používání.</value>
+  </data>
+  <data name="MainAgentScreenTabClosed" xml:space="preserve">
+    <value>Karta, kterou měl agent povoleno používat, již není otevřená. Otevřete uloženou obrazovku znovu a zkontrolujte ji.</value>
+  </data>
+  <data name="MainAgentScreenTabNotVisible" xml:space="preserve">
+    <value>Karta, kterou jste zkontrolovali, již není aktivní. Vraťte se na ni nebo otevřete uloženou obrazovku znovu.</value>
+  </data>
+  <data name="MainAgentScreenUnavailable" xml:space="preserve">
+    <value>Tato uložená obrazovka již není k dispozici. Vyberte jinou.</value>
+  </data>
+  <data name="MainAgentTabClosed" xml:space="preserve">
+    <value>Karta, ve které měl agent pracovat, byla zavřena. Vyberte, kde má pracovat, a odešlete zprávu znovu.</value>
+  </data>
+  <data name="MainAgentWaitingForAnswer" xml:space="preserve">
+    <value>Čekání na vaši odpověď</value>
+  </data>
+  <data name="MainAgentWaitingForApproval" xml:space="preserve">
+    <value>Čekání na schválení</value>
+  </data>
+  <data name="MainAgentWaitingForPermission" xml:space="preserve">
+    <value>Čekání na systémové oprávnění</value>
+  </data>
+  <data name="MainAgentWorkingInPanel" xml:space="preserve">
+    <value>V tomto panelu pracuje AI agent</value>
+  </data>
+  <data name="MainAppearanceAppPreviewActive" xml:space="preserve">
+    <value>Náhled vzhledu aplikace je aktivní.</value>
+  </data>
+  <data name="MainAppearanceAppRestored" xml:space="preserve">
+    <value>Uložený vzhled aplikace byl obnoven.</value>
+  </data>
+  <data name="MainAppearanceAppSaved" xml:space="preserve">
+    <value>Vzhled aplikace byl uložen.</value>
+  </data>
+  <data name="MainAppearanceAppSavedAutomatically" xml:space="preserve">
+    <value>Vzhled aplikace byl automaticky uložen.</value>
+  </data>
+  <data name="MainAppearancePreviewIntro" xml:space="preserve">
+    <value>Prohlédněte si náhled změn a poté každou sekci samostatně použijte nebo zrušte.</value>
+  </data>
+  <data name="MainAppearanceSavesAutomatically" xml:space="preserve">
+    <value>Vzhled se ukládá automaticky.</value>
+  </data>
+  <data name="MainAppearanceTerminalPreviewActive" xml:space="preserve">
+    <value>Náhled vzhledu terminálu je aktivní.</value>
+  </data>
+  <data name="MainAppearanceTerminalRestored" xml:space="preserve">
+    <value>Uložený vzhled terminálu byl obnoven.</value>
+  </data>
+  <data name="MainBrowserConnectionNotInCatalog" xml:space="preserve">
+    <value>Připojení prohlížeče již není v katalogu. Opravte uloženou obrazovku pomocí místního nebo SSH připojení.</value>
+  </data>
+  <data name="MainBrowserEngineMissing" xml:space="preserve">
+    <value>Toto sestavení Asury neobsahuje jádro prohlížeče. Chcete-li přidávat panely prohlížeče, nainstalujte plné sestavení.</value>
+  </data>
+  <data name="MainBrowserLinkFailed" xml:space="preserve">
+    <value>Prohlížeč nemohl odkaz otevřít. Zkuste jej otevřít znovu.</value>
+  </data>
+  <data name="MainBrowserNeedsLocalOrSsh" xml:space="preserve">
+    <value>Prohlížeč může používat pouze místní nebo SSH připojení.</value>
+  </data>
+  <data name="MainBrowserNeedsTab" xml:space="preserve">
+    <value>Nejprve otevřete kartu a poté do ní přidejte panel prohlížeče.</value>
+  </data>
+  <data name="MainBrowserRouteGone" xml:space="preserve">
+    <value>Trasa prohlížeče používaná touto stránkou již není k dispozici.</value>
+  </data>
+  <data name="MainBrowserRouteNotLocalOrSsh" xml:space="preserve">
+    <value>Tato trasa prohlížeče není místní ani SSH připojení.</value>
+  </data>
+  <data name="MainBrowserStartFailedReopen" xml:space="preserve">
+    <value>Prohlížeč se nepodařilo spustit. Zavřete panel a otevřete jej znovu.</value>
+  </data>
+  <data name="MainBrowserStartFailedRestart" xml:space="preserve">
+    <value>Prohlížeč se nepodařilo spustit. Restartujte Asuru a zkuste to znovu.</value>
+  </data>
+  <data name="MainBrowserTitle" xml:space="preserve">
+    <value>Prohlížeč</value>
+  </data>
+  <data name="MainBrowserUnavailable" xml:space="preserve">
+    <value>Vestavěný prohlížeč není v tomto sestavení k dispozici.</value>
+  </data>
+  <data name="MainBuildLacksDatabase" xml:space="preserve">
+    <value>Toto sestavení Asury neobsahuje databázové ovladače.</value>
+  </data>
+  <data name="MainBuildLacksDocker" xml:space="preserve">
+    <value>Toto sestavení Asury neobsahuje podporu Dockeru.</value>
+  </data>
+  <data name="MainBuildLacksGit" xml:space="preserve">
+    <value>Toto sestavení Asury neobsahuje podporu Gitu.</value>
+  </data>
+  <data name="MainChooseDatabaseConnection" xml:space="preserve">
+    <value>Vyberte databázové připojení z výběru v panelu.</value>
+  </data>
+  <data name="MainChooseIsolatedWorkspace" xml:space="preserve">
+    <value>Vyberte uložený izolovaný pracovní prostor, jehož prostředí chcete znovu vytvořit.</value>
+  </data>
+  <data name="MainCloseEditorBeforeSavedTab" xml:space="preserve">
+    <value>Před přidáním uložené karty zavřete aktuální editor.</value>
+  </data>
+  <data name="MainCloseOverlayBeforeChangingTabs" xml:space="preserve">
+    <value>Před přepnutím karet zavřete aktuální překryvné okno.</value>
+  </data>
+  <data name="MainCloseOverlayBeforeCreatingTab" xml:space="preserve">
+    <value>Před vytvořením karty zavřete aktuální překryvné okno.</value>
+  </data>
+  <data name="MainCloseOverlayBeforeTerminalTab" xml:space="preserve">
+    <value>Před vytvořením karty terminálu zavřete aktuální překryvné okno.</value>
+  </data>
+  <data name="MainCommandNotAvailableHere" xml:space="preserve">
+    <value>Zde není k dispozici</value>
+  </data>
+  <data name="MainCommandPaletteAction" xml:space="preserve">
+    <value>{shortcut}  Hledat</value>
+  </data>
+  <data name="MainCommandPaletteSettingsAction" xml:space="preserve">
+    <value>{shortcut}  Hledání a příkazy</value>
+  </data>
+  <data name="MainConfiguredRoot" xml:space="preserve">
+    <value>Nakonfigurovaný kořenový adresář</value>
+  </data>
+  <data name="MainConnectionCannotOpenPanel" xml:space="preserve">
+    <value>Připojení „{connection}“ nemůže otevřít panel {panel}. Zvolte jiné připojení.</value>
+  </data>
+  <data name="MainConnectionCantOpenFiles" xml:space="preserve">
+    <value>Toto připojení nemůže otevřít panel Soubory. Vyberte připojení souborů z výběru v panelu.</value>
+  </data>
+  <data name="MainConnectionMissing" xml:space="preserve">
+    <value>Toto připojení již neexistuje.</value>
+  </data>
+  <data name="MainConnectionStillStarting" xml:space="preserve">
+    <value>Připojení se stále spouští.</value>
+  </data>
+  <data name="MainConnectionUnavailableOnPlatform" xml:space="preserve">
+    <value>Toto připojení není na této platformě k dispozici.</value>
+  </data>
+  <data name="MainDatabaseConnectionMissing" xml:space="preserve">
+    <value>Toto databázové připojení již neexistuje.</value>
+  </data>
+  <data name="MainDatabaseDriversUnavailable" xml:space="preserve">
+    <value>Databázové ovladače nejsou v tomto sestavení k dispozici.</value>
+  </data>
+  <data name="MainDatabaseDriversUnavailableStatus" xml:space="preserve">
+    <value>Databázové ovladače nejsou v tomto sestavení k dispozici</value>
+  </data>
+  <data name="MainDatabasePanelChangedBeforeSwitch" xml:space="preserve">
+    <value>Databázový panel se změnil dříve, než bylo možné přepnout jeho připojení.</value>
+  </data>
+  <data name="MainDatabasePanelClosed" xml:space="preserve">
+    <value>Tento databázový panel již není otevřený.</value>
+  </data>
+  <data name="MainDatabaseTitle" xml:space="preserve">
+    <value>Databáze</value>
+  </data>
+  <data name="MainDefaultLocalShell" xml:space="preserve">
+    <value>Výchozí místní shell</value>
+  </data>
+  <data name="MainDefinitionBundleIntro" xml:space="preserve">
+    <value>Exporty zahrnují uložená nastavení, ale ne přihlašovací údaje ani obsah terminálu.</value>
+  </data>
+  <data name="MainDockerContainerDetail" xml:space="preserve">
+    <value>Kontejner {container}</value>
+  </data>
+  <data name="MainDockerNeedsLocalOrSsh" xml:space="preserve">
+    <value>Panel Docker může používat pouze místní nebo SSH připojení.</value>
+  </data>
+  <data name="MainDockerPanelClosed" xml:space="preserve">
+    <value>Tento panel Docker již není otevřený.</value>
+  </data>
+  <data name="MainDockerPanelConnectionUnavailable" xml:space="preserve">
+    <value>Připojení panelu Docker již není k dispozici.</value>
+  </data>
+  <data name="MainDockerPanelsNeedLocalOrSsh" xml:space="preserve">
+    <value>Panely Docker mohou používat pouze místní nebo SSH připojení.</value>
+  </data>
+  <data name="MainDockerUnavailable" xml:space="preserve">
+    <value>Podpora Dockeru není v tomto sestavení k dispozici.</value>
+  </data>
+  <data name="MainEnvironmentRecreateCanceled" xml:space="preserve">
+    <value>Opětovné vytvoření prostředí pracovního prostoru bylo zrušeno.</value>
+  </data>
+  <data name="MainEnvironmentRecreateFailed" xml:space="preserve">
+    <value>Asura nemohla pracovní prostor znovu nastavit. Zavřete pracovní prostor a znovu jej otevřete.</value>
+  </data>
+  <data name="MainFileConnectionMissing" xml:space="preserve">
+    <value>Toto připojení souborů již neexistuje.</value>
+  </data>
+  <data name="MainFileConnectionNotReady" xml:space="preserve">
+    <value>Toto připojení souborů ještě není připraveno.</value>
+  </data>
+  <data name="MainFileConnectionsUnavailable" xml:space="preserve">
+    <value>Připojení souborů nejsou v tomto sestavení k dispozici</value>
+  </data>
+  <data name="MainFilesNeedWorkspaceOrConnection" xml:space="preserve">
+    <value>Nejprve otevřete pracovní prostor nebo uložte připojení.</value>
+  </data>
+  <data name="MainFilesPanelChangedBeforeSwitch" xml:space="preserve">
+    <value>Panel Soubory se změnil dříve, než bylo možné přepnout jeho připojení.</value>
+  </data>
+  <data name="MainFilesPanelClosed" xml:space="preserve">
+    <value>Tento panel Soubory již není otevřený.</value>
+  </data>
+  <data name="MainFilesPanelNoSession" xml:space="preserve">
+    <value>Tento panel Soubory nemá žádnou hostovanou relaci k zavření.</value>
+  </data>
+  <data name="MainGitHostConnectionMissing" xml:space="preserve">
+    <value>Uložené připojení, které toto připojení Git používá, již neexistuje. Upravte připojení Git a znovu vyberte jeho SSH připojení.</value>
+  </data>
+  <data name="MainGitNeedsLocalOrSsh" xml:space="preserve">
+    <value>Panel Git může používat pouze místní nebo SSH připojení.</value>
+  </data>
+  <data name="MainGitPanelConnectionUnavailable" xml:space="preserve">
+    <value>Připojení panelu Git již není k dispozici.</value>
+  </data>
+  <data name="MainGitPanelsNeedLocalOrSsh" xml:space="preserve">
+    <value>Panely Git mohou používat pouze místní nebo SSH připojení.</value>
+  </data>
+  <data name="MainGitUnavailable" xml:space="preserve">
+    <value>Podpora Gitu není v tomto sestavení k dispozici.</value>
+  </data>
+  <data name="MainInvalidStartupLocation" xml:space="preserve">
+    <value>Tento panel má neplatné počáteční umístění. Opravte uloženou obrazovku pomocí umístění podporovaného jejím poskytovatelem souborů.</value>
+  </data>
+  <data name="MainInvalidStartupUrl" xml:space="preserve">
+    <value>Tento panel má neplatnou počáteční adresu URL. Opravte uloženou obrazovku pomocí úplné adresy HTTP nebo HTTPS.</value>
+  </data>
+  <data name="MainIsolationChangedWhileOpen" xml:space="preserve">
+    <value>Izolace pracovního prostoru se změnila, když byl tento pracovní prostor otevřený. Zavřete jej a znovu otevřete, aby se nové nastavení izolace projevilo.</value>
+  </data>
+  <data name="MainIsolationChangedWhileOpening" xml:space="preserve">
+    <value>Izolace pracovního prostoru nebo připojení hostitele se změnily během otevírání pracovního prostoru. Otevřete jej znovu, aby se použila uložená konfigurace.</value>
+  </data>
+  <data name="MainIsolationChangedWhileRecovering" xml:space="preserve">
+    <value>Izolace pracovního prostoru nebo připojení hostitele se změnily během přípravy obnovení. Zahoďte snímek pro obnovení nebo jej obnovte znovu s uloženou konfigurací.</value>
+  </data>
+  <data name="MainIsolationChangedWhileRestoring" xml:space="preserve">
+    <value>Izolace pracovního prostoru nebo připojení hostitele se změnily během obnovování pracovního prostoru. Obnovte jej znovu, aby se použila uložená konfigurace.</value>
+  </data>
+  <data name="MainIsolationRestartFailed" xml:space="preserve">
+    <value>Asura nemohla restartovat pracovní prostor, aby použila jeho nové nastavení izolace. Zavřete pracovní prostor a znovu jej otevřete.</value>
+  </data>
+  <data name="MainIsolationServicesUnavailable" xml:space="preserve">
+    <value>Služby izolace pracovního prostoru nejsou v tomto sestavení aplikace k dispozici. Na hostiteli nebyl spuštěn žádný proces.</value>
+  </data>
+  <data name="MainIsolationUnavailableOnHost" xml:space="preserve">
+    <value>Izolace pracovního prostoru není na tomto hostiteli k dispozici.</value>
+  </data>
+  <data name="MainLauncherShortcutSummary" xml:space="preserve">
+    <value>{workspaces} pracovní prostory   {settings} nastavení   {search} hledání</value>
+  </data>
+  <data name="MainLayoutSaveFailed" xml:space="preserve">
+    <value>Asura nemohla uložit rozvržení pracovního prostoru. Zkuste to znovu.</value>
+  </data>
+  <data name="MainLocalConnectionMissing" xml:space="preserve">
+    <value>Místní připojení již neexistuje.</value>
+  </data>
+  <data name="MainLocalSystemWorkspaceName" xml:space="preserve">
+    <value>Místní systém</value>
+  </data>
+  <data name="MainMcpAddMissingCredentials" xml:space="preserve">
+    <value>{count, plural, one {Přidejte chybějící přihlašovací údaj.} few {Přidejte # chybějící přihlašovací údaje.} other {Přidejte # chybějících přihlašovacích údajů.}}</value>
+  </data>
+  <data name="MainMcpChangedBeforeTest" xml:space="preserve">
+    <value>Server MCP se změnil dříve, než mohl test začít.</value>
+  </data>
+  <data name="MainMcpChooseTool" xml:space="preserve">
+    <value>Před povolením tohoto serveru vyberte alespoň jeden nástroj.</value>
+  </data>
+  <data name="MainMcpCleanupUncertain" xml:space="preserve">
+    <value>Vyčištění nejisté</value>
+  </data>
+  <data name="MainMcpCleanupUncertainDetail" xml:space="preserve">
+    <value>Předchozí proces MCP může stále běžet. Před dalším pokusem restartujte Asuru.</value>
+  </data>
+  <data name="MainMcpCredentialMissing" xml:space="preserve">
+    <value>Chybí přihlašovací údaj</value>
+  </data>
+  <data name="MainMcpDegraded" xml:space="preserve">
+    <value>Omezený provoz</value>
+  </data>
+  <data name="MainMcpEnabledForRuns" xml:space="preserve">
+    <value>Povoleno pro nová spuštění</value>
+  </data>
+  <data name="MainMcpFailed" xml:space="preserve">
+    <value>Selhalo</value>
+  </data>
+  <data name="MainMcpHealthy" xml:space="preserve">
+    <value>V pořádku</value>
+  </data>
+  <data name="MainMcpLastTestPassed" xml:space="preserve">
+    <value>Poslední test prošel</value>
+  </data>
+  <data name="MainMcpNoTools" xml:space="preserve">
+    <value>Žádné povolené nástroje</value>
+  </data>
+  <data name="MainMcpReady" xml:space="preserve">
+    <value>Připraveno.</value>
+  </data>
+  <data name="MainMcpReviewSettings" xml:space="preserve">
+    <value>Před testováním nebo zapnutím tohoto serveru zkontrolujte jeho nastavení.</value>
+  </data>
+  <data name="MainMcpStarting" xml:space="preserve">
+    <value>Spouštění</value>
+  </data>
+  <data name="MainMcpStopped" xml:space="preserve">
+    <value>Zastaveno</value>
+  </data>
+  <data name="MainMcpTestCanceled" xml:space="preserve">
+    <value>Test serveru MCP byl zrušen.</value>
+  </data>
+  <data name="MainMcpTestFailed" xml:space="preserve">
+    <value>Asura nemohla dokončit testování serveru MCP. Zkuste to znovu.</value>
+  </data>
+  <data name="MainMcpTestMismatch" xml:space="preserve">
+    <value>Výsledek testu neodpovídal uloženému nastavení serveru.</value>
+  </data>
+  <data name="MainMcpTestOnly" xml:space="preserve">
+    <value>Tento server můžete otestovat, ale agent jej nemůže používat.</value>
+  </data>
+  <data name="MainMcpTestPassedDetail" xml:space="preserve">
+    <value>Otestováno {completed}. Nalezeno: {discovered}; {enabled}</value>
+  </data>
+  <data name="MainMcpTestPassedDetailNoTools" xml:space="preserve">
+    <value>Otestováno {completed}. Nalezeno: {discovered}; {enabled} Pro spuštění agenta nejsou povoleny žádné nástroje.</value>
+  </data>
+  <data name="MainMcpTestUnavailable" xml:space="preserve">
+    <value>Test není k dispozici</value>
+  </data>
+  <data name="MainMcpTesting" xml:space="preserve">
+    <value>Testování</value>
+  </data>
+  <data name="MainMcpTestingDetail" xml:space="preserve">
+    <value>Testování připojení a načítání jeho nástrojů…</value>
+  </data>
+  <data name="MainMcpTrustedDisabled" xml:space="preserve">
+    <value>Důvěryhodný · zakázáno pro spuštění</value>
+  </data>
+  <data name="MainMcpUntrusted" xml:space="preserve">
+    <value>Nedůvěryhodný</value>
+  </data>
+  <data name="MainMonitoredConnectionNotInCatalog" xml:space="preserve">
+    <value>Připojení, které tento panel monitoruje, již není v katalogu. Opravte uloženou obrazovku pomocí připojení, které stále existuje, nebo jej z panelu odeberte pro monitorování místního hostitele.</value>
+  </data>
+  <data name="MainNewWorkspace" xml:space="preserve">
+    <value>Nový pracovní prostor</value>
+  </data>
+  <data name="MainOpenDocker" xml:space="preserve">
+    <value>Otevřít Docker</value>
+  </data>
+  <data name="MainOpenFiles" xml:space="preserve">
+    <value>Otevřít Soubory</value>
+  </data>
+  <data name="MainOpenGit" xml:space="preserve">
+    <value>Otevřít Git</value>
+  </data>
+  <data name="MainOpenKubernetes" xml:space="preserve">
+    <value>Otevřít Kubernetes</value>
+  </data>
+  <data name="MainOpenLocalWorkspaceBeforeCreatingTab" xml:space="preserve">
+    <value>Před vytvořením karty otevřete pracovní prostor s místním připojením.</value>
+  </data>
+  <data name="MainOpenProcesses" xml:space="preserve">
+    <value>Otevřít Procesy</value>
+  </data>
+  <data name="MainOpenStatistics" xml:space="preserve">
+    <value>Otevřít Statistiky</value>
+  </data>
+  <data name="MainOpenTabBeforeAddingBrowser" xml:space="preserve">
+    <value>Před přidáním panelu prohlížeče otevřete kartu pracovního prostoru.</value>
+  </data>
+  <data name="MainOpenTabBeforeAddingDatabase" xml:space="preserve">
+    <value>Před přidáním databázového panelu otevřete kartu pracovního prostoru.</value>
+  </data>
+  <data name="MainOpenTabBeforeAddingDocker" xml:space="preserve">
+    <value>Před přidáním panelu Docker otevřete kartu pracovního prostoru.</value>
+  </data>
+  <data name="MainOpenTabBeforeAddingFiles" xml:space="preserve">
+    <value>Před přidáním panelu Soubory otevřete kartu pracovního prostoru.</value>
+  </data>
+  <data name="MainOpenTabBeforeAddingGit" xml:space="preserve">
+    <value>Před přidáním panelu Git otevřete kartu pracovního prostoru.</value>
+  </data>
+  <data name="MainOpenTabBeforeAddingPanel" xml:space="preserve">
+    <value>Před přidáním panelu otevřete kartu pracovního prostoru.</value>
+  </data>
+  <data name="MainOpenTabBeforeAddingProcesses" xml:space="preserve">
+    <value>Před přidáním panelu Procesy otevřete kartu pracovního prostoru.</value>
+  </data>
+  <data name="MainOpenTabBeforeAddingStatistics" xml:space="preserve">
+    <value>Před přidáním panelu Statistiky otevřete kartu pracovního prostoru.</value>
+  </data>
+  <data name="MainOpenTabBeforeSplittingPanel" xml:space="preserve">
+    <value>Před rozdělením panelu otevřete kartu pracovního prostoru.</value>
+  </data>
+  <data name="MainOpenTerminal" xml:space="preserve">
+    <value>Otevřít Terminál</value>
+  </data>
+  <data name="MainOpenWorkspaceBeforeAddingPanel" xml:space="preserve">
+    <value>Před přidáním panelu otevřete pracovní prostor.</value>
+  </data>
+  <data name="MainOpenWorkspaceBeforeConnectionTab" xml:space="preserve">
+    <value>Před přidáním uloženého připojení jako karty otevřete pracovní prostor.</value>
+  </data>
+  <data name="MainOpenWorkspaceBeforeCreatingTab" xml:space="preserve">
+    <value>Před vytvořením karty otevřete pracovní prostor.</value>
+  </data>
+  <data name="MainOpenWorkspaceBeforeDatabaseTab" xml:space="preserve">
+    <value>Před otevřením karty databáze otevřete pracovní prostor.</value>
+  </data>
+  <data name="MainOpenWorkspaceBeforeObjectPanel" xml:space="preserve">
+    <value>Před otevřením objektu v panelu otevřete pracovní prostor.</value>
+  </data>
+  <data name="MainOpenWorkspaceBeforeObjectTab" xml:space="preserve">
+    <value>Před otevřením objektu na kartě otevřete pracovní prostor.</value>
+  </data>
+  <data name="MainOpenWorkspaceBeforeScreenTab" xml:space="preserve">
+    <value>Před přidáním uložené obrazovky jako karty otevřete pracovní prostor.</value>
+  </data>
+  <data name="MainPanelCantSwitchConnection" xml:space="preserve">
+    <value>Tento typ panelu nepodporuje přepínání připojení.</value>
+  </data>
+  <data name="MainPanelChangedBeforeSwitch" xml:space="preserve">
+    <value>Panel se změnil dříve, než bylo možné přepnout jeho připojení.</value>
+  </data>
+  <data name="MainPanelClosed" xml:space="preserve">
+    <value>Tento panel již není otevřený.</value>
+  </data>
+  <data name="MainPanelConnectionUnavailable" xml:space="preserve">
+    <value>Tento panel odkazuje na připojení, které není k dispozici. Opravte uloženou obrazovku v Nastavení.</value>
+  </data>
+  <data name="MainPanelFallbackTitle" xml:space="preserve">
+    <value>Panel</value>
+  </data>
+  <data name="MainPanelTypeUnavailableInBuild" xml:space="preserve">
+    <value>Panely typu {panel} nejsou v této verzi Asury k dispozici.</value>
+  </data>
+  <data name="MainRecentKindUnsupported" xml:space="preserve">
+    <value>Tento typ nedávné relace zde nelze znovu otevřít.</value>
+  </data>
+  <data name="MainRecentSourceUnavailable" xml:space="preserve">
+    <value>Pracovní prostor nebo obrazovka, ze které tato relace pochází, již neexistuje nebo není v tomto počítači dostupná.</value>
+  </data>
+  <data name="MainRecoveredBrowserAddressInvalid" xml:space="preserve">
+    <value>Obnovená adresa prohlížeče je neplatná.</value>
+  </data>
+  <data name="MainRecoveredBrowserConnectionUnavailable" xml:space="preserve">
+    <value>Obnovené připojení prohlížeče již není k dispozici.</value>
+  </data>
+  <data name="MainRecoveredBrowserProfileUnavailable" xml:space="preserve">
+    <value>Obnovený profil prohlížeče není k dispozici. {reason}</value>
+  </data>
+  <data name="MainRecoveredDockerUnavailable" xml:space="preserve">
+    <value>Obnovené připojení Docker již není k dispozici.</value>
+  </data>
+  <data name="MainRecoveredGitUnavailable" xml:space="preserve">
+    <value>Obnovené připojení Git již není k dispozici.</value>
+  </data>
+  <data name="MainRecoveredLayoutName" xml:space="preserve">
+    <value>Obnovené rozvržení relace</value>
+  </data>
+  <data name="MainRecoveredMonitorUnavailable" xml:space="preserve">
+    <value>Obnovené připojení monitorování již není k dispozici.</value>
+  </data>
+  <data name="MainRecoveredPanelTypeUnavailable" xml:space="preserve">
+    <value>Tento obnovený typ panelu není v aktuálním sestavení k dispozici.</value>
+  </data>
+  <data name="MainRecoveredTerminalUnavailable" xml:space="preserve">
+    <value>Obnovené připojení terminálu již není k dispozici. Opravte připojení nebo jej vytvořte znovu a poté panel znovu otevřete.</value>
+  </data>
+  <data name="MainRecoveryInvalidTarget" xml:space="preserve">
+    <value>Stav obnovení obsahuje neplatný cíl.</value>
+  </data>
+  <data name="MainRecoveryReopenFailed" xml:space="preserve">
+    <value>Asura nemohla znovu otevřít to, co bylo otevřeno dříve. Otevřete své pracovní prostory znovu z postranního panelu.</value>
+  </data>
+  <data name="MainRedisUnavailable" xml:space="preserve">
+    <value>Podpora Redis není v tomto sestavení k dispozici.</value>
+  </data>
+  <data name="MainRestorePreferenceLoadFailed" xml:space="preserve">
+    <value>Asura nemohla načíst nastavení pro obnovení oken. Zkontrolujte jej v Nastavení.</value>
+  </data>
+  <data name="MainRestorePreferenceSaveFailed" xml:space="preserve">
+    <value>Asura nemohla uložit nastavení pro obnovení oken. Zkuste to znovu.</value>
+  </data>
+  <data name="MainRestoreReadFailed" xml:space="preserve">
+    <value>Asura nemohla přečíst, co bylo otevřeno dříve. Otevřete své pracovní prostory znovu z postranního panelu.</value>
+  </data>
+  <data name="MainRestoreWindowsFailed" xml:space="preserve">
+    <value>Asura nemohla obnovit vaše předchozí okna. Otevřete své pracovní prostory znovu z postranního panelu.</value>
+  </data>
+  <data name="MainRestoringWorkspace" xml:space="preserve">
+    <value>Obnovování panelů a připojení pracovního prostoru…</value>
+  </data>
+  <data name="MainRouteMissing" xml:space="preserve">
+    <value>Tato trasa již neexistuje.</value>
+  </data>
+  <data name="MainSavedDatabaseConnectionMissing" xml:space="preserve">
+    <value>Uložené databázové připojení již neexistuje.</value>
+  </data>
+  <data name="MainScreenDefaultDescription" xml:space="preserve">
+    <value>Znovupoužitelná obrazovka</value>
+  </data>
+  <data name="MainScreenMissing" xml:space="preserve">
+    <value>Tato uložená obrazovka již neexistuje.</value>
+  </data>
+  <data name="MainScreenMissingLayout" xml:space="preserve">
+    <value>Chybějící rozvržení</value>
+  </data>
+  <data name="MainSearchConnectionCategory" xml:space="preserve">
+    <value>Připojení · {kind}</value>
+  </data>
+  <data name="MainSearchRecentCategory" xml:space="preserve">
+    <value>Nedávná relace · {kind}</value>
+  </data>
+  <data name="MainSearchScreenCategory" xml:space="preserve">
+    <value>Uložená obrazovka · {layout}</value>
+  </data>
+  <data name="MainSelectRunningContainer" xml:space="preserve">
+    <value>Před otevřením shellu vyberte spuštěný kontejner.</value>
+  </data>
+  <data name="MainSftpDetail" xml:space="preserve">
+    <value>Připojení SSH {connection} · {root}</value>
+  </data>
+  <data name="MainSshTunnelMissing" xml:space="preserve">
+    <value>Toto připojení SSH tunelu již neexistuje.</value>
+  </data>
+  <data name="MainTabMoved" xml:space="preserve">
+    <value>Karta „{tab}“ přesunuta na pozici {position, number} z {count, number}.</value>
+  </data>
+  <data name="MainTerminalAddNeedsLocal" xml:space="preserve">
+    <value>Před přidáním panelu terminálu otevřete pracovní prostor s místním připojením.</value>
+  </data>
+  <data name="MainTerminalChangedBeforeSwitch" xml:space="preserve">
+    <value>Terminál se změnil dříve, než bylo možné přepnout jeho připojení.</value>
+  </data>
+  <data name="MainTerminalPanelClosed" xml:space="preserve">
+    <value>Tento panel terminálu již není otevřený.</value>
+  </data>
+  <data name="MainTerminalSplitNeedsLocal" xml:space="preserve">
+    <value>Před rozdělením panelu terminálu otevřete pracovní prostor s místním připojením.</value>
+  </data>
+  <data name="MainTerminalTitle" xml:space="preserve">
+    <value>Terminál</value>
+  </data>
+  <data name="MainTunnelPasswordNeedsSave" xml:space="preserve">
+    <value>Hesla tunelu jsou uložena v úložišti {store}. Chcete-li použít tunel s heslem, připojení uložte.</value>
+  </data>
+  <data name="MainTurnedOffInSettings" xml:space="preserve">
+    <value>Vypnuto v Nastavení</value>
+  </data>
+  <data name="MainUnavailableOnPlatform" xml:space="preserve">
+    <value>Na této platformě není k dispozici</value>
+  </data>
+  <data name="MainUnknownPlatform" xml:space="preserve">
+    <value>Neznámá platforma</value>
+  </data>
+  <data name="MainUnsupportedEndpoint" xml:space="preserve">
+    <value>Nepodporovaný koncový bod</value>
+  </data>
+  <data name="MainUnsupportedProvider" xml:space="preserve">
+    <value>Nepodporovaný poskytovatel</value>
+  </data>
+  <data name="MainValidatedOnConnect" xml:space="preserve">
+    <value>Ověřováno při připojení</value>
+  </data>
+  <data name="MainValidatedOnOpen" xml:space="preserve">
+    <value>Ověřováno při otevření</value>
+  </data>
+  <data name="MainVersion" xml:space="preserve">
+    <value>Verze {version}</value>
+  </data>
+  <data name="MainVersionWithBuild" xml:space="preserve">
+    <value>Verze {version} ({build})</value>
+  </data>
+  <data name="MainWorkspaceBusyRestoreAgain" xml:space="preserve">
+    <value>Tento pracovní prostor se již v tomto okně otevírá nebo se ukládá jeho nastavení izolace. Počkejte na dokončení této operace a poté jej obnovte znovu.</value>
+  </data>
+  <data name="MainWorkspaceBusyTryAgain" xml:space="preserve">
+    <value>Tento pracovní prostor se již v tomto okně otevírá nebo se ukládá jeho nastavení izolace. Počkejte na dokončení této operace a zkuste to znovu.</value>
+  </data>
+  <data name="MainWorkspaceConnectionName" xml:space="preserve">
+    <value>Pracovní prostor</value>
+  </data>
+  <data name="MainWorkspaceEnvironmentName" xml:space="preserve">
+    <value>Prostředí pracovního prostoru</value>
+  </data>
+  <data name="MainWorkspaceMissing" xml:space="preserve">
+    <value>Tento pracovní prostor již neexistuje.</value>
+  </data>
+  <data name="MainWorkspaceNoDescription" xml:space="preserve">
+    <value>Bez popisu</value>
+  </data>
+  <data name="MainWorkspacePanelLimit" xml:space="preserve">
+    <value>{count, plural, one {Pracovní prostor může obsahovat nejvýše # panel.} few {Pracovní prostor může obsahovat nejvýše # panely.} other {Pracovní prostor může obsahovat nejvýše # panelů.}}</value>
+  </data>
+  <data name="MainWorkspacePositionUnavailable" xml:space="preserve">
+    <value>Pozice pracovního prostoru {position, number} není k dispozici.</value>
+  </data>
+  <data name="MainWorkspaceSettingsChangedWhileOpening" xml:space="preserve">
+    <value>Nastavení pracovního prostoru se během otevírání změnilo. Zkuste jej otevřít znovu.</value>
+  </data>
+  <data name="MainWorkspacesMenuName" xml:space="preserve">
+    <value>Pracovní prostory</value>
+  </data>
+  <data name="MainWslDistributionDetail" xml:space="preserve">
+    <value>Distribuce {distribution}</value>
+  </data>
+  <data name="MarkdownCopyLink" xml:space="preserve">
+    <value>Kopírovat odkaz</value>
+  </data>
+  <data name="MarkdownOpenLink" xml:space="preserve">
+    <value>Otevřít odkaz</value>
+  </data>
+  <data name="McpBindingEnvironment" xml:space="preserve">
+    <value>Proměnná prostředí</value>
+  </data>
+  <data name="McpBindingHttpHeader" xml:space="preserve">
+    <value>Hlavička HTTP</value>
+  </data>
+  <data name="McpTestButton" xml:space="preserve">
+    <value>Otestovat</value>
+  </data>
+  <data name="McpTestingButton" xml:space="preserve">
+    <value>Testování…</value>
+  </data>
+  <data name="McpTransportStdio" xml:space="preserve">
+    <value>Místní stdio</value>
+  </data>
+  <data name="McpTransportStreamableHttp" xml:space="preserve">
+    <value>Streamable HTTP</value>
+  </data>
+  <data name="NeedsAttentionCount" xml:space="preserve">
+    <value>{count, plural, one {{name}, # vyžaduje pozornost} few {{name}, # vyžadují pozornost} other {{name}, # vyžaduje pozornost}}</value>
+  </data>
+  <data name="OpenFolderAsFilesDescription" xml:space="preserve">
+    <value>Procházet tuto složku</value>
+  </data>
+  <data name="OpenFolderAsListName" xml:space="preserve">
+    <value>Otevřít složku jako</value>
+  </data>
+  <data name="OpenFolderAsNamedTitle" xml:space="preserve">
+    <value>Otevřít „{name}“ jako</value>
+  </data>
+  <data name="OpenFolderAsNotRepository" xml:space="preserve">
+    <value>Není v repozitáři Git</value>
+  </data>
+  <data name="OpenFolderAsRepositoryAt" xml:space="preserve">
+    <value>Repozitář v {path}</value>
+  </data>
+  <data name="OpenFolderAsTerminalDescription" xml:space="preserve">
+    <value>Shell v této složce</value>
+  </data>
+  <data name="OpenFolderAsTitle" xml:space="preserve">
+    <value>Otevřít složku jako</value>
+  </data>
+  <data name="OpenFolderCreateWorkspace" xml:space="preserve">
+    <value>Před otevřením složky vytvořte pracovní prostor.</value>
+  </data>
+  <data name="OpenFolderMissing" xml:space="preserve">
+    <value>V cestě {path} neexistuje žádná složka.</value>
+  </data>
+  <data name="OpenFolderNoWorkspace" xml:space="preserve">
+    <value>Před otevřením složky otevřete pracovní prostor.</value>
+  </data>
+  <data name="OpenFolderNotRepository" xml:space="preserve">
+    <value>{path} není v repozitáři Git.</value>
+  </data>
+  <data name="PaletteCloseName" xml:space="preserve">
+    <value>Zavřít paletu příkazů</value>
+  </data>
+  <data name="PaletteDimmedResultsHint" xml:space="preserve">
+    <value>Ztlumené výsledky teď nelze použít.</value>
+  </data>
+  <data name="PaletteKeyHint" xml:space="preserve">
+    <value>{choose} vybrat · {open} otevřít · {close} zavřít</value>
+  </data>
+  <data name="PaletteListName" xml:space="preserve">
+    <value>Příkazy a cíle spuštění</value>
+  </data>
+  <data name="PaletteNoMatch" xml:space="preserve">
+    <value>Dotazu „{query}“ neodpovídají žádné příkazy ani cíle spuštění.</value>
+  </data>
+  <data name="PaletteNoResults" xml:space="preserve">
+    <value>Žádné výsledky</value>
+  </data>
+  <data name="PaletteNoResultsName" xml:space="preserve">
+    <value>Vyhledávání ve spouštěči nemá žádné výsledky</value>
+  </data>
+  <data name="PaletteNoTargets" xml:space="preserve">
+    <value>Nejsou k dispozici žádné příkazy ani uložené cíle spuštění.</value>
+  </data>
+  <data name="PaletteSearchName" xml:space="preserve">
+    <value>Hledat příkazy a cíle spuštění</value>
+  </data>
+  <data name="PaletteSearchWatermark" xml:space="preserve">
+    <value>Hledat příkazy, připojení, obrazovky, pracovní prostory a relace</value>
+  </data>
+  <data name="PanelCloseName" xml:space="preserve">
+    <value>Zavřít panel</value>
+  </data>
+  <data name="PanelCollapseMenuItem" xml:space="preserve">
+    <value>Sbalit panel</value>
+  </data>
+  <data name="PanelCollapseName" xml:space="preserve">
+    <value>Sbalit tento panel</value>
+  </data>
+  <data name="PanelCollapseTooltip" xml:space="preserve">
+    <value>Sbalit panel</value>
+  </data>
+  <data name="PanelDockBackMenuItem" xml:space="preserve">
+    <value>Vrátit zpět do pracovního prostoru</value>
+  </data>
+  <data name="PanelDockBackName" xml:space="preserve">
+    <value>Vrátit tento panel zpět do pracovního prostoru</value>
+  </data>
+  <data name="PanelDockBackTooltip" xml:space="preserve">
+    <value>Vrátit zpět do pracovního prostoru</value>
+  </data>
+  <data name="PanelDockHandleName" xml:space="preserve">
+    <value>Změnit pořadí panelu</value>
+  </data>
+  <data name="PanelDockHandleTooltip" xml:space="preserve">
+    <value>Přetažením změňte uspořádání</value>
+  </data>
+  <data name="PanelExpandMenuItem" xml:space="preserve">
+    <value>Rozbalit panel</value>
+  </data>
+  <data name="PanelExpandName" xml:space="preserve">
+    <value>Rozbalit tento panel</value>
+  </data>
+  <data name="PanelMoreActions" xml:space="preserve">
+    <value>Další akce panelu</value>
+  </data>
+  <data name="PanelMoveChangedMeanwhile" xml:space="preserve">
+    <value>Pracovní prostor se změnil dříve, než se panel stihl přesunout. Zkuste jej přetáhnout znovu.</value>
+  </data>
+  <data name="PanelMoveToTabFailed" xml:space="preserve">
+    <value>Panel se nepodařilo přesunout na tuto kartu. Zkuste to znovu.</value>
+  </data>
+  <data name="PanelPopOutMenuItem" xml:space="preserve">
+    <value>Přesunout do vlastního okna</value>
+  </data>
+  <data name="PanelPopOutName" xml:space="preserve">
+    <value>Přesunout tento panel do vlastního okna</value>
+  </data>
+  <data name="PanelPopOutTooltip" xml:space="preserve">
+    <value>Přesunout do vlastního okna</value>
+  </data>
+  <data name="PanelResizeName" xml:space="preserve">
+    <value>Změnit velikost tohoto panelu</value>
+  </data>
+  <data name="PanelRestoreAllMenuItem" xml:space="preserve">
+    <value>Obnovit všechny panely</value>
+  </data>
+  <data name="PanelRestoreAllName" xml:space="preserve">
+    <value>Obnovit všechny panely</value>
+  </data>
+  <data name="PanelSplitHorizontalMenuItem" xml:space="preserve">
+    <value>Rozdělit vlevo a vpravo</value>
+  </data>
+  <data name="PanelSplitHorizontalName" xml:space="preserve">
+    <value>Rozdělit tento panel vlevo a vpravo</value>
+  </data>
+  <data name="PanelSplitHorizontalTooltip" xml:space="preserve">
+    <value>Rozdělit vlevo/vpravo</value>
+  </data>
+  <data name="PanelSplitVerticalMenuItem" xml:space="preserve">
+    <value>Rozdělit nahoru a dolů</value>
+  </data>
+  <data name="PanelSplitVerticalName" xml:space="preserve">
+    <value>Rozdělit tento panel nahoru a dolů</value>
+  </data>
+  <data name="PanelSplitVerticalTooltip" xml:space="preserve">
+    <value>Rozdělit nahoru/dolů</value>
+  </data>
+  <data name="PanelTypeBrowser" xml:space="preserve">
+    <value>Prohlížeč</value>
+  </data>
+  <data name="PanelTypeBrowserDescription" xml:space="preserve">
+    <value>Webové stránky v panelu vedle vaší práce</value>
+  </data>
+  <data name="PanelTypeDatabase" xml:space="preserve">
+    <value>Databáze</value>
+  </data>
+  <data name="PanelTypeDatabaseDescription" xml:space="preserve">
+    <value>Dotazování na SQLite, PostgreSQL nebo MySQL</value>
+  </data>
+  <data name="PanelTypeDockerDescription" xml:space="preserve">
+    <value>Kontejnery, obrazy, svazky a sítě</value>
+  </data>
+  <data name="PanelTypeFiles" xml:space="preserve">
+    <value>Soubory</value>
+  </data>
+  <data name="PanelTypeFilesDescription" xml:space="preserve">
+    <value>Procházení souborů zde nebo na uloženém připojení</value>
+  </data>
+  <data name="PanelTypeGitDescription" xml:space="preserve">
+    <value>Připravovat změny, commitovat a procházet historii</value>
+  </data>
+  <data name="PanelTypeKubernetesDescription" xml:space="preserve">
+    <value>Prostředky clusteru, manifesty a logy podů</value>
+  </data>
+  <data name="PanelTypeProcesses" xml:space="preserve">
+    <value>Procesy</value>
+  </data>
+  <data name="PanelTypeProcessesDescription" xml:space="preserve">
+    <value>Sledování procesů běžících v tomto počítači</value>
+  </data>
+  <data name="PanelTypeStatistics" xml:space="preserve">
+    <value>Statistiky</value>
+  </data>
+  <data name="PanelTypeStatisticsDescription" xml:space="preserve">
+    <value>Živé využití CPU, paměti, disku a sítě</value>
+  </data>
+  <data name="PanelTypeTerminal" xml:space="preserve">
+    <value>Terminál</value>
+  </data>
+  <data name="PanelTypeTerminalDescription" xml:space="preserve">
+    <value>Váš výchozí shell v tomto počítači</value>
+  </data>
+  <data name="PanelUnreadNotificationTooltip" xml:space="preserve">
+    <value>Tento panel má nepřečtené oznámení</value>
+  </data>
+  <data name="PathFieldChooseFileName" xml:space="preserve">
+    <value>Vybrat soubor</value>
+  </data>
+  <data name="PathFieldChooseFolderName" xml:space="preserve">
+    <value>Vybrat složku</value>
+  </data>
+  <data name="PathFieldChooseNamed" xml:space="preserve">
+    <value>Vybrat {name}</value>
+  </data>
+  <data name="PathFieldFilePickerTitle" xml:space="preserve">
+    <value>Vybrat soubor</value>
+  </data>
+  <data name="PathFieldFolderPickerTitle" xml:space="preserve">
+    <value>Vybrat složku</value>
+  </data>
+  <data name="PlaceholderPanelCloseName" xml:space="preserve">
+    <value>Zavřít nový panel</value>
+  </data>
+  <data name="PlaceholderPanelName" xml:space="preserve">
+    <value>Nový panel</value>
+  </data>
+  <data name="PortRequirement" xml:space="preserve">
+    <value>Port musí být číslo od 1 do 65535.</value>
+  </data>
+  <data name="RecentSessionGone" xml:space="preserve">
+    <value>Tato nedávná relace již není k dispozici.</value>
+  </data>
+  <data name="RecoveryAlreadyRemoved" xml:space="preserve">
+    <value>{subject, select, run {Uložené obnovení již bylo odstraněno.} other {Uložená data pro obnovení již byla odstraněna.}}</value>
+  </data>
+  <data name="RecoveryClearAllButton" xml:space="preserve">
+    <value>Vymazat vše…</value>
+  </data>
+  <data name="RecoveryClearAllName" xml:space="preserve">
+    <value>Vymazat všechna předchozí data pro obnovení po pádu</value>
+  </data>
+  <data name="RecoveryClearFailed" xml:space="preserve">
+    <value>Aplikaci Asura se nepodařilo vymazat {subject, select, run {uložené obnovení} other {uložená data pro obnovení}}. Zkuste to znovu.</value>
+  </data>
+  <data name="RecoveryClearSnapshotButton" xml:space="preserve">
+    <value>Vymazat…</value>
+  </data>
+  <data name="RecoveryClearSnapshotButton2" xml:space="preserve">
+    <value>Vymazat snímek</value>
+  </data>
+  <data name="RecoveryClearSnapshotDetail" xml:space="preserve">
+    <value>{count, plural, one {# snímek z jednoho předchozího spuštění bude trvale smazán.} few {# snímky z jednoho předchozího spuštění budou trvale smazány.} other {# snímků z jednoho předchozího spuštění bude trvale smazáno.}}</value>
+  </data>
+  <data name="RecoveryClearSnapshotTitle" xml:space="preserve">
+    <value>Vymazat tento snímek pro obnovení?</value>
+  </data>
+  <data name="RecoveryClearedReloadFailed" xml:space="preserve">
+    <value>{status} Aplikaci Asura se nepodařilo načíst podrobnosti o zbývajících datech pro obnovení. Obnovte zobrazení a zkuste to znovu.</value>
+  </data>
+  <data name="RecoveryClearedReloading" xml:space="preserve">
+    <value>{status} Načítání zbývajících metadat obnovení…</value>
+  </data>
+  <data name="RecoveryClearing" xml:space="preserve">
+    <value>Mazání {subject, select, run {uloženého obnovení} other {uložených dat pro obnovení}}…</value>
+  </data>
+  <data name="RecoveryDescription" xml:space="preserve">
+    <value>Zkontrolujte snímky pro obnovení z předchozích spuštění.</value>
+  </data>
+  <data name="RecoveryEmptyBody" xml:space="preserve">
+    <value>Vlastní snímek tohoto spuštění je chráněn, takže není v seznamu uveden.</value>
+  </data>
+  <data name="RecoveryEmptyHeading" xml:space="preserve">
+    <value>Žádné snímky z dřívějších spuštění</value>
+  </data>
+  <data name="RecoveryFootnote" xml:space="preserve">
+    <value>Asura je uchovává, aby mohla po pádu znovu otevřít vaši práci. Vlastní snímek tohoto spuštění není uveden.</value>
+  </data>
+  <data name="RecoveryHeading" xml:space="preserve">
+    <value>Data pro obnovení po pádu</value>
+  </data>
+  <data name="RecoveryInventory" xml:space="preserve">
+    <value>{snapshots, plural, one {# snímek} few {# snímky} other {# snímků}} z {runs, plural, one {# předchozího spuštění} few {# předchozích spuštění} other {# předchozích spuštění}}.</value>
+  </data>
+  <data name="RecoveryInventoryPartial" xml:space="preserve">
+    <value>{snapshots, plural, one {Zobrazuje se # snímek} few {Zobrazují se # snímky} other {Zobrazuje se # snímků}} z {runs, plural, one {# nejnovějšího předchozího spuštění} few {# nejnovějších předchozích spuštění} other {# nejnovějších předchozích spuštění}}. Starší spuštění pro obnovení jsou také uložena.</value>
+  </data>
+  <data name="RecoveryLoadFailed" xml:space="preserve">
+    <value>Aplikaci Asura se nepodařilo načíst podrobnosti o datech pro obnovení po pádu. Zkuste to znovu.</value>
+  </data>
+  <data name="RecoveryLoadFailedBody" xml:space="preserve">
+    <value>Nic nebylo odstraněno. Klikněte na Obnovit a zkuste to znovu.</value>
+  </data>
+  <data name="RecoveryLoadFailedHeading" xml:space="preserve">
+    <value>Nepodařilo se načíst snímky pro obnovení</value>
+  </data>
+  <data name="RecoveryLoadingBody" xml:space="preserve">
+    <value>Vlastní snímek tohoto spuštění zůstává chráněn, zatímco se načítají dřívější snímky.</value>
+  </data>
+  <data name="RecoveryLoadingHeading" xml:space="preserve">
+    <value>Načítání snímků pro obnovení…</value>
+  </data>
+  <data name="RecoveryLoadingMetadata" xml:space="preserve">
+    <value>Načítání uložených metadat obnovení…</value>
+  </data>
+  <data name="RecoveryMetadataUnavailable" xml:space="preserve">
+    <value>Metadata obnovení po pádu nejsou k dispozici. Žádná data pro obnovení nebyla změněna.</value>
+  </data>
+  <data name="RecoveryNoData" xml:space="preserve">
+    <value>Žádná uložená data pro obnovení po pádu z předchozích spuštění.</value>
+  </data>
+  <data name="RecoveryOperationCanceled" xml:space="preserve">
+    <value>Operace s daty pro obnovení byla zrušena.</value>
+  </data>
+  <data name="RecoveryRefreshName" xml:space="preserve">
+    <value>Obnovit data pro obnovení po pádu</value>
+  </data>
+  <data name="RecoveryRunClearName" xml:space="preserve">
+    <value>Vymazat uložené obnovení {number}</value>
+  </data>
+  <data name="RecoveryRunLastSaved" xml:space="preserve">
+    <value>Naposledy uloženo {date}</value>
+  </data>
+  <data name="RecoveryRunTitle" xml:space="preserve">
+    <value>Uložené obnovení {number}</value>
+  </data>
+  <data name="RecoveryStatusName" xml:space="preserve">
+    <value>Stav dat pro obnovení po pádu: {status}</value>
+  </data>
+  <data name="RouteDirect" xml:space="preserve">
+    <value>Přímo</value>
+  </data>
+  <data name="RouteKindMissing" xml:space="preserve">
+    <value>Chybějící</value>
+  </data>
+  <data name="RouteKindProxy" xml:space="preserve">
+    <value>Proxy</value>
+  </data>
+  <data name="RouteMissingDetail" xml:space="preserve">
+    <value>Před uložením tuto nedostupnou trasu odeberte.</value>
+  </data>
+  <data name="RouteMissingName" xml:space="preserve">
+    <value>Chybějící trasa ({id})</value>
+  </data>
+  <data name="RouteOpenVpnSummary" xml:space="preserve">
+    <value>Profil OpenVPN z úložiště {store}</value>
+  </data>
+  <data name="RouteRemoveMissingFirst" xml:space="preserve">
+    <value>Před uložením nejprve odeberte chybějící trasy a poté vyberte dostupnou trasu.</value>
+  </data>
+  <data name="RouteSummaryDirect" xml:space="preserve">
+    <value>Provoz se připojuje přímo.</value>
+  </data>
+  <data name="RouteSummaryUses" xml:space="preserve">
+    <value>Provoz používá {name}.</value>
+  </data>
+  <data name="RouteTailscaleSummary" xml:space="preserve">
+    <value>Výstupní uzel {node}</value>
+  </data>
+  <data name="RouteWireGuardSummary" xml:space="preserve">
+    <value>Konfigurace WireGuard z úložiště {store}</value>
+  </data>
+  <data name="RunningInQuickTerminal" xml:space="preserve">
+    <value> v Rychlém terminálu</value>
+  </data>
+  <data name="RunningInWindows" xml:space="preserve">
+    <value>{count, plural, one { v # okně} few { ve # oknech} other { v # oknech}}</value>
+  </data>
+  <data name="RunningInWindowsAndQuickTerminal" xml:space="preserve">
+    <value>{count, plural, one { v # okně a Rychlém terminálu} few { ve # oknech a Rychlém terminálu} other { v # oknech a Rychlém terminálu}}</value>
+  </data>
+  <data name="SaveChangesInvalidDetail" xml:space="preserve">
+    <value>Tyto změny zatím nelze uložit: {problems}</value>
+  </data>
+  <data name="SaveChangesLostDetail" xml:space="preserve">
+    <value>Pokud změny neuložíte, budou ztraceny.</value>
+  </data>
+  <data name="SaveFailureNoPermission" xml:space="preserve">
+    <value>Asura nemá oprávnění ukládat do tohoto umístění. Vyberte jinou složku.</value>
+  </data>
+  <data name="SaveFailureUnsupportedLocation" xml:space="preserve">
+    <value>Asura nemůže ukládat do tohoto umístění. Vyberte složku v tomto počítači.</value>
+  </data>
+  <data name="SaveFailureWriteFailed" xml:space="preserve">
+    <value>Soubor se nepodařilo zapsat. Zkontrolujte, zda je na disku dostatek místa, a zkuste to znovu.</value>
+  </data>
+  <data name="SearchFieldClearName" xml:space="preserve">
+    <value>Vymazat hledání</value>
+  </data>
+  <data name="SessionCloseFailed" xml:space="preserve">
+    <value>Relaci se nepodařilo zavřít, takže je stále otevřená. Zkuste ji zavřít znovu.</value>
+  </data>
+  <data name="SessionCloseNeedsConfirmation" xml:space="preserve">
+    <value>V relaci stále běží úloha, takže nebyla zavřena. Zavřete ji znovu pro potvrzení.</value>
+  </data>
+  <data name="SessionsStillRunning" xml:space="preserve">
+    <value>{count, plural, one {Stále běží # relace{place}.} few {Stále běží # relace{place}.} other {Stále běží # relací{place}.}}</value>
+  </data>
+  <data name="ShortcutsDiscardOnClose" xml:space="preserve">
+    <value>Neuložené klávesové zkratky, prefix a vyřešení konfliktů budou ztraceny při {closing, select, quit {ukončení aplikace Asura} other {zavření tohoto okna}}.</value>
+  </data>
+  <data name="ShortcutsDiscardTitle" xml:space="preserve">
+    <value>Zahodit změny klávesových zkratek?</value>
+  </data>
+  <data name="SingleInstanceActivationCanceled" xml:space="preserve">
+    <value>Aktivace aplikace byla zrušena.</value>
+  </data>
+  <data name="SingleInstanceActivationUnavailable" xml:space="preserve">
+    <value>Jiný proces aplikace Asura má stále otevřený váš profil a neodpovídá. Ukončete jej v Monitoru aktivity a zkuste to znovu.</value>
+  </data>
+  <data name="SingleInstanceProfileUnavailable" xml:space="preserve">
+    <value>Aplikaci Asura se nepodařilo otevřít složku obsahující váš profil. Zkontrolujte, zda je disk dostupný, a zkuste to znovu.</value>
+  </data>
+  <data name="SliderRangeHelp" xml:space="preserve">
+    <value>Od {start} do {end}</value>
+  </data>
+  <data name="StartupAuditTrailUnavailable" xml:space="preserve">
+    <value>Místní auditní záznam agenta není k dispozici nebo je neplatný.</value>
+  </data>
+  <data name="StartupCatalogUnavailable" xml:space="preserve">
+    <value>Uložená připojení a pracovní prostory nejsou k dispozici ({code}).</value>
+  </data>
+  <data name="StartupChooseRecoveryTitle" xml:space="preserve">
+    <value>Vyberte pracovní prostor k obnovení</value>
+  </data>
+  <data name="StartupLocalDataUnavailable" xml:space="preserve">
+    <value>Místní data aplikace nejsou k dispozici ({code}).</value>
+  </data>
+  <data name="StartupLocalVaultUnreadable" xml:space="preserve">
+    <value>Aplikaci Asura se nepodařilo přečíst tento místní trezor. Zkontrolujte soubory profilu nebo je obnovte ze zálohy a poté aplikaci Asura znovu otevřete.</value>
+  </data>
+  <data name="StartupOpenFolderFailed" xml:space="preserve">
+    <value>Aplikaci Asura se nepodařilo spustit pro otevření složky.</value>
+  </data>
+  <data name="StartupOpenRecoveryAutomationName" xml:space="preserve">
+    <value>Otevřít samostatný pracovní prostor pro obnovení</value>
+  </data>
+  <data name="StartupOpenRecoveryButton" xml:space="preserve">
+    <value>Otevřít pracovní prostor pro obnovení</value>
+  </data>
+  <data name="StartupProfileFailedTitle" xml:space="preserve">
+    <value>Aplikaci Asura se nepodařilo otevřít tento profil</value>
+  </data>
+  <data name="StartupProfileKeptDetail" xml:space="preserve">
+    <value>Váš uložený profil zůstává zachován. Můžete to zkusit znovu nebo použít samostatný pracovní prostor pro obnovení. Práce v něm se ukládá odděleně.</value>
+  </data>
+  <data name="StartupQuitAutomationName" xml:space="preserve">
+    <value>Ukončit aplikaci Asura</value>
+  </data>
+  <data name="StartupRecoverTitle" xml:space="preserve">
+    <value>Asura vyžaduje obnovení</value>
+  </data>
+  <data name="StartupRecoveryLaunchFailed" xml:space="preserve">
+    <value>Aplikaci Asura se nepodařilo otevřít další okno. Zkontrolujte volné místo na disku a přístup k aplikaci a zkuste to znovu.</value>
+  </data>
+  <data name="StartupRecoveryWindowQualifier" xml:space="preserve">
+    <value>Pracovní prostor pro obnovení</value>
+  </data>
+  <data name="StartupSavedDataFailed" xml:space="preserve">
+    <value>Nepodařilo se otevřít uložená data. Váš profil zůstává zachován. Zkuste to znovu nebo použijte samostatný pracovní prostor pro obnovení.</value>
+  </data>
+  <data name="StartupSelectedWorkspaceFailedDetail" xml:space="preserve">
+    <value>Vybraný pracovní prostor se nepodařilo otevřít. Vaše uložená data zůstávají zachována.</value>
+  </data>
+  <data name="StartupTryAgainAutomationName" xml:space="preserve">
+    <value>Zkusit znovu otevřít uložený profil</value>
+  </data>
+  <data name="StartupWorkspaceFailed" xml:space="preserve">
+    <value>Pracovní prostor se nepodařilo otevřít. Zkuste to znovu nebo použijte samostatný pracovní prostor pro obnovení.</value>
+  </data>
+  <data name="StartupWorkspaceHasSavedData" xml:space="preserve">
+    <value>Tento pracovní prostor již obsahuje uložená data. Obnovte jeho původní úložiště tajných údajů nebo hlavičku místního trezoru a poté aplikaci Asura znovu otevřete.</value>
+  </data>
+  <data name="StartupWorkspaceStoppedDetail" xml:space="preserve">
+    <value>Pracovní prostor byl neočekávaně zastaven. Váš uložený profil zůstává zachován.</value>
+  </data>
+  <data name="StateConflict" xml:space="preserve">
+    <value>Konflikt</value>
+  </data>
+  <data name="StateDestructive" xml:space="preserve">
+    <value>Destruktivní akce</value>
+  </data>
+  <data name="StateEmpty" xml:space="preserve">
+    <value>Prázdné</value>
+  </data>
+  <data name="StateFailed" xml:space="preserve">
+    <value>Selhalo</value>
+  </data>
+  <data name="StateNoResults" xml:space="preserve">
+    <value>Žádné výsledky</value>
+  </data>
+  <data name="StateOffline" xml:space="preserve">
+    <value>Offline</value>
+  </data>
+  <data name="StatePartial" xml:space="preserve">
+    <value>Částečně dokončeno</value>
+  </data>
+  <data name="StatePermissionRequired" xml:space="preserve">
+    <value>Vyžadováno oprávnění</value>
+  </data>
+  <data name="StateRetry" xml:space="preserve">
+    <value>Lze zkusit znovu</value>
+  </data>
+  <data name="StateStale" xml:space="preserve">
+    <value>Zastaralé</value>
+  </data>
+  <data name="StateUnsupported" xml:space="preserve">
+    <value>Nepodporováno</value>
+  </data>
+  <data name="SwatchPickerOtherColorGenericName" xml:space="preserve">
+    <value>Libovolná jiná barva</value>
+  </data>
+  <data name="SwatchPickerOtherColorTooltip" xml:space="preserve">
+    <value>Libovolná jiná barva</value>
+  </data>
+  <data name="SwatchPickerOtherWorkspaceColorName" xml:space="preserve">
+    <value>Libovolná jiná barva pracovního prostoru</value>
+  </data>
+  <data name="SwatchPickerSampleColorGenericName" xml:space="preserve">
+    <value>Vybrat barvu z obrazovky</value>
+  </data>
+  <data name="SwatchPickerSampleColorTooltip" xml:space="preserve">
+    <value>Vybrat barvu z obrazovky</value>
+  </data>
+  <data name="SwatchPickerSampleWorkspaceColorName" xml:space="preserve">
+    <value>Vybrat barvu pracovního prostoru z obrazovky</value>
+  </data>
+  <data name="TabButtonHelp" xml:space="preserve">
+    <value>Přetažením změníte pořadí, kliknutím prostředním tlačítkem zavřete. Otevřením místní nabídky můžete kartu přejmenovat, změnit jí ikonu, přesunout ji nebo zavřít.</value>
+  </data>
+  <data name="TabCloseButtonHelp" xml:space="preserve">
+    <value>Zavře tuto kartu. U karty se spuštěnými relacemi se nejprve zobrazí potvrzení.</value>
+  </data>
+  <data name="TabCloseName" xml:space="preserve">
+    <value>Zavřít {title}</value>
+  </data>
+  <data name="TabDragGhostAction" xml:space="preserve">
+    <value>Přesunout kartu</value>
+  </data>
+  <data name="TabIconNeedsTabBar" xml:space="preserve">
+    <value>Pro změnu ikony karty zobrazte lištu karet.</value>
+  </data>
+  <data name="TabIconTooltip" xml:space="preserve">
+    <value>Dvojitým kliknutím změníte ikonu</value>
+  </data>
+  <data name="TabMenuChangeIcon" xml:space="preserve">
+    <value>Změnit ikonu…</value>
+  </data>
+  <data name="TabMenuClose" xml:space="preserve">
+    <value>Zavřít kartu</value>
+  </data>
+  <data name="TabMenuCloseOthers" xml:space="preserve">
+    <value>Zavřít ostatní karty</value>
+  </data>
+  <data name="TabMenuLastTabHint" xml:space="preserve">
+    <value>Pracovní prostor si ponechává poslední kartu</value>
+  </data>
+  <data name="TabMenuLastTabTooltip" xml:space="preserve">
+    <value>Pracovní prostor si ponechává poslední kartu</value>
+  </data>
+  <data name="TabMenuMoveToNewWindow" xml:space="preserve">
+    <value>Přesunout do nového okna</value>
+  </data>
+  <data name="TabMenuMoveToWorkspace" xml:space="preserve">
+    <value>Přesunout do pracovního prostoru</value>
+  </data>
+  <data name="TabMenuNoOtherWorkspaces" xml:space="preserve">
+    <value>Žádné další otevřené pracovní prostory</value>
+  </data>
+  <data name="TabMenuRename" xml:space="preserve">
+    <value>Přejmenovat kartu…</value>
+  </data>
+  <data name="TabMoveFailed" xml:space="preserve">
+    <value>Kartu se tam nepodařilo přesunout. Zkuste to znovu.</value>
+  </data>
+  <data name="TabMoveToNewWindowFailed" xml:space="preserve">
+    <value>Aplikaci Asura se nepodařilo přesunout kartu do nového okna. Zkuste to znovu.</value>
+  </data>
+  <data name="TabNameEditorName" xml:space="preserve">
+    <value>Název karty</value>
+  </data>
+  <data name="TabStripOpenTabsName" xml:space="preserve">
+    <value>Otevřené karty</value>
+  </data>
+  <data name="TabStripShowAllTabs" xml:space="preserve">
+    <value>Zobrazit všechny karty</value>
+  </data>
+  <data name="TabStripTabsName" xml:space="preserve">
+    <value>Karty</value>
+  </data>
+  <data name="TerminalTranslucencyEnabled" xml:space="preserve">
+    <value>Nechat materiál okna prosvítat přes terminály podle krytí pozadí.</value>
+  </data>
+  <data name="TerminalTranslucencyHighContrast" xml:space="preserve">
+    <value>Nedostupné, když je zapnutá volba Zvýšit kontrast.</value>
+  </data>
+  <data name="TerminalTranslucencyNotRequested" xml:space="preserve">
+    <value>Nedostupné, když je vypnutá průsvitnost okna.</value>
+  </data>
+  <data name="TerminalTranslucencyReducedTransparency" xml:space="preserve">
+    <value>Nedostupné, když je zapnutá volba Snížit průhlednost.</value>
+  </data>
+  <data name="TerminalTranslucencyUnsupported" xml:space="preserve">
+    <value>Nedostupné, protože tento systém nepodporuje průsvitnost oken.</value>
+  </data>
+  <data name="WorkspaceCardAgentActive" xml:space="preserve">
+    <value>V tomto pracovním prostoru je aktivní AI agent</value>
+  </data>
+  <data name="WorkspaceCardIsolationEnabled" xml:space="preserve">
+    <value>Izolace pracovního prostoru je zapnutá</value>
+  </data>
+  <data name="WorkspaceCardOpenName" xml:space="preserve">
+    <value>Otevřít tento pracovní prostor</value>
+  </data>
+  <data name="WorkspaceCardSaveLayout" xml:space="preserve">
+    <value>Uložit rozložení pracovního prostoru</value>
+  </data>
+  <data name="WorkspaceCardTerminateName" xml:space="preserve">
+    <value>Ukončit tento pracovní prostor</value>
+  </data>
+  <data name="WorkspaceCardTerminateTooltip" xml:space="preserve">
+    <value>Ukončit tento pracovní prostor a vše, co v něm běží</value>
+  </data>
+  <data name="WorkspaceDiscardChangesMessage" xml:space="preserve">
+    <value>Neuložené pořadí pracovních prostorů, karty, panely a nastavení po spuštění budou ztraceny.</value>
+  </data>
+  <data name="WorkspaceDiscardChangesTitle" xml:space="preserve">
+    <value>Zahodit změny pracovního prostoru?</value>
+  </data>
+  <data name="WorkspaceDiscardInvalidChanges" xml:space="preserve">
+    <value>Tyto změny zatím nelze uložit a přepnutím pracovního prostoru o ně přijdete.\n\n{problems}</value>
+  </data>
+  <data name="WorkspaceDiscardOnClose" xml:space="preserve">
+    <value>Neuložené pořadí pracovních prostorů, karty, panely a nastavení po spuštění budou ztraceny při {closing, select, quit {ukončení aplikace Asura} other {zavření tohoto okna}}.</value>
+  </data>
+  <data name="WorkspaceIsolationChangeCanceled" xml:space="preserve">
+    <value>Změna izolace pracovního prostoru byla zrušena.</value>
+  </data>
+  <data name="WorkspaceSaveBeforeRecreate" xml:space="preserve">
+    <value>Před opětovným vytvořením prostředí pracovního prostoru uložte jeho změny.</value>
+  </data>
+  <data name="WorkspaceStartCancelName" xml:space="preserve">
+    <value>Zrušit spouštění pracovního prostoru</value>
+  </data>
+</root>

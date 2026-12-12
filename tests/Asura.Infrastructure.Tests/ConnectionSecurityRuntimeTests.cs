@@ -362,7 +362,7 @@ public sealed class ConnectionSecurityRuntimeTests : IDisposable
             item.Stage == ConnectionDiagnosticStage.Credentials
             && item.Status == ConnectionDiagnosticStatus.Passed
             && string.Equals(item.StableCode, "connection_credential_references_available"
-, StringComparison.Ordinal) && string.Equals(item.Message, "Every credential reference is available for this connection scope.", StringComparison.Ordinal));
+, StringComparison.Ordinal) && string.Equals(item.Message, "All required credentials are available for this connection.", StringComparison.Ordinal));
         Assert.Empty(vault.ResolveRequests);
         var metadataRequest = Assert.Single(vault.MetadataRequests);
         Assert.Equal(new SecretScope(SecretScopeKind.Connection, "secure-ssh"), metadataRequest.Scope);

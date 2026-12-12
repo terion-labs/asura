@@ -1,0 +1,1377 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="AddFileFailed" xml:space="preserve">
+    <value>Asura kunne ikke legge til den valgte filen. {reason}</value>
+  </data>
+  <data name="AddFilterConditionName" xml:space="preserve">
+    <value>Legg til en filterbetingelse</value>
+  </data>
+  <data name="AddFilterConditionTooltip" xml:space="preserve">
+    <value>Legg til betingelse</value>
+  </data>
+  <data name="AddRow" xml:space="preserve">
+    <value>Legg til rad</value>
+  </data>
+  <data name="AddRowMenuName" xml:space="preserve">
+    <value>Legg til en databaserad fra hurtigmenyen</value>
+  </data>
+  <data name="AddRowName" xml:space="preserve">
+    <value>Legg til en databaserad</value>
+  </data>
+  <data name="AddRowTooltip" xml:space="preserve">
+    <value>Legg til en rad</value>
+  </data>
+  <data name="ApplyCellEditorName" xml:space="preserve">
+    <value>Bruk verdien fra celleredigeringen</value>
+  </data>
+  <data name="ApplyFilterName" xml:space="preserve">
+    <value>Bruk tabellfilteret</value>
+  </data>
+  <data name="CatalogExtractionTimedOut" xml:space="preserve">
+    <value>Kataloguthentingen stoppet etter {seconds} sekunder.</value>
+  </data>
+  <data name="CatalogFirstObjectsOnly" xml:space="preserve">
+    <value>Bare de første {loaded} av {total} objekter ble lastet inn.</value>
+  </data>
+  <data name="CatalogIntrinsicLimit" xml:space="preserve">
+    <value>Katalogen for innebygde symboler nådde sin trygge metadatagrense.</value>
+  </data>
+  <data name="CatalogIntrinsicTimedOut" xml:space="preserve">
+    <value>Uthentingen av innebygde symboler stoppet etter {seconds} sekunder.</value>
+  </data>
+  <data name="CatalogIntrinsicUnavailable" xml:space="preserve">
+    <value>Innebygde SQL-metadata var ikke tilgjengelige for denne tilkoblingen.</value>
+  </data>
+  <data name="CatalogParameterCountLimit" xml:space="preserve">
+    <value>Rutinekatalogen nådde sin trygge grense for antall parametere.</value>
+  </data>
+  <data name="CatalogRoutineArityContradicts" xml:space="preserve">
+    <value>Rutinelisten utelater «{routine}» fordi antall argumenter motsier parameterne.</value>
+  </data>
+  <data name="CatalogRoutineArityInvalid" xml:space="preserve">
+    <value>Rutinelisten utelater «{routine}» fordi metadataene for antall argumenter er ugyldige.</value>
+  </data>
+  <data name="CatalogRoutineArityTooLarge" xml:space="preserve">
+    <value>Rutinelisten utelater «{routine}» fordi antall argumenter overskrider sikkerhetsgrensen.</value>
+  </data>
+  <data name="CatalogRoutineBudgetSpent" xml:space="preserve">
+    <value>Rutinekatalogen hadde ikke mer metadatabudsjett igjen.</value>
+  </data>
+  <data name="CatalogRoutineCountLimit" xml:space="preserve">
+    <value>Rutinekatalogen nådde sin trygge grense for antall rutiner.</value>
+  </data>
+  <data name="CatalogRoutineLimit" xml:space="preserve">
+    <value>Rutinekatalogen nådde sin trygge metadatagrense.</value>
+  </data>
+  <data name="CatalogRoutineParametersInconsistent" xml:space="preserve">
+    <value>Rutinelisten utelater «{routine}» fordi parametermetadataene er inkonsistente.</value>
+  </data>
+  <data name="CatalogRoutineSizeLimit" xml:space="preserve">
+    <value>Rutinekatalogen nådde sin trygge størrelsesgrense for metadata.</value>
+  </data>
+  <data name="CatalogRoutineTimedOut" xml:space="preserve">
+    <value>Rutineuthentingen stoppet etter {seconds} sekunder.</value>
+  </data>
+  <data name="CatalogRoutinesUnavailable" xml:space="preserve">
+    <value>Rutinemetadata var ikke tilgjengelige for denne tilkoblingen.</value>
+  </data>
+  <data name="CatalogSizeLimit" xml:space="preserve">
+    <value>Katalogen nådde sin trygge størrelsesgrense for metadata.</value>
+  </data>
+  <data name="CellEditorDialogName" xml:space="preserve">
+    <value>Dialog for celleredigering i database</value>
+  </data>
+  <data name="CellEditorTitle" xml:space="preserve">
+    <value>Celleredigering</value>
+  </data>
+  <data name="CellEditorValueName" xml:space="preserve">
+    <value>Celleverdi for {column}</value>
+  </data>
+  <data name="ChooseFileForColumnTitle" xml:space="preserve">
+    <value>Velg en fil for «{column}»</value>
+  </data>
+  <data name="ChooseFilterColumnAndOperator" xml:space="preserve">
+    <value>Velg en kolonne og en operator først.</value>
+  </data>
+  <data name="ClearFilterName" xml:space="preserve">
+    <value>Tøm tabellfilteret</value>
+  </data>
+  <data name="ClipboardCopyTooLarge" xml:space="preserve">
+    <value>Dataene er for store for utklippstavlen. Eksporter gjeldende side til en fil i stedet.</value>
+  </data>
+  <data name="ClipboardNoText" xml:space="preserve">
+    <value>Utklippstavlen inneholder ikke tekst.</value>
+  </data>
+  <data name="ClipboardValueTooLarge" xml:space="preserve">
+    <value>Verdien på utklippstavlen er større enn 16 MiB.</value>
+  </data>
+  <data name="ClipboardWriteFailed" xml:space="preserve">
+    <value>Asura kunne ikke kopiere til utklippstavlen. {reason}</value>
+  </data>
+  <data name="CloseCellEditorName" xml:space="preserve">
+    <value>Lukk celleredigeringen</value>
+  </data>
+  <data name="ClosePanel" xml:space="preserve">
+    <value>Lukk databasepanelet</value>
+  </data>
+  <data name="CloseRowInspectorName" xml:space="preserve">
+    <value>Lukk radinspektøren</value>
+  </data>
+  <data name="CloseRowInspectorTooltip" xml:space="preserve">
+    <value>Lukk radinspektør</value>
+  </data>
+  <data name="ColumnNotEditable" xml:space="preserve">
+    <value>{column} krever en verdi som ikke kan redigeres trygt her. Rediger den med SQL i stedet.</value>
+  </data>
+  <data name="ColumnNotNullable" xml:space="preserve">
+    <value>{column} tillater ikke NULL.</value>
+  </data>
+  <data name="ColumnRequiresBoolean" xml:space="preserve">
+    <value>{column} krever true eller false.</value>
+  </data>
+  <data name="ColumnRequiresFile" xml:space="preserve">
+    <value>{column} krever en filverdi.</value>
+  </data>
+  <data name="ColumnRequiresValue" xml:space="preserve">
+    <value>{column} krever en verdi.</value>
+  </data>
+  <data name="ConnectionNameRequired" xml:space="preserve">
+    <value>Tilkoblingsnavn er påkrevd.</value>
+  </data>
+  <data name="ConnectionStatusConnected" xml:space="preserve">
+    <value>Tilkoblet {name}</value>
+  </data>
+  <data name="ConnectionStatusConnecting" xml:space="preserve">
+    <value>Kobler til {name}</value>
+  </data>
+  <data name="ConnectionStatusFailed" xml:space="preserve">
+    <value>Kunne ikke koble til {name}</value>
+  </data>
+  <data name="ConnectionStatusNone" xml:space="preserve">
+    <value>Ingen tilkobling</value>
+  </data>
+  <data name="ConnectionStringUnreadable" xml:space="preserve">
+    <value>Asura kan ikke lese denne tilkoblingsstrengen for {driver}. Kontroller formatet, eller velg Parametere og fyll ut feltene i stedet.</value>
+  </data>
+  <data name="ConnectionSummaryName" xml:space="preserve">
+    <value>Tilkoblingssammendrag</value>
+  </data>
+  <data name="CopyCellValue" xml:space="preserve">
+    <value>Kopier celleverdi</value>
+  </data>
+  <data name="CopyCellValueName" xml:space="preserve">
+    <value>Kopier verdien i den aktive databasecellen</value>
+  </data>
+  <data name="CopyColumnValues" xml:space="preserve">
+    <value>Kopier alle kolonneverdier</value>
+  </data>
+  <data name="CopyColumnValuesName" xml:space="preserve">
+    <value>Kopier alle verdier i den aktive databasekolonnen</value>
+  </data>
+  <data name="CopyObjectNameName" xml:space="preserve">
+    <value>Kopier navnet på dette objektet</value>
+  </data>
+  <data name="CopyRow" xml:space="preserve">
+    <value>Kopier rad</value>
+  </data>
+  <data name="CopyRowAs" xml:space="preserve">
+    <value>Kopier rad som</value>
+  </data>
+  <data name="CopyRowAsCsvName" xml:space="preserve">
+    <value>Kopier den valgte databaseraden som CSV</value>
+  </data>
+  <data name="CopyRowAsInsertName" xml:space="preserve">
+    <value>Kopier den valgte databaseraden som en SQL INSERT-setning</value>
+  </data>
+  <data name="CopyRowAsInsertTooltip" xml:space="preserve">
+    <value>Kopier en kjørbar INSERT for den aktive databasen.</value>
+  </data>
+  <data name="CopyRowAsInsertUnavailable" xml:space="preserve">
+    <value>Kopiering som INSERT krever rader fra én enkelt tabell.</value>
+  </data>
+  <data name="CopyRowAsJsonName" xml:space="preserve">
+    <value>Kopier den valgte databaseraden som JSON</value>
+  </data>
+  <data name="CopyRowAsName" xml:space="preserve">
+    <value>Kopier den valgte databaseraden som</value>
+  </data>
+  <data name="CopyRowFailed" xml:space="preserve">
+    <value>Asura kunne ikke kopiere den valgte raden. {reason}</value>
+  </data>
+  <data name="CopyRowName" xml:space="preserve">
+    <value>Kopier den valgte databaseraden</value>
+  </data>
+  <data name="CopyValueFailed" xml:space="preserve">
+    <value>Asura kunne ikke kopiere den valgte verdien. {reason}</value>
+  </data>
+  <data name="CsvColumnNameTooLong" xml:space="preserve">
+    <value>Et kolonnenavn i den første raden i CSV-filen er lengre enn {limit} tegn. Forkort det, og importer på nytt.</value>
+  </data>
+  <data name="CsvColumnNotText" xml:space="preserve">
+    <value>Kolonnen «{column}» kan ikke inneholde tekst, så den kan ikke importeres fra CSV.</value>
+  </data>
+  <data name="CsvDuplicateColumns" xml:space="preserve">
+    <value>{count, plural, one {Kolonnenavn i en CSV-fil må være unike, men {names} forekommer mer enn én gang. Gi de gjentatte kolonnene nytt navn, og importer på nytt.} other {Kolonnenavn i en CSV-fil må være unike, men {names} forekommer mer enn én gang. Gi de gjentatte kolonnene nytt navn, og importer på nytt.}}</value>
+  </data>
+  <data name="CsvEmpty" xml:space="preserve">
+    <value>CSV-filen er tom. Velg en fil der den første raden inneholder kolonnenavnene.</value>
+  </data>
+  <data name="CsvFileTooLarge" xml:space="preserve">
+    <value>CSV-filen er for stor til å importeres. Importer en fil på opptil 16 MB, eller del den opp i mindre filer.</value>
+  </data>
+  <data name="CsvGeneratedColumn" xml:space="preserve">
+    <value>CSV-kolonnen «{column}» fylles ut av databasen, så den kan ikke importeres.</value>
+  </data>
+  <data name="CsvMissingColumnName" xml:space="preserve">
+    <value>Hver kolonne må ha et navn i den første raden i CSV-filen. Legg til de manglende navnene, og importer på nytt.</value>
+  </data>
+  <data name="CsvNoRows" xml:space="preserve">
+    <value>CSV-filen har ingen datarader.</value>
+  </data>
+  <data name="CsvQuoteInsideValue" xml:space="preserve">
+    <value>CSV-filen har et anførselstegn inni en verdi uten anførselstegn, ved tegn {position, number}. Sett verdien i anførselstegn og doble det som står inni, og importer på nytt.</value>
+  </data>
+  <data name="CsvReadFailed" xml:space="preserve">
+    <value>Asura kunne ikke lese CSV-filen. Kontroller at den er kommaseparert tekst med kolonnenavnene i den første raden, og importer på nytt.</value>
+  </data>
+  <data name="CsvRowError" xml:space="preserve">
+    <value>CSV-rad {row, number}: {error}</value>
+  </data>
+  <data name="CsvRowWidthMismatch" xml:space="preserve">
+    <value>Rad {row, number} i CSV-filen har {values, plural, one {# verdi} other {# verdier}}, men overskriftsraden har {columns, plural, one {# kolonne} other {# kolonner}}. Rett opp den raden, og importer på nytt.</value>
+  </data>
+  <data name="CsvTextAfterQuote" xml:space="preserve">
+    <value>CSV-filen har tekst etter et avsluttende anførselstegn, ved tegn {position, number}. Rett opp anførselstegnene, og importer på nytt.</value>
+  </data>
+  <data name="CsvTooLargeToStage" xml:space="preserve">
+    <value>Importen er for stor til å klargjøres samtidig. Importer færre rader om gangen.</value>
+  </data>
+  <data name="CsvTooManyCells" xml:space="preserve">
+    <value>Importen ville endret flere enn {limit} celler. Importer færre rader om gangen.</value>
+  </data>
+  <data name="CsvTooManyColumns" xml:space="preserve">
+    <value>En rad i CSV-filen har flere enn {count, plural, one {# kolonne} other {# kolonner}}. Fjern de ekstra kolonnene, og importer på nytt.</value>
+  </data>
+  <data name="CsvTooManyRows" xml:space="preserve">
+    <value>CSV-filen har flere enn {limit} rader. Del den opp i filer på opptil så mange rader, og importer hver enkelt.</value>
+  </data>
+  <data name="CsvUnclosedQuote" xml:space="preserve">
+    <value>CSV-filen slutter inni en verdi i anførselstegn. Legg til det manglende avsluttende anførselstegnet, og importer på nytt.</value>
+  </data>
+  <data name="CsvUnknownColumn" xml:space="preserve">
+    <value>CSV-kolonnen «{column}» finnes ikke i denne tabellen.</value>
+  </data>
+  <data name="CurrentDatabaseName" xml:space="preserve">
+    <value>Gjeldende database</value>
+  </data>
+  <data name="DatabasePerspectiveDiagram" xml:space="preserve">
+    <value>ER-diagram</value>
+  </data>
+  <data name="DatabasePerspectiveDiagramName" xml:space="preserve">
+    <value>Vis Mermaid ER-diagram for databasen</value>
+  </data>
+  <data name="DatabasePerspectiveName" xml:space="preserve">
+    <value>Databasevisning</value>
+  </data>
+  <data name="DatabasePerspectiveObjects" xml:space="preserve">
+    <value>Objekter</value>
+  </data>
+  <data name="DatabasePerspectiveObjectsName" xml:space="preserve">
+    <value>Vis databaseobjekter</value>
+  </data>
+  <data name="DatabaseProfileValidationConnectionString" xml:space="preserve">
+    <value>En lagret databasetilkobling krever en tilkoblingsstreng.</value>
+  </data>
+  <data name="DatabaseProfileValidationInlineTunnel" xml:space="preserve">
+    <value>En innebygd databasetunnel må være et SSH-endepunkt.</value>
+  </data>
+  <data name="DatabaseProfileValidationTunnelBoth" xml:space="preserve">
+    <value>En databasetilkobling kan gå gjennom en lagret tilkobling eller sin egen tunnel, ikke begge deler.</value>
+  </data>
+  <data name="DeleteRow" xml:space="preserve">
+    <value>Slett rad</value>
+  </data>
+  <data name="DeleteRowMenuName" xml:space="preserve">
+    <value>Slett den valgte databaseraden fra hurtigmenyen</value>
+  </data>
+  <data name="DeleteRowsMenu" xml:space="preserve">
+    <value>{count, plural, one {Slett # rad} other {Slett # rader}}</value>
+  </data>
+  <data name="DeleteRowsName" xml:space="preserve">
+    <value>Slett de valgte databaseradene</value>
+  </data>
+  <data name="DeleteRowsTooltip" xml:space="preserve">
+    <value>Slett de valgte radene</value>
+  </data>
+  <data name="DiagramChangedWhileSaving" xml:space="preserve">
+    <value>Databasediagrammet ble endret mens lagringsdialogen var åpen. Lagre det på nytt.</value>
+  </data>
+  <data name="DiagramCopyFailed" xml:space="preserve">
+    <value>Asura kunne ikke kopiere diagrammet. {reason}</value>
+  </data>
+  <data name="DiagramCopySource" xml:space="preserve">
+    <value>Kopier kilde</value>
+  </data>
+  <data name="DiagramCopySourceName" xml:space="preserve">
+    <value>Kopier kilden til Mermaid ER-diagrammet</value>
+  </data>
+  <data name="DiagramCopySvg" xml:space="preserve">
+    <value>Kopier SVG</value>
+  </data>
+  <data name="DiagramCopySvgName" xml:space="preserve">
+    <value>Kopier den opptegnede SVG-en for Mermaid ER-diagrammet</value>
+  </data>
+  <data name="DiagramFit" xml:space="preserve">
+    <value>Tilpass</value>
+  </data>
+  <data name="DiagramFitName" xml:space="preserve">
+    <value>Tilpass ER-diagrammet</value>
+  </data>
+  <data name="DiagramFitTooltip" xml:space="preserve">
+    <value>Tilpass hele diagrammet</value>
+  </data>
+  <data name="DiagramMustRenderForSvg" xml:space="preserve">
+    <value>Diagrammet må tegnes ferdig før du kan eksportere det som SVG. Velg Mermaid Markdown for å eksportere hele skjemaet uten opptegning.</value>
+  </data>
+  <data name="DiagramName" xml:space="preserve">
+    <value>Opptegnet Mermaid ER-diagram</value>
+  </data>
+  <data name="DiagramRenderFailed" xml:space="preserve">
+    <value>Asura kunne ikke tegne ER-diagrammet. {reason}</value>
+  </data>
+  <data name="DiagramSave" xml:space="preserve">
+    <value>Lagre…</value>
+  </data>
+  <data name="DiagramSaveFailed" xml:space="preserve">
+    <value>Asura kunne ikke lagre diagrammet. {reason}</value>
+  </data>
+  <data name="DiagramSaveName" xml:space="preserve">
+    <value>Lagre Mermaid ER-diagrammet</value>
+  </data>
+  <data name="DiagramStoppedResponding" xml:space="preserve">
+    <value>Diagrammet sluttet å svare. Åpne det på nytt for å tegne det igjen.</value>
+  </data>
+  <data name="DiagramTooLargeForClipboard" xml:space="preserve">
+    <value>Dette diagrammet er for stort for utklippstavlen. Lagre det til en fil for å beholde hele diagrammet.</value>
+  </data>
+  <data name="DiagramZoomInName" xml:space="preserve">
+    <value>Zoom inn på ER-diagrammet</value>
+  </data>
+  <data name="DiagramZoomInTooltip" xml:space="preserve">
+    <value>Zoom inn</value>
+  </data>
+  <data name="DiagramZoomOutName" xml:space="preserve">
+    <value>Zoom ut av ER-diagrammet</value>
+  </data>
+  <data name="DiagramZoomOutTooltip" xml:space="preserve">
+    <value>Zoom ut</value>
+  </data>
+  <data name="Disconnect" xml:space="preserve">
+    <value>Koble fra</value>
+  </data>
+  <data name="DriverDatabasePathLabel" xml:space="preserve">
+    <value>Databasebane</value>
+  </data>
+  <data name="DriverServiceLabel" xml:space="preserve">
+    <value>Tjeneste</value>
+  </data>
+  <data name="DuplicateRow" xml:space="preserve">
+    <value>Dupliser rad</value>
+  </data>
+  <data name="DuplicateRowName" xml:space="preserve">
+    <value>Dupliser den valgte databaseraden</value>
+  </data>
+  <data name="EditConnectionName" xml:space="preserve">
+    <value>Rediger denne databasetilkoblingen</value>
+  </data>
+  <data name="EditConnectionTooltip" xml:space="preserve">
+    <value>Rediger tilkobling…</value>
+  </data>
+  <data name="EditingInnoDbOnly" xml:space="preserve">
+    <value>Bare transaksjonelle InnoDB-tabeller støtter trygg radredigering.</value>
+  </data>
+  <data name="EditingKeyNotParameterizable" xml:space="preserve">
+    <value>Denne primærnøkkeltypen kan ikke parameteriseres trygt.</value>
+  </data>
+  <data name="EditingNeedsPrimaryKey" xml:space="preserve">
+    <value>En primærnøkkel er påkrevd for trygg radredigering.</value>
+  </data>
+  <data name="EditingNotAdvertised" xml:space="preserve">
+    <value>Denne databasen oppgir ikke støtte for trygg radredigering.</value>
+  </data>
+  <data name="EditingRowChanged" xml:space="preserve">
+    <value>Raden er endret siden den ble lastet inn.</value>
+  </data>
+  <data name="EditingViewsReadOnly" xml:space="preserve">
+    <value>Visninger er skrivebeskyttet.</value>
+  </data>
+  <data name="EmptyResultHint" xml:space="preserve">
+    <value>Koble til, og kjør deretter en setning eller velg et objekt for å forhåndsvise radene.</value>
+  </data>
+  <data name="EnterConnectionStringFirst" xml:space="preserve">
+    <value>Skriv inn en tilkoblingsstreng først.</value>
+  </data>
+  <data name="EnterConnectionStringOrUrl" xml:space="preserve">
+    <value>Skriv inn en tilkoblingsstreng eller URL først.</value>
+  </data>
+  <data name="EnterStatement" xml:space="preserve">
+    <value>Skriv inn en setning å kjøre.</value>
+  </data>
+  <data name="ErrorConnectionLost" xml:space="preserve">
+    <value>Tilkoblingen til databasen ble brutt.</value>
+  </data>
+  <data name="ErrorNoticeTitle" xml:space="preserve">
+    <value>Databasefeil</value>
+  </data>
+  <data name="ErrorOutcomeUnknown" xml:space="preserve">
+    <value>Asura mistet kontakten med databasen før resultatet ble bekreftet, så endringen kan ha blitt utført eller ikke. Last inn dataene på nytt og kontroller dem før du prøver igjen.</value>
+  </data>
+  <data name="ErrorReconnectNextStep" xml:space="preserve">
+    <value>Koble til på nytt, og prøv igjen.</value>
+  </data>
+  <data name="ErrorSecureConnection" xml:space="preserve">
+    <value>Asura kunne ikke opprette en sikker tilkobling. Kontroller tilkoblingens TLS-innstillinger, og prøv igjen.</value>
+  </data>
+  <data name="ErrorServerSaid" xml:space="preserve">
+    <value>Databasen svarte: {reason}</value>
+  </data>
+  <data name="ErrorServerUnreachable" xml:space="preserve">
+    <value>Asura nådde ikke databaseserveren. Kontroller vert og port og at serveren kjører, og koble til på nytt.</value>
+  </data>
+  <data name="ErrorStatementsMayHaveRun" xml:space="preserve">
+    <value>Setninger før den kan allerede ha blitt kjørt. Kontroller databasen før du kjører den på nytt.</value>
+  </data>
+  <data name="ErrorTimedOut" xml:space="preserve">
+    <value>Databasen svarte ikke i tide.</value>
+  </data>
+  <data name="ErrorTimedOutNextStep" xml:space="preserve">
+    <value>Kontroller tilkoblingen, og prøv igjen.</value>
+  </data>
+  <data name="ExpandedCellEditorName" xml:space="preserve">
+    <value>Utvidet celleredigering</value>
+  </data>
+  <data name="ExportChooseFolder" xml:space="preserve">
+    <value>Velg en mappe å eksportere siden til.</value>
+  </data>
+  <data name="ExportLocationUnsafe" xml:space="preserve">
+    <value>Denne plasseringen kan ikke erstattes trygt. Velg en mappe på denne datamaskinen slik at en avbrutt eksport ikke kan skade en eksisterende fil.</value>
+  </data>
+  <data name="ExportPage" xml:space="preserve">
+    <value>Eksporter side…</value>
+  </data>
+  <data name="ExportPageChanged" xml:space="preserve">
+    <value>Databasesiden ble endret mens lagringsdialogen var åpen. Start eksporten på nytt.</value>
+  </data>
+  <data name="ExportPageDialogTitle" xml:space="preserve">
+    <value>Eksporter side</value>
+  </data>
+  <data name="ExportPageFailed" xml:space="preserve">
+    <value>Asura kunne ikke eksportere siden. {reason}</value>
+  </data>
+  <data name="ExportPageName" xml:space="preserve">
+    <value>Eksporter gjeldende databaseside</value>
+  </data>
+  <data name="ExportUnsupportedExtension" xml:space="preserve">
+    <value>Asura kan ikke eksportere en side som en «{extension}»-fil. Bruk et navn som slutter på .csv eller .json.</value>
+  </data>
+  <data name="FailedConnect" xml:space="preserve">
+    <value>Asura kunne ikke koble til databasen.</value>
+  </data>
+  <data name="FailedLoadRows" xml:space="preserve">
+    <value>Asura kunne ikke laste inn radene.</value>
+  </data>
+  <data name="FailedOpenDiagram" xml:space="preserve">
+    <value>Asura kunne ikke åpne diagrammet.</value>
+  </data>
+  <data name="FailedOpenValue" xml:space="preserve">
+    <value>Asura kunne ikke åpne hele verdien.</value>
+  </data>
+  <data name="FailedReloadAfterSave" xml:space="preserve">
+    <value>Endringene ble lagret, men Asura kunne ikke laste inn radene på nytt.</value>
+  </data>
+  <data name="FailedRunStatement" xml:space="preserve">
+    <value>Asura kunne ikke kjøre setningen.</value>
+  </data>
+  <data name="FailedSaveChanges" xml:space="preserve">
+    <value>Asura kunne ikke lagre endringene.</value>
+  </data>
+  <data name="FieldDatabaseLabel" xml:space="preserve">
+    <value>Database</value>
+  </data>
+  <data name="FilePathRequired" xml:space="preserve">
+    <value>Filbane til database er påkrevd.</value>
+  </data>
+  <data name="FileTypeCsv" xml:space="preserve">
+    <value>CSV-data</value>
+  </data>
+  <data name="FileTypeJson" xml:space="preserve">
+    <value>JSON-data</value>
+  </data>
+  <data name="FileTypeMermaidMarkdown" xml:space="preserve">
+    <value>Mermaid Markdown</value>
+  </data>
+  <data name="FileTypeSvgDiagram" xml:space="preserve">
+    <value>SVG-diagram</value>
+  </data>
+  <data name="FilterColumnGone" xml:space="preserve">
+    <value>Kolonnen «{column}» er ikke lenger tilgjengelig.</value>
+  </data>
+  <data name="FilterColumnName" xml:space="preserve">
+    <value>Filterkolonne</value>
+  </data>
+  <data name="FilterColumnWatermark" xml:space="preserve">
+    <value>Kolonne</value>
+  </data>
+  <data name="FilterConditionEnabledName" xml:space="preserve">
+    <value>Inkluder denne filterbetingelsen</value>
+  </data>
+  <data name="FilterConditionEnabledTooltip" xml:space="preserve">
+    <value>Inkluder denne betingelsen når filteret brukes</value>
+  </data>
+  <data name="FilterListCount" xml:space="preserve">
+    <value>IN-filtre krever mellom 1 og {max} kommaseparerte verdier.</value>
+  </data>
+  <data name="FilterListTooLong" xml:space="preserve">
+    <value>Filterlister er begrenset til 64 KiB med tekst.</value>
+  </data>
+  <data name="FilterOperatorAtLeast" xml:space="preserve">
+    <value>Minst</value>
+  </data>
+  <data name="FilterOperatorAtMost" xml:space="preserve">
+    <value>Høyst</value>
+  </data>
+  <data name="FilterOperatorContains" xml:space="preserve">
+    <value>Inneholder</value>
+  </data>
+  <data name="FilterOperatorEndsWith" xml:space="preserve">
+    <value>Slutter med</value>
+  </data>
+  <data name="FilterOperatorEqual" xml:space="preserve">
+    <value>Er lik</value>
+  </data>
+  <data name="FilterOperatorGreaterThan" xml:space="preserve">
+    <value>Større enn</value>
+  </data>
+  <data name="FilterOperatorIn" xml:space="preserve">
+    <value>I</value>
+  </data>
+  <data name="FilterOperatorIsNotNull" xml:space="preserve">
+    <value>Er ikke NULL</value>
+  </data>
+  <data name="FilterOperatorIsNull" xml:space="preserve">
+    <value>Er NULL</value>
+  </data>
+  <data name="FilterOperatorLessThan" xml:space="preserve">
+    <value>Mindre enn</value>
+  </data>
+  <data name="FilterOperatorName" xml:space="preserve">
+    <value>Filteroperator</value>
+  </data>
+  <data name="FilterOperatorNotContains" xml:space="preserve">
+    <value>Inneholder ikke</value>
+  </data>
+  <data name="FilterOperatorNotEqual" xml:space="preserve">
+    <value>Er ikke lik</value>
+  </data>
+  <data name="FilterOperatorNotIn" xml:space="preserve">
+    <value>Ikke i</value>
+  </data>
+  <data name="FilterOperatorStartsWith" xml:space="preserve">
+    <value>Begynner med</value>
+  </data>
+  <data name="FilterOperatorWatermark" xml:space="preserve">
+    <value>Operator</value>
+  </data>
+  <data name="FilterToggle" xml:space="preserve">
+    <value>Filter</value>
+  </data>
+  <data name="FilterValueName" xml:space="preserve">
+    <value>Filterverdi</value>
+  </data>
+  <data name="ImportBusy" xml:space="preserve">
+    <value>Rader kan ikke importeres akkurat nå. Prøv igjen når den pågående endringen er ferdig.</value>
+  </data>
+  <data name="ImportCsv" xml:space="preserve">
+    <value>Importer CSV…</value>
+  </data>
+  <data name="ImportCsvDialogTitle" xml:space="preserve">
+    <value>Importer CSV-rader</value>
+  </data>
+  <data name="ImportCsvFailed" xml:space="preserve">
+    <value>Asura kunne ikke importere CSV-filen. {reason}</value>
+  </data>
+  <data name="ImportCsvName" xml:space="preserve">
+    <value>Importer databaserader fra CSV</value>
+  </data>
+  <data name="ImportPageChangedWhileOpen" xml:space="preserve">
+    <value>Databasesiden ble endret mens CSV-filen var åpen. Start importen på nytt.</value>
+  </data>
+  <data name="ImportPageChangedWhileReading" xml:space="preserve">
+    <value>Databasesiden ble endret mens CSV-filen ble lest. Start importen på nytt.</value>
+  </data>
+  <data name="ImportedPanelNeedsConnection" xml:space="preserve">
+    <value>Dette importerte databasepanelet trenger en tilkobling. Dets enhetslokale mål og påloggingsinformasjon ble ikke importert.</value>
+  </data>
+  <data name="IndexesColumnsHeader" xml:space="preserve">
+    <value>Kolonner</value>
+  </data>
+  <data name="IndexesGridName" xml:space="preserve">
+    <value>Indekser for databaseobjekt</value>
+  </data>
+  <data name="IndexesNameHeader" xml:space="preserve">
+    <value>Indeks</value>
+  </data>
+  <data name="IndexesPredicateHeader" xml:space="preserve">
+    <value>Predikat eller uttrykk</value>
+  </data>
+  <data name="IndexesStatusHeader" xml:space="preserve">
+    <value>Status</value>
+  </data>
+  <data name="IndexesUniqueHeader" xml:space="preserve">
+    <value>Unik</value>
+  </data>
+  <data name="InsertValueUnsafe" xml:space="preserve">
+    <value>Verdien i «{column}» kan ikke skrives trygt inn i et INSERT-skript. Kopier radene på en annen måte, for eksempel som CSV.</value>
+  </data>
+  <data name="InspectorApplyFieldName" xml:space="preserve">
+    <value>Bruk {name}</value>
+  </data>
+  <data name="InspectorApplyValueTooltip" xml:space="preserve">
+    <value>Bruk (klargjør endringen; Lagre sender inn raden)</value>
+  </data>
+  <data name="InspectorCopyAsCsvName" xml:space="preserve">
+    <value>Kopier raden som CSV</value>
+  </data>
+  <data name="InspectorCopyAsInsertName" xml:space="preserve">
+    <value>Kopier raden som en SQL INSERT-setning</value>
+  </data>
+  <data name="InspectorCopyAsInsertTooltip" xml:space="preserve">
+    <value>En kjørbar INSERT for den aktive databasen</value>
+  </data>
+  <data name="InspectorCopyAsJsonName" xml:space="preserve">
+    <value>Kopier raden som JSON</value>
+  </data>
+  <data name="InspectorCopyAsLabel" xml:space="preserve">
+    <value>Kopier som</value>
+  </data>
+  <data name="InspectorCopyAsName" xml:space="preserve">
+    <value>Kopier raden i et annet format</value>
+  </data>
+  <data name="InspectorCopyAsTooltip" xml:space="preserve">
+    <value>Kopier denne raden i et annet format</value>
+  </data>
+  <data name="InspectorDraftValueName" xml:space="preserve">
+    <value>Utkastverdi for {name}</value>
+  </data>
+  <data name="InspectorEditFieldName" xml:space="preserve">
+    <value>Rediger {name}</value>
+  </data>
+  <data name="InspectorEditValueTooltip" xml:space="preserve">
+    <value>Rediger denne verdien</value>
+  </data>
+  <data name="InspectorRevertFieldName" xml:space="preserve">
+    <value>Tilbakestill {name}</value>
+  </data>
+  <data name="InspectorRevertValueTooltip" xml:space="preserve">
+    <value>Tilbakestill denne redigeringen</value>
+  </data>
+  <data name="InvalidValueBoolean" xml:space="preserve">
+    <value>«{value}» er ikke true eller false.</value>
+  </data>
+  <data name="InvalidValueDate" xml:space="preserve">
+    <value>«{value}» er ikke en dato, som 2026-10-08.</value>
+  </data>
+  <data name="InvalidValueDuration" xml:space="preserve">
+    <value>«{value}» er ikke en varighet, som 01:30:00.</value>
+  </data>
+  <data name="InvalidValueGuid" xml:space="preserve">
+    <value>«{value}» er ikke en UUID.</value>
+  </data>
+  <data name="InvalidValueInteger" xml:space="preserve">
+    <value>«{value}» er ikke et heltall.</value>
+  </data>
+  <data name="InvalidValueJson" xml:space="preserve">
+    <value>«{value}» er ikke gyldig JSON.</value>
+  </data>
+  <data name="InvalidValueNumber" xml:space="preserve">
+    <value>«{value}» er ikke et tall.</value>
+  </data>
+  <data name="InvalidValueOther" xml:space="preserve">
+    <value>«{value}» er ikke en verdi denne kolonnen godtar.</value>
+  </data>
+  <data name="InvalidValueTime" xml:space="preserve">
+    <value>«{value}» er ikke et klokkeslett, som 14:30:00.</value>
+  </data>
+  <data name="InvalidValueTimestamp" xml:space="preserve">
+    <value>«{value}» er ikke en dato og et klokkeslett, som 2026-10-08 14:30:00.</value>
+  </data>
+  <data name="InvalidValueTimestampWithZone" xml:space="preserve">
+    <value>«{value}» er ikke en dato og et klokkeslett med tidssone, som 2026-10-08 14:30:00+02:00.</value>
+  </data>
+  <data name="InvalidValueUnsignedInteger" xml:space="preserve">
+    <value>«{value}» er ikke et heltall på 0 eller mer.</value>
+  </data>
+  <data name="JsonExportDuplicateColumn" xml:space="preserve">
+    <value>JSON-eksport krever unike kolonnenavn, og «{column}» forekommer mer enn én gang. Eksporter som CSV i stedet.</value>
+  </data>
+  <data name="KillSwitchBlocking" xml:space="preserve">
+    <value>Arbeidsområdets rute er nede, og nødstoppen blokkerer trafikken til den er tilbake. Koble til arbeidsområdets nettverk på nytt, eller slå av nødstoppen i Innstillinger for arbeidsområde, og prøv igjen.</value>
+  </data>
+  <data name="NextPageName" xml:space="preserve">
+    <value>Vis neste databaseside</value>
+  </data>
+  <data name="NextPageTooltip" xml:space="preserve">
+    <value>Neste side</value>
+  </data>
+  <data name="NextStepCheckConnection" xml:space="preserve">
+    <value>Kontroller tilkoblingens innstillinger, og koble til på nytt.</value>
+  </data>
+  <data name="NextStepCheckFilters" xml:space="preserve">
+    <value>Kontroller filtrene og sorteringen, og prøv igjen.</value>
+  </data>
+  <data name="NextStepCorrectValues" xml:space="preserve">
+    <value>Endringene dine er beholdt. Rett opp verdiene, og lagre på nytt.</value>
+  </data>
+  <data name="NextStepReloadTable" xml:space="preserve">
+    <value>Last inn tabellen på nytt for å se dem.</value>
+  </data>
+  <data name="NextStepSaveAgain" xml:space="preserve">
+    <value>Endringene dine er beholdt. Lagre på nytt; hvis det fortsetter å feile, koble til på nytt.</value>
+  </data>
+  <data name="NextStepTryAgain" xml:space="preserve">
+    <value>Prøv igjen; hvis det fortsetter å feile, koble til på nytt.</value>
+  </data>
+  <data name="NoConnectionHint" xml:space="preserve">
+    <value>Ingen tilkobling — velg en fra tilkoblingsmenyen.</value>
+  </data>
+  <data name="ObjectActionsName" xml:space="preserve">
+    <value>Handlinger for databaseobjekt</value>
+  </data>
+  <data name="ObjectCount" xml:space="preserve">
+    <value>{count, plural, =0 {Ingen objekter} one {# objekt} other {# objekter}}</value>
+  </data>
+  <data name="ObjectFilterName" xml:space="preserve">
+    <value>Filtrer databaseobjekter</value>
+  </data>
+  <data name="ObjectFilterWatermark" xml:space="preserve">
+    <value>Filtrer objekter</value>
+  </data>
+  <data name="ObjectKindTable" xml:space="preserve">
+    <value>Tabell</value>
+  </data>
+  <data name="ObjectKindView" xml:space="preserve">
+    <value>Visning</value>
+  </data>
+  <data name="ObjectListSplitterName" xml:space="preserve">
+    <value>Endre størrelsen på listen over databaseobjekter</value>
+  </data>
+  <data name="ObjectPerspectiveData" xml:space="preserve">
+    <value>Data</value>
+  </data>
+  <data name="ObjectPerspectiveDataName" xml:space="preserve">
+    <value>Vis tabelldata</value>
+  </data>
+  <data name="ObjectPerspectiveIndexes" xml:space="preserve">
+    <value>Indekser</value>
+  </data>
+  <data name="ObjectPerspectiveIndexesName" xml:space="preserve">
+    <value>Vis tabellindekser</value>
+  </data>
+  <data name="ObjectPerspectiveName" xml:space="preserve">
+    <value>Objektvisning</value>
+  </data>
+  <data name="ObjectPerspectiveStructure" xml:space="preserve">
+    <value>Struktur</value>
+  </data>
+  <data name="ObjectPerspectiveStructureName" xml:space="preserve">
+    <value>Vis tabellstruktur</value>
+  </data>
+  <data name="ObjectPickerName" xml:space="preserve">
+    <value>Velg et databaseobjekt</value>
+  </data>
+  <data name="ObjectPickerPlaceholder" xml:space="preserve">
+    <value>Objekter</value>
+  </data>
+  <data name="OpenCellEditor" xml:space="preserve">
+    <value>Åpne celleredigering…</value>
+  </data>
+  <data name="OpenCellEditorName" xml:space="preserve">
+    <value>Åpne den aktive databasecellen i celleredigeringen</value>
+  </data>
+  <data name="OpenInNewPanel" xml:space="preserve">
+    <value>Åpne i nytt panel</value>
+  </data>
+  <data name="OpenInNewPanelName" xml:space="preserve">
+    <value>Åpne dette objektet i et nytt panel ved siden av dette</value>
+  </data>
+  <data name="OpenInNewTab" xml:space="preserve">
+    <value>Åpne i ny fane</value>
+  </data>
+  <data name="OpenInNewTabName" xml:space="preserve">
+    <value>Åpne dette objektet i en ny fane</value>
+  </data>
+  <data name="OpenInViewer" xml:space="preserve">
+    <value>Åpne i visningsprogram</value>
+  </data>
+  <data name="OpenInViewerName" xml:space="preserve">
+    <value>Åpne denne databasen i en databasefane</value>
+  </data>
+  <data name="OpenInViewerTooltip" xml:space="preserve">
+    <value>Åpne denne databasen i en full visningsfane</value>
+  </data>
+  <data name="OpenObjectName" xml:space="preserve">
+    <value>Åpne {name}</value>
+  </data>
+  <data name="OpenStructure" xml:space="preserve">
+    <value>Åpne struktur</value>
+  </data>
+  <data name="OpenStructureName" xml:space="preserve">
+    <value>Åpne strukturen til dette objektet</value>
+  </data>
+  <data name="OracleEmptyText" xml:space="preserve">
+    <value>Oracle lagrer tom tekst som NULL. Skriv inn en verdi for «{column}», eller sett den til NULL.</value>
+  </data>
+  <data name="OtherCount" xml:space="preserve">
+    <value>{count, plural, one {# til} other {# til}}</value>
+  </data>
+  <data name="OverviewSchemaHeader" xml:space="preserve">
+    <value>Skjema</value>
+  </data>
+  <data name="PageEmptySummary" xml:space="preserve">
+    <value>Ingen rader · {elapsed} ms</value>
+  </data>
+  <data name="PagePosition" xml:space="preserve">
+    <value>Side {page, number}</value>
+  </data>
+  <data name="PagePositionName" xml:space="preserve">
+    <value>Sideplassering i database</value>
+  </data>
+  <data name="PagePositionOfTotal" xml:space="preserve">
+    <value>Side {page, number} av {pages, number}</value>
+  </data>
+  <data name="PageSizeOutOfRange" xml:space="preserve">
+    <value>Sidestørrelsen må være mellom 1 og {max}.</value>
+  </data>
+  <data name="PageSummary" xml:space="preserve">
+    <value>Rader {first, number}–{last, number} · {elapsed} ms</value>
+  </data>
+  <data name="PageTruncatedSummary" xml:space="preserve">
+    <value>{count, plural, one {Første # rad · sideveksling krever primærnøkkel · {elapsed} ms} other {Første # rader · sideveksling krever primærnøkkel · {elapsed} ms}}</value>
+  </data>
+  <data name="PanelKindLabel" xml:space="preserve">
+    <value>Database</value>
+  </data>
+  <data name="PanelName" xml:space="preserve">
+    <value>Databasepanel</value>
+  </data>
+  <data name="PasswordPromptBody" xml:space="preserve">
+    <value>Denne tilkoblingen er lagret uten passord. Passordet du skriver inn, brukes bare for denne økten.</value>
+  </data>
+  <data name="PasswordPromptCancelName" xml:space="preserve">
+    <value>Avbryt passordforespørselen</value>
+  </data>
+  <data name="PasswordPromptConnectName" xml:space="preserve">
+    <value>Koble til med dette passordet</value>
+  </data>
+  <data name="PasswordPromptFallbackName" xml:space="preserve">
+    <value>Database</value>
+  </data>
+  <data name="PasswordPromptFieldName" xml:space="preserve">
+    <value>Databasepassord</value>
+  </data>
+  <data name="PasswordPromptFieldNameFor" xml:space="preserve">
+    <value>Passord for {name}</value>
+  </data>
+  <data name="PasswordPromptSaveBody" xml:space="preserve">
+    <value>Bruk dette passordet for gjeldende økt, eller lagre det sikkert for fremtidige tilkoblinger.</value>
+  </data>
+  <data name="PasswordPromptSavePasswordName" xml:space="preserve">
+    <value>Lagre passordet i {store}</value>
+  </data>
+  <data name="PasswordPromptTitle" xml:space="preserve">
+    <value>Databasepassord</value>
+  </data>
+  <data name="PasswordPromptTitleFor" xml:space="preserve">
+    <value>Passord for {name}</value>
+  </data>
+  <data name="PasteCell" xml:space="preserve">
+    <value>Lim inn</value>
+  </data>
+  <data name="PasteCellName" xml:space="preserve">
+    <value>Lim inn en databasecelleverdi fra utklippstavlen</value>
+  </data>
+  <data name="PasteFailed" xml:space="preserve">
+    <value>Asura kunne ikke lime inn fra utklippstavlen. {reason}</value>
+  </data>
+  <data name="PendingChangesBeforeConnectionChange" xml:space="preserve">
+    <value>Lagre eller tilbakestill ventende radendringer før du endrer tilkoblingen.</value>
+  </data>
+  <data name="PendingChangesBeforeDatabaseSwitch" xml:space="preserve">
+    <value>Lagre eller tilbakestill ventende radendringer før du bytter database.</value>
+  </data>
+  <data name="PendingChangesBeforeDisconnect" xml:space="preserve">
+    <value>Lagre eller tilbakestill ventende radendringer før du kobler fra.</value>
+  </data>
+  <data name="PendingChangesBeforeDriverChange" xml:space="preserve">
+    <value>Lagre eller tilbakestill ventende radendringer før du endrer databasedriveren.</value>
+  </data>
+  <data name="PendingChangesBeforeLeavingObject" xml:space="preserve">
+    <value>Lagre eller tilbakestill ventende radendringer før du forlater dette objektet.</value>
+  </data>
+  <data name="PendingChangesBeforeOpeningObject" xml:space="preserve">
+    <value>Lagre eller tilbakestill ventende radendringer før du åpner et annet objekt.</value>
+  </data>
+  <data name="PendingChangesBeforeReconnect" xml:space="preserve">
+    <value>Lagre eller tilbakestill ventende radendringer før du kobler til på nytt.</value>
+  </data>
+  <data name="PendingChangesBeforeRouteChange" xml:space="preserve">
+    <value>Lagre eller tilbakestill ventende radendringer før du endrer tilkoblingsruten.</value>
+  </data>
+  <data name="PendingChangesBeforeRunningSql" xml:space="preserve">
+    <value>Lagre eller tilbakestill ventende radendringer før du kjører SQL.</value>
+  </data>
+  <data name="PendingChangesFirst" xml:space="preserve">
+    <value>Lagre eller tilbakestill ventende radendringer først.</value>
+  </data>
+  <data name="PortOutOfRange" xml:space="preserve">
+    <value>Port må være et tall mellom 1 og 65535.</value>
+  </data>
+  <data name="PreviousPageName" xml:space="preserve">
+    <value>Vis forrige databaseside</value>
+  </data>
+  <data name="PreviousPageTooltip" xml:space="preserve">
+    <value>Forrige side</value>
+  </data>
+  <data name="QueryResultsTitle" xml:space="preserve">
+    <value>Spørringsresultater</value>
+  </data>
+  <data name="QuerySummary" xml:space="preserve">
+    <value>{count, plural, =0 {Ingen rader · {elapsed} ms} one {# rad · {elapsed} ms} other {# rader · {elapsed} ms}}</value>
+  </data>
+  <data name="QueryTruncatedSummary" xml:space="preserve">
+    <value>{count, plural, one {Første # rad (avkortet) · {elapsed} ms} other {Første # rader (avkortet) · {elapsed} ms}}</value>
+  </data>
+  <data name="QuickFilter" xml:space="preserve">
+    <value>Hurtigfilter</value>
+  </data>
+  <data name="QuickFilterContains" xml:space="preserve">
+    <value>{column} inneholder {value}</value>
+  </data>
+  <data name="QuickFilterHasPrefix" xml:space="preserve">
+    <value>{column} begynner med {value}</value>
+  </data>
+  <data name="QuickFilterHasSuffix" xml:space="preserve">
+    <value>{column} slutter med {value}</value>
+  </data>
+  <data name="QuickFilterItemName" xml:space="preserve">
+    <value>Hurtigfiltrer {column} med {filterOperator}</value>
+  </data>
+  <data name="QuickFilterName" xml:space="preserve">
+    <value>Hurtigfiltrer den aktive databasecellen</value>
+  </data>
+  <data name="QuickFilterNoValue" xml:space="preserve">
+    <value>{column} inneholder ikke en gyldig filterverdi.</value>
+  </data>
+  <data name="QuickFilterNotContains" xml:space="preserve">
+    <value>{column} inneholder ikke {value}</value>
+  </data>
+  <data name="QuickFilterUnavailable" xml:space="preserve">
+    <value>{filterOperator} er ikke tilgjengelig for {column}.</value>
+  </data>
+  <data name="ReadOnlyDisplayOnlyKey" xml:space="preserve">
+    <value>Denne primærnøkkelverdien kan ikke redigeres trygt her. Rediger den med SQL i stedet.</value>
+  </data>
+  <data name="ReadOnlyQueryNotOneTable" xml:space="preserve">
+    <value>Dette spørringsresultatet tilsvarer ikke nøyaktig én redigerbar tabell.</value>
+  </data>
+  <data name="ReadOnlyReasonName" xml:space="preserve">
+    <value>Årsak til skrivebeskyttelse av database</value>
+  </data>
+  <data name="ReadOnlyRunPreview" xml:space="preserve">
+    <value>Kjør en tabellforhåndsvisning for å redigere rader.</value>
+  </data>
+  <data name="ReadOnlyStatementResult" xml:space="preserve">
+    <value>Dette setningsresultatet kan kopieres eller eksporteres, men ikke kjøres på nytt, filtreres, sorteres eller redigeres trygt.</value>
+  </data>
+  <data name="Reconnect" xml:space="preserve">
+    <value>Koble til på nytt</value>
+  </data>
+  <data name="RecoveryError" xml:space="preserve">
+    <value>Asura kunne ikke gjenopprette databasetilkoblingen. Lås opp {store} og prøv igjen, eller velg tilkoblingen på nytt.</value>
+  </data>
+  <data name="RecoveryFailed" xml:space="preserve">
+    <value>Asura kunne ikke gjenopprette denne databasetilkoblingen fra {store}. Lås opp {store} og prøv igjen, eller velg tilkoblingen på nytt.</value>
+  </data>
+  <data name="RecoveryHeading" xml:space="preserve">
+    <value>Databasetilkobling</value>
+  </data>
+  <data name="RecoveryRestoring" xml:space="preserve">
+    <value>Gjenoppretter databasetilkoblingen fra {store}…</value>
+  </data>
+  <data name="RefreshPageName" xml:space="preserve">
+    <value>Oppdater gjeldende databaseside</value>
+  </data>
+  <data name="RemoveFilterConditionName" xml:space="preserve">
+    <value>Fjern denne filterbetingelsen</value>
+  </data>
+  <data name="RemoveFilterConditionTooltip" xml:space="preserve">
+    <value>Fjern denne betingelsen</value>
+  </data>
+  <data name="RevertChanges" xml:space="preserve">
+    <value>Tilbakestill</value>
+  </data>
+  <data name="RevertChangesName" xml:space="preserve">
+    <value>Tilbakestill ulagrede databaseendringer</value>
+  </data>
+  <data name="RevertChangesTooltip" xml:space="preserve">
+    <value>Tilbakestill ulagrede endringer</value>
+  </data>
+  <data name="RowCountPlain" xml:space="preserve">
+    <value>{count, plural, one {# rad} other {# rader}}</value>
+  </data>
+  <data name="RowsAffectedSummary" xml:space="preserve">
+    <value>{count, plural, one {# rad påvirket · {elapsed} ms} other {# rader påvirket · {elapsed} ms}}</value>
+  </data>
+  <data name="RowsContextMenuName" xml:space="preserve">
+    <value>Hurtigmeny for databaserader</value>
+  </data>
+  <data name="RowsGridName" xml:space="preserve">
+    <value>Databaserader</value>
+  </data>
+  <data name="RowsPerPageHelp" xml:space="preserve">
+    <value>Skriv inn en verdi fra 1 til 5000, og trykk Enter</value>
+  </data>
+  <data name="RowsPerPageLabel" xml:space="preserve">
+    <value>Rader per side:</value>
+  </data>
+  <data name="RowsPerPageName" xml:space="preserve">
+    <value>Radgrense per databaseside</value>
+  </data>
+  <data name="RowsPerPageTooltip" xml:space="preserve">
+    <value>Rader per side, fra 1 til 5000</value>
+  </data>
+  <data name="RunSqlName" xml:space="preserve">
+    <value>Kjør SQL-setningen</value>
+  </data>
+  <data name="SaveChangesName" xml:space="preserve">
+    <value>Lagre databaseendringer</value>
+  </data>
+  <data name="SaveChangesTooltip" xml:space="preserve">
+    <value>Lagre endringer</value>
+  </data>
+  <data name="SaveConflict" xml:space="preserve">
+    <value>Raden ble endret i databasen. Last den inn på nytt før du lagrer igjen.</value>
+  </data>
+  <data name="SaveConnectionFailed" xml:space="preserve">
+    <value>Asura kunne ikke lagre tilkoblingen i {store}. Den tidligere lagrede tilkoblingen er uendret.</value>
+  </data>
+  <data name="SaveConnectionFailedCleanup" xml:space="preserve">
+    <value>Asura kunne ikke lagre tilkoblingen i {store}. Den tidligere lagrede tilkoblingen er uendret. Du må kanskje fjerne en ubrukt gjenopprettingspålogging under Sikkerhet og hemmeligheter.</value>
+  </data>
+  <data name="SaveDiagramDialogTitle" xml:space="preserve">
+    <value>Lagre ER-diagram</value>
+  </data>
+  <data name="SavedChanges" xml:space="preserve">
+    <value>{count, plural, one {Lagret # endring} other {Lagret # endringer}}</value>
+  </data>
+  <data name="SelectConnection" xml:space="preserve">
+    <value>Velg tilkobling</value>
+  </data>
+  <data name="SelectedFileTooLarge" xml:space="preserve">
+    <value>Den valgte filen er større enn 16 MiB.</value>
+  </data>
+  <data name="SelectedRowTitle" xml:space="preserve">
+    <value>Rad {row, number}</value>
+  </data>
+  <data name="SelectedRowsTitle" xml:space="preserve">
+    <value>Rad {row, number} · {count, number} valgt</value>
+  </data>
+  <data name="ServerReasonLine" xml:space="preserve">
+    <value>linje {line}</value>
+  </data>
+  <data name="ServerReasonPosition" xml:space="preserve">
+    <value>posisjon {position}</value>
+  </data>
+  <data name="SetCellDefaultName" xml:space="preserve">
+    <value>Sett den aktive databasecellen til DEFAULT fra hurtigmenyen</value>
+  </data>
+  <data name="SetCellEmpty" xml:space="preserve">
+    <value>Tom</value>
+  </data>
+  <data name="SetCellEmptyName" xml:space="preserve">
+    <value>Sett den aktive databasecellen til tom tekst</value>
+  </data>
+  <data name="SetCellFromFile" xml:space="preserve">
+    <value>Velg fil…</value>
+  </data>
+  <data name="SetCellFromFileName" xml:space="preserve">
+    <value>Sett den aktive databasecellen fra en fil</value>
+  </data>
+  <data name="SetCellNullName" xml:space="preserve">
+    <value>Sett den aktive databasecellen til NULL fra hurtigmenyen</value>
+  </data>
+  <data name="SetCellValue" xml:space="preserve">
+    <value>Angi verdi</value>
+  </data>
+  <data name="SetCellValueName" xml:space="preserve">
+    <value>Angi verdien til den aktive databasecellen</value>
+  </data>
+  <data name="SettingsConnectionGone" xml:space="preserve">
+    <value>Den databasetilkoblingen finnes ikke lenger.</value>
+  </data>
+  <data name="SettingsConnectionNameRequired" xml:space="preserve">
+    <value>En lagret databasetilkobling må ha et navn.</value>
+  </data>
+  <data name="SettingsDraftAlreadySaved" xml:space="preserve">
+    <value>Det databaseutkastet er allerede lagret. Åpne det på nytt før du redigerer.</value>
+  </data>
+  <data name="SettingsEnterPasswordFirst" xml:space="preserve">
+    <value>Skriv inn et passord før du lagrer det.</value>
+  </data>
+  <data name="SettingsUnusedPasswordNotRemoved" xml:space="preserve">
+    <value>Asura kunne ikke fjerne et ubrukt databasepassord fra {store}. Slett det under Innstillinger › Sikkerhet og hemmeligheter.</value>
+  </data>
+  <data name="ShowObjectsTooltip" xml:space="preserve">
+    <value>Vis databaseobjekter</value>
+  </data>
+  <data name="ShowOverviewName" xml:space="preserve">
+    <value>Vis databaseoversikten</value>
+  </data>
+  <data name="SingleRowOnly" xml:space="preserve">
+    <value>Velg én enkelt rad for å bruke dette.</value>
+  </data>
+  <data name="SortHeaderHelp" xml:space="preserve">
+    <value>{state, select, ascending {{type}; stigende} descending {{type}; synkende} other {{type}; ikke sortert}}</value>
+  </data>
+  <data name="SortHeaderName" xml:space="preserve">
+    <value>{state, select, ascending {Sorter databasekolonne {column}, stigende} descending {Sorter databasekolonne {column}, synkende} other {Sorter databasekolonne {column}, ikke sortert}}</value>
+  </data>
+  <data name="SpreadsheetRiskName" xml:space="preserve">
+    <value>Risiko for regnearkformler</value>
+  </data>
+  <data name="SpreadsheetRiskNotice" xml:space="preserve">
+    <value>Disse dataene inneholder formellignende celler eller overskrifter. Regnearkapper kan kjøre dem når de limes inn eller importeres. Verdiene er uendret; gå gjennom dem før du åpner dem i et regneark.</value>
+  </data>
+  <data name="SqlCompletionUnavailable" xml:space="preserve">
+    <value>SQL-fullføring er ikke tilgjengelig.</value>
+  </data>
+  <data name="SqlCoverageNoFunctions" xml:space="preserve">
+    <value>Metadata for serverfunksjoner er ikke tilgjengelige; ubekreftede innebygde funksjoner er utelatt.</value>
+  </data>
+  <data name="SqlCoverageNoIntrinsics" xml:space="preserve">
+    <value>Metadata for innebygde operatorer er ikke tilgjengelige; ubekreftede rene innebygde funksjoner er utelatt.</value>
+  </data>
+  <data name="SqlCoveragePartial" xml:space="preserve">
+    <value>Metadata for serverfunksjoner er ufullstendige; ubekreftede innebygde funksjoner er utelatt.</value>
+  </data>
+  <data name="SqlCoverageUserRoutinesOnly" xml:space="preserve">
+    <value>Servermetadata dekker bare brukerdefinerte rutiner; ubekreftede innebygde funksjoner er utelatt.</value>
+  </data>
+  <data name="SqlEditorName" xml:space="preserve">
+    <value>SQL-setning</value>
+  </data>
+  <data name="SqlErrorCount" xml:space="preserve">
+    <value>{count, plural, one {# feil} other {# feil}}</value>
+  </data>
+  <data name="SqlLanguageAvailable" xml:space="preserve">
+    <value>SQL-fullføring og -validering er tilgjengelig.</value>
+  </data>
+  <data name="SqlLanguageConnectFirst" xml:space="preserve">
+    <value>Koble til en database for å aktivere SQL-fullføring og -validering.</value>
+  </data>
+  <data name="SqlLanguageFailed" xml:space="preserve">
+    <value>SQL-fullføring og -validering er ikke tilgjengelig for denne tilkoblingen. Koble til på nytt for å prøve igjen.</value>
+  </data>
+  <data name="SqlLanguageKnows" xml:space="preserve">
+    <value>SQL-fullføring og -validering kjenner til {objects, plural, one {# databaseobjekt} other {# databaseobjekter}} og {routines, plural, one {# serverrutine} other {# serverrutiner}}. {coverage}</value>
+  </data>
+  <data name="SqlLanguageKnowsPartial" xml:space="preserve">
+    <value>SQL-fullføring og -validering kjenner til {objects, plural, one {# databaseobjekt} other {# databaseobjekter}} og {routines, plural, one {# serverrutine} other {# serverrutiner}} fra en begrenset katalog. {limitation} {coverage}</value>
+  </data>
+  <data name="SqlLanguageLoading" xml:space="preserve">
+    <value>Laster inn databasekatalogen for SQL-fullføring…</value>
+  </data>
+  <data name="SqlLanguageNotInVersion" xml:space="preserve">
+    <value>SQL-fullføring og -validering er ikke tilgjengelig i denne versjonen av Asura.</value>
+  </data>
+  <data name="SqlLanguageNotInstalled" xml:space="preserve">
+    <value>SQL-fullføring og -validering er ikke installert med denne kopien av Asura.</value>
+  </data>
+  <data name="SqlLanguageUnavailable" xml:space="preserve">
+    <value>SQL-fullføring og -validering er ikke tilgjengelig.</value>
+  </data>
+  <data name="SqlLanguageWorkerRefused" xml:space="preserve">
+    <value>SQL-fullføring og -validering er ikke tilgjengelig for denne tilkoblingen.</value>
+  </data>
+  <data name="SqlLanguageWorkerStartFailed" xml:space="preserve">
+    <value>SQL-fullføring og -validering kunne ikke starte. Asura prøver igjen om kort tid.</value>
+  </data>
+  <data name="SqlLanguageWorkerStopped" xml:space="preserve">
+    <value>SQL-fullføring og -validering sluttet å virke. Asura starter dem på nytt om kort tid.</value>
+  </data>
+  <data name="SqlLanguageWorkerTimedOut" xml:space="preserve">
+    <value>SQL-fullføring og -validering brukte for lang tid på å svare. Asura prøver igjen om kort tid.</value>
+  </data>
+  <data name="SqlNoteCount" xml:space="preserve">
+    <value>{count, plural, one {# merknad} other {# merknader}}</value>
+  </data>
+  <data name="SqlWarningCount" xml:space="preserve">
+    <value>{count, plural, one {# advarsel} other {# advarsler}}</value>
+  </data>
+  <data name="StateName" xml:space="preserve">
+    <value>Databasetilstand</value>
+  </data>
+  <data name="StatusConnectedObjects" xml:space="preserve">
+    <value>{count, plural, one {Tilkoblet · # objekt} other {Tilkoblet · # objekter}}</value>
+  </data>
+  <data name="StatusNotConnected" xml:space="preserve">
+    <value>Ikke tilkoblet</value>
+  </data>
+  <data name="StatusWorking" xml:space="preserve">
+    <value>Arbeider…</value>
+  </data>
+  <data name="StructureColumnHeader" xml:space="preserve">
+    <value>Kolonne</value>
+  </data>
+  <data name="StructureDefaultHeader" xml:space="preserve">
+    <value>Standard</value>
+  </data>
+  <data name="StructureFlagsHeader" xml:space="preserve">
+    <value>Flagg</value>
+  </data>
+  <data name="StructureGridName" xml:space="preserve">
+    <value>Struktur for databaseobjekt</value>
+  </data>
+  <data name="StructureKeyHeader" xml:space="preserve">
+    <value>Nøkkel</value>
+  </data>
+  <data name="StructureNullableHeader" xml:space="preserve">
+    <value>Tillater NULL</value>
+  </data>
+  <data name="TestCantOpenTunnel" xml:space="preserve">
+    <value>Asura kan ikke åpne SSH-tunnelen for denne testen. Kontroller tunnelens innstillinger, og test på nytt.</value>
+  </data>
+  <data name="TestCantTestSettings" xml:space="preserve">
+    <value>Asura kan ikke teste tilkoblingen med disse innstillingene. Kontroller hver verdi, og test på nytt.</value>
+  </data>
+  <data name="TestConnectFailed" xml:space="preserve">
+    <value>Asura kunne ikke koble til databasen. Kontroller tilkoblingens innstillinger, og test på nytt.</value>
+  </data>
+  <data name="TestConnected" xml:space="preserve">
+    <value>Tilkoblet</value>
+  </data>
+  <data name="TestFactNoTls" xml:space="preserve">
+    <value>uten TLS</value>
+  </data>
+  <data name="TestFactViaSsh" xml:space="preserve">
+    <value>via SSH ({name})</value>
+  </data>
+  <data name="TestFileUnavailable" xml:space="preserve">
+    <value>Asura kunne ikke åpne databasefilen. Kontroller banen og tillatelsene, og test på nytt.</value>
+  </data>
+  <data name="TestHostKeyNotTrusted" xml:space="preserve">
+    <value>Vertsnøkkel er ikke klarert</value>
+  </data>
+  <data name="TestHostKeyUnavailable" xml:space="preserve">
+    <value>Vertsnøkkel utilgjengelig</value>
+  </data>
+  <data name="TestNotTested" xml:space="preserve">
+    <value>Ikke testet</value>
+  </data>
+  <data name="TestOpening" xml:space="preserve">
+    <value>Åpner en tilkobling og leser serverdetaljer…</value>
+  </data>
+  <data name="TestRefused" xml:space="preserve">
+    <value>Serveren avviste tilkoblingen. Kontroller brukernavn, passord og database, og test på nytt.</value>
+  </data>
+  <data name="TestReviewHostKey" xml:space="preserve">
+    <value>Gå gjennom SSH-vertsnøkkel</value>
+  </data>
+  <data name="TestSaveWithoutTesting" xml:space="preserve">
+    <value>Du kan lagre uten å teste.</value>
+  </data>
+  <data name="TestSecureConnection" xml:space="preserve">
+    <value>Asura kunne ikke opprette en sikker tilkobling. Kontroller serverens TLS-innstillinger, og test på nytt.</value>
+  </data>
+  <data name="TestServerTimedOut" xml:space="preserve">
+    <value>Serveren svarte ikke i tide. Kontroller vert og port, og test på nytt.</value>
+  </data>
+  <data name="TestServerUnreachable" xml:space="preserve">
+    <value>Asura nådde ikke serveren. Kontroller vert og port, forsikre deg om at serveren kjører, og test på nytt.</value>
+  </data>
+  <data name="TestTesting" xml:space="preserve">
+    <value>Tester tilkobling</value>
+  </data>
+  <data name="TestUnavailable" xml:space="preserve">
+    <value>Test utilgjengelig</value>
+  </data>
+  <data name="TestValidating" xml:space="preserve">
+    <value>Validerer tilkoblingsparametere…</value>
+  </data>
+  <data name="TestVerifyFingerprint" xml:space="preserve">
+    <value>Bekreft fingeravtrykket gjennom en klarert kanal før du kobler til.</value>
+  </data>
+  <data name="TotalRowsName" xml:space="preserve">
+    <value>Totalt antall samsvarende databaserader</value>
+  </data>
+  <data name="TunnelConnectionGone" xml:space="preserve">
+    <value>SSH-tilkoblingen som er valgt for tunnelen, finnes ikke lenger. Velg en annen, og test på nytt.</value>
+  </data>
+  <data name="TunnelCustom" xml:space="preserve">
+    <value>Egendefinert — bare denne tilkoblingen</value>
+  </data>
+  <data name="TunnelHostRequired" xml:space="preserve">
+    <value>SSH-tunnelen trenger en vert.</value>
+  </data>
+  <data name="TunnelMissing" xml:space="preserve">
+    <value>Mangler · {id}</value>
+  </data>
+  <data name="TunnelNoStoredPassword" xml:space="preserve">
+    <value>SSH-tunnelen har ikke noe lagret passord å teste med. Skriv inn passordet, lagre tilkoblingen, og test den deretter.</value>
+  </data>
+  <data name="TunnelNone" xml:space="preserve">
+    <value>Ingen tunnel</value>
+  </data>
+  <data name="TunnelPasswordRequired" xml:space="preserve">
+    <value>Skriv inn et passord for SSH-tunnelen, eller bytt den til SSH-agenten.</value>
+  </data>
+  <data name="TunnelPasswordSavedOnSave" xml:space="preserve">
+    <value>Tunnelpassordet lagres i {store} når du lagrer. Lagre tilkoblingen, og test den deretter.</value>
+  </data>
+  <data name="TunnelPortOutOfRange" xml:space="preserve">
+    <value>Tunnelporten må være et tall mellom 1 og 65535.</value>
+  </data>
+  <data name="UnsupportedParameter" xml:space="preserve">
+    <value>{engine} kan ikke bruke parameteren {list} i tilkoblings-URL-en. Fjern den fra URL-en, eller skriv tilkoblingen som keyword=value-par i stedet.</value>
+  </data>
+  <data name="UnsupportedParameterUnnamed" xml:space="preserve">
+    <value>{engine} kan ikke bruke én av parameterne i tilkoblings-URL-en. Skriv tilkoblingen som keyword=value-par i stedet.</value>
+  </data>
+  <data name="UnsupportedParameters" xml:space="preserve">
+    <value>{engine} kan ikke bruke parameterne {list} i tilkoblings-URL-en. Fjern dem fra URL-en, eller skriv tilkoblingen som keyword=value-par i stedet.</value>
+  </data>
+  <data name="UnsupportedParametersAndOthers" xml:space="preserve">
+    <value>{engine} kan ikke bruke enkelte parametere i tilkoblings-URL-en ({list} med flere). Fjern dem fra URL-en, eller skriv tilkoblingen som keyword=value-par i stedet.</value>
+  </data>
+  <data name="ValueBinaryTooLarge" xml:space="preserve">
+    <value>Binærverdien overskrider størrelsesgrensen på {limit} byte.</value>
+  </data>
+  <data name="ValueBinaryTooLargeSized" xml:space="preserve">
+    <value>Binærverdien overskrider størrelsesgrensen på {limit} byte ({size} byte).</value>
+  </data>
+  <data name="ValueTooLargeForEditor" xml:space="preserve">
+    <value>Det er ikke nok minne til å åpne hele denne verdien i tekstredigereren. Eksporter hele verdien til en fil, eller frigjør litt minne og prøv på nytt.</value>
+  </data>
+</root>

@@ -16,12 +16,49 @@ public static class LocaleResolution
 
     private const string FallbackRegion = "en-US";
 
+    private static readonly string[] ProductionLanguages =
+    [
+        English,
+        "cs",
+        "da",
+        "de",
+        "el",
+        "es",
+        "fi",
+        "fr",
+        "hu",
+        "id",
+        "it",
+        "ja",
+        "ko",
+        "nb",
+        "nl",
+        "pl",
+        "pt-BR",
+        "ro",
+        "ru",
+        "sv",
+        "th",
+        "tr",
+        "uk",
+        "vi",
+        "zh-Hans",
+        "zh-Hant",
+    ];
+
+    private static readonly string[] DevelopmentLanguages =
+    [
+        .. ProductionLanguages,
+        PseudoLocalization.CultureName,
+    ];
+
     /// <summary>
-    /// The languages this build ships: English, and in development builds
-    /// the pseudo-language, which a production build must never apply.
+    /// The languages this build ships: English and all translated packs, plus
+    /// the pseudo-language in development builds (which a production build must
+    /// never apply).
     /// </summary>
     public static IReadOnlyList<string> ShippedLanguages(bool productionBuild) =>
-        productionBuild ? [English] : [English, PseudoLocalization.CultureName];
+        productionBuild ? ProductionLanguages : DevelopmentLanguages;
 
     /// <summary>The languages of the build this code is part of.</summary>
     public static IReadOnlyList<string> ShippedLanguagesOfThisBuild { get; } =

@@ -1,0 +1,948 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="AgentAnnouncementsName" xml:space="preserve">
+    <value>AI 代理通知</value>
+  </data>
+  <data name="AgentChooseTerminals" xml:space="preserve">
+    <value>{max, plural, other {請從此工作區中選擇 1 到 # 個終端機。}}</value>
+  </data>
+  <data name="AgentScopeActivePanel" xml:space="preserve">
+    <value>使用中面板</value>
+  </data>
+  <data name="AgentScopeCurrentTab" xml:space="preserve">
+    <value>目前分頁</value>
+  </data>
+  <data name="AgentScopeSelectedTerminals" xml:space="preserve">
+    <value>已選取的終端機</value>
+  </data>
+  <data name="AgentScopeUnavailable" xml:space="preserve">
+    <value>選取的代理範圍目前無法使用。</value>
+  </data>
+  <data name="AgentScopeWorkspace" xml:space="preserve">
+    <value>工作區</value>
+  </data>
+  <data name="AgentSelectAtLeastOne" xml:space="preserve">
+    <value>傳送前請至少選取一個已連線的終端機。</value>
+  </data>
+  <data name="AgentSelectNoMore" xml:space="preserve">
+    <value>{max, plural, other {最多只能選取 # 個終端機。}}</value>
+  </data>
+  <data name="AgentSelectedCount" xml:space="preserve">
+    <value>{count, plural, other {已選取 # 個}}</value>
+  </data>
+  <data name="AgentSelectionStale" xml:space="preserve">
+    <value>部分已選取的終端機已中斷連線。請在傳送前重新確認選取項目。</value>
+  </data>
+  <data name="AgentTerminalsSelected" xml:space="preserve">
+    <value>{count, plural, other {已選取 # 個終端機。執行開始後將鎖定選取項目。}}</value>
+  </data>
+  <data name="AgentWorkingInPanel" xml:space="preserve">
+    <value>AI 代理正在此面板中運作</value>
+  </data>
+  <data name="AnsiBlack" xml:space="preserve">
+    <value>黑色</value>
+  </data>
+  <data name="AnsiBlue" xml:space="preserve">
+    <value>藍色</value>
+  </data>
+  <data name="AnsiCyan" xml:space="preserve">
+    <value>青色</value>
+  </data>
+  <data name="AnsiGreen" xml:space="preserve">
+    <value>綠色</value>
+  </data>
+  <data name="AnsiMagenta" xml:space="preserve">
+    <value>洋紅色</value>
+  </data>
+  <data name="AnsiRed" xml:space="preserve">
+    <value>紅色</value>
+  </data>
+  <data name="AnsiWhite" xml:space="preserve">
+    <value>白色</value>
+  </data>
+  <data name="AnsiYellow" xml:space="preserve">
+    <value>黃色</value>
+  </data>
+  <data name="BackgroundColorInvalid" xml:space="preserve">
+    <value>請以六位十六進位數字輸入背景顏色，例如 #1E1E2E。</value>
+  </data>
+  <data name="BlankLine" xml:space="preserve">
+    <value>空白行</value>
+  </data>
+  <data name="CancelConnection" xml:space="preserve">
+    <value>取消連線</value>
+  </data>
+  <data name="CancelReconnect" xml:space="preserve">
+    <value>取消重新連線</value>
+  </data>
+  <data name="CanceledDetail" xml:space="preserve">
+    <value>終端機仍處於中斷連線狀態。準備好後請重試。</value>
+  </data>
+  <data name="CannotClearScrollback" xml:space="preserve">
+    <value>此終端機無法清除回捲內容。</value>
+  </data>
+  <data name="CatalogKeymapMissing" xml:space="preserve">
+    <value>選取的終端機按鍵對應已不存在。請選擇其他按鍵對應。</value>
+  </data>
+  <data name="ChooseConnectionToStart" xml:space="preserve">
+    <value>請選擇一個連線以啟動終端機。</value>
+  </data>
+  <data name="ChooseFont" xml:space="preserve">
+    <value>請選擇字型。</value>
+  </data>
+  <data name="ChooseSavedConnection" xml:space="preserve">
+    <value>請從選擇器中挑選已儲存的連線以啟動此分頁。</value>
+  </data>
+  <data name="ClipboardAllow" xml:space="preserve">
+    <value>允許</value>
+  </data>
+  <data name="ClipboardDeny" xml:space="preserve">
+    <value>拒絕</value>
+  </data>
+  <data name="ClipboardEmptyOrOff" xml:space="preserve">
+    <value>剪貼簿為空，或在「設定」中已關閉此終端機的剪貼簿讀取權限。</value>
+  </data>
+  <data name="ClipboardWriteDetail" xml:space="preserve">
+    <value>執行中的終端機程式想要取代剪貼簿上的文字。</value>
+  </data>
+  <data name="ClipboardWriteHeading" xml:space="preserve">
+    <value>要允許寫入剪貼簿嗎？</value>
+  </data>
+  <data name="CloseFindTip" xml:space="preserve">
+    <value>關閉尋找列（{key}）</value>
+  </data>
+  <data name="CommandNotAvailable" xml:space="preserve">
+    <value>此版本的 Asura 不支援該命令。</value>
+  </data>
+  <data name="CommandNotInTerminal" xml:space="preserve">
+    <value>{command} 尚未支援在終端機中使用。</value>
+  </data>
+  <data name="CommandStatusName" xml:space="preserve">
+    <value>終端機命令狀態</value>
+  </data>
+  <data name="ConfigureAgentModels" xml:space="preserve">
+    <value>請在 AI 設定中設定主要、壓縮與標題模型。</value>
+  </data>
+  <data name="ConnectedDetail" xml:space="preserve">
+    <value>終端機工作階段運作中。</value>
+  </data>
+  <data name="ConnectedStatus" xml:space="preserve">
+    <value>已連線</value>
+  </data>
+  <data name="ConnectionCanceledStatus" xml:space="preserve">
+    <value>已取消連線</value>
+  </data>
+  <data name="ConnectionFailedStatus" xml:space="preserve">
+    <value>連線失敗</value>
+  </data>
+  <data name="ConnectionFailedTitle" xml:space="preserve">
+    <value>終端機連線失敗</value>
+  </data>
+  <data name="ConnectionUnavailableStatus" xml:space="preserve">
+    <value>連線無法使用</value>
+  </data>
+  <data name="ContainerShellName" xml:space="preserve">
+    <value>容器 Shell</value>
+  </data>
+  <data name="ContinuityCleanupPending" xml:space="preserve">
+    <value>等待清理</value>
+  </data>
+  <data name="ContinuityConnectionUnavailable" xml:space="preserve">
+    <value>此受管理遠端工作階段的連線無法使用。</value>
+  </data>
+  <data name="ContinuityDetachedOrActive" xml:space="preserve">
+    <value>已卸離或運作中</value>
+  </data>
+  <data name="ContinuityEnabled" xml:space="preserve">
+    <value>已啟用延續功能</value>
+  </data>
+  <data name="ContinuityLoadFailed" xml:space="preserve">
+    <value>Asura 無法載入終端機延續設定。請關閉「設定」後再重新開啟。</value>
+  </data>
+  <data name="ContinuitySaveFailed" xml:space="preserve">
+    <value>Asura 無法儲存終端機延續設定。請再試一次。</value>
+  </data>
+  <data name="ContinuityUnavailable" xml:space="preserve">
+    <value>無法使用終端機延續功能</value>
+  </data>
+  <data name="ContrastAnsi" xml:space="preserve">
+    <value>{count, plural, other {# 個 ANSI 色彩與背景的對比度低於 4.5:1}}</value>
+  </data>
+  <data name="ContrastCursor" xml:space="preserve">
+    <value>游標對比度為 {ratio}:1（建議至少 3:1）</value>
+  </data>
+  <data name="ContrastSelectedText" xml:space="preserve">
+    <value>選取文字對比度為 {ratio}:1（建議至少 4.5:1）</value>
+  </data>
+  <data name="ContrastSelectionEdge" xml:space="preserve">
+    <value>選取範圍邊緣對比度為 {ratio}:1（建議至少 3:1）</value>
+  </data>
+  <data name="ContrastText" xml:space="preserve">
+    <value>文字對比度為 {ratio}:1（建議至少 4.5:1）</value>
+  </data>
+  <data name="ContrastWarning" xml:space="preserve">
+    <value>對比度警告：{warnings}。</value>
+  </data>
+  <data name="Copied" xml:space="preserve">
+    <value>已複製</value>
+  </data>
+  <data name="CopyModeHint" xml:space="preserve">
+    <value>複製模式：{up} {down} 移動  ·  {selectUp} {selectDown} 選取行  ·  {copyKey} 複製  ·  {exitKey} 離開</value>
+  </data>
+  <data name="CopyModeOff" xml:space="preserve">
+    <value>已關閉複製模式</value>
+  </data>
+  <data name="CopyModeOn" xml:space="preserve">
+    <value>複製模式。{line}</value>
+  </data>
+  <data name="CopyTurnedOff" xml:space="preserve">
+    <value>在「設定」中已關閉此終端機複製到剪貼簿的功能。</value>
+  </data>
+  <data name="CredentialDeliveryUnavailable" xml:space="preserve">
+    <value>無法使用憑證傳遞</value>
+  </data>
+  <data name="CredentialDeliveryUnavailableDetail" xml:space="preserve">
+    <value>已儲存的密碼已就緒，但此版本的 Asura 無法在不洩漏密碼的情況下將其傳遞給 SSH 終端機。在「設定」中測試連線時仍可使用該密碼登入。</value>
+  </data>
+  <data name="CursorColorInvalid" xml:space="preserve">
+    <value>請以六位十六進位數字輸入游標顏色，例如 #1E1E2E。</value>
+  </data>
+  <data name="DismissWithEscape" xml:space="preserve">
+    <value>使用全域快速鍵、{closeKey} 或 Escape 鍵隱藏面板。</value>
+  </data>
+  <data name="DismissWithoutEscape" xml:space="preserve">
+    <value>使用全域快速鍵或 {closeKey} 隱藏面板。Escape 鍵會傳送至終端機。</value>
+  </data>
+  <data name="DisplayActiveWindow" xml:space="preserve">
+    <value>使用中視窗</value>
+  </data>
+  <data name="DisplayAsuraWindow" xml:space="preserve">
+    <value>Asura 視窗</value>
+  </data>
+  <data name="DisplayPrimary" xml:space="preserve">
+    <value>主顯示器</value>
+  </data>
+  <data name="FindInTerminalName" xml:space="preserve">
+    <value>在終端機中尋找</value>
+  </data>
+  <data name="FindMatchOrdinal" xml:space="preserve">
+    <value>第 {ordinal, number} 個相符項目（共 {count, number} 個）</value>
+  </data>
+  <data name="FindMatchOrdinalTruncated" xml:space="preserve">
+    <value>第 {ordinal, number} 個相符項目（共 {count, number} 個，搜尋已截斷）</value>
+  </data>
+  <data name="FindNextTip" xml:space="preserve">
+    <value>下一個相符項目（{key} 或 {returnKey}）</value>
+  </data>
+  <data name="FindNoMatches" xml:space="preserve">
+    <value>找不到相符項目</value>
+  </data>
+  <data name="FindNoMatchesInPart" xml:space="preserve">
+    <value>在搜尋範圍內找不到相符項目</value>
+  </data>
+  <data name="FindNotAvailable" xml:space="preserve">
+    <value>此終端機無法使用尋找功能。</value>
+  </data>
+  <data name="FindPreviousTip" xml:space="preserve">
+    <value>上一個相符項目（{key} 或 {returnKey}）</value>
+  </data>
+  <data name="FindQueryTooLong" xml:space="preserve">
+    <value>尋找字數上限為 {count, plural, other {# 個字元}}。</value>
+  </data>
+  <data name="FindResultName" xml:space="preserve">
+    <value>尋找結果</value>
+  </data>
+  <data name="FindSearching" xml:space="preserve">
+    <value>正在搜尋…</value>
+  </data>
+  <data name="FindUnavailable" xml:space="preserve">
+    <value>此終端機無法使用尋找功能。</value>
+  </data>
+  <data name="FindWatermark" xml:space="preserve">
+    <value>尋找</value>
+  </data>
+  <data name="FontNameOneLine" xml:space="preserve">
+    <value>字型名稱必須位於單行內。請重新選擇字型。</value>
+  </data>
+  <data name="FontSizeRange" xml:space="preserve">
+    <value>請選擇 6 到 96 點的字型大小。</value>
+  </data>
+  <data name="HideQuickTerminal" xml:space="preserve">
+    <value>隱藏快速終端機</value>
+  </data>
+  <data name="InteractiveTerminalHelp" xml:space="preserve">
+    <value>使用中面板的終端機輸入與輸出。終端機狀態變更時將會適時通知。</value>
+  </data>
+  <data name="InteractiveTerminalName" xml:space="preserve">
+    <value>互動式終端機</value>
+  </data>
+  <data name="KeySequenceUnassigned" xml:space="preserve">
+    <value>該按鍵組合未指派給任何命令。</value>
+  </data>
+  <data name="KeymapMissing" xml:space="preserve">
+    <value>{name}（遺失）</value>
+  </data>
+  <data name="LeaveCopyModeToType" xml:space="preserve">
+    <value>請離開複製模式再於終端機中輸入或貼上。</value>
+  </data>
+  <data name="LineHeightRange" xml:space="preserve">
+    <value>請選擇 0.8 到 3 之間的行高。</value>
+  </data>
+  <data name="LinkAddressName" xml:space="preserve">
+    <value>連結位址</value>
+  </data>
+  <data name="MenuClearScrollback" xml:space="preserve">
+    <value>清除回捲內容</value>
+  </data>
+  <data name="MenuFind" xml:space="preserve">
+    <value>尋找…</value>
+  </data>
+  <data name="MenuSplitDown" xml:space="preserve">
+    <value>向下分割</value>
+  </data>
+  <data name="MenuSplitRight" xml:space="preserve">
+    <value>向右分割</value>
+  </data>
+  <data name="MillisecondsUnit" xml:space="preserve">
+    <value>毫秒</value>
+  </data>
+  <data name="MultiplexerAlreadyEnded" xml:space="preserve">
+    <value>遠端多工器工作階段已經結束。</value>
+  </data>
+  <data name="MultiplexerSshOnly" xml:space="preserve">
+    <value>僅 SSH 終端機可託管受管理的多工器工作階段。</value>
+  </data>
+  <data name="MultiplexerTerminated" xml:space="preserve">
+    <value>遠端多工器工作階段已終止。</value>
+  </data>
+  <data name="MultiplexerUnreachable" xml:space="preserve">
+    <value>無法連線至遠端工作階段。Asura 將會從「受管理的遠端工作階段」重試清理。</value>
+  </data>
+  <data name="NewLinesEndingWith" xml:space="preserve">
+    <value>{count, plural, other {# 行新輸出，結尾為：{text}}}</value>
+  </data>
+  <data name="NextMatch" xml:space="preserve">
+    <value>下一個相符項目</value>
+  </data>
+  <data name="NoConnectedTerminals" xml:space="preserve">
+    <value>快速終端機中沒有可用的已連線終端機工作階段。</value>
+  </data>
+  <data name="NoConnection" xml:space="preserve">
+    <value>無連線</value>
+  </data>
+  <data name="NoProfileToEdit" xml:space="preserve">
+    <value>沒有可供編輯的終端機設定檔。</value>
+  </data>
+  <data name="NoSelection" xml:space="preserve">
+    <value>未選取任何終端機文字。</value>
+  </data>
+  <data name="NoSelectionMouse" xml:space="preserve">
+    <value>未選取任何終端機文字。當執行中的應用程式接管滑鼠時，請按住 Shift 鍵並拖曳選取。</value>
+  </data>
+  <data name="NotReadyToSelect" xml:space="preserve">
+    <value>終端機尚未準備好選取文字。</value>
+  </data>
+  <data name="NothingToCopy" xml:space="preserve">
+    <value>沒有可複製的內容</value>
+  </data>
+  <data name="OpenLinkName" xml:space="preserve">
+    <value>開啟連結</value>
+  </data>
+  <data name="OpenLinkPrompt" xml:space="preserve">
+    <value>要開啟此連結嗎？</value>
+  </data>
+  <data name="OpenTerminalBeforeAgent" xml:space="preserve">
+    <value>向代理傳送要求前，請先開啟一個終端機。</value>
+  </data>
+  <data name="OutputName" xml:space="preserve">
+    <value>終端機輸出</value>
+  </data>
+  <data name="OutputReadOnly" xml:space="preserve">
+    <value>終端機輸出為唯讀。請直接輸入文字以傳送至工作階段。</value>
+  </data>
+  <data name="PaletteInvalid" xml:space="preserve">
+    <value>儲存此調色盤前，請先輸入有效的六位數 RGB 色彩值。</value>
+  </data>
+  <data name="PanelStatusDescription" xml:space="preserve">
+    <value>終端機工作階段：{status}</value>
+  </data>
+  <data name="PinAgentPanel" xml:space="preserve">
+    <value>釘選至快速終端機版面配置</value>
+  </data>
+  <data name="PlanReadyDetail" xml:space="preserve">
+    <value>連線計畫已就緒。</value>
+  </data>
+  <data name="PlatformDefaults" xml:space="preserve">
+    <value>平台預設值</value>
+  </data>
+  <data name="PrepareFailedDetail" xml:space="preserve">
+    <value>Asura 無法準備連線。請再試一次。</value>
+  </data>
+  <data name="PreparingConnection" xml:space="preserve">
+    <value>正在準備連線…</value>
+  </data>
+  <data name="PreparingConnectionStatus" xml:space="preserve">
+    <value>正在準備連線</value>
+  </data>
+  <data name="PreparingQuickTerminal" xml:space="preserve">
+    <value>正在準備快速終端機</value>
+  </data>
+  <data name="PreviousMatch" xml:space="preserve">
+    <value>上一個相符項目</value>
+  </data>
+  <data name="ProceedWithoutContinuity" xml:space="preserve">
+    <value>不使用延續功能並繼續</value>
+  </data>
+  <data name="ProfileSaveRefused" xml:space="preserve">
+    <value>Asura 無法以目前的設定儲存終端機設定檔。請檢查字型、大小與顏色後再試一次。</value>
+  </data>
+  <data name="ProgressBuildingLaunchPlan" xml:space="preserve">
+    <value>正在準備終端機</value>
+  </data>
+  <data name="ProgressCompleted" xml:space="preserve">
+    <value>連線已備妥</value>
+  </data>
+  <data name="ProgressProbingEndpoint" xml:space="preserve">
+    <value>正在測試端點</value>
+  </data>
+  <data name="ProgressValidatingProfile" xml:space="preserve">
+    <value>正在驗證連線</value>
+  </data>
+  <data name="QuickTerminal" xml:space="preserve">
+    <value>快速終端機</value>
+  </data>
+  <data name="QuickTerminalActivationDescription" xml:space="preserve">
+    <value>可從任何應用程式顯示或隱藏快速終端機的快速鍵。</value>
+  </data>
+  <data name="QuickTerminalActivationHeading" xml:space="preserve">
+    <value>啟用方式</value>
+  </data>
+  <data name="QuickTerminalAnimateDescription" xml:space="preserve">
+    <value>以滑動動畫顯示及隱藏面板，而非瞬間切換。</value>
+  </data>
+  <data name="QuickTerminalAnimateLabel" xml:space="preserve">
+    <value>下拉動畫效果</value>
+  </data>
+  <data name="QuickTerminalAnimateName" xml:space="preserve">
+    <value>快速終端機動畫</value>
+  </data>
+  <data name="QuickTerminalAnimationDurationDescription" xml:space="preserve">
+    <value>啟用動態效果時的滑動持續時間（單位為毫秒）。</value>
+  </data>
+  <data name="QuickTerminalAnimationDurationLabel" xml:space="preserve">
+    <value>動畫持續時間</value>
+  </data>
+  <data name="QuickTerminalAnimationDurationName" xml:space="preserve">
+    <value>快速終端機動畫持續時間</value>
+  </data>
+  <data name="QuickTerminalBackgroundDescription" xml:space="preserve">
+    <value>透過快速終端機顯示桌面的程度。</value>
+  </data>
+  <data name="QuickTerminalBackgroundHeading" xml:space="preserve">
+    <value>背景</value>
+  </data>
+  <data name="QuickTerminalBlurNote" xml:space="preserve">
+    <value>部分平台僅提供開啟或關閉模糊效果，因此 Asura 會以最接近的支援層級套用已儲存的模糊半徑。</value>
+  </data>
+  <data name="QuickTerminalConnectFailed" xml:space="preserve">
+    <value>Asura 無法連線快速終端機。請在「設定」中檢查其連線後再試一次。</value>
+  </data>
+  <data name="QuickTerminalDisplayDescription" xml:space="preserve">
+    <value>選擇要顯示面板的顯示器，以及面板覆蓋工作區域的比例。</value>
+  </data>
+  <data name="QuickTerminalDisplayHeading" xml:space="preserve">
+    <value>顯示與大小</value>
+  </data>
+  <data name="QuickTerminalDisplayName" xml:space="preserve">
+    <value>快速終端機顯示器</value>
+  </data>
+  <data name="QuickTerminalEscapeHides" xml:space="preserve">
+    <value>按 Escape 隱藏快速終端機</value>
+  </data>
+  <data name="QuickTerminalEscapeHidesDescription" xml:space="preserve">
+    <value>按下 Escape 鍵關閉面板。關閉此選項時，Escape 鍵會傳送給終端機內的程式（例如 vim 或 less）。</value>
+  </data>
+  <data name="QuickTerminalGlobalShortcutLabel" xml:space="preserve">
+    <value>全域快速鍵</value>
+  </data>
+  <data name="QuickTerminalGlobalShortcutName" xml:space="preserve">
+    <value>快速終端機全域快速鍵</value>
+  </data>
+  <data name="QuickTerminalHeightDescription" xml:space="preserve">
+    <value>佔所選顯示器工作區域的百分比。</value>
+  </data>
+  <data name="QuickTerminalHeightLabel" xml:space="preserve">
+    <value>面板高度</value>
+  </data>
+  <data name="QuickTerminalHeightName" xml:space="preserve">
+    <value>快速終端機面板高度</value>
+  </data>
+  <data name="QuickTerminalHideOnFocusLossDescription" xml:space="preserve">
+    <value>當焦點移至其他應用程式時自動關閉面板。</value>
+  </data>
+  <data name="QuickTerminalHideOnFocusLossLabel" xml:space="preserve">
+    <value>失去焦點時隱藏</value>
+  </data>
+  <data name="QuickTerminalHideOnFocusLossName" xml:space="preserve">
+    <value>失去焦點時隱藏快速終端機</value>
+  </data>
+  <data name="QuickTerminalKeepSessionDescription" xml:space="preserve">
+    <value>在開啟與關閉之間保留終端機與回捲內容。關閉此選項後，下次開啟將啟動新的 Shell。</value>
+  </data>
+  <data name="QuickTerminalKeepSessionLabel" xml:space="preserve">
+    <value>保留終端機工作階段</value>
+  </data>
+  <data name="QuickTerminalKeepSessionName" xml:space="preserve">
+    <value>保留快速終端機工作階段</value>
+  </data>
+  <data name="QuickTerminalMotionDescription" xml:space="preserve">
+    <value>控制面板的進入、離開方式以及是否保留其終端機工作階段。</value>
+  </data>
+  <data name="QuickTerminalMotionHeading" xml:space="preserve">
+    <value>動態與行為</value>
+  </data>
+  <data name="QuickTerminalOpacityDescription" xml:space="preserve">
+    <value>終端機背景的不透明度；文字、游標與控制項仍保持清晰。</value>
+  </data>
+  <data name="QuickTerminalOpacityLabel" xml:space="preserve">
+    <value>背景不透明度</value>
+  </data>
+  <data name="QuickTerminalOpacityName" xml:space="preserve">
+    <value>快速終端機背景不透明度</value>
+  </data>
+  <data name="QuickTerminalPageDescription" xml:space="preserve">
+    <value>一鍵即可呼出的全域下拉式終端機。可設定其顯示位置與運作行為。</value>
+  </data>
+  <data name="QuickTerminalReduceMotionDescription" xml:space="preserve">
+    <value>即使已啟用動畫，仍停用滑動動畫效果。</value>
+  </data>
+  <data name="QuickTerminalReduceMotionLabel" xml:space="preserve">
+    <value>減少動態效果</value>
+  </data>
+  <data name="QuickTerminalReduceMotionName" xml:space="preserve">
+    <value>減少快速終端機動態效果</value>
+  </data>
+  <data name="QuickTerminalRestoreOnStartDescription" xml:space="preserve">
+    <value>在 Asura 啟動時重新開啟快速終端機分頁及其連線，就像主視窗的工作階段還原一樣。</value>
+  </data>
+  <data name="QuickTerminalRestoreOnStartLabel" xml:space="preserve">
+    <value>啟動時還原</value>
+  </data>
+  <data name="QuickTerminalRestoreOnStartName" xml:space="preserve">
+    <value>啟動時還原快速終端機</value>
+  </data>
+  <data name="QuickTerminalSaveRefused" xml:space="preserve">
+    <value>Asura 無法儲存快速終端機設定。請檢查快速鍵、高度與不透明度後再試一次。</value>
+  </data>
+  <data name="QuickTerminalSettingsUnavailable" xml:space="preserve">
+    <value>無法使用快速終端機設定。</value>
+  </data>
+  <data name="QuickTerminalShowOnDisplayDescription" xml:space="preserve">
+    <value>「使用中視窗」會跟隨目前位於最上層的應用程式（若不支援則跟隨 Asura）。「Asura 視窗」會跟隨 Asura。「主顯示器」則一律使用主要顯示器。</value>
+  </data>
+  <data name="QuickTerminalShowOnDisplayLabel" xml:space="preserve">
+    <value>顯示於顯示器</value>
+  </data>
+  <data name="QuickTerminalStartFailed" xml:space="preserve">
+    <value>無法啟動快速終端機。請先隱藏後再重新顯示。</value>
+  </data>
+  <data name="QuickTerminalTabsName" xml:space="preserve">
+    <value>快速終端機分頁</value>
+  </data>
+  <data name="QuickTerminalTranslucencyDescription" xml:space="preserve">
+    <value>使用系統的半透明材質，讓桌面透過終端機顯示。模糊程度由作業系統平台控制。</value>
+  </data>
+  <data name="QuickTerminalTranslucencyLabel" xml:space="preserve">
+    <value>半透明效果</value>
+  </data>
+  <data name="QuickTerminalTranslucencyName" xml:space="preserve">
+    <value>快速終端機半透明效果</value>
+  </data>
+  <data name="QuickTerminalUnavailable" xml:space="preserve">
+    <value>無法使用快速終端機</value>
+  </data>
+  <data name="ReconnectAttempting" xml:space="preserve">
+    <value>正在進行第 {attempt}/{maximum} 次重新連線</value>
+  </data>
+  <data name="ReconnectCanceled" xml:space="preserve">
+    <value>已取消自動重新連線</value>
+  </data>
+  <data name="ReconnectCanceledStatus" xml:space="preserve">
+    <value>已取消重新連線</value>
+  </data>
+  <data name="ReconnectConnected" xml:space="preserve">
+    <value>連線已恢復</value>
+  </data>
+  <data name="ReconnectExhausted" xml:space="preserve">
+    <value>已達自動重新連線次數上限</value>
+  </data>
+  <data name="ReconnectExhaustedDetail" xml:space="preserve">
+    <value>所有自動重新連線嘗試均已失敗。</value>
+  </data>
+  <data name="ReconnectWaiting" xml:space="preserve">
+    <value>{seconds} 秒後進行第 {attempt}/{maximum} 次重新連線</value>
+  </data>
+  <data name="ReconnectWaitingForSession" xml:space="preserve">
+    <value>正在等待重新連線的終端機</value>
+  </data>
+  <data name="RecordQuickTerminalShortcutName" xml:space="preserve">
+    <value>錄製快速終端機全域快速鍵</value>
+  </data>
+  <data name="RecordShortcut" xml:space="preserve">
+    <value>錄製…</value>
+  </data>
+  <data name="RecoveryInstallRuntime" xml:space="preserve">
+    <value>請安裝此連線所需的程式後再試一次。</value>
+  </data>
+  <data name="RecoveryMultiplexerMissing" xml:space="preserve">
+    <value>選擇「不使用延續功能並繼續」以開啟一般終端機，並在遠端主機上安裝 tmux 或 GNU Screen，然後開啟新的終端機即可使用延續功能。「不使用延續功能並繼續」僅套用至此分頁，您的工作區設定不會變更。</value>
+  </data>
+  <data name="RecoveryProvideAuthentication" xml:space="preserve">
+    <value>請檢查此連線的登入設定後再試一次。</value>
+  </data>
+  <data name="RecoverySelectContainer" xml:space="preserve">
+    <value>請編輯連線以選擇執行中的容器。</value>
+  </data>
+  <data name="RecoverySelectDistribution" xml:space="preserve">
+    <value>請編輯連線以選擇已安裝的 WSL 發行版本。</value>
+  </data>
+  <data name="RecoverySessionMissing" xml:space="preserve">
+    <value>若要啟動新的工作階段，請關閉此失敗的分頁並重新開啟連線。「不使用延續功能並繼續」僅套用至此分頁，您的工作區設定不會變更。</value>
+  </data>
+  <data name="ResizeQuickTerminalName" xml:space="preserve">
+    <value>調整快速終端機大小</value>
+  </data>
+  <data name="ResizeQuickTerminalTooltip" xml:space="preserve">
+    <value>拖曳以調整快速終端機大小</value>
+  </data>
+  <data name="RestoredConnectionGone" xml:space="preserve">
+    <value>還原的連線已不再可用。請選擇其他連線。</value>
+  </data>
+  <data name="RetryConnection" xml:space="preserve">
+    <value>重試連線</value>
+  </data>
+  <data name="SavedSessionUnavailable" xml:space="preserve">
+    <value>無法使用已儲存的終端機工作階段</value>
+  </data>
+  <data name="ScrollbackRange" xml:space="preserve">
+    <value>請選擇 0 到 10,000,000 行的回捲長度。</value>
+  </data>
+  <data name="SecretBrokerRequired" xml:space="preserve">
+    <value>此連線需要密鑰傳遞功能，在安裝安全憑證代理程式之前無法使用。</value>
+  </data>
+  <data name="SelectionColorInvalid" xml:space="preserve">
+    <value>請以六位十六進位數字輸入選取顏色，例如 #1E1E2E。</value>
+  </data>
+  <data name="SessionClosedStatus" xml:space="preserve">
+    <value>終端機工作階段已關閉。</value>
+  </data>
+  <data name="SessionEndedStatus" xml:space="preserve">
+    <value>工作階段已結束</value>
+  </data>
+  <data name="SessionInputFailed" xml:space="preserve">
+    <value>Asura 無法將輸入傳送至此終端機。若未能重新連線，請關閉分頁並開啟新的終端機。</value>
+  </data>
+  <data name="SessionIsClosed" xml:space="preserve">
+    <value>終端機工作階段已關閉。</value>
+  </data>
+  <data name="SessionOutputFailed" xml:space="preserve">
+    <value>Asura 已停止從此終端機接收輸出。若未能重新連線，請關閉分頁並開啟新的終端機。</value>
+  </data>
+  <data name="SessionSshEnded" xml:space="preserve">
+    <value>SSH 工作階段已結束。</value>
+  </data>
+  <data name="SessionSshEndedNormally" xml:space="preserve">
+    <value>SSH 工作階段已正常結束。</value>
+  </data>
+  <data name="SessionSshExited" xml:space="preserve">
+    <value>OpenSSH 處理程序已結束。</value>
+  </data>
+  <data name="SessionSshExitedWithCode" xml:space="preserve">
+    <value>OpenSSH 處理程序已結束，結束代碼為 {code}。</value>
+  </data>
+  <data name="SessionTerminalExited" xml:space="preserve">
+    <value>終端機處理程序已結束。</value>
+  </data>
+  <data name="SessionTerminalExitedWithCode" xml:space="preserve">
+    <value>終端機處理程序已結束，結束代碼為 {code}。</value>
+  </data>
+  <data name="ShortcutBackendUnsupported" xml:space="preserve">
+    <value>此桌面環境後端不支援快速終端機的全域快速鍵。</value>
+  </data>
+  <data name="ShortcutEmpty" xml:space="preserve">
+    <value>請為快速終端機輸入一個快速鍵，例如 {example}。</value>
+  </data>
+  <data name="ShortcutInUse" xml:space="preserve">
+    <value>另一個應用程式已在使用此快速鍵。</value>
+  </data>
+  <data name="ShortcutNeedsModifier" xml:space="preserve">
+    <value>請搭配至少一個輔助鍵使用，例如 {example}。</value>
+  </data>
+  <data name="ShortcutNotChecked" xml:space="preserve">
+    <value>尚未檢查快速鍵註冊狀態。</value>
+  </data>
+  <data name="ShortcutNotPassed" xml:space="preserve">
+    <value>無法安全地將該快速鍵傳遞給終端機。</value>
+  </data>
+  <data name="ShortcutPending" xml:space="preserve">
+    <value>正在等待終端機快速鍵的後續按鍵。</value>
+  </data>
+  <data name="ShortcutRegistered" xml:space="preserve">
+    <value>已全域註冊 {shortcut}。</value>
+  </data>
+  <data name="ShortcutRegistrationFailed" xml:space="preserve">
+    <value>Asura 無法將 {shortcut} 設為全域快速鍵。{reason} 在您選擇其他快速鍵之前，快速終端機將沒有全域快速鍵。在此期間，您可透過「檢視」選單顯示快速終端機。</value>
+  </data>
+  <data name="ShortcutReservedByMenu" xml:space="preserve">
+    <value>{shortcut} 是 Asura 中「{owner}」的選單快速鍵。全域快速鍵會覆蓋該選單快速鍵，請改選其他快速鍵。</value>
+  </data>
+  <data name="ShortcutReservedBySystem" xml:space="preserve">
+    <value>{shortcut} 已由 macOS 保留給「{owner}」。全域快速鍵會攔截所有應用程式的該按鍵組合，請改選其他快速鍵。</value>
+  </data>
+  <data name="ShortcutTimedOut" xml:space="preserve">
+    <value>快速鍵逾時，無法安全地傳遞給終端機。</value>
+  </data>
+  <data name="ShortcutUnreadable" xml:space="preserve">
+    <value>請輸入一個按鍵並搭配至少一個輔助鍵，例如 {example}。</value>
+  </data>
+  <data name="ShortcutWaylandUnsupported" xml:space="preserve">
+    <value>快速終端機全域快速鍵需要 X11 工作階段；此 Wayland 合成器未向 Asura 提供安全的全域快速鍵通訊協定。</value>
+  </data>
+  <data name="ShortcutWindowsNotGlobal" xml:space="preserve">
+    <value>Windows 無法將此快速鍵作為全域快速鍵使用。請選擇其他快速鍵。</value>
+  </data>
+  <data name="ShortcutWindowsRejected" xml:space="preserve">
+    <value>Windows 未接受此快速鍵。請選擇其他快速鍵。</value>
+  </data>
+  <data name="ShortcutWindowsRejectedRetry" xml:space="preserve">
+    <value>Windows 未接受此快速鍵。請再試一次，或選擇其他快速鍵。</value>
+  </data>
+  <data name="ShortcutX11DisplayUnavailable" xml:space="preserve">
+    <value>快速終端機全域快速鍵需要可存取的 X11 DISPLAY。</value>
+  </data>
+  <data name="ShortcutX11NotGlobal" xml:space="preserve">
+    <value>視窗系統無法將此快速鍵作為全域快速鍵使用。請選擇其他快速鍵。</value>
+  </data>
+  <data name="ShortcutX11Rejected" xml:space="preserve">
+    <value>視窗系統未接受此快速鍵。請選擇其他快速鍵。</value>
+  </data>
+  <data name="ShortcutX11RejectedRetry" xml:space="preserve">
+    <value>視窗系統未接受此快速鍵。請再試一次，或選擇其他快速鍵。</value>
+  </data>
+  <data name="Starting" xml:space="preserve">
+    <value>正在啟動終端機</value>
+  </data>
+  <data name="StartingReconnected" xml:space="preserve">
+    <value>正在啟動重新連線的終端機</value>
+  </data>
+  <data name="StartingTerminal" xml:space="preserve">
+    <value>正在啟動終端機</value>
+  </data>
+  <data name="StartupCommandsAuditUnavailable" xml:space="preserve">
+    <value>由於稽核紀錄無法使用，因此未傳送啟動命令。</value>
+  </data>
+  <data name="StartupCommandsCanceled" xml:space="preserve">
+    <value>已取消傳送已儲存的啟動命令。</value>
+  </data>
+  <data name="StartupCommandsNotAcknowledged" xml:space="preserve">
+    <value>終端機未確認收到已儲存的啟動命令。Asura 將重試同一批命令。</value>
+  </data>
+  <data name="StartupCommandsRejected" xml:space="preserve">
+    <value>運作中的終端機拒絕了已儲存的啟動命令。</value>
+  </data>
+  <data name="StartupCommandsSentAuditFailed" xml:space="preserve">
+    <value>啟動命令已傳送，但無法儲存其稽核紀錄。系統不會再次傳送這些命令。</value>
+  </data>
+  <data name="StatusAlternateScreen" xml:space="preserve">
+    <value>替代螢幕</value>
+  </data>
+  <data name="StatusCopyMode" xml:space="preserve">
+    <value>複製模式</value>
+  </data>
+  <data name="StatusExited" xml:space="preserve">
+    <value>已結束</value>
+  </data>
+  <data name="StatusFind" xml:space="preserve">
+    <value>尋找「{query}」，{status}</value>
+  </data>
+  <data name="StatusInputReady" xml:space="preserve">
+    <value>輸入就緒</value>
+  </data>
+  <data name="StatusInputUnavailable" xml:space="preserve">
+    <value>無法輸入</value>
+  </data>
+  <data name="StatusLive" xml:space="preserve">
+    <value>運作中</value>
+  </data>
+  <data name="StatusNormalScreen" xml:space="preserve">
+    <value>一般螢幕</value>
+  </data>
+  <data name="StatusSize" xml:space="preserve">
+    <value>{rows, plural, other {# 列}}、{columns, plural, other {# 欄}}</value>
+  </data>
+  <data name="StatusStarting" xml:space="preserve">
+    <value>正在啟動</value>
+  </data>
+  <data name="StatusStopped" xml:space="preserve">
+    <value>已停止</value>
+  </data>
+  <data name="StatusWaiting" xml:space="preserve">
+    <value>等待中</value>
+  </data>
+  <data name="SurfaceHelp" xml:space="preserve">
+    <value>終端機的文字即為其內容值。收到新輸出時會自動朗讀通知。進入複製模式即可使用方向鍵逐行檢視輸出內容。</value>
+  </data>
+  <data name="TabOpenFailed" xml:space="preserve">
+    <value>快速終端機無法開啟此分頁。請關閉後再試一次。</value>
+  </data>
+  <data name="TerminalAccessibleName" xml:space="preserve">
+    <value>終端機</value>
+  </data>
+  <data name="TerminalBellModeDisabled" xml:space="preserve">
+    <value>停用</value>
+  </data>
+  <data name="TerminalBellModeSystem" xml:space="preserve">
+    <value>系統</value>
+  </data>
+  <data name="TerminalBellModeSystemAndVisual" xml:space="preserve">
+    <value>系統與視覺</value>
+  </data>
+  <data name="TerminalBellModeVisual" xml:space="preserve">
+    <value>視覺</value>
+  </data>
+  <data name="TerminalClipboardAccessAllow" xml:space="preserve">
+    <value>允許</value>
+  </data>
+  <data name="TerminalClipboardAccessAsk" xml:space="preserve">
+    <value>詢問</value>
+  </data>
+  <data name="TerminalClipboardAccessDeny" xml:space="preserve">
+    <value>拒絕</value>
+  </data>
+  <data name="TerminalCompatibilityProfileGhostty" xml:space="preserve">
+    <value>Ghostty</value>
+  </data>
+  <data name="TerminalCompatibilityProfileLegacy" xml:space="preserve">
+    <value>傳統</value>
+  </data>
+  <data name="TerminalCompatibilityProfileXterm256Color" xml:space="preserve">
+    <value>xterm-256color</value>
+  </data>
+  <data name="TerminalCouldNotStart" xml:space="preserve">
+    <value>終端機無法啟動。</value>
+  </data>
+  <data name="TerminalCursorStyleBar" xml:space="preserve">
+    <value>垂直線</value>
+  </data>
+  <data name="TerminalCursorStyleBlock" xml:space="preserve">
+    <value>方塊</value>
+  </data>
+  <data name="TerminalCursorStyleUnderline" xml:space="preserve">
+    <value>底線</value>
+  </data>
+  <data name="TerminalDrawFailed" xml:space="preserve">
+    <value>終端機無法開始繪製文字。</value>
+  </data>
+  <data name="TerminalLinkPolicyConfirmBeforeOpen" xml:space="preserve">
+    <value>開啟前確認</value>
+  </data>
+  <data name="TerminalLinkPolicyDisabled" xml:space="preserve">
+    <value>停用</value>
+  </data>
+  <data name="TerminalLinkPolicyOpen" xml:space="preserve">
+    <value>開啟</value>
+  </data>
+  <data name="TerminalNotAvailable" xml:space="preserve">
+    <value>終端機目前無法使用。</value>
+  </data>
+  <data name="TerminalNotResponding" xml:space="preserve">
+    <value>終端機已停止回應。請關閉此面板並開啟新的終端機。</value>
+  </data>
+  <data name="TerminalPanelTitle" xml:space="preserve">
+    <value>終端機</value>
+  </data>
+  <data name="TerminalSessionEnded" xml:space="preserve">
+    <value>終端機工作階段已結束。</value>
+  </data>
+  <data name="TerminalShellIntegrationModeBash" xml:space="preserve">
+    <value>Bash</value>
+  </data>
+  <data name="TerminalShellIntegrationModeDetect" xml:space="preserve">
+    <value>偵測</value>
+  </data>
+  <data name="TerminalShellIntegrationModeDisabled" xml:space="preserve">
+    <value>停用</value>
+  </data>
+  <data name="TerminalShellIntegrationModeElvish" xml:space="preserve">
+    <value>Elvish</value>
+  </data>
+  <data name="TerminalShellIntegrationModeFish" xml:space="preserve">
+    <value>Fish</value>
+  </data>
+  <data name="TerminalShellIntegrationModeNushell" xml:space="preserve">
+    <value>Nushell</value>
+  </data>
+  <data name="TerminalShellIntegrationModeZsh" xml:space="preserve">
+    <value>Zsh</value>
+  </data>
+  <data name="TerminalStartFailedClose" xml:space="preserve">
+    <value>終端機無法啟動。請關閉此面板並開啟新的終端機。</value>
+  </data>
+  <data name="TextColorInvalid" xml:space="preserve">
+    <value>請以六位十六進位數字輸入文字顏色，例如 #1E1E2E。</value>
+  </data>
+  <data name="TextSizeNotReady" xml:space="preserve">
+    <value>終端機就緒前無法變更文字大小。</value>
+  </data>
+  <data name="ToggleAgentPanel" xml:space="preserve">
+    <value>顯示或隱藏代理面板</value>
+  </data>
+  <data name="UnpinAgentPanel" xml:space="preserve">
+    <value>取消釘選 — 浮動顯示於快速終端機上方</value>
+  </data>
+  <data name="UseDefaultQuickTerminalShortcutName" xml:space="preserve">
+    <value>使用預設快速終端機全域快速鍵</value>
+  </data>
+  <data name="UseDefaultShortcut" xml:space="preserve">
+    <value>使用預設值</value>
+  </data>
+  <data name="ValidatingProfileDetail" xml:space="preserve">
+    <value>正在驗證已儲存的連線設定檔…</value>
+  </data>
+  <data name="WaitForActiveTerminal" xml:space="preserve">
+    <value>請等待使用中的終端機完成連線，或選擇更廣的範圍。</value>
+  </data>
+  <data name="WaitingToReconnect" xml:space="preserve">
+    <value>正在等待重新連線</value>
+  </data>
+  <data name="WarningHostKeyVerificationDisabled" xml:space="preserve">
+    <value>已停用 SSH 主機金鑰驗證。</value>
+  </data>
+  <data name="WarningRemoteEnvironment" xml:space="preserve">
+    <value>SSH 環境變數轉送需要遠端伺服器上設有相符的 AcceptEnv 規則。</value>
+  </data>
+  <data name="WarningSecretBrokerRequired" xml:space="preserve">
+    <value>此連線需要安全憑證代理程式。</value>
+  </data>
+  <data name="WarningStartupDirectory" xml:space="preserve">
+    <value>透過 SSH 在指定工作目錄中啟動需要具備 /bin/sh 的主機。執行 Windows OpenSSH 的主機不支援此選項。</value>
+  </data>
+  <data name="WorkspaceContextUnavailable" xml:space="preserve">
+    <value>快速終端機的工作區內容暫時無法使用。</value>
+  </data>
+  <data name="WorkspaceReopenFailed" xml:space="preserve">
+    <value>快速終端機無法重新開啟其工作區。請再次開啟快速終端機。</value>
+  </data>
+</root>

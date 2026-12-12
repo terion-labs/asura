@@ -1,0 +1,2934 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="AboutAboutAsuraTitle" xml:space="preserve">
+    <value>Про Asura</value>
+  </data>
+  <data name="AboutAcknowledgmentsButton" xml:space="preserve">
+    <value>Подяки…</value>
+  </data>
+  <data name="AboutAcknowledgmentsMissing" xml:space="preserve">
+    <value>Asura не вдалося знайти файл подяк. Перевстановіть Asura, щоб відновити його.</value>
+  </data>
+  <data name="AboutAcknowledgmentsNoApp" xml:space="preserve">
+    <value>Asura не вдалося знайти програму для відкриття файлу подяк.</value>
+  </data>
+  <data name="AboutApplicationUpdateStatusAccessibleName" xml:space="preserve">
+    <value>Стан оновлення програми</value>
+  </data>
+  <data name="AboutBundledText" xml:space="preserve">
+    <value>У комплекті</value>
+  </data>
+  <data name="AboutChannelDevelopment" xml:space="preserve">
+    <value>Збірка для розробки</value>
+  </data>
+  <data name="AboutChannelGitHub" xml:space="preserve">
+    <value>Пряме завантаження · GitHub · {channel}</value>
+  </data>
+  <data name="AboutChannelLinuxPackageManager" xml:space="preserve">
+    <value>Менеджер пакетів Linux</value>
+  </data>
+  <data name="AboutChannelMacAppStore" xml:space="preserve">
+    <value>Mac App Store</value>
+  </data>
+  <data name="AboutChannelMicrosoftStore" xml:space="preserve">
+    <value>Microsoft Store</value>
+  </data>
+  <data name="AboutCheckApplicationUpdatesAccessibleName" xml:space="preserve">
+    <value>Перевірити наявність оновлень програми</value>
+  </data>
+  <data name="AboutCheckUpdatesButton" xml:space="preserve">
+    <value>Перевірити оновлення</value>
+  </data>
+  <data name="AboutDownloadApplicationUpdateAccessibleName" xml:space="preserve">
+    <value>Завантажити оновлення програми</value>
+  </data>
+  <data name="AboutDownloadUpdateButton" xml:space="preserve">
+    <value>Завантажити оновлення</value>
+  </data>
+  <data name="AboutOpenSourceComponentsHeading" xml:space="preserve">
+    <value>Компоненти з відкритим кодом</value>
+  </data>
+  <data name="AboutPreparingUpdateRestartAccessibleName" xml:space="preserve">
+    <value>Підготовка до перезапуску для оновлення</value>
+  </data>
+  <data name="AboutRestartApplyApplicationUpdateAccessibleName" xml:space="preserve">
+    <value>Перезапустити для застосування оновлення програми</value>
+  </data>
+  <data name="AboutRestartUpdateButton" xml:space="preserve">
+    <value>Перезапустити для оновлення</value>
+  </data>
+  <data name="AboutUpToDate" xml:space="preserve">
+    <value>Ви використовуєте найновішу версію Asura.</value>
+  </data>
+  <data name="AboutUpdateApplyFailed" xml:space="preserve">
+    <value>Asura не вдалося перезапуститися для завершення оновлення, тому його не було застосовано. Спробуйте ще раз.</value>
+  </data>
+  <data name="AboutUpdateAvailable" xml:space="preserve">
+    <value>Доступна версія {version}.</value>
+  </data>
+  <data name="AboutUpdateCheckFailed" xml:space="preserve">
+    <value>Не вдалося перевірити оновлення. Перевірте з’єднання та спробуйте ще раз.</value>
+  </data>
+  <data name="AboutUpdateChecking" xml:space="preserve">
+    <value>Перевірка оновлень…</value>
+  </data>
+  <data name="AboutUpdateDownloadFailed" xml:space="preserve">
+    <value>Не вдалося завантажити оновлення. Спробуйте ще раз.</value>
+  </data>
+  <data name="AboutUpdateDownloadProgressAccessibleName" xml:space="preserve">
+    <value>Перебіг завантаження оновлення</value>
+  </data>
+  <data name="AboutUpdateDownloading" xml:space="preserve">
+    <value>Завантаження версії {version} · {percent}</value>
+  </data>
+  <data name="AboutUpdateFailed" xml:space="preserve">
+    <value>Не вдалося оновити Asura. Спробуйте ще раз.</value>
+  </data>
+  <data name="AboutUpdateIdle" xml:space="preserve">
+    <value>Asura ще не перевіряла наявність оновлень. Перевірка виконується невдовзі після запуску, а потім — кожні кілька годин.</value>
+  </data>
+  <data name="AboutUpdateManagedExternally" xml:space="preserve">
+    <value>Джерело встановлення самостійно перевіряє, завантажує та застосовує оновлення.</value>
+  </data>
+  <data name="AboutUpdateNotInstalledByInstaller" xml:space="preserve">
+    <value>Цю копію Asura встановлено не за допомогою інсталятора Asura, тому вона не може оновлюватися автоматично. Завантажте останню версію вручну.</value>
+  </data>
+  <data name="AboutUpdateNowTooltip" xml:space="preserve">
+    <value>Оновити до версії {version} і перезапустити</value>
+  </data>
+  <data name="AboutUpdatePreparingRestart" xml:space="preserve">
+    <value>Закриття сеансів і збереження стану робочих просторів перед перезапуском…</value>
+  </data>
+  <data name="AboutUpdateReady" xml:space="preserve">
+    <value>Версія {version} готова. Перезапустіть програму, щоб застосувати її.</value>
+  </data>
+  <data name="AboutUpdateUnavailable" xml:space="preserve">
+    <value>Для цієї збірки оновлення недоступні.</value>
+  </data>
+  <data name="AboutVersionUpdatesOpenSourceDescription" xml:space="preserve">
+    <value>Версія, оновлення та компоненти з відкритим кодом у складі Asura.</value>
+  </data>
+  <data name="AiAIProvidersAccessibleName" xml:space="preserve">
+    <value>Постачальники ШІ</value>
+  </data>
+  <data name="AiAPIKeyLabel" xml:space="preserve">
+    <value>Ключ API</value>
+  </data>
+  <data name="AiAddAIProviderAccessibleName" xml:space="preserve">
+    <value>Додати постачальника ШІ</value>
+  </data>
+  <data name="AiAddFirstAIProviderAccessibleName" xml:space="preserve">
+    <value>Додати першого постачальника ШІ</value>
+  </data>
+  <data name="AiAddInstructionsHowAgentWatermark" xml:space="preserve">
+    <value>Додайте інструкції щодо роботи агента…</value>
+  </data>
+  <data name="AiAddLocalRemoteMCPDescription" xml:space="preserve">
+    <value>Додайте локальний або віддалений сервер MCP, щоб вибрані інструменти стали доступними агенту.</value>
+  </data>
+  <data name="AiAddMCPServerAccessibleName" xml:space="preserve">
+    <value>Додати сервер MCP</value>
+  </data>
+  <data name="AiAddProviderBelowThenText" xml:space="preserve">
+    <value>Додайте постачальника нижче, а потім виберіть тут постачальника й модель за замовчуванням.</value>
+  </data>
+  <data name="AiAddProviderButton" xml:space="preserve">
+    <value>Додати постачальника…</value>
+  </data>
+  <data name="AiAddProviderStartUsingDescription" xml:space="preserve">
+    <value>Додайте постачальника, щоб почати користуватися ШІ-агентом.</value>
+  </data>
+  <data name="AiAddProviderTooltip" xml:space="preserve">
+    <value>Додати постачальника…</value>
+  </data>
+  <data name="AiAddServerTooltip" xml:space="preserve">
+    <value>Додати сервер…</value>
+  </data>
+  <data name="AiAgentCanReadOperateDescription" xml:space="preserve">
+    <value>Агент може зчитувати дані та керувати іншими програмами через функції доступності, коли система надасть дозвіл і ви ввімкнете дозволи для настільних програм.</value>
+  </data>
+  <data name="AiAgentHistoryHeading" xml:space="preserve">
+    <value>Історія агента</value>
+  </data>
+  <data name="AiAgentHistoryRetentionAccessibleName" xml:space="preserve">
+    <value>Зберігання історії агента</value>
+  </data>
+  <data name="AiAgentHistoryStatusAccessibleName" xml:space="preserve">
+    <value>Стан історії агента</value>
+  </data>
+  <data name="AiAskButton" xml:space="preserve">
+    <value>Питати</value>
+  </data>
+  <data name="AiBaseInstructionsAddedEveryDescription" xml:space="preserve">
+    <value>Базові інструкції, що додаються до кожної нової розмови з агентом. Робочий простір або збережений екран може їх перевизначати.</value>
+  </data>
+  <data name="AiCapabilityPermissionAccessibleName" xml:space="preserve">
+    <value>Дозвіл для {name}</value>
+  </data>
+  <data name="AiChooseAgentDefaultsConnectDescription" xml:space="preserve">
+    <value>Виберіть параметри агента за замовчуванням, підключіть постачальників моделей і керуйте серверами MCP. Робочі простори та збережені екрани можуть перевизначати параметри агента.</value>
+  </data>
+  <data name="AiChooseAvailableProviderValidText" xml:space="preserve">
+    <value>Виберіть доступного постачальника та дійсну модель. Значення за замовчуванням збережеться, щойно обидва параметри буде задано.</value>
+  </data>
+  <data name="AiChooseCredentialBindingAboveText" xml:space="preserve">
+    <value>Виберіть прив’язку облікових даних вище.</value>
+  </data>
+  <data name="AiChooseHowMuchAgentDescription" xml:space="preserve">
+    <value>Виберіть, скільки історії агента зберігати, або експортуйте журнал попередніх запусків.</value>
+  </data>
+  <data name="AiChooseProviderError" xml:space="preserve">
+    <value>Виберіть постачальника, для якого призначено цей ключ API.</value>
+  </data>
+  <data name="AiChooseProviderWatermark" xml:space="preserve">
+    <value>Виберіть постачальника</value>
+  </data>
+  <data name="AiChooseServerSettingError" xml:space="preserve">
+    <value>Виберіть параметр сервера, який заповнюють ці облікові дані.</value>
+  </data>
+  <data name="AiChooseServerSettingWatermark" xml:space="preserve">
+    <value>Виберіть сервер і параметр</value>
+  </data>
+  <data name="AiClearHistoryButton" xml:space="preserve">
+    <value>Очистити історію</value>
+  </data>
+  <data name="AiClearMCPDiagnosticHistoryAccessibleName" xml:space="preserve">
+    <value>Очистити журнал діагностики MCP</value>
+  </data>
+  <data name="AiCompactionModelLabel" xml:space="preserve">
+    <value>Модель для стиснення</value>
+  </data>
+  <data name="AiConnectLocalRemoteMCPText" xml:space="preserve">
+    <value>Підключайте локальні або віддалені сервери MCP і вибирайте, які інструменти вони надають, або дозвольте іншому агенту на цьому комп’ютері використовувати інструменти Asura.</value>
+  </data>
+  <data name="AiConnectedMCPServersAccessibleName" xml:space="preserve">
+    <value>Підключені сервери MCP</value>
+  </data>
+  <data name="AiConnectedServersHeading" xml:space="preserve">
+    <value>Підключені сервери</value>
+  </data>
+  <data name="AiCredentialBindingLabel" xml:space="preserve">
+    <value>Прив’язка облікових даних</value>
+  </data>
+  <data name="AiDefaultAIModelAccessibleName" xml:space="preserve">
+    <value>Модель ШІ за замовчуванням</value>
+  </data>
+  <data name="AiDefaultAIProviderProfileAccessibleName" xml:space="preserve">
+    <value>Профіль постачальника ШІ за замовчуванням</value>
+  </data>
+  <data name="AiDefaultAgentConfigurationHeading" xml:space="preserve">
+    <value>Конфігурація агента за замовчуванням</value>
+  </data>
+  <data name="AiDefaultAgentSystemPromptAccessibleName" xml:space="preserve">
+    <value>Системний промпт агента за замовчуванням</value>
+  </data>
+  <data name="AiDefaultAgentToolPermissionsAccessibleName" xml:space="preserve">
+    <value>Дозволи інструментів агента за замовчуванням</value>
+  </data>
+  <data name="AiDefaultEveryWorkspaceAgentDescription" xml:space="preserve">
+    <value>Значення за замовчуванням для кожного робочого простору. Агент використовує його, якщо поточний робочий простір або збережений екран не має власних налаштувань ШІ.</value>
+  </data>
+  <data name="AiDefaultModelLabel" xml:space="preserve">
+    <value>Модель за замовчуванням</value>
+  </data>
+  <data name="AiDeleteProviderTooltip" xml:space="preserve">
+    <value>Видалити постачальника…</value>
+  </data>
+  <data name="AiDeleteSelectedAIProviderAccessibleName" xml:space="preserve">
+    <value>Видалити вибраного постачальника ШІ</value>
+  </data>
+  <data name="AiDeleteSelectedMCPServerAccessibleName" xml:space="preserve">
+    <value>Видалити вибраний сервер MCP</value>
+  </data>
+  <data name="AiDeleteServerTooltip" xml:space="preserve">
+    <value>Видалити сервер…</value>
+  </data>
+  <data name="AiDesktopAutomationHeading" xml:space="preserve">
+    <value>Автоматизація робочого столу</value>
+  </data>
+  <data name="AiEditMcpServerAccessibleName" xml:space="preserve">
+    <value>Редагувати сервер MCP {name}</value>
+  </data>
+  <data name="AiEditProviderAccessibleName" xml:space="preserve">
+    <value>Редагувати постачальника ШІ {name}</value>
+  </data>
+  <data name="AiExpandEditOffAskHelpText" xml:space="preserve">
+    <value>Розгорніть, щоб змінити дозволи «Вимкнено», «Питати» та «Авто» для кожної можливості.</value>
+  </data>
+  <data name="AiExportAgentHistoryAccessibleName" xml:space="preserve">
+    <value>Експортувати історію агента</value>
+  </data>
+  <data name="AiExportHistoryLabel" xml:space="preserve">
+    <value>Експорт історії</value>
+  </data>
+  <data name="AiKeepHistoryLabel" xml:space="preserve">
+    <value>Зберігати історію</value>
+  </data>
+  <data name="AiLongConversationsCompactAutomaticallyDescription" xml:space="preserve">
+    <value>Довгі розмови автоматично стискаються перед досягненням обмеження контексту постачальника.</value>
+  </data>
+  <data name="AiMCPCredentialBindingAccessibleName" xml:space="preserve">
+    <value>Прив’язка облікових даних MCP</value>
+  </data>
+  <data name="AiMCPCredentialKindAccessibleName" xml:space="preserve">
+    <value>Тип облікових даних MCP</value>
+  </data>
+  <data name="AiMCPCredentialLabelAccessibleName" xml:space="preserve">
+    <value>Мітка облікових даних MCP</value>
+  </data>
+  <data name="AiMCPCredentialValueAccessibleName" xml:space="preserve">
+    <value>Значення облікових даних MCP</value>
+  </data>
+  <data name="AiMcpCredentialDescription" xml:space="preserve">
+    <value>Збережіть облікові дані для збереженого сервера MCP. Значення залишаються в {store}.</value>
+  </data>
+  <data name="AiMcpServerAccessibleName" xml:space="preserve">
+    <value>Сервер MCP {name}</value>
+  </data>
+  <data name="AiMcpServerStatusAccessibleName" xml:space="preserve">
+    <value>Стан сервера MCP · {status}</value>
+  </data>
+  <data name="AiModelProvidersSharedAllWorkspacesDescription" xml:space="preserve">
+    <value>Постачальники моделей, спільні для всіх робочих просторів.</value>
+  </data>
+  <data name="AiModelUsedCompactLongAccessibleName" xml:space="preserve">
+    <value>Модель для стиснення довгих розмов із ШІ</value>
+  </data>
+  <data name="AiModelUsedGenerateAIAccessibleName" xml:space="preserve">
+    <value>Модель для створення назв розмов із ШІ</value>
+  </data>
+  <data name="AiNoMCPServerConfiguredHeading" xml:space="preserve">
+    <value>Жодного сервера MCP не налаштовано</value>
+  </data>
+  <data name="AiNoProviderConfiguredHeading" xml:space="preserve">
+    <value>Жодного постачальника не налаштовано</value>
+  </data>
+  <data name="AiOpenSystemSettingsButton" xml:space="preserve">
+    <value>Відкрити системні налаштування…</value>
+  </data>
+  <data name="AiProviderAPIKeyHeading" xml:space="preserve">
+    <value>Ключ API постачальника</value>
+  </data>
+  <data name="AiProviderApiKeyDescription" xml:space="preserve">
+    <value>Збережіть ключ API для збереженого постачальника. Ключі залишаються в {store}.</value>
+  </data>
+  <data name="AiProviderDefaultModel" xml:space="preserve">
+    <value>Модель за замовчуванням: {model}</value>
+  </data>
+  <data name="AiProviderLabel" xml:space="preserve">
+    <value>Постачальник</value>
+  </data>
+  <data name="AiProviderOrder" xml:space="preserve">
+    <value>Порядок {order}</value>
+  </data>
+  <data name="AiProviderProfileLabel" xml:space="preserve">
+    <value>Профіль постачальника</value>
+  </data>
+  <data name="AiProvidersHeading" xml:space="preserve">
+    <value>Постачальники</value>
+  </data>
+  <data name="AiRecordPastRunsOneFileDescription" xml:space="preserve">
+    <value>Журнал попередніх запусків в одному файлі.</value>
+  </data>
+  <data name="AiServerTokenWatermark" xml:space="preserve">
+    <value>Токен сервера</value>
+  </data>
+  <data name="AiServersAgentCanCallDescription" xml:space="preserve">
+    <value>Сервери, до яких може звертатися агент. У кожного вказано список доступних інструментів; увімкніть лише потрібні.</value>
+  </data>
+  <data name="AiStoreAIProviderCredentialAccessibleName" xml:space="preserve">
+    <value>Зберегти облікові дані постачальника ШІ</value>
+  </data>
+  <data name="AiStoreMCPCredentialHeading" xml:space="preserve">
+    <value>Збереження облікових даних MCP</value>
+  </data>
+  <data name="AiSystemPromptHeading" xml:space="preserve">
+    <value>Системний промпт</value>
+  </data>
+  <data name="AiTestMcpServerAccessibleName" xml:space="preserve">
+    <value>Перевірити сервер MCP {name}</value>
+  </data>
+  <data name="AiTheseKeepAISettingsDescription" xml:space="preserve">
+    <value>Вони мають власні налаштування ШІ, тому зміни тут на них не впливають.</value>
+  </data>
+  <data name="AiTitleModelLabel" xml:space="preserve">
+    <value>Модель для назв</value>
+  </data>
+  <data name="AiToolPermissionsMenuItem" xml:space="preserve">
+    <value>Дозволи інструментів</value>
+  </data>
+  <data name="AiWhenConfiguredTitleGenerationDescription" xml:space="preserve">
+    <value>Коли налаштовано, назва створюється один раз після першої завершеної відповіді.</value>
+  </data>
+  <data name="AiWorkspacesTheirOwnSettingsLabel" xml:space="preserve">
+    <value>Робочі простори з власними налаштуваннями</value>
+  </data>
+  <data name="AppearanceAccentFollowSystem" xml:space="preserve">
+    <value>Як системний акцент</value>
+  </data>
+  <data name="AppearanceAccentHeading" xml:space="preserve">
+    <value>Акцент</value>
+  </data>
+  <data name="AppearanceAccentModeAccessibleName" xml:space="preserve">
+    <value>Режим акценту</value>
+  </data>
+  <data name="AppearanceAccentSourceBrand" xml:space="preserve">
+    <value>фірмовий акцент Asura</value>
+  </data>
+  <data name="AppearanceAccentSourceCustom" xml:space="preserve">
+    <value>власний акцент</value>
+  </data>
+  <data name="AppearanceAccentSourceHost" xml:space="preserve">
+    <value>системний акцент</value>
+  </data>
+  <data name="AppearanceAccentStatus" xml:space="preserve">
+    <value>Акцент: {source}</value>
+  </data>
+  <data name="AppearanceAccentStatusAdjusted" xml:space="preserve">
+    <value>Акцент: {source} · контрастність скориговано</value>
+  </data>
+  <data name="AppearanceAppearanceValidationStatusAccessibleName" xml:space="preserve">
+    <value>Стан перевірки вигляду</value>
+  </data>
+  <data name="AppearanceApplicationSavesAutomatically" xml:space="preserve">
+    <value>Вигляд програми зберігається автоматично.</value>
+  </data>
+  <data name="AppearanceApplicationTextSizeLabel" xml:space="preserve">
+    <value>Розмір тексту програми</value>
+  </data>
+  <data name="AppearanceAppliesOnlyWhenSourceCustomDescription" xml:space="preserve">
+    <value>Застосовується лише тоді, коли вибрано джерело «Власний».</value>
+  </data>
+  <data name="AppearanceAsuraFollowsSystemsAppearanceDescription" xml:space="preserve">
+    <value>Asura наслідує системний вигляд. Перевизначайте його лише тоді, коли хочете, щоб Asura виглядала інакше.</value>
+  </data>
+  <data name="AppearanceAsuraOrangeButton" xml:space="preserve">
+    <value>Помаранчевий Asura</value>
+  </data>
+  <data name="AppearanceBackgroundLabel" xml:space="preserve">
+    <value>Фон</value>
+  </data>
+  <data name="AppearanceBackgroundOpacityLabel" xml:space="preserve">
+    <value>Непрозорість фону</value>
+  </data>
+  <data name="AppearanceBackgroundOpacityRange" xml:space="preserve">
+    <value>Непрозорість фону має бути від {minimum}% до {maximum}%.</value>
+  </data>
+  <data name="AppearanceBottomText" xml:space="preserve">
+    <value>Знизу</value>
+  </data>
+  <data name="AppearanceColorFormatInvalid" xml:space="preserve">
+    <value>Введіть кожен колір у вигляді шести шістнадцяткових цифр, наприклад #FF8800.</value>
+  </data>
+  <data name="AppearanceColorModeDarkAccessibleName" xml:space="preserve">
+    <value>Колірна схема: темна</value>
+  </data>
+  <data name="AppearanceColorModeLightAccessibleName" xml:space="preserve">
+    <value>Колірна схема: світла</value>
+  </data>
+  <data name="AppearanceColorModeSystemAccessibleName" xml:space="preserve">
+    <value>Колірна схема: системна</value>
+  </data>
+  <data name="AppearanceColorsHeading" xml:space="preserve">
+    <value>Кольори</value>
+  </data>
+  <data name="AppearanceCompactButton" xml:space="preserve">
+    <value>Компактний</value>
+  </data>
+  <data name="AppearanceCompactDensityAccessibleName" xml:space="preserve">
+    <value>Компактна щільність</value>
+  </data>
+  <data name="AppearanceContentGlass" xml:space="preserve">
+    <value>вміст скляний</value>
+  </data>
+  <data name="AppearanceContentOpaque" xml:space="preserve">
+    <value>вміст непрозорий</value>
+  </data>
+  <data name="AppearanceContrastAccentWarning" xml:space="preserve">
+    <value>власний акцент може погано розрізнятися в одній із колірних схем</value>
+  </data>
+  <data name="AppearanceContrastAnsiWarning" xml:space="preserve">
+    <value>{count, plural, one {# колір ANSI має контрастність нижчу за 4,5:1 відносно фону термінала} few {# кольори ANSI мають контрастність нижчу за 4,5:1 відносно фону термінала} many {# кольорів ANSI мають контрастність нижчу за 4,5:1 відносно фону термінала} other {# кольорів ANSI мають контрастність нижчу за 4,5:1 відносно фону термінала}}</value>
+  </data>
+  <data name="AppearanceContrastCursorWarning" xml:space="preserve">
+    <value>контрастність курсора термінала становить {ratio}:1 (рекомендовано 3:1)</value>
+  </data>
+  <data name="AppearanceContrastSelectedTextWarning" xml:space="preserve">
+    <value>контрастність виділеного тексту термінала становить {ratio}:1 (рекомендовано 4,5:1)</value>
+  </data>
+  <data name="AppearanceContrastSelectionEdgeWarning" xml:space="preserve">
+    <value>контрастність межі виділення термінала становить {ratio}:1 (рекомендовано 3:1)</value>
+  </data>
+  <data name="AppearanceContrastTextWarning" xml:space="preserve">
+    <value>контрастність тексту термінала становить {ratio}:1 (рекомендовано 4,5:1)</value>
+  </data>
+  <data name="AppearanceContrastWarning" xml:space="preserve">
+    <value>Попередження щодо контрастності: {warnings}.</value>
+  </data>
+  <data name="AppearanceCornersUIHeading" xml:space="preserve">
+    <value>Кути та інтерфейс</value>
+  </data>
+  <data name="AppearanceCursorLabel" xml:space="preserve">
+    <value>Курсор</value>
+  </data>
+  <data name="AppearanceCustomAccentColorAccessibleName" xml:space="preserve">
+    <value>Власний акцентний колір</value>
+  </data>
+  <data name="AppearanceCustomColorLabel" xml:space="preserve">
+    <value>Власний колір</value>
+  </data>
+  <data name="AppearanceCustomizeHowAppLooksDescription" xml:space="preserve">
+    <value>Налаштуйте вигляд програми — колірну схему, акцент і стиль вікон.</value>
+  </data>
+  <data name="AppearanceDarkText" xml:space="preserve">
+    <value>Темна</value>
+  </data>
+  <data name="AppearanceDensityLabel" xml:space="preserve">
+    <value>Щільність</value>
+  </data>
+  <data name="AppearanceDensityTranslucencyHasBeenTooltip" xml:space="preserve">
+    <value>Щільність або напівпрозорість відрізняється від значень за замовчуванням для цього профілю.</value>
+  </data>
+  <data name="AppearanceDiscardChangesButton" xml:space="preserve">
+    <value>Відхилити зміни</value>
+  </data>
+  <data name="AppearanceDiscardChangesDetail" xml:space="preserve">
+    <value>Деякі зміни вигляду не вдалося зберегти. Якщо їх відхилити, відновиться останній збережений вигляд.</value>
+  </data>
+  <data name="AppearanceDiscardChangesHeading" xml:space="preserve">
+    <value>Відхилити зміни вигляду?</value>
+  </data>
+  <data name="AppearanceDiscardUnsavedAppearanceChangesAccessibleName" xml:space="preserve">
+    <value>Відхилити незбережені зміни вигляду</value>
+  </data>
+  <data name="AppearanceEffectiveAccentStatusAccessibleName" xml:space="preserve">
+    <value>Фактичний стан акценту</value>
+  </data>
+  <data name="AppearanceEffectiveAppearanceStatusAccessibleName" xml:space="preserve">
+    <value>Фактичний стан вигляду</value>
+  </data>
+  <data name="AppearanceEffectiveMaterialStatusAccessibleName" xml:space="preserve">
+    <value>Фактичний стан матеріалу</value>
+  </data>
+  <data name="AppearanceEffectiveStatus" xml:space="preserve">
+    <value>Фактичний: {profile} · {mode}</value>
+  </data>
+  <data name="AppearanceEffectiveStatusHighContrast" xml:space="preserve">
+    <value>Фактичний: {profile} · {mode} · Висока контрастність</value>
+  </data>
+  <data name="AppearanceExportDialogTitle" xml:space="preserve">
+    <value>Експорт вигляду</value>
+  </data>
+  <data name="AppearanceExportFailed" xml:space="preserve">
+    <value>Не вдалося експортувати тему вигляду.</value>
+  </data>
+  <data name="AppearanceExportWaitForSave" xml:space="preserve">
+    <value>Дочекайтеся завершення збереження вигляду, а потім експортуйте його.</value>
+  </data>
+  <data name="AppearanceExported" xml:space="preserve">
+    <value>Портативну тему вигляду експортовано.</value>
+  </data>
+  <data name="AppearanceFamilyLabel" xml:space="preserve">
+    <value>Гарнітура</value>
+  </data>
+  <data name="AppearanceFileInvalid" xml:space="preserve">
+    <value>Цей файл не є темою вигляду Asura або він пошкоджений.</value>
+  </data>
+  <data name="AppearanceFileNoPermission" xml:space="preserve">
+    <value>Asura не має дозволу на відкриття цього файлу.</value>
+  </data>
+  <data name="AppearanceFileUnreadable" xml:space="preserve">
+    <value>Не вдалося прочитати тему вигляду. Перевірте, чи файл усе ще на місці, і спробуйте ще раз.</value>
+  </data>
+  <data name="AppearanceFineTuneTerminalPaletteDescription" xml:space="preserve">
+    <value>Точно налаштуйте палітру термінала та перегляньте її кольори ANSI.</value>
+  </data>
+  <data name="AppearanceFollowSystemButton" xml:space="preserve">
+    <value>Як у системі</value>
+  </data>
+  <data name="AppearanceFollowSystemUsesSystemsDescription" xml:space="preserve">
+    <value>Варіант «Як у системі» використовує системний розмір тексту. Зміни застосовуються одразу.</value>
+  </data>
+  <data name="AppearanceFontFamilyInvalid" xml:space="preserve">
+    <value>Введіть назву сімейства шрифтів в один рядок.</value>
+  </data>
+  <data name="AppearanceFontHeading" xml:space="preserve">
+    <value>Шрифт</value>
+  </data>
+  <data name="AppearanceFontSizeRange" xml:space="preserve">
+    <value>Розмір шрифту має бути від 6 до 96 пунктів.</value>
+  </data>
+  <data name="AppearanceForegroundLabel" xml:space="preserve">
+    <value>Текст</value>
+  </data>
+  <data name="AppearanceGlassPanelsLabel" xml:space="preserve">
+    <value>Скляні панелі</value>
+  </data>
+  <data name="AppearanceImportDialogTitle" xml:space="preserve">
+    <value>Імпорт вигляду</value>
+  </data>
+  <data name="AppearanceLeftText" xml:space="preserve">
+    <value>Ліворуч</value>
+  </data>
+  <data name="AppearanceLetDesktopShowThroughDescription" xml:space="preserve">
+    <value>Дозволити робочому столу просвічувати й крізь панелі, а не лише крізь бічні панелі та рядок заголовка.</value>
+  </data>
+  <data name="AppearanceLightText" xml:space="preserve">
+    <value>Світла</value>
+  </data>
+  <data name="AppearanceLineHeightLabel" xml:space="preserve">
+    <value>Висота рядка</value>
+  </data>
+  <data name="AppearanceLineHeightLoose" xml:space="preserve">
+    <value>Вільна</value>
+  </data>
+  <data name="AppearanceLineHeightRange" xml:space="preserve">
+    <value>Висота рядка має бути від 0,8 до 3.</value>
+  </data>
+  <data name="AppearanceLineHeightTight" xml:space="preserve">
+    <value>Щільна</value>
+  </data>
+  <data name="AppearanceLiquidGlassUnavailable" xml:space="preserve">
+    <value>Liquid Glass недоступний; використовується macOS Classic</value>
+  </data>
+  <data name="AppearanceMaterialActive" xml:space="preserve">
+    <value>Матеріал вікна: активний · {content}</value>
+  </data>
+  <data name="AppearanceMaterialGlassSidebar" xml:space="preserve">
+    <value>Матеріал вікна: скляна бічна панель і смуга навігації · {content}</value>
+  </data>
+  <data name="AppearanceMaterialHighContrast" xml:space="preserve">
+    <value>Матеріал вікна: непрозорий резервний варіант (висока контрастність)</value>
+  </data>
+  <data name="AppearanceMaterialOff" xml:space="preserve">
+    <value>Матеріал вікна: вимкнено</value>
+  </data>
+  <data name="AppearanceMaterialReducedTransparency" xml:space="preserve">
+    <value>Матеріал вікна: непрозорий резервний варіант (зменшена прозорість)</value>
+  </data>
+  <data name="AppearanceMaterialUnsupported" xml:space="preserve">
+    <value>Матеріал вікна: непрозорий резервний варіант (не підтримується цією системою)</value>
+  </data>
+  <data name="AppearanceModeMatchSystem" xml:space="preserve">
+    <value>Як у системі</value>
+  </data>
+  <data name="AppearanceModeSummary" xml:space="preserve">
+    <value>Режим: {mode}</value>
+  </data>
+  <data name="AppearanceNoTerminalProfile" xml:space="preserve">
+    <value>Немає профілю термінала для попереднього перегляду.</value>
+  </data>
+  <data name="AppearanceNormalButton" xml:space="preserve">
+    <value>Звичайний</value>
+  </data>
+  <data name="AppearanceNormalDensityAccessibleName" xml:space="preserve">
+    <value>Звичайна щільність</value>
+  </data>
+  <data name="AppearanceOffLeavesMaterialsOwnDescription" xml:space="preserve">
+    <value>Якщо вимкнено, зберігається власна напівпрозорість матеріалу. Якщо ввімкнено, поверх накладається колір вікна: менші значення пропускають більше робочого столу, а за максимального значення це виглядає як рамка навколо панелей, а не як скло.</value>
+  </data>
+  <data name="AppearanceOpacityClear" xml:space="preserve">
+    <value>Прозорий</value>
+  </data>
+  <data name="AppearanceOpacityOpaque" xml:space="preserve">
+    <value>Непрозорий</value>
+  </data>
+  <data name="AppearanceOverrideBackgroundOpacityAccessibleName" xml:space="preserve">
+    <value>Перевизначити непрозорість фону</value>
+  </data>
+  <data name="AppearanceOverrideSystemAppearanceAccessibleName" xml:space="preserve">
+    <value>Перевизначити системний вигляд</value>
+  </data>
+  <data name="AppearancePaddingSpacingCornerRoundingDescription" xml:space="preserve">
+    <value>Внутрішні відступи, інтервали та заокруглення кутів у всьому інтерфейсі.</value>
+  </data>
+  <data name="AppearancePaletteLabel" xml:space="preserve">
+    <value>Палітра</value>
+  </data>
+  <data name="AppearancePickCustomAccentColorAccessibleName" xml:space="preserve">
+    <value>Вибрати власний акцентний колір</value>
+  </data>
+  <data name="AppearancePickPresetStartCustomDescription" xml:space="preserve">
+    <value>Виберіть готовий набір або почніть із власної палітри. Зміни миттєво застосовуються до всіх терміналів.</value>
+  </data>
+  <data name="AppearancePickTerminalBackgroundColorAccessibleName" xml:space="preserve">
+    <value>Вибрати колір фону термінала</value>
+  </data>
+  <data name="AppearancePickTerminalCursorColorAccessibleName" xml:space="preserve">
+    <value>Вибрати колір курсора термінала</value>
+  </data>
+  <data name="AppearancePickTerminalForegroundColorAccessibleName" xml:space="preserve">
+    <value>Вибрати колір тексту термінала</value>
+  </data>
+  <data name="AppearancePickTerminalSelectionColorAccessibleName" xml:space="preserve">
+    <value>Вибрати колір виділення термінала</value>
+  </data>
+  <data name="AppearancePlatformProfileLabel" xml:space="preserve">
+    <value>Профіль платформи</value>
+  </data>
+  <data name="AppearancePlatformSummary" xml:space="preserve">
+    <value>Платформа: {platform}</value>
+  </data>
+  <data name="AppearancePreviewFailed" xml:space="preserve">
+    <value>Не вдається виконати попередній перегляд цих налаштувань. Перевірте значення та спробуйте ще раз.</value>
+  </data>
+  <data name="AppearancePreviewHeading" xml:space="preserve">
+    <value>Попередній перегляд</value>
+  </data>
+  <data name="AppearancePreviewInUse" xml:space="preserve">
+    <value>Вигляд уже редагується в іншому вікні. Застосуйте або скасуйте той попередній перегляд перед редагуванням тут.</value>
+  </data>
+  <data name="AppearanceProfileMacOsClassic" xml:space="preserve">
+    <value>macOS Classic</value>
+  </data>
+  <data name="AppearanceProfileMacOsLiquidGlass" xml:space="preserve">
+    <value>macOS Liquid Glass</value>
+  </data>
+  <data name="AppearanceProfileSettingsChangedAccessibleName" xml:space="preserve">
+    <value>Налаштування профілю змінено</value>
+  </data>
+  <data name="AppearancePutsBackTerminalPaletteHelpText" xml:space="preserve">
+    <value>Відновлює палітру та шрифт термінала, які були на момент відкриття цієї сторінки.</value>
+  </data>
+  <data name="AppearanceResetAppDefaultsButton" xml:space="preserve">
+    <value>Скинути до стандартних</value>
+  </data>
+  <data name="AppearanceResetApplicationAppearanceDefaultsAccessibleName" xml:space="preserve">
+    <value>Скинути вигляд програми до стандартних значень</value>
+  </data>
+  <data name="AppearanceRetrySavingAppearanceChangesAccessibleName" xml:space="preserve">
+    <value>Повторити збереження змін вигляду</value>
+  </data>
+  <data name="AppearanceRevertButton" xml:space="preserve">
+    <value>Повернути</value>
+  </data>
+  <data name="AppearanceRevertTerminalPaletteFontAccessibleName" xml:space="preserve">
+    <value>Повернути палітру та шрифт термінала</value>
+  </data>
+  <data name="AppearanceRightText" xml:space="preserve">
+    <value>Праворуч</value>
+  </data>
+  <data name="AppearanceSampleAccentColorScreenAccessibleName" xml:space="preserve">
+    <value>Узяти зразок акцентного кольору з екрана</value>
+  </data>
+  <data name="AppearanceSampleColorHint" xml:space="preserve">
+    <value>Клацніть будь-де, щоб узяти зразок кольору ({field}) · Esc — скасувати</value>
+  </data>
+  <data name="AppearanceSampleColorScreenTooltip" xml:space="preserve">
+    <value>Узяти зразок кольору з екрана</value>
+  </data>
+  <data name="AppearanceSampleColorWindowTooltip" xml:space="preserve">
+    <value>Узяти зразок кольору з вікна</value>
+  </data>
+  <data name="AppearanceSampleTerminalBackgroundColorWindowAccessibleName" xml:space="preserve">
+    <value>Узяти зразок кольору фону термінала з вікна</value>
+  </data>
+  <data name="AppearanceSampleTerminalCursorColorWindowAccessibleName" xml:space="preserve">
+    <value>Узяти зразок кольору курсора термінала з вікна</value>
+  </data>
+  <data name="AppearanceSampleTerminalForegroundColorWindowAccessibleName" xml:space="preserve">
+    <value>Узяти зразок кольору тексту термінала з вікна</value>
+  </data>
+  <data name="AppearanceSampleTerminalSelectionColorWindowAccessibleName" xml:space="preserve">
+    <value>Узяти зразок кольору виділення термінала з вікна</value>
+  </data>
+  <data name="AppearanceSaveCanceled" xml:space="preserve">
+    <value>Збереження змін вигляду скасовано.</value>
+  </data>
+  <data name="AppearanceSaveChangesFailed" xml:space="preserve">
+    <value>Asura не вдалося зберегти зміни вигляду. Спробуйте ще раз.</value>
+  </data>
+  <data name="AppearanceSaveFailed" xml:space="preserve">
+    <value>Не вдається зберегти вигляд. Перевірте значення та спробуйте ще раз.</value>
+  </data>
+  <data name="AppearanceSaved" xml:space="preserve">
+    <value>Вигляд збережено.</value>
+  </data>
+  <data name="AppearanceSavedAppearanceHeading" xml:space="preserve">
+    <value>Збережений вигляд</value>
+  </data>
+  <data name="AppearanceSavedConnectionsText" xml:space="preserve">
+    <value>Збережені з’єднання</value>
+  </data>
+  <data name="AppearanceSavedProfileShellRendersDescription" xml:space="preserve">
+    <value>Збережений профіль у тому вигляді, як його зараз відображає оболонка.</value>
+  </data>
+  <data name="AppearanceSavedRestored" xml:space="preserve">
+    <value>Збережений вигляд відновлено.</value>
+  </data>
+  <data name="AppearanceScaleApplicationTextAcrossDescription" xml:space="preserve">
+    <value>Масштабуйте текст програми в усіх вікнах Asura.</value>
+  </data>
+  <data name="AppearanceScreensText" xml:space="preserve">
+    <value>Екрани</value>
+  </data>
+  <data name="AppearanceScrollbackRange" xml:space="preserve">
+    <value>Буфер прокрутки має становити від 0 до 10 000 000 рядків.</value>
+  </data>
+  <data name="AppearanceSelectionLabel" xml:space="preserve">
+    <value>Виділення</value>
+  </data>
+  <data name="AppearanceSetBackgroundOpacityLabel" xml:space="preserve">
+    <value>Задати непрозорість фону</value>
+  </data>
+  <data name="AppearanceSettingsText" xml:space="preserve">
+    <value>Налаштування</value>
+  </data>
+  <data name="AppearanceShowDesktopThroughWindowsDescription" xml:space="preserve">
+    <value>Показувати робочий стіл крізь бічні панелі та рядок заголовка вікна.</value>
+  </data>
+  <data name="AppearanceShowTabBarLabel" xml:space="preserve">
+    <value>Показувати панель вкладок</value>
+  </data>
+  <data name="AppearanceShowWorkspacesPanelLabel" xml:space="preserve">
+    <value>Показувати панель робочих просторів</value>
+  </data>
+  <data name="AppearanceSizeLabel" xml:space="preserve">
+    <value>Розмір</value>
+  </data>
+  <data name="AppearanceSourceLabel" xml:space="preserve">
+    <value>Джерело</value>
+  </data>
+  <data name="AppearanceSpaciousButton" xml:space="preserve">
+    <value>Просторий</value>
+  </data>
+  <data name="AppearanceSpaciousDensityAccessibleName" xml:space="preserve">
+    <value>Простора щільність</value>
+  </data>
+  <data name="AppearanceSystemText" xml:space="preserve">
+    <value>Системна</value>
+  </data>
+  <data name="AppearanceTabPlacementLabel" xml:space="preserve">
+    <value>Розташування вкладок</value>
+  </data>
+  <data name="AppearanceTabStripBottomAccessibleName" xml:space="preserve">
+    <value>Панель вкладок знизу</value>
+  </data>
+  <data name="AppearanceTabStripOnLeftAccessibleName" xml:space="preserve">
+    <value>Панель вкладок ліворуч</value>
+  </data>
+  <data name="AppearanceTabStripOnRightAccessibleName" xml:space="preserve">
+    <value>Панель вкладок праворуч</value>
+  </data>
+  <data name="AppearanceTabStripTopAccessibleName" xml:space="preserve">
+    <value>Панель вкладок угорі</value>
+  </data>
+  <data name="AppearanceTabsWorkspacesHeading" xml:space="preserve">
+    <value>Вкладки та робочі простори</value>
+  </data>
+  <data name="AppearanceTerminalBackgroundColorAccessibleName" xml:space="preserve">
+    <value>Колір фону термінала</value>
+  </data>
+  <data name="AppearanceTerminalContrastStatusAccessibleName" xml:space="preserve">
+    <value>Стан контрастності термінала</value>
+  </data>
+  <data name="AppearanceTerminalCursorColorAccessibleName" xml:space="preserve">
+    <value>Колір курсора термінала</value>
+  </data>
+  <data name="AppearanceTerminalFontFamilyAccessibleName" xml:space="preserve">
+    <value>Сімейство шрифтів термінала</value>
+  </data>
+  <data name="AppearanceTerminalFontSizeAccessibleName" xml:space="preserve">
+    <value>Розмір шрифту термінала</value>
+  </data>
+  <data name="AppearanceTerminalForegroundColorAccessibleName" xml:space="preserve">
+    <value>Колір тексту термінала</value>
+  </data>
+  <data name="AppearanceTerminalLineHeightAccessibleName" xml:space="preserve">
+    <value>Висота рядка термінала</value>
+  </data>
+  <data name="AppearanceTerminalPaletteHeading" xml:space="preserve">
+    <value>Палітра термінала</value>
+  </data>
+  <data name="AppearanceTerminalProfilesTypefaceSizeDescription" xml:space="preserve">
+    <value>Шрифт, розмір і висота рядка профілю термінала.</value>
+  </data>
+  <data name="AppearanceTerminalSaveFailed" xml:space="preserve">
+    <value>Не вдалося зберегти вигляд термінала.</value>
+  </data>
+  <data name="AppearanceTerminalSaveRefused" xml:space="preserve">
+    <value>Asura не вдалося зберегти вигляд термінала. Перевірте шрифт, розміри та кольори й спробуйте ще раз.</value>
+  </data>
+  <data name="AppearanceTerminalSavesAutomatically" xml:space="preserve">
+    <value>Вигляд термінала зберігається автоматично. Кнопка «Повернути» відновлює палітру та шрифт, які були на момент відкриття цієї сторінки.</value>
+  </data>
+  <data name="AppearanceTerminalSelectionColorAccessibleName" xml:space="preserve">
+    <value>Колір виділення термінала</value>
+  </data>
+  <data name="AppearanceTextScaleFollowHost" xml:space="preserve">
+    <value>Як у системі</value>
+  </data>
+  <data name="AppearanceTextSizeRange" xml:space="preserve">
+    <value>Розмір тексту має бути від 50% до 400%.</value>
+  </data>
+  <data name="AppearanceTextSizeSummary" xml:space="preserve">
+    <value>Розмір тексту: {size}</value>
+  </data>
+  <data name="AppearanceThemeFileType" xml:space="preserve">
+    <value>Тема вигляду Asura</value>
+  </data>
+  <data name="AppearanceThemeHeading" xml:space="preserve">
+    <value>Тема</value>
+  </data>
+  <data name="AppearanceTopText" xml:space="preserve">
+    <value>Угорі</value>
+  </data>
+  <data name="AppearanceTranslucencyLabel" xml:space="preserve">
+    <value>Напівпрозорість</value>
+  </data>
+  <data name="AppearanceTranslucentTerminalBackgroundLabel" xml:space="preserve">
+    <value>Напівпрозорий фон термінала</value>
+  </data>
+  <data name="AppearanceTryAgainButton" xml:space="preserve">
+    <value>Спробувати ще раз</value>
+  </data>
+  <data name="AppearanceTypographyHeading" xml:space="preserve">
+    <value>Типографіка</value>
+  </data>
+  <data name="AppearanceUsePaletteAccessibleName" xml:space="preserve">
+    <value>Використати палітру {name}</value>
+  </data>
+  <data name="AppearanceWhereInterfaceAccentComesDescription" xml:space="preserve">
+    <value>Звідки береться акцент інтерфейсу.</value>
+  </data>
+  <data name="AppearanceWhereTabStripSitsDescription" xml:space="preserve">
+    <value>Де розташована панель вкладок і як розміщено панель робочих просторів.</value>
+  </data>
+  <data name="AppearanceWhereTabStripSitsDescription2" xml:space="preserve">
+    <value>Де розташована панель вкладок</value>
+  </data>
+  <data name="AppearanceWhichEdgeWorkspacesPanelDescription" xml:space="preserve">
+    <value>Біля якого краю розташована панель робочих просторів</value>
+  </data>
+  <data name="AppearanceWhichSystemsLookMatchDescription" xml:space="preserve">
+    <value>Вигляд якої системи наслідувати: елементи керування вікном, радіус заокруглення кутів і щільність.</value>
+  </data>
+  <data name="AppearanceWindowCornersDensityInterfaceBehaviorDescription" xml:space="preserve">
+    <value>Кути вікон, щільність і поведінка інтерфейсу.</value>
+  </data>
+  <data name="AppearanceWorkspacesPanelOnLeftAccessibleName" xml:space="preserve">
+    <value>Панель робочих просторів ліворуч</value>
+  </data>
+  <data name="AppearanceWorkspacesPanelOnRightAccessibleName" xml:space="preserve">
+    <value>Панель робочих просторів праворуч</value>
+  </data>
+  <data name="AppearanceWorkspacesPanelPlacementLabel" xml:space="preserve">
+    <value>Розташування панелі робочих просторів</value>
+  </data>
+  <data name="ArtifactCount" xml:space="preserve">
+    <value>{count, plural, one {# артефакт} few {# артефакти} many {# артефактів} other {# артефактів}}</value>
+  </data>
+  <data name="BrowserAddBrowserProfileAccessibleName" xml:space="preserve">
+    <value>Додати профіль браузера</value>
+  </data>
+  <data name="BrowserAddPersistentBrowserProfileAccessibleName" xml:space="preserve">
+    <value>Додати постійний профіль браузера</value>
+  </data>
+  <data name="BrowserAddPersistentButton" xml:space="preserve">
+    <value>Додати постійний</value>
+  </data>
+  <data name="BrowserAddPrivateButton" xml:space="preserve">
+    <value>Додати приватний</value>
+  </data>
+  <data name="BrowserAddPrivateSessionBrowserProfileAccessibleName" xml:space="preserve">
+    <value>Додати профіль приватного сеансу браузера</value>
+  </data>
+  <data name="BrowserAddProfileTooltip" xml:space="preserve">
+    <value>Додати профіль…</value>
+  </data>
+  <data name="BrowserBrowserHTTPAuthenticationHostAccessibleName" xml:space="preserve">
+    <value>Хост HTTP-автентифікації браузера</value>
+  </data>
+  <data name="BrowserBrowserHTTPAuthenticationNetworkRouteAccessibleName" xml:space="preserve">
+    <value>Мережевий маршрут HTTP-автентифікації браузера</value>
+  </data>
+  <data name="BrowserBrowserHTTPAuthenticationPasswordAccessibleName" xml:space="preserve">
+    <value>Пароль HTTP-автентифікації браузера</value>
+  </data>
+  <data name="BrowserBrowserHTTPAuthenticationPortAccessibleName" xml:space="preserve">
+    <value>Порт HTTP-автентифікації браузера</value>
+  </data>
+  <data name="BrowserBrowserHTTPAuthenticationProtocolAccessibleName" xml:space="preserve">
+    <value>Протокол HTTP-автентифікації браузера</value>
+  </data>
+  <data name="BrowserBrowserHTTPAuthenticationRealmAccessibleName" xml:space="preserve">
+    <value>Realm HTTP-автентифікації браузера</value>
+  </data>
+  <data name="BrowserBrowserHTTPAuthenticationSchemeAccessibleName" xml:space="preserve">
+    <value>Схема HTTP-автентифікації браузера</value>
+  </data>
+  <data name="BrowserBrowserHTTPAuthenticationUsernameAccessibleName" xml:space="preserve">
+    <value>Ім’я користувача HTTP-автентифікації браузера</value>
+  </data>
+  <data name="BrowserBrowsingDataHeading" xml:space="preserve">
+    <value>Дані перегляду</value>
+  </data>
+  <data name="BrowserCancelBrowserProfileClearingAccessibleName" xml:space="preserve">
+    <value>Скасувати очищення профілю браузера</value>
+  </data>
+  <data name="BrowserClearCookiesButton" xml:space="preserve">
+    <value>Очистити файли cookie</value>
+  </data>
+  <data name="BrowserClearCookiesHTTPAuthenticationDescription" xml:space="preserve">
+    <value>Окремо очистіть файли cookie або HTTP-автентифікацію для вибраного профілю. Щоб скинути всі його дані, спочатку закрийте кожну панель браузера, яка його використовує. Завантаження заблоковано, а очищення ніколи не зачіпає ваші власні файли.</value>
+  </data>
+  <data name="BrowserClearCookiesSelectedBrowserProfileAccessibleName" xml:space="preserve">
+    <value>Очистити файли cookie для вибраного профілю браузера</value>
+  </data>
+  <data name="BrowserClearHTTPAuthenticationButton" xml:space="preserve">
+    <value>Очистити HTTP-автентифікацію</value>
+  </data>
+  <data name="BrowserClearHTTPAuthenticationSelectedAccessibleName" xml:space="preserve">
+    <value>Очистити HTTP-автентифікацію для вибраного профілю браузера</value>
+  </data>
+  <data name="BrowserConnectThroughLabel" xml:space="preserve">
+    <value>Підключатися через</value>
+  </data>
+  <data name="BrowserDefaultBrowserProfileSharingAccessibleName" xml:space="preserve">
+    <value>Спільне використання профілю браузера за замовчуванням</value>
+  </data>
+  <data name="BrowserDefaultNamedBrowserProfileAccessibleName" xml:space="preserve">
+    <value>Іменований профіль браузера за замовчуванням</value>
+  </data>
+  <data name="BrowserDefaultNamedProfileLabel" xml:space="preserve">
+    <value>Іменований профіль за замовчуванням</value>
+  </data>
+  <data name="BrowserDefaultProfileSharingLabel" xml:space="preserve">
+    <value>Спільне використання профілю за замовчуванням</value>
+  </data>
+  <data name="BrowserDefaultsHeading" xml:space="preserve">
+    <value>За замовчуванням</value>
+  </data>
+  <data name="BrowserDeleteMenuItem" xml:space="preserve">
+    <value>Видалити…</value>
+  </data>
+  <data name="BrowserDeleteProfileTooltip" xml:space="preserve">
+    <value>Видалити профіль…</value>
+  </data>
+  <data name="BrowserDeleteSelectedBrowserProfileAccessibleName" xml:space="preserve">
+    <value>Видалити вибраний профіль браузера</value>
+  </data>
+  <data name="BrowserDetachButton" xml:space="preserve">
+    <value>Від’єднати</value>
+  </data>
+  <data name="BrowserDetachSelectedBrowserProfileAccessibleName" xml:space="preserve">
+    <value>Від’єднати HTTP-автентифікацію вибраного профілю браузера</value>
+  </data>
+  <data name="BrowserDiscardAuthenticationDetail" xml:space="preserve">
+    <value>Введену HTTP-автентифікацію для цього профілю браузера ще не збережено. Якщо її відхилити, профіль збереже попередню автентифікацію.</value>
+  </data>
+  <data name="BrowserDiscardAuthenticationHeading" xml:space="preserve">
+    <value>Відхилити зміни HTTP-автентифікації?</value>
+  </data>
+  <data name="BrowserDiscardedWhenPanelClosesTooltip" xml:space="preserve">
+    <value>Видаляється після закриття панелі</value>
+  </data>
+  <data name="BrowserEnableProfileAccessibleName" xml:space="preserve">
+    <value>Увімкнути профіль браузера {name}</value>
+  </data>
+  <data name="BrowserHTTPAuthenticationHeading" xml:space="preserve">
+    <value>HTTP-автентифікація</value>
+  </data>
+  <data name="BrowserHttpAuthenticationDescription" xml:space="preserve">
+    <value>Відповідає на запити входу Basic або Digest від одного сайту, досягнутого одним способом, для вибраного профілю. Пароль залишається в {store}.</value>
+  </data>
+  <data name="BrowserKeptBetweenRunsEncryptedTooltip" xml:space="preserve">
+    <value>Зберігається між запусками та шифрується після виходу з Asura</value>
+  </data>
+  <data name="BrowserLeavePasswordEmptyKeepText" xml:space="preserve">
+    <value>Залиште поле пароля порожнім, щоб зберегти поточний пароль. Вбудований профіль не може зберігати автентифікацію. Відкриті панелі браузера зберігають налаштування профілю, з якими вони були запущені, до їх закриття.</value>
+  </data>
+  <data name="BrowserManageBrowserProfilesPersistentDescription" xml:space="preserve">
+    <value>Керуйте профілями браузера. Постійні профілі зберігають файли cookie, сховище сайтів, кеш та історію в зашифрованому сховищі між запусками. Запити дозволів і завантаження заблоковано.</value>
+  </data>
+  <data name="BrowserNamedBrowserProfilesAccessibleName" xml:space="preserve">
+    <value>Іменовані профілі браузера</value>
+  </data>
+  <data name="BrowserNamedProfilesHeading" xml:space="preserve">
+    <value>Іменовані профілі</value>
+  </data>
+  <data name="BrowserNewBrowserProfileNameAccessibleName" xml:space="preserve">
+    <value>Назва нового профілю браузера</value>
+  </data>
+  <data name="BrowserNewProfileNameWatermark" xml:space="preserve">
+    <value>Назва нового профілю</value>
+  </data>
+  <data name="BrowserOperationsWatermark" xml:space="preserve">
+    <value>Операції</value>
+  </data>
+  <data name="BrowserPersistentProfilesEncryptedWhenDescription" xml:space="preserve">
+    <value>Постійні профілі шифруються після виходу з Asura та відновлюються під час наступного запуску. Приватні профілі видаляються після закриття відповідної панелі. Виберіть профіль, щоб керувати його автентифікацією та збереженими даними нижче.</value>
+  </data>
+  <data name="BrowserPersistentProfilesKeepCookiesDescription" xml:space="preserve">
+    <value>Постійні профілі зберігають файли cookie, сховище сайтів, кеш та історію в зашифрованому сховищі між запусками. Запити дозволів і завантаження заблоковано.</value>
+  </data>
+  <data name="BrowserProfileNameLabel" xml:space="preserve">
+    <value>Назва профілю</value>
+  </data>
+  <data name="BrowserProtocolLabel" xml:space="preserve">
+    <value>Протокол</value>
+  </data>
+  <data name="BrowserRealmOptionalLabel" xml:space="preserve">
+    <value>Realm (необов’язково)</value>
+  </data>
+  <data name="BrowserRequiredWhenAttachingLeaveHelpText" xml:space="preserve">
+    <value>Обов’язково під час приєднання; залиште порожнім, щоб зберегти наявний пароль.</value>
+  </data>
+  <data name="BrowserRequiredWhenAttachingWatermark" xml:space="preserve">
+    <value>Обов’язково під час приєднання</value>
+  </data>
+  <data name="BrowserResetAllDataButton" xml:space="preserve">
+    <value>Скинути всі дані</value>
+  </data>
+  <data name="BrowserResetAllDataSelectedAccessibleName" xml:space="preserve">
+    <value>Скинути всі дані вибраного профілю браузера</value>
+  </data>
+  <data name="BrowserSaveAuthenticationButton" xml:space="preserve">
+    <value>Зберегти автентифікацію</value>
+  </data>
+  <data name="BrowserSaveSelectedBrowserProfileAccessibleName" xml:space="preserve">
+    <value>Зберегти HTTP-автентифікацію вибраного профілю браузера</value>
+  </data>
+  <data name="BrowserSavedDataLabel" xml:space="preserve">
+    <value>Збережені дані</value>
+  </data>
+  <data name="BrowserSchemeLabel" xml:space="preserve">
+    <value>Схема</value>
+  </data>
+  <data name="BrowserUsedNewBrowserPanelsDescription" xml:space="preserve">
+    <value>Використовується новими панелями браузера. Якщо його вимкнено або він відсутній, панель повідомить про це замість використання іншого профілю.</value>
+  </data>
+  <data name="BrowserWhetherBrowserPanelsUseDescription" xml:space="preserve">
+    <value>Чи використовують панелі браузера зі вбудованим профілем за замовчуванням спільний сеанс у всіх робочих просторах, чи мають окремий для кожного робочого простору.</value>
+  </data>
+  <data name="ClearedSnapshots" xml:space="preserve">
+    <value>{count, plural, one {Очищено # знімок.} few {Очищено # знімки.} many {Очищено # знімків.} other {Очищено # знімків.}}</value>
+  </data>
+  <data name="ConflictCountOrNone" xml:space="preserve">
+    <value>{count, plural, =0 {Конфліктів немає} one {# конфлікт} few {# конфлікти} many {# конфліктів} other {# конфліктів}}</value>
+  </data>
+  <data name="ConnectionsAddConnectionAccessibleName" xml:space="preserve">
+    <value>Додати з’єднання</value>
+  </data>
+  <data name="ConnectionsAddConnectionReachServerDescription" xml:space="preserve">
+    <value>Додайте з’єднання для підключення до сервера, кластера, бази даних або віддалених файлів.</value>
+  </data>
+  <data name="ConnectionsAddConnectionTooltip" xml:space="preserve">
+    <value>Додати з’єднання…</value>
+  </data>
+  <data name="ConnectionsCredentialsStayIn" xml:space="preserve">
+    <value>Облікові дані для збережених з’єднань залишаються в {store}.</value>
+  </data>
+  <data name="ConnectionsDeleteConnectionTooltip" xml:space="preserve">
+    <value>Видалити з’єднання</value>
+  </data>
+  <data name="ConnectionsDeleteSelectedConnectionAccessibleName" xml:space="preserve">
+    <value>Видалити вибране з’єднання</value>
+  </data>
+  <data name="ConnectionsEditConnectionAccessibleName" xml:space="preserve">
+    <value>Редагувати з’єднання {name}</value>
+  </data>
+  <data name="ConnectionsFilterConnectionsWatermark" xml:space="preserve">
+    <value>Фільтрувати з’єднання</value>
+  </data>
+  <data name="ConnectionsFilterSavedConnectionsAccessibleName" xml:space="preserve">
+    <value>Фільтрувати збережені з’єднання</value>
+  </data>
+  <data name="ConnectionsManageSavedTerminalFileDescription" xml:space="preserve">
+    <value>Керуйте збереженими з’єднаннями термінала, файлів, баз даних і Kubernetes.</value>
+  </data>
+  <data name="ConnectionsMoveWorkspaceMenuItem" xml:space="preserve">
+    <value>Перемістити до робочого простору</value>
+  </data>
+  <data name="ConnectionsNoMatchesHeading" xml:space="preserve">
+    <value>Немає збігів</value>
+  </data>
+  <data name="ConnectionsNoSavedConnectionMatchesFilterDescription" xml:space="preserve">
+    <value>Жодне збережене з’єднання не відповідає фільтру.</value>
+  </data>
+  <data name="ConnectionsNoSavedConnectionsHeading" xml:space="preserve">
+    <value>Немає збережених з’єднань</value>
+  </data>
+  <data name="ConnectionsSavedConnectionsHeading" xml:space="preserve">
+    <value>Збережені з’єднання</value>
+  </data>
+  <data name="ConnectionsSharedAllWorkspacesAnyDescription" xml:space="preserve">
+    <value>Спільні для всіх робочих просторів: будь-який робочий простір може відкрити з’єднання у вкладці або панелі.</value>
+  </data>
+  <data name="ConnectionsTheseKeepConnectionsOnlyDescription" xml:space="preserve">
+    <value>Ці робочі простори зберігають власні з’єднання. Відкрийте налаштування робочого простору, щоб переглянути їх.</value>
+  </data>
+  <data name="ConnectionsWorkspacesTheirOwnConnectionsLabel" xml:space="preserve">
+    <value>Робочі простори з власними з’єднаннями</value>
+  </data>
+  <data name="DataCurrentSessionHistoryPrivacyAccessibleName" xml:space="preserve">
+    <value>Поточна конфіденційність історії сеансів</value>
+  </data>
+  <data name="DataExportSupportInformationWithoutDescription" xml:space="preserve">
+    <value>Експортуйте інформацію для підтримки без вмісту термінала, команд, облікових даних або значень змінних середовища.</value>
+  </data>
+  <data name="DataGettingStartedLocalPrivacyLabel" xml:space="preserve">
+    <value>Початок роботи та локальна конфіденційність</value>
+  </data>
+  <data name="DataOpenSessionHistoryPrivacyControlsAccessibleName" xml:space="preserve">
+    <value>Відкрити параметри конфіденційності історії сеансів</value>
+  </data>
+  <data name="DataReviewGettingStartedSetupAccessibleName" xml:space="preserve">
+    <value>Переглянути початкове налаштування</value>
+  </data>
+  <data name="DataReviewSetupButton" xml:space="preserve">
+    <value>Переглянути налаштування…</value>
+  </data>
+  <data name="DataReviewSetupImportExportDescription" xml:space="preserve">
+    <value>Перегляньте початкове налаштування, імпортуйте або експортуйте налаштування та керуйте зберіганням історії сеансів.</value>
+  </data>
+  <data name="DataSessionHistoryButton" xml:space="preserve">
+    <value>Історія сеансів</value>
+  </data>
+  <data name="DataSetupPrivacyHeading" xml:space="preserve">
+    <value>Налаштування та конфіденційність</value>
+  </data>
+  <data name="DiagnosticsActionUnavailable" xml:space="preserve">
+    <value>Це недоступно на цьому комп’ютері.</value>
+  </data>
+  <data name="DiagnosticsBundleActionCanceled" xml:space="preserve">
+    <value>Дію з пакетом скасовано.</value>
+  </data>
+  <data name="DiagnosticsBundleCreated" xml:space="preserve">
+    <value>Діагностичний пакет {name} створено.</value>
+  </data>
+  <data name="DiagnosticsBundleFileType" xml:space="preserve">
+    <value>Діагностичний пакет Asura</value>
+  </data>
+  <data name="DiagnosticsCancelDiagnosticsExportAccessibleName" xml:space="preserve">
+    <value>Скасувати експорт діагностики</value>
+  </data>
+  <data name="DiagnosticsChooseDetailMessage" xml:space="preserve">
+    <value>Виберіть обсяг допустимих діагностичних відомостей для включення. Фільтрація секретних даних діє завжди.</value>
+  </data>
+  <data name="DiagnosticsCollecting" xml:space="preserve">
+    <value>Збирання вибраних діагностичних даних.</value>
+  </data>
+  <data name="DiagnosticsCompleteSaveDialog" xml:space="preserve">
+    <value>Завершіть або закрийте системне діалогове вікно збереження, щоб продовжити.</value>
+  </data>
+  <data name="DiagnosticsCreateBundleButton" xml:space="preserve">
+    <value>Створити пакет…</value>
+  </data>
+  <data name="DiagnosticsCreateDiagnosticsBundleAccessibleName" xml:space="preserve">
+    <value>Створити діагностичний пакет</value>
+  </data>
+  <data name="DiagnosticsCreateFailed" xml:space="preserve">
+    <value>Asura не вдалося створити файл діагностики. Спробуйте ще раз.</value>
+  </data>
+  <data name="DiagnosticsCreateFailedNothingShared" xml:space="preserve">
+    <value>Asura не вдалося створити файл діагностики. Жодних діагностичних даних не було передано. Спробуйте ще раз.</value>
+  </data>
+  <data name="DiagnosticsCreateSupportArchiveAfterDescription" xml:space="preserve">
+    <value>Створіть архів для служби підтримки після перевірки його вмісту.</value>
+  </data>
+  <data name="DiagnosticsDestinationUnavailable" xml:space="preserve">
+    <value>Вибране місце призначення для діагностики недоступне або захищене від запису.</value>
+  </data>
+  <data name="DiagnosticsDiagnosticDetailLabel" xml:space="preserve">
+    <value>Деталізація діагностики</value>
+  </data>
+  <data name="DiagnosticsDiagnosticsBundleHeading" xml:space="preserve">
+    <value>Діагностичний пакет</value>
+  </data>
+  <data name="DiagnosticsDiagnosticsDetailRedactionLevelAccessibleName" xml:space="preserve">
+    <value>Рівень деталізації та фільтрації діагностики</value>
+  </data>
+  <data name="DiagnosticsDiagnosticsExportProgressAccessibleName" xml:space="preserve">
+    <value>Перебіг експорту діагностики</value>
+  </data>
+  <data name="DiagnosticsExportCanceled" xml:space="preserve">
+    <value>Експорт діагностики скасовано.</value>
+  </data>
+  <data name="DiagnosticsExportDialogTitle" xml:space="preserve">
+    <value>Експорт діагностики</value>
+  </data>
+  <data name="DiagnosticsFullDescription" xml:space="preserve">
+    <value>Додає допустимі журнали програми та звіти про збої; обов’язкова фільтрація секретних даних усе одно застосовується.</value>
+  </data>
+  <data name="DiagnosticsFullOption" xml:space="preserve">
+    <value>Повна діагностика</value>
+  </data>
+  <data name="DiagnosticsInvalidRequest" xml:space="preserve">
+    <value>Джерело діагностики сформувало неприпустимий запит на експорт.</value>
+  </data>
+  <data name="DiagnosticsLastExportedBundleHeading" xml:space="preserve">
+    <value>Останній експортований пакет</value>
+  </data>
+  <data name="DiagnosticsOpenLastDiagnosticsBundleAccessibleName" xml:space="preserve">
+    <value>Відкрити останній діагностичний пакет</value>
+  </data>
+  <data name="DiagnosticsOpenedBundle" xml:space="preserve">
+    <value>Відкрито останній діагностичний пакет.</value>
+  </data>
+  <data name="DiagnosticsReceiptSummary" xml:space="preserve">
+    <value>{artifacts} · архів {size}</value>
+  </data>
+  <data name="DiagnosticsRevealLastDiagnosticsBundleAccessibleName" xml:space="preserve">
+    <value>Показати останній діагностичний пакет у файловому менеджері</value>
+  </data>
+  <data name="DiagnosticsRevealedBundle" xml:space="preserve">
+    <value>Показано останній діагностичний пакет у файловому менеджері.</value>
+  </data>
+  <data name="DiagnosticsSafeOnlyMessage" xml:space="preserve">
+    <value>Це встановлення підтримує лише експорт безпечного зведення. Фільтрація секретних даних діє завжди.</value>
+  </data>
+  <data name="DiagnosticsSafeSummaryDescription" xml:space="preserve">
+    <value>Експортує стан компонентів і зведення про продуктивність із мінімальною деталізацією діагностики.</value>
+  </data>
+  <data name="DiagnosticsSafeSummaryOption" xml:space="preserve">
+    <value>Безпечне зведення</value>
+  </data>
+  <data name="DiagnosticsSecretsNeverIncludedTitle" xml:space="preserve">
+    <value>Секретні дані ніколи не включаються</value>
+  </data>
+  <data name="DiagnosticsShowFailed" xml:space="preserve">
+    <value>Asura не вдалося показати файл діагностики. Знайдіть його у вибраній вами папці.</value>
+  </data>
+  <data name="DiagnosticsShowFolderButton" xml:space="preserve">
+    <value>Показати в папці</value>
+  </data>
+  <data name="DiagnosticsStatusAccessibleName" xml:space="preserve">
+    <value>Стан експорту діагностики</value>
+  </data>
+  <data name="DiagnosticsStatusCanceled" xml:space="preserve">
+    <value>Скасовано</value>
+  </data>
+  <data name="DiagnosticsStatusChoosing" xml:space="preserve">
+    <value>Вибір розташування</value>
+  </data>
+  <data name="DiagnosticsStatusCollecting" xml:space="preserve">
+    <value>Збирання</value>
+  </data>
+  <data name="DiagnosticsStatusCreated" xml:space="preserve">
+    <value>Створено</value>
+  </data>
+  <data name="DiagnosticsStatusError" xml:space="preserve">
+    <value>Помилка</value>
+  </data>
+  <data name="DiagnosticsStatusExporting" xml:space="preserve">
+    <value>Експортування</value>
+  </data>
+  <data name="DiagnosticsStatusWithMessageAccessibleName" xml:space="preserve">
+    <value>Стан експорту діагностики: {message}</value>
+  </data>
+  <data name="DiagnosticsTerminalContentsCommandsCredentialsFootnote" xml:space="preserve">
+    <value>Вміст термінала, команди, облікові дані, значення змінних середовища та інші секретні дані ніколи не додаються до пакета.</value>
+  </data>
+  <data name="DiagnosticsTooLarge" xml:space="preserve">
+    <value>Вибрані діагностичні дані перевищують безпечні обмеження розміру експорту.</value>
+  </data>
+  <data name="DiagnosticsUnsafeContent" xml:space="preserve">
+    <value>Експорт зупинено, оскільки діагностичні дані не пройшли обов’язкову перевірку безпеки.</value>
+  </data>
+  <data name="DiagnosticsWritingBundle" xml:space="preserve">
+    <value>Перевірка та запис діагностичного пакета.</value>
+  </data>
+  <data name="ExportSessionHistoryTitle" xml:space="preserve">
+    <value>{count, plural, one {Експорт історії сеансів (# сеанс)} few {Експорт історії сеансів (# сеанси)} many {Експорт історії сеансів (# сеансів)} other {Експорт історії сеансів (# сеансів)}}</value>
+  </data>
+  <data name="FailedSequenceBehaviorDiscardAndShowHint" xml:space="preserve">
+    <value>Відхилити й показати підказку</value>
+  </data>
+  <data name="FailedSequenceBehaviorPassThrough" xml:space="preserve">
+    <value>Передати далі</value>
+  </data>
+  <data name="FileCount" xml:space="preserve">
+    <value>{count, plural, one {# файл} few {# файли} many {# файлів} other {# файлів}}</value>
+  </data>
+  <data name="FilesAutoLoadPreviewThresholdMegabytesAccessibleName" xml:space="preserve">
+    <value>Поріг автозавантаження попереднього перегляду в мегабайтах</value>
+  </data>
+  <data name="FilesAutoLoadPreviewsUpLabel" xml:space="preserve">
+    <value>Автозавантаження попереднього перегляду до</value>
+  </data>
+  <data name="FilesChooseHowRemoteFilesDescription" xml:space="preserve">
+    <value>Виберіть спосіб попереднього перегляду та кешування віддалених файлів. Файлові з’єднання містяться на сторінці «З’єднання».</value>
+  </data>
+  <data name="FilesClearCacheButton" xml:space="preserve">
+    <value>Очистити кеш</value>
+  </data>
+  <data name="FilesClearPreviewCacheAccessibleName" xml:space="preserve">
+    <value>Очистити кеш попереднього перегляду</value>
+  </data>
+  <data name="FilesKeepDownloadedPreviewsBetweenRunsLabel" xml:space="preserve">
+    <value>Зберігати завантажені попередні перегляди між запусками</value>
+  </data>
+  <data name="FilesMBText" xml:space="preserve">
+    <value>МБ</value>
+  </data>
+  <data name="FilesMostDiskPreviewCacheDescription" xml:space="preserve">
+    <value>Максимальний обсяг дискового простору, який може використовувати кеш попереднього перегляду. Коли він заповнюється, найдавніше переглянуті копії видаляються першими. Це обмежує розмір кешу й ніколи не перешкоджає попередньому перегляду.</value>
+  </data>
+  <data name="FilesPreviewCacheLabel" xml:space="preserve">
+    <value>Кеш попереднього перегляду</value>
+  </data>
+  <data name="FilesPreviewCacheSizeLimitLabel" xml:space="preserve">
+    <value>Обмеження розміру кешу попереднього перегляду</value>
+  </data>
+  <data name="FilesPreviewCacheSizeLimitMegabytesAccessibleName" xml:space="preserve">
+    <value>Обмеження розміру кешу попереднього перегляду в мегабайтах</value>
+  </data>
+  <data name="FilesRemotePreviewsHeading" xml:space="preserve">
+    <value>Попередній перегляд віддалених файлів</value>
+  </data>
+  <data name="FilesSelectingRemoteFileDownloadsDescription" xml:space="preserve">
+    <value>Вибір віддаленого файлу завантажує його для попереднього перегляду. Файли до цього розміру отримуються одразу після вибору; для більших файлів натомість показується дія завантаження, тож прокручування списку ніколи не витрачає трафік без вашого запиту. На локальні файли це не впливає — для них нічого не завантажується.</value>
+  </data>
+  <data name="FilesWhenOnDownloadedFilesDescription" xml:space="preserve">
+    <value>Коли ввімкнено, завантажені файли залишаються на диску, щоб повторне відкриття було миттєвим навіть після перезапуску. Коли вимкнено, файли попереднього перегляду зберігаються лише під час роботи Asura — у пам’яті або в зашифрованому файлі — і видаляються після виходу. Копію, що залишилася в разі аварійного завершення Asura, неможливо прочитати.</value>
+  </data>
+  <data name="FormatSample" xml:space="preserve">
+    <value>{date} · {time} · {number} · {size}</value>
+  </data>
+  <data name="FormatSampleName" xml:space="preserve">
+    <value>Зразок форматування</value>
+  </data>
+  <data name="IconPickerAllText" xml:space="preserve">
+    <value>Усі</value>
+  </data>
+  <data name="IconPickerFilterIconsWatermark" xml:space="preserve">
+    <value>Фільтрувати значки</value>
+  </data>
+  <data name="IconPickerIconCount" xml:space="preserve">
+    <value>{count, plural, one {# значок} few {# значки} many {# значків} other {# значків}}</value>
+  </data>
+  <data name="IconPickerNoMatches" xml:space="preserve">
+    <value>Жоден значок не відповідає цьому запиту.</value>
+  </data>
+  <data name="IconPickerPickOrNarrow" xml:space="preserve">
+    <value>Виберіть значок або уточніть пошук.</value>
+  </data>
+  <data name="IconPickerSearchForMore" xml:space="preserve">
+    <value>Скористайтеся пошуком, щоб знайти решту значків із набору.</value>
+  </data>
+  <data name="IconPickerShowEveryIconTooltip" xml:space="preserve">
+    <value>Показати всі значки</value>
+  </data>
+  <data name="KeybindingConflictsBeforeSave" xml:space="preserve">
+    <value>{count, plural, one {Усуньте # конфлікт комбінацій клавіш перед збереженням. {issues}} few {Усуньте # конфлікти комбінацій клавіш перед збереженням. {issues}} many {Усуньте # конфліктів комбінацій клавіш перед збереженням. {issues}} other {Усуньте # конфліктів комбінацій клавіш перед збереженням. {issues}}}</value>
+  </data>
+  <data name="KeymapIssueExactBinding" xml:space="preserve">
+    <value>Комбінацію «{shortcut}» призначено кілька разів у контексті: {contexts}.</value>
+  </data>
+  <data name="KeymapIssueMenuShortcut" xml:space="preserve">
+    <value>«{shortcut}» — це комбінація меню для «{owner}», тому замість цієї команди спрацює меню.</value>
+  </data>
+  <data name="KeymapIssueOverlappingContexts" xml:space="preserve">
+    <value>Комбінація «{shortcut}» є неоднозначною в контекстах, які можуть бути активними одночасно.</value>
+  </data>
+  <data name="KeymapIssuePrefixCollision" xml:space="preserve">
+    <value>«{first}» і «{second}» не можуть працювати одночасно, доки їхні контексти перетинаються.</value>
+  </data>
+  <data name="KeymapIssueShadowedBinding" xml:space="preserve">
+    <value>«{shortcut}» у контексті з нижчим пріоритетом перекривається щоразу, коли активні обидва контексти.</value>
+  </data>
+  <data name="KeymapIssueSystemShortcut" xml:space="preserve">
+    <value>Комбінацію «{shortcut}» зарезервовано macOS для «{owner}», тому вона ніколи не надходить до Asura.</value>
+  </data>
+  <data name="KeymapIssueTerminalSequence" xml:space="preserve">
+    <value>Комбінація термінала «{shortcut}» має містити рівно одне натискання клавіш. Багатокрокові послідовності доступні в схемах клавіш програми.</value>
+  </data>
+  <data name="KeymapIssueUnknownCommand" xml:space="preserve">
+    <value>У цій версії Asura немає команди «{command}». Її комбінацію клавіш збережено для новіших версій.</value>
+  </data>
+  <data name="KeymapIssueUnsupportedTerminalKey" xml:space="preserve">
+    <value>Клавіша термінала «{key}» підтримується не кожним рендерером робочого столу.</value>
+  </data>
+  <data name="LanguageLabel" xml:space="preserve">
+    <value>Мова</value>
+  </data>
+  <data name="LanguageRegionDescription" xml:space="preserve">
+    <value>Мова інтерфейсу Asura та регіон, за правилами якого форматуються дати, час і числа.</value>
+  </data>
+  <data name="LanguageRegionHeading" xml:space="preserve">
+    <value>Мова та регіон</value>
+  </data>
+  <data name="NavAILabel" xml:space="preserve">
+    <value>ШІ</value>
+  </data>
+  <data name="NavAboutLabel" xml:space="preserve">
+    <value>Про програму</value>
+  </data>
+  <data name="NavAppearanceLabel" xml:space="preserve">
+    <value>Вигляд</value>
+  </data>
+  <data name="NavBackToAccessibleName" xml:space="preserve">
+    <value>Назад до «{page}»</value>
+  </data>
+  <data name="NavBackToTooltip" xml:space="preserve">
+    <value>Назад до «{page}» (⌘[)</value>
+  </data>
+  <data name="NavBackTooltip" xml:space="preserve">
+    <value>Назад (⌘[)</value>
+  </data>
+  <data name="NavBrowserLabel" xml:space="preserve">
+    <value>Браузер</value>
+  </data>
+  <data name="NavConnectionsLabel" xml:space="preserve">
+    <value>Підключення</value>
+  </data>
+  <data name="NavDataDiagnosticsLabel" xml:space="preserve">
+    <value>Дані та діагностика</value>
+  </data>
+  <data name="NavFilesTransfersLabel" xml:space="preserve">
+    <value>Файли та передавання</value>
+  </data>
+  <data name="NavForwardAccessibleName" xml:space="preserve">
+    <value>Уперед</value>
+  </data>
+  <data name="NavForwardToTooltip" xml:space="preserve">
+    <value>Уперед до «{page}» (⌘])</value>
+  </data>
+  <data name="NavForwardTooltip" xml:space="preserve">
+    <value>Уперед (⌘])</value>
+  </data>
+  <data name="NavGeneralText" xml:space="preserve">
+    <value>Загальні</value>
+  </data>
+  <data name="NavKeyboardShortcutsLabel" xml:space="preserve">
+    <value>Комбінації клавіш</value>
+  </data>
+  <data name="NavNetworkingLabel" xml:space="preserve">
+    <value>Мережа</value>
+  </data>
+  <data name="NavNoResultsOnPageText" xml:space="preserve">
+    <value>На цій сторінці немає результатів</value>
+  </data>
+  <data name="NavNoResultsText" xml:space="preserve">
+    <value>Немає результатів</value>
+  </data>
+  <data name="NavNotificationsLabel" xml:space="preserve">
+    <value>Сповіщення</value>
+  </data>
+  <data name="NavPanelsText" xml:space="preserve">
+    <value>Панелі</value>
+  </data>
+  <data name="NavQuickTerminalLabel" xml:space="preserve">
+    <value>Швидкий термінал</value>
+  </data>
+  <data name="NavSearchSettingsAccessibleName" xml:space="preserve">
+    <value>Пошук у налаштуваннях</value>
+  </data>
+  <data name="NavSecuritySecretsLabel" xml:space="preserve">
+    <value>Безпека та секрети</value>
+  </data>
+  <data name="NavSettingsPagesAccessibleName" xml:space="preserve">
+    <value>Сторінки налаштувань</value>
+  </data>
+  <data name="NavSharedAllWorkspacesText" xml:space="preserve">
+    <value>Спільне для всіх робочих просторів</value>
+  </data>
+  <data name="NavTerminalLabel" xml:space="preserve">
+    <value>Термінал</value>
+  </data>
+  <data name="NavWorkspacesScreensLabel" xml:space="preserve">
+    <value>Робочі простори й екрани</value>
+  </data>
+  <data name="NetworkConnectionMovedToWorkspace" xml:space="preserve">
+    <value>«{connection}» тепер належить до робочого простору «{workspace}».</value>
+  </data>
+  <data name="NetworkConnectionNowShared" xml:space="preserve">
+    <value>«{connection}» тепер спільне для всіх робочих просторів.</value>
+  </data>
+  <data name="NetworkCredentialReady" xml:space="preserve">
+    <value>Облікові дані «{credential}» готові. Збережіть маршрут, щоб зберегти їх у {store}.</value>
+  </data>
+  <data name="NotificationsAgentCompletedBody" xml:space="preserve">
+    <value>Агент завершив роботу.</value>
+  </data>
+  <data name="NotificationsAgentFailedBody" xml:space="preserve">
+    <value>Запуск агента завершився помилкою.</value>
+  </data>
+  <data name="NotificationsAgentRunFinishesFailsDescription" xml:space="preserve">
+    <value>Запуск агента, що завершується успішно або з помилкою, коли його панель поза полем зору.</value>
+  </data>
+  <data name="NotificationsAgentRunNotificationsAccessibleName" xml:space="preserve">
+    <value>Сповіщення про запуски агента</value>
+  </data>
+  <data name="NotificationsAgentRunsLabel" xml:space="preserve">
+    <value>Запуски агента</value>
+  </data>
+  <data name="NotificationsAllowed" xml:space="preserve">
+    <value>Дозволено</value>
+  </data>
+  <data name="NotificationsAsuraPostsSystemsNotificationDescription" xml:space="preserve">
+    <value>Asura надсилає сповіщення до системного центру сповіщень, коли ви працюєте в іншій програмі. Коли Asura на передньому плані, замість банера показуються позначки уваги на панелі, вкладці та робочому просторі.</value>
+  </data>
+  <data name="NotificationsAuthorizedDetail" xml:space="preserve">
+    <value>Система показує сповіщення Asura. Їхній вигляд налаштовується в Системних параметрах.</value>
+  </data>
+  <data name="NotificationsBackgroundWorkBody" xml:space="preserve">
+    <value>Роботу в «{workspace}» завершено.</value>
+  </data>
+  <data name="NotificationsBackgroundWorkTitle" xml:space="preserve">
+    <value>Фонову роботу завершено</value>
+  </data>
+  <data name="NotificationsBellBody" xml:space="preserve">
+    <value>Термінал подав звуковий сигнал.</value>
+  </data>
+  <data name="NotificationsChooseWhatAsuraPostsDescription" xml:space="preserve">
+    <value>Виберіть, що Asura надсилає до системного центру сповіщень, коли ви працюєте в іншій програмі. Коли Asura на передньому плані, замість банера показуються позначки уваги на панелі, вкладці та робочому просторі.</value>
+  </data>
+  <data name="NotificationsDefaultBody" xml:space="preserve">
+    <value>Нове сповіщення</value>
+  </data>
+  <data name="NotificationsDeniedDetail" xml:space="preserve">
+    <value>Сповіщення для Asura вимкнено в Системних параметрах, тому жодне з наведених нижче джерел не може їх надсилати. Позначки уваги всередині Asura й надалі з’являтимуться.</value>
+  </data>
+  <data name="NotificationsEachSourcePostsOnDescription" xml:space="preserve">
+    <value>Кожне джерело надсилає сповіщення окремо. Вимкнення одного прибирає його банери, але позначки уваги всередині Asura залишаються.</value>
+  </data>
+  <data name="NotificationsFileTransferFinishesFailsDescription" xml:space="preserve">
+    <value>Передавання файлу, яке завершується успішно або з помилкою.</value>
+  </data>
+  <data name="NotificationsFileTransferNotificationsAccessibleName" xml:space="preserve">
+    <value>Сповіщення про передавання файлів</value>
+  </data>
+  <data name="NotificationsFileTransfersLabel" xml:space="preserve">
+    <value>Передавання файлів</value>
+  </data>
+  <data name="NotificationsNotDeterminedDetail" xml:space="preserve">
+    <value>Система запитає дозвіл уперше, коли Asura матиме що повідомити.</value>
+  </data>
+  <data name="NotificationsNotYetAsked" xml:space="preserve">
+    <value>Ще не запитувалося</value>
+  </data>
+  <data name="NotificationsNotificationsAsuraLabel" xml:space="preserve">
+    <value>Сповіщення для Asura</value>
+  </data>
+  <data name="NotificationsNotificationsProgramsSendTerminalDescription" xml:space="preserve">
+    <value>Сповіщення, які програми надсилають із термінала, сигнал термінала, коли профіль термінала передає його системі, та робота, що завершується у фоновому робочому просторі.</value>
+  </data>
+  <data name="NotificationsOpenNotificationSettingsAsuraAccessibleName" xml:space="preserve">
+    <value>Відкрити параметри сповіщень для Asura в Системних параметрах</value>
+  </data>
+  <data name="NotificationsSourcesHeading" xml:space="preserve">
+    <value>Джерела</value>
+  </data>
+  <data name="NotificationsSystemPermissionHeading" xml:space="preserve">
+    <value>Системний дозвіл</value>
+  </data>
+  <data name="NotificationsTerminalNotificationsAccessibleName" xml:space="preserve">
+    <value>Сповіщення термінала</value>
+  </data>
+  <data name="NotificationsTransferCompletedBody" xml:space="preserve">
+    <value>Передавання файлу завершено.</value>
+  </data>
+  <data name="NotificationsTransferFailedBody" xml:space="preserve">
+    <value>Передавання файлу не вдалося.</value>
+  </data>
+  <data name="NotificationsTurnedOff" xml:space="preserve">
+    <value>Вимкнено</value>
+  </data>
+  <data name="NotificationsUnavailableDetail" xml:space="preserve">
+    <value>У цій системі немає центру сповіщень, до якого Asura могла б надсилати повідомлення. Позначки уваги всередині Asura й надалі з’являтимуться.</value>
+  </data>
+  <data name="NotificationsUnknownDetail" xml:space="preserve">
+    <value>Система не повідомила, чи дозволено Asura надсилати сповіщення.</value>
+  </data>
+  <data name="OnboardingCheckFailed" xml:space="preserve">
+    <value>Не вдалося перевірити конфігурацію. Нічого не змінено.</value>
+  </data>
+  <data name="OnboardingCheckingSetup" xml:space="preserve">
+    <value>Перевірка конфігурації…</value>
+  </data>
+  <data name="OnboardingCheckingShell" xml:space="preserve">
+    <value>Перевірка доступності оболонки за замовчуванням.</value>
+  </data>
+  <data name="OnboardingCheckingState" xml:space="preserve">
+    <value>Перевірка</value>
+  </data>
+  <data name="OnboardingCheckingVault" xml:space="preserve">
+    <value>Перевірка доступності захищеного сховища паролів.</value>
+  </data>
+  <data name="OnboardingLoadFailed" xml:space="preserve">
+    <value>Не вдалося завантажити стан конфігурації. Повторіть спробу.</value>
+  </data>
+  <data name="OnboardingNeedsAttention" xml:space="preserve">
+    <value>Дещо нижче потребує уваги, але ви все одно можете користуватися засобом запуску.</value>
+  </data>
+  <data name="OnboardingNoLocalTerminal" xml:space="preserve">
+    <value>Локальний термінал не налаштовано. Додайте його в розділі «Підключення».</value>
+  </data>
+  <data name="OnboardingNothingAccessed" xml:space="preserve">
+    <value>Під час цих перевірок не відкривався жоден термінал і не відбувався доступ до жодного пароля.</value>
+  </data>
+  <data name="OnboardingReviewIntroduction" xml:space="preserve">
+    <value>Переконайтеся, що ваш термінал і захищене сховище паролів готові до роботи.</value>
+  </data>
+  <data name="OnboardingReviewTitle" xml:space="preserve">
+    <value>Перевірка конфігурації</value>
+  </data>
+  <data name="OnboardingSaveStepFailed" xml:space="preserve">
+    <value>Не вдалося зберегти цей крок. Повторіть спробу.</value>
+  </data>
+  <data name="OnboardingSaveStepFailedNothingChanged" xml:space="preserve">
+    <value>Не вдалося зберегти цей крок. Більше нічого не змінено.</value>
+  </data>
+  <data name="OnboardingSaving" xml:space="preserve">
+    <value>Збереження…</value>
+  </data>
+  <data name="OnboardingSetupReady" xml:space="preserve">
+    <value>Конфігурація готова.</value>
+  </data>
+  <data name="OnboardingShellAvailable" xml:space="preserve">
+    <value>Ваша оболонка за замовчуванням доступна.</value>
+  </data>
+  <data name="OnboardingShellFailed" xml:space="preserve">
+    <value>{error} Відкрийте розділ «Підключення», щоб виправити це.</value>
+  </data>
+  <data name="OnboardingStillLoading" xml:space="preserve">
+    <value>Стан конфігурації ще завантажується. Повторіть спробу за мить.</value>
+  </data>
+  <data name="OnboardingVaultMemoryOnly" xml:space="preserve">
+    <value>Лише в пам’яті</value>
+  </data>
+  <data name="OnboardingVaultMemoryOnlyDetail" xml:space="preserve">
+    <value>Паролі зберігатимуться лише до закриття Asura.</value>
+  </data>
+  <data name="OnboardingVaultPassphrase" xml:space="preserve">
+    <value>Ваша парольна фраза захищає паролі, збережені в цьому робочому просторі.</value>
+  </data>
+  <data name="OnboardingVaultSystem" xml:space="preserve">
+    <value>Паролі можуть безпечно зберігатися засобами вашої операційної системи.</value>
+  </data>
+  <data name="OnboardingVaultUnavailableDetail" xml:space="preserve">
+    <value>Asura не може безпечно зберігати паролі. Термінали, які не потребують збереженого пароля, працюватимуть і надалі.</value>
+  </data>
+  <data name="OnboardingWelcomeIntroduction" xml:space="preserve">
+    <value>Asura перевірила основні параметри, потрібні для початку роботи.</value>
+  </data>
+  <data name="OnboardingWelcomeTitle" xml:space="preserve">
+    <value>Ласкаво просимо до Asura</value>
+  </data>
+  <data name="OwnedNowShared" xml:space="preserve">
+    <value>{connections, plural, =0 {{routes, plural, one {Його # маршрут тепер спільний для всіх робочих просторів.} few {Його # маршрути тепер спільні для всіх робочих просторів.} many {Його # маршрутів тепер спільні для всіх робочих просторів.} other {Його # маршрутів тепер спільні для всіх робочих просторів.}}} one {{routes, plural, =0 {Його {connectionTotal, number} підключення тепер спільне для всіх робочих просторів.} one {Його {connectionTotal, number} підключення та # маршрут тепер спільні для всіх робочих просторів.} few {Його {connectionTotal, number} підключення та # маршрути тепер спільні для всіх робочих просторів.} many {Його {connectionTotal, number} підключення та # маршрутів тепер спільні для всіх робочих просторів.} other {Його {connectionTotal, number} підключення та # маршрутів тепер спільні для всіх робочих просторів.}}} few {{routes, plural, =0 {Його {connectionTotal, number} підключення тепер спільні для всіх робочих просторів.} one {Його {connectionTotal, number} підключення та # маршрут тепер спільні для всіх робочих просторів.} few {Його {connectionTotal, number} підключення та # маршрути тепер спільні для всіх робочих просторів.} many {Його {connectionTotal, number} підключення та # маршрутів тепер спільні для всіх робочих просторів.} other {Його {connectionTotal, number} підключення та # маршрутів тепер спільні для всіх робочих просторів.}}} many {{routes, plural, =0 {Його {connectionTotal, number} підключень тепер спільні для всіх робочих просторів.} one {Його {connectionTotal, number} підключень та # маршрут тепер спільні для всіх робочих просторів.} few {Його {connectionTotal, number} підключень та # маршрути тепер спільні для всіх робочих просторів.} many {Його {connectionTotal, number} підключень та # маршрутів тепер спільні для всіх робочих просторів.} other {Його {connectionTotal, number} підключень та # маршрутів тепер спільні для всіх робочих просторів.}}} other {{routes, plural, =0 {Його {connectionTotal, number} підключень тепер спільні для всіх робочих просторів.} one {Його {connectionTotal, number} підключень та # маршрут тепер спільні для всіх робочих просторів.} few {Його {connectionTotal, number} підключень та # маршрути тепер спільні для всіх робочих просторів.} many {Його {connectionTotal, number} підключень та # маршрутів тепер спільні для всіх робочих просторів.} other {Його {connectionTotal, number} підключень та # маршрутів тепер спільні для всіх робочих просторів.}}}}</value>
+  </data>
+  <data name="PlatformProfileAsura" xml:space="preserve">
+    <value>Asura</value>
+  </data>
+  <data name="PlatformProfileAutomatic" xml:space="preserve">
+    <value>Автоматично</value>
+  </data>
+  <data name="PlatformProfileCustom" xml:space="preserve">
+    <value>Власний</value>
+  </data>
+  <data name="PlatformProfileGnome" xml:space="preserve">
+    <value>GNOME</value>
+  </data>
+  <data name="PlatformProfileKde" xml:space="preserve">
+    <value>KDE</value>
+  </data>
+  <data name="PlatformProfileMacOsClassic" xml:space="preserve">
+    <value>macOS Classic</value>
+  </data>
+  <data name="PlatformProfileMacOsLiquidGlass" xml:space="preserve">
+    <value>macOS Liquid Glass</value>
+  </data>
+  <data name="PlatformProfileWindows11" xml:space="preserve">
+    <value>Windows 11</value>
+  </data>
+  <data name="PseudoLanguageName" xml:space="preserve">
+    <value>Псевдолокалізована англійська</value>
+  </data>
+  <data name="RecordStrokesSubtitle" xml:space="preserve">
+    <value>{maximum, plural, one {Запишіть одне натискання для термінала. Конфлікти перевіряються перед збереженням профілю.} few {Запишіть до # натискань. Конфлікти перевіряються перед збереженням профілю.} many {Запишіть до # натискань. Конфлікти перевіряються перед збереженням профілю.} other {Запишіть до # натискань. Конфлікти перевіряються перед збереженням профілю.}}</value>
+  </data>
+  <data name="RecorderAddNonModifierKey" xml:space="preserve">
+    <value>Додайте звичайну клавішу (не модифікатор), щоб завершити натискання.</value>
+  </data>
+  <data name="RecorderClickHereThenPressShortcutText" xml:space="preserve">
+    <value>Клацніть тут, а потім натисніть комбінацію клавіш</value>
+  </data>
+  <data name="RecorderConflictsCheckedBeforeProfileSubtitle" xml:space="preserve">
+    <value>Конфлікти перевіряються перед збереженням профілю.</value>
+  </data>
+  <data name="RecorderMenuShortcut" xml:space="preserve">
+    <value>{shortcut} — це комбінація меню для «{owner}».</value>
+  </data>
+  <data name="RecorderNoKeysRecordedText" xml:space="preserve">
+    <value>Клавіші не записано</value>
+  </data>
+  <data name="RecorderPressKeys" xml:space="preserve">
+    <value>Натисніть клавіші для комбінації. Escape — скасувати.</value>
+  </data>
+  <data name="RecorderPressToAddStroke" xml:space="preserve">
+    <value>Натисніть ще одне поєднання клавіш, щоб додати натискання, або виберіть «Використати комбінацію».</value>
+  </data>
+  <data name="RecorderPressToReplace" xml:space="preserve">
+    <value>Натисніть нову комбінацію, щоб замінити поточну, або виберіть «Використати комбінацію».</value>
+  </data>
+  <data name="RecorderRecordShortcutTitle" xml:space="preserve">
+    <value>Запис комбінації клавіш</value>
+  </data>
+  <data name="RecorderRemoveLastButton" xml:space="preserve">
+    <value>Видалити останнє</value>
+  </data>
+  <data name="RecorderReservedBySystem" xml:space="preserve">
+    <value>{shortcut} зарезервовано macOS для «{owner}». Asura ніколи не отримує це натискання.</value>
+  </data>
+  <data name="RecorderShortcutCaptureAreaAccessibleName" xml:space="preserve">
+    <value>Область захоплення комбінації клавіш</value>
+  </data>
+  <data name="RecorderShortcutReady" xml:space="preserve">
+    <value>Комбінація клавіш готова до використання.</value>
+  </data>
+  <data name="RecorderTabMovesControlsEscapeCancelsText" xml:space="preserve">
+    <value>Tab перемикає на елементи керування; Escape скасовує.</value>
+  </data>
+  <data name="RecorderTooManyStrokes" xml:space="preserve">
+    <value>Комбінація клавіш не може містити більше ніж {maximum, number} натискань.</value>
+  </data>
+  <data name="RecorderUseShortcutButton" xml:space="preserve">
+    <value>Використати комбінацію</value>
+  </data>
+  <data name="RegionLabel" xml:space="preserve">
+    <value>Регіон</value>
+  </data>
+  <data name="RemoveExtraStrokes" xml:space="preserve">
+    <value>{extra, plural, one {Ця імпортована комбінація має забагато натискань. Видаліть # натискання, щоб виправити її.} few {Ця імпортована комбінація має забагато натискань. Видаліть # натискання, щоб виправити її.} many {Ця імпортована комбінація має забагато натискань. Видаліть # натискань, щоб виправити її.} other {Ця імпортована комбінація має забагато натискань. Видаліть # натискань, щоб виправити її.}}</value>
+  </data>
+  <data name="RestartNote" xml:space="preserve">
+    <value>Зміни мови та регіону застосуються після перезапуску Asura.</value>
+  </data>
+  <data name="SecretKindApiKey" xml:space="preserve">
+    <value>Ключ API</value>
+  </data>
+  <data name="SecretKindCertificate" xml:space="preserve">
+    <value>Сертифікат</value>
+  </data>
+  <data name="SecretKindOther" xml:space="preserve">
+    <value>Інше</value>
+  </data>
+  <data name="SecretKindPassphrase" xml:space="preserve">
+    <value>Парольна фраза</value>
+  </data>
+  <data name="SecretKindPassword" xml:space="preserve">
+    <value>Пароль</value>
+  </data>
+  <data name="SecretKindPrivateKey" xml:space="preserve">
+    <value>Приватний ключ</value>
+  </data>
+  <data name="SecretKindToken" xml:space="preserve">
+    <value>Токен</value>
+  </data>
+  <data name="SecretVaultAccessDenied" xml:space="preserve">
+    <value>{store} відмовив у доступі до облікових даних.</value>
+  </data>
+  <data name="SecretVaultAlreadyExists" xml:space="preserve">
+    <value>Ці облікові дані вже є в {store}. Виберіть їх замість того, щоб додавати знову.</value>
+  </data>
+  <data name="SecretVaultAuditFailed" xml:space="preserve">
+    <value>Зміну облікових даних виконано, але Asura не змогла записати її до журналу аудиту. Перевірте облікові дані в розділі «Налаштування › Безпека та секрети» перед повторною спробою.</value>
+  </data>
+  <data name="SecretVaultAuthenticationRequired" xml:space="preserve">
+    <value>Розблокуйте {store}, щоб продовжити.</value>
+  </data>
+  <data name="SecretVaultCancelled" xml:space="preserve">
+    <value>Запит облікових даних скасовано.</value>
+  </data>
+  <data name="SecretVaultCorruptEntry" xml:space="preserve">
+    <value>Облікові дані, збережені в {store}, пошкоджено. Видаліть їх і збережіть знову.</value>
+  </data>
+  <data name="SecretVaultInvalidRequest" xml:space="preserve">
+    <value>Бракує деяких відомостей облікових даних. Перевірте їх і повторіть спробу.</value>
+  </data>
+  <data name="SecretVaultNotFound" xml:space="preserve">
+    <value>Цих облікових даних більше немає в {store}. Збережіть їх знову.</value>
+  </data>
+  <data name="SecretVaultPlatformFailure" xml:space="preserve">
+    <value>{store} не зміг виконати запит. Повторіть спробу.</value>
+  </data>
+  <data name="SecretVaultUnavailable" xml:space="preserve">
+    <value>{store} недоступний. Переконайтеся, що його налаштовано й розблоковано, а потім повторіть спробу.</value>
+  </data>
+  <data name="SecurityApplicationSecurityHeading" xml:space="preserve">
+    <value>Безпека програми</value>
+  </data>
+  <data name="SecurityBackupKeyMissing" xml:space="preserve">
+    <value>Існують зашифровані резервні копії міграції, але їхній ключ відновлення відсутній у {store}. Відновіть цей ключ перед увімкненням шифрування програми.</value>
+  </data>
+  <data name="SecurityBackupKeyNotKept" xml:space="preserve">
+    <value>Зашифровані резервні копії міграції все ще залежать від активного ключа конфігурації, а {store} його не зберіг. Переконайтеся, що сховище розблоковано, і повторіть спробу.</value>
+  </data>
+  <data name="SecurityCancelExportButton" xml:space="preserve">
+    <value>Скасувати експорт</value>
+  </data>
+  <data name="SecurityCancelSessionHistoryExportAccessibleName" xml:space="preserve">
+    <value>Скасувати експорт історії сеансів</value>
+  </data>
+  <data name="SecurityChooseConnectionError" xml:space="preserve">
+    <value>Виберіть підключення, для якого призначено ці облікові дані.</value>
+  </data>
+  <data name="SecurityChooseConnectionWatermark" xml:space="preserve">
+    <value>Виберіть підключення</value>
+  </data>
+  <data name="SecurityChooseFileProviderError" xml:space="preserve">
+    <value>Виберіть постачальника файлів, для якого призначено ці облікові дані.</value>
+  </data>
+  <data name="SecurityChooseFileProviderWatermark" xml:space="preserve">
+    <value>Виберіть постачальника файлів</value>
+  </data>
+  <data name="SecurityChooseKindError" xml:space="preserve">
+    <value>Виберіть тип цих облікових даних.</value>
+  </data>
+  <data name="SecurityChoosePINLabel" xml:space="preserve">
+    <value>Задайте PIN-код</value>
+  </data>
+  <data name="SecurityClearHistoryButton" xml:space="preserve">
+    <value>Очистити історію…</value>
+  </data>
+  <data name="SecurityClearSessionHistoryAccessibleName" xml:space="preserve">
+    <value>Очистити історію сеансів</value>
+  </data>
+  <data name="SecurityConfigKeyUnavailable" xml:space="preserve">
+    <value>Ключ бази даних конфігурації недоступний.</value>
+  </data>
+  <data name="SecurityConfirmLockAppNowDescription" xml:space="preserve">
+    <value>Підтвердьте його, щоб заблокувати програму зараз або вимкнути захист.</value>
+  </data>
+  <data name="SecurityConnectionsRoutesProvidersEveryDescription" xml:space="preserve">
+    <value>Для підключень, маршрутів і постачальників, спільних для всіх робочих просторів.</value>
+  </data>
+  <data name="SecurityCredentialIDAccessibleName" xml:space="preserve">
+    <value>Ідентифікатор облікових даних</value>
+  </data>
+  <data name="SecurityCredentialLastUsed" xml:space="preserve">
+    <value>Останнє використання: {time}</value>
+  </data>
+  <data name="SecurityCredentialsWorkspacesOwnConnectionsDescription" xml:space="preserve">
+    <value>Облікові дані для власних підключень і маршрутів робочого простору перелічені в його налаштуваннях.</value>
+  </data>
+  <data name="SecurityCurrentPINLabel" xml:space="preserve">
+    <value>Поточний PIN-код</value>
+  </data>
+  <data name="SecurityCurrentStartupPINAccessibleName" xml:space="preserve">
+    <value>Поточний PIN-код запуску</value>
+  </data>
+  <data name="SecurityDecryptFailed" xml:space="preserve">
+    <value>Asura не змогла розшифрувати свою базу даних налаштувань. Нічого не змінено. Повторіть спробу.</value>
+  </data>
+  <data name="SecurityDecryptFailedKeptKeys" xml:space="preserve">
+    <value>Asura не змогла розшифрувати свою базу даних налаштувань, тому зберегла свої ключі. Перезапустіть Asura, щоб перевірити, який ключ використовує база даних.</value>
+  </data>
+  <data name="SecurityDeleteCredentialTooltip" xml:space="preserve">
+    <value>Видалити облікові дані…</value>
+  </data>
+  <data name="SecurityDeleteSelectedCredentialAccessibleName" xml:space="preserve">
+    <value>Видалити вибрані облікові дані</value>
+  </data>
+  <data name="SecurityEditCredentialAccessibleName" xml:space="preserve">
+    <value>Редагувати облікові дані «{label}»</value>
+  </data>
+  <data name="SecurityEnableAppEncryptionLabel" xml:space="preserve">
+    <value>Увімкнути шифрування програми</value>
+  </data>
+  <data name="SecurityEncryptFailed" xml:space="preserve">
+    <value>Asura не змогла зашифрувати свою базу даних налаштувань. Нічого не змінено. Повторіть спробу.</value>
+  </data>
+  <data name="SecurityEncryptFailedKeptKeys" xml:space="preserve">
+    <value>Asura не змогла зашифрувати свою базу даних налаштувань, тому зберегла свої ключі. Перезапустіть Asura, щоб перевірити, який ключ використовує база даних.</value>
+  </data>
+  <data name="SecurityEncryptionNeedsStore" xml:space="preserve">
+    <value>Для шифрування програми потрібен {store}, але він недоступний. {reason}</value>
+  </data>
+  <data name="SecurityEncryptionRequiredForVault" xml:space="preserve">
+    <value>Для локального сховища потрібне шифрування програми.</value>
+  </data>
+  <data name="SecurityEncryptionUnverified" xml:space="preserve">
+    <value>Asura не змогла перевірити попередню зміну шифрування. Перезапустіть Asura, щоб безпечно узгодити базу даних і збережені ключі.</value>
+  </data>
+  <data name="SecurityEncryptsConfigurationDatabasePreviewDescription" xml:space="preserve">
+    <value>Шифрує базу даних конфігурації, кеш попереднього перегляду та збережені сеанси браузера. Вимкнення шифрування видаляє збережені сеанси браузера.</value>
+  </data>
+  <data name="SecurityEnterTwiceTurnStartupDescription" xml:space="preserve">
+    <value>Введіть його двічі, щоб увімкнути захист запуску.</value>
+  </data>
+  <data name="SecurityExportAllButton" xml:space="preserve">
+    <value>Експортувати все…</value>
+  </data>
+  <data name="SecurityExportAllSessionHistoryAccessibleName" xml:space="preserve">
+    <value>Експортувати всю історію сеансів</value>
+  </data>
+  <data name="SecurityFileProviderLabel" xml:space="preserve">
+    <value>Постачальник файлів</value>
+  </data>
+  <data name="SecurityHistoryExportStatusAccessibleName" xml:space="preserve">
+    <value>Стан експорту історії</value>
+  </data>
+  <data name="SecurityHistoryRetentionStatusAccessibleName" xml:space="preserve">
+    <value>Стан зберігання історії</value>
+  </data>
+  <data name="SecurityHistorySettingsBecomeAvailableDescription" xml:space="preserve">
+    <value>Налаштування історії стануть доступними після завантаження збереженого параметра.</value>
+  </data>
+  <data name="SecurityHowLongAppMayDescription" xml:space="preserve">
+    <value>Як довго програма може залишатися бездіяльною перед автоматичним блокуванням. Будь-яке натискання клавіші чи дія вказівником вважається активністю.</value>
+  </data>
+  <data name="SecurityHowLongLauncherKeepsDescription" xml:space="preserve">
+    <value>Як довго засіб запуску зберігає записи про те, що відкривалося.</value>
+  </data>
+  <data name="SecurityKeepSessionHistoryLabel" xml:space="preserve">
+    <value>Зберігати історію сеансів</value>
+  </data>
+  <data name="SecurityKeysNotAccepted" xml:space="preserve">
+    <value>{store} не прийняв ключі шифрування. Переконайтеся, що сховище розблоковано, і повторіть спробу.</value>
+  </data>
+  <data name="SecurityKeysNotSaved" xml:space="preserve">
+    <value>Asura не змогла зберегти ключі шифрування. Переконайтеся, що папка профілю доступна для запису, і повторіть спробу.</value>
+  </data>
+  <data name="SecurityKeysNotTakenBack" xml:space="preserve">
+    <value>{store} не прийняв ключі шифрування назад, тому захист PIN-кодом залишається ввімкненим.</value>
+  </data>
+  <data name="SecurityKeysProtectedCopiesRemain" xml:space="preserve">
+    <value>Ключі шифрування захищено, але {store} не зміг видалити всі незахищені копії. Захист PIN-кодом ще не завершено. Повторіть спробу, коли {store} буде доступний.</value>
+  </data>
+  <data name="SecurityLoadingSessionHistoryHeading" xml:space="preserve">
+    <value>Завантаження історії сеансів…</value>
+  </data>
+  <data name="SecurityLocalVaultLabel" xml:space="preserve">
+    <value>Локальне сховище</value>
+  </data>
+  <data name="SecurityLockAsuraNowAccessibleName" xml:space="preserve">
+    <value>Заблокувати Asura зараз</value>
+  </data>
+  <data name="SecurityLockLocalVaultAccessibleName" xml:space="preserve">
+    <value>Заблокувати локальне сховище</value>
+  </data>
+  <data name="SecurityLockNowButton" xml:space="preserve">
+    <value>Заблокувати зараз</value>
+  </data>
+  <data name="SecurityLockTimeoutLabel" xml:space="preserve">
+    <value>Тайм-аут блокування</value>
+  </data>
+  <data name="SecurityLocksAsuraOnStartupDescription" xml:space="preserve">
+    <value>Блокує Asura під час запуску та після вибраного часу бездіяльності.</value>
+  </data>
+  <data name="SecurityManageAppEncryptionSavedCredentialsDescription" xml:space="preserve">
+    <value>Керуйте шифруванням програми та збереженими обліковими даними.</value>
+  </data>
+  <data name="SecurityNeverDisplayedAgainWatermark" xml:space="preserve">
+    <value>Більше не показується</value>
+  </data>
+  <data name="SecurityNewConnectionCredentialHeading" xml:space="preserve">
+    <value>Нові облікові дані підключення</value>
+  </data>
+  <data name="SecurityNewFileProviderCredentialHeading" xml:space="preserve">
+    <value>Нові облікові дані постачальника файлів</value>
+  </data>
+  <data name="SecurityNewStartupPINAccessibleName" xml:space="preserve">
+    <value>Новий PIN-код запуску</value>
+  </data>
+  <data name="SecurityNoStoredCredentialsHeading" xml:space="preserve">
+    <value>Немає збережених облікових даних</value>
+  </data>
+  <data name="SecurityOffUnlessTurnOnDescription" xml:space="preserve">
+    <value>Вимкнено, доки ви не ввімкнете. Коли ввімкнено, засіб запуску запам’ятовує, що ви відкривали: лише назви й розташування, ніколи — команди, вивід, змінні середовища чи облікові дані.</value>
+  </data>
+  <data name="SecurityPassphraseRefused" xml:space="preserve">
+    <value>Не вдалося розблокувати це сховище за допомогою парольної фрази.</value>
+  </data>
+  <data name="SecurityPassphraseTooShort" xml:space="preserve">
+    <value>Використовуйте парольну фразу довжиною щонайменше {count, plural, one {# символ} few {# символи} many {# символів} other {# символів}}.</value>
+  </data>
+  <data name="SecurityPinKeyMissing" xml:space="preserve">
+    <value>{store} не повернув ключ захисту PIN-кодом. Переконайтеся, що сховище розблоковано, і повторіть спробу.</value>
+  </data>
+  <data name="SecurityPinKeyNotAccepted" xml:space="preserve">
+    <value>{store} не прийняв ключ захисту PIN-кодом. Переконайтеся, що сховище розблоковано, і повторіть спробу.</value>
+  </data>
+  <data name="SecurityPinRefused" xml:space="preserve">
+    <value>Неправильний PIN-код.</value>
+  </data>
+  <data name="SecurityPinRefusedRetry" xml:space="preserve">
+    <value>Неправильний PIN-код. Повторіть спробу через {seconds} с.</value>
+  </data>
+  <data name="SecurityPinSavedCopiesRemain" xml:space="preserve">
+    <value>PIN-код збережено, але {store} не зміг видалити всі незахищені копії ключів шифрування. Захист PIN-кодом ще не завершено. Збережіть PIN-код повторно, коли {store} буде доступний.</value>
+  </data>
+  <data name="SecurityPinTooOld" xml:space="preserve">
+    <value>Цей PIN-код було встановлено до появи запечатаних ключів; вимкніть і знову ввімкніть захист, щоб оновити його.</value>
+  </data>
+  <data name="SecurityPinTooShort" xml:space="preserve">
+    <value>PIN-код має містити щонайменше чотири символи.</value>
+  </data>
+  <data name="SecurityProductionPasswordWatermark" xml:space="preserve">
+    <value>Пароль продакшн-середовища</value>
+  </data>
+  <data name="SecurityProductionProviderCredentialWatermark" xml:space="preserve">
+    <value>Облікові дані постачальника продакшн-середовища</value>
+  </data>
+  <data name="SecurityProtectionNeedsStore" xml:space="preserve">
+    <value>Для захисту запуску потрібен {store}, але він недоступний. {reason}</value>
+  </data>
+  <data name="SecurityProtectionRequiredForVault" xml:space="preserve">
+    <value>Для локального сховища потрібен захист запуску.</value>
+  </data>
+  <data name="SecurityRepeatPINWatermark" xml:space="preserve">
+    <value>Повторіть PIN-код</value>
+  </data>
+  <data name="SecurityRepeatStartupPINAccessibleName" xml:space="preserve">
+    <value>Повторіть PIN-код запуску</value>
+  </data>
+  <data name="SecurityResetUnreadableHistoryButton" xml:space="preserve">
+    <value>Скинути нечитабельну історію…</value>
+  </data>
+  <data name="SecurityResetUnreadableSessionHistoryAccessibleName" xml:space="preserve">
+    <value>Скинути нечитабельну історію сеансів</value>
+  </data>
+  <data name="SecuritySaveProviderFirstThenText" xml:space="preserve">
+    <value>Спочатку збережіть постачальника, а потім збережіть і виберіть його облікові дані.</value>
+  </data>
+  <data name="SecuritySavedCredentialsAppearHereDescription" xml:space="preserve">
+    <value>Тут з’являться збережені облікові дані.</value>
+  </data>
+  <data name="SecuritySavedCredentialsHeading" xml:space="preserve">
+    <value>Збережені облікові дані</value>
+  </data>
+  <data name="SecuritySessionHistoryHeading" xml:space="preserve">
+    <value>Історія сеансів</value>
+  </data>
+  <data name="SecuritySessionHistoryRetentionAccessibleName" xml:space="preserve">
+    <value>Термін зберігання історії сеансів</value>
+  </data>
+  <data name="SecuritySessionHistoryUnavailableHeading" xml:space="preserve">
+    <value>Історія сеансів недоступна</value>
+  </data>
+  <data name="SecurityStartupCacheKeyUnreadable" xml:space="preserve">
+    <value>Локальному сховищу не вдалося прочитати ключ кешу. Відновіть файли профілю з резервної копії.</value>
+  </data>
+  <data name="SecurityStartupConfigKeyMissing" xml:space="preserve">
+    <value>Базу даних конфігурації зашифровано, але її ключа немає в {store}. Ваші дані збережено. Повторіть спробу або відкрийте окремий робочий простір відновлення.</value>
+  </data>
+  <data name="SecurityStartupConfigKeyUnreadable" xml:space="preserve">
+    <value>Локальному сховищу не вдалося прочитати ключ конфігурації. Відновіть файли профілю з резервної копії.</value>
+  </data>
+  <data name="SecurityStartupDatabaseTruncated" xml:space="preserve">
+    <value>База даних конфігурації обрізана й не може бути безпечно відкрита. Ваші дані збережено. Повторіть спробу або відкрийте окремий робочий простір відновлення.</value>
+  </data>
+  <data name="SecurityStartupDatabaseUnencrypted" xml:space="preserve">
+    <value>База даних конфігурації локального сховища несподівано не зашифрована. Відновіть зашифрований профіль, щоб продовжити.</value>
+  </data>
+  <data name="SecurityStartupProtectionHeading" xml:space="preserve">
+    <value>Захист запуску</value>
+  </data>
+  <data name="SecurityStartupProtectionIsntAvailableText" xml:space="preserve">
+    <value>Захист запуску недоступний у цій версії Asura.</value>
+  </data>
+  <data name="SecurityStartupProtectionOnText" xml:space="preserve">
+    <value>Захист запуску ввімкнено.</value>
+  </data>
+  <data name="SecurityStoreConnectionCredentialAccessibleName" xml:space="preserve">
+    <value>Зберегти облікові дані підключення</value>
+  </data>
+  <data name="SecurityStoreCredentialButton" xml:space="preserve">
+    <value>Зберегти облікові дані</value>
+  </data>
+  <data name="SecurityStoreFileProviderCredentialAccessibleName" xml:space="preserve">
+    <value>Зберегти облікові дані постачальника файлів</value>
+  </data>
+  <data name="SecurityStoredCredentialsAccessibleName" xml:space="preserve">
+    <value>Збережені облікові дані</value>
+  </data>
+  <data name="SecurityTurnOffButton" xml:space="preserve">
+    <value>Вимкнути</value>
+  </data>
+  <data name="SecurityTurnOffStartupProtectionAccessibleName" xml:space="preserve">
+    <value>Вимкнути захист запуску</value>
+  </data>
+  <data name="SecurityTurnOnButton" xml:space="preserve">
+    <value>Увімкнути</value>
+  </data>
+  <data name="SecurityTurnOnStartupProtectionAccessibleName" xml:space="preserve">
+    <value>Увімкнути захист запуску</value>
+  </data>
+  <data name="SecurityUseCredentialWhenEditingConnectionText" xml:space="preserve">
+    <value>Використовуйте ці облікові дані під час редагування підключення.</value>
+  </data>
+  <data name="SecurityVaultAlreadyOpening" xml:space="preserve">
+    <value>Сховище вже відкривається.</value>
+  </data>
+  <data name="SecurityVaultLocked" xml:space="preserve">
+    <value>Сховище заблоковано.</value>
+  </data>
+  <data name="SecurityWorkspacesTheirOwnCredentialsLabel" xml:space="preserve">
+    <value>Робочі простори з власними обліковими даними</value>
+  </data>
+  <data name="SettingsWindowTitle" xml:space="preserve">
+    <value>Налаштування</value>
+  </data>
+  <data name="ShortcutContextBrowser" xml:space="preserve">
+    <value>Браузер</value>
+  </data>
+  <data name="ShortcutContextGlobal" xml:space="preserve">
+    <value>Глобальний</value>
+  </data>
+  <data name="ShortcutContextModal" xml:space="preserve">
+    <value>Модальне вікно</value>
+  </data>
+  <data name="ShortcutContextPanel" xml:space="preserve">
+    <value>Панель</value>
+  </data>
+  <data name="ShortcutContextQuickTerminal" xml:space="preserve">
+    <value>Швидкий термінал</value>
+  </data>
+  <data name="ShortcutContextTab" xml:space="preserve">
+    <value>Вкладка</value>
+  </data>
+  <data name="ShortcutContextTerminal" xml:space="preserve">
+    <value>Термінал</value>
+  </data>
+  <data name="ShortcutContextTextEditing" xml:space="preserve">
+    <value>Редагування тексту</value>
+  </data>
+  <data name="ShortcutContextWindow" xml:space="preserve">
+    <value>Вікно</value>
+  </data>
+  <data name="ShortcutContextWorkspace" xml:space="preserve">
+    <value>Робочий простір</value>
+  </data>
+  <data name="ShortcutOwnerApplicationWindows" xml:space="preserve">
+    <value>Вікна програм</value>
+  </data>
+  <data name="ShortcutOwnerBrowserReload" xml:space="preserve">
+    <value>Перезавантажити сторінку на панелі браузера</value>
+  </data>
+  <data name="ShortcutOwnerCharacterViewer" xml:space="preserve">
+    <value>Оглядач символів</value>
+  </data>
+  <data name="ShortcutOwnerDatabaseAddRow" xml:space="preserve">
+    <value>Додати рядок на панелі бази даних</value>
+  </data>
+  <data name="ShortcutOwnerDatabaseCellEditor" xml:space="preserve">
+    <value>Відкрити редактор комірки… на панелі бази даних</value>
+  </data>
+  <data name="ShortcutOwnerDatabaseCopyCell" xml:space="preserve">
+    <value>Скопіювати значення комірки на панелі бази даних</value>
+  </data>
+  <data name="ShortcutOwnerDatabaseRefresh" xml:space="preserve">
+    <value>Оновити на панелі бази даних</value>
+  </data>
+  <data name="ShortcutOwnerDock" xml:space="preserve">
+    <value>Показати або сховати Dock</value>
+  </data>
+  <data name="ShortcutOwnerFilesMoveToTrash" xml:space="preserve">
+    <value>Перемістити в Смітник на панелі файлів</value>
+  </data>
+  <data name="ShortcutOwnerFilesNewFolder" xml:space="preserve">
+    <value>Нова папка… на панелі файлів</value>
+  </data>
+  <data name="ShortcutOwnerFilesOpen" xml:space="preserve">
+    <value>Відкрити на панелі файлів</value>
+  </data>
+  <data name="ShortcutOwnerFocusDock" xml:space="preserve">
+    <value>Перемістити фокус на Dock</value>
+  </data>
+  <data name="ShortcutOwnerFocusMenuBar" xml:space="preserve">
+    <value>Перемістити фокус на рядок меню</value>
+  </data>
+  <data name="ShortcutOwnerFocusStatusMenus" xml:space="preserve">
+    <value>Перемістити фокус на меню стану</value>
+  </data>
+  <data name="ShortcutOwnerFocusToolbar" xml:space="preserve">
+    <value>Перемістити фокус на панель інструментів вікна</value>
+  </data>
+  <data name="ShortcutOwnerFocusWindow" xml:space="preserve">
+    <value>Перемістити фокус на активне або наступне вікно</value>
+  </data>
+  <data name="ShortcutOwnerForceQuit" xml:space="preserve">
+    <value>Примусово завершити</value>
+  </data>
+  <data name="ShortcutOwnerHelp" xml:space="preserve">
+    <value>Довідка</value>
+  </data>
+  <data name="ShortcutOwnerHideAsura" xml:space="preserve">
+    <value>Сховати Asura</value>
+  </data>
+  <data name="ShortcutOwnerHideOthers" xml:space="preserve">
+    <value>Сховати решту</value>
+  </data>
+  <data name="ShortcutOwnerKeyboardAccess" xml:space="preserve">
+    <value>Увімкнути або вимкнути доступ із клавіатури</value>
+  </data>
+  <data name="ShortcutOwnerLockScreen" xml:space="preserve">
+    <value>Замкнути екран</value>
+  </data>
+  <data name="ShortcutOwnerLogOut" xml:space="preserve">
+    <value>Вийти</value>
+  </data>
+  <data name="ShortcutOwnerLookUp" xml:space="preserve">
+    <value>Тлумачення</value>
+  </data>
+  <data name="ShortcutOwnerMinimizeAll" xml:space="preserve">
+    <value>Згорнути всі</value>
+  </data>
+  <data name="ShortcutOwnerNextInputSource" xml:space="preserve">
+    <value>Вибрати наступне джерело вводу</value>
+  </data>
+  <data name="ShortcutOwnerNextWindow" xml:space="preserve">
+    <value>Перемістити фокус на наступне вікно</value>
+  </data>
+  <data name="ShortcutOwnerPreviousInputSource" xml:space="preserve">
+    <value>Вибрати попереднє джерело вводу</value>
+  </data>
+  <data name="ShortcutOwnerPreviousWindow" xml:space="preserve">
+    <value>Перемістити фокус на попереднє вікно</value>
+  </data>
+  <data name="ShortcutOwnerQuitAsura" xml:space="preserve">
+    <value>Завершити Asura</value>
+  </data>
+  <data name="ShortcutOwnerScreenshot" xml:space="preserve">
+    <value>Знімок екрана</value>
+  </data>
+  <data name="ShortcutOwnerScreenshotOptions" xml:space="preserve">
+    <value>Параметри знімків і запису екрана</value>
+  </data>
+  <data name="ShortcutOwnerScreenshotSelection" xml:space="preserve">
+    <value>Знімок вибраної області</value>
+  </data>
+  <data name="ShortcutOwnerScreenshotToClipboard" xml:space="preserve">
+    <value>Знімок екрана в буфер обміну</value>
+  </data>
+  <data name="ShortcutOwnerScreenshotTouchBar" xml:space="preserve">
+    <value>Знімок Touch Bar</value>
+  </data>
+  <data name="ShortcutOwnerSelectionScreenshotToClipboard" xml:space="preserve">
+    <value>Знімок вибраної області в буфер обміну</value>
+  </data>
+  <data name="ShortcutOwnerSpaceLeft" xml:space="preserve">
+    <value>Перейти на один простір ліворуч</value>
+  </data>
+  <data name="ShortcutOwnerSpaceRight" xml:space="preserve">
+    <value>Перейти на один простір праворуч</value>
+  </data>
+  <data name="ShortcutOwnerSpotlightInFinder" xml:space="preserve">
+    <value>Spotlight у Finder</value>
+  </data>
+  <data name="ShortcutOwnerSwitchApps" xml:space="preserve">
+    <value>Перемкнути програми</value>
+  </data>
+  <data name="ShortcutOwnerTabFocusMode" xml:space="preserve">
+    <value>Змінити спосіб переміщення фокуса клавішею Tab</value>
+  </data>
+  <data name="ShortcutsActionsText" xml:space="preserve">
+    <value>Дії</value>
+  </data>
+  <data name="ShortcutsActiveApplicationProfile" xml:space="preserve">
+    <value>Активний профіль програми · {name}</value>
+  </data>
+  <data name="ShortcutsApplicationPrefixHeading" xml:space="preserve">
+    <value>Префікс програми</value>
+  </data>
+  <data name="ShortcutsCantSave" xml:space="preserve">
+    <value>Asura ще не може зберегти комбінації клавіш. Усуньте всі конфлікти й збережіть знову.</value>
+  </data>
+  <data name="ShortcutsCategoryText" xml:space="preserve">
+    <value>Категорія</value>
+  </data>
+  <data name="ShortcutsChangeSearchQueryChooseDescription" xml:space="preserve">
+    <value>Змініть пошуковий запит або виберіть інший профіль.</value>
+  </data>
+  <data name="ShortcutsClearApplicationPrefixAccessibleName" xml:space="preserve">
+    <value>Очистити префікс програми</value>
+  </data>
+  <data name="ShortcutsClonePresetButton" xml:space="preserve">
+    <value>Клонувати шаблон</value>
+  </data>
+  <data name="ShortcutsClonePresetToEdit" xml:space="preserve">
+    <value>Виберіть «Клонувати шаблон», щоб редагувати копію вбудованих комбінацій клавіш.</value>
+  </data>
+  <data name="ShortcutsClonedProfileName" xml:space="preserve">
+    <value>{name} (копія)</value>
+  </data>
+  <data name="ShortcutsCommandText" xml:space="preserve">
+    <value>Команда</value>
+  </data>
+  <data name="ShortcutsContextText" xml:space="preserve">
+    <value>Контекст</value>
+  </data>
+  <data name="ShortcutsDiscardChangesDetail" xml:space="preserve">
+    <value>Незбережені комбінації клавіш, префікс і вирішення конфліктів буде втрачено.</value>
+  </data>
+  <data name="ShortcutsDiscardChangesHeading" xml:space="preserve">
+    <value>Скасувати зміни комбінацій клавіш?</value>
+  </data>
+  <data name="ShortcutsFilterCommandsShortcutsWatermark" xml:space="preserve">
+    <value>Фільтрувати команди або комбінації</value>
+  </data>
+  <data name="ShortcutsFilterKeyboardShortcutsAccessibleName" xml:space="preserve">
+    <value>Фільтрувати комбінації клавіш</value>
+  </data>
+  <data name="ShortcutsKeyboardShortcutProfileAccessibleName" xml:space="preserve">
+    <value>Профіль комбінацій клавіш</value>
+  </data>
+  <data name="ShortcutsMsText" xml:space="preserve">
+    <value>мс</value>
+  </data>
+  <data name="ShortcutsNewProfileUnsaved" xml:space="preserve">
+    <value>Новий профіль комбінацій клавіш не збережено.</value>
+  </data>
+  <data name="ShortcutsNewestCustomApplicationProfileText" xml:space="preserve">
+    <value>Активним є ваш найновіший власний профіль програми. Щоб використовувати префікс у стилі tmux, виберіть його шаблон і клонуйте його.</value>
+  </data>
+  <data name="ShortcutsNoMatchingShortcutsHeading" xml:space="preserve">
+    <value>Немає відповідних комбінацій клавіш</value>
+  </data>
+  <data name="ShortcutsNoPrefix" xml:space="preserve">
+    <value>Без префікса</value>
+  </data>
+  <data name="ShortcutsOnUnknownSequenceLabel" xml:space="preserve">
+    <value>У разі невідомої послідовності</value>
+  </data>
+  <data name="ShortcutsPrefixSingleKeystroke" xml:space="preserve">
+    <value>Префікс має складатися з одного натискання клавіш.</value>
+  </data>
+  <data name="ShortcutsPrefixTimeoutMillisecondsAccessibleName" xml:space="preserve">
+    <value>Тайм-аут префікса в мілісекундах</value>
+  </data>
+  <data name="ShortcutsPresetMissing" xml:space="preserve">
+    <value>Цього вбудованого шаблону комбінацій клавіш більше не існує.</value>
+  </data>
+  <data name="ShortcutsPresetReadOnly" xml:space="preserve">
+    <value>Вбудовані шаблони призначені лише для читання. Клонуйте цей шаблон, щоб налаштувати його.</value>
+  </data>
+  <data name="ShortcutsProfileHeading" xml:space="preserve">
+    <value>Профіль</value>
+  </data>
+  <data name="ShortcutsProfileMissing" xml:space="preserve">
+    <value>Цього профілю комбінацій клавіш більше не існує.</value>
+  </data>
+  <data name="ShortcutsProfileSaved" xml:space="preserve">
+    <value>Профіль комбінацій клавіш збережено.</value>
+  </data>
+  <data name="ShortcutsProfileStatePreset" xml:space="preserve">
+    <value>Шаблон</value>
+  </data>
+  <data name="ShortcutsProfileStateUnsaved" xml:space="preserve">
+    <value>Не збережено</value>
+  </data>
+  <data name="ShortcutsRecordButton" xml:space="preserve">
+    <value>Записати…</value>
+  </data>
+  <data name="ShortcutsRecordForCommandAccessibleName" xml:space="preserve">
+    <value>Записати комбінацію для команди «{command}»</value>
+  </data>
+  <data name="ShortcutsRecordPrefixButton" xml:space="preserve">
+    <value>Записати префікс…</value>
+  </data>
+  <data name="ShortcutsRecordUnbindResetCheckDescription" xml:space="preserve">
+    <value>Записуйте, відв’язуйте, скидайте та перевіряйте комбінації клавіш програми й термінала. Комбінації з блокувальними конфліктами не можна зберегти.</value>
+  </data>
+  <data name="ShortcutsRepeatableLabel" xml:space="preserve">
+    <value>Повторюваний</value>
+  </data>
+  <data name="ShortcutsRepeatablePrefixAccessibleName" xml:space="preserve">
+    <value>Повторюваний префікс</value>
+  </data>
+  <data name="ShortcutsResetButton" xml:space="preserve">
+    <value>Скинути</value>
+  </data>
+  <data name="ShortcutsResetProfileButton" xml:space="preserve">
+    <value>Скинути профіль</value>
+  </data>
+  <data name="ShortcutsResolveConflicts" xml:space="preserve">
+    <value>{count, plural, one {Усуньте # конфлікт перед збереженням.} few {Усуньте # конфлікти перед збереженням.} many {Усуньте # конфліктів перед збереженням.} other {Усуньте # конфліктів перед збереженням.}}</value>
+  </data>
+  <data name="ShortcutsRowStateActive" xml:space="preserve">
+    <value>Активна</value>
+  </data>
+  <data name="ShortcutsRowStateConflict" xml:space="preserve">
+    <value>Конфлікт</value>
+  </data>
+  <data name="ShortcutsRowStateNeverFires" xml:space="preserve">
+    <value>Не спрацьовує</value>
+  </data>
+  <data name="ShortcutsRowStateUnbound" xml:space="preserve">
+    <value>Не призначено</value>
+  </data>
+  <data name="ShortcutsSaveShortcutsButton" xml:space="preserve">
+    <value>Зберегти комбінації</value>
+  </data>
+  <data name="ShortcutsSelectPresetToClone" xml:space="preserve">
+    <value>Виберіть вбудований шаблон комбінацій клавіш для клонування.</value>
+  </data>
+  <data name="ShortcutsSelectProfileBeforeSaving" xml:space="preserve">
+    <value>Виберіть профіль комбінацій клавіш перед збереженням.</value>
+  </data>
+  <data name="ShortcutsShortcutConflictsBlockSavingHeading" xml:space="preserve">
+    <value>Конфлікти комбінацій блокують збереження</value>
+  </data>
+  <data name="ShortcutsShortcutProfileLabel" xml:space="preserve">
+    <value>Профіль комбінацій клавіш</value>
+  </data>
+  <data name="ShortcutsShortcutText" xml:space="preserve">
+    <value>Комбінація</value>
+  </data>
+  <data name="ShortcutsShortcutsBlockingConflictsCantSavedDescription" xml:space="preserve">
+    <value>Комбінації клавіш із блокувальними конфліктами не можна зберегти.</value>
+  </data>
+  <data name="ShortcutsShortcutsCommandsVersionDoesntText" xml:space="preserve">
+    <value>Комбінації для команд, невідомих цій версії, зберігаються, тому старіша версія ніколи їх не видаляє.</value>
+  </data>
+  <data name="ShortcutsShortcutsText" xml:space="preserve">
+    <value>Комбінації клавіш</value>
+  </data>
+  <data name="ShortcutsStatusText" xml:space="preserve">
+    <value>Стан</value>
+  </data>
+  <data name="ShortcutsTimeoutLabel" xml:space="preserve">
+    <value>Тайм-аут</value>
+  </data>
+  <data name="ShortcutsUnbindButton" xml:space="preserve">
+    <value>Відв’язати</value>
+  </data>
+  <data name="ShortcutsUnsavedChanges" xml:space="preserve">
+    <value>Є незбережені зміни комбінацій клавіш.</value>
+  </data>
+  <data name="ShortcutsUnsavedShortcutsRemainEditorDescription" xml:space="preserve">
+    <value>Ваші незбережені комбінації клавіш залишаються в редакторі. Усуньте позначені конфлікти та збережіть цю саму чернетку.</value>
+  </data>
+  <data name="ShortcutsUntilTimeoutPassesFurtherDescription" xml:space="preserve">
+    <value>Доки не спливе тайм-аут, наступні комбінації клавіш працюватимуть без повторного натискання префікса.</value>
+  </data>
+  <data name="SlotCountOrNone" xml:space="preserve">
+    <value>{count, plural, =0 {Немає слотів} one {# слот} few {# слоти} many {# слотів} other {# слотів}}</value>
+  </data>
+  <data name="SnapshotCount" xml:space="preserve">
+    <value>{count, plural, one {# знімок} few {# знімки} many {# знімків} other {# знімків}}</value>
+  </data>
+  <data name="StorageAlreadyEmpty" xml:space="preserve">
+    <value>Вибране сховище, кероване програмою, уже було порожнім.</value>
+  </data>
+  <data name="StorageAppManagedCacheLogsHeading" xml:space="preserve">
+    <value>Кеш і журнали, керовані програмою</value>
+  </data>
+  <data name="StorageCacheDescription" xml:space="preserve">
+    <value>Тимчасові файли, що зберігаються у виділеному розташуванні кешу Asura.</value>
+  </data>
+  <data name="StorageCacheTitle" xml:space="preserve">
+    <value>Кеш, керований програмою</value>
+  </data>
+  <data name="StorageCanceled" xml:space="preserve">
+    <value>Операцію зі сховищем, керованим програмою, скасовано.</value>
+  </data>
+  <data name="StorageCanceledBeforeRemoval" xml:space="preserve">
+    <value>Операцію зі сховищем, керованим програмою, скасовано до видалення будь-яких файлів.</value>
+  </data>
+  <data name="StorageClearButton" xml:space="preserve">
+    <value>Очистити…</value>
+  </data>
+  <data name="StorageClearCacheAccessibleName" xml:space="preserve">
+    <value>Очистити кеш Asura, керований програмою</value>
+  </data>
+  <data name="StorageClearFailed" xml:space="preserve">
+    <value>Asura не змогла очистити вибрані файли. Повторіть спробу.</value>
+  </data>
+  <data name="StorageClearLogsAccessibleName" xml:space="preserve">
+    <value>Очистити неактивні журнали програми Asura</value>
+  </data>
+  <data name="StorageCleared" xml:space="preserve">
+    <value>Очищено: {files} ({size}).</value>
+  </data>
+  <data name="StorageClearedReloading" xml:space="preserve">
+    <value>{status} Завантаження поточних метаданих сховища, керованого програмою…</value>
+  </data>
+  <data name="StorageClearing" xml:space="preserve">
+    <value>Очищення ({name})…</value>
+  </data>
+  <data name="StorageClickRefreshSeeWhatDescription" xml:space="preserve">
+    <value>Натисніть «Оновити», щоб побачити, що зберегла Asura.</value>
+  </data>
+  <data name="StorageFilesAsuraKeepsOwnDescription" xml:space="preserve">
+    <value>Файли, які Asura зберігає у власних папках кешу та журналів. Поточний активний журнал до списку не входить.</value>
+  </data>
+  <data name="StorageFilesTakeUp" xml:space="preserve">
+    <value>{count, plural, one {# файл займає загалом {size}.} few {# файли займають загалом {size}.} many {# файлів займають загалом {size}.} other {# файлів займають загалом {size}.}}</value>
+  </data>
+  <data name="StorageLoadFailed" xml:space="preserve">
+    <value>Asura не змогла завантажити відомості про свій кеш і журнали. Повторіть спробу.</value>
+  </data>
+  <data name="StorageLoading" xml:space="preserve">
+    <value>Завантаження метаданих кешу та журналів, керованих програмою…</value>
+  </data>
+  <data name="StorageLoadingCacheLogDetailsHeading" xml:space="preserve">
+    <value>Завантаження відомостей про кеш і журнали…</value>
+  </data>
+  <data name="StorageLogsDescription" xml:space="preserve">
+    <value>Журнали, збережені попередніми запусками Asura. Ця версія Asura не веде журнал поточного запуску.</value>
+  </data>
+  <data name="StorageLogsTitle" xml:space="preserve">
+    <value>Неактивні журнали програми</value>
+  </data>
+  <data name="StorageMetadataUnavailable" xml:space="preserve">
+    <value>Метадані кешу та журналів, керованих програмою, недоступні. Жодні інші файли не видалялися.</value>
+  </data>
+  <data name="StorageNothingListedYetHeading" xml:space="preserve">
+    <value>Поки що нічого немає</value>
+  </data>
+  <data name="StorageNothingRemovedWhileAsuraDescription" xml:space="preserve">
+    <value>Нічого не видаляється, доки Asura перевіряє своє сховище.</value>
+  </data>
+  <data name="StorageNothingStored" xml:space="preserve">
+    <value>Немає збережених файлів кешу, керованого програмою, або неактивних постійних журналів.</value>
+  </data>
+  <data name="StorageNothingWasRemovedClickDescription" xml:space="preserve">
+    <value>Нічого не видалено. Натисніть «Оновити», щоб повторити спробу.</value>
+  </data>
+  <data name="StoragePartialRemoval" xml:space="preserve">
+    <value>Видалено {files}, але очищення не завершилося. Оновіть дані перед повторною спробою.</value>
+  </data>
+  <data name="StorageRefreshCacheLogListAccessibleName" xml:space="preserve">
+    <value>Оновити список кешу та журналів</value>
+  </data>
+  <data name="StorageReloadFailed" xml:space="preserve">
+    <value>{status} Asura не змогла завантажити поточні відомості про свій кеш і журнали. Оновіть, щоб повторити спробу.</value>
+  </data>
+  <data name="StorageSavedWorkspacesScreensConnectionsText" xml:space="preserve">
+    <value>Збережені робочі простори, екрани, підключення, секрети, історія, знімки відновлення, вміст термінала, системні кеші, трасування налагодження та активний журнал тут ніколи не очищуються.</value>
+  </data>
+  <data name="StorageStatusAccessibleName" xml:space="preserve">
+    <value>Стан сховища, керованого програмою: {status}</value>
+  </data>
+  <data name="StorageStorageCouldntCheckedHeading" xml:space="preserve">
+    <value>Не вдалося перевірити сховище</value>
+  </data>
+  <data name="StrokesOfMaximum" xml:space="preserve">
+    <value>{count, number} із {maximum, plural, one {# натискання} few {# натискань} many {# натискань} other {# натискань}}</value>
+  </data>
+  <data name="SystemDefault" xml:space="preserve">
+    <value>Як у системі</value>
+  </data>
+  <data name="SystemDefaultWithValue" xml:space="preserve">
+    <value>Як у системі ({value})</value>
+  </data>
+  <data name="TabCountOrNone" xml:space="preserve">
+    <value>{count, plural, =0 {Немає вкладок} one {# вкладка} few {# вкладки} many {# вкладок} other {# вкладок}}</value>
+  </data>
+  <data name="TerminalAskBeforeClosingRunningSessionsLabel" xml:space="preserve">
+    <value>Запитувати перед закриттям активних сеансів</value>
+  </data>
+  <data name="TerminalBellLabel" xml:space="preserve">
+    <value>Звуковий сигнал</value>
+  </data>
+  <data name="TerminalBlinkCursorLabel" xml:space="preserve">
+    <value>Блимання курсора</value>
+  </data>
+  <data name="TerminalClipboardReadLabel" xml:space="preserve">
+    <value>Читання з буфера обміну</value>
+  </data>
+  <data name="TerminalClipboardWriteLabel" xml:space="preserve">
+    <value>Запис у буфер обміну</value>
+  </data>
+  <data name="TerminalCompatibilityLabel" xml:space="preserve">
+    <value>Сумісність</value>
+  </data>
+  <data name="TerminalConnectionStartupSettingsLiveText" xml:space="preserve">
+    <value>Параметри запуску підключення зберігаються в кожному збереженому підключенні або на панелі збереженого екрана; цей профіль керує лише поведінкою та відображенням термінала.</value>
+  </data>
+  <data name="TerminalContinuityHeading" xml:space="preserve">
+    <value>Безперервність</value>
+  </data>
+  <data name="TerminalCursorBufferHeading" xml:space="preserve">
+    <value>Курсор і буфер</value>
+  </data>
+  <data name="TerminalCursorShapeLabel" xml:space="preserve">
+    <value>Форма курсора</value>
+  </data>
+  <data name="TerminalCustomizeTerminalBehaviorAppearanceDescription" xml:space="preserve">
+    <value>Налаштуйте поведінку та вигляд термінала. Зміни застосовуються до нових сеансів.</value>
+  </data>
+  <data name="TerminalEnableIMEInputLabel" xml:space="preserve">
+    <value>Увімкнути ввід IME</value>
+  </data>
+  <data name="TerminalEndManagedRemoteSessionAccessibleName" xml:space="preserve">
+    <value>Завершити керований віддалений сеанс</value>
+  </data>
+  <data name="TerminalEndSessionButton" xml:space="preserve">
+    <value>Завершити сеанс</value>
+  </data>
+  <data name="TerminalForgetButton" xml:space="preserve">
+    <value>Забути</value>
+  </data>
+  <data name="TerminalForgetManagedRemoteSessionRecordAccessibleName" xml:space="preserve">
+    <value>Забути запис керованого віддаленого сеансу</value>
+  </data>
+  <data name="TerminalHowCaretDrawnHowDescription" xml:space="preserve">
+    <value>Як відображається курсор і який обсяг історії зберігає кожен сеанс.</value>
+  </data>
+  <data name="TerminalInputSafetyHeading" xml:space="preserve">
+    <value>Ввід і безпека</value>
+  </data>
+  <data name="TerminalIntegrationCompatibilityHeading" xml:space="preserve">
+    <value>Інтеграція та сумісність</value>
+  </data>
+  <data name="TerminalManagedRemoteSessionsHeading" xml:space="preserve">
+    <value>Керовані віддалені сеанси</value>
+  </data>
+  <data name="TerminalMultiplexSSHTerminalsLabel" xml:space="preserve">
+    <value>Мультиплексування SSH-терміналів</value>
+  </data>
+  <data name="TerminalNewSSHTerminalsUseDescription" xml:space="preserve">
+    <value>Нові SSH-термінали використовують керований програмою сеанс tmux із GNU Screen як резервним варіантом. Відключення або закриття Asura зберігає його; явне закриття панелі, вкладки чи робочого простору завершує його.</value>
+  </data>
+  <data name="TerminalNoManagedRemoteSessionsText" xml:space="preserve">
+    <value>Немає керованих віддалених сеансів</value>
+  </data>
+  <data name="TerminalOpenTerminalLinksLabel" xml:space="preserve">
+    <value>Відкривати посилання в терміналі</value>
+  </data>
+  <data name="TerminalScrollbackLinesLabel" xml:space="preserve">
+    <value>Рядки прокрутки</value>
+  </data>
+  <data name="TerminalSessionsCreatedAsuraRemainDescription" xml:space="preserve">
+    <value>Сеанси, створені Asura, залишаються тут, доки ви не завершите або не забудете їх.</value>
+  </data>
+  <data name="TerminalShellIntegrationLabel" xml:space="preserve">
+    <value>Інтеграція з оболонкою</value>
+  </data>
+  <data name="TerminalTerminalKeymapLabel" xml:space="preserve">
+    <value>Схема клавіш термінала</value>
+  </data>
+  <data name="TerminalTerminalSettingsApplyNewSessionsDescription" xml:space="preserve">
+    <value>Налаштування термінала застосовуються до нових сеансів.</value>
+  </data>
+  <data name="TimeFormatLabel" xml:space="preserve">
+    <value>Формат часу</value>
+  </data>
+  <data name="TipAddPanel" xml:space="preserve">
+    <value>Додати панель</value>
+  </data>
+  <data name="TipCloseTab" xml:space="preserve">
+    <value>Закрити вкладку</value>
+  </data>
+  <data name="TipNewTab" xml:space="preserve">
+    <value>Нова вкладка</value>
+  </data>
+  <data name="TipRunStatement" xml:space="preserve">
+    <value>Виконати інструкцію</value>
+  </data>
+  <data name="TipToggleAgentPanel" xml:space="preserve">
+    <value>Показати або приховати панель агента</value>
+  </data>
+  <data name="TwelveHour" xml:space="preserve">
+    <value>12-годинний</value>
+  </data>
+  <data name="TwentyFourHour" xml:space="preserve">
+    <value>24-годинний</value>
+  </data>
+  <data name="VaultDpapiStatus" xml:space="preserve">
+    <value>Облікові дані зашифровано для вашого облікового запису користувача Windows.</value>
+  </data>
+  <data name="VaultDpapiUnavailable" xml:space="preserve">
+    <value>Сховище Windows DPAPI доступне лише у Windows.</value>
+  </data>
+  <data name="VaultInstallSecretTool" xml:space="preserve">
+    <value>Щоб зберігати паролі в {store}, встановіть команду secret-tool із libsecret, а потім перезапустіть Asura.</value>
+  </data>
+  <data name="VaultKeychainUnavailable" xml:space="preserve">
+    <value>Keychain Services доступні лише в macOS.</value>
+  </data>
+  <data name="VaultMemoryOnlyStatus" xml:space="preserve">
+    <value>Облікові дані доступні лише для поточного процесу й не збережуться після перезапуску.</value>
+  </data>
+  <data name="VaultOpenFailed" xml:space="preserve">
+    <value>Asura не вдалося відкрити {store}. Перезапустіть Asura і спробуйте ще раз.</value>
+  </data>
+  <data name="VaultPassphraseStatus" xml:space="preserve">
+    <value>Облікові дані зашифровано вашою парольною фразою сховища.</value>
+  </data>
+  <data name="VaultPlatformUnsupported" xml:space="preserve">
+    <value>Asura не може зберігати паролі та ключі в цій операційній системі.</value>
+  </data>
+  <data name="VaultSecretServiceUnavailable" xml:space="preserve">
+    <value>Для Secret Service потрібні Linux і доступний виконуваний файл secret-tool.</value>
+  </data>
+  <data name="VaultStoredInLoginStatus" xml:space="preserve">
+    <value>Облікові дані зберігаються у вашому {store} для входу.</value>
+  </data>
+  <data name="VaultStoredInStatus" xml:space="preserve">
+    <value>Облікові дані зберігаються в {store}.</value>
+  </data>
+  <data name="VaultWindowsOnly" xml:space="preserve">
+    <value>{store} доступний лише у Windows.</value>
+  </data>
+  <data name="WarningCountOrNone" xml:space="preserve">
+    <value>{count, plural, =0 {Немає попереджень} one {# попередження} few {# попередження} many {# попереджень} other {# попереджень}}</value>
+  </data>
+  <data name="WorkspacesAsuraUsesAppleContainerText" xml:space="preserve">
+    <value>Asura використовує Apple container на цьому Mac для запуску кожного ізольованого робочого простору у власному постійному середовищі. Встановіть і запустіть Apple container, а потім перезапустіть Asura.</value>
+  </data>
+  <data name="WorkspacesCustomAIButton" xml:space="preserve">
+    <value>Власний ШІ</value>
+  </data>
+  <data name="WorkspacesCustomNetworkButton" xml:space="preserve">
+    <value>Власна мережа</value>
+  </data>
+  <data name="WorkspacesDeleteSavedScreenTooltip" xml:space="preserve">
+    <value>Видалити збережений екран</value>
+  </data>
+  <data name="WorkspacesDeleteSelectedSavedScreenAccessibleName" xml:space="preserve">
+    <value>Видалити вибраний збережений екран</value>
+  </data>
+  <data name="WorkspacesDeleteSelectedWorkspaceAccessibleName" xml:space="preserve">
+    <value>Видалити вибраний робочий простір</value>
+  </data>
+  <data name="WorkspacesDeleteWorkspaceTooltip" xml:space="preserve">
+    <value>Видалити робочий простір</value>
+  </data>
+  <data name="WorkspacesDismissButton" xml:space="preserve">
+    <value>Закрити</value>
+  </data>
+  <data name="WorkspacesDismissSavedScreenDeleteNoticeAccessibleName" xml:space="preserve">
+    <value>Закрити сповіщення про видалення збереженого екрана</value>
+  </data>
+  <data name="WorkspacesEditLayoutAccessibleName" xml:space="preserve">
+    <value>Редагувати макет {name}</value>
+  </data>
+  <data name="WorkspacesEditScreenAccessibleName" xml:space="preserve">
+    <value>Редагувати збережений екран {name}</value>
+  </data>
+  <data name="WorkspacesEditWorkspaceAccessibleName" xml:space="preserve">
+    <value>Редагувати робочий простір {name}</value>
+  </data>
+  <data name="WorkspacesExportAsuraSetupAccessibleName" xml:space="preserve">
+    <value>Експортувати конфігурацію Asura</value>
+  </data>
+  <data name="WorkspacesExportButton" xml:space="preserve">
+    <value>Експортувати…</value>
+  </data>
+  <data name="WorkspacesExportImportConnectionsScreensDescription" xml:space="preserve">
+    <value>Експортуйте або імпортуйте підключення, екрани, макети, профілі, теми та клавіатурні скорочення одним файлом JSON.</value>
+  </data>
+  <data name="WorkspacesExportImportHeading" xml:space="preserve">
+    <value>Експорт та імпорт</value>
+  </data>
+  <data name="WorkspacesHasAISettingsOwnTooltip" xml:space="preserve">
+    <value>Використовує власні налаштування ШІ замість стандартних для програми</value>
+  </data>
+  <data name="WorkspacesHasNetworkSettingsOwnTooltip" xml:space="preserve">
+    <value>Використовує власні налаштування мережі замість стандартних для програми</value>
+  </data>
+  <data name="WorkspacesImportAsuraSetupAccessibleName" xml:space="preserve">
+    <value>Імпортувати конфігурацію Asura</value>
+  </data>
+  <data name="WorkspacesImportButton" xml:space="preserve">
+    <value>Імпортувати…</value>
+  </data>
+  <data name="WorkspacesInstallAppleContainerButton" xml:space="preserve">
+    <value>Встановити Apple container…</value>
+  </data>
+  <data name="WorkspacesInstallAppleContainerEnableTitle" xml:space="preserve">
+    <value>Встановіть Apple container, щоб увімкнути ізоляцію робочих просторів</value>
+  </data>
+  <data name="WorkspacesInstallAppleContainerRuntimeAccessibleName" xml:space="preserve">
+    <value>Встановити середовище виконання Apple container</value>
+  </data>
+  <data name="WorkspacesIsolatedText" xml:space="preserve">
+    <value>Ізольований</value>
+  </data>
+  <data name="WorkspacesIsolatedWorkspaceAccessibleName" xml:space="preserve">
+    <value>{name} ізольований</value>
+  </data>
+  <data name="WorkspacesLayoutCantSave" xml:space="preserve">
+    <value>Asura ще не може зберегти макет. Перевірте, чи кожен слот має місце в сітці, а потім збережіть знову.</value>
+  </data>
+  <data name="WorkspacesLayoutChangesPending" xml:space="preserve">
+    <value>Спочатку збережіть або скасуйте поточні зміни макета.</value>
+  </data>
+  <data name="WorkspacesLayoutDefaultName" xml:space="preserve">
+    <value>Макет</value>
+  </data>
+  <data name="WorkspacesLayoutDesignerButton" xml:space="preserve">
+    <value>Конструктор макетів…</value>
+  </data>
+  <data name="WorkspacesLayoutGridRange" xml:space="preserve">
+    <value>Кількість рядків і стовпців макета має бути від одного до чотирьох.</value>
+  </data>
+  <data name="WorkspacesLayoutMissing" xml:space="preserve">
+    <value>Цього макета більше не існує.</value>
+  </data>
+  <data name="WorkspacesLayoutsHeading" xml:space="preserve">
+    <value>Макети</value>
+  </data>
+  <data name="WorkspacesManageSavedWorkspacesScreensDescription" xml:space="preserve">
+    <value>Керуйте збереженими робочими просторами, екранами, які вони відкривають, і макетами запуску.</value>
+  </data>
+  <data name="WorkspacesMoveAsuraSetupLabel" xml:space="preserve">
+    <value>Перенесення конфігурації Asura</value>
+  </data>
+  <data name="WorkspacesNewSavedScreenAccessibleName" xml:space="preserve">
+    <value>Новий збережений екран</value>
+  </data>
+  <data name="WorkspacesNewSavedScreenTooltip" xml:space="preserve">
+    <value>Новий збережений екран…</value>
+  </data>
+  <data name="WorkspacesNewWorkspaceAccessibleName" xml:space="preserve">
+    <value>Новий робочий простір</value>
+  </data>
+  <data name="WorkspacesNewWorkspaceTooltip" xml:space="preserve">
+    <value>Новий робочий простір…</value>
+  </data>
+  <data name="WorkspacesNoLayoutsHeading" xml:space="preserve">
+    <value>Немає макетів</value>
+  </data>
+  <data name="WorkspacesOpenLayoutDesignerFirst" xml:space="preserve">
+    <value>Відкрийте конструктор макетів, перш ніж зберігати макет.</value>
+  </data>
+  <data name="WorkspacesOpenLayoutDesignerMakeOneDescription" xml:space="preserve">
+    <value>Відкрийте Конструктор макетів, щоб створити його.</value>
+  </data>
+  <data name="WorkspacesOwnAiAccessibleName" xml:space="preserve">
+    <value>{name} має власні налаштування ШІ</value>
+  </data>
+  <data name="WorkspacesOwnNetworkAccessibleName" xml:space="preserve">
+    <value>{name} має власні налаштування мережі</value>
+  </data>
+  <data name="WorkspacesReopenTabsPanelsConnectionsDescription" xml:space="preserve">
+    <value>Повторно відкривати вкладки, панелі, підключення та розташування з попереднього сеансу.</value>
+  </data>
+  <data name="WorkspacesRestoreSavedScreenJustDeletedHelpText" xml:space="preserve">
+    <value>Відновити щойно видалений збережений екран.</value>
+  </data>
+  <data name="WorkspacesRestoreSessionsOnStartLabel" xml:space="preserve">
+    <value>Відновлювати сеанси під час запуску</value>
+  </data>
+  <data name="WorkspacesRunsOwnPersistentEnvironmentTooltip" xml:space="preserve">
+    <value>Працює у власному постійному середовищі</value>
+  </data>
+  <data name="WorkspacesSavedScreensHeading" xml:space="preserve">
+    <value>Збережені екрани</value>
+  </data>
+  <data name="WorkspacesStartupHeading" xml:space="preserve">
+    <value>Запуск</value>
+  </data>
+  <data name="WorkspacesUndoBringsBackSavedHelpText" xml:space="preserve">
+    <value>Скасування повертає збережений екран саме таким, яким він був. Вкладки, у яких він уже відкритий, не змінюються.</value>
+  </data>
+  <data name="WorkspacesUndoButton" xml:space="preserve">
+    <value>Скасувати</value>
+  </data>
+  <data name="WorkspacesUndoDeletedSavedScreenAccessibleName" xml:space="preserve">
+    <value>Скасувати видалення збереженого екрана</value>
+  </data>
+  <data name="WorkspacesWorkspacesHeading" xml:space="preserve">
+    <value>Робочі простори</value>
+  </data>
+</root>

@@ -1,0 +1,684 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="AddFields" xml:space="preserve">
+    <value>Lägg till fält</value>
+  </data>
+  <data name="AddHeadingEntry" xml:space="preserve">
+    <value>Ny post</value>
+  </data>
+  <data name="AddHeadingFields" xml:space="preserve">
+    <value>Nya fält</value>
+  </data>
+  <data name="AddHeadingJson" xml:space="preserve">
+    <value>Ny json</value>
+  </data>
+  <data name="AddHeadingMembers" xml:space="preserve">
+    <value>Nya medlemmar</value>
+  </data>
+  <data name="AddHeadingSample" xml:space="preserve">
+    <value>Nytt mätvärde</value>
+  </data>
+  <data name="AddHeadingValue" xml:space="preserve">
+    <value>Nytt värde</value>
+  </data>
+  <data name="AddHeadingValues" xml:space="preserve">
+    <value>Nya värden</value>
+  </data>
+  <data name="AddMembers" xml:space="preserve">
+    <value>Lägg till medlemmar</value>
+  </data>
+  <data name="AddRow" xml:space="preserve">
+    <value>Lägg till rad</value>
+  </data>
+  <data name="AddRowName" xml:space="preserve">
+    <value>Lägg till ytterligare en post</value>
+  </data>
+  <data name="AddSample" xml:space="preserve">
+    <value>Lägg till mätvärde</value>
+  </data>
+  <data name="AddValueName" xml:space="preserve">
+    <value>Redis-värde att lägga till</value>
+  </data>
+  <data name="Append" xml:space="preserve">
+    <value>Lägg till sist</value>
+  </data>
+  <data name="AppendEntry" xml:space="preserve">
+    <value>Lägg till post</value>
+  </data>
+  <data name="ApplyTtlName" xml:space="preserve">
+    <value>Tillämpa Redis TTL</value>
+  </data>
+  <data name="ClosePanel" xml:space="preserve">
+    <value>Stäng Redis-panelen</value>
+  </data>
+  <data name="ClusterDatabaseZeroOnly" xml:space="preserve">
+    <value>Redis Cluster har bara databas 0. Välj databas 0 för att fortsätta.</value>
+  </data>
+  <data name="CommandFailed" xml:space="preserve">
+    <value>Asura kunde inte slutföra det Redis-kommandot. Försök igen; återanslut om felet kvarstår.</value>
+  </data>
+  <data name="CommandOutOfMemory" xml:space="preserve">
+    <value>Redis-servern har slut på minne och nekade skrivningen. Frigör minne på servern och försök igen.</value>
+  </data>
+  <data name="CommandPermission" xml:space="preserve">
+    <value>Den här Redis-användaren har inte behörighet att köra det kommandot. Be serverns administratör om åtkomst eller anslut som en annan användare.</value>
+  </data>
+  <data name="CommandReadOnly" xml:space="preserve">
+    <value>Den här Redis-servern är skrivskyddad. Anslut till primärnoden för att göra ändringar.</value>
+  </data>
+  <data name="CommandRefused" xml:space="preserve">
+    <value>Redis nekade kommandot. Kontrollera värdena du angav och försök igen.</value>
+  </data>
+  <data name="CommandTimedOut" xml:space="preserve">
+    <value>Redis-servern svarade inte i tid. Försök igen eller begränsa begäran.</value>
+  </data>
+  <data name="CommandTls" xml:space="preserve">
+    <value>Den säkra anslutningen till Redis-servern misslyckades. Återanslut och försök igen.</value>
+  </data>
+  <data name="CommandUnreachable" xml:space="preserve">
+    <value>Anslutningen till Redis-servern bröts. Återanslut och försök igen.</value>
+  </data>
+  <data name="CommandWrongType" xml:space="preserve">
+    <value>Den nyckeln innehåller nu en annan typ av värde. Uppdatera nyckeln och försök igen.</value>
+  </data>
+  <data name="ConfirmDelete" xml:space="preserve">
+    <value>Bekräfta borttagning</value>
+  </data>
+  <data name="ConnectDescription" xml:space="preserve">
+    <value>Anslut till Redis</value>
+  </data>
+  <data name="ConnectFailed" xml:space="preserve">
+    <value>Asura kunde inte ansluta till Redis-servern. Kontrollera anslutningsinställningarna och försök igen.</value>
+  </data>
+  <data name="ConnectPermission" xml:space="preserve">
+    <value>Den här Redis-användaren får inte ansluta. Kontrollera användarnamnet eller be serverns administratör om åtkomst.</value>
+  </data>
+  <data name="ConnectRefused" xml:space="preserve">
+    <value>Redis-servern nekade anslutningen. Kontrollera anslutningsinställningarna och försök igen.</value>
+  </data>
+  <data name="ConnectTimedOut" xml:space="preserve">
+    <value>Redis-servern svarade inte i tid. Kontrollera anslutningen och försök igen.</value>
+  </data>
+  <data name="ConnectTls" xml:space="preserve">
+    <value>Asura kunde inte upprätta en säker anslutning till Redis-servern. Kontrollera anslutningens TLS-inställningar och försök igen.</value>
+  </data>
+  <data name="ConnectUnreachable" xml:space="preserve">
+    <value>Asura kunde inte nå Redis-servern. Kontrollera att den körs och att värd och port stämmer, och försök igen.</value>
+  </data>
+  <data name="ConnectionStatusConnected" xml:space="preserve">
+    <value>Ansluten till {name}</value>
+  </data>
+  <data name="ConnectionStatusConnecting" xml:space="preserve">
+    <value>Ansluter till {name}</value>
+  </data>
+  <data name="ConnectionStatusFailed" xml:space="preserve">
+    <value>Kunde inte ansluta till {name}</value>
+  </data>
+  <data name="ConnectionStatusNone" xml:space="preserve">
+    <value>Ingen anslutning</value>
+  </data>
+  <data name="ConnectionStatusNotConnected" xml:space="preserve">
+    <value>Inte ansluten</value>
+  </data>
+  <data name="ConnectionStatusPasswordRequired" xml:space="preserve">
+    <value>{name} kräver ett lösenord</value>
+  </data>
+  <data name="CreateKey" xml:space="preserve">
+    <value>Skapa nyckel</value>
+  </data>
+  <data name="CreateKeySubmitName" xml:space="preserve">
+    <value>Skapa Redis-nyckel</value>
+  </data>
+  <data name="DatabaseOutOfRange" xml:space="preserve">
+    <value>Den här Redis-servern har databaserna 0 till och med {last}. Välj en av dem för att fortsätta.</value>
+  </data>
+  <data name="DeleteKey" xml:space="preserve">
+    <value>Ta bort nyckel</value>
+  </data>
+  <data name="DeleteKeyName" xml:space="preserve">
+    <value>Ta bort den valda Redis-nyckeln</value>
+  </data>
+  <data name="Disconnect" xml:space="preserve">
+    <value>Koppla från</value>
+  </data>
+  <data name="DisconnectDescription" xml:space="preserve">
+    <value>Koppla från Redis</value>
+  </data>
+  <data name="DriverDatabaseLabel" xml:space="preserve">
+    <value>Logisk databas</value>
+  </data>
+  <data name="EditConnectionName" xml:space="preserve">
+    <value>Redigera Redis-anslutning</value>
+  </data>
+  <data name="EditConnectionTooltip" xml:space="preserve">
+    <value>Redigera anslutning…</value>
+  </data>
+  <data name="EditJsonName" xml:space="preserve">
+    <value>Redis JSON-dokumentet att skriva tillbaka</value>
+  </data>
+  <data name="EditValueName" xml:space="preserve">
+    <value>Redis-värdet att skriva tillbaka</value>
+  </data>
+  <data name="EnterAtLeastOneEntry" xml:space="preserve">
+    <value>Ange minst en post.</value>
+  </data>
+  <data name="EnterConnectionString" xml:space="preserve">
+    <value>Ange en Redis-anslutningssträng eller URL och anslut igen.</value>
+  </data>
+  <data name="EnterDatabaseNumber" xml:space="preserve">
+    <value>Ange ett databasnummer som är 0 eller högre och anslut igen.</value>
+  </data>
+  <data name="EnterFieldName" xml:space="preserve">
+    <value>Ange ett fältnamn.</value>
+  </data>
+  <data name="EnterFieldNameEveryRow" xml:space="preserve">
+    <value>Ange ett fältnamn för varje rad.</value>
+  </data>
+  <data name="EnterHost" xml:space="preserve">
+    <value>Ange Redis-serverns värdnamn eller adress och anslut igen.</value>
+  </data>
+  <data name="EnterKeyName" xml:space="preserve">
+    <value>Ange ett nyckelnamn.</value>
+  </data>
+  <data name="EnterNewKeyFieldName" xml:space="preserve">
+    <value>Ange ett fältnamn för den nya nyckeln.</value>
+  </data>
+  <data name="EnterSampleValue" xml:space="preserve">
+    <value>Ange ett giltigt mätvärde för tidsserien.</value>
+  </data>
+  <data name="EnterScoreEveryRow" xml:space="preserve">
+    <value>Ange en giltig poäng för sorterad mängd för varje rad.</value>
+  </data>
+  <data name="EnterSortedSetScore" xml:space="preserve">
+    <value>Ange en giltig poäng för sorterad mängd.</value>
+  </data>
+  <data name="EntriesFields" xml:space="preserve">
+    <value>Fält</value>
+  </data>
+  <data name="EntriesMembers" xml:space="preserve">
+    <value>Medlemmar</value>
+  </data>
+  <data name="EntriesNotRemovable" xml:space="preserve">
+    <value>Poster av den här typen kan inte tas bort en i taget. Ta bort hela nyckeln i stället.</value>
+  </data>
+  <data name="EntriesValues" xml:space="preserve">
+    <value>Värden</value>
+  </data>
+  <data name="EntryChanged" xml:space="preserve">
+    <value>Redis-posten ändrades efter att den visades. Asura uppdaterade värdet i stället för att ta bort det.</value>
+  </data>
+  <data name="EntryHeadingDocument" xml:space="preserve">
+    <value>Dokument</value>
+  </data>
+  <data name="EntryHeadingSelected" xml:space="preserve">
+    <value>Vald post</value>
+  </data>
+  <data name="EntryHeadingValue" xml:space="preserve">
+    <value>Värde</value>
+  </data>
+  <data name="EntryNotEditable" xml:space="preserve">
+    <value>Den här posten kan inte ändras direkt. Ta bort den och lägg till den igen.</value>
+  </data>
+  <data name="ErrorNoticeTitle" xml:space="preserve">
+    <value>Redis-fel</value>
+  </data>
+  <data name="ExpiryNotPositive" xml:space="preserve">
+    <value>Giltighetstiden måste vara ett positivt antal sekunder.</value>
+  </data>
+  <data name="FieldHeader" xml:space="preserve">
+    <value>Fält</value>
+  </data>
+  <data name="FormFieldLabel" xml:space="preserve">
+    <value>Fält</value>
+  </data>
+  <data name="FormMemberLabel" xml:space="preserve">
+    <value>Medlem</value>
+  </data>
+  <data name="FormSampleLabel" xml:space="preserve">
+    <value>Mätvärde</value>
+  </data>
+  <data name="FormScoreLabel" xml:space="preserve">
+    <value>Poäng</value>
+  </data>
+  <data name="FormValueLabel" xml:space="preserve">
+    <value>Värde</value>
+  </data>
+  <data name="IdentityEntry" xml:space="preserve">
+    <value>Post</value>
+  </data>
+  <data name="IdentityField" xml:space="preserve">
+    <value>Fält</value>
+  </data>
+  <data name="IdentityHeader" xml:space="preserve">
+    <value>Identitet</value>
+  </data>
+  <data name="IdentityMember" xml:space="preserve">
+    <value>Medlem</value>
+  </data>
+  <data name="IdentityPosition" xml:space="preserve">
+    <value>Position</value>
+  </data>
+  <data name="KeyCount" xml:space="preserve">
+    <value>{count, plural, one {# nyckel} other {# nycklar}}</value>
+  </data>
+  <data name="KeyFilterName" xml:space="preserve">
+    <value>Filtrera Redis-nycklar</value>
+  </data>
+  <data name="KeyFilterTooltip" xml:space="preserve">
+    <value>Globmönster; tryck på Retur för att filtrera nyckellistan</value>
+  </data>
+  <data name="KeyFilterWatermark" xml:space="preserve">
+    <value>Filtrera nycklar, t.ex. user:*</value>
+  </data>
+  <data name="KeyListSplitterName" xml:space="preserve">
+    <value>Ändra storlek på listan över Redis-nycklar</value>
+  </data>
+  <data name="KeyPersistent" xml:space="preserve">
+    <value>permanent</value>
+  </data>
+  <data name="KeyRowName" xml:space="preserve">
+    <value>Redis-nyckel {name}</value>
+  </data>
+  <data name="KeySizeUnknown" xml:space="preserve">
+    <value>okänd storlek</value>
+  </data>
+  <data name="KeySnapshotGone" xml:space="preserve">
+    <value>Nyckeln finns inte längre.</value>
+  </data>
+  <data name="KeySnapshotJsonLimit" xml:space="preserve">
+    <value>JSON-förhandsvisningen är begränsad till {limit} tecken.</value>
+  </data>
+  <data name="KeyTimeToLive" xml:space="preserve">
+    <value>TTL {remaining}</value>
+  </data>
+  <data name="KeyValueName" xml:space="preserve">
+    <value>Redis-nyckelvärde</value>
+  </data>
+  <data name="KeysListName" xml:space="preserve">
+    <value>Redis-nycklar</value>
+  </data>
+  <data name="KeysView" xml:space="preserve">
+    <value>Nycklar</value>
+  </data>
+  <data name="KeysViewName" xml:space="preserve">
+    <value>Bläddra bland Redis-nycklar</value>
+  </data>
+  <data name="ListElementByPosition" xml:space="preserve">
+    <value>Ett listelement adresseras via sin position.</value>
+  </data>
+  <data name="LoadMoreKeys" xml:space="preserve">
+    <value>Läs in fler nycklar</value>
+  </data>
+  <data name="LoadMoreKeysName" xml:space="preserve">
+    <value>Läs in fler Redis-nycklar</value>
+  </data>
+  <data name="LogicalDatabaseName" xml:space="preserve">
+    <value>Logisk Redis-databas</value>
+  </data>
+  <data name="LogicalDatabaseOption" xml:space="preserve">
+    <value>DB {index}</value>
+  </data>
+  <data name="MessageChannelHeader" xml:space="preserve">
+    <value>Kanal</value>
+  </data>
+  <data name="MessagePayloadHeader" xml:space="preserve">
+    <value>Innehåll</value>
+  </data>
+  <data name="MessageTimeHeader" xml:space="preserve">
+    <value>Tid</value>
+  </data>
+  <data name="MessagesListName" xml:space="preserve">
+    <value>Redis-meddelanden</value>
+  </data>
+  <data name="NewKeyAddRowName" xml:space="preserve">
+    <value>Lägg till ytterligare en post för den nya nyckeln</value>
+  </data>
+  <data name="NewKeyJsonName" xml:space="preserve">
+    <value>Nytt Redis JSON-dokument</value>
+  </data>
+  <data name="NewKeyName" xml:space="preserve">
+    <value>Skapa en Redis-nyckel</value>
+  </data>
+  <data name="NewKeyNameLabel" xml:space="preserve">
+    <value>Nyckel</value>
+  </data>
+  <data name="NewKeyNameName" xml:space="preserve">
+    <value>Nytt Redis-nyckelnamn</value>
+  </data>
+  <data name="NewKeyRemoveRowName" xml:space="preserve">
+    <value>Ta bort den här posten för den nya nyckeln</value>
+  </data>
+  <data name="NewKeyTitle" xml:space="preserve">
+    <value>Ny nyckel</value>
+  </data>
+  <data name="NewKeyTooltip" xml:space="preserve">
+    <value>Ny nyckel…</value>
+  </data>
+  <data name="NewKeyTtlHint" xml:space="preserve">
+    <value>Lämna tomt om nyckeln aldrig ska gå ut.</value>
+  </data>
+  <data name="NewKeyTtlName" xml:space="preserve">
+    <value>Livstid i sekunder för ny Redis-nyckel</value>
+  </data>
+  <data name="NewKeyTypeName" xml:space="preserve">
+    <value>Nyckeltyp för ny Redis-nyckel</value>
+  </data>
+  <data name="NewKeyValueName" xml:space="preserve">
+    <value>Värde för ny Redis-nyckel</value>
+  </data>
+  <data name="NoConnectionHint" xml:space="preserve">
+    <value>Ingen anslutning — välj en i anslutningsmenyn.</value>
+  </data>
+  <data name="NoEntriesBody" xml:space="preserve">
+    <value>Den här nyckeln har inga poster att visa på den här sidan.</value>
+  </data>
+  <data name="NoEntriesHeading" xml:space="preserve">
+    <value>Inga poster</value>
+  </data>
+  <data name="NoKeySelectedBody" xml:space="preserve">
+    <value>Värden läses in en sida i taget, med redigering anpassad till varje nyckeltyp.</value>
+  </data>
+  <data name="NoKeySelectedHeading" xml:space="preserve">
+    <value>Välj en Redis-nyckel</value>
+  </data>
+  <data name="NoKeysBody" xml:space="preserve">
+    <value>Anslut och skanna sedan. Endast nycklar som matchar mönstret ovan läses in.</value>
+  </data>
+  <data name="NoKeysHeading" xml:space="preserve">
+    <value>Inga nycklar ännu</value>
+  </data>
+  <data name="NoMessagesBody" xml:space="preserve">
+    <value>Nyast först. Panelen behåller de 500 senaste mottagna meddelandena.</value>
+  </data>
+  <data name="NoMessagesHeading" xml:space="preserve">
+    <value>Inga meddelanden</value>
+  </data>
+  <data name="NoResultsBody" xml:space="preserve">
+    <value>Välj ett index och kör en fråga.</value>
+  </data>
+  <data name="NoResultsHeading" xml:space="preserve">
+    <value>Inga resultat</value>
+  </data>
+  <data name="NoSshTunnels" xml:space="preserve">
+    <value>Den här versionen av Asura kan inte öppna SSH-tunnlar. Välj en direktanslutning till Redis-servern i stället.</value>
+  </data>
+  <data name="PanelName" xml:space="preserve">
+    <value>Redis-panel</value>
+  </data>
+  <data name="PubSubDeliveryNote" xml:space="preserve">
+    <value>Högst en gång: meddelanden som skickas utan aktiv prenumeration går förlorade.</value>
+  </data>
+  <data name="PubSubView" xml:space="preserve">
+    <value>Pub/Sub</value>
+  </data>
+  <data name="PubSubViewName" xml:space="preserve">
+    <value>Visa publicering och prenumeration i Redis</value>
+  </data>
+  <data name="Publish" xml:space="preserve">
+    <value>Publicera</value>
+  </data>
+  <data name="PublishChannelName" xml:space="preserve">
+    <value>Redis-kanal att publicera till</value>
+  </data>
+  <data name="PublishChannelWatermark" xml:space="preserve">
+    <value>Kanal</value>
+  </data>
+  <data name="PublishHeading" xml:space="preserve">
+    <value>Publicera</value>
+  </data>
+  <data name="PublishName" xml:space="preserve">
+    <value>Publicera Redis-meddelandet</value>
+  </data>
+  <data name="PublishPayloadName" xml:space="preserve">
+    <value>Innehåll för Redis-meddelande</value>
+  </data>
+  <data name="PublishPayloadWatermark" xml:space="preserve">
+    <value>Innehåll</value>
+  </data>
+  <data name="PublishSharded" xml:space="preserve">
+    <value>Shardad</value>
+  </data>
+  <data name="PublishShardedName" xml:space="preserve">
+    <value>Publicera till shard-kanalen</value>
+  </data>
+  <data name="RedisSubscriptionKindChannel" xml:space="preserve">
+    <value>Kanal</value>
+  </data>
+  <data name="RedisSubscriptionKindPattern" xml:space="preserve">
+    <value>Mönster</value>
+  </data>
+  <data name="RedisSubscriptionKindShard" xml:space="preserve">
+    <value>Shard</value>
+  </data>
+  <data name="RefreshIndexes" xml:space="preserve">
+    <value>Uppdatera index</value>
+  </data>
+  <data name="RefreshIndexesName" xml:space="preserve">
+    <value>Uppdatera Redis-sökindexen</value>
+  </data>
+  <data name="RemoveEntry" xml:space="preserve">
+    <value>Ta bort post</value>
+  </data>
+  <data name="RemoveEntryName" xml:space="preserve">
+    <value>Ta bort den valda Redis-posten</value>
+  </data>
+  <data name="RemoveField" xml:space="preserve">
+    <value>Ta bort fält</value>
+  </data>
+  <data name="RemoveMember" xml:space="preserve">
+    <value>Ta bort medlem</value>
+  </data>
+  <data name="RemoveRowName" xml:space="preserve">
+    <value>Ta bort den här posten</value>
+  </data>
+  <data name="RemoveRowTooltip" xml:space="preserve">
+    <value>Ta bort den här raden</value>
+  </data>
+  <data name="RemoveValue" xml:space="preserve">
+    <value>Ta bort värde</value>
+  </data>
+  <data name="ReplaceDocument" xml:space="preserve">
+    <value>Ersätt dokument</value>
+  </data>
+  <data name="ReplaceMember" xml:space="preserve">
+    <value>Ersätt medlem</value>
+  </data>
+  <data name="RestartScanName" xml:space="preserve">
+    <value>Starta om skanning av Redis-nycklar</value>
+  </data>
+  <data name="RestartScanTooltip" xml:space="preserve">
+    <value>Starta om skanning</value>
+  </data>
+  <data name="RunSearchName" xml:space="preserve">
+    <value>Kör Redis-sökningen</value>
+  </data>
+  <data name="SaveConnectionFailed" xml:space="preserve">
+    <value>Asura kunde inte spara anslutningen i {store}. Den tidigare sparade anslutningen är oförändrad.</value>
+  </data>
+  <data name="SaveConnectionFailedCleanup" xml:space="preserve">
+    <value>Asura kunde inte spara anslutningen i {store}. Den tidigare sparade anslutningen är oförändrad. Du kan behöva ta bort en oanvänd återställningsuppgift under Säkerhet och hemligheter.</value>
+  </data>
+  <data name="SaveField" xml:space="preserve">
+    <value>Spara fält</value>
+  </data>
+  <data name="SaveMember" xml:space="preserve">
+    <value>Spara medlem</value>
+  </data>
+  <data name="SaveValue" xml:space="preserve">
+    <value>Spara värde</value>
+  </data>
+  <data name="ScanComplete" xml:space="preserve">
+    <value>{count, plural, one {Skanning klar · # nyckel inläst} other {Skanning klar · # nycklar inlästa}}</value>
+  </data>
+  <data name="ScanLive" xml:space="preserve">
+    <value>{count, plural, one {# nyckel inläst · pågående SCAN} other {# nycklar inlästa · pågående SCAN}}</value>
+  </data>
+  <data name="ScanProgressName" xml:space="preserve">
+    <value>Förlopp för skanning av Redis-nycklar</value>
+  </data>
+  <data name="ScoreHeader" xml:space="preserve">
+    <value>Poäng</value>
+  </data>
+  <data name="SearchDocumentHeader" xml:space="preserve">
+    <value>Dokument</value>
+  </data>
+  <data name="SearchIndexLabel" xml:space="preserve">
+    <value>Index</value>
+  </data>
+  <data name="SearchIndexName" xml:space="preserve">
+    <value>Redis-sökindex</value>
+  </data>
+  <data name="SearchMatched" xml:space="preserve">
+    <value>Antal träffar: {total, number}</value>
+  </data>
+  <data name="SearchMatchedTruncated" xml:space="preserve">
+    <value>Antal träffar: {total, number}; visar de första 200</value>
+  </data>
+  <data name="SearchQueryLabel" xml:space="preserve">
+    <value>Fråga</value>
+  </data>
+  <data name="SearchQueryName" xml:space="preserve">
+    <value>Redis-sökfråga</value>
+  </data>
+  <data name="SearchResultHeader" xml:space="preserve">
+    <value>Resultat</value>
+  </data>
+  <data name="SearchResultsName" xml:space="preserve">
+    <value>Redis-sökresultat</value>
+  </data>
+  <data name="SearchUnavailableBody" xml:space="preserve">
+    <value>Den här servern stöder inte FT.SEARCH, eller så kan din Redis-användare inte kontrollera vilka kommandon som stöds.</value>
+  </data>
+  <data name="SearchUnavailableHeading" xml:space="preserve">
+    <value>Redis Search är inte tillgängligt</value>
+  </data>
+  <data name="SearchView" xml:space="preserve">
+    <value>Sök</value>
+  </data>
+  <data name="SearchViewName" xml:space="preserve">
+    <value>Sök i ett Redis-sökindex</value>
+  </data>
+  <data name="SelectConnection" xml:space="preserve">
+    <value>Välj anslutning</value>
+  </data>
+  <data name="SelectKeyHint" xml:space="preserve">
+    <value>Välj en nyckel för att inspektera dess värde.</value>
+  </data>
+  <data name="SelectRowHint" xml:space="preserve">
+    <value>Välj en rad ovan för att redigera den.</value>
+  </data>
+  <data name="SelectedEntryName" xml:space="preserve">
+    <value>Den valda Redis-posten</value>
+  </data>
+  <data name="SelectedKeyName" xml:space="preserve">
+    <value>Vald Redis-nyckel</value>
+  </data>
+  <data name="ServerFacts" xml:space="preserve">
+    <value>Redis {version} · {topology} · DB {database}</value>
+  </data>
+  <data name="ServerSummaryName" xml:space="preserve">
+    <value>Sammanfattning av Redis-server</value>
+  </data>
+  <data name="SetValue" xml:space="preserve">
+    <value>Ange värde</value>
+  </data>
+  <data name="StateName" xml:space="preserve">
+    <value>Redis-tillstånd</value>
+  </data>
+  <data name="StatusConnected" xml:space="preserve">
+    <value>Ansluten</value>
+  </data>
+  <data name="StatusConnecting" xml:space="preserve">
+    <value>Ansluter</value>
+  </data>
+  <data name="StatusConnectionFailed" xml:space="preserve">
+    <value>Anslutningen misslyckades</value>
+  </data>
+  <data name="StatusDisconnected" xml:space="preserve">
+    <value>Frånkopplad</value>
+  </data>
+  <data name="StatusPasswordRequired" xml:space="preserve">
+    <value>Lösenord krävs</value>
+  </data>
+  <data name="Subscribe" xml:space="preserve">
+    <value>Prenumerera</value>
+  </data>
+  <data name="SubscribeHeading" xml:space="preserve">
+    <value>Prenumerera</value>
+  </data>
+  <data name="SubscribeName" xml:space="preserve">
+    <value>Prenumerera på en Redis-kanal</value>
+  </data>
+  <data name="SubscribeTargetName" xml:space="preserve">
+    <value>Redis-kanal eller mönster</value>
+  </data>
+  <data name="SubscribeTargetWatermark" xml:space="preserve">
+    <value>Kanal eller mönster</value>
+  </data>
+  <data name="SubscriptionKindName" xml:space="preserve">
+    <value>Typ av Redis-prenumeration</value>
+  </data>
+  <data name="SubscriptionsListName" xml:space="preserve">
+    <value>Redis-prenumerationer</value>
+  </data>
+  <data name="TcpOnly" xml:space="preserve">
+    <value>Asura ansluter till Redis enbart via TCP. Ange serverns värd och port.</value>
+  </data>
+  <data name="TopologyCluster" xml:space="preserve">
+    <value>Kluster</value>
+  </data>
+  <data name="TopologySentinel" xml:space="preserve">
+    <value>Sentinel</value>
+  </data>
+  <data name="TopologyStandalone" xml:space="preserve">
+    <value>Fristående</value>
+  </data>
+  <data name="TopologyUnknown" xml:space="preserve">
+    <value>Okänd</value>
+  </data>
+  <data name="TtlName" xml:space="preserve">
+    <value>Redis-livstid i sekunder</value>
+  </data>
+  <data name="TtlSecondsLabel" xml:space="preserve">
+    <value>TTL i sekunder</value>
+  </data>
+  <data name="TtlTooltip" xml:space="preserve">
+    <value>Sekunder tills nyckeln går ut. Lämna tomt för att ta bort giltighetstiden.</value>
+  </data>
+  <data name="UnknownVersion" xml:space="preserve">
+    <value>okänd</value>
+  </data>
+  <data name="Unsubscribe" xml:space="preserve">
+    <value>Avsluta prenumeration</value>
+  </data>
+  <data name="UnsubscribeName" xml:space="preserve">
+    <value>Avsluta prenumeration på den valda Redis-prenumerationen</value>
+  </data>
+  <data name="UnsupportedNewKeyType" xml:space="preserve">
+    <value>Asura kan inte skapa en nyckel av den typen. Välj en annan typ.</value>
+  </data>
+  <data name="ViewPickerName" xml:space="preserve">
+    <value>Redis-vy</value>
+  </data>
+  <data name="WithServerReply" xml:space="preserve">
+    <value>{message} Redis svarade: {reply}</value>
+  </data>
+  <data name="WriteBackName" xml:space="preserve">
+    <value>Skriv tillbaka det redigerade Redis-värdet</value>
+  </data>
+  <data name="WriteValueName" xml:space="preserve">
+    <value>Skriv Redis-värdet</value>
+  </data>
+</root>

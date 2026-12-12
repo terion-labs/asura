@@ -1,0 +1,3141 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="AboutComponentChromium" xml:space="preserve">
+    <value>內建嵌入式 Chromium 執行階段</value>
+  </data>
+  <data name="AboutComponentChromiumBinding" xml:space="preserve">
+    <value>Avalonia 離屏 Chromium 繫結</value>
+  </data>
+  <data name="AboutComponentDesktopUi" xml:space="preserve">
+    <value>跨平台桌面使用者介面</value>
+  </data>
+  <data name="AboutComponentIcons" xml:space="preserve">
+    <value>介面圖示集</value>
+  </data>
+  <data name="AboutComponentRuntime" xml:space="preserve">
+    <value>受控執行階段</value>
+  </data>
+  <data name="AboutComponentSsh" xml:space="preserve">
+    <value>SSH 與 SFTP 連線能力</value>
+  </data>
+  <data name="AboutComponentStorage" xml:space="preserve">
+    <value>加密的本機持久性儲存空間</value>
+  </data>
+  <data name="AboutComponentTerminal" xml:space="preserve">
+    <value>原生終端機算繪與 Shell 整合</value>
+  </data>
+  <data name="ActivePanelNotTerminal" xml:space="preserve">
+    <value>目前的作用中面板不接受終端機輸入。</value>
+  </data>
+  <data name="ActivePanelNotTerminalShort" xml:space="preserve">
+    <value>目前的作用中面板不是終端機。</value>
+  </data>
+  <data name="AddPanelNoTab" xml:space="preserve">
+    <value>新增面板前，請先開啟一個工作區分頁。</value>
+  </data>
+  <data name="AppMenuQuit" xml:space="preserve">
+    <value>結束 {app}</value>
+  </data>
+  <data name="AppearanceMaterialWithTerminal" xml:space="preserve">
+    <value>{status}，終端機半透明</value>
+  </data>
+  <data name="BrowserRecoveryName" xml:space="preserve">
+    <value>瀏覽器復原</value>
+  </data>
+  <data name="BundleExportLocalOnly" xml:space="preserve">
+    <value>請選擇此電腦上的位置以儲存匯出檔案。</value>
+  </data>
+  <data name="BundleExportPickerTitle" xml:space="preserve">
+    <value>匯出 Asura 設定</value>
+  </data>
+  <data name="BundleImportLocalOnly" xml:space="preserve">
+    <value>請選擇此電腦上要匯入的檔案。</value>
+  </data>
+  <data name="BundleImportPickerTitle" xml:space="preserve">
+    <value>匯入 Asura 設定</value>
+  </data>
+  <data name="BundlePickerFileType" xml:space="preserve">
+    <value>Asura 設定</value>
+  </data>
+  <data name="CatalogDeleteConflict" xml:space="preserve">
+    <value>該項目在刪除前已於他處變更。請重新開啟後再試一次。</value>
+  </data>
+  <data name="CatalogItemGone" xml:space="preserve">
+    <value>該項目已不存在。</value>
+  </data>
+  <data name="CatalogItemUndeletable" xml:space="preserve">
+    <value>無法刪除此項目。</value>
+  </data>
+  <data name="CatalogNameTaken" xml:space="preserve">
+    <value>已存在相同名稱的項目。請選擇其他名稱。</value>
+  </data>
+  <data name="CatalogSaveConflict" xml:space="preserve">
+    <value>該項目在儲存前已於他處變更。請重新開啟後再試一次。</value>
+  </data>
+  <data name="CensusNothingRunning" xml:space="preserve">
+    <value>目前沒有任何執行中的項目。</value>
+  </data>
+  <data name="CensusQuitEnds" xml:space="preserve">
+    <value>{coverage, select, partial {其他視窗無法檢查。} other {}}結束應用程式將會終止{target, select, it {該工作階段} other {這些工作階段}}。</value>
+  </data>
+  <data name="CensusUnconfirmed" xml:space="preserve">
+    <value>Asura 無法確認所有工作階段是否皆已閒置。結束應用程式將會終止仍在執行的工作階段。</value>
+  </data>
+  <data name="ChartLatest" xml:space="preserve">
+    <value>最新 {value}</value>
+  </data>
+  <data name="ChartNoSample" xml:space="preserve">
+    <value>無取樣</value>
+  </data>
+  <data name="ChartNoSamples" xml:space="preserve">
+    <value>尚無取樣資料</value>
+  </data>
+  <data name="ChartReadoutAgo" xml:space="preserve">
+    <value>{value} · {age}</value>
+  </data>
+  <data name="ChartReadoutNow" xml:space="preserve">
+    <value>{value} · 現在</value>
+  </data>
+  <data name="ChartScaleHelp" xml:space="preserve">
+    <value>刻度範圍 0 至 {ceiling}</value>
+  </data>
+  <data name="ChartSummary" xml:space="preserve">
+    <value>最新 {latest}、最低 {lowest}、最高 {highest}，趨勢{trend, select, rising {上升} falling {下降} other {穩定}}</value>
+  </data>
+  <data name="CliInstallFailedReason" xml:space="preserve">
+    <value>無法安裝命令列工具：{reason}</value>
+  </data>
+  <data name="CliInstallFailedTitle" xml:space="preserve">
+    <value>無法安裝命令列工具</value>
+  </data>
+  <data name="CliInstallMacOnly" xml:space="preserve">
+    <value>僅能從 Mac 上的 Asura 應用程式安裝命令列工具。</value>
+  </data>
+  <data name="CliInstallNeedsAdministrator" xml:space="preserve">
+    <value>未安裝命令列工具。寫入 /usr/local/bin 需要系統管理員權限。</value>
+  </data>
+  <data name="CliInstalledDetail" xml:space="preserve">
+    <value>在終端機中執行「{command}」即可在 Asura 中以終端機開啟該資料夾，或加上「{filesOption}」或「{gitOption}」。</value>
+  </data>
+  <data name="CliInstalledTitle" xml:space="preserve">
+    <value>已安裝命令列工具</value>
+  </data>
+  <data name="CloseConfirmationSaveFailed" xml:space="preserve">
+    <value>Asura 無法儲存該設定，因此在關閉前仍會繼續詢問。</value>
+  </data>
+  <data name="CloseFailedDeadline" xml:space="preserve">
+    <value>有個工作階段未能及時關閉，目前仍為開啟狀態。請再試一次。</value>
+  </data>
+  <data name="CloseFailedSessions" xml:space="preserve">
+    <value>Asura 無法關閉這些工作階段，它們目前仍為開啟狀態。請再試一次。</value>
+  </data>
+  <data name="CloseFailedUnconfirmed" xml:space="preserve">
+    <value>Asura 無法確認所有工作階段是否均已關閉。請再試一次。</value>
+  </data>
+  <data name="CloseNeedsConfirmation" xml:space="preserve">
+    <value>有個工作階段仍需要您的確認才能關閉。</value>
+  </data>
+  <data name="ClosedTabNone" xml:space="preserve">
+    <value>此工作區中沒有可重新開啟的已關閉分頁。</value>
+  </data>
+  <data name="CodeEditorSqlDiagnosticsName" xml:space="preserve">
+    <value>SQL 診斷</value>
+  </data>
+  <data name="CommandCannotRunHere" xml:space="preserve">
+    <value>無法從此處執行「{command}」。</value>
+  </data>
+  <data name="CommandCategoryAgent" xml:space="preserve">
+    <value>代理程式</value>
+  </data>
+  <data name="CommandCategoryApplication" xml:space="preserve">
+    <value>應用程式</value>
+  </data>
+  <data name="CommandCategoryBrowser" xml:space="preserve">
+    <value>瀏覽器</value>
+  </data>
+  <data name="CommandCategoryDatabase" xml:space="preserve">
+    <value>資料庫</value>
+  </data>
+  <data name="CommandCategoryDocker" xml:space="preserve">
+    <value>Docker</value>
+  </data>
+  <data name="CommandCategoryEdit" xml:space="preserve">
+    <value>編輯</value>
+  </data>
+  <data name="CommandCategoryFiles" xml:space="preserve">
+    <value>檔案</value>
+  </data>
+  <data name="CommandCategoryGit" xml:space="preserve">
+    <value>Git</value>
+  </data>
+  <data name="CommandCategoryHelp" xml:space="preserve">
+    <value>說明</value>
+  </data>
+  <data name="CommandCategoryKubernetes" xml:space="preserve">
+    <value>Kubernetes</value>
+  </data>
+  <data name="CommandCategoryPanels" xml:space="preserve">
+    <value>面板</value>
+  </data>
+  <data name="CommandCategoryProcesses" xml:space="preserve">
+    <value>處理程序</value>
+  </data>
+  <data name="CommandCategoryRedis" xml:space="preserve">
+    <value>Redis</value>
+  </data>
+  <data name="CommandCategoryTabs" xml:space="preserve">
+    <value>分頁</value>
+  </data>
+  <data name="CommandCategoryTerminal" xml:space="preserve">
+    <value>終端機</value>
+  </data>
+  <data name="CommandCategoryView" xml:space="preserve">
+    <value>檢視</value>
+  </data>
+  <data name="CommandCategoryWindow" xml:space="preserve">
+    <value>視窗</value>
+  </data>
+  <data name="CommandCategoryWorkspaces" xml:space="preserve">
+    <value>工作區</value>
+  </data>
+  <data name="CommandFocusDirectionUnsupported" xml:space="preserve">
+    <value>不支援此面板焦點切換方向。</value>
+  </data>
+  <data name="CommandOpenWorkspacePositionOutOfRange" xml:space="preserve">
+    <value>已開啟工作區的位置必須介於 0 到 8 之間。</value>
+  </data>
+  <data name="CommandResourceUnavailable" xml:space="preserve">
+    <value>所需的檔案或工作階段無法使用，因此 Asura 無法完成該命令。請再試一次。</value>
+  </data>
+  <data name="CommandSplitOrientationUnsupported" xml:space="preserve">
+    <value>不支援此分割方向。</value>
+  </data>
+  <data name="CommandTabNotOpen" xml:space="preserve">
+    <value>分頁位置 {position} 尚未開啟。</value>
+  </data>
+  <data name="CommandTabPositionOutOfRange" xml:space="preserve">
+    <value>分頁位置必須介於 0 到 9 之間。</value>
+  </data>
+  <data name="CommandUnavailable" xml:space="preserve">
+    <value>該命令目前無法使用。</value>
+  </data>
+  <data name="CommandUnavailableHere" xml:space="preserve">
+    <value>「{command}」在此處無法使用。</value>
+  </data>
+  <data name="CommandUnknown" xml:space="preserve">
+    <value>Asura 沒有這個命令。</value>
+  </data>
+  <data name="CommandWorkspacePositionOutOfRange" xml:space="preserve">
+    <value>工作區位置必須介於 0 到 8 之間。</value>
+  </data>
+  <data name="ConfirmAgentConversationDeleteAccessibleName" xml:space="preserve">
+    <value>確認刪除代理程式對話</value>
+  </data>
+  <data name="ConfirmAgentConversationDeleteButton" xml:space="preserve">
+    <value>刪除對話</value>
+  </data>
+  <data name="ConfirmAgentConversationDeleteDetail" xml:space="preserve">
+    <value>「{title}」及其活動紀錄將會被刪除。</value>
+  </data>
+  <data name="ConfirmAgentConversationDeleteHeading" xml:space="preserve">
+    <value>要刪除此對話嗎？</value>
+  </data>
+  <data name="ConfirmAgentConversationDeleteNotice" xml:space="preserve">
+    <value>執行中的對話無法刪除。Asura 無法復原此刪除動作。</value>
+  </data>
+  <data name="ConfirmAgentRetentionAccessibleName" xml:space="preserve">
+    <value>確認變更代理程式歷史紀錄保留設定</value>
+  </data>
+  <data name="ConfirmAgentRetentionHeading" xml:space="preserve">
+    <value>要套用並清除代理程式歷史紀錄嗎？</value>
+  </data>
+  <data name="ConfirmAgentRetentionNotice" xml:space="preserve">
+    <value>超出新上限的已儲存對話及其活動紀錄會立即移除。進行中的執行作業會予以保留。匯出內容絕不會包含提示詞或工具內容。</value>
+  </data>
+  <data name="ConfirmAgentTabAccessibleName" xml:space="preserve">
+    <value>允許代理程式使用此開啟的分頁</value>
+  </data>
+  <data name="ConfirmAgentTabButton" xml:space="preserve">
+    <value>允許此分頁</value>
+  </data>
+  <data name="ConfirmAgentTabDetail" xml:space="preserve">
+    <value>此開啟的分頁位於「{workspace}」中，共有 {panels}。它是從已儲存畫面「{screen}」（版本 {version}）開啟的。</value>
+  </data>
+  <data name="ConfirmAgentTabHeading" xml:space="preserve">
+    <value>要讓代理程式使用「{tab}」分頁嗎？</value>
+  </data>
+  <data name="ConfirmAgentTabNotice" xml:space="preserve">
+    <value>僅允許使用此開啟的分頁。已儲存畫面本身不會授予權限，日後對其進行編輯也無法將此權限轉移至其他分頁。</value>
+  </data>
+  <data name="ConfirmApplyAndPruneButton" xml:space="preserve">
+    <value>套用並清除</value>
+  </data>
+  <data name="ConfirmCancelAgentConversationDeleteAccessibleName" xml:space="preserve">
+    <value>取消刪除代理程式對話</value>
+  </data>
+  <data name="ConfirmCancelAgentRetentionAccessibleName" xml:space="preserve">
+    <value>取消變更代理程式歷史紀錄保留設定</value>
+  </data>
+  <data name="ConfirmCancelAgentTabAccessibleName" xml:space="preserve">
+    <value>暫不允許代理程式使用此分頁</value>
+  </data>
+  <data name="ConfirmCancelClearArtifactAccessibleName" xml:space="preserve">
+    <value>取消清除應用程式管理的儲存空間</value>
+  </data>
+  <data name="ConfirmCancelCloseAccessibleName" xml:space="preserve">
+    <value>取消關閉</value>
+  </data>
+  <data name="ConfirmCancelDeleteAccessibleName" xml:space="preserve">
+    <value>取消刪除</value>
+  </data>
+  <data name="ConfirmCancelGitDeleteBranchAccessibleName" xml:space="preserve">
+    <value>取消刪除分支</value>
+  </data>
+  <data name="ConfirmCancelGitDiscardAccessibleName" xml:space="preserve">
+    <value>取消捨棄變更</value>
+  </data>
+  <data name="ConfirmCancelGitDropStashAccessibleName" xml:space="preserve">
+    <value>取消捨棄儲藏</value>
+  </data>
+  <data name="ConfirmCancelGitMergeAccessibleName" xml:space="preserve">
+    <value>取消合併分支</value>
+  </data>
+  <data name="ConfirmCancelGitPushAccessibleName" xml:space="preserve">
+    <value>取消推送分支</value>
+  </data>
+  <data name="ConfirmCancelGitRebaseAccessibleName" xml:space="preserve">
+    <value>取消變基分支</value>
+  </data>
+  <data name="ConfirmCancelGitRemoveRemoteAccessibleName" xml:space="preserve">
+    <value>取消移除遠端</value>
+  </data>
+  <data name="ConfirmCancelGitTrustAccessibleName" xml:space="preserve">
+    <value>取消信任存放庫</value>
+  </data>
+  <data name="ConfirmCancelHistoryClearAccessibleName" xml:space="preserve">
+    <value>取消清除歷史紀錄</value>
+  </data>
+  <data name="ConfirmCancelHistoryResetAccessibleName" xml:space="preserve">
+    <value>取消重設歷史紀錄</value>
+  </data>
+  <data name="ConfirmCancelHistoryRetentionAccessibleName" xml:space="preserve">
+    <value>取消變更歷史紀錄保留設定</value>
+  </data>
+  <data name="ConfirmCancelQuitAccessibleName" xml:space="preserve">
+    <value>取消結束應用程式</value>
+  </data>
+  <data name="ConfirmCancelRecoveryClearAccessibleName" xml:space="preserve">
+    <value>取消清除當機復原資料</value>
+  </data>
+  <data name="ConfirmCancelRecreateEnvironmentAccessibleName" xml:space="preserve">
+    <value>取消重建工作區環境</value>
+  </data>
+  <data name="ConfirmCancelTerminateWorkspaceAccessibleName" xml:space="preserve">
+    <value>取消終止工作區</value>
+  </data>
+  <data name="ConfirmCancelWorkspaceRestartAccessibleName" xml:space="preserve">
+    <value>取消重新啟動工作區</value>
+  </data>
+  <data name="ConfirmClearArtifactDetail" xml:space="preserve">
+    <value>目前：{files}，{size}。開始清除時，此類別中的所有檔案都將從 Asura 的儲存資料夾中永久刪除。</value>
+  </data>
+  <data name="ConfirmClearArtifactNotice" xml:space="preserve">
+    <value>已儲存的工作區、畫面、連線、密鑰、歷史紀錄、復原快照、終端機內容、系統管理的資料以及使用中的工作階段均不會受到影響。</value>
+  </data>
+  <data name="ConfirmClearCacheAccessibleName" xml:space="preserve">
+    <value>確認清除 Asura 應用程式管理的快取</value>
+  </data>
+  <data name="ConfirmClearCacheHeading" xml:space="preserve">
+    <value>要清除應用程式管理的快取嗎？</value>
+  </data>
+  <data name="ConfirmClearFilesButton" xml:space="preserve">
+    <value>清除檔案</value>
+  </data>
+  <data name="ConfirmClearFilesHeading" xml:space="preserve">
+    <value>要清除這些檔案嗎？</value>
+  </data>
+  <data name="ConfirmClearLogsAccessibleName" xml:space="preserve">
+    <value>確認清除未使用的 Asura 應用程式記錄</value>
+  </data>
+  <data name="ConfirmClearLogsHeading" xml:space="preserve">
+    <value>要清除未使用的應用程式記錄嗎？</value>
+  </data>
+  <data name="ConfirmClearSelectedAccessibleName" xml:space="preserve">
+    <value>確認清除所選的應用程式管理檔案</value>
+  </data>
+  <data name="ConfirmClearSelectedDetail" xml:space="preserve">
+    <value>所選檔案將會被永久移除。</value>
+  </data>
+  <data name="ConfirmClearSelectedHeading" xml:space="preserve">
+    <value>要清除所選的應用程式管理檔案嗎？</value>
+  </data>
+  <data name="ConfirmCloseAnywayButton" xml:space="preserve">
+    <value>仍要關閉</value>
+  </data>
+  <data name="ConfirmCloseDetail" xml:space="preserve">
+    <value>{sessions, plural, =0 {關閉將結束使用中的工作階段，未儲存的工作可能會遺失。} other {Asura 無法確認這 # 個工作階段是否處於閒置狀態，關閉將會結束它們。}}</value>
+  </data>
+  <data name="ConfirmCloseErrorHeading" xml:space="preserve">
+    <value>無法完成關閉</value>
+  </data>
+  <data name="ConfirmClosePanelHeading" xml:space="preserve">
+    <value>要關閉此面板嗎？</value>
+  </data>
+  <data name="ConfirmCloseSessionHeading" xml:space="preserve">
+    <value>要關閉此工作階段嗎？</value>
+  </data>
+  <data name="ConfirmCloseSessionsHeading" xml:space="preserve">
+    <value>要關閉使用中的工作階段嗎？</value>
+  </data>
+  <data name="ConfirmCloseTabHeading" xml:space="preserve">
+    <value>要關閉此分頁嗎？</value>
+  </data>
+  <data name="ConfirmCloseWindowButton" xml:space="preserve">
+    <value>關閉視窗</value>
+  </data>
+  <data name="ConfirmCloseWindowHeading" xml:space="preserve">
+    <value>要關閉此視窗嗎？</value>
+  </data>
+  <data name="ConfirmDefinitionDeleteDetail" xml:space="preserve">
+    <value>「{name}」將會被永久刪除。Asura 無法復原此動作。</value>
+  </data>
+  <data name="ConfirmDefinitionDeleteNotice" xml:space="preserve">
+    <value>仍在他處使用的項目將會保留。</value>
+  </data>
+  <data name="ConfirmDeleteAccessibleName" xml:space="preserve">
+    <value>確認刪除</value>
+  </data>
+  <data name="ConfirmDeleteAiProviderHeading" xml:space="preserve">
+    <value>要刪除 AI 供應商嗎？</value>
+  </data>
+  <data name="ConfirmDeleteBrowserProfileHeading" xml:space="preserve">
+    <value>要刪除瀏覽器設定檔嗎？</value>
+  </data>
+  <data name="ConfirmDeleteCredentialHeading" xml:space="preserve">
+    <value>要刪除憑證嗎？</value>
+  </data>
+  <data name="ConfirmDeleteFileHeading" xml:space="preserve">
+    <value>要刪除檔案嗎？</value>
+  </data>
+  <data name="ConfirmDeleteFolderHeading" xml:space="preserve">
+    <value>要刪除資料夾嗎？</value>
+  </data>
+  <data name="ConfirmDeleteMcpServerHeading" xml:space="preserve">
+    <value>要刪除 MCP 伺服器嗎？</value>
+  </data>
+  <data name="ConfirmDeleteRouteHeading" xml:space="preserve">
+    <value>要刪除路由嗎？</value>
+  </data>
+  <data name="ConfirmDiscardAccessibleName" xml:space="preserve">
+    <value>捨棄未儲存的變更</value>
+  </data>
+  <data name="ConfirmDiscardLayoutDetail" xml:space="preserve">
+    <value>對格線、面板大小、順序及最小尺寸所做的未儲存變更將會遺失。</value>
+  </data>
+  <data name="ConfirmDiscardLayoutHeading" xml:space="preserve">
+    <value>要捨棄版面配置變更嗎？</value>
+  </data>
+  <data name="ConfirmDismissErrorAccessibleName" xml:space="preserve">
+    <value>關閉錯誤訊息</value>
+  </data>
+  <data name="ConfirmDontAskAgain" xml:space="preserve">
+    <value>不再詢問</value>
+  </data>
+  <data name="ConfirmDontSave" xml:space="preserve">
+    <value>不儲存</value>
+  </data>
+  <data name="ConfirmFileDeleteButton" xml:space="preserve">
+    <value>永久刪除</value>
+  </data>
+  <data name="ConfirmFileDeleteDetail" xml:space="preserve">
+    <value>「{name}」將會從{provider}中移除。</value>
+  </data>
+  <data name="ConfirmFileDeleteNoticePermanent" xml:space="preserve">
+    <value>此位置沒有垃圾桶或版本歷程記錄，因此刪除後將無法復原。Asura 無法復原此動作。</value>
+  </data>
+  <data name="ConfirmFileDeleteNoticeVersioned" xml:space="preserve">
+    <value>Asura 無法復原此動作。此位置保留有版本歷程記錄，系統管理員或許能還原較舊的版本。</value>
+  </data>
+  <data name="ConfirmForceCloseAccessibleName" xml:space="preserve">
+    <value>確認強制關閉</value>
+  </data>
+  <data name="ConfirmGitDeleteBranchAccessibleName" xml:space="preserve">
+    <value>確認刪除分支</value>
+  </data>
+  <data name="ConfirmGitDeleteBranchButton" xml:space="preserve">
+    <value>刪除分支</value>
+  </data>
+  <data name="ConfirmGitDeleteBranchDetail" xml:space="preserve">
+    <value>即使分支尚未合併也會被刪除，僅能從該分支存取的提交將會被遺留。</value>
+  </data>
+  <data name="ConfirmGitDeleteBranchHeading" xml:space="preserve">
+    <value>要刪除分支「{name}」嗎？</value>
+  </data>
+  <data name="ConfirmGitDeleteBranchNotice" xml:space="preserve">
+    <value>Asura 無法復原此刪除動作；未合併的分支頂端僅會保留在 reflog 中，直到 Git 將其清理為止。</value>
+  </data>
+  <data name="ConfirmGitDiscardAccessibleName" xml:space="preserve">
+    <value>確認捨棄變更</value>
+  </data>
+  <data name="ConfirmGitDiscardNotice" xml:space="preserve">
+    <value>Asura 無法復原已捨棄的工作樹變更。</value>
+  </data>
+  <data name="ConfirmGitDropStashAccessibleName" xml:space="preserve">
+    <value>確認捨棄儲藏</value>
+  </data>
+  <data name="ConfirmGitDropStashButton" xml:space="preserve">
+    <value>捨棄儲藏</value>
+  </data>
+  <data name="ConfirmGitDropStashDetail" xml:space="preserve">
+    <value>「{subject}」會直接從儲藏清單中移除，而不會套用。</value>
+  </data>
+  <data name="ConfirmGitDropStashHeading" xml:space="preserve">
+    <value>要捨棄此儲藏嗎？</value>
+  </data>
+  <data name="ConfirmGitDropStashNotice" xml:space="preserve">
+    <value>Asura 無法復原已捨棄的儲藏；其記錄只會保留到 Git 將其清理為止。</value>
+  </data>
+  <data name="ConfirmGitMergeAccessibleName" xml:space="preserve">
+    <value>確認合併分支</value>
+  </data>
+  <data name="ConfirmGitMergeButton" xml:space="preserve">
+    <value>合併</value>
+  </data>
+  <data name="ConfirmGitMergeDetail" xml:space="preserve">
+    <value>合併動作會提交至目前分支，並重寫工作樹。</value>
+  </data>
+  <data name="ConfirmGitMergeHeading" xml:space="preserve">
+    <value>要將「{source}」合併至「{target}」嗎？</value>
+  </data>
+  <data name="ConfirmGitMergeNotice" xml:space="preserve">
+    <value>發生衝突的檔案會保留在工作集中並標記為衝突，直到您解決衝突並提交為止。</value>
+  </data>
+  <data name="ConfirmGitPushAccessibleName" xml:space="preserve">
+    <value>確認推送分支</value>
+  </data>
+  <data name="ConfirmGitPushButton" xml:space="preserve">
+    <value>推送</value>
+  </data>
+  <data name="ConfirmGitPushDetail" xml:space="preserve">
+    <value>該分支的本機提交將會上傳至遠端，且其遠端追蹤參照也會隨之移動。</value>
+  </data>
+  <data name="ConfirmGitPushHeading" xml:space="preserve">
+    <value>要將「{branch}」推送至「{remote}」嗎？</value>
+  </data>
+  <data name="ConfirmGitRebaseAccessibleName" xml:space="preserve">
+    <value>確認變基分支</value>
+  </data>
+  <data name="ConfirmGitRebaseButton" xml:space="preserve">
+    <value>變基</value>
+  </data>
+  <data name="ConfirmGitRebaseDetail" xml:space="preserve">
+    <value>「{current}」獨有的提交會在「{onto}」之上重播，並重寫其提交識別碼。</value>
+  </data>
+  <data name="ConfirmGitRebaseHeading" xml:space="preserve">
+    <value>要將「{current}」變基至「{onto}」上嗎？</value>
+  </data>
+  <data name="ConfirmGitRebaseNotice" xml:space="preserve">
+    <value>若變基時遇到衝突將會自動中止，分支會維持原狀。</value>
+  </data>
+  <data name="ConfirmGitRemoveRemoteAccessibleName" xml:space="preserve">
+    <value>確認移除遠端</value>
+  </data>
+  <data name="ConfirmGitRemoveRemoteButton" xml:space="preserve">
+    <value>移除遠端</value>
+  </data>
+  <data name="ConfirmGitRemoveRemoteDetail" xml:space="preserve">
+    <value>該遠端及其遠端追蹤分支將會從此存放庫中移除。</value>
+  </data>
+  <data name="ConfirmGitRemoveRemoteHeading" xml:space="preserve">
+    <value>要移除遠端「{name}」嗎？</value>
+  </data>
+  <data name="ConfirmGitRemoveRemoteNotice" xml:space="preserve">
+    <value>遠端伺服器本身不會受到任何更動；重新新增該遠端即可還原。</value>
+  </data>
+  <data name="ConfirmGitTrustAccessibleName" xml:space="preserve">
+    <value>確認信任存放庫</value>
+  </data>
+  <data name="ConfirmGitTrustButton" xml:space="preserve">
+    <value>信任存放庫</value>
+  </data>
+  <data name="ConfirmGitTrustDetail" xml:space="preserve">
+    <value>「{path}」的所有者與此連線登入的使用者不同，因此 Git 拒絕開啟。Asura 會為該機器上已登入的使用者執行 git config --global --add safe.directory {path}。</value>
+  </data>
+  <data name="ConfirmGitTrustHeading" xml:space="preserve">
+    <value>要信任此存放庫嗎？</value>
+  </data>
+  <data name="ConfirmGitTrustNotice" xml:space="preserve">
+    <value>之後 Git 將會信任此存放庫的本機設定。請僅信任由您控制的存放庫。</value>
+  </data>
+  <data name="ConfirmHistoryClearAccessibleName" xml:space="preserve">
+    <value>確認清除歷史紀錄</value>
+  </data>
+  <data name="ConfirmHistoryClearDetail" xml:space="preserve">
+    <value>最近開啟的工作區、畫面及連線清單將會被清除。</value>
+  </data>
+  <data name="ConfirmHistoryClearHeading" xml:space="preserve">
+    <value>要清除最近的工作階段嗎？</value>
+  </data>
+  <data name="ConfirmHistoryClearNotice" xml:space="preserve">
+    <value>這不會關閉使用中的工作階段，也不會刪除已儲存的連線、畫面或工作區。此處從未儲存終端機內容或命令。</value>
+  </data>
+  <data name="ConfirmHistoryResetAccessibleName" xml:space="preserve">
+    <value>確認重設無法讀取的歷史紀錄</value>
+  </data>
+  <data name="ConfirmHistoryResetButton" xml:space="preserve">
+    <value>重設歷史紀錄</value>
+  </data>
+  <data name="ConfirmHistoryResetDetail" xml:space="preserve">
+    <value>Asura 無法讀取已儲存的工作階段歷史紀錄。重設將會移除包含損毀項目在內的所有紀錄，讓歷史紀錄重新開始。</value>
+  </data>
+  <data name="ConfirmHistoryResetHeading" xml:space="preserve">
+    <value>要重設無法讀取的歷史紀錄嗎？</value>
+  </data>
+  <data name="ConfirmHistoryResetNotice" xml:space="preserve">
+    <value>這不會關閉使用中的工作階段，也不會刪除已儲存的連線、畫面或工作區。由於損毀的項目無法顯示，因此無法僅針對顯示的項目執行清除。</value>
+  </data>
+  <data name="ConfirmHistoryRetentionAccessibleName" xml:space="preserve">
+    <value>確認變更歷史紀錄保留設定</value>
+  </data>
+  <data name="ConfirmHistoryRetentionHeading" xml:space="preserve">
+    <value>要套用更嚴格的歷史紀錄保留設定嗎？</value>
+  </data>
+  <data name="ConfirmHistoryRetentionNotice" xml:space="preserve">
+    <value>超出新上限的歷史紀錄會立即移除且無法還原。使用中的工作階段將保持開啟，已儲存的連線、畫面及工作區也不會變更。</value>
+  </data>
+  <data name="ConfirmKeepEditingAccessibleName" xml:space="preserve">
+    <value>繼續編輯</value>
+  </data>
+  <data name="ConfirmQuitAccessibleName" xml:space="preserve">
+    <value>結束 Asura 並終止執行中的工作階段</value>
+  </data>
+  <data name="ConfirmQuitButton" xml:space="preserve">
+    <value>結束</value>
+  </data>
+  <data name="ConfirmQuitHeading" xml:space="preserve">
+    <value>要結束 Asura 嗎？</value>
+  </data>
+  <data name="ConfirmRecoveryClearAccessibleName" xml:space="preserve">
+    <value>確認清除當機復原資料</value>
+  </data>
+  <data name="ConfirmRecoveryClearButton" xml:space="preserve">
+    <value>清除復原資料</value>
+  </data>
+  <data name="ConfirmRecoveryClearDetail" xml:space="preserve">
+    <value>先前執行的復原快照將會被永久刪除。</value>
+  </data>
+  <data name="ConfirmRecoveryClearHeading" xml:space="preserve">
+    <value>要清除已儲存的當機復原資料嗎？</value>
+  </data>
+  <data name="ConfirmRecoveryClearNotice" xml:space="preserve">
+    <value>已儲存的連線、畫面、工作區、密鑰、工作階段歷史紀錄、使用中的工作階段，以及本次執行的復原快照均不會受到影響。</value>
+  </data>
+  <data name="ConfirmRecreateEnvironmentAccessibleName" xml:space="preserve">
+    <value>確認重建工作區環境</value>
+  </data>
+  <data name="ConfirmRecreateEnvironmentButton" xml:space="preserve">
+    <value>重建環境</value>
+  </data>
+  <data name="ConfirmRecreateEnvironmentDetail" xml:space="preserve">
+    <value>工作區將會關閉，並在新的環境中重新啟動。</value>
+  </data>
+  <data name="ConfirmRecreateEnvironmentHeading" xml:space="preserve">
+    <value>要重建「{workspace}」環境嗎？</value>
+  </data>
+  <data name="ConfirmRecreateEnvironmentNotice" xml:space="preserve">
+    <value>已安裝的套件與僅存在於客體環境的檔案將會被永久移除。主機掛載的檔案不會被移除。</value>
+  </data>
+  <data name="ConfirmSaveChangesAccessibleName" xml:space="preserve">
+    <value>儲存變更</value>
+  </data>
+  <data name="ConfirmSaveLayoutHeading" xml:space="preserve">
+    <value>要儲存對版面配置「{name}」所做的變更嗎？</value>
+  </data>
+  <data name="ConfirmSaveNewLayoutHeading" xml:space="preserve">
+    <value>要儲存對新版面配置所做的變更嗎？</value>
+  </data>
+  <data name="ConfirmSaveNewWorkspaceHeading" xml:space="preserve">
+    <value>要儲存對新工作區所做的變更嗎？</value>
+  </data>
+  <data name="ConfirmSaveWorkspaceHeading" xml:space="preserve">
+    <value>要儲存對工作區「{name}」所做的變更嗎？</value>
+  </data>
+  <data name="ConfirmTerminateButton" xml:space="preserve">
+    <value>終止</value>
+  </data>
+  <data name="ConfirmTerminateThisWorkspaceHeading" xml:space="preserve">
+    <value>要終止此工作區嗎？</value>
+  </data>
+  <data name="ConfirmTerminateWorkspaceAccessibleName" xml:space="preserve">
+    <value>確認終止工作區</value>
+  </data>
+  <data name="ConfirmTerminateWorkspaceDetail" xml:space="preserve">
+    <value>{tabs, plural, =0 {工作區將會停止。} other {其 # 個分頁將會關閉，且其中執行的所有工作階段都會結束。}}工作區仍會保留在側邊欄中，可隨時重新開啟。</value>
+  </data>
+  <data name="ConfirmTerminateWorkspaceHeading" xml:space="preserve">
+    <value>要終止「{workspace}」嗎？</value>
+  </data>
+  <data name="ConfirmWorkspaceRestartAccessibleName" xml:space="preserve">
+    <value>確認重新啟動工作區</value>
+  </data>
+  <data name="ConfirmWorkspaceRestartButton" xml:space="preserve">
+    <value>重新啟動工作區</value>
+  </data>
+  <data name="ConfirmWorkspaceRestartDetail" xml:space="preserve">
+    <value>工作區將重新啟動以套用新的隔離設定。</value>
+  </data>
+  <data name="ConfirmWorkspaceRestartHeading" xml:space="preserve">
+    <value>要重新啟動「{workspace}」嗎？</value>
+  </data>
+  <data name="ConfirmWorkspaceRestartNotice" xml:space="preserve">
+    <value>此工作區中所有執行中的連線與本機終端機將會停止。工作區隨後會以已儲存的設定重新開啟。</value>
+  </data>
+  <data name="ConfirmWorkspaceRestartNoticeRebuild" xml:space="preserve">
+    <value>所有工作區連線將會停止。變更執行階段映像檔會在工作區重新開啟前，移除已安裝的套件與僅存在於客體環境的檔案。主機掛載的檔案不會被移除。</value>
+  </data>
+  <data name="ConfirmationDefaultDetail" xml:space="preserve">
+    <value>執行此動作前需要再次確認。</value>
+  </data>
+  <data name="ConfirmationDefaultHeading" xml:space="preserve">
+    <value>確定要執行嗎？</value>
+  </data>
+  <data name="DatabaseDiscardManyMessage" xml:space="preserve">
+    <value>{count, plural, other {# 個資料庫面板中未儲存的資料列變更將會遺失。}}</value>
+  </data>
+  <data name="DatabaseDiscardOneMessage" xml:space="preserve">
+    <value>{name} 中未儲存的資料列變更將會遺失。</value>
+  </data>
+  <data name="DatabaseDiscardTitle" xml:space="preserve">
+    <value>要捨棄資料庫變更嗎？</value>
+  </data>
+  <data name="DefinitionBundleAiProviderDetached" xml:space="preserve">
+    <value>已停用匯入的 AI 供應商，並已中斷其 API 金鑰或 OAuth 繫結。啟用前，請先在「設定」中檢視其端點、模型、功能與驗證設定。</value>
+  </data>
+  <data name="DefinitionBundleAppNetworkingDisabled" xml:space="preserve">
+    <value>已停用匯入的應用程式網路設定。啟用前，請先在「設定」中檢視所選連線與憑證。</value>
+  </data>
+  <data name="DefinitionBundleApprovalRequired" xml:space="preserve">
+    <value>套用前，請先檢視並明確核准此匯入項目中的可執行內容與連線權限。</value>
+  </data>
+  <data name="DefinitionBundleBrowserProfileDetached" xml:space="preserve">
+    <value>已停用匯入的瀏覽器設定檔，並已中斷其本機憑證繫結。設定匯出檔絕不會包含網頁內容。</value>
+  </data>
+  <data name="DefinitionBundleCheckFailed" xml:space="preserve">
+    <value>Asura 無法檢查此匯入項目。請再試一次。</value>
+  </data>
+  <data name="DefinitionBundleDatabaseSessionsLocal" xml:space="preserve">
+    <value>此工作區包含裝置本機的資料庫工作階段。其機密連線目標與憑證不會被匯入；請在開啟工作區後重新選擇這些資料庫連線。</value>
+  </data>
+  <data name="DefinitionBundleDuplicateItem" xml:space="preserve">
+    <value>檔案中多次包含相同的項目。</value>
+  </data>
+  <data name="DefinitionBundleEmptyItem" xml:space="preserve">
+    <value>檔案中包含空項目。</value>
+  </data>
+  <data name="DefinitionBundleFileChanged" xml:space="preserve">
+    <value>Asura 讀取檔案時，檔案內容已變更。請再試一次。</value>
+  </data>
+  <data name="DefinitionBundleImportFailed" xml:space="preserve">
+    <value>Asura 無法完成匯入，因此未變更任何內容。請再試一次。</value>
+  </data>
+  <data name="DefinitionBundleItemCount" xml:space="preserve">
+    <value>檔案中沒有任何項目，或項目數量超過 Asura 單次可匯入的上限。</value>
+  </data>
+  <data name="DefinitionBundleItemsExist" xml:space="preserve">
+    <value>部分項目已存在，因此未匯入任何內容。</value>
+  </data>
+  <data name="DefinitionBundleKubernetesDetached" xml:space="preserve">
+    <value>已停用匯入的 Kubernetes 設定檔；受控憑證與可執行檔信任設定已中斷。連線前，請先檢視連結的檔案、明確指定的 Context 及憑證協助程式。</value>
+  </data>
+  <data name="DefinitionBundleLegacyDatabaseTarget" xml:space="preserve">
+    <value>無法檢查舊版資料庫連線目標是否可安全匯出。請先開啟該面板並重新連線後再匯出；本次未建立匯出檔案。</value>
+  </data>
+  <data name="DefinitionBundleLinkedScreenCaptured" xml:space="preserve">
+    <value>已將連結的本機畫面擷取為獨立快照。其資料庫工作階段需要重新連線，且不再隨原始已儲存畫面的更新而變動。</value>
+  </data>
+  <data name="DefinitionBundleMcpServerDisabled" xml:space="preserve">
+    <value>已停用匯入的 MCP 伺服器。開啟前，請先在「設定」中檢視其程式、引數、密鑰與允許的工具。</value>
+  </data>
+  <data name="DefinitionBundleModeRefused" xml:space="preserve">
+    <value>Asura 無法以該方式匯入此檔案。</value>
+  </data>
+  <data name="DefinitionBundleRouteDetached" xml:space="preserve">
+    <value>已中斷匯入路由的本機憑證繫結。使用前，請先在「設定」中新增其憑證。</value>
+  </data>
+  <data name="DefinitionBundleSetupChanged" xml:space="preserve">
+    <value>在您檢視匯入內容後，您的設定已發生變更。請重新匯入檔案以檢視變更。</value>
+  </data>
+  <data name="DefinitionBundleTooManyScreens" xml:space="preserve">
+    <value>此匯入會建立超過 Asura 上限數量的畫面。請減少單次匯入的工作區數量。</value>
+  </data>
+  <data name="DefinitionBundleUnknownFormat" xml:space="preserve">
+    <value>此檔案使用的格式無法由目前版本的 Asura 讀取。</value>
+  </data>
+  <data name="DefinitionBundleUnreadable" xml:space="preserve">
+    <value>Asura 無法讀取此檔案，檔案可能已損毀。</value>
+  </data>
+  <data name="DefinitionBundleWorkspaceNetworkingDisabled" xml:space="preserve">
+    <value>已停用匯入的工作區網路設定。啟用前，請先在「設定」中檢視所選連線與憑證。</value>
+  </data>
+  <data name="DefinitionBundlesUnavailable" xml:space="preserve">
+    <value>此版本的 Asura 不提供匯出與匯入功能。</value>
+  </data>
+  <data name="DefinitionDeleteDismissName" xml:space="preserve">
+    <value>關閉刪除通知</value>
+  </data>
+  <data name="DefinitionDeleteUndoHelp" xml:space="preserve">
+    <value>完整還原剛剛刪除的項目。</value>
+  </data>
+  <data name="DefinitionDeleteUndoName" xml:space="preserve">
+    <value>復原刪除</value>
+  </data>
+  <data name="DefinitionDeleteUndoNoticeHelp" xml:space="preserve">
+    <value>復原會完整還原已刪除的項目。</value>
+  </data>
+  <data name="DefinitionExportBadLocation" xml:space="preserve">
+    <value>Asura 無法儲存至該位置。請選擇其他檔案名稱或資料夾。</value>
+  </data>
+  <data name="DefinitionExportCanceled" xml:space="preserve">
+    <value>已取消匯出。</value>
+  </data>
+  <data name="DefinitionExportDone" xml:space="preserve">
+    <value>已匯出{count, plural, =0 { 0 個項目} other { # 個項目}}至「{file}」。</value>
+  </data>
+  <data name="DefinitionExportPrepareFailed" xml:space="preserve">
+    <value>Asura 無法準備匯出作業。請再試一次。</value>
+  </data>
+  <data name="DefinitionExportReconnectWarning" xml:space="preserve">
+    <value>{count, plural, other {此匯出中有 # 個舊版資料庫面板需要重新選擇連線}}，因為其已儲存的連線包含憑證。您在此電腦上已儲存的連線不會受到影響。</value>
+  </data>
+  <data name="DefinitionExportUnwritableValue" xml:space="preserve">
+    <value>您的設定中包含 Asura 無法寫入匯出檔案的值。</value>
+  </data>
+  <data name="DefinitionExportWriteFailed" xml:space="preserve">
+    <value>Asura 無法寫入匯出檔案。請確認您有權儲存至該資料夾，然後再試一次。</value>
+  </data>
+  <data name="DefinitionGraphAgentProviderMissing" xml:space="preserve">
+    <value>{item}的代理程式設定使用了已不存在的 AI 供應商。請選擇其他 AI 供應商後再重新儲存。</value>
+  </data>
+  <data name="DefinitionGraphAgentProviderOff" xml:space="preserve">
+    <value>{item}的代理程式設定使用了已關閉的 AI 供應商「{provider}」。請將其開啟，或選擇其他 AI 供應商。</value>
+  </data>
+  <data name="DefinitionGraphAiProviderDamaged" xml:space="preserve">
+    <value>有個已儲存的 AI 供應商已損毀且無法讀取。請在「設定 › AI 供應商」中將其移除後重新新增。</value>
+  </data>
+  <data name="DefinitionGraphAiProviderOrder" xml:space="preserve">
+    <value>AI 供應商「{first}」與「{second}」在清單中的位置相同。請移動其中一個後再重新儲存。</value>
+  </data>
+  <data name="DefinitionGraphFileProviderNeedsSsh" xml:space="preserve">
+    <value>{item}需要 SSH 連線，但目前使用的是{connection}。請選擇 SSH 連線後再重新儲存。</value>
+  </data>
+  <data name="DefinitionGraphHopNested" xml:space="preserve">
+    <value>{item}（其本身會經過另一台主機）</value>
+  </data>
+  <data name="DefinitionGraphHopNotSsh" xml:space="preserve">
+    <value>{item}（這並非 SSH 連線）</value>
+  </data>
+  <data name="DefinitionGraphHostHop" xml:space="preserve">
+    <value>{item}會經過{hop}。請選擇直接作為主機連線的 SSH 連線。</value>
+  </data>
+  <data name="DefinitionGraphKeymapBaseKind" xml:space="preserve">
+    <value>{item}只能以相同類型的按鍵對應為基礎，而「{keymap}」並非同一類型。請選擇其他基礎按鍵對應。</value>
+  </data>
+  <data name="DefinitionGraphKeymapBaseMissing" xml:space="preserve">
+    <value>{item}所依據的按鍵對應已不存在。請選擇其他基礎按鍵對應。</value>
+  </data>
+  <data name="DefinitionGraphKeymapCycle" xml:space="preserve">
+    <value>{item}無法直接或透過其他按鍵對應以自身為基礎。請選擇其他基礎按鍵對應。</value>
+  </data>
+  <data name="DefinitionGraphMissingConnection" xml:space="preserve">
+    <value>已不存在的連線</value>
+  </data>
+  <data name="DefinitionGraphMissingReference" xml:space="preserve">
+    <value>{item}使用了已不存在的{target}。請選擇其他{noun}後再重新儲存。</value>
+  </data>
+  <data name="DefinitionGraphOwnerMissing" xml:space="preserve">
+    <value>Asura 找不到使用此項目的{item}。請再試一次。如果問題持續發生，請重新啟動 Asura。</value>
+  </data>
+  <data name="DefinitionGraphScreenLayoutMissing" xml:space="preserve">
+    <value>{item}使用了已不存在的版面配置。請選擇其他版面配置。</value>
+  </data>
+  <data name="DefinitionGraphTabLayoutMissing" xml:space="preserve">
+    <value>{workspace}中的「{tab}」分頁使用了已不存在的版面配置。請選擇其他版面配置。</value>
+  </data>
+  <data name="DefinitionGraphTerminalNeedsKeymap" xml:space="preserve">
+    <value>{item}需要終端機按鍵對應。請選擇一個後再重新儲存。</value>
+  </data>
+  <data name="DefinitionGraphTunnelHop" xml:space="preserve">
+    <value>{item}透過{hop}建立通道。請選擇直接作為通道連線的 SSH 連線。</value>
+  </data>
+  <data name="DefinitionGraphUsesItself" xml:space="preserve">
+    <value>{item}無法使用自身。</value>
+  </data>
+  <data name="DefinitionGraphWouldBreak" xml:space="preserve">
+    <value>此變更會影響正在使用它的{item}。{reason}</value>
+  </data>
+  <data name="DefinitionImportBadLayout" xml:space="preserve">
+    <value>所選檔案包含過大或已損毀的版面配置。</value>
+  </data>
+  <data name="DefinitionImportBadLocation" xml:space="preserve">
+    <value>Asura 無法開啟該位置。請選擇其他檔案。</value>
+  </data>
+  <data name="DefinitionImportBlockedHint" xml:space="preserve">
+    <value>請修正阻擋匯入的問題，或選擇其他檔案。無法匯入此檔案。</value>
+  </data>
+  <data name="DefinitionImportCanceled" xml:space="preserve">
+    <value>已取消匯入。</value>
+  </data>
+  <data name="DefinitionImportCanceledUnchanged" xml:space="preserve">
+    <value>已取消匯入。未變更任何內容。</value>
+  </data>
+  <data name="DefinitionImportChooseFile" xml:space="preserve">
+    <value>選擇檔案…</value>
+  </data>
+  <data name="DefinitionImportCloseWorkspaces" xml:space="preserve">
+    <value>請關閉此匯入將會變更的工作區，然後再重新匯入。</value>
+  </data>
+  <data name="DefinitionImportCommandsHeading" xml:space="preserve">
+    <value>命令與連線</value>
+  </data>
+  <data name="DefinitionImportDefaultFileName" xml:space="preserve">
+    <value>Asura 設定</value>
+  </data>
+  <data name="DefinitionImportModeSubtitle" xml:space="preserve">
+    <value>選擇如何處理您已擁有的項目。Asura 會在變更任何內容前先檢查檔案。</value>
+  </data>
+  <data name="DefinitionImportModeTitle" xml:space="preserve">
+    <value>匯入設定</value>
+  </data>
+  <data name="DefinitionImportNeedsReview" xml:space="preserve">
+    <value>匯入前，請先檢視並核准此匯入項目中的命令與連線。</value>
+  </data>
+  <data name="DefinitionImportNoIssues" xml:space="preserve">
+    <value>未發現衝突或相容性問題。</value>
+  </data>
+  <data name="DefinitionImportNotAnExport" xml:space="preserve">
+    <value>所選檔案不是 Asura 設定匯出檔。</value>
+  </data>
+  <data name="DefinitionImportReadFailed" xml:space="preserve">
+    <value>Asura 無法讀取所選檔案。請確認檔案仍然存在，然後再試一次。</value>
+  </data>
+  <data name="DefinitionImportRefreshFailed" xml:space="preserve">
+    <value>您的設定已匯入，但 Asura 無法重新整理清單。</value>
+  </data>
+  <data name="DefinitionImportReplaceHint" xml:space="preserve">
+    <value>符合的項目將會一次全部取代。匯入內容絕不會包含密鑰值：AI 憑證將保持未指派狀態，且 AI 供應商與 MCP 伺服器在您檢視前會維持關閉。</value>
+  </data>
+  <data name="DefinitionImportReplaceMatching" xml:space="preserve">
+    <value>取代符合的項目</value>
+  </data>
+  <data name="DefinitionImportReplaceMatchingDescription" xml:space="preserve">
+    <value>在您檢視匯入內容後，系統會以匯入的項目取代您已擁有的項目。</value>
+  </data>
+  <data name="DefinitionImportResult" xml:space="preserve">
+    <value>{inserted, plural, =0 {{replaced, plural, =0 {未匯入任何項目} other {已取代 # 個項目}}} other {已匯入 # 個新項目{replaced, plural, =0 {} other {，並取代 # 個項目}}}}{outcome, select, reloaded {。} unavailable {，但 Asura 無法重新載入其設定。在 Asura 重新載入設定或重新啟動前，匯入的工作區將維持無法使用狀態。} failed {，但 Asura 無法重新載入其設定。} other {}}</value>
+  </data>
+  <data name="DefinitionImportReviewSubtitle" xml:space="preserve">
+    <value>Asura 已檢查檔案。尚未匯入任何內容。</value>
+  </data>
+  <data name="DefinitionImportReviewTitle" xml:space="preserve">
+    <value>檢視匯入內容</value>
+  </data>
+  <data name="DefinitionImportStopHint" xml:space="preserve">
+    <value>所有內容將會一次匯入，且您已擁有的項目會保持不變。AI 憑證將保持未指派狀態，且 AI 供應商與 MCP 伺服器在您檢視前會維持關閉。</value>
+  </data>
+  <data name="DefinitionImportStopOnConflicts" xml:space="preserve">
+    <value>遇到衝突時停止</value>
+  </data>
+  <data name="DefinitionImportStopOnConflictsDescription" xml:space="preserve">
+    <value>最安全。絕不會取代您已擁有的項目。</value>
+  </data>
+  <data name="DefinitionImportTrustConfirmation" xml:space="preserve">
+    <value>我已檢視並信任這些命令、映像檔、主機掛載與連線目的地。開啟匯入的工作區或面板可能會執行此程式碼或使用這些設定進行連線。</value>
+  </data>
+  <data name="DefinitionImportUnknownFormat" xml:space="preserve">
+    <value>所選檔案使用的格式無法由目前版本的 Asura 讀取。</value>
+  </data>
+  <data name="DefinitionImportWorkspacesAfterRestart" xml:space="preserve">
+    <value>{reason} 匯入的工作區將在 Asura 重新啟動後開啟。</value>
+  </data>
+  <data name="DefinitionIssueAiProviderDisabled" xml:space="preserve">
+    <value>AI 供應商已停用以供檢視</value>
+  </data>
+  <data name="DefinitionIssueBlocking" xml:space="preserve">
+    <value>阻擋</value>
+  </data>
+  <data name="DefinitionIssueDamagedFile" xml:space="preserve">
+    <value>檔案損毀</value>
+  </data>
+  <data name="DefinitionIssueDuplicateIdentity" xml:space="preserve">
+    <value>重複項目</value>
+  </data>
+  <data name="DefinitionIssueExistingIdentity" xml:space="preserve">
+    <value>項目已存在</value>
+  </data>
+  <data name="DefinitionIssueInvalidPayload" xml:space="preserve">
+    <value>項目損毀</value>
+  </data>
+  <data name="DefinitionIssueMcpDisabled" xml:space="preserve">
+    <value>MCP 伺服器已停用以供檢視</value>
+  </data>
+  <data name="DefinitionIssueMissingDependency" xml:space="preserve">
+    <value>缺少相依項目</value>
+  </data>
+  <data name="DefinitionIssueNotice" xml:space="preserve">
+    <value>提示</value>
+  </data>
+  <data name="DefinitionIssueUnsafePayload" xml:space="preserve">
+    <value>已拒絕不安全的內容</value>
+  </data>
+  <data name="DefinitionIssueUnsupportedKind" xml:space="preserve">
+    <value>不支援的項目類型</value>
+  </data>
+  <data name="DefinitionIssueUnsupportedSchema" xml:space="preserve">
+    <value>不支援的檔案版本</value>
+  </data>
+  <data name="DefinitionItemAgentPermissionsUnknown" xml:space="preserve">
+    <value>代理程式設定使用了此版本 Asura 無法辨識的權限。</value>
+  </data>
+  <data name="DefinitionItemBrowserDefaultUnusable" xml:space="preserve">
+    <value>預設瀏覽器設定檔包含此版本 Asura 無法使用的設定。</value>
+  </data>
+  <data name="DefinitionItemDamaged" xml:space="preserve">
+    <value>有個項目已損毀，無法讀取。</value>
+  </data>
+  <data name="DefinitionItemEnterName" xml:space="preserve">
+    <value>請輸入名稱。</value>
+  </data>
+  <data name="DefinitionItemHasSecret" xml:space="preserve">
+    <value>有個項目包含密鑰資料，Asura 絕不會匯入或匯出此類資料。</value>
+  </data>
+  <data name="DefinitionItemKeymapUnusable" xml:space="preserve">
+    <value>此按鍵對應包含此版本 Asura 無法使用的快捷鍵或基礎按鍵對應。</value>
+  </data>
+  <data name="DefinitionItemNamed" xml:space="preserve">
+    <value>{kind, select, connection {連線「{name}」} layout {版面配置「{name}」} screen {畫面「{name}」} workspace {工作區「{name}」} theme {佈景主題「{name}」} terminalProfile {終端機設定檔「{name}」} keymap {按鍵對應「{name}」} fileProvider {檔案提供者「{name}」} aiProvider {AI 供應商「{name}」} mcpServer {MCP 伺服器「{name}」} browserProfile {瀏覽器設定檔「{name}」} kubernetesConnection {Kubernetes 連線「{name}」} databaseConnection {資料庫連線「{name}」} quickTerminal {快速終端機設定「{name}」} route {路由「{name}」} networkSettings {網路設定「{name}」} other {項目「{name}」}}</value>
+  </data>
+  <data name="DefinitionItemNamedAtStart" xml:space="preserve">
+    <value>{kind, select, connection {連線「{name}」} layout {版面配置「{name}」} screen {畫面「{name}」} workspace {工作區「{name}」} theme {佈景主題「{name}」} terminalProfile {終端機設定檔「{name}」} keymap {按鍵對應「{name}」} fileProvider {檔案提供者「{name}」} aiProvider {AI 供應商「{name}」} mcpServer {MCP 伺服器「{name}」} browserProfile {瀏覽器設定檔「{name}」} kubernetesConnection {Kubernetes 連線「{name}」} databaseConnection {資料庫連線「{name}」} quickTerminal {快速終端機設定「{name}」} route {路由「{name}」} networkSettings {網路設定「{name}」} other {項目「{name}」}}</value>
+  </data>
+  <data name="DefinitionItemNeedsUpdate" xml:space="preserve">
+    <value>此版本的 Asura 無法讀取其中一個項目。請更新 Asura 後再試一次。</value>
+  </data>
+  <data name="DefinitionItemNoun" xml:space="preserve">
+    <value>{kind, select, connection {連線} layout {版面配置} screen {畫面} workspace {工作區} theme {佈景主題} terminalProfile {終端機設定檔} keymap {按鍵對應} fileProvider {檔案提供者} aiProvider {AI 供應商} mcpServer {MCP 伺服器} browserProfile {瀏覽器設定檔} kubernetesConnection {Kubernetes 連線} databaseConnection {資料庫連線} quickTerminal {快速終端機設定} route {路由} networkSettings {網路設定} other {項目}}</value>
+  </data>
+  <data name="DefinitionItemScreenIncomplete" xml:space="preserve">
+    <value>此畫面使用了無法使用的版面配置、面板或連線。</value>
+  </data>
+  <data name="DefinitionItemSettingsConflict" xml:space="preserve">
+    <value>部分設定互相衝突。請檢查後再重新儲存。</value>
+  </data>
+  <data name="DefinitionItemTerminalNeedsKeymap" xml:space="preserve">
+    <value>終端機設定檔需要一個按鍵對應。請選擇後再重新儲存。</value>
+  </data>
+  <data name="DefinitionItemThis" xml:space="preserve">
+    <value>{kind, select, connection {此連線} layout {此版面配置} screen {此畫面} workspace {此工作區} theme {此佈景主題} terminalProfile {此終端機設定檔} keymap {此按鍵對應} fileProvider {此檔案提供者} aiProvider {此 AI 供應商} mcpServer {此 MCP 伺服器} browserProfile {此瀏覽器設定檔} kubernetesConnection {此 Kubernetes 連線} databaseConnection {此資料庫連線} quickTerminal {此快速終端機設定} route {此路由} networkSettings {此網路設定} other {此項目}}</value>
+  </data>
+  <data name="DefinitionItemTooLarge" xml:space="preserve">
+    <value>有個項目過大，無法匯入或匯出。</value>
+  </data>
+  <data name="DefinitionItemUnknownSetting" xml:space="preserve">
+    <value>它使用了此版本 Asura 無法辨識的設定。</value>
+  </data>
+  <data name="DefinitionItemWithArticle" xml:space="preserve">
+    <value>{kind, select, connection {連線} layout {版面配置} screen {畫面} workspace {工作區} theme {佈景主題} terminalProfile {終端機設定檔} keymap {按鍵對應} fileProvider {檔案提供者} aiProvider {AI 供應商} mcpServer {MCP 伺服器} browserProfile {瀏覽器設定檔} kubernetesConnection {Kubernetes 連線} databaseConnection {資料庫連線} quickTerminal {快速終端機設定} route {路由} networkSettings {網路設定} other {項目}}</value>
+  </data>
+  <data name="DefinitionItemWithArticleAtStart" xml:space="preserve">
+    <value>{kind, select, connection {連線} layout {版面配置} screen {畫面} workspace {工作區} theme {佈景主題} terminalProfile {終端機設定檔} keymap {按鍵對應} fileProvider {檔案提供者} aiProvider {AI 供應商} mcpServer {MCP 伺服器} browserProfile {瀏覽器設定檔} kubernetesConnection {Kubernetes 連線} databaseConnection {資料庫連線} quickTerminal {快速終端機設定} route {路由} networkSettings {網路設定} other {項目}}</value>
+  </data>
+  <data name="DefinitionItemYoloNotSaved" xml:space="preserve">
+    <value>YOLO 模式僅適用於單次執行，無法儲存於代理程式原則中。</value>
+  </data>
+  <data name="DefinitionReviewAuthenticationAgent" xml:space="preserve">
+    <value>主機 SSH agent（可能會使用已載入的金鑰進行驗證）</value>
+  </data>
+  <data name="DefinitionReviewAuthenticationKey" xml:space="preserve">
+    <value>已儲存的私鑰參照 {reference}</value>
+  </data>
+  <data name="DefinitionReviewAuthenticationNone" xml:space="preserve">
+    <value>無已儲存的憑證</value>
+  </data>
+  <data name="DefinitionReviewAuthenticationPassword" xml:space="preserve">
+    <value>已儲存的密碼參照 {reference}</value>
+  </data>
+  <data name="DefinitionReviewAuthenticationUnknown" xml:space="preserve">
+    <value>未知的驗證方式</value>
+  </data>
+  <data name="DefinitionReviewBootsImage" xml:space="preserve">
+    <value>開啟此工作區將會從該映像檔啟動程式碼。</value>
+  </data>
+  <data name="DefinitionReviewBrowserStartupDetails" xml:space="preserve">
+    <value>面板：{panelId}；連線：{connection}
+目的地：{address}
+開啟此工作區或畫面時將會自動載入此位址，包含尚未選取的背景分頁。</value>
+  </data>
+  <data name="DefinitionReviewBrowserStartupHeading" xml:space="preserve">
+    <value>瀏覽器啟動 — {owner} / {panel}</value>
+  </data>
+  <data name="DefinitionReviewConnectionHeading" xml:space="preserve">
+    <value>連線權限與啟動 — {name}</value>
+  </data>
+  <data name="DefinitionReviewConnectionLine" xml:space="preserve">
+    <value>連線：{id}</value>
+  </data>
+  <data name="DefinitionReviewCredentialLine" xml:space="preserve">
+    <value>已儲存的憑證參照：{reference}</value>
+  </data>
+  <data name="DefinitionReviewDatabaseAutoConnectDetails" xml:space="preserve">
+    <value>目標／選項：{target}
+開啟此面板時將會自動連線；整合式驗證可能會使用此電腦的帳戶權限。</value>
+  </data>
+  <data name="DefinitionReviewDatabaseAutoConnectHeading" xml:space="preserve">
+    <value>資料庫自動連線 — {owner} / {panel}</value>
+  </data>
+  <data name="DefinitionReviewDatabaseConnects" xml:space="preserve">
+    <value>開啟資料庫面板時可能會自動連線。若有設定整合式驗證，將會使用此電腦的帳戶權限。</value>
+  </data>
+  <data name="DefinitionReviewDatabaseHeading" xml:space="preserve">
+    <value>資料庫連線 — {name}</value>
+  </data>
+  <data name="DefinitionReviewDatabaseReconnectDetails" xml:space="preserve">
+    <value>不會匯入裝置本機的機密連線目標。開啟工作區後請重新選擇此資料庫連線。此匯入的面板不會存取任何已儲存的資料庫或 SSH 憑證。</value>
+  </data>
+  <data name="DefinitionReviewDatabaseReconnectHeading" xml:space="preserve">
+    <value>需要重新連線資料庫 — {owner} / {panel}</value>
+  </data>
+  <data name="DefinitionReviewDriverLine" xml:space="preserve">
+    <value>驅動程式：{driver}</value>
+  </data>
+  <data name="DefinitionReviewEndpointLine" xml:space="preserve">
+    <value>端點：{endpoint}；驗證方式：{authentication}</value>
+  </data>
+  <data name="DefinitionReviewEndpointLocal" xml:space="preserve">
+    <value>本機 Shell {shell}</value>
+  </data>
+  <data name="DefinitionReviewEnvironmentLine" xml:space="preserve">
+    <value>環境變數：{name}={value}</value>
+  </data>
+  <data name="DefinitionReviewGuestImageLine" xml:space="preserve">
+    <value>客體映像檔：{image}</value>
+  </data>
+  <data name="DefinitionReviewInlineSshEndpointLine" xml:space="preserve">
+    <value>內嵌 SSH 端點：{endpoint}；驗證方式：{authentication}</value>
+  </data>
+  <data name="DefinitionReviewIsolatedHeading" xml:space="preserve">
+    <value>隔離工作區 — {name}</value>
+  </data>
+  <data name="DefinitionReviewKubernetesDetails" xml:space="preserve">
+    <value>Context：{context}
+設定檔：{configuration}
+匯入的設定檔會維持停用狀態。連線前請先檢視憑證可執行檔與本機檔案存取權限。</value>
+  </data>
+  <data name="DefinitionReviewKubernetesHeading" xml:space="preserve">
+    <value>Kubernetes 連線 — {name}</value>
+  </data>
+  <data name="DefinitionReviewKubernetesManagedConfiguration" xml:space="preserve">
+    <value>必須提供受控設定</value>
+  </data>
+  <data name="DefinitionReviewLocalConnection" xml:space="preserve">
+    <value>本機</value>
+  </data>
+  <data name="DefinitionReviewMountReadOnly" xml:space="preserve">
+    <value>唯讀主機掛載：{hostPath} → {guestPath}</value>
+  </data>
+  <data name="DefinitionReviewMountWritable" xml:space="preserve">
+    <value>【可寫入】主機掛載：{hostPath} → {guestPath}</value>
+  </data>
+  <data name="DefinitionReviewPanelStartupDetails" xml:space="preserve">
+    <value>面板：{panelId}；連線：{connection}
+自動執行：
+{commands}</value>
+  </data>
+  <data name="DefinitionReviewPanelStartupHeading" xml:space="preserve">
+    <value>面板啟動 — {owner} / {panel}</value>
+  </data>
+  <data name="DefinitionReviewRunsLine" xml:space="preserve">
+    <value>自動執行：{command}</value>
+  </data>
+  <data name="DefinitionReviewScreenCopyDetails" xml:space="preserve">
+    <value>此匯入項目使用獨立的已儲存畫面複本，已與原始畫面的後續更新分離。該複本保留其畫面專用的代理程式原則與版面配置，但其裝置本機的資料庫工作階段需要重新連線；原始已儲存畫面不會受到影響。</value>
+  </data>
+  <data name="DefinitionReviewScreenSnapshotDetails" xml:space="preserve">
+    <value>此匯入項目將成為工作區本機快照，已與所連結已儲存畫面的後續更新分離。其裝置本機的資料庫工作階段需要重新連線；原始已儲存畫面不會受到影響。</value>
+  </data>
+  <data name="DefinitionReviewScreenSnapshotHeading" xml:space="preserve">
+    <value>本機畫面快照 — {workspace} / {screen}</value>
+  </data>
+  <data name="DefinitionReviewSshEndpointLine" xml:space="preserve">
+    <value>SSH 端點：{endpoint}；驗證方式：{authentication}</value>
+  </data>
+  <data name="DefinitionReviewSshRouteLine" xml:space="preserve">
+    <value>使用已儲存的 SSH 路由：{route}</value>
+  </data>
+  <data name="DefinitionReviewSystemDefaultShell" xml:space="preserve">
+    <value>（系統預設）</value>
+  </data>
+  <data name="DefinitionReviewTargetLine" xml:space="preserve">
+    <value>目標／選項：{target}</value>
+  </data>
+  <data name="DefinitionStillUsedFrom" xml:space="preserve">
+    <value>「{target}」仍被{owner}使用中。請先將它從「{ownerName}」移除後再刪除。</value>
+  </data>
+  <data name="DefinitionStillUsedThere" xml:space="preserve">
+    <value>「{target}」仍被{owner}使用中。請先從該處移除後再刪除。</value>
+  </data>
+  <data name="DefinitionStoreAlreadyExists" xml:space="preserve">
+    <value>該項目已存在。請重新開啟後再試一次。</value>
+  </data>
+  <data name="DefinitionStoreDeleteCanceled" xml:space="preserve">
+    <value>已取消刪除。</value>
+  </data>
+  <data name="DefinitionStoreDeleteFailed" xml:space="preserve">
+    <value>Asura 無法刪除該項目。請再試一次。</value>
+  </data>
+  <data name="DefinitionStoreDeleteFailedReopen" xml:space="preserve">
+    <value>Asura 無法刪除該項目。請重新開啟後再試一次。</value>
+  </data>
+  <data name="DefinitionStoreDependenciesCorrupt" xml:space="preserve">
+    <value>已儲存的相依性中繼資料已損毀。</value>
+  </data>
+  <data name="DefinitionStoreGraphSaveCanceled" xml:space="preserve">
+    <value>已取消儲存版面配置及其相關項目，並已復原變更。</value>
+  </data>
+  <data name="DefinitionStoreItemDamaged" xml:space="preserve">
+    <value>有個已儲存的項目已損毀，無法讀取。</value>
+  </data>
+  <data name="DefinitionStoreLayoutSaveCanceled" xml:space="preserve">
+    <value>已取消儲存版面配置，並已復原變更。</value>
+  </data>
+  <data name="DefinitionStoreLayoutSaveFailed" xml:space="preserve">
+    <value>Asura 無法儲存此版面配置。請再試一次。</value>
+  </data>
+  <data name="DefinitionStoreLayoutUnwritable" xml:space="preserve">
+    <value>此版本的 Asura 無法儲存此版面配置。</value>
+  </data>
+  <data name="DefinitionStoreLoadCanceled" xml:space="preserve">
+    <value>已取消載入。</value>
+  </data>
+  <data name="DefinitionStoreReadFailed" xml:space="preserve">
+    <value>Asura 無法讀取其已儲存的設定。請再試一次。</value>
+  </data>
+  <data name="DefinitionStoreSaveCanceled" xml:space="preserve">
+    <value>已取消儲存。</value>
+  </data>
+  <data name="DefinitionStoreSaveFailed" xml:space="preserve">
+    <value>Asura 無法儲存變更。請再試一次。</value>
+  </data>
+  <data name="DefinitionStoreSaveFailedReopen" xml:space="preserve">
+    <value>Asura 無法儲存變更。請重新開啟後再試一次。</value>
+  </data>
+  <data name="DefinitionStoreScreenUnwritable" xml:space="preserve">
+    <value>此版本的 Asura 無法儲存使用此版面配置的其中一個畫面。</value>
+  </data>
+  <data name="DefinitionStoreUnsupportedKind" xml:space="preserve">
+    <value>Asura 無法儲存此類型的項目。</value>
+  </data>
+  <data name="DefinitionStoreVersionCantSave" xml:space="preserve">
+    <value>此版本的 Asura 無法儲存此項目。</value>
+  </data>
+  <data name="DefinitionThisStillUsedFrom" xml:space="preserve">
+    <value>{item}仍被{owner}使用中。請先將它從「{ownerName}」移除後再刪除。</value>
+  </data>
+  <data name="DefinitionThisStillUsedThere" xml:space="preserve">
+    <value>{item}仍被{owner}使用中。請先從該處移除後再刪除。</value>
+  </data>
+  <data name="DeleteChangedMeanwhile" xml:space="preserve">
+    <value>「{name}」在刪除前已發生變更。</value>
+  </data>
+  <data name="DeleteUndoAlreadyRestoring" xml:space="preserve">
+    <value>已刪除的項目正在還原中。</value>
+  </data>
+  <data name="DeleteUndoConnectionGone" xml:space="preserve">
+    <value>該連線已不存在。</value>
+  </data>
+  <data name="DeleteUndoDeleted" xml:space="preserve">
+    <value>已刪除「{name}」。</value>
+  </data>
+  <data name="DeleteUndoIsolateKept" xml:space="preserve">
+    <value>其隔離環境與已安裝套件仍會保留；請使用平台執行階段移除它們。</value>
+  </data>
+  <data name="DeleteUndoNothing" xml:space="preserve">
+    <value>沒有可復原的刪除動作。</value>
+  </data>
+  <data name="DeleteUndoRestoreCanceled" xml:space="preserve">
+    <value>已取消還原「{name}」。請再試一次，或關閉此復原通知。</value>
+  </data>
+  <data name="DeleteUndoRestoreFailed" xml:space="preserve">
+    <value>Asura 無法還原「{name}」。請再試一次，或關閉此復原通知。</value>
+  </data>
+  <data name="DeleteUndoRestored" xml:space="preserve">
+    <value>已還原「{name}」。</value>
+  </data>
+  <data name="DeleteUndoRestoring" xml:space="preserve">
+    <value>正在還原「{name}」…</value>
+  </data>
+  <data name="DeleteUndoTabsKeepRunning" xml:space="preserve">
+    <value>其開啟的分頁將會持續執行直到關閉為止。</value>
+  </data>
+  <data name="DeleteUndoWorkspaceGone" xml:space="preserve">
+    <value>該工作區已不存在。</value>
+  </data>
+  <data name="DeleteWaitForRestore" xml:space="preserve">
+    <value>請等待前一個項目還原完成後，再刪除其他項目。</value>
+  </data>
+  <data name="DraggedItemName" xml:space="preserve">
+    <value>拖曳的項目</value>
+  </data>
+  <data name="EditSessionNotEditable" xml:space="preserve">
+    <value>此項目無法在此編輯。</value>
+  </data>
+  <data name="EditSessionNothingChosen" xml:space="preserve">
+    <value>請選擇要編輯的工作區或已儲存畫面。</value>
+  </data>
+  <data name="EditSessionScreenGone" xml:space="preserve">
+    <value>該已儲存畫面已不存在。</value>
+  </data>
+  <data name="EditorTitleEditSavedScreen" xml:space="preserve">
+    <value>編輯已儲存畫面</value>
+  </data>
+  <data name="EditorTitleLayout" xml:space="preserve">
+    <value>版面配置</value>
+  </data>
+  <data name="EditorTitleLayoutDesigner" xml:space="preserve">
+    <value>版面配置設計工具</value>
+  </data>
+  <data name="EditorTitleNewLayout" xml:space="preserve">
+    <value>新增版面配置</value>
+  </data>
+  <data name="EditorTitleNewWorkspace" xml:space="preserve">
+    <value>新增工作區</value>
+  </data>
+  <data name="EditorTitleWorkspace" xml:space="preserve">
+    <value>工作區</value>
+  </data>
+  <data name="EditorTitleWorkspaceSettings" xml:space="preserve">
+    <value>工作區設定</value>
+  </data>
+  <data name="EncryptionChangeFailed" xml:space="preserve">
+    <value>Asura 無法變更應用程式加密設定。您的資料未受到影響。請再試一次。</value>
+  </data>
+  <data name="EncryptionDecrypting" xml:space="preserve">
+    <value>正在解密設定資料庫…</value>
+  </data>
+  <data name="EncryptionEncrypting" xml:space="preserve">
+    <value>正在加密設定資料庫…</value>
+  </data>
+  <data name="EncryptionKeysKeptIn" xml:space="preserve">
+    <value>加密金鑰會儲存在 {store} 中，絕不會與資料存放在一起。</value>
+  </data>
+  <data name="EncryptionNeedsPin" xml:space="preserve">
+    <value>請先在「保護啟動」下方輸入您目前的 PIN 碼：新的金鑰將會以該 PIN 碼封裝保護。</value>
+  </data>
+  <data name="EncryptionUnavailable" xml:space="preserve">
+    <value>此版本的 Asura 不提供應用程式加密功能。</value>
+  </data>
+  <data name="EncryptionVaultKeys" xml:space="preserve">
+    <value>您的保存庫密碼片語會保護加密金鑰。此工作區需要啟用啟動保護與加密功能。</value>
+  </data>
+  <data name="ErrorNoticeDismiss" xml:space="preserve">
+    <value>關閉錯誤通知</value>
+  </data>
+  <data name="FailureAiProviderEditor" xml:space="preserve">
+    <value>Asura 無法開啟或儲存 AI 供應商。請再試一次。</value>
+  </data>
+  <data name="FailureBrowserNavigation" xml:space="preserve">
+    <value>瀏覽器目前無法執行該動作。請等待頁面載入完成後再試一次。</value>
+  </data>
+  <data name="FailureCommand" xml:space="preserve">
+    <value>Asura 無法完成該命令。請再試一次。</value>
+  </data>
+  <data name="FailureConnectionEditor" xml:space="preserve">
+    <value>Asura 無法完成連線編輯。請檢查連線設定後再試一次。</value>
+  </data>
+  <data name="FailureFileGone" xml:space="preserve">
+    <value>該檔案或資料夾已不存在。請重新選擇。</value>
+  </data>
+  <data name="FailureFileIo" xml:space="preserve">
+    <value>無法讀取或寫入檔案。請確認磁碟可用後再試一次。</value>
+  </data>
+  <data name="FailureFileTransfer" xml:space="preserve">
+    <value>Asura 無法將傳輸作業排入佇列。請檢查目的地，然後再試一次。</value>
+  </data>
+  <data name="FailureMcpServerEditor" xml:space="preserve">
+    <value>Asura 無法開啟或儲存 MCP 伺服器。請再試一次。</value>
+  </data>
+  <data name="FailureNoPermission" xml:space="preserve">
+    <value>Asura 沒有使用該檔案的權限。請選擇其他位置，或檢查檔案權限。</value>
+  </data>
+  <data name="FailureNotUtf8" xml:space="preserve">
+    <value>該檔案不是 UTF-8 文字。</value>
+  </data>
+  <data name="FailurePanelConnection" xml:space="preserve">
+    <value>Asura 無法將面板切換至該連線。請從面板的連線選單中重新選擇連線。</value>
+  </data>
+  <data name="FailurePathTooLong" xml:space="preserve">
+    <value>檔案路徑過長。請選擇路徑較短的位置。</value>
+  </data>
+  <data name="FailureSavedScreenEditor" xml:space="preserve">
+    <value>Asura 無法開啟該畫面。請再試一次。</value>
+  </data>
+  <data name="FailureUnexpected" xml:space="preserve">
+    <value>發生未預期的錯誤。請再試一次。</value>
+  </data>
+  <data name="FailureWorkspaceSave" xml:space="preserve">
+    <value>Asura 無法儲存工作區。請檢查其設定，然後再儲存一次。</value>
+  </data>
+  <data name="HistoryChangeAlreadyRunning" xml:space="preserve">
+    <value>另一個工作階段記錄變更已在執行中。</value>
+  </data>
+  <data name="HistoryExportCanceled" xml:space="preserve">
+    <value>已取消匯出工作階段記錄。</value>
+  </data>
+  <data name="HistoryExportCleanupFailed" xml:space="preserve">
+    <value>工作階段記錄未能匯出，且您選擇的資料夾中留有暫存檔。請將其刪除後再試一次。</value>
+  </data>
+  <data name="HistoryExportDamaged" xml:space="preserve">
+    <value>由於有記錄受損，無法匯出工作階段記錄。</value>
+  </data>
+  <data name="HistoryExportDone" xml:space="preserve">
+    <value>已將 {count, plural, =0 {0 筆工作階段記錄} other {# 筆工作階段記錄}} 匯出至「{file}」。</value>
+  </data>
+  <data name="HistoryExportFailed" xml:space="preserve">
+    <value>無法匯出工作階段記錄。請選擇其他目的地後再試一次。</value>
+  </data>
+  <data name="HistoryExportLocalOnly" xml:space="preserve">
+    <value>工作階段記錄必須匯出至本機檔案系統路徑。</value>
+  </data>
+  <data name="HistoryExportNothing" xml:space="preserve">
+    <value>沒有可匯出的工作階段記錄。</value>
+  </data>
+  <data name="HistoryExportPreparing" xml:space="preserve">
+    <value>正在準備僅含中繼資料的記錄匯出…</value>
+  </data>
+  <data name="HistoryExportPrivacyNote" xml:space="preserve">
+    <value>匯出的記錄僅包含名稱、時間與類似的詳細資訊，不會包含終端機指令與輸出內容。</value>
+  </data>
+  <data name="HistoryExportTooMany" xml:space="preserve">
+    <value>工作階段記錄數量超出單次匯出的上限。</value>
+  </data>
+  <data name="HistoryExportUnavailable" xml:space="preserve">
+    <value>無法使用工作階段記錄匯出功能。</value>
+  </data>
+  <data name="HistoryFileCleanupFailed" xml:space="preserve">
+    <value>匯出未完成，且 Asura 無法移除暫存檔「{file}」。請從您選擇的資料夾中將其刪除，然後再試一次。</value>
+  </data>
+  <data name="HistoryFileExportCanceled" xml:space="preserve">
+    <value>工作階段記錄匯出已取消。</value>
+  </data>
+  <data name="HistoryFileSaveFailed" xml:space="preserve">
+    <value>Asura 無法儲存記錄檔。請選擇其他位置，然後再試一次。</value>
+  </data>
+  <data name="HistoryInProgress" xml:space="preserve">
+    <value>進行中</value>
+  </data>
+  <data name="HistoryOutcomeActive" xml:space="preserve">
+    <value>使用中</value>
+  </data>
+  <data name="HistoryOutcomeCanceled" xml:space="preserve">
+    <value>已取消</value>
+  </data>
+  <data name="HistoryOutcomeClosed" xml:space="preserve">
+    <value>已關閉</value>
+  </data>
+  <data name="HistoryOutcomeFailed" xml:space="preserve">
+    <value>失敗</value>
+  </data>
+  <data name="HistoryOutcomeForceTerminated" xml:space="preserve">
+    <value>已強制終止</value>
+  </data>
+  <data name="HistoryOutcomeInterrupted" xml:space="preserve">
+    <value>已中斷</value>
+  </data>
+  <data name="HistoryPersistenceFailed" xml:space="preserve">
+    <value>Asura 無法完成儲存最近記錄。請再試一次。</value>
+  </data>
+  <data name="HistoryPersistenceWaitCanceled" xml:space="preserve">
+    <value>已取消等待儲存最近的工作階段。</value>
+  </data>
+  <data name="HistoryPickerFileType" xml:space="preserve">
+    <value>Asura 工作階段記錄</value>
+  </data>
+  <data name="HistoryReconcileCanceled" xml:space="preserve">
+    <value>已取消協調已中斷的最近工作階段。</value>
+  </data>
+  <data name="HistoryReopenAvailable" xml:space="preserve">
+    <value>重新開啟會以目前儲存的狀態開啟工作區或畫面。記錄僅保留名稱與時間，不保留畫面上的內容。</value>
+  </data>
+  <data name="HistoryReopenUnavailable" xml:space="preserve">
+    <value>該工作階段所屬的工作區或畫面已不存在，或無法在此電腦上使用。其詳細資訊仍會保留於此供檢視。</value>
+  </data>
+  <data name="HistoryResultCountMatched" xml:space="preserve">
+    <value>{count, number} 筆符合</value>
+  </data>
+  <data name="HistoryResultCountRetained" xml:space="preserve">
+    <value>{count, number} 筆已保留</value>
+  </data>
+  <data name="HistoryRetentionChangedElsewhere" xml:space="preserve">
+    <value>記錄隱私權設定已在別處變更；已重新載入目前的原則。</value>
+  </data>
+  <data name="HistoryRetentionCustom" xml:space="preserve">
+    <value>自訂 · {entries, number} 筆 / {days} 天</value>
+  </data>
+  <data name="HistoryRetentionCustomDescription" xml:space="preserve">
+    <value>最多保留 {entries, number} 筆記錄，最長保留 {days} 天。</value>
+  </data>
+  <data name="HistoryRetentionDisabledSummary" xml:space="preserve">
+    <value>工作階段記錄已停用；新開啟的工作階段將不會保留。</value>
+  </data>
+  <data name="HistoryRetentionExtended" xml:space="preserve">
+    <value>延伸 · 500 筆 / 90 天</value>
+  </data>
+  <data name="HistoryRetentionExtendedDescription" xml:space="preserve">
+    <value>最多保留 500 筆記錄，最長保留 90 天。</value>
+  </data>
+  <data name="HistoryRetentionLoading" xml:space="preserve">
+    <value>正在載入本機記錄隱私權設定…</value>
+  </data>
+  <data name="HistoryRetentionMaximum" xml:space="preserve">
+    <value>最大 · 1,000 筆 / 365 天</value>
+  </data>
+  <data name="HistoryRetentionMaximumDescription" xml:space="preserve">
+    <value>最多保留 1,000 筆記錄，最長保留 365 天。</value>
+  </data>
+  <data name="HistoryRetentionOffDescription" xml:space="preserve">
+    <value>不保留工作階段中繼資料。現有記錄將會被移除。</value>
+  </data>
+  <data name="HistoryRetentionPrivate" xml:space="preserve">
+    <value>隱私 · 20 筆 / 7 天</value>
+  </data>
+  <data name="HistoryRetentionPrivateDescription" xml:space="preserve">
+    <value>最多保留 20 筆記錄，最長保留 7 天。</value>
+  </data>
+  <data name="HistoryRetentionSaveCanceled" xml:space="preserve">
+    <value>已取消儲存最近工作階段的保留設定。</value>
+  </data>
+  <data name="HistoryRetentionSaveFailed" xml:space="preserve">
+    <value>Asura 無法儲存記錄隱私權設定。請再試一次。</value>
+  </data>
+  <data name="HistoryRetentionSaved" xml:space="preserve">
+    <value>已儲存記錄隱私權設定。</value>
+  </data>
+  <data name="HistoryRetentionSavedPruned" xml:space="preserve">
+    <value>已儲存記錄隱私權設定；已移除 {count, plural, other {# 筆保留的記錄}}。</value>
+  </data>
+  <data name="HistoryRetentionSettingsUnavailable" xml:space="preserve">
+    <value>無法使用最近工作階段的保留設定。</value>
+  </data>
+  <data name="HistoryRetentionStandard" xml:space="preserve">
+    <value>標準 · 100 筆 / 30 天</value>
+  </data>
+  <data name="HistoryRetentionStandardDescription" xml:space="preserve">
+    <value>最多保留 100 筆記錄，最長保留 30 天。</value>
+  </data>
+  <data name="HistoryRetentionSummary" xml:space="preserve">
+    <value>本機中繼資料保留：最多 {entries, number} 筆記錄，保留 {days} 天。</value>
+  </data>
+  <data name="HistoryRetentionUnavailable" xml:space="preserve">
+    <value>無法使用記錄隱私權設定 ({code})。</value>
+  </data>
+  <data name="HistorySaveListFailed" xml:space="preserve">
+    <value>Asura 無法儲存最近的工作階段清單。{reason}</value>
+  </data>
+  <data name="HistorySearchNoMatch" xml:space="preserve">
+    <value>沒有符合「{query}」的已保留工作階段。</value>
+  </data>
+  <data name="HistorySourceConnection" xml:space="preserve">
+    <value>連線</value>
+  </data>
+  <data name="HistorySourceScreen" xml:space="preserve">
+    <value>畫面</value>
+  </data>
+  <data name="HistorySourceWorkspace" xml:space="preserve">
+    <value>工作區</value>
+  </data>
+  <data name="HistoryStatusDisabled" xml:space="preserve">
+    <value>本機隱私權設定中已停用工作階段記錄。</value>
+  </data>
+  <data name="HistoryStatusEmpty" xml:space="preserve">
+    <value>您開啟的工作階段會顯示於此，但不會儲存終端機內容或指令。</value>
+  </data>
+  <data name="HistoryStatusListed" xml:space="preserve">
+    <value>最近的工作階段僅保留名稱、時間與類似的詳細資訊，不會儲存終端機指令與輸出內容。</value>
+  </data>
+  <data name="HistoryTemporarilyUnavailable" xml:space="preserve">
+    <value>暫時無法取得最近工作階段的中繼資料 ({code})。</value>
+  </data>
+  <data name="HistoryUnavailable" xml:space="preserve">
+    <value>無法取得最近工作階段的中繼資料 ({code})。</value>
+  </data>
+  <data name="HostRefusedCanceled" xml:space="preserve">
+    <value>操作已取消。</value>
+  </data>
+  <data name="HostRefusedChangedMeanwhile" xml:space="preserve">
+    <value>Asura 處理期間工作區已變更。請再試一次。</value>
+  </data>
+  <data name="HostRefusedDeadline" xml:space="preserve">
+    <value>操作未能在時限內完成。請再試一次。</value>
+  </data>
+  <data name="HostRefusedInUse" xml:space="preserve">
+    <value>其他項目正在使用工作區的該部分。請稍後再試一次。</value>
+  </data>
+  <data name="HostRefusedNoLongerOpen" xml:space="preserve">
+    <value>工作區的部分內容已關閉。請確認目前開啟的項目，然後再試一次。</value>
+  </data>
+  <data name="HostRefusedUnsupported" xml:space="preserve">
+    <value>工作區無法進行該變更。</value>
+  </data>
+  <data name="ImageFitName" xml:space="preserve">
+    <value>使影像符合預覽區域大小</value>
+  </data>
+  <data name="ImageFitTooltip" xml:space="preserve">
+    <value>符合預覽區域大小</value>
+  </data>
+  <data name="ImageRotateLeft" xml:space="preserve">
+    <value>向左旋轉</value>
+  </data>
+  <data name="ImageRotateRight" xml:space="preserve">
+    <value>向右旋轉</value>
+  </data>
+  <data name="ImageZoomIn" xml:space="preserve">
+    <value>放大</value>
+  </data>
+  <data name="ImageZoomOut" xml:space="preserve">
+    <value>縮小</value>
+  </data>
+  <data name="KeySequenceSendFailed" xml:space="preserve">
+    <value>Asura 無法將該快速鍵傳送至面板。請再試一次。</value>
+  </data>
+  <data name="KeySequenceStatusName" xml:space="preserve">
+    <value>應用程式按鍵序列狀態</value>
+  </data>
+  <data name="KeySequenceUnbound" xml:space="preserve">
+    <value>應用程式前置鍵之後未繫結該按鍵。</value>
+  </data>
+  <data name="KeySequenceWaiting" xml:space="preserve">
+    <value>{prefix} — 正在等待指令 · {profile}</value>
+  </data>
+  <data name="KindBadgeLocal" xml:space="preserve">
+    <value>本機</value>
+  </data>
+  <data name="KindBadgeNewPanel" xml:space="preserve">
+    <value>新面板</value>
+  </data>
+  <data name="KubernetesDiscardMessage" xml:space="preserve">
+    <value>{count, plural, other {# 個 Kubernetes 面板中未儲存的資訊清單編輯將會遺失。}}</value>
+  </data>
+  <data name="KubernetesDiscardTitle" xml:space="preserve">
+    <value>要捨棄 Kubernetes 資訊清單編輯嗎？</value>
+  </data>
+  <data name="LauncherAddConnection" xml:space="preserve">
+    <value>新增連線…</value>
+  </data>
+  <data name="LauncherCloseName" xml:space="preserve">
+    <value>關閉新分頁或工作階段啟動器</value>
+  </data>
+  <data name="LauncherCloseTooltip" xml:space="preserve">
+    <value>關閉啟動器</value>
+  </data>
+  <data name="LauncherDefaultTerminal" xml:space="preserve">
+    <value>預設終端機</value>
+  </data>
+  <data name="LauncherGettingStartedName" xml:space="preserve">
+    <value>開始使用</value>
+  </data>
+  <data name="LauncherGettingStartedStatusName" xml:space="preserve">
+    <value>開始使用狀態</value>
+  </data>
+  <data name="LauncherHistoryFilterHelp" xml:space="preserve">
+    <value>比對標題、來源、類型、結果或工作階段 ID。</value>
+  </data>
+  <data name="LauncherHistoryFilterName" xml:space="preserve">
+    <value>篩選工作階段記錄</value>
+  </data>
+  <data name="LauncherHistoryFilterTooltip" xml:space="preserve">
+    <value>依標題、來源、類型、結果或工作階段 ID 篩選</value>
+  </data>
+  <data name="LauncherHistoryFilterWatermark" xml:space="preserve">
+    <value>篩選記錄</value>
+  </data>
+  <data name="LauncherLayoutDesigner" xml:space="preserve">
+    <value>版面配置設計工具…</value>
+  </data>
+  <data name="LauncherManageConnections" xml:space="preserve">
+    <value>管理連線…</value>
+  </data>
+  <data name="LauncherNoHistoryResults" xml:space="preserve">
+    <value>沒有記錄結果</value>
+  </data>
+  <data name="LauncherNoSavedWorkspaces" xml:space="preserve">
+    <value>尚無已儲存的工作區。</value>
+  </data>
+  <data name="LauncherOpenSavedScreenName" xml:space="preserve">
+    <value>在分頁中開啟已儲存的畫面 {name}</value>
+  </data>
+  <data name="LauncherReopenSessionName" xml:space="preserve">
+    <value>重新開啟工作階段 {title}</value>
+  </data>
+  <data name="LauncherSavedConnectionsHeading" xml:space="preserve">
+    <value>已儲存的連線</value>
+  </data>
+  <data name="LauncherSavedScreensHeading" xml:space="preserve">
+    <value>已儲存的畫面</value>
+  </data>
+  <data name="LauncherSavedWorkspacesName" xml:space="preserve">
+    <value>已儲存的工作區</value>
+  </data>
+  <data name="LauncherSearchName" xml:space="preserve">
+    <value>搜尋指令、連線、畫面、工作區與工作階段記錄</value>
+  </data>
+  <data name="LauncherSearchPrompt" xml:space="preserve">
+    <value>搜尋…</value>
+  </data>
+  <data name="LauncherSecurePasswordStorage" xml:space="preserve">
+    <value>安全密碼儲存空間</value>
+  </data>
+  <data name="LauncherSetupCheckFailed" xml:space="preserve">
+    <value>設定檢查失敗</value>
+  </data>
+  <data name="LauncherStartSomethingNew" xml:space="preserve">
+    <value>開始新項目</value>
+  </data>
+  <data name="LauncherWorkspacesHeading" xml:space="preserve">
+    <value>工作區</value>
+  </data>
+  <data name="LockBiometricReason" xml:space="preserve">
+    <value>解鎖 Asura</value>
+  </data>
+  <data name="LockEnrollAction" xml:space="preserve">
+    <value>建立加密保險庫</value>
+  </data>
+  <data name="LockEnrollHeading" xml:space="preserve">
+    <value>保護您的本機保險庫</value>
+  </data>
+  <data name="LockEnrollPrompt" xml:space="preserve">
+    <value>Asura 無法存取 {store}。請選擇至少 {length, number} 個字元的密語來加密此工作區的憑證。若遺失密語，憑證將無法復原。</value>
+  </data>
+  <data name="LockHeading" xml:space="preserve">
+    <value>Asura 已鎖定</value>
+  </data>
+  <data name="LockPassphraseLabel" xml:space="preserve">
+    <value>保險庫密語</value>
+  </data>
+  <data name="LockPassphraseMismatch" xml:space="preserve">
+    <value>兩次輸入的密語不相符。</value>
+  </data>
+  <data name="LockPassphrasePrompt" xml:space="preserve">
+    <value>請輸入您的密語以解鎖本機保險庫。</value>
+  </data>
+  <data name="LockPinLabel" xml:space="preserve">
+    <value>解鎖 PIN 碼</value>
+  </data>
+  <data name="LockPinMismatch" xml:space="preserve">
+    <value>兩次輸入的 PIN 碼不相符。</value>
+  </data>
+  <data name="LockPinPrompt" xml:space="preserve">
+    <value>請輸入您的 PIN 碼以繼續。</value>
+  </data>
+  <data name="LockPinRefused" xml:space="preserve">
+    <value>該 PIN 碼未獲接受。</value>
+  </data>
+  <data name="LockRepeatPassphraseName" xml:space="preserve">
+    <value>再次輸入保險庫密語</value>
+  </data>
+  <data name="LockRepeatPassphraseWatermark" xml:space="preserve">
+    <value>再次輸入密語</value>
+  </data>
+  <data name="LockRetryWait" xml:space="preserve">
+    <value>請等待 {seconds, number} 秒後再嘗試。</value>
+  </data>
+  <data name="LockTimeoutFifteenMinutes" xml:space="preserve">
+    <value>15 分鐘後</value>
+  </data>
+  <data name="LockTimeoutFiveMinutes" xml:space="preserve">
+    <value>5 分鐘後</value>
+  </data>
+  <data name="LockTimeoutNever" xml:space="preserve">
+    <value>永不</value>
+  </data>
+  <data name="LockTimeoutOneHour" xml:space="preserve">
+    <value>1 小時後</value>
+  </data>
+  <data name="LockTimeoutOneMinute" xml:space="preserve">
+    <value>1 分鐘後</value>
+  </data>
+  <data name="LockUnlockAction" xml:space="preserve">
+    <value>解鎖</value>
+  </data>
+  <data name="LockUnlockBiometricsName" xml:space="preserve">
+    <value>使用生物辨識解鎖</value>
+  </data>
+  <data name="LockUnlockName" xml:space="preserve">
+    <value>解鎖 Asura</value>
+  </data>
+  <data name="LockUnlockWith" xml:space="preserve">
+    <value>使用 {method} 解鎖</value>
+  </data>
+  <data name="LockVaultFileFailed" xml:space="preserve">
+    <value>Asura 無法開啟或儲存保險庫。請檢查設定檔並再試一次。</value>
+  </data>
+  <data name="LockedDiscardMessage" xml:space="preserve">
+    <value>未儲存的變更將會遺失。</value>
+  </data>
+  <data name="LockedDiscardTitle" xml:space="preserve">
+    <value>要捨棄未儲存的變更嗎？</value>
+  </data>
+  <data name="LockedErrorHidden" xml:space="preserve">
+    <value>解鎖 Asura 以檢視原因。</value>
+  </data>
+  <data name="MainAgentChooseModels" xml:space="preserve">
+    <value>請在「AI 設定」中選擇代理程式使用的模型，然後再傳送一次。</value>
+  </data>
+  <data name="MainAgentFinishedBody" xml:space="preserve">
+    <value>「{workspace}」中的代理程式已完成執行，可供檢視。</value>
+  </data>
+  <data name="MainAgentFinishedTitle" xml:space="preserve">
+    <value>代理程式已完成</value>
+  </data>
+  <data name="MainAgentMixedPolicies" xml:space="preserve">
+    <value>此處部分分頁採用已儲存畫面自身的代理程式原則，其他則採用「AI 設定」，因此代理程式無法同時在這些分頁中運作。請關閉不需要代理程式的分頁，或為其已儲存的畫面設定相同的代理程式原則。</value>
+  </data>
+  <data name="MainAgentNoTabs" xml:space="preserve">
+    <value>目前沒有可供代理程式運作的開啟分頁。請先開啟分頁，然後再傳送一次。</value>
+  </data>
+  <data name="MainAgentPanelPinTip" xml:space="preserve">
+    <value>釘選至工作區版面配置</value>
+  </data>
+  <data name="MainAgentPanelUnpinTip" xml:space="preserve">
+    <value>取消釘選 — 浮動顯示於工作區上方</value>
+  </data>
+  <data name="MainAgentPanelsClosed" xml:space="preserve">
+    <value>代理程式原定運作的部分面板已關閉。請選擇其運作位置，然後再傳送一次。</value>
+  </data>
+  <data name="MainAgentPoliciesConflict" xml:space="preserve">
+    <value>此處開啟的已儲存畫面其代理程式原則無法合併套用。請關閉不需要代理程式的分頁，或編輯其已儲存畫面的代理程式原則。</value>
+  </data>
+  <data name="MainAgentPolicyModelsDiffer" xml:space="preserve">
+    <value>此處的分頁來自代理程式原則使用不同 AI 提供者或模型的已儲存畫面。請關閉不需要代理程式的分頁，或為這些已儲存的畫面選擇相同的提供者與模型。</value>
+  </data>
+  <data name="MainAgentRunFailedBody" xml:space="preserve">
+    <value>「{workspace}」中的代理程式因錯誤而停止。請開啟代理程式面板以檢視發生錯誤的原因。</value>
+  </data>
+  <data name="MainAgentRunFailedTitle" xml:space="preserve">
+    <value>代理程式執行失敗</value>
+  </data>
+  <data name="MainAgentRunning" xml:space="preserve">
+    <value>執行中</value>
+  </data>
+  <data name="MainAgentScreenAllowBeforeSending" xml:space="preserve">
+    <value>傳送前請先在分頁中開啟已儲存的畫面、檢視其內容，並允許代理程式使用它。</value>
+  </data>
+  <data name="MainAgentScreenAllowed" xml:space="preserve">
+    <value>代理程式可使用「{tab}」及其 {panels}。之後對已儲存畫面的變更不會影響代理程式所使用的分頁。</value>
+  </data>
+  <data name="MainAgentScreenChanged" xml:space="preserve">
+    <value>該已儲存的畫面已變更或已移除。請重新選擇並檢視。</value>
+  </data>
+  <data name="MainAgentScreenChangedBeforeOpening" xml:space="preserve">
+    <value>該已儲存的畫面已變更或已移除。請先重新選擇，再於分頁中開啟。</value>
+  </data>
+  <data name="MainAgentScreenMismatch" xml:space="preserve">
+    <value>新分頁已不再符合該已儲存的畫面，因此代理程式無存取權限。請重新選擇已儲存的畫面。</value>
+  </data>
+  <data name="MainAgentScreenNoAccess" xml:space="preserve">
+    <value>僅選擇已儲存的畫面並不會授予代理程式存取權限。請在分頁中開啟並檢視該分頁，然後允許代理程式使用它。</value>
+  </data>
+  <data name="MainAgentScreenOpenCanceled" xml:space="preserve">
+    <value>已取消開啟該已儲存的畫面。代理程式無存取權限。</value>
+  </data>
+  <data name="MainAgentScreenOpenFailed" xml:space="preserve">
+    <value>Asura 無法在分頁中開啟該已儲存的畫面，因此代理程式無存取權限。請再試一次。</value>
+  </data>
+  <data name="MainAgentScreenOpenFailedWithReason" xml:space="preserve">
+    <value>Asura 無法在分頁中開啟該已儲存的畫面，因此代理程式無存取權限。{reason}</value>
+  </data>
+  <data name="MainAgentScreenOpenFirst" xml:space="preserve">
+    <value>請先在分頁中開啟該已儲存的畫面，再允許代理程式使用。</value>
+  </data>
+  <data name="MainAgentScreenOpened" xml:space="preserve">
+    <value>已開啟「{tab}」（含 {panels}）。請檢視該分頁，然後允許代理程式使用。</value>
+  </data>
+  <data name="MainAgentScreenOpening" xml:space="preserve">
+    <value>正在新分頁中開啟「{screen}」。代理程式目前尚無存取權限。</value>
+  </data>
+  <data name="MainAgentScreenSelected" xml:space="preserve">
+    <value>已選擇「{screen}」。代理程式目前尚無存取權限。請在分頁中開啟並檢視該分頁，然後允許代理程式使用它。</value>
+  </data>
+  <data name="MainAgentScreenTabClosed" xml:space="preserve">
+    <value>允許代理程式使用的分頁已關閉。請重新開啟並檢視該已儲存的畫面。</value>
+  </data>
+  <data name="MainAgentScreenTabNotVisible" xml:space="preserve">
+    <value>您檢視的分頁已不再是目前的顯示分頁。請切回該分頁，或重新開啟該已儲存的畫面。</value>
+  </data>
+  <data name="MainAgentScreenUnavailable" xml:space="preserve">
+    <value>該已儲存的畫面已無法使用。請選擇其他畫面。</value>
+  </data>
+  <data name="MainAgentTabClosed" xml:space="preserve">
+    <value>代理程式原定運作的分頁已關閉。請選擇其運作位置，然後再傳送一次。</value>
+  </data>
+  <data name="MainAgentWaitingForAnswer" xml:space="preserve">
+    <value>正在等待您的回覆</value>
+  </data>
+  <data name="MainAgentWaitingForApproval" xml:space="preserve">
+    <value>正在等待核准</value>
+  </data>
+  <data name="MainAgentWaitingForPermission" xml:space="preserve">
+    <value>正在等待系統權限</value>
+  </data>
+  <data name="MainAgentWorkingInPanel" xml:space="preserve">
+    <value>AI 代理程式正在此面板中運作</value>
+  </data>
+  <data name="MainAppearanceAppPreviewActive" xml:space="preserve">
+    <value>應用程式外觀預覽已啟用。</value>
+  </data>
+  <data name="MainAppearanceAppRestored" xml:space="preserve">
+    <value>已還原儲存的應用程式外觀。</value>
+  </data>
+  <data name="MainAppearanceAppSaved" xml:space="preserve">
+    <value>已儲存應用程式外觀。</value>
+  </data>
+  <data name="MainAppearanceAppSavedAutomatically" xml:space="preserve">
+    <value>已自動儲存應用程式外觀。</value>
+  </data>
+  <data name="MainAppearancePreviewIntro" xml:space="preserve">
+    <value>先預覽變更，再分別套用或取消各區段的設定。</value>
+  </data>
+  <data name="MainAppearanceSavesAutomatically" xml:space="preserve">
+    <value>外觀設定會自動儲存。</value>
+  </data>
+  <data name="MainAppearanceTerminalPreviewActive" xml:space="preserve">
+    <value>終端機外觀預覽已啟用。</value>
+  </data>
+  <data name="MainAppearanceTerminalRestored" xml:space="preserve">
+    <value>已還原儲存的終端機外觀。</value>
+  </data>
+  <data name="MainBrowserConnectionNotInCatalog" xml:space="preserve">
+    <value>該瀏覽器連線已不在目錄中。請使用本機或 SSH 連線修復此已儲存的畫面。</value>
+  </data>
+  <data name="MainBrowserEngineMissing" xml:space="preserve">
+    <value>此 Asura 組建未包含瀏覽器引擎。請安裝完整組建以新增瀏覽器面板。</value>
+  </data>
+  <data name="MainBrowserLinkFailed" xml:space="preserve">
+    <value>瀏覽器無法開啟該連結。請再開啟一次。</value>
+  </data>
+  <data name="MainBrowserNeedsLocalOrSsh" xml:space="preserve">
+    <value>瀏覽器僅可使用本機或 SSH 連線。</value>
+  </data>
+  <data name="MainBrowserNeedsTab" xml:space="preserve">
+    <value>請先開啟一個分頁，再新增瀏覽器面板。</value>
+  </data>
+  <data name="MainBrowserRouteGone" xml:space="preserve">
+    <value>此頁面所使用的瀏覽器路由已無法使用。</value>
+  </data>
+  <data name="MainBrowserRouteNotLocalOrSsh" xml:space="preserve">
+    <value>此瀏覽器路由不是本機或 SSH 連線。</value>
+  </data>
+  <data name="MainBrowserStartFailedReopen" xml:space="preserve">
+    <value>瀏覽器無法啟動。請關閉面板後重新開啟。</value>
+  </data>
+  <data name="MainBrowserStartFailedRestart" xml:space="preserve">
+    <value>瀏覽器無法啟動。請重新啟動 Asura 後再試一次。</value>
+  </data>
+  <data name="MainBrowserTitle" xml:space="preserve">
+    <value>瀏覽器</value>
+  </data>
+  <data name="MainBrowserUnavailable" xml:space="preserve">
+    <value>此組建不支援內嵌瀏覽器。</value>
+  </data>
+  <data name="MainBuildLacksDatabase" xml:space="preserve">
+    <value>此 Asura 組建未包含資料庫驅動程式。</value>
+  </data>
+  <data name="MainBuildLacksDocker" xml:space="preserve">
+    <value>此 Asura 組建未包含 Docker 支援。</value>
+  </data>
+  <data name="MainBuildLacksGit" xml:space="preserve">
+    <value>此 Asura 組建未包含 Git 支援。</value>
+  </data>
+  <data name="MainChooseDatabaseConnection" xml:space="preserve">
+    <value>請從面板選擇器中選擇資料庫連線。</value>
+  </data>
+  <data name="MainChooseIsolatedWorkspace" xml:space="preserve">
+    <value>請選擇已儲存的隔離工作區以重新建立其環境。</value>
+  </data>
+  <data name="MainCloseEditorBeforeSavedTab" xml:space="preserve">
+    <value>新增已儲存的分頁前，請先關閉目前的編輯器。</value>
+  </data>
+  <data name="MainCloseOverlayBeforeChangingTabs" xml:space="preserve">
+    <value>切換分頁前，請先關閉目前的覆蓋層。</value>
+  </data>
+  <data name="MainCloseOverlayBeforeCreatingTab" xml:space="preserve">
+    <value>建立分頁前，請先關閉目前的覆蓋層。</value>
+  </data>
+  <data name="MainCloseOverlayBeforeTerminalTab" xml:space="preserve">
+    <value>建立終端機分頁前，請先關閉目前的覆蓋層。</value>
+  </data>
+  <data name="MainCommandNotAvailableHere" xml:space="preserve">
+    <value>此處無法使用</value>
+  </data>
+  <data name="MainCommandPaletteAction" xml:space="preserve">
+    <value>{shortcut}  搜尋</value>
+  </data>
+  <data name="MainCommandPaletteSettingsAction" xml:space="preserve">
+    <value>{shortcut}  搜尋與指令</value>
+  </data>
+  <data name="MainConfiguredRoot" xml:space="preserve">
+    <value>已設定的根目錄</value>
+  </data>
+  <data name="MainConnectionCannotOpenPanel" xml:space="preserve">
+    <value>「{connection}」無法開啟 {panel}。請選擇其他連線。</value>
+  </data>
+  <data name="MainConnectionCantOpenFiles" xml:space="preserve">
+    <value>該連線無法開啟「檔案」面板。請從面板選擇器中選擇檔案連線。</value>
+  </data>
+  <data name="MainConnectionMissing" xml:space="preserve">
+    <value>該連線已不存在。</value>
+  </data>
+  <data name="MainConnectionStillStarting" xml:space="preserve">
+    <value>連線仍在啟動中。</value>
+  </data>
+  <data name="MainConnectionUnavailableOnPlatform" xml:space="preserve">
+    <value>該連線在此平台上無法使用。</value>
+  </data>
+  <data name="MainDatabaseConnectionMissing" xml:space="preserve">
+    <value>該資料庫連線已不存在。</value>
+  </data>
+  <data name="MainDatabaseDriversUnavailable" xml:space="preserve">
+    <value>此組建不提供資料庫驅動程式。</value>
+  </data>
+  <data name="MainDatabaseDriversUnavailableStatus" xml:space="preserve">
+    <value>此組建不提供資料庫驅動程式</value>
+  </data>
+  <data name="MainDatabasePanelChangedBeforeSwitch" xml:space="preserve">
+    <value>在切換連線前，資料庫面板已變更。</value>
+  </data>
+  <data name="MainDatabasePanelClosed" xml:space="preserve">
+    <value>該資料庫面板已關閉。</value>
+  </data>
+  <data name="MainDatabaseTitle" xml:space="preserve">
+    <value>資料庫</value>
+  </data>
+  <data name="MainDefaultLocalShell" xml:space="preserve">
+    <value>預設本機 Shell</value>
+  </data>
+  <data name="MainDefinitionBundleIntro" xml:space="preserve">
+    <value>匯出內容包含已儲存的設定，但不包含憑證或終端機內容。</value>
+  </data>
+  <data name="MainDockerContainerDetail" xml:space="preserve">
+    <value>容器 {container}</value>
+  </data>
+  <data name="MainDockerNeedsLocalOrSsh" xml:space="preserve">
+    <value>Docker 面板僅可使用本機或 SSH 連線。</value>
+  </data>
+  <data name="MainDockerPanelClosed" xml:space="preserve">
+    <value>該 Docker 面板已關閉。</value>
+  </data>
+  <data name="MainDockerPanelConnectionUnavailable" xml:space="preserve">
+    <value>Docker 面板連線已無法使用。</value>
+  </data>
+  <data name="MainDockerPanelsNeedLocalOrSsh" xml:space="preserve">
+    <value>Docker 面板僅可使用本機或 SSH 連線。</value>
+  </data>
+  <data name="MainDockerUnavailable" xml:space="preserve">
+    <value>此組建不支援 Docker。</value>
+  </data>
+  <data name="MainEnvironmentRecreateCanceled" xml:space="preserve">
+    <value>已取消重新建立工作區環境。</value>
+  </data>
+  <data name="MainEnvironmentRecreateFailed" xml:space="preserve">
+    <value>Asura 無法重新設定工作區。請關閉工作區後重新開啟。</value>
+  </data>
+  <data name="MainFileConnectionMissing" xml:space="preserve">
+    <value>該檔案連線已不存在。</value>
+  </data>
+  <data name="MainFileConnectionNotReady" xml:space="preserve">
+    <value>該檔案連線尚未就緒。</value>
+  </data>
+  <data name="MainFileConnectionsUnavailable" xml:space="preserve">
+    <value>此組建不提供檔案連線</value>
+  </data>
+  <data name="MainFilesNeedWorkspaceOrConnection" xml:space="preserve">
+    <value>請先開啟工作區或儲存連線。</value>
+  </data>
+  <data name="MainFilesPanelChangedBeforeSwitch" xml:space="preserve">
+    <value>在切換連線前，「檔案」面板已變更。</value>
+  </data>
+  <data name="MainFilesPanelClosed" xml:space="preserve">
+    <value>該「檔案」面板已關閉。</value>
+  </data>
+  <data name="MainFilesPanelNoSession" xml:space="preserve">
+    <value>此「檔案」面板沒有可關閉的託管工作階段。</value>
+  </data>
+  <data name="MainGitHostConnectionMissing" xml:space="preserve">
+    <value>此 Git 連線使用的已儲存連線已不存在。請編輯該 Git 連線並重新選擇其 SSH 連線。</value>
+  </data>
+  <data name="MainGitNeedsLocalOrSsh" xml:space="preserve">
+    <value>Git 面板僅可使用本機或 SSH 連線。</value>
+  </data>
+  <data name="MainGitPanelConnectionUnavailable" xml:space="preserve">
+    <value>Git 面板連線已無法使用。</value>
+  </data>
+  <data name="MainGitPanelsNeedLocalOrSsh" xml:space="preserve">
+    <value>Git 面板僅可使用本機或 SSH 連線。</value>
+  </data>
+  <data name="MainGitUnavailable" xml:space="preserve">
+    <value>此組建不支援 Git。</value>
+  </data>
+  <data name="MainInvalidStartupLocation" xml:space="preserve">
+    <value>此面板的啟動位置無效。請使用其檔案提供者支援的位置修復此已儲存的畫面。</value>
+  </data>
+  <data name="MainInvalidStartupUrl" xml:space="preserve">
+    <value>此面板的啟動 URL 無效。請使用完整的 HTTP 或 HTTPS 位址修復此已儲存的畫面。</value>
+  </data>
+  <data name="MainIsolationChangedWhileOpen" xml:space="preserve">
+    <value>此工作區開啟期間，工作區隔離設定已變更。請關閉並重新開啟工作區以套用新的隔離設定。</value>
+  </data>
+  <data name="MainIsolationChangedWhileOpening" xml:space="preserve">
+    <value>工作區開啟期間，工作區隔離或主機掛載設定已變更。請重新開啟以使用已儲存的組態。</value>
+  </data>
+  <data name="MainIsolationChangedWhileRecovering" xml:space="preserve">
+    <value>準備復原期間，工作區隔離或主機掛載設定已變更。請捨棄復原快照，或使用已儲存的組態重新還原。</value>
+  </data>
+  <data name="MainIsolationChangedWhileRestoring" xml:space="preserve">
+    <value>還原工作區期間，工作區隔離或主機掛載設定已變更。請重新還原以使用已儲存的組態。</value>
+  </data>
+  <data name="MainIsolationRestartFailed" xml:space="preserve">
+    <value>Asura 無法重新啟動工作區以套用新的隔離設定。請關閉工作區後重新開啟。</value>
+  </data>
+  <data name="MainIsolationServicesUnavailable" xml:space="preserve">
+    <value>此應用程式組建不提供工作區隔離服務。主機上未啟動任何處理程序。</value>
+  </data>
+  <data name="MainIsolationUnavailableOnHost" xml:space="preserve">
+    <value>此主機不支援工作區隔離。</value>
+  </data>
+  <data name="MainLauncherShortcutSummary" xml:space="preserve">
+    <value>{workspaces} 工作區   {settings} 設定   {search} 搜尋</value>
+  </data>
+  <data name="MainLayoutSaveFailed" xml:space="preserve">
+    <value>Asura 無法儲存工作區版面配置。請再試一次。</value>
+  </data>
+  <data name="MainLocalConnectionMissing" xml:space="preserve">
+    <value>本機連線已不存在。</value>
+  </data>
+  <data name="MainLocalSystemWorkspaceName" xml:space="preserve">
+    <value>本機系統</value>
+  </data>
+  <data name="MainMcpAddMissingCredentials" xml:space="preserve">
+    <value>{count, plural, other {請新增 # 個遺漏的憑證。}}</value>
+  </data>
+  <data name="MainMcpChangedBeforeTest" xml:space="preserve">
+    <value>在測試開始前，MCP 伺服器已變更。</value>
+  </data>
+  <data name="MainMcpChooseTool" xml:space="preserve">
+    <value>啟用此伺服器前，請至少選擇一個工具。</value>
+  </data>
+  <data name="MainMcpCleanupUncertain" xml:space="preserve">
+    <value>清理狀態不明</value>
+  </data>
+  <data name="MainMcpCleanupUncertainDetail" xml:space="preserve">
+    <value>先前的 MCP 處理程序可能仍在執行中。請先重新啟動 Asura，然後再試一次。</value>
+  </data>
+  <data name="MainMcpCredentialMissing" xml:space="preserve">
+    <value>遺漏憑證</value>
+  </data>
+  <data name="MainMcpDegraded" xml:space="preserve">
+    <value>效能降級</value>
+  </data>
+  <data name="MainMcpEnabledForRuns" xml:space="preserve">
+    <value>已為新執行啟用</value>
+  </data>
+  <data name="MainMcpFailed" xml:space="preserve">
+    <value>失敗</value>
+  </data>
+  <data name="MainMcpHealthy" xml:space="preserve">
+    <value>正常</value>
+  </data>
+  <data name="MainMcpLastTestPassed" xml:space="preserve">
+    <value>上次測試通過</value>
+  </data>
+  <data name="MainMcpNoTools" xml:space="preserve">
+    <value>未啟用任何工具</value>
+  </data>
+  <data name="MainMcpReady" xml:space="preserve">
+    <value>就緒。</value>
+  </data>
+  <data name="MainMcpReviewSettings" xml:space="preserve">
+    <value>測試或開啟此伺服器前，請先檢視其設定。</value>
+  </data>
+  <data name="MainMcpStarting" xml:space="preserve">
+    <value>正在啟動</value>
+  </data>
+  <data name="MainMcpStopped" xml:space="preserve">
+    <value>已停止</value>
+  </data>
+  <data name="MainMcpTestCanceled" xml:space="preserve">
+    <value>已取消 MCP 伺服器測試。</value>
+  </data>
+  <data name="MainMcpTestFailed" xml:space="preserve">
+    <value>Asura 無法完成測試 MCP 伺服器。請再試一次。</value>
+  </data>
+  <data name="MainMcpTestMismatch" xml:space="preserve">
+    <value>測試結果與已儲存的伺服器設定不相符。</value>
+  </data>
+  <data name="MainMcpTestOnly" xml:space="preserve">
+    <value>您可以測試此伺服器，但代理程式無法使用它。</value>
+  </data>
+  <data name="MainMcpTestPassedDetail" xml:space="preserve">
+    <value>已於 {completed} 完成測試。找到 {discovered}；{enabled}</value>
+  </data>
+  <data name="MainMcpTestPassedDetailNoTools" xml:space="preserve">
+    <value>已於 {completed} 完成測試。找到 {discovered}；{enabled} 未為代理程式執行啟用任何工具。</value>
+  </data>
+  <data name="MainMcpTestUnavailable" xml:space="preserve">
+    <value>無法測試</value>
+  </data>
+  <data name="MainMcpTesting" xml:space="preserve">
+    <value>測試中</value>
+  </data>
+  <data name="MainMcpTestingDetail" xml:space="preserve">
+    <value>正在測試連線並載入其工具…</value>
+  </data>
+  <data name="MainMcpTrustedDisabled" xml:space="preserve">
+    <value>已信任 · 已停用執行</value>
+  </data>
+  <data name="MainMcpUntrusted" xml:space="preserve">
+    <value>未受信任</value>
+  </data>
+  <data name="MainMonitoredConnectionNotInCatalog" xml:space="preserve">
+    <value>此面板監控的連線已不在目錄中。請使用仍存在的連線修復此已儲存的畫面，或將其從面板中移除以監控本機主機。</value>
+  </data>
+  <data name="MainNewWorkspace" xml:space="preserve">
+    <value>新增工作區</value>
+  </data>
+  <data name="MainOpenDocker" xml:space="preserve">
+    <value>開啟 Docker</value>
+  </data>
+  <data name="MainOpenFiles" xml:space="preserve">
+    <value>開啟檔案</value>
+  </data>
+  <data name="MainOpenGit" xml:space="preserve">
+    <value>開啟 Git</value>
+  </data>
+  <data name="MainOpenKubernetes" xml:space="preserve">
+    <value>開啟 Kubernetes</value>
+  </data>
+  <data name="MainOpenLocalWorkspaceBeforeCreatingTab" xml:space="preserve">
+    <value>建立分頁前，請先開啟包含本機連線的工作區。</value>
+  </data>
+  <data name="MainOpenProcesses" xml:space="preserve">
+    <value>開啟處理程序</value>
+  </data>
+  <data name="MainOpenStatistics" xml:space="preserve">
+    <value>開啟統計資料</value>
+  </data>
+  <data name="MainOpenTabBeforeAddingBrowser" xml:space="preserve">
+    <value>新增瀏覽器面板前，請先開啟工作區分頁。</value>
+  </data>
+  <data name="MainOpenTabBeforeAddingDatabase" xml:space="preserve">
+    <value>新增資料庫面板前，請先開啟工作區分頁。</value>
+  </data>
+  <data name="MainOpenTabBeforeAddingDocker" xml:space="preserve">
+    <value>新增 Docker 面板前，請先開啟工作區分頁。</value>
+  </data>
+  <data name="MainOpenTabBeforeAddingFiles" xml:space="preserve">
+    <value>新增「檔案」面板前，請先開啟工作區分頁。</value>
+  </data>
+  <data name="MainOpenTabBeforeAddingGit" xml:space="preserve">
+    <value>新增 Git 面板前，請先開啟工作區分頁。</value>
+  </data>
+  <data name="MainOpenTabBeforeAddingPanel" xml:space="preserve">
+    <value>新增面板前，請先開啟工作區分頁。</value>
+  </data>
+  <data name="MainOpenTabBeforeAddingProcesses" xml:space="preserve">
+    <value>新增「處理程序」面板前，請先開啟工作區分頁。</value>
+  </data>
+  <data name="MainOpenTabBeforeAddingStatistics" xml:space="preserve">
+    <value>新增「統計資料」面板前，請先開啟工作區分頁。</value>
+  </data>
+  <data name="MainOpenTabBeforeSplittingPanel" xml:space="preserve">
+    <value>分割面板前，請先開啟工作區分頁。</value>
+  </data>
+  <data name="MainOpenTerminal" xml:space="preserve">
+    <value>開啟終端機</value>
+  </data>
+  <data name="MainOpenWorkspaceBeforeAddingPanel" xml:space="preserve">
+    <value>新增面板前，請先開啟工作區。</value>
+  </data>
+  <data name="MainOpenWorkspaceBeforeConnectionTab" xml:space="preserve">
+    <value>將已儲存的連線新增為分頁前，請先開啟工作區。</value>
+  </data>
+  <data name="MainOpenWorkspaceBeforeCreatingTab" xml:space="preserve">
+    <value>建立分頁前，請先開啟工作區。</value>
+  </data>
+  <data name="MainOpenWorkspaceBeforeDatabaseTab" xml:space="preserve">
+    <value>開啟資料庫分頁前，請先開啟工作區。</value>
+  </data>
+  <data name="MainOpenWorkspaceBeforeObjectPanel" xml:space="preserve">
+    <value>在面板中開啟物件前，請先開啟工作區。</value>
+  </data>
+  <data name="MainOpenWorkspaceBeforeObjectTab" xml:space="preserve">
+    <value>在分頁中開啟物件前，請先開啟工作區。</value>
+  </data>
+  <data name="MainOpenWorkspaceBeforeScreenTab" xml:space="preserve">
+    <value>將已儲存的畫面新增為分頁前，請先開啟工作區。</value>
+  </data>
+  <data name="MainPanelCantSwitchConnection" xml:space="preserve">
+    <value>此面板類型不支援切換連線。</value>
+  </data>
+  <data name="MainPanelChangedBeforeSwitch" xml:space="preserve">
+    <value>在切換連線前，面板已變更。</value>
+  </data>
+  <data name="MainPanelClosed" xml:space="preserve">
+    <value>該面板已關閉。</value>
+  </data>
+  <data name="MainPanelConnectionUnavailable" xml:space="preserve">
+    <value>此面板參照了無法使用的連線。請在「設定」中修復此已儲存的畫面。</value>
+  </data>
+  <data name="MainPanelFallbackTitle" xml:space="preserve">
+    <value>面板</value>
+  </data>
+  <data name="MainPanelTypeUnavailableInBuild" xml:space="preserve">
+    <value>此版本的 Asura 不提供 {panel} 面板。</value>
+  </data>
+  <data name="MainRecentKindUnsupported" xml:space="preserve">
+    <value>無法在此處重新開啟該類型的最近工作階段。</value>
+  </data>
+  <data name="MainRecentSourceUnavailable" xml:space="preserve">
+    <value>該工作階段所屬的工作區或畫面已不存在，或無法在此電腦上使用。</value>
+  </data>
+  <data name="MainRecoveredBrowserAddressInvalid" xml:space="preserve">
+    <value>復原的瀏覽器位址無效。</value>
+  </data>
+  <data name="MainRecoveredBrowserConnectionUnavailable" xml:space="preserve">
+    <value>復原的瀏覽器連線已無法使用。</value>
+  </data>
+  <data name="MainRecoveredBrowserProfileUnavailable" xml:space="preserve">
+    <value>無法使用復原的瀏覽器設定檔。{reason}</value>
+  </data>
+  <data name="MainRecoveredDockerUnavailable" xml:space="preserve">
+    <value>復原的 Docker 連線已無法使用。</value>
+  </data>
+  <data name="MainRecoveredGitUnavailable" xml:space="preserve">
+    <value>復原的 Git 連線已無法使用。</value>
+  </data>
+  <data name="MainRecoveredLayoutName" xml:space="preserve">
+    <value>已復原的執行階段版面配置</value>
+  </data>
+  <data name="MainRecoveredMonitorUnavailable" xml:space="preserve">
+    <value>復原的監控連線已無法使用。</value>
+  </data>
+  <data name="MainRecoveredPanelTypeUnavailable" xml:space="preserve">
+    <value>目前的組建不支援此復原的面板類型。</value>
+  </data>
+  <data name="MainRecoveredTerminalUnavailable" xml:space="preserve">
+    <value>復原的終端機連線已無法使用。請修復或重新建立該連線，然後再重新開啟面板。</value>
+  </data>
+  <data name="MainRecoveryInvalidTarget" xml:space="preserve">
+    <value>復原狀態包含無效的目標。</value>
+  </data>
+  <data name="MainRecoveryReopenFailed" xml:space="preserve">
+    <value>Asura 無法重新開啟先前的內容。請從側邊欄重新開啟您的工作區。</value>
+  </data>
+  <data name="MainRedisUnavailable" xml:space="preserve">
+    <value>此組建不支援 Redis。</value>
+  </data>
+  <data name="MainRestorePreferenceLoadFailed" xml:space="preserve">
+    <value>Asura 無法載入還原視窗的設定。請在「設定」中檢查。</value>
+  </data>
+  <data name="MainRestorePreferenceSaveFailed" xml:space="preserve">
+    <value>Asura 無法儲存還原視窗的設定。請再試一次。</value>
+  </data>
+  <data name="MainRestoreReadFailed" xml:space="preserve">
+    <value>Asura 無法讀取先前開啟的內容。請從側邊欄重新開啟您的工作區。</value>
+  </data>
+  <data name="MainRestoreWindowsFailed" xml:space="preserve">
+    <value>Asura 無法還原您先前的視窗。請從側邊欄重新開啟您的工作區。</value>
+  </data>
+  <data name="MainRestoringWorkspace" xml:space="preserve">
+    <value>正在還原工作區面板與連線…</value>
+  </data>
+  <data name="MainRouteMissing" xml:space="preserve">
+    <value>該路由已不存在。</value>
+  </data>
+  <data name="MainSavedDatabaseConnectionMissing" xml:space="preserve">
+    <value>該已儲存的資料庫連線已不存在。</value>
+  </data>
+  <data name="MainScreenDefaultDescription" xml:space="preserve">
+    <value>可重複使用的畫面</value>
+  </data>
+  <data name="MainScreenMissing" xml:space="preserve">
+    <value>該已儲存的畫面已不存在。</value>
+  </data>
+  <data name="MainScreenMissingLayout" xml:space="preserve">
+    <value>遺失版面配置</value>
+  </data>
+  <data name="MainSearchConnectionCategory" xml:space="preserve">
+    <value>連線 · {kind}</value>
+  </data>
+  <data name="MainSearchRecentCategory" xml:space="preserve">
+    <value>最近的工作階段 · {kind}</value>
+  </data>
+  <data name="MainSearchScreenCategory" xml:space="preserve">
+    <value>已儲存的畫面 · {layout}</value>
+  </data>
+  <data name="MainSelectRunningContainer" xml:space="preserve">
+    <value>開啟 Shell 前，請先選擇正在執行的容器。</value>
+  </data>
+  <data name="MainSftpDetail" xml:space="preserve">
+    <value>SSH 連線 {connection} · {root}</value>
+  </data>
+  <data name="MainSshTunnelMissing" xml:space="preserve">
+    <value>該 SSH 通道連線已不存在。</value>
+  </data>
+  <data name="MainTabMoved" xml:space="preserve">
+    <value>已將分頁「{tab}」移至第 {position, number} 個位置（共 {count, number} 個）。</value>
+  </data>
+  <data name="MainTerminalAddNeedsLocal" xml:space="preserve">
+    <value>新增終端機面板前，請先開啟包含本機連線的工作區。</value>
+  </data>
+  <data name="MainTerminalChangedBeforeSwitch" xml:space="preserve">
+    <value>在切換連線前，終端機已變更。</value>
+  </data>
+  <data name="MainTerminalPanelClosed" xml:space="preserve">
+    <value>該終端機面板已關閉。</value>
+  </data>
+  <data name="MainTerminalSplitNeedsLocal" xml:space="preserve">
+    <value>分割終端機面板前，請先開啟包含本機連線的工作區。</value>
+  </data>
+  <data name="MainTerminalTitle" xml:space="preserve">
+    <value>終端機</value>
+  </data>
+  <data name="MainTunnelPasswordNeedsSave" xml:space="preserve">
+    <value>通道密碼儲存於 {store}。請儲存連線以使用密碼通道。</value>
+  </data>
+  <data name="MainTurnedOffInSettings" xml:space="preserve">
+    <value>已在「設定」中關閉</value>
+  </data>
+  <data name="MainUnavailableOnPlatform" xml:space="preserve">
+    <value>此平台上無法使用</value>
+  </data>
+  <data name="MainUnknownPlatform" xml:space="preserve">
+    <value>未知平台</value>
+  </data>
+  <data name="MainUnsupportedEndpoint" xml:space="preserve">
+    <value>不支援的端點</value>
+  </data>
+  <data name="MainUnsupportedProvider" xml:space="preserve">
+    <value>不支援的提供者</value>
+  </data>
+  <data name="MainValidatedOnConnect" xml:space="preserve">
+    <value>連線時驗證</value>
+  </data>
+  <data name="MainValidatedOnOpen" xml:space="preserve">
+    <value>開啟時驗證</value>
+  </data>
+  <data name="MainVersion" xml:space="preserve">
+    <value>版本 {version}</value>
+  </data>
+  <data name="MainVersionWithBuild" xml:space="preserve">
+    <value>版本 {version} ({build})</value>
+  </data>
+  <data name="MainWorkspaceBusyRestoreAgain" xml:space="preserve">
+    <value>此工作區已在此視窗中開啟，或正在儲存其隔離設定。請等待該操作完成後，再重新還原。</value>
+  </data>
+  <data name="MainWorkspaceBusyTryAgain" xml:space="preserve">
+    <value>此工作區已在此視窗中開啟，或正在儲存其隔離設定。請等待該操作完成後，再試一次。</value>
+  </data>
+  <data name="MainWorkspaceConnectionName" xml:space="preserve">
+    <value>工作區</value>
+  </data>
+  <data name="MainWorkspaceEnvironmentName" xml:space="preserve">
+    <value>工作區環境</value>
+  </data>
+  <data name="MainWorkspaceMissing" xml:space="preserve">
+    <value>該工作區已不存在。</value>
+  </data>
+  <data name="MainWorkspaceNoDescription" xml:space="preserve">
+    <value>無說明</value>
+  </data>
+  <data name="MainWorkspacePanelLimit" xml:space="preserve">
+    <value>{count, plural, other {一個工作區最多只能包含 # 個面板。}}</value>
+  </data>
+  <data name="MainWorkspacePositionUnavailable" xml:space="preserve">
+    <value>無法使用工作區位置 {position, number}。</value>
+  </data>
+  <data name="MainWorkspaceSettingsChangedWhileOpening" xml:space="preserve">
+    <value>工作區開啟期間，其設定已變更。請再開啟一次。</value>
+  </data>
+  <data name="MainWorkspacesMenuName" xml:space="preserve">
+    <value>工作區</value>
+  </data>
+  <data name="MainWslDistributionDetail" xml:space="preserve">
+    <value>發行版 {distribution}</value>
+  </data>
+  <data name="MarkdownCopyLink" xml:space="preserve">
+    <value>複製連結</value>
+  </data>
+  <data name="MarkdownOpenLink" xml:space="preserve">
+    <value>開啟連結</value>
+  </data>
+  <data name="McpBindingEnvironment" xml:space="preserve">
+    <value>環境變數</value>
+  </data>
+  <data name="McpBindingHttpHeader" xml:space="preserve">
+    <value>HTTP 標頭</value>
+  </data>
+  <data name="McpTestButton" xml:space="preserve">
+    <value>測試</value>
+  </data>
+  <data name="McpTestingButton" xml:space="preserve">
+    <value>測試中…</value>
+  </data>
+  <data name="McpTransportStdio" xml:space="preserve">
+    <value>本機 stdio</value>
+  </data>
+  <data name="McpTransportStreamableHttp" xml:space="preserve">
+    <value>Streamable HTTP</value>
+  </data>
+  <data name="NeedsAttentionCount" xml:space="preserve">
+    <value>{count, plural, other {{name}，有 # 個項目需要注意}}</value>
+  </data>
+  <data name="OpenFolderAsFilesDescription" xml:space="preserve">
+    <value>瀏覽此資料夾</value>
+  </data>
+  <data name="OpenFolderAsListName" xml:space="preserve">
+    <value>將資料夾開啟為</value>
+  </data>
+  <data name="OpenFolderAsNamedTitle" xml:space="preserve">
+    <value>將「{name}」開啟為</value>
+  </data>
+  <data name="OpenFolderAsNotRepository" xml:space="preserve">
+    <value>不在 Git 存放庫中</value>
+  </data>
+  <data name="OpenFolderAsRepositoryAt" xml:space="preserve">
+    <value>位於 {path} 的存放庫</value>
+  </data>
+  <data name="OpenFolderAsTerminalDescription" xml:space="preserve">
+    <value>在此資料夾中開啟 Shell</value>
+  </data>
+  <data name="OpenFolderAsTitle" xml:space="preserve">
+    <value>將資料夾開啟為</value>
+  </data>
+  <data name="OpenFolderCreateWorkspace" xml:space="preserve">
+    <value>開啟資料夾前，請先建立工作區。</value>
+  </data>
+  <data name="OpenFolderMissing" xml:space="preserve">
+    <value>{path} 沒有資料夾。</value>
+  </data>
+  <data name="OpenFolderNoWorkspace" xml:space="preserve">
+    <value>開啟資料夾前，請先開啟工作區。</value>
+  </data>
+  <data name="OpenFolderNotRepository" xml:space="preserve">
+    <value>{path} 不在 Git 存放庫中。</value>
+  </data>
+  <data name="PaletteCloseName" xml:space="preserve">
+    <value>關閉指令面板</value>
+  </data>
+  <data name="PaletteDimmedResultsHint" xml:space="preserve">
+    <value>變暗的結果目前無法使用。</value>
+  </data>
+  <data name="PaletteKeyHint" xml:space="preserve">
+    <value>{choose} 選擇 · {open} 開啟 · {close} 關閉</value>
+  </data>
+  <data name="PaletteListName" xml:space="preserve">
+    <value>指令與啟動目標</value>
+  </data>
+  <data name="PaletteNoMatch" xml:space="preserve">
+    <value>沒有符合「{query}」的指令或啟動目標。</value>
+  </data>
+  <data name="PaletteNoResults" xml:space="preserve">
+    <value>沒有結果</value>
+  </data>
+  <data name="PaletteNoResultsName" xml:space="preserve">
+    <value>啟動器搜尋沒有結果</value>
+  </data>
+  <data name="PaletteNoTargets" xml:space="preserve">
+    <value>沒有可用的指令或已儲存的啟動目標。</value>
+  </data>
+  <data name="PaletteSearchName" xml:space="preserve">
+    <value>搜尋指令與啟動目標</value>
+  </data>
+  <data name="PaletteSearchWatermark" xml:space="preserve">
+    <value>搜尋指令、連線、畫面、工作區與工作階段</value>
+  </data>
+  <data name="PanelCloseName" xml:space="preserve">
+    <value>關閉面板</value>
+  </data>
+  <data name="PanelCollapseMenuItem" xml:space="preserve">
+    <value>收合面板</value>
+  </data>
+  <data name="PanelCollapseName" xml:space="preserve">
+    <value>收合此面板</value>
+  </data>
+  <data name="PanelCollapseTooltip" xml:space="preserve">
+    <value>收合面板</value>
+  </data>
+  <data name="PanelDockBackMenuItem" xml:space="preserve">
+    <value>放回工作區</value>
+  </data>
+  <data name="PanelDockBackName" xml:space="preserve">
+    <value>將此面板放回工作區</value>
+  </data>
+  <data name="PanelDockBackTooltip" xml:space="preserve">
+    <value>放回工作區</value>
+  </data>
+  <data name="PanelDockHandleName" xml:space="preserve">
+    <value>重新排列面板</value>
+  </data>
+  <data name="PanelDockHandleTooltip" xml:space="preserve">
+    <value>拖曳以重新排列</value>
+  </data>
+  <data name="PanelExpandMenuItem" xml:space="preserve">
+    <value>展開面板</value>
+  </data>
+  <data name="PanelExpandName" xml:space="preserve">
+    <value>展開此面板</value>
+  </data>
+  <data name="PanelMoreActions" xml:space="preserve">
+    <value>更多面板動作</value>
+  </data>
+  <data name="PanelMoveChangedMeanwhile" xml:space="preserve">
+    <value>在移動面板前，工作區已變更。請再拖曳一次。</value>
+  </data>
+  <data name="PanelMoveToTabFailed" xml:space="preserve">
+    <value>無法將面板移至該分頁。請再試一次。</value>
+  </data>
+  <data name="PanelPopOutMenuItem" xml:space="preserve">
+    <value>移至獨立視窗</value>
+  </data>
+  <data name="PanelPopOutName" xml:space="preserve">
+    <value>將此面板移至獨立視窗</value>
+  </data>
+  <data name="PanelPopOutTooltip" xml:space="preserve">
+    <value>移至獨立視窗</value>
+  </data>
+  <data name="PanelResizeName" xml:space="preserve">
+    <value>調整此面板大小</value>
+  </data>
+  <data name="PanelRestoreAllMenuItem" xml:space="preserve">
+    <value>還原所有面板</value>
+  </data>
+  <data name="PanelRestoreAllName" xml:space="preserve">
+    <value>還原所有面板</value>
+  </data>
+  <data name="PanelSplitHorizontalMenuItem" xml:space="preserve">
+    <value>左右分割</value>
+  </data>
+  <data name="PanelSplitHorizontalName" xml:space="preserve">
+    <value>左右分割此面板</value>
+  </data>
+  <data name="PanelSplitHorizontalTooltip" xml:space="preserve">
+    <value>左右分割</value>
+  </data>
+  <data name="PanelSplitVerticalMenuItem" xml:space="preserve">
+    <value>上下分割</value>
+  </data>
+  <data name="PanelSplitVerticalName" xml:space="preserve">
+    <value>上下分割此面板</value>
+  </data>
+  <data name="PanelSplitVerticalTooltip" xml:space="preserve">
+    <value>上下分割</value>
+  </data>
+  <data name="PanelTypeBrowser" xml:space="preserve">
+    <value>瀏覽器</value>
+  </data>
+  <data name="PanelTypeBrowserDescription" xml:space="preserve">
+    <value>在工作旁的面板中顯示網頁</value>
+  </data>
+  <data name="PanelTypeDatabase" xml:space="preserve">
+    <value>資料庫</value>
+  </data>
+  <data name="PanelTypeDatabaseDescription" xml:space="preserve">
+    <value>查詢 SQLite、PostgreSQL 或 MySQL</value>
+  </data>
+  <data name="PanelTypeDockerDescription" xml:space="preserve">
+    <value>容器、映像檔、磁碟區與網路</value>
+  </data>
+  <data name="PanelTypeFiles" xml:space="preserve">
+    <value>檔案</value>
+  </data>
+  <data name="PanelTypeFilesDescription" xml:space="preserve">
+    <value>瀏覽本機或已儲存連線上的檔案</value>
+  </data>
+  <data name="PanelTypeGitDescription" xml:space="preserve">
+    <value>暫存、提交與瀏覽歷程記錄</value>
+  </data>
+  <data name="PanelTypeKubernetesDescription" xml:space="preserve">
+    <value>叢集資源、資訊清單與 Pod 記錄</value>
+  </data>
+  <data name="PanelTypeProcesses" xml:space="preserve">
+    <value>處理程序</value>
+  </data>
+  <data name="PanelTypeProcessesDescription" xml:space="preserve">
+    <value>檢視此電腦上正在執行的處理程序</value>
+  </data>
+  <data name="PanelTypeStatistics" xml:space="preserve">
+    <value>統計資料</value>
+  </data>
+  <data name="PanelTypeStatisticsDescription" xml:space="preserve">
+    <value>即時 CPU、記憶體、磁碟與網路使用量</value>
+  </data>
+  <data name="PanelTypeTerminal" xml:space="preserve">
+    <value>終端機</value>
+  </data>
+  <data name="PanelTypeTerminalDescription" xml:space="preserve">
+    <value>此電腦上的預設 Shell</value>
+  </data>
+  <data name="PanelUnreadNotificationTooltip" xml:space="preserve">
+    <value>此面板有未讀通知</value>
+  </data>
+  <data name="PathFieldChooseFileName" xml:space="preserve">
+    <value>選擇檔案</value>
+  </data>
+  <data name="PathFieldChooseFolderName" xml:space="preserve">
+    <value>選擇資料夾</value>
+  </data>
+  <data name="PathFieldChooseNamed" xml:space="preserve">
+    <value>選擇 {name}</value>
+  </data>
+  <data name="PathFieldFilePickerTitle" xml:space="preserve">
+    <value>選擇檔案</value>
+  </data>
+  <data name="PathFieldFolderPickerTitle" xml:space="preserve">
+    <value>選擇資料夾</value>
+  </data>
+  <data name="PlaceholderPanelCloseName" xml:space="preserve">
+    <value>關閉新面板</value>
+  </data>
+  <data name="PlaceholderPanelName" xml:space="preserve">
+    <value>新面板</value>
+  </data>
+  <data name="PortRequirement" xml:space="preserve">
+    <value>連接埠必須為 1 到 65535 之間的數字。</value>
+  </data>
+  <data name="RecentSessionGone" xml:space="preserve">
+    <value>該最近工作階段已無法使用。</value>
+  </data>
+  <data name="RecoveryAlreadyRemoved" xml:space="preserve">
+    <value>{subject, select, run {已儲存的復原紀錄} other {已儲存的復原資料}}先前已被移除。</value>
+  </data>
+  <data name="RecoveryClearAllButton" xml:space="preserve">
+    <value>全部清除…</value>
+  </data>
+  <data name="RecoveryClearAllName" xml:space="preserve">
+    <value>清除所有先前的當機復原資料</value>
+  </data>
+  <data name="RecoveryClearFailed" xml:space="preserve">
+    <value>Asura 無法清除{subject, select, run {已儲存的復原紀錄} other {已儲存的復原資料}}。請再試一次。</value>
+  </data>
+  <data name="RecoveryClearSnapshotButton" xml:space="preserve">
+    <value>清除…</value>
+  </data>
+  <data name="RecoveryClearSnapshotButton2" xml:space="preserve">
+    <value>清除快照</value>
+  </data>
+  <data name="RecoveryClearSnapshotDetail" xml:space="preserve">
+    <value>{count, plural, other {將永久刪除先前一次執行中的 # 個快照。}}</value>
+  </data>
+  <data name="RecoveryClearSnapshotTitle" xml:space="preserve">
+    <value>清除此復原快照？</value>
+  </data>
+  <data name="RecoveryClearedReloadFailed" xml:space="preserve">
+    <value>{status} Asura 無法載入剩餘復原資料的詳細資訊。請重新整理以再試一次。</value>
+  </data>
+  <data name="RecoveryClearedReloading" xml:space="preserve">
+    <value>{status} 正在載入剩餘的復原中繼資料…</value>
+  </data>
+  <data name="RecoveryClearing" xml:space="preserve">
+    <value>正在清除{subject, select, run {已儲存的復原紀錄} other {已儲存的復原資料}}…</value>
+  </data>
+  <data name="RecoveryDescription" xml:space="preserve">
+    <value>檢視先前執行留下的復原快照。</value>
+  </data>
+  <data name="RecoveryEmptyBody" xml:space="preserve">
+    <value>本次執行本身的快照受到保護，因此未列於此處。</value>
+  </data>
+  <data name="RecoveryEmptyHeading" xml:space="preserve">
+    <value>沒有先前執行的快照</value>
+  </data>
+  <data name="RecoveryFootnote" xml:space="preserve">
+    <value>Asura 會保留這些快照，以便在當機後重新開啟您的工作內容。本次執行本身的快照未列於此處。</value>
+  </data>
+  <data name="RecoveryHeading" xml:space="preserve">
+    <value>當機復原資料</value>
+  </data>
+  <data name="RecoveryInventory" xml:space="preserve">
+    <value>來自先前 {runs, plural, other {# 次執行}}的 {snapshots, plural, other {# 個快照}}。</value>
+  </data>
+  <data name="RecoveryInventoryPartial" xml:space="preserve">
+    <value>顯示最近 {runs, plural, other {# 次執行}}中的 {snapshots, plural, other {# 個快照}}。較早的復原紀錄也已儲存。</value>
+  </data>
+  <data name="RecoveryLoadFailed" xml:space="preserve">
+    <value>Asura 無法載入當機復原資料的詳細資訊。請再試一次。</value>
+  </data>
+  <data name="RecoveryLoadFailedBody" xml:space="preserve">
+    <value>未移除任何項目。請按一下「重新整理」以再試一次。</value>
+  </data>
+  <data name="RecoveryLoadFailedHeading" xml:space="preserve">
+    <value>無法載入復原快照</value>
+  </data>
+  <data name="RecoveryLoadingBody" xml:space="preserve">
+    <value>載入較早的快照期間，本次執行本身的快照會保持受保護狀態。</value>
+  </data>
+  <data name="RecoveryLoadingHeading" xml:space="preserve">
+    <value>正在載入復原快照…</value>
+  </data>
+  <data name="RecoveryLoadingMetadata" xml:space="preserve">
+    <value>正在載入已儲存的復原中繼資料…</value>
+  </data>
+  <data name="RecoveryMetadataUnavailable" xml:space="preserve">
+    <value>無法取得當機復原中繼資料。未變更任何復原資料。</value>
+  </data>
+  <data name="RecoveryNoData" xml:space="preserve">
+    <value>沒有來自先前執行的已儲存當機復原資料。</value>
+  </data>
+  <data name="RecoveryOperationCanceled" xml:space="preserve">
+    <value>已取消復原資料作業。</value>
+  </data>
+  <data name="RecoveryRefreshName" xml:space="preserve">
+    <value>重新整理當機復原資料</value>
+  </data>
+  <data name="RecoveryRunClearName" xml:space="preserve">
+    <value>清除已儲存的復原紀錄 {number}</value>
+  </data>
+  <data name="RecoveryRunLastSaved" xml:space="preserve">
+    <value>上次儲存於 {date}</value>
+  </data>
+  <data name="RecoveryRunTitle" xml:space="preserve">
+    <value>已儲存的復原紀錄 {number}</value>
+  </data>
+  <data name="RecoveryStatusName" xml:space="preserve">
+    <value>當機復原資料狀態：{status}</value>
+  </data>
+  <data name="RouteDirect" xml:space="preserve">
+    <value>直接連線</value>
+  </data>
+  <data name="RouteKindMissing" xml:space="preserve">
+    <value>遺失</value>
+  </data>
+  <data name="RouteKindProxy" xml:space="preserve">
+    <value>Proxy</value>
+  </data>
+  <data name="RouteMissingDetail" xml:space="preserve">
+    <value>儲存前請先移除此無法使用的路由。</value>
+  </data>
+  <data name="RouteMissingName" xml:space="preserve">
+    <value>遺失路由 ({id})</value>
+  </data>
+  <data name="RouteOpenVpnSummary" xml:space="preserve">
+    <value>來自 {store} 的 OpenVPN 設定檔</value>
+  </data>
+  <data name="RouteRemoveMissingFirst" xml:space="preserve">
+    <value>儲存前請先移除遺失的路由，然後選擇可用的路由。</value>
+  </data>
+  <data name="RouteSummaryDirect" xml:space="preserve">
+    <value>流量將直接連線。</value>
+  </data>
+  <data name="RouteSummaryUses" xml:space="preserve">
+    <value>流量將使用 {name}。</value>
+  </data>
+  <data name="RouteTailscaleSummary" xml:space="preserve">
+    <value>出口節點 {node}</value>
+  </data>
+  <data name="RouteWireGuardSummary" xml:space="preserve">
+    <value>來自 {store} 的 WireGuard 設定</value>
+  </data>
+  <data name="RunningInQuickTerminal" xml:space="preserve">
+    <value>快速終端機中</value>
+  </data>
+  <data name="RunningInWindows" xml:space="preserve">
+    <value>{count, plural, other { # 個視窗中}}</value>
+  </data>
+  <data name="RunningInWindowsAndQuickTerminal" xml:space="preserve">
+    <value>{count, plural, other { # 個視窗與快速終端機中}}</value>
+  </data>
+  <data name="SaveChangesInvalidDetail" xml:space="preserve">
+    <value>暫時無法儲存這些變更：{problems}</value>
+  </data>
+  <data name="SaveChangesLostDetail" xml:space="preserve">
+    <value>若不儲存，您的變更將會遺失。</value>
+  </data>
+  <data name="SaveFailureNoPermission" xml:space="preserve">
+    <value>Asura 沒有權限儲存至該位置。請選擇其他資料夾。</value>
+  </data>
+  <data name="SaveFailureUnsupportedLocation" xml:space="preserve">
+    <value>Asura 無法儲存至該位置。請選擇這台電腦上的資料夾。</value>
+  </data>
+  <data name="SaveFailureWriteFailed" xml:space="preserve">
+    <value>無法寫入檔案。請確認磁碟空間充足，然後再試一次。</value>
+  </data>
+  <data name="SearchFieldClearName" xml:space="preserve">
+    <value>清除搜尋</value>
+  </data>
+  <data name="SessionCloseFailed" xml:space="preserve">
+    <value>無法關閉工作階段，因此該工作階段仍維持開啟。請再試一次關閉。</value>
+  </data>
+  <data name="SessionCloseNeedsConfirmation" xml:space="preserve">
+    <value>有個工作階段仍有作業正在執行，因此尚未關閉。請再次執行關閉以確認。</value>
+  </data>
+  <data name="SessionsStillRunning" xml:space="preserve">
+    <value>{count, plural, other {仍有 # 個工作階段正在{place}執行。}}</value>
+  </data>
+  <data name="ShortcutsDiscardOnClose" xml:space="preserve">
+    <value>{closing, select, quit {結束 Asura} other {關閉此視窗}}時，未儲存的快速鍵、前綴鍵與衝突解決方案將會遺失。</value>
+  </data>
+  <data name="ShortcutsDiscardTitle" xml:space="preserve">
+    <value>捨棄鍵盤快速鍵變更？</value>
+  </data>
+  <data name="SingleInstanceActivationCanceled" xml:space="preserve">
+    <value>已取消啟用應用程式。</value>
+  </data>
+  <data name="SingleInstanceActivationUnavailable" xml:space="preserve">
+    <value>另一個 Asura 處理程序仍開啟您的設定檔且沒有回應。請在「活動監視器」中將其結束，然後再試一次。</value>
+  </data>
+  <data name="SingleInstanceProfileUnavailable" xml:space="preserve">
+    <value>Asura 無法開啟存放設定檔的資料夾。請檢查其磁碟是否可用，然後再試一次。</value>
+  </data>
+  <data name="SliderRangeHelp" xml:space="preserve">
+    <value>從 {start} 到 {end}</value>
+  </data>
+  <data name="StartupAuditTrailUnavailable" xml:space="preserve">
+    <value>本機代理程式稽核紀錄無法使用或無效。</value>
+  </data>
+  <data name="StartupCatalogUnavailable" xml:space="preserve">
+    <value>無法使用已儲存的連線與工作區 ({code})。</value>
+  </data>
+  <data name="StartupChooseRecoveryTitle" xml:space="preserve">
+    <value>選擇要復原的工作區</value>
+  </data>
+  <data name="StartupLocalDataUnavailable" xml:space="preserve">
+    <value>無法使用本機應用程式資料 ({code})。</value>
+  </data>
+  <data name="StartupLocalVaultUnreadable" xml:space="preserve">
+    <value>Asura 無法讀取此本機保管庫。請檢查設定檔檔案或從備份還原，然後重新開啟 Asura。</value>
+  </data>
+  <data name="StartupOpenFolderFailed" xml:space="preserve">
+    <value>無法啟動 Asura 以開啟資料夾。</value>
+  </data>
+  <data name="StartupOpenRecoveryAutomationName" xml:space="preserve">
+    <value>開啟獨立的復原工作區</value>
+  </data>
+  <data name="StartupOpenRecoveryButton" xml:space="preserve">
+    <value>開啟復原工作區</value>
+  </data>
+  <data name="StartupProfileFailedTitle" xml:space="preserve">
+    <value>Asura 無法開啟此設定檔</value>
+  </data>
+  <data name="StartupProfileKeptDetail" xml:space="preserve">
+    <value>已保留您儲存的設定檔。您可以再試一次，或使用獨立的復原工作區。在該處進行的工作將會分開儲存。</value>
+  </data>
+  <data name="StartupQuitAutomationName" xml:space="preserve">
+    <value>結束 Asura</value>
+  </data>
+  <data name="StartupRecoverTitle" xml:space="preserve">
+    <value>Asura 需要進行復原</value>
+  </data>
+  <data name="StartupRecoveryLaunchFailed" xml:space="preserve">
+    <value>Asura 無法啟動另一個視窗。請檢查可用磁碟空間與應用程式的存取權限，然後再試一次。</value>
+  </data>
+  <data name="StartupRecoveryWindowQualifier" xml:space="preserve">
+    <value>復原工作區</value>
+  </data>
+  <data name="StartupSavedDataFailed" xml:space="preserve">
+    <value>無法開啟已儲存的資料。已保留您的設定檔。請再試一次，或使用獨立的復原工作區。</value>
+  </data>
+  <data name="StartupSelectedWorkspaceFailedDetail" xml:space="preserve">
+    <value>無法開啟所選的工作區。已保留您儲存的資料。</value>
+  </data>
+  <data name="StartupTryAgainAutomationName" xml:space="preserve">
+    <value>再次嘗試開啟已儲存的設定檔</value>
+  </data>
+  <data name="StartupWorkspaceFailed" xml:space="preserve">
+    <value>無法開啟工作區。請再試一次，或使用獨立的復原工作區。</value>
+  </data>
+  <data name="StartupWorkspaceHasSavedData" xml:space="preserve">
+    <value>此工作區已有儲存的資料。請還原其原本的密鑰儲存區或本機保管庫標頭，然後重新開啟 Asura。</value>
+  </data>
+  <data name="StartupWorkspaceStoppedDetail" xml:space="preserve">
+    <value>工作區意外停止。已保留您儲存的設定檔。</value>
+  </data>
+  <data name="StateConflict" xml:space="preserve">
+    <value>衝突</value>
+  </data>
+  <data name="StateDestructive" xml:space="preserve">
+    <value>破壞性操作</value>
+  </data>
+  <data name="StateEmpty" xml:space="preserve">
+    <value>空白</value>
+  </data>
+  <data name="StateFailed" xml:space="preserve">
+    <value>失敗</value>
+  </data>
+  <data name="StateNoResults" xml:space="preserve">
+    <value>無結果</value>
+  </data>
+  <data name="StateOffline" xml:space="preserve">
+    <value>離線</value>
+  </data>
+  <data name="StatePartial" xml:space="preserve">
+    <value>部分完成</value>
+  </data>
+  <data name="StatePermissionRequired" xml:space="preserve">
+    <value>需要權限</value>
+  </data>
+  <data name="StateRetry" xml:space="preserve">
+    <value>可重試</value>
+  </data>
+  <data name="StateStale" xml:space="preserve">
+    <value>已過期</value>
+  </data>
+  <data name="StateUnsupported" xml:space="preserve">
+    <value>不支援</value>
+  </data>
+  <data name="SwatchPickerOtherColorGenericName" xml:space="preserve">
+    <value>其他任意顏色</value>
+  </data>
+  <data name="SwatchPickerOtherColorTooltip" xml:space="preserve">
+    <value>其他任意顏色</value>
+  </data>
+  <data name="SwatchPickerOtherWorkspaceColorName" xml:space="preserve">
+    <value>其他任意工作區顏色</value>
+  </data>
+  <data name="SwatchPickerSampleColorGenericName" xml:space="preserve">
+    <value>從螢幕取色</value>
+  </data>
+  <data name="SwatchPickerSampleColorTooltip" xml:space="preserve">
+    <value>從螢幕取色</value>
+  </data>
+  <data name="SwatchPickerSampleWorkspaceColorName" xml:space="preserve">
+    <value>從螢幕吸取工作區顏色</value>
+  </data>
+  <data name="TabButtonHelp" xml:space="preserve">
+    <value>拖曳即可重新排序，或按滑鼠中鍵關閉。開啟右鍵選單可重新命名、變更圖示、移動或關閉分頁。</value>
+  </data>
+  <data name="TabCloseButtonHelp" xml:space="preserve">
+    <value>關閉此分頁。若分頁中有正在執行的工作階段，會先進行確認。</value>
+  </data>
+  <data name="TabCloseName" xml:space="preserve">
+    <value>關閉 {title}</value>
+  </data>
+  <data name="TabDragGhostAction" xml:space="preserve">
+    <value>移動分頁</value>
+  </data>
+  <data name="TabIconNeedsTabBar" xml:space="preserve">
+    <value>請顯示分頁列以變更分頁圖示。</value>
+  </data>
+  <data name="TabIconTooltip" xml:space="preserve">
+    <value>按兩下以變更圖示</value>
+  </data>
+  <data name="TabMenuChangeIcon" xml:space="preserve">
+    <value>變更圖示…</value>
+  </data>
+  <data name="TabMenuClose" xml:space="preserve">
+    <value>關閉分頁</value>
+  </data>
+  <data name="TabMenuCloseOthers" xml:space="preserve">
+    <value>關閉其他分頁</value>
+  </data>
+  <data name="TabMenuLastTabHint" xml:space="preserve">
+    <value>工作區會保留最後一個分頁</value>
+  </data>
+  <data name="TabMenuLastTabTooltip" xml:space="preserve">
+    <value>工作區會保留最後一個分頁</value>
+  </data>
+  <data name="TabMenuMoveToNewWindow" xml:space="preserve">
+    <value>移至新視窗</value>
+  </data>
+  <data name="TabMenuMoveToWorkspace" xml:space="preserve">
+    <value>移至工作區</value>
+  </data>
+  <data name="TabMenuNoOtherWorkspaces" xml:space="preserve">
+    <value>沒有其他已開啟的工作區</value>
+  </data>
+  <data name="TabMenuRename" xml:space="preserve">
+    <value>重新命名分頁…</value>
+  </data>
+  <data name="TabMoveFailed" xml:space="preserve">
+    <value>無法將分頁移至該處。請再試一次。</value>
+  </data>
+  <data name="TabMoveToNewWindowFailed" xml:space="preserve">
+    <value>Asura 無法將分頁移至新視窗。請再試一次。</value>
+  </data>
+  <data name="TabNameEditorName" xml:space="preserve">
+    <value>分頁名稱</value>
+  </data>
+  <data name="TabStripOpenTabsName" xml:space="preserve">
+    <value>已開啟的分頁</value>
+  </data>
+  <data name="TabStripShowAllTabs" xml:space="preserve">
+    <value>顯示所有分頁</value>
+  </data>
+  <data name="TabStripTabsName" xml:space="preserve">
+    <value>分頁</value>
+  </data>
+  <data name="TerminalTranslucencyEnabled" xml:space="preserve">
+    <value>讓視窗材質依背景不透明度透過終端機顯示。</value>
+  </data>
+  <data name="TerminalTranslucencyHighContrast" xml:space="preserve">
+    <value>開啟「增加對比」時無法使用。</value>
+  </data>
+  <data name="TerminalTranslucencyNotRequested" xml:space="preserve">
+    <value>關閉視窗半透明效果時無法使用。</value>
+  </data>
+  <data name="TerminalTranslucencyReducedTransparency" xml:space="preserve">
+    <value>開啟「減少透明度」時無法使用。</value>
+  </data>
+  <data name="TerminalTranslucencyUnsupported" xml:space="preserve">
+    <value>此系統不支援視窗半透明效果，因此無法使用。</value>
+  </data>
+  <data name="WorkspaceCardAgentActive" xml:space="preserve">
+    <value>此工作區中有 AI 代理程式運作中</value>
+  </data>
+  <data name="WorkspaceCardIsolationEnabled" xml:space="preserve">
+    <value>已啟用工作區隔離</value>
+  </data>
+  <data name="WorkspaceCardOpenName" xml:space="preserve">
+    <value>開啟此工作區</value>
+  </data>
+  <data name="WorkspaceCardSaveLayout" xml:space="preserve">
+    <value>儲存工作區版面配置</value>
+  </data>
+  <data name="WorkspaceCardTerminateName" xml:space="preserve">
+    <value>終止此工作區</value>
+  </data>
+  <data name="WorkspaceCardTerminateTooltip" xml:space="preserve">
+    <value>終止此工作區及其中執行中的所有項目</value>
+  </data>
+  <data name="WorkspaceDiscardChangesMessage" xml:space="preserve">
+    <value>未儲存的工作區順序、分頁、面板與啟動設定將會遺失。</value>
+  </data>
+  <data name="WorkspaceDiscardChangesTitle" xml:space="preserve">
+    <value>捨棄工作區變更？</value>
+  </data>
+  <data name="WorkspaceDiscardInvalidChanges" xml:space="preserve">
+    <value>暫時無法儲存這些變更，切換工作區將會導致變更遺失。
+
+{problems}</value>
+  </data>
+  <data name="WorkspaceDiscardOnClose" xml:space="preserve">
+    <value>{closing, select, quit {結束 Asura} other {關閉此視窗}}時，未儲存的工作區順序、分頁、面板與啟動設定將會遺失。</value>
+  </data>
+  <data name="WorkspaceIsolationChangeCanceled" xml:space="preserve">
+    <value>已取消工作區隔離變更。</value>
+  </data>
+  <data name="WorkspaceSaveBeforeRecreate" xml:space="preserve">
+    <value>重新建立工作區環境前，請先儲存工作區變更。</value>
+  </data>
+  <data name="WorkspaceStartCancelName" xml:space="preserve">
+    <value>取消啟動工作區</value>
+  </data>
+</root>

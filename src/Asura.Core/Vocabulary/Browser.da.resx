@@ -1,0 +1,651 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="ActionCanceled" xml:space="preserve">
+    <value>Browserhandlingen blev annulleret.</value>
+  </data>
+  <data name="ActionFailed" xml:space="preserve">
+    <value>Browseren kunne ikke fuldføre denne handling.</value>
+  </data>
+  <data name="ActionFailedTryAgain" xml:space="preserve">
+    <value>Browseren kunne ikke fuldføre denne handling. Prøv igen.</value>
+  </data>
+  <data name="ActionTimedOut" xml:space="preserve">
+    <value>Browseren fuldførte ikke denne handling i tide. Prøv igen.</value>
+  </data>
+  <data name="ActionsMenu" xml:space="preserve">
+    <value>Browserhandlinger</value>
+  </data>
+  <data name="AddressName" xml:space="preserve">
+    <value>Browseradresse</value>
+  </data>
+  <data name="AddressSuggestionsName" xml:space="preserve">
+    <value>Forslag til browseradresse</value>
+  </data>
+  <data name="AuthenticationAdded" xml:space="preserve">
+    <value>HTTP-godkendelse tilføjet. Adgangskoden gemmes kun i {store}.</value>
+  </data>
+  <data name="AuthenticationDetached" xml:space="preserve">
+    <value>HTTP-godkendelse frakoblet denne profil.</value>
+  </data>
+  <data name="AuthenticationPasswordRequired" xml:space="preserve">
+    <value>Angiv en adgangskode, før du tilknytter HTTP-godkendelse.</value>
+  </data>
+  <data name="AuthenticationPasswordTooLong" xml:space="preserve">
+    <value>{max, plural, one {Adgangskoder til HTTP-godkendelse må ikke være længere end # UTF-8-byte.} other {Adgangskoder til HTTP-godkendelse må ikke være længere end # UTF-8-bytes.}}</value>
+  </data>
+  <data name="AuthenticationPortInvalid" xml:space="preserve">
+    <value>Porten til HTTP-godkendelse skal være tom eller et tal fra 1 til 65535.</value>
+  </data>
+  <data name="AuthenticationRefused" xml:space="preserve">
+    <value>Asura kan ikke gemme loginoplysningerne med disse værdier. Kontroller vært, port, realm og brugernavn, og gem derefter igen.</value>
+  </data>
+  <data name="AuthenticationRemovedSecretKept" xml:space="preserve">
+    <value>HTTP-godkendelse blev fjernet, men adgangskoden kunne ikke fjernes fra {store}. Slet den under Indstillinger › Sikkerhed &amp; hemmeligheder.</value>
+  </data>
+  <data name="AuthenticationRouteRequired" xml:space="preserve">
+    <value>Vælg den netværksrute, der må bruge denne adgangskode.</value>
+  </data>
+  <data name="AuthenticationUpdated" xml:space="preserve">
+    <value>HTTP-godkendelse opdateret. Åbne browserpaneler beholder deres fastgjorte profilrevision.</value>
+  </data>
+  <data name="AuthenticationUpdatedSecretKept" xml:space="preserve">
+    <value>HTTP-godkendelse blev opdateret, men den tidligere adgangskode kunne ikke fjernes fra {store}. Slet den under Indstillinger › Sikkerhed &amp; hemmeligheder.</value>
+  </data>
+  <data name="AutomationPausedNewTab" xml:space="preserve">
+    <value>Browserautomatisering er sat på pause efter en usikker eller ikke-tilladt handling. Siden er bevaret; åbn en ny fane for at fortsætte automatiseringen.</value>
+  </data>
+  <data name="BrowserAuthenticationSchemeBasic" xml:space="preserve">
+    <value>Basic</value>
+  </data>
+  <data name="BrowserAuthenticationSchemeDigest" xml:space="preserve">
+    <value>Digest</value>
+  </data>
+  <data name="BrowserCouldNotStart" xml:space="preserve">
+    <value>Browseren kunne ikke starte.</value>
+  </data>
+  <data name="BrowserStateUnavailable" xml:space="preserve">
+    <value>Browsertilstanden er utilgængelig.</value>
+  </data>
+  <data name="BrowserStopped" xml:space="preserve">
+    <value>Browseren stoppede.</value>
+  </data>
+  <data name="BuiltInProfilePerWorkspace" xml:space="preserve">
+    <value>Den indbyggede profil har én krypteret browsersession pr. arbejdsområde. Indstillinger rydder ikke data på tværs af arbejdsområder.</value>
+  </data>
+  <data name="CatalogDefaultProfileRules" xml:space="preserve">
+    <value>Standardbrowserprofilen skal forblive aktiveret og kan ikke bruge gemte legitimationsoplysninger.</value>
+  </data>
+  <data name="CatalogDefaultProfileUndeletable" xml:space="preserve">
+    <value>Standardbrowserprofilen kan ikke slettes.</value>
+  </data>
+  <data name="CertificateRejectedBody" xml:space="preserve">
+    <value>Asura har ikke tillid til certifikatet for {address}.</value>
+  </data>
+  <data name="CertificateRejectedTitle" xml:space="preserve">
+    <value>Certifikat afvist</value>
+  </data>
+  <data name="ChooseDownloadLocationBody" xml:space="preserve">
+    <value>Vælg, hvor {fileName} skal gemmes. Den gemte fil ligger uden for den krypterede browserprofil.</value>
+  </data>
+  <data name="ChooseDownloadLocationTitle" xml:space="preserve">
+    <value>Vælg downloadplacering</value>
+  </data>
+  <data name="ClearCategoriesDone" xml:space="preserve">
+    <value>De valgte kategorier af browserdata blev ryddet fra netop denne profilrevision.</value>
+  </data>
+  <data name="ClearCloseTabsFirst" xml:space="preserve">
+    <value>Luk browserfaner, der bruger netop denne profil, og nulstil derefter dens gemte webindhold.</value>
+  </data>
+  <data name="ClearCookiesDone" xml:space="preserve">
+    <value>Cookies blev ryddet fra netop denne browserprofilrevision.</value>
+  </data>
+  <data name="ClearDataCanceled" xml:space="preserve">
+    <value>Rydning af browserdata blev annulleret.</value>
+  </data>
+  <data name="ClearDataKeptWhileRecoveryPending" xml:space="preserve">
+    <value>Gemte browserdata bevares, mens gendannelse afventer. Prøv gendannelse igen, før du rydder dem.</value>
+  </data>
+  <data name="ClearDataUnavailable" xml:space="preserve">
+    <value>Rydning af browserdata er ikke tilgængelig i denne version af Asura.</value>
+  </data>
+  <data name="ClearEncryptedStateDeleted" xml:space="preserve">
+    <value>Den valgte profils krypterede browsertilstand blev slettet.</value>
+  </data>
+  <data name="ClearHistory" xml:space="preserve">
+    <value>Ryd browserhistorik</value>
+  </data>
+  <data name="ClearHistoryCanceled" xml:space="preserve">
+    <value>Browserdata blev ryddet; rydning af browserhistorik blev annulleret.</value>
+  </data>
+  <data name="ClearHistoryFailed" xml:space="preserve">
+    <value>Browserdata blev ryddet, men Asura kunne ikke rydde browserhistorikken. Prøv at rydde den igen.</value>
+  </data>
+  <data name="ClearHttpAuthenticationDone" xml:space="preserve">
+    <value>HTTP-godkendelse blev ryddet fra netop denne browserprofilrevision.</value>
+  </data>
+  <data name="ClearNoData" xml:space="preserve">
+    <value>Netop denne profilrevision har ingen browserdata.</value>
+  </data>
+  <data name="ClearNotConfirmed" xml:space="preserve">
+    <value>Den indlejrede browser bekræftede ikke, at profildata blev ryddet.</value>
+  </data>
+  <data name="ClearOtherRevisionOpen" xml:space="preserve">
+    <value>En åben browser bruger stadig en anden revision af denne profil. Luk den, før du rydder data.</value>
+  </data>
+  <data name="ClearProfileCanceled" xml:space="preserve">
+    <value>Rydning af browserprofilen blev annulleret.</value>
+  </data>
+  <data name="ClearProfileNotOpened" xml:space="preserve">
+    <value>Kunne ikke åbne den krypterede browserprofil for at rydde den.</value>
+  </data>
+  <data name="ClearRevisionFailed" xml:space="preserve">
+    <value>Den indlejrede browser kunne ikke rydde netop denne profilrevision.</value>
+  </data>
+  <data name="CloseFindName" xml:space="preserve">
+    <value>Luk find på side</value>
+  </data>
+  <data name="CloseFindTooltip" xml:space="preserve">
+    <value>Luk søgning</value>
+  </data>
+  <data name="ClosePanel" xml:space="preserve">
+    <value>Luk browserpanel</value>
+  </data>
+  <data name="ConnectionFailedTitle" xml:space="preserve">
+    <value>Browserforbindelse mislykkedes</value>
+  </data>
+  <data name="ContextCopyImageAddress" xml:space="preserve">
+    <value>Kopiér billedadresse</value>
+  </data>
+  <data name="ContextCopyLinkAddress" xml:space="preserve">
+    <value>Kopiér linkadresse</value>
+  </data>
+  <data name="ContextDeveloperTools" xml:space="preserve">
+    <value>Udviklerværktøjer</value>
+  </data>
+  <data name="ContextOpenImageInNewTab" xml:space="preserve">
+    <value>Åbn billede i ny fane</value>
+  </data>
+  <data name="ContextOpenLinkInNewPanel" xml:space="preserve">
+    <value>Åbn link i nyt panel</value>
+  </data>
+  <data name="DataKeptWhileUnavailable" xml:space="preserve">
+    <value>Gemte browserdata bevares, mens browseren er utilgængelig. Brug Prøv browser igen for at gendanne dem.</value>
+  </data>
+  <data name="DevToolsTooltip" xml:space="preserve">
+    <value>Udviklerværktøjer</value>
+  </data>
+  <data name="DevToolsUnavailable" xml:space="preserve">
+    <value>Udviklerværktøjer er utilgængelige, indtil browseren er klar.</value>
+  </data>
+  <data name="DialogBlockedBody" xml:space="preserve">
+    <value>Denne side forsøgte at afbryde browseren med en dialog.</value>
+  </data>
+  <data name="DialogBlockedTitle" xml:space="preserve">
+    <value>Sidedialog blokeret</value>
+  </data>
+  <data name="DismissEventNoticeName" xml:space="preserve">
+    <value>Afvis browserhændelsesmeddelelse</value>
+  </data>
+  <data name="DocumentChangedAfterNavigation" xml:space="preserve">
+    <value>Browserdokumentet blev ændret, efter at navigationen blev godkendt.</value>
+  </data>
+  <data name="DownloadCanceledBody" xml:space="preserve">
+    <value>Ingen fil blev gemt.</value>
+  </data>
+  <data name="DownloadCanceledTitle" xml:space="preserve">
+    <value>Download annulleret</value>
+  </data>
+  <data name="DownloadCompleteBody" xml:space="preserve">
+    <value>Filen blev gemt på den valgte placering.</value>
+  </data>
+  <data name="DownloadCompleteNamedBody" xml:space="preserve">
+    <value>{fileName} blev gemt på den valgte placering.</value>
+  </data>
+  <data name="DownloadCompleteTitle" xml:space="preserve">
+    <value>Download fuldført</value>
+  </data>
+  <data name="DownloadProgressName" xml:space="preserve">
+    <value>Downloadstatus</value>
+  </data>
+  <data name="DownloadReceived" xml:space="preserve">
+    <value>Modtaget {received}.</value>
+  </data>
+  <data name="DownloadReceivedOfTotal" xml:space="preserve">
+    <value>Modtaget {received} af {total}.</value>
+  </data>
+  <data name="DownloadingTitle" xml:space="preserve">
+    <value>Downloader {fileName}</value>
+  </data>
+  <data name="DurableDataEncrypted" xml:space="preserve">
+    <value>Vedvarende browsersessionsdata krypteres mellem app-kørsler.</value>
+  </data>
+  <data name="EngineFailed" xml:space="preserve">
+    <value>Den indlejrede browsermotor fejlede.</value>
+  </data>
+  <data name="EnterCompleteAddress" xml:space="preserve">
+    <value>Angiv en komplet HTTP- eller HTTPS-adresse, f.eks. https://example.com.</value>
+  </data>
+  <data name="EventNoticeName" xml:space="preserve">
+    <value>Browserhændelsesmeddelelse</value>
+  </data>
+  <data name="FileTypeAudio" xml:space="preserve">
+    <value>Lyd</value>
+  </data>
+  <data name="FileTypeVideos" xml:space="preserve">
+    <value>Videoer</value>
+  </data>
+  <data name="FindInPage" xml:space="preserve">
+    <value>Find på side</value>
+  </data>
+  <data name="FindInPageWatermark" xml:space="preserve">
+    <value>Find på side</value>
+  </data>
+  <data name="FindMatchOrdinal" xml:space="preserve">
+    <value>{ordinal, number} af {count, number}</value>
+  </data>
+  <data name="FindNoMatches" xml:space="preserve">
+    <value>Ingen resultater</value>
+  </data>
+  <data name="FindResultCountName" xml:space="preserve">
+    <value>Antal søgeresultater</value>
+  </data>
+  <data name="FindSearching" xml:space="preserve">
+    <value>Søger…</value>
+  </data>
+  <data name="FindTextInPageName" xml:space="preserve">
+    <value>Find tekst på side</value>
+  </data>
+  <data name="ForwardTooltip" xml:space="preserve">
+    <value>Frem</value>
+  </data>
+  <data name="GoBackName" xml:space="preserve">
+    <value>Gå tilbage</value>
+  </data>
+  <data name="GoForwardName" xml:space="preserve">
+    <value>Gå frem</value>
+  </data>
+  <data name="HistoryClearFailed" xml:space="preserve">
+    <value>Asura kunne ikke rydde browserhistorikken. Prøv igen.</value>
+  </data>
+  <data name="HistoryNoNext" xml:space="preserve">
+    <value>Der er ingen næste post i browserhistorikken.</value>
+  </data>
+  <data name="HistoryNoPrevious" xml:space="preserve">
+    <value>Der er ingen forrige post i browserhistorikken.</value>
+  </data>
+  <data name="HistoryUnavailableNotSaving" xml:space="preserve">
+    <value>Browserhistorik er ikke tilgængelig lige nu. Sider, du besøger, gemmes ikke i den.</value>
+  </data>
+  <data name="HistoryUnavailableRetry" xml:space="preserve">
+    <value>Browserhistorik er ikke tilgængelig lige nu. Prøv igen.</value>
+  </data>
+  <data name="NavigateNotReady" xml:space="preserve">
+    <value>Browseren kan ikke navigere, før dens native renderer er klar.</value>
+  </data>
+  <data name="NavigationAddressMissing" xml:space="preserve">
+    <value>Browseren rapporterede ikke den fuldførte topniveau-adresse.</value>
+  </data>
+  <data name="NavigationAlreadyInProgress" xml:space="preserve">
+    <value>Browseren har allerede en topniveau-navigation i gang.</value>
+  </data>
+  <data name="NavigationCertificateRejected" xml:space="preserve">
+    <value>Siden blev blokeret, fordi der ikke kunne opnås tillid til dens certifikat.</value>
+  </data>
+  <data name="NavigationLoadFailed" xml:space="preserve">
+    <value>Browseren kunne ikke indlæse den ønskede side.</value>
+  </data>
+  <data name="NavigationNetworkUnavailable" xml:space="preserve">
+    <value>Siden er utilgængelig, fordi netværket ikke kunne nås.</value>
+  </data>
+  <data name="NavigationPolicyBlocked" xml:space="preserve">
+    <value>Browseren blokerede en topniveau-navigation uden for den godkendte destinationspolitik.</value>
+  </data>
+  <data name="NavigationTimedOut" xml:space="preserve">
+    <value>Siden var for længe om at svare.</value>
+  </data>
+  <data name="NavigationUnsupportedAddress" xml:space="preserve">
+    <value>Browseren blokerede en ikke-understøttet topniveau-adresse.</value>
+  </data>
+  <data name="NextFindMatchName" xml:space="preserve">
+    <value>Næste søgeresultat</value>
+  </data>
+  <data name="NextMatchTooltip" xml:space="preserve">
+    <value>Næste resultat</value>
+  </data>
+  <data name="NoWebData" xml:space="preserve">
+    <value>Ingen gemte eller aktive webdata for denne profil.</value>
+  </data>
+  <data name="OpenDevToolsName" xml:space="preserve">
+    <value>Åbn browserens udviklerværktøjer</value>
+  </data>
+  <data name="OpenInSystemBrowserName" xml:space="preserve">
+    <value>Åbn aktuelle side i systembrowser</value>
+  </data>
+  <data name="OpenInSystemBrowserTooltip" xml:space="preserve">
+    <value>Åbn i systembrowser for at logge ind</value>
+  </data>
+  <data name="OperationCanceled" xml:space="preserve">
+    <value>Browserhandlingen blev annulleret.</value>
+  </data>
+  <data name="OverflowFindInPage" xml:space="preserve">
+    <value>Find på side…</value>
+  </data>
+  <data name="OverflowOpenInSystemBrowser" xml:space="preserve">
+    <value>Åbn i systembrowser</value>
+  </data>
+  <data name="PageRestartedBody" xml:space="preserve">
+    <value>Siden stoppede uventet og blev genstartet. Cookies og gemte webstedsdata bevares, men ikke-gemte formularindtastninger og anden sidetilstand gik tabt.</value>
+  </data>
+  <data name="PageRestartedTitle" xml:space="preserve">
+    <value>Side genstartet</value>
+  </data>
+  <data name="PageStoppedBody" xml:space="preserve">
+    <value>Browseren kunne ikke genstarte siden. Ikke-gemt sidetilstand gik tabt.</value>
+  </data>
+  <data name="PageStoppedTitle" xml:space="preserve">
+    <value>Side stoppet</value>
+  </data>
+  <data name="PanelClosed" xml:space="preserve">
+    <value>Dette browserpanel lukkede. Åbn et nyt browserpanel, og prøv derefter igen.</value>
+  </data>
+  <data name="PanelStatusDescription" xml:space="preserve">
+    <value>Browser: {status}</value>
+  </data>
+  <data name="PermissionAny" xml:space="preserve">
+    <value>en browsertilladelse</value>
+  </data>
+  <data name="PermissionCamera" xml:space="preserve">
+    <value>kameraet</value>
+  </data>
+  <data name="PermissionClipboard" xml:space="preserve">
+    <value>udklipsholderen</value>
+  </data>
+  <data name="PermissionDeniedBody" xml:space="preserve">
+    <value>{origin} bad om at bruge {permissions}. Asura tillod det ikke.</value>
+  </data>
+  <data name="PermissionDeniedTitle" xml:space="preserve">
+    <value>Tilladelse nægtet</value>
+  </data>
+  <data name="PermissionDevice" xml:space="preserve">
+    <value>en tilsluttet enhed</value>
+  </data>
+  <data name="PermissionFileSystem" xml:space="preserve">
+    <value>filer på denne computer</value>
+  </data>
+  <data name="PermissionLocation" xml:space="preserve">
+    <value>din placering</value>
+  </data>
+  <data name="PermissionMicrophone" xml:space="preserve">
+    <value>mikrofonen</value>
+  </data>
+  <data name="PermissionNotifications" xml:space="preserve">
+    <value>notifikationer</value>
+  </data>
+  <data name="PermissionOther" xml:space="preserve">
+    <value>en anden browserfunktion</value>
+  </data>
+  <data name="PermissionScreenCapture" xml:space="preserve">
+    <value>skærmoptagelse</value>
+  </data>
+  <data name="PermissionStorage" xml:space="preserve">
+    <value>webstedslager</value>
+  </data>
+  <data name="PersistenceDurable" xml:space="preserve">
+    <value>Krypteret session, gendannes mellem kørsler</value>
+  </data>
+  <data name="PersistencePrivate" xml:space="preserve">
+    <value>Privat session, kasseres når panelet lukker</value>
+  </data>
+  <data name="PersistenceUnsupported" xml:space="preserve">
+    <value>Ikke-understøttet politik</value>
+  </data>
+  <data name="PinnedProfileLabel" xml:space="preserve">
+    <value>Profil: {profile}</value>
+  </data>
+  <data name="PinnedProfileName" xml:space="preserve">
+    <value>Fastgjort browserprofil</value>
+  </data>
+  <data name="PopupClose" xml:space="preserve">
+    <value>Luk pop-up</value>
+  </data>
+  <data name="PopupOrigin" xml:space="preserve">
+    <value>Pop-up · {origin}</value>
+  </data>
+  <data name="PreviousFindMatchName" xml:space="preserve">
+    <value>Forrige søgeresultat</value>
+  </data>
+  <data name="PreviousMatchTooltip" xml:space="preserve">
+    <value>Forrige resultat</value>
+  </data>
+  <data name="PrivatePanelsOwnContext" xml:space="preserve">
+    <value>Hvert privat panel bruger sin egen session i hukommelsen. Luk panelet for at rydde dets cookies, cache og webstedsdata.</value>
+  </data>
+  <data name="PrivateProfileCreated" xml:space="preserve">
+    <value>Privat browserprofil oprettet. Dens session kasseres, når panelet lukker.</value>
+  </data>
+  <data name="ProcessStoppedUnexpectedly" xml:space="preserve">
+    <value>Den indlejrede browserproces stoppede uventet.</value>
+  </data>
+  <data name="ProfileChoiceDurable" xml:space="preserve">
+    <value>Krypteret session gendannet mellem kørsler</value>
+  </data>
+  <data name="ProfileChoicePrivate" xml:space="preserve">
+    <value>Privat for dette nye browserpanel</value>
+  </data>
+  <data name="ProfileChoiceUnsupported" xml:space="preserve">
+    <value>Ikke-understøttet browserpolitik</value>
+  </data>
+  <data name="ProfileCreated" xml:space="preserve">
+    <value>Browserprofil oprettet. Dens session gendannes fra krypteret lager.</value>
+  </data>
+  <data name="ProfileDataState" xml:space="preserve">
+    <value>{sessions, plural, one {# åben browsersession} other {# åbne browsersessioner}}, {panels, plural, one {# panel bruger den} other {# paneler bruger den}}, {bytes, plural, one {# krypteret byte} other {# krypterede bytes}} gemt mellem kørsler.</value>
+  </data>
+  <data name="ProfileDeleted" xml:space="preserve">
+    <value>Metadata for browserprofil slettet. Åbne paneler beholder deres fastgjorte revision, indtil de lukker.</value>
+  </data>
+  <data name="ProfileDeletedSecretKept" xml:space="preserve">
+    <value>Browserprofilen blev slettet, men dens gamle adgangskode kunne ikke fjernes fra {store}. Slet den under Indstillinger › Sikkerhed &amp; hemmeligheder.</value>
+  </data>
+  <data name="ProfileDisabled" xml:space="preserve">
+    <value>Browserprofil deaktiveret. Åbne paneler beholder deres fastgjorte revision.</value>
+  </data>
+  <data name="ProfileEnabled" xml:space="preserve">
+    <value>Browserprofil aktiveret for nye paneler.</value>
+  </data>
+  <data name="ProfileGone" xml:space="preserve">
+    <value>Denne browserprofil findes ikke længere.</value>
+  </data>
+  <data name="ProfileIsolatedWorkspace" xml:space="preserve">
+    <value>{profile} · Isoleret arbejdsområde</value>
+  </data>
+  <data name="ProfileNameInvalid" xml:space="preserve">
+    <value>{max, plural, one {Angiv et profilnavn på op til # tegn uden linjeskift, og opret den derefter igen.} other {Angiv et profilnavn på op til # tegn uden linjeskift, og opret den derefter igen.}}</value>
+  </data>
+  <data name="ProfilePinDisabled" xml:space="preserve">
+    <value>Browserprofilen “{name}” er slået fra. Slå den til, eller vælg en anden profil, og genåbn derefter dette panel.</value>
+  </data>
+  <data name="ProfilePinMissing" xml:space="preserve">
+    <value>Den valgte browserprofil findes ikke længere. Vælg en anden profil i Browserindstillinger, og genåbn derefter dette panel.</value>
+  </data>
+  <data name="RecoveringFromSnapshot" xml:space="preserve">
+    <value>Den indlejrede browser-renderer gendanner efter et dokument-snapshot, der fik timeout.</value>
+  </data>
+  <data name="ReloadNotReady" xml:space="preserve">
+    <value>Browseren kan ikke genindlæse, før dens native renderer er klar.</value>
+  </data>
+  <data name="ReloadPage" xml:space="preserve">
+    <value>Genindlæs side</value>
+  </data>
+  <data name="ReloadPageName" xml:space="preserve">
+    <value>Genindlæs side</value>
+  </data>
+  <data name="ReloadTooltip" xml:space="preserve">
+    <value>Genindlæs</value>
+  </data>
+  <data name="RendererDetached" xml:space="preserve">
+    <value>Browserens renderer er frakoblet.</value>
+  </data>
+  <data name="RendererFailed" xml:space="preserve">
+    <value>Browserens renderer fejlede.</value>
+  </data>
+  <data name="RestartAsura" xml:space="preserve">
+    <value>Genstart Asura</value>
+  </data>
+  <data name="Retrying" xml:space="preserve">
+    <value>Prøver igen…</value>
+  </data>
+  <data name="RouteDirect" xml:space="preserve">
+    <value>Direkte</value>
+  </data>
+  <data name="RouteSsh" xml:space="preserve">
+    <value>SSH · {connection}</value>
+  </data>
+  <data name="RouteWorkspaceNetwork" xml:space="preserve">
+    <value>Arbejdsområdenetværk · {route}</value>
+  </data>
+  <data name="RunRecoveryActionName" xml:space="preserve">
+    <value>Kør browsergendannelseshandling</value>
+  </data>
+  <data name="SandboxHelperNotSetUp" xml:space="preserve">
+    <value>Browserens sandbox-hjælper er ikke konfigureret, og dette system tillader ikke uprivilegerede brugernavnerum. Gør root til ejer af {path} med rettighed 4755, eller tillad brugernavnerum for Asura; Linux-afsnittet i README indeholder begge dele.</value>
+  </data>
+  <data name="SandboxNoUserNamespaces" xml:space="preserve">
+    <value>Browseren kræver uprivilegerede brugernavnerum, hvilket dette system ikke tillader. Installer .deb- eller .rpm-pakken i stedet, eller tillad brugernavnerum for Asura; Linux-afsnittet i README indeholder begge dele.</value>
+  </data>
+  <data name="SandboxRunningAsRoot" xml:space="preserve">
+    <value>Browseren kan ikke køre, mens Asura kører som root. Start Asura som en almindelig bruger.</value>
+  </data>
+  <data name="SessionClosed" xml:space="preserve">
+    <value>Browsersessionen er lukket.</value>
+  </data>
+  <data name="SessionStatusName" xml:space="preserve">
+    <value>Status for browsersession</value>
+  </data>
+  <data name="SharingPerWorkspace" xml:space="preserve">
+    <value>Adskil efter arbejdsområde</value>
+  </data>
+  <data name="SharingPerWorkspaceDescription" xml:space="preserve">
+    <value>Ældre standardpaneler beholder en separat krypteret browsersession for hvert arbejdsområde.</value>
+  </data>
+  <data name="SharingShared" xml:space="preserve">
+    <value>Delt på tværs af arbejdsområder</value>
+  </data>
+  <data name="SharingSharedDescription" xml:space="preserve">
+    <value>Ældre standardpaneler deler én krypteret browsersession.</value>
+  </data>
+  <data name="SocksProxyUnsupported" xml:space="preserve">
+    <value>Denne browser kan ikke bruge en SOCKS-proxy. Vælg en anden rute.</value>
+  </data>
+  <data name="StartFailed" xml:space="preserve">
+    <value>Asura kunne ikke starte browseren på denne forbindelse. Prøv igen, eller vælg en anden forbindelse i forbindelsesmenuen.</value>
+  </data>
+  <data name="StartTimedOut" xml:space="preserve">
+    <value>Browseren startede ikke i tide. Prøv igen, eller vælg en anden forbindelse i forbindelsesmenuen.</value>
+  </data>
+  <data name="StartingBrowser" xml:space="preserve">
+    <value>Starter browseren…</value>
+  </data>
+  <data name="StartupClosing" xml:space="preserve">
+    <value>Browseren lukker.</value>
+  </data>
+  <data name="StartupCouldNotStart" xml:space="preserve">
+    <value>Browseren kunne ikke starte.</value>
+  </data>
+  <data name="StartupCouldNotStartRestart" xml:space="preserve">
+    <value>Browseren kunne ikke starte. Du kan bruge de øvrige værktøjer og genstarte Asura for at prøve browseren igen.</value>
+  </data>
+  <data name="StartupFailedTitle" xml:space="preserve">
+    <value>Start af browser mislykkedes</value>
+  </data>
+  <data name="StartupProfileRecoveryUnfinished" xml:space="preserve">
+    <value>Gendannelse af browserprofil er ikke færdig.</value>
+  </data>
+  <data name="StartupSavedDataUnavailable" xml:space="preserve">
+    <value>Gemte browserdata er utilgængelige.</value>
+  </data>
+  <data name="StartupSessionsNeedRecovery" xml:space="preserve">
+    <value>Gemte browsersessioner skal gendannes. Prøv browseren igen, når dette arbejdsområde er færdig med at åbne.</value>
+  </data>
+  <data name="StartupStarting" xml:space="preserve">
+    <value>Browseren starter. Prøv at åbne dette panel igen.</value>
+  </data>
+  <data name="StartupStillUnavailable" xml:space="preserve">
+    <value>Browseren er stadig utilgængelig. Du kan bruge de øvrige værktøjer og prøve igen.</value>
+  </data>
+  <data name="StartupUnavailableRetry" xml:space="preserve">
+    <value>Browseren er utilgængelig. Du kan bruge de øvrige værktøjer og prøve igen, når du har kontrolleret ledig diskplads.</value>
+  </data>
+  <data name="StartupWebsiteDataNotRestored" xml:space="preserve">
+    <value>Kunne ikke gendanne gemte webstedsdata. Du skal muligvis logge ind igen.</value>
+  </data>
+  <data name="StatusBlocked" xml:space="preserve">
+    <value>Blokeret</value>
+  </data>
+  <data name="StatusFailed" xml:space="preserve">
+    <value>Mislykkedes</value>
+  </data>
+  <data name="StatusOffline" xml:space="preserve">
+    <value>Offline</value>
+  </data>
+  <data name="StatusProcessStopped" xml:space="preserve">
+    <value>Proces stoppet</value>
+  </data>
+  <data name="StatusStarting" xml:space="preserve">
+    <value>Starter</value>
+  </data>
+  <data name="StatusStopped" xml:space="preserve">
+    <value>Stoppet</value>
+  </data>
+  <data name="StatusTimedOut" xml:space="preserve">
+    <value>Timeout</value>
+  </data>
+  <data name="StatusWaiting" xml:space="preserve">
+    <value>Venter</value>
+  </data>
+  <data name="StopLoadingPageName" xml:space="preserve">
+    <value>Stop indlæsning af side</value>
+  </data>
+  <data name="StopLoadingTooltip" xml:space="preserve">
+    <value>Stop indlæsning</value>
+  </data>
+  <data name="StopNotReady" xml:space="preserve">
+    <value>Browseren kan ikke stoppe, før dens native renderer er klar.</value>
+  </data>
+  <data name="SurfaceDisposedBeforeNavigation" xml:space="preserve">
+    <value>Den indlejrede browseroverflade blev frigivet, før navigationen blev fuldført.</value>
+  </data>
+  <data name="SurfaceHelpText" xml:space="preserve">
+    <value>Indlejret Chromium-indhold for det aktive browserpanel.</value>
+  </data>
+  <data name="SystemBrowserFailed" xml:space="preserve">
+    <value>Kunne ikke åbne systembrowseren.</value>
+  </data>
+  <data name="SystemBrowserNeedsWebPage" xml:space="preserve">
+    <value>Naviger dette panel til en HTTP- eller HTTPS-side, før du åbner det i systembrowseren.</value>
+  </data>
+  <data name="UnavailableHeading" xml:space="preserve">
+    <value>Browser utilgængelig</value>
+  </data>
+  <data name="WaitingForBrowserStart" xml:space="preserve">
+    <value>Venter på, at browseren starter…</value>
+  </data>
+  <data name="WebBrowserHelp" xml:space="preserve">
+    <value>Webindhold for dette browserpanel.</value>
+  </data>
+  <data name="WebBrowserName" xml:space="preserve">
+    <value>Webbrowser</value>
+  </data>
+</root>

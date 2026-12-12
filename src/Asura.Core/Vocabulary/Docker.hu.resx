@@ -1,0 +1,435 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="BlockIo" xml:space="preserve">
+    <value>Blokk I/O</value>
+  </data>
+  <data name="ChooseViewTooltip" xml:space="preserve">
+    <value>Nézet kiválasztása</value>
+  </data>
+  <data name="ClosePanel" xml:space="preserve">
+    <value>Docker-panel bezárása</value>
+  </data>
+  <data name="CollapseStack" xml:space="preserve">
+    <value>{name} összecsukása</value>
+  </data>
+  <data name="ConnectionLabel" xml:space="preserve">
+    <value>Kapcsolat · {name}</value>
+  </data>
+  <data name="ConnectionLocal" xml:space="preserve">
+    <value>Helyi</value>
+  </data>
+  <data name="ContainerActionDone" xml:space="preserve">
+    <value>{action, select, start {Konténer elindítva} stop {Konténer leállítva} restart {Konténer újraindítva} pause {Konténer szüneteltetve} resume {Konténer folytatva} other {Konténer frissítve}}</value>
+  </data>
+  <data name="ContainerActionFailed" xml:space="preserve">
+    <value>{action, select, start {Nem sikerült elindítani a konténert} stop {Nem sikerült leállítani a konténert} restart {Nem sikerült újraindítani a konténert} pause {Nem sikerült szüneteltetni a konténert} resume {Nem sikerült folytatni a konténert} other {Nem sikerült frissíteni a konténert}}</value>
+  </data>
+  <data name="ContainersNavName" xml:space="preserve">
+    <value>Konténerek, {count, number}</value>
+  </data>
+  <data name="ContainersSection" xml:space="preserve">
+    <value>Konténerek</value>
+  </data>
+  <data name="DownloadLogs" xml:space="preserve">
+    <value>Összes konténernapló letöltése</value>
+  </data>
+  <data name="DownloadLogsNoSelection" xml:space="preserve">
+    <value>A naplók letöltése előtt válasszon ki egy konténert.</value>
+  </data>
+  <data name="EmptySectionBody" xml:space="preserve">
+    <value>Válasszon másik erőforrástípust, vagy frissítse a motort.</value>
+  </data>
+  <data name="EmptySectionHeading" xml:space="preserve">
+    <value>Nincsenek erőforrások ebben a szakaszban</value>
+  </data>
+  <data name="EngineCanceled" xml:space="preserve">
+    <value>A Docker-művelet megszakítva.</value>
+  </data>
+  <data name="EngineCommandFailed" xml:space="preserve">
+    <value>A Docker nem tudta végrehajtani ezt a műveletet.</value>
+  </data>
+  <data name="EngineConnectFailed" xml:space="preserve">
+    <value>Az Asura nem tudott csatlakozni ehhez a célponthoz.</value>
+  </data>
+  <data name="EngineConnectedStatus" xml:space="preserve">
+    <value>Docker-motor csatlakoztatva · {name}</value>
+  </data>
+  <data name="EngineConnectingStatus" xml:space="preserve">
+    <value>Csatlakozás a Docker-motorhoz · {name}</value>
+  </data>
+  <data name="EngineConnectionUnsupported" xml:space="preserve">
+    <value>A Docker-panelek a helyi és az SSH-kapcsolatokat támogatják.</value>
+  </data>
+  <data name="EngineFileProbeInvalid" xml:space="preserve">
+    <value>A konténer fájlrendszer-ellenőrzése érvénytelen választ adott vissza.</value>
+  </data>
+  <data name="EngineHeading" xml:space="preserve">
+    <value>Motor</value>
+  </data>
+  <data name="EngineLogSliceTooLarge" xml:space="preserve">
+    <value>A kijelölt naplórészlet meghaladja a 16 MB-os megjelenítési korlátot. Szűkítse a keresést, vagy töltse le a teljes naplót.</value>
+  </data>
+  <data name="EngineNetworkNoFilesystem" xml:space="preserve">
+    <value>A Docker-hálózatoknak nincs fájlrendszerük.</value>
+  </data>
+  <data name="EngineNoBrowseShell" xml:space="preserve">
+    <value>Ebben a Docker-erőforrásban nincs támogatott POSIX-shell az alapszintű fájlrendszer-böngészéshez.</value>
+  </data>
+  <data name="EngineNoShell" xml:space="preserve">
+    <value>A konténerben nem található egyik támogatott interaktív shell sem: {shells}.</value>
+  </data>
+  <data name="EngineNotConnectedStatus" xml:space="preserve">
+    <value>A Docker-motor nincs csatlakoztatva · {name}</value>
+  </data>
+  <data name="EngineOutputTooLarge" xml:space="preserve">
+    <value>A Docker több mint {megabytes} MB adatot adott vissza.</value>
+  </data>
+  <data name="EnginePlatformUnknown" xml:space="preserve">
+    <value>Docker-motor</value>
+  </data>
+  <data name="EngineResponseUnreadable" xml:space="preserve">
+    <value>A Docker olyan választ adott vissza, amelyet az Asura nem tudott értelmezni.</value>
+  </data>
+  <data name="EngineRunningStatus" xml:space="preserve">
+    <value>{count, number} fut · Docker {version}</value>
+  </data>
+  <data name="EngineRuntimeUnavailable" xml:space="preserve">
+    <value>A Docker nincs telepítve ebben a környezetben, vagy a démonja nem fut. Telepítse vagy indítsa el a Dockert, majd próbálja újra.</value>
+  </data>
+  <data name="EngineTimedOut" xml:space="preserve">
+    <value>A Docker nem válaszolt a művelet időtúllépése előtt.</value>
+  </data>
+  <data name="EngineUnavailableStatus" xml:space="preserve">
+    <value>A Docker-motor nem érhető el · {name}</value>
+  </data>
+  <data name="EngineVersionLabel" xml:space="preserve">
+    <value>Docker {version}</value>
+  </data>
+  <data name="EngineVolumeNeedsImage" xml:space="preserve">
+    <value>A kötet böngészéséhez helyi Docker-rendszerkép szükséges a csatoláshoz. Töltsön le vagy építsen egy rendszerképet, majd próbálja újra.</value>
+  </data>
+  <data name="EngineVolumeNeedsShellImage" xml:space="preserve">
+    <value>A kötet böngészéséhez olyan helyi rendszerkép szükséges, amely támogatott POSIX-shellt tartalmaz.</value>
+  </data>
+  <data name="ExpandStack" xml:space="preserve">
+    <value>{name} kibontása</value>
+  </data>
+  <data name="FilesBrowserTitle" xml:space="preserve">
+    <value>{name} fájljai</value>
+  </data>
+  <data name="FilesContinuationInvalid" xml:space="preserve">
+    <value>A Docker-fájlok folytatási tokenje érvénytelen.</value>
+  </data>
+  <data name="FilesLocationOutside" xml:space="preserve">
+    <value>Ez a hely nem tartozik a kijelölt Docker-erőforráshoz.</value>
+  </data>
+  <data name="FilesNeedResume" xml:space="preserve">
+    <value>Folytassa a konténert a fájljai böngészéséhez</value>
+  </data>
+  <data name="FilesNeedStart" xml:space="preserve">
+    <value>Indítsa el a konténert a fájljai böngészéséhez</value>
+  </data>
+  <data name="FilesReadOnly" xml:space="preserve">
+    <value>A Docker-erőforrások böngészése csak olvasható.</value>
+  </data>
+  <data name="FilesView" xml:space="preserve">
+    <value>Fájlok</value>
+  </data>
+  <data name="FollowLogs" xml:space="preserve">
+    <value>Követés</value>
+  </data>
+  <data name="FollowLogsName" xml:space="preserve">
+    <value>Konténernaplók követése</value>
+  </data>
+  <data name="FollowLogsTooltip" xml:space="preserve">
+    <value>Az újonnan érkező naplósorok folyamatos megjelenítése</value>
+  </data>
+  <data name="ImagesNavName" xml:space="preserve">
+    <value>Rendszerképek, {count, number}</value>
+  </data>
+  <data name="ImagesSection" xml:space="preserve">
+    <value>Rendszerképek</value>
+  </data>
+  <data name="InfoView" xml:space="preserve">
+    <value>Információ</value>
+  </data>
+  <data name="InlineShellMessage" xml:space="preserve">
+    <value>Ez a shell a Docker-panelben marad. Ha más munka mellett szeretné megtartani, használja az eszköztár „Shell megnyitása új lapon” gombját.</value>
+  </data>
+  <data name="InspectCommand" xml:space="preserve">
+    <value>Parancs</value>
+  </data>
+  <data name="InspectCreated" xml:space="preserve">
+    <value>Létrehozva</value>
+  </data>
+  <data name="InspectDriver" xml:space="preserve">
+    <value>Illesztőprogram</value>
+  </data>
+  <data name="InspectEntrypoint" xml:space="preserve">
+    <value>Belépési pont</value>
+  </data>
+  <data name="InspectFailedTitle" xml:space="preserve">
+    <value>Nem sikerült megvizsgálni az erőforrást</value>
+  </data>
+  <data name="InspectHostName" xml:space="preserve">
+    <value>Állomásnév</value>
+  </data>
+  <data name="InspectId" xml:space="preserve">
+    <value>Azonosító</value>
+  </data>
+  <data name="InspectImage" xml:space="preserve">
+    <value>Rendszerkép</value>
+  </data>
+  <data name="InspectInternal" xml:space="preserve">
+    <value>Belső</value>
+  </data>
+  <data name="InspectIpAddress" xml:space="preserve">
+    <value>IP-cím</value>
+  </data>
+  <data name="InspectLabels" xml:space="preserve">
+    <value>Címkék</value>
+  </data>
+  <data name="InspectMountPoint" xml:space="preserve">
+    <value>Csatolási pont</value>
+  </data>
+  <data name="InspectName" xml:space="preserve">
+    <value>Név</value>
+  </data>
+  <data name="InspectNetworkMode" xml:space="preserve">
+    <value>Hálózati mód</value>
+  </data>
+  <data name="InspectOs" xml:space="preserve">
+    <value>Operációs rendszer</value>
+  </data>
+  <data name="InspectRunning" xml:space="preserve">
+    <value>Fut</value>
+  </data>
+  <data name="InspectScope" xml:space="preserve">
+    <value>Hatókör</value>
+  </data>
+  <data name="InspectStarted" xml:space="preserve">
+    <value>Elindítva</value>
+  </data>
+  <data name="InspectState" xml:space="preserve">
+    <value>Állapot</value>
+  </data>
+  <data name="InspectSubnets" xml:space="preserve">
+    <value>Alhálózatok</value>
+  </data>
+  <data name="InspectTimeNeverSet" xml:space="preserve">
+    <value>Soha</value>
+  </data>
+  <data name="InspectWorkingDirectory" xml:space="preserve">
+    <value>Munkakönyvtár</value>
+  </data>
+  <data name="InstallDocker" xml:space="preserve">
+    <value>Docker telepítése</value>
+  </data>
+  <data name="InstallGuideName" xml:space="preserve">
+    <value>Docker telepítési útmutató megnyitása</value>
+  </data>
+  <data name="LoadedRowCount" xml:space="preserve">
+    <value>{count, plural, =0 {Nincs betöltött sor} one {# betöltött sor} other {# betöltött sor}}</value>
+  </data>
+  <data name="LoadingResourcesName" xml:space="preserve">
+    <value>Docker-erőforrások betöltése</value>
+  </data>
+  <data name="LogFileTypeName" xml:space="preserve">
+    <value>Konténernaplók</value>
+  </data>
+  <data name="LogSearchContextLabel" xml:space="preserve">
+    <value>Kontextus</value>
+  </data>
+  <data name="LogSearchContextName" xml:space="preserve">
+    <value>Keresési kontextussorok</value>
+  </data>
+  <data name="LogSearchTooltip" xml:space="preserve">
+    <value>Keresés a konténer naplóiban a Docker-állomáson. Nyomja meg az Enter billentyűt a kereséshez.</value>
+  </data>
+  <data name="LogSearchWatermark" xml:space="preserve">
+    <value>Keresés a konténer naplóiban</value>
+  </data>
+  <data name="LogsErrorTitle" xml:space="preserve">
+    <value>Docker-naplók</value>
+  </data>
+  <data name="LogsView" xml:space="preserve">
+    <value>Naplók</value>
+  </data>
+  <data name="MatchingRowCount" xml:space="preserve">
+    <value>{count, plural, =0 {Nincs egyező sor} one {# egyező sor} other {# egyező sor}}</value>
+  </data>
+  <data name="NetworkIo" xml:space="preserve">
+    <value>Hálózati I/O</value>
+  </data>
+  <data name="NetworksNavName" xml:space="preserve">
+    <value>Hálózatok, {count, number}</value>
+  </data>
+  <data name="NetworksSection" xml:space="preserve">
+    <value>Hálózatok</value>
+  </data>
+  <data name="NoLogRowsBody" xml:space="preserve">
+    <value>Ennek a konténernek nincsenek naplói az aktuális nézethez.</value>
+  </data>
+  <data name="NoLogRowsHeading" xml:space="preserve">
+    <value>Nincsenek naplósorok</value>
+  </data>
+  <data name="OpenShellInNewTab" xml:space="preserve">
+    <value>Shell megnyitása új lapon</value>
+  </data>
+  <data name="PanelName" xml:space="preserve">
+    <value>Docker-panel</value>
+  </data>
+  <data name="PauseContainer" xml:space="preserve">
+    <value>Konténer szüneteltetése</value>
+  </data>
+  <data name="PauseStackName" xml:space="preserve">
+    <value>{stack} szüneteltetése</value>
+  </data>
+  <data name="PauseStackTooltip" xml:space="preserve">
+    <value>{stack} futó konténereinek szüneteltetése</value>
+  </data>
+  <data name="ReadingResourcesBody" xml:space="preserve">
+    <value>A Docker ugyanúgy működik ezen a számítógépen és egy mentett SSH-kapcsolaton keresztül is.</value>
+  </data>
+  <data name="ReadingResourcesHeading" xml:space="preserve">
+    <value>Docker-erőforrások beolvasása…</value>
+  </data>
+  <data name="RefreshResources" xml:space="preserve">
+    <value>Docker-erőforrások frissítése</value>
+  </data>
+  <data name="ResourceCount" xml:space="preserve">
+    <value>{count, plural, =0 {Nincs erőforrás} one {# erőforrás} other {# erőforrás}}</value>
+  </data>
+  <data name="ResourceSummaryLoadingSizes" xml:space="preserve">
+    <value>{count, plural, =0 {Nincs erőforrás} one {# erőforrás} other {# erőforrás}} · Méretek betöltése…</value>
+  </data>
+  <data name="ResourceTypesName" xml:space="preserve">
+    <value>Docker-erőforrástípusok</value>
+  </data>
+  <data name="ResourceViewName" xml:space="preserve">
+    <value>Erőforrásnézet</value>
+  </data>
+  <data name="RestartContainer" xml:space="preserve">
+    <value>Konténer újraindítása</value>
+  </data>
+  <data name="RestartStackName" xml:space="preserve">
+    <value>{stack} újraindítása</value>
+  </data>
+  <data name="RestartStackTooltip" xml:space="preserve">
+    <value>{stack} futó konténereinek újraindítása</value>
+  </data>
+  <data name="ResumeContainer" xml:space="preserve">
+    <value>Konténer folytatása</value>
+  </data>
+  <data name="ResumeStackName" xml:space="preserve">
+    <value>{stack} folytatása</value>
+  </data>
+  <data name="ResumeStackTooltip" xml:space="preserve">
+    <value>{stack} szüneteltetett konténereinek folytatása</value>
+  </data>
+  <data name="RunningContainerCount" xml:space="preserve">
+    <value>{count, number} fut</value>
+  </data>
+  <data name="SaveLogsDialogTitle" xml:space="preserve">
+    <value>Konténernaplók mentése</value>
+  </data>
+  <data name="SectionListName" xml:space="preserve">
+    <value>{section, select, Containers {Docker-konténerek} Images {Docker-rendszerképek} Volumes {Docker-kötetek} Networks {Docker-hálózatok} other {Docker}}</value>
+  </data>
+  <data name="ShellFindingMessage" xml:space="preserve">
+    <value>Gyakori interaktív shell-útvonalak ellenőrzése a konténerben.</value>
+  </data>
+  <data name="ShellFindingTitle" xml:space="preserve">
+    <value>Konténershell keresése…</value>
+  </data>
+  <data name="ShellNeedsResume" xml:space="preserve">
+    <value>Folytassa a konténert a shell megnyitásához</value>
+  </data>
+  <data name="ShellNeedsStart" xml:space="preserve">
+    <value>Indítsa el a konténert a shell megnyitásához</value>
+  </data>
+  <data name="ShellNotFoundTitle" xml:space="preserve">
+    <value>Nem található interaktív shell</value>
+  </data>
+  <data name="ShellNotRunningMessage" xml:space="preserve">
+    <value>Indítsa el ezt a konténert, hogy shellt nyithasson benne.</value>
+  </data>
+  <data name="ShellNotRunningTitle" xml:space="preserve">
+    <value>A konténer nem fut</value>
+  </data>
+  <data name="ShellOpeningTitle" xml:space="preserve">
+    <value>Konténershell megnyitása…</value>
+  </data>
+  <data name="ShellUnavailableTitle" xml:space="preserve">
+    <value>A konténershell nem érhető el</value>
+  </data>
+  <data name="ShellView" xml:space="preserve">
+    <value>Shell</value>
+  </data>
+  <data name="StackActionDone" xml:space="preserve">
+    <value>{action, select, start {{stack} elindítva · {count, plural, one {# konténer} other {# konténer}}} stop {{stack} leállítva · {count, plural, one {# konténer} other {# konténer}}} restart {{stack} újraindítva · {count, plural, one {# konténer} other {# konténer}}} pause {{stack} szüneteltetve · {count, plural, one {# konténer} other {# konténer}}} resume {{stack} folytatva · {count, plural, one {# konténer} other {# konténer}}} other {{stack} frissítve · {count, plural, one {# konténer} other {# konténer}}}}</value>
+  </data>
+  <data name="StackActionFailed" xml:space="preserve">
+    <value>{action, select, start {Nem sikerült {stack} minden konténerét elindítani} stop {Nem sikerült {stack} minden konténerét leállítani} restart {Nem sikerült {stack} minden konténerét újraindítani} pause {Nem sikerült {stack} minden konténerét szüneteltetni} resume {Nem sikerült {stack} minden konténerét folytatni} other {Nem sikerült {stack} minden konténerét frissíteni}}</value>
+  </data>
+  <data name="StackRunningSummary" xml:space="preserve">
+    <value>{running, number}/{count, number} fut</value>
+  </data>
+  <data name="StackStandaloneContainers" xml:space="preserve">
+    <value>Önálló konténerek</value>
+  </data>
+  <data name="StackStoppedSummary" xml:space="preserve">
+    <value>{count, number} leállítva</value>
+  </data>
+  <data name="StartContainer" xml:space="preserve">
+    <value>Konténer indítása</value>
+  </data>
+  <data name="StartStackName" xml:space="preserve">
+    <value>{stack} indítása</value>
+  </data>
+  <data name="StartStackTooltip" xml:space="preserve">
+    <value>{stack} minden konténerének indítása</value>
+  </data>
+  <data name="StatusConnecting" xml:space="preserve">
+    <value>Csatlakozás a Dockerhez…</value>
+  </data>
+  <data name="StatusRetryAvailable" xml:space="preserve">
+    <value>Újrapróbálás elérhető</value>
+  </data>
+  <data name="StopContainer" xml:space="preserve">
+    <value>Konténer leállítása</value>
+  </data>
+  <data name="StopStackName" xml:space="preserve">
+    <value>{stack} leállítása</value>
+  </data>
+  <data name="StopStackTooltip" xml:space="preserve">
+    <value>{stack} minden konténerének leállítása</value>
+  </data>
+  <data name="UnavailableBody" xml:space="preserve">
+    <value>Használja az Újrapróbálás gombot az újbóli ellenőrzéshez.</value>
+  </data>
+  <data name="UnavailableHeading" xml:space="preserve">
+    <value>A Docker-erőforrások nem érhetők el</value>
+  </data>
+  <data name="UnavailableTitle" xml:space="preserve">
+    <value>A Docker nem érhető el</value>
+  </data>
+  <data name="VolumesNavName" xml:space="preserve">
+    <value>Kötetek, {count, number}</value>
+  </data>
+  <data name="VolumesSection" xml:space="preserve">
+    <value>Kötetek</value>
+  </data>
+</root>

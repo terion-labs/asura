@@ -1,0 +1,2286 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="AddAnyConnectPasswordTitle" xml:space="preserve">
+    <value>Lisää AnyConnect-salasana</value>
+  </data>
+  <data name="AddClientCertificateTitle" xml:space="preserve">
+    <value>Lisää asiakasvarmenne</value>
+  </data>
+  <data name="AddCredentialTitle" xml:space="preserve">
+    <value>Lisää tunnistetieto</value>
+  </data>
+  <data name="AddCredentialToRouteButton" xml:space="preserve">
+    <value>Lisää reittiin</value>
+  </data>
+  <data name="AddCredentialToRouteButtonName" xml:space="preserve">
+    <value>Lisää tunnistetieto reittiin</value>
+  </data>
+  <data name="AddEllipsis" xml:space="preserve">
+    <value>Lisää…</value>
+  </data>
+  <data name="AddNewCredentialName" xml:space="preserve">
+    <value>Lisää uusi {label}</value>
+  </data>
+  <data name="AddOpenVpnPasswordTitle" xml:space="preserve">
+    <value>Lisää OpenVPN-salasana</value>
+  </data>
+  <data name="AddOpenVpnProfileTitle" xml:space="preserve">
+    <value>Lisää OpenVPN-profiili</value>
+  </data>
+  <data name="AddPrivateKeyTitle" xml:space="preserve">
+    <value>Lisää yksityinen avain</value>
+  </data>
+  <data name="AddProxyPasswordTitle" xml:space="preserve">
+    <value>Lisää välityspalvelimen salasana</value>
+  </data>
+  <data name="AddTailscaleAuthKeyTitle" xml:space="preserve">
+    <value>Lisää Tailscale-todennusavain</value>
+  </data>
+  <data name="AddWireGuardConfigurationTitle" xml:space="preserve">
+    <value>Lisää WireGuard-määritys</value>
+  </data>
+  <data name="AiProviderUnauthenticated" xml:space="preserve">
+    <value>Tämä palveluntarjoaja on määritetty paikalliseen todentamattomaan käyttöön.</value>
+  </data>
+  <data name="AllowUnencryptedHttpCheckBox" xml:space="preserve">
+    <value>Salli salaamaton HTTP</value>
+  </data>
+  <data name="AnyConnectAuthenticationGroupFieldName" xml:space="preserve">
+    <value>AnyConnect-todennusryhmä</value>
+  </data>
+  <data name="AnyConnectAuthenticationGroupHint" xml:space="preserve">
+    <value>Valinnainen yhdyskäytäväryhmä.</value>
+  </data>
+  <data name="AnyConnectAuthenticationGroupLabel" xml:space="preserve">
+    <value>Todennusryhmä</value>
+  </data>
+  <data name="AnyConnectClientCertificateLabel" xml:space="preserve">
+    <value>Asiakasvarmenne</value>
+  </data>
+  <data name="AnyConnectGatewayFieldName" xml:space="preserve">
+    <value>AnyConnect-yhdyskäytävä</value>
+  </data>
+  <data name="AnyConnectGatewayHint" xml:space="preserve">
+    <value>Täydellinen HTTPS-URL.</value>
+  </data>
+  <data name="AnyConnectGatewayLabel" xml:space="preserve">
+    <value>Yhdyskäytävä</value>
+  </data>
+  <data name="AnyConnectUsernameFieldName" xml:space="preserve">
+    <value>AnyConnect-käyttäjänimi</value>
+  </data>
+  <data name="AuthenticationLabel" xml:space="preserve">
+    <value>Todennus</value>
+  </data>
+  <data name="CancelCredentialDraftButtonName" xml:space="preserve">
+    <value>Peruuta tunnistetiedon lisääminen</value>
+  </data>
+  <data name="CancelTestBeforeAddingRoute" xml:space="preserve">
+    <value>Peruuta testi ennen uuden reitin lisäämistä.</value>
+  </data>
+  <data name="CancelTestBeforeChangingCredentials" xml:space="preserve">
+    <value>Peruuta testi ennen tunnistetietojen muuttamista.</value>
+  </data>
+  <data name="CancelTestBeforeDeletingRoute" xml:space="preserve">
+    <value>Peruuta testi ennen reitin poistamista.</value>
+  </data>
+  <data name="CancelTestBeforeEditingRoute" xml:space="preserve">
+    <value>Peruuta testi ennen toisen reitin muokkaamista.</value>
+  </data>
+  <data name="CancelTestBeforeSavingRoute" xml:space="preserve">
+    <value>Peruuta testi ennen reitin tallentamista.</value>
+  </data>
+  <data name="CancelTestButton" xml:space="preserve">
+    <value>Peruuta testi</value>
+  </data>
+  <data name="CatalogConnectsThroughOwned" xml:space="preserve">
+    <value>Tämä yhdistää yhteyden ”{connection}” kautta, jota vain työtila ”{workspace}” voi käyttää. Siirrä ”{connection}” ensin tai valitse toinen yhteys.</value>
+  </data>
+  <data name="CatalogNetworkRouteMissing" xml:space="preserve">
+    <value>Verkkoasetukset käyttävät reittiä, jota ei enää ole olemassa. Valitse toinen reitti.</value>
+  </data>
+  <data name="CatalogNetworkSettingsDamaged" xml:space="preserve">
+    <value>Asuran verkkoasetukset ovat vioittuneet, eikä niitä voi lukea.</value>
+  </data>
+  <data name="CatalogNetworkSettingsUndeletable" xml:space="preserve">
+    <value>Asuran verkkoasetukset ovat aina olemassa, eikä niitä voi poistaa.</value>
+  </data>
+  <data name="CatalogOnlyConnectionsAndRoutes" xml:space="preserve">
+    <value>Vain yhteydet ja reitit voivat kuulua työtilaan.</value>
+  </data>
+  <data name="CatalogRouteInUse" xml:space="preserve">
+    <value>Oletusreitti tai jonkin työtilan verkkoasetukset käyttävät tätä reittiä, joten sitä ei voi poistaa.</value>
+  </data>
+  <data name="CatalogRouteOfferedElsewhere" xml:space="preserve">
+    <value>Työtila ”{workspace}” tarjoaa reitin ”{route}”. Poista sen valinta ensin kyseisen työtilan verkkoasetuksista.</value>
+  </data>
+  <data name="CatalogRouteOwnedElsewhere" xml:space="preserve">
+    <value>Vain työtila ”{workspace}” voi käyttää reittiä ”{route}”. Valitse toinen reitti tai jaa ”{route}” kaikille työtiloille.</value>
+  </data>
+  <data name="CatalogTunnelMissing" xml:space="preserve">
+    <value>Tunneliyhteyttä ei enää ole olemassa. Valitse toinen yhteys.</value>
+  </data>
+  <data name="CheckingSecretStore" xml:space="preserve">
+    <value>Tarkistetaan säilöä {store}…</value>
+  </data>
+  <data name="CheckingStoredCredentialOption" xml:space="preserve">
+    <value>Tarkistetaan tallennettua tunnistetietoa…</value>
+  </data>
+  <data name="ChooseCredentialOption" xml:space="preserve">
+    <value>Valitse tunnistetieto</value>
+  </data>
+  <data name="ChooseDatabaseFileButtonName" xml:space="preserve">
+    <value>Valitse tietokantatiedosto</value>
+  </data>
+  <data name="ChooseDatabaseFilePickerTitle" xml:space="preserve">
+    <value>Valitse {driver}-tietokanta</value>
+  </data>
+  <data name="ChooseExistingAiProviderForCredential" xml:space="preserve">
+    <value>Valitse tälle tunnistetiedolle olemassa oleva tekoälypalveluntarjoajan profiili.</value>
+  </data>
+  <data name="ChooseExistingConnectionForCredential" xml:space="preserve">
+    <value>Valitse tälle tunnistetiedolle olemassa oleva yhteys.</value>
+  </data>
+  <data name="ChooseExistingFileProviderForCredential" xml:space="preserve">
+    <value>Valitse tälle tunnistetiedolle olemassa oleva tiedostopalveluntarjoajan profiili.</value>
+  </data>
+  <data name="ChooseKubeconfigFilePickerTitle" xml:space="preserve">
+    <value>Valitse Kubeconfig-tiedosto</value>
+  </data>
+  <data name="ChooseRepositoryPickerTitle" xml:space="preserve">
+    <value>Valitse tietovarasto</value>
+  </data>
+  <data name="ChooseRouteOrDirect" xml:space="preserve">
+    <value>Valitse reitti tai valitse Suora.</value>
+  </data>
+  <data name="ChooseShellPickerTitle" xml:space="preserve">
+    <value>Valitse komentotulkki</value>
+  </data>
+  <data name="ChooseWorkingDirectoryPickerTitle" xml:space="preserve">
+    <value>Valitse työhakemisto</value>
+  </data>
+  <data name="CloseFolderBrowserButtonName" xml:space="preserve">
+    <value>Sulje kansioselain</value>
+  </data>
+  <data name="ConfigurationValidatedStatus" xml:space="preserve">
+    <value>Määritys vahvistettu</value>
+  </data>
+  <data name="ConnectInWorkspaceFirstDetail" xml:space="preserve">
+    <value>Mikään työtila ei ole yhdistettynä näillä asetuksilla määritetyn reitin kautta. Tallenna reitti, yhdistä työtilasta kirjautuaksesi sisään ja testaa sitten täällä. Testaaminen ei luo uutta Tailscale-laitetta.</value>
+  </data>
+  <data name="ConnectInWorkspaceFirstStatus" xml:space="preserve">
+    <value>Yhdistä ensin työtilassa</value>
+  </data>
+  <data name="ConnectWorkspaceRouteName" xml:space="preserve">
+    <value>Yhdistä työtilan reitti</value>
+  </data>
+  <data name="ConnectionActionsName" xml:space="preserve">
+    <value>Toiminnot kohteelle {name}</value>
+  </data>
+  <data name="ConnectionActionsTooltip" xml:space="preserve">
+    <value>Yhteystoiminnot</value>
+  </data>
+  <data name="ConnectionAuthenticationChoicePassword" xml:space="preserve">
+    <value>Salasana</value>
+  </data>
+  <data name="ConnectionAuthenticationChoicePrivateKey" xml:space="preserve">
+    <value>Yksityinen avain</value>
+  </data>
+  <data name="ConnectionAuthenticationChoiceSshAgent" xml:space="preserve">
+    <value>SSH-agentti</value>
+  </data>
+  <data name="ConnectionAuthenticationChoiceSystemConfiguration" xml:space="preserve">
+    <value>Järjestelmän määritys</value>
+  </data>
+  <data name="ConnectionCredentialPickerName" xml:space="preserve">
+    <value>Yhteyden tunnistetieto</value>
+  </data>
+  <data name="ConnectionCredentialStorageHint" xml:space="preserve">
+    <value>Tallennetut tunnistetiedot pysyvät säilössä {store}, jos perut yhteyden. Hallitse niitä kohdassa Asetukset › Turvallisuus ja salaisuudet tai työtilan asetuksissa, kun yhteys kuuluu työtilaan.</value>
+  </data>
+  <data name="ConnectionEditorSubtitle" xml:space="preserve">
+    <value>Määritä yhteys ja sen tunnistetiedot.</value>
+  </data>
+  <data name="ConnectionErrorAdapterUnavailable" xml:space="preserve">
+    <value>Asura ei voi avata tämäntyyppistä yhteyttä. Valitse toinen yhteystyyppi.</value>
+  </data>
+  <data name="ConnectionErrorAuthenticationFailed" xml:space="preserve">
+    <value>Palvelin ei hyväksynyt käyttäjänimeä, salasanaa tai avainta.</value>
+  </data>
+  <data name="ConnectionErrorAuthenticationRequired" xml:space="preserve">
+    <value>Tämä yhteys edellyttää kirjautumista.</value>
+  </data>
+  <data name="ConnectionErrorCancelled" xml:space="preserve">
+    <value>Yhteys peruutettiin.</value>
+  </data>
+  <data name="ConnectionErrorContainerNotFound" xml:space="preserve">
+    <value>Valittua säilöä ei ole olemassa tai se ei ole käynnissä.</value>
+  </data>
+  <data name="ConnectionErrorDistributionNotFound" xml:space="preserve">
+    <value>Valittua WSL-jakelua ei ole asennettu.</value>
+  </data>
+  <data name="ConnectionErrorHostKeyChanged" xml:space="preserve">
+    <value>Palvelimen isäntäavain on muuttunut edellisen yhteyden jälkeen.</value>
+  </data>
+  <data name="ConnectionErrorHostKeyReviewExpired" xml:space="preserve">
+    <value>Isäntäavaimen tarkistus aikakatkaistiin.</value>
+  </data>
+  <data name="ConnectionErrorInvalidProfile" xml:space="preserve">
+    <value>Jotkin tämän yhteyden asetuksista ovat puutteellisia tai virheellisiä.</value>
+  </data>
+  <data name="ConnectionErrorMultiplexerMissing" xml:space="preserve">
+    <value>SSH-yhteys muodostettiin, mutta päätteen jatkuvuus edellyttää tmux- tai GNU Screen -ohjelmaa etäisännässä.</value>
+  </data>
+  <data name="ConnectionErrorMultiplexerSessionMissing" xml:space="preserve">
+    <value>SSH-yhteys muodostettiin, mutta Asura ei löytänyt tallennettua tmux- tai GNU Screen -istuntoa. Se on saattanut päättyä tai palvelin on saattanut käynnistyä uudelleen.</value>
+  </data>
+  <data name="ConnectionErrorOffline" xml:space="preserve">
+    <value>Asura ei saanut yhteyttä palvelimeen. Se saattaa olla offline-tilassa tai osoite voi olla väärä.</value>
+  </data>
+  <data name="ConnectionErrorPermissionDenied" xml:space="preserve">
+    <value>Asuralla ei ole oikeutta avata tätä yhteyttä.</value>
+  </data>
+  <data name="ConnectionErrorProcessFailed" xml:space="preserve">
+    <value>Yhteys katkesi odottamatta.</value>
+  </data>
+  <data name="ConnectionErrorRuntimeMissing" xml:space="preserve">
+    <value>Tämän yhteyden tarvitsemaa ohjelmaa ei ole asennettu tai sitä ei voi suorittaa.</value>
+  </data>
+  <data name="ConnectionErrorSecretAccessDenied" xml:space="preserve">
+    <value>{store} ei sallinut Asuran lukea tämän yhteyden tarvitsemaa salasanaa tai avainta.</value>
+  </data>
+  <data name="ConnectionErrorSecretInvalid" xml:space="preserve">
+    <value>Tämän yhteyden tarvitsema salasana tai avain on vioittunut tai väärässä muodossa.</value>
+  </data>
+  <data name="ConnectionErrorSecretNotFound" xml:space="preserve">
+    <value>Tämän yhteyden tarvitsema salasana tai avain puuttuu.</value>
+  </data>
+  <data name="ConnectionErrorSecretStoreFailure" xml:space="preserve">
+    <value>{store} ei voinut suorittaa pyyntöä.</value>
+  </data>
+  <data name="ConnectionErrorSecretStoreUnavailable" xml:space="preserve">
+    <value>Asura ei saanut yhteyttä säilöön {store}.</value>
+  </data>
+  <data name="ConnectionErrorTimeout" xml:space="preserve">
+    <value>Palvelin ei vastannut ajoissa.</value>
+  </data>
+  <data name="ConnectionErrorUnknownHostKey" xml:space="preserve">
+    <value>Asura ei tunnista vielä palvelimen isäntäavainta.</value>
+  </data>
+  <data name="ConnectionErrorUnsupportedPlatform" xml:space="preserve">
+    <value>Tämä yhteystyyppi ei ole käytettävissä tässä tietokoneessa. Valitse toinen yhteystyyppi.</value>
+  </data>
+  <data name="ConnectionFamilyDatabase" xml:space="preserve">
+    <value>Tietokanta</value>
+  </data>
+  <data name="ConnectionFamilyFiles" xml:space="preserve">
+    <value>Tiedostot</value>
+  </data>
+  <data name="ConnectionFamilyTerminal" xml:space="preserve">
+    <value>Pääte</value>
+  </data>
+  <data name="ConnectionNameFieldName" xml:space="preserve">
+    <value>Yhteyden nimi</value>
+  </data>
+  <data name="ConnectionNameRequired" xml:space="preserve">
+    <value>Yhteyden nimi on pakollinen.</value>
+  </data>
+  <data name="ConnectionNoLongerExists" xml:space="preserve">
+    <value>Kyseistä yhteyttä ei enää ole olemassa.</value>
+  </data>
+  <data name="ConnectionProgressAuthenticating" xml:space="preserve">
+    <value>Todennetaan päätepisteen kanssa.</value>
+  </data>
+  <data name="ConnectionProgressBuildingPlan" xml:space="preserve">
+    <value>Valmistellaan yhteyttä.</value>
+  </data>
+  <data name="ConnectionProgressCompleted" xml:space="preserve">
+    <value>Yhdistetty.</value>
+  </data>
+  <data name="ConnectionProgressDetectingRuntime" xml:space="preserve">
+    <value>Tunnistetaan yhteyden ajonaikaista ympäristöä.</value>
+  </data>
+  <data name="ConnectionProgressInspectingHostKey" xml:space="preserve">
+    <value>Tarkastetaan SSH-etäisännän avainta.</value>
+  </data>
+  <data name="ConnectionProgressProbing" xml:space="preserve">
+    <value>Testataan yhteyden päätepistettä.</value>
+  </data>
+  <data name="ConnectionProgressReconnecting" xml:space="preserve">
+    <value>Yhdistetään uudelleen päätepisteeseen.</value>
+  </data>
+  <data name="ConnectionProgressResolvingCredentials" xml:space="preserve">
+    <value>Selvitetään tunnistetietoja.</value>
+  </data>
+  <data name="ConnectionProgressValidating" xml:space="preserve">
+    <value>Vahvistetaan yhteysprofiilia.</value>
+  </data>
+  <data name="ConnectionSaveRefusedFallback" xml:space="preserve">
+    <value>Asura ei voi tallentaa yhteyttä näillä asetuksilla. Tarkista jokainen arvo ja yritä uudelleen.</value>
+  </data>
+  <data name="ConnectionSucceededStatus" xml:space="preserve">
+    <value>Yhteys onnistui</value>
+  </data>
+  <data name="ConnectionTestCanceledDetail" xml:space="preserve">
+    <value>Yhteystesti peruutettiin.</value>
+  </data>
+  <data name="ConnectionTestCouldNotFinish" xml:space="preserve">
+    <value>Asura ei voinut suorittaa yhteyden testausta loppuun. Yritä uudelleen.</value>
+  </data>
+  <data name="ConnectionTestCredentialsAvailable" xml:space="preserve">
+    <value>Kaikki tämän yhteyden vaatimat tunnistetiedot ovat saatavilla.</value>
+  </data>
+  <data name="ConnectionTestHostKeyCheckOff" xml:space="preserve">
+    <value>Isäntäavaimen vahvistus on nimenomaisesti poistettu käytöstä tältä profiililta.</value>
+  </data>
+  <data name="ConnectionTestHostKeyTrusted" xml:space="preserve">
+    <value>Luotettu SSH-isäntäavain on kiinnitetty ja pakotettu tälle yhteydelle.</value>
+  </data>
+  <data name="ConnectionTestNoCredentialNeeded" xml:space="preserve">
+    <value>Tämä profiili ei vaadi tallennettua tunnistetietoa.</value>
+  </data>
+  <data name="ConnectionTestNotTestedDetail" xml:space="preserve">
+    <value>Voit tallentaa testaamatta.</value>
+  </data>
+  <data name="ConnectionTestProfileValid" xml:space="preserve">
+    <value>Yhteysprofiili on kelvollinen.</value>
+  </data>
+  <data name="ConnectionTestRefusedFallback" xml:space="preserve">
+    <value>Asura ei voi testata yhteyttä näillä asetuksilla. Tarkista jokainen arvo ja testaa uudelleen.</value>
+  </data>
+  <data name="ConnectionTestRuntimeAvailable" xml:space="preserve">
+    <value>Vaadittu yhteyden ajonaikainen ympäristö on saatavilla.</value>
+  </data>
+  <data name="ConnectionTestVerifiedConfiguration" xml:space="preserve">
+    <value>Yhteyden määritys on kelvollinen.</value>
+  </data>
+  <data name="ConnectionTestVerifiedDocker" xml:space="preserve">
+    <value>Docker-säilö on tavoitettavissa.</value>
+  </data>
+  <data name="ConnectionTestVerifiedRuntime" xml:space="preserve">
+    <value>Vaadittu ajonaikainen ympäristö on saatavilla.</value>
+  </data>
+  <data name="ConnectionTestVerifiedSsh" xml:space="preserve">
+    <value>SSH-päätepiste hyväksyi todennuksen.</value>
+  </data>
+  <data name="ConnectionTestVerifiedWsl" xml:space="preserve">
+    <value>WSL-jakelu on tavoitettavissa.</value>
+  </data>
+  <data name="ConnectionTypeKubeconfigContext" xml:space="preserve">
+    <value>Kubeconfig-konteksti</value>
+  </data>
+  <data name="ConnectionTypeLocal" xml:space="preserve">
+    <value>Paikallinen</value>
+  </data>
+  <data name="ConnectionTypeLocalFolder" xml:space="preserve">
+    <value>Paikallinen kansio</value>
+  </data>
+  <data name="ConnectionTypeLocalRepository" xml:space="preserve">
+    <value>Paikallinen tietovarasto</value>
+  </data>
+  <data name="ControlServerInvalid" xml:space="preserve">
+    <value>Anna ohjauspalvelin täydellisenä HTTPS-osoitteena, kuten https://login.example.com, tai jätä kenttä tyhjäksi.</value>
+  </data>
+  <data name="CredentialAvailableDetail" xml:space="preserve">
+    <value>{kind} · {storage} · Päivitetty {updated}</value>
+  </data>
+  <data name="CredentialDependentAiProvider" xml:space="preserve">
+    <value>tekoälypalveluntarjoaja {name}</value>
+  </data>
+  <data name="CredentialDependentBrowserProfile" xml:space="preserve">
+    <value>selainprofiili {name}</value>
+  </data>
+  <data name="CredentialDependentConnection" xml:space="preserve">
+    <value>yhteys {name}</value>
+  </data>
+  <data name="CredentialDependentDatabase" xml:space="preserve">
+    <value>tietokanta {name}</value>
+  </data>
+  <data name="CredentialDependentFileProvider" xml:space="preserve">
+    <value>tiedostopalveluntarjoaja {name}</value>
+  </data>
+  <data name="CredentialDependentKubernetesConnection" xml:space="preserve">
+    <value>Kubernetes-yhteys {name}</value>
+  </data>
+  <data name="CredentialDependentMcpServer" xml:space="preserve">
+    <value>MCP-palvelin {name}</value>
+  </data>
+  <data name="CredentialDependentRoute" xml:space="preserve">
+    <value>reitti {name}</value>
+  </data>
+  <data name="CredentialDetailsUnavailableDetail" xml:space="preserve">
+    <value>Tietoja ei saatavilla</value>
+  </data>
+  <data name="CredentialDetailsUnavailableProblem" xml:space="preserve">
+    <value>{store} ei pystynyt antamaan tietoja tästä tunnistetiedosta.</value>
+  </data>
+  <data name="CredentialDraftCancelButtonName" xml:space="preserve">
+    <value>Peruuta uusi tunnistetieto</value>
+  </data>
+  <data name="CredentialDraftDescription" xml:space="preserve">
+    <value>Arvo pysyy muistissa, kunnes tallennat yhteyden, minkä jälkeen se siirretään säilöön {store} ja tyhjennetään tästä lomakkeesta.</value>
+  </data>
+  <data name="CredentialDraftDocumentFieldName" xml:space="preserve">
+    <value>Tunnistetietoasiakirja</value>
+  </data>
+  <data name="CredentialDraftDocumentPlaceholder" xml:space="preserve">
+    <value>Liitä tiedoston sisältö</value>
+  </data>
+  <data name="CredentialDraftIncomplete" xml:space="preserve">
+    <value>Valitse tunnistetiedon tyyppi, anna sille nimike ja syötä sen arvo.</value>
+  </data>
+  <data name="CredentialDraftLabelFieldName" xml:space="preserve">
+    <value>Tunnistetiedon nimike</value>
+  </data>
+  <data name="CredentialDraftLabelHint" xml:space="preserve">
+    <value>Nimi, jolla tämä tunnistetieto näkyy täällä ja kohdassa Asetukset › Turvallisuus ja salaisuudet.</value>
+  </data>
+  <data name="CredentialDraftLabelPlaceholder" xml:space="preserve">
+    <value>Toimiston VPN-salasana</value>
+  </data>
+  <data name="CredentialDraftNewValueFieldName" xml:space="preserve">
+    <value>Uusi tunnistetiedon arvo</value>
+  </data>
+  <data name="CredentialDraftSecretValueLabel" xml:space="preserve">
+    <value>Salainen arvo</value>
+  </data>
+  <data name="CredentialDraftValueFieldName" xml:space="preserve">
+    <value>Tunnistetiedon arvo</value>
+  </data>
+  <data name="CredentialHint" xml:space="preserve">
+    <value>Valitse tallennettu tunnistetieto tälle yhteydelle tai lisää uusi.</value>
+  </data>
+  <data name="CredentialKindApiKey" xml:space="preserve">
+    <value>API-avain</value>
+  </data>
+  <data name="CredentialKindCertificate" xml:space="preserve">
+    <value>Varmenne</value>
+  </data>
+  <data name="CredentialKindConfiguration" xml:space="preserve">
+    <value>Määritys</value>
+  </data>
+  <data name="CredentialKindCredential" xml:space="preserve">
+    <value>Tunnistetieto</value>
+  </data>
+  <data name="CredentialKindOther" xml:space="preserve">
+    <value>Muu</value>
+  </data>
+  <data name="CredentialKindPassphrase" xml:space="preserve">
+    <value>Tunnuslause</value>
+  </data>
+  <data name="CredentialKindPrivateKey" xml:space="preserve">
+    <value>Yksityinen avain</value>
+  </data>
+  <data name="CredentialKindToken" xml:space="preserve">
+    <value>Valtuustunnus</value>
+  </data>
+  <data name="CredentialLabel" xml:space="preserve">
+    <value>Tunnistetieto</value>
+  </data>
+  <data name="CredentialLabelAndValueRequired" xml:space="preserve">
+    <value>Anna nimike ja tunnistetiedon arvo.</value>
+  </data>
+  <data name="CredentialLabelAndValueRequiredShort" xml:space="preserve">
+    <value>Tunnistetiedon nimike ja arvo ovat pakollisia.</value>
+  </data>
+  <data name="CredentialLabelRequired" xml:space="preserve">
+    <value>Anna tunnistetiedolle nimike.</value>
+  </data>
+  <data name="CredentialLabelRequiredTryAgain" xml:space="preserve">
+    <value>Anna tunnistetiedolle nimike ja yritä sitten uudelleen.</value>
+  </data>
+  <data name="CredentialLabelTooLong" xml:space="preserve">
+    <value>Nimike on liian pitkä. Käytä enintään 256 merkkiä ja yritä sitten uudelleen.</value>
+  </data>
+  <data name="CredentialMetadataUnavailableOption" xml:space="preserve">
+    <value>Tunnistetiedon metatietoja ei saatavilla</value>
+  </data>
+  <data name="CredentialMissingDetail" xml:space="preserve">
+    <value>Puuttuu</value>
+  </data>
+  <data name="CredentialNeverUsed" xml:space="preserve">
+    <value>Ei koskaan</value>
+  </data>
+  <data name="CredentialNoLongerInStore" xml:space="preserve">
+    <value>Tätä tunnistetietoa ei ole enää säilössä {store}. Valitse toinen tai lisää uusi.</value>
+  </data>
+  <data name="CredentialNotAddedDetail" xml:space="preserve">
+    <value>Lisää syötetty tunnistetieto reittiluonnokseen ennen testaamista.</value>
+  </data>
+  <data name="CredentialNotAddedStatus" xml:space="preserve">
+    <value>Tunnistetietoa ei lisätty</value>
+  </data>
+  <data name="CredentialNotUsedBySavedItem" xml:space="preserve">
+    <value>Mikään tallennettu kohde ei käytä tätä</value>
+  </data>
+  <data name="CredentialOptionPending" xml:space="preserve">
+    <value>{label} · Valmis tallennettavaksi</value>
+  </data>
+  <data name="CredentialPendingDetail" xml:space="preserve">
+    <value>{kind} · Tallennetaan, kun reitti tallennetaan</value>
+  </data>
+  <data name="CredentialSaveFailed" xml:space="preserve">
+    <value>Asura ei voinut tallentaa tunnistetietoa. Tarkista, että {store} ei ole lukittu, ja yritä sitten uudelleen.</value>
+  </data>
+  <data name="CredentialScopeAiProvider" xml:space="preserve">
+    <value>Tekoälypalveluntarjoajalle</value>
+  </data>
+  <data name="CredentialScopeBrowserProfile" xml:space="preserve">
+    <value>Selainprofiilille</value>
+  </data>
+  <data name="CredentialScopeConnection" xml:space="preserve">
+    <value>Yhteydelle</value>
+  </data>
+  <data name="CredentialScopeDatabaseConnection" xml:space="preserve">
+    <value>Tietokantayhteydelle</value>
+  </data>
+  <data name="CredentialScopeDatabaseRecovery" xml:space="preserve">
+    <value>Tietokannan palautukseen</value>
+  </data>
+  <data name="CredentialScopeFileProvider" xml:space="preserve">
+    <value>Tiedostoyhteydelle</value>
+  </data>
+  <data name="CredentialScopeGlobal" xml:space="preserve">
+    <value>Yleinen</value>
+  </data>
+  <data name="CredentialScopeKubernetesConnection" xml:space="preserve">
+    <value>Kubernetes-yhteydelle</value>
+  </data>
+  <data name="CredentialScopeMcpServer" xml:space="preserve">
+    <value>MCP-palvelimelle</value>
+  </data>
+  <data name="CredentialScopeNetworkConnection" xml:space="preserve">
+    <value>Reitille</value>
+  </data>
+  <data name="CredentialScopeOther" xml:space="preserve">
+    <value>Muulle kohteelle</value>
+  </data>
+  <data name="CredentialScopeWorkspaceChat" xml:space="preserve">
+    <value>Työtilan keskustelulle</value>
+  </data>
+  <data name="CredentialStillReferenced" xml:space="preserve">
+    <value>Tämä tunnistetieto on vielä käytössä kohteissa: {items}. Korvaa se ennen poistamista.</value>
+  </data>
+  <data name="CredentialStoragePassphraseVault" xml:space="preserve">
+    <value>Tunnuslauseella suojattu holvi</value>
+  </data>
+  <data name="CredentialStorageThisSession" xml:space="preserve">
+    <value>Tämä istunto</value>
+  </data>
+  <data name="CredentialStorageUnavailable" xml:space="preserve">
+    <value>Tallennustila ei käytettävissä</value>
+  </data>
+  <data name="CredentialStoreUnavailableFallback" xml:space="preserve">
+    <value>Asura ei voi tallentaa tunnistetietoa tälle yhteydelle juuri nyt. Yritä uudelleen.</value>
+  </data>
+  <data name="CredentialTargetAnyConnectPassword" xml:space="preserve">
+    <value>AnyConnect-salasana</value>
+  </data>
+  <data name="CredentialTargetOpenVpnPassword" xml:space="preserve">
+    <value>OpenVPN-salasana</value>
+  </data>
+  <data name="CredentialTargetOpenVpnProfile" xml:space="preserve">
+    <value>OpenVPN-profiili</value>
+  </data>
+  <data name="CredentialTargetProxyPassword" xml:space="preserve">
+    <value>Välityspalvelimen salasana</value>
+  </data>
+  <data name="CredentialTargetTailscaleAuthKey" xml:space="preserve">
+    <value>Tailscale-todennusavain</value>
+  </data>
+  <data name="CredentialTargetWireGuardConfiguration" xml:space="preserve">
+    <value>WireGuard-määritys</value>
+  </data>
+  <data name="CredentialUnavailableOption" xml:space="preserve">
+    <value>Tunnistetieto ei käytettävissä</value>
+  </data>
+  <data name="CredentialUnavailableStatus" xml:space="preserve">
+    <value>Tunnistetieto ei käytettävissä</value>
+  </data>
+  <data name="CredentialUpdateRefusedFallback" xml:space="preserve">
+    <value>Asura ei voinut päivittää tunnistetietoa. Tarkista nimike ja arvo ja yritä sitten uudelleen.</value>
+  </data>
+  <data name="CredentialUpdatedUnknown" xml:space="preserve">
+    <value>tuntematon</value>
+  </data>
+  <data name="CredentialUsedBy" xml:space="preserve">
+    <value>Käyttäjät: {items}</value>
+  </data>
+  <data name="CurrentLocalUserPlaceholder" xml:space="preserve">
+    <value>Nykyinen paikallinen käyttäjä</value>
+  </data>
+  <data name="DatabaseConnectionStringFieldName" xml:space="preserve">
+    <value>Tietokannan yhteysmerkkijono tai URL</value>
+  </data>
+  <data name="DatabaseConnectionStringHint" xml:space="preserve">
+    <value>URL (postgresql://…, mysql://…) tai avainsanamerkkijono. Kun tallennat sen, merkkijonossa oleva salasana siirtyy säilöön {store}, ei koskaan tallennettuun yhteyteen.</value>
+  </data>
+  <data name="DatabaseFilePathFieldName" xml:space="preserve">
+    <value>Tietokantatiedoston polku</value>
+  </data>
+  <data name="DatabaseFileType" xml:space="preserve">
+    <value>{driver}-tietokannat</value>
+  </data>
+  <data name="DatabaseHostFieldName" xml:space="preserve">
+    <value>Tietokannan isäntä</value>
+  </data>
+  <data name="DatabaseInputModeConnectionString" xml:space="preserve">
+    <value>Yhteysmerkkijono</value>
+  </data>
+  <data name="DatabaseInputModeConnectionStringName" xml:space="preserve">
+    <value>Määritä yhteys yhdellä merkkijonolla</value>
+  </data>
+  <data name="DatabaseInputModeParameters" xml:space="preserve">
+    <value>Parametrit</value>
+  </data>
+  <data name="DatabaseInputModeParametersName" xml:space="preserve">
+    <value>Määritä yhteys kentillä</value>
+  </data>
+  <data name="DatabaseNameFieldName" xml:space="preserve">
+    <value>Tietokannan nimi</value>
+  </data>
+  <data name="DatabaseNamePlaceholder" xml:space="preserve">
+    <value>Tietokannan nimi</value>
+  </data>
+  <data name="DatabaseOptionsFieldName" xml:space="preserve">
+    <value>Yhteyden lisäasetukset</value>
+  </data>
+  <data name="DatabaseOptionsLabel" xml:space="preserve">
+    <value>Asetukset</value>
+  </data>
+  <data name="DatabasePasswordFieldName" xml:space="preserve">
+    <value>Tietokannan salasana</value>
+  </data>
+  <data name="DatabasePasswordNote" xml:space="preserve">
+    <value>Tallennettu yhteys ei koskaan sisällä salasanaa. Jos sitä ei ole tallennettu, Asura kysyy sen joka kerta yhdistettäessä.</value>
+  </data>
+  <data name="DatabasePortFieldName" xml:space="preserve">
+    <value>Tietokannan portti</value>
+  </data>
+  <data name="DatabaseUsernameFieldName" xml:space="preserve">
+    <value>Tietokannan käyttäjänimi</value>
+  </data>
+  <data name="DefaultRouteDeleted" xml:space="preserve">
+    <value>Oletusreitti poistettiin. Valitse toinen reitti tai valitse Suora.</value>
+  </data>
+  <data name="DefaultRouteSaved" xml:space="preserve">
+    <value>Oletusreitti tallennettiin.</value>
+  </data>
+  <data name="DeleteConnectionMenuItem" xml:space="preserve">
+    <value>Poista yhteys</value>
+  </data>
+  <data name="DeleteEllipsis" xml:space="preserve">
+    <value>Poista…</value>
+  </data>
+  <data name="DockerContainerLabel" xml:space="preserve">
+    <value>Säilö</value>
+  </data>
+  <data name="DockerContainerRequired" xml:space="preserve">
+    <value>Docker-säilö on pakollinen.</value>
+  </data>
+  <data name="DockerContextOptionalLabel" xml:space="preserve">
+    <value>Docker-konteksti (valinnainen)</value>
+  </data>
+  <data name="EditConnectionMenuItem" xml:space="preserve">
+    <value>Muokkaa yhteyttä…</value>
+  </data>
+  <data name="EditConnectionTitle" xml:space="preserve">
+    <value>Muokkaa yhteyttä</value>
+  </data>
+  <data name="EditConnectionTooltip" xml:space="preserve">
+    <value>Muokkaa yhteyttä…</value>
+  </data>
+  <data name="EditNamedItemName" xml:space="preserve">
+    <value>Muokkaa kohdetta {name}</value>
+  </data>
+  <data name="EditRouteTitle" xml:space="preserve">
+    <value>Muokkaa reittiä</value>
+  </data>
+  <data name="EditorEndpointSummary" xml:space="preserve">
+    <value>{endpoint} · portti {port}</value>
+  </data>
+  <data name="ExitNodeRequired" xml:space="preserve">
+    <value>Anna poistumissolmun nimi tai osoite.</value>
+  </data>
+  <data name="FailureAuthenticationFailed" xml:space="preserve">
+    <value>Todennus epäonnistui</value>
+  </data>
+  <data name="FailureAuthenticationRequired" xml:space="preserve">
+    <value>Todennus vaaditaan</value>
+  </data>
+  <data name="FailureHostKeyChanged" xml:space="preserve">
+    <value>Isäntäavain muuttui</value>
+  </data>
+  <data name="FailureOffline" xml:space="preserve">
+    <value>Yhteys ei käytettävissä</value>
+  </data>
+  <data name="FailureOther" xml:space="preserve">
+    <value>Testi havaitsi ongelman</value>
+  </data>
+  <data name="FailurePermissionDenied" xml:space="preserve">
+    <value>Käyttö estetty</value>
+  </data>
+  <data name="FailureTimeout" xml:space="preserve">
+    <value>Yhteys aikakatkaistiin</value>
+  </data>
+  <data name="FailureUnknownHostKey" xml:space="preserve">
+    <value>Tuntematon isäntäavain</value>
+  </data>
+  <data name="FileCredentialDescription" xml:space="preserve">
+    <value>Valitse tälle yhteydelle tallennettu tunnistetieto. S3-tunnistetieto on JSON-muotoinen, ja se sisältää kentät accessKeyId, secretAccessKey sekä valinnaisen kentän sessionToken.</value>
+  </data>
+  <data name="FileTransferFailedTitle" xml:space="preserve">
+    <value>Tiedostonsiirto epäonnistui</value>
+  </data>
+  <data name="FinishRouteBeforeAdding" xml:space="preserve">
+    <value>Tallenna tai peruuta avoinna oleva reitti ennen uuden lisäämistä.</value>
+  </data>
+  <data name="FinishRouteBeforeEditing" xml:space="preserve">
+    <value>Tallenna tai peruuta avoinna oleva reitti ennen toisen muokkaamista.</value>
+  </data>
+  <data name="FromSavedConnectionLabel" xml:space="preserve">
+    <value>Tallennetusta yhteydestä</value>
+  </data>
+  <data name="FtpAllowPlaintextCheckBox" xml:space="preserve">
+    <value>Ymmärrän, että salaamaton FTP altistaa tunnistetiedot ja tiedostot</value>
+  </data>
+  <data name="FtpConnectionModeActive" xml:space="preserve">
+    <value>Aktiivinen</value>
+  </data>
+  <data name="FtpConnectionModeAutoPassive" xml:space="preserve">
+    <value>Automaattinen passiivinen</value>
+  </data>
+  <data name="FtpConnectionModePassive" xml:space="preserve">
+    <value>Passiivinen</value>
+  </data>
+  <data name="FtpDataConnectionLabel" xml:space="preserve">
+    <value>Datayhteys</value>
+  </data>
+  <data name="FtpSecurityModeExplicitTls" xml:space="preserve">
+    <value>Eksplisiittinen TLS</value>
+  </data>
+  <data name="FtpSecurityModeImplicitTls" xml:space="preserve">
+    <value>Implisiittinen TLS</value>
+  </data>
+  <data name="FtpSecurityModePlaintext" xml:space="preserve">
+    <value>Salaamaton</value>
+  </data>
+  <data name="FtpTlsModeLabel" xml:space="preserve">
+    <value>TLS-tila</value>
+  </data>
+  <data name="FtpUsernamePlaceholder" xml:space="preserve">
+    <value>Jätä tyhjäksi anonyymiä varten</value>
+  </data>
+  <data name="GatewayInvalid" xml:space="preserve">
+    <value>Anna yhdyskäytävä täydellisenä HTTPS-osoitteena, kuten https://vpn.example.com.</value>
+  </data>
+  <data name="GitUnavailableForBrowsing" xml:space="preserve">
+    <value>Git ei ole käytettävissä tässä Asuran versiossa, joten tietovarastoja ei voi selata.</value>
+  </data>
+  <data name="HostKeyAlgorithmHeading" xml:space="preserve">
+    <value>Algoritmi</value>
+  </data>
+  <data name="HostKeyChangedDialogTitle" xml:space="preserve">
+    <value>SSH-isäntäavain muuttui</value>
+  </data>
+  <data name="HostKeyChangedExplanation" xml:space="preserve">
+    <value>Palvelin esitti eri tunnisteen kuin johon olet aiemmin luottanut. Tämä voi viitata uudelleenrakennettuun palvelimeen, päätepisteen muutokseen tai sieppausyritykseen.</value>
+  </data>
+  <data name="HostKeyCurrentlyTrustedHeading" xml:space="preserve">
+    <value>Nykyisin luotettu</value>
+  </data>
+  <data name="HostKeyFirstSeenExplanation" xml:space="preserve">
+    <value>Tämä on ensimmäinen isäntäavain, jonka Asura on nähnyt tälle tallennetulle yhteydelle.</value>
+  </data>
+  <data name="HostKeyNotTrustedStatus" xml:space="preserve">
+    <value>Isäntäavaimeen ei luoteta</value>
+  </data>
+  <data name="HostKeyPolicyLabel" xml:space="preserve">
+    <value>Isäntäavainkäytäntö</value>
+  </data>
+  <data name="HostKeyPresentedHeading" xml:space="preserve">
+    <value>Esitetty</value>
+  </data>
+  <data name="HostKeyPreviousHeading" xml:space="preserve">
+    <value>Edellinen</value>
+  </data>
+  <data name="HostKeyReviewCanceledDetail" xml:space="preserve">
+    <value>Luotettua isäntäavainta ei muutettu.</value>
+  </data>
+  <data name="HostKeyReviewCanceledStatus" xml:space="preserve">
+    <value>Isäntäavaimen tarkistus peruutettu</value>
+  </data>
+  <data name="HostKeyReviewChangedTitle" xml:space="preserve">
+    <value>SSH-isäntäavain muuttui</value>
+  </data>
+  <data name="HostKeyReviewEndpointLabel" xml:space="preserve">
+    <value>Päätepiste</value>
+  </data>
+  <data name="HostKeyReviewPresentedLabel" xml:space="preserve">
+    <value>Esitetty isäntäavain</value>
+  </data>
+  <data name="HostKeyReviewPreviouslyTrustedLabel" xml:space="preserve">
+    <value>Aiemmin luotettu</value>
+  </data>
+  <data name="HostKeyReviewTrustedTitle" xml:space="preserve">
+    <value>SSH-isäntäavaimeen luotetaan</value>
+  </data>
+  <data name="HostKeyReviewUnknownTitle" xml:space="preserve">
+    <value>Tuntematon SSH-isäntäavain</value>
+  </data>
+  <data name="HostKeyReviewVerificationDisabledTitle" xml:space="preserve">
+    <value>SSH-isäntäavaimen vahvistus poistettu käytöstä</value>
+  </data>
+  <data name="HostKeyReviewVerifyNotice" xml:space="preserve">
+    <value>Vahvista tämä sormenjälki erillisen luotetun kanavan kautta ennen jatkamista. Asura ei koskaan korvaa muuttunutta avainta automaattisesti.</value>
+  </data>
+  <data name="HostKeyTrustCouldNotSave" xml:space="preserve">
+    <value>Asura ei voinut tallentaa valintaasi luottaa tähän isäntäavaimeen. Yritä uudelleen.</value>
+  </data>
+  <data name="HostKeyTrustedDetail" xml:space="preserve">
+    <value>Isäntäavaimeen luotetaan. Testaa uudelleen tarkistaaksesi yhteyden.</value>
+  </data>
+  <data name="HostKeyTrustedStatus" xml:space="preserve">
+    <value>Isäntäavaimeen luotetaan</value>
+  </data>
+  <data name="HostProviderReadyStatus" xml:space="preserve">
+    <value>Isännän palveluntarjoaja valmis</value>
+  </data>
+  <data name="HostVpnReadyDetail" xml:space="preserve">
+    <value>Isännän VPN-istunto on valmis. Eristetyn työtilan liittäminen vahvistetaan, kun reitti valitaan työtilassa.</value>
+  </data>
+  <data name="IsolatedConnectionKindUnsupported" xml:space="preserve">
+    <value>{kind}-yhteyttä ei voi suorittaa tässä eristetyssä työtilassa. Avaa se työtilasta, jossa ei ole eristystä.</value>
+  </data>
+  <data name="IsolatedConnectionTestUnavailable" xml:space="preserve">
+    <value>Yhteystestit eivät ole käytettävissä ennen kuin ne voidaan suorittaa eristetyn työtilan sisällä.</value>
+  </data>
+  <data name="IsolationBindingMissing" xml:space="preserve">
+    <value>Työtilan eristyssidonta ei ole käytettävissä. Sulje työtila ja avaa se uudelleen ennen uuden päätteen käynnistämistä.</value>
+  </data>
+  <data name="IsolationScopeChanged" xml:space="preserve">
+    <value>Työtilan eristys muuttui tämän työtilan ollessa auki. Sulje ja avaa se uudelleen ennen uuden päätteen käynnistämistä.</value>
+  </data>
+  <data name="KeepAliveCheckBox" xml:space="preserve">
+    <value>Pidä yhteys yllä</value>
+  </data>
+  <data name="KeepAliveDescription" xml:space="preserve">
+    <value>Asura tarkistaa yhteyden tällä aikavälillä ja katkaisee yhteyden näin monen vastaamattoman tarkistuksen jälkeen.</value>
+  </data>
+  <data name="KeepAliveIntervalLabel" xml:space="preserve">
+    <value>Aikaväli (sekuntia)</value>
+  </data>
+  <data name="KeepAliveMaxFailuresLabel" xml:space="preserve">
+    <value>Epäonnistumisia enintään</value>
+  </data>
+  <data name="KillSwitchBlockingTraffic" xml:space="preserve">
+    <value>Työtilan verkon katkaisukytkin estää liikenteen.</value>
+  </data>
+  <data name="KillSwitchOnMenuItem" xml:space="preserve">
+    <value>Katkaisukytkin päällä</value>
+  </data>
+  <data name="KillSwitchOnTooltip" xml:space="preserve">
+    <value>Liikenne pysyy estettynä, jos reitti epäonnistuu.</value>
+  </data>
+  <data name="KubeconfigFileLabel" xml:space="preserve">
+    <value>Kubeconfig-tiedosto</value>
+  </data>
+  <data name="KubernetesContextFieldName" xml:space="preserve">
+    <value>Kubernetes-konteksti</value>
+  </data>
+  <data name="KubernetesContextLabel" xml:space="preserve">
+    <value>Konteksti</value>
+  </data>
+  <data name="KubernetesContextPlaceholder" xml:space="preserve">
+    <value>Tarkka kubeconfig-kontekstin nimi</value>
+  </data>
+  <data name="KubernetesContextsPickerName" xml:space="preserve">
+    <value>Löydetyt Kubernetes-kontekstit</value>
+  </data>
+  <data name="KubernetesDefaultNamespaceFieldName" xml:space="preserve">
+    <value>Kubernetesin oletusnimiavaruus</value>
+  </data>
+  <data name="KubernetesDefaultNamespaceLabel" xml:space="preserve">
+    <value>Oletusnimiavaruus</value>
+  </data>
+  <data name="KubernetesReviewConfigurationButton" xml:space="preserve">
+    <value>Tarkista määritys</value>
+  </data>
+  <data name="KubernetesSavingDescription" xml:space="preserve">
+    <value>Tallentaminen ei muodosta yhteyttä eikä suorita tunnistetietoliitännäisiä. Valittu konteksti sidotaan tähän yhteyteen; kubectl current-context pysyy muuttumattomana.</value>
+  </data>
+  <data name="KubernetesTrustConfigurationCheckBox" xml:space="preserve">
+    <value>Luota tähän päätepisteeseen, TLS-määritykseen ja tunnistetietolähteisiin</value>
+  </data>
+  <data name="KubernetesTrustConfigurationDescription" xml:space="preserve">
+    <value>Ilman työtilan eristystä tunnistetietotiedostot ja -komennot käyttävät tätä tietokonetta. Eristetyt työtilat selvittävät tunnistetiedot työtilan sisällä.</value>
+  </data>
+  <data name="KubernetesTrustCredentialCommandCheckBox" xml:space="preserve">
+    <value>Luota tähän tarkkaan tunnistetietokomentoon yhdistettäessä</value>
+  </data>
+  <data name="KubernetesTrustCredentialCommandDescription" xml:space="preserve">
+    <value>Ilman työtilan eristystä todennus suoritetaan tässä tietokoneessa sen asennettujen työkalujen, kirjautumistiedostojen ja verkon avulla. Kubernetes-liikenne käyttää työtilan verkkoyhteyttä. Eristetyissä työtiloissa todennus suoritetaan työtilan sisällä.</value>
+  </data>
+  <data name="LocalFolderHint" xml:space="preserve">
+    <value>Asura pysyy tässä kansiossa eikä seuraa linkkejä, jotka johtavat sen ulkopuolelle.</value>
+  </data>
+  <data name="McpCredentialBindingChanged" xml:space="preserve">
+    <value>Kyseisen MCP-tunnistetiedon sidonta muuttui. Avaa palvelimen asetukset uudelleen.</value>
+  </data>
+  <data name="NamePlaceholderDevelopmentContainer" xml:space="preserve">
+    <value>Kehityssäilö</value>
+  </data>
+  <data name="NamePlaceholderLocalShell" xml:space="preserve">
+    <value>Paikallinen komentotulkki</value>
+  </data>
+  <data name="NamePlaceholderProductionCluster" xml:space="preserve">
+    <value>Tuotantoklusteri</value>
+  </data>
+  <data name="NamePlaceholderProductionDatabase" xml:space="preserve">
+    <value>Tuotantotietokanta</value>
+  </data>
+  <data name="NamePlaceholderProductionServer" xml:space="preserve">
+    <value>Tuotantopalvelin</value>
+  </data>
+  <data name="NamePlaceholderProjectFiles" xml:space="preserve">
+    <value>Projektitiedostot</value>
+  </data>
+  <data name="NamePlaceholderProjectRepository" xml:space="preserve">
+    <value>Projektin tietovarasto</value>
+  </data>
+  <data name="NamePlaceholderSharedFiles" xml:space="preserve">
+    <value>Jaetut tiedostot</value>
+  </data>
+  <data name="NetworkAnyConnectConnectingProgress" xml:space="preserve">
+    <value>Yhdistetään Cisco AnyConnectiin sovelluskohtaisen SOCKS5-välityspalvelimen kautta…</value>
+  </data>
+  <data name="NetworkAnyConnectEngineMissing" xml:space="preserve">
+    <value>Mukana toimitettu Cisco AnyConnect -yhteysmoottori puuttuu tai on virheellinen. Asenna tai päivitä Asura palauttaaksesi sen.</value>
+  </data>
+  <data name="NetworkAnyConnectIsolatedRuntimeMissing" xml:space="preserve">
+    <value>Eristetty Cisco AnyConnect -reitti edellyttää OpenConnect-ohjelmaa ja mukana toimitettua työtilan verkkoapuria isännässä.</value>
+  </data>
+  <data name="NetworkAnyConnectWindowsUnavailable" xml:space="preserve">
+    <value>Sovelluskohtainen Cisco AnyConnect edellyttää OpenConnectin script-tun-ominaisuutta ja mukana toimitettua pakettiapuria, jonka käyttäjätilan pistokesiirto ei ole käytettävissä Windowsissa.</value>
+  </data>
+  <data name="NetworkGatewayAlreadyActive" xml:space="preserve">
+    <value>Tässä työtilaympäristössä on jo aktiivinen isännän pakettiyhdyskäytävä.</value>
+  </data>
+  <data name="NetworkGatewayAnyConnectAdapterMissing" xml:space="preserve">
+    <value>Cisco AnyConnect tarjoaa tällä hetkellä vain isännän SOCKS-reitin. Eristetyt työtilat edellyttävät OpenConnectin raakapakettisovitinta, jota tämä koontiversio ei sisällä.</value>
+  </data>
+  <data name="NetworkGatewayConnectingProgress" xml:space="preserve">
+    <value>Yhdistetään isännän pakettiyhdyskäytävään…</value>
+  </data>
+  <data name="NetworkGatewayHelperFailed" xml:space="preserve">
+    <value>Työtilan verkkoreitti ei voinut käynnistyä. Käynnistä työtila uudelleen ja yritä sitten uudelleen.</value>
+  </data>
+  <data name="NetworkGatewayHelperFailedWithGuest" xml:space="preserve">
+    <value>Työtilan verkkoreitti ei voinut käynnistyä. Käynnistä työtila uudelleen ja yritä sitten uudelleen. Vierasreititin: {detail}</value>
+  </data>
+  <data name="NetworkGatewayHelperMissing" xml:space="preserve">
+    <value>Työtilan verkkoapuri puuttuu tästä Asura-asennuksesta.</value>
+  </data>
+  <data name="NetworkGatewayHostDnsMissing" xml:space="preserve">
+    <value>Asura ei voinut lukea isännän DNS-asetuksia eristetylle työtilalle.</value>
+  </data>
+  <data name="NetworkGatewayHostOnlyMissing" xml:space="preserve">
+    <value>Työtilaympäristöllä ei ole pelkästään isäntään rajoitettua verkkoa pakettiyhdyskäytävälleen.</value>
+  </data>
+  <data name="NetworkGatewayProcessStopped" xml:space="preserve">
+    <value>{component, select, router {Työtilan pakettireititin pysähtyi odottamatta.} anyconnect {Cisco AnyConnect pysähtyi odottamatta.} other {Isännän pakettiyhdyskäytävä pysähtyi odottamatta.}}</value>
+  </data>
+  <data name="NetworkGatewayProcessStoppedExitCode" xml:space="preserve">
+    <value>{component, select, router {Työtilan pakettireititin pysähtyi odottamatta. Paluukoodi: {exitCode}.} anyconnect {Cisco AnyConnect pysähtyi odottamatta. Paluukoodi: {exitCode}.} other {Isännän pakettiyhdyskäytävä pysähtyi odottamatta. Paluukoodi: {exitCode}.}}</value>
+  </data>
+  <data name="NetworkGatewayProviderDnsMissing" xml:space="preserve">
+    <value>Valittu yhteys ei toimittanut DNS-asetuksia eristetylle työtilalle.</value>
+  </data>
+  <data name="NetworkGatewayProviderRouteUnsupported" xml:space="preserve">
+    <value>Valittu yhteys ei tarjoa isäntäreittiä, jota työtilan yhdyskäytävä voisi käyttää.</value>
+  </data>
+  <data name="NetworkGatewayProviderStopped" xml:space="preserve">
+    <value>Valittu työtilan verkkoyhteys pysähtyi odottamatta.</value>
+  </data>
+  <data name="NetworkGatewayProviderUnavailable" xml:space="preserve">
+    <value>Verkkopalveluntarjoaja {kind} ei ole käytettävissä.</value>
+  </data>
+  <data name="NetworkGatewayReasonChannelAuthentication" xml:space="preserve">
+    <value>Pakettikanavan todennus epäonnistui.</value>
+  </data>
+  <data name="NetworkGatewayReasonChannelMalformed" xml:space="preserve">
+    <value>Pakettikanava vastaanotti virheellisesti muotoillun paketin.</value>
+  </data>
+  <data name="NetworkGatewayReasonChannelSequence" xml:space="preserve">
+    <value>Pakettikanava menetti pakettien järjestyksen.</value>
+  </data>
+  <data name="NetworkGatewayReasonGatewayCrashed" xml:space="preserve">
+    <value>Isännän Ethernet-yhdyskäytävä kaatui.</value>
+  </data>
+  <data name="NetworkGatewayReasonGuestNicUnresponsive" xml:space="preserve">
+    <value>Vieraan verkkoliitäntä lakkasi vastaamasta.</value>
+  </data>
+  <data name="NetworkGatewayReasonGuestRejectedPacket" xml:space="preserve">
+    <value>Vieras hylkäsi saapuvan verkkopaketin.</value>
+  </data>
+  <data name="NetworkGatewayReasonHostChannelClosed" xml:space="preserve">
+    <value>Isännän ja työtilan välinen pakettikanava sulkeutui.</value>
+  </data>
+  <data name="NetworkGatewayReasonNicCongestion" xml:space="preserve">
+    <value>Isännän työtilaverkkoliitännän puskuritila loppui.</value>
+  </data>
+  <data name="NetworkGatewayReasonNicFailed" xml:space="preserve">
+    <value>Isännän työtilaverkkoliitäntä epäonnistui.</value>
+  </data>
+  <data name="NetworkGatewayReasonShortBuffer" xml:space="preserve">
+    <value>Verkkopaketti ylitti reitin puskurikoon.</value>
+  </data>
+  <data name="NetworkGatewayReasonVpnChannelClosed" xml:space="preserve">
+    <value>VPN:n ja työtilan välinen pakettikanava sulkeutui.</value>
+  </data>
+  <data name="NetworkGatewayReasonVpnChannelFailed" xml:space="preserve">
+    <value>VPN:n ja työtilan välinen pakettikanava epäonnistui.</value>
+  </data>
+  <data name="NetworkGatewayReasonVpnHandshakeFailed" xml:space="preserve">
+    <value>VPN-pakettikanavaa ei voitu muodostaa.</value>
+  </data>
+  <data name="NetworkGatewayReasonVpnSocketCongestion" xml:space="preserve">
+    <value>VPN-pakettipistokkeen puskuritila loppui.</value>
+  </data>
+  <data name="NetworkGatewayReasonVpnSocketUnresponsive" xml:space="preserve">
+    <value>VPN-pakettipistoke lakkasi vastaamasta.</value>
+  </data>
+  <data name="NetworkGatewayRouteIncomplete" xml:space="preserve">
+    <value>Isäntäreitin täytyy välittää TCP-liikennettä jokaiselle neuvotellulle työtilan osoiteperheelle.</value>
+  </data>
+  <data name="NetworkGatewayRouteStartCanceled" xml:space="preserve">
+    <value>Työtilan pakettireitin käynnistäminen peruutettiin.</value>
+  </data>
+  <data name="NetworkGatewaySocketMissing" xml:space="preserve">
+    <value>Työtilaympäristö ei tarjoa pakettiyhdyskäytävän pistokettaan.</value>
+  </data>
+  <data name="NetworkGatewayStartCanceled" xml:space="preserve">
+    <value>Isännän pakettiyhdyskäytävän käynnistäminen peruutettiin.</value>
+  </data>
+  <data name="NetworkGatewayStartFailed" xml:space="preserve">
+    <value>Isännän pakettiyhdyskäytävää ei voitu käynnistää. Pakettireittiä ei avattu.</value>
+  </data>
+  <data name="NetworkGatewayStartRace" xml:space="preserve">
+    <value>Työtilan pakettireitti pysähtyi käynnistyksen aikana.</value>
+  </data>
+  <data name="NetworkGatewayStartingProgress" xml:space="preserve">
+    <value>Käynnistetään isännän pakettiyhdyskäytävää…</value>
+  </data>
+  <data name="NetworkGuardHttpsProxyHostInvalid" xml:space="preserve">
+    <value>Eristetyn työtilan käyttämällä HTTPS-välityspalvelimella täytyy olla DNS-nimi tai IPv4-osoite.</value>
+  </data>
+  <data name="NetworkGuardHttpsProxyToolsMissing" xml:space="preserve">
+    <value>Työtilan levykuva tarvitsee paketit iproute2, nftables, procps, redsocks, socat ja ca-certificates tämän HTTPS-välityspalvelimen pakottamiseen.</value>
+  </data>
+  <data name="NetworkGuardProxyCanceled" xml:space="preserve">
+    <value>Eristetyn työtilan välityspalvelimen käyttöönotto peruutettiin käynnistyksen jälkeen. Suoraa ulosmenevää liikennettä käsitellään estettynä, koska suojauksen tilaa ei voitu vahvistaa.</value>
+  </data>
+  <data name="NetworkGuardProxyDnsBlocked" xml:space="preserve">
+    <value>DNS ei kulkenut välityspalvelimen kautta. Välityspalvelimen täytyy sallia TCP-yhteydet DNS-selvittimeen portissa 53. Suora ulosmenevä liikenne pysyy estettynä.</value>
+  </data>
+  <data name="NetworkGuardProxyDnsConfigFailed" xml:space="preserve">
+    <value>Eristetty työtila ei voinut määrittää DNS:ää välityspalvelimen kautta. Suora ulosmenevä liikenne pysyy estettynä.</value>
+  </data>
+  <data name="NetworkGuardProxyPasswordControlCharacters" xml:space="preserve">
+    <value>Välityspalvelimen salasana ei voi sisältää ohjausmerkkejä.</value>
+  </data>
+  <data name="NetworkGuardProxyPasswordNotUtf8" xml:space="preserve">
+    <value>Välityspalvelimen salasanan täytyy olla kelvollista UTF-8-tekstiä.</value>
+  </data>
+  <data name="NetworkGuardProxyPrivilegesMissing" xml:space="preserve">
+    <value>Työtilan käyttäjä ei voi hallinnoida välityspalvelinreitin vaatimaa eristettyä verkkorajaa.</value>
+  </data>
+  <data name="NetworkGuardProxyResolveFailed" xml:space="preserve">
+    <value>Eristetty työtila ei voinut selvittää välityspalvelimen IPv4-osoitetta. Suora ulosmenevä liikenne pysyy estettynä.</value>
+  </data>
+  <data name="NetworkGuardProxyRouteFailed" xml:space="preserve">
+    <value>Eristetty työtila ei voinut pakottaa välityspalvelinreittiä. Suora ulosmenevä liikenne pysyy estettynä.</value>
+  </data>
+  <data name="NetworkGuardProxyServiceFailed" xml:space="preserve">
+    <value>Eristetty työtila ei voinut käynnistää läpinäkyvää välityspalveluaan. Suora ulosmenevä liikenne pysyy estettynä.</value>
+  </data>
+  <data name="NetworkGuardProxyStartUnconfirmed" xml:space="preserve">
+    <value>Eristetyn työtilan välityspalvelin ei käynnistynyt loppuun asti. Suoraa ulosmenevää liikennettä käsitellään estettynä, koska suojauksen tilaa ei voitu vahvistaa.</value>
+  </data>
+  <data name="NetworkGuardProxyToolsMissing" xml:space="preserve">
+    <value>Työtilan levykuva tarvitsee paketit iproute2, nftables, procps ja redsocks tämän välityspalvelimen pakottamiseen.</value>
+  </data>
+  <data name="NetworkGuardStateUnconfirmed" xml:space="preserve">
+    <value>{reason} Suoraa ulosmenevää liikennettä käsitellään estettynä, koska suojauksen tilaa ei voitu vahvistaa.</value>
+  </data>
+  <data name="NetworkKillSwitchArmFailed" xml:space="preserve">
+    <value>Työtilan verkon katkaisukytkintä ei voitu ottaa käyttöön eristyksen sisällä.</value>
+  </data>
+  <data name="NetworkKillSwitchCanceled" xml:space="preserve">
+    <value>Työtilan verkon katkaisukytkimen muuttaminen peruutettiin.</value>
+  </data>
+  <data name="NetworkKillSwitchCanceledAfterLaunch" xml:space="preserve">
+    <value>Työtilan verkon katkaisukytkimen muuttaminen peruutettiin käynnistyksen jälkeen. Suoraa ulosmenevää liikennettä käsitellään estettynä, koska suojauksen tilaa ei voitu vahvistaa.</value>
+  </data>
+  <data name="NetworkKillSwitchDisarmFailed" xml:space="preserve">
+    <value>Työtilan verkon katkaisukytkin ei voinut palauttaa eristyksen suoraa ulosmenevää liikennettä.</value>
+  </data>
+  <data name="NetworkKillSwitchNeedsIsolation" xml:space="preserve">
+    <value>VPN-katkaisukytkin edellyttää työtilan eristystä; koko isännän reititystä ei koskaan muuteta.</value>
+  </data>
+  <data name="NetworkKillSwitchPrivilegesMissing" xml:space="preserve">
+    <value>Työtilan käyttäjä ei voi hallinnoida katkaisukytkimen vaatimaa eristettyä verkkonimiavaruutta.</value>
+  </data>
+  <data name="NetworkKillSwitchToolsMissing" xml:space="preserve">
+    <value>Eristetty työtila tarvitsee paketit iproute2, nftables ja procps verkon katkaisukytkimen pakottamiseen.</value>
+  </data>
+  <data name="NetworkKillSwitchUnsupported" xml:space="preserve">
+    <value>Tämä työtilan eristyksen ajonaikainen ympäristö ei voi pakottaa VPN-katkaisukytkintä.</value>
+  </data>
+  <data name="NetworkPasswordNeeded" xml:space="preserve">
+    <value>{name} tarvitsee salasanan yhdistämiseen.</value>
+  </data>
+  <data name="NetworkProxyAdapterStartFailed" xml:space="preserve">
+    <value>Paikallista välityspalvelinsovitinta ei voitu käynnistää.</value>
+  </data>
+  <data name="NetworkProxyConfigurationInvalid" xml:space="preserve">
+    <value>Valittu verkkoyhteys ei ole välityspalvelinmääritys.</value>
+  </data>
+  <data name="NetworkProxyCredentialAuthenticationRequired" xml:space="preserve">
+    <value>Välityspalvelimen tunnistetiedon käyttö edellyttää todennusta.</value>
+  </data>
+  <data name="NetworkProxyCredentialCanceled" xml:space="preserve">
+    <value>Välityspalvelimen tunnistetiedon käyttö peruutettiin.</value>
+  </data>
+  <data name="NetworkProxyCredentialUnavailable" xml:space="preserve">
+    <value>Välityspalvelimen tunnistetieto ei ole käytettävissä.</value>
+  </data>
+  <data name="NetworkProxyEnabledStatus" xml:space="preserve">
+    <value>Välityspalvelin käytössä</value>
+  </data>
+  <data name="NetworkProxyEnforcedInWorkspace" xml:space="preserve">
+    <value>Välityspalvelin on pakotettu työtilaympäristön sisällä.</value>
+  </data>
+  <data name="NetworkProxyIsolatedUnavailable" xml:space="preserve">
+    <value>Välityspalvelinreititys ei voi vielä kattaa kaikkea eristetyn työtilan liikennettä.</value>
+  </data>
+  <data name="NetworkProxyPasswordRejected" xml:space="preserve">
+    <value>Välityspalvelin hylkäsi annetun salasanan.</value>
+  </data>
+  <data name="NetworkProxyPreparingProgress" xml:space="preserve">
+    <value>Valmistellaan välityspalvelinsovitinta…</value>
+  </data>
+  <data name="NetworkProxyProbeDestinationRejected" xml:space="preserve">
+    <value>Välityspalvelin hylkäsi yhteydet julkisiin toimintakunnon tarkistuskohteisiin. Tarkista sen sallitut kohteet ja pääsykäytäntö.</value>
+  </data>
+  <data name="NetworkProxyProbeFailed" xml:space="preserve">
+    <value>Välityspalvelin ei voinut välittää julkista toimintakunnon tarkistusta. Tarkista sen osoite, tunnistetiedot, sallitut kohteet ja palomuuri.</value>
+  </data>
+  <data name="NetworkProxyProbeHandshakeRejected" xml:space="preserve">
+    <value>Välityspalvelin hylkäsi Asuran SOCKS5-toimintakunnon tarkistuksen.</value>
+  </data>
+  <data name="NetworkProxyProbeInvalidResponse" xml:space="preserve">
+    <value>Liikenne kulki välityspalvelimen läpi, mutta julkinen toimintakunnon tarkistuskohde palautti virheellisen vastauksen.</value>
+  </data>
+  <data name="NetworkProxyProbeListenerUnavailable" xml:space="preserve">
+    <value>Paikallinen välityspalvelinsovitin pysähtyi ennen kuin Asura ehti testata sitä.</value>
+  </data>
+  <data name="NetworkProxyProbeTimedOut" xml:space="preserve">
+    <value>Välityspalvelin aikakatkaistiin yhdistettäessä julkisiin toimintakunnon tarkistuskohteisiin. Tarkista sen osoite, palomuuri ja pääsykäytäntö.</value>
+  </data>
+  <data name="NetworkProxyProbeTlsRejected" xml:space="preserve">
+    <value>Liikenne kulki välityspalvelimen läpi, mutta TLS-vahvistus epäonnistui. Tarkista, onko reitillä TLS-sieppausta.</value>
+  </data>
+  <data name="NetworkProxyTestCanceled" xml:space="preserve">
+    <value>Välityspalvelinreitin testaus peruutettiin.</value>
+  </data>
+  <data name="NetworkProxyVerifyingProgress" xml:space="preserve">
+    <value>Vahvistetaan välityspalvelinreitin tavoitettavuutta…</value>
+  </data>
+  <data name="NetworkReconnectingAutomatically" xml:space="preserve">
+    <value>{reason} Yhdistetään uudelleen automaattisesti.</value>
+  </data>
+  <data name="NetworkRouteCleanupFailed" xml:space="preserve">
+    <value>Edellistä reittiä ei voitu sulkea turvallisesti.</value>
+  </data>
+  <data name="NetworkRouteConnectCanceled" xml:space="preserve">
+    <value>Reitin yhdistäminen peruutettiin.</value>
+  </data>
+  <data name="NetworkRouteConnectionLost" xml:space="preserve">
+    <value>Reitti menetti yhteytensä.</value>
+  </data>
+  <data name="NetworkRouteGatewayNotReady" xml:space="preserve">
+    <value>Eristetyn työtilan verkkoyhdyskäytävä ei tullut valmiiksi.</value>
+  </data>
+  <data name="NetworkRouteGatewayUnavailable" xml:space="preserve">
+    <value>Tämä asennus ei voi käynnistää eristetyn työtilan verkkoyhdyskäytävää.</value>
+  </data>
+  <data name="NetworkRoutePasswordRejectedWaiting" xml:space="preserve">
+    <value>Tallennettu salasana hylättiin. Odotetaan uutta salasanaa…</value>
+  </data>
+  <data name="NetworkRouteProviderNotAvailable" xml:space="preserve">
+    <value>Verkkopalveluntarjoaja {kind} ei ole käytettävissä.</value>
+  </data>
+  <data name="NetworkRouteProviderUnusable" xml:space="preserve">
+    <value>Verkkopalveluntarjoaja ei palauttanut käyttökelpoista työtilareittiä.</value>
+  </data>
+  <data name="NetworkRouteReconnectStopped" xml:space="preserve">
+    <value>Automaattinen verkon uudelleenyhdistäminen pysähtyi odottamatta. Valitse reitti uudelleen yrittääksesi uudelleen.</value>
+  </data>
+  <data name="NetworkRouteWaitingForPassword" xml:space="preserve">
+    <value>Odotetaan salasanaa…</value>
+  </data>
+  <data name="NetworkRouterHelperMissing" xml:space="preserve">
+    <value>Työtilan pakettireititintä ei voitu käynnistää, koska vaadittu apuohjelma puuttuu.</value>
+  </data>
+  <data name="NetworkRouterStartingProgress" xml:space="preserve">
+    <value>Käynnistetään työtilan pakettireititintä…</value>
+  </data>
+  <data name="NetworkSecretAccessCanceled" xml:space="preserve">
+    <value>Kohteen {secret} käyttö peruutettiin.</value>
+  </data>
+  <data name="NetworkSecretAnyConnectCertificate" xml:space="preserve">
+    <value>Cisco AnyConnect -asiakasvarmenne</value>
+  </data>
+  <data name="NetworkSecretAnyConnectPassword" xml:space="preserve">
+    <value>Cisco AnyConnect -salasana</value>
+  </data>
+  <data name="NetworkSecretAuthenticationRequired" xml:space="preserve">
+    <value>Kohteen {secret} käyttö edellyttää todennusta.</value>
+  </data>
+  <data name="NetworkSecretOpenVpnPassword" xml:space="preserve">
+    <value>OpenVPN-salasana</value>
+  </data>
+  <data name="NetworkSecretTailscaleAuthKey" xml:space="preserve">
+    <value>Tailscale-todennusavain</value>
+  </data>
+  <data name="NetworkSecretUnavailable" xml:space="preserve">
+    <value>{secret} ei ole käytettävissä tai on virheellinen.</value>
+  </data>
+  <data name="NetworkSecretVpnConfiguration" xml:space="preserve">
+    <value>{name}-määritys</value>
+  </data>
+  <data name="NetworkSelectRouteToReconnect" xml:space="preserve">
+    <value>{reason} Valitse reitti uudelleen yhdistääksesi.</value>
+  </data>
+  <data name="NetworkSettingsMenuItem" xml:space="preserve">
+    <value>Verkkoasetukset…</value>
+  </data>
+  <data name="NetworkSettingsSaveFailed" xml:space="preserve">
+    <value>Asura ei voinut tallentaa verkkoasetuksia. Yritä uudelleen.</value>
+  </data>
+  <data name="NetworkSettingsSaveRefusedFallback" xml:space="preserve">
+    <value>Asura ei voi vielä tallentaa verkkoasetuksia. Valitse käytettävissä oleva reitti ja yritä uudelleen.</value>
+  </data>
+  <data name="NetworkTailscaleApprovalTimedOut" xml:space="preserve">
+    <value>Tailscale ei hyväksynyt tätä laitetta viiden minuutin kuluessa. Tarkista, että kirjautumissivulla käytettiin tämän tailnetin tiliä ja että tailnetin tilaus on aktiivinen, ja yhdistä sitten uudelleen. Yhteyden asetuksissa oleva todennusavain kirjautuu sisään ilman selainta.</value>
+  </data>
+  <data name="NetworkTailscaleAuthenticatingProgress" xml:space="preserve">
+    <value>Todennetaan yksityistä Tailscale-verkkoa…</value>
+  </data>
+  <data name="NetworkTailscaleAwaitingApproval" xml:space="preserve">
+    <value>Hyväksy tämä laite Tailscalen hallintapaneelissa. Odotetaan laitteen hyväksyntää…</value>
+  </data>
+  <data name="NetworkTailscaleAwaitingSignIn" xml:space="preserve">
+    <value>Viimeistele Tailscale-kirjautuminen selaimessasi. Odotetaan todennusta…</value>
+  </data>
+  <data name="NetworkTailscaleBrowserUnavailable" xml:space="preserve">
+    <value>Asura ei voinut avata Tailscalen kirjautumissivua. Tarkista oletusselaimesi ja yritä uudelleen tai lisää todennusavain yhteyden asetuksiin.</value>
+  </data>
+  <data name="NetworkTailscaleControlSocketMissing" xml:space="preserve">
+    <value>Yksityinen Tailscale-taustaprosessi ei luonut paikallista ohjauspistokettaan.</value>
+  </data>
+  <data name="NetworkTailscaleEngineMissing" xml:space="preserve">
+    <value>Mukana toimitettu Tailscale-yhteysmoottori puuttuu tai on virheellinen. Asenna tai päivitä Asura palauttaaksesi sen.</value>
+  </data>
+  <data name="NetworkTailscaleExitNodeAmbiguous" xml:space="preserve">
+    <value>Useampi kuin yksi näkyvä laite vastaa tätä poistumissolmun nimeä. Käytä sen Tailscale-IP-osoitetta tai täydellistä MagicDNS-nimeä.</value>
+  </data>
+  <data name="NetworkTailscaleExitNodeCheckName" xml:space="preserve">
+    <value>Tarkista, että sen nimi vastaa näkyvää, hyväksyttyä poistumissolmua tämän asiakkaan tailnetissä.</value>
+  </data>
+  <data name="NetworkTailscaleExitNodeFailed" xml:space="preserve">
+    <value>Tailscale kirjautui sisään, mutta ei voinut valita poistumissolmua (paluukoodi {exitCode}). {reason}</value>
+  </data>
+  <data name="NetworkTailscaleExitNodeIsSelf" xml:space="preserve">
+    <value>Valittu osoite kuuluu Asuran omalle yksityiselle Tailscale-asiakkaalle. Valitse toinen Tailscale-laite poistumissolmuksi.</value>
+  </data>
+  <data name="NetworkTailscaleExitNodeNotAdvertised" xml:space="preserve">
+    <value>Tailscale löysi laitteen, mutta se ei tarjoa poistumissolmua tälle asiakkaalle. Tarkista poistumissolmun ilmoittaminen ja reitin hyväksyntä.</value>
+  </data>
+  <data name="NetworkTailscaleExitNodeNotVisible" xml:space="preserve">
+    <value>Valittu nimi tai IP-osoite ei ole tämän asiakkaan vertaiskartassa. Tarkista laitteen näkyvyys ja poistumissolmun käyttöoikeus tailnet-käytännöstä tai kokeile solmun Tailscale-IP-osoitetta.</value>
+  </data>
+  <data name="NetworkTailscaleExitNodeTimedOut" xml:space="preserve">
+    <value>Tailscalen poistumissolmun valinta ei suorittanut nykyistä yhteysvaihetta ajoissa.</value>
+  </data>
+  <data name="NetworkTailscaleLoginFailed" xml:space="preserve">
+    <value>Yksityinen Tailscale-asiakas ei voinut kirjautua sisään (paluukoodi {exitCode}). Tarkista todennusavain, ohjauspalvelin ja laitteen hyväksyntä.</value>
+  </data>
+  <data name="NetworkTailscaleNotRunning" xml:space="preserve">
+    <value>Tailscale ei ole ilmoittanut käynnissä olevasta istunnosta. Tarkista laitteen hyväksyntä tailnetin hallintapaneelissa ja yritä uudelleen.</value>
+  </data>
+  <data name="NetworkTailscaleSelectingExitNodeProgress" xml:space="preserve">
+    <value>Valitaan Tailscale-poistumissolmua…</value>
+  </data>
+  <data name="NetworkTailscaleSignInLinkInvalid" xml:space="preserve">
+    <value>Tailscale palautti virheellisen kirjautumislinkin. Tarkista ohjauspalvelin reitin asetuksista.</value>
+  </data>
+  <data name="NetworkTailscaleSignInProcessFailed" xml:space="preserve">
+    <value>Tailscale-kirjautumisprosessia ei voitu suorittaa. Yritä yhdistää uudelleen.</value>
+  </data>
+  <data name="NetworkTailscaleSignedIn" xml:space="preserve">
+    <value>Kirjauduttu tailnetiin ”{tailnet}”.</value>
+  </data>
+  <data name="NetworkTailscaleSignedInDifferent" xml:space="preserve">
+    <value>Kirjauduttu tailnetiin ”{tailnet}”, ei tailnetiin ”{previous}”, jota tämä reitti käytti aiemmin.</value>
+  </data>
+  <data name="NetworkTailscaleSocksUnavailable" xml:space="preserve">
+    <value>Tailscale ilmoittaa käynnissä olevasta istunnosta, mutta sen paikallinen SOCKS-kuuntelija ei ole käytettävissä.</value>
+  </data>
+  <data name="NetworkTailscaleStartingProgress" xml:space="preserve">
+    <value>Käynnistetään yksityistä Tailscale-käyttäjätilan verkkoa…</value>
+  </data>
+  <data name="NetworkTailscaleStatusUnreadable" xml:space="preserve">
+    <value>Tailscalen määritys valmistui, mutta sen paikallista tilaa ei voitu lukea.</value>
+  </data>
+  <data name="NetworkTailscaleStillAwaitingSignIn" xml:space="preserve">
+    <value>Odotetaan edelleen, että Tailscale hyväksyy tämän laitteen. Jos kirjautumissivulla käytettiin toista Tailscale-tiliä tai tailnetiä, jonka tilaus on päättynyt, Tailscale ei hyväksy sitä. Vaihda tiliä sivulla ja kirjaudu sitten uudelleen.</value>
+  </data>
+  <data name="NetworkTailscaleWindowsUnavailable" xml:space="preserve">
+    <value>Yksityinen sovelluskohtainen tailscaled-ohjauspistoke ei ole vielä käytettävissä Windowsissa tässä koontiversiossa. Asura ei käytä uudelleen järjestelmänlaajuista Tailscale-palvelua.</value>
+  </data>
+  <data name="NetworkVpnAuthenticationRejected" xml:space="preserve">
+    <value>{name} hylkäsi annetun todennuksen.</value>
+  </data>
+  <data name="NetworkVpnConfigurationMissing" xml:space="preserve">
+    <value>Valittu yhteys ei sisällä kohteen {name} määritystä.</value>
+  </data>
+  <data name="NetworkVpnConnectCanceled" xml:space="preserve">
+    <value>Kohteen {name} yhdistäminen peruutettiin.</value>
+  </data>
+  <data name="NetworkVpnConnectingPacketRouteProgress" xml:space="preserve">
+    <value>Yhdistetään {name} työtilan pakettireittiin…</value>
+  </data>
+  <data name="NetworkVpnConnectingUserspaceProgress" xml:space="preserve">
+    <value>Yhdistetään {name} sovelluskohtaisen käyttäjätilan verkon kautta…</value>
+  </data>
+  <data name="NetworkVpnEngineMissing" xml:space="preserve">
+    <value>Mukana toimitettu {name}-moottori puuttuu. Asenna Asura uudelleen tai päivitä se.</value>
+  </data>
+  <data name="NetworkVpnEngineMissingOrInvalid" xml:space="preserve">
+    <value>Mukana toimitettu {name}-moottori puuttuu tai on virheellinen. Asenna Asura uudelleen tai päivitä se.</value>
+  </data>
+  <data name="NetworkVpnIsolatedNeedsGateway" xml:space="preserve">
+    <value>Eristettyjen työtilojen yhteyksien on käytettävä isännän pakettiyhdyskäytävää. Työtilan näköistiedoston sisällä ei tarvita VPN-ohjelmistoa.</value>
+  </data>
+  <data name="NetworkVpnKillSwitchDisarmFailed" xml:space="preserve">
+    <value>Työtilan VPN-katkaisukytkin ei voinut palauttaa eristetyn työtilan suoraa ulosmenoliikennettä.</value>
+  </data>
+  <data name="NetworkVpnPacketRouteFailed" xml:space="preserve">
+    <value>{name} ei voinut muodostaa työtilan pakettireittiä.</value>
+  </data>
+  <data name="NetworkVpnProcessStartFailed" xml:space="preserve">
+    <value>Kohteen {name} käyttäjätilan prosessia ei voitu käynnistää.</value>
+  </data>
+  <data name="NetworkVpnProcessStopped" xml:space="preserve">
+    <value>Sovelluskohtainen VPN-prosessi pysähtyi odottamatta. Paluukoodi: {exitCode}.</value>
+  </data>
+  <data name="NetworkVpnProcessStoppedRejected" xml:space="preserve">
+    <value>Sovelluskohtainen VPN-prosessi pysähtyi odottamatta. Paluukoodi: {exitCode}. VPN-palvelin hylkäsi todennuksen.</value>
+  </data>
+  <data name="NetworkVpnProcessUnmonitored" xml:space="preserve">
+    <value>Sovelluskohtaista VPN-prosessia ei voitu enää valvoa.</value>
+  </data>
+  <data name="NetworkVpnSessionEstablished" xml:space="preserve">
+    <value>{name} muodosti sovelluskohtaisen VPN-istuntonsa.</value>
+  </data>
+  <data name="NetworkVpnSocksRouteNotReady" xml:space="preserve">
+    <value>{name} ei tarjonnut valmista sovelluskohtaista SOCKS5-reittiä.</value>
+  </data>
+  <data name="NetworkVpnStepTimedOut" xml:space="preserve">
+    <value>{name} ei suorittanut nykyistä yhteysvaihetta ajoissa.</value>
+  </data>
+  <data name="NetworkingAddRouteButtonName" xml:space="preserve">
+    <value>Lisää reitti</value>
+  </data>
+  <data name="NetworkingDefaultGroupDescription" xml:space="preserve">
+    <value>Jokainen työtila käyttää tätä, elleivät sen omat asetukset korvaa sitä.</value>
+  </data>
+  <data name="NetworkingDefaultGroupHeading" xml:space="preserve">
+    <value>Työtilojen oletus</value>
+  </data>
+  <data name="NetworkingDefaultRouteDescription" xml:space="preserve">
+    <value>Suora käyttää tämän tietokoneen omaa verkkoa.</value>
+  </data>
+  <data name="NetworkingDefaultRouteLabel" xml:space="preserve">
+    <value>Reitti</value>
+  </data>
+  <data name="NetworkingDefaultRouteName" xml:space="preserve">
+    <value>Oletusreitti</value>
+  </data>
+  <data name="NetworkingDefaultRouteProblemName" xml:space="preserve">
+    <value>Oletusreitin ongelma</value>
+  </data>
+  <data name="NetworkingDeleteRouteButtonName" xml:space="preserve">
+    <value>Poista valittu reitti</value>
+  </data>
+  <data name="NetworkingDeleteRouteTooltip" xml:space="preserve">
+    <value>Poista reitti…</value>
+  </data>
+  <data name="NetworkingDescription" xml:space="preserve">
+    <value>Ohjaa työtilojen liikenne tallennetun välityspalvelimen tai VPN:n kautta. Jokainen työtila noudattaa alla olevaa oletusta tai valitsee oman reittinsä.</value>
+  </data>
+  <data name="NetworkingHeading" xml:space="preserve">
+    <value>Verkkoyhteydet</value>
+  </data>
+  <data name="NetworkingKillSwitchDescription" xml:space="preserve">
+    <value>Estä reititetty liikenne reitin epäonnistuessa suoran yhdistämisen sijaan. Ohjelmia, jotka ohittavat välityspalvelinasetukset, ei pysäytetä; eristä työtila, kun jokaisen prosessin liikenne on estettävä.</value>
+  </data>
+  <data name="NetworkingKillSwitchLabel" xml:space="preserve">
+    <value>Katkaisukytkin</value>
+  </data>
+  <data name="NetworkingKillSwitchName" xml:space="preserve">
+    <value>Oletuskatkaisukytkin</value>
+  </data>
+  <data name="NetworkingMoveRouteToWorkspace" xml:space="preserve">
+    <value>Siirrä työtilaan</value>
+  </data>
+  <data name="NetworkingNewRouteTooltip" xml:space="preserve">
+    <value>Uusi reitti…</value>
+  </data>
+  <data name="NetworkingNoRoutesText" xml:space="preserve">
+    <value>Lisää välityspalvelin tai VPN ja valitse se sitten oletukseksi tai tarjoa sitä työtilalle.</value>
+  </data>
+  <data name="NetworkingNoRoutesTitle" xml:space="preserve">
+    <value>Ei vielä reittejä</value>
+  </data>
+  <data name="NetworkingOwnRoutesWorkspacesDescription" xml:space="preserve">
+    <value>Nämä säilyttävät reitit, joita vain ne voivat käyttää. Näet ne avaamalla työtilan Verkko-asetukset.</value>
+  </data>
+  <data name="NetworkingOwnRoutesWorkspacesLabel" xml:space="preserve">
+    <value>Työtilat, joilla on omat reitit</value>
+  </data>
+  <data name="NetworkingOwnSettingsWorkspacesDescription" xml:space="preserve">
+    <value>Näillä on omat verkkoasetuksensa, joten tästä tehtävät muutokset eivät koske niitä.</value>
+  </data>
+  <data name="NetworkingOwnSettingsWorkspacesLabel" xml:space="preserve">
+    <value>Työtilat, joilla on omat asetukset</value>
+  </data>
+  <data name="NetworkingRoutesDescription" xml:space="preserve">
+    <value>Tallennetut välityspalvelimet ja VPN-yhteydet, joita voidaan tarjota kaikille työtiloille. Tunnistetiedot pysyvät kohteessa {store}.</value>
+  </data>
+  <data name="NetworkingRoutesHeading" xml:space="preserve">
+    <value>Reitit</value>
+  </data>
+  <data name="NewConnectionCredentialButtonName" xml:space="preserve">
+    <value>Uusi yhteyden tunnistetieto</value>
+  </data>
+  <data name="NewConnectionEllipsis" xml:space="preserve">
+    <value>Uusi yhteys…</value>
+  </data>
+  <data name="NewConnectionTitle" xml:space="preserve">
+    <value>Uusi yhteys</value>
+  </data>
+  <data name="NewCredentialButton" xml:space="preserve">
+    <value>Uusi tunnistetieto…</value>
+  </data>
+  <data name="NewFileCredentialButtonName" xml:space="preserve">
+    <value>Uusi tiedostoyhteyden tunnistetieto</value>
+  </data>
+  <data name="NewPassphraseButton" xml:space="preserve">
+    <value>Uusi tunnuslause…</value>
+  </data>
+  <data name="NewPassphraseButtonName" xml:space="preserve">
+    <value>Uusi yksityisen avaimen tunnuslause</value>
+  </data>
+  <data name="NewRouteDefaultName" xml:space="preserve">
+    <value>Uusi reitti</value>
+  </data>
+  <data name="NewRouteTitle" xml:space="preserve">
+    <value>Uusi reitti</value>
+  </data>
+  <data name="NoCredentialDetail" xml:space="preserve">
+    <value>Älä käytä tunnistetietoa tässä kentässä.</value>
+  </data>
+  <data name="NoPassphraseOption" xml:space="preserve">
+    <value>Ei tunnuslausetta</value>
+  </data>
+  <data name="NoPreviouslyTrustedKey" xml:space="preserve">
+    <value>Ei aiemmin luotettua avainta</value>
+  </data>
+  <data name="NoRoutesOfferedMenuItem" xml:space="preserve">
+    <value>Ei tarjottuja reittejä</value>
+  </data>
+  <data name="NoStoredCredentialOption" xml:space="preserve">
+    <value>Ei tallennettua tunnistetietoa</value>
+  </data>
+  <data name="OpenNetworkingSettingsName" xml:space="preserve">
+    <value>Avaa verkkoyhteysasetukset</value>
+  </data>
+  <data name="OpenRouteBeforeSaving" xml:space="preserve">
+    <value>Avaa reitti ennen sen tallentamista.</value>
+  </data>
+  <data name="OpenRouteBeforeTesting" xml:space="preserve">
+    <value>Avaa reitti ennen sen testaamista.</value>
+  </data>
+  <data name="OpenVpnConfigurationHint" xml:space="preserve">
+    <value>Asiakasmääritystiedosto, tallennettu kohteeseen {store}.</value>
+  </data>
+  <data name="OpenVpnPasswordHint" xml:space="preserve">
+    <value>Valinnainen. Ilman tallennettua salasanaa sinulta kysytään sitä joka kerta, kun reitti yhdistetään.</value>
+  </data>
+  <data name="OpenVpnProfileCredentialLabel" xml:space="preserve">
+    <value>OpenVPN-profiilin tunnistetieto</value>
+  </data>
+  <data name="OpenVpnProfileReferenceRequired" xml:space="preserve">
+    <value>Syötä OpenVPN-profiilin tunnistetietoviittaus.</value>
+  </data>
+  <data name="OpenVpnUsernameFieldName" xml:space="preserve">
+    <value>OpenVPN-käyttäjätunnus</value>
+  </data>
+  <data name="OpenVpnUsernameHint" xml:space="preserve">
+    <value>Salasanatodennukseen, kuten Proton VPN. Jätä tyhjäksi pelkkää varmennetta käyttäville profiileille.</value>
+  </data>
+  <data name="OpeningRepositoryStatus" xml:space="preserve">
+    <value>Avataan tietovarastoa</value>
+  </data>
+  <data name="OptionalHint" xml:space="preserve">
+    <value>Valinnainen.</value>
+  </data>
+  <data name="OptionalPlaceholder" xml:space="preserve">
+    <value>Valinnainen</value>
+  </data>
+  <data name="PanelConnectionFilterName" xml:space="preserve">
+    <value>Suodata tallennettuja yhteyksiä</value>
+  </data>
+  <data name="PanelConnectionFilterPlaceholder" xml:space="preserve">
+    <value>Suodata yhteyksiä</value>
+  </data>
+  <data name="PanelConnectionNewButtonName" xml:space="preserve">
+    <value>Luo ja yhdistä uusi yhteys</value>
+  </data>
+  <data name="PanelConnectionNoMatches" xml:space="preserve">
+    <value>Ei vastaavia tallennettuja yhteyksiä.</value>
+  </data>
+  <data name="PanelConnectionSelectorName" xml:space="preserve">
+    <value>Yhteys: {name}</value>
+  </data>
+  <data name="PassphraseOptionalLabel" xml:space="preserve">
+    <value>Tunnuslause (valinnainen)</value>
+  </data>
+  <data name="PassphraseValueHint" xml:space="preserve">
+    <value>Syötä yksityisen avaimen lukituksen avaava tunnuslause.</value>
+  </data>
+  <data name="PasswordNeedsUsername" xml:space="preserve">
+    <value>Salasana edellyttää käyttäjätunnusta. Syötä käyttäjätunnus tai poista salasana.</value>
+  </data>
+  <data name="PasswordPromptCanceled" xml:space="preserve">
+    <value>Salasanakehote peruutettiin.</value>
+  </data>
+  <data name="PasswordPromptFailed" xml:space="preserve">
+    <value>Asura ei voinut näyttää salasanakehotetta. Yritä yhdistää uudelleen.</value>
+  </data>
+  <data name="PasswordPromptNoWindow" xml:space="preserve">
+    <value>”{name}” tarvitsee salasanan, mutta yhtään Asura-ikkunaa ei ole auki sen kysymiseksi. Avaa ikkuna ja yhdistä sitten uudelleen.</value>
+  </data>
+  <data name="PasswordRequiredToConnect" xml:space="preserve">
+    <value>Syötä salasana yhdistääksesi reittiin ”{name}”.</value>
+  </data>
+  <data name="PasswordSecretReferenceRequired" xml:space="preserve">
+    <value>Salasanan salaisuusviittaus vaaditaan.</value>
+  </data>
+  <data name="PasswordValueHint" xml:space="preserve">
+    <value>Syötä tämän yhteyden salasana.</value>
+  </data>
+  <data name="PreparingCredentialsDetail" xml:space="preserve">
+    <value>Valmistellaan tunnistetietoja…</value>
+  </data>
+  <data name="PreviousCredentialNotReplaced" xml:space="preserve">
+    <value>Aiempaa tunnistetietoa ei voitu korvata, koska {store} ei poistanut sitä. Yritä uudelleen.</value>
+  </data>
+  <data name="PrivateKeyPassphrasePickerName" xml:space="preserve">
+    <value>Yksityisen avaimen tunnuslause</value>
+  </data>
+  <data name="PrivateKeySecretReferenceRequired" xml:space="preserve">
+    <value>Yksityisen avaimen salaisuusviittaus vaaditaan.</value>
+  </data>
+  <data name="PrivateKeyValueHint" xml:space="preserve">
+    <value>Liitä koko yksityinen avain, mukaan lukien sen BEGIN- ja END-rivit.</value>
+  </data>
+  <data name="ProgressAuthenticating" xml:space="preserve">
+    <value>Todennetaan</value>
+  </data>
+  <data name="ProgressBuildingLaunchPlan" xml:space="preserve">
+    <value>Muodostetaan käynnistyssuunnitelmaa</value>
+  </data>
+  <data name="ProgressCheckingCredentials" xml:space="preserve">
+    <value>Tarkistetaan tunnistetietoja</value>
+  </data>
+  <data name="ProgressDetectingRuntime" xml:space="preserve">
+    <value>Tunnistetaan suoritusympäristöä</value>
+  </data>
+  <data name="ProgressInspectingHostKey" xml:space="preserve">
+    <value>Tarkastetaan isäntäavainta</value>
+  </data>
+  <data name="ProgressProbingEndpoint" xml:space="preserve">
+    <value>Tunnustellaan päätepistettä</value>
+  </data>
+  <data name="ProgressReconnecting" xml:space="preserve">
+    <value>Yhdistetään uudelleen</value>
+  </data>
+  <data name="ProgressTestComplete" xml:space="preserve">
+    <value>Testi valmis</value>
+  </data>
+  <data name="ProgressValidatingProfile" xml:space="preserve">
+    <value>Vahvistetaan profiilia</value>
+  </data>
+  <data name="PromptCredentialDetail" xml:space="preserve">
+    <value>Salasanaa käytetään vain kyseisessä yhteydessä, eikä sitä tallenneta.</value>
+  </data>
+  <data name="PromptOnEachConnectionOption" xml:space="preserve">
+    <value>Kysy jokaisella yhteydellä</value>
+  </data>
+  <data name="ProxyHostFieldName" xml:space="preserve">
+    <value>Välityspalvelimen isäntä</value>
+  </data>
+  <data name="ProxyHostInvalid" xml:space="preserve">
+    <value>Syötä välityspalvelimen isäntänimi tai IP-osoite ilman välilyöntejä, vinoviivoja tai skeemaa, kuten http://.</value>
+  </data>
+  <data name="ProxyPortFieldName" xml:space="preserve">
+    <value>Välityspalvelimen portti</value>
+  </data>
+  <data name="ProxyPortInvalid" xml:space="preserve">
+    <value>Syötä välityspalvelimen portti väliltä 1–65535.</value>
+  </data>
+  <data name="ProxyProtocolLabel" xml:space="preserve">
+    <value>Protokolla</value>
+  </data>
+  <data name="ProxyProtocolPickerName" xml:space="preserve">
+    <value>Välityspalvelimen protokolla</value>
+  </data>
+  <data name="ProxyReadyDetail" xml:space="preserve">
+    <value>Välityspalvelin läpäisi tarkistuksen tällä tietokoneella. Eristetyn työtilan liittäminen tarkistetaan, kun reitti valitaan työtilassa.</value>
+  </data>
+  <data name="ProxyUsernameFieldName" xml:space="preserve">
+    <value>Välityspalvelimen käyttäjätunnus</value>
+  </data>
+  <data name="ProxyUsernameHint" xml:space="preserve">
+    <value>Vaaditaan salasanaa käytettäessä.</value>
+  </data>
+  <data name="ReadingRouteCredentialsDetail" xml:space="preserve">
+    <value>Luetaan tämän reitin tunnistetietoja kohteesta {store}…</value>
+  </data>
+  <data name="RecoveryEditProfile" xml:space="preserve">
+    <value>Muokkaa yhteyttä ja yritä sitten uudelleen.</value>
+  </data>
+  <data name="RecoveryGrantPermission" xml:space="preserve">
+    <value>Salli käyttö järjestelmäasetuksissa ja yritä sitten uudelleen.</value>
+  </data>
+  <data name="RecoveryInstallRuntime" xml:space="preserve">
+    <value>Asenna se ja yritä sitten uudelleen.</value>
+  </data>
+  <data name="RecoveryProvideAuthentication" xml:space="preserve">
+    <value>Tarkista kirjautumisasetukset ja yritä sitten uudelleen.</value>
+  </data>
+  <data name="RecoveryReviewHostKey" xml:space="preserve">
+    <value>Tarkista isäntäavain ja yhdistä sitten uudelleen.</value>
+  </data>
+  <data name="RecoverySelectContainer" xml:space="preserve">
+    <value>Valitse käynnissä oleva kontti ja yritä sitten uudelleen.</value>
+  </data>
+  <data name="RecoverySelectDistribution" xml:space="preserve">
+    <value>Valitse asennettu WSL-jakelu ja yritä sitten uudelleen.</value>
+  </data>
+  <data name="RecoveryUnlockSecretStore" xml:space="preserve">
+    <value>Avaa kohteen {store} lukitus ja yritä sitten uudelleen.</value>
+  </data>
+  <data name="ReferencedConnectionMissingDetail" xml:space="preserve">
+    <value>Tallennettua SSH-yhteyttä, johon tämä profiili viittasi, ei ole enää olemassa. Syötä päätepiste käsin tai valitse toinen tallennettu yhteys.</value>
+  </data>
+  <data name="ReferencedConnectionMissingStatus" xml:space="preserve">
+    <value>Viitattu yhteys puuttuu</value>
+  </data>
+  <data name="ReferencedConnectionNoLongerExists" xml:space="preserve">
+    <value>Viitattua yhteyttä ei ole enää olemassa.</value>
+  </data>
+  <data name="RemoteRootLabel" xml:space="preserve">
+    <value>Etäjuuri</value>
+  </data>
+  <data name="ReopenSignInMenuItem" xml:space="preserve">
+    <value>Avaa kirjautumissivu uudelleen</value>
+  </data>
+  <data name="ReopenSignInName" xml:space="preserve">
+    <value>Avaa verkon kirjautumissivu uudelleen</value>
+  </data>
+  <data name="ReplaceTrustedKeyButton" xml:space="preserve">
+    <value>Korvaa luotettu avain…</value>
+  </data>
+  <data name="ReplaceTrustedKeyConfirm" xml:space="preserve">
+    <value>Korvaa luotettu avain</value>
+  </data>
+  <data name="ReplacementValueRequired" xml:space="preserve">
+    <value>Syötä korvaava arvo ennen tunnistetiedon kierrättämistä.</value>
+  </data>
+  <data name="RepositoryBrowseRefusedFallback" xml:space="preserve">
+    <value>Asura ei voi selata tietovarastoa näillä asetuksilla. Tarkista isäntä- ja kirjautumistiedot ja yritä sitten uudelleen.</value>
+  </data>
+  <data name="RepositoryNotOpenedStatus" xml:space="preserve">
+    <value>Tietovarastoa ei avattu</value>
+  </data>
+  <data name="RepositoryOpenedDetail" xml:space="preserve">
+    <value>Git-tietovarasto sijainnissa {path}.</value>
+  </data>
+  <data name="RepositoryOpenedStatus" xml:space="preserve">
+    <value>Tietovarasto avattu</value>
+  </data>
+  <data name="RepositoryPathFieldName" xml:space="preserve">
+    <value>Git-tietovaraston polku</value>
+  </data>
+  <data name="RepositoryPathHint" xml:space="preserve">
+    <value>Yhteys avautuu tässä tietovarastossa.</value>
+  </data>
+  <data name="RepositoryPathLabel" xml:space="preserve">
+    <value>Tietovaraston polku</value>
+  </data>
+  <data name="RepositoryPathRequired" xml:space="preserve">
+    <value>Tietovaraston polku vaaditaan.</value>
+  </data>
+  <data name="ResolvingRepositoryDetail" xml:space="preserve">
+    <value>Selvitetään polkua {path} kohteessa…</value>
+  </data>
+  <data name="ReviewHostKeyButton" xml:space="preserve">
+    <value>Tarkista isäntäavain…</value>
+  </data>
+  <data name="RouteAlreadyConnectedDetail" xml:space="preserve">
+    <value>Työtila on yhdistetty näillä Tailscale-asetuksilla. Sen todennettu istunto on aktiivinen, eikä lisäkirjautumista tarvita.</value>
+  </data>
+  <data name="RouteAlreadyConnectedStatus" xml:space="preserve">
+    <value>Reitti on jo yhdistetty</value>
+  </data>
+  <data name="RouteConnectFailed" xml:space="preserve">
+    <value>Asura ei voinut yhdistää. Tarkista reitin asetukset ja yritä sitten uudelleen.</value>
+  </data>
+  <data name="RouteConnectionTestUnavailable" xml:space="preserve">
+    <value>Yhteystestit eivät ole käytettävissä, ennen kuin ne voivat käyttää aktiivista työtilan verkkoreittiä.</value>
+  </data>
+  <data name="RouteCredentialDetailsUnavailable" xml:space="preserve">
+    <value>Tämän reitin tunnistetietoja ei saatu kohteesta {store}.</value>
+  </data>
+  <data name="RouteDeleteFailed" xml:space="preserve">
+    <value>Asura ei voinut poistaa reittiä. Yritä uudelleen.</value>
+  </data>
+  <data name="RouteDeleted" xml:space="preserve">
+    <value>{name} poistettiin.</value>
+  </data>
+  <data name="RouteDeletedCredentialNotRemoved" xml:space="preserve">
+    <value>”{name}” poistettiin, mutta tunnistetietoa ei voitu poistaa kohteesta {store}. Poista se kohdasta Asetukset › Turvallisuus ja salaisuudet.</value>
+  </data>
+  <data name="RouteDraftDiscardedCredentialNotRemoved" xml:space="preserve">
+    <value>Reittiluonnos hylättiin, mutta käyttämätöntä tunnistetietoa ei voitu poistaa kohteesta {store}. Poista se kohdasta Asetukset › Turvallisuus ja salaisuudet.</value>
+  </data>
+  <data name="RouteEditorSubtitle" xml:space="preserve">
+    <value>Yhteys tallentaa viittaukset tunnistetietoihin; arvot pysyvät kohteessa {store}.</value>
+  </data>
+  <data name="RouteKindAnyConnectDescription" xml:space="preserve">
+    <value>Cisco AnyConnect -yhteensopiva yhdyskäytävä OpenConnectin kautta.</value>
+  </data>
+  <data name="RouteKindOpenVpnDescription" xml:space="preserve">
+    <value>Kohteeseen {store} tallennettu OpenVPN-asiakasprofiili.</value>
+  </data>
+  <data name="RouteKindProxy" xml:space="preserve">
+    <value>Välityspalvelin</value>
+  </data>
+  <data name="RouteKindProxyDescription" xml:space="preserve">
+    <value>SOCKS5-, HTTP- tai HTTPS-välityspalvelin.</value>
+  </data>
+  <data name="RouteKindTailscaleDescription" xml:space="preserve">
+    <value>Tailscale-poistumissolmu työtilan liikenteelle.</value>
+  </data>
+  <data name="RouteKindWireGuardDescription" xml:space="preserve">
+    <value>Kohteeseen {store} tallennettu WireGuard-asiakasmääritys.</value>
+  </data>
+  <data name="RouteNameFieldName" xml:space="preserve">
+    <value>Reitin nimi</value>
+  </data>
+  <data name="RouteNamePlaceholder" xml:space="preserve">
+    <value>Toimiston VPN</value>
+  </data>
+  <data name="RouteNameRequired" xml:space="preserve">
+    <value>Syötä tälle reitille nimi.</value>
+  </data>
+  <data name="RouteNoLongerExists" xml:space="preserve">
+    <value>Kyseistä reittiä ei ole enää olemassa.</value>
+  </data>
+  <data name="RoutePasswordHint" xml:space="preserve">
+    <value>Tallennettu salasana tai kehote joka kerta, kun reitti yhdistetään.</value>
+  </data>
+  <data name="RouteSaveFailed" xml:space="preserve">
+    <value>Asura ei voinut tallentaa reittiä. Yritä uudelleen.</value>
+  </data>
+  <data name="RouteSaveFailedCredentialNotRemoved" xml:space="preserve">
+    <value>{message} Käyttämätöntä tunnistetietoa ei voitu poistaa kohteesta {store}.</value>
+  </data>
+  <data name="RouteSaveRefusedFallback" xml:space="preserve">
+    <value>Asura ei voi tallentaa reittiä näillä asetuksilla. Tarkista jokainen arvo ja tallenna sitten uudelleen.</value>
+  </data>
+  <data name="RouteSaved" xml:space="preserve">
+    <value>{name} tallennettiin.</value>
+  </data>
+  <data name="RouteSavedCredentialNotRemoved" xml:space="preserve">
+    <value>”{name}” tallennettiin, mutta vanhaa tunnistetietoa ei voitu poistaa kohteesta {store}. Poista se kohdasta Asetukset › Turvallisuus ja salaisuudet.</value>
+  </data>
+  <data name="RouteSettingsControlCharacters" xml:space="preserve">
+    <value>Poista rivinvaihdot ja muut ohjausmerkit reitin asetuksista.</value>
+  </data>
+  <data name="RouteSettingsNeedAttentionStatus" xml:space="preserve">
+    <value>Asetukset vaativat huomiota</value>
+  </data>
+  <data name="RouteSettingsUnusable" xml:space="preserve">
+    <value>Asura ei voi käyttää näitä reittiasetuksia. Tarkista jokainen kenttä ja yritä sitten uudelleen.</value>
+  </data>
+  <data name="RouteSettingsValid" xml:space="preserve">
+    <value>Reitin asetukset ovat kelvolliset.</value>
+  </data>
+  <data name="RouteStatusValid" xml:space="preserve">
+    <value>Kelvollinen</value>
+  </data>
+  <data name="RouteTestCanceledDetail" xml:space="preserve">
+    <value>Testi peruutettiin ja sen väliaikainen yhteys suljettiin.</value>
+  </data>
+  <data name="RouteTestCleanupFailedDetail" xml:space="preserve">
+    <value>Asura ei voinut sulkea testiyhteyttä kokonaan. Käynnistä Asura uudelleen ennen tämän reitin käyttöä.</value>
+  </data>
+  <data name="RouteTestCleanupFailedStatus" xml:space="preserve">
+    <value>Siivous epäonnistui</value>
+  </data>
+  <data name="RouteTestCouldNotFinish" xml:space="preserve">
+    <value>Asura ei voinut suorittaa reitin testausta loppuun. Yritä uudelleen.</value>
+  </data>
+  <data name="RouteTestCredentialCleanupFailedDetail" xml:space="preserve">
+    <value>Väliaikaista testitunnistetietoa ei voitu poistaa kohteesta {store}. Peruuta luonnos ja yritä uudelleen.</value>
+  </data>
+  <data name="RouteTestCredentialCleanupFailedStatus" xml:space="preserve">
+    <value>Tunnistetiedon siivous epäonnistui</value>
+  </data>
+  <data name="RouteTestNotTestedDetail" xml:space="preserve">
+    <value>Testaa nykyisen luonnoksen tallentamatta sitä.</value>
+  </data>
+  <data name="RouteTestRefusedFallback" xml:space="preserve">
+    <value>Asura ei voi testata reittiä näillä asetuksilla. Tarkista jokainen arvo ja testaa sitten uudelleen.</value>
+  </data>
+  <data name="RouteTestResultName" xml:space="preserve">
+    <value>Reittitestin tulos</value>
+  </data>
+  <data name="RouteTestUnavailableDetail" xml:space="preserve">
+    <value>Reitin testaaminen ei ole käytettävissä tässä Asuran versiossa.</value>
+  </data>
+  <data name="RouteTestUnavailableStatus" xml:space="preserve">
+    <value>Testi ei käytettävissä</value>
+  </data>
+  <data name="RouteTypePickerName" xml:space="preserve">
+    <value>Reittityyppi</value>
+  </data>
+  <data name="RouteUsageDefaultRoute" xml:space="preserve">
+    <value>Oletusreitti</value>
+  </data>
+  <data name="RouteUsageUsedBy" xml:space="preserve">
+    <value>Käyttäjät: {names}</value>
+  </data>
+  <data name="S3BucketLabel" xml:space="preserve">
+    <value>Säilö</value>
+  </data>
+  <data name="S3CredentialValueHint" xml:space="preserve">
+    <value>Syötä S3:a varten JSON, jossa on accessKeyId, secretAccessKey sekä valinnainen sessionToken.</value>
+  </data>
+  <data name="S3ForcePathStyleCheckBox" xml:space="preserve">
+    <value>Pakota polkutyyliset pyynnöt</value>
+  </data>
+  <data name="S3Heading" xml:space="preserve">
+    <value>S3 / S3-yhteensopiva</value>
+  </data>
+  <data name="S3InitialPrefixLabel" xml:space="preserve">
+    <value>Alkuprefiksi</value>
+  </data>
+  <data name="S3InitialPrefixPlaceholder" xml:space="preserve">
+    <value>Valinnainen/polku/etuliite</value>
+  </data>
+  <data name="S3RegionLabel" xml:space="preserve">
+    <value>Alue</value>
+  </data>
+  <data name="S3ServiceUriLabel" xml:space="preserve">
+    <value>Palvelun URI</value>
+  </data>
+  <data name="S3ServiceUriPlaceholder" xml:space="preserve">
+    <value>Valinnainen HTTPS-päätepiste yhteensopiville palveluille</value>
+  </data>
+  <data name="SaveConnectionCheckBox" xml:space="preserve">
+    <value>Tallenna yhteys</value>
+  </data>
+  <data name="SaveConnectionCheckBoxName" xml:space="preserve">
+    <value>Tallenna tämä yhteys myöhempää käyttöä varten</value>
+  </data>
+  <data name="SaveRouteButton" xml:space="preserve">
+    <value>Tallenna reitti</value>
+  </data>
+  <data name="SavedCredentialHeading" xml:space="preserve">
+    <value>Tallennettu tunnistetieto</value>
+  </data>
+  <data name="SavedCredentialUnavailableOption" xml:space="preserve">
+    <value>Tallennettu tunnistetieto ei ole käytettävissä</value>
+  </data>
+  <data name="SavedSshConnectionPickerName" xml:space="preserve">
+    <value>Käytä tallennettua SSH-yhteyttä</value>
+  </data>
+  <data name="SavedSshSourceManual" xml:space="preserve">
+    <value>Syötä käsin</value>
+  </data>
+  <data name="SavedSshSourceManualHint" xml:space="preserve">
+    <value>Syötä isäntä ja tunnistetiedot alle.</value>
+  </data>
+  <data name="SavedSshSourceReferenceHint" xml:space="preserve">
+    <value>Käyttää tämän yhteyden isäntää ja tunnistetietoja. Siihen tehtävät muutokset koskevat myös tätä.</value>
+  </data>
+  <data name="SecretEditorCredentialIdLabel" xml:space="preserve">
+    <value>Tunnistetiedon tunnus</value>
+  </data>
+  <data name="SecretEditorLabelHint" xml:space="preserve">
+    <value>Nimen muuttaminen ei muuta sitä, missä tätä tunnistetietoa käytetään.</value>
+  </data>
+  <data name="SecretEditorReplacementValueHint" xml:space="preserve">
+    <value>Kierrätys korvaa tallennetun arvon paikallaan, joten riippuvuuksia ei tarvitse muokata.</value>
+  </data>
+  <data name="SecretEditorReplacementValueLabel" xml:space="preserve">
+    <value>Korvaava arvo</value>
+  </data>
+  <data name="SecretEditorReplacementValuePlaceholder" xml:space="preserve">
+    <value>Syötä uusi arvo kierrätettäväksi</value>
+  </data>
+  <data name="SecretEditorRotateValueButton" xml:space="preserve">
+    <value>Kierrätä arvo</value>
+  </data>
+  <data name="SecretEditorSaveLabelButton" xml:space="preserve">
+    <value>Tallenna nimi</value>
+  </data>
+  <data name="SecretEditorSubtitle" xml:space="preserve">
+    <value>Arvot pysyvät kohteessa {store}, eikä niitä koskaan näytetä.</value>
+  </data>
+  <data name="SecretEditorTitle" xml:space="preserve">
+    <value>Hallitse tunnistetietoa</value>
+  </data>
+  <data name="SecretStoreLocalVault" xml:space="preserve">
+    <value>paikallinen holvi</value>
+  </data>
+  <data name="SecretStoreReadFailed" xml:space="preserve">
+    <value>Asura ei voinut lukea kohdetta {store}. Tarkista, että sen lukitus on avattu, ja yritä uudelleen.</value>
+  </data>
+  <data name="SecretStoreSaveIn" xml:space="preserve">
+    <value>Tallenna kohteeseen {store}</value>
+  </data>
+  <data name="SecretStoreStoredIn" xml:space="preserve">
+    <value>Tallennettu kohteeseen {store}</value>
+  </data>
+  <data name="SecretStoreUnreachable" xml:space="preserve">
+    <value>Asura ei saa yhteyttä kohteeseen {store}, joten se ei voi tallentaa tunnistetietoa. Yritä myöhemmin uudelleen.</value>
+  </data>
+  <data name="SftpDescription" xml:space="preserve">
+    <value>SFTP käyttää samaa SSH-yhteyttä ja samoja tunnistetietoja kuin pääte.</value>
+  </data>
+  <data name="ShellExecutableHint" xml:space="preserve">
+    <value>Jätä tyhjäksi, jos haluat käyttää isännän oletuskomentotulkkia.</value>
+  </data>
+  <data name="ShellExecutableLabel" xml:space="preserve">
+    <value>Komentotulkin suoritustiedosto</value>
+  </data>
+  <data name="SmbCredentialModeGuest" xml:space="preserve">
+    <value>Vieras</value>
+  </data>
+  <data name="SmbCredentialModeUsernamePassword" xml:space="preserve">
+    <value>Käyttäjätunnus ja salasana</value>
+  </data>
+  <data name="SmbDomainLabel" xml:space="preserve">
+    <value>Toimialue</value>
+  </data>
+  <data name="SmbServerLabel" xml:space="preserve">
+    <value>Palvelin</value>
+  </data>
+  <data name="SmbShareLabel" xml:space="preserve">
+    <value>Jako</value>
+  </data>
+  <data name="SshConnectionLabel" xml:space="preserve">
+    <value>SSH-yhteys</value>
+  </data>
+  <data name="SshHostKeyPolicyAcceptNew" xml:space="preserve">
+    <value>Hyväksy uudet</value>
+  </data>
+  <data name="SshHostKeyPolicyInsecureIgnore" xml:space="preserve">
+    <value>Ohita (turvaton)</value>
+  </data>
+  <data name="SshHostKeyPolicyNotApplicable" xml:space="preserve">
+    <value>Ei sovelleta</value>
+  </data>
+  <data name="SshHostKeyPolicyStrict" xml:space="preserve">
+    <value>Tiukka</value>
+  </data>
+  <data name="SshHostRequired" xml:space="preserve">
+    <value>SSH-isäntä vaaditaan.</value>
+  </data>
+  <data name="SshServerIdentityNeedsReview" xml:space="preserve">
+    <value>SSH-palvelimen identiteetti vaatii tarkistuksen</value>
+  </data>
+  <data name="SshTunnelBrowserHostKeyChanged" xml:space="preserve">
+    <value>SSH-palvelimen isäntäavain on muuttunut. Tarkista yhteys ennen selaimen reitittämistä.</value>
+  </data>
+  <data name="SshTunnelBrowserHostKeyUntrusted" xml:space="preserve">
+    <value>SSH-palvelimen isäntäavaimeen ei luoteta. Tarkista yhteys ennen selaimen reitittämistä.</value>
+  </data>
+  <data name="SshTunnelBrowserIdentityUnverified" xml:space="preserve">
+    <value>SSH-palvelimen identiteettiä ei vahvistettu.</value>
+  </data>
+  <data name="SshTunnelBrowserNoIdentity" xml:space="preserve">
+    <value>SSH-identiteettiä ei ole saatavilla selaimen reitittämiseen.</value>
+  </data>
+  <data name="SshTunnelBrowserNotSsh" xml:space="preserve">
+    <value>”{connection}” ei ole SSH-yhteys, joten selain ei voi kulkea sen kautta.</value>
+  </data>
+  <data name="SshTunnelBrowserUsernameRequired" xml:space="preserve">
+    <value>SSH-profiili vaatii selkeästi määritetyn käyttäjätunnuksen selaimen reitittämiseksi.</value>
+  </data>
+  <data name="SshTunnelCredentialReadFailed" xml:space="preserve">
+    <value>Asura ei voinut lukea SSH-tunnistetietoa kohteesta {store}. Tarkista, että sen lukitus on avattu, ja yritä uudelleen.</value>
+  </data>
+  <data name="SshTunnelCredentialsRejected" xml:space="preserve">
+    <value>Palvelin ei hyväksynyt tunnistetietoja. Tarkista yhteyden käyttäjätunnus ja salasana tai avain ja yritä sitten uudelleen.</value>
+  </data>
+  <data name="SshTunnelDatabaseHostKeyChanged" xml:space="preserve">
+    <value>SSH-palvelimen isäntäavain on muuttunut. Tarkista yhteys ennen tunnelointia.</value>
+  </data>
+  <data name="SshTunnelDatabaseHostKeyUntrusted" xml:space="preserve">
+    <value>SSH-palvelimen isäntäavaimeen ei luoteta. Tarkista yhteys ennen tunnelointia.</value>
+  </data>
+  <data name="SshTunnelDatabaseNoIdentity" xml:space="preserve">
+    <value>SSH-identiteettiä ei ole saatavilla tämän yhteyden tunnelointiin.</value>
+  </data>
+  <data name="SshTunnelDatabaseUsernameRequired" xml:space="preserve">
+    <value>SSH-profiili vaatii selkeästi määritetyn käyttäjätunnuksen tietokannan tunneloimiseksi.</value>
+  </data>
+  <data name="SshTunnelHostKeyStoreInvalid" xml:space="preserve">
+    <value>Luotettujen SSH-isäntäavainten säilö ei ole käytettävissä tai se on virheellinen.</value>
+  </data>
+  <data name="SshTunnelLabel" xml:space="preserve">
+    <value>SSH-tunneli</value>
+  </data>
+  <data name="SshTunnelNoResponse" xml:space="preserve">
+    <value>Palvelin ei vastannut. Tarkista, että isäntä on tavoitettavissa, ja yritä sitten uudelleen.</value>
+  </data>
+  <data name="SshTunnelOpenFailed" xml:space="preserve">
+    <value>{target, select, browser {Asura ei voinut avata selainreittiä yhteyden ”{connection}” kautta.} other {Asura ei voinut avata SSH-tunnelia yhteyden ”{connection}” kautta.}}</value>
+  </data>
+  <data name="SshTunnelPickerName" xml:space="preserve">
+    <value>SSH-tunneliyhteys</value>
+  </data>
+  <data name="SshTunnelRetry" xml:space="preserve">
+    <value>Yritä uudelleen. Jos se epäonnistuu edelleen, testaa yhteys asetuksissa.</value>
+  </data>
+  <data name="StartupCommandLabel" xml:space="preserve">
+    <value>Käynnistyskomento</value>
+  </data>
+  <data name="StartupCommandPlaceholder" xml:space="preserve">
+    <value>Valinnainen komentotulkissa suoritettava komento</value>
+  </data>
+  <data name="StartupCommandSingleLine" xml:space="preserve">
+    <value>Käynnistyskomennon on oltava yksirivinen. Poista siitä rivinvaihdot ja sarkaimet.</value>
+  </data>
+  <data name="StorePasswordInSecretStore" xml:space="preserve">
+    <value>Tallenna salasana kohteeseen {store}</value>
+  </data>
+  <data name="StoredPasswordNotUpdatedDetail" xml:space="preserve">
+    <value>Asura ei voinut päivittää reitin ”{name}” salasanaa. Reitti on saattanut muuttua tämän ikkunan ollessa auki, tai {store} voi olla lukittu.</value>
+  </data>
+  <data name="StoredPasswordNotUpdatedHeading" xml:space="preserve">
+    <value>Tallennettua salasanaa ei päivitetty</value>
+  </data>
+  <data name="StoredPasswordNotUpdatedNotice" xml:space="preserve">
+    <value>Reitti pysyy yhdistettynä. Voit vaihtaa tallennetun salasanan kohdassa Asetukset › Verkkoyhteydet.</value>
+  </data>
+  <data name="StoredPasswordNote" xml:space="preserve">
+    <value>Tälle yhteydelle on tallennettu salasana. Kentän jättäminen tyhjäksi säilyttää sen; uuden tallentaminen korvaa sen.</value>
+  </data>
+  <data name="StoredPasswordRejected" xml:space="preserve">
+    <value>Tallennettu salasana hylättiin. Syötä korvaava salasana yrittääksesi uudelleen. Kun se toimii, voit valita, päivitetäänkö tallennettu salasana.</value>
+  </data>
+  <data name="StoredTunnelPasswordNote" xml:space="preserve">
+    <value>Tälle yhteydelle on tallennettu tunnelin salasana. Kentän jättäminen tyhjäksi säilyttää sen; uuden tallentaminen korvaa sen.</value>
+  </data>
+  <data name="TailscaleAuthKeyHint" xml:space="preserve">
+    <value>Valinnainen. Ilman tallennettua avainta kirjaudu sisään oletusselaimellasi yhdistäessäsi.</value>
+  </data>
+  <data name="TailscaleAuthKeyLabel" xml:space="preserve">
+    <value>Todennusavain</value>
+  </data>
+  <data name="TailscaleControlServerFieldName" xml:space="preserve">
+    <value>Tailscale-hallintapalvelin</value>
+  </data>
+  <data name="TailscaleControlServerHint" xml:space="preserve">
+    <value>Valinnainen HTTPS-URL Headscalelle tai muulle hallintapalvelimelle.</value>
+  </data>
+  <data name="TailscaleControlServerLabel" xml:space="preserve">
+    <value>Hallintapalvelin</value>
+  </data>
+  <data name="TailscaleExitNodeFieldName" xml:space="preserve">
+    <value>Tailscale-poistumissolmu</value>
+  </data>
+  <data name="TailscaleExitNodeLabel" xml:space="preserve">
+    <value>Poistumissolmu</value>
+  </data>
+  <data name="TailscaleExitNodePlaceholder" xml:space="preserve">
+    <value>poistumissolmun-nimi</value>
+  </data>
+  <data name="TestButton" xml:space="preserve">
+    <value>Testaa</value>
+  </data>
+  <data name="TestFailureDetailsName" xml:space="preserve">
+    <value>Testin epäonnistumisen tiedot</value>
+  </data>
+  <data name="TestPassedStatus" xml:space="preserve">
+    <value>Testi läpäisty</value>
+  </data>
+  <data name="TestRouteButton" xml:space="preserve">
+    <value>Testaa reitti</value>
+  </data>
+  <data name="TestRouteButtonName" xml:space="preserve">
+    <value>Testaa reitti</value>
+  </data>
+  <data name="TestingConnectionStatus" xml:space="preserve">
+    <value>Testataan yhteyttä</value>
+  </data>
+  <data name="TestingEllipsis" xml:space="preserve">
+    <value>Testataan…</value>
+  </data>
+  <data name="TestingRouteStatus" xml:space="preserve">
+    <value>Testataan reittiä</value>
+  </data>
+  <data name="TrustHostKeyButton" xml:space="preserve">
+    <value>Luota isäntäavaimeen…</value>
+  </data>
+  <data name="TrustHostKeyConfirm" xml:space="preserve">
+    <value>Luota isäntäavaimeen</value>
+  </data>
+  <data name="TrustHostKeyDialogTitle" xml:space="preserve">
+    <value>Luotetaanko tähän SSH-isäntäavaimeen?</value>
+  </data>
+  <data name="TunnelAuthenticationChoicePassword" xml:space="preserve">
+    <value>Salasana</value>
+  </data>
+  <data name="TunnelAuthenticationChoiceSshAgent" xml:space="preserve">
+    <value>SSH-agentti</value>
+  </data>
+  <data name="TunnelAuthenticationPickerName" xml:space="preserve">
+    <value>Tunnelin todennus</value>
+  </data>
+  <data name="TunnelHostFieldName" xml:space="preserve">
+    <value>Tunnelin isäntä</value>
+  </data>
+  <data name="TunnelPasswordFieldName" xml:space="preserve">
+    <value>Tunnelin salasana</value>
+  </data>
+  <data name="TunnelPortFieldName" xml:space="preserve">
+    <value>Tunnelin portti</value>
+  </data>
+  <data name="TunnelUsernameFieldName" xml:space="preserve">
+    <value>Tunnelin käyttäjätunnus</value>
+  </data>
+  <data name="TurnOffWorkspaceRouteName" xml:space="preserve">
+    <value>Poista työtilan reitti käytöstä</value>
+  </data>
+  <data name="UnsupportedUrlParameterUnnamed" xml:space="preserve">
+    <value>Tämän koontiversion {engine}-ajuri ei voi käyttää URL-osoitteessa olevaa parametria. Kirjoita yhteys sen sijaan avainsana=arvo-pareina.</value>
+  </data>
+  <data name="UnsupportedUrlParameters" xml:space="preserve">
+    <value>Tämän koontiversion {engine}-ajuri ei ymmärrä parametreja {names}. Poista {count, plural, one {se} other {ne}} URL-osoitteesta tai kirjoita yhteys sen sijaan avainsana=arvo-pareina.</value>
+  </data>
+  <data name="UpdatePasswordButton" xml:space="preserve">
+    <value>Päivitä salasana</value>
+  </data>
+  <data name="UpdateStoredPasswordDetail" xml:space="preserve">
+    <value>Korvaava salasana toimi.</value>
+  </data>
+  <data name="UpdateStoredPasswordHeading" xml:space="preserve">
+    <value>Päivitetäänkö reitin ”{name}” tallennettu salasana?</value>
+  </data>
+  <data name="UpdateStoredPasswordNotice" xml:space="preserve">
+    <value>Muussa tapauksessa tallennettu salasana pysyy ennallaan, ja tämä reitti käyttää korvaavaa salasanaa yhteyden katkaisemiseen asti.</value>
+  </data>
+  <data name="UseConnectionName" xml:space="preserve">
+    <value>Käytä yhteyttä {name}</value>
+  </data>
+  <data name="UseFolderButton" xml:space="preserve">
+    <value>Käytä kansiota</value>
+  </data>
+  <data name="UseRouteName" xml:space="preserve">
+    <value>Käytä reittiä {name}</value>
+  </data>
+  <data name="UsernameOptionalLabel" xml:space="preserve">
+    <value>Käyttäjätunnus (valinnainen)</value>
+  </data>
+  <data name="ValidatingProfileDetail" xml:space="preserve">
+    <value>Vahvistetaan profiilia…</value>
+  </data>
+  <data name="VerificationAllChecksPassed" xml:space="preserve">
+    <value>Kaikki suoritetut tarkistukset läpäistiin.</value>
+  </data>
+  <data name="VerificationConfigurationValid" xml:space="preserve">
+    <value>Yhteysmääritys on kelvollinen.</value>
+  </data>
+  <data name="VerificationConfigurationValidatedTerminal" xml:space="preserve">
+    <value>Suoritusympäristö- ja tunnistetietoviittaukset ovat kelvolliset. Tallennettu tunnistetieto haetaan vasta päätteen käynnistyessä.</value>
+  </data>
+  <data name="VerificationContainerReachable" xml:space="preserve">
+    <value>Docker-kontti on tavoitettavissa.</value>
+  </data>
+  <data name="VerificationDistributionReachable" xml:space="preserve">
+    <value>WSL-jakelu on tavoitettavissa.</value>
+  </data>
+  <data name="VerificationEndpointAuthenticated" xml:space="preserve">
+    <value>SSH-päätepiste hyväksyi todennuksen.</value>
+  </data>
+  <data name="VerificationRuntimeAvailable" xml:space="preserve">
+    <value>Vaadittu paikallinen suoritusympäristö on saatavilla.</value>
+  </data>
+  <data name="WebDavBaseUriLabel" xml:space="preserve">
+    <value>Perus-URI</value>
+  </data>
+  <data name="WebDavUsernamePlaceholder" xml:space="preserve">
+    <value>Tyhjä, kun todennusta ei tarvita</value>
+  </data>
+  <data name="WireGuardConfigurationCredentialLabel" xml:space="preserve">
+    <value>WireGuard-määrityksen tunnistetieto</value>
+  </data>
+  <data name="WireGuardConfigurationReferenceRequired" xml:space="preserve">
+    <value>Syötä WireGuard-määrityksen tunnistetietoviittaus.</value>
+  </data>
+  <data name="WorkingDirectoryLabel" xml:space="preserve">
+    <value>Työhakemisto</value>
+  </data>
+  <data name="WorkspaceNetworkStatusName" xml:space="preserve">
+    <value>Työtilan verkon tila: {status}</value>
+  </data>
+  <data name="WslDistributionLabel" xml:space="preserve">
+    <value>Jakelu</value>
+  </data>
+  <data name="WslDistributionRequired" xml:space="preserve">
+    <value>WSL-jakelu vaaditaan.</value>
+  </data>
+</root>

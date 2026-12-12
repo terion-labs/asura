@@ -79,7 +79,7 @@ public static partial class BrowserText
     /// <summary>The browser stopped.</summary>
     public static string BrowserStopped => Catalog.Get(nameof(BrowserStopped));
 
-    /// <summary>The built-in profile has one encrypted browser session per workspace. Settings won't issue a broad cross-workspace clear.</summary>
+    /// <summary>The built-in profile has one encrypted browser session per workspace. Settings won't clear data across workspaces.</summary>
     public static string BuiltInProfilePerWorkspace => Catalog.Get(nameof(BuiltInProfilePerWorkspace));
 
     /// <summary>The default browser profile must stay on and can't use saved credentials.</summary>
@@ -136,19 +136,19 @@ public static partial class BrowserText
     /// <summary>This exact profile revision has no browser data.</summary>
     public static string ClearNoData => Catalog.Get(nameof(ClearNoData));
 
-    /// <summary>The embedded browser did not confirm that profile data was cleared.</summary>
+    /// <summary>The embedded browser didn't confirm that profile data was cleared.</summary>
     public static string ClearNotConfirmed => Catalog.Get(nameof(ClearNotConfirmed));
 
-    /// <summary>An open browser still owns another revision of this profile. Close it before clearing data.</summary>
+    /// <summary>An open browser is still using another revision of this profile. Close it before clearing data.</summary>
     public static string ClearOtherRevisionOpen => Catalog.Get(nameof(ClearOtherRevisionOpen));
 
-    /// <summary>Browser profile clearing was canceled.</summary>
+    /// <summary>Clearing the browser profile was canceled.</summary>
     public static string ClearProfileCanceled => Catalog.Get(nameof(ClearProfileCanceled));
 
-    /// <summary>The encrypted browser profile could not be opened for clearing.</summary>
+    /// <summary>Couldn't open the encrypted browser profile to clear it.</summary>
     public static string ClearProfileNotOpened => Catalog.Get(nameof(ClearProfileNotOpened));
 
-    /// <summary>The embedded browser could not clear this exact profile revision.</summary>
+    /// <summary>The embedded browser couldn't clear this exact profile revision.</summary>
     public static string ClearRevisionFailed => Catalog.Get(nameof(ClearRevisionFailed));
 
     /// <summary>Close find in page</summary>
@@ -199,7 +199,7 @@ public static partial class BrowserText
     /// <summary>The browser document changed after navigation was authorized.</summary>
     public static string DocumentChangedAfterNavigation => Catalog.Get(nameof(DocumentChangedAfterNavigation));
 
-    /// <summary>No file was saved by this download.</summary>
+    /// <summary>No file was saved.</summary>
     public static string DownloadCanceledBody => Catalog.Get(nameof(DownloadCanceledBody));
 
     /// <summary>Download canceled</summary>
@@ -277,10 +277,10 @@ public static partial class BrowserText
     /// <summary>Asura couldn't clear the browsing history. Try again.</summary>
     public static string HistoryClearFailed => Catalog.Get(nameof(HistoryClearFailed));
 
-    /// <summary>No next browser history entry is available.</summary>
+    /// <summary>There's no next entry in browser history.</summary>
     public static string HistoryNoNext => Catalog.Get(nameof(HistoryNoNext));
 
-    /// <summary>No previous browser history entry is available.</summary>
+    /// <summary>There's no previous entry in browser history.</summary>
     public static string HistoryNoPrevious => Catalog.Get(nameof(HistoryNoPrevious));
 
     /// <summary>Browsing history isn't available right now. Pages you visit aren't being saved to it.</summary>
@@ -289,22 +289,22 @@ public static partial class BrowserText
     /// <summary>Browsing history isn't available right now. Try again.</summary>
     public static string HistoryUnavailableRetry => Catalog.Get(nameof(HistoryUnavailableRetry));
 
-    /// <summary>The browser cannot navigate before its native renderer is ready.</summary>
+    /// <summary>The browser can't navigate before its native renderer is ready.</summary>
     public static string NavigateNotReady => Catalog.Get(nameof(NavigateNotReady));
 
-    /// <summary>The browser did not report the completed top-level address.</summary>
+    /// <summary>The browser didn't report the completed top-level address.</summary>
     public static string NavigationAddressMissing => Catalog.Get(nameof(NavigationAddressMissing));
 
     /// <summary>The browser already has a top-level navigation in progress.</summary>
     public static string NavigationAlreadyInProgress => Catalog.Get(nameof(NavigationAlreadyInProgress));
 
-    /// <summary>The page was blocked because its certificate could not be trusted.</summary>
+    /// <summary>The page was blocked because its certificate couldn't be trusted.</summary>
     public static string NavigationCertificateRejected => Catalog.Get(nameof(NavigationCertificateRejected));
 
-    /// <summary>The browser could not load the requested page.</summary>
+    /// <summary>The browser couldn't load the requested page.</summary>
     public static string NavigationLoadFailed => Catalog.Get(nameof(NavigationLoadFailed));
 
-    /// <summary>The page is unavailable because the network connection could not be reached.</summary>
+    /// <summary>The page is unavailable because the network couldn't be reached.</summary>
     public static string NavigationNetworkUnavailable => Catalog.Get(nameof(NavigationNetworkUnavailable));
 
     /// <summary>The browser blocked a top-level navigation outside the approved destination policy.</summary>
@@ -418,7 +418,7 @@ public static partial class BrowserText
     /// <summary>Close Pop-Up</summary>
     public static string PopupClose => Catalog.Get(nameof(PopupClose));
 
-    /// <summary>Popup · {origin}</summary>
+    /// <summary>Pop-up · {origin}</summary>
     public static string PopupOrigin(string origin) => Catalog.Format(nameof(PopupOrigin), MessageArgument.Of(origin));
 
     /// <summary>Previous find match</summary>
@@ -427,7 +427,7 @@ public static partial class BrowserText
     /// <summary>Previous match</summary>
     public static string PreviousMatchTooltip => Catalog.Get(nameof(PreviousMatchTooltip));
 
-    /// <summary>Each private panel owns a different in-memory context. Close that panel to destroy its cookies, cache, and site data.</summary>
+    /// <summary>Each private panel uses its own in-memory session. Close the panel to clear its cookies, cache, and site data.</summary>
     public static string PrivatePanelsOwnContext => Catalog.Get(nameof(PrivatePanelsOwnContext));
 
     /// <summary>Private browser profile created. Its session is discarded when its panel closes.</summary>
@@ -481,7 +481,7 @@ public static partial class BrowserText
     /// <summary>The embedded browser renderer is recovering from a timed-out document snapshot.</summary>
     public static string RecoveringFromSnapshot => Catalog.Get(nameof(RecoveringFromSnapshot));
 
-    /// <summary>The browser cannot reload before its native renderer is ready.</summary>
+    /// <summary>The browser can't reload before its native renderer is ready.</summary>
     public static string ReloadNotReady => Catalog.Get(nameof(ReloadNotReady));
 
     /// <summary>Reload Page</summary>
@@ -559,16 +559,16 @@ public static partial class BrowserText
     /// <summary>The browser is closing.</summary>
     public static string StartupClosing => Catalog.Get(nameof(StartupClosing));
 
-    /// <summary>The browser could not start.</summary>
+    /// <summary>The browser couldn't start.</summary>
     public static string StartupCouldNotStart => Catalog.Get(nameof(StartupCouldNotStart));
 
-    /// <summary>The browser could not start. You can use the other tools and restart Asura to try the browser again.</summary>
+    /// <summary>The browser couldn't start. You can use the other tools and restart Asura to try the browser again.</summary>
     public static string StartupCouldNotStartRestart => Catalog.Get(nameof(StartupCouldNotStartRestart));
 
     /// <summary>Browser startup failed</summary>
     public static string StartupFailedTitle => Catalog.Get(nameof(StartupFailedTitle));
 
-    /// <summary>Browser profile recovery has not finished.</summary>
+    /// <summary>Browser profile recovery hasn't finished.</summary>
     public static string StartupProfileRecoveryUnfinished => Catalog.Get(nameof(StartupProfileRecoveryUnfinished));
 
     /// <summary>Saved browser data is unavailable.</summary>
@@ -586,7 +586,7 @@ public static partial class BrowserText
     /// <summary>The browser is unavailable. You can use the other tools and retry after checking available disk space.</summary>
     public static string StartupUnavailableRetry => Catalog.Get(nameof(StartupUnavailableRetry));
 
-    /// <summary>Saved website data could not be restored. You may need to sign in again.</summary>
+    /// <summary>Couldn't restore saved website data. You may need to sign in again.</summary>
     public static string StartupWebsiteDataNotRestored => Catalog.Get(nameof(StartupWebsiteDataNotRestored));
 
     /// <summary>Blocked</summary>
@@ -619,7 +619,7 @@ public static partial class BrowserText
     /// <summary>Stop loading</summary>
     public static string StopLoadingTooltip => Catalog.Get(nameof(StopLoadingTooltip));
 
-    /// <summary>The browser cannot stop before its native renderer is ready.</summary>
+    /// <summary>The browser can't stop before its native renderer is ready.</summary>
     public static string StopNotReady => Catalog.Get(nameof(StopNotReady));
 
     /// <summary>The embedded browser surface was disposed before navigation completed.</summary>
@@ -628,7 +628,7 @@ public static partial class BrowserText
     /// <summary>Embedded Chromium content for the active browser panel.</summary>
     public static string SurfaceHelpText => Catalog.Get(nameof(SurfaceHelpText));
 
-    /// <summary>The system browser couldn’t be opened.</summary>
+    /// <summary>Couldn't open the system browser.</summary>
     public static string SystemBrowserFailed => Catalog.Get(nameof(SystemBrowserFailed));
 
     /// <summary>Navigate this panel to an HTTP or HTTPS page before opening it in the system browser.</summary>

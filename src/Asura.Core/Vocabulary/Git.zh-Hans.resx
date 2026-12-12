@@ -1,0 +1,3154 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="AbortOperationConfirm" xml:space="preserve">
+    <value>中止操作</value>
+  </data>
+  <data name="AbortOperationDetail" xml:space="preserve">
+    <value>Git 将恢复到此操作之前的状态。冲突解决的编辑内容可能会丢失。</value>
+  </data>
+  <data name="AbortOperationHeading" xml:space="preserve">
+    <value>{kind, select, Merge {要中止合并吗？} Rebase {要中止变基吗？} CherryPick {要中止拣选吗？} Revert {要中止还原吗？} Bisect {要中止二分查找吗？} other {要中止操作吗？}}</value>
+  </data>
+  <data name="ActivityFailureOutcome" xml:space="preserve">
+    <value>{code, select, Unsupported {Unsupported} GitUnavailable {GitUnavailable} NotARepository {NotARepository} CommandFailed {CommandFailed} InvalidResponse {InvalidResponse} ConnectionFailed {ConnectionFailed} TimedOut {TimedOut} Cancelled {Cancelled} OwnershipUntrusted {OwnershipUntrusted} CredentialStorageFailed {CredentialStorageFailed} AuthenticationRequired {AuthenticationRequired} other {{identifier}}}</value>
+  </data>
+  <data name="ActivityLogEmpty" xml:space="preserve">
+    <value>此面板中尚无操作记录。</value>
+  </data>
+  <data name="ActivityLogTitle" xml:space="preserve">
+    <value>Git 活动</value>
+  </data>
+  <data name="ActivityRefreshed" xml:space="preserve">
+    <value>仓库状态已刷新。</value>
+  </data>
+  <data name="ActivitySucceeded" xml:space="preserve">
+    <value>成功</value>
+  </data>
+  <data name="AddRemoteAction" xml:space="preserve">
+    <value>添加远程仓库</value>
+  </data>
+  <data name="AddRemoteTitle" xml:space="preserve">
+    <value>添加远程仓库</value>
+  </data>
+  <data name="AddWorktreeAction" xml:space="preserve">
+    <value>添加工作树</value>
+  </data>
+  <data name="AddWorktreeDetail" xml:space="preserve">
+    <value>Git 将在此路径创建一个链接工作树，并在其中检出起始修订版本。</value>
+  </data>
+  <data name="AddWorktreeTitle" xml:space="preserve">
+    <value>添加工作树</value>
+  </data>
+  <data name="AuthorEmailField" xml:space="preserve">
+    <value>作者邮箱</value>
+  </data>
+  <data name="AuthorNameField" xml:space="preserve">
+    <value>作者姓名</value>
+  </data>
+  <data name="BaseRevisionField" xml:space="preserve">
+    <value>基准修订版本</value>
+  </data>
+  <data name="BisectBadRevisionField" xml:space="preserve">
+    <value>已知问题修订版本</value>
+  </data>
+  <data name="BisectCandidate" xml:space="preserve">
+    <value>二分查找候选提交：{sha}</value>
+  </data>
+  <data name="BisectFirstBad" xml:space="preserve">
+    <value>二分查找已定位首个问题提交：{sha}</value>
+  </data>
+  <data name="BisectGoodRevisionField" xml:space="preserve">
+    <value>已知正常修订版本</value>
+  </data>
+  <data name="BranchNameField" xml:space="preserve">
+    <value>分支名称</value>
+  </data>
+  <data name="ChangeAccessibleSummary" xml:space="preserve">
+    <value>{kind, select, Modified {已修改 {path}} Added {已添加 {path}} Deleted {已删除 {path}} Renamed {已重命名 {path}} Copied {已复制 {path}} TypeChanged {类型已更改 {path}} Untracked {未跟踪 {path}} Conflicted {存在冲突 {path}} other {已更改 {path}}}</value>
+  </data>
+  <data name="ChangeCount" xml:space="preserve">
+    <value>{count, plural, =0 {无更改} other {# 项更改}}</value>
+  </data>
+  <data name="ChangeKindAdded" xml:space="preserve">
+    <value>已添加</value>
+  </data>
+  <data name="ChangeKindChanged" xml:space="preserve">
+    <value>已更改</value>
+  </data>
+  <data name="ChangeKindConflicted" xml:space="preserve">
+    <value>存在冲突</value>
+  </data>
+  <data name="ChangeKindCopied" xml:space="preserve">
+    <value>已复制</value>
+  </data>
+  <data name="ChangeKindDeleted" xml:space="preserve">
+    <value>已删除</value>
+  </data>
+  <data name="ChangeKindModified" xml:space="preserve">
+    <value>已修改</value>
+  </data>
+  <data name="ChangeKindRenamed" xml:space="preserve">
+    <value>已重命名</value>
+  </data>
+  <data name="ChangeKindTypeChanged" xml:space="preserve">
+    <value>类型已更改</value>
+  </data>
+  <data name="ChangeKindUntracked" xml:space="preserve">
+    <value>未跟踪</value>
+  </data>
+  <data name="ChangeOriginDetail" xml:space="preserve">
+    <value>来自 {path}</value>
+  </data>
+  <data name="CheckoutWorktreeAction" xml:space="preserve">
+    <value>创建工作树</value>
+  </data>
+  <data name="CheckoutWorktreeDescription" xml:space="preserve">
+    <value>“{branch}”将检出到此路径的新建链接工作树中。</value>
+  </data>
+  <data name="CheckoutWorktreeTitle" xml:space="preserve">
+    <value>检出为工作树</value>
+  </data>
+  <data name="ClientAuthenticationFailed" xml:space="preserve">
+    <value>Git 无法完成需要身份验证的操作。请检查您的凭据和仓库访问权限。</value>
+  </data>
+  <data name="ClientCanceled" xml:space="preserve">
+    <value>操作已取消。</value>
+  </data>
+  <data name="ClientComparisonCommitInvalid" xml:space="preserve">
+    <value>Git 返回了无效的比较提交。</value>
+  </data>
+  <data name="ClientConflictChanged" xml:space="preserve">
+    <value>打开冲突解决器后冲突内容发生了变化。请重新打开后再保存解决结果。</value>
+  </data>
+  <data name="ClientConflictResolved" xml:space="preserve">
+    <value>此文件已没有未解决的冲突。</value>
+  </data>
+  <data name="ClientConflictTooLarge" xml:space="preserve">
+    <value>此解决结果超出了 1 MiB 的可编辑内容限制。请使用外部合并工具。</value>
+  </data>
+  <data name="ClientConflictUnreadable" xml:space="preserve">
+    <value>无法读取冲突索引条目。</value>
+  </data>
+  <data name="ClientConnectionFailed" xml:space="preserve">
+    <value>连接失败。</value>
+  </data>
+  <data name="ClientCredentialsNotSaved" xml:space="preserve">
+    <value>Git 操作已成功，但无法保存凭据。</value>
+  </data>
+  <data name="ClientExitCode" xml:space="preserve">
+    <value>Git 已退出，退出码为 {code}。</value>
+  </data>
+  <data name="ClientFlowFinishPending" xml:space="preserve">
+    <value>此工作树中还有另一个待完成的 Git Flow 结束操作。请先恢复该结束操作或放弃其结束计划。</value>
+  </data>
+  <data name="ClientFlowFinishStopped" xml:space="preserve">
+    <value>Git Flow 结束操作在完成 {count, plural, other {# 个步骤}}后已停止。解决问题后请恢复同一结束操作。{reason}</value>
+  </data>
+  <data name="ClientFlowPlanInvalid" xml:space="preserve">
+    <value>保存的 Git Flow 结束计划无效。</value>
+  </data>
+  <data name="ClientFlowPlanUnreadable" xml:space="preserve">
+    <value>无法读取保存的 Git Flow 结束计划。</value>
+  </data>
+  <data name="ClientFlowRequestInvalid" xml:space="preserve">
+    <value>保存的 Git Flow 结束请求无效。</value>
+  </data>
+  <data name="ClientFlowResolveFirst" xml:space="preserve">
+    <value>请先解决冲突并继续或中止当前的 Git 操作，然后再恢复此 Git Flow 结束操作。</value>
+  </data>
+  <data name="ClientFlowSourceInvalid" xml:space="preserve">
+    <value>保存的 Git Flow 源提交无效。</value>
+  </data>
+  <data name="ClientFlowSourceMoved" xml:space="preserve">
+    <value>在开始结束操作后，Git Flow 源分支已移动，现已保留该分支。</value>
+  </data>
+  <data name="ClientFlowStopped" xml:space="preserve">
+    <value>Git Flow 在完成 {count, plural, other {# 个步骤}}后已停止。{reason}</value>
+  </data>
+  <data name="ClientFlowTagMoved" xml:space="preserve">
+    <value>版本标签已指向不同的提交，现已保留该标签。</value>
+  </data>
+  <data name="ClientFlowTargetInvalid" xml:space="preserve">
+    <value>保存的 Git Flow 目标提交无效。</value>
+  </data>
+  <data name="ClientFlowTargetMoved" xml:space="preserve">
+    <value>Git Flow 目标分支在待处理合并之外发生了移动。请先放弃结束计划并检查新的结束操作，然后再继续。</value>
+  </data>
+  <data name="ClientFlowTopicBranchSame" xml:space="preserve">
+    <value>Git Flow 主题分支必须与主分支和开发分支不同。</value>
+  </data>
+  <data name="ClientFlowVersionTargetInvalid" xml:space="preserve">
+    <value>保存的 Git Flow 版本目标无效。</value>
+  </data>
+  <data name="ClientFolderUnavailable" xml:space="preserve">
+    <value>无法在此连接上打开该文件夹。</value>
+  </data>
+  <data name="ClientFolderUnreadable" xml:space="preserve">
+    <value>Asura 无法读取该文件夹。请重试。</value>
+  </data>
+  <data name="ClientForcePushNeedsBranch" xml:space="preserve">
+    <value>请为强制推送选择一个目标分支。</value>
+  </data>
+  <data name="ClientForcePushNeedsReview" xml:space="preserve">
+    <value>强制推送需要指定目标分支及其经核查的远程提交。请先刷新并核查目标分支。</value>
+  </data>
+  <data name="ClientHostingAccountNotSaved" xml:space="preserve">
+    <value>登录成功，但无法保存该账号。</value>
+  </data>
+  <data name="ClientHostingAccountUnavailable" xml:space="preserve">
+    <value>此账号在当前工作区中不可用。</value>
+  </data>
+  <data name="ClientHostingAccountsUnreadable" xml:space="preserve">
+    <value>Asura 无法从 {store} 读取您的托管账号。请检查其是否已解锁，然后重试。</value>
+  </data>
+  <data name="ClientHostingApiAddress" xml:space="preserve">
+    <value>请使用不包含凭据、查询参数或片段的 HTTPS API 基础 URL。</value>
+  </data>
+  <data name="ClientHostingCloneMismatch" xml:space="preserve">
+    <value>克隆地址不属于所选的托管账号。</value>
+  </data>
+  <data name="ClientHostingCredentialsInvalid" xml:space="preserve">
+    <value>存储的账号凭据无效。</value>
+  </data>
+  <data name="ClientHostingHttpStatus" xml:space="preserve">
+    <value>托管服务提供商返回了 HTTP {status}。</value>
+  </data>
+  <data name="ClientHostingListUnreadable" xml:space="preserve">
+    <value>无法读取托管仓库列表。请检查连接和 API 地址。</value>
+  </data>
+  <data name="ClientHostingRemoveFailed" xml:space="preserve">
+    <value>无法移除托管凭据。</value>
+  </data>
+  <data name="ClientHostingResponseTooLarge" xml:space="preserve">
+    <value>服务提供商的响应超出了仓库浏览器的限制。</value>
+  </data>
+  <data name="ClientHostingSignInCanceled" xml:space="preserve">
+    <value>已取消托管账号登录。</value>
+  </data>
+  <data name="ClientHostingSignInFailed" xml:space="preserve">
+    <value>托管账号登录失败。</value>
+  </data>
+  <data name="ClientHostingTokenRejected" xml:space="preserve">
+    <value>托管服务提供商拒绝了此令牌。请检查其仓库读取权限。</value>
+  </data>
+  <data name="ClientHostingUnavailable" xml:space="preserve">
+    <value>此连接不支持托管服务访问。</value>
+  </data>
+  <data name="ClientIdentityPartlySaved" xml:space="preserve">
+    <value>无法保存 {setting}；之前的字段可能已保存。{reason}</value>
+  </data>
+  <data name="ClientIdentityRequired" xml:space="preserve">
+    <value>姓名和邮箱为必填项。</value>
+  </data>
+  <data name="ClientImageIndex" xml:space="preserve">
+    <value>暂存区</value>
+  </data>
+  <data name="ClientImageTooLarge" xml:space="preserve">
+    <value>图像超出了 16 MiB 的预览限制。</value>
+  </data>
+  <data name="ClientImageWorkingTree" xml:space="preserve">
+    <value>工作区</value>
+  </data>
+  <data name="ClientLfsForceReviewedOnly" xml:space="preserve">
+    <value>强制操作仅适用于解锁已核查的锁。</value>
+  </data>
+  <data name="ClientLfsLockChanged" xml:space="preserve">
+    <value>已核查的锁发生了变化。请在解锁前刷新锁列表。</value>
+  </data>
+  <data name="ClientLfsLockOwned" xml:space="preserve">
+    <value>该锁属于 {owner}。请先核查强制解锁再移除它。</value>
+  </data>
+  <data name="ClientLfsLocksInvalid" xml:space="preserve">
+    <value>Git LFS 返回了无效的锁列表。</value>
+  </data>
+  <data name="ClientLfsNoRemote" xml:space="preserve">
+    <value>未为 LFS 配置 Git 远程仓库。请先添加远程仓库，然后再下载对象或管理锁。</value>
+  </data>
+  <data name="ClientLfsRemoteAmbiguous" xml:space="preserve">
+    <value>LFS 远程仓库不明确。请选择一个远程仓库或配置 remote.lfsdefault。</value>
+  </data>
+  <data name="ClientLfsRemoteGone" xml:space="preserve">
+    <value>所选的 LFS 远程仓库已不存在。</value>
+  </data>
+  <data name="ClientLfsReviewLock" xml:space="preserve">
+    <value>请在解锁前选择并核查当前锁。</value>
+  </data>
+  <data name="ClientLfsStatusInvalid" xml:space="preserve">
+    <value>Git LFS 返回了无效的状态列表。</value>
+  </data>
+  <data name="ClientLfsUnknownOwner" xml:space="preserve">
+    <value>未知所有者</value>
+  </data>
+  <data name="ClientNotSigned" xml:space="preserve">
+    <value>未签名</value>
+  </data>
+  <data name="ClientOperationChanged" xml:space="preserve">
+    <value>Git 操作已变更。请先刷新再继续。</value>
+  </data>
+  <data name="ClientOperationUnreadable" xml:space="preserve">
+    <value>无法读取 Git 操作状态。</value>
+  </data>
+  <data name="ClientOutputTooLarge" xml:space="preserve">
+    <value>Git 产生的输出超出了面板可读取的范围。</value>
+  </data>
+  <data name="ClientOutputUnreadable" xml:space="preserve">
+    <value>Git 返回了 Asura 无法读取的输出。请刷新后重试。</value>
+  </data>
+  <data name="ClientPanelConnectionUnsupported" xml:space="preserve">
+    <value>Git 面板仅支持本地连接和 SSH 连接。</value>
+  </data>
+  <data name="ClientPatchDiffChanged" xml:space="preserve">
+    <value>差异已更改或无法部分应用。请刷新并重新选择行。</value>
+  </data>
+  <data name="ClientPatchNeedsCanonicalDiff" xml:space="preserve">
+    <value>部分操作需要规范的工作区差异。请先显示空白字符更改。</value>
+  </data>
+  <data name="ClientPatchTooLarge" xml:space="preserve">
+    <value>所选补丁超出了 1 MiB 的输入限制。请对此更改使用整文件操作。</value>
+  </data>
+  <data name="ClientPatchWrongSide" xml:space="preserve">
+    <value>此操作不适用于所选的差异一侧。</value>
+  </data>
+  <data name="ClientRebaseHeadChanged" xml:space="preserve">
+    <value>打开变基计划后 HEAD 发生了变化。请在应用前重新打开该计划。</value>
+  </data>
+  <data name="ClientRebaseRangeChanged" xml:space="preserve">
+    <value>打开变基计划后变基范围发生了变化。请在应用前重新打开该计划。</value>
+  </data>
+  <data name="ClientReflogMalformed" xml:space="preserve">
+    <value>引用日志（reflog）条目格式错误。</value>
+  </data>
+  <data name="ClientRepositoryConnectionUnsupported" xml:space="preserve">
+    <value>Git 仓库需要本地连接或 SSH 连接。</value>
+  </data>
+  <data name="ClientSignInCanceled" xml:space="preserve">
+    <value>Git 登录已取消。</value>
+  </data>
+  <data name="ClientSignatureExpired" xml:space="preserve">
+    <value>签名已过期</value>
+  </data>
+  <data name="ClientSignatureInvalid" xml:space="preserve">
+    <value>签名无效</value>
+  </data>
+  <data name="ClientSignatureUnavailable" xml:space="preserve">
+    <value>签名状态不可用</value>
+  </data>
+  <data name="ClientSignatureUntrusted" xml:space="preserve">
+    <value>签名有效；密钥信任状态未知</value>
+  </data>
+  <data name="ClientSignatureUnverified" xml:space="preserve">
+    <value>无法验证签名</value>
+  </data>
+  <data name="ClientSignatureValid" xml:space="preserve">
+    <value>签名有效</value>
+  </data>
+  <data name="ClientSigningKeyExpired" xml:space="preserve">
+    <value>签名密钥已过期</value>
+  </data>
+  <data name="ClientSigningKeyRevoked" xml:space="preserve">
+    <value>签名密钥已吊销</value>
+  </data>
+  <data name="ClientSubmoduleGone" xml:space="preserve">
+    <value>所选路径不再是已记录的子模块。</value>
+  </data>
+  <data name="ClientSubmoduleIndexInvalid" xml:space="preserve">
+    <value>Git 返回了无效的子模块索引条目。</value>
+  </data>
+  <data name="ClientSubmoduleIndexTooLarge" xml:space="preserve">
+    <value>子模块索引超出了其输出限制。</value>
+  </data>
+  <data name="ClientSubmoduleNotInitialized" xml:space="preserve">
+    <value>请在打开或比较子模块修订版本之前先初始化它。</value>
+  </data>
+  <data name="ClientSubmoduleReplaced" xml:space="preserve">
+    <value>子模块文件夹已被替换或为符号链接。请在打开前刷新。</value>
+  </data>
+  <data name="ClientTaskAuthenticated" xml:space="preserve">
+    <value>Git 已完成需要身份验证的操作。</value>
+  </data>
+  <data name="ClientTaskOneIgnorePattern" xml:space="preserve">
+    <value>请输入一个忽略模式。</value>
+  </data>
+  <data name="ClientTaskPastePatch" xml:space="preserve">
+    <value>请先粘贴补丁。</value>
+  </data>
+  <data name="ClientTaskPatchTooLarge" xml:space="preserve">
+    <value>此补丁超出了 1 MiB 的输入限制。</value>
+  </data>
+  <data name="ClientTaskStatusTiming" xml:space="preserve">
+    <value>状态读取：{milliseconds} 毫秒</value>
+  </data>
+  <data name="ClientTimedOut" xml:space="preserve">
+    <value>Git 未在规定时间内响应。</value>
+  </data>
+  <data name="ClientTreeEntryMalformed" xml:space="preserve">
+    <value>树条目格式错误。</value>
+  </data>
+  <data name="ClientUnavailable" xml:space="preserve">
+    <value>无法在此连接上启动 Git。</value>
+  </data>
+  <data name="CloneAction" xml:space="preserve">
+    <value>克隆</value>
+  </data>
+  <data name="CloneChooseFolderTitle" xml:space="preserve">
+    <value>选择克隆目标文件夹</value>
+  </data>
+  <data name="CloneDestinationField" xml:space="preserve">
+    <value>目标路径</value>
+  </data>
+  <data name="CloneDestinationNotEmpty" xml:space="preserve">
+    <value>此文件夹不为空。请选择一个空文件夹或输入新的文件夹名称。</value>
+  </data>
+  <data name="CloneDestinationNotEmptyUseFolder" xml:space="preserve">
+    <value>此文件夹不为空。若要克隆到其中的新文件夹，请使用 {path}。</value>
+  </data>
+  <data name="CloneFormTitle" xml:space="preserve">
+    <value>克隆仓库</value>
+  </data>
+  <data name="CloneProtocolField" xml:space="preserve">
+    <value>协议</value>
+  </data>
+  <data name="CommitAccessibleSummary" xml:space="preserve">
+    <value>{subject}，作者 {author}，{date}，{sha}</value>
+  </data>
+  <data name="CommitCountInSentence" xml:space="preserve">
+    <value>{count, plural, =0 {无提交} other {# 次提交}}</value>
+  </data>
+  <data name="CommitNoSubject" xml:space="preserve">
+    <value>（无主题）</value>
+  </data>
+  <data name="CommitSpellingTitle" xml:space="preserve">
+    <value>提交拼写检查</value>
+  </data>
+  <data name="CommitSubjectGuide" xml:space="preserve">
+    <value>{length}/{guide} 个字符 · 仅供参考</value>
+  </data>
+  <data name="CompareAction" xml:space="preserve">
+    <value>比较</value>
+  </data>
+  <data name="CompareFormDetail" xml:space="preserve">
+    <value>更改视图将显示目标版本相对于基准版本的差异。</value>
+  </data>
+  <data name="CompareFormTitle" xml:space="preserve">
+    <value>比较修订版本</value>
+  </data>
+  <data name="ComparisonLabel" xml:space="preserve">
+    <value>正在比较 {baseRevision} → {target}</value>
+  </data>
+  <data name="ComparisonLocalChanges" xml:space="preserve">
+    <value>本地更改</value>
+  </data>
+  <data name="ConflictAcceptCurrentDeletionButton" xml:space="preserve">
+    <value>接受当前删除</value>
+  </data>
+  <data name="ConflictAcceptIncomingDeletionButton" xml:space="preserve">
+    <value>接受传入删除</value>
+  </data>
+  <data name="ConflictBaseIdentity" xml:space="preserve">
+    <value>共同祖先文件对象，阶段 1：{fileObject}</value>
+  </data>
+  <data name="ConflictBaseMissing" xml:space="preserve">
+    <value>此文件在共同祖先中不存在。</value>
+  </data>
+  <data name="ConflictBaseName" xml:space="preserve">
+    <value>基准</value>
+  </data>
+  <data name="ConflictBaseSegment" xml:space="preserve">
+    <value>基准</value>
+  </data>
+  <data name="ConflictBaseTab" xml:space="preserve">
+    <value>基准</value>
+  </data>
+  <data name="ConflictBinaryPath" xml:space="preserve">
+    <value>{path} · 二进制文件；请保留其中一个版本或将其删除</value>
+  </data>
+  <data name="ConflictCombineCurrentAndIncomingButton" xml:space="preserve">
+    <value>组合当前与传入</value>
+  </data>
+  <data name="ConflictCombineTooltip" xml:space="preserve">
+    <value>将结果替换为当前版本后接传入版本</value>
+  </data>
+  <data name="ConflictCommonAncestorFileObjectName" xml:space="preserve">
+    <value>共同祖先文件对象</value>
+  </data>
+  <data name="ConflictCommonAncestorName" xml:space="preserve">
+    <value>共同祖先</value>
+  </data>
+  <data name="ConflictConflictVersionName" xml:space="preserve">
+    <value>冲突版本</value>
+  </data>
+  <data name="ConflictCurrentDeleted" xml:space="preserve">
+    <value>此文件在当前版本中已被删除。</value>
+  </data>
+  <data name="ConflictCurrentIdentity" xml:space="preserve">
+    <value>修订版本：{revision}
+文件对象，阶段 2：{fileObject}</value>
+  </data>
+  <data name="ConflictCurrentName" xml:space="preserve">
+    <value>当前</value>
+  </data>
+  <data name="ConflictCurrentRebaseTip" xml:space="preserve">
+    <value>分支“{branch}”正在变基到的目标</value>
+  </data>
+  <data name="ConflictCurrentRebaseTipNoBranch" xml:space="preserve">
+    <value>当前检出分支正在变基到的目标分支</value>
+  </data>
+  <data name="ConflictCurrentRevisionAndFileObjectName" xml:space="preserve">
+    <value>当前修订版本和文件对象</value>
+  </data>
+  <data name="ConflictCurrentSegment" xml:space="preserve">
+    <value>当前</value>
+  </data>
+  <data name="ConflictCurrentTab" xml:space="preserve">
+    <value>当前</value>
+  </data>
+  <data name="ConflictCurrentTip" xml:space="preserve">
+    <value>“{branch}”上的版本</value>
+  </data>
+  <data name="ConflictCurrentTipNoBranch" xml:space="preserve">
+    <value>当前检出分支上的版本</value>
+  </data>
+  <data name="ConflictCurrentVersionName" xml:space="preserve">
+    <value>当前版本</value>
+  </data>
+  <data name="ConflictDeleteConfirm" xml:space="preserve">
+    <value>删除文件</value>
+  </data>
+  <data name="ConflictDeleteDetail" xml:space="preserve">
+    <value>将从工作区移除此文件，并将删除操作标记为解决结果。</value>
+  </data>
+  <data name="ConflictDeleteFileButton" xml:space="preserve">
+    <value>删除文件…</value>
+  </data>
+  <data name="ConflictDeleteHeading" xml:space="preserve">
+    <value>要删除“{name}”吗？</value>
+  </data>
+  <data name="ConflictDeleteNotice" xml:space="preserve">
+    <value>两个版本都会保留在仓库的历史记录中。</value>
+  </data>
+  <data name="ConflictIncomingDeleted" xml:space="preserve">
+    <value>此文件在传入版本中已被删除。</value>
+  </data>
+  <data name="ConflictIncomingIdentity" xml:space="preserve">
+    <value>修订版本：{revision}
+文件对象，阶段 3：{fileObject}</value>
+  </data>
+  <data name="ConflictIncomingName" xml:space="preserve">
+    <value>传入</value>
+  </data>
+  <data name="ConflictIncomingRebaseTip" xml:space="preserve">
+    <value>正在重放的提交</value>
+  </data>
+  <data name="ConflictIncomingRevisionAndFileObjectName" xml:space="preserve">
+    <value>传入修订版本和文件对象</value>
+  </data>
+  <data name="ConflictIncomingSegment" xml:space="preserve">
+    <value>传入</value>
+  </data>
+  <data name="ConflictIncomingTab" xml:space="preserve">
+    <value>传入</value>
+  </data>
+  <data name="ConflictIncomingTip" xml:space="preserve">
+    <value>冲突另一侧的版本</value>
+  </data>
+  <data name="ConflictIncomingVersionName" xml:space="preserve">
+    <value>传入版本</value>
+  </data>
+  <data name="ConflictKeepCurrentButton" xml:space="preserve">
+    <value>保留当前</value>
+  </data>
+  <data name="ConflictKeepIncomingButton" xml:space="preserve">
+    <value>保留传入</value>
+  </data>
+  <data name="ConflictNoIncomingCommit" xml:space="preserve">
+    <value>未关联到已知的传入提交</value>
+  </data>
+  <data name="ConflictNotAvailable" xml:space="preserve">
+    <value>不可用</value>
+  </data>
+  <data name="ConflictObjectAbsent" xml:space="preserve">
+    <value>不存在</value>
+  </data>
+  <data name="ConflictResolveConflictTitle" xml:space="preserve">
+    <value>解决冲突</value>
+  </data>
+  <data name="ConflictResolvedFileContentName" xml:space="preserve">
+    <value>已解决的文件内容</value>
+  </data>
+  <data name="ConflictResultName" xml:space="preserve">
+    <value>结果</value>
+  </data>
+  <data name="ConflictResultSegment" xml:space="preserve">
+    <value>结果</value>
+  </data>
+  <data name="ConflictResultTab" xml:space="preserve">
+    <value>结果</value>
+  </data>
+  <data name="ConflictSaveAndMarkResolvedButton" xml:space="preserve">
+    <value>保存并标记为已解决</value>
+  </data>
+  <data name="ConflictTheFileAsItWasWhereTooltip" xml:space="preserve">
+    <value>双方分支分叉时该文件的原始内容</value>
+  </data>
+  <data name="CreateBranchAction" xml:space="preserve">
+    <value>创建分支</value>
+  </data>
+  <data name="CreateBranchFormDetail" xml:space="preserve">
+    <value>在所选修订版本处创建分支，并可选择是否检出。</value>
+  </data>
+  <data name="CreateBranchFormTitle" xml:space="preserve">
+    <value>在修订版本处创建分支</value>
+  </data>
+  <data name="CreateRepositoryConnectionDetail" xml:space="preserve">
+    <value>连接：{name}</value>
+  </data>
+  <data name="CredentialGitPasswordOrAccessTokenName" xml:space="preserve">
+    <value>Git 密码或访问令牌</value>
+  </data>
+  <data name="CredentialGitUsernameName" xml:space="preserve">
+    <value>Git 用户名</value>
+  </data>
+  <data name="CredentialPasswordEmpty" xml:space="preserve">
+    <value>请输入密码或令牌。</value>
+  </data>
+  <data name="CredentialPasswordLineBreak" xml:space="preserve">
+    <value>请输入不包含换行符的密码或令牌。</value>
+  </data>
+  <data name="CredentialPasswordOrAccessTokenLabel" xml:space="preserve">
+    <value>密码或访问令牌</value>
+  </data>
+  <data name="CredentialRejectedSubtitle" xml:space="preserve">
+    <value>为 {host} 保存的凭据无效。请输入用户名及密码或访问令牌以重试。</value>
+  </data>
+  <data name="CredentialSignInButton" xml:space="preserve">
+    <value>登录</value>
+  </data>
+  <data name="CredentialSignInToGitTitle" xml:space="preserve">
+    <value>登录到 Git</value>
+  </data>
+  <data name="CredentialSubtitle" xml:space="preserve">
+    <value>请输入 {host} 的用户名及密码或个人访问令牌以继续。</value>
+  </data>
+  <data name="CredentialUsernameEmpty" xml:space="preserve">
+    <value>请输入用户名。</value>
+  </data>
+  <data name="CredentialUsernameLineBreak" xml:space="preserve">
+    <value>请输入不包含换行符的用户名。</value>
+  </data>
+  <data name="CurrentRevisionField" xml:space="preserve">
+    <value>当前修订版本</value>
+  </data>
+  <data name="CustomCommandArgumentsField" xml:space="preserve">
+    <value>参数（每行一个）</value>
+  </data>
+  <data name="CustomCommandDeleteAction" xml:space="preserve">
+    <value>删除命令</value>
+  </data>
+  <data name="CustomCommandDeleteChoice" xml:space="preserve">
+    <value>删除已保存的命令</value>
+  </data>
+  <data name="CustomCommandExecutableField" xml:space="preserve">
+    <value>可执行文件</value>
+  </data>
+  <data name="CustomCommandField" xml:space="preserve">
+    <value>命令</value>
+  </data>
+  <data name="CustomCommandFormDetail" xml:space="preserve">
+    <value>连接：{name}。仓库：{path}。每个参数占一行。占位符：'{repository}'、'{path}'、'{revision}'。直接在仓库文件夹中运行，请在运行前仔细核查。</value>
+  </data>
+  <data name="CustomCommandFormTitle" xml:space="preserve">
+    <value>运行仓库命令</value>
+  </data>
+  <data name="CustomCommandNewChoice" xml:space="preserve">
+    <value>新建命令</value>
+  </data>
+  <data name="CustomCommandOutputTitle" xml:space="preserve">
+    <value>仓库命令输出</value>
+  </data>
+  <data name="CustomCommandPickAction" xml:space="preserve">
+    <value>继续…</value>
+  </data>
+  <data name="CustomCommandPickDetail" xml:space="preserve">
+    <value>选择已保存的命令或配置新命令。</value>
+  </data>
+  <data name="CustomCommandPickTitle" xml:space="preserve">
+    <value>仓库命令</value>
+  </data>
+  <data name="CustomCommandRunAction" xml:space="preserve">
+    <value>运行</value>
+  </data>
+  <data name="CustomCommandRunChoice" xml:space="preserve">
+    <value>运行</value>
+  </data>
+  <data name="CustomCommandSaveAsField" xml:space="preserve">
+    <value>另存为（可选）</value>
+  </data>
+  <data name="CustomCommandSaveChoice" xml:space="preserve">
+    <value>保存但不运行</value>
+  </data>
+  <data name="CustomCommandWhenDoneField" xml:space="preserve">
+    <value>完成后</value>
+  </data>
+  <data name="DiffAddedLineSummary" xml:space="preserve">
+    <value>新增行 {line}：{text}</value>
+  </data>
+  <data name="DiffBinaryFileDetail" xml:space="preserve">
+    <value>此更改不支持逐行比较。</value>
+  </data>
+  <data name="DiffBinaryFileTitle" xml:space="preserve">
+    <value>二进制文件</value>
+  </data>
+  <data name="DiffContextLineSummary" xml:space="preserve">
+    <value>上下文，旧行 {oldLine}，新行 {newLine}：{text}</value>
+  </data>
+  <data name="DiffDiffLinesName" xml:space="preserve">
+    <value>差异行</value>
+  </data>
+  <data name="DiffDiscardLinesConfirm" xml:space="preserve">
+    <value>放弃所选内容</value>
+  </data>
+  <data name="DiffDiscardLinesDetail" xml:space="preserve">
+    <value>“{name}”中所选的编辑将恢复为上次暂存或提交的内容。</value>
+  </data>
+  <data name="DiffDiscardLinesDetailNoName" xml:space="preserve">
+    <value>此文件中所选的编辑将恢复为上次暂存或提交的内容。</value>
+  </data>
+  <data name="DiffDiscardLinesHeading" xml:space="preserve">
+    <value>要放弃所选行吗？</value>
+  </data>
+  <data name="DiffDiscardLinesNotice" xml:space="preserve">
+    <value>此操作无法撤销。</value>
+  </data>
+  <data name="DiffDiscardSelectionButton" xml:space="preserve">
+    <value>放弃所选内容…</value>
+  </data>
+  <data name="DiffFindInDiffName" xml:space="preserve">
+    <value>在差异中查找</value>
+  </data>
+  <data name="DiffFindInDiffWatermark" xml:space="preserve">
+    <value>在差异中查找</value>
+  </data>
+  <data name="DiffHighlightWordChangesMenu" xml:space="preserve">
+    <value>高亮显示词内更改</value>
+  </data>
+  <data name="DiffHowTheComparisonIsDrawnTooltip" xml:space="preserve">
+    <value>差异对比的显示方式</value>
+  </data>
+  <data name="DiffHunkHeaderSummary" xml:space="preserve">
+    <value>差异块标头：{text}</value>
+  </data>
+  <data name="DiffHunkSummary" xml:space="preserve">
+    <value>差异块 {number, number}：{text}</value>
+  </data>
+  <data name="DiffIgnoreWhitespaceChangesName" xml:space="preserve">
+    <value>忽略空白字符更改</value>
+  </data>
+  <data name="DiffIgnoreWhitespaceChangesTooltip" xml:space="preserve">
+    <value>忽略空白字符更改</value>
+  </data>
+  <data name="DiffNextChangeName" xml:space="preserve">
+    <value>下一处更改</value>
+  </data>
+  <data name="DiffNextFileName" xml:space="preserve">
+    <value>下一个文件</value>
+  </data>
+  <data name="DiffNextMatchName" xml:space="preserve">
+    <value>下一个匹配项</value>
+  </data>
+  <data name="DiffNoDiffSelectedBody" xml:space="preserve">
+    <value>请选择一项更改以比较其版本。</value>
+  </data>
+  <data name="DiffNoDiffSelectedHeading" xml:space="preserve">
+    <value>未选择差异</value>
+  </data>
+  <data name="DiffPreviousChangeName" xml:space="preserve">
+    <value>上一处更改</value>
+  </data>
+  <data name="DiffPreviousFileName" xml:space="preserve">
+    <value>上一个文件</value>
+  </data>
+  <data name="DiffPreviousMatchName" xml:space="preserve">
+    <value>上一个匹配项</value>
+  </data>
+  <data name="DiffReadingDiffHeading" xml:space="preserve">
+    <value>正在读取差异…</value>
+  </data>
+  <data name="DiffRemovedLineSummary" xml:space="preserve">
+    <value>删除行 {line}：{text}</value>
+  </data>
+  <data name="DiffShowInvisibleCharactersMenu" xml:space="preserve">
+    <value>显示不可见字符</value>
+  </data>
+  <data name="DiffShowWholeFileMenu" xml:space="preserve">
+    <value>显示完整文件</value>
+  </data>
+  <data name="DiffSideAddedNewLine" xml:space="preserve">
+    <value>新增行 {line}：{text}</value>
+  </data>
+  <data name="DiffSideBySideComparisonName" xml:space="preserve">
+    <value>并排比较</value>
+  </data>
+  <data name="DiffSideBySideComparisonTooltip" xml:space="preserve">
+    <value>并排比较</value>
+  </data>
+  <data name="DiffSideBySideDiffLinesName" xml:space="preserve">
+    <value>并排差异行</value>
+  </data>
+  <data name="DiffSideContextNewLine" xml:space="preserve">
+    <value>上下文新行 {line}：{text}</value>
+  </data>
+  <data name="DiffSideContextOldLine" xml:space="preserve">
+    <value>上下文旧行 {line}：{text}</value>
+  </data>
+  <data name="DiffSideRemovedOldLine" xml:space="preserve">
+    <value>删除旧行 {line}：{text}</value>
+  </data>
+  <data name="DiffStageSelectionButton" xml:space="preserve">
+    <value>暂存所选内容</value>
+  </data>
+  <data name="DiffTruncatedChip" xml:space="preserve">
+    <value>已截断</value>
+  </data>
+  <data name="DiffUnstageSelectionButton" xml:space="preserve">
+    <value>取消暂存所选内容</value>
+  </data>
+  <data name="DiffViewLabel" xml:space="preserve">
+    <value>视图</value>
+  </data>
+  <data name="DiffViewName" xml:space="preserve">
+    <value>视图</value>
+  </data>
+  <data name="DiffWrapLinesMenu" xml:space="preserve">
+    <value>自动换行</value>
+  </data>
+  <data name="DiscardChangesButton" xml:space="preserve">
+    <value>{count, plural, other {放弃更改}}</value>
+  </data>
+  <data name="DiscardChangesDetail" xml:space="preserve">
+    <value>{count, plural, other {“{path}”及另外 {more, number} 个文件将恢复为上次暂存或提交的内容；未跟踪的文件将被删除。}}</value>
+  </data>
+  <data name="DiscardChangesHeading" xml:space="preserve">
+    <value>{count, plural, other {要放弃 # 项更改吗？}}</value>
+  </data>
+  <data name="DraftRestoreFailed" xml:space="preserve">
+    <value>Asura 无法恢复您正在编写的提交信息。</value>
+  </data>
+  <data name="DraftSaveFailed" xml:space="preserve">
+    <value>您的提交信息仍保留在此面板中，但 Asura 无法保存其副本。请在关闭面板前提交或复制它。</value>
+  </data>
+  <data name="EditRemoteTitle" xml:space="preserve">
+    <value>编辑远程仓库</value>
+  </data>
+  <data name="ExecutableEmpty" xml:space="preserve">
+    <value>请输入命令名称（例如 git）或完整路径。</value>
+  </data>
+  <data name="ExecutableHyphen" xml:space="preserve">
+    <value>请输入命令名称或路径，且不能以连字符开头。</value>
+  </data>
+  <data name="ExecutableLineBreak" xml:space="preserve">
+    <value>请在一行内输入命令名称或路径。</value>
+  </data>
+  <data name="FetchPruneOption" xml:space="preserve">
+    <value>清理已删除的远程分支</value>
+  </data>
+  <data name="FileHistoryAction" xml:space="preserve">
+    <value>显示历史记录</value>
+  </data>
+  <data name="FileHistoryBinary" xml:space="preserve">
+    <value>二进制文件。请使用图像比较或保存此修订版本。</value>
+  </data>
+  <data name="FileHistoryBlameName" xml:space="preserve">
+    <value>追溯</value>
+  </data>
+  <data name="FileHistoryBlameSegment" xml:space="preserve">
+    <value>追溯</value>
+  </data>
+  <data name="FileHistoryBlameTab" xml:space="preserve">
+    <value>追溯</value>
+  </data>
+  <data name="FileHistoryChangesName" xml:space="preserve">
+    <value>更改</value>
+  </data>
+  <data name="FileHistoryChangesSegment" xml:space="preserve">
+    <value>更改</value>
+  </data>
+  <data name="FileHistoryChangesTab" xml:space="preserve">
+    <value>更改</value>
+  </data>
+  <data name="FileHistoryCopyPatchButton" xml:space="preserve">
+    <value>复制补丁</value>
+  </data>
+  <data name="FileHistoryFileHistoryTitle" xml:space="preserve">
+    <value>文件历史记录</value>
+  </data>
+  <data name="FileHistoryFileName" xml:space="preserve">
+    <value>文件</value>
+  </data>
+  <data name="FileHistoryFileRevisionsName" xml:space="preserve">
+    <value>文件修订版本</value>
+  </data>
+  <data name="FileHistoryFileSegment" xml:space="preserve">
+    <value>文件</value>
+  </data>
+  <data name="FileHistoryFileTab" xml:space="preserve">
+    <value>文件</value>
+  </data>
+  <data name="FileHistoryFolder" xml:space="preserve">
+    <value>文件夹历史记录。在 Git 文件树中选择一个文件以查看其记录的内容或追溯信息。</value>
+  </data>
+  <data name="FileHistoryFormDetail" xml:space="preserve">
+    <value>跨重命名跟踪单个已跟踪文件的历史。</value>
+  </data>
+  <data name="FileHistoryFormTitle" xml:space="preserve">
+    <value>文件历史记录</value>
+  </data>
+  <data name="FileHistoryHistoryOfSelectedLinesButton" xml:space="preserve">
+    <value>所选行的历史记录…</value>
+  </data>
+  <data name="FileHistoryLineAttributionName" xml:space="preserve">
+    <value>行归属</value>
+  </data>
+  <data name="FileHistoryLoadMoreRevisionsButton" xml:space="preserve">
+    <value>加载更多修订版本</value>
+  </data>
+  <data name="FileHistoryOpenResponsibleCommitName" xml:space="preserve">
+    <value>打开对应提交</value>
+  </data>
+  <data name="FileHistoryRevisionViewName" xml:space="preserve">
+    <value>修订版本视图</value>
+  </data>
+  <data name="FileHistorySaveRevisionButton" xml:space="preserve">
+    <value>保存修订版本…</value>
+  </data>
+  <data name="FileHistoryShowCommitInPanelButton" xml:space="preserve">
+    <value>在面板中显示提交</value>
+  </data>
+  <data name="FileHistoryStartingRevisionName" xml:space="preserve">
+    <value>文件历史记录起始修订版本</value>
+  </data>
+  <data name="FileHistorySubtitle" xml:space="preserve">
+    <value>跟踪修订版本、比较更改，并将代码行追溯到对应的提交。</value>
+  </data>
+  <data name="FilePathField" xml:space="preserve">
+    <value>文件路径</value>
+  </data>
+  <data name="FirstLineField" xml:space="preserve">
+    <value>起始行</value>
+  </data>
+  <data name="FolderPickerChooseButton" xml:space="preserve">
+    <value>选择</value>
+  </data>
+  <data name="FolderSummaryCollapsed" xml:space="preserve">
+    <value>文件夹 {path}，已折叠</value>
+  </data>
+  <data name="FolderSummaryExpanded" xml:space="preserve">
+    <value>文件夹 {path}，已展开</value>
+  </data>
+  <data name="ForcePushConfirm" xml:space="preserve">
+    <value>强制推送</value>
+  </data>
+  <data name="ForcePushDetail" xml:space="preserve">
+    <value>{source} 将替换远程分支。远程分支上未包含其中的提交将从该分支中丢弃。</value>
+  </data>
+  <data name="ForcePushEllipsisAction" xml:space="preserve">
+    <value>强制推送…</value>
+  </data>
+  <data name="ForcePushExpectedNotice" xml:space="preserve">
+    <value>预期远程修订版本：{sha}。如果该修订版本发生变化，Git 将拒绝此次推送。</value>
+  </data>
+  <data name="ForcePushHeading" xml:space="preserve">
+    <value>要强制推送到“{remote}/{branch}”吗？</value>
+  </data>
+  <data name="ForcePushNeedsDestination" xml:space="preserve">
+    <value>带租约的强制推送（Force with lease）需要指定目标分支，以便您核查预期的远程修订版本。</value>
+  </data>
+  <data name="ForcePushNewBranchNotice" xml:space="preserve">
+    <value>远程尚不存在此分支。如果在此之前该分支出现，Git 将拒绝此次推送。</value>
+  </data>
+  <data name="GitFlowActionContinue" xml:space="preserve">
+    <value>继续</value>
+  </data>
+  <data name="GitFlowActionDiscardFinish" xml:space="preserve">
+    <value>放弃结束</value>
+  </data>
+  <data name="GitFlowActionFinish" xml:space="preserve">
+    <value>结束</value>
+  </data>
+  <data name="GitFlowActionHeading" xml:space="preserve">
+    <value>{action, select, Initialize {要初始化 {topic} 吗？} Start {要开始 {topic} 吗？} Finish {要结束 {topic} 吗？} Publish {要发布 {topic} 吗？} CancelFinish {要放弃 {topic} 的结束操作吗？} other {要继续 {topic} 吗？}}</value>
+  </data>
+  <data name="GitFlowActionInitialize" xml:space="preserve">
+    <value>初始化</value>
+  </data>
+  <data name="GitFlowActionPublish" xml:space="preserve">
+    <value>发布</value>
+  </data>
+  <data name="GitFlowActionStart" xml:space="preserve">
+    <value>开始</value>
+  </data>
+  <data name="GitFlowBranchKindField" xml:space="preserve">
+    <value>分支类型</value>
+  </data>
+  <data name="GitFlowCompletedSteps" xml:space="preserve">
+    <value>{total, plural, other {已完成 {completed, number} / # 个步骤。}}</value>
+  </data>
+  <data name="GitFlowDevelopBranchField" xml:space="preserve">
+    <value>开发分支</value>
+  </data>
+  <data name="GitFlowDiscardPendingHeading" xml:space="preserve">
+    <value>{kind, select, Feature {要放弃功能分支“{name}”待完成的结束操作吗？} Release {要放弃发布分支“{name}”待完成的结束操作吗？} Hotfix {要放弃热修复分支“{name}”待完成的结束操作吗？} other {要放弃分支“{name}”待完成的结束操作吗？}}</value>
+  </data>
+  <data name="GitFlowDiscardPendingNotice" xml:space="preserve">
+    <value>这将放弃已保存的结束计划。已完成的合并和标签将保留。请单独中止任何正在进行的 Git 操作。</value>
+  </data>
+  <data name="GitFlowDiscardPlanConfirm" xml:space="preserve">
+    <value>放弃计划</value>
+  </data>
+  <data name="GitFlowFeaturePrefixField" xml:space="preserve">
+    <value>功能分支前缀</value>
+  </data>
+  <data name="GitFlowFormDetail" xml:space="preserve">
+    <value>结束操作会将功能分支合并到 develop。结束发布或热修复分支时，还会合并到 main 并创建版本标签。任一步骤失败时都会停止；请先解决冲突再继续。</value>
+  </data>
+  <data name="GitFlowFormTitle" xml:space="preserve">
+    <value>{action, select, Initialize {Git Flow · 初始化} Start {Git Flow · 开始} Finish {Git Flow · 结束} Publish {Git Flow · 发布} CancelFinish {Git Flow · 放弃结束} other {Git Flow · 继续}}</value>
+  </data>
+  <data name="GitFlowHotfixPrefixField" xml:space="preserve">
+    <value>热修复分支前缀</value>
+  </data>
+  <data name="GitFlowKindFeature" xml:space="preserve">
+    <value>功能</value>
+  </data>
+  <data name="GitFlowKindHotfix" xml:space="preserve">
+    <value>热修复</value>
+  </data>
+  <data name="GitFlowKindRelease" xml:space="preserve">
+    <value>发布</value>
+  </data>
+  <data name="GitFlowMainBranchField" xml:space="preserve">
+    <value>主分支</value>
+  </data>
+  <data name="GitFlowNameField" xml:space="preserve">
+    <value>名称 / 版本</value>
+  </data>
+  <data name="GitFlowPendingLabel" xml:space="preserve">
+    <value>{kind, select, Feature {Git Flow 结束 · Feature {name} · 已完成 {completed}/{total} 步} Release {Git Flow 结束 · Release {name} · 已完成 {completed}/{total} 步} Hotfix {Git Flow 结束 · Hotfix {name} · 已完成 {completed}/{total} 步} other {Git Flow 结束 · {identifier} {name} · 已完成 {completed}/{total} 步}}</value>
+  </data>
+  <data name="GitFlowPendingReadFailed" xml:space="preserve">
+    <value>无法读取 Git Flow 结束操作</value>
+  </data>
+  <data name="GitFlowPreviewNotice" xml:space="preserve">
+    <value>仓库：{path}
+Git Flow 会在失败时停止。请先解决冲突并继续正在进行的合并，然后再恢复此已保存的计划。</value>
+  </data>
+  <data name="GitFlowReleasePrefixField" xml:space="preserve">
+    <value>发布分支前缀</value>
+  </data>
+  <data name="GitFlowRemoteField" xml:space="preserve">
+    <value>发布远程仓库</value>
+  </data>
+  <data name="GitFlowResumeFinishConfirm" xml:space="preserve">
+    <value>恢复结束操作</value>
+  </data>
+  <data name="GitFlowResumeHeading" xml:space="preserve">
+    <value>{kind, select, Feature {要恢复结束功能分支“{name}”吗？} Release {要恢复结束发布分支“{name}”吗？} Hotfix {要恢复结束热修复分支“{name}”吗？} other {要恢复结束分支“{name}”吗？}}</value>
+  </data>
+  <data name="GitFlowReviewAction" xml:space="preserve">
+    <value>检查步骤…</value>
+  </data>
+  <data name="GitFlowReviewedSource" xml:space="preserve">
+    <value>已核查源提交：{revision}</value>
+  </data>
+  <data name="GitFlowStepCheckOut" xml:space="preserve">
+    <value>检出 {branch}</value>
+  </data>
+  <data name="GitFlowStepCompleted" xml:space="preserve">
+    <value>已完成 · {step}</value>
+  </data>
+  <data name="GitFlowStepConfigure" xml:space="preserve">
+    <value>配置 Git Flow：主分支 {main}，开发分支 {develop}</value>
+  </data>
+  <data name="GitFlowStepCreateDevelop" xml:space="preserve">
+    <value>如果 {develop} 不存在，则从 {main} 创建</value>
+  </data>
+  <data name="GitFlowStepCreateTopic" xml:space="preserve">
+    <value>从 {start} 创建并检出 {topic}</value>
+  </data>
+  <data name="GitFlowStepDeleteBranch" xml:space="preserve">
+    <value>删除本地分支 {topic}</value>
+  </data>
+  <data name="GitFlowStepMerge" xml:space="preserve">
+    <value>使用合并提交将 {topic} 合并到 {branch}</value>
+  </data>
+  <data name="GitFlowStepPublish" xml:space="preserve">
+    <value>将 {topic} 推送到 {remote} 并设置其上游分支</value>
+  </data>
+  <data name="GitFlowStepTag" xml:space="preserve">
+    <value>在已完成的主分支合并处创建附注标签 {name}</value>
+  </data>
+  <data name="GitHostingProviderGitHub" xml:space="preserve">
+    <value>GitHub</value>
+  </data>
+  <data name="GitHostingProviderGitLab" xml:space="preserve">
+    <value>GitLab</value>
+  </data>
+  <data name="GitRebaseActionDrop" xml:space="preserve">
+    <value>丢弃</value>
+  </data>
+  <data name="GitRebaseActionEdit" xml:space="preserve">
+    <value>编辑</value>
+  </data>
+  <data name="GitRebaseActionFixup" xml:space="preserve">
+    <value>修正</value>
+  </data>
+  <data name="GitRebaseActionPick" xml:space="preserve">
+    <value>保留</value>
+  </data>
+  <data name="GitRebaseActionReword" xml:space="preserve">
+    <value>改写</value>
+  </data>
+  <data name="GitRebaseActionSquash" xml:space="preserve">
+    <value>压缩</value>
+  </data>
+  <data name="HistoryActionNotice" xml:space="preserve">
+    <value>此操作将应用于当前检出的分支 {branch}。任何冲突都将保留在面板中供您解决。</value>
+  </data>
+  <data name="HistoryConfirmHeading" xml:space="preserve">
+    <value>{action, select, SoftReset {{count, plural, =1 {要软重置到 {sha} 吗？} other {要软重置 # 个提交吗？}}} MixedReset {{count, plural, =1 {要混合重置到 {sha} 吗？} other {要混合重置 # 个提交吗？}}} HardReset {{count, plural, =1 {要硬重置到 {sha} 吗？} other {要硬重置 # 个提交吗？}}} CherryPick {{count, plural, =1 {要拣选 {sha} 吗？} other {要拣选 # 个提交吗？}}} Checkout {{count, plural, =1 {要检出 {sha} 吗？} other {要检出 # 个提交吗？}}} other {{count, plural, =1 {要还原 {sha} 吗？} other {要还原 # 个提交吗？}}}}</value>
+  </data>
+  <data name="HistoryConfirmVerb" xml:space="preserve">
+    <value>{action, select, SoftReset {软重置} MixedReset {混合重置} HardReset {硬重置} CherryPick {拣选} Checkout {检出} other {还原}}</value>
+  </data>
+  <data name="HostingAccountRemoved" xml:space="preserve">
+    <value>已从 Asura 移除该账号。</value>
+  </data>
+  <data name="HostingCloneRepositoryButton" xml:space="preserve">
+    <value>克隆仓库…</value>
+  </data>
+  <data name="HostingCloneTitle" xml:space="preserve">
+    <value>克隆 {name}</value>
+  </data>
+  <data name="HostingEnterApiAddress" xml:space="preserve">
+    <value>请输入服务提供商的 HTTPS API 基础 URL。</value>
+  </data>
+  <data name="HostingFilterHostingRepositoriesName" xml:space="preserve">
+    <value>筛选托管仓库</value>
+  </data>
+  <data name="HostingFilterRepositoriesWatermark" xml:space="preserve">
+    <value>筛选仓库</value>
+  </data>
+  <data name="HostingHostingAccountName" xml:space="preserve">
+    <value>托管账号</value>
+  </data>
+  <data name="HostingHostingProviderName" xml:space="preserve">
+    <value>托管服务提供商</value>
+  </data>
+  <data name="HostingHostingRepositoriesName" xml:space="preserve">
+    <value>托管仓库</value>
+  </data>
+  <data name="HostingLoadHint" xml:space="preserve">
+    <value>选择“加载仓库”以列出此账号的仓库。</value>
+  </data>
+  <data name="HostingLoadMoreButton" xml:space="preserve">
+    <value>加载更多</value>
+  </data>
+  <data name="HostingLoadRepositoriesButton" xml:space="preserve">
+    <value>加载仓库</value>
+  </data>
+  <data name="HostingLoadStarredHint" xml:space="preserve">
+    <value>选择“加载仓库”以列出此账号已加星标的仓库。</value>
+  </data>
+  <data name="HostingNoMatches" xml:space="preserve">
+    <value>没有与“{filter}”匹配的仓库。</value>
+  </data>
+  <data name="HostingNoRepositories" xml:space="preserve">
+    <value>此账号没有仓库。</value>
+  </data>
+  <data name="HostingNoStarred" xml:space="preserve">
+    <value>此账号还没有已加星标的仓库。</value>
+  </data>
+  <data name="HostingPrivateLabel" xml:space="preserve">
+    <value>私有</value>
+  </data>
+  <data name="HostingProviderAPIBaseURLName" xml:space="preserve">
+    <value>服务提供商 API 基础 URL</value>
+  </data>
+  <data name="HostingRemoveAccountButton" xml:space="preserve">
+    <value>移除账号…</value>
+  </data>
+  <data name="HostingRemoveAccountConfirm" xml:space="preserve">
+    <value>移除账号</value>
+  </data>
+  <data name="HostingRemoveAccountDetail" xml:space="preserve">
+    <value>Asura 将清除此 {provider} 账号，并从 {store} 中删除其令牌。</value>
+  </data>
+  <data name="HostingRemoveAccountHeading" xml:space="preserve">
+    <value>要从 Asura 中移除“{username}”吗？</value>
+  </data>
+  <data name="HostingRemoveAccountNotice" xml:space="preserve">
+    <value>托管平台上的账号不会受到影响。重新登录即可将其加回。</value>
+  </data>
+  <data name="HostingRepositoriesMoreAvailable" xml:space="preserve">
+    <value>{repositories} · 还有更多</value>
+  </data>
+  <data name="HostingRequestCanceled" xml:space="preserve">
+    <value>仓库请求已取消或超时。</value>
+  </data>
+  <data name="HostingSavedHostingAccountWatermark" xml:space="preserve">
+    <value>已保存的托管账号</value>
+  </data>
+  <data name="HostingSignInButton" xml:space="preserve">
+    <value>登录…</value>
+  </data>
+  <data name="HostingSignInHint" xml:space="preserve">
+    <value>请登录托管账号以列出其仓库。</value>
+  </data>
+  <data name="HostingStarredOnlyOption" xml:space="preserve">
+    <value>仅已加星标</value>
+  </data>
+  <data name="HostingSubtitle" xml:space="preserve">
+    <value>浏览您账号中的仓库和已加星标的项目。凭据保存在 {store} 中，请求将使用当前连接的网络路由。</value>
+  </data>
+  <data name="HostingTitle" xml:space="preserve">
+    <value>托管账号与仓库</value>
+  </data>
+  <data name="IdentityFormDetail" xml:space="preserve">
+    <value>以下是当前生效的 Git 设置（包含全局值）。仓库覆盖设置仅应用于此仓库。如果签名失败，您的提交信息将会保留。</value>
+  </data>
+  <data name="IdentityFormTitle" xml:space="preserve">
+    <value>仓库身份与签名</value>
+  </data>
+  <data name="IdentityInheritGlobal" xml:space="preserve">
+    <value>继承全局设置</value>
+  </data>
+  <data name="IdentityRepositoryOverrides" xml:space="preserve">
+    <value>仓库覆盖设置</value>
+  </data>
+  <data name="IdentitySourceField" xml:space="preserve">
+    <value>设置来源</value>
+  </data>
+  <data name="IgnoreFilesAction" xml:space="preserve">
+    <value>添加到 .gitignore</value>
+  </data>
+  <data name="IgnoreFilesFormDetail" xml:space="preserve">
+    <value>将此模式追加到 .gitignore。已被跟踪的文件仍会保持跟踪状态。</value>
+  </data>
+  <data name="IgnoreFilesFormTitle" xml:space="preserve">
+    <value>忽略工作文件</value>
+  </data>
+  <data name="IgnorePatternField" xml:space="preserve">
+    <value>忽略模式</value>
+  </data>
+  <data name="ImageDiffChangedPixels" xml:space="preserve">
+    <value>所显示预览中发生变化的像素（含透明度）</value>
+  </data>
+  <data name="ImageDiffComparing" xml:space="preserve">
+    <value>正在比较预览像素…</value>
+  </data>
+  <data name="ImageDiffComparisonUnavailable" xml:space="preserve">
+    <value>像素比较要求两张图像尺寸一致，且总像素不超过 400 万。</value>
+  </data>
+  <data name="ImageDiffDescription" xml:space="preserve">
+    <value>{width} × {height}，{bytes, plural, other {# 字节}} · {format}</value>
+  </data>
+  <data name="ImageDiffDownloadLFSObjectsButton" xml:space="preserve">
+    <value>下载 LFS 对象</value>
+  </data>
+  <data name="ImageDiffFormatFallback" xml:space="preserve">
+    <value>图像</value>
+  </data>
+  <data name="ImageDiffImageComparisonModeName" xml:space="preserve">
+    <value>图像比较模式</value>
+  </data>
+  <data name="ImageDiffImageOverlayOpacityName" xml:space="preserve">
+    <value>图像叠加不透明度</value>
+  </data>
+  <data name="ImageDiffImageZoomName" xml:space="preserve">
+    <value>图像缩放</value>
+  </data>
+  <data name="ImageDiffInfo" xml:space="preserve">
+    <value>更改前：{before} · 更改后：{after}</value>
+  </data>
+  <data name="ImageDiffLfsPointer" xml:space="preserve">
+    <value>位于 Git LFS 中，尚未下载</value>
+  </data>
+  <data name="ImageDiffModeOnionSkin" xml:space="preserve">
+    <value>洋葱皮</value>
+  </data>
+  <data name="ImageDiffModePixelDifference" xml:space="preserve">
+    <value>像素差异</value>
+  </data>
+  <data name="ImageDiffModeSideBySide" xml:space="preserve">
+    <value>并排对比</value>
+  </data>
+  <data name="ImageDiffModeSwipe" xml:space="preserve">
+    <value>卷帘对比</value>
+  </data>
+  <data name="ImageDiffNoPreview" xml:space="preserve">
+    <value>体积过大无法预览，或非受支持的图像格式</value>
+  </data>
+  <data name="ImageDiffNone" xml:space="preserve">
+    <value>无</value>
+  </data>
+  <data name="ImageDiffUnreadable" xml:space="preserve">
+    <value>无法将此文件作为图像显示。如果它存储在 Git LFS 中，请通过“工具 › Git LFS › 下载检出对象”进行下载。</value>
+  </data>
+  <data name="IncomingRevisionField" xml:space="preserve">
+    <value>传入修订版本</value>
+  </data>
+  <data name="InitAction" xml:space="preserve">
+    <value>初始化</value>
+  </data>
+  <data name="InitChooseFolderTitle" xml:space="preserve">
+    <value>选择要初始化的文件夹</value>
+  </data>
+  <data name="InitFormTitle" xml:space="preserve">
+    <value>初始化仓库</value>
+  </data>
+  <data name="InitialBranchField" xml:space="preserve">
+    <value>初始分支</value>
+  </data>
+  <data name="IssueActionNotStarted" xml:space="preserve">
+    <value>Git 操作未启动</value>
+  </data>
+  <data name="IssueBrowseRepositories" xml:space="preserve">
+    <value>无法浏览仓库</value>
+  </data>
+  <data name="IssueChooseLines" xml:space="preserve">
+    <value>请选择行</value>
+  </data>
+  <data name="IssueCloneCredentialsNotSaved" xml:space="preserve">
+    <value>仓库已克隆，但无法保存凭据</value>
+  </data>
+  <data name="IssueCloneRepository" xml:space="preserve">
+    <value>无法克隆仓库</value>
+  </data>
+  <data name="IssueCommitSavedPushFailed" xml:space="preserve">
+    <value>提交已保存；推送失败</value>
+  </data>
+  <data name="IssueCompareRevisions" xml:space="preserve">
+    <value>无法比较修订版本</value>
+  </data>
+  <data name="IssueCreateRepository" xml:space="preserve">
+    <value>无法创建仓库</value>
+  </data>
+  <data name="IssueDraftStorage" xml:space="preserve">
+    <value>草稿存储不可用</value>
+  </data>
+  <data name="IssueExportStash" xml:space="preserve">
+    <value>无法导出贮藏</value>
+  </data>
+  <data name="IssueFindCommit" xml:space="preserve">
+    <value>无法找到提交</value>
+  </data>
+  <data name="IssueGitUnavailable" xml:space="preserve">
+    <value>Git 不可用</value>
+  </data>
+  <data name="IssueInitializeRepository" xml:space="preserve">
+    <value>无法初始化仓库</value>
+  </data>
+  <data name="IssueInspectStash" xml:space="preserve">
+    <value>无法检查贮藏</value>
+  </data>
+  <data name="IssueOpenRepository" xml:space="preserve">
+    <value>无法打开仓库</value>
+  </data>
+  <data name="IssueOperationCanceled" xml:space="preserve">
+    <value>Git 操作已取消</value>
+  </data>
+  <data name="IssueOperationCanceledDetail" xml:space="preserve">
+    <value>操作已取消。仓库已刷新，请在重试前检查其状态。</value>
+  </data>
+  <data name="IssueOperationFailed" xml:space="preserve">
+    <value>Git 操作失败</value>
+  </data>
+  <data name="IssuePatchIncomplete" xml:space="preserve">
+    <value>补丁不完整</value>
+  </data>
+  <data name="IssuePlanRebase" xml:space="preserve">
+    <value>无法规划变基</value>
+  </data>
+  <data name="IssuePrepareRebase" xml:space="preserve">
+    <value>无法准备变基</value>
+  </data>
+  <data name="IssueReadCommit" xml:space="preserve">
+    <value>无法读取提交</value>
+  </data>
+  <data name="IssueReadConflict" xml:space="preserve">
+    <value>无法读取冲突</value>
+  </data>
+  <data name="IssueReadDiff" xml:space="preserve">
+    <value>无法读取差异</value>
+  </data>
+  <data name="IssueReadFile" xml:space="preserve">
+    <value>无法读取文件</value>
+  </data>
+  <data name="IssueReadGitFlowSettings" xml:space="preserve">
+    <value>无法读取 Git Flow 设置</value>
+  </data>
+  <data name="IssueReadHistory" xml:space="preserve">
+    <value>无法读取历史记录</value>
+  </data>
+  <data name="IssueReadIdentity" xml:space="preserve">
+    <value>无法读取 Git 身份信息</value>
+  </data>
+  <data name="IssueReadOperationState" xml:space="preserve">
+    <value>无法读取操作状态</value>
+  </data>
+  <data name="IssueReadPatch" xml:space="preserve">
+    <value>无法读取补丁</value>
+  </data>
+  <data name="IssueReadRebaseHead" xml:space="preserve">
+    <value>无法读取变基 HEAD</value>
+  </data>
+  <data name="IssueReadRebaseMessage" xml:space="preserve">
+    <value>无法读取变基提交信息</value>
+  </data>
+  <data name="IssueReadRebaseRange" xml:space="preserve">
+    <value>无法读取变基范围</value>
+  </data>
+  <data name="IssueReadReflog" xml:space="preserve">
+    <value>无法读取引用日志</value>
+  </data>
+  <data name="IssueReadStagedChanges" xml:space="preserve">
+    <value>无法读取已暂存的更改</value>
+  </data>
+  <data name="IssueReadStatistics" xml:space="preserve">
+    <value>无法读取统计信息</value>
+  </data>
+  <data name="IssueReadTree" xml:space="preserve">
+    <value>无法读取目录树</value>
+  </data>
+  <data name="IssueRecentRepositories" xml:space="preserve">
+    <value>最近使用的仓库不可用</value>
+  </data>
+  <data name="IssueRepositoryCreationCanceled" xml:space="preserve">
+    <value>仓库创建已取消</value>
+  </data>
+  <data name="IssueSearchHistory" xml:space="preserve">
+    <value>无法搜索历史记录</value>
+  </data>
+  <data name="IssueStagedDiffTooLarge" xml:space="preserve">
+    <value>已暂存的差异过大</value>
+  </data>
+  <data name="IssueStashNoNewFiles" xml:space="preserve">
+    <value>此贮藏没有新文件版本</value>
+  </data>
+  <data name="IssueTrustRepository" xml:space="preserve">
+    <value>无法信任仓库</value>
+  </data>
+  <data name="LastLineField" xml:space="preserve">
+    <value>结束行</value>
+  </data>
+  <data name="LfsChangedFilesSegment" xml:space="preserve">
+    <value>已更改的文件</value>
+  </data>
+  <data name="LfsChangedLFSFilesName" xml:space="preserve">
+    <value>已更改的 LFS 文件</value>
+  </data>
+  <data name="LfsChangedLFSFilesTab" xml:space="preserve">
+    <value>已更改的 LFS 文件</value>
+  </data>
+  <data name="LfsEnterPath" xml:space="preserve">
+    <value>请输入要锁定的文件路径。</value>
+  </data>
+  <data name="LfsFilePathToLockName" xml:space="preserve">
+    <value>要锁定的文件路径</value>
+  </data>
+  <data name="LfsFilePathToLockWatermark" xml:space="preserve">
+    <value>要锁定的文件路径</value>
+  </data>
+  <data name="LfsForceUnlockConfirm" xml:space="preserve">
+    <value>强制解锁</value>
+  </data>
+  <data name="LfsForceUnlockDetail" xml:space="preserve">
+    <value>所有者：{owner}
+锁 ID：{id}
+远程：{remote}</value>
+  </data>
+  <data name="LfsForceUnlockHeading" xml:space="preserve">
+    <value>要强制解锁“{path}”吗？</value>
+  </data>
+  <data name="LfsForceUnlockNotice" xml:space="preserve">
+    <value>即使该锁属于其他账号，此操作也会将其移除，对方在该文件上的工作将不再受保护。</value>
+  </data>
+  <data name="LfsForceUnlockSelectedButton" xml:space="preserve">
+    <value>强制解锁所选项…</value>
+  </data>
+  <data name="LfsLFSRemoteName" xml:space="preserve">
+    <value>LFS 远程</value>
+  </data>
+  <data name="LfsLFSStatusAndPendingUploadsName" xml:space="preserve">
+    <value>LFS 状态与待上传项</value>
+  </data>
+  <data name="LfsLFSViewName" xml:space="preserve">
+    <value>LFS 视图</value>
+  </data>
+  <data name="LfsLockChangeFailed" xml:space="preserve">
+    <value>无法更改锁状态。请刷新后重试。</value>
+  </data>
+  <data name="LfsLockFileButton" xml:space="preserve">
+    <value>锁定文件</value>
+  </data>
+  <data name="LfsLockIdTooltip" xml:space="preserve">
+    <value>锁 ID {id}</value>
+  </data>
+  <data name="LfsLockOther" xml:space="preserve">
+    <value>其他账号的锁</value>
+  </data>
+  <data name="LfsLockOwnerUnknown" xml:space="preserve">
+    <value>所有者未知</value>
+  </data>
+  <data name="LfsLockYours" xml:space="preserve">
+    <value>你的锁</value>
+  </data>
+  <data name="LfsLocksName" xml:space="preserve">
+    <value>锁</value>
+  </data>
+  <data name="LfsLocksSegment" xml:space="preserve">
+    <value>锁</value>
+  </data>
+  <data name="LfsLocksTab" xml:space="preserve">
+    <value>锁</value>
+  </data>
+  <data name="LfsNoLocks" xml:space="preserve">
+    <value>此远程上没有锁。</value>
+  </data>
+  <data name="LfsPendingUploadsAndSummaryName" xml:space="preserve">
+    <value>待上传项与摘要</value>
+  </data>
+  <data name="LfsPendingUploadsAndSummaryTab" xml:space="preserve">
+    <value>待上传项与摘要</value>
+  </data>
+  <data name="LfsSubtitle" xml:space="preserve">
+    <value>锁状态会与远程进行验证。你只能解锁自己账号拥有的文件。</value>
+  </data>
+  <data name="LfsSummarySegment" xml:space="preserve">
+    <value>摘要</value>
+  </data>
+  <data name="LfsTitle" xml:space="preserve">
+    <value>Git LFS</value>
+  </data>
+  <data name="LfsUnlockSelectedButton" xml:space="preserve">
+    <value>解锁所选项</value>
+  </data>
+  <data name="LfsVerifiedLFSLocksName" xml:space="preserve">
+    <value>已验证的 LFS 锁</value>
+  </data>
+  <data name="LineHistoryFormDetail" xml:space="preserve">
+    <value>从所选版本开始追踪 {path} 中的这些行。</value>
+  </data>
+  <data name="LineHistoryFormTitle" xml:space="preserve">
+    <value>行历史</value>
+  </data>
+  <data name="LineNumberTooSmall" xml:space="preserve">
+    <value>请输入大于或等于 1 的行号。</value>
+  </data>
+  <data name="LineRangePathEmpty" xml:space="preserve">
+    <value>请输入仓库中某个文件的路径。</value>
+  </data>
+  <data name="LineRangePathOutside" xml:space="preserve">
+    <value>请输入文件在仓库内的路径，例如 src/app.cs。</value>
+  </data>
+  <data name="LineRangeReversed" xml:space="preserve">
+    <value>请输入大于或等于起始行的结束行号。</value>
+  </data>
+  <data name="LinesNotSelectedDetail" xml:space="preserve">
+    <value>请先选择更改的行或差异块标头。</value>
+  </data>
+  <data name="LocalBranchField" xml:space="preserve">
+    <value>本地分支</value>
+  </data>
+  <data name="LocalConnectionName" xml:space="preserve">
+    <value>本地</value>
+  </data>
+  <data name="MainlineAction" xml:space="preserve">
+    <value>使用父提交</value>
+  </data>
+  <data name="MainlineField" xml:space="preserve">
+    <value>主线父提交</value>
+  </data>
+  <data name="MainlineFormDetail" xml:space="preserve">
+    <value>将相对于每个所选合并提交的此父提交计算更改。父提交 1 对应接收合并的分支。所选提交将按顺序执行，并在遇到冲突时停止。</value>
+  </data>
+  <data name="MainlineFormTitle" xml:space="preserve">
+    <value>选择合并父提交</value>
+  </data>
+  <data name="MainlineRootCommitDetail" xml:space="preserve">
+    <value>根提交与合并提交不能共用主线选择。请单独应用根提交。</value>
+  </data>
+  <data name="MainlineRootCommitTitle" xml:space="preserve">
+    <value>选择其他提交序列</value>
+  </data>
+  <data name="MergeAction" xml:space="preserve">
+    <value>合并</value>
+  </data>
+  <data name="MergeBranchField" xml:space="preserve">
+    <value>要合并的分支</value>
+  </data>
+  <data name="MergeFormDetail" xml:space="preserve">
+    <value>此操作将合并到当前分支并重写工作树。冲突文件将保持冲突标记，直到你解决并提交它们。</value>
+  </data>
+  <data name="MergeFormTitle" xml:space="preserve">
+    <value>合并到“{branch}”</value>
+  </data>
+  <data name="MessageField" xml:space="preserve">
+    <value>信息</value>
+  </data>
+  <data name="NetworkAction" xml:space="preserve">
+    <value>{action, select, Fetch {获取} Pull {拉取} other {推送}}</value>
+  </data>
+  <data name="NetworkFormDetail" xml:space="preserve">
+    <value>仓库：{path}。请在继续前检查源和目标。</value>
+  </data>
+  <data name="NetworkIncludeTagsOption" xml:space="preserve">
+    <value>包含标签</value>
+  </data>
+  <data name="NewBranchDescription" xml:space="preserve">
+    <value>将在 HEAD 处创建并检出该分支。Git 会验证分支名称。</value>
+  </data>
+  <data name="NewBranchNameField" xml:space="preserve">
+    <value>新分支名称（可选）</value>
+  </data>
+  <data name="NewBranchTitle" xml:space="preserve">
+    <value>新建分支</value>
+  </data>
+  <data name="NoLinkedWorktreesDetail" xml:space="preserve">
+    <value>此仓库仅包含主工作树，Git 无法锁定或移除主工作树。请先添加一个工作树。</value>
+  </data>
+  <data name="NoLinkedWorktreesTitle" xml:space="preserve">
+    <value>没有关联的工作树</value>
+  </data>
+  <data name="OpenContextFileMissing" xml:space="preserve">
+    <value>所选文件不在当前工作树中。</value>
+  </data>
+  <data name="OpenContextNoRepository" xml:space="preserve">
+    <value>请先打开一个 Git 仓库，再打开其文件或终端。</value>
+  </data>
+  <data name="OpenRepositoryPickerTitle" xml:space="preserve">
+    <value>打开仓库</value>
+  </data>
+  <data name="OperationInProgress" xml:space="preserve">
+    <value>{kind, select, Normal {Normal 正在进行 · {files}} Merge {Merge 正在进行 · {files}} Rebase {Rebase 正在进行 · {files}} CherryPick {CherryPick 正在进行 · {files}} Revert {Revert 正在进行 · {files}} other {Bisect 正在进行 · {files}}}</value>
+  </data>
+  <data name="OutputGitOperationOutputName" xml:space="preserve">
+    <value>Git 操作输出</value>
+  </data>
+  <data name="OutputSaveButton" xml:space="preserve">
+    <value>保存…</value>
+  </data>
+  <data name="OutputSavePickerTitle" xml:space="preserve">
+    <value>保存 Git 输出</value>
+  </data>
+  <data name="PanelAbortButton" xml:space="preserve">
+    <value>中止…</value>
+  </data>
+  <data name="PanelAccountsAndRepositoriesButton" xml:space="preserve">
+    <value>账号与仓库…</value>
+  </data>
+  <data name="PanelAccountsAndRepositoriesMenu" xml:space="preserve">
+    <value>账号与仓库…</value>
+  </data>
+  <data name="PanelActivityLogMenu" xml:space="preserve">
+    <value>活动日志…</value>
+  </data>
+  <data name="PanelAddIgnorePatternMenu" xml:space="preserve">
+    <value>添加忽略模式…</value>
+  </data>
+  <data name="PanelAddRemoteName" xml:space="preserve">
+    <value>添加远程</value>
+  </data>
+  <data name="PanelAddRemoteTooltip" xml:space="preserve">
+    <value>添加远程…</value>
+  </data>
+  <data name="PanelAddSubmoduleMenu" xml:space="preserve">
+    <value>添加子模块…</value>
+  </data>
+  <data name="PanelAddWorktreeMenu" xml:space="preserve">
+    <value>添加工作树…</value>
+  </data>
+  <data name="PanelAllCommitsLabel" xml:space="preserve">
+    <value>所有提交</value>
+  </data>
+  <data name="PanelAllCommitsName" xml:space="preserve">
+    <value>所有提交</value>
+  </data>
+  <data name="PanelAllCommitsSegment" xml:space="preserve">
+    <value>所有提交</value>
+  </data>
+  <data name="PanelAmendOption" xml:space="preserve">
+    <value>修补提交</value>
+  </data>
+  <data name="PanelApplyPatchMenu" xml:space="preserve">
+    <value>应用补丁…</value>
+  </data>
+  <data name="PanelAuthorLabel" xml:space="preserve">
+    <value>作者</value>
+  </data>
+  <data name="PanelBadButton" xml:space="preserve">
+    <value>有问题</value>
+  </data>
+  <data name="PanelBinaryFileDetail" xml:space="preserve">
+    <value>此文件没有文本预览。</value>
+  </data>
+  <data name="PanelBinaryFileTitle" xml:space="preserve">
+    <value>二进制文件</value>
+  </data>
+  <data name="PanelBranchLabel" xml:space="preserve">
+    <value>分支</value>
+  </data>
+  <data name="PanelBranchMenuTooltip" xml:space="preserve">
+    <value>分支、历史记录和工作树命令</value>
+  </data>
+  <data name="PanelBranchName" xml:space="preserve">
+    <value>分支</value>
+  </data>
+  <data name="PanelBranchesLabel" xml:space="preserve">
+    <value>分支</value>
+  </data>
+  <data name="PanelBranchesName" xml:space="preserve">
+    <value>分支</value>
+  </data>
+  <data name="PanelCancelOperationButton" xml:space="preserve">
+    <value>取消操作</value>
+  </data>
+  <data name="PanelChangesSegment" xml:space="preserve">
+    <value>更改</value>
+  </data>
+  <data name="PanelChooseRepositoryFolderName" xml:space="preserve">
+    <value>选择仓库文件夹</value>
+  </data>
+  <data name="PanelCloneButton" xml:space="preserve">
+    <value>克隆…</value>
+  </data>
+  <data name="PanelCloseGitPanelCloseName" xml:space="preserve">
+    <value>关闭 Git 面板</value>
+  </data>
+  <data name="PanelCommitButton" xml:space="preserve">
+    <value>提交</value>
+  </data>
+  <data name="PanelCommitChangesName" xml:space="preserve">
+    <value>提交更改</value>
+  </data>
+  <data name="PanelCommitDescriptionName" xml:space="preserve">
+    <value>提交描述</value>
+  </data>
+  <data name="PanelCommitDetailViewName" xml:space="preserve">
+    <value>提交详情视图</value>
+  </data>
+  <data name="PanelCommitFileTreeName" xml:space="preserve">
+    <value>提交文件树</value>
+  </data>
+  <data name="PanelCommitHistoryName" xml:space="preserve">
+    <value>提交历史</value>
+  </data>
+  <data name="PanelCommitSegment" xml:space="preserve">
+    <value>提交</value>
+  </data>
+  <data name="PanelCommitSignatureMenu" xml:space="preserve">
+    <value>提交签名…</value>
+  </data>
+  <data name="PanelCommitSubjectName" xml:space="preserve">
+    <value>提交主题</value>
+  </data>
+  <data name="PanelCommitSubjectWatermark" xml:space="preserve">
+    <value>提交主题</value>
+  </data>
+  <data name="PanelCompareRevisionsMenu" xml:space="preserve">
+    <value>比较版本…</value>
+  </data>
+  <data name="PanelCopySelectedPatchMenu" xml:space="preserve">
+    <value>复制所选补丁</value>
+  </data>
+  <data name="PanelCreateTagName" xml:space="preserve">
+    <value>创建标签</value>
+  </data>
+  <data name="PanelCreateTagTooltip" xml:space="preserve">
+    <value>创建标签…</value>
+  </data>
+  <data name="PanelCurrentBranchTooltip" xml:space="preserve">
+    <value>当前分支</value>
+  </data>
+  <data name="PanelDescriptionOptionalWatermark" xml:space="preserve">
+    <value>描述（可选）</value>
+  </data>
+  <data name="PanelDiffToolMenu" xml:space="preserve">
+    <value>差异工具…</value>
+  </data>
+  <data name="PanelDiffToolTooltip" xml:space="preserve">
+    <value>在已配置的差异工具中比较所选项</value>
+  </data>
+  <data name="PanelDiscardPendingFinishMenu" xml:space="preserve">
+    <value>放弃挂起的完成操作…</value>
+  </data>
+  <data name="PanelDiscardPendingPlanButton" xml:space="preserve">
+    <value>放弃挂起的计划…</value>
+  </data>
+  <data name="PanelDiscardSelectedChangesName" xml:space="preserve">
+    <value>放弃所选更改</value>
+  </data>
+  <data name="PanelDiscardSelectedChangesTooltip" xml:space="preserve">
+    <value>放弃所选更改</value>
+  </data>
+  <data name="PanelDownloadCheckoutObjectsMenu" xml:space="preserve">
+    <value>下载检出对象</value>
+  </data>
+  <data name="PanelExpandFolderName" xml:space="preserve">
+    <value>展开文件夹</value>
+  </data>
+  <data name="PanelExportPatchMenu" xml:space="preserve">
+    <value>导出补丁…</value>
+  </data>
+  <data name="PanelFetchMenu" xml:space="preserve">
+    <value>获取…</value>
+  </data>
+  <data name="PanelFetchObjectsMenu" xml:space="preserve">
+    <value>获取对象</value>
+  </data>
+  <data name="PanelFileHistoryAndBlameMenu" xml:space="preserve">
+    <value>文件历史与 Blame…</value>
+  </data>
+  <data name="PanelFileTreeSegment" xml:space="preserve">
+    <value>文件树</value>
+  </data>
+  <data name="PanelFilesMenu" xml:space="preserve">
+    <value>文件</value>
+  </data>
+  <data name="PanelFilterBranchesAndTagsName" xml:space="preserve">
+    <value>筛选分支和标签</value>
+  </data>
+  <data name="PanelFilterBranchesAndTagsWatermark" xml:space="preserve">
+    <value>筛选分支和标签</value>
+  </data>
+  <data name="PanelFinishMenu" xml:space="preserve">
+    <value>完成…</value>
+  </data>
+  <data name="PanelFooterConnection" xml:space="preserve">
+    <value>连接 · {name}</value>
+  </data>
+  <data name="PanelFooterGitUser" xml:space="preserve">
+    <value>· 以 {user} 运行 git</value>
+  </data>
+  <data name="PanelGitFlowMenu" xml:space="preserve">
+    <value>Git Flow</value>
+  </data>
+  <data name="PanelGitLFSMenu" xml:space="preserve">
+    <value>Git LFS</value>
+  </data>
+  <data name="PanelGitPanelName" xml:space="preserve">
+    <value>Git 面板</value>
+  </data>
+  <data name="PanelGitSettingsMenu" xml:space="preserve">
+    <value>Git 设置…</value>
+  </data>
+  <data name="PanelGitSettingsTooltip" xml:space="preserve">
+    <value>所有 Git 面板共享的 Git 设置</value>
+  </data>
+  <data name="PanelGoodButton" xml:space="preserve">
+    <value>正常</value>
+  </data>
+  <data name="PanelInitializeButton" xml:space="preserve">
+    <value>初始化…</value>
+  </data>
+  <data name="PanelInitializeMenu" xml:space="preserve">
+    <value>初始化…</value>
+  </data>
+  <data name="PanelInitializeSubmodulesMenu" xml:space="preserve">
+    <value>初始化子模块…</value>
+  </data>
+  <data name="PanelInteractiveRebaseMenu" xml:space="preserve">
+    <value>交互式变基…</value>
+  </data>
+  <data name="PanelInvestigateMenu" xml:space="preserve">
+    <value>排查</value>
+  </data>
+  <data name="PanelLineHistoryMenu" xml:space="preserve">
+    <value>行历史…</value>
+  </data>
+  <data name="PanelLoadMoreCommitsButton" xml:space="preserve">
+    <value>加载更多提交</value>
+  </data>
+  <data name="PanelLocalChangesLabel" xml:space="preserve">
+    <value>本地更改</value>
+  </data>
+  <data name="PanelLocalChangesName" xml:space="preserve">
+    <value>本地更改</value>
+  </data>
+  <data name="PanelLocalChangesSegment" xml:space="preserve">
+    <value>本地更改</value>
+  </data>
+  <data name="PanelLockFileMenu" xml:space="preserve">
+    <value>锁定文件…</value>
+  </data>
+  <data name="PanelLockWorktreeMenu" xml:space="preserve">
+    <value>锁定工作树…</value>
+  </data>
+  <data name="PanelMeasureStatusReadTimeMenu" xml:space="preserve">
+    <value>测量状态读取耗时…</value>
+  </data>
+  <data name="PanelMergeToolMenu" xml:space="preserve">
+    <value>合并工具…</value>
+  </data>
+  <data name="PanelMergeToolTooltip" xml:space="preserve">
+    <value>在已配置的合并工具中解决所选冲突</value>
+  </data>
+  <data name="PanelNewBranchAtRevisionMenu" xml:space="preserve">
+    <value>在指定版本新建分支…</value>
+  </data>
+  <data name="PanelNextConflictName" xml:space="preserve">
+    <value>下一处冲突</value>
+  </data>
+  <data name="PanelNextConflictTooltip" xml:space="preserve">
+    <value>下一处冲突</value>
+  </data>
+  <data name="PanelNoFileSelectedBody" xml:space="preserve">
+    <value>选择一个文件以查看其在此提交中的内容。</value>
+  </data>
+  <data name="PanelNoFileSelectedHeading" xml:space="preserve">
+    <value>未选择文件</value>
+  </data>
+  <data name="PanelOpenARecentlyUsedRepositoryTooltip" xml:space="preserve">
+    <value>打开最近使用的仓库</value>
+  </data>
+  <data name="PanelOpenARepositoryLabel" xml:space="preserve">
+    <value>打开仓库</value>
+  </data>
+  <data name="PanelOpenCurrentBranchOnHostMenu" xml:space="preserve">
+    <value>在托管平台打开当前分支</value>
+  </data>
+  <data name="PanelOpenInMenu" xml:space="preserve">
+    <value>打开方式</value>
+  </data>
+  <data name="PanelOpenNotificationsMenu" xml:space="preserve">
+    <value>打开通知</value>
+  </data>
+  <data name="PanelOpenPullRequestMenu" xml:space="preserve">
+    <value>发起 Pull Request…</value>
+  </data>
+  <data name="PanelOpenRecentLabel" xml:space="preserve">
+    <value>打开最近使用</value>
+  </data>
+  <data name="PanelOpenRecentName" xml:space="preserve">
+    <value>打开最近使用</value>
+  </data>
+  <data name="PanelOpenRepositoryButton" xml:space="preserve">
+    <value>打开仓库</value>
+  </data>
+  <data name="PanelOpenRepositoryDescription" xml:space="preserve">
+    <value>选择此连接上的仓库文件夹。Asura 将使用该位置安装的 Git。</value>
+  </data>
+  <data name="PanelOpenRepositoryOnHostMenu" xml:space="preserve">
+    <value>在托管平台打开仓库</value>
+  </data>
+  <data name="PanelOpenSelectedCommitOnHostMenu" xml:space="preserve">
+    <value>在托管平台打开所选提交</value>
+  </data>
+  <data name="PanelParentsLabel" xml:space="preserve">
+    <value>父提交</value>
+  </data>
+  <data name="PanelPatchesMenu" xml:space="preserve">
+    <value>补丁</value>
+  </data>
+  <data name="PanelPreviewMergeConflictsMenu" xml:space="preserve">
+    <value>预览合并冲突…</value>
+  </data>
+  <data name="PanelPreviousConflictName" xml:space="preserve">
+    <value>上一处冲突</value>
+  </data>
+  <data name="PanelPreviousConflictTooltip" xml:space="preserve">
+    <value>上一处冲突</value>
+  </data>
+  <data name="PanelPruneStaleRemoteBranchesMenu" xml:space="preserve">
+    <value>清理失效的远程分支…</value>
+  </data>
+  <data name="PanelPublishMenu" xml:space="preserve">
+    <value>发布…</value>
+  </data>
+  <data name="PanelPullMenu" xml:space="preserve">
+    <value>拉取…</value>
+  </data>
+  <data name="PanelPullName" xml:space="preserve">
+    <value>拉取</value>
+  </data>
+  <data name="PanelPullThenPushName" xml:space="preserve">
+    <value>先拉取再推送</value>
+  </data>
+  <data name="PanelPullThenPushTooltip" xml:space="preserve">
+    <value>先拉取再推送</value>
+  </data>
+  <data name="PanelPullTooltip" xml:space="preserve">
+    <value>拉取</value>
+  </data>
+  <data name="PanelPushMenu" xml:space="preserve">
+    <value>推送…</value>
+  </data>
+  <data name="PanelPushName" xml:space="preserve">
+    <value>推送</value>
+  </data>
+  <data name="PanelPushTooltip" xml:space="preserve">
+    <value>推送</value>
+  </data>
+  <data name="PanelReadingFileHeading" xml:space="preserve">
+    <value>正在读取文件…</value>
+  </data>
+  <data name="PanelRecoverFromReflogMenu" xml:space="preserve">
+    <value>从引用日志恢复…</value>
+  </data>
+  <data name="PanelRefreshRepositoryStateName" xml:space="preserve">
+    <value>刷新仓库状态</value>
+  </data>
+  <data name="PanelRefreshRepositoryStateTooltip" xml:space="preserve">
+    <value>刷新仓库状态</value>
+  </data>
+  <data name="PanelRefsLabel" xml:space="preserve">
+    <value>引用</value>
+  </data>
+  <data name="PanelRemoteLabel" xml:space="preserve">
+    <value>远程</value>
+  </data>
+  <data name="PanelRemoteMenuTooltip" xml:space="preserve">
+    <value>远程与托管平台命令</value>
+  </data>
+  <data name="PanelRemoteName" xml:space="preserve">
+    <value>远程</value>
+  </data>
+  <data name="PanelRemotesLabel" xml:space="preserve">
+    <value>远程仓库</value>
+  </data>
+  <data name="PanelRemotesName" xml:space="preserve">
+    <value>远程仓库</value>
+  </data>
+  <data name="PanelRemoveSubmoduleMenu" xml:space="preserve">
+    <value>移除子模块…</value>
+  </data>
+  <data name="PanelRemoveUpstreamMenu" xml:space="preserve">
+    <value>移除上游…</value>
+  </data>
+  <data name="PanelRemoveWorktreeMenu" xml:space="preserve">
+    <value>移除工作树…</value>
+  </data>
+  <data name="PanelRepositoryIdentityAndSigningMenu" xml:space="preserve">
+    <value>仓库身份与签名…</value>
+  </data>
+  <data name="PanelRepositoryMenu" xml:space="preserve">
+    <value>仓库</value>
+  </data>
+  <data name="PanelRepositoryPathLabel" xml:space="preserve">
+    <value>仓库路径</value>
+  </data>
+  <data name="PanelRepositoryPathName" xml:space="preserve">
+    <value>仓库路径</value>
+  </data>
+  <data name="PanelRepositoryPathPlaceholder" xml:space="preserve">
+    <value>/仓库/所在/路径</value>
+  </data>
+  <data name="PanelRepositorySectionName" xml:space="preserve">
+    <value>仓库分区</value>
+  </data>
+  <data name="PanelRepositorySectionsName" xml:space="preserve">
+    <value>仓库分区</value>
+  </data>
+  <data name="PanelRepositoryStatisticsMenu" xml:space="preserve">
+    <value>仓库统计信息…</value>
+  </data>
+  <data name="PanelResetBisectButton" xml:space="preserve">
+    <value>重置二分查找</value>
+  </data>
+  <data name="PanelResizeCommitDetailsName" xml:space="preserve">
+    <value>调整提交详情大小</value>
+  </data>
+  <data name="PanelResizeCommitDiffName" xml:space="preserve">
+    <value>调整提交差异大小</value>
+  </data>
+  <data name="PanelResizeDiffName" xml:space="preserve">
+    <value>调整差异视图大小</value>
+  </data>
+  <data name="PanelResizeRepositorySidebarName" xml:space="preserve">
+    <value>调整仓库侧边栏大小</value>
+  </data>
+  <data name="PanelResolveConflictButton" xml:space="preserve">
+    <value>解决冲突…</value>
+  </data>
+  <data name="PanelRestoreFileFromRevisionMenu" xml:space="preserve">
+    <value>从版本恢复文件…</value>
+  </data>
+  <data name="PanelResumePendingFinishMenu" xml:space="preserve">
+    <value>恢复挂起的完成操作…</value>
+  </data>
+  <data name="PanelReviewAndResumeFinishButton" xml:space="preserve">
+    <value>查看并恢复完成操作…</value>
+  </data>
+  <data name="PanelReviewSelectionWithAgentMenu" xml:space="preserve">
+    <value>使用智能体审查所选内容</value>
+  </data>
+  <data name="PanelRunCustomCommandMenu" xml:space="preserve">
+    <value>运行自定义命令…</value>
+  </data>
+  <data name="PanelSHALabel" xml:space="preserve">
+    <value>SHA</value>
+  </data>
+  <data name="PanelSaveSelectedPatchMenu" xml:space="preserve">
+    <value>保存所选补丁…</value>
+  </data>
+  <data name="PanelSelectedFileMenu" xml:space="preserve">
+    <value>所选文件</value>
+  </data>
+  <data name="PanelSetUpForRepositoryMenu" xml:space="preserve">
+    <value>为仓库配置</value>
+  </data>
+  <data name="PanelSetUpstreamMenu" xml:space="preserve">
+    <value>设置上游…</value>
+  </data>
+  <data name="PanelShowOrHideThisFoldersChangesTooltip" xml:space="preserve">
+    <value>显示或隐藏此文件夹的更改</value>
+  </data>
+  <data name="PanelShowOrHideThisFoldersFilesTooltip" xml:space="preserve">
+    <value>显示或隐藏此文件夹的文件</value>
+  </data>
+  <data name="PanelShowOrHideThisFoldersRefsTooltip" xml:space="preserve">
+    <value>显示或隐藏此文件夹的引用</value>
+  </data>
+  <data name="PanelSkipButton" xml:space="preserve">
+    <value>跳过</value>
+  </data>
+  <data name="PanelSkipCandidateButton" xml:space="preserve">
+    <value>跳过候选提交</value>
+  </data>
+  <data name="PanelStageAllButton" xml:space="preserve">
+    <value>全部暂存</value>
+  </data>
+  <data name="PanelStageAllName" xml:space="preserve">
+    <value>全部暂存</value>
+  </data>
+  <data name="PanelStageButton" xml:space="preserve">
+    <value>暂存</value>
+  </data>
+  <data name="PanelStageEveryUnstagedChangeTooltip" xml:space="preserve">
+    <value>暂存所有未暂存的更改</value>
+  </data>
+  <data name="PanelStageSelectedChangesName" xml:space="preserve">
+    <value>暂存所选更改</value>
+  </data>
+  <data name="PanelStageSelectedChangesTooltip" xml:space="preserve">
+    <value>暂存所选更改</value>
+  </data>
+  <data name="PanelStagedChangesName" xml:space="preserve">
+    <value>已暂存的更改</value>
+  </data>
+  <data name="PanelStagedChangesTreeName" xml:space="preserve">
+    <value>已暂存的更改树</value>
+  </data>
+  <data name="PanelStagedLabel" xml:space="preserve">
+    <value>已暂存</value>
+  </data>
+  <data name="PanelStartBisectMenu" xml:space="preserve">
+    <value>开始二分查找…</value>
+  </data>
+  <data name="PanelStartMenu" xml:space="preserve">
+    <value>开始…</value>
+  </data>
+  <data name="PanelStashSelectedFilesMenu" xml:space="preserve">
+    <value>贮藏所选文件…</value>
+  </data>
+  <data name="PanelStashWorkingChangesName" xml:space="preserve">
+    <value>贮藏工作区更改</value>
+  </data>
+  <data name="PanelStashWorkingChangesTooltip" xml:space="preserve">
+    <value>贮藏工作区更改</value>
+  </data>
+  <data name="PanelStashesLabel" xml:space="preserve">
+    <value>贮藏</value>
+  </data>
+  <data name="PanelStashesName" xml:space="preserve">
+    <value>贮藏</value>
+  </data>
+  <data name="PanelStatusAndLocksMenu" xml:space="preserve">
+    <value>状态与锁…</value>
+  </data>
+  <data name="PanelStatusNoRepository" xml:space="preserve">
+    <value>打开一个仓库</value>
+  </data>
+  <data name="PanelSubmodulesLabel" xml:space="preserve">
+    <value>子模块</value>
+  </data>
+  <data name="PanelSubmodulesMenu" xml:space="preserve">
+    <value>子模块</value>
+  </data>
+  <data name="PanelSubmodulesName" xml:space="preserve">
+    <value>子模块</value>
+  </data>
+  <data name="PanelSyncSubmodulesMenu" xml:space="preserve">
+    <value>同步子模块…</value>
+  </data>
+  <data name="PanelTagsLabel" xml:space="preserve">
+    <value>标签</value>
+  </data>
+  <data name="PanelTagsName" xml:space="preserve">
+    <value>标签</value>
+  </data>
+  <data name="PanelTerminalMenu" xml:space="preserve">
+    <value>终端</value>
+  </data>
+  <data name="PanelToolsLabel" xml:space="preserve">
+    <value>工具</value>
+  </data>
+  <data name="PanelToolsMenuTooltip" xml:space="preserve">
+    <value>检查、补丁与仓库工具</value>
+  </data>
+  <data name="PanelToolsName" xml:space="preserve">
+    <value>工具</value>
+  </data>
+  <data name="PanelTrackPatternMenu" xml:space="preserve">
+    <value>跟踪模式…</value>
+  </data>
+  <data name="PanelTrackingMenu" xml:space="preserve">
+    <value>跟踪</value>
+  </data>
+  <data name="PanelTrustRepositoryButton" xml:space="preserve">
+    <value>信任仓库…</value>
+  </data>
+  <data name="PanelUnlockFileMenu" xml:space="preserve">
+    <value>解锁文件…</value>
+  </data>
+  <data name="PanelUnlockWorktreeMenu" xml:space="preserve">
+    <value>解锁工作树…</value>
+  </data>
+  <data name="PanelUnstageAllButton" xml:space="preserve">
+    <value>全部取消暂存</value>
+  </data>
+  <data name="PanelUnstageAllName" xml:space="preserve">
+    <value>全部取消暂存</value>
+  </data>
+  <data name="PanelUnstageButton" xml:space="preserve">
+    <value>取消暂存</value>
+  </data>
+  <data name="PanelUnstageEveryStagedChangeTooltip" xml:space="preserve">
+    <value>取消暂存所有已暂存的更改</value>
+  </data>
+  <data name="PanelUnstageSelectedChangesName" xml:space="preserve">
+    <value>取消暂存所选更改</value>
+  </data>
+  <data name="PanelUnstageSelectedChangesTooltip" xml:space="preserve">
+    <value>取消暂存所选更改</value>
+  </data>
+  <data name="PanelUnstagedChangesName" xml:space="preserve">
+    <value>未暂存的更改</value>
+  </data>
+  <data name="PanelUnstagedChangesTreeName" xml:space="preserve">
+    <value>未暂存的更改树</value>
+  </data>
+  <data name="PanelUnstagedLabel" xml:space="preserve">
+    <value>未暂存</value>
+  </data>
+  <data name="PanelUntrackPatternMenu" xml:space="preserve">
+    <value>取消跟踪模式…</value>
+  </data>
+  <data name="PanelUpdateSubmodulesMenu" xml:space="preserve">
+    <value>更新子模块…</value>
+  </data>
+  <data name="PanelWorktreesLabel" xml:space="preserve">
+    <value>工作树</value>
+  </data>
+  <data name="PanelWorktreesMenu" xml:space="preserve">
+    <value>工作树</value>
+  </data>
+  <data name="PanelWorktreesName" xml:space="preserve">
+    <value>工作树</value>
+  </data>
+  <data name="PatchContentField" xml:space="preserve">
+    <value>补丁内容</value>
+  </data>
+  <data name="PatchTooLargeDetail" xml:space="preserve">
+    <value>此补丁超出预览限制。请改为导出该提交范围。</value>
+  </data>
+  <data name="PathPatternField" xml:space="preserve">
+    <value>路径模式</value>
+  </data>
+  <data name="PickerBrowsingConnection" xml:space="preserve">
+    <value>正在浏览“{name}”。</value>
+  </data>
+  <data name="PickerBrowsingThisComputer" xml:space="preserve">
+    <value>正在浏览此计算机。</value>
+  </data>
+  <data name="PickerBrowsingThisMac" xml:space="preserve">
+    <value>正在浏览此 Mac。</value>
+  </data>
+  <data name="PickerFolderRow" xml:space="preserve">
+    <value>文件夹 {name}</value>
+  </data>
+  <data name="PickerNewFolderNote" xml:space="preserve">
+    <value>将在你选择的文件夹内创建一个名为“{name}”的新文件夹。</value>
+  </data>
+  <data name="PickerRepositoriesMarked" xml:space="preserve">
+    <value>包含仓库的文件夹已标记。</value>
+  </data>
+  <data name="PickerRepositoryRow" xml:space="preserve">
+    <value>仓库 {name}</value>
+  </data>
+  <data name="PullAutostashOption" xml:space="preserve">
+    <value>先贮藏本地更改并在之后恢复</value>
+  </data>
+  <data name="PullRequestAction" xml:space="preserve">
+    <value>发起 Pull Request</value>
+  </data>
+  <data name="PullRequestFormDetail" xml:space="preserve">
+    <value>将在托管站点中打开这些分支。请在那里查看并提交 Pull Request。</value>
+  </data>
+  <data name="PullRequestFormTitle" xml:space="preserve">
+    <value>发起 Pull Request</value>
+  </data>
+  <data name="PullRequestSourceField" xml:space="preserve">
+    <value>源分支</value>
+  </data>
+  <data name="PullRequestTargetField" xml:space="preserve">
+    <value>目标分支</value>
+  </data>
+  <data name="PullSourceField" xml:space="preserve">
+    <value>远程分支（可选）</value>
+  </data>
+  <data name="PullStrategyFastForward" xml:space="preserve">
+    <value>仅快进</value>
+  </data>
+  <data name="PullStrategyField" xml:space="preserve">
+    <value>拉取策略</value>
+  </data>
+  <data name="PullStrategyMerge" xml:space="preserve">
+    <value>合并</value>
+  </data>
+  <data name="PullStrategyRebase" xml:space="preserve">
+    <value>变基</value>
+  </data>
+  <data name="PushDestinationField" xml:space="preserve">
+    <value>目标分支（可选）</value>
+  </data>
+  <data name="PushForceOption" xml:space="preserve">
+    <value>安全强制推送 (force-with-lease)</value>
+  </data>
+  <data name="PushSourceField" xml:space="preserve">
+    <value>源分支或版本（可选）</value>
+  </data>
+  <data name="RebaseAction" xml:space="preserve">
+    <value>变基</value>
+  </data>
+  <data name="RebaseDialogAutostashOption" xml:space="preserve">
+    <value>贮藏本地更改并在之后恢复</value>
+  </data>
+  <data name="RebaseDialogBaseLabel" xml:space="preserve">
+    <value>变基到 {revision}</value>
+  </data>
+  <data name="RebaseDialogCommitMessageName" xml:space="preserve">
+    <value>提交信息</value>
+  </data>
+  <data name="RebaseDialogDragHandleTooltip" xml:space="preserve">
+    <value>拖动以重新排序此提交，或使用方向按钮。</value>
+  </data>
+  <data name="RebaseDialogDragHint" xml:space="preserve">
+    <value>将“{subject}”移动到“{target}”。松开以更新计划。</value>
+  </data>
+  <data name="RebaseDialogInteractiveRebaseTitle" xml:space="preserve">
+    <value>交互式变基</value>
+  </data>
+  <data name="RebaseDialogInvalidPlan" xml:space="preserve">
+    <value>squash 和 fixup 需要前面有一个提交。reword 需要提供提交信息。</value>
+  </data>
+  <data name="RebaseDialogMoveEarlierTooltip" xml:space="preserve">
+    <value>前移</value>
+  </data>
+  <data name="RebaseDialogMoveLaterTooltip" xml:space="preserve">
+    <value>后移</value>
+  </data>
+  <data name="RebaseDialogRebaseActionName" xml:space="preserve">
+    <value>变基操作</value>
+  </data>
+  <data name="RebaseDialogRebaseButton" xml:space="preserve">
+    <value>变基</value>
+  </data>
+  <data name="RebaseDialogRebaseStepsName" xml:space="preserve">
+    <value>变基步骤</value>
+  </data>
+  <data name="RebaseDialogSubtitle" xml:space="preserve">
+    <value>提交将从上到下依次执行。此操作会重写历史记录；已发布的提交可能需要使用 force-with-lease 推送。</value>
+  </data>
+  <data name="RebaseDialogUpdateAffectedBranchesOption" xml:space="preserve">
+    <value>更新受影响的分支</value>
+  </data>
+  <data name="RebaseFormDetail" xml:space="preserve">
+    <value>“{branch}”独有的提交将重放到所选分支之上，并重写其提交标识。如果变基遇到冲突，操作将被中止，分支将保持原样。</value>
+  </data>
+  <data name="RebaseFormTitle" xml:space="preserve">
+    <value>变基“{branch}”</value>
+  </data>
+  <data name="RebaseMoveEarlierName" xml:space="preserve">
+    <value>将“{subject}”前移</value>
+  </data>
+  <data name="RebaseMoveLaterName" xml:space="preserve">
+    <value>将“{subject}”后移</value>
+  </data>
+  <data name="RebaseOntoField" xml:space="preserve">
+    <value>目标分支</value>
+  </data>
+  <data name="RebaseRangeAction" xml:space="preserve">
+    <value>编辑变基计划…</value>
+  </data>
+  <data name="RebaseRangeDetail" xml:space="preserve">
+    <value>此基准之后直到 HEAD 的提交将在变基计划编辑器中打开。</value>
+  </data>
+  <data name="RebaseRangeTitle" xml:space="preserve">
+    <value>选择变基范围</value>
+  </data>
+  <data name="RebaseRangeUnsupported" xml:space="preserve">
+    <value>最多选择 1,000 个提交，且其中不能包含合并提交。如需对合并提交变基，请在终端中运行变基命令。</value>
+  </data>
+  <data name="RecoveryBranchField" xml:space="preserve">
+    <value>恢复分支名称</value>
+  </data>
+  <data name="RefCurrentBranch" xml:space="preserve">
+    <value>当前分支</value>
+  </data>
+  <data name="ReflogCreateBranchAction" xml:space="preserve">
+    <value>创建分支</value>
+  </data>
+  <data name="ReflogEntryField" xml:space="preserve">
+    <value>引用日志条目</value>
+  </data>
+  <data name="ReflogFormDetail" xml:space="preserve">
+    <value>选择一个条目以将其保留为新分支。</value>
+  </data>
+  <data name="ReflogFormTitle" xml:space="preserve">
+    <value>从引用日志恢复</value>
+  </data>
+  <data name="RefusalCommit" xml:space="preserve">
+    <value>Asura 找不到该提交。请检查其 ID，然后重试。</value>
+  </data>
+  <data name="RefusalComparison" xml:space="preserve">
+    <value>Asura 无法比较这些版本。请重新选择，然后重试。</value>
+  </data>
+  <data name="RefusalFileHistory" xml:space="preserve">
+    <value>Asura 无法读取该文件在指定版本的历史记录。请选择其他版本，然后重试。</value>
+  </data>
+  <data name="RefusalHistoryFilter" xml:space="preserve">
+    <value>Asura 无法使用该筛选条件搜索历史记录。请检查分支、作者、路径和文本，然后重试。</value>
+  </data>
+  <data name="RefusalHostedRepositories" xml:space="preserve">
+    <value>Asura 无法列出此账号的仓库。请检查 HTTPS API 地址和账号，然后重试。</value>
+  </data>
+  <data name="RefusalOpenRepository" xml:space="preserve">
+    <value>Asura 无法打开该路径下的仓库。请选择仓库文件夹，然后重试。</value>
+  </data>
+  <data name="RefusalOperation" xml:space="preserve">
+    <value>Asura 未启动该 Git 操作，因为其中的部分内容已不再适用于当前仓库。请刷新并检查你选择的分支、提交或文件，然后重试。</value>
+  </data>
+  <data name="RefusalRebaseRange" xml:space="preserve">
+    <value>Asura 无法为这些提交规划变基。请重新选择提交，然后重试。</value>
+  </data>
+  <data name="RefusalRecentRepositories" xml:space="preserve">
+    <value>Asura 无法读取最近使用的仓库列表。请改为选择文件夹以打开仓库。</value>
+  </data>
+  <data name="RefusalRepositoryDestination" xml:space="preserve">
+    <value>Asura 无法在该位置创建仓库。请选择一个可写的空文件夹以及有效的分支名称，然后重试。</value>
+  </data>
+  <data name="RefusalSpecialist" xml:space="preserve">
+    <value>Asura 无法为当前所选项加载此视图。请刷新后重新选择。</value>
+  </data>
+  <data name="RemoteEditorNameEmpty" xml:space="preserve">
+    <value>请输入远程仓库名称。</value>
+  </data>
+  <data name="RemoteEditorNameName" xml:space="preserve">
+    <value>远程名称</value>
+  </data>
+  <data name="RemoteEditorRemoteURLName" xml:space="preserve">
+    <value>远程 URL</value>
+  </data>
+  <data name="RemoteEditorSubtitle" xml:space="preserve">
+    <value>远程的 Git 将在下次使用该 URL 时检查其是否可达。</value>
+  </data>
+  <data name="RemoteEditorURLLabel" xml:space="preserve">
+    <value>URL</value>
+  </data>
+  <data name="RemoteEditorUrlEmpty" xml:space="preserve">
+    <value>请输入远程 URL。</value>
+  </data>
+  <data name="RemoteField" xml:space="preserve">
+    <value>远程</value>
+  </data>
+  <data name="RenameBranchAction" xml:space="preserve">
+    <value>重命名</value>
+  </data>
+  <data name="RenameBranchDescription" xml:space="preserve">
+    <value>仅更改分支本身的名称；其上游分支指向保持不变。</value>
+  </data>
+  <data name="RenameBranchTitle" xml:space="preserve">
+    <value>重命名分支</value>
+  </data>
+  <data name="RepositoryBrowserEmptyBody" xml:space="preserve">
+    <value>将此文件夹作为仓库打开，或返回上一级。</value>
+  </data>
+  <data name="RepositoryBrowserFolderPathName" xml:space="preserve">
+    <value>文件夹路径</value>
+  </data>
+  <data name="RepositoryBrowserFoldersName" xml:space="preserve">
+    <value>文件夹</value>
+  </data>
+  <data name="RepositoryBrowserGoToParentFolderName" xml:space="preserve">
+    <value>转到上级文件夹</value>
+  </data>
+  <data name="RepositoryBrowserNoFoldersHereHeading" xml:space="preserve">
+    <value>此处没有文件夹</value>
+  </data>
+  <data name="RepositoryBrowserParentFolderTooltip" xml:space="preserve">
+    <value>上级文件夹</value>
+  </data>
+  <data name="RepositoryBrowserReadingFolderHeading" xml:space="preserve">
+    <value>正在读取文件夹…</value>
+  </data>
+  <data name="RepositoryBrowserRepositoryChip" xml:space="preserve">
+    <value>仓库</value>
+  </data>
+  <data name="RepositoryCount" xml:space="preserve">
+    <value>{count, plural, =0 {无仓库} other {# 个仓库}}</value>
+  </data>
+  <data name="RepositoryCreationCanceledDetail" xml:space="preserve">
+    <value>已取消创建仓库。请在重试前检查目标位置。</value>
+  </data>
+  <data name="RepositoryFilesTitle" xml:space="preserve">
+    <value>仓库文件</value>
+  </data>
+  <data name="RepositoryPickerOpenGitRepositoryTitle" xml:space="preserve">
+    <value>打开 Git 仓库</value>
+  </data>
+  <data name="RepositoryStatusAccessibleName" xml:space="preserve">
+    <value>仓库状态：{status}</value>
+  </data>
+  <data name="RepositoryStatusConflicts" xml:space="preserve">
+    <value>存在未解决的冲突</value>
+  </data>
+  <data name="RepositoryStatusNone" xml:space="preserve">
+    <value>未打开仓库</value>
+  </data>
+  <data name="RepositoryStatusOpening" xml:space="preserve">
+    <value>正在打开仓库</value>
+  </data>
+  <data name="RepositoryStatusReady" xml:space="preserve">
+    <value>仓库就绪</value>
+  </data>
+  <data name="RepositoryStatusRunning" xml:space="preserve">
+    <value>正在运行 Git 操作</value>
+  </data>
+  <data name="RepositoryStatusUnavailable" xml:space="preserve">
+    <value>仓库不可用</value>
+  </data>
+  <data name="RepositoryTerminalTitle" xml:space="preserve">
+    <value>仓库终端</value>
+  </data>
+  <data name="RepositoryUrlField" xml:space="preserve">
+    <value>仓库 URL</value>
+  </data>
+  <data name="ResetNotice" xml:space="preserve">
+    <value>{mode, select, Soft {Soft 重置会移动 {branch}。Hard 重置还会丢弃对已跟踪文件的编辑。已发布的历史记录可能需要使用 force-with-lease 推送。} Mixed {Mixed 重置会移动 {branch}。Hard 重置还会丢弃对已跟踪文件的编辑。已发布的历史记录可能需要使用 force-with-lease 推送。} other {Hard 重置会移动 {branch} 并丢弃对已跟踪文件的编辑。已发布的历史记录可能需要使用 force-with-lease 推送。}}</value>
+  </data>
+  <data name="RestoreFileAction" xml:space="preserve">
+    <value>恢复文件</value>
+  </data>
+  <data name="RestoreFileFormDetail" xml:space="preserve">
+    <value>此操作将用其已记录的版本替换工作树中的文件，不会更改暂存区。</value>
+  </data>
+  <data name="RestoreFileFormTitle" xml:space="preserve">
+    <value>从版本恢复文件</value>
+  </data>
+  <data name="RevisionCount" xml:space="preserve">
+    <value>{count, plural, =0 {无版本} other {# 个版本}}</value>
+  </data>
+  <data name="RevisionField" xml:space="preserve">
+    <value>版本</value>
+  </data>
+  <data name="RevisionRangeField" xml:space="preserve">
+    <value>版本范围</value>
+  </data>
+  <data name="RevisionsMoreAvailable" xml:space="preserve">
+    <value>{revisions} · 还有更多</value>
+  </data>
+  <data name="SavePatchFailed" xml:space="preserve">
+    <value>无法保存补丁</value>
+  </data>
+  <data name="SavePatchPickerTitle" xml:space="preserve">
+    <value>保存补丁</value>
+  </data>
+  <data name="SaveRevisionFailed" xml:space="preserve">
+    <value>无法保存版本</value>
+  </data>
+  <data name="SaveRevisionPickerTitle" xml:space="preserve">
+    <value>保存版本</value>
+  </data>
+  <data name="SaveStashAction" xml:space="preserve">
+    <value>保存贮藏</value>
+  </data>
+  <data name="SaveStashDetail" xml:space="preserve">
+    <value>{count, plural, =0 {贮藏所有工作区更改。} other {贮藏所选的 # 个文件。}}</value>
+  </data>
+  <data name="SaveStashTitle" xml:space="preserve">
+    <value>保存贮藏</value>
+  </data>
+  <data name="SettingsBackgroundFetchDescription" xml:space="preserve">
+    <value>当仓库打开时，每五分钟从每个远程仓库执行一次获取。</value>
+  </data>
+  <data name="SettingsCharactersLabel" xml:space="preserve">
+    <value>个字符</value>
+  </data>
+  <data name="SettingsChooseSpellingDictionaryFileName" xml:space="preserve">
+    <value>选择拼写词典文件</value>
+  </data>
+  <data name="SettingsCommitMessagesHeading" xml:space="preserve">
+    <value>提交信息</value>
+  </data>
+  <data name="SettingsDeleteCommandTooltip" xml:space="preserve">
+    <value>删除命令</value>
+  </data>
+  <data name="SettingsDeleteSelectedCommandName" xml:space="preserve">
+    <value>删除所选命令</value>
+  </data>
+  <data name="SettingsDiffsDescription" xml:space="preserve">
+    <value>Git 面板显示更改的方式。面板的“视图”菜单会同步更新相同的设置。</value>
+  </data>
+  <data name="SettingsDiffsHeading" xml:space="preserve">
+    <value>差异</value>
+  </data>
+  <data name="SettingsFetchInTheBackgroundLabel" xml:space="preserve">
+    <value>在后台获取</value>
+  </data>
+  <data name="SettingsFetchInTheBackgroundName" xml:space="preserve">
+    <value>在后台获取</value>
+  </data>
+  <data name="SettingsGitCommandDescription" xml:space="preserve">
+    <value>此处的选项适用于所有 Git 面板。仓库的身份与签名可在其面板的“工具 ▸ 仓库”中设置。</value>
+  </data>
+  <data name="SettingsGitCommandHeading" xml:space="preserve">
+    <value>Git 命令</value>
+  </data>
+  <data name="SettingsGitExecutableDescription" xml:space="preserve">
+    <value>每个 Git 面板在其自身连接上运行的程序：可以是命令名（如 git）或完整路径。</value>
+  </data>
+  <data name="SettingsGitExecutableLabel" xml:space="preserve">
+    <value>Git 可执行文件</value>
+  </data>
+  <data name="SettingsGitExecutableName" xml:space="preserve">
+    <value>Git 可执行文件</value>
+  </data>
+  <data name="SettingsHighlightChangedWordsInDiffsName" xml:space="preserve">
+    <value>在差异中高亮显示更改的单词</value>
+  </data>
+  <data name="SettingsHighlightChangedWordsLabel" xml:space="preserve">
+    <value>高亮显示更改的单词</value>
+  </data>
+  <data name="SettingsIgnoreWhitespaceChangesInDiffsName" xml:space="preserve">
+    <value>在差异中忽略空白更改</value>
+  </data>
+  <data name="SettingsIgnoreWhitespaceChangesLabel" xml:space="preserve">
+    <value>忽略空白更改</value>
+  </data>
+  <data name="SettingsNoSavedCommandsLabel" xml:space="preserve">
+    <value>没有已保存的命令。</value>
+  </data>
+  <data name="SettingsPageDescription" xml:space="preserve">
+    <value>适用于所有 Git 面板的选项。仓库的身份与签名可在其面板的“工具 ▸ 仓库”中设置。</value>
+  </data>
+  <data name="SettingsSavedCommandsDescription" xml:space="preserve">
+    <value>从 Git 面板的“运行自定义命令…”中保存的命令。所有 Git 面板都会提供这些命令。</value>
+  </data>
+  <data name="SettingsSavedCommandsHeading" xml:space="preserve">
+    <value>已保存的命令</value>
+  </data>
+  <data name="SettingsSavedCommandsName" xml:space="preserve">
+    <value>已保存的命令</value>
+  </data>
+  <data name="SettingsShowDiffsSideBySideName" xml:space="preserve">
+    <value>并排显示差异</value>
+  </data>
+  <data name="SettingsShowSideBySideLabel" xml:space="preserve">
+    <value>并排显示</value>
+  </data>
+  <data name="SettingsShowWhitespaceCharactersInDiffsName" xml:space="preserve">
+    <value>在差异中显示空白字符</value>
+  </data>
+  <data name="SettingsShowWhitespaceCharactersLabel" xml:space="preserve">
+    <value>显示空白字符</value>
+  </data>
+  <data name="SettingsSpellingDictionaryDescription" xml:space="preserve">
+    <value>此计算机上的 UTF-8 文本文件，每行一个单词。“拼写检查”会在其中查找提交信息的单词。</value>
+  </data>
+  <data name="SettingsSpellingDictionaryFileName" xml:space="preserve">
+    <value>拼写词典文件</value>
+  </data>
+  <data name="SettingsSpellingDictionaryLabel" xml:space="preserve">
+    <value>拼写词典</value>
+  </data>
+  <data name="SettingsSubjectLengthGuideDescription" xml:space="preserve">
+    <value>输入主题时显示的字数参考。仅作提示，绝不会阻止提交。</value>
+  </data>
+  <data name="SettingsSubjectLengthGuideInCharactersName" xml:space="preserve">
+    <value>主题长度参考（字符数）</value>
+  </data>
+  <data name="SettingsSubjectLengthGuideLabel" xml:space="preserve">
+    <value>主题长度参考</value>
+  </data>
+  <data name="SettingsWrapLongLinesInDiffsName" xml:space="preserve">
+    <value>在差异中自动换行</value>
+  </data>
+  <data name="SettingsWrapLongLinesLabel" xml:space="preserve">
+    <value>长行自动换行</value>
+  </data>
+  <data name="SignCommitsOption" xml:space="preserve">
+    <value>签名提交</value>
+  </data>
+  <data name="SignatureUnavailable" xml:space="preserve">
+    <value>签名验证不可用</value>
+  </data>
+  <data name="SigningKeyField" xml:space="preserve">
+    <value>签名密钥指纹或标识符</value>
+  </data>
+  <data name="SigningKeyManualChoice" xml:space="preserve">
+    <value>在下方输入密钥</value>
+  </data>
+  <data name="SigningKeysField" xml:space="preserve">
+    <value>可用签名密钥</value>
+  </data>
+  <data name="SourceRevisionField" xml:space="preserve">
+    <value>源修订版本</value>
+  </data>
+  <data name="SpecialistLoadingCanceled" xml:space="preserve">
+    <value>加载已取消。</value>
+  </data>
+  <data name="SpecialistRepositoryChanged" xml:space="preserve">
+    <value>加载期间仓库已更改。请刷新此视图。</value>
+  </data>
+  <data name="SpecialistRepositoryClosed" xml:space="preserve">
+    <value>仓库已关闭。</value>
+  </data>
+  <data name="SpellingAllFound" xml:space="preserve">
+    <value>所有单词均已在此词典中找到。</value>
+  </data>
+  <data name="SpellingDictionaryMissing" xml:space="preserve">
+    <value>在此路径找不到文件。请选择每行一个单词的 UTF-8 文本文件。</value>
+  </data>
+  <data name="SpellingDictionaryPickerTitle" xml:space="preserve">
+    <value>选择拼写词典</value>
+  </data>
+  <data name="SpellingDictionaryTooLarge" xml:space="preserve">
+    <value>请选择小于 8 MiB 的拼写词典。</value>
+  </data>
+  <data name="SpellingNoDictionary" xml:space="preserve">
+    <value>请在“设置 ▸ Git”中选择拼写词典。使用每行一个单词的 UTF-8 文件。</value>
+  </data>
+  <data name="SpellingReadFailed" xml:space="preserve">
+    <value>Asura 无法读取拼写词典。请检查词典文件是否仍然存在，然后重试。</value>
+  </data>
+  <data name="SpellingWordsToReview" xml:space="preserve">
+    <value>待检查的单词（专有名词和代码标识符可能为有意拼写）：
+
+{words}</value>
+  </data>
+  <data name="StagedDiffTooLargeDetail" xml:space="preserve">
+    <value>已暂存的更改超出辅助处理限制。请选择较小的提交。</value>
+  </data>
+  <data name="StagedShowListTooltip" xml:space="preserve">
+    <value>以列表形式查看已暂存更改</value>
+  </data>
+  <data name="StagedShowTreeTooltip" xml:space="preserve">
+    <value>以树形结构查看已暂存更改</value>
+  </data>
+  <data name="StartingBranchField" xml:space="preserve">
+    <value>起始分支或修订版本</value>
+  </data>
+  <data name="StartingRevisionField" xml:space="preserve">
+    <value>起始修订版本</value>
+  </data>
+  <data name="StashIncludeNewFilesOption" xml:space="preserve">
+    <value>包含新文件</value>
+  </data>
+  <data name="StashKeepStagedOption" xml:space="preserve">
+    <value>保留已暂存的更改</value>
+  </data>
+  <data name="StashPatchTitle" xml:space="preserve">
+    <value>贮藏补丁 · {reference}</value>
+  </data>
+  <data name="StashPushMessageOptionalLabel" xml:space="preserve">
+    <value>消息（可选）</value>
+  </data>
+  <data name="StashPushStashButton" xml:space="preserve">
+    <value>贮藏</value>
+  </data>
+  <data name="StashPushStashChangesTitle" xml:space="preserve">
+    <value>贮藏更改</value>
+  </data>
+  <data name="StashPushStashMessageName" xml:space="preserve">
+    <value>贮藏消息</value>
+  </data>
+  <data name="StashPushSubtitle" xml:space="preserve">
+    <value>工作区更改将移至贮藏列表，工作树将恢复为 HEAD。</value>
+  </data>
+  <data name="StatisticsCommitsLabel" xml:space="preserve">
+    <value>提交数</value>
+  </data>
+  <data name="StatisticsContributorLabel" xml:space="preserve">
+    <value>贡献者</value>
+  </data>
+  <data name="StatisticsContributorsByCommitCountName" xml:space="preserve">
+    <value>按提交数排序的贡献者</value>
+  </data>
+  <data name="StatisticsNoCommitsYetLabel" xml:space="preserve">
+    <value>暂无提交。</value>
+  </data>
+  <data name="StatisticsRepositorySizeTreemapName" xml:space="preserve">
+    <value>仓库大小矩形树图</value>
+  </data>
+  <data name="StatisticsRepositoryStatisticsTitle" xml:space="preserve">
+    <value>仓库统计</value>
+  </data>
+  <data name="StatisticsSubtitle" xml:space="preserve">
+    <value>HEAD 处已跟踪的 Blob 大小。每个矩形代表一个顶级文件夹；子模块内容在其各自仓库中统计。</value>
+  </data>
+  <data name="SubjectGuideRange" xml:space="preserve">
+    <value>请输入 {minimum} 到 {maximum} 之间的整数。</value>
+  </data>
+  <data name="SubmoduleAction" xml:space="preserve">
+    <value>{action, select, Add {添加} Initialize {初始化} Update {更新} Sync {同步} other {移除}}</value>
+  </data>
+  <data name="SubmoduleActionFailed" xml:space="preserve">
+    <value>子模块操作未能完成。请刷新后重试。</value>
+  </data>
+  <data name="SubmoduleActionsLabel" xml:space="preserve">
+    <value>操作</value>
+  </data>
+  <data name="SubmoduleActionsName" xml:space="preserve">
+    <value>操作</value>
+  </data>
+  <data name="SubmoduleActionsTooltip" xml:space="preserve">
+    <value>刷新、更新或比较此子模块</value>
+  </data>
+  <data name="SubmoduleCheckedOutRevisionLabel" xml:space="preserve">
+    <value>已检出修订版本</value>
+  </data>
+  <data name="SubmoduleCheckoutRevisionName" xml:space="preserve">
+    <value>子模块已检出修订版本</value>
+  </data>
+  <data name="SubmoduleCompareHint" xml:space="preserve">
+    <value>从“操作”中选择“比较已记录版本与检出版本”，以列出存在差异的文件。</value>
+  </data>
+  <data name="SubmoduleCompareRecordedAndCheckoutMenu" xml:space="preserve">
+    <value>比较已记录版本与检出版本</value>
+  </data>
+  <data name="SubmoduleComparisonNote" xml:space="preserve">
+    <value>显示已检出修订版本与已记录修订版本的差异。本地未提交的编辑会在已打开的子模块面板中显示。</value>
+  </data>
+  <data name="SubmoduleConfirmHeading" xml:space="preserve">
+    <value>{action, select, Add {要添加子模块“{path}”吗？} Initialize {要初始化子模块“{path}”吗？} Update {要更新子模块“{path}”吗？} Sync {要同步子模块“{path}”吗？} other {要移除子模块“{path}”吗？}}</value>
+  </data>
+  <data name="SubmoduleDialogTitle" xml:space="preserve">
+    <value>子模块 {path}</value>
+  </data>
+  <data name="SubmoduleDirtyNotice" xml:space="preserve">
+    <value>此子模块包含本地编辑。在这些更改保存之前，Git 可能会拒绝切换检出。</value>
+  </data>
+  <data name="SubmoduleField" xml:space="preserve">
+    <value>子模块</value>
+  </data>
+  <data name="SubmoduleFormDetail" xml:space="preserve">
+    <value>更新和初始化将递归运行。移除子模块会在父仓库中暂存其删除操作。</value>
+  </data>
+  <data name="SubmoduleFormTitle" xml:space="preserve">
+    <value>{action, select, Add {添加子模块} Initialize {初始化子模块} Update {更新子模块} Sync {同步子模块} other {移除子模块}}</value>
+  </data>
+  <data name="SubmoduleInitializeMenu" xml:space="preserve">
+    <value>初始化…</value>
+  </data>
+  <data name="SubmoduleNoLongerRecorded" xml:space="preserve">
+    <value>此子模块已不再记录在仓库中。</value>
+  </data>
+  <data name="SubmoduleNotCheckedOut" xml:space="preserve">
+    <value>未检出</value>
+  </data>
+  <data name="SubmoduleOpenFailed" xml:space="preserve">
+    <value>无法打开子模块</value>
+  </data>
+  <data name="SubmoduleOpenSubmoduleButton" xml:space="preserve">
+    <value>打开子模块</value>
+  </data>
+  <data name="SubmodulePathField" xml:space="preserve">
+    <value>子模块路径</value>
+  </data>
+  <data name="SubmoduleRecordedRevisionDetail" xml:space="preserve">
+    <value>已记录修订版本：{revision}</value>
+  </data>
+  <data name="SubmoduleRecordedRevisionLabel" xml:space="preserve">
+    <value>已记录修订版本</value>
+  </data>
+  <data name="SubmoduleRecordedRevisionName" xml:space="preserve">
+    <value>父索引中记录的子模块修订版本</value>
+  </data>
+  <data name="SubmoduleRecursiveNotice" xml:space="preserve">
+    <value>此操作将递归应用于该子模块。</value>
+  </data>
+  <data name="SubmoduleSameFiles" xml:space="preserve">
+    <value>已记录修订版本与已检出修订版本包含相同的文件。</value>
+  </data>
+  <data name="SubmoduleSelectFileHint" xml:space="preserve">
+    <value>选择一个文件以查看其更改详情。</value>
+  </data>
+  <data name="SubmoduleSelectedSubmoduleFilePatchName" xml:space="preserve">
+    <value>所选子模块文件补丁</value>
+  </data>
+  <data name="SubmoduleStateClean" xml:space="preserve">
+    <value>已初始化 · 干净</value>
+  </data>
+  <data name="SubmoduleStateCleanMoved" xml:space="preserve">
+    <value>已初始化 · 干净 · 检出版本与已记录修订版本不同</value>
+  </data>
+  <data name="SubmoduleStateDirty" xml:space="preserve">
+    <value>已初始化 · 存在本地更改</value>
+  </data>
+  <data name="SubmoduleStateDirtyMoved" xml:space="preserve">
+    <value>已初始化 · 存在本地更改 · 检出版本与已记录修订版本不同</value>
+  </data>
+  <data name="SubmoduleStateNotInitialized" xml:space="preserve">
+    <value>未初始化</value>
+  </data>
+  <data name="SubmoduleSubmoduleRevisionChangesName" xml:space="preserve">
+    <value>子模块修订版本更改</value>
+  </data>
+  <data name="SubmoduleSubmoduleTitle" xml:space="preserve">
+    <value>子模块</value>
+  </data>
+  <data name="SubmoduleSyncConfiguredURLMenu" xml:space="preserve">
+    <value>同步配置的 URL…</value>
+  </data>
+  <data name="SubmoduleUpdateCheckoutMenu" xml:space="preserve">
+    <value>更新检出…</value>
+  </data>
+  <data name="SwitchToNewBranchOption" xml:space="preserve">
+    <value>切换到新分支</value>
+  </data>
+  <data name="TagCreateCreateTagButton" xml:space="preserve">
+    <value>创建标签</value>
+  </data>
+  <data name="TagCreateCreateTagTitle" xml:space="preserve">
+    <value>创建标签</value>
+  </data>
+  <data name="TagCreateMessageOptionalLabel" xml:space="preserve">
+    <value>消息（可选）</value>
+  </data>
+  <data name="TagCreateNameEmpty" xml:space="preserve">
+    <value>请输入标签名称。</value>
+  </data>
+  <data name="TagCreateSubtitle" xml:space="preserve">
+    <value>标签将标记当前 HEAD 提交。填写消息将创建附注标签。</value>
+  </data>
+  <data name="TagCreateTagMessageName" xml:space="preserve">
+    <value>标签消息</value>
+  </data>
+  <data name="TagCreateTagNameName" xml:space="preserve">
+    <value>标签名称</value>
+  </data>
+  <data name="TagDeleteAlsoDeleteTheTagOnRemotesName" xml:space="preserve">
+    <value>同时在远程仓库中删除该标签</value>
+  </data>
+  <data name="TagDeleteConfirmDeleteTagName" xml:space="preserve">
+    <value>确认删除标签</value>
+  </data>
+  <data name="TagDeleteDeleteTagButton" xml:space="preserve">
+    <value>删除标签</value>
+  </data>
+  <data name="TagDeleteDetail" xml:space="preserve">
+    <value>从此仓库中移除标签，不会影响其指向的提交。</value>
+  </data>
+  <data name="TagDeleteRemotesOption" xml:space="preserve">
+    <value>同时在远程仓库中删除（{remotes}）</value>
+  </data>
+  <data name="TagDeleteTitle" xml:space="preserve">
+    <value>要删除标签“{name}”吗？</value>
+  </data>
+  <data name="TargetRevisionField" xml:space="preserve">
+    <value>目标修订版本</value>
+  </data>
+  <data name="TaskAddPatternAction" xml:space="preserve">
+    <value>添加模式</value>
+  </data>
+  <data name="TaskApplyPatchAction" xml:space="preserve">
+    <value>应用补丁</value>
+  </data>
+  <data name="TaskApplyPatchDetail" xml:space="preserve">
+    <value>将统一补丁应用到工作树。Git 会在写入文件前检查其上下文。</value>
+  </data>
+  <data name="TaskApplyPatchTitle" xml:space="preserve">
+    <value>应用补丁</value>
+  </data>
+  <data name="TaskBenchmarkTitle" xml:space="preserve">
+    <value>状态读取耗时</value>
+  </data>
+  <data name="TaskBisectStartAction" xml:space="preserve">
+    <value>开始二分查找</value>
+  </data>
+  <data name="TaskBisectStartDetail" xml:space="preserve">
+    <value>Git 将在这些修订版本之间检出候选项。请在操作控件中将每个版本标记为良好、损坏或已跳过。</value>
+  </data>
+  <data name="TaskBisectStartTitle" xml:space="preserve">
+    <value>开始二分查找</value>
+  </data>
+  <data name="TaskBlameAction" xml:space="preserve">
+    <value>显示追溯</value>
+  </data>
+  <data name="TaskBlameTitle" xml:space="preserve">
+    <value>文件追溯</value>
+  </data>
+  <data name="TaskConflictForecastDetail" xml:space="preserve">
+    <value>运行试合并，不会移动分支或更改索引和工作树。</value>
+  </data>
+  <data name="TaskConflictForecastTitle" xml:space="preserve">
+    <value>预览合并冲突</value>
+  </data>
+  <data name="TaskDefaultDetail" xml:space="preserve">
+    <value>在运行此操作前，请先检查其影响范围。</value>
+  </data>
+  <data name="TaskExportPatchAction" xml:space="preserve">
+    <value>导出补丁</value>
+  </data>
+  <data name="TaskExportPatchTitle" xml:space="preserve">
+    <value>导出补丁</value>
+  </data>
+  <data name="TaskExternalDiffAction" xml:space="preserve">
+    <value>打开差异工具</value>
+  </data>
+  <data name="TaskExternalDiffTitle" xml:space="preserve">
+    <value>外部差异工具</value>
+  </data>
+  <data name="TaskExternalMergeAction" xml:space="preserve">
+    <value>打开合并工具</value>
+  </data>
+  <data name="TaskExternalMergeTitle" xml:space="preserve">
+    <value>外部合并工具</value>
+  </data>
+  <data name="TaskIgnorePatternDetail" xml:space="preserve">
+    <value>向 .gitignore 追加一条忽略模式。已跟踪的文件仍保持跟踪状态。</value>
+  </data>
+  <data name="TaskIgnorePatternTitle" xml:space="preserve">
+    <value>添加忽略模式</value>
+  </data>
+  <data name="TaskLfsLockAction" xml:space="preserve">
+    <value>锁定</value>
+  </data>
+  <data name="TaskLfsTitle" xml:space="preserve">
+    <value>{task, select, LfsInstall {Git LFS · 安装} LfsFetch {Git LFS · 获取} LfsPull {Git LFS · 拉取} LfsTrack {Git LFS · 跟踪} LfsUntrack {Git LFS · 取消跟踪} LfsLock {Git LFS · 锁定} LfsUnlock {Git LFS · 解锁} other {Git LFS · 状态}}</value>
+  </data>
+  <data name="TaskLfsTrackAction" xml:space="preserve">
+    <value>跟踪</value>
+  </data>
+  <data name="TaskLfsUnlockAction" xml:space="preserve">
+    <value>解锁</value>
+  </data>
+  <data name="TaskLfsUntrackAction" xml:space="preserve">
+    <value>取消跟踪</value>
+  </data>
+  <data name="TaskPreviewAction" xml:space="preserve">
+    <value>预览</value>
+  </data>
+  <data name="TaskPruneAction" xml:space="preserve">
+    <value>清理</value>
+  </data>
+  <data name="TaskPruneRemoteTitle" xml:space="preserve">
+    <value>清理远程分支</value>
+  </data>
+  <data name="TaskRangeHistoryAction" xml:space="preserve">
+    <value>显示历史记录</value>
+  </data>
+  <data name="TaskRangeHistoryTitle" xml:space="preserve">
+    <value>行历史记录</value>
+  </data>
+  <data name="TaskRunAction" xml:space="preserve">
+    <value>运行</value>
+  </data>
+  <data name="TaskSetUpstreamAction" xml:space="preserve">
+    <value>设置跟踪分支</value>
+  </data>
+  <data name="TaskSetUpstreamTitle" xml:space="preserve">
+    <value>设置跟踪分支</value>
+  </data>
+  <data name="TaskSignatureAction" xml:space="preserve">
+    <value>验证签名</value>
+  </data>
+  <data name="TaskSignatureTitle" xml:space="preserve">
+    <value>提交签名</value>
+  </data>
+  <data name="TaskStatisticsTitle" xml:space="preserve">
+    <value>仓库统计</value>
+  </data>
+  <data name="TaskUnsetUpstreamAction" xml:space="preserve">
+    <value>移除跟踪分支</value>
+  </data>
+  <data name="TaskUnsetUpstreamTitle" xml:space="preserve">
+    <value>移除跟踪分支</value>
+  </data>
+  <data name="TrackingBranchField" xml:space="preserve">
+    <value>跟踪分支</value>
+  </data>
+  <data name="UnbornBranchStatus" xml:space="preserve">
+    <value>{branch}（无提交）</value>
+  </data>
+  <data name="UnresolvedFileCount" xml:space="preserve">
+    <value>{count, plural, =0 {无未解决的文件} other {# 个未解决的文件}}</value>
+  </data>
+  <data name="UnstagedShowListTooltip" xml:space="preserve">
+    <value>以列表形式查看未暂存更改</value>
+  </data>
+  <data name="UnstagedShowTreeTooltip" xml:space="preserve">
+    <value>以树形结构查看未暂存更改</value>
+  </data>
+  <data name="WorkflowChooseFieldName" xml:space="preserve">
+    <value>选择{field}</value>
+  </data>
+  <data name="WorkflowValueRequired" xml:space="preserve">
+    <value>请输入一个值以继续。</value>
+  </data>
+  <data name="WorktreeChooseFolderForBranchTitle" xml:space="preserve">
+    <value>为“{branch}”选择文件夹</value>
+  </data>
+  <data name="WorktreeChooseFolderTitle" xml:space="preserve">
+    <value>为工作树选择文件夹</value>
+  </data>
+  <data name="WorktreeField" xml:space="preserve">
+    <value>工作树</value>
+  </data>
+  <data name="WorktreeFormTitle" xml:space="preserve">
+    <value>{action, select, Lock {锁定工作树} Unlock {解锁工作树} other {移除工作树}}</value>
+  </data>
+  <data name="WorktreeLockAction" xml:space="preserve">
+    <value>锁定</value>
+  </data>
+  <data name="WorktreeLockDetail" xml:space="preserve">
+    <value>即使已锁定工作树的文件夹位于未连接的驱动器上，该工作树也会保持已注册状态。</value>
+  </data>
+  <data name="WorktreePathField" xml:space="preserve">
+    <value>工作树路径</value>
+  </data>
+  <data name="WorktreeRemoveAction" xml:space="preserve">
+    <value>移除工作树</value>
+  </data>
+  <data name="WorktreeRemoveDetail" xml:space="preserve">
+    <value>Git 仅会移除干净的工作树。包含本地编辑或已锁定的工作树不会被移除。</value>
+  </data>
+  <data name="WorktreeRemoveVerb" xml:space="preserve">
+    <value>移除</value>
+  </data>
+  <data name="WorktreeUnlockAction" xml:space="preserve">
+    <value>解锁</value>
+  </data>
+</root>

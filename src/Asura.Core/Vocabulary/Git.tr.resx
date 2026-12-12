@@ -1,0 +1,3151 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="AbortOperationConfirm" xml:space="preserve">
+    <value>İşlemi iptal et</value>
+  </data>
+  <data name="AbortOperationDetail" xml:space="preserve">
+    <value>Git bu işlemden önceki durumu geri yükler. Çözümleme düzenlemeleri kaybolabilir.</value>
+  </data>
+  <data name="AbortOperationHeading" xml:space="preserve">
+    <value>{kind, select, Merge {Birleştirme iptal edilsin mi?} Rebase {Rebase iptal edilsin mi?} CherryPick {Cherry-pick iptal edilsin mi?} Revert {Geri alma iptal edilsin mi?} Bisect {Bisect iptal edilsin mi?} other {İşlem iptal edilsin mi?}}</value>
+  </data>
+  <data name="ActivityFailureOutcome" xml:space="preserve">
+    <value>{code, select, Unsupported {Unsupported} GitUnavailable {GitUnavailable} NotARepository {NotARepository} CommandFailed {CommandFailed} InvalidResponse {InvalidResponse} ConnectionFailed {ConnectionFailed} TimedOut {TimedOut} Cancelled {Cancelled} OwnershipUntrusted {OwnershipUntrusted} CredentialStorageFailed {CredentialStorageFailed} AuthenticationRequired {AuthenticationRequired} other {{identifier}}}</value>
+  </data>
+  <data name="ActivityLogEmpty" xml:space="preserve">
+    <value>Bu panelde henüz işlem yok.</value>
+  </data>
+  <data name="ActivityLogTitle" xml:space="preserve">
+    <value>Git etkinliği</value>
+  </data>
+  <data name="ActivityRefreshed" xml:space="preserve">
+    <value>Depo durumu yenilendi.</value>
+  </data>
+  <data name="ActivitySucceeded" xml:space="preserve">
+    <value>Başarılı</value>
+  </data>
+  <data name="AddRemoteAction" xml:space="preserve">
+    <value>Uzak depo ekle</value>
+  </data>
+  <data name="AddRemoteTitle" xml:space="preserve">
+    <value>Uzak depo ekle</value>
+  </data>
+  <data name="AddWorktreeAction" xml:space="preserve">
+    <value>Çalışma ağacı ekle</value>
+  </data>
+  <data name="AddWorktreeDetail" xml:space="preserve">
+    <value>Git bu yolda bağlı bir çalışma ağacı oluşturur ve başlangıç revizyonunu oraya alır.</value>
+  </data>
+  <data name="AddWorktreeTitle" xml:space="preserve">
+    <value>Çalışma ağacı ekle</value>
+  </data>
+  <data name="AuthorEmailField" xml:space="preserve">
+    <value>Yazar e-postası</value>
+  </data>
+  <data name="AuthorNameField" xml:space="preserve">
+    <value>Yazar adı</value>
+  </data>
+  <data name="BaseRevisionField" xml:space="preserve">
+    <value>Temel revizyon</value>
+  </data>
+  <data name="BisectBadRevisionField" xml:space="preserve">
+    <value>Bilinen hatalı revizyon</value>
+  </data>
+  <data name="BisectCandidate" xml:space="preserve">
+    <value>Bisect adayı: {sha}</value>
+  </data>
+  <data name="BisectFirstBad" xml:space="preserve">
+    <value>Bisect ilk hatalı commit'i buldu: {sha}</value>
+  </data>
+  <data name="BisectGoodRevisionField" xml:space="preserve">
+    <value>Bilinen sağlam revizyon</value>
+  </data>
+  <data name="BranchNameField" xml:space="preserve">
+    <value>Dal adı</value>
+  </data>
+  <data name="ChangeAccessibleSummary" xml:space="preserve">
+    <value>{kind, select, Modified {Değiştirildi {path}} Added {Eklendi {path}} Deleted {Silindi {path}} Renamed {Yeniden adlandırıldı {path}} Copied {Kopyalandı {path}} TypeChanged {Türü değişti {path}} Untracked {İzlenmeyen {path}} Conflicted {Çakışmalı {path}} other {Değişti {path}}}</value>
+  </data>
+  <data name="ChangeCount" xml:space="preserve">
+    <value>{count, plural, =0 {Değişiklik yok} one {# değişiklik} other {# değişiklik}}</value>
+  </data>
+  <data name="ChangeKindAdded" xml:space="preserve">
+    <value>Eklendi</value>
+  </data>
+  <data name="ChangeKindChanged" xml:space="preserve">
+    <value>Değişti</value>
+  </data>
+  <data name="ChangeKindConflicted" xml:space="preserve">
+    <value>Çakışmalı</value>
+  </data>
+  <data name="ChangeKindCopied" xml:space="preserve">
+    <value>Kopyalandı</value>
+  </data>
+  <data name="ChangeKindDeleted" xml:space="preserve">
+    <value>Silindi</value>
+  </data>
+  <data name="ChangeKindModified" xml:space="preserve">
+    <value>Değiştirildi</value>
+  </data>
+  <data name="ChangeKindRenamed" xml:space="preserve">
+    <value>Yeniden adlandırıldı</value>
+  </data>
+  <data name="ChangeKindTypeChanged" xml:space="preserve">
+    <value>Türü değişti</value>
+  </data>
+  <data name="ChangeKindUntracked" xml:space="preserve">
+    <value>İzlenmeyen</value>
+  </data>
+  <data name="ChangeOriginDetail" xml:space="preserve">
+    <value>kaynak: {path}</value>
+  </data>
+  <data name="CheckoutWorktreeAction" xml:space="preserve">
+    <value>Çalışma ağacı oluştur</value>
+  </data>
+  <data name="CheckoutWorktreeDescription" xml:space="preserve">
+    <value>“{branch}” bu yoldaki yeni bir bağlı çalışma ağacına alınır.</value>
+  </data>
+  <data name="CheckoutWorktreeTitle" xml:space="preserve">
+    <value>Çalışma ağacı olarak al</value>
+  </data>
+  <data name="ClientAuthenticationFailed" xml:space="preserve">
+    <value>Git kimlik doğrulamalı işlemi tamamlayamadı. Kimlik bilgilerinizi ve depo erişiminizi denetleyin.</value>
+  </data>
+  <data name="ClientCanceled" xml:space="preserve">
+    <value>İşlem iptal edildi.</value>
+  </data>
+  <data name="ClientComparisonCommitInvalid" xml:space="preserve">
+    <value>Git geçersiz bir karşılaştırma commit'i döndürdü.</value>
+  </data>
+  <data name="ClientConflictChanged" xml:space="preserve">
+    <value>Çözümleyici açıldıktan sonra çakışma değişti. Bir çözümü kaydetmeden önce yeniden açın.</value>
+  </data>
+  <data name="ClientConflictResolved" xml:space="preserve">
+    <value>Bu dosyada artık çözülmemiş bir çakışma yok.</value>
+  </data>
+  <data name="ClientConflictTooLarge" xml:space="preserve">
+    <value>Bu çözüm 1 MiB düzenlenebilir içerik sınırını aşıyor. Harici bir birleştirme aracı kullanın.</value>
+  </data>
+  <data name="ClientConflictUnreadable" xml:space="preserve">
+    <value>Çakışma indeks girdileri okunamadı.</value>
+  </data>
+  <data name="ClientConnectionFailed" xml:space="preserve">
+    <value>Bağlantı başarısız oldu.</value>
+  </data>
+  <data name="ClientCredentialsNotSaved" xml:space="preserve">
+    <value>Git işlemi başarılı oldu ancak kimlik bilgileri kaydedilemedi.</value>
+  </data>
+  <data name="ClientExitCode" xml:space="preserve">
+    <value>Git {code} koduyla çıktı.</value>
+  </data>
+  <data name="ClientFlowFinishPending" xml:space="preserve">
+    <value>Bu çalışma ağacında bekleyen başka bir Git Flow bitirme işlemi var. Önce o bitirme işlemine devam edin veya bitirme planını atın.</value>
+  </data>
+  <data name="ClientFlowFinishStopped" xml:space="preserve">
+    <value>Git Flow bitirme işlemi {count, plural, one {# tamamlanan adımdan} other {# tamamlanan adımdan}} sonra durdu. Sorunu çözdükten sonra aynı bitirme işlemine devam edin. {reason}</value>
+  </data>
+  <data name="ClientFlowPlanInvalid" xml:space="preserve">
+    <value>Kaydedilen Git Flow bitirme planı geçersiz.</value>
+  </data>
+  <data name="ClientFlowPlanUnreadable" xml:space="preserve">
+    <value>Kaydedilen Git Flow bitirme planı okunamadı.</value>
+  </data>
+  <data name="ClientFlowRequestInvalid" xml:space="preserve">
+    <value>Kaydedilen Git Flow bitirme isteği geçersiz.</value>
+  </data>
+  <data name="ClientFlowResolveFirst" xml:space="preserve">
+    <value>Bu Git Flow bitirme işlemine devam etmeden önce geçerli Git işlemini çözüp sürdürün veya iptal edin.</value>
+  </data>
+  <data name="ClientFlowSourceInvalid" xml:space="preserve">
+    <value>Kaydedilen Git Flow kaynak commit'i geçersiz.</value>
+  </data>
+  <data name="ClientFlowSourceMoved" xml:space="preserve">
+    <value>Bitirme başladıktan sonra Git Flow kaynak dalı taşındı. Korundu.</value>
+  </data>
+  <data name="ClientFlowStopped" xml:space="preserve">
+    <value>Git Flow {count, plural, one {# tamamlanan adımdan} other {# tamamlanan adımdan}} sonra durdu. {reason}</value>
+  </data>
+  <data name="ClientFlowTagMoved" xml:space="preserve">
+    <value>Sürüm etiketi zaten farklı bir commit'i gösteriyor. Korundu.</value>
+  </data>
+  <data name="ClientFlowTargetInvalid" xml:space="preserve">
+    <value>Kaydedilen Git Flow hedef commit'i geçersiz.</value>
+  </data>
+  <data name="ClientFlowTargetMoved" xml:space="preserve">
+    <value>Git Flow hedef dalı bekleyen birleştirmenin dışında taşındı. Devam etmeden önce bitirme planını atın ve yeni bir bitirme işlemini gözden geçirin.</value>
+  </data>
+  <data name="ClientFlowTopicBranchSame" xml:space="preserve">
+    <value>Bir Git Flow konu dalı, ana daldan ve geliştirme dalından farklı olmalıdır.</value>
+  </data>
+  <data name="ClientFlowVersionTargetInvalid" xml:space="preserve">
+    <value>Kaydedilen Git Flow sürüm hedefi geçersiz.</value>
+  </data>
+  <data name="ClientFolderUnavailable" xml:space="preserve">
+    <value>Bu klasör bu bağlantıda açılamıyor.</value>
+  </data>
+  <data name="ClientFolderUnreadable" xml:space="preserve">
+    <value>Asura bu klasörü okuyamadı. Yeniden deneyin.</value>
+  </data>
+  <data name="ClientForcePushNeedsBranch" xml:space="preserve">
+    <value>Zorla gönderme için bir hedef dal seçin.</value>
+  </data>
+  <data name="ClientForcePushNeedsReview" xml:space="preserve">
+    <value>Zorla gönderme için bir hedef dal ve gözden geçirilmiş uzak commit gerekir. Önce hedefi yenileyip gözden geçirin.</value>
+  </data>
+  <data name="ClientHostingAccountNotSaved" xml:space="preserve">
+    <value>Oturum açma başarılı oldu ancak hesap kaydedilemedi.</value>
+  </data>
+  <data name="ClientHostingAccountUnavailable" xml:space="preserve">
+    <value>Bu hesap bu çalışma alanında kullanılamıyor.</value>
+  </data>
+  <data name="ClientHostingAccountsUnreadable" xml:space="preserve">
+    <value>Asura barındırma hesaplarınızı {store} konumundan okuyamadı. Kilidinin açık olduğunu denetleyip yeniden deneyin.</value>
+  </data>
+  <data name="ClientHostingApiAddress" xml:space="preserve">
+    <value>Kimlik bilgisi, sorgu veya parça içermeyen bir HTTPS API temel URL'si kullanın.</value>
+  </data>
+  <data name="ClientHostingCloneMismatch" xml:space="preserve">
+    <value>Klonlama adresi seçilen barındırma hesabına ait değil.</value>
+  </data>
+  <data name="ClientHostingCredentialsInvalid" xml:space="preserve">
+    <value>Kayıtlı hesap kimlik bilgileri geçersiz.</value>
+  </data>
+  <data name="ClientHostingHttpStatus" xml:space="preserve">
+    <value>Barındırma sağlayıcısı HTTP {status} döndürdü.</value>
+  </data>
+  <data name="ClientHostingListUnreadable" xml:space="preserve">
+    <value>Barındırma depo listesi okunamadı. Bağlantıyı ve API adresini denetleyin.</value>
+  </data>
+  <data name="ClientHostingRemoveFailed" xml:space="preserve">
+    <value>Barındırma kimlik bilgileri kaldırılamadı.</value>
+  </data>
+  <data name="ClientHostingResponseTooLarge" xml:space="preserve">
+    <value>Sağlayıcı yanıtı depo tarayıcısı sınırını aşıyor.</value>
+  </data>
+  <data name="ClientHostingSignInCanceled" xml:space="preserve">
+    <value>Barındırma oturum açma işlemi iptal edildi.</value>
+  </data>
+  <data name="ClientHostingSignInFailed" xml:space="preserve">
+    <value>Barındırma oturumu açılamadı.</value>
+  </data>
+  <data name="ClientHostingTokenRejected" xml:space="preserve">
+    <value>Barındırma sağlayıcısı bu belirteci reddetti. Depo okuma izinlerini denetleyin.</value>
+  </data>
+  <data name="ClientHostingUnavailable" xml:space="preserve">
+    <value>Bu bağlantıda barındırma erişimi kullanılamıyor.</value>
+  </data>
+  <data name="ClientIdentityPartlySaved" xml:space="preserve">
+    <value>{setting} kaydedilemedi; önceki alanlar kaydedilmiş olabilir. {reason}</value>
+  </data>
+  <data name="ClientIdentityRequired" xml:space="preserve">
+    <value>Ad ve e-posta gereklidir.</value>
+  </data>
+  <data name="ClientImageIndex" xml:space="preserve">
+    <value>İndeks</value>
+  </data>
+  <data name="ClientImageTooLarge" xml:space="preserve">
+    <value>Görsel 16 MiB önizleme sınırını aşıyor.</value>
+  </data>
+  <data name="ClientImageWorkingTree" xml:space="preserve">
+    <value>Çalışma ağacı</value>
+  </data>
+  <data name="ClientLfsForceReviewedOnly" xml:space="preserve">
+    <value>Zorlama yalnızca gözden geçirilmiş bir kilidi açarken uygulanır.</value>
+  </data>
+  <data name="ClientLfsLockChanged" xml:space="preserve">
+    <value>Gözden geçirilen kilit değişti. Kilidi açmadan önce kilitleri yenileyin.</value>
+  </data>
+  <data name="ClientLfsLockOwned" xml:space="preserve">
+    <value>Kilit {owner} kullanıcısına ait. Kaldırmak için zorla kilit açma işlemini gözden geçirin.</value>
+  </data>
+  <data name="ClientLfsLocksInvalid" xml:space="preserve">
+    <value>Git LFS geçersiz bir kilit listesi döndürdü.</value>
+  </data>
+  <data name="ClientLfsNoRemote" xml:space="preserve">
+    <value>LFS için yapılandırılmış bir Git uzak deposu yok. Nesneleri indirmeden veya kilitleri yönetmeden önce bir uzak depo ekleyin.</value>
+  </data>
+  <data name="ClientLfsRemoteAmbiguous" xml:space="preserve">
+    <value>LFS uzak deposu belirsiz. Bir uzak depo seçin veya remote.lfsdefault ayarını yapılandırın.</value>
+  </data>
+  <data name="ClientLfsRemoteGone" xml:space="preserve">
+    <value>Seçilen LFS uzak deposu artık mevcut değil.</value>
+  </data>
+  <data name="ClientLfsReviewLock" xml:space="preserve">
+    <value>Kilidi açmadan önce geçerli kilidi seçin ve gözden geçirin.</value>
+  </data>
+  <data name="ClientLfsStatusInvalid" xml:space="preserve">
+    <value>Git LFS geçersiz bir durum listesi döndürdü.</value>
+  </data>
+  <data name="ClientLfsUnknownOwner" xml:space="preserve">
+    <value>Bilinmeyen sahip</value>
+  </data>
+  <data name="ClientNotSigned" xml:space="preserve">
+    <value>İmzalanmamış</value>
+  </data>
+  <data name="ClientOperationChanged" xml:space="preserve">
+    <value>Git işlemi değişti. Devam etmeden önce yenileyin.</value>
+  </data>
+  <data name="ClientOperationUnreadable" xml:space="preserve">
+    <value>Git işlem durumu okunamadı.</value>
+  </data>
+  <data name="ClientOutputTooLarge" xml:space="preserve">
+    <value>Git, panelin okuyabileceğinden daha fazla çıktı üretti.</value>
+  </data>
+  <data name="ClientOutputUnreadable" xml:space="preserve">
+    <value>Git, Asura'nın okuyamadığı bir çıktıyla yanıt verdi. Yenileyip tekrar deneyin.</value>
+  </data>
+  <data name="ClientPanelConnectionUnsupported" xml:space="preserve">
+    <value>Git panelleri yerel ve SSH bağlantılarını destekler.</value>
+  </data>
+  <data name="ClientPatchDiffChanged" xml:space="preserve">
+    <value>Diff değişti veya kısmen uygulanamıyor. Yenileyin ve satırları yeniden seçin.</value>
+  </data>
+  <data name="ClientPatchNeedsCanonicalDiff" xml:space="preserve">
+    <value>Kısmi işlemler için standart çalışma diff'i gerekir. Önce boşluk değişikliklerini gösterin.</value>
+  </data>
+  <data name="ClientPatchTooLarge" xml:space="preserve">
+    <value>Seçilen yama 1 MiB giriş sınırını aşıyor. Bu değişiklik için tüm dosya işlemlerini kullanın.</value>
+  </data>
+  <data name="ClientPatchWrongSide" xml:space="preserve">
+    <value>Bu işlem diff'in seçili tarafına uygulanmaz.</value>
+  </data>
+  <data name="ClientRebaseHeadChanged" xml:space="preserve">
+    <value>Rebase planı açıldıktan sonra HEAD değişti. Planı uygulamadan önce yeniden açın.</value>
+  </data>
+  <data name="ClientRebaseRangeChanged" xml:space="preserve">
+    <value>Rebase planı açıldıktan sonra rebase aralığı değişti. Planı uygulamadan önce yeniden açın.</value>
+  </data>
+  <data name="ClientReflogMalformed" xml:space="preserve">
+    <value>Bozuk biçimli reflog girdisi.</value>
+  </data>
+  <data name="ClientRepositoryConnectionUnsupported" xml:space="preserve">
+    <value>Git depoları yerel veya SSH bağlantısı gerektirir.</value>
+  </data>
+  <data name="ClientSignInCanceled" xml:space="preserve">
+    <value>Git oturum açma işlemi iptal edildi.</value>
+  </data>
+  <data name="ClientSignatureExpired" xml:space="preserve">
+    <value>İmzanın süresi doldu</value>
+  </data>
+  <data name="ClientSignatureInvalid" xml:space="preserve">
+    <value>İmza geçersiz</value>
+  </data>
+  <data name="ClientSignatureUnavailable" xml:space="preserve">
+    <value>İmza durumu kullanılamıyor</value>
+  </data>
+  <data name="ClientSignatureUntrusted" xml:space="preserve">
+    <value>İmza geçerli; anahtar güvenilirliği bilinmiyor</value>
+  </data>
+  <data name="ClientSignatureUnverified" xml:space="preserve">
+    <value>İmza doğrulanamadı</value>
+  </data>
+  <data name="ClientSignatureValid" xml:space="preserve">
+    <value>İmza geçerli</value>
+  </data>
+  <data name="ClientSigningKeyExpired" xml:space="preserve">
+    <value>İmzalama anahtarının süresi doldu</value>
+  </data>
+  <data name="ClientSigningKeyRevoked" xml:space="preserve">
+    <value>İmzalama anahtarı iptal edildi</value>
+  </data>
+  <data name="ClientSubmoduleGone" xml:space="preserve">
+    <value>Seçilen yol artık kayıtlı bir alt modül değil.</value>
+  </data>
+  <data name="ClientSubmoduleIndexInvalid" xml:space="preserve">
+    <value>Git geçersiz bir alt modül indeks girdisi döndürdü.</value>
+  </data>
+  <data name="ClientSubmoduleIndexTooLarge" xml:space="preserve">
+    <value>Alt modül indeksi çıktı sınırını aştı.</value>
+  </data>
+  <data name="ClientSubmoduleNotInitialized" xml:space="preserve">
+    <value>Revizyonlarını açmadan veya karşılaştırmadan önce alt modülü başlatın.</value>
+  </data>
+  <data name="ClientSubmoduleReplaced" xml:space="preserve">
+    <value>Alt modül klasörü değiştirilmiş veya bir sembolik bağlantı. Açmadan önce yenileyin.</value>
+  </data>
+  <data name="ClientTaskAuthenticated" xml:space="preserve">
+    <value>Git kimlik doğrulamalı işlemi tamamladı.</value>
+  </data>
+  <data name="ClientTaskOneIgnorePattern" xml:space="preserve">
+    <value>Bir yok sayma deseni girin.</value>
+  </data>
+  <data name="ClientTaskPastePatch" xml:space="preserve">
+    <value>Önce bir yama yapıştırın.</value>
+  </data>
+  <data name="ClientTaskPatchTooLarge" xml:space="preserve">
+    <value>Bu yama 1 MiB giriş sınırını aşıyor.</value>
+  </data>
+  <data name="ClientTaskStatusTiming" xml:space="preserve">
+    <value>Durum okuma: {milliseconds} ms</value>
+  </data>
+  <data name="ClientTimedOut" xml:space="preserve">
+    <value>Git zamanında yanıt vermedi.</value>
+  </data>
+  <data name="ClientTreeEntryMalformed" xml:space="preserve">
+    <value>Bozuk biçimli ağaç girdisi.</value>
+  </data>
+  <data name="ClientUnavailable" xml:space="preserve">
+    <value>Bu bağlantıda Git başlatılamadı.</value>
+  </data>
+  <data name="CloneAction" xml:space="preserve">
+    <value>Klonla</value>
+  </data>
+  <data name="CloneChooseFolderTitle" xml:space="preserve">
+    <value>Klon için klasör seç</value>
+  </data>
+  <data name="CloneDestinationField" xml:space="preserve">
+    <value>Hedef yol</value>
+  </data>
+  <data name="CloneDestinationNotEmpty" xml:space="preserve">
+    <value>Bu klasör boş değil. Boş bir klasör veya yeni bir klasör adı seçin.</value>
+  </data>
+  <data name="CloneDestinationNotEmptyUseFolder" xml:space="preserve">
+    <value>Bu klasör boş değil. İçinde yeni bir klasöre klonlamak için {path} yolunu kullanın.</value>
+  </data>
+  <data name="CloneFormTitle" xml:space="preserve">
+    <value>Depoyu klonla</value>
+  </data>
+  <data name="CloneProtocolField" xml:space="preserve">
+    <value>Protokol</value>
+  </data>
+  <data name="CommitAccessibleSummary" xml:space="preserve">
+    <value>{subject}, {author} tarafından, {date}, {sha}</value>
+  </data>
+  <data name="CommitCountInSentence" xml:space="preserve">
+    <value>{count, plural, =0 {commit yok} one {# commit} other {# commit}}</value>
+  </data>
+  <data name="CommitNoSubject" xml:space="preserve">
+    <value>(konu yok)</value>
+  </data>
+  <data name="CommitSpellingTitle" xml:space="preserve">
+    <value>Commit yazım denetimi</value>
+  </data>
+  <data name="CommitSubjectGuide" xml:space="preserve">
+    <value>{length}/{guide} karakter · yalnızca kılavuz</value>
+  </data>
+  <data name="CompareAction" xml:space="preserve">
+    <value>Karşılaştır</value>
+  </data>
+  <data name="CompareFormDetail" xml:space="preserve">
+    <value>Değişiklikler görünümü hedefi temele göre gösterir.</value>
+  </data>
+  <data name="CompareFormTitle" xml:space="preserve">
+    <value>Revizyonları karşılaştır</value>
+  </data>
+  <data name="ComparisonLabel" xml:space="preserve">
+    <value>{baseRevision} → {target} karşılaştırılıyor</value>
+  </data>
+  <data name="ComparisonLocalChanges" xml:space="preserve">
+    <value>yerel değişiklikler</value>
+  </data>
+  <data name="ConflictAcceptCurrentDeletionButton" xml:space="preserve">
+    <value>Geçerli silmeyi kabul et</value>
+  </data>
+  <data name="ConflictAcceptIncomingDeletionButton" xml:space="preserve">
+    <value>Gelen silmeyi kabul et</value>
+  </data>
+  <data name="ConflictBaseIdentity" xml:space="preserve">
+    <value>Ortak ata dosya nesnesi, aşama 1: {fileObject}</value>
+  </data>
+  <data name="ConflictBaseMissing" xml:space="preserve">
+    <value>Bu dosya ortak atada yoktu.</value>
+  </data>
+  <data name="ConflictBaseName" xml:space="preserve">
+    <value>Temel</value>
+  </data>
+  <data name="ConflictBaseSegment" xml:space="preserve">
+    <value>Temel</value>
+  </data>
+  <data name="ConflictBaseTab" xml:space="preserve">
+    <value>Temel</value>
+  </data>
+  <data name="ConflictBinaryPath" xml:space="preserve">
+    <value>{path} · ikili dosya; bir sürümü tutun veya silin</value>
+  </data>
+  <data name="ConflictCombineCurrentAndIncomingButton" xml:space="preserve">
+    <value>Geçerli ve geleni birleştir</value>
+  </data>
+  <data name="ConflictCombineTooltip" xml:space="preserve">
+    <value>Sonucu önce geçerli, ardından gelen sürümle değiştir</value>
+  </data>
+  <data name="ConflictCommonAncestorFileObjectName" xml:space="preserve">
+    <value>Ortak ata dosya nesnesi</value>
+  </data>
+  <data name="ConflictCommonAncestorName" xml:space="preserve">
+    <value>Ortak ata</value>
+  </data>
+  <data name="ConflictConflictVersionName" xml:space="preserve">
+    <value>Çakışma sürümü</value>
+  </data>
+  <data name="ConflictCurrentDeleted" xml:space="preserve">
+    <value>Bu dosya geçerli sürümde silindi.</value>
+  </data>
+  <data name="ConflictCurrentIdentity" xml:space="preserve">
+    <value>Revizyon: {revision}\nDosya nesnesi, aşama 2: {fileObject}</value>
+  </data>
+  <data name="ConflictCurrentName" xml:space="preserve">
+    <value>Geçerli</value>
+  </data>
+  <data name="ConflictCurrentRebaseTip" xml:space="preserve">
+    <value>“{branch}” dalının üzerine rebase yapıldığı dal</value>
+  </data>
+  <data name="ConflictCurrentRebaseTipNoBranch" xml:space="preserve">
+    <value>Geçerli dalın üzerine rebase yapıldığı dal</value>
+  </data>
+  <data name="ConflictCurrentRevisionAndFileObjectName" xml:space="preserve">
+    <value>Geçerli revizyon ve dosya nesnesi</value>
+  </data>
+  <data name="ConflictCurrentSegment" xml:space="preserve">
+    <value>Geçerli</value>
+  </data>
+  <data name="ConflictCurrentTab" xml:space="preserve">
+    <value>Geçerli</value>
+  </data>
+  <data name="ConflictCurrentTip" xml:space="preserve">
+    <value>“{branch}” üzerindeki sürüm</value>
+  </data>
+  <data name="ConflictCurrentTipNoBranch" xml:space="preserve">
+    <value>Alınmış daldaki sürüm</value>
+  </data>
+  <data name="ConflictCurrentVersionName" xml:space="preserve">
+    <value>Geçerli sürüm</value>
+  </data>
+  <data name="ConflictDeleteConfirm" xml:space="preserve">
+    <value>Dosyayı sil</value>
+  </data>
+  <data name="ConflictDeleteDetail" xml:space="preserve">
+    <value>Dosya çalışma ağacından kaldırılır ve silme işlemi çözüm olarak işaretlenir.</value>
+  </data>
+  <data name="ConflictDeleteFileButton" xml:space="preserve">
+    <value>Dosyayı sil…</value>
+  </data>
+  <data name="ConflictDeleteHeading" xml:space="preserve">
+    <value>“{name}” silinsin mi?</value>
+  </data>
+  <data name="ConflictDeleteNotice" xml:space="preserve">
+    <value>Her iki sürüm de deponun geçmişinde kalır.</value>
+  </data>
+  <data name="ConflictIncomingDeleted" xml:space="preserve">
+    <value>Bu dosya gelen sürümde silindi.</value>
+  </data>
+  <data name="ConflictIncomingIdentity" xml:space="preserve">
+    <value>Revizyon: {revision}\nDosya nesnesi, aşama 3: {fileObject}</value>
+  </data>
+  <data name="ConflictIncomingName" xml:space="preserve">
+    <value>Gelen</value>
+  </data>
+  <data name="ConflictIncomingRebaseTip" xml:space="preserve">
+    <value>Yeniden oynatılan commit</value>
+  </data>
+  <data name="ConflictIncomingRevisionAndFileObjectName" xml:space="preserve">
+    <value>Gelen revizyon ve dosya nesnesi</value>
+  </data>
+  <data name="ConflictIncomingSegment" xml:space="preserve">
+    <value>Gelen</value>
+  </data>
+  <data name="ConflictIncomingTab" xml:space="preserve">
+    <value>Gelen</value>
+  </data>
+  <data name="ConflictIncomingTip" xml:space="preserve">
+    <value>Çakışmanın diğer tarafındaki sürüm</value>
+  </data>
+  <data name="ConflictIncomingVersionName" xml:space="preserve">
+    <value>Gelen sürüm</value>
+  </data>
+  <data name="ConflictKeepCurrentButton" xml:space="preserve">
+    <value>Geçerli olanı koru</value>
+  </data>
+  <data name="ConflictKeepIncomingButton" xml:space="preserve">
+    <value>Geleni koru</value>
+  </data>
+  <data name="ConflictNoIncomingCommit" xml:space="preserve">
+    <value>bilinen bir gelen commit ile ilişkilendirilmemiş</value>
+  </data>
+  <data name="ConflictNotAvailable" xml:space="preserve">
+    <value>kullanılamıyor</value>
+  </data>
+  <data name="ConflictObjectAbsent" xml:space="preserve">
+    <value>yok</value>
+  </data>
+  <data name="ConflictResolveConflictTitle" xml:space="preserve">
+    <value>Çakışmayı çöz</value>
+  </data>
+  <data name="ConflictResolvedFileContentName" xml:space="preserve">
+    <value>Çözümlenmiş dosya içeriği</value>
+  </data>
+  <data name="ConflictResultName" xml:space="preserve">
+    <value>Sonuç</value>
+  </data>
+  <data name="ConflictResultSegment" xml:space="preserve">
+    <value>Sonuç</value>
+  </data>
+  <data name="ConflictResultTab" xml:space="preserve">
+    <value>Sonuç</value>
+  </data>
+  <data name="ConflictSaveAndMarkResolvedButton" xml:space="preserve">
+    <value>Kaydet ve çözüldü olarak işaretle</value>
+  </data>
+  <data name="ConflictTheFileAsItWasWhereTooltip" xml:space="preserve">
+    <value>İki tarafın ayrıldığı noktadaki dosya hali</value>
+  </data>
+  <data name="CreateBranchAction" xml:space="preserve">
+    <value>Dal oluştur</value>
+  </data>
+  <data name="CreateBranchFormDetail" xml:space="preserve">
+    <value>Seçilen revizyonda, isteğe bağlı dal alma seçeneğiyle bir dal oluşturun.</value>
+  </data>
+  <data name="CreateBranchFormTitle" xml:space="preserve">
+    <value>Revizyonda dal oluştur</value>
+  </data>
+  <data name="CreateRepositoryConnectionDetail" xml:space="preserve">
+    <value>Bağlantı: {name}</value>
+  </data>
+  <data name="CredentialGitPasswordOrAccessTokenName" xml:space="preserve">
+    <value>Git parolası veya erişim belirteci</value>
+  </data>
+  <data name="CredentialGitUsernameName" xml:space="preserve">
+    <value>Git kullanıcı adı</value>
+  </data>
+  <data name="CredentialPasswordEmpty" xml:space="preserve">
+    <value>Bir parola veya belirteç girin.</value>
+  </data>
+  <data name="CredentialPasswordLineBreak" xml:space="preserve">
+    <value>Satır sonu içermeyen bir parola veya belirteç girin.</value>
+  </data>
+  <data name="CredentialPasswordOrAccessTokenLabel" xml:space="preserve">
+    <value>Parola veya erişim belirteci</value>
+  </data>
+  <data name="CredentialRejectedSubtitle" xml:space="preserve">
+    <value>{host} için kayıtlı kimlik bilgileri çalışmadı. Yeniden denemek için kullanıcı adı ve parola veya erişim belirteci girin.</value>
+  </data>
+  <data name="CredentialSignInButton" xml:space="preserve">
+    <value>Oturum aç</value>
+  </data>
+  <data name="CredentialSignInToGitTitle" xml:space="preserve">
+    <value>Git'te oturum aç</value>
+  </data>
+  <data name="CredentialSubtitle" xml:space="preserve">
+    <value>Devam etmek için {host} için kullanıcı adınızı ve parolanızı veya kişisel erişim belirtecinizi girin.</value>
+  </data>
+  <data name="CredentialUsernameEmpty" xml:space="preserve">
+    <value>Bir kullanıcı adı girin.</value>
+  </data>
+  <data name="CredentialUsernameLineBreak" xml:space="preserve">
+    <value>Satır sonu içermeyen bir kullanıcı adı girin.</value>
+  </data>
+  <data name="CurrentRevisionField" xml:space="preserve">
+    <value>Geçerli revizyon</value>
+  </data>
+  <data name="CustomCommandArgumentsField" xml:space="preserve">
+    <value>Argümanlar, her satıra bir tane</value>
+  </data>
+  <data name="CustomCommandDeleteAction" xml:space="preserve">
+    <value>Komutu sil</value>
+  </data>
+  <data name="CustomCommandDeleteChoice" xml:space="preserve">
+    <value>Kayıtlı komutu sil</value>
+  </data>
+  <data name="CustomCommandExecutableField" xml:space="preserve">
+    <value>Çalıştırılabilir dosya</value>
+  </data>
+  <data name="CustomCommandField" xml:space="preserve">
+    <value>Komut</value>
+  </data>
+  <data name="CustomCommandFormDetail" xml:space="preserve">
+    <value>Bağlantı: {name}. Depo: {path}. Her argüman ayrı bir satırdadır. Yer tutucular: '{repository}', '{path}', '{revision}'. Doğrudan depo klasöründe çalışır. Çalıştırmadan önce gözden geçirin.</value>
+  </data>
+  <data name="CustomCommandFormTitle" xml:space="preserve">
+    <value>Depo komutunu çalıştır</value>
+  </data>
+  <data name="CustomCommandNewChoice" xml:space="preserve">
+    <value>Yeni komut</value>
+  </data>
+  <data name="CustomCommandOutputTitle" xml:space="preserve">
+    <value>Depo komutu çıktısı</value>
+  </data>
+  <data name="CustomCommandPickAction" xml:space="preserve">
+    <value>Devam et…</value>
+  </data>
+  <data name="CustomCommandPickDetail" xml:space="preserve">
+    <value>Kayıtlı bir komut seçin veya yeni bir komut yapılandırın.</value>
+  </data>
+  <data name="CustomCommandPickTitle" xml:space="preserve">
+    <value>Depo komutları</value>
+  </data>
+  <data name="CustomCommandRunAction" xml:space="preserve">
+    <value>Çalıştır</value>
+  </data>
+  <data name="CustomCommandRunChoice" xml:space="preserve">
+    <value>Çalıştır</value>
+  </data>
+  <data name="CustomCommandSaveAsField" xml:space="preserve">
+    <value>Farklı kaydet (isteğe bağlı)</value>
+  </data>
+  <data name="CustomCommandSaveChoice" xml:space="preserve">
+    <value>Çalıştırmadan kaydet</value>
+  </data>
+  <data name="CustomCommandWhenDoneField" xml:space="preserve">
+    <value>Tamamlandığında</value>
+  </data>
+  <data name="DiffAddedLineSummary" xml:space="preserve">
+    <value>Eklenen satır {line}: {text}</value>
+  </data>
+  <data name="DiffBinaryFileDetail" xml:space="preserve">
+    <value>Bu değişiklik için satır satır karşılaştırma yok.</value>
+  </data>
+  <data name="DiffBinaryFileTitle" xml:space="preserve">
+    <value>İkili dosya</value>
+  </data>
+  <data name="DiffContextLineSummary" xml:space="preserve">
+    <value>Bağlam, eski satır {oldLine}, yeni satır {newLine}: {text}</value>
+  </data>
+  <data name="DiffDiffLinesName" xml:space="preserve">
+    <value>Diff satırları</value>
+  </data>
+  <data name="DiffDiscardLinesConfirm" xml:space="preserve">
+    <value>Seçimi at</value>
+  </data>
+  <data name="DiffDiscardLinesDetail" xml:space="preserve">
+    <value>“{name}” dosyasındaki seçili düzenlemeler son hazırlanmış veya commit edilmiş içeriğe döner.</value>
+  </data>
+  <data name="DiffDiscardLinesDetailNoName" xml:space="preserve">
+    <value>Bu dosyadaki seçili düzenlemeler son hazırlanmış veya commit edilmiş içeriğe döner.</value>
+  </data>
+  <data name="DiffDiscardLinesHeading" xml:space="preserve">
+    <value>Seçili satırlar atılsın mı?</value>
+  </data>
+  <data name="DiffDiscardLinesNotice" xml:space="preserve">
+    <value>Bu işlemi geri alamazsınız.</value>
+  </data>
+  <data name="DiffDiscardSelectionButton" xml:space="preserve">
+    <value>Seçimi at…</value>
+  </data>
+  <data name="DiffFindInDiffName" xml:space="preserve">
+    <value>Diff içinde bul</value>
+  </data>
+  <data name="DiffFindInDiffWatermark" xml:space="preserve">
+    <value>Diff içinde bul</value>
+  </data>
+  <data name="DiffHighlightWordChangesMenu" xml:space="preserve">
+    <value>Sözcük değişikliklerini vurgula</value>
+  </data>
+  <data name="DiffHowTheComparisonIsDrawnTooltip" xml:space="preserve">
+    <value>Karşılaştırmanın nasıl çizildiği</value>
+  </data>
+  <data name="DiffHunkHeaderSummary" xml:space="preserve">
+    <value>Blok başlığı: {text}</value>
+  </data>
+  <data name="DiffHunkSummary" xml:space="preserve">
+    <value>Blok {number, number}: {text}</value>
+  </data>
+  <data name="DiffIgnoreWhitespaceChangesName" xml:space="preserve">
+    <value>Boşluk değişikliklerini yok say</value>
+  </data>
+  <data name="DiffIgnoreWhitespaceChangesTooltip" xml:space="preserve">
+    <value>Boşluk değişikliklerini yok say</value>
+  </data>
+  <data name="DiffNextChangeName" xml:space="preserve">
+    <value>Sonraki değişiklik</value>
+  </data>
+  <data name="DiffNextFileName" xml:space="preserve">
+    <value>Sonraki dosya</value>
+  </data>
+  <data name="DiffNextMatchName" xml:space="preserve">
+    <value>Sonraki eşleşme</value>
+  </data>
+  <data name="DiffNoDiffSelectedBody" xml:space="preserve">
+    <value>Sürümlerini karşılaştırmak için bir değişiklik seçin.</value>
+  </data>
+  <data name="DiffNoDiffSelectedHeading" xml:space="preserve">
+    <value>Diff seçilmedi</value>
+  </data>
+  <data name="DiffPreviousChangeName" xml:space="preserve">
+    <value>Önceki değişiklik</value>
+  </data>
+  <data name="DiffPreviousFileName" xml:space="preserve">
+    <value>Önceki dosya</value>
+  </data>
+  <data name="DiffPreviousMatchName" xml:space="preserve">
+    <value>Önceki eşleşme</value>
+  </data>
+  <data name="DiffReadingDiffHeading" xml:space="preserve">
+    <value>Diff okunuyor…</value>
+  </data>
+  <data name="DiffRemovedLineSummary" xml:space="preserve">
+    <value>Kaldırılan satır {line}: {text}</value>
+  </data>
+  <data name="DiffShowInvisibleCharactersMenu" xml:space="preserve">
+    <value>Görünmez karakterleri göster</value>
+  </data>
+  <data name="DiffShowWholeFileMenu" xml:space="preserve">
+    <value>Tüm dosyayı göster</value>
+  </data>
+  <data name="DiffSideAddedNewLine" xml:space="preserve">
+    <value>Eklenen yeni satır {line}: {text}</value>
+  </data>
+  <data name="DiffSideBySideComparisonName" xml:space="preserve">
+    <value>Yan yana karşılaştırma</value>
+  </data>
+  <data name="DiffSideBySideComparisonTooltip" xml:space="preserve">
+    <value>Yan yana karşılaştırma</value>
+  </data>
+  <data name="DiffSideBySideDiffLinesName" xml:space="preserve">
+    <value>Yan yana diff satırları</value>
+  </data>
+  <data name="DiffSideContextNewLine" xml:space="preserve">
+    <value>Bağlam yeni satır {line}: {text}</value>
+  </data>
+  <data name="DiffSideContextOldLine" xml:space="preserve">
+    <value>Bağlam eski satır {line}: {text}</value>
+  </data>
+  <data name="DiffSideRemovedOldLine" xml:space="preserve">
+    <value>Kaldırılan eski satır {line}: {text}</value>
+  </data>
+  <data name="DiffStageSelectionButton" xml:space="preserve">
+    <value>Seçimi hazırla</value>
+  </data>
+  <data name="DiffTruncatedChip" xml:space="preserve">
+    <value>Kısaltılmış</value>
+  </data>
+  <data name="DiffUnstageSelectionButton" xml:space="preserve">
+    <value>Seçimi hazırlamadan çıkar</value>
+  </data>
+  <data name="DiffViewLabel" xml:space="preserve">
+    <value>Görünüm</value>
+  </data>
+  <data name="DiffViewName" xml:space="preserve">
+    <value>Görünüm</value>
+  </data>
+  <data name="DiffWrapLinesMenu" xml:space="preserve">
+    <value>Satırları kaydır</value>
+  </data>
+  <data name="DiscardChangesButton" xml:space="preserve">
+    <value>{count, plural, one {Değişikliği at} other {Değişiklikleri at}}</value>
+  </data>
+  <data name="DiscardChangesDetail" xml:space="preserve">
+    <value>{count, plural, one {“{path}” son hazırlanmış veya commit edilmiş içeriğine döner; izlenmeyen dosya silinir.} other {“{path}” ve {more, number} dosya daha son hazırlanmış veya commit edilmiş içeriğine döner; izlenmeyen dosyalar silinir.}}</value>
+  </data>
+  <data name="DiscardChangesHeading" xml:space="preserve">
+    <value>{count, plural, one {Bu değişiklik atılsın mı?} other {# değişiklik atılsın mı?}}</value>
+  </data>
+  <data name="DraftRestoreFailed" xml:space="preserve">
+    <value>Asura yazdığınız commit mesajını geri yükleyemedi.</value>
+  </data>
+  <data name="DraftSaveFailed" xml:space="preserve">
+    <value>Commit mesajınız hâlâ bu panelde, ancak Asura bir kopyasını kaydedemedi. Paneli kapatmadan önce commit edin veya kopyalayın.</value>
+  </data>
+  <data name="EditRemoteTitle" xml:space="preserve">
+    <value>Uzak depoyu düzenle</value>
+  </data>
+  <data name="ExecutableEmpty" xml:space="preserve">
+    <value>git gibi bir komut adı veya tam bir yol girin.</value>
+  </data>
+  <data name="ExecutableHyphen" xml:space="preserve">
+    <value>Bir komut adı veya yol girin. Kısa çizgi ile başlayamaz.</value>
+  </data>
+  <data name="ExecutableLineBreak" xml:space="preserve">
+    <value>Tek satırda bir komut adı veya yol girin.</value>
+  </data>
+  <data name="FetchPruneOption" xml:space="preserve">
+    <value>Silinen uzak dalları temizle</value>
+  </data>
+  <data name="FileHistoryAction" xml:space="preserve">
+    <value>Geçmişi göster</value>
+  </data>
+  <data name="FileHistoryBinary" xml:space="preserve">
+    <value>İkili dosya. Görsel karşılaştırmayı kullanın veya bu revizyonu kaydedin.</value>
+  </data>
+  <data name="FileHistoryBlameName" xml:space="preserve">
+    <value>Blame</value>
+  </data>
+  <data name="FileHistoryBlameSegment" xml:space="preserve">
+    <value>Blame</value>
+  </data>
+  <data name="FileHistoryBlameTab" xml:space="preserve">
+    <value>Blame</value>
+  </data>
+  <data name="FileHistoryChangesName" xml:space="preserve">
+    <value>Değişiklikler</value>
+  </data>
+  <data name="FileHistoryChangesSegment" xml:space="preserve">
+    <value>Değişiklikler</value>
+  </data>
+  <data name="FileHistoryChangesTab" xml:space="preserve">
+    <value>Değişiklikler</value>
+  </data>
+  <data name="FileHistoryCopyPatchButton" xml:space="preserve">
+    <value>Yamayı kopyala</value>
+  </data>
+  <data name="FileHistoryFileHistoryTitle" xml:space="preserve">
+    <value>Dosya geçmişi</value>
+  </data>
+  <data name="FileHistoryFileName" xml:space="preserve">
+    <value>Dosya</value>
+  </data>
+  <data name="FileHistoryFileRevisionsName" xml:space="preserve">
+    <value>Dosya revizyonları</value>
+  </data>
+  <data name="FileHistoryFileSegment" xml:space="preserve">
+    <value>Dosya</value>
+  </data>
+  <data name="FileHistoryFileTab" xml:space="preserve">
+    <value>Dosya</value>
+  </data>
+  <data name="FileHistoryFolder" xml:space="preserve">
+    <value>Klasör geçmişi. Kayıtlı içeriğini veya blame bilgisini incelemek için Git ağacından bir dosya seçin.</value>
+  </data>
+  <data name="FileHistoryFormDetail" xml:space="preserve">
+    <value>İzlenen tek bir dosyayı yeniden adlandırmalar boyunca takip edin.</value>
+  </data>
+  <data name="FileHistoryFormTitle" xml:space="preserve">
+    <value>Dosya geçmişi</value>
+  </data>
+  <data name="FileHistoryHistoryOfSelectedLinesButton" xml:space="preserve">
+    <value>Seçili satırların geçmişi…</value>
+  </data>
+  <data name="FileHistoryLineAttributionName" xml:space="preserve">
+    <value>Satır sorumluluğu</value>
+  </data>
+  <data name="FileHistoryLoadMoreRevisionsButton" xml:space="preserve">
+    <value>Daha fazla revizyon yükle</value>
+  </data>
+  <data name="FileHistoryOpenResponsibleCommitName" xml:space="preserve">
+    <value>Sorumlu commit'i aç</value>
+  </data>
+  <data name="FileHistoryRevisionViewName" xml:space="preserve">
+    <value>Revizyon görünümü</value>
+  </data>
+  <data name="FileHistorySaveRevisionButton" xml:space="preserve">
+    <value>Revizyonu kaydet…</value>
+  </data>
+  <data name="FileHistoryShowCommitInPanelButton" xml:space="preserve">
+    <value>Commit'i panelde göster</value>
+  </data>
+  <data name="FileHistoryStartingRevisionName" xml:space="preserve">
+    <value>Dosya geçmişi başlangıç revizyonu</value>
+  </data>
+  <data name="FileHistorySubtitle" xml:space="preserve">
+    <value>Revizyonları takip edin, değişiklikleri karşılaştırın ve satırları commit'lerine kadar izleyin.</value>
+  </data>
+  <data name="FilePathField" xml:space="preserve">
+    <value>Dosya yolu</value>
+  </data>
+  <data name="FirstLineField" xml:space="preserve">
+    <value>İlk satır</value>
+  </data>
+  <data name="FolderPickerChooseButton" xml:space="preserve">
+    <value>Seç</value>
+  </data>
+  <data name="FolderSummaryCollapsed" xml:space="preserve">
+    <value>Klasör {path}, daraltıldı</value>
+  </data>
+  <data name="FolderSummaryExpanded" xml:space="preserve">
+    <value>Klasör {path}, genişletildi</value>
+  </data>
+  <data name="ForcePushConfirm" xml:space="preserve">
+    <value>Zorla gönder</value>
+  </data>
+  <data name="ForcePushDetail" xml:space="preserve">
+    <value>{source}, uzak dalın yerini alır. Uzak dalda olup burada bulunmayan commit'ler daldan düşürülür.</value>
+  </data>
+  <data name="ForcePushEllipsisAction" xml:space="preserve">
+    <value>Zorla gönder…</value>
+  </data>
+  <data name="ForcePushExpectedNotice" xml:space="preserve">
+    <value>Beklenen uzak revizyon: {sha}. Bu revizyon değişirse Git göndermeyi reddeder.</value>
+  </data>
+  <data name="ForcePushHeading" xml:space="preserve">
+    <value>“{remote}/{branch}” dalına zorla gönderilsin mi?</value>
+  </data>
+  <data name="ForcePushNeedsDestination" xml:space="preserve">
+    <value>Force with lease, beklenen uzak revizyonu gözden geçirebilmeniz için bir hedef dal gerektirir.</value>
+  </data>
+  <data name="ForcePushNewBranchNotice" xml:space="preserve">
+    <value>Dal henüz uzak depoda yok. Bu arada ortaya çıkarsa Git göndermeyi reddeder.</value>
+  </data>
+  <data name="GitFlowActionContinue" xml:space="preserve">
+    <value>Devam et</value>
+  </data>
+  <data name="GitFlowActionDiscardFinish" xml:space="preserve">
+    <value>Bitirmeyi at</value>
+  </data>
+  <data name="GitFlowActionFinish" xml:space="preserve">
+    <value>Bitir</value>
+  </data>
+  <data name="GitFlowActionHeading" xml:space="preserve">
+    <value>{action, select, Initialize {{topic} başlatılsın mı?} Start {{topic} başlatılsın mı?} Finish {{topic} bitirilsin mi?} Publish {{topic} yayımlansın mı?} CancelFinish {{topic} için bitirme işlemi atılsın mı?} other {{topic} sürdürülsün mü?}}</value>
+  </data>
+  <data name="GitFlowActionInitialize" xml:space="preserve">
+    <value>Başlat</value>
+  </data>
+  <data name="GitFlowActionPublish" xml:space="preserve">
+    <value>Yayımla</value>
+  </data>
+  <data name="GitFlowActionStart" xml:space="preserve">
+    <value>Başlat</value>
+  </data>
+  <data name="GitFlowBranchKindField" xml:space="preserve">
+    <value>Dal türü</value>
+  </data>
+  <data name="GitFlowCompletedSteps" xml:space="preserve">
+    <value>{total, plural, one {# adımdan {completed, number} tanesi zaten tamamlandı.} other {# adımdan {completed, number} tanesi zaten tamamlandı.}}</value>
+  </data>
+  <data name="GitFlowDevelopBranchField" xml:space="preserve">
+    <value>Geliştirme dalı</value>
+  </data>
+  <data name="GitFlowDiscardPendingHeading" xml:space="preserve">
+    <value>{kind, select, Feature {“{name}” özellik dalının bekleyen bitirme işlemi atılsın mı?} Release {“{name}” sürüm dalının bekleyen bitirme işlemi atılsın mı?} Hotfix {“{name}” acil düzeltme dalının bekleyen bitirme işlemi atılsın mı?} other {“{name}” dalının bekleyen bitirme işlemi atılsın mı?}}</value>
+  </data>
+  <data name="GitFlowDiscardPendingNotice" xml:space="preserve">
+    <value>Bu işlem kaydedilen bitirme planını atar. Tamamlanan birleştirmeler ve etiketler kalır. Etkin bir Git işlemini ayrıca iptal edin.</value>
+  </data>
+  <data name="GitFlowDiscardPlanConfirm" xml:space="preserve">
+    <value>Planı at</value>
+  </data>
+  <data name="GitFlowFeaturePrefixField" xml:space="preserve">
+    <value>Özellik ön eki</value>
+  </data>
+  <data name="GitFlowFormDetail" xml:space="preserve">
+    <value>Bitirme, özellik dallarını develop dalına birleştirir. Bir sürüm veya acil düzeltme dalını bitirmek ayrıca main dalına da birleştirir ve bir sürüm etiketi oluşturur. Her adım başarısızlıkta durur; devam etmeden önce çakışmaları çözün.</value>
+  </data>
+  <data name="GitFlowFormTitle" xml:space="preserve">
+    <value>{action, select, Initialize {Git Flow · Başlat} Start {Git Flow · Başlat} Finish {Git Flow · Bitir} Publish {Git Flow · Yayımla} CancelFinish {Git Flow · Bitirmeyi at} other {Git Flow · Devam et}}</value>
+  </data>
+  <data name="GitFlowHotfixPrefixField" xml:space="preserve">
+    <value>Acil düzeltme ön eki</value>
+  </data>
+  <data name="GitFlowKindFeature" xml:space="preserve">
+    <value>Özellik</value>
+  </data>
+  <data name="GitFlowKindHotfix" xml:space="preserve">
+    <value>Acil düzeltme</value>
+  </data>
+  <data name="GitFlowKindRelease" xml:space="preserve">
+    <value>Sürüm</value>
+  </data>
+  <data name="GitFlowMainBranchField" xml:space="preserve">
+    <value>Ana dal</value>
+  </data>
+  <data name="GitFlowNameField" xml:space="preserve">
+    <value>Ad / sürüm</value>
+  </data>
+  <data name="GitFlowPendingLabel" xml:space="preserve">
+    <value>{kind, select, Feature {Git Flow bitirme · Feature {name} · {completed}/{total} adım tamamlandı} Release {Git Flow bitirme · Release {name} · {completed}/{total} adım tamamlandı} Hotfix {Git Flow bitirme · Hotfix {name} · {completed}/{total} adım tamamlandı} other {Git Flow bitirme · {identifier} {name} · {completed}/{total} adım tamamlandı}}</value>
+  </data>
+  <data name="GitFlowPendingReadFailed" xml:space="preserve">
+    <value>Git Flow bitirme işlemi okunamadı</value>
+  </data>
+  <data name="GitFlowPreviewNotice" xml:space="preserve">
+    <value>Depo: {path}\nGit Flow başarısızlıkta durur. Bu kayıtlı plana devam etmeden önce etkin bir birleştirmeyi çözüp sürdürün.</value>
+  </data>
+  <data name="GitFlowReleasePrefixField" xml:space="preserve">
+    <value>Sürüm ön eki</value>
+  </data>
+  <data name="GitFlowRemoteField" xml:space="preserve">
+    <value>Yayımlama uzak deposu</value>
+  </data>
+  <data name="GitFlowResumeFinishConfirm" xml:space="preserve">
+    <value>Bitirmeye devam et</value>
+  </data>
+  <data name="GitFlowResumeHeading" xml:space="preserve">
+    <value>{kind, select, Feature {“{name}” özellik dalını bitirmeye devam edilsin mi?} Release {“{name}” sürüm dalını bitirmeye devam edilsin mi?} Hotfix {“{name}” acil düzeltme dalını bitirmeye devam edilsin mi?} other {“{name}” dalını bitirmeye devam edilsin mi?}}</value>
+  </data>
+  <data name="GitFlowReviewAction" xml:space="preserve">
+    <value>Adımları gözden geçir…</value>
+  </data>
+  <data name="GitFlowReviewedSource" xml:space="preserve">
+    <value>Gözden geçirilen kaynak: {revision}</value>
+  </data>
+  <data name="GitFlowStepCheckOut" xml:space="preserve">
+    <value>{branch} dalını al</value>
+  </data>
+  <data name="GitFlowStepCompleted" xml:space="preserve">
+    <value>Tamamlandı · {step}</value>
+  </data>
+  <data name="GitFlowStepConfigure" xml:space="preserve">
+    <value>Git Flow'u yapılandır: ana dal {main}, geliştirme dalı {develop}</value>
+  </data>
+  <data name="GitFlowStepCreateDevelop" xml:space="preserve">
+    <value>Yoksa {main} dalından {develop} dalını oluştur</value>
+  </data>
+  <data name="GitFlowStepCreateTopic" xml:space="preserve">
+    <value>{start} dalından {topic} dalını oluştur ve al</value>
+  </data>
+  <data name="GitFlowStepDeleteBranch" xml:space="preserve">
+    <value>Yerel {topic} dalını sil</value>
+  </data>
+  <data name="GitFlowStepMerge" xml:space="preserve">
+    <value>{topic} dalını birleştirme commit'i ile {branch} dalına birleştir</value>
+  </data>
+  <data name="GitFlowStepPublish" xml:space="preserve">
+    <value>{topic} dalını {remote} uzak deposuna gönder ve upstream olarak ayarla</value>
+  </data>
+  <data name="GitFlowStepTag" xml:space="preserve">
+    <value>Tamamlanan ana dal birleştirmesinde açıklamalı {name} etiketini oluştur</value>
+  </data>
+  <data name="GitHostingProviderGitHub" xml:space="preserve">
+    <value>GitHub</value>
+  </data>
+  <data name="GitHostingProviderGitLab" xml:space="preserve">
+    <value>GitLab</value>
+  </data>
+  <data name="GitRebaseActionDrop" xml:space="preserve">
+    <value>Çıkar</value>
+  </data>
+  <data name="GitRebaseActionEdit" xml:space="preserve">
+    <value>Düzenle</value>
+  </data>
+  <data name="GitRebaseActionFixup" xml:space="preserve">
+    <value>Düzelt</value>
+  </data>
+  <data name="GitRebaseActionPick" xml:space="preserve">
+    <value>Seç</value>
+  </data>
+  <data name="GitRebaseActionReword" xml:space="preserve">
+    <value>Yeniden yaz</value>
+  </data>
+  <data name="GitRebaseActionSquash" xml:space="preserve">
+    <value>Birleştir</value>
+  </data>
+  <data name="HistoryActionNotice" xml:space="preserve">
+    <value>Bu işlem geçerli olarak alınmış {branch} dalına uygulanır. Çakışmalar çözmeniz için panelde kalır.</value>
+  </data>
+  <data name="HistoryConfirmHeading" xml:space="preserve">
+    <value>{action, select, SoftReset {{count, plural, =1 {{sha} konumuna soft reset uygulansın mı?} other {# commit'e soft reset uygulansın mı?}}} MixedReset {{count, plural, =1 {{sha} konumuna mixed reset uygulansın mı?} other {# commit'e mixed reset uygulansın mı?}}} HardReset {{count, plural, =1 {{sha} konumuna hard reset uygulansın mı?} other {# commit'e hard reset uygulansın mı?}}} CherryPick {{count, plural, =1 {{sha} commit'i cherry-pick edilsin mi?} other {# commit cherry-pick edilsin mi?}}} Checkout {{count, plural, =1 {{sha} alınsın mı?} other {# commit alınsın mı?}}} other {{count, plural, =1 {{sha} geri alınsın mı?} other {# commit geri alınsın mı?}}}}</value>
+  </data>
+  <data name="HistoryConfirmVerb" xml:space="preserve">
+    <value>{action, select, SoftReset {Soft reset} MixedReset {Mixed reset} HardReset {Hard reset} CherryPick {Cherry-pick} Checkout {Al} other {Geri al}}</value>
+  </data>
+  <data name="HostingAccountRemoved" xml:space="preserve">
+    <value>Hesap Asura'dan kaldırıldı.</value>
+  </data>
+  <data name="HostingCloneRepositoryButton" xml:space="preserve">
+    <value>Depoyu klonla…</value>
+  </data>
+  <data name="HostingCloneTitle" xml:space="preserve">
+    <value>{name} deposunu klonla</value>
+  </data>
+  <data name="HostingEnterApiAddress" xml:space="preserve">
+    <value>Sağlayıcının HTTPS API temel URL'sini girin.</value>
+  </data>
+  <data name="HostingFilterHostingRepositoriesName" xml:space="preserve">
+    <value>Barındırma depolarını filtrele</value>
+  </data>
+  <data name="HostingFilterRepositoriesWatermark" xml:space="preserve">
+    <value>Depoları filtrele</value>
+  </data>
+  <data name="HostingHostingAccountName" xml:space="preserve">
+    <value>Barındırma hesabı</value>
+  </data>
+  <data name="HostingHostingProviderName" xml:space="preserve">
+    <value>Barındırma sağlayıcısı</value>
+  </data>
+  <data name="HostingHostingRepositoriesName" xml:space="preserve">
+    <value>Barındırma depoları</value>
+  </data>
+  <data name="HostingLoadHint" xml:space="preserve">
+    <value>Bu hesabın depolarını listelemek için Depoları yükle seçeneğini seçin.</value>
+  </data>
+  <data name="HostingLoadMoreButton" xml:space="preserve">
+    <value>Daha fazla yükle</value>
+  </data>
+  <data name="HostingLoadRepositoriesButton" xml:space="preserve">
+    <value>Depoları yükle</value>
+  </data>
+  <data name="HostingLoadStarredHint" xml:space="preserve">
+    <value>Bu hesabın yıldızlı depolarını listelemek için Depoları yükle seçeneğini seçin.</value>
+  </data>
+  <data name="HostingNoMatches" xml:space="preserve">
+    <value>“{filter}” ile eşleşen depo yok.</value>
+  </data>
+  <data name="HostingNoRepositories" xml:space="preserve">
+    <value>Bu hesapta depo yok.</value>
+  </data>
+  <data name="HostingNoStarred" xml:space="preserve">
+    <value>Bu hesap henüz hiçbir depoyu yıldızlamamış.</value>
+  </data>
+  <data name="HostingPrivateLabel" xml:space="preserve">
+    <value>Özel</value>
+  </data>
+  <data name="HostingProviderAPIBaseURLName" xml:space="preserve">
+    <value>Sağlayıcı API temel URL'si</value>
+  </data>
+  <data name="HostingRemoveAccountButton" xml:space="preserve">
+    <value>Hesabı kaldır…</value>
+  </data>
+  <data name="HostingRemoveAccountConfirm" xml:space="preserve">
+    <value>Hesabı kaldır</value>
+  </data>
+  <data name="HostingRemoveAccountDetail" xml:space="preserve">
+    <value>Asura bu {provider} hesabını unutur ve belirtecini {store} konumundan siler.</value>
+  </data>
+  <data name="HostingRemoveAccountHeading" xml:space="preserve">
+    <value>“{username}” Asura'dan kaldırılsın mı?</value>
+  </data>
+  <data name="HostingRemoveAccountNotice" xml:space="preserve">
+    <value>Sağlayıcıdaki hesap değiştirilmez. Geri eklemek için yeniden oturum açın.</value>
+  </data>
+  <data name="HostingRepositoriesMoreAvailable" xml:space="preserve">
+    <value>{repositories} · daha fazlası var</value>
+  </data>
+  <data name="HostingRequestCanceled" xml:space="preserve">
+    <value>Depo isteği iptal edildi veya zaman aşımına uğradı.</value>
+  </data>
+  <data name="HostingSavedHostingAccountWatermark" xml:space="preserve">
+    <value>Kayıtlı barındırma hesabı</value>
+  </data>
+  <data name="HostingSignInButton" xml:space="preserve">
+    <value>Oturum aç…</value>
+  </data>
+  <data name="HostingSignInHint" xml:space="preserve">
+    <value>Depolarını listelemek için bir barındırma hesabında oturum açın.</value>
+  </data>
+  <data name="HostingStarredOnlyOption" xml:space="preserve">
+    <value>Yalnızca yıldızlılar</value>
+  </data>
+  <data name="HostingSubtitle" xml:space="preserve">
+    <value>Hesabınızın depolarına ve yıldızlı projelerine göz atın. Kimlik bilgileri {store} içinde kalır ve istekler bağlantının ağ rotasını kullanır.</value>
+  </data>
+  <data name="HostingTitle" xml:space="preserve">
+    <value>Barındırma hesapları ve depolar</value>
+  </data>
+  <data name="IdentityFormDetail" xml:space="preserve">
+    <value>Bunlar genel değerler de dahil olmak üzere geçerli Git ayarlarıdır. Depo geçersiz kılmaları yalnızca bu depoya uygulanır. İmzalama başarısız olursa commit mesajınız korunur.</value>
+  </data>
+  <data name="IdentityFormTitle" xml:space="preserve">
+    <value>Depo kimliği ve imzalama</value>
+  </data>
+  <data name="IdentityInheritGlobal" xml:space="preserve">
+    <value>Genel ayarları devral</value>
+  </data>
+  <data name="IdentityRepositoryOverrides" xml:space="preserve">
+    <value>Depo geçersiz kılmaları</value>
+  </data>
+  <data name="IdentitySourceField" xml:space="preserve">
+    <value>Ayar kaynağı</value>
+  </data>
+  <data name="IgnoreFilesAction" xml:space="preserve">
+    <value>.gitignore dosyasına ekle</value>
+  </data>
+  <data name="IgnoreFilesFormDetail" xml:space="preserve">
+    <value>Bu deseni .gitignore dosyasına ekleyin. Halihazırda izlenen dosyalar izlenmeye devam eder.</value>
+  </data>
+  <data name="IgnoreFilesFormTitle" xml:space="preserve">
+    <value>Çalışma dosyalarını yok say</value>
+  </data>
+  <data name="IgnorePatternField" xml:space="preserve">
+    <value>Yok sayma deseni</value>
+  </data>
+  <data name="ImageDiffChangedPixels" xml:space="preserve">
+    <value>Saydamlık dahil olmak üzere görüntülenen önizlemede değişen pikseller</value>
+  </data>
+  <data name="ImageDiffComparing" xml:space="preserve">
+    <value>Önizleme pikselleri karşılaştırılıyor…</value>
+  </data>
+  <data name="ImageDiffComparisonUnavailable" xml:space="preserve">
+    <value>Piksel karşılaştırması için boyutların eşleşmesi ve en fazla dört milyon piksel olması gerekir.</value>
+  </data>
+  <data name="ImageDiffDescription" xml:space="preserve">
+    <value>{width} × {height}, {bytes, plural, one {# bayt} other {# bayt}} · {format}</value>
+  </data>
+  <data name="ImageDiffDownloadLFSObjectsButton" xml:space="preserve">
+    <value>LFS nesnelerini indir</value>
+  </data>
+  <data name="ImageDiffFormatFallback" xml:space="preserve">
+    <value>görsel</value>
+  </data>
+  <data name="ImageDiffImageComparisonModeName" xml:space="preserve">
+    <value>Görsel karşılaştırma modu</value>
+  </data>
+  <data name="ImageDiffImageOverlayOpacityName" xml:space="preserve">
+    <value>Görsel bindirme opaklığı</value>
+  </data>
+  <data name="ImageDiffImageZoomName" xml:space="preserve">
+    <value>Görsel yakınlaştırma</value>
+  </data>
+  <data name="ImageDiffInfo" xml:space="preserve">
+    <value>Önce: {before} · Sonra: {after}</value>
+  </data>
+  <data name="ImageDiffLfsPointer" xml:space="preserve">
+    <value>Git LFS içinde, indirilmedi</value>
+  </data>
+  <data name="ImageDiffModeOnionSkin" xml:space="preserve">
+    <value>Soğan zarı</value>
+  </data>
+  <data name="ImageDiffModePixelDifference" xml:space="preserve">
+    <value>Piksel farkı</value>
+  </data>
+  <data name="ImageDiffModeSideBySide" xml:space="preserve">
+    <value>Yan yana</value>
+  </data>
+  <data name="ImageDiffModeSwipe" xml:space="preserve">
+    <value>Kaydırma</value>
+  </data>
+  <data name="ImageDiffNoPreview" xml:space="preserve">
+    <value>önizleme için çok büyük veya desteklenen bir görsel değil</value>
+  </data>
+  <data name="ImageDiffNone" xml:space="preserve">
+    <value>yok</value>
+  </data>
+  <data name="ImageDiffUnreadable" xml:space="preserve">
+    <value>Bu dosya görsel olarak gösterilemiyor. Git LFS içinde saklanıyorsa Araçlar › Git LFS › Alınan nesneleri indir ile indirin.</value>
+  </data>
+  <data name="IncomingRevisionField" xml:space="preserve">
+    <value>Gelen revizyon</value>
+  </data>
+  <data name="InitAction" xml:space="preserve">
+    <value>Başlat</value>
+  </data>
+  <data name="InitChooseFolderTitle" xml:space="preserve">
+    <value>Başlatılacak klasörü seç</value>
+  </data>
+  <data name="InitFormTitle" xml:space="preserve">
+    <value>Depoyu başlat</value>
+  </data>
+  <data name="InitialBranchField" xml:space="preserve">
+    <value>İlk dal</value>
+  </data>
+  <data name="IssueActionNotStarted" xml:space="preserve">
+    <value>Git işlemi başlatılmadı</value>
+  </data>
+  <data name="IssueBrowseRepositories" xml:space="preserve">
+    <value>Depolara göz atılamadı</value>
+  </data>
+  <data name="IssueChooseLines" xml:space="preserve">
+    <value>Satırları seçin</value>
+  </data>
+  <data name="IssueCloneCredentialsNotSaved" xml:space="preserve">
+    <value>Depo klonlandı ancak kimlik bilgileri kaydedilemedi</value>
+  </data>
+  <data name="IssueCloneRepository" xml:space="preserve">
+    <value>Depo klonlanamadı</value>
+  </data>
+  <data name="IssueCommitSavedPushFailed" xml:space="preserve">
+    <value>Commit kaydedildi; gönderme başarısız oldu</value>
+  </data>
+  <data name="IssueCompareRevisions" xml:space="preserve">
+    <value>Revizyonlar karşılaştırılamadı</value>
+  </data>
+  <data name="IssueCreateRepository" xml:space="preserve">
+    <value>Depo oluşturulamadı</value>
+  </data>
+  <data name="IssueDraftStorage" xml:space="preserve">
+    <value>Taslak depolaması kullanılamıyor</value>
+  </data>
+  <data name="IssueExportStash" xml:space="preserve">
+    <value>Stash dışa aktarılamadı</value>
+  </data>
+  <data name="IssueFindCommit" xml:space="preserve">
+    <value>Commit bulunamadı</value>
+  </data>
+  <data name="IssueGitUnavailable" xml:space="preserve">
+    <value>Git kullanılamıyor</value>
+  </data>
+  <data name="IssueInitializeRepository" xml:space="preserve">
+    <value>Depo başlatılamadı</value>
+  </data>
+  <data name="IssueInspectStash" xml:space="preserve">
+    <value>Stash incelenemedi</value>
+  </data>
+  <data name="IssueOpenRepository" xml:space="preserve">
+    <value>Depo açılamadı</value>
+  </data>
+  <data name="IssueOperationCanceled" xml:space="preserve">
+    <value>Git işlemi iptal edildi</value>
+  </data>
+  <data name="IssueOperationCanceledDetail" xml:space="preserve">
+    <value>İşlem iptal edildi. Depo yenilendi; yeniden denemeden önce durumunu inceleyin.</value>
+  </data>
+  <data name="IssueOperationFailed" xml:space="preserve">
+    <value>Git işlemi başarısız oldu</value>
+  </data>
+  <data name="IssuePatchIncomplete" xml:space="preserve">
+    <value>Yama eksik</value>
+  </data>
+  <data name="IssuePlanRebase" xml:space="preserve">
+    <value>Rebase planlanamadı</value>
+  </data>
+  <data name="IssuePrepareRebase" xml:space="preserve">
+    <value>Rebase hazırlanamıyor</value>
+  </data>
+  <data name="IssueReadCommit" xml:space="preserve">
+    <value>Commit okunamadı</value>
+  </data>
+  <data name="IssueReadConflict" xml:space="preserve">
+    <value>Çakışma okunamadı</value>
+  </data>
+  <data name="IssueReadDiff" xml:space="preserve">
+    <value>Diff okunamadı</value>
+  </data>
+  <data name="IssueReadFile" xml:space="preserve">
+    <value>Dosya okunamadı</value>
+  </data>
+  <data name="IssueReadGitFlowSettings" xml:space="preserve">
+    <value>Git Flow ayarları okunamadı</value>
+  </data>
+  <data name="IssueReadHistory" xml:space="preserve">
+    <value>Geçmiş okunamadı</value>
+  </data>
+  <data name="IssueReadIdentity" xml:space="preserve">
+    <value>Git kimliği okunamadı</value>
+  </data>
+  <data name="IssueReadOperationState" xml:space="preserve">
+    <value>İşlem durumu okunamadı</value>
+  </data>
+  <data name="IssueReadPatch" xml:space="preserve">
+    <value>Yama okunamadı</value>
+  </data>
+  <data name="IssueReadRebaseHead" xml:space="preserve">
+    <value>Rebase HEAD okunamadı</value>
+  </data>
+  <data name="IssueReadRebaseMessage" xml:space="preserve">
+    <value>Rebase commit mesajı okunamadı</value>
+  </data>
+  <data name="IssueReadRebaseRange" xml:space="preserve">
+    <value>Rebase aralığı okunamadı</value>
+  </data>
+  <data name="IssueReadReflog" xml:space="preserve">
+    <value>Reflog okunamadı</value>
+  </data>
+  <data name="IssueReadStagedChanges" xml:space="preserve">
+    <value>Hazırlanan değişiklikler okunamadı</value>
+  </data>
+  <data name="IssueReadStatistics" xml:space="preserve">
+    <value>İstatistikler okunamadı</value>
+  </data>
+  <data name="IssueReadTree" xml:space="preserve">
+    <value>Ağaç okunamadı</value>
+  </data>
+  <data name="IssueRecentRepositories" xml:space="preserve">
+    <value>Son depolar kullanılamıyor</value>
+  </data>
+  <data name="IssueRepositoryCreationCanceled" xml:space="preserve">
+    <value>Depo oluşturma iptal edildi</value>
+  </data>
+  <data name="IssueSearchHistory" xml:space="preserve">
+    <value>Geçmiş aranamadı</value>
+  </data>
+  <data name="IssueStagedDiffTooLarge" xml:space="preserve">
+    <value>Hazırlanan diff çok büyük</value>
+  </data>
+  <data name="IssueStashNoNewFiles" xml:space="preserve">
+    <value>Bu stash'te yeni dosya revizyonu yok</value>
+  </data>
+  <data name="IssueTrustRepository" xml:space="preserve">
+    <value>Depoya güvenilemedi</value>
+  </data>
+  <data name="LastLineField" xml:space="preserve">
+    <value>Son satır</value>
+  </data>
+  <data name="LfsChangedFilesSegment" xml:space="preserve">
+    <value>Değişen dosyalar</value>
+  </data>
+  <data name="LfsChangedLFSFilesName" xml:space="preserve">
+    <value>Değişen LFS dosyaları</value>
+  </data>
+  <data name="LfsChangedLFSFilesTab" xml:space="preserve">
+    <value>Değişen LFS dosyaları</value>
+  </data>
+  <data name="LfsEnterPath" xml:space="preserve">
+    <value>Kilitlenecek dosya yolunu girin.</value>
+  </data>
+  <data name="LfsFilePathToLockName" xml:space="preserve">
+    <value>Kilitlenecek dosya yolu</value>
+  </data>
+  <data name="LfsFilePathToLockWatermark" xml:space="preserve">
+    <value>Kilitlenecek dosya yolu</value>
+  </data>
+  <data name="LfsForceUnlockConfirm" xml:space="preserve">
+    <value>Kilidi zorla aç</value>
+  </data>
+  <data name="LfsForceUnlockDetail" xml:space="preserve">
+    <value>Sahip: {owner}
+Kilit kimliği: {id}
+Uzak depo: {remote}</value>
+  </data>
+  <data name="LfsForceUnlockHeading" xml:space="preserve">
+    <value>“{path}” kilidi zorla açılsın mı?</value>
+  </data>
+  <data name="LfsForceUnlockNotice" xml:space="preserve">
+    <value>Bu işlem, kilit başka bir hesaba ait olsa bile kilidi kaldırır ve o kişinin dosya üzerindeki çalışması artık korunmaz.</value>
+  </data>
+  <data name="LfsForceUnlockSelectedButton" xml:space="preserve">
+    <value>Seçililerin kilidini zorla aç…</value>
+  </data>
+  <data name="LfsLFSRemoteName" xml:space="preserve">
+    <value>LFS uzak deposu</value>
+  </data>
+  <data name="LfsLFSStatusAndPendingUploadsName" xml:space="preserve">
+    <value>LFS durumu ve bekleyen yüklemeler</value>
+  </data>
+  <data name="LfsLFSViewName" xml:space="preserve">
+    <value>LFS görünümü</value>
+  </data>
+  <data name="LfsLockChangeFailed" xml:space="preserve">
+    <value>Kilit değiştirilemedi. Yenileyip yeniden deneyin.</value>
+  </data>
+  <data name="LfsLockFileButton" xml:space="preserve">
+    <value>Dosyayı kilitle</value>
+  </data>
+  <data name="LfsLockIdTooltip" xml:space="preserve">
+    <value>Kilit kimliği {id}</value>
+  </data>
+  <data name="LfsLockOther" xml:space="preserve">
+    <value>Başka bir hesabın kilidi</value>
+  </data>
+  <data name="LfsLockOwnerUnknown" xml:space="preserve">
+    <value>Sahip bilinmiyor</value>
+  </data>
+  <data name="LfsLockYours" xml:space="preserve">
+    <value>Sizin kilidiniz</value>
+  </data>
+  <data name="LfsLocksName" xml:space="preserve">
+    <value>Kilitler</value>
+  </data>
+  <data name="LfsLocksSegment" xml:space="preserve">
+    <value>Kilitler</value>
+  </data>
+  <data name="LfsLocksTab" xml:space="preserve">
+    <value>Kilitler</value>
+  </data>
+  <data name="LfsNoLocks" xml:space="preserve">
+    <value>Bu uzak depoda kilit yok.</value>
+  </data>
+  <data name="LfsPendingUploadsAndSummaryName" xml:space="preserve">
+    <value>Bekleyen yüklemeler ve özet</value>
+  </data>
+  <data name="LfsPendingUploadsAndSummaryTab" xml:space="preserve">
+    <value>Bekleyen yüklemeler ve özet</value>
+  </data>
+  <data name="LfsSubtitle" xml:space="preserve">
+    <value>Kilitler uzak depoyla doğrulanır. Yalnızca hesabınıza ait dosyaların kilidini açabilirsiniz.</value>
+  </data>
+  <data name="LfsSummarySegment" xml:space="preserve">
+    <value>Özet</value>
+  </data>
+  <data name="LfsTitle" xml:space="preserve">
+    <value>Git LFS</value>
+  </data>
+  <data name="LfsUnlockSelectedButton" xml:space="preserve">
+    <value>Seçililerin kilidini aç</value>
+  </data>
+  <data name="LfsVerifiedLFSLocksName" xml:space="preserve">
+    <value>Doğrulanmış LFS kilitleri</value>
+  </data>
+  <data name="LineHistoryFormDetail" xml:space="preserve">
+    <value>Seçili revizyondan başlayarak {path} içindeki bu satırları izleyin.</value>
+  </data>
+  <data name="LineHistoryFormTitle" xml:space="preserve">
+    <value>Satır geçmişi</value>
+  </data>
+  <data name="LineNumberTooSmall" xml:space="preserve">
+    <value>1 veya daha büyük bir satır numarası girin.</value>
+  </data>
+  <data name="LineRangePathEmpty" xml:space="preserve">
+    <value>Depodaki bir dosyanın yolunu girin.</value>
+  </data>
+  <data name="LineRangePathOutside" xml:space="preserve">
+    <value>Dosyanın depo içindeki yolunu girin, örneğin src/app.cs.</value>
+  </data>
+  <data name="LineRangeReversed" xml:space="preserve">
+    <value>İlk satıra eşit veya ondan sonraki bir son satır girin.</value>
+  </data>
+  <data name="LinesNotSelectedDetail" xml:space="preserve">
+    <value>Önce değişen satırları veya bir parça (hunk) başlığını seçin.</value>
+  </data>
+  <data name="LocalBranchField" xml:space="preserve">
+    <value>Yerel dal</value>
+  </data>
+  <data name="LocalConnectionName" xml:space="preserve">
+    <value>Yerel</value>
+  </data>
+  <data name="MainlineAction" xml:space="preserve">
+    <value>Üst öğeyi kullan</value>
+  </data>
+  <data name="MainlineField" xml:space="preserve">
+    <value>Ana hat (mainline) üst öğesi</value>
+  </data>
+  <data name="MainlineFormDetail" xml:space="preserve">
+    <value>Değişiklikler, seçilen her birleştirme commit'inin bu üst öğesine göre hesaplanır. Üst öğe 1, birleştirmeyi alan dalı izler. Seçilen commit'ler tek bir sıra halinde çalıştırılır ve çakışma olduğunda durur.</value>
+  </data>
+  <data name="MainlineFormTitle" xml:space="preserve">
+    <value>Birleştirme üst öğesini seç</value>
+  </data>
+  <data name="MainlineRootCommitDetail" xml:space="preserve">
+    <value>Kök commit ve birleştirme commit'leri aynı ana hat (mainline) seçimini paylaşamaz. Kök commit'i ayrı olarak uygulayın.</value>
+  </data>
+  <data name="MainlineRootCommitTitle" xml:space="preserve">
+    <value>Farklı bir commit dizisi seçin</value>
+  </data>
+  <data name="MergeAction" xml:space="preserve">
+    <value>Birleştir</value>
+  </data>
+  <data name="MergeBranchField" xml:space="preserve">
+    <value>Birleştirilecek dal</value>
+  </data>
+  <data name="MergeFormDetail" xml:space="preserve">
+    <value>Bu işlem geçerli dala birleştirir ve çalışma ağacını yeniden yazar. Çakışan dosyalar, siz onları çözüp commit edene kadar çakışmalı olarak işaretli kalır.</value>
+  </data>
+  <data name="MergeFormTitle" xml:space="preserve">
+    <value>“{branch}” dalına birleştir</value>
+  </data>
+  <data name="MessageField" xml:space="preserve">
+    <value>Mesaj</value>
+  </data>
+  <data name="NetworkAction" xml:space="preserve">
+    <value>{action, select, Fetch {Getir} Pull {Çek} other {Gönder}}</value>
+  </data>
+  <data name="NetworkFormDetail" xml:space="preserve">
+    <value>Depo: {path}. Devam etmeden önce kaynağı ve hedefi gözden geçirin.</value>
+  </data>
+  <data name="NetworkIncludeTagsOption" xml:space="preserve">
+    <value>Etiketleri dahil et</value>
+  </data>
+  <data name="NewBranchDescription" xml:space="preserve">
+    <value>Dal HEAD konumunda oluşturulur ve geçiş yapılır. Git adı doğrular.</value>
+  </data>
+  <data name="NewBranchNameField" xml:space="preserve">
+    <value>Yeni dal adı (isteğe bağlı)</value>
+  </data>
+  <data name="NewBranchTitle" xml:space="preserve">
+    <value>Yeni dal</value>
+  </data>
+  <data name="NoLinkedWorktreesDetail" xml:space="preserve">
+    <value>Bu depoda yalnızca Git'in kilitlemediği veya kaldırmadığı ana worktree bulunuyor. Önce bir worktree ekleyin.</value>
+  </data>
+  <data name="NoLinkedWorktreesTitle" xml:space="preserve">
+    <value>Bağlı worktree yok</value>
+  </data>
+  <data name="OpenContextFileMissing" xml:space="preserve">
+    <value>Seçilen dosya geçerli çalışma ağacında değil.</value>
+  </data>
+  <data name="OpenContextNoRepository" xml:space="preserve">
+    <value>Dosyalarını veya terminalini açmadan önce bir Git deposu açın.</value>
+  </data>
+  <data name="OpenRepositoryPickerTitle" xml:space="preserve">
+    <value>Depo aç</value>
+  </data>
+  <data name="OperationInProgress" xml:space="preserve">
+    <value>{kind, select, Normal {Normal devam ediyor · {files}} Merge {Merge devam ediyor · {files}} Rebase {Rebase devam ediyor · {files}} CherryPick {CherryPick devam ediyor · {files}} Revert {Revert devam ediyor · {files}} other {Bisect devam ediyor · {files}}}</value>
+  </data>
+  <data name="OutputGitOperationOutputName" xml:space="preserve">
+    <value>Git işlem çıktısı</value>
+  </data>
+  <data name="OutputSaveButton" xml:space="preserve">
+    <value>Kaydet…</value>
+  </data>
+  <data name="OutputSavePickerTitle" xml:space="preserve">
+    <value>Git çıktısını kaydet</value>
+  </data>
+  <data name="PanelAbortButton" xml:space="preserve">
+    <value>İptal et…</value>
+  </data>
+  <data name="PanelAccountsAndRepositoriesButton" xml:space="preserve">
+    <value>Hesaplar ve depolar…</value>
+  </data>
+  <data name="PanelAccountsAndRepositoriesMenu" xml:space="preserve">
+    <value>Hesaplar ve depolar…</value>
+  </data>
+  <data name="PanelActivityLogMenu" xml:space="preserve">
+    <value>Etkinlik günlüğü…</value>
+  </data>
+  <data name="PanelAddIgnorePatternMenu" xml:space="preserve">
+    <value>Yoksayma deseni ekle…</value>
+  </data>
+  <data name="PanelAddRemoteName" xml:space="preserve">
+    <value>Uzak depo ekle</value>
+  </data>
+  <data name="PanelAddRemoteTooltip" xml:space="preserve">
+    <value>Uzak depo ekle…</value>
+  </data>
+  <data name="PanelAddSubmoduleMenu" xml:space="preserve">
+    <value>Alt modül ekle…</value>
+  </data>
+  <data name="PanelAddWorktreeMenu" xml:space="preserve">
+    <value>Worktree ekle…</value>
+  </data>
+  <data name="PanelAllCommitsLabel" xml:space="preserve">
+    <value>Tüm commit'ler</value>
+  </data>
+  <data name="PanelAllCommitsName" xml:space="preserve">
+    <value>Tüm commit'ler</value>
+  </data>
+  <data name="PanelAllCommitsSegment" xml:space="preserve">
+    <value>Tüm commit'ler</value>
+  </data>
+  <data name="PanelAmendOption" xml:space="preserve">
+    <value>Amend</value>
+  </data>
+  <data name="PanelApplyPatchMenu" xml:space="preserve">
+    <value>Yama uygula…</value>
+  </data>
+  <data name="PanelAuthorLabel" xml:space="preserve">
+    <value>Yazar</value>
+  </data>
+  <data name="PanelBadButton" xml:space="preserve">
+    <value>Kötü</value>
+  </data>
+  <data name="PanelBinaryFileDetail" xml:space="preserve">
+    <value>Bu dosyanın metin önizlemesi yok.</value>
+  </data>
+  <data name="PanelBinaryFileTitle" xml:space="preserve">
+    <value>İkili dosya</value>
+  </data>
+  <data name="PanelBranchLabel" xml:space="preserve">
+    <value>Dal</value>
+  </data>
+  <data name="PanelBranchMenuTooltip" xml:space="preserve">
+    <value>Dal, geçmiş ve worktree komutları</value>
+  </data>
+  <data name="PanelBranchName" xml:space="preserve">
+    <value>Dal</value>
+  </data>
+  <data name="PanelBranchesLabel" xml:space="preserve">
+    <value>Dallar</value>
+  </data>
+  <data name="PanelBranchesName" xml:space="preserve">
+    <value>Dallar</value>
+  </data>
+  <data name="PanelCancelOperationButton" xml:space="preserve">
+    <value>İşlemi iptal et</value>
+  </data>
+  <data name="PanelChangesSegment" xml:space="preserve">
+    <value>Değişiklikler</value>
+  </data>
+  <data name="PanelChooseRepositoryFolderName" xml:space="preserve">
+    <value>Depo klasörünü seç</value>
+  </data>
+  <data name="PanelCloneButton" xml:space="preserve">
+    <value>Klonla…</value>
+  </data>
+  <data name="PanelCloseGitPanelCloseName" xml:space="preserve">
+    <value>Git panelini kapat</value>
+  </data>
+  <data name="PanelCommitButton" xml:space="preserve">
+    <value>Commit</value>
+  </data>
+  <data name="PanelCommitChangesName" xml:space="preserve">
+    <value>Değişiklikleri commit et</value>
+  </data>
+  <data name="PanelCommitDescriptionName" xml:space="preserve">
+    <value>Commit açıklaması</value>
+  </data>
+  <data name="PanelCommitDetailViewName" xml:space="preserve">
+    <value>Commit ayrıntı görünümü</value>
+  </data>
+  <data name="PanelCommitFileTreeName" xml:space="preserve">
+    <value>Commit dosya ağacı</value>
+  </data>
+  <data name="PanelCommitHistoryName" xml:space="preserve">
+    <value>Commit geçmişi</value>
+  </data>
+  <data name="PanelCommitSegment" xml:space="preserve">
+    <value>Commit</value>
+  </data>
+  <data name="PanelCommitSignatureMenu" xml:space="preserve">
+    <value>Commit imzası…</value>
+  </data>
+  <data name="PanelCommitSubjectName" xml:space="preserve">
+    <value>Commit konusu</value>
+  </data>
+  <data name="PanelCommitSubjectWatermark" xml:space="preserve">
+    <value>Commit konusu</value>
+  </data>
+  <data name="PanelCompareRevisionsMenu" xml:space="preserve">
+    <value>Revizyonları karşılaştır…</value>
+  </data>
+  <data name="PanelCopySelectedPatchMenu" xml:space="preserve">
+    <value>Seçili yamayı kopyala</value>
+  </data>
+  <data name="PanelCreateTagName" xml:space="preserve">
+    <value>Etiket oluştur</value>
+  </data>
+  <data name="PanelCreateTagTooltip" xml:space="preserve">
+    <value>Etiket oluştur…</value>
+  </data>
+  <data name="PanelCurrentBranchTooltip" xml:space="preserve">
+    <value>Geçerli dal</value>
+  </data>
+  <data name="PanelDescriptionOptionalWatermark" xml:space="preserve">
+    <value>Açıklama (isteğe bağlı)</value>
+  </data>
+  <data name="PanelDiffToolMenu" xml:space="preserve">
+    <value>Diff aracı…</value>
+  </data>
+  <data name="PanelDiffToolTooltip" xml:space="preserve">
+    <value>Seçimi yapılandırılan diff aracında karşılaştır</value>
+  </data>
+  <data name="PanelDiscardPendingFinishMenu" xml:space="preserve">
+    <value>Bekleyen tamamlamayı at…</value>
+  </data>
+  <data name="PanelDiscardPendingPlanButton" xml:space="preserve">
+    <value>Bekleyen planı at…</value>
+  </data>
+  <data name="PanelDiscardSelectedChangesName" xml:space="preserve">
+    <value>Seçili değişiklikleri at</value>
+  </data>
+  <data name="PanelDiscardSelectedChangesTooltip" xml:space="preserve">
+    <value>Seçili değişiklikleri at</value>
+  </data>
+  <data name="PanelDownloadCheckoutObjectsMenu" xml:space="preserve">
+    <value>Checkout nesnelerini indir</value>
+  </data>
+  <data name="PanelExpandFolderName" xml:space="preserve">
+    <value>Klasörü genişlet</value>
+  </data>
+  <data name="PanelExportPatchMenu" xml:space="preserve">
+    <value>Yamayı dışa aktar…</value>
+  </data>
+  <data name="PanelFetchMenu" xml:space="preserve">
+    <value>Getir…</value>
+  </data>
+  <data name="PanelFetchObjectsMenu" xml:space="preserve">
+    <value>Nesneleri getir</value>
+  </data>
+  <data name="PanelFileHistoryAndBlameMenu" xml:space="preserve">
+    <value>Dosya geçmişi ve blame…</value>
+  </data>
+  <data name="PanelFileTreeSegment" xml:space="preserve">
+    <value>Dosya ağacı</value>
+  </data>
+  <data name="PanelFilesMenu" xml:space="preserve">
+    <value>Dosyalar</value>
+  </data>
+  <data name="PanelFilterBranchesAndTagsName" xml:space="preserve">
+    <value>Dalları ve etiketleri filtrele</value>
+  </data>
+  <data name="PanelFilterBranchesAndTagsWatermark" xml:space="preserve">
+    <value>Dalları ve etiketleri filtrele</value>
+  </data>
+  <data name="PanelFinishMenu" xml:space="preserve">
+    <value>Tamamla…</value>
+  </data>
+  <data name="PanelFooterConnection" xml:space="preserve">
+    <value>Bağlantı · {name}</value>
+  </data>
+  <data name="PanelFooterGitUser" xml:space="preserve">
+    <value>· {user} olarak git</value>
+  </data>
+  <data name="PanelGitFlowMenu" xml:space="preserve">
+    <value>Git Flow</value>
+  </data>
+  <data name="PanelGitLFSMenu" xml:space="preserve">
+    <value>Git LFS</value>
+  </data>
+  <data name="PanelGitPanelName" xml:space="preserve">
+    <value>Git paneli</value>
+  </data>
+  <data name="PanelGitSettingsMenu" xml:space="preserve">
+    <value>Git ayarları…</value>
+  </data>
+  <data name="PanelGitSettingsTooltip" xml:space="preserve">
+    <value>Tüm Git panellerinin paylaştığı Git ayarları</value>
+  </data>
+  <data name="PanelGoodButton" xml:space="preserve">
+    <value>İyi</value>
+  </data>
+  <data name="PanelInitializeButton" xml:space="preserve">
+    <value>Başlat…</value>
+  </data>
+  <data name="PanelInitializeMenu" xml:space="preserve">
+    <value>Başlat…</value>
+  </data>
+  <data name="PanelInitializeSubmodulesMenu" xml:space="preserve">
+    <value>Alt modülleri başlat…</value>
+  </data>
+  <data name="PanelInteractiveRebaseMenu" xml:space="preserve">
+    <value>Etkileşimli rebase…</value>
+  </data>
+  <data name="PanelInvestigateMenu" xml:space="preserve">
+    <value>İncele</value>
+  </data>
+  <data name="PanelLineHistoryMenu" xml:space="preserve">
+    <value>Satır geçmişi…</value>
+  </data>
+  <data name="PanelLoadMoreCommitsButton" xml:space="preserve">
+    <value>Daha fazla commit yükle</value>
+  </data>
+  <data name="PanelLocalChangesLabel" xml:space="preserve">
+    <value>Yerel değişiklikler</value>
+  </data>
+  <data name="PanelLocalChangesName" xml:space="preserve">
+    <value>Yerel değişiklikler</value>
+  </data>
+  <data name="PanelLocalChangesSegment" xml:space="preserve">
+    <value>Yerel değişiklikler</value>
+  </data>
+  <data name="PanelLockFileMenu" xml:space="preserve">
+    <value>Dosyayı kilitle…</value>
+  </data>
+  <data name="PanelLockWorktreeMenu" xml:space="preserve">
+    <value>Worktree'yi kilitle…</value>
+  </data>
+  <data name="PanelMeasureStatusReadTimeMenu" xml:space="preserve">
+    <value>Durum okuma süresini ölç…</value>
+  </data>
+  <data name="PanelMergeToolMenu" xml:space="preserve">
+    <value>Birleştirme aracı…</value>
+  </data>
+  <data name="PanelMergeToolTooltip" xml:space="preserve">
+    <value>Seçili çakışmayı yapılandırılan birleştirme aracında çöz</value>
+  </data>
+  <data name="PanelNewBranchAtRevisionMenu" xml:space="preserve">
+    <value>Revizyonda yeni dal…</value>
+  </data>
+  <data name="PanelNextConflictName" xml:space="preserve">
+    <value>Sonraki çakışma</value>
+  </data>
+  <data name="PanelNextConflictTooltip" xml:space="preserve">
+    <value>Sonraki çakışma</value>
+  </data>
+  <data name="PanelNoFileSelectedBody" xml:space="preserve">
+    <value>Bu commit'teki içeriğini görmek için bir dosya seçin.</value>
+  </data>
+  <data name="PanelNoFileSelectedHeading" xml:space="preserve">
+    <value>Dosya seçilmedi</value>
+  </data>
+  <data name="PanelOpenARecentlyUsedRepositoryTooltip" xml:space="preserve">
+    <value>Son kullanılan bir depoyu aç</value>
+  </data>
+  <data name="PanelOpenARepositoryLabel" xml:space="preserve">
+    <value>Bir depo aç</value>
+  </data>
+  <data name="PanelOpenCurrentBranchOnHostMenu" xml:space="preserve">
+    <value>Geçerli dalı barındırıcıda aç</value>
+  </data>
+  <data name="PanelOpenInMenu" xml:space="preserve">
+    <value>Şurada aç</value>
+  </data>
+  <data name="PanelOpenNotificationsMenu" xml:space="preserve">
+    <value>Bildirimleri aç</value>
+  </data>
+  <data name="PanelOpenPullRequestMenu" xml:space="preserve">
+    <value>Pull Request aç…</value>
+  </data>
+  <data name="PanelOpenRecentLabel" xml:space="preserve">
+    <value>Son kullanılanları aç</value>
+  </data>
+  <data name="PanelOpenRecentName" xml:space="preserve">
+    <value>Son kullanılanları aç</value>
+  </data>
+  <data name="PanelOpenRepositoryButton" xml:space="preserve">
+    <value>Depo aç</value>
+  </data>
+  <data name="PanelOpenRepositoryDescription" xml:space="preserve">
+    <value>Bu bağlantıda bir depo klasörü seçin. Asura orada yüklü olan Git'i kullanır.</value>
+  </data>
+  <data name="PanelOpenRepositoryOnHostMenu" xml:space="preserve">
+    <value>Depoyu barındırıcıda aç</value>
+  </data>
+  <data name="PanelOpenSelectedCommitOnHostMenu" xml:space="preserve">
+    <value>Seçili commit'i barındırıcıda aç</value>
+  </data>
+  <data name="PanelParentsLabel" xml:space="preserve">
+    <value>Üst commit'ler</value>
+  </data>
+  <data name="PanelPatchesMenu" xml:space="preserve">
+    <value>Yamalar</value>
+  </data>
+  <data name="PanelPreviewMergeConflictsMenu" xml:space="preserve">
+    <value>Birleştirme çakışmalarını önizle…</value>
+  </data>
+  <data name="PanelPreviousConflictName" xml:space="preserve">
+    <value>Önceki çakışma</value>
+  </data>
+  <data name="PanelPreviousConflictTooltip" xml:space="preserve">
+    <value>Önceki çakışma</value>
+  </data>
+  <data name="PanelPruneStaleRemoteBranchesMenu" xml:space="preserve">
+    <value>Eski uzak dalları temizle…</value>
+  </data>
+  <data name="PanelPublishMenu" xml:space="preserve">
+    <value>Yayınla…</value>
+  </data>
+  <data name="PanelPullMenu" xml:space="preserve">
+    <value>Çek…</value>
+  </data>
+  <data name="PanelPullName" xml:space="preserve">
+    <value>Çek</value>
+  </data>
+  <data name="PanelPullThenPushName" xml:space="preserve">
+    <value>Çek, sonra gönder</value>
+  </data>
+  <data name="PanelPullThenPushTooltip" xml:space="preserve">
+    <value>Çek, sonra gönder</value>
+  </data>
+  <data name="PanelPullTooltip" xml:space="preserve">
+    <value>Çek</value>
+  </data>
+  <data name="PanelPushMenu" xml:space="preserve">
+    <value>Gönder…</value>
+  </data>
+  <data name="PanelPushName" xml:space="preserve">
+    <value>Gönder</value>
+  </data>
+  <data name="PanelPushTooltip" xml:space="preserve">
+    <value>Gönder</value>
+  </data>
+  <data name="PanelReadingFileHeading" xml:space="preserve">
+    <value>Dosya okunuyor…</value>
+  </data>
+  <data name="PanelRecoverFromReflogMenu" xml:space="preserve">
+    <value>Reflog'dan kurtar…</value>
+  </data>
+  <data name="PanelRefreshRepositoryStateName" xml:space="preserve">
+    <value>Depo durumunu yenile</value>
+  </data>
+  <data name="PanelRefreshRepositoryStateTooltip" xml:space="preserve">
+    <value>Depo durumunu yenile</value>
+  </data>
+  <data name="PanelRefsLabel" xml:space="preserve">
+    <value>Referanslar</value>
+  </data>
+  <data name="PanelRemoteLabel" xml:space="preserve">
+    <value>Uzak depo</value>
+  </data>
+  <data name="PanelRemoteMenuTooltip" xml:space="preserve">
+    <value>Uzak depo ve barındırma komutları</value>
+  </data>
+  <data name="PanelRemoteName" xml:space="preserve">
+    <value>Uzak depo</value>
+  </data>
+  <data name="PanelRemotesLabel" xml:space="preserve">
+    <value>Uzak depolar</value>
+  </data>
+  <data name="PanelRemotesName" xml:space="preserve">
+    <value>Uzak depolar</value>
+  </data>
+  <data name="PanelRemoveSubmoduleMenu" xml:space="preserve">
+    <value>Alt modülü kaldır…</value>
+  </data>
+  <data name="PanelRemoveUpstreamMenu" xml:space="preserve">
+    <value>Upstream'i kaldır…</value>
+  </data>
+  <data name="PanelRemoveWorktreeMenu" xml:space="preserve">
+    <value>Worktree'yi kaldır…</value>
+  </data>
+  <data name="PanelRepositoryIdentityAndSigningMenu" xml:space="preserve">
+    <value>Depo kimliği ve imzalama…</value>
+  </data>
+  <data name="PanelRepositoryMenu" xml:space="preserve">
+    <value>Depo</value>
+  </data>
+  <data name="PanelRepositoryPathLabel" xml:space="preserve">
+    <value>Depo yolu</value>
+  </data>
+  <data name="PanelRepositoryPathName" xml:space="preserve">
+    <value>Depo yolu</value>
+  </data>
+  <data name="PanelRepositoryPathPlaceholder" xml:space="preserve">
+    <value>/depo/yolu</value>
+  </data>
+  <data name="PanelRepositorySectionName" xml:space="preserve">
+    <value>Depo bölümü</value>
+  </data>
+  <data name="PanelRepositorySectionsName" xml:space="preserve">
+    <value>Depo bölümleri</value>
+  </data>
+  <data name="PanelRepositoryStatisticsMenu" xml:space="preserve">
+    <value>Depo istatistikleri…</value>
+  </data>
+  <data name="PanelResetBisectButton" xml:space="preserve">
+    <value>Bisect'i sıfırla</value>
+  </data>
+  <data name="PanelResizeCommitDetailsName" xml:space="preserve">
+    <value>Commit ayrıntılarını yeniden boyutlandır</value>
+  </data>
+  <data name="PanelResizeCommitDiffName" xml:space="preserve">
+    <value>Commit diff'ini yeniden boyutlandır</value>
+  </data>
+  <data name="PanelResizeDiffName" xml:space="preserve">
+    <value>Diff'i yeniden boyutlandır</value>
+  </data>
+  <data name="PanelResizeRepositorySidebarName" xml:space="preserve">
+    <value>Depo kenar çubuğunu yeniden boyutlandır</value>
+  </data>
+  <data name="PanelResolveConflictButton" xml:space="preserve">
+    <value>Çakışmayı çöz…</value>
+  </data>
+  <data name="PanelRestoreFileFromRevisionMenu" xml:space="preserve">
+    <value>Dosyayı revizyondan geri yükle…</value>
+  </data>
+  <data name="PanelResumePendingFinishMenu" xml:space="preserve">
+    <value>Bekleyen tamamlamayı sürdür…</value>
+  </data>
+  <data name="PanelReviewAndResumeFinishButton" xml:space="preserve">
+    <value>Gözden geçir ve tamamlamayı sürdür…</value>
+  </data>
+  <data name="PanelReviewSelectionWithAgentMenu" xml:space="preserve">
+    <value>Seçimi ajanla incele</value>
+  </data>
+  <data name="PanelRunCustomCommandMenu" xml:space="preserve">
+    <value>Özel komut çalıştır…</value>
+  </data>
+  <data name="PanelSHALabel" xml:space="preserve">
+    <value>SHA</value>
+  </data>
+  <data name="PanelSaveSelectedPatchMenu" xml:space="preserve">
+    <value>Seçili yamayı kaydet…</value>
+  </data>
+  <data name="PanelSelectedFileMenu" xml:space="preserve">
+    <value>Seçili dosya</value>
+  </data>
+  <data name="PanelSetUpForRepositoryMenu" xml:space="preserve">
+    <value>Depo için kur</value>
+  </data>
+  <data name="PanelSetUpstreamMenu" xml:space="preserve">
+    <value>Upstream ayarla…</value>
+  </data>
+  <data name="PanelShowOrHideThisFoldersChangesTooltip" xml:space="preserve">
+    <value>Bu klasörün değişikliklerini göster veya gizle</value>
+  </data>
+  <data name="PanelShowOrHideThisFoldersFilesTooltip" xml:space="preserve">
+    <value>Bu klasörün dosyalarını göster veya gizle</value>
+  </data>
+  <data name="PanelShowOrHideThisFoldersRefsTooltip" xml:space="preserve">
+    <value>Bu klasörün referanslarını göster veya gizle</value>
+  </data>
+  <data name="PanelSkipButton" xml:space="preserve">
+    <value>Atla</value>
+  </data>
+  <data name="PanelSkipCandidateButton" xml:space="preserve">
+    <value>Adayı atla</value>
+  </data>
+  <data name="PanelStageAllButton" xml:space="preserve">
+    <value>Tümünü hazırla</value>
+  </data>
+  <data name="PanelStageAllName" xml:space="preserve">
+    <value>Tümünü hazırla</value>
+  </data>
+  <data name="PanelStageButton" xml:space="preserve">
+    <value>Hazırla</value>
+  </data>
+  <data name="PanelStageEveryUnstagedChangeTooltip" xml:space="preserve">
+    <value>Hazırlanmamış tüm değişiklikleri hazırla</value>
+  </data>
+  <data name="PanelStageSelectedChangesName" xml:space="preserve">
+    <value>Seçili değişiklikleri hazırla</value>
+  </data>
+  <data name="PanelStageSelectedChangesTooltip" xml:space="preserve">
+    <value>Seçili değişiklikleri hazırla</value>
+  </data>
+  <data name="PanelStagedChangesName" xml:space="preserve">
+    <value>Hazırlanan değişiklikler</value>
+  </data>
+  <data name="PanelStagedChangesTreeName" xml:space="preserve">
+    <value>Hazırlanan değişiklikler ağacı</value>
+  </data>
+  <data name="PanelStagedLabel" xml:space="preserve">
+    <value>Hazırlanan</value>
+  </data>
+  <data name="PanelStartBisectMenu" xml:space="preserve">
+    <value>Bisect başlat…</value>
+  </data>
+  <data name="PanelStartMenu" xml:space="preserve">
+    <value>Başlat…</value>
+  </data>
+  <data name="PanelStashSelectedFilesMenu" xml:space="preserve">
+    <value>Seçili dosyaları stash'le…</value>
+  </data>
+  <data name="PanelStashWorkingChangesName" xml:space="preserve">
+    <value>Çalışma değişikliklerini stash'le</value>
+  </data>
+  <data name="PanelStashWorkingChangesTooltip" xml:space="preserve">
+    <value>Çalışma değişikliklerini stash'le</value>
+  </data>
+  <data name="PanelStashesLabel" xml:space="preserve">
+    <value>Stash'ler</value>
+  </data>
+  <data name="PanelStashesName" xml:space="preserve">
+    <value>Stash'ler</value>
+  </data>
+  <data name="PanelStatusAndLocksMenu" xml:space="preserve">
+    <value>Durum ve kilitler…</value>
+  </data>
+  <data name="PanelStatusNoRepository" xml:space="preserve">
+    <value>Bir depo açın</value>
+  </data>
+  <data name="PanelSubmodulesLabel" xml:space="preserve">
+    <value>Alt modüller</value>
+  </data>
+  <data name="PanelSubmodulesMenu" xml:space="preserve">
+    <value>Alt modüller</value>
+  </data>
+  <data name="PanelSubmodulesName" xml:space="preserve">
+    <value>Alt modüller</value>
+  </data>
+  <data name="PanelSyncSubmodulesMenu" xml:space="preserve">
+    <value>Alt modülleri eşitle…</value>
+  </data>
+  <data name="PanelTagsLabel" xml:space="preserve">
+    <value>Etiketler</value>
+  </data>
+  <data name="PanelTagsName" xml:space="preserve">
+    <value>Etiketler</value>
+  </data>
+  <data name="PanelTerminalMenu" xml:space="preserve">
+    <value>Terminal</value>
+  </data>
+  <data name="PanelToolsLabel" xml:space="preserve">
+    <value>Araçlar</value>
+  </data>
+  <data name="PanelToolsMenuTooltip" xml:space="preserve">
+    <value>İnceleme, yama ve depo araçları</value>
+  </data>
+  <data name="PanelToolsName" xml:space="preserve">
+    <value>Araçlar</value>
+  </data>
+  <data name="PanelTrackPatternMenu" xml:space="preserve">
+    <value>Deseni izle…</value>
+  </data>
+  <data name="PanelTrackingMenu" xml:space="preserve">
+    <value>İzleme</value>
+  </data>
+  <data name="PanelTrustRepositoryButton" xml:space="preserve">
+    <value>Depoya güven…</value>
+  </data>
+  <data name="PanelUnlockFileMenu" xml:space="preserve">
+    <value>Dosya kilidini aç…</value>
+  </data>
+  <data name="PanelUnlockWorktreeMenu" xml:space="preserve">
+    <value>Worktree kilidini aç…</value>
+  </data>
+  <data name="PanelUnstageAllButton" xml:space="preserve">
+    <value>Tümünü hazırlıktan çıkar</value>
+  </data>
+  <data name="PanelUnstageAllName" xml:space="preserve">
+    <value>Tümünü hazırlıktan çıkar</value>
+  </data>
+  <data name="PanelUnstageButton" xml:space="preserve">
+    <value>Hazırlıktan çıkar</value>
+  </data>
+  <data name="PanelUnstageEveryStagedChangeTooltip" xml:space="preserve">
+    <value>Hazırlanan tüm değişiklikleri hazırlıktan çıkar</value>
+  </data>
+  <data name="PanelUnstageSelectedChangesName" xml:space="preserve">
+    <value>Seçili değişiklikleri hazırlıktan çıkar</value>
+  </data>
+  <data name="PanelUnstageSelectedChangesTooltip" xml:space="preserve">
+    <value>Seçili değişiklikleri hazırlıktan çıkar</value>
+  </data>
+  <data name="PanelUnstagedChangesName" xml:space="preserve">
+    <value>Hazırlanmamış değişiklikler</value>
+  </data>
+  <data name="PanelUnstagedChangesTreeName" xml:space="preserve">
+    <value>Hazırlanmamış değişiklikler ağacı</value>
+  </data>
+  <data name="PanelUnstagedLabel" xml:space="preserve">
+    <value>Hazırlanmamış</value>
+  </data>
+  <data name="PanelUntrackPatternMenu" xml:space="preserve">
+    <value>Deseni izlemeyi bırak…</value>
+  </data>
+  <data name="PanelUpdateSubmodulesMenu" xml:space="preserve">
+    <value>Alt modülleri güncelle…</value>
+  </data>
+  <data name="PanelWorktreesLabel" xml:space="preserve">
+    <value>Worktree'ler</value>
+  </data>
+  <data name="PanelWorktreesMenu" xml:space="preserve">
+    <value>Worktree'ler</value>
+  </data>
+  <data name="PanelWorktreesName" xml:space="preserve">
+    <value>Worktree'ler</value>
+  </data>
+  <data name="PatchContentField" xml:space="preserve">
+    <value>Yama içeriği</value>
+  </data>
+  <data name="PatchTooLargeDetail" xml:space="preserve">
+    <value>Bu yama önizleme sınırını aşıyor. Bunun yerine commit aralığını dışa aktarın.</value>
+  </data>
+  <data name="PathPatternField" xml:space="preserve">
+    <value>Yol deseni</value>
+  </data>
+  <data name="PickerBrowsingConnection" xml:space="preserve">
+    <value>“{name}” konumunda geziniliyor.</value>
+  </data>
+  <data name="PickerBrowsingThisComputer" xml:space="preserve">
+    <value>Bu bilgisayarda geziniliyor.</value>
+  </data>
+  <data name="PickerBrowsingThisMac" xml:space="preserve">
+    <value>Bu Mac'te geziniliyor.</value>
+  </data>
+  <data name="PickerFolderRow" xml:space="preserve">
+    <value>Klasör {name}</value>
+  </data>
+  <data name="PickerNewFolderNote" xml:space="preserve">
+    <value>Seçtiğiniz klasörün içinde “{name}” adlı yeni bir klasör oluşturulacak.</value>
+  </data>
+  <data name="PickerRepositoriesMarked" xml:space="preserve">
+    <value>Depo içeren klasörler işaretlidir.</value>
+  </data>
+  <data name="PickerRepositoryRow" xml:space="preserve">
+    <value>Depo {name}</value>
+  </data>
+  <data name="PullAutostashOption" xml:space="preserve">
+    <value>Önce yerel düzenlemeleri stash'le, ardından geri yükle</value>
+  </data>
+  <data name="PullRequestAction" xml:space="preserve">
+    <value>Pull Request aç</value>
+  </data>
+  <data name="PullRequestFormDetail" xml:space="preserve">
+    <value>Barındırma sitesi bu dallarla açılır. Pull Request'i orada gözden geçirip gönderin.</value>
+  </data>
+  <data name="PullRequestFormTitle" xml:space="preserve">
+    <value>Pull Request aç</value>
+  </data>
+  <data name="PullRequestSourceField" xml:space="preserve">
+    <value>Kaynak dal</value>
+  </data>
+  <data name="PullRequestTargetField" xml:space="preserve">
+    <value>Hedef dal</value>
+  </data>
+  <data name="PullSourceField" xml:space="preserve">
+    <value>Uzak dal (isteğe bağlı)</value>
+  </data>
+  <data name="PullStrategyFastForward" xml:space="preserve">
+    <value>Yalnızca ileri sar (Fast-Forward)</value>
+  </data>
+  <data name="PullStrategyField" xml:space="preserve">
+    <value>Çekme stratejisi</value>
+  </data>
+  <data name="PullStrategyMerge" xml:space="preserve">
+    <value>Birleştir (Merge)</value>
+  </data>
+  <data name="PullStrategyRebase" xml:space="preserve">
+    <value>Rebase</value>
+  </data>
+  <data name="PushDestinationField" xml:space="preserve">
+    <value>Hedef dal (isteğe bağlı)</value>
+  </data>
+  <data name="PushForceOption" xml:space="preserve">
+    <value>Force with lease</value>
+  </data>
+  <data name="PushSourceField" xml:space="preserve">
+    <value>Kaynak dal veya revizyon (isteğe bağlı)</value>
+  </data>
+  <data name="RebaseAction" xml:space="preserve">
+    <value>Rebase</value>
+  </data>
+  <data name="RebaseDialogAutostashOption" xml:space="preserve">
+    <value>Yerel düzenlemeleri stash'le ve ardından geri yükle</value>
+  </data>
+  <data name="RebaseDialogBaseLabel" xml:space="preserve">
+    <value>{revision} üzerine rebase yap</value>
+  </data>
+  <data name="RebaseDialogCommitMessageName" xml:space="preserve">
+    <value>Commit mesajı</value>
+  </data>
+  <data name="RebaseDialogDragHandleTooltip" xml:space="preserve">
+    <value>Bu commit'i yeniden sıralamak için sürükleyin veya ok düğmelerini kullanın.</value>
+  </data>
+  <data name="RebaseDialogDragHint" xml:space="preserve">
+    <value>“{subject}” öğesini “{target}” konumuna taşıyın. Planı güncellemek için bırakın.</value>
+  </data>
+  <data name="RebaseDialogInteractiveRebaseTitle" xml:space="preserve">
+    <value>Etkileşimli rebase</value>
+  </data>
+  <data name="RebaseDialogInvalidPlan" xml:space="preserve">
+    <value>Squash ve fixup için önce gelen bir commit gerekir. Reword için ise bir mesaj gerekir.</value>
+  </data>
+  <data name="RebaseDialogMoveEarlierTooltip" xml:space="preserve">
+    <value>Öne al</value>
+  </data>
+  <data name="RebaseDialogMoveLaterTooltip" xml:space="preserve">
+    <value>Arkaya al</value>
+  </data>
+  <data name="RebaseDialogRebaseActionName" xml:space="preserve">
+    <value>Rebase eylemi</value>
+  </data>
+  <data name="RebaseDialogRebaseButton" xml:space="preserve">
+    <value>Rebase</value>
+  </data>
+  <data name="RebaseDialogRebaseStepsName" xml:space="preserve">
+    <value>Rebase adımları</value>
+  </data>
+  <data name="RebaseDialogSubtitle" xml:space="preserve">
+    <value>Commit'ler yukarıdan aşağıya çalıştırılır. Bu işlem geçmişi yeniden yazar; yayınlanmış commit'ler force-with-lease ile gönderim gerektirebilir.</value>
+  </data>
+  <data name="RebaseDialogUpdateAffectedBranchesOption" xml:space="preserve">
+    <value>Etkilenen dalları güncelle</value>
+  </data>
+  <data name="RebaseFormDetail" xml:space="preserve">
+    <value>“{branch}” dalına özgü commit'ler seçilen dalın üzerine yeniden uygulanır ve kimlikleri yeniden yazılır. Çakışmayla karşılaşan bir rebase iptal edilerek dalı olduğu gibi bırakır.</value>
+  </data>
+  <data name="RebaseFormTitle" xml:space="preserve">
+    <value>“{branch}” dalını rebase et</value>
+  </data>
+  <data name="RebaseMoveEarlierName" xml:space="preserve">
+    <value>“{subject}” commit'ini öne al</value>
+  </data>
+  <data name="RebaseMoveLaterName" xml:space="preserve">
+    <value>“{subject}” commit'ini arkaya al</value>
+  </data>
+  <data name="RebaseOntoField" xml:space="preserve">
+    <value>Hedef dal</value>
+  </data>
+  <data name="RebaseRangeAction" xml:space="preserve">
+    <value>Rebase planını düzenle…</value>
+  </data>
+  <data name="RebaseRangeDetail" xml:space="preserve">
+    <value>Bu tabandan sonraki commit'ler HEAD'e kadar rebase plan düzenleyicisinde açılır.</value>
+  </data>
+  <data name="RebaseRangeTitle" xml:space="preserve">
+    <value>Rebase aralığı seç</value>
+  </data>
+  <data name="RebaseRangeUnsupported" xml:space="preserve">
+    <value>Aralarında birleştirme commit'i bulunmayan en fazla 1.000 commit seçin. Birleştirme commit'lerini rebase etmek için rebase işlemini Terminal'de çalıştırın.</value>
+  </data>
+  <data name="RecoveryBranchField" xml:space="preserve">
+    <value>Kurtarma dalı adı</value>
+  </data>
+  <data name="RefCurrentBranch" xml:space="preserve">
+    <value>Geçerli dal</value>
+  </data>
+  <data name="ReflogCreateBranchAction" xml:space="preserve">
+    <value>Dal oluştur</value>
+  </data>
+  <data name="ReflogEntryField" xml:space="preserve">
+    <value>Reflog girdisi</value>
+  </data>
+  <data name="ReflogFormDetail" xml:space="preserve">
+    <value>Yeni bir dal olarak korumak için bir girdi seçin.</value>
+  </data>
+  <data name="ReflogFormTitle" xml:space="preserve">
+    <value>Reflog'dan kurtar</value>
+  </data>
+  <data name="RefusalCommit" xml:space="preserve">
+    <value>Asura bu commit'i bulamıyor. Kimliğini kontrol edip yeniden deneyin.</value>
+  </data>
+  <data name="RefusalComparison" xml:space="preserve">
+    <value>Asura bu revizyonları karşılaştıramıyor. Bunları yeniden seçip tekrar deneyin.</value>
+  </data>
+  <data name="RefusalFileHistory" xml:space="preserve">
+    <value>Asura bu revizyondaki dosyanın geçmişini okuyamıyor. Başka bir revizyon seçip yeniden deneyin.</value>
+  </data>
+  <data name="RefusalHistoryFilter" xml:space="preserve">
+    <value>Asura bu filtreyle geçmişi arayamıyor. Dalı, yazarı, yolu ve metni kontrol edip yeniden deneyin.</value>
+  </data>
+  <data name="RefusalHostedRepositories" xml:space="preserve">
+    <value>Asura bu hesabın depolarını listeleyemedi. HTTPS API adresini ve hesabı kontrol edip yeniden deneyin.</value>
+  </data>
+  <data name="RefusalOpenRepository" xml:space="preserve">
+    <value>Asura bu yoldaki bir depoyu açamıyor. Deponun klasörünü seçip yeniden deneyin.</value>
+  </data>
+  <data name="RefusalOperation" xml:space="preserve">
+    <value>Asura bu Git eylemini başlatmadı çünkü bir kısmı artık depoyla uyuşmuyor. Yenileyin, seçtiğiniz dalları, commit'leri veya dosyaları kontrol edin ve yeniden deneyin.</value>
+  </data>
+  <data name="RefusalRebaseRange" xml:space="preserve">
+    <value>Asura bu commit'ler için rebase planlayamıyor. Commit'leri yeniden seçip tekrar deneyin.</value>
+  </data>
+  <data name="RefusalRecentRepositories" xml:space="preserve">
+    <value>Asura son depolar listesini okuyamadı. Bunun yerine klasörünü seçerek bir depo açın.</value>
+  </data>
+  <data name="RefusalRepositoryDestination" xml:space="preserve">
+    <value>Asura orada depo oluşturamıyor. Yazabileceğiniz boş bir klasör ve geçerli bir dal adı seçip yeniden deneyin.</value>
+  </data>
+  <data name="RefusalSpecialist" xml:space="preserve">
+    <value>Asura geçerli seçim için bu görünümü yükleyemiyor. Yenileyip yeniden seçin.</value>
+  </data>
+  <data name="RemoteEditorNameEmpty" xml:space="preserve">
+    <value>Uzak depo için bir ad girin.</value>
+  </data>
+  <data name="RemoteEditorNameName" xml:space="preserve">
+    <value>Uzak depo adı</value>
+  </data>
+  <data name="RemoteEditorRemoteURLName" xml:space="preserve">
+    <value>Uzak depo URL'si</value>
+  </data>
+  <data name="RemoteEditorSubtitle" xml:space="preserve">
+    <value>URL'nin erişilebilir olup olmadığı uzak deponun bir sonraki kullanımında Git tarafından denetlenir.</value>
+  </data>
+  <data name="RemoteEditorURLLabel" xml:space="preserve">
+    <value>URL</value>
+  </data>
+  <data name="RemoteEditorUrlEmpty" xml:space="preserve">
+    <value>Uzak deponun URL'sini girin.</value>
+  </data>
+  <data name="RemoteField" xml:space="preserve">
+    <value>Uzak depo</value>
+  </data>
+  <data name="RenameBranchAction" xml:space="preserve">
+    <value>Yeniden adlandır</value>
+  </data>
+  <data name="RenameBranchDescription" xml:space="preserve">
+    <value>Yalnızca dalın kendi adı değişir; upstream bağlantısı aynı yeri göstermeye devam eder.</value>
+  </data>
+  <data name="RenameBranchTitle" xml:space="preserve">
+    <value>Dalı yeniden adlandır</value>
+  </data>
+  <data name="RepositoryBrowserEmptyBody" xml:space="preserve">
+    <value>Bu klasörü depo olarak açın veya bir düzey yukarı çıkın.</value>
+  </data>
+  <data name="RepositoryBrowserFolderPathName" xml:space="preserve">
+    <value>Klasör yolu</value>
+  </data>
+  <data name="RepositoryBrowserFoldersName" xml:space="preserve">
+    <value>Klasörler</value>
+  </data>
+  <data name="RepositoryBrowserGoToParentFolderName" xml:space="preserve">
+    <value>Üst klasöre git</value>
+  </data>
+  <data name="RepositoryBrowserNoFoldersHereHeading" xml:space="preserve">
+    <value>Burada klasör yok</value>
+  </data>
+  <data name="RepositoryBrowserParentFolderTooltip" xml:space="preserve">
+    <value>Üst klasör</value>
+  </data>
+  <data name="RepositoryBrowserReadingFolderHeading" xml:space="preserve">
+    <value>Klasör okunuyor…</value>
+  </data>
+  <data name="RepositoryBrowserRepositoryChip" xml:space="preserve">
+    <value>Depo</value>
+  </data>
+  <data name="RepositoryCount" xml:space="preserve">
+    <value>{count, plural, =0 {Depo yok} one {# depo} other {# depo}}</value>
+  </data>
+  <data name="RepositoryCreationCanceledDetail" xml:space="preserve">
+    <value>Depo oluşturma iptal edildi. Yeniden denemeden önce hedefi inceleyin.</value>
+  </data>
+  <data name="RepositoryFilesTitle" xml:space="preserve">
+    <value>Depo dosyaları</value>
+  </data>
+  <data name="RepositoryPickerOpenGitRepositoryTitle" xml:space="preserve">
+    <value>Git deposu aç</value>
+  </data>
+  <data name="RepositoryStatusAccessibleName" xml:space="preserve">
+    <value>Depo durumu: {status}</value>
+  </data>
+  <data name="RepositoryStatusConflicts" xml:space="preserve">
+    <value>Çözülmemiş çakışmalar</value>
+  </data>
+  <data name="RepositoryStatusNone" xml:space="preserve">
+    <value>Açık depo yok</value>
+  </data>
+  <data name="RepositoryStatusOpening" xml:space="preserve">
+    <value>Depo açılıyor</value>
+  </data>
+  <data name="RepositoryStatusReady" xml:space="preserve">
+    <value>Depo hazır</value>
+  </data>
+  <data name="RepositoryStatusRunning" xml:space="preserve">
+    <value>Bir Git işlemi çalıştırılıyor</value>
+  </data>
+  <data name="RepositoryStatusUnavailable" xml:space="preserve">
+    <value>Depo kullanılamıyor</value>
+  </data>
+  <data name="RepositoryTerminalTitle" xml:space="preserve">
+    <value>Depo terminali</value>
+  </data>
+  <data name="RepositoryUrlField" xml:space="preserve">
+    <value>Depo URL'si</value>
+  </data>
+  <data name="ResetNotice" xml:space="preserve">
+    <value>{mode, select, Soft {Soft reset {branch} dalını taşır. Hard reset ayrıca izlenen dosyalardaki düzenlemeleri de atar. Yayınlanmış geçmiş için force-with-lease ile gönderim gerekebilir.} Mixed {Mixed reset {branch} dalını taşır. Hard reset ayrıca izlenen dosyalardaki düzenlemeleri de atar. Yayınlanmış geçmiş için force-with-lease ile gönderim gerekebilir.} other {Hard reset {branch} dalını taşır ve izlenen dosyalardaki düzenlemeleri atar. Yayınlanmış geçmiş için force-with-lease ile gönderim gerekebilir.}}</value>
+  </data>
+  <data name="RestoreFileAction" xml:space="preserve">
+    <value>Dosyayı geri yükle</value>
+  </data>
+  <data name="RestoreFileFormDetail" xml:space="preserve">
+    <value>Bu işlem çalışma ağacınızdaki dosyayı kayıtlı sürümüyle değiştirir. Hazırlama alanı (index) değiştirilmez.</value>
+  </data>
+  <data name="RestoreFileFormTitle" xml:space="preserve">
+    <value>Dosyayı revizyondan geri yükle</value>
+  </data>
+  <data name="RevisionCount" xml:space="preserve">
+    <value>{count, plural, =0 {Revizyon yok} one {# revizyon} other {# revizyon}}</value>
+  </data>
+  <data name="RevisionField" xml:space="preserve">
+    <value>Revizyon</value>
+  </data>
+  <data name="RevisionRangeField" xml:space="preserve">
+    <value>Revizyon aralığı</value>
+  </data>
+  <data name="RevisionsMoreAvailable" xml:space="preserve">
+    <value>{revisions} · daha fazlası mevcut</value>
+  </data>
+  <data name="SavePatchFailed" xml:space="preserve">
+    <value>Yama kaydedilemedi</value>
+  </data>
+  <data name="SavePatchPickerTitle" xml:space="preserve">
+    <value>Yamayı kaydet</value>
+  </data>
+  <data name="SaveRevisionFailed" xml:space="preserve">
+    <value>Revizyon kaydedilemedi</value>
+  </data>
+  <data name="SaveRevisionPickerTitle" xml:space="preserve">
+    <value>Revizyonu kaydet</value>
+  </data>
+  <data name="SaveStashAction" xml:space="preserve">
+    <value>Stash kaydet</value>
+  </data>
+  <data name="SaveStashDetail" xml:space="preserve">
+    <value>{count, plural, =0 {Tüm çalışma değişikliklerini stash'le.} one {Seçili # dosyayı stash'le.} other {Seçili # dosyayı stash'le.}}</value>
+  </data>
+  <data name="SaveStashTitle" xml:space="preserve">
+    <value>Stash kaydet</value>
+  </data>
+  <data name="SettingsBackgroundFetchDescription" xml:space="preserve">
+    <value>Bir depo açıkken her beş dakikada bir tüm uzak depolardan değişiklikleri getirir.</value>
+  </data>
+  <data name="SettingsCharactersLabel" xml:space="preserve">
+    <value>karakter</value>
+  </data>
+  <data name="SettingsChooseSpellingDictionaryFileName" xml:space="preserve">
+    <value>Yazım sözlüğü dosyasını seç</value>
+  </data>
+  <data name="SettingsCommitMessagesHeading" xml:space="preserve">
+    <value>Commit mesajları</value>
+  </data>
+  <data name="SettingsDeleteCommandTooltip" xml:space="preserve">
+    <value>Komutu sil</value>
+  </data>
+  <data name="SettingsDeleteSelectedCommandName" xml:space="preserve">
+    <value>Seçili komutu sil</value>
+  </data>
+  <data name="SettingsDiffsDescription" xml:space="preserve">
+    <value>Git panellerinin değişiklikleri nasıl göstereceği. Bir panelin Görünüm menüsü de aynı ayarları günceller.</value>
+  </data>
+  <data name="SettingsDiffsHeading" xml:space="preserve">
+    <value>Diff'ler</value>
+  </data>
+  <data name="SettingsFetchInTheBackgroundLabel" xml:space="preserve">
+    <value>Arka planda getir</value>
+  </data>
+  <data name="SettingsFetchInTheBackgroundName" xml:space="preserve">
+    <value>Arka planda getir</value>
+  </data>
+  <data name="SettingsGitCommandDescription" xml:space="preserve">
+    <value>Buradaki seçimler tüm Git panellerine uygulanır. Bir deponun kimliği ve imzalama ayarları kendi panelindeki Araçlar ▸ Depo menüsünden yapılır.</value>
+  </data>
+  <data name="SettingsGitCommandHeading" xml:space="preserve">
+    <value>Git komutu</value>
+  </data>
+  <data name="SettingsGitExecutableDescription" xml:space="preserve">
+    <value>Her Git panelinin kendi bağlantısında çalıştırdığı program: git gibi bir komut adı veya tam yol.</value>
+  </data>
+  <data name="SettingsGitExecutableLabel" xml:space="preserve">
+    <value>Git yürütülebilir dosyası</value>
+  </data>
+  <data name="SettingsGitExecutableName" xml:space="preserve">
+    <value>Git yürütülebilir dosyası</value>
+  </data>
+  <data name="SettingsHighlightChangedWordsInDiffsName" xml:space="preserve">
+    <value>Diff'lerde değişen sözcükleri vurgula</value>
+  </data>
+  <data name="SettingsHighlightChangedWordsLabel" xml:space="preserve">
+    <value>Değişen sözcükleri vurgula</value>
+  </data>
+  <data name="SettingsIgnoreWhitespaceChangesInDiffsName" xml:space="preserve">
+    <value>Diff'lerde boşluk değişikliklerini yoksay</value>
+  </data>
+  <data name="SettingsIgnoreWhitespaceChangesLabel" xml:space="preserve">
+    <value>Boşluk değişikliklerini yoksay</value>
+  </data>
+  <data name="SettingsNoSavedCommandsLabel" xml:space="preserve">
+    <value>Kayıtlı komut yok.</value>
+  </data>
+  <data name="SettingsPageDescription" xml:space="preserve">
+    <value>Tüm Git panellerine uygulanan seçimler. Bir deponun kimliği ve imzalama ayarları kendi panelindeki Araçlar ▸ Depo menüsünden yapılır.</value>
+  </data>
+  <data name="SettingsSavedCommandsDescription" xml:space="preserve">
+    <value>Bir Git panelindeki Özel komut çalıştır… seçeneğinden kaydedilen komutlar. Tüm Git panelleri bunları sunar.</value>
+  </data>
+  <data name="SettingsSavedCommandsHeading" xml:space="preserve">
+    <value>Kayıtlı komutlar</value>
+  </data>
+  <data name="SettingsSavedCommandsName" xml:space="preserve">
+    <value>Kayıtlı komutlar</value>
+  </data>
+  <data name="SettingsShowDiffsSideBySideName" xml:space="preserve">
+    <value>Diff'leri yan yana göster</value>
+  </data>
+  <data name="SettingsShowSideBySideLabel" xml:space="preserve">
+    <value>Yan yana göster</value>
+  </data>
+  <data name="SettingsShowWhitespaceCharactersInDiffsName" xml:space="preserve">
+    <value>Diff'lerde boşluk karakterlerini göster</value>
+  </data>
+  <data name="SettingsShowWhitespaceCharactersLabel" xml:space="preserve">
+    <value>Boşluk karakterlerini göster</value>
+  </data>
+  <data name="SettingsSpellingDictionaryDescription" xml:space="preserve">
+    <value>Bu bilgisayarda her satırında bir sözcük bulunan bir UTF-8 metin dosyası. Yazım denetimi, commit mesajındaki sözcükleri bu dosyada arar.</value>
+  </data>
+  <data name="SettingsSpellingDictionaryFileName" xml:space="preserve">
+    <value>Yazım sözlüğü dosyası</value>
+  </data>
+  <data name="SettingsSpellingDictionaryLabel" xml:space="preserve">
+    <value>Yazım sözlüğü</value>
+  </data>
+  <data name="SettingsSubjectLengthGuideDescription" xml:space="preserve">
+    <value>Konuyu yazarken gösterilen sayı. Yalnızca bir kılavuzdur; hiçbir zaman commit işlemini engellemez.</value>
+  </data>
+  <data name="SettingsSubjectLengthGuideInCharactersName" xml:space="preserve">
+    <value>Karakter cinsinden konu uzunluğu kılavuzu</value>
+  </data>
+  <data name="SettingsSubjectLengthGuideLabel" xml:space="preserve">
+    <value>Konu uzunluğu kılavuzu</value>
+  </data>
+  <data name="SettingsWrapLongLinesInDiffsName" xml:space="preserve">
+    <value>Diff'lerde uzun satırları kaydır</value>
+  </data>
+  <data name="SettingsWrapLongLinesLabel" xml:space="preserve">
+    <value>Uzun satırları kaydır</value>
+  </data>
+  <data name="SignCommitsOption" xml:space="preserve">
+    <value>Commit'leri imzala</value>
+  </data>
+  <data name="SignatureUnavailable" xml:space="preserve">
+    <value>İmza doğrulaması kullanılamıyor</value>
+  </data>
+  <data name="SigningKeyField" xml:space="preserve">
+    <value>İmzalama anahtarı parmak izi veya tanımlayıcısı</value>
+  </data>
+  <data name="SigningKeyManualChoice" xml:space="preserve">
+    <value>Aşağıya bir anahtar gir</value>
+  </data>
+  <data name="SigningKeysField" xml:space="preserve">
+    <value>Kullanılabilir imza anahtarları</value>
+  </data>
+  <data name="SourceRevisionField" xml:space="preserve">
+    <value>Kaynak revizyon</value>
+  </data>
+  <data name="SpecialistLoadingCanceled" xml:space="preserve">
+    <value>Yükleme iptal edildi.</value>
+  </data>
+  <data name="SpecialistRepositoryChanged" xml:space="preserve">
+    <value>Depo yüklenirken değişti. Bu görünümü yenileyin.</value>
+  </data>
+  <data name="SpecialistRepositoryClosed" xml:space="preserve">
+    <value>Depo artık açık değil.</value>
+  </data>
+  <data name="SpellingAllFound" xml:space="preserve">
+    <value>Tüm sözcükler bu sözlükte bulundu.</value>
+  </data>
+  <data name="SpellingDictionaryMissing" xml:space="preserve">
+    <value>Bu yolda bir dosya bulunamadı. Her satırda bir sözcük içeren UTF-8 metin dosyası seçin.</value>
+  </data>
+  <data name="SpellingDictionaryPickerTitle" xml:space="preserve">
+    <value>Yazım sözlüğü seç</value>
+  </data>
+  <data name="SpellingDictionaryTooLarge" xml:space="preserve">
+    <value>8 MiB'den küçük bir yazım sözlüğü seçin.</value>
+  </data>
+  <data name="SpellingNoDictionary" xml:space="preserve">
+    <value>Ayarlar ▸ Git bölümünden bir yazım sözlüğü seçin. Her satırda bir sözcük içeren UTF-8 dosyası kullanın.</value>
+  </data>
+  <data name="SpellingReadFailed" xml:space="preserve">
+    <value>Asura yazım sözlüğünü okuyamadı. Sözlük dosyasının hâlâ mevcut olduğunu kontrol edip yeniden deneyin.</value>
+  </data>
+  <data name="SpellingWordsToReview" xml:space="preserve">
+    <value>Gözden geçirilecek sözcükler (özel adlar ve kod tanımlayıcıları kasıtlı olabilir):
+
+{words}</value>
+  </data>
+  <data name="StagedDiffTooLargeDetail" xml:space="preserve">
+    <value>Hazırlanan değişiklikler yardım sınırını aşıyor. Daha küçük bir commit seçin.</value>
+  </data>
+  <data name="StagedShowListTooltip" xml:space="preserve">
+    <value>Hazırlananları liste olarak görüntüle</value>
+  </data>
+  <data name="StagedShowTreeTooltip" xml:space="preserve">
+    <value>Hazırlananları ağaç olarak görüntüle</value>
+  </data>
+  <data name="StartingBranchField" xml:space="preserve">
+    <value>Başlangıç dalı veya revizyonu</value>
+  </data>
+  <data name="StartingRevisionField" xml:space="preserve">
+    <value>Başlangıç revizyonu</value>
+  </data>
+  <data name="StashIncludeNewFilesOption" xml:space="preserve">
+    <value>Yeni dosyaları dahil et</value>
+  </data>
+  <data name="StashKeepStagedOption" xml:space="preserve">
+    <value>Hazırlanan değişiklikleri koru</value>
+  </data>
+  <data name="StashPatchTitle" xml:space="preserve">
+    <value>Stash yaması · {reference}</value>
+  </data>
+  <data name="StashPushMessageOptionalLabel" xml:space="preserve">
+    <value>Mesaj (isteğe bağlı)</value>
+  </data>
+  <data name="StashPushStashButton" xml:space="preserve">
+    <value>Stash'e al</value>
+  </data>
+  <data name="StashPushStashChangesTitle" xml:space="preserve">
+    <value>Değişiklikleri stash'e al</value>
+  </data>
+  <data name="StashPushStashMessageName" xml:space="preserve">
+    <value>Stash mesajı</value>
+  </data>
+  <data name="StashPushSubtitle" xml:space="preserve">
+    <value>Çalışma değişiklikleri stash listesine taşınır ve çalışma ağacı HEAD konumuna döner.</value>
+  </data>
+  <data name="StatisticsCommitsLabel" xml:space="preserve">
+    <value>Commit sayısı</value>
+  </data>
+  <data name="StatisticsContributorLabel" xml:space="preserve">
+    <value>Katkıda bulunan</value>
+  </data>
+  <data name="StatisticsContributorsByCommitCountName" xml:space="preserve">
+    <value>Commit sayısına göre katkıda bulunanlar</value>
+  </data>
+  <data name="StatisticsNoCommitsYetLabel" xml:space="preserve">
+    <value>Henüz commit yok.</value>
+  </data>
+  <data name="StatisticsRepositorySizeTreemapName" xml:space="preserve">
+    <value>Depo boyutu ağaç haritası</value>
+  </data>
+  <data name="StatisticsRepositoryStatisticsTitle" xml:space="preserve">
+    <value>Depo istatistikleri</value>
+  </data>
+  <data name="StatisticsSubtitle" xml:space="preserve">
+    <value>HEAD konumundaki izlenen blob boyutları. Her dikdörtgen bir üst düzey klasörü temsil eder; alt modül içerikleri kendi depolarında sayılır.</value>
+  </data>
+  <data name="SubjectGuideRange" xml:space="preserve">
+    <value>{minimum} ile {maximum} arasında bir tam sayı girin.</value>
+  </data>
+  <data name="SubmoduleAction" xml:space="preserve">
+    <value>{action, select, Add {Ekle} Initialize {Başlat} Update {Güncelle} Sync {Eşitle} other {Kaldır}}</value>
+  </data>
+  <data name="SubmoduleActionFailed" xml:space="preserve">
+    <value>Alt modül işlemi tamamlanamadı. Yenileyip yeniden deneyin.</value>
+  </data>
+  <data name="SubmoduleActionsLabel" xml:space="preserve">
+    <value>İşlemler</value>
+  </data>
+  <data name="SubmoduleActionsName" xml:space="preserve">
+    <value>İşlemler</value>
+  </data>
+  <data name="SubmoduleActionsTooltip" xml:space="preserve">
+    <value>Bu alt modülü yenile, güncelle veya karşılaştır</value>
+  </data>
+  <data name="SubmoduleCheckedOutRevisionLabel" xml:space="preserve">
+    <value>Checkout edilen revizyon</value>
+  </data>
+  <data name="SubmoduleCheckoutRevisionName" xml:space="preserve">
+    <value>Alt modülde checkout edilen revizyon</value>
+  </data>
+  <data name="SubmoduleCompareHint" xml:space="preserve">
+    <value>Farklı dosyaları listelemek için İşlemler'den Kayıtlı ve checkout edileni karşılaştır seçeneğini seçin.</value>
+  </data>
+  <data name="SubmoduleCompareRecordedAndCheckoutMenu" xml:space="preserve">
+    <value>Kayıtlı ve checkout edileni karşılaştır</value>
+  </data>
+  <data name="SubmoduleComparisonNote" xml:space="preserve">
+    <value>Checkout edilen revizyon, kayıtlı revizyonla karşılaştırılıyor. Commit edilmemiş yerel düzenlemeler açılan alt modül panelinde gösterilir.</value>
+  </data>
+  <data name="SubmoduleConfirmHeading" xml:space="preserve">
+    <value>{action, select, Add {“{path}” alt modülü eklensin mi?} Initialize {“{path}” alt modülü başlatılsın mı?} Update {“{path}” alt modülü güncellensin mi?} Sync {“{path}” alt modülü eşitlensin mi?} other {“{path}” alt modülü kaldırılsın mı?}}</value>
+  </data>
+  <data name="SubmoduleDialogTitle" xml:space="preserve">
+    <value>Alt modül {path}</value>
+  </data>
+  <data name="SubmoduleDirtyNotice" xml:space="preserve">
+    <value>Bu alt modülde yerel düzenlemeler var. Bunlar kaydedilene kadar Git checkout'u taşımayı reddedebilir.</value>
+  </data>
+  <data name="SubmoduleField" xml:space="preserve">
+    <value>Alt modül</value>
+  </data>
+  <data name="SubmoduleFormDetail" xml:space="preserve">
+    <value>Güncelleme ve başlatma özyinelemeli olarak çalışır. Bir alt modülü kaldırmak, silme işlemini üst depoda hazırlananlara ekler.</value>
+  </data>
+  <data name="SubmoduleFormTitle" xml:space="preserve">
+    <value>{action, select, Add {Alt modül ekle} Initialize {Alt modülü başlat} Update {Alt modülü güncelle} Sync {Alt modülü eşitle} other {Alt modülü kaldır}}</value>
+  </data>
+  <data name="SubmoduleInitializeMenu" xml:space="preserve">
+    <value>Başlat…</value>
+  </data>
+  <data name="SubmoduleNoLongerRecorded" xml:space="preserve">
+    <value>Bu alt modül artık depoda kayıtlı değil.</value>
+  </data>
+  <data name="SubmoduleNotCheckedOut" xml:space="preserve">
+    <value>Checkout edilmedi</value>
+  </data>
+  <data name="SubmoduleOpenFailed" xml:space="preserve">
+    <value>Alt modül açılamadı</value>
+  </data>
+  <data name="SubmoduleOpenSubmoduleButton" xml:space="preserve">
+    <value>Alt modülü aç</value>
+  </data>
+  <data name="SubmodulePathField" xml:space="preserve">
+    <value>Alt modül yolu</value>
+  </data>
+  <data name="SubmoduleRecordedRevisionDetail" xml:space="preserve">
+    <value>Kayıtlı revizyon: {revision}</value>
+  </data>
+  <data name="SubmoduleRecordedRevisionLabel" xml:space="preserve">
+    <value>Kayıtlı revizyon</value>
+  </data>
+  <data name="SubmoduleRecordedRevisionName" xml:space="preserve">
+    <value>Üst dizinde kayıtlı alt modül revizyonu</value>
+  </data>
+  <data name="SubmoduleRecursiveNotice" xml:space="preserve">
+    <value>İşlem bu alt modüle özyinelemeli olarak uygulanır.</value>
+  </data>
+  <data name="SubmoduleSameFiles" xml:space="preserve">
+    <value>Kayıtlı ve checkout edilen revizyonlar aynı dosyaları içeriyor.</value>
+  </data>
+  <data name="SubmoduleSelectFileHint" xml:space="preserve">
+    <value>Nasıl değiştiğini görmek için bir dosya seçin.</value>
+  </data>
+  <data name="SubmoduleSelectedSubmoduleFilePatchName" xml:space="preserve">
+    <value>Seçili alt modül dosyası yaması</value>
+  </data>
+  <data name="SubmoduleStateClean" xml:space="preserve">
+    <value>Başlatıldı · temiz</value>
+  </data>
+  <data name="SubmoduleStateCleanMoved" xml:space="preserve">
+    <value>Başlatıldı · temiz · checkout kayıtlı revizyondan farklı</value>
+  </data>
+  <data name="SubmoduleStateDirty" xml:space="preserve">
+    <value>Başlatıldı · yerel değişiklikler var</value>
+  </data>
+  <data name="SubmoduleStateDirtyMoved" xml:space="preserve">
+    <value>Başlatıldı · yerel değişiklikler var · checkout kayıtlı revizyondan farklı</value>
+  </data>
+  <data name="SubmoduleStateNotInitialized" xml:space="preserve">
+    <value>Başlatılmadı</value>
+  </data>
+  <data name="SubmoduleSubmoduleRevisionChangesName" xml:space="preserve">
+    <value>Alt modül revizyon değişiklikleri</value>
+  </data>
+  <data name="SubmoduleSubmoduleTitle" xml:space="preserve">
+    <value>Alt modül</value>
+  </data>
+  <data name="SubmoduleSyncConfiguredURLMenu" xml:space="preserve">
+    <value>Yapılandırılmış URL'yi eşitle…</value>
+  </data>
+  <data name="SubmoduleUpdateCheckoutMenu" xml:space="preserve">
+    <value>Checkout'u güncelle…</value>
+  </data>
+  <data name="SwitchToNewBranchOption" xml:space="preserve">
+    <value>Yeni dala geç</value>
+  </data>
+  <data name="TagCreateCreateTagButton" xml:space="preserve">
+    <value>Etiket oluştur</value>
+  </data>
+  <data name="TagCreateCreateTagTitle" xml:space="preserve">
+    <value>Etiket oluştur</value>
+  </data>
+  <data name="TagCreateMessageOptionalLabel" xml:space="preserve">
+    <value>Mesaj (isteğe bağlı)</value>
+  </data>
+  <data name="TagCreateNameEmpty" xml:space="preserve">
+    <value>Etiket için bir ad girin.</value>
+  </data>
+  <data name="TagCreateSubtitle" xml:space="preserve">
+    <value>Etiket geçerli HEAD commit'ini işaretler. Mesaj eklendiğinde açıklamalı (annotated) etiket oluşturulur.</value>
+  </data>
+  <data name="TagCreateTagMessageName" xml:space="preserve">
+    <value>Etiket mesajı</value>
+  </data>
+  <data name="TagCreateTagNameName" xml:space="preserve">
+    <value>Etiket adı</value>
+  </data>
+  <data name="TagDeleteAlsoDeleteTheTagOnRemotesName" xml:space="preserve">
+    <value>Etiketi uzak depolarda da sil</value>
+  </data>
+  <data name="TagDeleteConfirmDeleteTagName" xml:space="preserve">
+    <value>Etiket silmeyi onayla</value>
+  </data>
+  <data name="TagDeleteDeleteTagButton" xml:space="preserve">
+    <value>Etiketi sil</value>
+  </data>
+  <data name="TagDeleteDetail" xml:space="preserve">
+    <value>İşaret ettiği commit'leri etkilemeden etiketi bu depodan kaldırır.</value>
+  </data>
+  <data name="TagDeleteRemotesOption" xml:space="preserve">
+    <value>Uzak depolarda da sil ({remotes})</value>
+  </data>
+  <data name="TagDeleteTitle" xml:space="preserve">
+    <value>“{name}” etiketi silinsin mi?</value>
+  </data>
+  <data name="TargetRevisionField" xml:space="preserve">
+    <value>Hedef revizyon</value>
+  </data>
+  <data name="TaskAddPatternAction" xml:space="preserve">
+    <value>Desen ekle</value>
+  </data>
+  <data name="TaskApplyPatchAction" xml:space="preserve">
+    <value>Yamayı uygula</value>
+  </data>
+  <data name="TaskApplyPatchDetail" xml:space="preserve">
+    <value>Çalışma ağacına birleştirilmiş (unified) bir yama uygulayın. Git, dosyaları yazmadan önce bağlamını denetler.</value>
+  </data>
+  <data name="TaskApplyPatchTitle" xml:space="preserve">
+    <value>Yamayı uygula</value>
+  </data>
+  <data name="TaskBenchmarkTitle" xml:space="preserve">
+    <value>Durum okuma süresi</value>
+  </data>
+  <data name="TaskBisectStartAction" xml:space="preserve">
+    <value>Bisect'i başlat</value>
+  </data>
+  <data name="TaskBisectStartDetail" xml:space="preserve">
+    <value>Git bu revizyonlar arasındaki adayları checkout eder. İşlem denetimlerinden her birini iyi, kötü veya atlandı olarak işaretleyin.</value>
+  </data>
+  <data name="TaskBisectStartTitle" xml:space="preserve">
+    <value>Bisect'i başlat</value>
+  </data>
+  <data name="TaskBlameAction" xml:space="preserve">
+    <value>Blame'i göster</value>
+  </data>
+  <data name="TaskBlameTitle" xml:space="preserve">
+    <value>Dosya blame</value>
+  </data>
+  <data name="TaskConflictForecastDetail" xml:space="preserve">
+    <value>Dalları taşımadan, dizini veya çalışma ağacını değiştirmeden bir deneme birleştirmesi çalıştırın.</value>
+  </data>
+  <data name="TaskConflictForecastTitle" xml:space="preserve">
+    <value>Birleştirme çakışmalarını önizle</value>
+  </data>
+  <data name="TaskDefaultDetail" xml:space="preserve">
+    <value>Çalıştırmadan önce bu işlemin kapsamını gözden geçirin.</value>
+  </data>
+  <data name="TaskExportPatchAction" xml:space="preserve">
+    <value>Yamayı dışa aktar</value>
+  </data>
+  <data name="TaskExportPatchTitle" xml:space="preserve">
+    <value>Yamayı dışa aktar</value>
+  </data>
+  <data name="TaskExternalDiffAction" xml:space="preserve">
+    <value>Diff aracını aç</value>
+  </data>
+  <data name="TaskExternalDiffTitle" xml:space="preserve">
+    <value>Harici diff aracı</value>
+  </data>
+  <data name="TaskExternalMergeAction" xml:space="preserve">
+    <value>Birleştirme aracını aç</value>
+  </data>
+  <data name="TaskExternalMergeTitle" xml:space="preserve">
+    <value>Harici birleştirme aracı</value>
+  </data>
+  <data name="TaskIgnorePatternDetail" xml:space="preserve">
+    <value>.gitignore dosyasına bir desen ekleyin. İzlenen dosyalar izlenmeye devam eder.</value>
+  </data>
+  <data name="TaskIgnorePatternTitle" xml:space="preserve">
+    <value>Yoksayma deseni ekle</value>
+  </data>
+  <data name="TaskLfsLockAction" xml:space="preserve">
+    <value>Kilitle</value>
+  </data>
+  <data name="TaskLfsTitle" xml:space="preserve">
+    <value>{task, select, LfsInstall {Git LFS · Yükle} LfsFetch {Git LFS · Getir} LfsPull {Git LFS · Çek} LfsTrack {Git LFS · İzle} LfsUntrack {Git LFS · İzlemeyi bırak} LfsLock {Git LFS · Kilitle} LfsUnlock {Git LFS · Kilidi aç} other {Git LFS · Durum}}</value>
+  </data>
+  <data name="TaskLfsTrackAction" xml:space="preserve">
+    <value>İzle</value>
+  </data>
+  <data name="TaskLfsUnlockAction" xml:space="preserve">
+    <value>Kilidi aç</value>
+  </data>
+  <data name="TaskLfsUntrackAction" xml:space="preserve">
+    <value>İzlemeyi bırak</value>
+  </data>
+  <data name="TaskPreviewAction" xml:space="preserve">
+    <value>Önizle</value>
+  </data>
+  <data name="TaskPruneAction" xml:space="preserve">
+    <value>Temizle</value>
+  </data>
+  <data name="TaskPruneRemoteTitle" xml:space="preserve">
+    <value>Uzak dalları temizle</value>
+  </data>
+  <data name="TaskRangeHistoryAction" xml:space="preserve">
+    <value>Geçmişi göster</value>
+  </data>
+  <data name="TaskRangeHistoryTitle" xml:space="preserve">
+    <value>Satır geçmişi</value>
+  </data>
+  <data name="TaskRunAction" xml:space="preserve">
+    <value>Çalıştır</value>
+  </data>
+  <data name="TaskSetUpstreamAction" xml:space="preserve">
+    <value>İzlenen dalı ayarla</value>
+  </data>
+  <data name="TaskSetUpstreamTitle" xml:space="preserve">
+    <value>İzlenen dalı ayarla</value>
+  </data>
+  <data name="TaskSignatureAction" xml:space="preserve">
+    <value>İmzayı doğrula</value>
+  </data>
+  <data name="TaskSignatureTitle" xml:space="preserve">
+    <value>Commit imzası</value>
+  </data>
+  <data name="TaskStatisticsTitle" xml:space="preserve">
+    <value>Depo istatistikleri</value>
+  </data>
+  <data name="TaskUnsetUpstreamAction" xml:space="preserve">
+    <value>İzlenen dalı kaldır</value>
+  </data>
+  <data name="TaskUnsetUpstreamTitle" xml:space="preserve">
+    <value>İzlenen dalı kaldır</value>
+  </data>
+  <data name="TrackingBranchField" xml:space="preserve">
+    <value>İzlenen dal</value>
+  </data>
+  <data name="UnbornBranchStatus" xml:space="preserve">
+    <value>{branch} (commit yok)</value>
+  </data>
+  <data name="UnresolvedFileCount" xml:space="preserve">
+    <value>{count, plural, =0 {Çözülmemiş dosya yok} one {# çözülmemiş dosya} other {# çözülmemiş dosya}}</value>
+  </data>
+  <data name="UnstagedShowListTooltip" xml:space="preserve">
+    <value>Hazırlanmamış değişiklikleri liste olarak görüntüle</value>
+  </data>
+  <data name="UnstagedShowTreeTooltip" xml:space="preserve">
+    <value>Hazırlanmamış değişiklikleri ağaç olarak görüntüle</value>
+  </data>
+  <data name="WorkflowChooseFieldName" xml:space="preserve">
+    <value>{field} seç</value>
+  </data>
+  <data name="WorkflowValueRequired" xml:space="preserve">
+    <value>Devam etmek için bir değer girin.</value>
+  </data>
+  <data name="WorktreeChooseFolderForBranchTitle" xml:space="preserve">
+    <value>“{branch}” için bir klasör seçin</value>
+  </data>
+  <data name="WorktreeChooseFolderTitle" xml:space="preserve">
+    <value>Worktree için bir klasör seçin</value>
+  </data>
+  <data name="WorktreeField" xml:space="preserve">
+    <value>Worktree</value>
+  </data>
+  <data name="WorktreeFormTitle" xml:space="preserve">
+    <value>{action, select, Lock {Worktree'yi kilitle} Unlock {Worktree kilidini aç} other {Worktree'yi kaldır}}</value>
+  </data>
+  <data name="WorktreeLockAction" xml:space="preserve">
+    <value>Kilitle</value>
+  </data>
+  <data name="WorktreeLockDetail" xml:space="preserve">
+    <value>Kilitli bir worktree, klasörü bağlı olmayan bir sürücüde bulunsa bile kayıtlı kalır.</value>
+  </data>
+  <data name="WorktreePathField" xml:space="preserve">
+    <value>Worktree yolu</value>
+  </data>
+  <data name="WorktreeRemoveAction" xml:space="preserve">
+    <value>Worktree'yi kaldır</value>
+  </data>
+  <data name="WorktreeRemoveDetail" xml:space="preserve">
+    <value>Git yalnızca temiz worktree'leri kaldırır. Yerel düzenlemeleri veya kilidi olan worktree'ler kaldırılmaz.</value>
+  </data>
+  <data name="WorktreeRemoveVerb" xml:space="preserve">
+    <value>Kaldır</value>
+  </data>
+  <data name="WorktreeUnlockAction" xml:space="preserve">
+    <value>Kilidi aç</value>
+  </data>
+</root>

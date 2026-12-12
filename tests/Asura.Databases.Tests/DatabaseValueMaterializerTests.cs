@@ -136,7 +136,7 @@ public sealed class DatabaseValueMaterializerTests
             source.BytesRead);
         Assert.IsType<string>(materialized.RawValue);
         Assert.Equal(DatabaseValueKind.Other, materialized.Kind);
-        Assert.Contains("materialization limit", materialized.DisplayText, StringComparison.Ordinal);
+        Assert.Contains("size limit", materialized.DisplayText, StringComparison.Ordinal);
         Assert.True(materialized.IsTruncated);
     }
 

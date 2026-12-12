@@ -1,0 +1,2286 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="AddAnyConnectPasswordTitle" xml:space="preserve">
+    <value>Lägg till AnyConnect-lösenord</value>
+  </data>
+  <data name="AddClientCertificateTitle" xml:space="preserve">
+    <value>Lägg till klientcertifikat</value>
+  </data>
+  <data name="AddCredentialTitle" xml:space="preserve">
+    <value>Lägg till inloggningsuppgift</value>
+  </data>
+  <data name="AddCredentialToRouteButton" xml:space="preserve">
+    <value>Lägg till i rutt</value>
+  </data>
+  <data name="AddCredentialToRouteButtonName" xml:space="preserve">
+    <value>Lägg till inloggningsuppgiften i rutten</value>
+  </data>
+  <data name="AddEllipsis" xml:space="preserve">
+    <value>Lägg till…</value>
+  </data>
+  <data name="AddNewCredentialName" xml:space="preserve">
+    <value>Lägg till ny: {label}</value>
+  </data>
+  <data name="AddOpenVpnPasswordTitle" xml:space="preserve">
+    <value>Lägg till OpenVPN-lösenord</value>
+  </data>
+  <data name="AddOpenVpnProfileTitle" xml:space="preserve">
+    <value>Lägg till OpenVPN-profil</value>
+  </data>
+  <data name="AddPrivateKeyTitle" xml:space="preserve">
+    <value>Lägg till privat nyckel</value>
+  </data>
+  <data name="AddProxyPasswordTitle" xml:space="preserve">
+    <value>Lägg till proxylösenord</value>
+  </data>
+  <data name="AddTailscaleAuthKeyTitle" xml:space="preserve">
+    <value>Lägg till Tailscale-autentiseringsnyckel</value>
+  </data>
+  <data name="AddWireGuardConfigurationTitle" xml:space="preserve">
+    <value>Lägg till WireGuard-konfiguration</value>
+  </data>
+  <data name="AiProviderUnauthenticated" xml:space="preserve">
+    <value>Den här leverantören är konfigurerad för lokal oautentiserad åtkomst.</value>
+  </data>
+  <data name="AllowUnencryptedHttpCheckBox" xml:space="preserve">
+    <value>Tillåt okrypterad HTTP</value>
+  </data>
+  <data name="AnyConnectAuthenticationGroupFieldName" xml:space="preserve">
+    <value>Autentiseringsgrupp för AnyConnect</value>
+  </data>
+  <data name="AnyConnectAuthenticationGroupHint" xml:space="preserve">
+    <value>Valfri gatewaygrupp.</value>
+  </data>
+  <data name="AnyConnectAuthenticationGroupLabel" xml:space="preserve">
+    <value>Autentiseringsgrupp</value>
+  </data>
+  <data name="AnyConnectClientCertificateLabel" xml:space="preserve">
+    <value>Klientcertifikat</value>
+  </data>
+  <data name="AnyConnectGatewayFieldName" xml:space="preserve">
+    <value>AnyConnect-gateway</value>
+  </data>
+  <data name="AnyConnectGatewayHint" xml:space="preserve">
+    <value>Absolut HTTPS-URL.</value>
+  </data>
+  <data name="AnyConnectGatewayLabel" xml:space="preserve">
+    <value>Gateway</value>
+  </data>
+  <data name="AnyConnectUsernameFieldName" xml:space="preserve">
+    <value>Användarnamn för AnyConnect</value>
+  </data>
+  <data name="AuthenticationLabel" xml:space="preserve">
+    <value>Autentisering</value>
+  </data>
+  <data name="CancelCredentialDraftButtonName" xml:space="preserve">
+    <value>Avbryt tillägg av inloggningsuppgift</value>
+  </data>
+  <data name="CancelTestBeforeAddingRoute" xml:space="preserve">
+    <value>Avbryt testet innan du lägger till en annan rutt.</value>
+  </data>
+  <data name="CancelTestBeforeChangingCredentials" xml:space="preserve">
+    <value>Avbryt testet innan du ändrar inloggningsuppgifter.</value>
+  </data>
+  <data name="CancelTestBeforeDeletingRoute" xml:space="preserve">
+    <value>Avbryt testet innan du tar bort en rutt.</value>
+  </data>
+  <data name="CancelTestBeforeEditingRoute" xml:space="preserve">
+    <value>Avbryt testet innan du redigerar en annan rutt.</value>
+  </data>
+  <data name="CancelTestBeforeSavingRoute" xml:space="preserve">
+    <value>Avbryt testet innan du sparar rutten.</value>
+  </data>
+  <data name="CancelTestButton" xml:space="preserve">
+    <value>Avbryt test</value>
+  </data>
+  <data name="CatalogConnectsThroughOwned" xml:space="preserve">
+    <value>Detta ansluter via ”{connection}”, som bara arbetsytan ”{workspace}” kan använda. Flytta ”{connection}” först eller välj en annan anslutning.</value>
+  </data>
+  <data name="CatalogNetworkRouteMissing" xml:space="preserve">
+    <value>Nätverksinställningarna använder en rutt som inte längre finns. Välj en annan rutt.</value>
+  </data>
+  <data name="CatalogNetworkSettingsDamaged" xml:space="preserve">
+    <value>Asuras nätverksinställningar är skadade och kan inte läsas.</value>
+  </data>
+  <data name="CatalogNetworkSettingsUndeletable" xml:space="preserve">
+    <value>Asuras nätverksinställningar finns alltid och kan inte tas bort.</value>
+  </data>
+  <data name="CatalogOnlyConnectionsAndRoutes" xml:space="preserve">
+    <value>Endast anslutningar och rutter kan tillhöra en arbetsyta.</value>
+  </data>
+  <data name="CatalogRouteInUse" xml:space="preserve">
+    <value>Standardrutten eller en arbetsytas nätverksinställningar använder den här rutten, så den kan inte tas bort.</value>
+  </data>
+  <data name="CatalogRouteOfferedElsewhere" xml:space="preserve">
+    <value>Arbetsytan ”{workspace}” erbjuder ”{route}”. Avmarkera den först i den arbetsytans nätverksinställningar.</value>
+  </data>
+  <data name="CatalogRouteOwnedElsewhere" xml:space="preserve">
+    <value>Endast arbetsytan ”{workspace}” kan använda rutten ”{route}”. Välj en annan rutt eller dela ”{route}” med alla arbetsytor.</value>
+  </data>
+  <data name="CatalogTunnelMissing" xml:space="preserve">
+    <value>Tunnelanslutningen finns inte längre. Välj en annan anslutning.</value>
+  </data>
+  <data name="CheckingSecretStore" xml:space="preserve">
+    <value>Kontrollerar {store}…</value>
+  </data>
+  <data name="CheckingStoredCredentialOption" xml:space="preserve">
+    <value>Kontrollerar lagrad inloggningsuppgift…</value>
+  </data>
+  <data name="ChooseCredentialOption" xml:space="preserve">
+    <value>Välj en inloggningsuppgift</value>
+  </data>
+  <data name="ChooseDatabaseFileButtonName" xml:space="preserve">
+    <value>Välj en databasfil</value>
+  </data>
+  <data name="ChooseDatabaseFilePickerTitle" xml:space="preserve">
+    <value>Välj {driver}-databas</value>
+  </data>
+  <data name="ChooseExistingAiProviderForCredential" xml:space="preserve">
+    <value>Välj en befintlig profil för AI-leverantör för den här inloggningsuppgiften.</value>
+  </data>
+  <data name="ChooseExistingConnectionForCredential" xml:space="preserve">
+    <value>Välj en befintlig anslutning för den här inloggningsuppgiften.</value>
+  </data>
+  <data name="ChooseExistingFileProviderForCredential" xml:space="preserve">
+    <value>Välj en befintlig profil för filleverantör för den här inloggningsuppgiften.</value>
+  </data>
+  <data name="ChooseKubeconfigFilePickerTitle" xml:space="preserve">
+    <value>Välj kubeconfig-fil</value>
+  </data>
+  <data name="ChooseRepositoryPickerTitle" xml:space="preserve">
+    <value>Välj arkiv</value>
+  </data>
+  <data name="ChooseRouteOrDirect" xml:space="preserve">
+    <value>Välj en rutt eller välj Direkt.</value>
+  </data>
+  <data name="ChooseShellPickerTitle" xml:space="preserve">
+    <value>Välj skal</value>
+  </data>
+  <data name="ChooseWorkingDirectoryPickerTitle" xml:space="preserve">
+    <value>Välj arbetskatalog</value>
+  </data>
+  <data name="CloseFolderBrowserButtonName" xml:space="preserve">
+    <value>Stäng mappbläddraren</value>
+  </data>
+  <data name="ConfigurationValidatedStatus" xml:space="preserve">
+    <value>Konfigurationen har validerats</value>
+  </data>
+  <data name="ConnectInWorkspaceFirstDetail" xml:space="preserve">
+    <value>Ingen arbetsyta är ansluten via en rutt med de här inställningarna. Spara rutten och anslut från en arbetsyta för att logga in, och testa sedan här. Testet skapar inte någon ny Tailscale-enhet.</value>
+  </data>
+  <data name="ConnectInWorkspaceFirstStatus" xml:space="preserve">
+    <value>Anslut i en arbetsyta först</value>
+  </data>
+  <data name="ConnectWorkspaceRouteName" xml:space="preserve">
+    <value>Anslut arbetsytans rutt</value>
+  </data>
+  <data name="ConnectionActionsName" xml:space="preserve">
+    <value>Åtgärder för {name}</value>
+  </data>
+  <data name="ConnectionActionsTooltip" xml:space="preserve">
+    <value>Anslutningsåtgärder</value>
+  </data>
+  <data name="ConnectionAuthenticationChoicePassword" xml:space="preserve">
+    <value>Lösenord</value>
+  </data>
+  <data name="ConnectionAuthenticationChoicePrivateKey" xml:space="preserve">
+    <value>Privat nyckel</value>
+  </data>
+  <data name="ConnectionAuthenticationChoiceSshAgent" xml:space="preserve">
+    <value>SSH-agent</value>
+  </data>
+  <data name="ConnectionAuthenticationChoiceSystemConfiguration" xml:space="preserve">
+    <value>Systemkonfiguration</value>
+  </data>
+  <data name="ConnectionCredentialPickerName" xml:space="preserve">
+    <value>Anslutningens inloggningsuppgift</value>
+  </data>
+  <data name="ConnectionCredentialStorageHint" xml:space="preserve">
+    <value>Sparade inloggningsuppgifter finns kvar i {store} om du avbryter anslutningen. Hantera dem i Inställningar › Säkerhet och hemligheter, eller i arbetsytans inställningar när anslutningen tillhör en arbetsyta.</value>
+  </data>
+  <data name="ConnectionEditorSubtitle" xml:space="preserve">
+    <value>Konfigurera anslutningen och dess inloggningsuppgifter.</value>
+  </data>
+  <data name="ConnectionErrorAdapterUnavailable" xml:space="preserve">
+    <value>Asura kan inte öppna den här typen av anslutning. Välj en annan anslutningstyp.</value>
+  </data>
+  <data name="ConnectionErrorAuthenticationFailed" xml:space="preserve">
+    <value>Servern godkände inte användarnamnet, lösenordet eller nyckeln.</value>
+  </data>
+  <data name="ConnectionErrorAuthenticationRequired" xml:space="preserve">
+    <value>Den här anslutningen kräver att du loggar in.</value>
+  </data>
+  <data name="ConnectionErrorCancelled" xml:space="preserve">
+    <value>Anslutningen avbröts.</value>
+  </data>
+  <data name="ConnectionErrorContainerNotFound" xml:space="preserve">
+    <value>Den valda containern finns inte eller körs inte.</value>
+  </data>
+  <data name="ConnectionErrorDistributionNotFound" xml:space="preserve">
+    <value>Den valda WSL-distributionen är inte installerad.</value>
+  </data>
+  <data name="ConnectionErrorHostKeyChanged" xml:space="preserve">
+    <value>Serverns värdnyckel har ändrats sedan den senaste anslutningen.</value>
+  </data>
+  <data name="ConnectionErrorHostKeyReviewExpired" xml:space="preserve">
+    <value>Granskningen av värdnyckeln tog för lång tid.</value>
+  </data>
+  <data name="ConnectionErrorInvalidProfile" xml:space="preserve">
+    <value>Vissa av den här anslutningens inställningar är ofullständiga eller ogiltiga.</value>
+  </data>
+  <data name="ConnectionErrorMultiplexerMissing" xml:space="preserve">
+    <value>SSH anslöt, men terminalkontinuitet kräver tmux eller GNU Screen på fjärrvärden.</value>
+  </data>
+  <data name="ConnectionErrorMultiplexerSessionMissing" xml:space="preserve">
+    <value>SSH anslöt, men Asura hittade inte den sparade tmux- eller GNU Screen-sessionen. Den kan ha avslutats eller så har servern startats om.</value>
+  </data>
+  <data name="ConnectionErrorOffline" xml:space="preserve">
+    <value>Asura kunde inte nå servern. Den kan vara offline eller så kan adressen vara fel.</value>
+  </data>
+  <data name="ConnectionErrorPermissionDenied" xml:space="preserve">
+    <value>Asura saknar behörighet att öppna den här anslutningen.</value>
+  </data>
+  <data name="ConnectionErrorProcessFailed" xml:space="preserve">
+    <value>Anslutningen avbröts oväntat.</value>
+  </data>
+  <data name="ConnectionErrorRuntimeMissing" xml:space="preserve">
+    <value>Ett program som den här anslutningen behöver är inte installerat eller kan inte köras.</value>
+  </data>
+  <data name="ConnectionErrorSecretAccessDenied" xml:space="preserve">
+    <value>{store} tillät inte att Asura läste ett lösenord eller en nyckel som den här anslutningen behöver.</value>
+  </data>
+  <data name="ConnectionErrorSecretInvalid" xml:space="preserve">
+    <value>Ett lösenord eller en nyckel som den här anslutningen behöver är skadad eller i fel format.</value>
+  </data>
+  <data name="ConnectionErrorSecretNotFound" xml:space="preserve">
+    <value>Ett lösenord eller en nyckel som den här anslutningen behöver saknas.</value>
+  </data>
+  <data name="ConnectionErrorSecretStoreFailure" xml:space="preserve">
+    <value>{store} kunde inte slutföra begäran.</value>
+  </data>
+  <data name="ConnectionErrorSecretStoreUnavailable" xml:space="preserve">
+    <value>Asura kunde inte nå {store}.</value>
+  </data>
+  <data name="ConnectionErrorTimeout" xml:space="preserve">
+    <value>Servern svarade inte i tid.</value>
+  </data>
+  <data name="ConnectionErrorUnknownHostKey" xml:space="preserve">
+    <value>Asura känner inte igen serverns värdnyckel ännu.</value>
+  </data>
+  <data name="ConnectionErrorUnsupportedPlatform" xml:space="preserve">
+    <value>Den här typen av anslutning är inte tillgänglig på den här datorn. Välj en annan anslutningstyp.</value>
+  </data>
+  <data name="ConnectionFamilyDatabase" xml:space="preserve">
+    <value>Databas</value>
+  </data>
+  <data name="ConnectionFamilyFiles" xml:space="preserve">
+    <value>Filer</value>
+  </data>
+  <data name="ConnectionFamilyTerminal" xml:space="preserve">
+    <value>Terminal</value>
+  </data>
+  <data name="ConnectionNameFieldName" xml:space="preserve">
+    <value>Anslutningsnamn</value>
+  </data>
+  <data name="ConnectionNameRequired" xml:space="preserve">
+    <value>Anslutningsnamn krävs.</value>
+  </data>
+  <data name="ConnectionNoLongerExists" xml:space="preserve">
+    <value>Den anslutningen finns inte längre.</value>
+  </data>
+  <data name="ConnectionProgressAuthenticating" xml:space="preserve">
+    <value>Autentiserar mot slutpunkten.</value>
+  </data>
+  <data name="ConnectionProgressBuildingPlan" xml:space="preserve">
+    <value>Förbereder anslutningen.</value>
+  </data>
+  <data name="ConnectionProgressCompleted" xml:space="preserve">
+    <value>Ansluten.</value>
+  </data>
+  <data name="ConnectionProgressDetectingRuntime" xml:space="preserve">
+    <value>Identifierar körtidsmiljö för anslutningen.</value>
+  </data>
+  <data name="ConnectionProgressInspectingHostKey" xml:space="preserve">
+    <value>Kontrollerar SSH-fjärrvärdens nyckel.</value>
+  </data>
+  <data name="ConnectionProgressProbing" xml:space="preserve">
+    <value>Testar anslutningens slutpunkt.</value>
+  </data>
+  <data name="ConnectionProgressReconnecting" xml:space="preserve">
+    <value>Återansluter till slutpunkten.</value>
+  </data>
+  <data name="ConnectionProgressResolvingCredentials" xml:space="preserve">
+    <value>Hämtar inloggningsuppgifter.</value>
+  </data>
+  <data name="ConnectionProgressValidating" xml:space="preserve">
+    <value>Validerar anslutningsprofil.</value>
+  </data>
+  <data name="ConnectionSaveRefusedFallback" xml:space="preserve">
+    <value>Asura kan inte spara anslutningen med de här inställningarna. Kontrollera varje värde och försök igen.</value>
+  </data>
+  <data name="ConnectionSucceededStatus" xml:space="preserve">
+    <value>Anslutningen lyckades</value>
+  </data>
+  <data name="ConnectionTestCanceledDetail" xml:space="preserve">
+    <value>Anslutningstestet avbröts.</value>
+  </data>
+  <data name="ConnectionTestCouldNotFinish" xml:space="preserve">
+    <value>Asura kunde inte slutföra testet av anslutningen. Försök igen.</value>
+  </data>
+  <data name="ConnectionTestCredentialsAvailable" xml:space="preserve">
+    <value>Alla nödvändiga inloggningsuppgifter finns tillgängliga för den här anslutningen.</value>
+  </data>
+  <data name="ConnectionTestHostKeyCheckOff" xml:space="preserve">
+    <value>Verifiering av värdnyckel är uttryckligen inaktiverad för den här profilen.</value>
+  </data>
+  <data name="ConnectionTestHostKeyTrusted" xml:space="preserve">
+    <value>Den betrodda SSH-värdnyckeln är fäst och tvingande för den här anslutningen.</value>
+  </data>
+  <data name="ConnectionTestNoCredentialNeeded" xml:space="preserve">
+    <value>Den här profilen kräver ingen lagrad inloggningsuppgift.</value>
+  </data>
+  <data name="ConnectionTestNotTestedDetail" xml:space="preserve">
+    <value>Du kan spara utan att testa.</value>
+  </data>
+  <data name="ConnectionTestProfileValid" xml:space="preserve">
+    <value>Anslutningsprofilen är giltig.</value>
+  </data>
+  <data name="ConnectionTestRefusedFallback" xml:space="preserve">
+    <value>Asura kan inte testa anslutningen med de här inställningarna. Kontrollera varje värde och testa igen.</value>
+  </data>
+  <data name="ConnectionTestRuntimeAvailable" xml:space="preserve">
+    <value>Den körtidsmiljö som krävs för anslutningen är tillgänglig.</value>
+  </data>
+  <data name="ConnectionTestVerifiedConfiguration" xml:space="preserve">
+    <value>Anslutningskonfigurationen är giltig.</value>
+  </data>
+  <data name="ConnectionTestVerifiedDocker" xml:space="preserve">
+    <value>Docker-containern kan nås.</value>
+  </data>
+  <data name="ConnectionTestVerifiedRuntime" xml:space="preserve">
+    <value>Den körtidsmiljö som krävs är tillgänglig.</value>
+  </data>
+  <data name="ConnectionTestVerifiedSsh" xml:space="preserve">
+    <value>SSH-slutpunkten godkände autentiseringen.</value>
+  </data>
+  <data name="ConnectionTestVerifiedWsl" xml:space="preserve">
+    <value>WSL-distributionen kan nås.</value>
+  </data>
+  <data name="ConnectionTypeKubeconfigContext" xml:space="preserve">
+    <value>Kubeconfig-kontext</value>
+  </data>
+  <data name="ConnectionTypeLocal" xml:space="preserve">
+    <value>Lokal</value>
+  </data>
+  <data name="ConnectionTypeLocalFolder" xml:space="preserve">
+    <value>Lokal mapp</value>
+  </data>
+  <data name="ConnectionTypeLocalRepository" xml:space="preserve">
+    <value>Lokalt arkiv</value>
+  </data>
+  <data name="ControlServerInvalid" xml:space="preserve">
+    <value>Ange kontrollservern som en fullständig HTTPS-adress, till exempel https://login.example.com, eller lämna fältet tomt.</value>
+  </data>
+  <data name="CredentialAvailableDetail" xml:space="preserve">
+    <value>{kind} · {storage} · Uppdaterad {updated}</value>
+  </data>
+  <data name="CredentialDependentAiProvider" xml:space="preserve">
+    <value>AI-leverantör {name}</value>
+  </data>
+  <data name="CredentialDependentBrowserProfile" xml:space="preserve">
+    <value>webbläsarprofil {name}</value>
+  </data>
+  <data name="CredentialDependentConnection" xml:space="preserve">
+    <value>anslutning {name}</value>
+  </data>
+  <data name="CredentialDependentDatabase" xml:space="preserve">
+    <value>databas {name}</value>
+  </data>
+  <data name="CredentialDependentFileProvider" xml:space="preserve">
+    <value>filleverantör {name}</value>
+  </data>
+  <data name="CredentialDependentKubernetesConnection" xml:space="preserve">
+    <value>Kubernetes-anslutning {name}</value>
+  </data>
+  <data name="CredentialDependentMcpServer" xml:space="preserve">
+    <value>MCP-server {name}</value>
+  </data>
+  <data name="CredentialDependentRoute" xml:space="preserve">
+    <value>rutt {name}</value>
+  </data>
+  <data name="CredentialDetailsUnavailableDetail" xml:space="preserve">
+    <value>Detaljer är inte tillgängliga</value>
+  </data>
+  <data name="CredentialDetailsUnavailableProblem" xml:space="preserve">
+    <value>{store} kunde inte lämna uppgifter om den här inloggningsuppgiften.</value>
+  </data>
+  <data name="CredentialDraftCancelButtonName" xml:space="preserve">
+    <value>Avbryt den nya inloggningsuppgiften</value>
+  </data>
+  <data name="CredentialDraftDescription" xml:space="preserve">
+    <value>Värdet lagras i minnet tills du sparar anslutningen, flyttas sedan till {store} och rensas från det här formuläret.</value>
+  </data>
+  <data name="CredentialDraftDocumentFieldName" xml:space="preserve">
+    <value>Dokument för inloggningsuppgift</value>
+  </data>
+  <data name="CredentialDraftDocumentPlaceholder" xml:space="preserve">
+    <value>Klistra in filinnehållet</value>
+  </data>
+  <data name="CredentialDraftIncomplete" xml:space="preserve">
+    <value>Välj en typ av inloggningsuppgift, namnge den och ange dess värde.</value>
+  </data>
+  <data name="CredentialDraftLabelFieldName" xml:space="preserve">
+    <value>Etikett för inloggningsuppgift</value>
+  </data>
+  <data name="CredentialDraftLabelHint" xml:space="preserve">
+    <value>Hur den här inloggningsuppgiften visas här och i Inställningar › Säkerhet och hemligheter.</value>
+  </data>
+  <data name="CredentialDraftLabelPlaceholder" xml:space="preserve">
+    <value>Lösenord för kontorets VPN</value>
+  </data>
+  <data name="CredentialDraftNewValueFieldName" xml:space="preserve">
+    <value>Nytt värde för inloggningsuppgift</value>
+  </data>
+  <data name="CredentialDraftSecretValueLabel" xml:space="preserve">
+    <value>Hemligt värde</value>
+  </data>
+  <data name="CredentialDraftValueFieldName" xml:space="preserve">
+    <value>Värde för inloggningsuppgift</value>
+  </data>
+  <data name="CredentialHint" xml:space="preserve">
+    <value>Välj en sparad inloggningsuppgift för den här anslutningen eller lägg till en ny.</value>
+  </data>
+  <data name="CredentialKindApiKey" xml:space="preserve">
+    <value>API-nyckel</value>
+  </data>
+  <data name="CredentialKindCertificate" xml:space="preserve">
+    <value>Certifikat</value>
+  </data>
+  <data name="CredentialKindConfiguration" xml:space="preserve">
+    <value>Konfiguration</value>
+  </data>
+  <data name="CredentialKindCredential" xml:space="preserve">
+    <value>Inloggningsuppgift</value>
+  </data>
+  <data name="CredentialKindOther" xml:space="preserve">
+    <value>Annan</value>
+  </data>
+  <data name="CredentialKindPassphrase" xml:space="preserve">
+    <value>Lösenfras</value>
+  </data>
+  <data name="CredentialKindPrivateKey" xml:space="preserve">
+    <value>Privat nyckel</value>
+  </data>
+  <data name="CredentialKindToken" xml:space="preserve">
+    <value>Token</value>
+  </data>
+  <data name="CredentialLabel" xml:space="preserve">
+    <value>Inloggningsuppgift</value>
+  </data>
+  <data name="CredentialLabelAndValueRequired" xml:space="preserve">
+    <value>Ange en etikett och ett värde för inloggningsuppgiften.</value>
+  </data>
+  <data name="CredentialLabelAndValueRequiredShort" xml:space="preserve">
+    <value>Etikett och värde för inloggningsuppgift krävs.</value>
+  </data>
+  <data name="CredentialLabelRequired" xml:space="preserve">
+    <value>Ange en etikett för inloggningsuppgiften.</value>
+  </data>
+  <data name="CredentialLabelRequiredTryAgain" xml:space="preserve">
+    <value>Ange en etikett för inloggningsuppgiften och försök igen.</value>
+  </data>
+  <data name="CredentialLabelTooLong" xml:space="preserve">
+    <value>Den etiketten är för lång. Använd högst 256 tecken och försök igen.</value>
+  </data>
+  <data name="CredentialMetadataUnavailableOption" xml:space="preserve">
+    <value>Metadata för inloggningsuppgift inte tillgänglig</value>
+  </data>
+  <data name="CredentialMissingDetail" xml:space="preserve">
+    <value>Saknas</value>
+  </data>
+  <data name="CredentialNeverUsed" xml:space="preserve">
+    <value>Aldrig</value>
+  </data>
+  <data name="CredentialNoLongerInStore" xml:space="preserve">
+    <value>Den här inloggningsuppgiften finns inte längre i {store}. Välj en annan eller lägg till en ny.</value>
+  </data>
+  <data name="CredentialNotAddedDetail" xml:space="preserve">
+    <value>Lägg till den angivna inloggningsuppgiften i ruttutkastet innan du testar.</value>
+  </data>
+  <data name="CredentialNotAddedStatus" xml:space="preserve">
+    <value>Inloggningsuppgift har inte lagts till</value>
+  </data>
+  <data name="CredentialNotUsedBySavedItem" xml:space="preserve">
+    <value>Används inte av något sparat objekt</value>
+  </data>
+  <data name="CredentialOptionPending" xml:space="preserve">
+    <value>{label} · Redo att lagras</value>
+  </data>
+  <data name="CredentialPendingDetail" xml:space="preserve">
+    <value>{kind} · Lagras när rutten sparas</value>
+  </data>
+  <data name="CredentialSaveFailed" xml:space="preserve">
+    <value>Asura kunde inte spara inloggningsuppgiften. Kontrollera att {store} är upplåst och försök igen.</value>
+  </data>
+  <data name="CredentialScopeAiProvider" xml:space="preserve">
+    <value>För en AI-leverantör</value>
+  </data>
+  <data name="CredentialScopeBrowserProfile" xml:space="preserve">
+    <value>För en webbläsarprofil</value>
+  </data>
+  <data name="CredentialScopeConnection" xml:space="preserve">
+    <value>För en anslutning</value>
+  </data>
+  <data name="CredentialScopeDatabaseConnection" xml:space="preserve">
+    <value>För en databasanslutning</value>
+  </data>
+  <data name="CredentialScopeDatabaseRecovery" xml:space="preserve">
+    <value>För databasåterställning</value>
+  </data>
+  <data name="CredentialScopeFileProvider" xml:space="preserve">
+    <value>För en filanslutning</value>
+  </data>
+  <data name="CredentialScopeGlobal" xml:space="preserve">
+    <value>Global</value>
+  </data>
+  <data name="CredentialScopeKubernetesConnection" xml:space="preserve">
+    <value>För en Kubernetes-anslutning</value>
+  </data>
+  <data name="CredentialScopeMcpServer" xml:space="preserve">
+    <value>För en MCP-server</value>
+  </data>
+  <data name="CredentialScopeNetworkConnection" xml:space="preserve">
+    <value>För en rutt</value>
+  </data>
+  <data name="CredentialScopeOther" xml:space="preserve">
+    <value>För ett annat objekt</value>
+  </data>
+  <data name="CredentialScopeWorkspaceChat" xml:space="preserve">
+    <value>För en arbetsyteschatt</value>
+  </data>
+  <data name="CredentialStillReferenced" xml:space="preserve">
+    <value>Den här inloggningsuppgiften används fortfarande av: {items}. Ersätt den innan du tar bort den.</value>
+  </data>
+  <data name="CredentialStoragePassphraseVault" xml:space="preserve">
+    <value>Lösenfrasskyddat valv</value>
+  </data>
+  <data name="CredentialStorageThisSession" xml:space="preserve">
+    <value>Den här sessionen</value>
+  </data>
+  <data name="CredentialStorageUnavailable" xml:space="preserve">
+    <value>Lagring inte tillgänglig</value>
+  </data>
+  <data name="CredentialStoreUnavailableFallback" xml:space="preserve">
+    <value>Asura kan inte lagra en inloggningsuppgift för den här anslutningen just nu. Försök igen.</value>
+  </data>
+  <data name="CredentialTargetAnyConnectPassword" xml:space="preserve">
+    <value>AnyConnect-lösenord</value>
+  </data>
+  <data name="CredentialTargetOpenVpnPassword" xml:space="preserve">
+    <value>OpenVPN-lösenord</value>
+  </data>
+  <data name="CredentialTargetOpenVpnProfile" xml:space="preserve">
+    <value>OpenVPN-profil</value>
+  </data>
+  <data name="CredentialTargetProxyPassword" xml:space="preserve">
+    <value>Proxylösenord</value>
+  </data>
+  <data name="CredentialTargetTailscaleAuthKey" xml:space="preserve">
+    <value>Tailscale-autentiseringsnyckel</value>
+  </data>
+  <data name="CredentialTargetWireGuardConfiguration" xml:space="preserve">
+    <value>WireGuard-konfiguration</value>
+  </data>
+  <data name="CredentialUnavailableOption" xml:space="preserve">
+    <value>Inloggningsuppgift inte tillgänglig</value>
+  </data>
+  <data name="CredentialUnavailableStatus" xml:space="preserve">
+    <value>Inloggningsuppgift inte tillgänglig</value>
+  </data>
+  <data name="CredentialUpdateRefusedFallback" xml:space="preserve">
+    <value>Asura kunde inte uppdatera inloggningsuppgiften. Kontrollera etiketten och värdet och försök igen.</value>
+  </data>
+  <data name="CredentialUpdatedUnknown" xml:space="preserve">
+    <value>okänt</value>
+  </data>
+  <data name="CredentialUsedBy" xml:space="preserve">
+    <value>Används av: {items}</value>
+  </data>
+  <data name="CurrentLocalUserPlaceholder" xml:space="preserve">
+    <value>Nuvarande lokal användare</value>
+  </data>
+  <data name="DatabaseConnectionStringFieldName" xml:space="preserve">
+    <value>Databasanslutningssträng eller URL</value>
+  </data>
+  <data name="DatabaseConnectionStringHint" xml:space="preserve">
+    <value>En URL (postgresql://…, mysql://…) eller en nyckelordssträng. När du lagrar den sparas ett lösenord i strängen i {store}, aldrig i den sparade anslutningen.</value>
+  </data>
+  <data name="DatabaseFilePathFieldName" xml:space="preserve">
+    <value>Sökväg till databasfil</value>
+  </data>
+  <data name="DatabaseFileType" xml:space="preserve">
+    <value>{driver}-databaser</value>
+  </data>
+  <data name="DatabaseHostFieldName" xml:space="preserve">
+    <value>Databasvärd</value>
+  </data>
+  <data name="DatabaseInputModeConnectionString" xml:space="preserve">
+    <value>Anslutningssträng</value>
+  </data>
+  <data name="DatabaseInputModeConnectionStringName" xml:space="preserve">
+    <value>Beskriv anslutningen med en enda sträng</value>
+  </data>
+  <data name="DatabaseInputModeParameters" xml:space="preserve">
+    <value>Parametrar</value>
+  </data>
+  <data name="DatabaseInputModeParametersName" xml:space="preserve">
+    <value>Beskriv anslutningen med fält</value>
+  </data>
+  <data name="DatabaseNameFieldName" xml:space="preserve">
+    <value>Databasnamn</value>
+  </data>
+  <data name="DatabaseNamePlaceholder" xml:space="preserve">
+    <value>Databasnamn</value>
+  </data>
+  <data name="DatabaseOptionsFieldName" xml:space="preserve">
+    <value>Ytterligare anslutningsalternativ</value>
+  </data>
+  <data name="DatabaseOptionsLabel" xml:space="preserve">
+    <value>Alternativ</value>
+  </data>
+  <data name="DatabasePasswordFieldName" xml:space="preserve">
+    <value>Databaslösenord</value>
+  </data>
+  <data name="DatabasePasswordNote" xml:space="preserve">
+    <value>Den sparade anslutningen innehåller aldrig lösenordet. Om det inte är lagrat frågar Asura efter det varje gång du ansluter.</value>
+  </data>
+  <data name="DatabasePortFieldName" xml:space="preserve">
+    <value>Databasport</value>
+  </data>
+  <data name="DatabaseUsernameFieldName" xml:space="preserve">
+    <value>Databasanvändarnamn</value>
+  </data>
+  <data name="DefaultRouteDeleted" xml:space="preserve">
+    <value>Standardrutten togs bort. Välj en annan rutt eller välj Direkt.</value>
+  </data>
+  <data name="DefaultRouteSaved" xml:space="preserve">
+    <value>Sparade standardrutten.</value>
+  </data>
+  <data name="DeleteConnectionMenuItem" xml:space="preserve">
+    <value>Ta bort anslutning</value>
+  </data>
+  <data name="DeleteEllipsis" xml:space="preserve">
+    <value>Ta bort…</value>
+  </data>
+  <data name="DockerContainerLabel" xml:space="preserve">
+    <value>Container</value>
+  </data>
+  <data name="DockerContainerRequired" xml:space="preserve">
+    <value>Docker-container krävs.</value>
+  </data>
+  <data name="DockerContextOptionalLabel" xml:space="preserve">
+    <value>Docker-kontext (valfritt)</value>
+  </data>
+  <data name="EditConnectionMenuItem" xml:space="preserve">
+    <value>Redigera anslutning…</value>
+  </data>
+  <data name="EditConnectionTitle" xml:space="preserve">
+    <value>Redigera anslutning</value>
+  </data>
+  <data name="EditConnectionTooltip" xml:space="preserve">
+    <value>Redigera anslutning…</value>
+  </data>
+  <data name="EditNamedItemName" xml:space="preserve">
+    <value>Redigera {name}</value>
+  </data>
+  <data name="EditRouteTitle" xml:space="preserve">
+    <value>Redigera rutt</value>
+  </data>
+  <data name="EditorEndpointSummary" xml:space="preserve">
+    <value>{endpoint} · port {port}</value>
+  </data>
+  <data name="ExitNodeRequired" xml:space="preserve">
+    <value>Ange utgångsnodens namn eller adress.</value>
+  </data>
+  <data name="FailureAuthenticationFailed" xml:space="preserve">
+    <value>Autentiseringen misslyckades</value>
+  </data>
+  <data name="FailureAuthenticationRequired" xml:space="preserve">
+    <value>Autentisering krävs</value>
+  </data>
+  <data name="FailureHostKeyChanged" xml:space="preserve">
+    <value>Värdnyckeln har ändrats</value>
+  </data>
+  <data name="FailureOffline" xml:space="preserve">
+    <value>Anslutningen är inte tillgänglig</value>
+  </data>
+  <data name="FailureOther" xml:space="preserve">
+    <value>Testet hittade ett problem</value>
+  </data>
+  <data name="FailurePermissionDenied" xml:space="preserve">
+    <value>Åtkomst nekad</value>
+  </data>
+  <data name="FailureTimeout" xml:space="preserve">
+    <value>Tidsgränsen för anslutningen överskreds</value>
+  </data>
+  <data name="FailureUnknownHostKey" xml:space="preserve">
+    <value>Okänd värdnyckel</value>
+  </data>
+  <data name="FileCredentialDescription" xml:space="preserve">
+    <value>Välj en inloggningsuppgift som har sparats för den här anslutningen. En S3-inloggningsuppgift är JSON med accessKeyId, secretAccessKey och en valfri sessionToken.</value>
+  </data>
+  <data name="FileTransferFailedTitle" xml:space="preserve">
+    <value>Filöverföringen misslyckades</value>
+  </data>
+  <data name="FinishRouteBeforeAdding" xml:space="preserve">
+    <value>Spara eller avbryt den öppna rutten innan du lägger till en annan.</value>
+  </data>
+  <data name="FinishRouteBeforeEditing" xml:space="preserve">
+    <value>Spara eller avbryt den öppna rutten innan du redigerar en annan.</value>
+  </data>
+  <data name="FromSavedConnectionLabel" xml:space="preserve">
+    <value>Från sparad anslutning</value>
+  </data>
+  <data name="FtpAllowPlaintextCheckBox" xml:space="preserve">
+    <value>Jag förstår att okrypterad FTP exponerar inloggningsuppgifter och filer</value>
+  </data>
+  <data name="FtpConnectionModeActive" xml:space="preserve">
+    <value>Aktiv</value>
+  </data>
+  <data name="FtpConnectionModeAutoPassive" xml:space="preserve">
+    <value>Automatiskt passiv</value>
+  </data>
+  <data name="FtpConnectionModePassive" xml:space="preserve">
+    <value>Passiv</value>
+  </data>
+  <data name="FtpDataConnectionLabel" xml:space="preserve">
+    <value>Dataanslutning</value>
+  </data>
+  <data name="FtpSecurityModeExplicitTls" xml:space="preserve">
+    <value>Explicit TLS</value>
+  </data>
+  <data name="FtpSecurityModeImplicitTls" xml:space="preserve">
+    <value>Implicit TLS</value>
+  </data>
+  <data name="FtpSecurityModePlaintext" xml:space="preserve">
+    <value>Klartext</value>
+  </data>
+  <data name="FtpTlsModeLabel" xml:space="preserve">
+    <value>TLS-läge</value>
+  </data>
+  <data name="FtpUsernamePlaceholder" xml:space="preserve">
+    <value>Tomt för anonym</value>
+  </data>
+  <data name="GatewayInvalid" xml:space="preserve">
+    <value>Ange gatewayen som en fullständig HTTPS-adress, till exempel https://vpn.example.com.</value>
+  </data>
+  <data name="GitUnavailableForBrowsing" xml:space="preserve">
+    <value>Git är inte tillgängligt i den här versionen av Asura, så arkiv kan inte bläddras.</value>
+  </data>
+  <data name="HostKeyAlgorithmHeading" xml:space="preserve">
+    <value>Algoritm</value>
+  </data>
+  <data name="HostKeyChangedDialogTitle" xml:space="preserve">
+    <value>SSH-värdnyckeln har ändrats</value>
+  </data>
+  <data name="HostKeyChangedExplanation" xml:space="preserve">
+    <value>Servern presenterade en annan identitet än den du tidigare litat på. Detta kan tyda på en ominstallerad server, en ändrad slutpunkt eller ett försök till avlyssning.</value>
+  </data>
+  <data name="HostKeyCurrentlyTrustedHeading" xml:space="preserve">
+    <value>För närvarande betrodd</value>
+  </data>
+  <data name="HostKeyFirstSeenExplanation" xml:space="preserve">
+    <value>Det här är den första värdnyckeln som Asura har sett för den här sparade anslutningen.</value>
+  </data>
+  <data name="HostKeyNotTrustedStatus" xml:space="preserve">
+    <value>Värdnyckeln är inte betrodd</value>
+  </data>
+  <data name="HostKeyPolicyLabel" xml:space="preserve">
+    <value>Värdnyckelpolicy</value>
+  </data>
+  <data name="HostKeyPresentedHeading" xml:space="preserve">
+    <value>Presenterad</value>
+  </data>
+  <data name="HostKeyPreviousHeading" xml:space="preserve">
+    <value>Tidigare</value>
+  </data>
+  <data name="HostKeyReviewCanceledDetail" xml:space="preserve">
+    <value>Den betrodda värdnyckeln ändrades inte.</value>
+  </data>
+  <data name="HostKeyReviewCanceledStatus" xml:space="preserve">
+    <value>Granskningen av värdnyckeln avbröts</value>
+  </data>
+  <data name="HostKeyReviewChangedTitle" xml:space="preserve">
+    <value>SSH-värdnyckeln har ändrats</value>
+  </data>
+  <data name="HostKeyReviewEndpointLabel" xml:space="preserve">
+    <value>Slutpunkt</value>
+  </data>
+  <data name="HostKeyReviewPresentedLabel" xml:space="preserve">
+    <value>Presenterad värdnyckel</value>
+  </data>
+  <data name="HostKeyReviewPreviouslyTrustedLabel" xml:space="preserve">
+    <value>Tidigare betrodd</value>
+  </data>
+  <data name="HostKeyReviewTrustedTitle" xml:space="preserve">
+    <value>SSH-värdnyckeln är betrodd</value>
+  </data>
+  <data name="HostKeyReviewUnknownTitle" xml:space="preserve">
+    <value>Okänd SSH-värdnyckel</value>
+  </data>
+  <data name="HostKeyReviewVerificationDisabledTitle" xml:space="preserve">
+    <value>Verifiering av SSH-värdnyckel inaktiverad</value>
+  </data>
+  <data name="HostKeyReviewVerifyNotice" xml:space="preserve">
+    <value>Verifiera det här fingeravtrycket via en separat betrodd kanal innan du fortsätter. Asura ersätter aldrig en ändrad nyckel automatiskt.</value>
+  </data>
+  <data name="HostKeyTrustCouldNotSave" xml:space="preserve">
+    <value>Asura kunde inte spara ditt val att lita på den här värdnyckeln. Försök igen.</value>
+  </data>
+  <data name="HostKeyTrustedDetail" xml:space="preserve">
+    <value>Värdnyckeln är betrodd. Testa igen för att kontrollera anslutningen.</value>
+  </data>
+  <data name="HostKeyTrustedStatus" xml:space="preserve">
+    <value>Värdnyckeln är betrodd</value>
+  </data>
+  <data name="HostProviderReadyStatus" xml:space="preserve">
+    <value>Värdleverantören är redo</value>
+  </data>
+  <data name="HostVpnReadyDetail" xml:space="preserve">
+    <value>Värdens VPN-session är redo. Anslutning för isolerad arbetsyta verifieras när rutten väljs i en arbetsyta.</value>
+  </data>
+  <data name="IsolatedConnectionKindUnsupported" xml:space="preserve">
+    <value>Anslutningen av typen {kind} kan inte köras i den här isolerade arbetsytan. Öppna den från en arbetsyta utan isolering.</value>
+  </data>
+  <data name="IsolatedConnectionTestUnavailable" xml:space="preserve">
+    <value>Anslutningstester är inte tillgängliga förrän de kan köras i den isolerade arbetsytan.</value>
+  </data>
+  <data name="IsolationBindingMissing" xml:space="preserve">
+    <value>Arbetsytans isoleringsbindning är inte tillgänglig. Stäng och öppna arbetsytan igen innan du startar en ny terminal.</value>
+  </data>
+  <data name="IsolationScopeChanged" xml:space="preserve">
+    <value>Arbetsytans isolering ändrades medan den här arbetsytan var öppen. Stäng och öppna den igen innan du startar en ny terminal.</value>
+  </data>
+  <data name="KeepAliveCheckBox" xml:space="preserve">
+    <value>Håll anslutningen aktiv</value>
+  </data>
+  <data name="KeepAliveDescription" xml:space="preserve">
+    <value>Asura kontrollerar anslutningen med detta intervall och kopplar från efter så här många obesvarade kontroller.</value>
+  </data>
+  <data name="KeepAliveIntervalLabel" xml:space="preserve">
+    <value>Intervall (sekunder)</value>
+  </data>
+  <data name="KeepAliveMaxFailuresLabel" xml:space="preserve">
+    <value>Max antal misslyckanden</value>
+  </data>
+  <data name="KillSwitchBlockingTraffic" xml:space="preserve">
+    <value>Arbetsytans nätverks-kill switch blockerar trafik.</value>
+  </data>
+  <data name="KillSwitchOnMenuItem" xml:space="preserve">
+    <value>Kill switch på</value>
+  </data>
+  <data name="KillSwitchOnTooltip" xml:space="preserve">
+    <value>Trafik förblir blockerad om rutten slutar fungera.</value>
+  </data>
+  <data name="KubeconfigFileLabel" xml:space="preserve">
+    <value>Kubeconfig-fil</value>
+  </data>
+  <data name="KubernetesContextFieldName" xml:space="preserve">
+    <value>Kubernetes-kontext</value>
+  </data>
+  <data name="KubernetesContextLabel" xml:space="preserve">
+    <value>Kontext</value>
+  </data>
+  <data name="KubernetesContextPlaceholder" xml:space="preserve">
+    <value>Exakt namn på kubeconfig-kontext</value>
+  </data>
+  <data name="KubernetesContextsPickerName" xml:space="preserve">
+    <value>Upptäckta Kubernetes-kontexter</value>
+  </data>
+  <data name="KubernetesDefaultNamespaceFieldName" xml:space="preserve">
+    <value>Standardnamnrymd för Kubernetes</value>
+  </data>
+  <data name="KubernetesDefaultNamespaceLabel" xml:space="preserve">
+    <value>Standardnamnrymd</value>
+  </data>
+  <data name="KubernetesReviewConfigurationButton" xml:space="preserve">
+    <value>Granska konfiguration</value>
+  </data>
+  <data name="KubernetesSavingDescription" xml:space="preserve">
+    <value>Att spara ansluter inte och kör inga insticksmoduler för inloggningsuppgifter. Den valda kontexten binds till den här anslutningen; kubectl current-context förblir oförändrat.</value>
+  </data>
+  <data name="KubernetesTrustConfigurationCheckBox" xml:space="preserve">
+    <value>Lita på den här slutpunkten, TLS-konfigurationen och källorna för inloggningsuppgifter</value>
+  </data>
+  <data name="KubernetesTrustConfigurationDescription" xml:space="preserve">
+    <value>Utan arbetsytesisolering använder filer och kommandon för inloggningsuppgifter den här datorn. Isolerade arbetsytor löser inloggningsuppgifter inuti arbetsytan.</value>
+  </data>
+  <data name="KubernetesTrustCredentialCommandCheckBox" xml:space="preserve">
+    <value>Lita på just det här kommandot för inloggningsuppgifter vid anslutning</value>
+  </data>
+  <data name="KubernetesTrustCredentialCommandDescription" xml:space="preserve">
+    <value>Utan arbetsytesisolering körs autentiseringen på den här datorn med dess installerade verktyg, inloggningsfiler och nätverk. Kubernetes-trafik använder arbetsytans nätverksanslutning. I isolerade arbetsytor körs autentiseringen inuti arbetsytan.</value>
+  </data>
+  <data name="LocalFolderHint" xml:space="preserve">
+    <value>Asura stannar inuti den här mappen och följer inte länkar som leder utanför den.</value>
+  </data>
+  <data name="McpCredentialBindingChanged" xml:space="preserve">
+    <value>Den bindningen för MCP-inloggningsuppgift har ändrats. Öppna serverinställningarna igen.</value>
+  </data>
+  <data name="NamePlaceholderDevelopmentContainer" xml:space="preserve">
+    <value>Utvecklingscontainer</value>
+  </data>
+  <data name="NamePlaceholderLocalShell" xml:space="preserve">
+    <value>Lokalt skal</value>
+  </data>
+  <data name="NamePlaceholderProductionCluster" xml:space="preserve">
+    <value>Produktionskluster</value>
+  </data>
+  <data name="NamePlaceholderProductionDatabase" xml:space="preserve">
+    <value>Produktionsdatabas</value>
+  </data>
+  <data name="NamePlaceholderProductionServer" xml:space="preserve">
+    <value>Produktionsserver</value>
+  </data>
+  <data name="NamePlaceholderProjectFiles" xml:space="preserve">
+    <value>Projektfiler</value>
+  </data>
+  <data name="NamePlaceholderProjectRepository" xml:space="preserve">
+    <value>Projektarkiv</value>
+  </data>
+  <data name="NamePlaceholderSharedFiles" xml:space="preserve">
+    <value>Delade filer</value>
+  </data>
+  <data name="NetworkAnyConnectConnectingProgress" xml:space="preserve">
+    <value>Ansluter Cisco AnyConnect via en app-avgränsad SOCKS5-proxy…</value>
+  </data>
+  <data name="NetworkAnyConnectEngineMissing" xml:space="preserve">
+    <value>Den medföljande anslutningsmotorn för Cisco AnyConnect saknas eller är ogiltig. Installera om eller uppdatera Asura för att återställa den.</value>
+  </data>
+  <data name="NetworkAnyConnectIsolatedRuntimeMissing" xml:space="preserve">
+    <value>Den isolerade Cisco AnyConnect-rutten kräver OpenConnect och den medföljande nätverkshjälparen för arbetsytor på värden.</value>
+  </data>
+  <data name="NetworkAnyConnectWindowsUnavailable" xml:space="preserve">
+    <value>App-avgränsad Cisco AnyConnect kräver OpenConnect script-tun och den medföljande pakethjälparen, vars socket-transport i användarrymden inte är tillgänglig på Windows.</value>
+  </data>
+  <data name="NetworkGatewayAlreadyActive" xml:space="preserve">
+    <value>Den här arbetsytans miljö har redan en aktiv paketgateway på värden.</value>
+  </data>
+  <data name="NetworkGatewayAnyConnectAdapterMissing" xml:space="preserve">
+    <value>Cisco AnyConnect exponerar för närvarande endast en SOCKS-rutt på värden. Isolerade arbetsytor kräver adaptern för råpaket i OpenConnect, som inte ingår i det här bygget.</value>
+  </data>
+  <data name="NetworkGatewayConnectingProgress" xml:space="preserve">
+    <value>Ansluter värdens paketgateway…</value>
+  </data>
+  <data name="NetworkGatewayHelperFailed" xml:space="preserve">
+    <value>Arbetsytans nätverksrutt kunde inte starta. Starta om arbetsytan och försök igen.</value>
+  </data>
+  <data name="NetworkGatewayHelperFailedWithGuest" xml:space="preserve">
+    <value>Arbetsytans nätverksrutt kunde inte starta. Starta om arbetsytan och försök igen. Gästrouter: {detail}</value>
+  </data>
+  <data name="NetworkGatewayHelperMissing" xml:space="preserve">
+    <value>Nätverkshjälparen för arbetsytor saknas i den här Asura-installationen.</value>
+  </data>
+  <data name="NetworkGatewayHostDnsMissing" xml:space="preserve">
+    <value>Asura kunde inte läsa värdens DNS-inställningar för den isolerade arbetsytan.</value>
+  </data>
+  <data name="NetworkGatewayHostOnlyMissing" xml:space="preserve">
+    <value>Arbetsytans miljö har inget host-only-nätverk för sin paketgateway.</value>
+  </data>
+  <data name="NetworkGatewayProcessStopped" xml:space="preserve">
+    <value>{component, select, router {Arbetsytans paketrouter stoppades oväntat.} anyconnect {Cisco AnyConnect stoppades oväntat.} other {Värdens paketgateway stoppades oväntat.}}</value>
+  </data>
+  <data name="NetworkGatewayProcessStoppedExitCode" xml:space="preserve">
+    <value>{component, select, router {Arbetsytans paketrouter stoppades oväntat. Slutkod: {exitCode}.} anyconnect {Cisco AnyConnect stoppades oväntat. Slutkod: {exitCode}.} other {Värdens paketgateway stoppades oväntat. Slutkod: {exitCode}.}}</value>
+  </data>
+  <data name="NetworkGatewayProviderDnsMissing" xml:space="preserve">
+    <value>Den valda anslutningen tillhandahöll inga DNS-inställningar för den isolerade arbetsytan.</value>
+  </data>
+  <data name="NetworkGatewayProviderRouteUnsupported" xml:space="preserve">
+    <value>Den valda anslutningen exponerar ingen värdrutt som arbetsytans gateway kan använda.</value>
+  </data>
+  <data name="NetworkGatewayProviderStopped" xml:space="preserve">
+    <value>Den valda nätverksanslutningen för arbetsytan stoppades oväntat.</value>
+  </data>
+  <data name="NetworkGatewayProviderUnavailable" xml:space="preserve">
+    <value>Nätverksleverantören {kind} är inte tillgänglig.</value>
+  </data>
+  <data name="NetworkGatewayReasonChannelAuthentication" xml:space="preserve">
+    <value>Autentiseringen av paketkanalen misslyckades.</value>
+  </data>
+  <data name="NetworkGatewayReasonChannelMalformed" xml:space="preserve">
+    <value>Paketkanalen tog emot ett felformat paket.</value>
+  </data>
+  <data name="NetworkGatewayReasonChannelSequence" xml:space="preserve">
+    <value>Paketkanalen förlorade paketordningen.</value>
+  </data>
+  <data name="NetworkGatewayReasonGatewayCrashed" xml:space="preserve">
+    <value>Värdens Ethernet-gateway kraschade.</value>
+  </data>
+  <data name="NetworkGatewayReasonGuestNicUnresponsive" xml:space="preserve">
+    <value>Gästens nätverksgränssnitt slutade svara.</value>
+  </data>
+  <data name="NetworkGatewayReasonGuestRejectedPacket" xml:space="preserve">
+    <value>Gästen avvisade ett inkommande nätverkspaket.</value>
+  </data>
+  <data name="NetworkGatewayReasonHostChannelClosed" xml:space="preserve">
+    <value>Paketkanalen mellan värd och arbetsyta stängdes.</value>
+  </data>
+  <data name="NetworkGatewayReasonNicCongestion" xml:space="preserve">
+    <value>Buffertutrymmet tog slut i värdens nätverksgränssnitt för arbetsytan.</value>
+  </data>
+  <data name="NetworkGatewayReasonNicFailed" xml:space="preserve">
+    <value>Ett fel uppstod i värdens nätverksgränssnitt för arbetsytan.</value>
+  </data>
+  <data name="NetworkGatewayReasonShortBuffer" xml:space="preserve">
+    <value>Ett nätverkspaket överskred ruttens buffertstorlek.</value>
+  </data>
+  <data name="NetworkGatewayReasonVpnChannelClosed" xml:space="preserve">
+    <value>Paketkanalen mellan VPN och arbetsyta stängdes.</value>
+  </data>
+  <data name="NetworkGatewayReasonVpnChannelFailed" xml:space="preserve">
+    <value>Ett fel uppstod i paketkanalen mellan VPN och arbetsyta.</value>
+  </data>
+  <data name="NetworkGatewayReasonVpnHandshakeFailed" xml:space="preserve">
+    <value>Kunde inte upprätta VPN-paketkanalen.</value>
+  </data>
+  <data name="NetworkGatewayReasonVpnSocketCongestion" xml:space="preserve">
+    <value>Buffertutrymmet tog slut i VPN-paketsocketen.</value>
+  </data>
+  <data name="NetworkGatewayReasonVpnSocketUnresponsive" xml:space="preserve">
+    <value>VPN-paketsocketen slutade svara.</value>
+  </data>
+  <data name="NetworkGatewayRouteIncomplete" xml:space="preserve">
+    <value>Värdrutten måste transportera TCP-trafik för varje förhandlad adressfamilj i arbetsytan.</value>
+  </data>
+  <data name="NetworkGatewayRouteStartCanceled" xml:space="preserve">
+    <value>Starten av arbetsytans paketrutt avbröts.</value>
+  </data>
+  <data name="NetworkGatewaySocketMissing" xml:space="preserve">
+    <value>Arbetsytans miljö exponerar inte sin socket för paketgatewayen.</value>
+  </data>
+  <data name="NetworkGatewayStartCanceled" xml:space="preserve">
+    <value>Starten av värdens paketgateway avbröts.</value>
+  </data>
+  <data name="NetworkGatewayStartFailed" xml:space="preserve">
+    <value>Kunde inte starta värdens paketgateway. Ingen paketrutt öppnades.</value>
+  </data>
+  <data name="NetworkGatewayStartRace" xml:space="preserve">
+    <value>Arbetsytans paketrutt stoppades medan den startades.</value>
+  </data>
+  <data name="NetworkGatewayStartingProgress" xml:space="preserve">
+    <value>Startar värdens paketgateway…</value>
+  </data>
+  <data name="NetworkGuardHttpsProxyHostInvalid" xml:space="preserve">
+    <value>En HTTPS-proxy som används av en isolerad arbetsyta måste ha ett DNS-namn eller en IPv4-adress.</value>
+  </data>
+  <data name="NetworkGuardHttpsProxyToolsMissing" xml:space="preserve">
+    <value>Arbetsytans avbildning behöver iproute2, nftables, procps, redsocks, socat och ca-certificates för att upprätthålla den här HTTPS-proxyn.</value>
+  </data>
+  <data name="NetworkGuardProxyCanceled" xml:space="preserve">
+    <value>Aktiveringen av den isolerade arbetsytans proxy avbröts efter start. Direkt utgående trafik betraktas som blockerad eftersom skyddets tillstånd inte kunde bekräftas.</value>
+  </data>
+  <data name="NetworkGuardProxyDnsBlocked" xml:space="preserve">
+    <value>DNS kunde inte passera genom proxyn. Proxyn måste tillåta TCP-anslutningar till en DNS-resolver på port 53. Direkt utgående trafik förblir blockerad.</value>
+  </data>
+  <data name="NetworkGuardProxyDnsConfigFailed" xml:space="preserve">
+    <value>Den isolerade arbetsytan kunde inte konfigurera DNS via proxyn. Direkt utgående trafik förblir blockerad.</value>
+  </data>
+  <data name="NetworkGuardProxyPasswordControlCharacters" xml:space="preserve">
+    <value>Proxylösenordet får inte innehålla kontrolltecken.</value>
+  </data>
+  <data name="NetworkGuardProxyPasswordNotUtf8" xml:space="preserve">
+    <value>Proxylösenordet måste vara giltig UTF-8-text.</value>
+  </data>
+  <data name="NetworkGuardProxyPrivilegesMissing" xml:space="preserve">
+    <value>Arbetsytans användare kan inte administrera den isolerade nätverksgräns som proxyrutten kräver.</value>
+  </data>
+  <data name="NetworkGuardProxyResolveFailed" xml:space="preserve">
+    <value>Den isolerade arbetsytan kunde inte slå upp proxyservern till en IPv4-adress. Direkt utgående trafik förblir blockerad.</value>
+  </data>
+  <data name="NetworkGuardProxyRouteFailed" xml:space="preserve">
+    <value>Den isolerade arbetsytan kunde inte upprätthålla proxyrutten. Direkt utgående trafik förblir blockerad.</value>
+  </data>
+  <data name="NetworkGuardProxyServiceFailed" xml:space="preserve">
+    <value>Den isolerade arbetsytan kunde inte starta sin transparenta proxytjänst. Direkt utgående trafik förblir blockerad.</value>
+  </data>
+  <data name="NetworkGuardProxyStartUnconfirmed" xml:space="preserve">
+    <value>Den isolerade arbetsytans proxy hann inte starta klart. Direkt utgående trafik betraktas som blockerad eftersom skyddets tillstånd inte kunde bekräftas.</value>
+  </data>
+  <data name="NetworkGuardProxyToolsMissing" xml:space="preserve">
+    <value>Arbetsytans avbildning behöver iproute2, nftables, procps och redsocks för att upprätthålla den här proxyn.</value>
+  </data>
+  <data name="NetworkGuardStateUnconfirmed" xml:space="preserve">
+    <value>{reason} Direkt utgående trafik betraktas som blockerad eftersom skyddets tillstånd inte kunde bekräftas.</value>
+  </data>
+  <data name="NetworkKillSwitchArmFailed" xml:space="preserve">
+    <value>Kunde inte aktivera arbetsytans nätverks-kill switch inuti den isolerade miljön.</value>
+  </data>
+  <data name="NetworkKillSwitchCanceled" xml:space="preserve">
+    <value>Ändringen av arbetsytans nätverks-kill switch avbröts.</value>
+  </data>
+  <data name="NetworkKillSwitchCanceledAfterLaunch" xml:space="preserve">
+    <value>Ändringen av arbetsytans nätverks-kill switch avbröts efter start. Direkt utgående trafik betraktas som blockerad eftersom skyddets tillstånd inte kunde bekräftas.</value>
+  </data>
+  <data name="NetworkKillSwitchDisarmFailed" xml:space="preserve">
+    <value>Arbetsytans nätverks-kill switch kunde inte återställa direkt utgående trafik för den isolerade miljön.</value>
+  </data>
+  <data name="NetworkKillSwitchNeedsIsolation" xml:space="preserve">
+    <value>En VPN-kill switch kräver arbetsytesisolering; värdens övergripande dirigering ändras aldrig.</value>
+  </data>
+  <data name="NetworkKillSwitchPrivilegesMissing" xml:space="preserve">
+    <value>Arbetsytans användare kan inte administrera den isolerade nätverksnamnrymd som kill switchen kräver.</value>
+  </data>
+  <data name="NetworkKillSwitchToolsMissing" xml:space="preserve">
+    <value>Den isolerade arbetsytan behöver iproute2, nftables och procps för att upprätthålla sin nätverks-kill switch.</value>
+  </data>
+  <data name="NetworkKillSwitchUnsupported" xml:space="preserve">
+    <value>Den här körtidsmiljön för arbetsytesisolering kan inte upprätthålla VPN-kill switchen.</value>
+  </data>
+  <data name="NetworkPasswordNeeded" xml:space="preserve">
+    <value>{name} behöver ett lösenord för att ansluta.</value>
+  </data>
+  <data name="NetworkProxyAdapterStartFailed" xml:space="preserve">
+    <value>Kunde inte starta den lokala proxyadaptern.</value>
+  </data>
+  <data name="NetworkProxyConfigurationInvalid" xml:space="preserve">
+    <value>Den valda nätverksanslutningen är inte en proxykonfiguration.</value>
+  </data>
+  <data name="NetworkProxyCredentialAuthenticationRequired" xml:space="preserve">
+    <value>Autentisering krävs för att komma åt proxyns inloggningsuppgift.</value>
+  </data>
+  <data name="NetworkProxyCredentialCanceled" xml:space="preserve">
+    <value>Åtkomsten till proxyns inloggningsuppgift avbröts.</value>
+  </data>
+  <data name="NetworkProxyCredentialUnavailable" xml:space="preserve">
+    <value>Proxyns inloggningsuppgift är inte tillgänglig.</value>
+  </data>
+  <data name="NetworkProxyEnabledStatus" xml:space="preserve">
+    <value>Proxy aktiverad</value>
+  </data>
+  <data name="NetworkProxyEnforcedInWorkspace" xml:space="preserve">
+    <value>Proxyn upprätthålls i arbetsytans miljö.</value>
+  </data>
+  <data name="NetworkProxyIsolatedUnavailable" xml:space="preserve">
+    <value>Proxydirigering kan ännu inte täcka all trafik från en isolerad arbetsyta.</value>
+  </data>
+  <data name="NetworkProxyPasswordRejected" xml:space="preserve">
+    <value>Proxyn avvisade det angivna lösenordet.</value>
+  </data>
+  <data name="NetworkProxyPreparingProgress" xml:space="preserve">
+    <value>Förbereder proxyadaptern…</value>
+  </data>
+  <data name="NetworkProxyProbeDestinationRejected" xml:space="preserve">
+    <value>Proxyn avvisade anslutningar till de publika noderna för hälsokontroll. Kontrollera tillåtna destinationer och åtkomstpolicy.</value>
+  </data>
+  <data name="NetworkProxyProbeFailed" xml:space="preserve">
+    <value>Proxyn kunde inte utföra den publika hälsokontrollen. Kontrollera adress, inloggningsuppgifter, tillåtna destinationer och brandvägg.</value>
+  </data>
+  <data name="NetworkProxyProbeHandshakeRejected" xml:space="preserve">
+    <value>Proxyn avvisade Asuras SOCKS5-hälsokontroll.</value>
+  </data>
+  <data name="NetworkProxyProbeInvalidResponse" xml:space="preserve">
+    <value>Trafik passerade genom proxyn, men den publika noden för hälsokontroll returnerade ett ogiltigt svar.</value>
+  </data>
+  <data name="NetworkProxyProbeListenerUnavailable" xml:space="preserve">
+    <value>Den lokala proxyadaptern stoppades innan Asura kunde testa den.</value>
+  </data>
+  <data name="NetworkProxyProbeTimedOut" xml:space="preserve">
+    <value>Tidsgränsen för proxyn överskreds när den försökte nå de publika noderna för hälsokontroll. Kontrollera adress, brandvägg och åtkomstpolicy.</value>
+  </data>
+  <data name="NetworkProxyProbeTlsRejected" xml:space="preserve">
+    <value>Trafik passerade genom proxyn, men TLS-valideringen misslyckades. Kontrollera om det sker TLS-inspektion längs rutten.</value>
+  </data>
+  <data name="NetworkProxyTestCanceled" xml:space="preserve">
+    <value>Testningen av proxyrutten avbröts.</value>
+  </data>
+  <data name="NetworkProxyVerifyingProgress" xml:space="preserve">
+    <value>Verifierar proxyruttens nåbarhet…</value>
+  </data>
+  <data name="NetworkReconnectingAutomatically" xml:space="preserve">
+    <value>{reason} Återansluter automatiskt.</value>
+  </data>
+  <data name="NetworkRouteCleanupFailed" xml:space="preserve">
+    <value>Kunde inte stänga den föregående rutten på ett säkert sätt.</value>
+  </data>
+  <data name="NetworkRouteConnectCanceled" xml:space="preserve">
+    <value>Anslutningen av rutten avbröts.</value>
+  </data>
+  <data name="NetworkRouteConnectionLost" xml:space="preserve">
+    <value>Rutten tappade sin anslutning.</value>
+  </data>
+  <data name="NetworkRouteGatewayNotReady" xml:space="preserve">
+    <value>Nätverksgatewayen för den isolerade arbetsytan blev inte redo.</value>
+  </data>
+  <data name="NetworkRouteGatewayUnavailable" xml:space="preserve">
+    <value>Den här installationen kan inte starta nätverksgatewayen för den isolerade arbetsytan.</value>
+  </data>
+  <data name="NetworkRoutePasswordRejectedWaiting" xml:space="preserve">
+    <value>Det lagrade lösenordet avvisades. Väntar på ett nytt…</value>
+  </data>
+  <data name="NetworkRouteProviderNotAvailable" xml:space="preserve">
+    <value>Nätverksleverantören {kind} är inte tillgänglig.</value>
+  </data>
+  <data name="NetworkRouteProviderUnusable" xml:space="preserve">
+    <value>Nätverksleverantören returnerade ingen användbar rutt för arbetsytan.</value>
+  </data>
+  <data name="NetworkRouteReconnectStopped" xml:space="preserve">
+    <value>Den automatiska nätverksåteranslutningen stoppades oväntat. Välj rutten igen för att försöka på nytt.</value>
+  </data>
+  <data name="NetworkRouteWaitingForPassword" xml:space="preserve">
+    <value>Väntar på lösenord…</value>
+  </data>
+  <data name="NetworkRouterHelperMissing" xml:space="preserve">
+    <value>Kunde inte starta arbetsytans paketrouter eftersom en nödvändig hjälpare saknas.</value>
+  </data>
+  <data name="NetworkRouterStartingProgress" xml:space="preserve">
+    <value>Startar arbetsytans paketrouter…</value>
+  </data>
+  <data name="NetworkSecretAccessCanceled" xml:space="preserve">
+    <value>Åtkomsten till {secret} avbröts.</value>
+  </data>
+  <data name="NetworkSecretAnyConnectCertificate" xml:space="preserve">
+    <value>Cisco AnyConnect-klientcertifikatet</value>
+  </data>
+  <data name="NetworkSecretAnyConnectPassword" xml:space="preserve">
+    <value>Cisco AnyConnect-lösenordet</value>
+  </data>
+  <data name="NetworkSecretAuthenticationRequired" xml:space="preserve">
+    <value>Autentisering krävs för att komma åt {secret}.</value>
+  </data>
+  <data name="NetworkSecretOpenVpnPassword" xml:space="preserve">
+    <value>OpenVPN-lösenordet</value>
+  </data>
+  <data name="NetworkSecretTailscaleAuthKey" xml:space="preserve">
+    <value>Tailscale-autentiseringsnyckeln</value>
+  </data>
+  <data name="NetworkSecretUnavailable" xml:space="preserve">
+    <value>Det går inte att hämta {secret}; uppgiften är inte tillgänglig eller är ogiltig.</value>
+  </data>
+  <data name="NetworkSecretVpnConfiguration" xml:space="preserve">
+    <value>{name}-konfigurationen</value>
+  </data>
+  <data name="NetworkSelectRouteToReconnect" xml:space="preserve">
+    <value>{reason} Välj rutten igen för att återansluta.</value>
+  </data>
+  <data name="NetworkSettingsMenuItem" xml:space="preserve">
+    <value>Nätverksinställningar…</value>
+  </data>
+  <data name="NetworkSettingsSaveFailed" xml:space="preserve">
+    <value>Asura kunde inte spara nätverksinställningarna. Försök igen.</value>
+  </data>
+  <data name="NetworkSettingsSaveRefusedFallback" xml:space="preserve">
+    <value>Asura kan inte spara nätverksinställningarna ännu. Välj en tillgänglig rutt och försök igen.</value>
+  </data>
+  <data name="NetworkTailscaleApprovalTimedOut" xml:space="preserve">
+    <value>Tailscale godkände inte den här enheten inom fem minuter. Kontrollera att inloggningssidan använde kontot för detta tailnet och att abonnemanget är aktivt, och anslut sedan igen. Med en autentiseringsnyckel i anslutningens inställningar loggar du in utan webbläsare.</value>
+  </data>
+  <data name="NetworkTailscaleAuthenticatingProgress" xml:space="preserve">
+    <value>Autentiserar det privata Tailscale-nätverket…</value>
+  </data>
+  <data name="NetworkTailscaleAwaitingApproval" xml:space="preserve">
+    <value>Godkänn den här enheten i Tailscales administratörskonsol. Väntar på enhetsgodkännande…</value>
+  </data>
+  <data name="NetworkTailscaleAwaitingSignIn" xml:space="preserve">
+    <value>Slutför inloggningen till Tailscale i din webbläsare. Väntar på autentisering…</value>
+  </data>
+  <data name="NetworkTailscaleBrowserUnavailable" xml:space="preserve">
+    <value>Asura kunde inte öppna Tailscales inloggningssida. Kontrollera din standardwebbläsare och försök igen, eller lägg till en autentiseringsnyckel i anslutningsinställningarna.</value>
+  </data>
+  <data name="NetworkTailscaleControlSocketMissing" xml:space="preserve">
+    <value>Den privata Tailscale-daemonen skapade inte sin lokala kontrollsocket.</value>
+  </data>
+  <data name="NetworkTailscaleEngineMissing" xml:space="preserve">
+    <value>Den medföljande anslutningsmotorn för Tailscale saknas eller är ogiltig. Installera om eller uppdatera Asura för att återställa den.</value>
+  </data>
+  <data name="NetworkTailscaleExitNodeAmbiguous" xml:space="preserve">
+    <value>Mer än en synlig enhet matchar det här namnet på utgångsnod. Använd dess Tailscale-IP eller fullständiga MagicDNS-namn.</value>
+  </data>
+  <data name="NetworkTailscaleExitNodeCheckName" xml:space="preserve">
+    <value>Kontrollera att namnet matchar en synlig, godkänd utgångsnod i den här klientens tailnet.</value>
+  </data>
+  <data name="NetworkTailscaleExitNodeFailed" xml:space="preserve">
+    <value>Tailscale loggade in, men kunde inte välja utgångsnoden (slutkod {exitCode}). {reason}</value>
+  </data>
+  <data name="NetworkTailscaleExitNodeIsSelf" xml:space="preserve">
+    <value>Den valda adressen tillhör Asuras egen privata Tailscale-klient. Välj en annan Tailscale-enhet som utgångsnod.</value>
+  </data>
+  <data name="NetworkTailscaleExitNodeNotAdvertised" xml:space="preserve">
+    <value>Tailscale hittade enheten, men den erbjuder inte någon utgångsnod till den här klienten. Kontrollera utannonsering av utgångsnod och ruttgodkännande.</value>
+  </data>
+  <data name="NetworkTailscaleExitNodeNotVisible" xml:space="preserve">
+    <value>Det valda namnet eller IP-adressen finns inte i den här klientens peer-karta. Kontrollera enhetens synlighet och åtkomst till utgångsnod i tailnet-policyn, eller prova nodens Tailscale-IP.</value>
+  </data>
+  <data name="NetworkTailscaleExitNodeTimedOut" xml:space="preserve">
+    <value>Valet av Tailscale-utgångsnod slutförde inte det aktuella anslutningssteget i tid.</value>
+  </data>
+  <data name="NetworkTailscaleLoginFailed" xml:space="preserve">
+    <value>Den privata Tailscale-klienten kunde inte logga in (slutkod {exitCode}). Kontrollera autentiseringsnyckeln, kontrollservern och enhetsgodkännandet.</value>
+  </data>
+  <data name="NetworkTailscaleNotRunning" xml:space="preserve">
+    <value>Tailscale har inte rapporterat någon pågående session. Kontrollera enhetsgodkännandet i tailnet-administratörskonsolen och försök igen.</value>
+  </data>
+  <data name="NetworkTailscaleSelectingExitNodeProgress" xml:space="preserve">
+    <value>Väljer Tailscale-utgångsnod…</value>
+  </data>
+  <data name="NetworkTailscaleSignInLinkInvalid" xml:space="preserve">
+    <value>Tailscale returnerade en ogiltig inloggningslänk. Kontrollera kontrollservern i ruttens inställningar.</value>
+  </data>
+  <data name="NetworkTailscaleSignInProcessFailed" xml:space="preserve">
+    <value>Inloggningsprocessen för Tailscale kunde inte köras. Försök ansluta igen.</value>
+  </data>
+  <data name="NetworkTailscaleSignedIn" xml:space="preserve">
+    <value>Inloggad på tailnet ”{tailnet}”.</value>
+  </data>
+  <data name="NetworkTailscaleSignedInDifferent" xml:space="preserve">
+    <value>Inloggad på tailnet ”{tailnet}”, inte ”{previous}” som den här rutten använde tidigare.</value>
+  </data>
+  <data name="NetworkTailscaleSocksUnavailable" xml:space="preserve">
+    <value>Tailscale rapporterar en pågående session, men dess lokala SOCKS-lyssnare är inte tillgänglig.</value>
+  </data>
+  <data name="NetworkTailscaleStartingProgress" xml:space="preserve">
+    <value>Startar ett privat Tailscale-nätverk i användarrymden…</value>
+  </data>
+  <data name="NetworkTailscaleStatusUnreadable" xml:space="preserve">
+    <value>Tailscale-konfigurationen slutfördes, men dess lokala status kunde inte läsas.</value>
+  </data>
+  <data name="NetworkTailscaleStillAwaitingSignIn" xml:space="preserve">
+    <value>Väntar fortfarande på att Tailscale ska godkänna den här enheten. Om inloggningssidan använde ett annat Tailscale-konto, eller ett tailnet vars abonnemang har upphört, godkänner Tailscale den inte. Byt konto på sidan och logga in igen.</value>
+  </data>
+  <data name="NetworkTailscaleWindowsUnavailable" xml:space="preserve">
+    <value>En privat app-avgränsad kontrollsocket för tailscaled är ännu inte tillgänglig på Windows i det här bygget. Asura återanvänder inte den systemomfattande Tailscale-tjänsten.</value>
+  </data>
+  <data name="NetworkVpnAuthenticationRejected" xml:space="preserve">
+    <value>{name} avvisade den angivna autentiseringen.</value>
+  </data>
+  <data name="NetworkVpnConfigurationMissing" xml:space="preserve">
+    <value>Den valda anslutningen innehåller ingen {name}-konfiguration.</value>
+  </data>
+  <data name="NetworkVpnConnectCanceled" xml:space="preserve">
+    <value>Anslutningen av {name} avbröts.</value>
+  </data>
+  <data name="NetworkVpnConnectingPacketRouteProgress" xml:space="preserve">
+    <value>Ansluter {name} till arbetsytans paketrutt…</value>
+  </data>
+  <data name="NetworkVpnConnectingUserspaceProgress" xml:space="preserve">
+    <value>Ansluter {name} via det appspecifika userspace-nätverket…</value>
+  </data>
+  <data name="NetworkVpnEngineMissing" xml:space="preserve">
+    <value>Den medföljande {name}-motorn saknas. Installera om eller uppdatera Asura.</value>
+  </data>
+  <data name="NetworkVpnEngineMissingOrInvalid" xml:space="preserve">
+    <value>Den medföljande {name}-motorn saknas eller är ogiltig. Installera om eller uppdatera Asura.</value>
+  </data>
+  <data name="NetworkVpnIsolatedNeedsGateway" xml:space="preserve">
+    <value>Isolerade arbetsyteanslutningar måste använda värdens paketgateway. Ingen VPN-programvara krävs inuti arbetsyteavbildningen.</value>
+  </data>
+  <data name="NetworkVpnKillSwitchDisarmFailed" xml:space="preserve">
+    <value>Arbetsytans VPN-kill switch kunde inte återställa direkt utgående trafik för isolering.</value>
+  </data>
+  <data name="NetworkVpnPacketRouteFailed" xml:space="preserve">
+    <value>{name} kunde inte upprätta arbetsytans paketrutt.</value>
+  </data>
+  <data name="NetworkVpnProcessStartFailed" xml:space="preserve">
+    <value>Kunde inte starta {name}-userspace-processen.</value>
+  </data>
+  <data name="NetworkVpnProcessStopped" xml:space="preserve">
+    <value>Den appspecifika VPN-processen stoppades oväntat. Slutkod: {exitCode}.</value>
+  </data>
+  <data name="NetworkVpnProcessStoppedRejected" xml:space="preserve">
+    <value>Den appspecifika VPN-processen stoppades oväntat. Slutkod: {exitCode}. VPN-servern avvisade autentiseringen.</value>
+  </data>
+  <data name="NetworkVpnProcessUnmonitored" xml:space="preserve">
+    <value>Den appspecifika VPN-processen kunde inte längre övervakas.</value>
+  </data>
+  <data name="NetworkVpnSessionEstablished" xml:space="preserve">
+    <value>{name} upprättade sin appspecifika VPN-session.</value>
+  </data>
+  <data name="NetworkVpnSocksRouteNotReady" xml:space="preserve">
+    <value>{name} exponerade ingen färdig appspecifik SOCKS5-rutt.</value>
+  </data>
+  <data name="NetworkVpnStepTimedOut" xml:space="preserve">
+    <value>{name} slutförde inte det aktuella anslutningssteget i tid.</value>
+  </data>
+  <data name="NetworkingAddRouteButtonName" xml:space="preserve">
+    <value>Lägg till en rutt</value>
+  </data>
+  <data name="NetworkingDefaultGroupDescription" xml:space="preserve">
+    <value>Varje arbetsyta använder detta om inte dess egna inställningar ersätter det.</value>
+  </data>
+  <data name="NetworkingDefaultGroupHeading" xml:space="preserve">
+    <value>Standard för arbetsytor</value>
+  </data>
+  <data name="NetworkingDefaultRouteDescription" xml:space="preserve">
+    <value>Direkt använder den här datorns eget nätverk.</value>
+  </data>
+  <data name="NetworkingDefaultRouteLabel" xml:space="preserve">
+    <value>Rutt</value>
+  </data>
+  <data name="NetworkingDefaultRouteName" xml:space="preserve">
+    <value>Standardrutt</value>
+  </data>
+  <data name="NetworkingDefaultRouteProblemName" xml:space="preserve">
+    <value>Problem med standardrutt</value>
+  </data>
+  <data name="NetworkingDeleteRouteButtonName" xml:space="preserve">
+    <value>Ta bort markerad rutt</value>
+  </data>
+  <data name="NetworkingDeleteRouteTooltip" xml:space="preserve">
+    <value>Ta bort rutt…</value>
+  </data>
+  <data name="NetworkingDescription" xml:space="preserve">
+    <value>Skicka arbetsyte­trafik via en sparad proxy eller VPN. Varje arbetsyta följer standardinställningen nedan eller väljer sin egen rutt.</value>
+  </data>
+  <data name="NetworkingHeading" xml:space="preserve">
+    <value>Nätverk</value>
+  </data>
+  <data name="NetworkingKillSwitchDescription" xml:space="preserve">
+    <value>Blockera dirigerad trafik när rutten slutar fungera i stället för att ansluta direkt. Program som ignorerar proxyinställningar stoppas inte; isolera en arbetsyta när varje process måste begränsas.</value>
+  </data>
+  <data name="NetworkingKillSwitchLabel" xml:space="preserve">
+    <value>Kill switch</value>
+  </data>
+  <data name="NetworkingKillSwitchName" xml:space="preserve">
+    <value>Standard-kill switch</value>
+  </data>
+  <data name="NetworkingMoveRouteToWorkspace" xml:space="preserve">
+    <value>Flytta till arbetsyta</value>
+  </data>
+  <data name="NetworkingNewRouteTooltip" xml:space="preserve">
+    <value>Ny rutt…</value>
+  </data>
+  <data name="NetworkingNoRoutesText" xml:space="preserve">
+    <value>Lägg till en proxy eller VPN och välj den sedan som standard eller erbjud den till en arbetsyta.</value>
+  </data>
+  <data name="NetworkingNoRoutesTitle" xml:space="preserve">
+    <value>Inga rutter ännu</value>
+  </data>
+  <data name="NetworkingOwnRoutesWorkspacesDescription" xml:space="preserve">
+    <value>Dessa har rutter som bara de kan använda. Öppna nätverksinställningarna för en arbetsyta för att se dem.</value>
+  </data>
+  <data name="NetworkingOwnRoutesWorkspacesLabel" xml:space="preserve">
+    <value>Arbetsytor med egna rutter</value>
+  </data>
+  <data name="NetworkingOwnSettingsWorkspacesDescription" xml:space="preserve">
+    <value>Dessa har egna nätverksinställningar, så ändringar här påverkar inte dem.</value>
+  </data>
+  <data name="NetworkingOwnSettingsWorkspacesLabel" xml:space="preserve">
+    <value>Arbetsytor med egna inställningar</value>
+  </data>
+  <data name="NetworkingRoutesDescription" xml:space="preserve">
+    <value>Sparade proxyer och VPN:er som kan erbjudas varje arbetsyta. Inloggningsuppgifter stannar i {store}.</value>
+  </data>
+  <data name="NetworkingRoutesHeading" xml:space="preserve">
+    <value>Rutter</value>
+  </data>
+  <data name="NewConnectionCredentialButtonName" xml:space="preserve">
+    <value>Ny inloggningsuppgift för anslutning</value>
+  </data>
+  <data name="NewConnectionEllipsis" xml:space="preserve">
+    <value>Ny anslutning…</value>
+  </data>
+  <data name="NewConnectionTitle" xml:space="preserve">
+    <value>Ny anslutning</value>
+  </data>
+  <data name="NewCredentialButton" xml:space="preserve">
+    <value>Ny inloggningsuppgift…</value>
+  </data>
+  <data name="NewFileCredentialButtonName" xml:space="preserve">
+    <value>Ny inloggningsuppgift för filanslutning</value>
+  </data>
+  <data name="NewPassphraseButton" xml:space="preserve">
+    <value>Ny lösenfras…</value>
+  </data>
+  <data name="NewPassphraseButtonName" xml:space="preserve">
+    <value>Ny lösenfras för privat nyckel</value>
+  </data>
+  <data name="NewRouteDefaultName" xml:space="preserve">
+    <value>Ny rutt</value>
+  </data>
+  <data name="NewRouteTitle" xml:space="preserve">
+    <value>Ny rutt</value>
+  </data>
+  <data name="NoCredentialDetail" xml:space="preserve">
+    <value>Använd inte en inloggningsuppgift för det här fältet.</value>
+  </data>
+  <data name="NoPassphraseOption" xml:space="preserve">
+    <value>Ingen lösenfras</value>
+  </data>
+  <data name="NoPreviouslyTrustedKey" xml:space="preserve">
+    <value>Ingen tidigare betrodd nyckel</value>
+  </data>
+  <data name="NoRoutesOfferedMenuItem" xml:space="preserve">
+    <value>Inga rutter erbjuds</value>
+  </data>
+  <data name="NoStoredCredentialOption" xml:space="preserve">
+    <value>Ingen lagrad inloggningsuppgift</value>
+  </data>
+  <data name="OpenNetworkingSettingsName" xml:space="preserve">
+    <value>Öppna nätverksinställningar</value>
+  </data>
+  <data name="OpenRouteBeforeSaving" xml:space="preserve">
+    <value>Öppna en rutt innan du sparar den.</value>
+  </data>
+  <data name="OpenRouteBeforeTesting" xml:space="preserve">
+    <value>Öppna en rutt innan du testar den.</value>
+  </data>
+  <data name="OpenVpnConfigurationHint" xml:space="preserve">
+    <value>Klientkonfigurationsfilen, lagrad i {store}.</value>
+  </data>
+  <data name="OpenVpnPasswordHint" xml:space="preserve">
+    <value>Valfritt. Utan ett lagrat lösenord blir du tillfrågad varje gång rutten ansluts.</value>
+  </data>
+  <data name="OpenVpnProfileCredentialLabel" xml:space="preserve">
+    <value>Inloggningsuppgift för OpenVPN-profil</value>
+  </data>
+  <data name="OpenVpnProfileReferenceRequired" xml:space="preserve">
+    <value>Ange referensen till inloggningsuppgiften för OpenVPN-profilen.</value>
+  </data>
+  <data name="OpenVpnUsernameFieldName" xml:space="preserve">
+    <value>OpenVPN-användarnamn</value>
+  </data>
+  <data name="OpenVpnUsernameHint" xml:space="preserve">
+    <value>För lösenordsautentisering, som Proton VPN. Lämna tomt för profiler med endast certifikat.</value>
+  </data>
+  <data name="OpeningRepositoryStatus" xml:space="preserve">
+    <value>Öppnar repository</value>
+  </data>
+  <data name="OptionalHint" xml:space="preserve">
+    <value>Valfritt.</value>
+  </data>
+  <data name="OptionalPlaceholder" xml:space="preserve">
+    <value>Valfritt</value>
+  </data>
+  <data name="PanelConnectionFilterName" xml:space="preserve">
+    <value>Filtrera sparade anslutningar</value>
+  </data>
+  <data name="PanelConnectionFilterPlaceholder" xml:space="preserve">
+    <value>Filtrera anslutningar</value>
+  </data>
+  <data name="PanelConnectionNewButtonName" xml:space="preserve">
+    <value>Skapa och anslut en ny anslutning</value>
+  </data>
+  <data name="PanelConnectionNoMatches" xml:space="preserve">
+    <value>Inga matchande sparade anslutningar.</value>
+  </data>
+  <data name="PanelConnectionSelectorName" xml:space="preserve">
+    <value>Anslutning: {name}</value>
+  </data>
+  <data name="PassphraseOptionalLabel" xml:space="preserve">
+    <value>Lösenfras (valfritt)</value>
+  </data>
+  <data name="PassphraseValueHint" xml:space="preserve">
+    <value>Ange lösenfrasen som låser upp den privata nyckeln.</value>
+  </data>
+  <data name="PasswordNeedsUsername" xml:space="preserve">
+    <value>Ett lösenord kräver ett användarnamn. Ange användarnamnet eller ta bort lösenordet.</value>
+  </data>
+  <data name="PasswordPromptCanceled" xml:space="preserve">
+    <value>Lösenordsfrågan avbröts.</value>
+  </data>
+  <data name="PasswordPromptFailed" xml:space="preserve">
+    <value>Asura kunde inte visa lösenordsfrågan. Försök ansluta igen.</value>
+  </data>
+  <data name="PasswordPromptNoWindow" xml:space="preserve">
+    <value>”{name}” kräver ett lösenord, men inget Asura-fönster är öppet för att fråga efter det. Öppna ett fönster och anslut igen.</value>
+  </data>
+  <data name="PasswordRequiredToConnect" xml:space="preserve">
+    <value>Ange ett lösenord för att ansluta till ”{name}”.</value>
+  </data>
+  <data name="PasswordSecretReferenceRequired" xml:space="preserve">
+    <value>Hemlighetsreferens för lösenord krävs.</value>
+  </data>
+  <data name="PasswordValueHint" xml:space="preserve">
+    <value>Ange lösenordet för den här anslutningen.</value>
+  </data>
+  <data name="PreparingCredentialsDetail" xml:space="preserve">
+    <value>Förbereder inloggningsuppgifter…</value>
+  </data>
+  <data name="PreviousCredentialNotReplaced" xml:space="preserve">
+    <value>Den föregående inloggningsuppgiften kunde inte ersättas eftersom {store} inte tog bort den. Försök igen.</value>
+  </data>
+  <data name="PrivateKeyPassphrasePickerName" xml:space="preserve">
+    <value>Lösenfras för privat nyckel</value>
+  </data>
+  <data name="PrivateKeySecretReferenceRequired" xml:space="preserve">
+    <value>Hemlighetsreferens för privat nyckel krävs.</value>
+  </data>
+  <data name="PrivateKeyValueHint" xml:space="preserve">
+    <value>Klistra in hela den privata nyckeln, inklusive dess BEGIN- och END-rader.</value>
+  </data>
+  <data name="ProgressAuthenticating" xml:space="preserve">
+    <value>Autentiserar</value>
+  </data>
+  <data name="ProgressBuildingLaunchPlan" xml:space="preserve">
+    <value>Skapar startplan</value>
+  </data>
+  <data name="ProgressCheckingCredentials" xml:space="preserve">
+    <value>Kontrollerar inloggningsuppgifter</value>
+  </data>
+  <data name="ProgressDetectingRuntime" xml:space="preserve">
+    <value>Identifierar körtidsmiljö</value>
+  </data>
+  <data name="ProgressInspectingHostKey" xml:space="preserve">
+    <value>Granskar värdnyckel</value>
+  </data>
+  <data name="ProgressProbingEndpoint" xml:space="preserve">
+    <value>Söker av slutpunkt</value>
+  </data>
+  <data name="ProgressReconnecting" xml:space="preserve">
+    <value>Återansluter</value>
+  </data>
+  <data name="ProgressTestComplete" xml:space="preserve">
+    <value>Testet klart</value>
+  </data>
+  <data name="ProgressValidatingProfile" xml:space="preserve">
+    <value>Validerar profil</value>
+  </data>
+  <data name="PromptCredentialDetail" xml:space="preserve">
+    <value>Lösenordet används endast för den anslutningen och sparas inte.</value>
+  </data>
+  <data name="PromptOnEachConnectionOption" xml:space="preserve">
+    <value>Fråga vid varje anslutning</value>
+  </data>
+  <data name="ProxyHostFieldName" xml:space="preserve">
+    <value>Proxyvärd</value>
+  </data>
+  <data name="ProxyHostInvalid" xml:space="preserve">
+    <value>Ange proxyns värdnamn eller IP-adress utan blanksteg, snedstreck eller ett schema som http://.</value>
+  </data>
+  <data name="ProxyPortFieldName" xml:space="preserve">
+    <value>Proxyport</value>
+  </data>
+  <data name="ProxyPortInvalid" xml:space="preserve">
+    <value>Ange en proxyport mellan 1 och 65535.</value>
+  </data>
+  <data name="ProxyProtocolLabel" xml:space="preserve">
+    <value>Protokoll</value>
+  </data>
+  <data name="ProxyProtocolPickerName" xml:space="preserve">
+    <value>Proxyprotokoll</value>
+  </data>
+  <data name="ProxyReadyDetail" xml:space="preserve">
+    <value>Proxyn klarade kontrollen på den här datorn. Anslutning till isolerad arbetsyta verifieras när rutten väljs i en arbetsyta.</value>
+  </data>
+  <data name="ProxyUsernameFieldName" xml:space="preserve">
+    <value>Proxyanvändarnamn</value>
+  </data>
+  <data name="ProxyUsernameHint" xml:space="preserve">
+    <value>Krävs när du använder ett lösenord.</value>
+  </data>
+  <data name="ReadingRouteCredentialsDetail" xml:space="preserve">
+    <value>Läser den här ruttens inloggningsuppgifter från {store}…</value>
+  </data>
+  <data name="RecoveryEditProfile" xml:space="preserve">
+    <value>Redigera anslutningen och försök igen.</value>
+  </data>
+  <data name="RecoveryGrantPermission" xml:space="preserve">
+    <value>Tillåt åtkomst i systeminställningarna och försök igen.</value>
+  </data>
+  <data name="RecoveryInstallRuntime" xml:space="preserve">
+    <value>Installera den och försök igen.</value>
+  </data>
+  <data name="RecoveryProvideAuthentication" xml:space="preserve">
+    <value>Kontrollera inloggningsinställningarna och försök igen.</value>
+  </data>
+  <data name="RecoveryReviewHostKey" xml:space="preserve">
+    <value>Granska värdnyckeln och anslut igen.</value>
+  </data>
+  <data name="RecoverySelectContainer" xml:space="preserve">
+    <value>Välj en container som körs och försök igen.</value>
+  </data>
+  <data name="RecoverySelectDistribution" xml:space="preserve">
+    <value>Välj en installerad WSL-distribution och försök igen.</value>
+  </data>
+  <data name="RecoveryUnlockSecretStore" xml:space="preserve">
+    <value>Lås upp {store} och försök igen.</value>
+  </data>
+  <data name="ReferencedConnectionMissingDetail" xml:space="preserve">
+    <value>Den sparade SSH-anslutningen som den här profilen refererade till finns inte längre. Ange slutpunkten manuellt eller välj en annan sparad anslutning.</value>
+  </data>
+  <data name="ReferencedConnectionMissingStatus" xml:space="preserve">
+    <value>Refererad anslutning saknas</value>
+  </data>
+  <data name="ReferencedConnectionNoLongerExists" xml:space="preserve">
+    <value>Den refererade anslutningen finns inte längre.</value>
+  </data>
+  <data name="RemoteRootLabel" xml:space="preserve">
+    <value>Fjärrrot</value>
+  </data>
+  <data name="ReopenSignInMenuItem" xml:space="preserve">
+    <value>Öppna inloggningssidan igen</value>
+  </data>
+  <data name="ReopenSignInName" xml:space="preserve">
+    <value>Öppna nätverkets inloggningssida igen</value>
+  </data>
+  <data name="ReplaceTrustedKeyButton" xml:space="preserve">
+    <value>Ersätt betrodd nyckel…</value>
+  </data>
+  <data name="ReplaceTrustedKeyConfirm" xml:space="preserve">
+    <value>Ersätt betrodd nyckel</value>
+  </data>
+  <data name="ReplacementValueRequired" xml:space="preserve">
+    <value>Ange ett ersättningsvärde innan du roterar inloggningsuppgiften.</value>
+  </data>
+  <data name="RepositoryBrowseRefusedFallback" xml:space="preserve">
+    <value>Asura kan inte bläddra efter ett repository med de här inställningarna. Kontrollera värd- och inloggningsvärdena och försök igen.</value>
+  </data>
+  <data name="RepositoryNotOpenedStatus" xml:space="preserve">
+    <value>Repositoryt öppnades inte</value>
+  </data>
+  <data name="RepositoryOpenedDetail" xml:space="preserve">
+    <value>Git-repository på {path}.</value>
+  </data>
+  <data name="RepositoryOpenedStatus" xml:space="preserve">
+    <value>Repository öppnat</value>
+  </data>
+  <data name="RepositoryPathFieldName" xml:space="preserve">
+    <value>Sökväg till Git-repository</value>
+  </data>
+  <data name="RepositoryPathHint" xml:space="preserve">
+    <value>Anslutningen öppnas i det här repositoryt.</value>
+  </data>
+  <data name="RepositoryPathLabel" xml:space="preserve">
+    <value>Sökväg till repository</value>
+  </data>
+  <data name="RepositoryPathRequired" xml:space="preserve">
+    <value>Sökväg till repository krävs.</value>
+  </data>
+  <data name="ResolvingRepositoryDetail" xml:space="preserve">
+    <value>Löser {path} på målet…</value>
+  </data>
+  <data name="ReviewHostKeyButton" xml:space="preserve">
+    <value>Granska värdnyckel…</value>
+  </data>
+  <data name="RouteAlreadyConnectedDetail" xml:space="preserve">
+    <value>En arbetsyta är ansluten med de här Tailscale-inställningarna. Dess autentiserade session är aktiv; ingen ytterligare inloggning behövs.</value>
+  </data>
+  <data name="RouteAlreadyConnectedStatus" xml:space="preserve">
+    <value>Rutten är redan ansluten</value>
+  </data>
+  <data name="RouteConnectFailed" xml:space="preserve">
+    <value>Asura kunde inte ansluta. Kontrollera ruttens inställningar och försök igen.</value>
+  </data>
+  <data name="RouteConnectionTestUnavailable" xml:space="preserve">
+    <value>Anslutningstester är inte tillgängliga förrän de kan använda den aktiva arbetsytans nätverksrutt.</value>
+  </data>
+  <data name="RouteCredentialDetailsUnavailable" xml:space="preserve">
+    <value>{store} kunde inte hämta uppgifterna för den här ruttens inloggningsuppgifter.</value>
+  </data>
+  <data name="RouteDeleteFailed" xml:space="preserve">
+    <value>Asura kunde inte ta bort rutten. Försök igen.</value>
+  </data>
+  <data name="RouteDeleted" xml:space="preserve">
+    <value>Tog bort {name}.</value>
+  </data>
+  <data name="RouteDeletedCredentialNotRemoved" xml:space="preserve">
+    <value>Tog bort ”{name}”, men en inloggningsuppgift kunde inte tas bort från {store}. Ta bort den i Inställningar › Säkerhet och hemligheter.</value>
+  </data>
+  <data name="RouteDraftDiscardedCredentialNotRemoved" xml:space="preserve">
+    <value>Ruttutkastet kasserades, men en oanvänd inloggningsuppgift kunde inte tas bort från {store}. Ta bort den i Inställningar › Säkerhet och hemligheter.</value>
+  </data>
+  <data name="RouteEditorSubtitle" xml:space="preserve">
+    <value>Anslutningen lagrar referenser till inloggningsuppgifter; värdena stannar i {store}.</value>
+  </data>
+  <data name="RouteKindAnyConnectDescription" xml:space="preserve">
+    <value>Cisco AnyConnect-kompatibel gateway via OpenConnect.</value>
+  </data>
+  <data name="RouteKindOpenVpnDescription" xml:space="preserve">
+    <value>OpenVPN-klientprofil lagrad i {store}.</value>
+  </data>
+  <data name="RouteKindProxy" xml:space="preserve">
+    <value>Proxy</value>
+  </data>
+  <data name="RouteKindProxyDescription" xml:space="preserve">
+    <value>SOCKS5-, HTTP- eller HTTPS-proxy.</value>
+  </data>
+  <data name="RouteKindTailscaleDescription" xml:space="preserve">
+    <value>Tailscale exit-nod för arbetsytetrafik.</value>
+  </data>
+  <data name="RouteKindWireGuardDescription" xml:space="preserve">
+    <value>WireGuard-klientkonfiguration lagrad i {store}.</value>
+  </data>
+  <data name="RouteNameFieldName" xml:space="preserve">
+    <value>Ruttnamn</value>
+  </data>
+  <data name="RouteNamePlaceholder" xml:space="preserve">
+    <value>Kontors-VPN</value>
+  </data>
+  <data name="RouteNameRequired" xml:space="preserve">
+    <value>Ange ett namn för den här rutten.</value>
+  </data>
+  <data name="RouteNoLongerExists" xml:space="preserve">
+    <value>Den rutten finns inte längre.</value>
+  </data>
+  <data name="RoutePasswordHint" xml:space="preserve">
+    <value>Ett lagrat lösenord, eller en fråga varje gång rutten ansluts.</value>
+  </data>
+  <data name="RouteSaveFailed" xml:space="preserve">
+    <value>Asura kunde inte spara rutten. Försök igen.</value>
+  </data>
+  <data name="RouteSaveFailedCredentialNotRemoved" xml:space="preserve">
+    <value>{message} En oanvänd inloggningsuppgift kunde inte tas bort från {store}.</value>
+  </data>
+  <data name="RouteSaveRefusedFallback" xml:space="preserve">
+    <value>Asura kan inte spara rutten med de här inställningarna. Kontrollera varje värde och spara igen.</value>
+  </data>
+  <data name="RouteSaved" xml:space="preserve">
+    <value>Sparade {name}.</value>
+  </data>
+  <data name="RouteSavedCredentialNotRemoved" xml:space="preserve">
+    <value>Sparade ”{name}”, men en gammal inloggningsuppgift kunde inte tas bort från {store}. Ta bort den i Inställningar › Säkerhet och hemligheter.</value>
+  </data>
+  <data name="RouteSettingsControlCharacters" xml:space="preserve">
+    <value>Ta bort radbrytningar och andra styrtecken från ruttens inställningar.</value>
+  </data>
+  <data name="RouteSettingsNeedAttentionStatus" xml:space="preserve">
+    <value>Inställningar kräver åtgärd</value>
+  </data>
+  <data name="RouteSettingsUnusable" xml:space="preserve">
+    <value>Asura kan inte använda de här ruttinställningarna. Kontrollera varje fält och försök igen.</value>
+  </data>
+  <data name="RouteSettingsValid" xml:space="preserve">
+    <value>Ruttens inställningar är giltiga.</value>
+  </data>
+  <data name="RouteStatusValid" xml:space="preserve">
+    <value>Giltig</value>
+  </data>
+  <data name="RouteTestCanceledDetail" xml:space="preserve">
+    <value>Testet avbröts och dess tillfälliga anslutning stängdes.</value>
+  </data>
+  <data name="RouteTestCleanupFailedDetail" xml:space="preserve">
+    <value>Asura kunde inte stänga testanslutningen helt. Starta om Asura innan du använder den här rutten.</value>
+  </data>
+  <data name="RouteTestCleanupFailedStatus" xml:space="preserve">
+    <value>Rensning misslyckades</value>
+  </data>
+  <data name="RouteTestCouldNotFinish" xml:space="preserve">
+    <value>Asura kunde inte slutföra testet av rutten. Försök igen.</value>
+  </data>
+  <data name="RouteTestCredentialCleanupFailedDetail" xml:space="preserve">
+    <value>En tillfällig testinloggningsuppgift kunde inte tas bort från {store}. Avbryt utkastet för att försöka igen.</value>
+  </data>
+  <data name="RouteTestCredentialCleanupFailedStatus" xml:space="preserve">
+    <value>Rensning av inloggningsuppgift misslyckades</value>
+  </data>
+  <data name="RouteTestNotTestedDetail" xml:space="preserve">
+    <value>Testar det aktuella utkastet utan att spara det.</value>
+  </data>
+  <data name="RouteTestRefusedFallback" xml:space="preserve">
+    <value>Asura kan inte testa rutten med de här inställningarna. Kontrollera varje värde och testa igen.</value>
+  </data>
+  <data name="RouteTestResultName" xml:space="preserve">
+    <value>Resultat av rutt-test</value>
+  </data>
+  <data name="RouteTestUnavailableDetail" xml:space="preserve">
+    <value>Att testa en rutt är inte tillgängligt i den här versionen av Asura.</value>
+  </data>
+  <data name="RouteTestUnavailableStatus" xml:space="preserve">
+    <value>Test inte tillgängligt</value>
+  </data>
+  <data name="RouteTypePickerName" xml:space="preserve">
+    <value>Typ av rutt</value>
+  </data>
+  <data name="RouteUsageDefaultRoute" xml:space="preserve">
+    <value>Standardrutt</value>
+  </data>
+  <data name="RouteUsageUsedBy" xml:space="preserve">
+    <value>Används av {names}</value>
+  </data>
+  <data name="S3BucketLabel" xml:space="preserve">
+    <value>Bucket</value>
+  </data>
+  <data name="S3CredentialValueHint" xml:space="preserve">
+    <value>För S3, ange JSON med accessKeyId, secretAccessKey och valfri sessionToken.</value>
+  </data>
+  <data name="S3ForcePathStyleCheckBox" xml:space="preserve">
+    <value>Tvinga path-style-förfrågningar</value>
+  </data>
+  <data name="S3Heading" xml:space="preserve">
+    <value>S3 / S3-kompatibel</value>
+  </data>
+  <data name="S3InitialPrefixLabel" xml:space="preserve">
+    <value>Inledande prefix</value>
+  </data>
+  <data name="S3InitialPrefixPlaceholder" xml:space="preserve">
+    <value>Valfri/sökväg/prefix</value>
+  </data>
+  <data name="S3RegionLabel" xml:space="preserve">
+    <value>Region</value>
+  </data>
+  <data name="S3ServiceUriLabel" xml:space="preserve">
+    <value>Tjänst-URI</value>
+  </data>
+  <data name="S3ServiceUriPlaceholder" xml:space="preserve">
+    <value>Valfri HTTPS-slutpunkt för kompatibla tjänster</value>
+  </data>
+  <data name="SaveConnectionCheckBox" xml:space="preserve">
+    <value>Spara anslutning</value>
+  </data>
+  <data name="SaveConnectionCheckBoxName" xml:space="preserve">
+    <value>Spara den här anslutningen för senare bruk</value>
+  </data>
+  <data name="SaveRouteButton" xml:space="preserve">
+    <value>Spara rutt</value>
+  </data>
+  <data name="SavedCredentialHeading" xml:space="preserve">
+    <value>Sparad inloggningsuppgift</value>
+  </data>
+  <data name="SavedCredentialUnavailableOption" xml:space="preserve">
+    <value>Sparad inloggningsuppgift inte tillgänglig</value>
+  </data>
+  <data name="SavedSshConnectionPickerName" xml:space="preserve">
+    <value>Använd en sparad SSH-anslutning</value>
+  </data>
+  <data name="SavedSshSourceManual" xml:space="preserve">
+    <value>Ange manuellt</value>
+  </data>
+  <data name="SavedSshSourceManualHint" xml:space="preserve">
+    <value>Ange värd och inloggningsuppgifter nedan.</value>
+  </data>
+  <data name="SavedSshSourceReferenceHint" xml:space="preserve">
+    <value>Använder den här anslutningens värd och inloggningsuppgifter. Ändringar i den gäller även här.</value>
+  </data>
+  <data name="SecretEditorCredentialIdLabel" xml:space="preserve">
+    <value>ID för inloggningsuppgift</value>
+  </data>
+  <data name="SecretEditorLabelHint" xml:space="preserve">
+    <value>Att ändra etiketten ändrar inte var den här inloggningsuppgiften används.</value>
+  </data>
+  <data name="SecretEditorReplacementValueHint" xml:space="preserve">
+    <value>Rotering ersätter det lagrade värdet på plats, så beroenden behöver inte redigeras.</value>
+  </data>
+  <data name="SecretEditorReplacementValueLabel" xml:space="preserve">
+    <value>Ersättningsvärde</value>
+  </data>
+  <data name="SecretEditorReplacementValuePlaceholder" xml:space="preserve">
+    <value>Ange ett nytt värde för att rotera</value>
+  </data>
+  <data name="SecretEditorRotateValueButton" xml:space="preserve">
+    <value>Rotera värde</value>
+  </data>
+  <data name="SecretEditorSaveLabelButton" xml:space="preserve">
+    <value>Spara etikett</value>
+  </data>
+  <data name="SecretEditorSubtitle" xml:space="preserve">
+    <value>Värden stannar i {store} och visas aldrig.</value>
+  </data>
+  <data name="SecretEditorTitle" xml:space="preserve">
+    <value>Hantera inloggningsuppgift</value>
+  </data>
+  <data name="SecretStoreLocalVault" xml:space="preserve">
+    <value>det lokala valvet</value>
+  </data>
+  <data name="SecretStoreReadFailed" xml:space="preserve">
+    <value>Asura kunde inte läsa {store}. Kontrollera att {store} är upplåst och försök igen.</value>
+  </data>
+  <data name="SecretStoreSaveIn" xml:space="preserve">
+    <value>Spara i {store}</value>
+  </data>
+  <data name="SecretStoreStoredIn" xml:space="preserve">
+    <value>Lagrad i {store}</value>
+  </data>
+  <data name="SecretStoreUnreachable" xml:space="preserve">
+    <value>Asura kan inte nå {store} och kan därför inte lagra inloggningsuppgiften. Försök igen senare.</value>
+  </data>
+  <data name="SftpDescription" xml:space="preserve">
+    <value>SFTP använder samma SSH-anslutning och inloggningsuppgifter som terminalen.</value>
+  </data>
+  <data name="ShellExecutableHint" xml:space="preserve">
+    <value>Lämna tomt för att använda värdens standardskal.</value>
+  </data>
+  <data name="ShellExecutableLabel" xml:space="preserve">
+    <value>Skalprogram</value>
+  </data>
+  <data name="SmbCredentialModeGuest" xml:space="preserve">
+    <value>Gäst</value>
+  </data>
+  <data name="SmbCredentialModeUsernamePassword" xml:space="preserve">
+    <value>Användarnamn och lösenord</value>
+  </data>
+  <data name="SmbDomainLabel" xml:space="preserve">
+    <value>Domän</value>
+  </data>
+  <data name="SmbServerLabel" xml:space="preserve">
+    <value>Server</value>
+  </data>
+  <data name="SmbShareLabel" xml:space="preserve">
+    <value>Utdelad resurs</value>
+  </data>
+  <data name="SshConnectionLabel" xml:space="preserve">
+    <value>SSH-anslutning</value>
+  </data>
+  <data name="SshHostKeyPolicyAcceptNew" xml:space="preserve">
+    <value>Acceptera nya</value>
+  </data>
+  <data name="SshHostKeyPolicyInsecureIgnore" xml:space="preserve">
+    <value>Ignorera (osäkert)</value>
+  </data>
+  <data name="SshHostKeyPolicyNotApplicable" xml:space="preserve">
+    <value>Inte tillämpligt</value>
+  </data>
+  <data name="SshHostKeyPolicyStrict" xml:space="preserve">
+    <value>Strikt</value>
+  </data>
+  <data name="SshHostRequired" xml:space="preserve">
+    <value>SSH-värd krävs.</value>
+  </data>
+  <data name="SshServerIdentityNeedsReview" xml:space="preserve">
+    <value>SSH-serverns identitet behöver granskas</value>
+  </data>
+  <data name="SshTunnelBrowserHostKeyChanged" xml:space="preserve">
+    <value>SSH-serverns värdnyckel har ändrats. Granska anslutningen innan du dirigerar webbläsaren.</value>
+  </data>
+  <data name="SshTunnelBrowserHostKeyUntrusted" xml:space="preserve">
+    <value>SSH-serverns värdnyckel är inte betrodd. Granska anslutningen innan du dirigerar webbläsaren.</value>
+  </data>
+  <data name="SshTunnelBrowserIdentityUnverified" xml:space="preserve">
+    <value>SSH-serverns identitet verifierades inte.</value>
+  </data>
+  <data name="SshTunnelBrowserNoIdentity" xml:space="preserve">
+    <value>Ingen SSH-identitet är tillgänglig för att dirigera webbläsaren.</value>
+  </data>
+  <data name="SshTunnelBrowserNotSsh" xml:space="preserve">
+    <value>”{connection}” är inte en SSH-anslutning, så webbläsaren kan inte gå via den.</value>
+  </data>
+  <data name="SshTunnelBrowserUsernameRequired" xml:space="preserve">
+    <value>SSH-profilen kräver ett uttryckligt användarnamn för att dirigera en webbläsare.</value>
+  </data>
+  <data name="SshTunnelCredentialReadFailed" xml:space="preserve">
+    <value>Asura kunde inte läsa SSH-inloggningsuppgiften från {store}. Kontrollera att {store} är upplåst och försök igen.</value>
+  </data>
+  <data name="SshTunnelCredentialsRejected" xml:space="preserve">
+    <value>Servern godkände inte inloggningsuppgifterna. Kontrollera användarnamn och lösenord eller nyckel i anslutningen och försök igen.</value>
+  </data>
+  <data name="SshTunnelDatabaseHostKeyChanged" xml:space="preserve">
+    <value>SSH-serverns värdnyckel har ändrats. Granska anslutningen innan du tunnlar.</value>
+  </data>
+  <data name="SshTunnelDatabaseHostKeyUntrusted" xml:space="preserve">
+    <value>SSH-serverns värdnyckel är inte betrodd. Granska anslutningen innan du tunnlar.</value>
+  </data>
+  <data name="SshTunnelDatabaseNoIdentity" xml:space="preserve">
+    <value>Ingen SSH-identitet är tillgänglig för att tunnla den här anslutningen.</value>
+  </data>
+  <data name="SshTunnelDatabaseUsernameRequired" xml:space="preserve">
+    <value>SSH-profilen kräver ett uttryckligt användarnamn för att tunnla en databas.</value>
+  </data>
+  <data name="SshTunnelHostKeyStoreInvalid" xml:space="preserve">
+    <value>Lagringen för betrodda SSH-värdnycklar är otillgänglig eller felaktig.</value>
+  </data>
+  <data name="SshTunnelLabel" xml:space="preserve">
+    <value>SSH-tunnel</value>
+  </data>
+  <data name="SshTunnelNoResponse" xml:space="preserve">
+    <value>Servern svarade inte. Kontrollera att värden går att nå och försök igen.</value>
+  </data>
+  <data name="SshTunnelOpenFailed" xml:space="preserve">
+    <value>{target, select, browser {Asura kunde inte öppna webbläsarrutten via ”{connection}”.} other {Asura kunde inte öppna SSH-tunneln via ”{connection}”.}}</value>
+  </data>
+  <data name="SshTunnelPickerName" xml:space="preserve">
+    <value>Anslutning för SSH-tunnel</value>
+  </data>
+  <data name="SshTunnelRetry" xml:space="preserve">
+    <value>Försök igen. Om det fortsätter att misslyckas, testa anslutningen i Inställningar.</value>
+  </data>
+  <data name="StartupCommandLabel" xml:space="preserve">
+    <value>Startkommando</value>
+  </data>
+  <data name="StartupCommandPlaceholder" xml:space="preserve">
+    <value>Valfritt kommando som körs i skalet</value>
+  </data>
+  <data name="StartupCommandSingleLine" xml:space="preserve">
+    <value>Startkommandot måste vara på en rad. Ta bort radbrytningar och tabbar från det.</value>
+  </data>
+  <data name="StorePasswordInSecretStore" xml:space="preserve">
+    <value>Lagra lösenordet i {store}</value>
+  </data>
+  <data name="StoredPasswordNotUpdatedDetail" xml:space="preserve">
+    <value>Asura kunde inte uppdatera lösenordet för ”{name}”. Rutten kan ha ändrats medan det här fönstret var öppet, eller så kan {store} vara låst.</value>
+  </data>
+  <data name="StoredPasswordNotUpdatedHeading" xml:space="preserve">
+    <value>Lagrat lösenord uppdaterades inte</value>
+  </data>
+  <data name="StoredPasswordNotUpdatedNotice" xml:space="preserve">
+    <value>Rutten förblir ansluten. Du kan ersätta det lagrade lösenordet i Inställningar › Nätverk.</value>
+  </data>
+  <data name="StoredPasswordNote" xml:space="preserve">
+    <value>Ett lösenord är lagrat för den här anslutningen. Lämnar du fältet tomt behålls det; lagrar du ett nytt ersätts det.</value>
+  </data>
+  <data name="StoredPasswordRejected" xml:space="preserve">
+    <value>Det lagrade lösenordet avvisades. Ange ett ersättningslösenord för att försöka igen. När det fungerar kan du välja om du vill uppdatera det lagrade lösenordet.</value>
+  </data>
+  <data name="StoredTunnelPasswordNote" xml:space="preserve">
+    <value>Ett tunnellösenord är lagrat för den här anslutningen. Lämnar du fältet tomt behålls det; lagrar du ett nytt ersätts det.</value>
+  </data>
+  <data name="TailscaleAuthKeyHint" xml:space="preserve">
+    <value>Valfritt. Utan en lagrad nyckel loggar du in via din standardwebbläsare när du ansluter.</value>
+  </data>
+  <data name="TailscaleAuthKeyLabel" xml:space="preserve">
+    <value>Autentiseringsnyckel</value>
+  </data>
+  <data name="TailscaleControlServerFieldName" xml:space="preserve">
+    <value>Tailscale-kontrollserver</value>
+  </data>
+  <data name="TailscaleControlServerHint" xml:space="preserve">
+    <value>Valfri HTTPS-URL för Headscale eller en annan kontrollserver.</value>
+  </data>
+  <data name="TailscaleControlServerLabel" xml:space="preserve">
+    <value>Kontrollserver</value>
+  </data>
+  <data name="TailscaleExitNodeFieldName" xml:space="preserve">
+    <value>Tailscale exit-nod</value>
+  </data>
+  <data name="TailscaleExitNodeLabel" xml:space="preserve">
+    <value>Exit-nod</value>
+  </data>
+  <data name="TailscaleExitNodePlaceholder" xml:space="preserve">
+    <value>exit-nod-namn</value>
+  </data>
+  <data name="TestButton" xml:space="preserve">
+    <value>Testa</value>
+  </data>
+  <data name="TestFailureDetailsName" xml:space="preserve">
+    <value>Detaljer om testfel</value>
+  </data>
+  <data name="TestPassedStatus" xml:space="preserve">
+    <value>Testet godkändes</value>
+  </data>
+  <data name="TestRouteButton" xml:space="preserve">
+    <value>Testa rutt</value>
+  </data>
+  <data name="TestRouteButtonName" xml:space="preserve">
+    <value>Testa rutten</value>
+  </data>
+  <data name="TestingConnectionStatus" xml:space="preserve">
+    <value>Testar anslutning</value>
+  </data>
+  <data name="TestingEllipsis" xml:space="preserve">
+    <value>Testar…</value>
+  </data>
+  <data name="TestingRouteStatus" xml:space="preserve">
+    <value>Testar rutt</value>
+  </data>
+  <data name="TrustHostKeyButton" xml:space="preserve">
+    <value>Lita på värdnyckel…</value>
+  </data>
+  <data name="TrustHostKeyConfirm" xml:space="preserve">
+    <value>Lita på värdnyckel</value>
+  </data>
+  <data name="TrustHostKeyDialogTitle" xml:space="preserve">
+    <value>Lita på den här SSH-värdnyckeln?</value>
+  </data>
+  <data name="TunnelAuthenticationChoicePassword" xml:space="preserve">
+    <value>Lösenord</value>
+  </data>
+  <data name="TunnelAuthenticationChoiceSshAgent" xml:space="preserve">
+    <value>SSH-agent</value>
+  </data>
+  <data name="TunnelAuthenticationPickerName" xml:space="preserve">
+    <value>Tunnelautentisering</value>
+  </data>
+  <data name="TunnelHostFieldName" xml:space="preserve">
+    <value>Tunnelvärd</value>
+  </data>
+  <data name="TunnelPasswordFieldName" xml:space="preserve">
+    <value>Tunnellösenord</value>
+  </data>
+  <data name="TunnelPortFieldName" xml:space="preserve">
+    <value>Tunnelport</value>
+  </data>
+  <data name="TunnelUsernameFieldName" xml:space="preserve">
+    <value>Tunnelanvändarnamn</value>
+  </data>
+  <data name="TurnOffWorkspaceRouteName" xml:space="preserve">
+    <value>Stäng av arbetsytans rutt</value>
+  </data>
+  <data name="UnsupportedUrlParameterUnnamed" xml:space="preserve">
+    <value>Den här versionens {engine}-drivrutin kan inte använda en parameter i URL:en. Skriv i stället anslutningen som nyckelord=värde-par.</value>
+  </data>
+  <data name="UnsupportedUrlParameters" xml:space="preserve">
+    <value>Den här versionens {engine}-drivrutin förstår inte {names}. Ta bort {count, plural, one {den} other {dem}} från URL:en, eller skriv i stället anslutningen som nyckelord=värde-par.</value>
+  </data>
+  <data name="UpdatePasswordButton" xml:space="preserve">
+    <value>Uppdatera lösenord</value>
+  </data>
+  <data name="UpdateStoredPasswordDetail" xml:space="preserve">
+    <value>Ersättningslösenordet fungerade.</value>
+  </data>
+  <data name="UpdateStoredPasswordHeading" xml:space="preserve">
+    <value>Uppdatera det lagrade lösenordet för ”{name}”?</value>
+  </data>
+  <data name="UpdateStoredPasswordNotice" xml:space="preserve">
+    <value>Det lagrade lösenordet förblir annars oförändrat, och den här rutten använder ersättningslösenordet tills den kopplas från.</value>
+  </data>
+  <data name="UseConnectionName" xml:space="preserve">
+    <value>Använd anslutningen {name}</value>
+  </data>
+  <data name="UseFolderButton" xml:space="preserve">
+    <value>Använd mapp</value>
+  </data>
+  <data name="UseRouteName" xml:space="preserve">
+    <value>Använd rutten {name}</value>
+  </data>
+  <data name="UsernameOptionalLabel" xml:space="preserve">
+    <value>Användarnamn (valfritt)</value>
+  </data>
+  <data name="ValidatingProfileDetail" xml:space="preserve">
+    <value>Validerar profil…</value>
+  </data>
+  <data name="VerificationAllChecksPassed" xml:space="preserve">
+    <value>Alla slutförda kontroller godkändes.</value>
+  </data>
+  <data name="VerificationConfigurationValid" xml:space="preserve">
+    <value>Anslutningskonfigurationen är giltig.</value>
+  </data>
+  <data name="VerificationConfigurationValidatedTerminal" xml:space="preserve">
+    <value>Referenser till körtidsmiljö och inloggningsuppgifter är giltiga. Den lagrade inloggningsuppgiften hämtas först när en terminal startar.</value>
+  </data>
+  <data name="VerificationContainerReachable" xml:space="preserve">
+    <value>Docker-containern går att nå.</value>
+  </data>
+  <data name="VerificationDistributionReachable" xml:space="preserve">
+    <value>WSL-distributionen går att nå.</value>
+  </data>
+  <data name="VerificationEndpointAuthenticated" xml:space="preserve">
+    <value>SSH-slutpunkten godkände autentiseringen.</value>
+  </data>
+  <data name="VerificationRuntimeAvailable" xml:space="preserve">
+    <value>Den nödvändiga lokala körtidsmiljön är tillgänglig.</value>
+  </data>
+  <data name="WebDavBaseUriLabel" xml:space="preserve">
+    <value>Bas-URI</value>
+  </data>
+  <data name="WebDavUsernamePlaceholder" xml:space="preserve">
+    <value>Tomt när autentisering inte krävs</value>
+  </data>
+  <data name="WireGuardConfigurationCredentialLabel" xml:space="preserve">
+    <value>Inloggningsuppgift för WireGuard-konfiguration</value>
+  </data>
+  <data name="WireGuardConfigurationReferenceRequired" xml:space="preserve">
+    <value>Ange referensen till inloggningsuppgiften för WireGuard-konfigurationen.</value>
+  </data>
+  <data name="WorkingDirectoryLabel" xml:space="preserve">
+    <value>Arbetskatalog</value>
+  </data>
+  <data name="WorkspaceNetworkStatusName" xml:space="preserve">
+    <value>Nätverksstatus för arbetsyta: {status}</value>
+  </data>
+  <data name="WslDistributionLabel" xml:space="preserve">
+    <value>Distribution</value>
+  </data>
+  <data name="WslDistributionRequired" xml:space="preserve">
+    <value>WSL-distribution krävs.</value>
+  </data>
+</root>

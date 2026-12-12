@@ -1,0 +1,3075 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="AccentAmber" xml:space="preserve">
+    <value>Янтарный</value>
+  </data>
+  <data name="AccentBlue" xml:space="preserve">
+    <value>Синий</value>
+  </data>
+  <data name="AccentBronze" xml:space="preserve">
+    <value>Бронзовый</value>
+  </data>
+  <data name="AccentGreen" xml:space="preserve">
+    <value>Зелёный</value>
+  </data>
+  <data name="AccentRose" xml:space="preserve">
+    <value>Розовый</value>
+  </data>
+  <data name="AccentSlate" xml:space="preserve">
+    <value>Сланцевый</value>
+  </data>
+  <data name="AccentTeal" xml:space="preserve">
+    <value>Бирюзовый</value>
+  </data>
+  <data name="AccentViolet" xml:space="preserve">
+    <value>Фиолетовый</value>
+  </data>
+  <data name="AddPanelAbove" xml:space="preserve">
+    <value>Выше</value>
+  </data>
+  <data name="AddPanelBelow" xml:space="preserve">
+    <value>Ниже</value>
+  </data>
+  <data name="AddPanelConnections" xml:space="preserve">
+    <value>Подключения</value>
+  </data>
+  <data name="AddPanelLauncher" xml:space="preserve">
+    <value>Лаунчер</value>
+  </data>
+  <data name="AddPanelNeedsTabBrowser" xml:space="preserve">
+    <value>Откройте рабочую область или подключение перед добавлением панели «Браузер».</value>
+  </data>
+  <data name="AddPanelNeedsTabDatabase" xml:space="preserve">
+    <value>Откройте рабочую область или подключение перед добавлением панели «База данных».</value>
+  </data>
+  <data name="AddPanelNeedsTabFiles" xml:space="preserve">
+    <value>Откройте рабочую область или подключение перед добавлением панели «Файлы».</value>
+  </data>
+  <data name="AddPanelNeedsWorkspaceDocker" xml:space="preserve">
+    <value>Откройте рабочую область перед добавлением панели Docker.</value>
+  </data>
+  <data name="AddPanelNeedsWorkspaceGit" xml:space="preserve">
+    <value>Откройте рабочую область перед добавлением панели Git.</value>
+  </data>
+  <data name="AddPanelToTheLeft" xml:space="preserve">
+    <value>Слева</value>
+  </data>
+  <data name="AddPanelToTheRight" xml:space="preserve">
+    <value>Справа</value>
+  </data>
+  <data name="AddTabCopyScreen" xml:space="preserve">
+    <value>Скопировать в эту рабочую область</value>
+  </data>
+  <data name="AddTabCopyScreenAccessibleName" xml:space="preserve">
+    <value>Скопировать экран в эту рабочую область вместо привязки</value>
+  </data>
+  <data name="AddTabCopyScreenNote" xml:space="preserve">
+    <value>При привязке экран остаётся общим, и дальнейшие изменения применяются и здесь. При копировании у этой рабочей области остаётся своя копия.</value>
+  </data>
+  <data name="AddTabFilter" xml:space="preserve">
+    <value>Фильтр подключений и экранов</value>
+  </data>
+  <data name="AddTabListName" xml:space="preserve">
+    <value>Подключения и экраны</value>
+  </data>
+  <data name="AddTabNewScreenName" xml:space="preserve">
+    <value>Новый экран</value>
+  </data>
+  <data name="AddTabNewScreenRow" xml:space="preserve">
+    <value>Новый экран для этой рабочей области</value>
+  </data>
+  <data name="AddTabNewScreenRowDetail" xml:space="preserve">
+    <value>Выберите макет, а затем — подключение для каждой панели</value>
+  </data>
+  <data name="AddTabOwnScreenNote" xml:space="preserve">
+    <value>Этот экран принадлежит этой рабочей области. Нигде больше он не открывается, и его редактирование ни на что больше не влияет.</value>
+  </data>
+  <data name="AddTabScreenBadge" xml:space="preserve">
+    <value>Экран</value>
+  </data>
+  <data name="AddTabScreenLayoutAccessibleName" xml:space="preserve">
+    <value>Макет для нового экрана</value>
+  </data>
+  <data name="AddTabScreenNameAccessibleName" xml:space="preserve">
+    <value>Название нового экрана</value>
+  </data>
+  <data name="AddTabSubtitle" xml:space="preserve">
+    <value>Вкладка открывает одно подключение или один экран.</value>
+  </data>
+  <data name="AddTabTitle" xml:space="preserve">
+    <value>Добавить вкладку</value>
+  </data>
+  <data name="AiModeCustomSummary" xml:space="preserve">
+    <value>У этой рабочей области собственные провайдер, модель, инструкции и разрешения для инструментов.</value>
+  </data>
+  <data name="AutoSaveNotReady" xml:space="preserve">
+    <value>Макет рабочей области ещё не готов к сохранению. Дождитесь завершения открытия панелей и попробуйте ещё раз.</value>
+  </data>
+  <data name="AutoSaveSecretStoreLocked" xml:space="preserve">
+    <value>Макет рабочей области не был сохранён, так как не удалось защитить подключение к базе данных. Разблокируйте {store} или восстановите подключение, затем попробуйте ещё раз. Предыдущая рабочая область не изменилась.</value>
+  </data>
+  <data name="BrowserProfileDescription" xml:space="preserve">
+    <value>Делитесь cookie и данными сайтов с другими рабочими областями в течение этого сеанса приложения или изолируйте эту рабочую область.</value>
+  </data>
+  <data name="BrowserProfileDescriptionDefaultIsolated" xml:space="preserve">
+    <value>Делитесь cookie и данными сайтов с другими рабочими областями в течение этого сеанса приложения или изолируйте эту рабочую область. По умолчанию в приложении каждая рабочая область изолируется.</value>
+  </data>
+  <data name="BrowserProfileDescriptionDefaultShared" xml:space="preserve">
+    <value>Делитесь cookie и данными сайтов с другими рабочими областями в течение этого сеанса приложения или изолируйте эту рабочую область. По умолчанию в приложении используется один общий профиль.</value>
+  </data>
+  <data name="BrowserProfileIsolatedOption" xml:space="preserve">
+    <value>Изолировать эту рабочую область</value>
+  </data>
+  <data name="BrowserProfileSharedOption" xml:space="preserve">
+    <value>Использовать общий профиль</value>
+  </data>
+  <data name="CannotSaveLayoutYet" xml:space="preserve">
+    <value>Asura пока не может сохранить макет. {problems}</value>
+  </data>
+  <data name="CannotSaveYet" xml:space="preserve">
+    <value>Asura пока не может сохранить рабочую область. {problems}</value>
+  </data>
+  <data name="CatalogDefaultWorkspaceUndeletable" xml:space="preserve">
+    <value>Рабочая область «{name}» существует всегда и не может быть удалена.</value>
+  </data>
+  <data name="CatalogLayoutMissing" xml:space="preserve">
+    <value>Выбранный макет больше не существует.</value>
+  </data>
+  <data name="CatalogPanelConnectionMissing" xml:space="preserve">
+    <value>Панель использует подключение, которого больше не существует. Выберите для неё другое подключение.</value>
+  </data>
+  <data name="CatalogScreenWouldBreak" xml:space="preserve">
+    <value>Это изменение сломает сохранённый экран «{screen}». Сначала измените экран, а затем снова сохраните макет.</value>
+  </data>
+  <data name="CatalogWorkspaceDependencyMissing" xml:space="preserve">
+    <value>{kind, select, connection {Рабочая область использует подключение, которого больше не существует. Выберите другое подключение или удалите его из рабочей области.} screen {Рабочая область использует сохранённый экран, которого больше не существует. Выберите другой сохранённый экран или удалите его из рабочей области.} layout {Рабочая область использует макет, которого больше не существует. Выберите другой макет или удалите его из рабочей области.} fileProvider {Рабочая область использует файловый провайдер, которого больше не существует. Выберите другой файловый провайдер или удалите его из рабочей области.} other {Рабочая область использует элемент, которого больше не существует. Удалите его из рабочей области.}}</value>
+  </data>
+  <data name="CatalogWorkspaceGoneNothingAdded" xml:space="preserve">
+    <value>Эта рабочая область больше не существует, поэтому в неё ничего нельзя добавить.</value>
+  </data>
+  <data name="CatalogWorkspaceOrderChanged" xml:space="preserve">
+    <value>Список рабочих областей изменился. Попробуйте перетащить рабочую область ещё раз.</value>
+  </data>
+  <data name="CatchUpFailed" xml:space="preserve">
+    <value>Asura не удалось синхронизироваться с изменениями рабочей области. Закройте окно и откройте его снова.</value>
+  </data>
+  <data name="ChooseWorkspaceBeforeSaving" xml:space="preserve">
+    <value>Выберите рабочую область для редактирования перед сохранением.</value>
+  </data>
+  <data name="CloseBeforeIsolationChange" xml:space="preserve">
+    <value>Закройте эту рабочую область, прежде чем изменять изоляцию или монтирование с хоста.</value>
+  </data>
+  <data name="CloseBeforeIsolationChangeDetail" xml:space="preserve">
+    <value>Закройте эту рабочую область, прежде чем изменять изоляцию или монтирование с хоста. Уже запущенные процессы нельзя перенести в новые настройки изоляции.</value>
+  </data>
+  <data name="CommandClearScreen" xml:space="preserve">
+    <value>Очистить экран</value>
+  </data>
+  <data name="CommandDeleteNextWord" xml:space="preserve">
+    <value>Удалить следующее слово</value>
+  </data>
+  <data name="CommandDeletePreviousWord" xml:space="preserve">
+    <value>Удалить предыдущее слово</value>
+  </data>
+  <data name="CommandFocusPanel" xml:space="preserve">
+    <value>Перейти к панели</value>
+  </data>
+  <data name="CommandGoToTabAt" xml:space="preserve">
+    <value>Перейти к вкладке {position}</value>
+  </data>
+  <data name="CommandGoToTabByPosition" xml:space="preserve">
+    <value>Перейти к вкладке по номеру</value>
+  </data>
+  <data name="CommandGoToWorkspaceByPosition" xml:space="preserve">
+    <value>Перейти к рабочей области по номеру</value>
+  </data>
+  <data name="CommandMovePanelToOpenWorkspace" xml:space="preserve">
+    <value>Переместить панель в открытую рабочую область</value>
+  </data>
+  <data name="CommandMovePanelToWorkspaceAt" xml:space="preserve">
+    <value>Переместить панель в рабочую область {position}</value>
+  </data>
+  <data name="CommandMoveTabToOpenWorkspace" xml:space="preserve">
+    <value>Переместить вкладку в открытую рабочую область</value>
+  </data>
+  <data name="CommandMoveTabToWorkspaceAt" xml:space="preserve">
+    <value>Переместить вкладку в рабочую область {position}</value>
+  </data>
+  <data name="CommandMoveToLineEnd" xml:space="preserve">
+    <value>Перейти в конец строки</value>
+  </data>
+  <data name="CommandMoveToLineStart" xml:space="preserve">
+    <value>Перейти в начало строки</value>
+  </data>
+  <data name="CommandMoveWordLeft" xml:space="preserve">
+    <value>Переместить на слово влево</value>
+  </data>
+  <data name="CommandMoveWordRight" xml:space="preserve">
+    <value>Переместить на слово вправо</value>
+  </data>
+  <data name="CommandSelectVisibleTerminalContent" xml:space="preserve">
+    <value>Выделить видимое содержимое терминала</value>
+  </data>
+  <data name="CommandSendEndOfFile" xml:space="preserve">
+    <value>Отправить конец файла</value>
+  </data>
+  <data name="CommandSendInterrupt" xml:space="preserve">
+    <value>Отправить прерывание</value>
+  </data>
+  <data name="CommandSendLiteralPrefix" xml:space="preserve">
+    <value>Отправить буквальный префикс</value>
+  </data>
+  <data name="CommandSplitPanel" xml:space="preserve">
+    <value>Разделить панель</value>
+  </data>
+  <data name="ConnectionGone" xml:space="preserve">
+    <value>Это подключение больше недоступно. Выберите другое подключение.</value>
+  </data>
+  <data name="DefaultRouteDirect" xml:space="preserve">
+    <value>Напрямую. Трафик рабочей области использует собственную сеть этого компьютера.</value>
+  </data>
+  <data name="DefaultRouteGone" xml:space="preserve">
+    <value>Маршрут по умолчанию больше недоступен.</value>
+  </data>
+  <data name="DefaultRouteWithKillSwitch" xml:space="preserve">
+    <value>{name}, с включённым kill switch.</value>
+  </data>
+  <data name="DefaultWorkspaceDescription" xml:space="preserve">
+    <value>Рабочая область Asura.</value>
+  </data>
+  <data name="DefaultWorkspaceName" xml:space="preserve">
+    <value>Рабочая область</value>
+  </data>
+  <data name="DeliveryFailureRetryWhileLive" xml:space="preserve">
+    <value>Повторять, пока терминал активен</value>
+  </data>
+  <data name="DeliveryFailureStopAfterFirst" xml:space="preserve">
+    <value>Остановить после первого сбоя доставки</value>
+  </data>
+  <data name="DesignerAddPanel" xml:space="preserve">
+    <value>Добавить панель</value>
+  </data>
+  <data name="DesignerAddPanelAccessibleName" xml:space="preserve">
+    <value>Добавить панель</value>
+  </data>
+  <data name="DesignerCanvasName" xml:space="preserve">
+    <value>Редактируемый холст макета</value>
+  </data>
+  <data name="DesignerGridHint" xml:space="preserve">
+    <value>Разделяйте через заголовок панели · перетаскивайте разделитель для изменения размера · перетащите панель на другую, чтобы поменять их местами</value>
+  </data>
+  <data name="DesignerLayoutName" xml:space="preserve">
+    <value>Название макета</value>
+  </data>
+  <data name="DesignerLayoutNameWatermark" xml:space="preserve">
+    <value>Мой макет</value>
+  </data>
+  <data name="DesignerNeedsOnePanel" xml:space="preserve">
+    <value>Макет должен содержать хотя бы одну панель.</value>
+  </data>
+  <data name="DesignerNothingToSplit" xml:space="preserve">
+    <value>В макете нет панели для разделения.</value>
+  </data>
+  <data name="DesignerPanelGone" xml:space="preserve">
+    <value>Этой панели больше нет в макете.</value>
+  </data>
+  <data name="DesignerPanelLabel" xml:space="preserve">
+    <value>Панель {order}</value>
+  </data>
+  <data name="DesignerPanelTitle" xml:space="preserve">
+    <value>Панель</value>
+  </data>
+  <data name="DesignerPanelsNote" xml:space="preserve">
+    <value>Панели макета создаются пустыми. Выберите, что будет открываться в каждой из них, когда используете макет в экране.</value>
+  </data>
+  <data name="DesignerRemovePanelAccessibleName" xml:space="preserve">
+    <value>Удалить {panel}</value>
+  </data>
+  <data name="DesignerResetLayout" xml:space="preserve">
+    <value>Сбросить макет</value>
+  </data>
+  <data name="DesignerResetLayoutTooltip" xml:space="preserve">
+    <value>Восстановить сохранённый макет</value>
+  </data>
+  <data name="DesignerSavedLayoutsHeading" xml:space="preserve">
+    <value>Сохранённые макеты</value>
+  </data>
+  <data name="DesignerSelectPanelFirst" xml:space="preserve">
+    <value>Сначала выберите панель.</value>
+  </data>
+  <data name="DesignerSplitLeftRight" xml:space="preserve">
+    <value>Разделить слева/справа</value>
+  </data>
+  <data name="DesignerSplitLeftRightAccessibleName" xml:space="preserve">
+    <value>Разделить {panel} слева и справа</value>
+  </data>
+  <data name="DesignerSplitTopBottom" xml:space="preserve">
+    <value>Разделить сверху/снизу</value>
+  </data>
+  <data name="DesignerSplitTopBottomAccessibleName" xml:space="preserve">
+    <value>Разделить {panel} сверху и снизу</value>
+  </data>
+  <data name="DesignerTitle" xml:space="preserve">
+    <value>Конструктор макетов</value>
+  </data>
+  <data name="DirtyStatusNew" xml:space="preserve">
+    <value>Несохранённая новая рабочая область</value>
+  </data>
+  <data name="DirtyStatusNewLayout" xml:space="preserve">
+    <value>Несохранённый новый макет</value>
+  </data>
+  <data name="DirtyStatusNewScreen" xml:space="preserve">
+    <value>Несохранённый новый экран</value>
+  </data>
+  <data name="DirtyStatusSaving" xml:space="preserve">
+    <value>Сохранение</value>
+  </data>
+  <data name="DirtyStatusUnsaved" xml:space="preserve">
+    <value>Несохранённые изменения</value>
+  </data>
+  <data name="DockEmptyPanelTitle" xml:space="preserve">
+    <value>Пустая панель</value>
+  </data>
+  <data name="DockRootTitle" xml:space="preserve">
+    <value>Рабочая область Asura</value>
+  </data>
+  <data name="DockerGuideOpenFailed" xml:space="preserve">
+    <value>Не удалось открыть руководство по установке Docker.</value>
+  </data>
+  <data name="DuplicateName" xml:space="preserve">
+    <value>{name} (копия)</value>
+  </data>
+  <data name="DuplicateScreenName" xml:space="preserve">
+    <value>Сохранённый экран (копия)</value>
+  </data>
+  <data name="EditorAddBrowser" xml:space="preserve">
+    <value>Добавить «Браузер»</value>
+  </data>
+  <data name="EditorAddConnectionAccessibleName" xml:space="preserve">
+    <value>Добавить подключение в эту рабочую область</value>
+  </data>
+  <data name="EditorAddConnectionTooltip" xml:space="preserve">
+    <value>Добавить подключение…</value>
+  </data>
+  <data name="EditorAddDatabase" xml:space="preserve">
+    <value>Добавить «Базу данных»</value>
+  </data>
+  <data name="EditorAddDocker" xml:space="preserve">
+    <value>Добавить Docker</value>
+  </data>
+  <data name="EditorAddFiles" xml:space="preserve">
+    <value>Добавить «Файлы»</value>
+  </data>
+  <data name="EditorAddFolderAccessibleName" xml:space="preserve">
+    <value>Добавить общую папку</value>
+  </data>
+  <data name="EditorAddFolderButton" xml:space="preserve">
+    <value>Добавить папку</value>
+  </data>
+  <data name="EditorAddGit" xml:space="preserve">
+    <value>Добавить Git</value>
+  </data>
+  <data name="EditorAddKubernetes" xml:space="preserve">
+    <value>Добавить Kubernetes</value>
+  </data>
+  <data name="EditorAddProcesses" xml:space="preserve">
+    <value>Добавить «Процессы»</value>
+  </data>
+  <data name="EditorAddRouteAccessibleName" xml:space="preserve">
+    <value>Добавить маршрут только для этой рабочей области</value>
+  </data>
+  <data name="EditorAddRouteButton" xml:space="preserve">
+    <value>Добавить маршрут в эту рабочую область…</value>
+  </data>
+  <data name="EditorAddStatistics" xml:space="preserve">
+    <value>Добавить «Статистику»</value>
+  </data>
+  <data name="EditorAddTabAccessibleName" xml:space="preserve">
+    <value>Добавить вкладку в эту рабочую область</value>
+  </data>
+  <data name="EditorAddTabButton" xml:space="preserve">
+    <value>Добавить вкладку…</value>
+  </data>
+  <data name="EditorAddTabHint" xml:space="preserve">
+    <value>Сохранённое подключение или экран либо экран, принадлежащий только этой рабочей области.</value>
+  </data>
+  <data name="EditorAddTerminal" xml:space="preserve">
+    <value>Добавить «Терминал»</value>
+  </data>
+  <data name="EditorAgentInEnvironmentDescription" xml:space="preserve">
+    <value>Когда этот параметр включён, обращение к провайдеру идёт через маршрут этой рабочей области, и провайдеры, доступные только на этом компьютере, выбрать нельзя. Когда выключен — используется сеть этого компьютера.</value>
+  </data>
+  <data name="EditorAgentInEnvironmentLabel" xml:space="preserve">
+    <value>Запускать ИИ-агента в окружении рабочей области</value>
+  </data>
+  <data name="EditorAiDescription" xml:space="preserve">
+    <value>Провайдер, модель, инструкции и разрешения для инструментов, которые агент использует в этой рабочей области.</value>
+  </data>
+  <data name="EditorAiIncomplete" xml:space="preserve">
+    <value>Выберите доступного и включённого ИИ-провайдера и введите название модели.</value>
+  </data>
+  <data name="EditorAiIncompleteAccessibleName" xml:space="preserve">
+    <value>Выберите доступного и включённого ИИ-провайдера и введите название модели</value>
+  </data>
+  <data name="EditorAiSettingsLabel" xml:space="preserve">
+    <value>Настройки ИИ</value>
+  </data>
+  <data name="EditorAiTab" xml:space="preserve">
+    <value>ИИ</value>
+  </data>
+  <data name="EditorAppearanceDescription" xml:space="preserve">
+    <value>Как эта рабочая область отображается — на вкладке, на боковой панели и в лаунчере.</value>
+  </data>
+  <data name="EditorAppearanceHeading" xml:space="preserve">
+    <value>Внешний вид</value>
+  </data>
+  <data name="EditorAutosaveAccessibleName" xml:space="preserve">
+    <value>Автосохранение изменений рабочей области</value>
+  </data>
+  <data name="EditorAutosaveDescription" xml:space="preserve">
+    <value>Сохранять изменения вкладок и панелей в эту рабочую область во время работы.</value>
+  </data>
+  <data name="EditorAutosaveLabel" xml:space="preserve">
+    <value>Автосохранение</value>
+  </data>
+  <data name="EditorBrowserProfileAccessibleName" xml:space="preserve">
+    <value>Профиль браузера рабочей области</value>
+  </data>
+  <data name="EditorBrowserProfileLabel" xml:space="preserve">
+    <value>Профиль браузера</value>
+  </data>
+  <data name="EditorChangeDefaultAiAccessibleName" xml:space="preserve">
+    <value>Изменить значение по умолчанию в настройках ИИ</value>
+  </data>
+  <data name="EditorChangeDefaultButton" xml:space="preserve">
+    <value>Изменить по умолчанию…</value>
+  </data>
+  <data name="EditorChangeDefaultRouteAccessibleName" xml:space="preserve">
+    <value>Изменить маршрут по умолчанию в настройках сети</value>
+  </data>
+  <data name="EditorChangedBeforeSave" xml:space="preserve">
+    <value>Редактор рабочей области изменился до начала сохранения.</value>
+  </data>
+  <data name="EditorChooseHostFolder" xml:space="preserve">
+    <value>Выбрать папку на хосте</value>
+  </data>
+  <data name="EditorColorDescription" xml:space="preserve">
+    <value>Цветовая метка этой рабочей области, отображаемая везде, где она появляется.</value>
+  </data>
+  <data name="EditorColorLabel" xml:space="preserve">
+    <value>Цвет</value>
+  </data>
+  <data name="EditorCompactionModelAccessibleName" xml:space="preserve">
+    <value>Модель сжатия переписки в рабочей области</value>
+  </data>
+  <data name="EditorCompactionModelLabel" xml:space="preserve">
+    <value>Модель сжатия</value>
+  </data>
+  <data name="EditorConnectionsTab" xml:space="preserve">
+    <value>Подключения</value>
+  </data>
+  <data name="EditorCredentialsDescription" xml:space="preserve">
+    <value>Хранятся в {store} для собственных подключений и маршрутов этой рабочей области.</value>
+  </data>
+  <data name="EditorCredentialsHeading" xml:space="preserve">
+    <value>Учётные данные</value>
+  </data>
+  <data name="EditorDefaultProviderLabel" xml:space="preserve">
+    <value>Провайдер и модель по умолчанию</value>
+  </data>
+  <data name="EditorDefaultRouteLabel" xml:space="preserve">
+    <value>Маршрут по умолчанию</value>
+  </data>
+  <data name="EditorDeleteConnectionAccessibleName" xml:space="preserve">
+    <value>Удалить выбранное подключение</value>
+  </data>
+  <data name="EditorDeleteConnectionTooltip" xml:space="preserve">
+    <value>Удалить подключение</value>
+  </data>
+  <data name="EditorDeleteCredentialAccessibleName" xml:space="preserve">
+    <value>Удалить выбранные учётные данные</value>
+  </data>
+  <data name="EditorDeleteCredentialTooltip" xml:space="preserve">
+    <value>Удалить учётные данные…</value>
+  </data>
+  <data name="EditorDeleteEllipsis" xml:space="preserve">
+    <value>Удалить…</value>
+  </data>
+  <data name="EditorDeliveryFailureAccessibleName" xml:space="preserve">
+    <value>При сбое доставки для панели «{kind}»</value>
+  </data>
+  <data name="EditorDeliveryFailureHint" xml:space="preserve">
+    <value>Что происходит, когда стартовую команду не удаётся доставить в запущенный терминал или её доставка не подтверждена. Собственный код завершения команды не учитывается.</value>
+  </data>
+  <data name="EditorDeliveryFailureLabel" xml:space="preserve">
+    <value>При сбое доставки</value>
+  </data>
+  <data name="EditorDescriptionAccessibleName" xml:space="preserve">
+    <value>Описание рабочей области</value>
+  </data>
+  <data name="EditorDescriptionDescription" xml:space="preserve">
+    <value>Назначение этой рабочей области. Отображается в лаунчере и в настройках.</value>
+  </data>
+  <data name="EditorDescriptionWatermark" xml:space="preserve">
+    <value>Мониторинг релизов продакшн-API</value>
+  </data>
+  <data name="EditorDragToReorderTooltip" xml:space="preserve">
+    <value>Перетащите для изменения порядка</value>
+  </data>
+  <data name="EditorEditRouteAccessibleName" xml:space="preserve">
+    <value>Редактировать маршрут {name}</value>
+  </data>
+  <data name="EditorEntryConnectionAccessibleName" xml:space="preserve">
+    <value>Подключение для вкладки рабочей области</value>
+  </data>
+  <data name="EditorEntryConnectionHint" xml:space="preserve">
+    <value>Выберите любое доступное подключение, чтобы исправить отсутствующую ссылку.</value>
+  </data>
+  <data name="EditorFileProviderLabel" xml:space="preserve">
+    <value>Файловый провайдер</value>
+  </data>
+  <data name="EditorGeneralTab" xml:space="preserve">
+    <value>Общие</value>
+  </data>
+  <data name="EditorGuestPathAccessibleName" xml:space="preserve">
+    <value>Путь внутри окружения</value>
+  </data>
+  <data name="EditorGuestPathWatermark" xml:space="preserve">
+    <value>Путь внутри окружения, например /workspace</value>
+  </data>
+  <data name="EditorHostFolderAccessibleName" xml:space="preserve">
+    <value>Папка на хосте</value>
+  </data>
+  <data name="EditorHostFolderWatermark" xml:space="preserve">
+    <value>Папка на этом компьютере, например /Users/me/projects</value>
+  </data>
+  <data name="EditorIconDescription" xml:space="preserve">
+    <value>Поиск работает по всему набору; в быстром списке собрано то, в честь чего обычно называют рабочие области.</value>
+  </data>
+  <data name="EditorIconLabel" xml:space="preserve">
+    <value>Значок</value>
+  </data>
+  <data name="EditorInstructionsAccessibleName" xml:space="preserve">
+    <value>Системный промпт агента рабочей области</value>
+  </data>
+  <data name="EditorInstructionsDescription" xml:space="preserve">
+    <value>Добавляются для каждой вкладки в этой рабочей области, если у сохранённого экрана нет собственных инструкций.</value>
+  </data>
+  <data name="EditorInstructionsLabel" xml:space="preserve">
+    <value>Инструкции</value>
+  </data>
+  <data name="EditorInstructionsWatermark" xml:space="preserve">
+    <value>Оставьте пустым, чтобы использовать инструкции приложения.</value>
+  </data>
+  <data name="EditorIsolateDescription" xml:space="preserve">
+    <value>Эта рабочая область запускается в собственном Linux-окружении, которое сохраняет установленные пакеты. Её панели, подключения и терминалы работают там и выходят в сеть оттуда.</value>
+  </data>
+  <data name="EditorIsolateLabel" xml:space="preserve">
+    <value>Изолировать рабочую область</value>
+  </data>
+  <data name="EditorIsolationDescription" xml:space="preserve">
+    <value>Изоляция запускает эту рабочую область в её собственном постоянном окружении, отдельно от хоста и других рабочих областей.</value>
+  </data>
+  <data name="EditorIsolationHeading" xml:space="preserve">
+    <value>Изоляция</value>
+  </data>
+  <data name="EditorKillSwitchAccessibleName" xml:space="preserve">
+    <value>Kill switch рабочей области</value>
+  </data>
+  <data name="EditorKillSwitchDescription" xml:space="preserve">
+    <value>Блокировать маршрутизируемый трафик при сбое маршрута вместо прямого подключения. Изолированная рабочая область подчиняет этому все программы; другие программы могут игнорировать настройки прокси.</value>
+  </data>
+  <data name="EditorKillSwitchLabel" xml:space="preserve">
+    <value>Kill switch</value>
+  </data>
+  <data name="EditorKubernetesConnectionLabel" xml:space="preserve">
+    <value>Подключение Kubernetes</value>
+  </data>
+  <data name="EditorKubernetesNamespaceAccessibleName" xml:space="preserve">
+    <value>Пространство имён Kubernetes</value>
+  </data>
+  <data name="EditorLayoutLabel" xml:space="preserve">
+    <value>Макет</value>
+  </data>
+  <data name="EditorLayoutMissing" xml:space="preserve">
+    <value>Сохранённый макет или одна из его панелей отсутствует.</value>
+  </data>
+  <data name="EditorLayoutSlotLabel" xml:space="preserve">
+    <value>Слот макета</value>
+  </data>
+  <data name="EditorManageButton" xml:space="preserve">
+    <value>Управление…</value>
+  </data>
+  <data name="EditorManageConnectionsAccessibleName" xml:space="preserve">
+    <value>Управление общими подключениями в настройках</value>
+  </data>
+  <data name="EditorManageRoutesAccessibleName" xml:space="preserve">
+    <value>Управление общими маршрутами в настройках сети</value>
+  </data>
+  <data name="EditorManageRoutesButton" xml:space="preserve">
+    <value>Управление общими маршрутами…</value>
+  </data>
+  <data name="EditorMissingReferences" xml:space="preserve">
+    <value>Выберите замену для недостающих элементов {count, plural, one {в # вкладке} few {в # вкладках} many {в # вкладках} other {в # вкладках}}. Выберите каждую вкладку, отмеченную предупреждением, чтобы исправить её.</value>
+  </data>
+  <data name="EditorMissingRoutes" xml:space="preserve">
+    <value>Снимите выбор с отсутствующих маршрутов перед сохранением этой рабочей области.</value>
+  </data>
+  <data name="EditorModelAccessibleName" xml:space="preserve">
+    <value>ИИ-модель рабочей области</value>
+  </data>
+  <data name="EditorModelLabel" xml:space="preserve">
+    <value>Модель</value>
+  </data>
+  <data name="EditorMountAccessAccessibleName" xml:space="preserve">
+    <value>Доступ к папке хоста</value>
+  </data>
+  <data name="EditorMountReadOnly" xml:space="preserve">
+    <value>Только чтение</value>
+  </data>
+  <data name="EditorMountReadOnlyAccessibleName" xml:space="preserve">
+    <value>Смонтировать путь хоста только для чтения</value>
+  </data>
+  <data name="EditorMountReadWrite" xml:space="preserve">
+    <value>Чтение и запись</value>
+  </data>
+  <data name="EditorMountReadWriteAccessibleName" xml:space="preserve">
+    <value>Смонтировать путь хоста для чтения и записи</value>
+  </data>
+  <data name="EditorMovePanelEarlier" xml:space="preserve">
+    <value>Переместить панель раньше</value>
+  </data>
+  <data name="EditorMovePanelLater" xml:space="preserve">
+    <value>Переместить панель позже</value>
+  </data>
+  <data name="EditorNameAccessibleName" xml:space="preserve">
+    <value>Название рабочей области</value>
+  </data>
+  <data name="EditorNameWatermark" xml:space="preserve">
+    <value>Операции</value>
+  </data>
+  <data name="EditorNamespaceWatermark" xml:space="preserve">
+    <value>Все разрешённые пространства имён</value>
+  </data>
+  <data name="EditorNetworkDescription" xml:space="preserve">
+    <value>Прокси или VPN-маршрут, который используют панели, подключения и терминалы этой рабочей области.</value>
+  </data>
+  <data name="EditorNetworkSettingsLabel" xml:space="preserve">
+    <value>Настройки сети</value>
+  </data>
+  <data name="EditorNetworkTab" xml:space="preserve">
+    <value>Сеть</value>
+  </data>
+  <data name="EditorNoOwnConnectionsBody" xml:space="preserve">
+    <value>Добавьте подключение здесь или нажмите правой кнопкой мыши на общее подключение в разделе «Настройки › Подключения» и выберите «Перенести в рабочую область».</value>
+  </data>
+  <data name="EditorNoOwnConnectionsHeading" xml:space="preserve">
+    <value>Нет собственных подключений</value>
+  </data>
+  <data name="EditorNoProviders" xml:space="preserve">
+    <value>В настройках ИИ ничего не настроено</value>
+  </data>
+  <data name="EditorNoRoutes" xml:space="preserve">
+    <value>Сохранённых маршрутов пока нет.</value>
+  </data>
+  <data name="EditorNoSharedFolders" xml:space="preserve">
+    <value>Общих папок нет. Окружение хранит свои файлы изолированно, пока вы не добавите папку.</value>
+  </data>
+  <data name="EditorNoTabSelected" xml:space="preserve">
+    <value>Выберите вкладку выше, чтобы задать её название, открываемый элемент и панели.</value>
+  </data>
+  <data name="EditorNoTabs" xml:space="preserve">
+    <value>Эта рабочая область открывается пустой. Добавьте подключение или экран ниже.</value>
+  </data>
+  <data name="EditorOfferRouteAccessibleName" xml:space="preserve">
+    <value>Предлагать {name} в этой рабочей области</value>
+  </data>
+  <data name="EditorOfferedRoutesDescription" xml:space="preserve">
+    <value>Маршруты, между которыми эта рабочая область может переключаться: общие и добавленные здесь только для неё.</value>
+  </data>
+  <data name="EditorOfferedRoutesLabel" xml:space="preserve">
+    <value>Маршруты, доступные в этой рабочей области</value>
+  </data>
+  <data name="EditorOwnAiTooltip" xml:space="preserve">
+    <value>У этой рабочей области собственные настройки ИИ</value>
+  </data>
+  <data name="EditorOwnConnectionsDescription" xml:space="preserve">
+    <value>Подключения, отображаемые только в этой рабочей области. Каждое из них сохраняется по мере добавления или изменения отдельно от остальных вкладок.</value>
+  </data>
+  <data name="EditorOwnConnectionsListName" xml:space="preserve">
+    <value>Подключения этой рабочей области</value>
+  </data>
+  <data name="EditorOwnConnectionsTooltip" xml:space="preserve">
+    <value>У этой рабочей области есть собственные подключения</value>
+  </data>
+  <data name="EditorOwnCredentialsListName" xml:space="preserve">
+    <value>Учётные данные этой рабочей области</value>
+  </data>
+  <data name="EditorOwnNetworkTooltip" xml:space="preserve">
+    <value>У этой рабочей области собственные настройки сети</value>
+  </data>
+  <data name="EditorOwnScreenDescription" xml:space="preserve">
+    <value>Этот экран принадлежит рабочей области. Нигде больше он не открывается.</value>
+  </data>
+  <data name="EditorOwnScreenHeading" xml:space="preserve">
+    <value>Экран только для этой рабочей области</value>
+  </data>
+  <data name="EditorPanelIncomplete" xml:space="preserve">
+    <value>Перед сохранением выберите доступный слот и то, что открывает панель.</value>
+  </data>
+  <data name="EditorPanelTitleLabel" xml:space="preserve">
+    <value>Заголовок</value>
+  </data>
+  <data name="EditorPanelsHeading" xml:space="preserve">
+    <value>Панели</value>
+  </data>
+  <data name="EditorProviderProfileAccessibleName" xml:space="preserve">
+    <value>Профиль ИИ-провайдера рабочей области</value>
+  </data>
+  <data name="EditorProviderProfileLabel" xml:space="preserve">
+    <value>Профиль провайдера</value>
+  </data>
+  <data name="EditorReadWriteNote" xml:space="preserve">
+    <value>Режим чтения и записи позволяет программам в окружении изменять эти файлы.</value>
+  </data>
+  <data name="EditorRecreateAccessibleName" xml:space="preserve">
+    <value>Пересоздать окружение рабочей области</value>
+  </data>
+  <data name="EditorRecreateButton" xml:space="preserve">
+    <value>Пересоздать окружение…</value>
+  </data>
+  <data name="EditorRecreateDescription" xml:space="preserve">
+    <value>Начать заново с указанного выше образа. Всё, что установлено или сохранено только внутри окружения, будет удалено; ваши папки на этом компьютере останутся нетронутыми.</value>
+  </data>
+  <data name="EditorRecreateLabel" xml:space="preserve">
+    <value>Пересоздать окружение</value>
+  </data>
+  <data name="EditorRemovePanel" xml:space="preserve">
+    <value>Удалить панель</value>
+  </data>
+  <data name="EditorRemoveSharedFolderTooltip" xml:space="preserve">
+    <value>Удалить эту общую папку</value>
+  </data>
+  <data name="EditorRemoveTabAccessibleName" xml:space="preserve">
+    <value>Удалить эту вкладку из рабочей области</value>
+  </data>
+  <data name="EditorRemoveTabTooltip" xml:space="preserve">
+    <value>Удалить из этой рабочей области</value>
+  </data>
+  <data name="EditorReorderTabAccessibleName" xml:space="preserve">
+    <value>Изменить порядок этой вкладки</value>
+  </data>
+  <data name="EditorRepairRequired" xml:space="preserve">
+    <value>Требуется исправление</value>
+  </data>
+  <data name="EditorRouteAccessibleName" xml:space="preserve">
+    <value>Маршрут рабочей области</value>
+  </data>
+  <data name="EditorRouteDescription" xml:space="preserve">
+    <value>Напрямую или один из маршрутов, доступных ниже. Строка заголовка рабочей области позволяет переключаться между ними, не открывая настройки.</value>
+  </data>
+  <data name="EditorRouteLabel" xml:space="preserve">
+    <value>Маршрут</value>
+  </data>
+  <data name="EditorRuntimeImageAccessibleName" xml:space="preserve">
+    <value>Образ окружения рабочей области</value>
+  </data>
+  <data name="EditorRuntimeImageLabel" xml:space="preserve">
+    <value>Образ среды выполнения</value>
+  </data>
+  <data name="EditorSaveFirstBody" xml:space="preserve">
+    <value>После сохранения у рабочей области могут быть собственные подключения.</value>
+  </data>
+  <data name="EditorSaveFirstHeading" xml:space="preserve">
+    <value>Сначала сохраните рабочую область</value>
+  </data>
+  <data name="EditorSavedScreenAccessibleName" xml:space="preserve">
+    <value>Сохранённый экран вкладки рабочей области</value>
+  </data>
+  <data name="EditorSavedScreenHint" xml:space="preserve">
+    <value>Привязанный экран остаётся доступным для повторного использования; будущие изменения экрана применятся при открытии этой рабочей области.</value>
+  </data>
+  <data name="EditorSavedScreenLabel" xml:space="preserve">
+    <value>Сохранённый экран</value>
+  </data>
+  <data name="EditorScreenNameLabel" xml:space="preserve">
+    <value>Название экрана</value>
+  </data>
+  <data name="EditorSectionsName" xml:space="preserve">
+    <value>Настройки рабочей области</value>
+  </data>
+  <data name="EditorShareWithAll" xml:space="preserve">
+    <value>Сделать общим для всех рабочих областей</value>
+  </data>
+  <data name="EditorSharedByAllHeading" xml:space="preserve">
+    <value>Общие для всех рабочих областей</value>
+  </data>
+  <data name="EditorSharedConnectionsLabel" xml:space="preserve">
+    <value>Общие подключения</value>
+  </data>
+  <data name="EditorSharedFoldersDescription" xml:space="preserve">
+    <value>Внутри окружения видны только эти папки на этом компьютере — каждая по заданному вами пути. Сохранение изменений здесь перезапустит открытую рабочую область после подтверждения.</value>
+  </data>
+  <data name="EditorSharedFoldersLabel" xml:space="preserve">
+    <value>Общие папки</value>
+  </data>
+  <data name="EditorStartupCommandsAccessibleName" xml:space="preserve">
+    <value>Команды запуска для панели «{kind}»</value>
+  </data>
+  <data name="EditorStartupCommandsLabel" xml:space="preserve">
+    <value>Команды запуска</value>
+  </data>
+  <data name="EditorStartupCommandsWatermark" xml:space="preserve">
+    <value>По одной команде на строку</value>
+  </data>
+  <data name="EditorStartupLocationLabel" xml:space="preserve">
+    <value>Начальное расположение</value>
+  </data>
+  <data name="EditorStartupLocationWatermark" xml:space="preserve">
+    <value>Необязательный рабочий каталог или URL</value>
+  </data>
+  <data name="EditorTabNameLabel" xml:space="preserve">
+    <value>Название вкладки в этой рабочей области</value>
+  </data>
+  <data name="EditorTabNameWatermark" xml:space="preserve">
+    <value>Необязательная подпись, используемая только в этой рабочей области</value>
+  </data>
+  <data name="EditorTabsDescription" xml:space="preserve">
+    <value>Каждая вкладка открывает сохранённое подключение или экран либо экран, созданный только для этой рабочей области. Они открываются в указанном порядке.</value>
+  </data>
+  <data name="EditorTabsListName" xml:space="preserve">
+    <value>Вкладки рабочей области</value>
+  </data>
+  <data name="EditorTabsTab" xml:space="preserve">
+    <value>Вкладки</value>
+  </data>
+  <data name="EditorTerminalContinuityAccessibleName" xml:space="preserve">
+    <value>Непрерывность терминала рабочей области</value>
+  </data>
+  <data name="EditorTerminalContinuityLabel" xml:space="preserve">
+    <value>Непрерывность терминала</value>
+  </data>
+  <data name="EditorTerminalsBrowserDescription" xml:space="preserve">
+    <value>Вариант «По умолчанию для приложения» использует общую настройку из раздела «Настройки».</value>
+  </data>
+  <data name="EditorTerminalsBrowserHeading" xml:space="preserve">
+    <value>Терминалы и браузер</value>
+  </data>
+  <data name="EditorThisWorkspaceOnly" xml:space="preserve">
+    <value>Только для этой рабочей области</value>
+  </data>
+  <data name="EditorTitleModelAccessibleName" xml:space="preserve">
+    <value>Модель заголовков переписки в рабочей области</value>
+  </data>
+  <data name="EditorTitleModelLabel" xml:space="preserve">
+    <value>Модель заголовков</value>
+  </data>
+  <data name="EditorToolPermissionsHeading" xml:space="preserve">
+    <value>Разрешения для инструментов</value>
+  </data>
+  <data name="EditorUseAppDefault" xml:space="preserve">
+    <value>По умолчанию для приложения</value>
+  </data>
+  <data name="EntryAddFailed" xml:space="preserve">
+    <value>Не удалось добавить элемент в рабочую область.</value>
+  </data>
+  <data name="EntryAlreadyFirst" xml:space="preserve">
+    <value>Элемент уже находится первым или больше недоступен.</value>
+  </data>
+  <data name="EntryAlreadyLast" xml:space="preserve">
+    <value>Элемент уже находится последним или больше недоступен.</value>
+  </data>
+  <data name="EntryAvailable" xml:space="preserve">
+    <value>Доступно</value>
+  </data>
+  <data name="EntryBadgeSaved" xml:space="preserve">
+    <value>Сохранённый</value>
+  </data>
+  <data name="EntryBadgeWorkspaceOnly" xml:space="preserve">
+    <value>Только эта рабочая область</value>
+  </data>
+  <data name="EntryDestinationOutside" xml:space="preserve">
+    <value>Назначение находится за пределами порядка элементов рабочей области.</value>
+  </data>
+  <data name="EntryGone" xml:space="preserve">
+    <value>Этого элемента больше нет в рабочей области.</value>
+  </data>
+  <data name="EntryMissingConnection" xml:space="preserve">
+    <value>Отсутствует подключение</value>
+  </data>
+  <data name="EntryMissingReference" xml:space="preserve">
+    <value>«{name}» использует экран или макет, которого больше не существует. Выберите другой или удалите элемент.</value>
+  </data>
+  <data name="EntryMissingScreen" xml:space="preserve">
+    <value>Отсутствует сохранённый экран</value>
+  </data>
+  <data name="EntryRemoveFailed" xml:space="preserve">
+    <value>Не удалось удалить элемент из рабочей области.</value>
+  </data>
+  <data name="EntrySelectConnection" xml:space="preserve">
+    <value>Выберите подключение</value>
+  </data>
+  <data name="EntrySelectScreen" xml:space="preserve">
+    <value>Выберите сохранённый экран</value>
+  </data>
+  <data name="EntryTabUnavailable" xml:space="preserve">
+    <value>Вкладка недоступна</value>
+  </data>
+  <data name="EntryWorkspaceScreen" xml:space="preserve">
+    <value>Экран рабочей области</value>
+  </data>
+  <data name="FallbackThisConnection" xml:space="preserve">
+    <value>это подключение</value>
+  </data>
+  <data name="FollowsDefaultSummary" xml:space="preserve">
+    <value>Эта рабочая область следует настройкам по умолчанию для всех рабочих областей.</value>
+  </data>
+  <data name="GraphOperationAgentPanelCreation" xml:space="preserve">
+    <value>создания панели агента</value>
+  </data>
+  <data name="GraphOperationAgentPanelReadiness" xml:space="preserve">
+    <value>настройки панели агента</value>
+  </data>
+  <data name="GraphOperationAgentPanelSplit" xml:space="preserve">
+    <value>разделения панели агента</value>
+  </data>
+  <data name="GraphOperationAgentTabCreation" xml:space="preserve">
+    <value>создания вкладки агента</value>
+  </data>
+  <data name="GraphOperationBrowserCreation" xml:space="preserve">
+    <value>создания браузера</value>
+  </data>
+  <data name="GraphOperationBrowserLinkPanelSplit" xml:space="preserve">
+    <value>разделения панели по ссылке из браузера</value>
+  </data>
+  <data name="GraphOperationBrowserNewTabCreation" xml:space="preserve">
+    <value>создания новой вкладки браузера</value>
+  </data>
+  <data name="GraphOperationChangedBeforeRetry" xml:space="preserve">
+    <value>Рабочая область изменилась до того, как удалось повторить операцию {operation}. Попробуйте ещё раз.</value>
+  </data>
+  <data name="GraphOperationChangedBeforeStart" xml:space="preserve">
+    <value>Рабочая область изменилась до начала операции {operation}. Попробуйте ещё раз.</value>
+  </data>
+  <data name="GraphOperationChangedDuring" xml:space="preserve">
+    <value>Рабочая область изменилась во время операции {operation}. Попробуйте ещё раз.</value>
+  </data>
+  <data name="GraphOperationClosedTabReopen" xml:space="preserve">
+    <value>повторного открытия закрытой вкладки</value>
+  </data>
+  <data name="GraphOperationConnectionPanelTabCreation" xml:space="preserve">
+    <value>создания вкладки подключения «{panel}»</value>
+  </data>
+  <data name="GraphOperationConnectionTabCreation" xml:space="preserve">
+    <value>создания вкладки подключения</value>
+  </data>
+  <data name="GraphOperationContainerShellTabCreation" xml:space="preserve">
+    <value>создания вкладки оболочки контейнера</value>
+  </data>
+  <data name="GraphOperationDatabaseConnectionTabCreation" xml:space="preserve">
+    <value>создания вкладки подключения к базе данных</value>
+  </data>
+  <data name="GraphOperationDatabaseObjectTabCreation" xml:space="preserve">
+    <value>создания вкладки объекта базы данных</value>
+  </data>
+  <data name="GraphOperationDatabasePanelCreation" xml:space="preserve">
+    <value>создания панели «База данных»</value>
+  </data>
+  <data name="GraphOperationDatabaseViewerTabCreation" xml:space="preserve">
+    <value>создания вкладки просмотра базы данных</value>
+  </data>
+  <data name="GraphOperationDockerPanelCreation" xml:space="preserve">
+    <value>создания панели Docker</value>
+  </data>
+  <data name="GraphOperationFailed" xml:space="preserve">
+    <value>Asura не удалось завершить операцию {operation}. Попробуйте ещё раз.</value>
+  </data>
+  <data name="GraphOperationFailedWithReason" xml:space="preserve">
+    <value>Asura не удалось завершить операцию {operation}. {reason}</value>
+  </data>
+  <data name="GraphOperationFileConnectionTabCreation" xml:space="preserve">
+    <value>создания вкладки файлового подключения</value>
+  </data>
+  <data name="GraphOperationFilesPanelCreation" xml:space="preserve">
+    <value>создания панели «Файлы»</value>
+  </data>
+  <data name="GraphOperationFolderTabCreation" xml:space="preserve">
+    <value>создания вкладки папки</value>
+  </data>
+  <data name="GraphOperationGitPanelCreation" xml:space="preserve">
+    <value>создания панели Git</value>
+  </data>
+  <data name="GraphOperationKubernetesConnectionTabCreation" xml:space="preserve">
+    <value>создания вкладки подключения Kubernetes</value>
+  </data>
+  <data name="GraphOperationKubernetesContainerFiles" xml:space="preserve">
+    <value>создания файлов контейнера Kubernetes</value>
+  </data>
+  <data name="GraphOperationKubernetesForwardBrowser" xml:space="preserve">
+    <value>создания переадресованного браузера Kubernetes</value>
+  </data>
+  <data name="GraphOperationKubernetesForwardDatabase" xml:space="preserve">
+    <value>создания переадресованной базы данных Kubernetes</value>
+  </data>
+  <data name="GraphOperationKubernetesPanelCreation" xml:space="preserve">
+    <value>создания панели Kubernetes</value>
+  </data>
+  <data name="GraphOperationKubernetesPodTerminal" xml:space="preserve">
+    <value>создания терминала пода Kubernetes</value>
+  </data>
+  <data name="GraphOperationLastTabRemoval" xml:space="preserve">
+    <value>удаления последней вкладки</value>
+  </data>
+  <data name="GraphOperationLauncherTabCreation" xml:space="preserve">
+    <value>создания вкладки лаунчера</value>
+  </data>
+  <data name="GraphOperationNamedPanelCreation" xml:space="preserve">
+    <value>создания панели «{panel}»</value>
+  </data>
+  <data name="GraphOperationNotConfirmed" xml:space="preserve">
+    <value>Asura не удалось подтвердить операцию {operation}. Попробуйте ещё раз.</value>
+  </data>
+  <data name="GraphOperationPanelActivation" xml:space="preserve">
+    <value>активации панели</value>
+  </data>
+  <data name="GraphOperationPanelAddition" xml:space="preserve">
+    <value>добавления панели</value>
+  </data>
+  <data name="GraphOperationPanelCreation" xml:space="preserve">
+    <value>создания панели</value>
+  </data>
+  <data name="GraphOperationPanelPlacement" xml:space="preserve">
+    <value>размещения панели</value>
+  </data>
+  <data name="GraphOperationPanelRemoval" xml:space="preserve">
+    <value>удаления панели</value>
+  </data>
+  <data name="GraphOperationPanelSplit" xml:space="preserve">
+    <value>разделения панели</value>
+  </data>
+  <data name="GraphOperationPanelTransfer" xml:space="preserve">
+    <value>переноса панели</value>
+  </data>
+  <data name="GraphOperationPanelTypeCreation" xml:space="preserve">
+    <value>создание панели «{panel}»</value>
+  </data>
+  <data name="GraphOperationReconciliation" xml:space="preserve">
+    <value>сверка результата: {operation}</value>
+  </data>
+  <data name="GraphOperationRepositoryFilesCreation" xml:space="preserve">
+    <value>создание файлов репозитория</value>
+  </data>
+  <data name="GraphOperationRepositoryTerminalCreation" xml:space="preserve">
+    <value>создание терминала репозитория</value>
+  </data>
+  <data name="GraphOperationResultNotShown" xml:space="preserve">
+    <value>Asura завершила операцию ({operation}), но не смогла показать результат. Закройте рабочую область и откройте её снова.</value>
+  </data>
+  <data name="GraphOperationSavedScreenTabCreation" xml:space="preserve">
+    <value>создание вкладки сохранённого экрана</value>
+  </data>
+  <data name="GraphOperationSinglePanelTabCreation" xml:space="preserve">
+    <value>создание вкладки «{panel}»</value>
+  </data>
+  <data name="GraphOperationTabActivation" xml:space="preserve">
+    <value>активация вкладки</value>
+  </data>
+  <data name="GraphOperationTabCreation" xml:space="preserve">
+    <value>создание вкладки</value>
+  </data>
+  <data name="GraphOperationTabIdentityUpdate" xml:space="preserve">
+    <value>обновление параметров вкладки</value>
+  </data>
+  <data name="GraphOperationTabRemoval" xml:space="preserve">
+    <value>удаление вкладки</value>
+  </data>
+  <data name="GraphOperationTabReorder" xml:space="preserve">
+    <value>изменение порядка вкладок</value>
+  </data>
+  <data name="GraphOperationTabTransfer" xml:space="preserve">
+    <value>перенос вкладки</value>
+  </data>
+  <data name="GraphOperationWorkspaceEvent" xml:space="preserve">
+    <value>событие рабочей области</value>
+  </data>
+  <data name="GraphOperationWorkspaceRefresh" xml:space="preserve">
+    <value>обновление рабочей области</value>
+  </data>
+  <data name="GraphOperationWorkspaceRegistration" xml:space="preserve">
+    <value>регистрация рабочей области</value>
+  </data>
+  <data name="GraphOperationWorkspaceResynchronization" xml:space="preserve">
+    <value>повторная синхронизация рабочей области</value>
+  </data>
+  <data name="HomeProviderBadge" xml:space="preserve">
+    <value>ЛОКАЛЬНО</value>
+  </data>
+  <data name="HostFolderPickerTitle" xml:space="preserve">
+    <value>Выберите папку на хосте</value>
+  </data>
+  <data name="IconArchive" xml:space="preserve">
+    <value>Архив</value>
+  </data>
+  <data name="IconBeaker" xml:space="preserve">
+    <value>Эксперименты</value>
+  </data>
+  <data name="IconBook" xml:space="preserve">
+    <value>Документация</value>
+  </data>
+  <data name="IconBookmark" xml:space="preserve">
+    <value>Сохранённое</value>
+  </data>
+  <data name="IconBot" xml:space="preserve">
+    <value>Агент</value>
+  </data>
+  <data name="IconBox" xml:space="preserve">
+    <value>Контейнеры</value>
+  </data>
+  <data name="IconBranch" xml:space="preserve">
+    <value>Ветка</value>
+  </data>
+  <data name="IconBug" xml:space="preserve">
+    <value>Отладка</value>
+  </data>
+  <data name="IconBuilding" xml:space="preserve">
+    <value>Организация</value>
+  </data>
+  <data name="IconCalendar" xml:space="preserve">
+    <value>Расписание</value>
+  </data>
+  <data name="IconCloud" xml:space="preserve">
+    <value>Облако</value>
+  </data>
+  <data name="IconCode" xml:space="preserve">
+    <value>Код</value>
+  </data>
+  <data name="IconDatabase" xml:space="preserve">
+    <value>База данных</value>
+  </data>
+  <data name="IconDesktop" xml:space="preserve">
+    <value>Локально</value>
+  </data>
+  <data name="IconFire" xml:space="preserve">
+    <value>Инциденты</value>
+  </data>
+  <data name="IconFlag" xml:space="preserve">
+    <value>Этапы</value>
+  </data>
+  <data name="IconFlash" xml:space="preserve">
+    <value>Автоматизация</value>
+  </data>
+  <data name="IconFolder" xml:space="preserve">
+    <value>Папка</value>
+  </data>
+  <data name="IconGauge" xml:space="preserve">
+    <value>Производительность</value>
+  </data>
+  <data name="IconGlobe" xml:space="preserve">
+    <value>Глобус</value>
+  </data>
+  <data name="IconGrid" xml:space="preserve">
+    <value>Экраны</value>
+  </data>
+  <data name="IconHeart" xml:space="preserve">
+    <value>Избранное</value>
+  </data>
+  <data name="IconHome" xml:space="preserve">
+    <value>Дом</value>
+  </data>
+  <data name="IconKey" xml:space="preserve">
+    <value>Учётные данные</value>
+  </data>
+  <data name="IconLayers" xml:space="preserve">
+    <value>Стек</value>
+  </data>
+  <data name="IconPeople" xml:space="preserve">
+    <value>Команда</value>
+  </data>
+  <data name="IconPulse" xml:space="preserve">
+    <value>Мониторинг</value>
+  </data>
+  <data name="IconRocket" xml:space="preserve">
+    <value>Ракета</value>
+  </data>
+  <data name="IconServer" xml:space="preserve">
+    <value>Сервер</value>
+  </data>
+  <data name="IconShield" xml:space="preserve">
+    <value>Безопасность</value>
+  </data>
+  <data name="IconStar" xml:space="preserve">
+    <value>Звезда</value>
+  </data>
+  <data name="IconStorage" xml:space="preserve">
+    <value>Хранилище</value>
+  </data>
+  <data name="IconTerminal" xml:space="preserve">
+    <value>Терминал</value>
+  </data>
+  <data name="IconTimer" xml:space="preserve">
+    <value>Таймеры</value>
+  </data>
+  <data name="IconWorkspace" xml:space="preserve">
+    <value>Рабочая область</value>
+  </data>
+  <data name="IconWrench" xml:space="preserve">
+    <value>Обслуживание</value>
+  </data>
+  <data name="InvalidAgentPolicy" xml:space="preserve">
+    <value>Выберите включённого ИИ-провайдера и допустимую модель по умолчанию для этой рабочей области.</value>
+  </data>
+  <data name="InvalidColor" xml:space="preserve">
+    <value>Цвет рабочей области должен содержать шесть шестнадцатеричных цифр.</value>
+  </data>
+  <data name="IsolationCancelled" xml:space="preserve">
+    <value>Запуск среды рабочей области был отменён.</value>
+  </data>
+  <data name="IsolationDefault" xml:space="preserve">
+    <value>Asura не удалось запустить среду рабочей области.</value>
+  </data>
+  <data name="IsolationDefaultWithStep" xml:space="preserve">
+    <value>Asura не удалось запустить среду рабочей области. Повторите попытку.</value>
+  </data>
+  <data name="IsolationExecutableMappingUnavailable" xml:space="preserve">
+    <value>Эта программа недоступна в среде рабочей области.</value>
+  </data>
+  <data name="IsolationExecutableMappingUnavailableWithStep" xml:space="preserve">
+    <value>Эта программа недоступна в среде рабочей области. Чтобы запустить её, отключите изоляцию для этой рабочей области.</value>
+  </data>
+  <data name="IsolationHostCredentialBrokerUnavailable" xml:space="preserve">
+    <value>Это подключение использует для входа вспомогательную службу на этом компьютере, к которой у среды рабочей области нет доступа.</value>
+  </data>
+  <data name="IsolationHostCredentialBrokerUnavailableWithStep" xml:space="preserve">
+    <value>Это подключение использует для входа вспомогательную службу на этом компьютере, к которой у среды рабочей области нет доступа. Чтобы использовать его, отключите изоляцию для этой рабочей области.</value>
+  </data>
+  <data name="IsolationImageDescription" xml:space="preserve">
+    <value>Системный образ, из которого запускается среда; он должен поддерживать самостоятельный запуск. По умолчанию используется {image}. Его изменение пересоберёт среду и удалит всё, что было установлено или сохранено только внутри неё.</value>
+  </data>
+  <data name="IsolationImageNotBootable" xml:space="preserve">
+    <value>Выбранный образ нельзя запустить как среду рабочей области.</value>
+  </data>
+  <data name="IsolationImageNotBootableWithStep" xml:space="preserve">
+    <value>Выбранный образ нельзя запустить как среду рабочей области. Выберите образ, который загружает полноценную систему Linux.</value>
+  </data>
+  <data name="IsolationInstallNamedRuntimeAccessibleName" xml:space="preserve">
+    <value>Установить среду выполнения «{runtime}»</value>
+  </data>
+  <data name="IsolationInstallNamedRuntimeButton" xml:space="preserve">
+    <value>Установить «{runtime}»…</value>
+  </data>
+  <data name="IsolationInstallRuntimeAccessibleName" xml:space="preserve">
+    <value>Установить среду выполнения для изоляции рабочей области</value>
+  </data>
+  <data name="IsolationInstallRuntimeButton" xml:space="preserve">
+    <value>Установить среду изоляции…</value>
+  </data>
+  <data name="IsolationInstallRuntimeDescription" xml:space="preserve">
+    <value>Asura использует «{runtime}» для создания постоянной изолированной среды этой рабочей области. Установите и запустите этот компонент, затем перезапустите Asura.</value>
+  </data>
+  <data name="IsolationInstallRuntimeLabel" xml:space="preserve">
+    <value>Установите «{runtime}», чтобы включить изоляцию</value>
+  </data>
+  <data name="IsolationNeedsRuntime" xml:space="preserve">
+    <value>Перед включением изоляции установите поддерживаемую среду выполнения для изоляции рабочих областей.</value>
+  </data>
+  <data name="IsolationNoInstaller" xml:space="preserve">
+    <value>На этом хосте недоступен установщик среды выполнения для изоляции рабочих областей.</value>
+  </data>
+  <data name="IsolationNoRuntimeDescription" xml:space="preserve">
+    <value>Для этой платформы недоступна среда выполнения для изоляции рабочих областей.</value>
+  </data>
+  <data name="IsolationOpenCanceled" xml:space="preserve">
+    <value>Открытие изолированной рабочей области было отменено.</value>
+  </data>
+  <data name="IsolationPersistentEnvironmentResetRequired" xml:space="preserve">
+    <value>Среда рабочей области была создана со старыми настройками.</value>
+  </data>
+  <data name="IsolationPersistentEnvironmentResetRequiredWithStep" xml:space="preserve">
+    <value>Среда рабочей области была создана со старыми настройками. Выберите «Пересоздать среду» в настройках рабочей области. Пересоздание удалит пакеты и файлы, установленные в среде, но сохранит общие папки с этого компьютера.</value>
+  </data>
+  <data name="IsolationPrepareFailed" xml:space="preserve">
+    <value>Asura не удалось подготовить среду рабочей области.</value>
+  </data>
+  <data name="IsolationPrepareFailedWithStep" xml:space="preserve">
+    <value>Asura не удалось подготовить среду рабочей области. Повторите попытку.</value>
+  </data>
+  <data name="IsolationPreparing" xml:space="preserve">
+    <value>Подготовка изолированной среды рабочей области.</value>
+  </data>
+  <data name="IsolationPreparingNamed" xml:space="preserve">
+    <value>Подготовка изолированной среды для «{name}».</value>
+  </data>
+  <data name="IsolationProgressBuildingPreservedImage" xml:space="preserve">
+    <value>Сборка сохранённого образа рабочей области…</value>
+  </data>
+  <data name="IsolationProgressCheckingAppleMachine" xml:space="preserve">
+    <value>Проверка службы контейнерной машины Apple…</value>
+  </data>
+  <data name="IsolationProgressCheckingAppleRuntime" xml:space="preserve">
+    <value>Проверка среды выполнения контейнеров Apple…</value>
+  </data>
+  <data name="IsolationProgressCheckingIsolate" xml:space="preserve">
+    <value>Проверка изолированной среды рабочей области…</value>
+  </data>
+  <data name="IsolationProgressCheckingPreparedImage" xml:space="preserve">
+    <value>Проверка подготовленного образа рабочей области {image}…</value>
+  </data>
+  <data name="IsolationProgressCopySavedFilesFailed" xml:space="preserve">
+    <value>Не удалось скопировать сохранённые файлы рабочей области: {detail}</value>
+  </data>
+  <data name="IsolationProgressCopyingSavedFiles" xml:space="preserve">
+    <value>Копирование сохранённых файлов рабочей области…</value>
+  </data>
+  <data name="IsolationProgressCreatingIsolate" xml:space="preserve">
+    <value>Создание постоянной изолированной среды рабочей области…</value>
+  </data>
+  <data name="IsolationProgressDownloadingBootImages" xml:space="preserve">
+    <value>Загрузка загрузочных образов рабочей области для первого использования…</value>
+  </data>
+  <data name="IsolationProgressDownloadingBootImagesPercent" xml:space="preserve">
+    <value>Загрузка загрузочных образов рабочей области… {percent}%</value>
+  </data>
+  <data name="IsolationProgressDownloadingImage" xml:space="preserve">
+    <value>Загрузка образа рабочей области…</value>
+  </data>
+  <data name="IsolationProgressDownloadingImagePercent" xml:space="preserve">
+    <value>Загрузка образа рабочей области… {percent}%</value>
+  </data>
+  <data name="IsolationProgressDownloadingKernel" xml:space="preserve">
+    <value>Загрузка ядра Linux для контейнеров Apple…</value>
+  </data>
+  <data name="IsolationProgressDownloadingKernelPercent" xml:space="preserve">
+    <value>Загрузка ядра Linux для контейнеров Apple… {percent}%</value>
+  </data>
+  <data name="IsolationProgressDownloadingSelectedImage" xml:space="preserve">
+    <value>Загрузка выбранного образа рабочей области…</value>
+  </data>
+  <data name="IsolationProgressInstallingBaseTools" xml:space="preserve">
+    <value>Установка базовых инструментов рабочей области через шлюз хоста…</value>
+  </data>
+  <data name="IsolationProgressInstallingBootImages" xml:space="preserve">
+    <value>Установка проверенных загрузочных образов рабочей области…</value>
+  </data>
+  <data name="IsolationProgressInstallingKernel" xml:space="preserve">
+    <value>Загрузка и установка ядра Linux для контейнеров Apple…</value>
+  </data>
+  <data name="IsolationProgressPreparingBootableImage" xml:space="preserve">
+    <value>Подготовка загрузочного образа рабочей области из {image}…</value>
+  </data>
+  <data name="IsolationProgressPreparingHostOnlyNetwork" xml:space="preserve">
+    <value>Подготовка внутренней сети рабочей области (host-only)…</value>
+  </data>
+  <data name="IsolationProgressPreparingSdkDisk" xml:space="preserve">
+    <value>Подготовка диска рабочей области SDK…</value>
+  </data>
+  <data name="IsolationProgressPreviousDiskRetained" xml:space="preserve">
+    <value>Предыдущий диск рабочей области сохранён в {path}</value>
+  </data>
+  <data name="IsolationProgressRebuildingIsolate" xml:space="preserve">
+    <value>Пересборка изолированной среды рабочей области с выбранным образом…</value>
+  </data>
+  <data name="IsolationProgressRemovingEnvironment" xml:space="preserve">
+    <value>Удаление существующей среды рабочей области…</value>
+  </data>
+  <data name="IsolationProgressReplacingIsolate" xml:space="preserve">
+    <value>Замена изолированной среды рабочей области с обновлённой конфигурацией…</value>
+  </data>
+  <data name="IsolationProgressSaveFilesFailed" xml:space="preserve">
+    <value>Не удалось сохранить файлы рабочей области: {detail}</value>
+  </data>
+  <data name="IsolationProgressSavingFiles" xml:space="preserve">
+    <value>Сохранение установленных пакетов и гостевых файлов…</value>
+  </data>
+  <data name="IsolationProgressStartingAppleServices" xml:space="preserve">
+    <value>Запуск служб контейнеров Apple…</value>
+  </data>
+  <data name="IsolationProgressStartingAppleServicesKernel" xml:space="preserve">
+    <value>Запуск служб контейнеров Apple и проверка ядра Linux…</value>
+  </data>
+  <data name="IsolationProgressStartingIsolate" xml:space="preserve">
+    <value>Запуск постоянной изолированной среды рабочей области…</value>
+  </data>
+  <data name="IsolationProgressStartingSdk" xml:space="preserve">
+    <value>Запуск рабочей области SDK…</value>
+  </data>
+  <data name="IsolationProgressStartingToSave" xml:space="preserve">
+    <value>Запуск изолированной среды рабочей области для сохранения файлов…</value>
+  </data>
+  <data name="IsolationProgressStoppingToApply" xml:space="preserve">
+    <value>Остановка изолированной среды рабочей области перед применением конфигурации…</value>
+  </data>
+  <data name="IsolationProgressStoppingToChangeImage" xml:space="preserve">
+    <value>Остановка изолированной среды рабочей области перед сменой образа среды выполнения…</value>
+  </data>
+  <data name="IsolationProgressUnpackingKernel" xml:space="preserve">
+    <value>Распаковка ядра Linux для контейнеров Apple…</value>
+  </data>
+  <data name="IsolationProgressVerifyingCachedBootImages" xml:space="preserve">
+    <value>Проверка кэшированных загрузочных образов рабочей области…</value>
+  </data>
+  <data name="IsolationProgressVerifyingKernel" xml:space="preserve">
+    <value>Проверка ядра Linux для контейнеров Apple…</value>
+  </data>
+  <data name="IsolationProgressVerifyingSavedBootImages" xml:space="preserve">
+    <value>Проверка сохранённых загрузочных образов этой рабочей области…</value>
+  </data>
+  <data name="IsolationProgressWaitingAppleServices" xml:space="preserve">
+    <value>Ожидание служб контейнеров Apple…</value>
+  </data>
+  <data name="IsolationProviderContainerRelay" xml:space="preserve">
+    <value>Контейнерный ретранслятор</value>
+  </data>
+  <data name="IsolationRefusalBaseToolsInstallFailed" xml:space="preserve">
+    <value>Asura не удалось установить базовые инструменты рабочей области. Проверьте подключение к интернету и повторите попытку. Asura продолжит работу с уже подготовленного диска.</value>
+  </data>
+  <data name="IsolationRefusalBaseToolsNetworkStopped" xml:space="preserve">
+    <value>Сетевое подключение, которое Asura использует для установки базовых инструментов рабочей области, прервалось. Повторите попытку. Asura продолжит работу с уже подготовленного диска.</value>
+  </data>
+  <data name="IsolationRefusalBootIdentityInvalid" xml:space="preserve">
+    <value>Сохранённый идентификатор загрузочного образа этой рабочей области недействителен. Восстановите его из резервной копии или выберите «Пересоздать среду» в настройках рабочей области.</value>
+  </data>
+  <data name="IsolationRefusalBootIdentityMissing" xml:space="preserve">
+    <value>Сохранённый идентификатор загрузочного образа этой рабочей области отсутствует. Восстановите его из резервной копии или выберите «Пересоздать среду» в настройках рабочей области.</value>
+  </data>
+  <data name="IsolationRefusalBootImagesChanged" xml:space="preserve">
+    <value>Сохранённые загрузочные образы этой рабочей области изменились. Восстановите их из резервной копии или выберите «Пересоздать среду» в настройках рабочей области.</value>
+  </data>
+  <data name="IsolationRefusalBootImagesDownloadFailed" xml:space="preserve">
+    <value>Asura не удалось загрузить загрузочные образы рабочей области. Подключитесь к интернету и повторите попытку. После загрузки они работают автономно.</value>
+  </data>
+  <data name="IsolationRefusalBootImagesDownloadInterrupted" xml:space="preserve">
+    <value>Загрузка загрузочных образов рабочей области была прервана. Повторите попытку, чтобы загрузить новую копию.</value>
+  </data>
+  <data name="IsolationRefusalBootImagesIntegrity" xml:space="preserve">
+    <value>Загрузочные образы рабочей области не прошли проверку целостности после загрузки. Повторите попытку, чтобы загрузить новую копию.</value>
+  </data>
+  <data name="IsolationRefusalBootImagesInvalid" xml:space="preserve">
+    <value>Сохранённые загрузочные образы этой рабочей области отсутствуют или повреждены. Восстановите их из резервной копии или выберите «Пересоздать среду» в настройках рабочей области.</value>
+  </data>
+  <data name="IsolationRefusalBootSettingsDamaged" xml:space="preserve">
+    <value>Параметры загрузки рабочих областей Asura повреждены. Переустановите Asura и повторите попытку.</value>
+  </data>
+  <data name="IsolationRefusalBootSettingsIncomplete" xml:space="preserve">
+    <value>Сохранённые параметры загрузки этой рабочей области неполны. Восстановите их из резервной копии или выберите «Пересоздать среду» в настройках рабочей области.</value>
+  </data>
+  <data name="IsolationRefusalBootSettingsMismatch" xml:space="preserve">
+    <value>Сохранённые параметры загрузки этой рабочей области не соответствуют её среде. Восстановите их из резервной копии или выберите «Пересоздать среду» в настройках рабочей области.</value>
+  </data>
+  <data name="IsolationRefusalDiskMissing" xml:space="preserve">
+    <value>Постоянный диск рабочей области отсутствует. Восстановите его из резервной копии или выберите «Пересоздать среду» в настройках рабочей области.</value>
+  </data>
+  <data name="IsolationRefusalDiskWithoutImageIdentity" xml:space="preserve">
+    <value>На диске рабочей области отсутствует проверенный идентификатор образа. Выберите «Пересоздать среду» в настройках рабочей области, чтобы начать с чистого диска.</value>
+  </data>
+  <data name="IsolationRefusalExistingBootIdentityMissing" xml:space="preserve">
+    <value>Идентификатор загрузочного образа существующей рабочей области отсутствует. Восстановите сохранённые файлы загрузки из резервной копии или выберите «Пересоздать среду» в настройках рабочей области.</value>
+  </data>
+  <data name="IsolationRefusalImageChangeWhileRunning" xml:space="preserve">
+    <value>Остановите рабочую область перед изменением её образа или точек монтирования.</value>
+  </data>
+  <data name="IsolationRefusalImageUnpackFailed" xml:space="preserve">
+    <value>Asura не удалось распаковать образ рабочей области; существующий диск рабочей области не был изменён. Проверьте образ в настройках рабочей области и повторите попытку.</value>
+  </data>
+  <data name="IsolationRefusalMadeFromAnotherImage" xml:space="preserve">
+    <value>Эта среда рабочей области была создана из другого образа. Чтобы изменить образ, выберите «Пересоздать среду» в настройках рабочей области.</value>
+  </data>
+  <data name="IsolationRefusalServiceCleanupFailed" xml:space="preserve">
+    <value>Не удалось запустить службу подключений, и Asura не смогла удалить её закрытые файлы. Перезапустите Asura и повторите попытку.</value>
+  </data>
+  <data name="IsolationRuntimeAsuraName" xml:space="preserve">
+    <value>Среда выполнения рабочих областей Asura</value>
+  </data>
+  <data name="IsolationRuntimeDownloadPageFailed" xml:space="preserve">
+    <value>Asura не удалось открыть страницу загрузки приложения.</value>
+  </data>
+  <data name="IsolationRuntimeMissing" xml:space="preserve">
+    <value>Для изолированных рабочих областей требуется среда выполнения, которая не установлена.</value>
+  </data>
+  <data name="IsolationRuntimeMissingWithStep" xml:space="preserve">
+    <value>Для изолированных рабочих областей требуется среда выполнения, которая не установлена. Установите её в настройках рабочей области и повторите попытку.</value>
+  </data>
+  <data name="IsolationRuntimeUnavailable" xml:space="preserve">
+    <value>Среда выполнения для изолированных рабочих областей не запущена.</value>
+  </data>
+  <data name="IsolationRuntimeUnavailableWithStep" xml:space="preserve">
+    <value>Среда выполнения для изолированных рабочих областей не запущена. Запустите её и повторите попытку.</value>
+  </data>
+  <data name="IsolationRuntimeVersionTooOld" xml:space="preserve">
+    <value>Среда выполнения для изолированных рабочих областей устарела.</value>
+  </data>
+  <data name="IsolationRuntimeVersionTooOldWithStep" xml:space="preserve">
+    <value>Среда выполнения для изолированных рабочих областей устарела. Обновите её в настройках рабочей области и повторите попытку.</value>
+  </data>
+  <data name="IsolationSetupFailed" xml:space="preserve">
+    <value>Asura не удалось настроить изолированную рабочую область. Проверьте настройки изоляции рабочей области и повторите попытку.</value>
+  </data>
+  <data name="IsolationSshHostKeyTrustUnavailable" xml:space="preserve">
+    <value>SSH-подключения с проверкой ключа хоста сервера пока не могут работать в изолированной рабочей области.</value>
+  </data>
+  <data name="IsolationSshHostKeyTrustUnavailableWithStep" xml:space="preserve">
+    <value>SSH-подключения с проверкой ключа хоста сервера пока не могут работать в изолированной рабочей области. Чтобы использовать это подключение, отключите изоляцию для этой рабочей области.</value>
+  </data>
+  <data name="IsolationStartFailed" xml:space="preserve">
+    <value>Asura не удалось запустить изолированную рабочую область. Закройте рабочую область и откройте её снова.</value>
+  </data>
+  <data name="IsolationStartingDefaultRuntime" xml:space="preserve">
+    <value>Запуск среды выполнения изоляции рабочей области…</value>
+  </data>
+  <data name="IsolationStartingRuntime" xml:space="preserve">
+    <value>Запуск «{runtime}»…</value>
+  </data>
+  <data name="IsolationStopFailed" xml:space="preserve">
+    <value>Asura не удалось остановить среду рабочей области.</value>
+  </data>
+  <data name="IsolationStopFailedWithStep" xml:space="preserve">
+    <value>Asura не удалось остановить среду рабочей области. Повторите попытку.</value>
+  </data>
+  <data name="IsolationTimeout" xml:space="preserve">
+    <value>Среда рабочей области не ответила вовремя.</value>
+  </data>
+  <data name="IsolationTimeoutWithStep" xml:space="preserve">
+    <value>Среда рабочей области не ответила вовремя. Повторите попытку.</value>
+  </data>
+  <data name="IsolationUnavailableLabel" xml:space="preserve">
+    <value>Изоляция рабочей области недоступна</value>
+  </data>
+  <data name="IsolationUnavailableOnPlatform" xml:space="preserve">
+    <value>Изоляция рабочих областей недоступна на этой платформе.</value>
+  </data>
+  <data name="IsolationUnsupportedConnectionKind" xml:space="preserve">
+    <value>Этот тип подключения не может работать в изолированной рабочей области.</value>
+  </data>
+  <data name="IsolationUnsupportedConnectionKindWithStep" xml:space="preserve">
+    <value>Этот тип подключения не может работать в изолированной рабочей области. Чтобы использовать его, отключите изоляцию для этой рабочей области.</value>
+  </data>
+  <data name="IsolationWorkingDirectoryNotMounted" xml:space="preserve">
+    <value>Эта папка не открыта для общего доступа в среде рабочей области.</value>
+  </data>
+  <data name="IsolationWorkingDirectoryNotMountedWithStep" xml:space="preserve">
+    <value>Эта папка не открыта для общего доступа в среде рабочей области. Выберите общую папку или добавьте её в разделе «Общие папки» в настройках рабочей области.</value>
+  </data>
+  <data name="LauncherTabTitle" xml:space="preserve">
+    <value>Новая вкладка</value>
+  </data>
+  <data name="LayoutGone" xml:space="preserve">
+    <value>Этот макет больше недоступен. Выберите другой макет.</value>
+  </data>
+  <data name="LayoutGridSummary" xml:space="preserve">
+    <value>Сетка {columns} × {rows} · {count, plural, one {# панель} few {# панели} many {# панелей} other {# панелей}}</value>
+  </data>
+  <data name="LayoutNameRequired" xml:space="preserve">
+    <value>Укажите название макета.</value>
+  </data>
+  <data name="LayoutPositionBottom" xml:space="preserve">
+    <value>Снизу</value>
+  </data>
+  <data name="LayoutPositionBottomLeft" xml:space="preserve">
+    <value>Снизу слева</value>
+  </data>
+  <data name="LayoutPositionBottomMiddle" xml:space="preserve">
+    <value>Снизу по центру</value>
+  </data>
+  <data name="LayoutPositionBottomRight" xml:space="preserve">
+    <value>Снизу справа</value>
+  </data>
+  <data name="LayoutPositionCenter" xml:space="preserve">
+    <value>По центру</value>
+  </data>
+  <data name="LayoutPositionLeft" xml:space="preserve">
+    <value>Слева</value>
+  </data>
+  <data name="LayoutPositionMiddleColumn" xml:space="preserve">
+    <value>По центру</value>
+  </data>
+  <data name="LayoutPositionMiddleLeft" xml:space="preserve">
+    <value>Посередине слева</value>
+  </data>
+  <data name="LayoutPositionMiddleRight" xml:space="preserve">
+    <value>Посередине справа</value>
+  </data>
+  <data name="LayoutPositionMiddleRow" xml:space="preserve">
+    <value>По центру</value>
+  </data>
+  <data name="LayoutPositionRight" xml:space="preserve">
+    <value>Справа</value>
+  </data>
+  <data name="LayoutPositionTop" xml:space="preserve">
+    <value>Сверху</value>
+  </data>
+  <data name="LayoutPositionTopLeft" xml:space="preserve">
+    <value>Сверху слева</value>
+  </data>
+  <data name="LayoutPositionTopMiddle" xml:space="preserve">
+    <value>Сверху по центру</value>
+  </data>
+  <data name="LayoutPositionTopRight" xml:space="preserve">
+    <value>Сверху справа</value>
+  </data>
+  <data name="LayoutPositionWholeScreen" xml:space="preserve">
+    <value>Весь экран</value>
+  </data>
+  <data name="LayoutSlotOption" xml:space="preserve">
+    <value>Панель {number} · {slot}</value>
+  </data>
+  <data name="LayoutSlotsInvalid" xml:space="preserve">
+    <value>Некоторые панели перекрываются или выходят за пределы сетки. Переместите их или измените их размер, чтобы каждая поместилась.</value>
+  </data>
+  <data name="LayoutValid" xml:space="preserve">
+    <value>Макет корректен.</value>
+  </data>
+  <data name="LayoutValidationGridEmpty" xml:space="preserve">
+    <value>Сетка макета должна содержать хотя бы один столбец и одну строку.</value>
+  </data>
+  <data name="LayoutValidationIdRequired" xml:space="preserve">
+    <value>Требуется идентификатор макета.</value>
+  </data>
+  <data name="LayoutValidationNoSlots" xml:space="preserve">
+    <value>Макет должен содержать хотя бы один слот.</value>
+  </data>
+  <data name="LayoutValidationSchemaVersion" xml:space="preserve">
+    <value>Версия схемы макета должна быть не меньше единицы.</value>
+  </data>
+  <data name="LayoutValidationSlotBounds" xml:space="preserve">
+    <value>Границы слота требуют неотрицательных начальных координат и положительных размеров.</value>
+  </data>
+  <data name="LayoutValidationSlotIdsUnique" xml:space="preserve">
+    <value>Идентификаторы слотов макета должны быть указаны и уникальны.</value>
+  </data>
+  <data name="LayoutValidationSlotMinimumSize" xml:space="preserve">
+    <value>Минимальный размер слота макета должен быть конечным и положительным.</value>
+  </data>
+  <data name="LayoutValidationSlotOutsideGrid" xml:space="preserve">
+    <value>Слот макета выходит за пределы логической сетки.</value>
+  </data>
+  <data name="LayoutValidationSlotsOverlap" xml:space="preserve">
+    <value>Слоты «{first}» и «{second}» перекрываются.</value>
+  </data>
+  <data name="LiveUpdatesUnavailable" xml:space="preserve">
+    <value>Обновления рабочей области в реальном времени временно недоступны.</value>
+  </data>
+  <data name="LostTrackOfPanels" xml:space="preserve">
+    <value>Asura потеряла отслеживание панелей в этой рабочей области. Закройте рабочую область и откройте её снова.</value>
+  </data>
+  <data name="MenuAboutAsura" xml:space="preserve">
+    <value>О программе Asura</value>
+  </data>
+  <data name="MenuActualSize" xml:space="preserve">
+    <value>Фактический размер</value>
+  </data>
+  <data name="MenuAddPanelEllipsis" xml:space="preserve">
+    <value>Добавить панель…</value>
+  </data>
+  <data name="MenuAddRow" xml:space="preserve">
+    <value>Добавить строку</value>
+  </data>
+  <data name="MenuApplyStash" xml:space="preserve">
+    <value>Применить стэш</value>
+  </data>
+  <data name="MenuAsuraHelp" xml:space="preserve">
+    <value>Справка Asura</value>
+  </data>
+  <data name="MenuBigger" xml:space="preserve">
+    <value>Крупнее</value>
+  </data>
+  <data name="MenuBranchMenu" xml:space="preserve">
+    <value>Ветка</value>
+  </data>
+  <data name="MenuBringAllToFront" xml:space="preserve">
+    <value>Все окна — на передний план</value>
+  </data>
+  <data name="MenuBrowseFiles" xml:space="preserve">
+    <value>Обзор файлов</value>
+  </data>
+  <data name="MenuBrowserMenu" xml:space="preserve">
+    <value>Браузер</value>
+  </data>
+  <data name="MenuChangeTabIconEllipsis" xml:space="preserve">
+    <value>Сменить значок вкладки…</value>
+  </data>
+  <data name="MenuCheckForUpdatesEllipsis" xml:space="preserve">
+    <value>Проверить обновления…</value>
+  </data>
+  <data name="MenuCheckOutBranch" xml:space="preserve">
+    <value>Переключиться на ветку</value>
+  </data>
+  <data name="MenuCheckOutBranchAsWorktreeEllipsis" xml:space="preserve">
+    <value>Переключиться на ветку как worktree…</value>
+  </data>
+  <data name="MenuCheckOutCommitEllipsis" xml:space="preserve">
+    <value>Переключиться на коммит…</value>
+  </data>
+  <data name="MenuCherryPickCommitEllipsis" xml:space="preserve">
+    <value>Выполнить cherry-pick коммита…</value>
+  </data>
+  <data name="MenuCherryPickCommitsEllipsis" xml:space="preserve">
+    <value>Выполнить cherry-pick коммитов…</value>
+  </data>
+  <data name="MenuClearScrollback" xml:space="preserve">
+    <value>Очистить буфер прокрутки</value>
+  </data>
+  <data name="MenuCloseOtherTabs" xml:space="preserve">
+    <value>Закрыть другие вкладки</value>
+  </data>
+  <data name="MenuClosePanel" xml:space="preserve">
+    <value>Закрыть панель</value>
+  </data>
+  <data name="MenuCloseTab" xml:space="preserve">
+    <value>Закрыть вкладку</value>
+  </data>
+  <data name="MenuCloseWindow" xml:space="preserve">
+    <value>Закрыть окно</value>
+  </data>
+  <data name="MenuCollapseStack" xml:space="preserve">
+    <value>Свернуть стек</value>
+  </data>
+  <data name="MenuCommandPaletteEllipsis" xml:space="preserve">
+    <value>Палитра команд…</value>
+  </data>
+  <data name="MenuCommitMenu" xml:space="preserve">
+    <value>Коммит</value>
+  </data>
+  <data name="MenuCommitStagedChanges" xml:space="preserve">
+    <value>Закоммитить индексированные изменения</value>
+  </data>
+  <data name="MenuCompareInExternalDiffToolEllipsis" xml:space="preserve">
+    <value>Сравнить во внешней программе diff…</value>
+  </data>
+  <data name="MenuCompareRevisionsEllipsis" xml:space="preserve">
+    <value>Сравнить ревизии…</value>
+  </data>
+  <data name="MenuCompareWithLocalChanges" xml:space="preserve">
+    <value>Сравнить с локальными изменениями</value>
+  </data>
+  <data name="MenuCopyAllColumnValues" xml:space="preserve">
+    <value>Копировать все значения столбца</value>
+  </data>
+  <data name="MenuCopyBranchName" xml:space="preserve">
+    <value>Копировать имя ветки</value>
+  </data>
+  <data name="MenuCopyCellValue" xml:space="preserve">
+    <value>Копировать значение ячейки</value>
+  </data>
+  <data name="MenuCopyCommitSha" xml:space="preserve">
+    <value>Копировать SHA коммита</value>
+  </data>
+  <data name="MenuCopyId" xml:space="preserve">
+    <value>Копировать ID</value>
+  </data>
+  <data name="MenuCopyNames" xml:space="preserve">
+    <value>Копировать имена</value>
+  </data>
+  <data name="MenuCopyPatch" xml:space="preserve">
+    <value>Копировать патч</value>
+  </data>
+  <data name="MenuCopyPath" xml:space="preserve">
+    <value>Копировать путь</value>
+  </data>
+  <data name="MenuCopyProcessId" xml:space="preserve">
+    <value>Копировать ID процесса</value>
+  </data>
+  <data name="MenuCopyRow" xml:space="preserve">
+    <value>Копировать строку</value>
+  </data>
+  <data name="MenuCopyRowAsCsv" xml:space="preserve">
+    <value>Копировать строку как CSV</value>
+  </data>
+  <data name="MenuCopyRowAsJson" xml:space="preserve">
+    <value>Копировать строку как JSON</value>
+  </data>
+  <data name="MenuCopyRowAsSqlInsert" xml:space="preserve">
+    <value>Копировать строку как SQL INSERT</value>
+  </data>
+  <data name="MenuCopyTagName" xml:space="preserve">
+    <value>Копировать имя тега</value>
+  </data>
+  <data name="MenuDatabaseMenu" xml:space="preserve">
+    <value>База данных</value>
+  </data>
+  <data name="MenuDeleteBranchEllipsis" xml:space="preserve">
+    <value>Удалить ветку…</value>
+  </data>
+  <data name="MenuDeleteConversationEllipsis" xml:space="preserve">
+    <value>Удалить диалог…</value>
+  </data>
+  <data name="MenuDeleteEllipsis" xml:space="preserve">
+    <value>Удалить…</value>
+  </data>
+  <data name="MenuDeleteRow" xml:space="preserve">
+    <value>Удалить строку</value>
+  </data>
+  <data name="MenuDeleteRows" xml:space="preserve">
+    <value>Удалить строки</value>
+  </data>
+  <data name="MenuDeleteTagEllipsis" xml:space="preserve">
+    <value>Удалить тег…</value>
+  </data>
+  <data name="MenuDockerMenu" xml:space="preserve">
+    <value>Docker</value>
+  </data>
+  <data name="MenuDownloadEllipsis" xml:space="preserve">
+    <value>Скачать…</value>
+  </data>
+  <data name="MenuDropStashEllipsis" xml:space="preserve">
+    <value>Удалить стэш…</value>
+  </data>
+  <data name="MenuDuplicateRow" xml:space="preserve">
+    <value>Дублировать строку</value>
+  </data>
+  <data name="MenuEditManifestEllipsis" xml:space="preserve">
+    <value>Редактировать манифест…</value>
+  </data>
+  <data name="MenuEditMenu" xml:space="preserve">
+    <value>Правка</value>
+  </data>
+  <data name="MenuEditRemoteEllipsis" xml:space="preserve">
+    <value>Изменить удалённый репозиторий…</value>
+  </data>
+  <data name="MenuEnterCopyMode" xml:space="preserve">
+    <value>Войти в режим копирования</value>
+  </data>
+  <data name="MenuEnterFullScreen" xml:space="preserve">
+    <value>Перейти в полноэкранный режим</value>
+  </data>
+  <data name="MenuExitFullScreen" xml:space="preserve">
+    <value>Выйти из полноэкранного режима</value>
+  </data>
+  <data name="MenuExpandStack" xml:space="preserve">
+    <value>Развернуть стек</value>
+  </data>
+  <data name="MenuExportPageEllipsis" xml:space="preserve">
+    <value>Экспортировать страницу…</value>
+  </data>
+  <data name="MenuFastForwardToUpstream" xml:space="preserve">
+    <value>Выполнить fast-forward до upstream</value>
+  </data>
+  <data name="MenuFetchEllipsis" xml:space="preserve">
+    <value>Получить изменения (fetch)…</value>
+  </data>
+  <data name="MenuFetchRemote" xml:space="preserve">
+    <value>Получить из удалённого репозитория</value>
+  </data>
+  <data name="MenuFileHistoryAndBlameEllipsis" xml:space="preserve">
+    <value>История файла и blame…</value>
+  </data>
+  <data name="MenuFileMenu" xml:space="preserve">
+    <value>Файл</value>
+  </data>
+  <data name="MenuFilesMenu" xml:space="preserve">
+    <value>Файлы</value>
+  </data>
+  <data name="MenuFilterByCellValue" xml:space="preserve">
+    <value>Фильтровать по значению ячейки</value>
+  </data>
+  <data name="MenuFilterContainingCellValue" xml:space="preserve">
+    <value>Фильтровать: содержит значение ячейки</value>
+  </data>
+  <data name="MenuFilterEndingWithCellValue" xml:space="preserve">
+    <value>Фильтровать: оканчивается на значение ячейки</value>
+  </data>
+  <data name="MenuFilterExcludingCellValue" xml:space="preserve">
+    <value>Фильтровать: исключая значение ячейки</value>
+  </data>
+  <data name="MenuFilterGreaterThanCellValue" xml:space="preserve">
+    <value>Фильтровать: больше значения ячейки</value>
+  </data>
+  <data name="MenuFilterGreaterThanOrEqualToCellValue" xml:space="preserve">
+    <value>Фильтровать: больше или равно значению ячейки</value>
+  </data>
+  <data name="MenuFilterLessThanCellValue" xml:space="preserve">
+    <value>Фильтровать: меньше значения ячейки</value>
+  </data>
+  <data name="MenuFilterLessThanOrEqualToCellValue" xml:space="preserve">
+    <value>Фильтровать: меньше или равно значению ячейки</value>
+  </data>
+  <data name="MenuFilterNotContainingCellValue" xml:space="preserve">
+    <value>Фильтровать: не содержит значение ячейки</value>
+  </data>
+  <data name="MenuFilterStartingWithCellValue" xml:space="preserve">
+    <value>Фильтровать: начинается со значения ячейки</value>
+  </data>
+  <data name="MenuFilterWhereColumnInCellValue" xml:space="preserve">
+    <value>Фильтровать: столбец IN значение ячейки</value>
+  </data>
+  <data name="MenuFilterWhereColumnIsNotNull" xml:space="preserve">
+    <value>Фильтровать: столбец не NULL</value>
+  </data>
+  <data name="MenuFilterWhereColumnIsNull" xml:space="preserve">
+    <value>Фильтровать: столбец NULL</value>
+  </data>
+  <data name="MenuFilterWhereColumnNotInCellValue" xml:space="preserve">
+    <value>Фильтровать: столбец NOT IN значение ячейки</value>
+  </data>
+  <data name="MenuFindEllipsis" xml:space="preserve">
+    <value>Найти…</value>
+  </data>
+  <data name="MenuFindMenu" xml:space="preserve">
+    <value>Поиск</value>
+  </data>
+  <data name="MenuFindNext" xml:space="preserve">
+    <value>Найти далее</value>
+  </data>
+  <data name="MenuFindPrevious" xml:space="preserve">
+    <value>Найти ранее</value>
+  </data>
+  <data name="MenuFocusNextPanel" xml:space="preserve">
+    <value>Перейти к следующей панели</value>
+  </data>
+  <data name="MenuFocusPanelDown" xml:space="preserve">
+    <value>Перейти к панели ниже</value>
+  </data>
+  <data name="MenuFocusPanelLeft" xml:space="preserve">
+    <value>Перейти к панели слева</value>
+  </data>
+  <data name="MenuFocusPanelRight" xml:space="preserve">
+    <value>Перейти к панели справа</value>
+  </data>
+  <data name="MenuFocusPanelUp" xml:space="preserve">
+    <value>Перейти к панели выше</value>
+  </data>
+  <data name="MenuFocusPreviousPanel" xml:space="preserve">
+    <value>Перейти к предыдущей панели</value>
+  </data>
+  <data name="MenuGitMenu" xml:space="preserve">
+    <value>Git</value>
+  </data>
+  <data name="MenuGoToTabMenu" xml:space="preserve">
+    <value>Перейти ко вкладке</value>
+  </data>
+  <data name="MenuGoToWorkspace" xml:space="preserve">
+    <value>Перейти к рабочей области {position}</value>
+  </data>
+  <data name="MenuHelpMenu" xml:space="preserve">
+    <value>Справка</value>
+  </data>
+  <data name="MenuHideAgentPanel" xml:space="preserve">
+    <value>Скрыть панель агента</value>
+  </data>
+  <data name="MenuHideQuickTerminal" xml:space="preserve">
+    <value>Скрыть быстрый терминал</value>
+  </data>
+  <data name="MenuHideSidebar" xml:space="preserve">
+    <value>Скрыть боковую панель</value>
+  </data>
+  <data name="MenuIgnoreExtensionEllipsis" xml:space="preserve">
+    <value>Игнорировать расширение…</value>
+  </data>
+  <data name="MenuIgnoreFileEllipsis" xml:space="preserve">
+    <value>Игнорировать файл…</value>
+  </data>
+  <data name="MenuImportCsvEllipsis" xml:space="preserve">
+    <value>Импортировать CSV…</value>
+  </data>
+  <data name="MenuInstallCommandLineToolEllipsis" xml:space="preserve">
+    <value>Установить инструмент командной строки…</value>
+  </data>
+  <data name="MenuInteractiveRebaseEllipsis" xml:space="preserve">
+    <value>Интерактивное перебазирование…</value>
+  </data>
+  <data name="MenuJumpToSelection" xml:space="preserve">
+    <value>Перейти к выделенному</value>
+  </data>
+  <data name="MenuKeyboardShortcuts" xml:space="preserve">
+    <value>Сочетания клавиш</value>
+  </data>
+  <data name="MenuKubernetesMenu" xml:space="preserve">
+    <value>Kubernetes</value>
+  </data>
+  <data name="MenuLayoutDesignerEllipsis" xml:space="preserve">
+    <value>Конструктор макетов…</value>
+  </data>
+  <data name="MenuLockWorktreeEllipsis" xml:space="preserve">
+    <value>Заблокировать worktree…</value>
+  </data>
+  <data name="MenuMergeBranchEllipsis" xml:space="preserve">
+    <value>Выполнить слияние ветки…</value>
+  </data>
+  <data name="MenuMergeIntoCurrentBranchEllipsis" xml:space="preserve">
+    <value>Влить в текущую ветку…</value>
+  </data>
+  <data name="MenuMinimize" xml:space="preserve">
+    <value>Свернуть</value>
+  </data>
+  <data name="MenuMoveFocusToNextArea" xml:space="preserve">
+    <value>Переместить фокус в следующую область</value>
+  </data>
+  <data name="MenuMoveFocusToPreviousArea" xml:space="preserve">
+    <value>Переместить фокус в предыдущую область</value>
+  </data>
+  <data name="MenuMovePanelToWorkspaceMenu" xml:space="preserve">
+    <value>Переместить панель в рабочую область</value>
+  </data>
+  <data name="MenuMoveTabLeft" xml:space="preserve">
+    <value>Переместить вкладку влево</value>
+  </data>
+  <data name="MenuMoveTabRight" xml:space="preserve">
+    <value>Переместить вкладку вправо</value>
+  </data>
+  <data name="MenuMoveTabToNewWindow" xml:space="preserve">
+    <value>Переместить вкладку в новое окно</value>
+  </data>
+  <data name="MenuMoveTabToWorkspaceMenu" xml:space="preserve">
+    <value>Переместить вкладку в рабочую область</value>
+  </data>
+  <data name="MenuMoveToTrash" xml:space="preserve">
+    <value>Переместить в корзину</value>
+  </data>
+  <data name="MenuNewBranchAtCommitEllipsis" xml:space="preserve">
+    <value>Новая ветка от коммита…</value>
+  </data>
+  <data name="MenuNewBranchEllipsis" xml:space="preserve">
+    <value>Новая ветка…</value>
+  </data>
+  <data name="MenuNewFolderEllipsis" xml:space="preserve">
+    <value>Новая папка…</value>
+  </data>
+  <data name="MenuNewTabEllipsis" xml:space="preserve">
+    <value>Новая вкладка…</value>
+  </data>
+  <data name="MenuNewTagAtBranchEllipsis" xml:space="preserve">
+    <value>Новый тег на ветке…</value>
+  </data>
+  <data name="MenuNewTagAtCommitEllipsis" xml:space="preserve">
+    <value>Новый тег на коммите…</value>
+  </data>
+  <data name="MenuNewTerminalTab" xml:space="preserve">
+    <value>Новая вкладка терминала</value>
+  </data>
+  <data name="MenuOpenCellEditorEllipsis" xml:space="preserve">
+    <value>Открыть редактор ячейки…</value>
+  </data>
+  <data name="MenuOpenCommitOnHost" xml:space="preserve">
+    <value>Открыть коммит на хосте</value>
+  </data>
+  <data name="MenuOpenInNewPanel" xml:space="preserve">
+    <value>Открыть в новой панели</value>
+  </data>
+  <data name="MenuOpenInNewTab" xml:space="preserve">
+    <value>Открыть в новой вкладке</value>
+  </data>
+  <data name="MenuOpenPodTerminal" xml:space="preserve">
+    <value>Открыть терминал пода</value>
+  </data>
+  <data name="MenuOpenShellInNewTab" xml:space="preserve">
+    <value>Открыть оболочку в новой вкладке</value>
+  </data>
+  <data name="MenuOpenStructure" xml:space="preserve">
+    <value>Открыть структуру</value>
+  </data>
+  <data name="MenuOpenSubmodule" xml:space="preserve">
+    <value>Открыть подмодуль</value>
+  </data>
+  <data name="MenuOpenWithDefaultApp" xml:space="preserve">
+    <value>Открыть в приложении по умолчанию</value>
+  </data>
+  <data name="MenuOpenWorktree" xml:space="preserve">
+    <value>Открыть worktree</value>
+  </data>
+  <data name="MenuPanelMenu" xml:space="preserve">
+    <value>Панель</value>
+  </data>
+  <data name="MenuPasteAndMatchStyle" xml:space="preserve">
+    <value>Вставить и согласовать стиль</value>
+  </data>
+  <data name="MenuPause" xml:space="preserve">
+    <value>Пауза</value>
+  </data>
+  <data name="MenuPauseRunning" xml:space="preserve">
+    <value>Приостановить работающие</value>
+  </data>
+  <data name="MenuPermissionsEllipsis" xml:space="preserve">
+    <value>Права доступа…</value>
+  </data>
+  <data name="MenuPopStash" xml:space="preserve">
+    <value>Извлечь стэш</value>
+  </data>
+  <data name="MenuPortForwardEllipsis" xml:space="preserve">
+    <value>Проброс порта…</value>
+  </data>
+  <data name="MenuProcessesMenu" xml:space="preserve">
+    <value>Процессы</value>
+  </data>
+  <data name="MenuPull" xml:space="preserve">
+    <value>Получить (pull)</value>
+  </data>
+  <data name="MenuPush" xml:space="preserve">
+    <value>Отправить (push)</value>
+  </data>
+  <data name="MenuPushBranchEllipsis" xml:space="preserve">
+    <value>Отправить ветку…</value>
+  </data>
+  <data name="MenuRebaseBranchEllipsis" xml:space="preserve">
+    <value>Перебазировать ветку…</value>
+  </data>
+  <data name="MenuRebaseCurrentBranchOntoBranchEllipsis" xml:space="preserve">
+    <value>Перебазировать текущую ветку на ветку…</value>
+  </data>
+  <data name="MenuReconnect" xml:space="preserve">
+    <value>Переподключиться</value>
+  </data>
+  <data name="MenuRedisMenu" xml:space="preserve">
+    <value>Redis</value>
+  </data>
+  <data name="MenuRedo" xml:space="preserve">
+    <value>Повторить</value>
+  </data>
+  <data name="MenuRefreshRepository" xml:space="preserve">
+    <value>Обновить репозиторий</value>
+  </data>
+  <data name="MenuReleaseNotes" xml:space="preserve">
+    <value>Примечания к выпуску</value>
+  </data>
+  <data name="MenuReloadPage" xml:space="preserve">
+    <value>Перезагрузить страницу</value>
+  </data>
+  <data name="MenuRemoteMenu" xml:space="preserve">
+    <value>Удалённый репозиторий</value>
+  </data>
+  <data name="MenuRemoveEntry" xml:space="preserve">
+    <value>Удалить запись</value>
+  </data>
+  <data name="MenuRemoveRemoteEllipsis" xml:space="preserve">
+    <value>Удалить удалённый репозиторий…</value>
+  </data>
+  <data name="MenuRemoveSubmoduleEllipsis" xml:space="preserve">
+    <value>Удалить подмодуль…</value>
+  </data>
+  <data name="MenuRemoveWorktreeEllipsis" xml:space="preserve">
+    <value>Удалить worktree…</value>
+  </data>
+  <data name="MenuRenameBranchEllipsis" xml:space="preserve">
+    <value>Переименовать ветку…</value>
+  </data>
+  <data name="MenuRenameEllipsis" xml:space="preserve">
+    <value>Переименовать…</value>
+  </data>
+  <data name="MenuRenameTabEllipsis" xml:space="preserve">
+    <value>Переименовать вкладку…</value>
+  </data>
+  <data name="MenuReopenClosedTab" xml:space="preserve">
+    <value>Открыть закрытую вкладку снова</value>
+  </data>
+  <data name="MenuReportAnIssueEllipsis" xml:space="preserve">
+    <value>Сообщить о проблеме…</value>
+  </data>
+  <data name="MenuResetBranchToCommitDiscardingTrackedChangesEllipsis" xml:space="preserve">
+    <value>Сбросить ветку до коммита, отбросив отслеживаемые изменения…</value>
+  </data>
+  <data name="MenuResetBranchToCommitKeepingStagedChangesEllipsis" xml:space="preserve">
+    <value>Сбросить ветку до коммита, сохранив индексированные изменения…</value>
+  </data>
+  <data name="MenuResetBranchToCommitKeepingWorkingChangesEllipsis" xml:space="preserve">
+    <value>Сбросить ветку до коммита, сохранив рабочие изменения…</value>
+  </data>
+  <data name="MenuRestartRunning" xml:space="preserve">
+    <value>Перезапустить запущенные</value>
+  </data>
+  <data name="MenuResume" xml:space="preserve">
+    <value>Возобновить</value>
+  </data>
+  <data name="MenuResumePaused" xml:space="preserve">
+    <value>Возобновить приостановленные</value>
+  </data>
+  <data name="MenuRevertCommitEllipsis" xml:space="preserve">
+    <value>Откатить коммит…</value>
+  </data>
+  <data name="MenuRevertCommitsEllipsis" xml:space="preserve">
+    <value>Откатить коммиты…</value>
+  </data>
+  <data name="MenuSaveCommitAsPatchEllipsis" xml:space="preserve">
+    <value>Сохранить коммит как патч…</value>
+  </data>
+  <data name="MenuSavePatchEllipsis" xml:space="preserve">
+    <value>Сохранить патч…</value>
+  </data>
+  <data name="MenuSaveWorkspaceLayout" xml:space="preserve">
+    <value>Сохранить макет рабочей области</value>
+  </data>
+  <data name="MenuSearchInPanel" xml:space="preserve">
+    <value>Поиск в панели</value>
+  </data>
+  <data name="MenuSetValueFromFileEllipsis" xml:space="preserve">
+    <value>Задать значение из файла…</value>
+  </data>
+  <data name="MenuSetValueToDefault" xml:space="preserve">
+    <value>Установить значение DEFAULT</value>
+  </data>
+  <data name="MenuSetValueToEmpty" xml:space="preserve">
+    <value>Задать пустое значение</value>
+  </data>
+  <data name="MenuSetValueToNull" xml:space="preserve">
+    <value>Установить значение NULL</value>
+  </data>
+  <data name="MenuSettingsEllipsis" xml:space="preserve">
+    <value>Настройки…</value>
+  </data>
+  <data name="MenuShowAgentPanel" xml:space="preserve">
+    <value>Показать панель агента</value>
+  </data>
+  <data name="MenuShowJson" xml:space="preserve">
+    <value>Показать JSON</value>
+  </data>
+  <data name="MenuShowLastActiveTab" xml:space="preserve">
+    <value>Показать последнюю активную вкладку</value>
+  </data>
+  <data name="MenuShowLogs" xml:space="preserve">
+    <value>Показать журналы</value>
+  </data>
+  <data name="MenuShowNextTab" xml:space="preserve">
+    <value>Показать следующую вкладку</value>
+  </data>
+  <data name="MenuShowNextWorkspace" xml:space="preserve">
+    <value>Показать следующую рабочую область</value>
+  </data>
+  <data name="MenuShowPreviousTab" xml:space="preserve">
+    <value>Показать предыдущую вкладку</value>
+  </data>
+  <data name="MenuShowPreviousWorkspace" xml:space="preserve">
+    <value>Показать предыдущую рабочую область</value>
+  </data>
+  <data name="MenuShowQuickTerminal" xml:space="preserve">
+    <value>Показать быстрый терминал</value>
+  </data>
+  <data name="MenuShowSidebar" xml:space="preserve">
+    <value>Показать боковую панель</value>
+  </data>
+  <data name="MenuShowStashPatchEllipsis" xml:space="preserve">
+    <value>Показать патч stash…</value>
+  </data>
+  <data name="MenuSmaller" xml:space="preserve">
+    <value>Меньше</value>
+  </data>
+  <data name="MenuSplitDown" xml:space="preserve">
+    <value>Разделить вниз</value>
+  </data>
+  <data name="MenuSplitRight" xml:space="preserve">
+    <value>Разделить вправо</value>
+  </data>
+  <data name="MenuStageAllChanges" xml:space="preserve">
+    <value>Добавить все изменения в индекс</value>
+  </data>
+  <data name="MenuStageHunk" xml:space="preserve">
+    <value>Добавить фрагмент в индекс</value>
+  </data>
+  <data name="MenuStartAll" xml:space="preserve">
+    <value>Запустить все</value>
+  </data>
+  <data name="MenuStashChangesEllipsis" xml:space="preserve">
+    <value>Отложить изменения в stash…</value>
+  </data>
+  <data name="MenuStashMenu" xml:space="preserve">
+    <value>Stash</value>
+  </data>
+  <data name="MenuStopAll" xml:space="preserve">
+    <value>Остановить все</value>
+  </data>
+  <data name="MenuSubmoduleDetailsEllipsis" xml:space="preserve">
+    <value>Сведения о подмодуле…</value>
+  </data>
+  <data name="MenuSubmoduleMenu" xml:space="preserve">
+    <value>Подмодуль</value>
+  </data>
+  <data name="MenuSyncSubmoduleEllipsis" xml:space="preserve">
+    <value>Синхронизировать подмодуль…</value>
+  </data>
+  <data name="MenuSyncWithRemote" xml:space="preserve">
+    <value>Синхронизировать с удалённым репозиторием</value>
+  </data>
+  <data name="MenuTabAtPosition" xml:space="preserve">
+    <value>Вкладка {position}</value>
+  </data>
+  <data name="MenuTagMenu" xml:space="preserve">
+    <value>Тег</value>
+  </data>
+  <data name="MenuTerminalMenu" xml:space="preserve">
+    <value>Терминал</value>
+  </data>
+  <data name="MenuTerminateWorkspaceEllipsis" xml:space="preserve">
+    <value>Завершить рабочую область…</value>
+  </data>
+  <data name="MenuTransferEllipsis" xml:space="preserve">
+    <value>Передать…</value>
+  </data>
+  <data name="MenuUnlockWorktreeEllipsis" xml:space="preserve">
+    <value>Разблокировать worktree…</value>
+  </data>
+  <data name="MenuUnstageAllChanges" xml:space="preserve">
+    <value>Убрать все изменения из индекса</value>
+  </data>
+  <data name="MenuUnstageHunk" xml:space="preserve">
+    <value>Убрать фрагмент из индекса</value>
+  </data>
+  <data name="MenuUpdateSubmoduleEllipsis" xml:space="preserve">
+    <value>Обновить подмодуль…</value>
+  </data>
+  <data name="MenuUploadEllipsis" xml:space="preserve">
+    <value>Загрузить…</value>
+  </data>
+  <data name="MenuUseSelectionForFind" xml:space="preserve">
+    <value>Использовать выделенное для поиска</value>
+  </data>
+  <data name="MenuViewMenu" xml:space="preserve">
+    <value>Вид</value>
+  </data>
+  <data name="MenuWindowMenu" xml:space="preserve">
+    <value>Окно</value>
+  </data>
+  <data name="MenuWorkspaceAtPosition" xml:space="preserve">
+    <value>Рабочая область {position}</value>
+  </data>
+  <data name="MenuWorkspaceMenu" xml:space="preserve">
+    <value>Рабочая область</value>
+  </data>
+  <data name="MenuWorkspaceSettingsEllipsis" xml:space="preserve">
+    <value>Настройки рабочей области…</value>
+  </data>
+  <data name="MenuWorktreeMenu" xml:space="preserve">
+    <value>Worktree</value>
+  </data>
+  <data name="MenuZoom" xml:space="preserve">
+    <value>Изменить масштаб</value>
+  </data>
+  <data name="MenuZoomPanel" xml:space="preserve">
+    <value>Развернуть панель</value>
+  </data>
+  <data name="MissingChoiceConnection" xml:space="preserve">
+    <value>подключение</value>
+  </data>
+  <data name="MissingChoiceFileProvider" xml:space="preserve">
+    <value>провайдер файлов</value>
+  </data>
+  <data name="MissingChoiceKubernetes" xml:space="preserve">
+    <value>подключение Kubernetes</value>
+  </data>
+  <data name="MissingChoicesOr" xml:space="preserve">
+    <value>{first} или {rest}</value>
+  </data>
+  <data name="MissingOption" xml:space="preserve">
+    <value>Отсутствует · {name}</value>
+  </data>
+  <data name="MissingRoutes" xml:space="preserve">
+    <value>Удалите отсутствующие маршруты, затем выберите доступный маршрут.</value>
+  </data>
+  <data name="MissingSetup" xml:space="preserve">
+    <value>{count, plural, one {Выберите {choices} для # панели с недостающим параметром, затем сохраните снова.} few {Выберите {choices} для каждой из # панелей с недостающим параметром, затем сохраните снова.} many {Выберите {choices} для каждой из # панелей с недостающим параметром, затем сохраните снова.} other {Выберите {choices} для каждой из # панелей с недостающим параметром, затем сохраните снова.}}</value>
+  </data>
+  <data name="MountRemoveAccessibleName" xml:space="preserve">
+    <value>Удалить монтирование хоста</value>
+  </data>
+  <data name="MountRemoveAtAccessibleName" xml:space="preserve">
+    <value>Удалить монтирование хоста в {path}</value>
+  </data>
+  <data name="NetworkApplying" xml:space="preserve">
+    <value>Применяется {route}.</value>
+  </data>
+  <data name="NetworkAutomationLabel" xml:space="preserve">
+    <value>Сеть рабочей области. {state}. {status}</value>
+  </data>
+  <data name="NetworkBlocked" xml:space="preserve">
+    <value>Трафик рабочей области заблокирован.</value>
+  </data>
+  <data name="NetworkBlockedBecause" xml:space="preserve">
+    <value>Трафик рабочей области заблокирован. {reason}</value>
+  </data>
+  <data name="NetworkBrowserSignInResetFailed" xml:space="preserve">
+    <value>Трафик остаётся заблокированным, так как Asura не удалось очистить сохранённый вход браузера для нового маршрута. Выберите маршрут снова, чтобы повторить попытку.</value>
+  </data>
+  <data name="NetworkCompactBlocked" xml:space="preserve">
+    <value>Трафик заблокирован</value>
+  </data>
+  <data name="NetworkCompactConnected" xml:space="preserve">
+    <value>{route} · Подключено</value>
+  </data>
+  <data name="NetworkCompactConnecting" xml:space="preserve">
+    <value>{route} · Подключение</value>
+  </data>
+  <data name="NetworkCompactFailed" xml:space="preserve">
+    <value>{route} · Ошибка</value>
+  </data>
+  <data name="NetworkConnectedAll" xml:space="preserve">
+    <value>Трафик рабочей области использует {route}.</value>
+  </data>
+  <data name="NetworkConnectedTcpDns" xml:space="preserve">
+    <value>TCP-трафик и DNS рабочей области используют {route}. Этот маршрут не поддерживает другой UDP-трафик или ping.</value>
+  </data>
+  <data name="NetworkConnectedTcpUdp" xml:space="preserve">
+    <value>TCP- и UDP-трафик рабочей области используют {route}. Этот маршрут не поддерживает ping или другие протоколы IP.</value>
+  </data>
+  <data name="NetworkConnectingTo" xml:space="preserve">
+    <value>Подключение к {route}.</value>
+  </data>
+  <data name="NetworkDirect" xml:space="preserve">
+    <value>Напрямую</value>
+  </data>
+  <data name="NetworkFallbackName" xml:space="preserve">
+    <value>Сеть</value>
+  </data>
+  <data name="NetworkModeCustomSummary" xml:space="preserve">
+    <value>Эта рабочая область сохраняет собственный маршрут, kill switch и список доступных маршрутов.</value>
+  </data>
+  <data name="NetworkModeDefaultSummary" xml:space="preserve">
+    <value>{count, plural, =0 {Эта рабочая область использует настройки по умолчанию для всех рабочих областей.} one {Эта рабочая область использует настройки по умолчанию для всех рабочих областей. У неё есть # собственный маршрут; выберите «Настраиваемый», чтобы использовать его.} few {Эта рабочая область использует настройки по умолчанию для всех рабочих областей. У неё есть # собственных маршрута; выберите «Настраиваемый», чтобы использовать их.} many {Эта рабочая область использует настройки по умолчанию для всех рабочих областей. У неё есть # собственных маршрутов; выберите «Настраиваемый», чтобы использовать их.} other {Эта рабочая область использует настройки по умолчанию для всех рабочих областей. У неё есть # собственных маршрутов; выберите «Настраиваемый», чтобы использовать их.}}</value>
+  </data>
+  <data name="NetworkRouteFailed" xml:space="preserve">
+    <value>Сбой маршрута.</value>
+  </data>
+  <data name="NetworkStateBlocked" xml:space="preserve">
+    <value>Заблокировано</value>
+  </data>
+  <data name="NetworkStateConnected" xml:space="preserve">
+    <value>Подключено</value>
+  </data>
+  <data name="NetworkStateConnecting" xml:space="preserve">
+    <value>Подключение</value>
+  </data>
+  <data name="NetworkStateFailed" xml:space="preserve">
+    <value>Ошибка</value>
+  </data>
+  <data name="NetworkStatusDirect" xml:space="preserve">
+    <value>Маршрут не используется. Трафик рабочей области подключается напрямую.</value>
+  </data>
+  <data name="NetworkSwitchingToDirect" xml:space="preserve">
+    <value>Переключение на прямое подключение.</value>
+  </data>
+  <data name="NetworkUnavailableInBuild" xml:space="preserve">
+    <value>Сеть рабочей области недоступна в этой сборке.</value>
+  </data>
+  <data name="NewScreenDescription" xml:space="preserve">
+    <value>Многократно используемый макет панелей.</value>
+  </data>
+  <data name="NewScreenName" xml:space="preserve">
+    <value>Сохранённый экран</value>
+  </data>
+  <data name="NewWindowWorkspaceFailed" xml:space="preserve">
+    <value>Новому окну не удалось открыть рабочую область для вкладки. Попробуйте ещё раз.</value>
+  </data>
+  <data name="NewWorkspaceName" xml:space="preserve">
+    <value>Новая рабочая область</value>
+  </data>
+  <data name="NoAiDefault" xml:space="preserve">
+    <value>Значение по умолчанию ещё не задано. Выберите провайдера и модель в настройках ИИ.</value>
+  </data>
+  <data name="OpenFailed" xml:space="preserve">
+    <value>Asura не удалось открыть рабочую область. Попробуйте ещё раз.</value>
+  </data>
+  <data name="OpenFailedBecause" xml:space="preserve">
+    <value>Asura не удалось открыть рабочую область. {reason}</value>
+  </data>
+  <data name="OpenNotConfirmed" xml:space="preserve">
+    <value>Asura не удалось подтвердить открытие рабочей области. Попробуйте ещё раз.</value>
+  </data>
+  <data name="PanelAlreadyFirst" xml:space="preserve">
+    <value>Эта панель уже первая.</value>
+  </data>
+  <data name="PanelAlreadyLast" xml:space="preserve">
+    <value>Эта панель уже последняя.</value>
+  </data>
+  <data name="PanelGoneFromTab" xml:space="preserve">
+    <value>Панель больше не является частью этой вкладки.</value>
+  </data>
+  <data name="PanelMovedBetweenWorkspaces" xml:space="preserve">
+    <value>Панель «{panel}» перемещена из «{source}» в «{destination}».</value>
+  </data>
+  <data name="PanelNoFreeSlot" xml:space="preserve">
+    <value>В выбранном макете нет свободного слота для ещё одной панели.</value>
+  </data>
+  <data name="PanelTransferWorkspacesChanged" xml:space="preserve">
+    <value>Рабочие области среды выполнения изменились до начала переноса панели.</value>
+  </data>
+  <data name="PanelUnavailableHeading" xml:space="preserve">
+    <value>Панель недоступна</value>
+  </data>
+  <data name="PlaceholderPanelKindLabel" xml:space="preserve">
+    <value>ВЫБРАТЬ</value>
+  </data>
+  <data name="RailOpenThisWorkspace" xml:space="preserve">
+    <value>Открыть эту рабочую область</value>
+  </data>
+  <data name="RailOpenWorkspace" xml:space="preserve">
+    <value>Открыть {name}</value>
+  </data>
+  <data name="RailSaveThisWorkspaceLayout" xml:space="preserve">
+    <value>Сохранить макет этой рабочей области</value>
+  </data>
+  <data name="RailSaveWorkspaceLayout" xml:space="preserve">
+    <value>Сохранить макет {name}</value>
+  </data>
+  <data name="RailStatusAgentWorking" xml:space="preserve">
+    <value>Агент работает</value>
+  </data>
+  <data name="RailStatusCurrent" xml:space="preserve">
+    <value>Текущая</value>
+  </data>
+  <data name="RailStatusIsolated" xml:space="preserve">
+    <value>Изолирована</value>
+  </data>
+  <data name="RailStatusRunning" xml:space="preserve">
+    <value>Запущена</value>
+  </data>
+  <data name="RailTerminateThisWorkspace" xml:space="preserve">
+    <value>Завершить эту рабочую область</value>
+  </data>
+  <data name="RailTerminateWorkspace" xml:space="preserve">
+    <value>Завершить {name}</value>
+  </data>
+  <data name="RailTileHelp" xml:space="preserve">
+    <value>Перетащите, чтобы изменить порядок рабочих областей. {up} или {down} перемещают выбранную рабочую область. {menu} открывает её меню.</value>
+  </data>
+  <data name="RecoveryImageChanged" xml:space="preserve">
+    <value>Образ среды выполнения рабочей области изменился с момента записи этого снимка восстановления. Удалите снимок и откройте рабочую область заново.</value>
+  </data>
+  <data name="RecoveryIsolationChanged" xml:space="preserve">
+    <value>Изоляция рабочей области изменилась с момента записи этого снимка восстановления. Удалите снимок и откройте рабочую область заново.</value>
+  </data>
+  <data name="RecoveryIsolationNoIdentity" xml:space="preserve">
+    <value>Восстановленная изолированная рабочая область не имеет сохранённого идентификатора. Восстановление остановлено, чтобы предотвратить выполнение на хосте.</value>
+  </data>
+  <data name="RecoveryIsolationSettingsMissing" xml:space="preserve">
+    <value>Asura не удалось найти сохранённые настройки для этой изолированной рабочей области, поэтому она не была восстановлена. Восстановление без них привело бы к выполнению её команд вне изолированной среды.</value>
+  </data>
+  <data name="RecoveryMountsChanged" xml:space="preserve">
+    <value>Монтирования рабочей области изменились с момента записи этого снимка восстановления. Удалите снимок и откройте рабочую область заново.</value>
+  </data>
+  <data name="RecoveryNoticeMessage" xml:space="preserve">
+    <value>Ваши рабочие области в безопасности в вашем профиле, который Asura сейчас не смогла открыть. То, что вы делаете здесь, хранится отдельно.</value>
+  </data>
+  <data name="RecoveryNoticeOnPurpose" xml:space="preserve">
+    <value>Эта рабочая область восстановления была открыта намеренно.</value>
+  </data>
+  <data name="RecoveryNoticeOpenProfile" xml:space="preserve">
+    <value>Открыть мои рабочие области</value>
+  </data>
+  <data name="RecoveryNoticeTitle" xml:space="preserve">
+    <value>Вы находитесь в рабочей области восстановления</value>
+  </data>
+  <data name="RecoverySaveFailed" xml:space="preserve">
+    <value>Asura не удалось сохранить данные, необходимые для повторного открытия ваших вкладок после перезапуска. Ваша работа не пострадала.</value>
+  </data>
+  <data name="RecoveryUnavailable" xml:space="preserve">
+    <value>Восстановление среды выполнения недоступно ({code}).</value>
+  </data>
+  <data name="RefreshFailed" xml:space="preserve">
+    <value>Asura не удалось обновить рабочую область. Попробуйте ещё раз.</value>
+  </data>
+  <data name="RefreshFailedBecause" xml:space="preserve">
+    <value>Asura не удалось обновить рабочую область. {reason}</value>
+  </data>
+  <data name="RefreshNotConfirmed" xml:space="preserve">
+    <value>Asura не удалось подтвердить обновление рабочей области. Попробуйте ещё раз.</value>
+  </data>
+  <data name="RemovalUpdateFailed" xml:space="preserve">
+    <value>Asura не удалось обновить окно после закрытия рабочей области. Закройте окно и откройте его снова.</value>
+  </data>
+  <data name="RenameTabDescription" xml:space="preserve">
+    <value>Переименовывается только открытая вкладка. Сохранённый экран сохраняет своё название.</value>
+  </data>
+  <data name="RenameTabTitle" xml:space="preserve">
+    <value>Переименовать вкладку</value>
+  </data>
+  <data name="RouteFallbackName" xml:space="preserve">
+    <value>маршрут</value>
+  </data>
+  <data name="RouteKindProxy" xml:space="preserve">
+    <value>Прокси</value>
+  </data>
+  <data name="SaveBeforeCreatingAnother" xml:space="preserve">
+    <value>Сохраните или отмените текущие изменения рабочей области перед созданием новой рабочей области.</value>
+  </data>
+  <data name="SaveBeforeEditingAnother" xml:space="preserve">
+    <value>Сохраните или отмените текущие изменения рабочей области перед редактированием другой рабочей области.</value>
+  </data>
+  <data name="SaveCanceledDraftOpen" xml:space="preserve">
+    <value>Сохранение отменено. Черновик остаётся открытым.</value>
+  </data>
+  <data name="SaveErrorCanceled" xml:space="preserve">
+    <value>Сохранение отменено</value>
+  </data>
+  <data name="SaveErrorFailed" xml:space="preserve">
+    <value>Ошибка сохранения</value>
+  </data>
+  <data name="SaveErrorMissingDependency" xml:space="preserve">
+    <value>Отсутствует зависимость</value>
+  </data>
+  <data name="SaveErrorRevisionConflict" xml:space="preserve">
+    <value>Конфликт версий</value>
+  </data>
+  <data name="SaveErrorStorageFailure" xml:space="preserve">
+    <value>Сбой хранилища</value>
+  </data>
+  <data name="SaveErrorStorageUnavailable" xml:space="preserve">
+    <value>Хранилище недоступно</value>
+  </data>
+  <data name="SavedScreenUndoWrongKind" xml:space="preserve">
+    <value>Отменой удаления сохранённого экрана можно удалить только сохранённый экран.</value>
+  </data>
+  <data name="ScreenChangedBeforeDelete" xml:space="preserve">
+    <value>Этот сохранённый экран изменился до того, как его удалось удалить.</value>
+  </data>
+  <data name="ScreenEditorAgentPolicyHeading" xml:space="preserve">
+    <value>Политика агента</value>
+  </data>
+  <data name="ScreenEditorBrowserAddress" xml:space="preserve">
+    <value>Введите полный HTTP или HTTPS URL или оставьте поле пустым для about:blank.</value>
+  </data>
+  <data name="ScreenEditorBrowserAddresses" xml:space="preserve">
+    <value>Укажите каждый стартовый адрес браузера как полный HTTP или HTTPS URL, например https://example.com.</value>
+  </data>
+  <data name="ScreenEditorBrowserAddressesAccessibleName" xml:space="preserve">
+    <value>Укажите каждый стартовый адрес браузера как полный HTTP или HTTPS URL</value>
+  </data>
+  <data name="ScreenEditorCancelAccessibleName" xml:space="preserve">
+    <value>Отменить редактирование сохранённого экрана</value>
+  </data>
+  <data name="ScreenEditorCompactionModelAccessibleName" xml:space="preserve">
+    <value>Модель сжатия диалога для сохранённого экрана</value>
+  </data>
+  <data name="ScreenEditorConnectionAccessibleName" xml:space="preserve">
+    <value>Подключение для {panel}</value>
+  </data>
+  <data name="ScreenEditorCreateButton" xml:space="preserve">
+    <value>Создать экран</value>
+  </data>
+  <data name="ScreenEditorDeliveryFailureAccessibleName" xml:space="preserve">
+    <value>При сбое доставки для {panel}</value>
+  </data>
+  <data name="ScreenEditorDescriptionAccessibleName" xml:space="preserve">
+    <value>Описание сохранённого экрана</value>
+  </data>
+  <data name="ScreenEditorDiscardDetail" xml:space="preserve">
+    <value>Несохранённые название, описание, назначения панелей и параметры запуска будут потеряны.</value>
+  </data>
+  <data name="ScreenEditorDiscardTitle" xml:space="preserve">
+    <value>Отменить изменения сохранённого экрана?</value>
+  </data>
+  <data name="ScreenEditorDuplicateAccessibleName" xml:space="preserve">
+    <value>Дублировать сохранённый экран</value>
+  </data>
+  <data name="ScreenEditorEditTitle" xml:space="preserve">
+    <value>Редактировать сохранённый экран</value>
+  </data>
+  <data name="ScreenEditorFileProviderAccessibleName" xml:space="preserve">
+    <value>Провайдер файлов для {panel}</value>
+  </data>
+  <data name="ScreenEditorFooterHint" xml:space="preserve">
+    <value>Изменения вступят в силу при следующем открытии экрана. Уже открытые вкладки не изменятся.</value>
+  </data>
+  <data name="ScreenEditorLayoutAccessibleName" xml:space="preserve">
+    <value>Макет для сохранённого экрана</value>
+  </data>
+  <data name="ScreenEditorLayoutUnavailable" xml:space="preserve">
+    <value>Предыдущий макет недоступен. Выберите доступный макет перед сохранением.</value>
+  </data>
+  <data name="ScreenEditorLayoutUnavailableAccessibleName" xml:space="preserve">
+    <value>Макет сохранённого экрана недоступен</value>
+  </data>
+  <data name="ScreenEditorLiveStructure" xml:space="preserve">
+    <value>Текущая структура</value>
+  </data>
+  <data name="ScreenEditorMissingDefinitions" xml:space="preserve">
+    <value>Перед сохранением выберите замену для недостающих параметров в {count, plural, one {# панели} few {# панелях} many {# панелях} other {# панелях}}.</value>
+  </data>
+  <data name="ScreenEditorMissingDefinitionsAccessibleName" xml:space="preserve">
+    <value>Выберите замену для недостающих параметров в {count, plural, one {# панели} few {# панелях} many {# панелях} other {# панелях}}</value>
+  </data>
+  <data name="ScreenEditorNameAccessibleName" xml:space="preserve">
+    <value>Название сохранённого экрана</value>
+  </data>
+  <data name="ScreenEditorNewTitle" xml:space="preserve">
+    <value>Новый сохранённый экран</value>
+  </data>
+  <data name="ScreenEditorOverridePolicy" xml:space="preserve">
+    <value>Переопределить политику агента для этого сохранённого экрана</value>
+  </data>
+  <data name="ScreenEditorOverridePolicyAccessibleName" xml:space="preserve">
+    <value>Переопределить политику ИИ-агента для этого сохранённого экрана</value>
+  </data>
+  <data name="ScreenEditorPanelTitleAccessibleName" xml:space="preserve">
+    <value>Заголовок для {panel}</value>
+  </data>
+  <data name="ScreenEditorPanelTitleLabel" xml:space="preserve">
+    <value>Заголовок панели</value>
+  </data>
+  <data name="ScreenEditorPanelTypeAccessibleName" xml:space="preserve">
+    <value>Тип панели для {panel}</value>
+  </data>
+  <data name="ScreenEditorPanelTypeLabel" xml:space="preserve">
+    <value>Тип панели</value>
+  </data>
+  <data name="ScreenEditorPanelsHeading" xml:space="preserve">
+    <value>Панели и подключения</value>
+  </data>
+  <data name="ScreenEditorPolicyModelAccessibleName" xml:space="preserve">
+    <value>Модель политики агента для сохранённого экрана</value>
+  </data>
+  <data name="ScreenEditorPolicyModelLabel" xml:space="preserve">
+    <value>Модель политики</value>
+  </data>
+  <data name="ScreenEditorPolicyNote" xml:space="preserve">
+    <value>Режимы «Выкл.», «Спрашивать» и «Авто» сохраняются вместе с этим экраном. «Полный доступ» можно изменить у агента.</value>
+  </data>
+  <data name="ScreenEditorProviderProfileAccessibleName" xml:space="preserve">
+    <value>Профиль провайдера политики агента для сохранённого экрана</value>
+  </data>
+  <data name="ScreenEditorSaveButton" xml:space="preserve">
+    <value>Сохранить экран</value>
+  </data>
+  <data name="ScreenEditorSaveRefused" xml:space="preserve">
+    <value>Asura не удалось сохранить экран. Проверьте его макет и панели, затем сохраните снова.</value>
+  </data>
+  <data name="ScreenEditorSavedLayoutLabel" xml:space="preserve">
+    <value>Сохранённый макет</value>
+  </data>
+  <data name="ScreenEditorStartupCommandsAccessibleName" xml:space="preserve">
+    <value>Команды запуска для {panel}</value>
+  </data>
+  <data name="ScreenEditorStartupLocationAccessibleName" xml:space="preserve">
+    <value>Начальное расположение для {panel}</value>
+  </data>
+  <data name="ScreenEditorStartupLocationWatermark" xml:space="preserve">
+    <value>Рабочий каталог, URL или путь провайдера</value>
+  </data>
+  <data name="ScreenEditorStatusAccessibleName" xml:space="preserve">
+    <value>Состояние редактора сохранённого экрана: {status}</value>
+  </data>
+  <data name="ScreenEditorSubtitle" xml:space="preserve">
+    <value>Выберите макет, затем настройте каждую из его панелей.</value>
+  </data>
+  <data name="ScreenEditorSystemPromptAccessibleName" xml:space="preserve">
+    <value>Системный промпт агента для сохранённого экрана</value>
+  </data>
+  <data name="ScreenEditorSystemPromptLabel" xml:space="preserve">
+    <value>Переопределение системного промпта</value>
+  </data>
+  <data name="ScreenEditorSystemPromptWatermark" xml:space="preserve">
+    <value>Оставьте пустым, чтобы наследовать инструкции рабочей области или глобальные инструкции.</value>
+  </data>
+  <data name="ScreenEditorTitleModelAccessibleName" xml:space="preserve">
+    <value>Модель заголовков диалогов для сохранённого экрана</value>
+  </data>
+  <data name="ScreenGone" xml:space="preserve">
+    <value>Этот сохранённый экран больше недоступен. Выберите другой экран.</value>
+  </data>
+  <data name="ScreenGoneFromSettings" xml:space="preserve">
+    <value>Этот сохранённый экран больше не существует.</value>
+  </data>
+  <data name="ScreenInvalidAgentPolicy" xml:space="preserve">
+    <value>Выберите доступного ИИ-провайдера и укажите модель для агента экрана либо отключите агента.</value>
+  </data>
+  <data name="ScreenInvalidBrowserAddress" xml:space="preserve">
+    <value>Укажите полный HTTP или HTTPS стартовый адрес для каждой панели браузера или оставьте адрес пустым.</value>
+  </data>
+  <data name="ScreenLayoutRequired" xml:space="preserve">
+    <value>Выберите доступный макет перед сохранением.</value>
+  </data>
+  <data name="ScreenNameRequired" xml:space="preserve">
+    <value>Введите название экрана.</value>
+  </data>
+  <data name="ScreenNeedsLayout" xml:space="preserve">
+    <value>Создайте макет перед созданием сохранённого экрана.</value>
+  </data>
+  <data name="ScreenSaveFailed" xml:space="preserve">
+    <value>Asura не удалось сохранить экран. Попробуйте ещё раз.</value>
+  </data>
+  <data name="ScreenUndoCanceled" xml:space="preserve">
+    <value>Восстановление «{name}» отменено. Попробуйте ещё раз или скройте это уведомление об отмене.</value>
+  </data>
+  <data name="ScreenUndoDeleted" xml:space="preserve">
+    <value>Удалён экран «{name}». Запущенные экземпляры не изменены. Отмена восстановит этот сохранённый экран.</value>
+  </data>
+  <data name="ScreenUndoDismissed" xml:space="preserve">
+    <value>Отмена удаления сохранённого экрана скрыта.</value>
+  </data>
+  <data name="ScreenUndoFailed" xml:space="preserve">
+    <value>Asura не удалось восстановить «{name}». Попробуйте ещё раз или скройте это уведомление об отмене.</value>
+  </data>
+  <data name="ScreenUndoInProgress" xml:space="preserve">
+    <value>Сохранённый экран уже восстанавливается.</value>
+  </data>
+  <data name="ScreenUndoNothing" xml:space="preserve">
+    <value>Нет удалённого экрана для восстановления. Удаление сохранённого экрана не изменяет уже открытые вкладки.</value>
+  </data>
+  <data name="ScreenUndoRestored" xml:space="preserve">
+    <value>Восстановлен экран «{name}».</value>
+  </data>
+  <data name="ScreenUndoRestoring" xml:space="preserve">
+    <value>Восстановление «{name}»…</value>
+  </data>
+  <data name="ScreenUndoUnavailable" xml:space="preserve">
+    <value>Нет доступного удаления сохранённого экрана для отмены.</value>
+  </data>
+  <data name="ScreenValidationAgentPolicy" xml:space="preserve">
+    <value>Политика агента для сохранённого экрана должна быть корректной. Режим YOLO действует только для текущего запуска и не может быть сохранён.</value>
+  </data>
+  <data name="ScreenValidationConnectionEmpty" xml:space="preserve">
+    <value>Ссылка на подключение панели не может быть пустой.</value>
+  </data>
+  <data name="ScreenValidationDeliveryPolicyKind" xml:space="preserve">
+    <value>Нестандартная политика при сбое доставки команд запуска поддерживается только для панелей терминала.</value>
+  </data>
+  <data name="ScreenValidationFileProviderEmpty" xml:space="preserve">
+    <value>Ссылка на профиль провайдера файлов для панели не может быть пустой.</value>
+  </data>
+  <data name="ScreenValidationFileProviderKind" xml:space="preserve">
+    <value>Профиль провайдера файлов могут привязывать только панели «Файлы».</value>
+  </data>
+  <data name="ScreenValidationIdRequired" xml:space="preserve">
+    <value>Требуется идентификатор экрана.</value>
+  </data>
+  <data name="ScreenValidationKubernetesTarget" xml:space="preserve">
+    <value>Привязать целевой объект Kubernetes могут только панели Kubernetes, причём им требуется корректный целевой объект без shell-подключения.</value>
+  </data>
+  <data name="ScreenValidationLayoutMismatch" xml:space="preserve">
+    <value>Переданный макет не совпадает с идентификатором макета экрана.</value>
+  </data>
+  <data name="ScreenValidationLayoutRequired" xml:space="preserve">
+    <value>Для экрана требуется ссылка на макет.</value>
+  </data>
+  <data name="ScreenValidationNameRequired" xml:space="preserve">
+    <value>Требуется название экрана.</value>
+  </data>
+  <data name="ScreenValidationPanelIdentity" xml:space="preserve">
+    <value>Для панели экрана требуются и идентификатор панели, и идентификатор слота макета.</value>
+  </data>
+  <data name="ScreenValidationPanelIdsUnique" xml:space="preserve">
+    <value>Идентификаторы панелей экрана должны быть заданы и уникальны.</value>
+  </data>
+  <data name="ScreenValidationPanelKindUnknown" xml:space="preserve">
+    <value>Тип панели экрана не распознан.</value>
+  </data>
+  <data name="ScreenValidationSchemaVersion" xml:space="preserve">
+    <value>Версия схемы экрана должна быть не меньше 1.</value>
+  </data>
+  <data name="ScreenValidationSlotMappedOnce" xml:space="preserve">
+    <value>Каждый слот макета может быть сопоставлен только с одной панелью экрана.</value>
+  </data>
+  <data name="ScreenValidationSlotNotInLayout" xml:space="preserve">
+    <value>Панель использует слот, которого нет в выбранном макете.</value>
+  </data>
+  <data name="ScreenValidationSlotUnmapped" xml:space="preserve">
+    <value>Для каждого слота макета должна быть сопоставлена панель экрана.</value>
+  </data>
+  <data name="ScreenValidationStartupCommandsEmpty" xml:space="preserve">
+    <value>Команды запуска панели не могут быть пустыми.</value>
+  </data>
+  <data name="ScreenValidationStartupCommandsKind" xml:space="preserve">
+    <value>Команды запуска поддерживаются только панелями терминала.</value>
+  </data>
+  <data name="ScreenValidationStartupLocationKind" xml:space="preserve">
+    <value>Этот тип панели не поддерживает начальное расположение.</value>
+  </data>
+  <data name="ScreenValidationStartupRequired" xml:space="preserve">
+    <value>Для панели экрана требуется поведение при запуске.</value>
+  </data>
+  <data name="ScreenValidationTagsUnique" xml:space="preserve">
+    <value>Теги экрана не должны быть пустыми и должны быть уникальными.</value>
+  </data>
+  <data name="SelectedLayoutGone" xml:space="preserve">
+    <value>Выбранный макет больше недоступен.</value>
+  </data>
+  <data name="SettingsLinkAccessibleName" xml:space="preserve">
+    <value>Открыть настройки раздела «{section}» для «{name}»</value>
+  </data>
+  <data name="SharedConnectionsSummary" xml:space="preserve">
+    <value>{count, plural, =0 {Общих подключений пока нет.} one {# подключение используется всеми рабочими областями, включая эту.} few {# подключения используются всеми рабочими областями, включая эту.} many {# подключений используются всеми рабочими областями, включая эту.} other {# подключений используются всеми рабочими областями, включая эту.}}</value>
+  </data>
+  <data name="ShowProblemIn" xml:space="preserve">
+    <value>Показать в разделе «{section}»</value>
+  </data>
+  <data name="StartupCommandAuditUnavailable" xml:space="preserve">
+    <value>Аудит команд запуска недоступен</value>
+  </data>
+  <data name="StartupCommandsNotConfirmed" xml:space="preserve">
+    <value>Команды запуска не подтверждены</value>
+  </data>
+  <data name="StartupCommandsRetrying" xml:space="preserve">
+    <value>{message} Повторная попытка, пока эта сессия активна.</value>
+  </data>
+  <data name="StartupCommandsStopped" xml:space="preserve">
+    <value>{message} Сохранённые команды запуска не будут повторяться автоматически. Терминал остаётся открытым.</value>
+  </data>
+  <data name="TabMovedBetweenWorkspaces" xml:space="preserve">
+    <value>Вкладка «{tab}» перемещена из «{source}» в «{destination}».</value>
+  </data>
+  <data name="TabMovedToNewWindow" xml:space="preserve">
+    <value>Вкладка «{tab}» перемещена из «{source}» в новое окно.</value>
+  </data>
+  <data name="TabStayedWorkspacesChanged" xml:space="preserve">
+    <value>Рабочие области изменились во время переноса вкладки, поэтому она осталась на месте. Попробуйте перенести её снова.</value>
+  </data>
+  <data name="TabTransferWorkspacesChanged" xml:space="preserve">
+    <value>Рабочие области изменились до начала переноса вкладки.</value>
+  </data>
+  <data name="TabWindowWorkspaceChanged" xml:space="preserve">
+    <value>Рабочая область изменилась до того, как вкладку удалось перенести в новое окно.</value>
+  </data>
+  <data name="TerminalContinuityAutomaticOption" xml:space="preserve">
+    <value>tmux с резервным Screen</value>
+  </data>
+  <data name="TerminalContinuityDescription" xml:space="preserve">
+    <value>Выберите, должны ли SSH-терминалы в этой рабочей области использовать управляемый приложением tmux с GNU Screen в качестве резервного варианта.</value>
+  </data>
+  <data name="TerminalContinuityDescriptionDefaultAutomatic" xml:space="preserve">
+    <value>Выберите, должны ли SSH-терминалы в этой рабочей области использовать управляемый приложением tmux с GNU Screen в качестве резервного варианта. По умолчанию в приложении используется tmux с резервным Screen.</value>
+  </data>
+  <data name="TerminalContinuityDescriptionDefaultOff" xml:space="preserve">
+    <value>Выберите, должны ли SSH-терминалы в этой рабочей области использовать управляемый приложением tmux с GNU Screen в качестве резервного варианта. По умолчанию в приложении это отключено.</value>
+  </data>
+  <data name="TerminalContinuityOffOption" xml:space="preserve">
+    <value>Отключено для этой рабочей области</value>
+  </data>
+  <data name="TerminalNeedsConnection" xml:space="preserve">
+    <value>Создайте подключение перед открытием терминала.</value>
+  </data>
+  <data name="TooManyPanels" xml:space="preserve">
+    <value>{count, plural, one {Рабочая область может содержать не более # панели.} few {Рабочая область может содержать не более # панелей.} many {Рабочая область может содержать не более # панелей.} other {Рабочая область может содержать не более # панелей.}}</value>
+  </data>
+  <data name="TooManySharedFolders" xml:space="preserve">
+    <value>В рабочей области не может быть больше {count, plural, one {# общей папки} few {# общих папок} many {# общих папок} other {# общих папок}}. Удалите одну, затем добавьте эту.</value>
+  </data>
+  <data name="TransferIsolationMismatch" xml:space="preserve">
+    <value>Открытые вкладки и панели нельзя переносить между рабочими областями с разной изоляцией. Откройте элемент заново в другой рабочей области.</value>
+  </data>
+  <data name="UntitledLayoutName" xml:space="preserve">
+    <value>Макет без названия</value>
+  </data>
+  <data name="UntitledWorkspaceName" xml:space="preserve">
+    <value>Рабочая область без названия</value>
+  </data>
+  <data name="ViewAddPanel" xml:space="preserve">
+    <value>Добавить панель</value>
+  </data>
+  <data name="ViewAgentAnnouncements" xml:space="preserve">
+    <value>Оповещения ИИ-агента</value>
+  </data>
+  <data name="ViewCancelTransferAccessibleName" xml:space="preserve">
+    <value>Отменить передачу</value>
+  </data>
+  <data name="ViewCancelTransferTooltip" xml:space="preserve">
+    <value>Отменить передачу</value>
+  </data>
+  <data name="ViewCloseTransfers" xml:space="preserve">
+    <value>Закрыть диспетчер передач</value>
+  </data>
+  <data name="ViewLockAsura" xml:space="preserve">
+    <value>Заблокировать Asura</value>
+  </data>
+  <data name="ViewNewWorkspaceAccessibleName" xml:space="preserve">
+    <value>Создать новую рабочую область</value>
+  </data>
+  <data name="ViewNewWorkspaceTooltip" xml:space="preserve">
+    <value>Новая рабочая область…</value>
+  </data>
+  <data name="ViewNoWorkspace" xml:space="preserve">
+    <value>Откройте рабочую область из средства запуска.</value>
+  </data>
+  <data name="ViewOpenLauncher" xml:space="preserve">
+    <value>Открыть средство запуска</value>
+  </data>
+  <data name="ViewOpenTransfers" xml:space="preserve">
+    <value>Открыть диспетчер передач</value>
+  </data>
+  <data name="ViewRetryTransferAccessibleName" xml:space="preserve">
+    <value>Повторить передачу</value>
+  </data>
+  <data name="ViewRetryTransferTooltip" xml:space="preserve">
+    <value>Повторить передачу</value>
+  </data>
+  <data name="ViewTabOrderStatusAccessibleName" xml:space="preserve">
+    <value>Состояние порядка вкладок · {status}</value>
+  </data>
+  <data name="ViewToggleAgentPanel" xml:space="preserve">
+    <value>Показать или скрыть панель агента</value>
+  </data>
+  <data name="ViewTransferStatusAccessibleName" xml:space="preserve">
+    <value>Состояние переноса рабочей области · {status}</value>
+  </data>
+  <data name="ViewTransfersDescription" xml:space="preserve">
+    <value>Передачи передаются потоком через этот компьютер между провайдерами файлов.</value>
+  </data>
+  <data name="ViewTransfersHeading" xml:space="preserve">
+    <value>Передача файлов</value>
+  </data>
+  <data name="ViewTransfersName" xml:space="preserve">
+    <value>Диспетчер передачи файлов</value>
+  </data>
+  <data name="ViewWorkspacesTooltip" xml:space="preserve">
+    <value>Рабочие области</value>
+  </data>
+  <data name="WindowClosingCannotOpen" xml:space="preserve">
+    <value>Это окно закрывается, поэтому рабочую область нельзя открыть здесь. Откройте её в другом окне.</value>
+  </data>
+  <data name="WorkspaceGone" xml:space="preserve">
+    <value>Эта рабочая область больше не существует.</value>
+  </data>
+  <data name="WorkspaceValid" xml:space="preserve">
+    <value>Рабочая область корректна.</value>
+  </data>
+  <data name="WorkspaceValidationAgentIsolation" xml:space="preserve">
+    <value>ИИ-агент может использовать изоляцию рабочей области, только если рабочая область изолирована.</value>
+  </data>
+  <data name="WorkspaceValidationAgentPolicy" xml:space="preserve">
+    <value>Политика агента для рабочей области должна быть корректной. Режим YOLO действует только для текущего запуска и не может быть сохранён.</value>
+  </data>
+  <data name="WorkspaceValidationConnectionEntry" xml:space="preserve">
+    <value>Для записи подключения рабочей области требуется идентификатор подключения.</value>
+  </data>
+  <data name="WorkspaceValidationEntryIdsUnique" xml:space="preserve">
+    <value>Идентификаторы записей рабочей области должны быть заданы и уникальны.</value>
+  </data>
+  <data name="WorkspaceValidationIconIdentifier" xml:space="preserve">
+    <value>Значок рабочей области должен быть семантическим идентификатором в нижнем регистре.</value>
+  </data>
+  <data name="WorkspaceValidationIdRequired" xml:space="preserve">
+    <value>Требуется идентификатор рабочей области.</value>
+  </data>
+  <data name="WorkspaceValidationIsolationImage" xml:space="preserve">
+    <value>Образ изоляции рабочей области должен быть корректной ссылкой на образ OCI без пробелов и управляющих символов.</value>
+  </data>
+  <data name="WorkspaceValidationMountCount" xml:space="preserve">
+    <value>В рабочей области может быть не более {count, plural, one {# монтирования хоста} few {# монтирований хоста} many {# монтирований хоста} other {# монтирований хоста}}.</value>
+  </data>
+  <data name="WorkspaceValidationMountGuestPath" xml:space="preserve">
+    <value>Для каждого монтирования хоста требуется абсолютный гостевой путь вне системных папок гостевой среды.</value>
+  </data>
+  <data name="WorkspaceValidationMountGuestPathDuplicate" xml:space="preserve">
+    <value>Гостевой путь «{path}» используется более чем одним монтированием хоста.</value>
+  </data>
+  <data name="WorkspaceValidationMountHostPath" xml:space="preserve">
+    <value>Для каждого монтирования хоста требуется абсолютный путь на хосте.</value>
+  </data>
+  <data name="WorkspaceValidationNameRequired" xml:space="preserve">
+    <value>Требуется название рабочей области.</value>
+  </data>
+  <data name="WorkspaceValidationSchemaVersion" xml:space="preserve">
+    <value>Версия схемы рабочей области должна быть не меньше 1.</value>
+  </data>
+  <data name="WorkspaceValidationScreenEntry" xml:space="preserve">
+    <value>Для записи экрана рабочей области требуется идентификатор экрана.</value>
+  </data>
+  <data name="WorkspaceValidationTabIdsUnique" xml:space="preserve">
+    <value>Идентификаторы панелей и слотов вкладок рабочей области должны быть уникальными.</value>
+  </data>
+  <data name="WorkspaceValidationTabIncomplete" xml:space="preserve">
+    <value>Для вкладки рабочей области требуются название, макет и хотя бы одна панель.</value>
+  </data>
+  <data name="WorkspacesMenuAgentWorking" xml:space="preserve">
+    <value>агент работает</value>
+  </data>
+  <data name="WorkspacesMenuTerminate" xml:space="preserve">
+    <value>Завершить рабочую область</value>
+  </data>
+  <data name="WorkspacesMenuTerminateItem" xml:space="preserve">
+    <value>Завершить {name}…</value>
+  </data>
+</root>

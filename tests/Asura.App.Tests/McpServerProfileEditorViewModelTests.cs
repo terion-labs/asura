@@ -713,7 +713,7 @@ public sealed class McpServerProfileEditorViewModelTests
             editor.Descendants(),
             element =>
                 (element.Attribute("Text")?.Value ?? element.Attribute("Hint")?.Value)
-                    ?.Contains("not a shell command", StringComparison.OrdinalIgnoreCase)
+                    ?.Contains("isn't a shell command", StringComparison.OrdinalIgnoreCase)
                 == true);
         foreach (var iconButton in editor
                      .Descendants(view + "Button")

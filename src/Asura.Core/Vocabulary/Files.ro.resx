@@ -1,0 +1,2691 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="AccessControlExecuteColumn" xml:space="preserve">
+    <value>Executare</value>
+  </data>
+  <data name="AccessControlPrivilegeColumn" xml:space="preserve">
+    <value>Privilegiu</value>
+  </data>
+  <data name="AccessListOn" xml:space="preserve">
+    <value>Listă de control al accesului pe {connection}</value>
+  </data>
+  <data name="AccessReadOnlyReason" xml:space="preserve">
+    <value>Această conexiune raportează cine are acces, dar nu acceptă modificări ale accesului aici.</value>
+  </data>
+  <data name="AccountCanRunName" xml:space="preserve">
+    <value>{name} poate executa acest element</value>
+  </data>
+  <data name="ActionCopyDescription" xml:space="preserve">
+    <value>Copiază elementele selectate pentru a le lipi în alt dosar</value>
+  </data>
+  <data name="ActionCopyNameDescription" xml:space="preserve">
+    <value>Copiază numele elementului selectat</value>
+  </data>
+  <data name="ActionCopyPath" xml:space="preserve">
+    <value>Copiază calea</value>
+  </data>
+  <data name="ActionCopyPathDescription" xml:space="preserve">
+    <value>Copiază calea elementului selectat</value>
+  </data>
+  <data name="ActionCutDescription" xml:space="preserve">
+    <value>Decupează elementele selectate pentru a le muta în alt dosar</value>
+  </data>
+  <data name="ActionDelete" xml:space="preserve">
+    <value>Șterge…</value>
+  </data>
+  <data name="ActionDeleteDescription" xml:space="preserve">
+    <value>Șterge definitiv elementul selectat</value>
+  </data>
+  <data name="ActionDownload" xml:space="preserve">
+    <value>Descarcă…</value>
+  </data>
+  <data name="ActionDownloadDescription" xml:space="preserve">
+    <value>Descarcă elementele selectate într-un dosar</value>
+  </data>
+  <data name="ActionMoveToTrash" xml:space="preserve">
+    <value>Mută în Coșul de gunoi</value>
+  </data>
+  <data name="ActionMoveToTrashDescription" xml:space="preserve">
+    <value>Mută elementele selectate în Coșul de gunoi</value>
+  </data>
+  <data name="ActionNewFolder" xml:space="preserve">
+    <value>Dosar nou…</value>
+  </data>
+  <data name="ActionNewFolderDescription" xml:space="preserve">
+    <value>Creează un dosar aici</value>
+  </data>
+  <data name="ActionOpenDescription" xml:space="preserve">
+    <value>Deschide elementul selectat</value>
+  </data>
+  <data name="ActionOpenExternally" xml:space="preserve">
+    <value>Deschide cu aplicația implicită</value>
+  </data>
+  <data name="ActionOpenExternallyDescription" xml:space="preserve">
+    <value>Deschide fișierul selectat în aplicația sa implicită</value>
+  </data>
+  <data name="ActionPasteDescription" xml:space="preserve">
+    <value>Lipește în acest dosar ce a fost copiat sau decupat</value>
+  </data>
+  <data name="ActionPermissions" xml:space="preserve">
+    <value>Permisiuni…</value>
+  </data>
+  <data name="ActionPermissionsDescription" xml:space="preserve">
+    <value>Arată cine poate citi sau modifica elementul selectat</value>
+  </data>
+  <data name="ActionRefreshDescription" xml:space="preserve">
+    <value>Citește din nou acest dosar</value>
+  </data>
+  <data name="ActionRename" xml:space="preserve">
+    <value>Redenumește…</value>
+  </data>
+  <data name="ActionRenameDescription" xml:space="preserve">
+    <value>Redenumește elementul selectat</value>
+  </data>
+  <data name="ActionTransfer" xml:space="preserve">
+    <value>Transferă…</value>
+  </data>
+  <data name="ActionTransferDescription" xml:space="preserve">
+    <value>Transferă elementul selectat</value>
+  </data>
+  <data name="ActionUpload" xml:space="preserve">
+    <value>Încarcă…</value>
+  </data>
+  <data name="ActionUploadDescription" xml:space="preserve">
+    <value>Încarcă un fișier de pe acest computer</value>
+  </data>
+  <data name="AdapterLoaded" xml:space="preserve">
+    <value>Adaptor încărcat; datele de autentificare sunt rezolvate doar la utilizarea furnizorului.</value>
+  </data>
+  <data name="AddProviderFirst" xml:space="preserve">
+    <value>Adaugă un profil de furnizor de fișiere înainte de a deschide panoul Fișiere.</value>
+  </data>
+  <data name="ApplyPermissionChangesName" xml:space="preserve">
+    <value>Aplică modificările de permisiuni</value>
+  </data>
+  <data name="ArchiveFileCount" xml:space="preserve">
+    <value>{count, plural, one {# fișier} few {# fișiere} other {# de fișiere}}</value>
+  </data>
+  <data name="ArchivePageSummary" xml:space="preserve">
+    <value>Pagina {page, number} · {summary}</value>
+  </data>
+  <data name="ArchivePermissionDenied" xml:space="preserve">
+    <value>Nu ai permisiunea de a citi această arhivă.</value>
+  </data>
+  <data name="ArchivePreviewUnavailable" xml:space="preserve">
+    <value>Previzualizările de arhive nu sunt disponibile pe acest computer.</value>
+  </data>
+  <data name="ArchiveReadFailed" xml:space="preserve">
+    <value>Asura nu a putut citi această arhivă. Este posibil să fie deteriorată sau să fi fost modificată. Încearcă din nou.</value>
+  </data>
+  <data name="ArchiveSummaryUnpacked" xml:space="preserve">
+    <value>{files}, {size} dezarhivat</value>
+  </data>
+  <data name="ArchiveUnreadable" xml:space="preserve">
+    <value>Asura nu a putut citi acest fișier ca arhivă. Este posibil să fie deteriorat sau într-un format pe care Asura nu îl acceptă.</value>
+  </data>
+  <data name="AutoPreviewName" xml:space="preserve">
+    <value>Previzualizează automat fișierele sub pragul de dimensiune</value>
+  </data>
+  <data name="AutoPreviewThreshold" xml:space="preserve">
+    <value>Previzualizează automat fișierele &lt; {size}</value>
+  </data>
+  <data name="BrowserPreviewFailed" xml:space="preserve">
+    <value>Previzualizarea în browser nu a putut porni.</value>
+  </data>
+  <data name="BucketNameRequired" xml:space="preserve">
+    <value>Numele bucketului este obligatoriu.</value>
+  </data>
+  <data name="CannotCreateFolderHere" xml:space="preserve">
+    <value>Nu poți crea un dosar aici. Alege altă locație.</value>
+  </data>
+  <data name="CannotUploadHere" xml:space="preserve">
+    <value>Nu poți încărca fișiere aici. Alege altă locație.</value>
+  </data>
+  <data name="CatalogPanelProviderMissing" xml:space="preserve">
+    <value>Un panou folosește un furnizor de fișiere care nu mai există. Alege alt furnizor de fișiere pentru el.</value>
+  </data>
+  <data name="CatalogSftpNeedsSsh" xml:space="preserve">
+    <value>Un furnizor de fișiere SFTP necesită o conexiune SSH. Alege una, apoi salvează din nou.</value>
+  </data>
+  <data name="ChooseAnotherLocation" xml:space="preserve">
+    <value>Alege altă locație.</value>
+  </data>
+  <data name="ChooseDeletableItem" xml:space="preserve">
+    <value>Alege un element pe care acest furnizor îl poate șterge.</value>
+  </data>
+  <data name="ChooseProviderFirst" xml:space="preserve">
+    <value>Alege mai întâi un profil de furnizor de fișiere.</value>
+  </data>
+  <data name="ChooseRegularFileForDownload" xml:space="preserve">
+    <value>Alege un fișier obișnuit înainte de a crea o descărcare.</value>
+  </data>
+  <data name="ChooseRenamableItem" xml:space="preserve">
+    <value>Alege un element pe care acest furnizor îl poate redenumi.</value>
+  </data>
+  <data name="ChooseSftpConnection" xml:space="preserve">
+    <value>Alege conexiunea SSH pe care să o folosească SFTP.</value>
+  </data>
+  <data name="ChooseSmbCredential" xml:space="preserve">
+    <value>Alege datele de autentificare salvate care conțin parola SMB.</value>
+  </data>
+  <data name="ChooseTransferSource" xml:space="preserve">
+    <value>Alege un fișier sau un dosar înainte de a crea un transfer.</value>
+  </data>
+  <data name="ChooseTrashableItem" xml:space="preserve">
+    <value>Alege un element care poate fi mutat în Coșul de gunoi.</value>
+  </data>
+  <data name="ClearFilterAction" xml:space="preserve">
+    <value>Șterge sau modifică filtrul pentru a vedea elementele din această locație.</value>
+  </data>
+  <data name="ClosePanel" xml:space="preserve">
+    <value>Închide panoul Fișiere</value>
+  </data>
+  <data name="CompareFingerprints" xml:space="preserve">
+    <value>Compară ambele amprente înainte de a înlocui explicit cheia de încredere.</value>
+  </data>
+  <data name="ConfirmFingerprint" xml:space="preserve">
+    <value>Confirmă această amprentă printr-un canal separat de încredere înainte de a o accepta.</value>
+  </data>
+  <data name="ConflictKeepBoth" xml:space="preserve">
+    <value>Păstrează ambele</value>
+  </data>
+  <data name="ConflictReplace" xml:space="preserve">
+    <value>Înlocuiește</value>
+  </data>
+  <data name="ConflictSkip" xml:space="preserve">
+    <value>Omite elementul</value>
+  </data>
+  <data name="ConflictStop" xml:space="preserve">
+    <value>Oprește transferul</value>
+  </data>
+  <data name="ConnectedTo" xml:space="preserve">
+    <value>Conectat la {connection}</value>
+  </data>
+  <data name="ConnectingToStatus" xml:space="preserve">
+    <value>Se conectează la {connection}</value>
+  </data>
+  <data name="ConnectionGone" xml:space="preserve">
+    <value>Acea conexiune de fișiere nu mai există.</value>
+  </data>
+  <data name="ConnectionTrustChanged" xml:space="preserve">
+    <value>{detail} Nivelul de încredere al conexiunii s-a schimbat; rulează testul din nou.</value>
+  </data>
+  <data name="ConnectionUnavailable" xml:space="preserve">
+    <value>{connection} indisponibil</value>
+  </data>
+  <data name="ConnectionsUnavailable" xml:space="preserve">
+    <value>Conexiunile de fișiere nu sunt disponibile în această versiune de Asura.</value>
+  </data>
+  <data name="DatabaseOpenFailed" xml:space="preserve">
+    <value>Asura nu a putut deschide baza de date. Este posibil să fie deteriorată sau în uz.</value>
+  </data>
+  <data name="DatabasePreviewReadOnly" xml:space="preserve">
+    <value>Previzualizările fișierelor de baze de date sunt doar în citire.</value>
+  </data>
+  <data name="DatabasePreviewUnavailable" xml:space="preserve">
+    <value>Previzualizările de baze de date nu sunt disponibile în această versiune de Asura.</value>
+  </data>
+  <data name="DestinationCannotHold" xml:space="preserve">
+    <value>Această destinație nu poate conține fișiere sau dosare. Alege alta.</value>
+  </data>
+  <data name="DestinationCannotHoldItem" xml:space="preserve">
+    <value>Acea destinație nu poate conține acest tip de element. Alege altă destinație.</value>
+  </data>
+  <data name="DestinationIsItself" xml:space="preserve">
+    <value>Destinația este elementul însuși. Alege o altă destinație.</value>
+  </data>
+  <data name="DownloadAndPreviewName" xml:space="preserve">
+    <value>Descarcă acest fișier și previzualizează-l</value>
+  </data>
+  <data name="DownloadAndPreviewTooltip" xml:space="preserve">
+    <value>Descarcă și previzualizează (Space)</value>
+  </data>
+  <data name="DownloadItemsToFolder" xml:space="preserve">
+    <value>{count, plural, one {Descarcă # element într-un dosar} few {Descarcă # elemente într-un dosar} other {Descarcă # de elemente într-un dosar}}</value>
+  </data>
+  <data name="DownloadNamedToFolder" xml:space="preserve">
+    <value>Descarcă „{name}” într-un dosar</value>
+  </data>
+  <data name="DownloadPickerTitle" xml:space="preserve">
+    <value>Descarcă în dosar</value>
+  </data>
+  <data name="DownloadSelectedItems" xml:space="preserve">
+    <value>Descarcă elementele selectate</value>
+  </data>
+  <data name="DragFrom" xml:space="preserve">
+    <value>Din {source}</value>
+  </data>
+  <data name="DropFolderOutsideDestination" xml:space="preserve">
+    <value>Dosarul de plasare nu aparține destinației selectate.</value>
+  </data>
+  <data name="EditConnectionTitle" xml:space="preserve">
+    <value>Editează conexiunea de fișiere</value>
+  </data>
+  <data name="EditableLocationName" xml:space="preserve">
+    <value>Locație de fișiere editabilă</value>
+  </data>
+  <data name="EmptyLocationBody" xml:space="preserve">
+    <value>Nu există fișiere sau dosare stocate aici.</value>
+  </data>
+  <data name="EmptyLocationCreateAction" xml:space="preserve">
+    <value>Creează un dosar aici sau alege altă locație.</value>
+  </data>
+  <data name="EmptyLocationName" xml:space="preserve">
+    <value>Locație goală Fișiere</value>
+  </data>
+  <data name="EnterName" xml:space="preserve">
+    <value>Introdu un nume.</value>
+  </data>
+  <data name="EntriesCompactListName" xml:space="preserve">
+    <value>Fișiere și dosare, listă compactă</value>
+  </data>
+  <data name="EntriesGridName" xml:space="preserve">
+    <value>Fișiere și dosare, grilă</value>
+  </data>
+  <data name="EntriesListName" xml:space="preserve">
+    <value>Fișiere și dosare</value>
+  </data>
+  <data name="EnvironmentCommandFailed" xml:space="preserve">
+    <value>Mediul spațiului de lucru nu a putut finaliza operațiunea cu fișiere.</value>
+  </data>
+  <data name="EnvironmentInvalidMetadata" xml:space="preserve">
+    <value>Mediul a returnat metadate de fișier nevalide.</value>
+  </data>
+  <data name="EnvironmentOutsideLocation" xml:space="preserve">
+    <value>Această locație nu aparține mediului spațiului de lucru.</value>
+  </data>
+  <data name="EnvironmentPreviewFailed" xml:space="preserve">
+    <value>Nu s-a putut citi fișierul din mediul spațiului de lucru.</value>
+  </data>
+  <data name="EnvironmentRootFixed" xml:space="preserve">
+    <value>Rădăcina mediului spațiului de lucru nu poate fi modificată.</value>
+  </data>
+  <data name="FallbackThisProvider" xml:space="preserve">
+    <value>acest furnizor</value>
+  </data>
+  <data name="FileAccessControlUnsupported" xml:space="preserve">
+    <value>Această conexiune nu descrie cine poate citi sau modifica fișierele sale.</value>
+  </data>
+  <data name="FileBackendListingExpired" xml:space="preserve">
+    <value>Lista de fișiere a expirat când conexiunea s-a închis. Reîmprospătează dosarul pentru a continua.</value>
+  </data>
+  <data name="FileBackendListingStale" xml:space="preserve">
+    <value>Lista de fișiere aparține unei conexiuni anterioare. Reîmprospătează dosarul pentru a continua.</value>
+  </data>
+  <data name="FileBackendMutationUnconfirmed" xml:space="preserve">
+    <value>Backendul de fișiere s-a oprit înainte de a confirma modificarea. Este posibil ca modificările să se fi finalizat. Reîmprospătează și verifică înainte de a încerca din nou.</value>
+  </data>
+  <data name="FileBackendReadFailed" xml:space="preserve">
+    <value>Backendul de fișiere nu a putut finaliza operațiunea de citire.</value>
+  </data>
+  <data name="FileBrowserViewModeDetails" xml:space="preserve">
+    <value>Detalii</value>
+  </data>
+  <data name="FileBrowserViewModeGrid" xml:space="preserve">
+    <value>Grilă</value>
+  </data>
+  <data name="FileBrowserViewModeList" xml:space="preserve">
+    <value>Listă</value>
+  </data>
+  <data name="FileCountOrNone" xml:space="preserve">
+    <value>{count, plural, =0 {Niciun fișier} one {# fișier} few {# fișiere} other {# de fișiere}}</value>
+  </data>
+  <data name="FileEntrySortDirectionAscending" xml:space="preserve">
+    <value>Crescător</value>
+  </data>
+  <data name="FileEntrySortDirectionDescending" xml:space="preserve">
+    <value>Descrescător</value>
+  </data>
+  <data name="FileEntrySortFieldKind" xml:space="preserve">
+    <value>Tip</value>
+  </data>
+  <data name="FileEntrySortFieldModified" xml:space="preserve">
+    <value>Modificat</value>
+  </data>
+  <data name="FileEntrySortFieldName" xml:space="preserve">
+    <value>Nume</value>
+  </data>
+  <data name="FileEntrySortFieldSize" xml:space="preserve">
+    <value>Dimensiune</value>
+  </data>
+  <data name="FileKindAacAudio" xml:space="preserve">
+    <value>Audio AAC</value>
+  </data>
+  <data name="FileKindAiffAudio" xml:space="preserve">
+    <value>Audio AIFF</value>
+  </data>
+  <data name="FileKindAviVideo" xml:space="preserve">
+    <value>Video AVI</value>
+  </data>
+  <data name="FileKindBinaryData" xml:space="preserve">
+    <value>Date binare</value>
+  </data>
+  <data name="FileKindBmpImage" xml:space="preserve">
+    <value>Imagine BMP</value>
+  </data>
+  <data name="FileKindByExtension" xml:space="preserve">
+    <value>Fișier {extension}</value>
+  </data>
+  <data name="FileKindBzip2Archive" xml:space="preserve">
+    <value>Arhivă Bzip2</value>
+  </data>
+  <data name="FileKindCSharpSource" xml:space="preserve">
+    <value>Sursă C#</value>
+  </data>
+  <data name="FileKindCSource" xml:space="preserve">
+    <value>Sursă C</value>
+  </data>
+  <data name="FileKindCppSource" xml:space="preserve">
+    <value>Sursă C++</value>
+  </data>
+  <data name="FileKindCssStyleSheet" xml:space="preserve">
+    <value>Foaie de stil CSS</value>
+  </data>
+  <data name="FileKindCsvDocument" xml:space="preserve">
+    <value>Document CSV</value>
+  </data>
+  <data name="FileKindDiskImage" xml:space="preserve">
+    <value>Imagine de disc</value>
+  </data>
+  <data name="FileKindDocument" xml:space="preserve">
+    <value>Document</value>
+  </data>
+  <data name="FileKindDynamicLibrary" xml:space="preserve">
+    <value>Bibliotecă dinamică</value>
+  </data>
+  <data name="FileKindExcelSpreadsheet" xml:space="preserve">
+    <value>Foaie de calcul Excel</value>
+  </data>
+  <data name="FileKindExecutable" xml:space="preserve">
+    <value>Executabil</value>
+  </data>
+  <data name="FileKindFigmaDocument" xml:space="preserve">
+    <value>Document Figma</value>
+  </data>
+  <data name="FileKindFlacAudio" xml:space="preserve">
+    <value>Audio FLAC</value>
+  </data>
+  <data name="FileKindGifImage" xml:space="preserve">
+    <value>Imagine GIF</value>
+  </data>
+  <data name="FileKindGimpImage" xml:space="preserve">
+    <value>Imagine GIMP</value>
+  </data>
+  <data name="FileKindGitPack" xml:space="preserve">
+    <value>Pachet Git</value>
+  </data>
+  <data name="FileKindGoSource" xml:space="preserve">
+    <value>Sursă Go</value>
+  </data>
+  <data name="FileKindGzipArchive" xml:space="preserve">
+    <value>Arhivă Gzip</value>
+  </data>
+  <data name="FileKindGzippedTarArchive" xml:space="preserve">
+    <value>Arhivă tar Gzip</value>
+  </data>
+  <data name="FileKindHeicImage" xml:space="preserve">
+    <value>Imagine HEIC</value>
+  </data>
+  <data name="FileKindHtmlDocument" xml:space="preserve">
+    <value>Document HTML</value>
+  </data>
+  <data name="FileKindIcon" xml:space="preserve">
+    <value>Pictogramă</value>
+  </data>
+  <data name="FileKindIllustratorDocument" xml:space="preserve">
+    <value>Document Illustrator</value>
+  </data>
+  <data name="FileKindJavaArchive" xml:space="preserve">
+    <value>Arhivă Java</value>
+  </data>
+  <data name="FileKindJavaScript" xml:space="preserve">
+    <value>JavaScript</value>
+  </data>
+  <data name="FileKindJavaSource" xml:space="preserve">
+    <value>Sursă Java</value>
+  </data>
+  <data name="FileKindJpegImage" xml:space="preserve">
+    <value>Imagine JPEG</value>
+  </data>
+  <data name="FileKindJsonDocument" xml:space="preserve">
+    <value>Document JSON</value>
+  </data>
+  <data name="FileKindMSBuildProject" xml:space="preserve">
+    <value>Proiect MSBuild</value>
+  </data>
+  <data name="FileKindMarkdownDocument" xml:space="preserve">
+    <value>Document Markdown</value>
+  </data>
+  <data name="FileKindMatroskaVideo" xml:space="preserve">
+    <value>Video Matroska</value>
+  </data>
+  <data name="FileKindMp3Audio" xml:space="preserve">
+    <value>Audio MP3</value>
+  </data>
+  <data name="FileKindMpeg4Movie" xml:space="preserve">
+    <value>Film MPEG-4</value>
+  </data>
+  <data name="FileKindObjectFile" xml:space="preserve">
+    <value>Fișier obiect</value>
+  </data>
+  <data name="FileKindObjectiveCSource" xml:space="preserve">
+    <value>Sursă Objective-C</value>
+  </data>
+  <data name="FileKindOggAudio" xml:space="preserve">
+    <value>Audio Ogg</value>
+  </data>
+  <data name="FileKindOpenDocumentSpreadsheet" xml:space="preserve">
+    <value>Foaie de calcul OpenDocument</value>
+  </data>
+  <data name="FileKindOpenDocumentText" xml:space="preserve">
+    <value>Text OpenDocument</value>
+  </data>
+  <data name="FileKindOpenTypeFont" xml:space="preserve">
+    <value>Font OpenType</value>
+  </data>
+  <data name="FileKindPdfDocument" xml:space="preserve">
+    <value>Document PDF</value>
+  </data>
+  <data name="FileKindPhotoshopDocument" xml:space="preserve">
+    <value>Document Photoshop</value>
+  </data>
+  <data name="FileKindPlainTextDocument" xml:space="preserve">
+    <value>Document text simplu</value>
+  </data>
+  <data name="FileKindPngImage" xml:space="preserve">
+    <value>Imagine PNG</value>
+  </data>
+  <data name="FileKindPowerPointPresentation" xml:space="preserve">
+    <value>Prezentare PowerPoint</value>
+  </data>
+  <data name="FileKindPythonScript" xml:space="preserve">
+    <value>Script Python</value>
+  </data>
+  <data name="FileKindQuickTimeMovie" xml:space="preserve">
+    <value>Film QuickTime</value>
+  </data>
+  <data name="FileKindRarArchive" xml:space="preserve">
+    <value>Arhivă RAR</value>
+  </data>
+  <data name="FileKindRichTextDocument" xml:space="preserve">
+    <value>Document text îmbogățit</value>
+  </data>
+  <data name="FileKindRustSource" xml:space="preserve">
+    <value>Sursă Rust</value>
+  </data>
+  <data name="FileKindSQLiteDatabase" xml:space="preserve">
+    <value>Bază de date SQLite</value>
+  </data>
+  <data name="FileKindSevenZipArchive" xml:space="preserve">
+    <value>Arhivă 7-Zip</value>
+  </data>
+  <data name="FileKindShellScript" xml:space="preserve">
+    <value>Script shell</value>
+  </data>
+  <data name="FileKindSketchDocument" xml:space="preserve">
+    <value>Document Sketch</value>
+  </data>
+  <data name="FileKindSqlFile" xml:space="preserve">
+    <value>Fișier SQL</value>
+  </data>
+  <data name="FileKindStaticLibrary" xml:space="preserve">
+    <value>Bibliotecă statică</value>
+  </data>
+  <data name="FileKindSvgImage" xml:space="preserve">
+    <value>Imagine SVG</value>
+  </data>
+  <data name="FileKindSwiftSource" xml:space="preserve">
+    <value>Sursă Swift</value>
+  </data>
+  <data name="FileKindTarArchive" xml:space="preserve">
+    <value>Arhivă Tar</value>
+  </data>
+  <data name="FileKindTiffImage" xml:space="preserve">
+    <value>Imagine TIFF</value>
+  </data>
+  <data name="FileKindTomlDocument" xml:space="preserve">
+    <value>Document TOML</value>
+  </data>
+  <data name="FileKindTrueTypeFont" xml:space="preserve">
+    <value>Font TrueType</value>
+  </data>
+  <data name="FileKindTsvDocument" xml:space="preserve">
+    <value>Document TSV</value>
+  </data>
+  <data name="FileKindTypeScript" xml:space="preserve">
+    <value>TypeScript</value>
+  </data>
+  <data name="FileKindWavAudio" xml:space="preserve">
+    <value>Audio WAV</value>
+  </data>
+  <data name="FileKindWebAssemblyModule" xml:space="preserve">
+    <value>Modul WebAssembly</value>
+  </data>
+  <data name="FileKindWebFont" xml:space="preserve">
+    <value>Font web</value>
+  </data>
+  <data name="FileKindWebMVideo" xml:space="preserve">
+    <value>Video WebM</value>
+  </data>
+  <data name="FileKindWebPImage" xml:space="preserve">
+    <value>Imagine WebP</value>
+  </data>
+  <data name="FileKindWindowsMediaVideo" xml:space="preserve">
+    <value>Video Windows Media</value>
+  </data>
+  <data name="FileKindWordDocument" xml:space="preserve">
+    <value>Document Word</value>
+  </data>
+  <data name="FileKindXmlDocument" xml:space="preserve">
+    <value>Document XML</value>
+  </data>
+  <data name="FileKindXzArchive" xml:space="preserve">
+    <value>Arhivă XZ</value>
+  </data>
+  <data name="FileKindYamlDocument" xml:space="preserve">
+    <value>Document YAML</value>
+  </data>
+  <data name="FileKindZipArchive" xml:space="preserve">
+    <value>Arhivă ZIP</value>
+  </data>
+  <data name="FileListContinuationRepeated" xml:space="preserve">
+    <value>Furnizorul de fișiere a repetat un token de continuare în timpul parcurgerii locației.</value>
+  </data>
+  <data name="FileMutationUnsupported" xml:space="preserve">
+    <value>Această conexiune nu acceptă această operațiune cu fișiere.</value>
+  </data>
+  <data name="FileNameDialogSubtitle" xml:space="preserve">
+    <value>Locația verifică numele înainte de a efectua vreo modificare.</value>
+  </data>
+  <data name="FileOperationFailedTitle" xml:space="preserve">
+    <value>Operațiunea cu fișiere a eșuat</value>
+  </data>
+  <data name="FilePreviewBinaryFile" xml:space="preserve">
+    <value>Fișier binar</value>
+  </data>
+  <data name="FilePreviewHexFirstPart" xml:space="preserve">
+    <value>Primii {size} din fișier</value>
+  </data>
+  <data name="FilePreviewNoPreview" xml:space="preserve">
+    <value>Nu există previzualizare pentru acest tip de fișier</value>
+  </data>
+  <data name="FilterFolderName" xml:space="preserve">
+    <value>Filtrează acest dosar</value>
+  </data>
+  <data name="FilterWatermark" xml:space="preserve">
+    <value>Filtru</value>
+  </data>
+  <data name="FolderIntoItself" xml:space="preserve">
+    <value>Un dosar nu poate fi copiat sau mutat în el însuși. Alege altă destinație.</value>
+  </data>
+  <data name="FtpHostRequired" xml:space="preserve">
+    <value>Gazda FTP este obligatorie.</value>
+  </data>
+  <data name="FtpSessionAdapterFailed" xml:space="preserve">
+    <value>Adaptorul FTP a eșuat.</value>
+  </data>
+  <data name="FtpSessionAmbiguousRejection" xml:space="preserve">
+    <value>Serverul FTP a respins ambiguu operațiunea cu fișiere.</value>
+  </data>
+  <data name="FtpSessionAuthenticationFailed" xml:space="preserve">
+    <value>Autentificarea FTP a eșuat.</value>
+  </data>
+  <data name="FtpSessionAuthenticationRejected" xml:space="preserve">
+    <value>Serverul FTP a respins autentificarea.</value>
+  </data>
+  <data name="FtpSessionCertificateRejected" xml:space="preserve">
+    <value>Certificatul FTPS a fost respins.</value>
+  </data>
+  <data name="FtpSessionCreateFolderFailed" xml:space="preserve">
+    <value>Nu s-a putut crea dosarul FTP.</value>
+  </data>
+  <data name="FtpSessionCredentialEncoding" xml:space="preserve">
+    <value>Datele de autentificare FTP sunt incompatibile cu codificarea configurată pentru canalul de control.</value>
+  </data>
+  <data name="FtpSessionCredentialUnresolved" xml:space="preserve">
+    <value>Nu s-au putut rezolva datele de autentificare FTP.</value>
+  </data>
+  <data name="FtpSessionHandshakeFailed" xml:space="preserve">
+    <value>Negocierea FTPS a eșuat.</value>
+  </data>
+  <data name="FtpSessionNetworkFailed" xml:space="preserve">
+    <value>Conexiunea de rețea FTP a eșuat.</value>
+  </data>
+  <data name="FtpSessionNoTls" xml:space="preserve">
+    <value>Serverul FTP nu a stabilit transportul TLS necesar.</value>
+  </data>
+  <data name="FtpSessionPathNotFound" xml:space="preserve">
+    <value>Calea FTP nu a fost găsită.</value>
+  </data>
+  <data name="FtpSessionRangeOffset" xml:space="preserve">
+    <value>Serverul FTP nu poate satisface eficient decalajul de interval solicitat.</value>
+  </data>
+  <data name="FtpSessionRejected" xml:space="preserve">
+    <value>Serverul FTP a respins operațiunea.</value>
+  </data>
+  <data name="FtpSessionRemoveFolderRefused" xml:space="preserve">
+    <value>Serverul FTP a refuzat eliminarea dosarului gol.</value>
+  </data>
+  <data name="FtpSessionScanLimit" xml:space="preserve">
+    <value>Dosarul FTP depășește limita de scanare a metadatelor.</value>
+  </data>
+  <data name="FtpSessionStreamFailed" xml:space="preserve">
+    <value>Fluxul FTP a eșuat.</value>
+  </data>
+  <data name="FtpSessionTemporaryRejection" xml:space="preserve">
+    <value>Serverul FTP a respins temporar operațiunea.</value>
+  </data>
+  <data name="FtpSessionTimedOut" xml:space="preserve">
+    <value>Operațiunea FTP a expirat.</value>
+  </data>
+  <data name="FtpSessionTlsModeUnsupported" xml:space="preserve">
+    <value>Serverul FTP nu acceptă modul TLS necesar.</value>
+  </data>
+  <data name="FtpSessionUnsupported" xml:space="preserve">
+    <value>Serverul FTP nu acceptă această operațiune.</value>
+  </data>
+  <data name="HexBytesListName" xml:space="preserve">
+    <value>Octeții fișierului</value>
+  </data>
+  <data name="HostActionUnsupported" xml:space="preserve">
+    <value>Această locație nu acceptă acțiunea respectivă.</value>
+  </data>
+  <data name="HostCanceled" xml:space="preserve">
+    <value>Operațiunea cu fișiere a fost anulată.</value>
+  </data>
+  <data name="HostConnectionClosed" xml:space="preserve">
+    <value>Conexiunea la aceste fișiere s-a închis.</value>
+  </data>
+  <data name="HostFailed" xml:space="preserve">
+    <value>Asura nu a putut finaliza lucrul cu fișierele.</value>
+  </data>
+  <data name="HostFilesChanged" xml:space="preserve">
+    <value>Fișierele s-au modificat în timp ce Asura lucra cu ele.</value>
+  </data>
+  <data name="HostInvalidLocation" xml:space="preserve">
+    <value>Asura nu poate deschide acea locație pe această conexiune.</value>
+  </data>
+  <data name="HostKeyChangedTitle" xml:space="preserve">
+    <value>Cheia gazdei SSH s-a schimbat</value>
+  </data>
+  <data name="HostKeyCheckFailed" xml:space="preserve">
+    <value>{detail} Asura nu a putut verifica cheia gazdei serverului. {reason}</value>
+  </data>
+  <data name="HostKeyReviewCanceled" xml:space="preserve">
+    <value>Cheia gazdei nu a fost marcată ca de încredere deoarece verificarea a fost anulată.</value>
+  </data>
+  <data name="HostKeyReviewTitle" xml:space="preserve">
+    <value>Verificarea cheii gazdei SSH</value>
+  </data>
+  <data name="HostKeyTrustRefused" xml:space="preserve">
+    <value>Asura nu poate acorda încredere cheii gazdei până când setările furnizorului nu sunt complete. Verifică fiecare valoare, apoi încearcă din nou.</value>
+  </data>
+  <data name="HostKeyTrusted" xml:space="preserve">
+    <value>Cheia gazdei este de încredere</value>
+  </data>
+  <data name="HostKeyTrustedDetail" xml:space="preserve">
+    <value>Cheia gazdei serverului este de încredere. Se testează din nou locația de fișiere…</value>
+  </data>
+  <data name="HostKeyUnknownTitle" xml:space="preserve">
+    <value>Cheie de gazdă SSH necunoscută</value>
+  </data>
+  <data name="HostNotAllowed" xml:space="preserve">
+    <value>Asura nu are permisiunea de a modifica aceste fișiere acum.</value>
+  </data>
+  <data name="HostTimedOut" xml:space="preserve">
+    <value>Operațiunea cu fișiere nu s-a finalizat la timp.</value>
+  </data>
+  <data name="ImageOpenFailed" xml:space="preserve">
+    <value>Asura nu a putut deschide imaginea. Încearcă din nou.</value>
+  </data>
+  <data name="ImagePreviewUnavailable" xml:space="preserve">
+    <value>Previzualizările de imagini nu sunt disponibile pentru această locație.</value>
+  </data>
+  <data name="ImageUnreadable" xml:space="preserve">
+    <value>Asura nu a putut afișa această imagine. Este posibil să fie deteriorată sau într-un format pe care Asura nu îl acceptă.</value>
+  </data>
+  <data name="IssueAlreadyExists" xml:space="preserve">
+    <value>Destinația există deja</value>
+  </data>
+  <data name="IssueAlreadyExistsAction" xml:space="preserve">
+    <value>Alege Omite, Înlocuiește sau Păstrează ambele, apoi încearcă din nou.</value>
+  </data>
+  <data name="IssueAuthenticationFailed" xml:space="preserve">
+    <value>Autentificare eșuată</value>
+  </data>
+  <data name="IssueAuthenticationFailedAction" xml:space="preserve">
+    <value>Verifică modul de autentificare al acestei conexiuni, apoi încearcă din nou.</value>
+  </data>
+  <data name="IssueCanceledAction" xml:space="preserve">
+    <value>Încearcă din nou când ești gata.</value>
+  </data>
+  <data name="IssueChanged" xml:space="preserve">
+    <value>Element modificat</value>
+  </data>
+  <data name="IssueChangedAction" xml:space="preserve">
+    <value>Reîmprospătează, apoi încearcă din nou.</value>
+  </data>
+  <data name="IssueConfiguration" xml:space="preserve">
+    <value>Locația de fișiere este indisponibilă</value>
+  </data>
+  <data name="IssueConfigurationAction" xml:space="preserve">
+    <value>Alege o locație de fișiere sau configurează una în Setări.</value>
+  </data>
+  <data name="IssueConflict" xml:space="preserve">
+    <value>Conflict de fișiere</value>
+  </data>
+  <data name="IssueConflictAction" xml:space="preserve">
+    <value>Reîmprospătează, apoi alege dacă înlocuiești, redenumești sau omiți.</value>
+  </data>
+  <data name="IssueFolderNotEmpty" xml:space="preserve">
+    <value>Dosarul nu este gol</value>
+  </data>
+  <data name="IssueFolderNotEmptyAction" xml:space="preserve">
+    <value>Elimină mai întâi conținutul dosarului sau alege o ștergere recursivă care să îi elimine și conținutul.</value>
+  </data>
+  <data name="IssueInUse" xml:space="preserve">
+    <value>Fișierul este în uz</value>
+  </data>
+  <data name="IssueInUseAction" xml:space="preserve">
+    <value>Închide aplicația sau oprește procesul care folosește elementul, apoi încearcă din nou.</value>
+  </data>
+  <data name="IssueInvalidLocation" xml:space="preserve">
+    <value>Locația nu este disponibilă</value>
+  </data>
+  <data name="IssueInvalidLocationAction" xml:space="preserve">
+    <value>Verifică calea sau mergi la dosarul părinte și alege elementul de acolo.</value>
+  </data>
+  <data name="IssueInvalidName" xml:space="preserve">
+    <value>Nume nepermis</value>
+  </data>
+  <data name="IssueInvalidNameAction" xml:space="preserve">
+    <value>Alege un nume mai scurt, fără bare oblice sau caractere pe care această locație nu le acceptă.</value>
+  </data>
+  <data name="IssueNotFound" xml:space="preserve">
+    <value>Element negăsit</value>
+  </data>
+  <data name="IssueNotFoundAction" xml:space="preserve">
+    <value>Este posibil să fi fost mutat sau șters. Reîmprospătează pentru a vedea ce se află acum în dosar.</value>
+  </data>
+  <data name="IssueOffline" xml:space="preserve">
+    <value>Conexiune offline</value>
+  </data>
+  <data name="IssueOfflineAction" xml:space="preserve">
+    <value>Verifică conexiunea, apoi încearcă din nou.</value>
+  </data>
+  <data name="IssueOutsideRoot" xml:space="preserve">
+    <value>În afara acestei conexiuni</value>
+  </data>
+  <data name="IssueOutsideRootAction" xml:space="preserve">
+    <value>Alege o locație din dosarul rădăcină al conexiunii sau editează rădăcina conexiunii.</value>
+  </data>
+  <data name="IssuePartial" xml:space="preserve">
+    <value>Nefinalizat</value>
+  </data>
+  <data name="IssuePartialAction" xml:space="preserve">
+    <value>Încearcă din nou, apoi verifică destinația înainte de a continua.</value>
+  </data>
+  <data name="IssuePermissionDenied" xml:space="preserve">
+    <value>Permisiune refuzată</value>
+  </data>
+  <data name="IssuePermissionDeniedAction" xml:space="preserve">
+    <value>Verifică permisiunile elementului sau alege altă locație.</value>
+  </data>
+  <data name="IssueQuotaExceeded" xml:space="preserve">
+    <value>Limita de stocare a fost atinsă</value>
+  </data>
+  <data name="IssueQuotaExceededAction" xml:space="preserve">
+    <value>Eliberează spațiu sau alege altă destinație.</value>
+  </data>
+  <data name="IssueTooLarge" xml:space="preserve">
+    <value>Prea mare</value>
+  </data>
+  <data name="IssueTooLargeAction" xml:space="preserve">
+    <value>Alege mai puține elemente sau elemente mai mici, apoi încearcă din nou.</value>
+  </data>
+  <data name="IssueTrustRequired" xml:space="preserve">
+    <value>Este necesară confirmarea încrederii</value>
+  </data>
+  <data name="IssueTrustRequiredAction" xml:space="preserve">
+    <value>Verifică certificatul sau cheia gazdei conexiunii, apoi încearcă din nou.</value>
+  </data>
+  <data name="IssueUnexpectedAction" xml:space="preserve">
+    <value>Verifică conexiunea în Setări, apoi încearcă din nou.</value>
+  </data>
+  <data name="IssueUnexpectedRetryAction" xml:space="preserve">
+    <value>Încearcă din nou. Dacă continuă să eșueze, verifică conexiunea în Setări.</value>
+  </data>
+  <data name="IssueUnknownProfile" xml:space="preserve">
+    <value>Locația de fișiere nu a fost găsită</value>
+  </data>
+  <data name="IssueUnknownProfileAction" xml:space="preserve">
+    <value>Alege altă locație de fișiere sau configurează una în Setări.</value>
+  </data>
+  <data name="IssueUnsupported" xml:space="preserve">
+    <value>Neacceptat aici</value>
+  </data>
+  <data name="IssueUnsupportedAction" xml:space="preserve">
+    <value>Încearcă altă acțiune sau locație.</value>
+  </data>
+  <data name="IssueValidation" xml:space="preserve">
+    <value>Verifică detaliile fișierului</value>
+  </data>
+  <data name="IssueValidationAction" xml:space="preserve">
+    <value>Corectează valoarea evidențiată, apoi încearcă din nou.</value>
+  </data>
+  <data name="ItemAlreadyInDestination" xml:space="preserve">
+    <value>Elementul se află deja în această destinație.</value>
+  </data>
+  <data name="ItemCountAtLeast" xml:space="preserve">
+    <value>{count, plural, one {#+ element} few {#+ elemente} other {#+ de elemente}}</value>
+  </data>
+  <data name="ItemCountName" xml:space="preserve">
+    <value>Număr de elemente Fișiere</value>
+  </data>
+  <data name="ItemsLoaded" xml:space="preserve">
+    <value>{count, plural, one {# element încărcat…} few {# elemente încărcate…} other {# de elemente încărcate…}}</value>
+  </data>
+  <data name="ItemsLoadedSoFar" xml:space="preserve">
+    <value>{count, plural, one {# element încărcat} few {# elemente încărcate} other {# de elemente încărcate}}</value>
+  </data>
+  <data name="KindAlias" xml:space="preserve">
+    <value>Alias</value>
+  </data>
+  <data name="LayoutLabel" xml:space="preserve">
+    <value>Aspect</value>
+  </data>
+  <data name="ListingFailed" xml:space="preserve">
+    <value>Furnizorul de fișiere a eșuat neașteptat în timpul listării acestei locații.</value>
+  </data>
+  <data name="LoadingFilesBody" xml:space="preserve">
+    <value>Se citește această locație de la furnizorul selectat.</value>
+  </data>
+  <data name="LoadingFilesHeading" xml:space="preserve">
+    <value>Se încarcă fișierele</value>
+  </data>
+  <data name="LoadingFolder" xml:space="preserve">
+    <value>Se încarcă dosarul…</value>
+  </data>
+  <data name="LoadingFolderName" xml:space="preserve">
+    <value>Încărcare dosar Fișiere</value>
+  </data>
+  <data name="LoadingName" xml:space="preserve">
+    <value>Încărcare Fișiere</value>
+  </data>
+  <data name="LocalProviderAccessDenied" xml:space="preserve">
+    <value>Nu ai permisiunea de a face asta cu acest element.</value>
+  </data>
+  <data name="LocalProviderAtomicFolderReplace" xml:space="preserve">
+    <value>Înlocuirea atomică a dosarelor nu este acceptată.</value>
+  </data>
+  <data name="LocalProviderBufferTooLarge" xml:space="preserve">
+    <value>Bufferul solicitat depășește limita furnizorului.</value>
+  </data>
+  <data name="LocalProviderCanceled" xml:space="preserve">
+    <value>Operațiunea cu fișiere a fost anulată.</value>
+  </data>
+  <data name="LocalProviderChangePermissionsFailed" xml:space="preserve">
+    <value>Nu s-au putut modifica permisiunile.</value>
+  </data>
+  <data name="LocalProviderContinuationInvalid" xml:space="preserve">
+    <value>Tokenul de continuare a listei nu este valid.</value>
+  </data>
+  <data name="LocalProviderCreateFolderFailed" xml:space="preserve">
+    <value>Nu s-a putut crea dosarul.</value>
+  </data>
+  <data name="LocalProviderDeleteFailed" xml:space="preserve">
+    <value>Nu s-a putut șterge elementul.</value>
+  </data>
+  <data name="LocalProviderDestinationExists" xml:space="preserve">
+    <value>Destinația există deja.</value>
+  </data>
+  <data name="LocalProviderDestinationMissing" xml:space="preserve">
+    <value>Destinația nu există.</value>
+  </data>
+  <data name="LocalProviderDestinationVersionMissing" xml:space="preserve">
+    <value>Versiunea destinației nu se poate potrivi deoarece destinația nu există.</value>
+  </data>
+  <data name="LocalProviderDestinationVersionStale" xml:space="preserve">
+    <value>Versiunea destinației este învechită.</value>
+  </data>
+  <data name="LocalProviderDiskFull" xml:space="preserve">
+    <value>Nu există suficient spațiu liber.</value>
+  </data>
+  <data name="LocalProviderFolderGone" xml:space="preserve">
+    <value>Dosarul nu mai există. Este posibil să fi fost mutat sau șters.</value>
+  </data>
+  <data name="LocalProviderFolderNotEmpty" xml:space="preserve">
+    <value>Dosarul nu este gol.</value>
+  </data>
+  <data name="LocalProviderFolderOverLink" xml:space="preserve">
+    <value>Un dosar nu poate înlocui o legătură sau un punct de reanalizare.</value>
+  </data>
+  <data name="LocalProviderFolderReplaceFile" xml:space="preserve">
+    <value>Un dosar nu poate fi înlocuit cu un fișier.</value>
+  </data>
+  <data name="LocalProviderIoFailed" xml:space="preserve">
+    <value>Asura nu a putut finaliza lucrul cu elementul.</value>
+  </data>
+  <data name="LocalProviderItemGone" xml:space="preserve">
+    <value>Elementul nu mai există. Este posibil să fi fost mutat sau șters.</value>
+  </data>
+  <data name="LocalProviderLinksNotFollowed" xml:space="preserve">
+    <value>Acest furnizor nu permite urmărirea legăturilor simbolice sau a punctelor de reanalizare.</value>
+  </data>
+  <data name="LocalProviderListFoldersOnly" xml:space="preserve">
+    <value>Pot fi listate doar dosarele.</value>
+  </data>
+  <data name="LocalProviderMoveDeleteCanceled" xml:space="preserve">
+    <value>Elementele au fost copiate la destinație, dar eliminarea originalelor a fost anulată. Șterge originalele manual dacă nu mai ai nevoie de ele.</value>
+  </data>
+  <data name="LocalProviderMoveDeleteDenied" xml:space="preserve">
+    <value>Elementele au fost copiate la destinație, dar nu ai permisiunea de a elimina originalele.</value>
+  </data>
+  <data name="LocalProviderMoveDeleteFailed" xml:space="preserve">
+    <value>Elementele au fost copiate la destinație, dar Asura nu a putut elimina originalele. Verifică să nu fie deschise în altă aplicație, apoi șterge-le.</value>
+  </data>
+  <data name="LocalProviderNameExists" xml:space="preserve">
+    <value>Există deja un element cu acest nume.</value>
+  </data>
+  <data name="LocalProviderNonFolderExists" xml:space="preserve">
+    <value>La destinație există deja un element care nu este un dosar.</value>
+  </data>
+  <data name="LocalProviderOpenParentFailed" xml:space="preserve">
+    <value>Nu s-a putut deschide dosarul părinte.</value>
+  </data>
+  <data name="LocalProviderOpenRootFailed" xml:space="preserve">
+    <value>Nu s-a putut deschide dosarul rădăcină al locației.</value>
+  </data>
+  <data name="LocalProviderOtherProfile" xml:space="preserve">
+    <value>Locația aparține unui alt profil sau unei alte autorități de furnizor de fișiere.</value>
+  </data>
+  <data name="LocalProviderOutsideRoot" xml:space="preserve">
+    <value>Locația rezolvată se află în afara rădăcinii configurate a furnizorului.</value>
+  </data>
+  <data name="LocalProviderPageTooLarge" xml:space="preserve">
+    <value>Dimensiunea paginii solicitate depășește limita furnizorului.</value>
+  </data>
+  <data name="LocalProviderParentNotFolder" xml:space="preserve">
+    <value>Părintele destinației nu este un dosar.</value>
+  </data>
+  <data name="LocalProviderPathRequired" xml:space="preserve">
+    <value>Furnizorul local de fișiere necesită o locație cu cale ierarhică.</value>
+  </data>
+  <data name="LocalProviderPathTooLong" xml:space="preserve">
+    <value>Calea este prea lungă. Folosește un nume mai scurt sau un dosar mai apropiat de rădăcină.</value>
+  </data>
+  <data name="LocalProviderPermissionBitsOnly" xml:space="preserve">
+    <value>Un sistem de fișiere local este descris prin biții săi de permisiuni, nu printr-o listă de acordări.</value>
+  </data>
+  <data name="LocalProviderPermissionsDenied" xml:space="preserve">
+    <value>Acest cont nu are permisiunea de a modifica permisiunile acestui element.</value>
+  </data>
+  <data name="LocalProviderPermissionsFailed" xml:space="preserve">
+    <value>Sistemul de fișiere a refuzat să citească sau să modifice permisiunile acestui element.</value>
+  </data>
+  <data name="LocalProviderPermissionsItemGone" xml:space="preserve">
+    <value>Acest element nu se mai află acolo.</value>
+  </data>
+  <data name="LocalProviderPermissionsUnsupported" xml:space="preserve">
+    <value>Acest sistem de fișiere nu păstrează permisiunile.</value>
+  </data>
+  <data name="LocalProviderReadFolder" xml:space="preserve">
+    <value>Un dosar nu poate fi citit ca un fișier.</value>
+  </data>
+  <data name="LocalProviderReadOffset" xml:space="preserve">
+    <value>Decalajul de citire solicitat depășește sfârșitul fișierului.</value>
+  </data>
+  <data name="LocalProviderReadSpecial" xml:space="preserve">
+    <value>Acest furnizor nu poate deschide legături sau fișiere speciale.</value>
+  </data>
+  <data name="LocalProviderReadTooLarge" xml:space="preserve">
+    <value>Citirea solicitată depășește limita de citire sau de buffer a furnizorului.</value>
+  </data>
+  <data name="LocalProviderRenameIntoDescendant" xml:space="preserve">
+    <value>Un dosar nu poate fi redenumit într-unul dintre descendenții săi.</value>
+  </data>
+  <data name="LocalProviderRenameOverLink" xml:space="preserve">
+    <value>O redenumire nu poate înlocui o legătură sau un punct de reanalizare.</value>
+  </data>
+  <data name="LocalProviderRenameSame" xml:space="preserve">
+    <value>Sursa și destinația redenumirii sunt aceeași locație.</value>
+  </data>
+  <data name="LocalProviderRootCreate" xml:space="preserve">
+    <value>Rădăcina furnizorului nu poate fi creată sau înlocuită.</value>
+  </data>
+  <data name="LocalProviderRootDelete" xml:space="preserve">
+    <value>Rădăcina configurată a furnizorului nu poate fi ștearsă.</value>
+  </data>
+  <data name="LocalProviderRootRename" xml:space="preserve">
+    <value>Rădăcina furnizorului nu poate fi redenumită sau înlocuită.</value>
+  </data>
+  <data name="LocalProviderRootReplaceFile" xml:space="preserve">
+    <value>Rădăcina furnizorului nu poate fi înlocuită cu un fișier.</value>
+  </data>
+  <data name="LocalProviderRootUnchangeable" xml:space="preserve">
+    <value>Dosarul rădăcină al acestei locații nu poate fi modificat.</value>
+  </data>
+  <data name="LocalProviderSharingViolation" xml:space="preserve">
+    <value>Altă aplicație folosește elementul.</value>
+  </data>
+  <data name="LocalProviderSourceChanged" xml:space="preserve">
+    <value>Sursa s-a modificat în timp ce era citită.</value>
+  </data>
+  <data name="LocalProviderSourceEnded" xml:space="preserve">
+    <value>Sursa s-a încheiat înainte de lungimea declarată a conținutului.</value>
+  </data>
+  <data name="LocalProviderTransferFolderWithLink" xml:space="preserve">
+    <value>Un dosar care conține o legătură sau un punct de reanalizare nu poate fi transferat.</value>
+  </data>
+  <data name="LocalProviderTransferIntoDescendant" xml:space="preserve">
+    <value>Un dosar nu poate fi transferat într-unul dintre descendenții săi.</value>
+  </data>
+  <data name="LocalProviderTransferOverFolder" xml:space="preserve">
+    <value>Un transfer de fișier nu poate înlocui un dosar.</value>
+  </data>
+  <data name="LocalProviderTransferOverLink" xml:space="preserve">
+    <value>Un transfer nu poate înlocui o legătură sau un punct de reanalizare.</value>
+  </data>
+  <data name="LocalProviderTransferRoot" xml:space="preserve">
+    <value>Un transfer nu poate muta sau înlocui rădăcina configurată a furnizorului.</value>
+  </data>
+  <data name="LocalProviderTransferSame" xml:space="preserve">
+    <value>Sursa și destinația transferului sunt aceeași locație.</value>
+  </data>
+  <data name="LocalProviderTransferSizeChanged" xml:space="preserve">
+    <value>Dimensiunea sursei s-a modificat în timpul transferului.</value>
+  </data>
+  <data name="LocalProviderTransferSourceChanged" xml:space="preserve">
+    <value>Sursa transferului s-a modificat înainte ca destinația să poată fi confirmată.</value>
+  </data>
+  <data name="LocalProviderTransferSpecial" xml:space="preserve">
+    <value>Legăturile, punctele de reanalizare și fișierele speciale nu pot fi transferate.</value>
+  </data>
+  <data name="LocalProviderVersionStale" xml:space="preserve">
+    <value>Versiunea locației solicitate este învechită.</value>
+  </data>
+  <data name="LocalProviderVersionedDestination" xml:space="preserve">
+    <value>O destinație cu versiuni necesită aceeași precondiție de potrivire a versiunii.</value>
+  </data>
+  <data name="LocalProviderWindowsInvalidName" xml:space="preserve">
+    <value>Locația conține un nume care nu este valid pe Windows.</value>
+  </data>
+  <data name="LocalProviderWriteOverLink" xml:space="preserve">
+    <value>O legătură sau un punct de reanalizare nu poate fi înlocuită printr-o operațiune de scriere.</value>
+  </data>
+  <data name="LocalProviderWriteOverSpecial" xml:space="preserve">
+    <value>Destinația este un fișier special pe care acest furnizor nu îl poate înlocui.</value>
+  </data>
+  <data name="LocalRootRequired" xml:space="preserve">
+    <value>Rădăcina locală este obligatorie.</value>
+  </data>
+  <data name="LocationConnected" xml:space="preserve">
+    <value>Locație de fișiere conectată</value>
+  </data>
+  <data name="LocationEmpty" xml:space="preserve">
+    <value>Această locație este goală</value>
+  </data>
+  <data name="LocationNotTypeable" xml:space="preserve">
+    <value>Locațiile pentru acest furnizor nu pot fi tastate. Alege în schimb un dosar din listă.</value>
+  </data>
+  <data name="LocationRefused" xml:space="preserve">
+    <value>Asura nu poate deschide acea locație. Un dosar din ea nu se poate numi „.” sau „..” și nu poate conține un caracter nul. Verifică locația, apoi încearcă din nou.</value>
+  </data>
+  <data name="LocationUnavailableBody" xml:space="preserve">
+    <value>Folosește Reîncearcă pentru a citi din nou această locație.</value>
+  </data>
+  <data name="LocationUnavailableHeading" xml:space="preserve">
+    <value>Locație indisponibilă</value>
+  </data>
+  <data name="LocationUnavailableStatus" xml:space="preserve">
+    <value>Locație indisponibilă</value>
+  </data>
+  <data name="MarkdownCopyAll" xml:space="preserve">
+    <value>Copiază tot textul Markdown</value>
+  </data>
+  <data name="MarkdownDocumentName" xml:space="preserve">
+    <value>Document Markdown, derulează pentru a citi toate blocurile</value>
+  </data>
+  <data name="MarkdownLargeBlock" xml:space="preserve">
+    <value>Bloc mare afișat ca sursă derulabilă. Tot textul este păstrat.</value>
+  </data>
+  <data name="MarkdownNextColumns" xml:space="preserve">
+    <value>Coloanele următoare</value>
+  </data>
+  <data name="MarkdownNextRows" xml:space="preserve">
+    <value>Rândurile următoare</value>
+  </data>
+  <data name="MarkdownPlainTextName" xml:space="preserve">
+    <value>Mesaj afișat ca text simplu</value>
+  </data>
+  <data name="MarkdownPreviousColumns" xml:space="preserve">
+    <value>Coloanele anterioare</value>
+  </data>
+  <data name="MarkdownPreviousRows" xml:space="preserve">
+    <value>Rândurile anterioare</value>
+  </data>
+  <data name="MarkdownRendering" xml:space="preserve">
+    <value>Se randează mesajul…</value>
+  </data>
+  <data name="MarkdownRenderingName" xml:space="preserve">
+    <value>Randare mesaj Markdown</value>
+  </data>
+  <data name="MarkdownTableHelp" xml:space="preserve">
+    <value>Derulează orizontal pentru a citi fiecare coloană a tabelului.</value>
+  </data>
+  <data name="MarkdownTableName" xml:space="preserve">
+    <value>Tabel Markdown derulabil</value>
+  </data>
+  <data name="MarkdownTableRange" xml:space="preserve">
+    <value>Tabel: rândurile {firstRow, number}–{lastRow, number} din {rowCount, number}; coloanele {firstColumn, number}–{lastColumn, number} din {columnCount, number}.</value>
+  </data>
+  <data name="MermaidDiagramName" xml:space="preserve">
+    <value>Diagramă Mermaid randată</value>
+  </data>
+  <data name="MetadataFailed" xml:space="preserve">
+    <value>Furnizorul a eșuat neașteptat în timpul citirii metadatelor elementului.</value>
+  </data>
+  <data name="MissingCredential" xml:space="preserve">
+    <value>Date de autentificare lipsă</value>
+  </data>
+  <data name="MissingReference" xml:space="preserve">
+    <value>Lipsă · {reference}</value>
+  </data>
+  <data name="MoreActionsTooltip" xml:space="preserve">
+    <value>Mai multe acțiuni pentru fișiere</value>
+  </data>
+  <data name="MoveToTrashDenied" xml:space="preserve">
+    <value>„{name}” nu a putut fi mutat în Coșul de gunoi deoarece nu ai permisiunea de a-l modifica.</value>
+  </data>
+  <data name="MoveToTrashFailed" xml:space="preserve">
+    <value>„{name}” nu a putut fi mutat în Coșul de gunoi. Verifică să nu fie deschis în altă aplicație, apoi încearcă din nou.</value>
+  </data>
+  <data name="MoveToTrashFailedAction" xml:space="preserve">
+    <value>Verifică dacă poți modifica acest dosar, apoi încearcă din nou.</value>
+  </data>
+  <data name="MoveToTrashFailedTitle" xml:space="preserve">
+    <value>Nu s-a putut muta în Coșul de gunoi</value>
+  </data>
+  <data name="MustBindStartupLocation" xml:space="preserve">
+    <value>Acest panou Fișiere trebuie să asocieze exact locația de pornire salvată înainte de a naviga în altă parte.</value>
+  </data>
+  <data name="NameRefused" xml:space="preserve">
+    <value>Acel nume nu poate fi folosit. Un nume nu poate fi „.” sau „..” și nu poate conține „/” sau un caracter nul. Alege alt nume.</value>
+  </data>
+  <data name="NewConnectionTitle" xml:space="preserve">
+    <value>Conexiune de fișiere nouă</value>
+  </data>
+  <data name="NewFolderButton" xml:space="preserve">
+    <value>Creează</value>
+  </data>
+  <data name="NewFolderTitle" xml:space="preserve">
+    <value>Dosar nou</value>
+  </data>
+  <data name="NextArchivePageName" xml:space="preserve">
+    <value>Pagina următoare a arhivei</value>
+  </data>
+  <data name="NextPage" xml:space="preserve">
+    <value>Pagina următoare</value>
+  </data>
+  <data name="NextPageTooltip" xml:space="preserve">
+    <value>Pagina următoare</value>
+  </data>
+  <data name="NextPdfPageName" xml:space="preserve">
+    <value>Pagina PDF următoare</value>
+  </data>
+  <data name="NoHostedSession" xml:space="preserve">
+    <value>Nu există nicio sesiune găzduită de furnizor de fișiere disponibilă pentru acest panou.</value>
+  </data>
+  <data name="NoItems" xml:space="preserve">
+    <value>Niciun element</value>
+  </data>
+  <data name="NoLocalProviderForDownload" xml:space="preserve">
+    <value>Această sesiune nu are niciun furnizor local în care să descarce.</value>
+  </data>
+  <data name="NoLongerInTrash" xml:space="preserve">
+    <value>„{name}” nu mai este în Coșul de gunoi.</value>
+  </data>
+  <data name="NoMatchesForFilter" xml:space="preserve">
+    <value>Niciun fișier sau dosar nu corespunde filtrului „{filter}”.</value>
+  </data>
+  <data name="NoMatchingItems" xml:space="preserve">
+    <value>Niciun element potrivit</value>
+  </data>
+  <data name="NoProvidersConfigured" xml:space="preserve">
+    <value>Niciun furnizor de fișiere configurat</value>
+  </data>
+  <data name="NoSearchResultsName" xml:space="preserve">
+    <value>Căutarea în Fișiere nu are rezultate</value>
+  </data>
+  <data name="NoStoredCredential" xml:space="preserve">
+    <value>Fără date de autentificare stocate</value>
+  </data>
+  <data name="OnlyRegularItemsTransfer" xml:space="preserve">
+    <value>Pot fi transferate doar fișiere și dosare obișnuite.</value>
+  </data>
+  <data name="OpenExternallyFailed" xml:space="preserve">
+    <value>Nu s-a putut deschide fișierul cu aplicația sa implicită.</value>
+  </data>
+  <data name="OpenMoreActionsName" xml:space="preserve">
+    <value>Deschide mai multe acțiuni pentru fișiere</value>
+  </data>
+  <data name="OpenSortAndViewOptionsName" xml:space="preserve">
+    <value>Deschide opțiunile de sortare și vizualizare a fișierelor</value>
+  </data>
+  <data name="OpenSshConnectionToReview" xml:space="preserve">
+    <value>{detail} Deschide conexiunea SSH referită pentru a-i verifica cheia gazdei.</value>
+  </data>
+  <data name="OpeningSavedConnection" xml:space="preserve">
+    <value>Se deschide conexiunea salvată…</value>
+  </data>
+  <data name="PanelAccessRequiredName" xml:space="preserve">
+    <value>Acces necesar la panoul Fișiere</value>
+  </data>
+  <data name="PanelClientContainerRoot" xml:space="preserve">
+    <value>Rădăcina containerului</value>
+  </data>
+  <data name="PanelClientFileTooLargeToOpen" xml:space="preserve">
+    <value>Acest fișier are {size} octeți; deschiderea aici este limitată la {limit} octeți.</value>
+  </data>
+  <data name="PanelClientItem" xml:space="preserve">
+    <value>Element</value>
+  </data>
+  <data name="PanelClientLocationGone" xml:space="preserve">
+    <value>Acea locație de fișiere nu mai există.</value>
+  </data>
+  <data name="PanelClientLocationUnavailable" xml:space="preserve">
+    <value>Asura nu poate deschide acea locație pe această conexiune.</value>
+  </data>
+  <data name="PanelClientLostPlace" xml:space="preserve">
+    <value>Asura a pierdut poziția în lista de elemente a dosarului.</value>
+  </data>
+  <data name="PanelClientOpenLimit" xml:space="preserve">
+    <value>Deschiderea acestui fișier aici este limitată la {limit} octeți.</value>
+  </data>
+  <data name="PanelClientPageTooLarge" xml:space="preserve">
+    <value>Dimensiunea paginii solicitate depășește limita acestui furnizor.</value>
+  </data>
+  <data name="PanelClientPreviewCacheFailed" xml:space="preserve">
+    <value>Nu s-a putut păstra fișierul în cache-ul de previzualizare.</value>
+  </data>
+  <data name="PanelClientPreviewTooLarge" xml:space="preserve">
+    <value>Previzualizarea este mai mare decât permite această locație.</value>
+  </data>
+  <data name="PanelClientPreviewUnconfirmed" xml:space="preserve">
+    <value>Locația a returnat o previzualizare pe care Asura nu a putut-o confirma.</value>
+  </data>
+  <data name="PanelClientRenameSameLocation" xml:space="preserve">
+    <value>Un element poate fi redenumit doar în propria sa locație.</value>
+  </data>
+  <data name="PanelClientVersionUnknown" xml:space="preserve">
+    <value>Asura nu a putut determina ce versiune a elementului să modifice.</value>
+  </data>
+  <data name="PanelContentsName" xml:space="preserve">
+    <value>Conținutul panoului Fișiere</value>
+  </data>
+  <data name="PanelEmptyLocationName" xml:space="preserve">
+    <value>Locație goală a panoului Fișiere</value>
+  </data>
+  <data name="PanelLoadingName" xml:space="preserve">
+    <value>Încărcare panou Fișiere</value>
+  </data>
+  <data name="PanelNoSearchResultsName" xml:space="preserve">
+    <value>Căutarea în panoul Fișiere nu are rezultate</value>
+  </data>
+  <data name="PanelRecoverableErrorName" xml:space="preserve">
+    <value>Eroare recuperabilă a panoului Fișiere</value>
+  </data>
+  <data name="PanelSessionClosed" xml:space="preserve">
+    <value>Sesiunea panoului de fișiere este închisă.</value>
+  </data>
+  <data name="PanelSessionTransferNotOwned" xml:space="preserve">
+    <value>Transferul nu aparține acestei sesiuni a panoului de fișiere.</value>
+  </data>
+  <data name="PanelUnavailableName" xml:space="preserve">
+    <value>Panoul Fișiere este indisponibil</value>
+  </data>
+  <data name="PanelUnsupportedName" xml:space="preserve">
+    <value>Locație neacceptată a panoului Fișiere</value>
+  </data>
+  <data name="ParentFolder" xml:space="preserve">
+    <value>Dosar părinte</value>
+  </data>
+  <data name="PartiesOn" xml:space="preserve">
+    <value>{parties} pe {connection}</value>
+  </data>
+  <data name="PartyAuthenticatedUsers" xml:space="preserve">
+    <value>Utilizatori autentificați</value>
+  </data>
+  <data name="PartyEveryone" xml:space="preserve">
+    <value>Oricine</value>
+  </data>
+  <data name="PartyGroup" xml:space="preserve">
+    <value>Grup</value>
+  </data>
+  <data name="PartyLogDelivery" xml:space="preserve">
+    <value>Livrare jurnale</value>
+  </data>
+  <data name="PartyOwner" xml:space="preserve">
+    <value>Proprietar</value>
+  </data>
+  <data name="PasteNothing" xml:space="preserve">
+    <value>Copiază sau decupează mai întâi un fișier ori un folder.</value>
+  </data>
+  <data name="PdfOpenFailed" xml:space="preserve">
+    <value>Asura nu a putut deschide PDF-ul. Încearcă din nou.</value>
+  </data>
+  <data name="PdfPageFailed" xml:space="preserve">
+    <value>Asura nu a putut afișa acea pagină. Încearcă o altă pagină.</value>
+  </data>
+  <data name="PdfPageStatus" xml:space="preserve">
+    <value>Pagina {page, number} din {count, number}</value>
+  </data>
+  <data name="PdfPreviewUnavailable" xml:space="preserve">
+    <value>Previzualizările PDF nu sunt disponibile în această versiune de Asura.</value>
+  </data>
+  <data name="PdfUnreadable" xml:space="preserve">
+    <value>Asura nu a putut deschide acest PDF. Este posibil să fie deteriorat sau protejat cu parolă.</value>
+  </data>
+  <data name="PermissionBitsName" xml:space="preserve">
+    <value>Biți de permisiuni</value>
+  </data>
+  <data name="PermissionBitsOn" xml:space="preserve">
+    <value>Biți de permisiuni pe {connection}</value>
+  </data>
+  <data name="PermissionsTitle" xml:space="preserve">
+    <value>Permisiuni pentru „{name}”</value>
+  </data>
+  <data name="PreparingPreviewName" xml:space="preserve">
+    <value>Se pregătește previzualizarea</value>
+  </data>
+  <data name="PreparingProvider" xml:space="preserve">
+    <value>Se pregătește furnizorul de fișiere</value>
+  </data>
+  <data name="PressSpaceToPreview" xml:space="preserve">
+    <value>Apasă Space pentru previzualizare</value>
+  </data>
+  <data name="PreviewCacheOnDisk" xml:space="preserve">
+    <value>{size} pe disc în acest moment.</value>
+  </data>
+  <data name="PreviewDownloadFile" xml:space="preserve">
+    <value>Previzualizarea va descărca acest fișier într-o locație temporară.</value>
+  </data>
+  <data name="PreviewDownloadSize" xml:space="preserve">
+    <value>Previzualizarea va descărca {size} într-o locație temporară.</value>
+  </data>
+  <data name="PreviewFailed" xml:space="preserve">
+    <value>Previzualizarea a eșuat neașteptat.</value>
+  </data>
+  <data name="PreviewHidden" xml:space="preserve">
+    <value>Previzualizare ascunsă</value>
+  </data>
+  <data name="PreviewOrHexName" xml:space="preserve">
+    <value>Afișează previzualizarea sau hex</value>
+  </data>
+  <data name="PreviewOrOtherName" xml:space="preserve">
+    <value>Afișează previzualizarea sau {label}</value>
+  </data>
+  <data name="PreviewOrSourceName" xml:space="preserve">
+    <value>Afișează previzualizarea sau sursa</value>
+  </data>
+  <data name="PreviewSegment" xml:space="preserve">
+    <value>Previzualizare</value>
+  </data>
+  <data name="PreviewSegmentHex" xml:space="preserve">
+    <value>Hex</value>
+  </data>
+  <data name="PreviewSegmentSource" xml:space="preserve">
+    <value>Sursă</value>
+  </data>
+  <data name="PreviewTableColumn" xml:space="preserve">
+    <value>Coloana {number, number}</value>
+  </data>
+  <data name="PreviewTableRowsName" xml:space="preserve">
+    <value>Rânduri</value>
+  </data>
+  <data name="PreviewTitle" xml:space="preserve">
+    <value>Previzualizare</value>
+  </data>
+  <data name="PreviewVisible" xml:space="preserve">
+    <value>Previzualizare vizibilă</value>
+  </data>
+  <data name="PreviewsNotCached" xml:space="preserve">
+    <value>Previzualizările nu sunt păstrate în cache.</value>
+  </data>
+  <data name="PreviousArchivePageName" xml:space="preserve">
+    <value>Pagina anterioară a arhivei</value>
+  </data>
+  <data name="PreviousPage" xml:space="preserve">
+    <value>Pagina anterioară</value>
+  </data>
+  <data name="PreviousPageTooltip" xml:space="preserve">
+    <value>Pagina anterioară</value>
+  </data>
+  <data name="PreviousPdfPageName" xml:space="preserve">
+    <value>Pagina PDF anterioară</value>
+  </data>
+  <data name="PrivilegeFullControl" xml:space="preserve">
+    <value>Control total</value>
+  </data>
+  <data name="PrivilegeNone" xml:space="preserve">
+    <value>Fără acces</value>
+  </data>
+  <data name="PrivilegeOfParty" xml:space="preserve">
+    <value>Ce permisiuni are {name}</value>
+  </data>
+  <data name="PrivilegeReadOnly" xml:space="preserve">
+    <value>Doar citire</value>
+  </data>
+  <data name="PrivilegeReadWrite" xml:space="preserve">
+    <value>Citire și scriere</value>
+  </data>
+  <data name="PrivilegeWriteOnly" xml:space="preserve">
+    <value>Doar scriere</value>
+  </data>
+  <data name="ProviderAccessControlUnsupported" xml:space="preserve">
+    <value>Această conexiune nu descrie cine îi poate citi sau modifica fișierele.</value>
+  </data>
+  <data name="ProviderConfigCredentialEncoding" xml:space="preserve">
+    <value>Datele de autentificare ale furnizorului trebuie să conțină text UTF-8 valid.</value>
+  </data>
+  <data name="ProviderConfigCredentialReadFailed" xml:space="preserve">
+    <value>Asura nu a putut citi datele de autentificare ale furnizorului din {store}. Verifică dacă este deblocat, apoi încearcă din nou.</value>
+  </data>
+  <data name="ProviderConfigFtpDataMode" xml:space="preserve">
+    <value>Modul conexiunii de date FTP nu este valid.</value>
+  </data>
+  <data name="ProviderConfigFtpSecurity" xml:space="preserve">
+    <value>Modul de securitate a transportului FTP nu este valid.</value>
+  </data>
+  <data name="ProviderConfigKindUnsupported" xml:space="preserve">
+    <value>Tipul furnizorului de fișiere nu este acceptat.</value>
+  </data>
+  <data name="ProviderConfigLocalRootAbsolute" xml:space="preserve">
+    <value>Rădăcina furnizorului local trebuie să fie o cale absolută.</value>
+  </data>
+  <data name="ProviderConfigS3CredentialMissing" xml:space="preserve">
+    <value>Din datele de autentificare S3 lipsește ''{property}''.</value>
+  </data>
+  <data name="ProviderConfigS3CredentialShape" xml:space="preserve">
+    <value>Datele de autentificare S3 trebuie să fie un obiect JSON care conține accessKeyId și secretAccessKey.</value>
+  </data>
+  <data name="ProviderConfigS3PrefixEmptySegment" xml:space="preserve">
+    <value>Un prefix inițial S3 nu poate conține segmente ierarhice goale.</value>
+  </data>
+  <data name="ProviderConfigS3PrefixSlash" xml:space="preserve">
+    <value>Un prefix inițial S3 nu poate începe cu '/'; cheile exacte cu bară oblică la început nu sunt rădăcini ierarhice de navigare.</value>
+  </data>
+  <data name="ProviderConfigSftpConnection" xml:space="preserve">
+    <value>Furnizorul SFTP face referire la un profil de conexiune indisponibil sau care nu este SSH.</value>
+  </data>
+  <data name="ProviderConfigSmbAuthentication" xml:space="preserve">
+    <value>Modul de autentificare SMB nu este valid.</value>
+  </data>
+  <data name="ProviderDeferredCanceled" xml:space="preserve">
+    <value>Operația furnizorului a fost anulată.</value>
+  </data>
+  <data name="ProviderDeferredInitFailed" xml:space="preserve">
+    <value>Furnizorul nu a putut fi inițializat. Verifică punctul final și datele de autentificare.</value>
+  </data>
+  <data name="ProviderDeferredUnreachable" xml:space="preserve">
+    <value>Furnizorul nu a putut fi inițializat sau accesat.</value>
+  </data>
+  <data name="ProviderNameRequired" xml:space="preserve">
+    <value>Numele furnizorului este obligatoriu.</value>
+  </data>
+  <data name="ProviderProfileMissing" xml:space="preserve">
+    <value>Profilul de furnizor de fișiere selectat nu mai există.</value>
+  </data>
+  <data name="ProviderRepeatedToken" xml:space="preserve">
+    <value>Furnizorul de fișiere a repetat un token de continuare.</value>
+  </data>
+  <data name="ProviderRuntimeFtpPlaintext" xml:space="preserve">
+    <value>Datele de autentificare FTP și conținutul fișierelor sunt transmise fără TLS.</value>
+  </data>
+  <data name="ProviderRuntimeIdReserved" xml:space="preserve">
+    <value>ID-ul de profil 'builtin.files.home' este rezervat pentru furnizorul integrat Home.</value>
+  </data>
+  <data name="ProviderRuntimeOpenFailed" xml:space="preserve">
+    <value>Asura nu a putut deschide această locație de fișiere. Verifică setările acesteia, apoi încearcă din nou.</value>
+  </data>
+  <data name="ProviderRuntimeReloadFailed" xml:space="preserve">
+    <value>Asura nu a putut reîncărca locațiile de fișiere salvate, așa că le folosește în continuare pe cele încărcate anterior.</value>
+  </data>
+  <data name="ProviderRuntimeRootDenied" xml:space="preserve">
+    <value>Asura nu are permisiunea de a deschide folderul rădăcină al locației. Verifică permisiunile acestuia sau alege alt folder.</value>
+  </data>
+  <data name="ProviderRuntimeRootMissing" xml:space="preserve">
+    <value>Folderul rădăcină al locației nu există. Alege alt folder în Setări.</value>
+  </data>
+  <data name="ProviderRuntimeS3Prefix" xml:space="preserve">
+    <value>Prefixul rădăcină S3 selectează locația inițială de navigare; accesul la nivel de bucket este guvernat de politica datelor de autentificare.</value>
+  </data>
+  <data name="ProviderRuntimeSettingsInvalid" xml:space="preserve">
+    <value>Unele setări ale acestei locații de fișiere sunt incomplete sau nevalide. Verifică-le, apoi încearcă din nou.</value>
+  </data>
+  <data name="ProviderRuntimeTestCanceled" xml:space="preserve">
+    <value>Testul a fost anulat.</value>
+  </data>
+  <data name="ProviderRuntimeTestSucceeded" xml:space="preserve">
+    <value>Conectat la {location} și s-a listat rădăcina configurată.</value>
+  </data>
+  <data name="ProviderRuntimeUnreachable" xml:space="preserve">
+    <value>Asura nu a putut accesa această locație de fișiere. Verifică adresa și detaliile de conectare, apoi testează din nou.</value>
+  </data>
+  <data name="ProviderTestCanceled" xml:space="preserve">
+    <value>Testul furnizorului a fost anulat.</value>
+  </data>
+  <data name="ProviderTestFailed" xml:space="preserve">
+    <value>Asura nu a putut finaliza testarea furnizorului de fișiere. Încearcă din nou.</value>
+  </data>
+  <data name="ProviderTestHint" xml:space="preserve">
+    <value>Poți salva fără a testa.</value>
+  </data>
+  <data name="ProviderTestRefused" xml:space="preserve">
+    <value>Asura nu poate testa furnizorul de fișiere cu aceste setări. Verifică fiecare valoare, apoi testează din nou.</value>
+  </data>
+  <data name="PutBackByHandAction" xml:space="preserve">
+    <value>Folosește „Pune la loc” în Coșul de gunoi sau mută elementul înapoi manual.</value>
+  </data>
+  <data name="PutBackDenied" xml:space="preserve">
+    <value>„{name}” nu a putut fi pus la loc deoarece nu ai permisiunea de a modifica folderul din care provine. Verifică permisiunile folderului, apoi alege din nou Anulează.</value>
+  </data>
+  <data name="PutBackFailed" xml:space="preserve">
+    <value>„{name}” nu a putut fi pus la loc din Coșul de gunoi. Alege din nou Anulează sau deschide Coșul de gunoi și pune-l la loc de acolo.</value>
+  </data>
+  <data name="PutBackFailedTitle" xml:space="preserve">
+    <value>Nu s-a putut pune la loc din Coșul de gunoi</value>
+  </data>
+  <data name="PutBackNameTaken" xml:space="preserve">
+    <value>„{name}” nu a putut fi pus la loc deoarece există deja un element cu acest nume în folderul din care provine. Redenumește sau mută acel element, apoi alege din nou Anulează.</value>
+  </data>
+  <data name="PutBackNotInTrash" xml:space="preserve">
+    <value>„{name}” nu a putut fi pus la loc deoarece nu se mai află în Coșul de gunoi. Reîmprospătează folderul pentru a vedea dacă este deja înapoi.</value>
+  </data>
+  <data name="PutBackRestAction" xml:space="preserve">
+    <value>Alege din nou Anulează pentru a pune la loc restul sau folosește „Pune la loc” în Coșul de gunoi.</value>
+  </data>
+  <data name="QueueTransfer" xml:space="preserve">
+    <value>Adaugă în coada de transfer</value>
+  </data>
+  <data name="ReadingPreviewHeading" xml:space="preserve">
+    <value>Se citește previzualizarea…</value>
+  </data>
+  <data name="RefreshFilesName" xml:space="preserve">
+    <value>Reîmprospătează fișierele</value>
+  </data>
+  <data name="RefreshLocationTooltip" xml:space="preserve">
+    <value>Reîmprospătează locația</value>
+  </data>
+  <data name="RemoteDatabasePreviewUnavailable" xml:space="preserve">
+    <value>Previzualizările fișierelor de baze de date de pe alte computere nu sunt disponibile în această versiune de Asura.</value>
+  </data>
+  <data name="RemoteProviderBufferLimit" xml:space="preserve">
+    <value>Bufferul solicitat depășește limita furnizorului de {limit} octeți.</value>
+  </data>
+  <data name="RemoteProviderCanceled" xml:space="preserve">
+    <value>Operația {protocol} a fost anulată.</value>
+  </data>
+  <data name="RemoteProviderCommittedFileMissing" xml:space="preserve">
+    <value>Serverul la distanță nu a expus fișierul confirmat.</value>
+  </data>
+  <data name="RemoteProviderComponentLink" xml:space="preserve">
+    <value>O componentă a căii la distanță este o legătură simbolică.</value>
+  </data>
+  <data name="RemoteProviderComponentMissing" xml:space="preserve">
+    <value>O componentă a căii la distanță nu a fost găsită.</value>
+  </data>
+  <data name="RemoteProviderComponentNotFolder" xml:space="preserve">
+    <value>O componentă a căii la distanță nu este un folder.</value>
+  </data>
+  <data name="RemoteProviderContinuationInvalid" xml:space="preserve">
+    <value>Tokenul de continuare {protocol} nu este valid pentru acest folder.</value>
+  </data>
+  <data name="RemoteProviderCopyLink" xml:space="preserve">
+    <value>Legăturile simbolice nu pot fi copiate dincolo de limita furnizorului de fișiere.</value>
+  </data>
+  <data name="RemoteProviderCopySpecial" xml:space="preserve">
+    <value>Intrările speciale la distanță nu pot fi copiate dincolo de limita furnizorului de fișiere.</value>
+  </data>
+  <data name="RemoteProviderCreatedFolderMissing" xml:space="preserve">
+    <value>Serverul la distanță nu a expus folderul creat.</value>
+  </data>
+  <data name="RemoteProviderDeleteLink" xml:space="preserve">
+    <value>Acest furnizor nu acceptă ștergerea legăturilor simbolice.</value>
+  </data>
+  <data name="RemoteProviderDeleteSpecial" xml:space="preserve">
+    <value>Acest furnizor nu acceptă ștergerea intrărilor speciale la distanță.</value>
+  </data>
+  <data name="RemoteProviderDestinationExists" xml:space="preserve">
+    <value>Destinația la distanță există deja.</value>
+  </data>
+  <data name="RemoteProviderDestinationFolder" xml:space="preserve">
+    <value>Destinația este un folder.</value>
+  </data>
+  <data name="RemoteProviderDestinationMissing" xml:space="preserve">
+    <value>Destinația la distanță nu există.</value>
+  </data>
+  <data name="RemoteProviderDestinationNotWritable" xml:space="preserve">
+    <value>Fluxul destinație nu permite scrierea.</value>
+  </data>
+  <data name="RemoteProviderDestinationVersionStale" xml:space="preserve">
+    <value>Versiunea destinației la distanță este învechită.</value>
+  </data>
+  <data name="RemoteProviderEntryNotFound" xml:space="preserve">
+    <value>Intrarea la distanță nu a fost găsită.</value>
+  </data>
+  <data name="RemoteProviderFileChanged" xml:space="preserve">
+    <value>Fișierul la distanță s-a modificat sau s-a terminat în timpul citirii mărginite.</value>
+  </data>
+  <data name="RemoteProviderFileNotFound" xml:space="preserve">
+    <value>Fișierul la distanță nu a fost găsit.</value>
+  </data>
+  <data name="RemoteProviderFilesystemRootLink" xml:space="preserve">
+    <value>Rădăcina sistemului de fișiere la distanță este o legătură simbolică.</value>
+  </data>
+  <data name="RemoteProviderFilesystemRootMissing" xml:space="preserve">
+    <value>Rădăcina sistemului de fișiere la distanță nu a fost găsită.</value>
+  </data>
+  <data name="RemoteProviderFilesystemRootNotFolder" xml:space="preserve">
+    <value>Rădăcina sistemului de fișiere la distanță nu este un folder.</value>
+  </data>
+  <data name="RemoteProviderFolderNotEmpty" xml:space="preserve">
+    <value>Folderul la distanță nu este gol.</value>
+  </data>
+  <data name="RemoteProviderFolderNotFound" xml:space="preserve">
+    <value>Folderul la distanță nu a fost găsit.</value>
+  </data>
+  <data name="RemoteProviderFolderTransfer" xml:space="preserve">
+    <value>Acest furnizor nu acceptă transferuri de foldere.</value>
+  </data>
+  <data name="RemoteProviderInvalidRevision" xml:space="preserve">
+    <value>Serverul {protocol} a returnat o revizie de metadate nevalidă.</value>
+  </data>
+  <data name="RemoteProviderLocationIsFolder" xml:space="preserve">
+    <value>Locația la distanță este un folder.</value>
+  </data>
+  <data name="RemoteProviderMoveDeleteCanceled" xml:space="preserve">
+    <value>Destinația a fost confirmată, dar ștergerea sursei la distanță a fost anulată.</value>
+  </data>
+  <data name="RemoteProviderMoveDeleteFailed" xml:space="preserve">
+    <value>Destinația a fost confirmată, dar sursa la distanță nu a putut fi ștearsă.</value>
+  </data>
+  <data name="RemoteProviderNoFileSize" xml:space="preserve">
+    <value>Serverul {protocol} nu a raportat o dimensiune mărginită a fișierului.</value>
+  </data>
+  <data name="RemoteProviderNoPermissions" xml:space="preserve">
+    <value>Serverul {protocol} nu a raportat permisiuni pentru acest element.</value>
+  </data>
+  <data name="RemoteProviderNoSourceSize" xml:space="preserve">
+    <value>Serverul {protocol} nu a raportat o dimensiune mărginită a sursei.</value>
+  </data>
+  <data name="RemoteProviderNonFolderExists" xml:space="preserve">
+    <value>La destinație există deja un element care nu este un folder.</value>
+  </data>
+  <data name="RemoteProviderNotFolder" xml:space="preserve">
+    <value>Locația la distanță nu este un folder.</value>
+  </data>
+  <data name="RemoteProviderOffsetBeyondEnd" xml:space="preserve">
+    <value>Offsetul solicitat depășește sfârșitul fișierului la distanță.</value>
+  </data>
+  <data name="RemoteProviderOtherLocation" xml:space="preserve">
+    <value>Locația nu aparține acestui furnizor {protocol}.</value>
+  </data>
+  <data name="RemoteProviderPageTooLarge" xml:space="preserve">
+    <value>Pagina de listare {protocol} solicitată este prea mare.</value>
+  </data>
+  <data name="RemoteProviderPermissionBitsOnly" xml:space="preserve">
+    <value>Un sistem de fișiere {protocol} este descris prin biții săi de permisiuni, nu printr-o listă de permisiuni acordate.</value>
+  </data>
+  <data name="RemoteProviderReadLink" xml:space="preserve">
+    <value>Legăturile simbolice nu pot fi citite dincolo de limita furnizorului de fișiere.</value>
+  </data>
+  <data name="RemoteProviderReadSpecial" xml:space="preserve">
+    <value>Intrările speciale la distanță nu pot fi citite dincolo de limita furnizorului de fișiere.</value>
+  </data>
+  <data name="RemoteProviderReadTooLarge" xml:space="preserve">
+    <value>Citirea solicitată depășește limita de citire mărginită a furnizorului.</value>
+  </data>
+  <data name="RemoteProviderRecursiveLink" xml:space="preserve">
+    <value>Ștergerea recursivă s-a oprit la o legătură simbolică.</value>
+  </data>
+  <data name="RemoteProviderRecursiveSpecial" xml:space="preserve">
+    <value>Ștergerea recursivă s-a oprit la o intrare specială la distanță.</value>
+  </data>
+  <data name="RemoteProviderRecursiveUnsafeName" xml:space="preserve">
+    <value>Serverul la distanță a returnat un nume nesigur pentru ștergerea recursivă.</value>
+  </data>
+  <data name="RemoteProviderRenameIntoDescendant" xml:space="preserve">
+    <value>O intrare la distanță nu poate fi redenumită în propriul său descendent.</value>
+  </data>
+  <data name="RemoteProviderRenameLink" xml:space="preserve">
+    <value>O legătură simbolică nu poate fi redenumită prin acest furnizor.</value>
+  </data>
+  <data name="RemoteProviderRenameOverFolder" xml:space="preserve">
+    <value>Un folder la distanță nu poate fi înlocuit printr-o redenumire.</value>
+  </data>
+  <data name="RemoteProviderRenameOverLink" xml:space="preserve">
+    <value>O legătură simbolică nu poate fi înlocuită printr-o redenumire.</value>
+  </data>
+  <data name="RemoteProviderRenameOverSpecial" xml:space="preserve">
+    <value>O intrare specială la distanță nu poate fi înlocuită printr-o redenumire.</value>
+  </data>
+  <data name="RemoteProviderRenameSame" xml:space="preserve">
+    <value>Sursa și destinația redenumirii la distanță pot identifica aceeași intrare.</value>
+  </data>
+  <data name="RemoteProviderRenameSpecial" xml:space="preserve">
+    <value>O intrare specială la distanță nu poate fi redenumită prin acest furnizor.</value>
+  </data>
+  <data name="RemoteProviderRenamedEntryMissing" xml:space="preserve">
+    <value>Serverul la distanță nu a expus intrarea redenumită.</value>
+  </data>
+  <data name="RemoteProviderRootCreate" xml:space="preserve">
+    <value>Rădăcina la distanță configurată nu poate fi creată sau înlocuită.</value>
+  </data>
+  <data name="RemoteProviderRootDelete" xml:space="preserve">
+    <value>Rădăcina la distanță configurată nu poate fi ștearsă.</value>
+  </data>
+  <data name="RemoteProviderRootMissing" xml:space="preserve">
+    <value>Rădăcina la distanță configurată nu a fost găsită.</value>
+  </data>
+  <data name="RemoteProviderRootRename" xml:space="preserve">
+    <value>Rădăcina la distanță configurată nu poate fi redenumită sau înlocuită.</value>
+  </data>
+  <data name="RemoteProviderRootReplaceFile" xml:space="preserve">
+    <value>Rădăcina la distanță configurată nu poate fi înlocuită cu un fișier.</value>
+  </data>
+  <data name="RemoteProviderSnapshotLimit" xml:space="preserve">
+    <value>Folderul la distanță depășește limita de instantaneu de {entries} intrări sau {bytes} octeți UTF-8 pentru nume.</value>
+  </data>
+  <data name="RemoteProviderSourceChanged" xml:space="preserve">
+    <value>Sursa la distanță s-a modificat înainte ca destinația să poată fi confirmată.</value>
+  </data>
+  <data name="RemoteProviderSourceNotFound" xml:space="preserve">
+    <value>Sursa la distanță nu a fost găsită.</value>
+  </data>
+  <data name="RemoteProviderSourceNotReadable" xml:space="preserve">
+    <value>Fluxul sursă nu poate fi citit.</value>
+  </data>
+  <data name="RemoteProviderStreamEnded" xml:space="preserve">
+    <value>Fluxul {protocol} s-a încheiat înainte de numărul de octeți declarat.</value>
+  </data>
+  <data name="RemoteProviderTransferOverLink" xml:space="preserve">
+    <value>O legătură simbolică nu poate fi înlocuită printr-un transfer.</value>
+  </data>
+  <data name="RemoteProviderTransferOverLinkStream" xml:space="preserve">
+    <value>O legătură simbolică nu poate fi înlocuită printr-un transfer.</value>
+  </data>
+  <data name="RemoteProviderTransferOverSpecial" xml:space="preserve">
+    <value>O intrare specială la distanță nu poate fi înlocuită printr-un transfer.</value>
+  </data>
+  <data name="RemoteProviderTransferOverSpecialStream" xml:space="preserve">
+    <value>O intrare specială la distanță nu poate fi înlocuită printr-un transfer.</value>
+  </data>
+  <data name="RemoteProviderTransferRoot" xml:space="preserve">
+    <value>Rădăcina la distanță configurată nu poate fi transferată sau înlocuită.</value>
+  </data>
+  <data name="RemoteProviderTransferSame" xml:space="preserve">
+    <value>Sursa și destinația transferului la distanță trebuie să fie căi diferite.</value>
+  </data>
+  <data name="RemoteProviderTransportFailed" xml:space="preserve">
+    <value>Transportul {protocol} a eșuat.</value>
+  </data>
+  <data name="RemoteProviderUnrepresentableName" xml:space="preserve">
+    <value>Serverul {protocol} a returnat un nume de fișier care nu poate fi reprezentat.</value>
+  </data>
+  <data name="RemoteProviderUnsafeName" xml:space="preserve">
+    <value>Serverul {protocol} a returnat un nume de fișier nesigur.</value>
+  </data>
+  <data name="RemoteProviderUnsupportedName" xml:space="preserve">
+    <value>Calea conține un nume neacceptat de acest furnizor {protocol}.</value>
+  </data>
+  <data name="RemoteProviderVersionStale" xml:space="preserve">
+    <value>Versiunea locației la distanță este învechită.</value>
+  </data>
+  <data name="RemoteProviderVersionedDestination" xml:space="preserve">
+    <value>O destinație cu versionare necesită aceeași precondiție de potrivire a versiunii.</value>
+  </data>
+  <data name="RemoteProviderWriteOverLink" xml:space="preserve">
+    <value>O legătură simbolică nu poate fi înlocuită printr-o scriere.</value>
+  </data>
+  <data name="RemoteProviderWriteOverSpecial" xml:space="preserve">
+    <value>O intrare specială la distanță nu poate fi înlocuită printr-o scriere.</value>
+  </data>
+  <data name="RemoteRootRequired" xml:space="preserve">
+    <value>Rădăcina la distanță este obligatorie.</value>
+  </data>
+  <data name="RemoteServiceBadRequest" xml:space="preserve">
+    <value>{service, select, s3 {Serviciul S3 nu a acceptat această locație sau cerere.} other {Serverul WebDAV nu a acceptat această locație sau cerere.}}</value>
+  </data>
+  <data name="RemoteServiceBusy" xml:space="preserve">
+    <value>{service, select, s3 {Serviciul S3 este ocupat și i-a cerut aplicației Asura să aștepte.} other {Serverul WebDAV este ocupat și i-a cerut aplicației Asura să aștepte.}}</value>
+  </data>
+  <data name="RemoteServiceClosedEarly" xml:space="preserve">
+    <value>{service, select, s3 {Conexiunea la serviciul S3 s-a închis înainte ca transferul să se termine.} other {Conexiunea la serverul WebDAV s-a închis înainte ca transferul să se termine.}}</value>
+  </data>
+  <data name="RemoteServiceConflict" xml:space="preserve">
+    <value>{service, select, s3 {Serviciul S3 nu a putut face modificarea deoarece altceva s-a schimbat în același timp sau lipsește un folder părinte.} other {Serverul WebDAV nu a putut face modificarea deoarece altceva s-a schimbat în același timp sau lipsește un folder părinte.}}</value>
+  </data>
+  <data name="RemoteServiceFailed" xml:space="preserve">
+    <value>{service, select, s3 {Serviciul S3 nu a putut finaliza cererea.} other {Serverul WebDAV nu a putut finaliza cererea.}}</value>
+  </data>
+  <data name="RemoteServiceForbidden" xml:space="preserve">
+    <value>{service, select, s3 {Serviciul S3 nu permite această acțiune pentru acest cont.} other {Serverul WebDAV nu permite această acțiune pentru acest cont.}}</value>
+  </data>
+  <data name="RemoteServiceInterrupted" xml:space="preserve">
+    <value>{service, select, s3 {Conexiunea la serviciul S3 a fost întreruptă.} other {Conexiunea la serverul WebDAV a fost întreruptă.}}</value>
+  </data>
+  <data name="RemoteServiceItemChanged" xml:space="preserve">
+    <value>{service, select, s3 {Elementul s-a modificat pe serviciul S3 după ce Asura l-a citit ultima dată.} other {Elementul s-a modificat pe serverul WebDAV după ce Asura l-a citit ultima dată.}}</value>
+  </data>
+  <data name="RemoteServiceItemGone" xml:space="preserve">
+    <value>{service, select, s3 {Elementul nu se mai află pe serviciul S3.} other {Elementul nu se mai află pe serverul WebDAV.}}</value>
+  </data>
+  <data name="RemoteServiceItemLocked" xml:space="preserve">
+    <value>{service, select, s3 {Elementul este blocat pe serviciul S3.} other {Elementul este blocat pe serverul WebDAV.}}</value>
+  </data>
+  <data name="RemoteServiceNameExists" xml:space="preserve">
+    <value>{service, select, s3 {Există deja un element cu acel nume pe serviciul S3.} other {Există deja un element cu acel nume pe serverul WebDAV.}}</value>
+  </data>
+  <data name="RemoteServicePartial" xml:space="preserve">
+    <value>{service, select, s3 {Serviciul S3 a finalizat doar o parte din modificare.} other {Serverul WebDAV a finalizat doar o parte din modificare.}}</value>
+  </data>
+  <data name="RemoteServiceRangeUnavailable" xml:space="preserve">
+    <value>{service, select, s3 {Serviciul S3 nu a putut returna acea parte din fișier.} other {Serverul WebDAV nu a putut returna acea parte din fișier.}}</value>
+  </data>
+  <data name="RemoteServiceServerError" xml:space="preserve">
+    <value>{service, select, s3 {Serviciul S3 a întâmpinat o problemă și nu a putut finaliza cererea.} other {Serverul WebDAV a întâmpinat o problemă și nu a putut finaliza cererea.}}</value>
+  </data>
+  <data name="RemoteServiceSignInRejected" xml:space="preserve">
+    <value>{service, select, s3 {Serviciul S3 nu a acceptat detaliile de conectare.} other {Serverul WebDAV nu a acceptat detaliile de conectare.}}</value>
+  </data>
+  <data name="RemoteServiceStorageFull" xml:space="preserve">
+    <value>{service, select, s3 {Serviciul S3 nu mai are spațiu de stocare.} other {Serverul WebDAV nu mai are spațiu de stocare.}}</value>
+  </data>
+  <data name="RemoteServiceTimedOut" xml:space="preserve">
+    <value>{service, select, s3 {Serviciul S3 nu a răspuns la timp.} other {Serverul WebDAV nu a răspuns la timp.}}</value>
+  </data>
+  <data name="RemoteServiceUnreachable" xml:space="preserve">
+    <value>{service, select, s3 {Asura nu a putut accesa serviciul S3.} other {Asura nu a putut accesa serverul WebDAV.}}</value>
+  </data>
+  <data name="RemoteServiceUnreadableReply" xml:space="preserve">
+    <value>{service, select, s3 {Serviciul S3 a trimis un răspuns pe care Asura nu l-a putut citi.} other {Serverul WebDAV a trimis un răspuns pe care Asura nu l-a putut citi.}}</value>
+  </data>
+  <data name="RemoteServiceUnsupported" xml:space="preserve">
+    <value>{service, select, s3 {Serviciul S3 nu acceptă această acțiune.} other {Serverul WebDAV nu acceptă această acțiune.}}</value>
+  </data>
+  <data name="RenameTitle" xml:space="preserve">
+    <value>Redenumire element</value>
+  </data>
+  <data name="ReplaceTrustedKey" xml:space="preserve">
+    <value>Înlocuiește cheia de încredere…</value>
+  </data>
+  <data name="ReplacingHostKey" xml:space="preserve">
+    <value>Se înlocuiește exact cheia de gazdă verificată…</value>
+  </data>
+  <data name="ResizeNameSizeColumnsName" xml:space="preserve">
+    <value>Redimensionează coloanele de nume și dimensiune ale fișierului</value>
+  </data>
+  <data name="ResizePreviewName" xml:space="preserve">
+    <value>Redimensionează previzualizarea fișierului</value>
+  </data>
+  <data name="ResizeSizeModifiedColumnsName" xml:space="preserve">
+    <value>Redimensionează coloanele de dimensiune și dată a modificării ale fișierului</value>
+  </data>
+  <data name="RestoreNameTaken" xml:space="preserve">
+    <value>Există deja un element numit „{name}” în acel folder.</value>
+  </data>
+  <data name="ResultCount" xml:space="preserve">
+    <value>{count, plural, one {# rezultat} few {# rezultate} other {# de rezultate}}</value>
+  </data>
+  <data name="ResultCountAtLeast" xml:space="preserve">
+    <value>{count, plural, one {#+ rezultat} few {#+ rezultate} other {#+ de rezultate}}</value>
+  </data>
+  <data name="RetryLocationName" xml:space="preserve">
+    <value>Reîncearcă citirea acestei locații</value>
+  </data>
+  <data name="S3ProviderBucketRoot" xml:space="preserve">
+    <value>Rădăcina bucketului S3 nu este un obiect.</value>
+  </data>
+  <data name="S3ProviderCanceled" xml:space="preserve">
+    <value>Operația S3 a fost anulată.</value>
+  </data>
+  <data name="S3ProviderContinuationInvalid" xml:space="preserve">
+    <value>Tokenul de continuare S3 nu este valid pentru acest prefix.</value>
+  </data>
+  <data name="S3ProviderCopySame" xml:space="preserve">
+    <value>Sursa și destinația copierii S3 sunt aceeași cheie de obiect.</value>
+  </data>
+  <data name="S3ProviderDeleteExists" xml:space="preserve">
+    <value>Obiectul S3 există, dar ștergerea a impus ca acesta să nu existe.</value>
+  </data>
+  <data name="S3ProviderGrantsOnly" xml:space="preserve">
+    <value>Un depozit de obiecte este descris prin cui i se acordă ce permisiuni, nu prin biți de permisiuni.</value>
+  </data>
+  <data name="S3ProviderInvalidETag" xml:space="preserve">
+    <value>Serviciul S3 a returnat un ETag nevalid sau lipsă.</value>
+  </data>
+  <data name="S3ProviderKeyEncoding" xml:space="preserve">
+    <value>O cheie de obiect S3 trebuie să fie text Unicode valid cu o reprezentare UTF-8 exactă.</value>
+  </data>
+  <data name="S3ProviderKeyLength" xml:space="preserve">
+    <value>O cheie de obiect S3 trebuie să conțină între 1 și 1 024 de octeți UTF-8.</value>
+  </data>
+  <data name="S3ProviderKeyNotPrefix" xml:space="preserve">
+    <value>O cheie exactă de obiect S3 nu este un prefix navigabil.</value>
+  </data>
+  <data name="S3ProviderNoFolders" xml:space="preserve">
+    <value>Bucketurile S3 nu acceptă crearea de foldere.</value>
+  </data>
+  <data name="S3ProviderNoMove" xml:space="preserve">
+    <value>S3 nu acceptă mutări directe deoarece copierea urmată de ștergere poate finaliza doar o parte.</value>
+  </data>
+  <data name="S3ProviderNoPrefixCopy" xml:space="preserve">
+    <value>Copierea prefixelor S3 nu este acceptată.</value>
+  </data>
+  <data name="S3ProviderNoPrefixDelete" xml:space="preserve">
+    <value>Ștergerea unui prefix S3 ar necesita o operație nemărginită pe mai multe obiecte.</value>
+  </data>
+  <data name="S3ProviderNoRename" xml:space="preserve">
+    <value>Redenumirile portabile S3 nu sunt disponibile pe toate serviciile compatibile cu S3.</value>
+  </data>
+  <data name="S3ProviderObjectChanged" xml:space="preserve">
+    <value>Obiectul S3 s-a modificat înainte ca intervalul solicitat să fie citit.</value>
+  </data>
+  <data name="S3ProviderOtherLocation" xml:space="preserve">
+    <value>Locația aparține altui profil S3 sau altei autorități de bucket.</value>
+  </data>
+  <data name="S3ProviderPageTooLarge" xml:space="preserve">
+    <value>Pagina de listare S3 solicitată este prea mare.</value>
+  </data>
+  <data name="S3ProviderPrefixEmpty" xml:space="preserve">
+    <value>Prefixul S3 nu conține niciun obiect.</value>
+  </data>
+  <data name="S3ProviderPrefixVersionInvalid" xml:space="preserve">
+    <value>Versiunea locației prefixului S3 nu este validă.</value>
+  </data>
+  <data name="S3ProviderRangeEnded" xml:space="preserve">
+    <value>Răspunsul pentru intervalul S3 s-a încheiat înainte ca toți octeții declarați să fie primiți.</value>
+  </data>
+  <data name="S3ProviderReadOffset" xml:space="preserve">
+    <value>Offsetul de citire solicitat depășește sfârșitul obiectului S3.</value>
+  </data>
+  <data name="S3ProviderReadPrefix" xml:space="preserve">
+    <value>Un prefix S3 nu poate fi citit ca obiect.</value>
+  </data>
+  <data name="S3ProviderReadTooLarge" xml:space="preserve">
+    <value>Citirea solicitată depășește limita de citire mărginită a furnizorului.</value>
+  </data>
+  <data name="S3ProviderRepeatedToken" xml:space="preserve">
+    <value>Serviciul S3 a repetat un token de continuare în timpul listării acestui prefix.</value>
+  </data>
+  <data name="S3ProviderTooLarge" xml:space="preserve">
+    <value>Serviciul S3 nu a acceptat cererea deoarece elementul este prea mare sau cererea depășește o limită a serviciului.</value>
+  </data>
+  <data name="S3ProviderTooManyEntries" xml:space="preserve">
+    <value>Serviciul S3 a returnat mai multe intrări decât cele solicitate.</value>
+  </data>
+  <data name="S3ProviderTruncatedList" xml:space="preserve">
+    <value>Serviciul S3 a trunchiat un răspuns de listare fără un token de continuare.</value>
+  </data>
+  <data name="S3ProviderUploadIncomplete" xml:space="preserve">
+    <value>Transportul S3 nu a consumat conținutul declarat al obiectului.</value>
+  </data>
+  <data name="S3ProviderVersionStale" xml:space="preserve">
+    <value>Versiunea solicitată a obiectului S3 este învechită.</value>
+  </data>
+  <data name="SavedProviderNotAvailableNow" xml:space="preserve">
+    <value>Furnizorul de fișiere al acestui panou nu este disponibil momentan.</value>
+  </data>
+  <data name="SavedProviderUnavailable" xml:space="preserve">
+    <value>Furnizorul de fișiere salvat este indisponibil</value>
+  </data>
+  <data name="SavedProviderUnavailableDetail" xml:space="preserve">
+    <value>Furnizorul de fișiere al acestui panou nu este disponibil. Alege un alt furnizor de fișiere pentru ecranul salvat în Setări sau verifică setările furnizorului de fișiere.</value>
+  </data>
+  <data name="SavedStartupLocationInvalid" xml:space="preserve">
+    <value>Locația de pornire salvată nu este validă</value>
+  </data>
+  <data name="SavedStartupLocationInvalidDetail" xml:space="preserve">
+    <value>Folderul de pornire al acestui panou nu există pe furnizorul său de fișiere. Alege un alt folder de pornire pentru ecranul salvat în Setări, apoi deschide-l din nou.</value>
+  </data>
+  <data name="SearchFailed" xml:space="preserve">
+    <value>Furnizorul de fișiere a eșuat neașteptat în timpul căutării în această locație.</value>
+  </data>
+  <data name="SearchLocationName" xml:space="preserve">
+    <value>Caută în această locație</value>
+  </data>
+  <data name="SearchResultCount" xml:space="preserve">
+    <value>{count, plural, one {# rezultat al căutării} few {# rezultate ale căutării} other {# de rezultate ale căutării}}</value>
+  </data>
+  <data name="SearchResultsFound" xml:space="preserve">
+    <value>{count, plural, one {# rezultat al căutării găsit…} few {# rezultate ale căutării găsite…} other {# de rezultate ale căutării găsite…}}</value>
+  </data>
+  <data name="SearchWatermark" xml:space="preserve">
+    <value>Caută</value>
+  </data>
+  <data name="SelectFileToPreview" xml:space="preserve">
+    <value>Selectează un fișier pentru a-l previzualiza.</value>
+  </data>
+  <data name="SelectItemToDownload" xml:space="preserve">
+    <value>Selectează un fișier sau un folder pentru a-l descărca.</value>
+  </data>
+  <data name="SelectedFileGone" xml:space="preserve">
+    <value>Fișierul selectat nu mai există. Alege-l din nou.</value>
+  </data>
+  <data name="SelectionOutsideComputer" xml:space="preserve">
+    <value>Selecția include un element din afara fișierelor acestui computer.</value>
+  </data>
+  <data name="ServiceUriAbsolute" xml:space="preserve">
+    <value>URI-ul serviciului trebuie să fie un URI absolut.</value>
+  </data>
+  <data name="ServiceUriRequired" xml:space="preserve">
+    <value>URI-ul serviciului este obligatoriu.</value>
+  </data>
+  <data name="SftpEndpoint" xml:space="preserve">
+    <value>Conexiune SSH {connection} · {root}</value>
+  </data>
+  <data name="SftpSessionAdapterFailed" xml:space="preserve">
+    <value>Adaptorul SFTP a eșuat.</value>
+  </data>
+  <data name="SftpSessionAuthenticationFailed" xml:space="preserve">
+    <value>Autentificarea SFTP a eșuat.</value>
+  </data>
+  <data name="SftpSessionConnectionFailed" xml:space="preserve">
+    <value>Conexiunea SFTP a eșuat.</value>
+  </data>
+  <data name="SftpSessionCredentialUnresolved" xml:space="preserve">
+    <value>Nu s-au putut obține datele de autentificare SFTP.</value>
+  </data>
+  <data name="SftpSessionDenied" xml:space="preserve">
+    <value>Serverul SFTP a refuzat operația.</value>
+  </data>
+  <data name="SftpSessionHostKeyChanged" xml:space="preserve">
+    <value>Cheia de gazdă a serverului SFTP s-a schimbat. Verifică furnizorul SFTP înainte de a te reconecta.</value>
+  </data>
+  <data name="SftpSessionHostKeyStoreInvalid" xml:space="preserve">
+    <value>Depozitul de chei de gazdă SSH de încredere este indisponibil sau formatat greșit.</value>
+  </data>
+  <data name="SftpSessionHostKeyUntrusted" xml:space="preserve">
+    <value>Cheia de gazdă a serverului SFTP nu este de încredere. Verifică furnizorul SFTP înainte de a te reconecta.</value>
+  </data>
+  <data name="SftpSessionIsFolder" xml:space="preserve">
+    <value>Acel element este un folder.</value>
+  </data>
+  <data name="SftpSessionNetworkFailed" xml:space="preserve">
+    <value>Conexiunea de rețea SFTP a eșuat.</value>
+  </data>
+  <data name="SftpSessionNoIdentity" xml:space="preserve">
+    <value>Nicio identitate SSH nu este disponibilă pentru transportul partajat al conexiunii.</value>
+  </data>
+  <data name="SftpSessionNotFolder" xml:space="preserve">
+    <value>Acel element nu este un folder.</value>
+  </data>
+  <data name="SftpSessionPathNotFound" xml:space="preserve">
+    <value>Calea SFTP nu a fost găsită.</value>
+  </data>
+  <data name="SftpSessionRejected" xml:space="preserve">
+    <value>Serverul SFTP a respins operația.</value>
+  </data>
+  <data name="SftpSessionStreamFailed" xml:space="preserve">
+    <value>Fluxul SFTP a eșuat.</value>
+  </data>
+  <data name="SftpSessionTimedOut" xml:space="preserve">
+    <value>Operația SFTP a expirat.</value>
+  </data>
+  <data name="SftpSessionTooManyItems" xml:space="preserve">
+    <value>Folderul are prea multe elemente pentru ca Asura să le poată verifica.</value>
+  </data>
+  <data name="SftpSessionUnsupported" xml:space="preserve">
+    <value>Serverul SFTP nu acceptă această operație.</value>
+  </data>
+  <data name="SftpSessionUsernameRequired" xml:space="preserve">
+    <value>Profilul SSH necesită un nume de utilizator explicit pentru SFTP.</value>
+  </data>
+  <data name="ShowHiddenFiles" xml:space="preserve">
+    <value>Afișează fișierele ascunse</value>
+  </data>
+  <data name="ShownOfTotal" xml:space="preserve">
+    <value>{shown, number} din {total}</value>
+  </data>
+  <data name="SmbServerRequired" xml:space="preserve">
+    <value>Serverul SMB este obligatoriu.</value>
+  </data>
+  <data name="SmbSessionAdapterFailed" xml:space="preserve">
+    <value>Adaptorul SMB a eșuat.</value>
+  </data>
+  <data name="SmbSessionAuthenticationRejected" xml:space="preserve">
+    <value>Serverul SMB a respins autentificarea.</value>
+  </data>
+  <data name="SmbSessionCredentialUnavailable" xml:space="preserve">
+    <value>Asura nu a putut obține detaliile de conectare pentru această conexiune SMB.</value>
+  </data>
+  <data name="SmbSessionExtraBytes" xml:space="preserve">
+    <value>Serverul SMB a returnat mai mulți octeți decât cei solicitați.</value>
+  </data>
+  <data name="SmbSessionInvalidTransferSize" xml:space="preserve">
+    <value>Serverul SMB a negociat o dimensiune de transfer nevalidă.</value>
+  </data>
+  <data name="SmbSessionInvalidWriteLength" xml:space="preserve">
+    <value>Serverul SMB a raportat o lungime de scriere nevalidă.</value>
+  </data>
+  <data name="SmbSessionNetworkFailed" xml:space="preserve">
+    <value>Conexiunea de rețea SMB a eșuat.</value>
+  </data>
+  <data name="SmbSessionOpenFailed" xml:space="preserve">
+    <value>Adaptorul SMB nu a reușit să deschidă o sesiune.</value>
+  </data>
+  <data name="SmbSessionPasswordEncoding" xml:space="preserve">
+    <value>Parola SMB trebuie stocată ca text UTF-8 valid.</value>
+  </data>
+  <data name="SmbSessionPathInvalid" xml:space="preserve">
+    <value>Calea SMB nu este validă.</value>
+  </data>
+  <data name="SmbSessionPathTooLong" xml:space="preserve">
+    <value>Calea SMB depășește lungimea acceptată.</value>
+  </data>
+  <data name="SmbSessionTransportFailed" xml:space="preserve">
+    <value>Transportul SMB a eșuat.</value>
+  </data>
+  <data name="SmbSessionUnavailable" xml:space="preserve">
+    <value>Conexiunea SMB nu mai este disponibilă.</value>
+  </data>
+  <data name="SmbSessionUnreachable" xml:space="preserve">
+    <value>Asura nu a putut accesa serverul SMB.</value>
+  </data>
+  <data name="SmbSessionUnsupportedIdentity" xml:space="preserve">
+    <value>Serverul SMB a returnat o identitate de intrare neacceptată.</value>
+  </data>
+  <data name="SmbSessionUnsupportedMetadata" xml:space="preserve">
+    <value>Serverul SMB a returnat metadate neacceptate.</value>
+  </data>
+  <data name="SmbSessionUnsupportedName" xml:space="preserve">
+    <value>Calea SMB conține un nume care nu este acceptat.</value>
+  </data>
+  <data name="SmbShareRequired" xml:space="preserve">
+    <value>Partajarea SMB este obligatorie.</value>
+  </data>
+  <data name="SmbUsernameRequired" xml:space="preserve">
+    <value>Numele de utilizator SMB este obligatoriu.</value>
+  </data>
+  <data name="SortAndViewOptionsTooltip" xml:space="preserve">
+    <value>Opțiuni de sortare și vizualizare</value>
+  </data>
+  <data name="SortByLabel" xml:space="preserve">
+    <value>Sortare după</value>
+  </data>
+  <data name="SortByModifiedName" xml:space="preserve">
+    <value>Sortează fișierele după data modificării</value>
+  </data>
+  <data name="SortByNameName" xml:space="preserve">
+    <value>Sortează fișierele după nume</value>
+  </data>
+  <data name="SortBySizeName" xml:space="preserve">
+    <value>Sortează fișierele după dimensiune</value>
+  </data>
+  <data name="SortDirectionName" xml:space="preserve">
+    <value>Direcția de sortare a fișierelor</value>
+  </data>
+  <data name="SortFieldName" xml:space="preserve">
+    <value>Câmpul de sortare a fișierelor</value>
+  </data>
+  <data name="SortOrderLabel" xml:space="preserve">
+    <value>Ordine</value>
+  </data>
+  <data name="SortedAscending" xml:space="preserve">
+    <value>Sortat crescător</value>
+  </data>
+  <data name="SortedDescending" xml:space="preserve">
+    <value>Sortat descrescător</value>
+  </data>
+  <data name="SshAgentUnavailable" xml:space="preserve">
+    <value>Agentul SSH al sistemului este indisponibil.</value>
+  </data>
+  <data name="SshBridgeAuthenticationFailed" xml:space="preserve">
+    <value>Transportul partajat al conexiunii nu a putut autentifica această conexiune SSH.</value>
+  </data>
+  <data name="SshBridgeHostKeyChanged" xml:space="preserve">
+    <value>Cheia de gazdă a serverului SSH s-a schimbat.</value>
+  </data>
+  <data name="SshBridgeHostKeyUntrusted" xml:space="preserve">
+    <value>Cheia de gazdă a serverului SSH nu este de încredere.</value>
+  </data>
+  <data name="SshBridgeUnavailable" xml:space="preserve">
+    <value>Transportul partajat al conexiunii SSH este indisponibil.</value>
+  </data>
+  <data name="SshBridgeUnreachable" xml:space="preserve">
+    <value>Transportul partajat al conexiunii nu a putut accesa serverul SSH.</value>
+  </data>
+  <data name="TestingLocation" xml:space="preserve">
+    <value>Se testează locația de fișiere</value>
+  </data>
+  <data name="TestingLocationDetail" xml:space="preserve">
+    <value>Se conectează și se listează folderul de pornire…</value>
+  </data>
+  <data name="TogglePreviewName" xml:space="preserve">
+    <value>Afișează sau ascunde previzualizarea fișierului</value>
+  </data>
+  <data name="TogglePreviewTooltip" xml:space="preserve">
+    <value>Afișează sau ascunde previzualizarea</value>
+  </data>
+  <data name="TrackedFileCountOrNone" xml:space="preserve">
+    <value>{count, plural, =0 {Niciun fișier urmărit} one {# fișier urmărit} few {# fișiere urmărite} other {# de fișiere urmărite}}</value>
+  </data>
+  <data name="TransferCompletedNotification" xml:space="preserve">
+    <value>Transfer de fișiere finalizat</value>
+  </data>
+  <data name="TransferConflictLabel" xml:space="preserve">
+    <value>Când destinația există</value>
+  </data>
+  <data name="TransferCount" xml:space="preserve">
+    <value>{count, plural, one {# transfer} few {# transferuri} other {# de transferuri}}</value>
+  </data>
+  <data name="TransferDestinationLocationHint" xml:space="preserve">
+    <value>Asura citește aceasta ca pe o locație la destinație, niciodată ca parte a unei comenzi.</value>
+  </data>
+  <data name="TransferDestinationLocationLabel" xml:space="preserve">
+    <value>Locația destinație</value>
+  </data>
+  <data name="TransferDestinationProviderLabel" xml:space="preserve">
+    <value>Furnizorul destinație</value>
+  </data>
+  <data name="TransferDialogSubtitle" xml:space="preserve">
+    <value>Verifică și gestionează transferurile de fișiere.</value>
+  </data>
+  <data name="TransferDialogTitle" xml:space="preserve">
+    <value>Adaugă transfer de fișiere în coadă</value>
+  </data>
+  <data name="TransferDropTargetName" xml:space="preserve">
+    <value>Țintă de plasare pentru transferul de fișiere</value>
+  </data>
+  <data name="TransferFailedNotification" xml:space="preserve">
+    <value>Transferul de fișiere a eșuat</value>
+  </data>
+  <data name="TransferInProgress" xml:space="preserve">
+    <value>Transfer în curs</value>
+  </data>
+  <data name="TransferOperationCopy" xml:space="preserve">
+    <value>Copiere</value>
+  </data>
+  <data name="TransferOperationLabel" xml:space="preserve">
+    <value>Operație</value>
+  </data>
+  <data name="TransferOperationMove" xml:space="preserve">
+    <value>Mutare</value>
+  </data>
+  <data name="TransferProgress" xml:space="preserve">
+    <value>Transfer · {percent}</value>
+  </data>
+  <data name="TransferQueueAlreadyFinished" xml:space="preserve">
+    <value>Acest transfer s-a încheiat deja.</value>
+  </data>
+  <data name="TransferQueueCanceled" xml:space="preserve">
+    <value>Transferul a fost anulat.</value>
+  </data>
+  <data name="TransferQueueDestinationFailed" xml:space="preserve">
+    <value>Fluxul destinație a eșuat înainte ca transferul să se finalizeze.</value>
+  </data>
+  <data name="TransferQueueFolderTooLarge" xml:space="preserve">
+    <value>Folderul conține prea multe intrări pentru un singur transfer în coadă.</value>
+  </data>
+  <data name="TransferQueueFolderUnsupported" xml:space="preserve">
+    <value>Transferul de foldere necesită listare și citire la sursă, precum și creare de foldere și scriere în flux la destinație.</value>
+  </data>
+  <data name="TransferQueueIncompatible" xml:space="preserve">
+    <value>Asura nu poate transfera fișiere între aceste două locații.</value>
+  </data>
+  <data name="TransferQueueIntoDescendant" xml:space="preserve">
+    <value>Un folder nu poate fi transferat într-unul dintre propriile sale subfoldere.</value>
+  </data>
+  <data name="TransferQueueKeepBothExhausted" xml:space="preserve">
+    <value>Nu s-a putut găsi un nume disponibil pentru a păstra ambele elemente.</value>
+  </data>
+  <data name="TransferQueueKeepBothUnavailable" xml:space="preserve">
+    <value>Această destinație nu poate genera un nume sigur pentru a păstra ambele elemente.</value>
+  </data>
+  <data name="TransferQueueNameless" xml:space="preserve">
+    <value>Un element din acest folder nu are un nume transferabil.</value>
+  </data>
+  <data name="TransferQueueNoLongerActive" xml:space="preserve">
+    <value>Transferul solicitat nu mai este activ.</value>
+  </data>
+  <data name="TransferQueueNotInQueue" xml:space="preserve">
+    <value>Transferul solicitat nu se mai află în coadă.</value>
+  </data>
+  <data name="TransferQueueNotRetryable" xml:space="preserve">
+    <value>Doar transferurile eșuate sau anulate pot fi reîncercate.</value>
+  </data>
+  <data name="TransferQueueOperationCanceled" xml:space="preserve">
+    <value>Operația cu fișiere a fost anulată.</value>
+  </data>
+  <data name="TransferQueueSizeMissing" xml:space="preserve">
+    <value>Locația sursă nu a raportat dimensiunea fișierului, astfel încât Asura nu îl poate transfera.</value>
+  </data>
+  <data name="TransferQueueSizeRequired" xml:space="preserve">
+    <value>Între aceste locații, Asura poate transfera doar fișiere a căror dimensiune este cunoscută.</value>
+  </data>
+  <data name="TransferQueueSourceEnded" xml:space="preserve">
+    <value>Fluxul sursă s-a încheiat înainte de dimensiunea raportată a fișierului.</value>
+  </data>
+  <data name="TransferQueueSourceFailed" xml:space="preserve">
+    <value>Fluxul sursă a eșuat înainte ca transferul să se finalizeze.</value>
+  </data>
+  <data name="TransferQueueSourceFolderNotDeleted" xml:space="preserve">
+    <value>Destinația a fost scrisă, dar folderul sursă nu a putut fi șters în siguranță.</value>
+  </data>
+  <data name="TransferQueueSourceNotDeleted" xml:space="preserve">
+    <value>Destinația a fost scrisă, dar sursa nu a putut fi ștearsă în siguranță.</value>
+  </data>
+  <data name="TransferQueueSpecialEntries" xml:space="preserve">
+    <value>Transferul de foldere acceptă doar fișiere obișnuite și foldere.</value>
+  </data>
+  <data name="TransferQueueUnavailable" xml:space="preserve">
+    <value>Coada de transfer este indisponibilă.</value>
+  </data>
+  <data name="TransferQueueUnexpected" xml:space="preserve">
+    <value>Transferul s-a oprit din cauza unei probleme neașteptate.</value>
+  </data>
+  <data name="TransferQueueUnsupported" xml:space="preserve">
+    <value>Această locație nu acceptă acel transfer.</value>
+  </data>
+  <data name="TransferQueued" xml:space="preserve">
+    <value>Transfer adăugat în coadă</value>
+  </data>
+  <data name="TransferSkippedExists" xml:space="preserve">
+    <value>Transfer omis deoarece destinația există</value>
+  </data>
+  <data name="TransferSourceHeading" xml:space="preserve">
+    <value>Sursă</value>
+  </data>
+  <data name="TransferStageCanceled" xml:space="preserve">
+    <value>Anulat</value>
+  </data>
+  <data name="TransferStageCanceling" xml:space="preserve">
+    <value>Se anulează</value>
+  </data>
+  <data name="TransferStageCompleted" xml:space="preserve">
+    <value>Finalizat</value>
+  </data>
+  <data name="TransferStageCreatingFolders" xml:space="preserve">
+    <value>Se creează folderele</value>
+  </data>
+  <data name="TransferStageDeletingSource" xml:space="preserve">
+    <value>Se șterge sursa</value>
+  </data>
+  <data name="TransferStageFailed" xml:space="preserve">
+    <value>Eșuat</value>
+  </data>
+  <data name="TransferStageFinishing" xml:space="preserve">
+    <value>Se finalizează</value>
+  </data>
+  <data name="TransferStagePreparing" xml:space="preserve">
+    <value>Se pregătește transferul</value>
+  </data>
+  <data name="TransferStageQueued" xml:space="preserve">
+    <value>În coadă</value>
+  </data>
+  <data name="TransferStageReading" xml:space="preserve">
+    <value>Se citește sursa</value>
+  </data>
+  <data name="TransferStageSkipped" xml:space="preserve">
+    <value>Omis (destinația există)</value>
+  </data>
+  <data name="TransferStageWriting" xml:space="preserve">
+    <value>Se scrie destinația</value>
+  </data>
+  <data name="TransferStateDone" xml:space="preserve">
+    <value>Finalizat</value>
+  </data>
+  <data name="TransferStateFailed" xml:space="preserve">
+    <value>Eșuat</value>
+  </data>
+  <data name="TransferStateQueued" xml:space="preserve">
+    <value>În coadă</value>
+  </data>
+  <data name="TransferStateRunning" xml:space="preserve">
+    <value>În curs</value>
+  </data>
+  <data name="TransferStateSkipped" xml:space="preserve">
+    <value>Omis</value>
+  </data>
+  <data name="TransferredBytes" xml:space="preserve">
+    <value>{transferred, plural, one {# octet} few {# octeți} other {# de octeți}}</value>
+  </data>
+  <data name="TransferredOfTotal" xml:space="preserve">
+    <value>{transferred, number} / {total, plural, one {# octet} few {# octeți} other {# de octeți}}</value>
+  </data>
+  <data name="TransfersActive" xml:space="preserve">
+    <value>{count, plural, one {# transfer de fișiere este activ.} few {# transferuri de fișiere sunt active.} other {# de transferuri de fișiere sunt active.}}</value>
+  </data>
+  <data name="TransfersComplete" xml:space="preserve">
+    <value>Transferuri finalizate</value>
+  </data>
+  <data name="TransfersFailed" xml:space="preserve">
+    <value>{count, plural, one {# transfer a eșuat} few {# transferuri au eșuat} other {# de transferuri au eșuat}}</value>
+  </data>
+  <data name="TrashFolderAction" xml:space="preserve">
+    <value>Fă folderul Coșului de gunoi al tău și privat pentru tine, apoi încearcă din nou. De obicei se află în .local/share din folderul tău principal.</value>
+  </data>
+  <data name="TrashLostItem" xml:space="preserve">
+    <value>Coșul de gunoi nu a indicat unde a ajuns „{name}”.</value>
+  </data>
+  <data name="TrashMoveFailed" xml:space="preserve">
+    <value>„{name}” nu a putut fi mutat în Coșul de gunoi. Încearcă din nou.</value>
+  </data>
+  <data name="TrashNoFreeName" xml:space="preserve">
+    <value>Coșul de gunoi nu are niciun nume liber pentru „{name}”.</value>
+  </data>
+  <data name="TrashOtherDisk" xml:space="preserve">
+    <value>„{name}” se află pe un alt disc decât Coșul de gunoi, așa că nu a fost mutat. Șterge-l în schimb.</value>
+  </data>
+  <data name="TrashOwnedByOther" xml:space="preserve">
+    <value>Coșul de gunoi aparține altui utilizator, așa că nimic nu a fost mutat în el.</value>
+  </data>
+  <data name="TrashPermissionDenied" xml:space="preserve">
+    <value>„{name}” nu a putut fi mutat în Coșul de gunoi. Verifică permisiunile acestuia, apoi încearcă din nou.</value>
+  </data>
+  <data name="TrashRefused" xml:space="preserve">
+    <value>Coșul de gunoi a refuzat „{name}”.</value>
+  </data>
+  <data name="TrashWritableByOthers" xml:space="preserve">
+    <value>Alte persoane de pe acest computer pot modifica Coșul de gunoi, așa că nimic nu a fost mutat în el.</value>
+  </data>
+  <data name="TrustThisKey" xml:space="preserve">
+    <value>Acordă încredere acestei chei…</value>
+  </data>
+  <data name="TrustingHostKey" xml:space="preserve">
+    <value>Se acordă încredere exact cheii de gazdă verificate…</value>
+  </data>
+  <data name="UnsupportedProvider" xml:space="preserve">
+    <value>Furnizor neacceptat</value>
+  </data>
+  <data name="UploadPickerTitle" xml:space="preserve">
+    <value>Încărcare fișier</value>
+  </data>
+  <data name="VersionHeader" xml:space="preserve">
+    <value>Versiune</value>
+  </data>
+  <data name="ViewModeName" xml:space="preserve">
+    <value>Modul de vizualizare a fișierelor</value>
+  </data>
+  <data name="ViewOptionsHeading" xml:space="preserve">
+    <value>Opțiuni de vizualizare</value>
+  </data>
+  <data name="WaitForDestinationLoad" xml:space="preserve">
+    <value>Așteaptă ca folderul destinație să termine de încărcat.</value>
+  </data>
+  <data name="WaitingForSavedProvider" xml:space="preserve">
+    <value>Se așteaptă furnizorul de fișiere salvat</value>
+  </data>
+  <data name="WaitingForSavedProviderDetail" xml:space="preserve">
+    <value>Acest panou Fișiere așteaptă în continuare furnizorul său de fișiere salvat. Nu va comuta la un alt furnizor de fișiere cât timp așteaptă.</value>
+  </data>
+  <data name="WatchStopped" xml:space="preserve">
+    <value>Actualizările automate ale fișierelor s-au oprit neașteptat. Reîmprospătează locația pentru a reîncerca.</value>
+  </data>
+  <data name="WebDavProviderCanceled" xml:space="preserve">
+    <value>Operația WebDAV a fost anulată.</value>
+  </data>
+  <data name="WebDavProviderCollectionMissing" xml:space="preserve">
+    <value>Colecția WebDAV cerută de precondiție nu există.</value>
+  </data>
+  <data name="WebDavProviderCollectionVersionMismatch" xml:space="preserve">
+    <value>Colecția WebDAV existentă nu corespunde versiunii solicitate.</value>
+  </data>
+  <data name="WebDavProviderCollectionVersionMissing" xml:space="preserve">
+    <value>Versiunea colecției WebDAV nu se poate potrivi deoarece nu există.</value>
+  </data>
+  <data name="WebDavProviderCollectionVersionStale" xml:space="preserve">
+    <value>Versiunea solicitată a colecției WebDAV este învechită.</value>
+  </data>
+  <data name="WebDavProviderContinuationInvalid" xml:space="preserve">
+    <value>Tokenul de continuare WebDAV nu este valid pentru această colecție.</value>
+  </data>
+  <data name="WebDavProviderDeleteExists" xml:space="preserve">
+    <value>Resursa WebDAV există, dar ștergerea a impus ca aceasta să nu existe.</value>
+  </data>
+  <data name="WebDavProviderHrefBasePath" xml:space="preserve">
+    <value>Un href dintr-un răspuns WebDAV a ieșit în afara căii de bază configurate.</value>
+  </data>
+  <data name="WebDavProviderHrefOrigin" xml:space="preserve">
+    <value>Un href dintr-un răspuns WebDAV a ieșit în afara originii configurate.</value>
+  </data>
+  <data name="WebDavProviderInvalidLength" xml:space="preserve">
+    <value>Un fișier WebDAV a returnat o lungime de conținut nevalidă.</value>
+  </data>
+  <data name="WebDavProviderNoHref" xml:space="preserve">
+    <value>Un răspuns de proprietăți WebDAV și-a omis href-ul.</value>
+  </data>
+  <data name="WebDavProviderNoRecursiveTransfer" xml:space="preserve">
+    <value>Transferurile WebDAV nu acceptă COPY sau MOVE recursiv pe colecții.</value>
+  </data>
+  <data name="WebDavProviderNoSelfDescription" xml:space="preserve">
+    <value>Colecția WebDAV nu s-a descris pe sine.</value>
+  </data>
+  <data name="WebDavProviderNoShallowDelete" xml:space="preserve">
+    <value>RFC 4918 DELETE este recursiv pentru colecții; o ștergere superficială fără condiții de cursă nu este disponibilă.</value>
+  </data>
+  <data name="WebDavProviderNoStrongETag" xml:space="preserve">
+    <value>Resursa WebDAV nu a furnizat un ETag puternic necesar pentru modificări sigure.</value>
+  </data>
+  <data name="WebDavProviderNonCollectionExists" xml:space="preserve">
+    <value>O resursă care nu este o colecție există deja la destinația WebDAV.</value>
+  </data>
+  <data name="WebDavProviderNotCollection" xml:space="preserve">
+    <value>Locația WebDAV nu este o colecție.</value>
+  </data>
+  <data name="WebDavProviderOtherLocation" xml:space="preserve">
+    <value>Locația aparține altui profil sau altei autorități WebDAV.</value>
+  </data>
+  <data name="WebDavProviderPageTooLarge" xml:space="preserve">
+    <value>Pagina de listare WebDAV solicitată este prea mare.</value>
+  </data>
+  <data name="WebDavProviderPathRequired" xml:space="preserve">
+    <value>WebDAV necesită o adresă ierarhică a locației.</value>
+  </data>
+  <data name="WebDavProviderRangeIgnored" xml:space="preserve">
+    <value>Serverul WebDAV a ignorat un interval de octeți diferit de zero; consumarea întregului prefix ar încălca limita de citire.</value>
+  </data>
+  <data name="WebDavProviderRangeMismatch" xml:space="preserve">
+    <value>Serverul WebDAV a returnat un răspuns parțial pentru un alt interval de octeți.</value>
+  </data>
+  <data name="WebDavProviderReadCollection" xml:space="preserve">
+    <value>O colecție WebDAV nu poate fi citită ca fișier.</value>
+  </data>
+  <data name="WebDavProviderReadOffset" xml:space="preserve">
+    <value>Offsetul solicitat depășește sfârșitul resursei WebDAV.</value>
+  </data>
+  <data name="WebDavProviderReadTooLarge" xml:space="preserve">
+    <value>Citirea solicitată depășește limita de citire mărginită a furnizorului.</value>
+  </data>
+  <data name="WebDavProviderRedirectBasePath" xml:space="preserve">
+    <value>Cererea WebDAV a fost redirecționată în afara căii de bază configurate.</value>
+  </data>
+  <data name="WebDavProviderRedirectOrigin" xml:space="preserve">
+    <value>Cererea WebDAV a fost redirecționată în afara originii configurate.</value>
+  </data>
+  <data name="WebDavProviderRenameSame" xml:space="preserve">
+    <value>Sursa și destinația redenumirii WebDAV sunt identice.</value>
+  </data>
+  <data name="WebDavProviderResourceChanged" xml:space="preserve">
+    <value>Resursa WebDAV s-a modificat înainte ca intervalul solicitat să fie citit.</value>
+  </data>
+  <data name="WebDavProviderResourceMissing" xml:space="preserve">
+    <value>Resursa WebDAV nu a fost găsită în răspunsul său de proprietăți.</value>
+  </data>
+  <data name="WebDavProviderResourceVersionStale" xml:space="preserve">
+    <value>Versiunea solicitată a resursei WebDAV este învechită.</value>
+  </data>
+  <data name="WebDavProviderResponseEnded" xml:space="preserve">
+    <value>Răspunsul WebDAV s-a încheiat înainte ca toți octeții solicitați să fie primiți.</value>
+  </data>
+  <data name="WebDavProviderResponseTooLarge" xml:space="preserve">
+    <value>Răspunsul de proprietăți WebDAV depășește limita configurată.</value>
+  </data>
+  <data name="WebDavProviderResponseTooManyEntries" xml:space="preserve">
+    <value>Răspunsul de proprietăți WebDAV conține prea multe intrări.</value>
+  </data>
+  <data name="WebDavProviderRootCreate" xml:space="preserve">
+    <value>Rădăcina furnizorului WebDAV nu poate fi creată sau înlocuită.</value>
+  </data>
+  <data name="WebDavProviderRootDelete" xml:space="preserve">
+    <value>Rădăcina furnizorului WebDAV nu poate fi ștearsă.</value>
+  </data>
+  <data name="WebDavProviderRootRename" xml:space="preserve">
+    <value>Rădăcina furnizorului WebDAV nu poate fi redenumită sau înlocuită.</value>
+  </data>
+  <data name="WebDavProviderRootReplaceFile" xml:space="preserve">
+    <value>Rădăcina furnizorului WebDAV nu poate fi înlocuită cu un fișier.</value>
+  </data>
+  <data name="WebDavProviderRootTransfer" xml:space="preserve">
+    <value>Rădăcina furnizorului WebDAV nu poate fi transferată sau înlocuită.</value>
+  </data>
+  <data name="WebDavProviderTooManyEntries" xml:space="preserve">
+    <value>Colecția WebDAV conține mai mult de {count} de intrări mărginite.</value>
+  </data>
+  <data name="WebDavProviderTransferSame" xml:space="preserve">
+    <value>Sursa și destinația transferului WebDAV sunt identice.</value>
+  </data>
+  <data name="WebDavProviderUnencodablePath" xml:space="preserve">
+    <value>Calea WebDAV conține text care nu poate fi codificat ca segment URI.</value>
+  </data>
+  <data name="WebDavProviderUnreadableVersion" xml:space="preserve">
+    <value>Serverul WebDAV a trimis o etichetă de versiune pe care Asura nu a putut-o citi. Reîmprospătează, apoi încearcă din nou.</value>
+  </data>
+  <data name="WebDavProviderUnsafeName" xml:space="preserve">
+    <value>Un href WebDAV conține un nume care nu poate fi reprezentat în siguranță.</value>
+  </data>
+  <data name="WebDavProviderUploadIncomplete" xml:space="preserve">
+    <value>Transportul WebDAV nu a consumat conținutul declarat pentru încărcare.</value>
+  </data>
+  <data name="WebDavUriAbsolute" xml:space="preserve">
+    <value>URI-ul de bază WebDAV trebuie să fie un URI absolut.</value>
+  </data>
+  <data name="WebDavUriRequired" xml:space="preserve">
+    <value>URI-ul de bază WebDAV este obligatoriu.</value>
+  </data>
+  <data name="WebPageOpenFailed" xml:space="preserve">
+    <value>Asura nu a putut deschide pagina web. Încearcă din nou.</value>
+  </data>
+  <data name="WebPagePreviewUnavailable" xml:space="preserve">
+    <value>Previzualizările paginilor web nu sunt disponibile pentru această locație.</value>
+  </data>
+  <data name="WebPreviewUnavailable" xml:space="preserve">
+    <value>Paginile web nu pot fi previzualizate pe acest computer.</value>
+  </data>
+  <data name="WholeFileUnsupported" xml:space="preserve">
+    <value>Fișierele întregi nu pot fi deschise din această locație.</value>
+  </data>
+</root>

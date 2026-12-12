@@ -14,7 +14,9 @@ public sealed class LanguageRegionSettingsViewModelTests
     {
         var viewModel = new LanguageRegionSettingsViewModel(Settings(new MemoryStore(LocalePreferences.Default), productionBuild: true));
 
-        Assert.Equal(["System Default (English)", "English"], viewModel.LanguageChoices.Select(choice => choice.DisplayName), StringComparer.Ordinal);
+        Assert.Equal("System Default (English)", viewModel.LanguageChoices[0].DisplayName);
+        Assert.Equal("English", viewModel.LanguageChoices[1].DisplayName);
+        Assert.Equal(LocaleResolution.ShippedLanguages(productionBuild: true), viewModel.LanguageChoices.Skip(1).Select(choice => choice.Value), StringComparer.Ordinal);
         Assert.Equal("System Default (English (Germany))", viewModel.RegionChoices[0].DisplayName);
         Assert.Null(viewModel.RegionChoices[0].Value);
         Assert.Equal(["System Default", "12-Hour", "24-Hour"], viewModel.ClockChoices.Select(choice => choice.DisplayName), StringComparer.Ordinal);
@@ -28,8 +30,8 @@ public sealed class LanguageRegionSettingsViewModelTests
     {
         var viewModel = new LanguageRegionSettingsViewModel(Settings(new MemoryStore(LocalePreferences.Default), productionBuild: false));
 
-        Assert.Equal(["en", "qps-Ploc"], viewModel.LanguageChoices.Skip(1).Select(choice => choice.Value), StringComparer.Ordinal);
-        Assert.Equal("Pseudolocalized English", viewModel.LanguageChoices[2].DisplayName);
+        Assert.Equal(LocaleResolution.ShippedLanguages(productionBuild: false), viewModel.LanguageChoices.Skip(1).Select(choice => choice.Value), StringComparer.Ordinal);
+        Assert.Equal("Pseudolocalized English", viewModel.LanguageChoices[^1].DisplayName);
     }
 
     [Fact]

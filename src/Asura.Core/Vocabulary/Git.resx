@@ -142,7 +142,7 @@
     <value>Check Out as Worktree</value>
   </data>
   <data name="ClientAuthenticationFailed" xml:space="preserve">
-    <value>Git could not complete the authenticated operation. Check your credentials and repository access.</value>
+    <value>Git couldn't complete the authenticated operation. Check your credentials and repository access.</value>
   </data>
   <data name="ClientCanceled" xml:space="preserve">
     <value>The operation was canceled.</value>
@@ -160,13 +160,13 @@
     <value>This resolution exceeds the 1 MiB editable content limit. Use an external merge tool.</value>
   </data>
   <data name="ClientConflictUnreadable" xml:space="preserve">
-    <value>The conflict index entries could not be read.</value>
+    <value>Couldn't read the conflict index entries.</value>
   </data>
   <data name="ClientConnectionFailed" xml:space="preserve">
     <value>The connection failed.</value>
   </data>
   <data name="ClientCredentialsNotSaved" xml:space="preserve">
-    <value>The Git operation succeeded, but the credentials could not be saved.</value>
+    <value>The Git operation succeeded, but the credentials couldn't be saved.</value>
   </data>
   <data name="ClientExitCode" xml:space="preserve">
     <value>Git exited with code {code}.</value>
@@ -183,7 +183,7 @@
     <value>The saved Git Flow finish plan is invalid.</value>
   </data>
   <data name="ClientFlowPlanUnreadable" xml:space="preserve">
-    <value>The saved Git Flow finish plan could not be read.</value>
+    <value>Couldn't read the saved Git Flow finish plan.</value>
   </data>
   <data name="ClientFlowRequestInvalid" xml:space="preserve">
     <value>The saved Git Flow finish request is invalid.</value>
@@ -229,20 +229,20 @@
     <value>A force push requires a destination branch and its reviewed remote commit. Refresh and review the destination first.</value>
   </data>
   <data name="ClientHostingAccountNotSaved" xml:space="preserve">
-    <value>Sign-in succeeded, but the account could not be saved.</value>
+    <value>Sign-in succeeded, but the account couldn't be saved.</value>
   </data>
   <data name="ClientHostingAccountUnavailable" xml:space="preserve">
     <value>This account is unavailable in this workspace.</value>
   </data>
   <data name="ClientHostingAccountsUnreadable" xml:space="preserve">
-    <value>Asura couldn't read your hosting accounts from {store}. Check that it is unlocked, then try again.</value>
+    <value>Asura couldn't read your hosting accounts from {store}. Check that it's unlocked, then try again.</value>
     <comment>store: the system's secret store, such as Keychain, or “the local vault”.</comment>
   </data>
   <data name="ClientHostingApiAddress" xml:space="preserve">
     <value>Use an HTTPS API base URL without credentials, query, or fragment.</value>
   </data>
   <data name="ClientHostingCloneMismatch" xml:space="preserve">
-    <value>The clone address does not belong to the selected hosting account.</value>
+    <value>The clone address doesn't belong to the selected hosting account.</value>
   </data>
   <data name="ClientHostingCredentialsInvalid" xml:space="preserve">
     <value>Stored account credentials are invalid.</value>
@@ -252,10 +252,10 @@
     <comment>status: the HTTP status number, such as 500.</comment>
   </data>
   <data name="ClientHostingListUnreadable" xml:space="preserve">
-    <value>Could not read the hosting repository list. Check the connection and API address.</value>
+    <value>Couldn't read the hosting repository list. Check the connection and API address.</value>
   </data>
   <data name="ClientHostingRemoveFailed" xml:space="preserve">
-    <value>Could not remove hosting credentials.</value>
+    <value>Couldn't remove hosting credentials.</value>
   </data>
   <data name="ClientHostingResponseTooLarge" xml:space="preserve">
     <value>The provider response exceeds the repository browser limit.</value>
@@ -273,7 +273,7 @@
     <value>Hosting access is unavailable on this connection.</value>
   </data>
   <data name="ClientIdentityPartlySaved" xml:space="preserve">
-    <value>Could not save {setting}; earlier fields may have been saved. {reason}</value>
+    <value>Couldn't save {setting}; earlier fields may have been saved. {reason}</value>
     <comment>setting: the Git configuration key, such as user.email; reason: Git's own error.</comment>
   </data>
   <data name="ClientIdentityRequired" xml:space="preserve">
@@ -329,7 +329,7 @@
     <value>The Git operation changed. Refresh before continuing.</value>
   </data>
   <data name="ClientOperationUnreadable" xml:space="preserve">
-    <value>Git operation state could not be read.</value>
+    <value>Couldn't read the Git operation state.</value>
   </data>
   <data name="ClientOutputTooLarge" xml:space="preserve">
     <value>Git produced more output than the panel can read.</value>
@@ -341,7 +341,7 @@
     <value>Git panels support local and SSH connections.</value>
   </data>
   <data name="ClientPatchDiffChanged" xml:space="preserve">
-    <value>The diff changed or cannot be applied partially. Refresh and select the lines again.</value>
+    <value>The diff changed or can't be applied partially. Refresh and select the lines again.</value>
   </data>
   <data name="ClientPatchNeedsCanonicalDiff" xml:space="preserve">
     <value>Partial actions require the canonical working diff. Show whitespace changes first.</value>
@@ -350,7 +350,7 @@
     <value>The selected patch exceeds the 1 MiB input limit. Use whole-file actions for this change.</value>
   </data>
   <data name="ClientPatchWrongSide" xml:space="preserve">
-    <value>This action does not apply to the selected side of the diff.</value>
+    <value>This action doesn't apply to the selected side of the diff.</value>
   </data>
   <data name="ClientRebaseHeadChanged" xml:space="preserve">
     <value>HEAD changed after the rebase plan was opened. Reopen the plan before applying it.</value>
@@ -380,7 +380,7 @@
     <value>Signature valid; key trust unknown</value>
   </data>
   <data name="ClientSignatureUnverified" xml:space="preserve">
-    <value>Signature could not be verified</value>
+    <value>Signature couldn't be verified</value>
   </data>
   <data name="ClientSignatureValid" xml:space="preserve">
     <value>Signature valid</value>
@@ -423,13 +423,13 @@
     <comment>milliseconds: the time taken, with one decimal place.</comment>
   </data>
   <data name="ClientTimedOut" xml:space="preserve">
-    <value>Git did not answer in time.</value>
+    <value>Git didn't respond in time.</value>
   </data>
   <data name="ClientTreeEntryMalformed" xml:space="preserve">
     <value>Malformed tree entry.</value>
   </data>
   <data name="ClientUnavailable" xml:space="preserve">
-    <value>Git could not be started on this connection.</value>
+    <value>Couldn't start Git on this connection.</value>
   </data>
   <data name="CloneAction" xml:space="preserve">
     <value>Clone</value>
@@ -503,7 +503,7 @@
     <comment>{fileObject} is a Git object hash, “absent” or “not available”.</comment>
   </data>
   <data name="ConflictBaseMissing" xml:space="preserve">
-    <value>This file did not exist in the common ancestor.</value>
+    <value>This file didn't exist in the common ancestor.</value>
   </data>
   <data name="ConflictBaseName" xml:space="preserve">
     <value>Base</value>
@@ -698,7 +698,7 @@ File object, stage 3: {fileObject}</value>
     <value>Password or access token</value>
   </data>
   <data name="CredentialRejectedSubtitle" xml:space="preserve">
-    <value>The saved credentials for {host} did not work. Enter a username and password or access token to retry.</value>
+    <value>The saved credentials for {host} didn't work. Enter a username and password or access token to retry.</value>
     <comment>{host} is the remote’s scheme and host, such as https://github.com.</comment>
   </data>
   <data name="CredentialSignInButton" xml:space="preserve">
@@ -802,7 +802,7 @@ File object, stage 3: {fileObject}</value>
     <comment>{name} is the file’s name.</comment>
   </data>
   <data name="DiffDiscardLinesDetailNoName" xml:space="preserve">
-    <value>The selected edits in “this file” return to their last staged or committed content.</value>
+    <value>The selected edits in this file return to their last staged or committed content.</value>
     <comment>Used when the file has no name to show.</comment>
   </data>
   <data name="DiffDiscardLinesHeading" xml:space="preserve">
@@ -1081,7 +1081,7 @@ File object, stage 3: {fileObject}</value>
     <comment>{remote} is the remote name, {branch} the branch on it.</comment>
   </data>
   <data name="ForcePushNeedsDestination" xml:space="preserve">
-    <value>Force with lease needs a destination branch, so the remote revision it expects can be reviewed.</value>
+    <value>Force with lease needs a destination branch so you can review the expected remote revision.</value>
   </data>
   <data name="ForcePushNewBranchNotice" xml:space="preserve">
     <value>The branch doesn’t exist on the remote yet. Git rejects the push if it appears before then.</value>
@@ -1099,7 +1099,7 @@ File object, stage 3: {fileObject}</value>
     <comment>Verb: button that runs a Git Flow plan.</comment>
   </data>
   <data name="GitFlowActionHeading" xml:space="preserve">
-    <value>{action, select, Initialize {Initialize {topic}?} Start {Start {topic}?} Finish {Finish {topic}?} Publish {Publish {topic}?} CancelFinish {Discard Finish {topic}?} other {Continue {topic}?}}</value>
+    <value>{action, select, Initialize {Initialize {topic}?} Start {Start {topic}?} Finish {Finish {topic}?} Publish {Publish {topic}?} CancelFinish {Discard finish for {topic}?} other {Continue {topic}?}}</value>
     <comment>{topic} is the branch, or “Git Flow” when there is none. The keys are Git Flow actions; translate the text in braces.</comment>
   </data>
   <data name="GitFlowActionInitialize" xml:space="preserve">
@@ -1138,7 +1138,7 @@ File object, stage 3: {fileObject}</value>
     <value>Feature prefix</value>
   </data>
   <data name="GitFlowFormDetail" xml:space="preserve">
-    <value>Finish merges feature branches into develop. Release/hotfix finish also merges into main and creates a version tag. Each step stops on failure; resolve conflicts before proceeding.</value>
+    <value>Finish merges feature branches into develop. Finishing a release or hotfix also merges into main and creates a version tag. Each step stops on failure; resolve conflicts before continuing.</value>
     <comment>“develop” and “main” are the default branch names; keep them as they are.</comment>
   </data>
   <data name="GitFlowFormTitle" xml:space="preserve">
@@ -1171,7 +1171,7 @@ File object, stage 3: {fileObject}</value>
     <comment>Shown while a Git Flow finish is saved but not done. {name} is the branch name, {completed} and {total} count steps. The kind keys and the kind names in the text are identifiers shown as they are; {identifier} is the kind for any other value.</comment>
   </data>
   <data name="GitFlowPendingReadFailed" xml:space="preserve">
-    <value>The Git Flow finish couldn’t be read</value>
+    <value>Couldn't read the Git Flow finish</value>
   </data>
   <data name="GitFlowPreviewNotice" xml:space="preserve">
     <value>Repository: {path}
@@ -1212,7 +1212,7 @@ Git Flow stops on failure. Resolve and continue an active merge before resuming 
     <comment>A step of a Git Flow plan. {main} and {develop} are branch names.</comment>
   </data>
   <data name="GitFlowStepCreateDevelop" xml:space="preserve">
-    <value>Create {develop} from {main} if absent</value>
+    <value>Create {develop} from {main} if it doesn't exist</value>
     <comment>A step of a Git Flow plan. {develop} and {main} are branch names.</comment>
   </data>
   <data name="GitFlowStepCreateTopic" xml:space="preserve">
@@ -1268,7 +1268,7 @@ Git Flow stops on failure. Resolve and continue an active merge before resuming 
     <comment>An item of a pop-up menu: the GitRebaseAction value Squash. Title case, as menu items are.</comment>
   </data>
   <data name="HistoryActionNotice" xml:space="preserve">
-    <value>This action applies to the current checkout, {branch}. Conflicts remain available in the panel for resolution.</value>
+    <value>This action applies to the current checkout, {branch}. Any conflicts stay in the panel for you to resolve.</value>
     <comment>{branch} is the current branch.</comment>
   </data>
   <data name="HistoryConfirmHeading" xml:space="preserve">
@@ -1500,7 +1500,7 @@ Git Flow stops on failure. Resolve and continue an active merge before resuming 
     <comment>Title of a problem shown in the Git panel.</comment>
   </data>
   <data name="IssueCloneCredentialsNotSaved" xml:space="preserve">
-    <value>Repository cloned, but the credentials couldn't be saved</value>
+    <value>Repository cloned, but couldn't save credentials</value>
     <comment>Title of a problem shown in the Git panel.</comment>
   </data>
   <data name="IssueCloneRepository" xml:space="preserve">
@@ -1708,7 +1708,7 @@ Remote: {remote}</value>
     <value>LFS view</value>
   </data>
   <data name="LfsLockChangeFailed" xml:space="preserve">
-    <value>The lock couldn’t be changed. Refresh, then try again.</value>
+    <value>Couldn't change the lock. Refresh, then try again.</value>
   </data>
   <data name="LfsLockFileButton" xml:space="preserve">
     <value>Lock File</value>
@@ -1748,7 +1748,7 @@ Remote: {remote}</value>
     <value>Pending Uploads and Summary</value>
   </data>
   <data name="LfsSubtitle" xml:space="preserve">
-    <value>Locks are verified against the remote. Ordinary unlock is available only for locks owned by your account.</value>
+    <value>Locks are verified against the remote. You can only unlock files owned by your account.</value>
   </data>
   <data name="LfsSummarySegment" xml:space="preserve">
     <value>Summary</value>
@@ -1819,7 +1819,7 @@ Remote: {remote}</value>
     <value>Branch to merge</value>
   </data>
   <data name="MergeFormDetail" xml:space="preserve">
-    <value>The merge commits into the current branch and rewrites the working tree. Conflicting files stay in the working set marked as conflicts until they are resolved and committed.</value>
+    <value>This merges into the current branch and rewrites the working tree. Conflicting files stay marked as conflicts until you resolve and commit them.</value>
   </data>
   <data name="MergeFormTitle" xml:space="preserve">
     <value>Merge into “{branch}”</value>
@@ -1856,7 +1856,7 @@ Remote: {remote}</value>
     <value>No Linked Worktrees</value>
   </data>
   <data name="OpenContextFileMissing" xml:space="preserve">
-    <value>The selected file isn't present in the current working tree.</value>
+    <value>The selected file isn't in the current working tree.</value>
   </data>
   <data name="OpenContextNoRepository" xml:space="preserve">
     <value>Open a Git repository before opening its files or terminal.</value>
@@ -2095,7 +2095,7 @@ Remote: {remote}</value>
     <value>Git Settings…</value>
   </data>
   <data name="PanelGitSettingsTooltip" xml:space="preserve">
-    <value>Choices every Git panel shares, in Settings</value>
+    <value>Git settings shared by all Git panels</value>
   </data>
   <data name="PanelGoodButton" xml:space="preserve">
     <value>Good</value>
@@ -2159,7 +2159,7 @@ Remote: {remote}</value>
     <value>Next conflict</value>
   </data>
   <data name="PanelNoFileSelectedBody" xml:space="preserve">
-    <value>Choose a file to read it as this commit recorded it.</value>
+    <value>Choose a file to view its contents at this commit.</value>
   </data>
   <data name="PanelNoFileSelectedHeading" xml:space="preserve">
     <value>No file selected</value>
@@ -2568,11 +2568,11 @@ Remote: {remote}</value>
     <comment>Accessible name of a folder row.</comment>
   </data>
   <data name="PickerNewFolderNote" xml:space="preserve">
-    <value>A new folder named “{name}” is made inside the folder you choose.</value>
+    <value>A new folder named “{name}” will be created inside the folder you choose.</value>
     <comment>{name} is the folder that will be made.</comment>
   </data>
   <data name="PickerRepositoriesMarked" xml:space="preserve">
-    <value>Folders that hold a repository are marked.</value>
+    <value>Folders containing a repository are marked.</value>
   </data>
   <data name="PickerRepositoryRow" xml:space="preserve">
     <value>Repository {name}</value>
@@ -2640,7 +2640,7 @@ Remote: {remote}</value>
     <value>Commit message</value>
   </data>
   <data name="RebaseDialogDragHandleTooltip" xml:space="preserve">
-    <value>Drag this commit to reorder it. The arrow buttons offer the same action.</value>
+    <value>Drag to reorder this commit, or use the arrow buttons.</value>
   </data>
   <data name="RebaseDialogDragHint" xml:space="preserve">
     <value>Move “{subject}” to “{target}”. Release to update the plan.</value>
@@ -2650,7 +2650,7 @@ Remote: {remote}</value>
     <value>Interactive Rebase</value>
   </data>
   <data name="RebaseDialogInvalidPlan" xml:space="preserve">
-    <value>Squash/fixup need a preceding commit. Reword needs a message.</value>
+    <value>Squash and fixup need a preceding commit. Reword needs a message.</value>
   </data>
   <data name="RebaseDialogMoveEarlierTooltip" xml:space="preserve">
     <value>Move earlier</value>
@@ -2780,7 +2780,7 @@ Remote: {remote}</value>
     <value>Remote URL</value>
   </data>
   <data name="RemoteEditorSubtitle" xml:space="preserve">
-    <value>The remote's Git decides whether the URL is reachable when it is next used.</value>
+    <value>The remote's Git checks whether the URL is reachable the next time it's used.</value>
   </data>
   <data name="RemoteEditorURLLabel" xml:space="preserve">
     <value>URL</value>
@@ -2835,7 +2835,7 @@ Remote: {remote}</value>
     <value>Repository creation was canceled. Inspect the destination before retrying.</value>
   </data>
   <data name="RepositoryFilesTitle" xml:space="preserve">
-    <value>Repository files</value>
+    <value>Repository Files</value>
     <comment>Title of a tab and panel opened from the Git panel.</comment>
   </data>
   <data name="RepositoryPickerOpenGitRepositoryTitle" xml:space="preserve">
@@ -2864,14 +2864,14 @@ Remote: {remote}</value>
     <value>Repository unavailable</value>
   </data>
   <data name="RepositoryTerminalTitle" xml:space="preserve">
-    <value>Repository terminal</value>
+    <value>Repository Terminal</value>
     <comment>Title of a tab and panel opened from the Git panel.</comment>
   </data>
   <data name="RepositoryUrlField" xml:space="preserve">
     <value>Repository URL</value>
   </data>
   <data name="ResetNotice" xml:space="preserve">
-    <value>{mode, select, Soft {Soft reset moves {branch}. Hard reset also discards tracked file edits. Published history may need a force-with-lease push.} Mixed {Mixed reset moves {branch}. Hard reset also discards tracked file edits. Published history may need a force-with-lease push.} other {Hard reset moves {branch}. Hard reset also discards tracked file edits. Published history may need a force-with-lease push.}}</value>
+    <value>{mode, select, Soft {Soft reset moves {branch}. Hard reset also discards tracked file edits. Published history may need a force-with-lease push.} Mixed {Mixed reset moves {branch}. Hard reset also discards tracked file edits. Published history may need a force-with-lease push.} other {Hard reset moves {branch} and discards tracked file edits. Published history may need a force-with-lease push.}}</value>
     <comment>{branch} is the current branch. The keys are reset modes; translate the text in braces.</comment>
   </data>
   <data name="RestoreFileAction" xml:space="preserve">
@@ -2879,7 +2879,7 @@ Remote: {remote}</value>
     <comment>Verb: form button.</comment>
   </data>
   <data name="RestoreFileFormDetail" xml:space="preserve">
-    <value>This replaces the file in your working tree with its recorded version. The index remains as it is.</value>
+    <value>This replaces the file in your working tree with its recorded version. The index isn't changed.</value>
   </data>
   <data name="RestoreFileFormTitle" xml:space="preserve">
     <value>Restore File from Revision</value>
@@ -2899,7 +2899,7 @@ Remote: {remote}</value>
     <comment>{revisions} is a count such as “30 revisions”.</comment>
   </data>
   <data name="SavePatchFailed" xml:space="preserve">
-    <value>The patch couldn’t be saved</value>
+    <value>Couldn't Save the Patch</value>
   </data>
   <data name="SavePatchPickerTitle" xml:space="preserve">
     <value>Save Patch</value>
@@ -2941,7 +2941,7 @@ Remote: {remote}</value>
     <value>Delete selected command</value>
   </data>
   <data name="SettingsDiffsDescription" xml:space="preserve">
-    <value>How Git panels show changes. A panel's View menu changes the same choices.</value>
+    <value>How Git panels show changes. A panel's View menu updates the same settings.</value>
   </data>
   <data name="SettingsDiffsHeading" xml:space="preserve">
     <value>Diffs</value>
@@ -3063,7 +3063,7 @@ Remote: {remote}</value>
     <value>Every word was found in this dictionary.</value>
   </data>
   <data name="SpellingDictionaryMissing" xml:space="preserve">
-    <value>No file was found at this path. Choose a UTF-8 text file with one word per line.</value>
+    <value>Couldn't find a file at this path. Choose a UTF-8 text file with one word per line.</value>
   </data>
   <data name="SpellingDictionaryPickerTitle" xml:space="preserve">
     <value>Choose Spelling Dictionary</value>
@@ -3192,13 +3192,13 @@ Remote: {remote}</value>
     <comment>{path} is the submodule’s path in the repository.</comment>
   </data>
   <data name="SubmoduleDirtyNotice" xml:space="preserve">
-    <value>This submodule has local edits. Git may refuse to move the checkout until they are saved.</value>
+    <value>This submodule has local edits. Git may refuse to move the checkout until they're saved.</value>
   </data>
   <data name="SubmoduleField" xml:space="preserve">
     <value>Submodule</value>
   </data>
   <data name="SubmoduleFormDetail" xml:space="preserve">
-    <value>Update and initialize operate recursively. Removal stages deletion in the parent repository.</value>
+    <value>Update and initialize run recursively. Removing a submodule stages its deletion in the parent repository.</value>
   </data>
   <data name="SubmoduleFormTitle" xml:space="preserve">
     <value>{action, select, Add {Add Submodule} Initialize {Initialize Submodule} Update {Update Submodule} Sync {Sync Submodule} other {Remove Submodule}}</value>
@@ -3214,7 +3214,7 @@ Remote: {remote}</value>
     <value>Not checked out</value>
   </data>
   <data name="SubmoduleOpenFailed" xml:space="preserve">
-    <value>The submodule couldn’t be opened</value>
+    <value>Couldn't Open the Submodule</value>
   </data>
   <data name="SubmoduleOpenSubmoduleButton" xml:space="preserve">
     <value>Open Submodule</value>
@@ -3305,7 +3305,7 @@ Remote: {remote}</value>
     <value>Delete Tag</value>
   </data>
   <data name="TagDeleteDetail" xml:space="preserve">
-    <value>The tag is removed from this repository; commits it pointed at are unaffected.</value>
+    <value>Removes the tag from this repository without affecting the commits it points to.</value>
   </data>
   <data name="TagDeleteRemotesOption" xml:space="preserve">
     <value>Also delete on remotes ({remotes})</value>
@@ -3353,7 +3353,7 @@ Remote: {remote}</value>
     <value>File Blame</value>
   </data>
   <data name="TaskConflictForecastDetail" xml:space="preserve">
-    <value>Compute a trial merge without moving branches or changing the index and working tree.</value>
+    <value>Run a trial merge without moving branches or changing the index or working tree.</value>
   </data>
   <data name="TaskConflictForecastTitle" xml:space="preserve">
     <value>Preview Merge Conflicts</value>
@@ -3466,10 +3466,10 @@ Remote: {remote}</value>
     <comment>How many conflicted files a merge or rebase still has. # is the number.</comment>
   </data>
   <data name="UnstagedShowListTooltip" xml:space="preserve">
-    <value>View unstaged as list</value>
+    <value>View unstaged changes as a list</value>
   </data>
   <data name="UnstagedShowTreeTooltip" xml:space="preserve">
-    <value>View unstaged as tree</value>
+    <value>View unstaged changes as a tree</value>
   </data>
   <data name="WorkflowChooseFieldName" xml:space="preserve">
     <value>Choose {field}</value>
@@ -3506,7 +3506,7 @@ Remote: {remote}</value>
     <value>Remove Worktree</value>
   </data>
   <data name="WorktreeRemoveDetail" xml:space="preserve">
-    <value>Git removes only a clean worktree. It keeps a worktree with local edits or a lock.</value>
+    <value>Git only removes clean worktrees. Worktrees with local edits or a lock won't be removed.</value>
   </data>
   <data name="WorktreeRemoveVerb" xml:space="preserve">
     <value>Remove</value>

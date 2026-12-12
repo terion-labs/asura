@@ -1,0 +1,3141 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="AboutComponentChromium" xml:space="preserve">
+    <value>Gebundelde ingebedde Chromium-runtime</value>
+  </data>
+  <data name="AboutComponentChromiumBinding" xml:space="preserve">
+    <value>Off-screen Chromium-binding voor Avalonia</value>
+  </data>
+  <data name="AboutComponentDesktopUi" xml:space="preserve">
+    <value>Platformonafhankelijke desktop-UI</value>
+  </data>
+  <data name="AboutComponentIcons" xml:space="preserve">
+    <value>Iconografie voor de interface</value>
+  </data>
+  <data name="AboutComponentRuntime" xml:space="preserve">
+    <value>Beheerde runtime</value>
+  </data>
+  <data name="AboutComponentSsh" xml:space="preserve">
+    <value>SSH- en SFTP-connectiviteit</value>
+  </data>
+  <data name="AboutComponentStorage" xml:space="preserve">
+    <value>Versleutelde lokale duurzame opslag</value>
+  </data>
+  <data name="AboutComponentTerminal" xml:space="preserve">
+    <value>Native terminalrendering en shell-integratie</value>
+  </data>
+  <data name="ActivePanelNotTerminal" xml:space="preserve">
+    <value>Het actieve paneel accepteert geen terminalinvoer.</value>
+  </data>
+  <data name="ActivePanelNotTerminalShort" xml:space="preserve">
+    <value>Het actieve paneel is geen terminal.</value>
+  </data>
+  <data name="AddPanelNoTab" xml:space="preserve">
+    <value>Open een tabblad in de werkruimte voordat je een paneel toevoegt.</value>
+  </data>
+  <data name="AppMenuQuit" xml:space="preserve">
+    <value>{app} afsluiten</value>
+  </data>
+  <data name="AppearanceMaterialWithTerminal" xml:space="preserve">
+    <value>{status}, terminal transparant</value>
+  </data>
+  <data name="BrowserRecoveryName" xml:space="preserve">
+    <value>Browserherstel</value>
+  </data>
+  <data name="BundleExportLocalOnly" xml:space="preserve">
+    <value>Kies een locatie op deze computer om de export op te slaan.</value>
+  </data>
+  <data name="BundleExportPickerTitle" xml:space="preserve">
+    <value>Asura-configuratie exporteren</value>
+  </data>
+  <data name="BundleImportLocalOnly" xml:space="preserve">
+    <value>Kies een bestand op deze computer om te importeren.</value>
+  </data>
+  <data name="BundleImportPickerTitle" xml:space="preserve">
+    <value>Asura-configuratie importeren</value>
+  </data>
+  <data name="BundlePickerFileType" xml:space="preserve">
+    <value>Asura-configuratie</value>
+  </data>
+  <data name="CatalogDeleteConflict" xml:space="preserve">
+    <value>Het item is elders gewijzigd voordat het kon worden verwijderd. Open het opnieuw en probeer het nog eens.</value>
+  </data>
+  <data name="CatalogItemGone" xml:space="preserve">
+    <value>Dat item bestaat niet meer.</value>
+  </data>
+  <data name="CatalogItemUndeletable" xml:space="preserve">
+    <value>Dit item kan niet worden verwijderd.</value>
+  </data>
+  <data name="CatalogNameTaken" xml:space="preserve">
+    <value>Er bestaat al iets met deze naam. Kies een andere naam.</value>
+  </data>
+  <data name="CatalogSaveConflict" xml:space="preserve">
+    <value>Het item is elders gewijzigd voordat het kon worden opgeslagen. Open het opnieuw en probeer het nog eens.</value>
+  </data>
+  <data name="CensusNothingRunning" xml:space="preserve">
+    <value>Er draait niets.</value>
+  </data>
+  <data name="CensusQuitEnds" xml:space="preserve">
+    <value>{coverage, select, partial {Andere konden niet worden gecontroleerd. } other {}}Afsluiten beëindigt {target, select, it {deze sessie} other {deze sessies}}.</value>
+  </data>
+  <data name="CensusUnconfirmed" xml:space="preserve">
+    <value>Asura kon niet bevestigen dat elke sessie inactief is. Afsluiten beëindigt alle sessies die nog draaien.</value>
+  </data>
+  <data name="ChartLatest" xml:space="preserve">
+    <value>Laatste {value}</value>
+  </data>
+  <data name="ChartNoSample" xml:space="preserve">
+    <value>Geen meting</value>
+  </data>
+  <data name="ChartNoSamples" xml:space="preserve">
+    <value>Nog geen metingen</value>
+  </data>
+  <data name="ChartReadoutAgo" xml:space="preserve">
+    <value>{value} · {age}</value>
+  </data>
+  <data name="ChartReadoutNow" xml:space="preserve">
+    <value>{value} · nu</value>
+  </data>
+  <data name="ChartScaleHelp" xml:space="preserve">
+    <value>Schaal van 0 tot {ceiling}</value>
+  </data>
+  <data name="ChartSummary" xml:space="preserve">
+    <value>Laatste {latest}, laagste {lowest}, hoogste {highest}, {trend, select, rising {stijgend} falling {dalend} other {stabiel}}</value>
+  </data>
+  <data name="CliInstallFailedReason" xml:space="preserve">
+    <value>Kan de opdrachtregeltool niet installeren: {reason}</value>
+  </data>
+  <data name="CliInstallFailedTitle" xml:space="preserve">
+    <value>Kan de opdrachtregeltool niet installeren</value>
+  </data>
+  <data name="CliInstallMacOnly" xml:space="preserve">
+    <value>De opdrachtregeltool kan alleen worden geïnstalleerd vanuit de Asura-app op een Mac.</value>
+  </data>
+  <data name="CliInstallNeedsAdministrator" xml:space="preserve">
+    <value>De opdrachtregeltool is niet geïnstalleerd. Beheerdersrechten zijn vereist om naar /usr/local/bin te schrijven.</value>
+  </data>
+  <data name="CliInstalledDetail" xml:space="preserve">
+    <value>Voer “{command}” uit in een terminal om een map daar als terminal in Asura te openen, of voeg “{filesOption}” of “{gitOption}” toe.</value>
+  </data>
+  <data name="CliInstalledTitle" xml:space="preserve">
+    <value>Opdrachtregeltool geïnstalleerd</value>
+  </data>
+  <data name="CloseConfirmationSaveFailed" xml:space="preserve">
+    <value>Asura kon die instelling niet opslaan en blijft daarom vragen vóór het sluiten.</value>
+  </data>
+  <data name="CloseFailedDeadline" xml:space="preserve">
+    <value>Een sessie is niet op tijd gesloten en is daarom nog open. Probeer deze opnieuw te sluiten.</value>
+  </data>
+  <data name="CloseFailedSessions" xml:space="preserve">
+    <value>Asura kon de sessies niet sluiten, dus ze zijn nog open. Probeer ze opnieuw te sluiten.</value>
+  </data>
+  <data name="CloseFailedUnconfirmed" xml:space="preserve">
+    <value>Asura kon niet bevestigen dat elke sessie is gesloten. Probeer opnieuw te sluiten.</value>
+  </data>
+  <data name="CloseNeedsConfirmation" xml:space="preserve">
+    <value>Een sessie vereist nog bevestiging voordat deze kan worden gesloten.</value>
+  </data>
+  <data name="ClosedTabNone" xml:space="preserve">
+    <value>Er is geen gesloten tabblad om opnieuw te openen in deze werkruimte.</value>
+  </data>
+  <data name="CodeEditorSqlDiagnosticsName" xml:space="preserve">
+    <value>SQL-diagnostiek</value>
+  </data>
+  <data name="CommandCannotRunHere" xml:space="preserve">
+    <value>“{command}” kan hier niet worden uitgevoerd.</value>
+  </data>
+  <data name="CommandCategoryAgent" xml:space="preserve">
+    <value>Agent</value>
+  </data>
+  <data name="CommandCategoryApplication" xml:space="preserve">
+    <value>Applicatie</value>
+  </data>
+  <data name="CommandCategoryBrowser" xml:space="preserve">
+    <value>Browser</value>
+  </data>
+  <data name="CommandCategoryDatabase" xml:space="preserve">
+    <value>Database</value>
+  </data>
+  <data name="CommandCategoryDocker" xml:space="preserve">
+    <value>Docker</value>
+  </data>
+  <data name="CommandCategoryEdit" xml:space="preserve">
+    <value>Bewerken</value>
+  </data>
+  <data name="CommandCategoryFiles" xml:space="preserve">
+    <value>Bestanden</value>
+  </data>
+  <data name="CommandCategoryGit" xml:space="preserve">
+    <value>Git</value>
+  </data>
+  <data name="CommandCategoryHelp" xml:space="preserve">
+    <value>Help</value>
+  </data>
+  <data name="CommandCategoryKubernetes" xml:space="preserve">
+    <value>Kubernetes</value>
+  </data>
+  <data name="CommandCategoryPanels" xml:space="preserve">
+    <value>Panelen</value>
+  </data>
+  <data name="CommandCategoryProcesses" xml:space="preserve">
+    <value>Processen</value>
+  </data>
+  <data name="CommandCategoryRedis" xml:space="preserve">
+    <value>Redis</value>
+  </data>
+  <data name="CommandCategoryTabs" xml:space="preserve">
+    <value>Tabbladen</value>
+  </data>
+  <data name="CommandCategoryTerminal" xml:space="preserve">
+    <value>Terminal</value>
+  </data>
+  <data name="CommandCategoryView" xml:space="preserve">
+    <value>Weergave</value>
+  </data>
+  <data name="CommandCategoryWindow" xml:space="preserve">
+    <value>Venster</value>
+  </data>
+  <data name="CommandCategoryWorkspaces" xml:space="preserve">
+    <value>Werkruimten</value>
+  </data>
+  <data name="CommandFocusDirectionUnsupported" xml:space="preserve">
+    <value>De focusrichting voor het paneel wordt niet ondersteund.</value>
+  </data>
+  <data name="CommandOpenWorkspacePositionOutOfRange" xml:space="preserve">
+    <value>De positie van de geopende werkruimte moet tussen 0 en 8 liggen.</value>
+  </data>
+  <data name="CommandResourceUnavailable" xml:space="preserve">
+    <value>Asura kon die opdracht niet voltooien omdat een benodigd bestand of een benodigde sessie niet beschikbaar was. Probeer het opnieuw.</value>
+  </data>
+  <data name="CommandSplitOrientationUnsupported" xml:space="preserve">
+    <value>De splitsingsrichting wordt niet ondersteund.</value>
+  </data>
+  <data name="CommandTabNotOpen" xml:space="preserve">
+    <value>Tabbladpositie {position} is niet geopend.</value>
+  </data>
+  <data name="CommandTabPositionOutOfRange" xml:space="preserve">
+    <value>De tabbladpositie moet tussen 0 en 9 liggen.</value>
+  </data>
+  <data name="CommandUnavailable" xml:space="preserve">
+    <value>Die opdracht is niet beschikbaar.</value>
+  </data>
+  <data name="CommandUnavailableHere" xml:space="preserve">
+    <value>“{command}” is hier niet beschikbaar.</value>
+  </data>
+  <data name="CommandUnknown" xml:space="preserve">
+    <value>Asura kent die opdracht niet.</value>
+  </data>
+  <data name="CommandWorkspacePositionOutOfRange" xml:space="preserve">
+    <value>De werkruimtepositie moet tussen 0 en 8 liggen.</value>
+  </data>
+  <data name="ConfirmAgentConversationDeleteAccessibleName" xml:space="preserve">
+    <value>Verwijderen van agentgesprek bevestigen</value>
+  </data>
+  <data name="ConfirmAgentConversationDeleteButton" xml:space="preserve">
+    <value>Gesprek verwijderen</value>
+  </data>
+  <data name="ConfirmAgentConversationDeleteDetail" xml:space="preserve">
+    <value>“{title}” en het bijbehorende activiteitenlogboek worden verwijderd.</value>
+  </data>
+  <data name="ConfirmAgentConversationDeleteHeading" xml:space="preserve">
+    <value>Dit gesprek verwijderen?</value>
+  </data>
+  <data name="ConfirmAgentConversationDeleteNotice" xml:space="preserve">
+    <value>Een gesprek kan niet worden verwijderd terwijl het actief is. Asura kan het verwijderen niet ongedaan maken.</value>
+  </data>
+  <data name="ConfirmAgentRetentionAccessibleName" xml:space="preserve">
+    <value>Wijziging van bewaarperiode voor agentgeschiedenis bevestigen</value>
+  </data>
+  <data name="ConfirmAgentRetentionHeading" xml:space="preserve">
+    <value>Agentgeschiedenis toepassen en opschonen?</value>
+  </data>
+  <data name="ConfirmAgentRetentionNotice" xml:space="preserve">
+    <value>Opgeslagen gesprekken en hun activiteitenlogboeken buiten de nieuwe limiet worden direct verwijderd. De actieve uitvoering blijft behouden. Exports bevatten nooit prompts of toolinhoud.</value>
+  </data>
+  <data name="ConfirmAgentTabAccessibleName" xml:space="preserve">
+    <value>De agent toestaan dit geopende tabblad te gebruiken</value>
+  </data>
+  <data name="ConfirmAgentTabButton" xml:space="preserve">
+    <value>Dit tabblad toestaan</value>
+  </data>
+  <data name="ConfirmAgentTabDetail" xml:space="preserve">
+    <value>Dit geopende tabblad heeft {panels} in “{workspace}”. Het is geopend vanuit het opgeslagen scherm “{screen}” (versie {version}).</value>
+  </data>
+  <data name="ConfirmAgentTabHeading" xml:space="preserve">
+    <value>De agent het tabblad “{tab}” laten gebruiken?</value>
+  </data>
+  <data name="ConfirmAgentTabNotice" xml:space="preserve">
+    <value>Alleen dit geopende tabblad is toegestaan. Het opgeslagen scherm verleent op zichzelf geen toestemming, en latere bewerkingen eraan kunnen deze toestemming niet naar een ander tabblad verplaatsen.</value>
+  </data>
+  <data name="ConfirmApplyAndPruneButton" xml:space="preserve">
+    <value>Toepassen en opschonen</value>
+  </data>
+  <data name="ConfirmCancelAgentConversationDeleteAccessibleName" xml:space="preserve">
+    <value>Verwijderen van agentgesprek annuleren</value>
+  </data>
+  <data name="ConfirmCancelAgentRetentionAccessibleName" xml:space="preserve">
+    <value>Wijziging van bewaarperiode voor agentgeschiedenis annuleren</value>
+  </data>
+  <data name="ConfirmCancelAgentTabAccessibleName" xml:space="preserve">
+    <value>De agent dit tabblad nog niet laten gebruiken</value>
+  </data>
+  <data name="ConfirmCancelClearArtifactAccessibleName" xml:space="preserve">
+    <value>Wissen van door de app beheerde opslag annuleren</value>
+  </data>
+  <data name="ConfirmCancelCloseAccessibleName" xml:space="preserve">
+    <value>Sluiten annuleren</value>
+  </data>
+  <data name="ConfirmCancelDeleteAccessibleName" xml:space="preserve">
+    <value>Verwijderen annuleren</value>
+  </data>
+  <data name="ConfirmCancelGitDeleteBranchAccessibleName" xml:space="preserve">
+    <value>Verwijderen van branch annuleren</value>
+  </data>
+  <data name="ConfirmCancelGitDiscardAccessibleName" xml:space="preserve">
+    <value>Verwerpen van wijziging annuleren</value>
+  </data>
+  <data name="ConfirmCancelGitDropStashAccessibleName" xml:space="preserve">
+    <value>Verwijderen van stash annuleren</value>
+  </data>
+  <data name="ConfirmCancelGitMergeAccessibleName" xml:space="preserve">
+    <value>Samenvoegen van branch annuleren</value>
+  </data>
+  <data name="ConfirmCancelGitPushAccessibleName" xml:space="preserve">
+    <value>Pushen van branch annuleren</value>
+  </data>
+  <data name="ConfirmCancelGitRebaseAccessibleName" xml:space="preserve">
+    <value>Rebasen van branch annuleren</value>
+  </data>
+  <data name="ConfirmCancelGitRemoveRemoteAccessibleName" xml:space="preserve">
+    <value>Verwijderen van remote annuleren</value>
+  </data>
+  <data name="ConfirmCancelGitTrustAccessibleName" xml:space="preserve">
+    <value>Vertrouwen van repository annuleren</value>
+  </data>
+  <data name="ConfirmCancelHistoryClearAccessibleName" xml:space="preserve">
+    <value>Wissen van geschiedenis annuleren</value>
+  </data>
+  <data name="ConfirmCancelHistoryResetAccessibleName" xml:space="preserve">
+    <value>Opnieuw instellen van geschiedenis annuleren</value>
+  </data>
+  <data name="ConfirmCancelHistoryRetentionAccessibleName" xml:space="preserve">
+    <value>Wijziging van bewaarperiode voor geschiedenis annuleren</value>
+  </data>
+  <data name="ConfirmCancelQuitAccessibleName" xml:space="preserve">
+    <value>Afsluiten annuleren</value>
+  </data>
+  <data name="ConfirmCancelRecoveryClearAccessibleName" xml:space="preserve">
+    <value>Wissen van crashherstelgegevens annuleren</value>
+  </data>
+  <data name="ConfirmCancelRecreateEnvironmentAccessibleName" xml:space="preserve">
+    <value>Opnieuw aanmaken van werkruimteomgeving annuleren</value>
+  </data>
+  <data name="ConfirmCancelTerminateWorkspaceAccessibleName" xml:space="preserve">
+    <value>Beëindigen van werkruimte annuleren</value>
+  </data>
+  <data name="ConfirmCancelWorkspaceRestartAccessibleName" xml:space="preserve">
+    <value>Opnieuw opstarten van werkruimte annuleren</value>
+  </data>
+  <data name="ConfirmClearArtifactDetail" xml:space="preserve">
+    <value>Nu: {files}, {size}. Elk bestand in deze categorie op het moment dat het wissen start, wordt definitief verwijderd uit de eigen opslagmap van Asura.</value>
+  </data>
+  <data name="ConfirmClearArtifactNotice" xml:space="preserve">
+    <value>Opgeslagen werkruimten, schermen, verbindingen, geheimen, geschiedenis, herstelsnapshots, terminalinhoud, door het systeem beheerde gegevens en actieve sessies blijven onaangetast.</value>
+  </data>
+  <data name="ConfirmClearCacheAccessibleName" xml:space="preserve">
+    <value>Wissen van door Asura beheerde cache bevestigen</value>
+  </data>
+  <data name="ConfirmClearCacheHeading" xml:space="preserve">
+    <value>Door de app beheerde cache wissen?</value>
+  </data>
+  <data name="ConfirmClearFilesButton" xml:space="preserve">
+    <value>Bestanden wissen</value>
+  </data>
+  <data name="ConfirmClearFilesHeading" xml:space="preserve">
+    <value>Deze bestanden wissen?</value>
+  </data>
+  <data name="ConfirmClearLogsAccessibleName" xml:space="preserve">
+    <value>Wissen van inactieve Asura-applicatielogboeken bevestigen</value>
+  </data>
+  <data name="ConfirmClearLogsHeading" xml:space="preserve">
+    <value>Inactieve applicatielogboeken wissen?</value>
+  </data>
+  <data name="ConfirmClearSelectedAccessibleName" xml:space="preserve">
+    <value>Wissen van geselecteerde door de app beheerde bestanden bevestigen</value>
+  </data>
+  <data name="ConfirmClearSelectedDetail" xml:space="preserve">
+    <value>De geselecteerde bestanden worden definitief verwijderd.</value>
+  </data>
+  <data name="ConfirmClearSelectedHeading" xml:space="preserve">
+    <value>Geselecteerde door de app beheerde bestanden wissen?</value>
+  </data>
+  <data name="ConfirmCloseAnywayButton" xml:space="preserve">
+    <value>Toch sluiten</value>
+  </data>
+  <data name="ConfirmCloseDetail" xml:space="preserve">
+    <value>{sessions, plural, =0 {Sluiten beëindigt actieve sessies. Niet-opgeslagen werk kan verloren gaan.} one {Asura kon niet bevestigen dat deze sessie inactief is. Sluiten beëindigt de sessie.} other {Asura kon niet bevestigen dat # sessies inactief zijn. Sluiten beëindigt ze.}}</value>
+  </data>
+  <data name="ConfirmCloseErrorHeading" xml:space="preserve">
+    <value>Kon sluiten niet voltooien</value>
+  </data>
+  <data name="ConfirmClosePanelHeading" xml:space="preserve">
+    <value>Dit paneel sluiten?</value>
+  </data>
+  <data name="ConfirmCloseSessionHeading" xml:space="preserve">
+    <value>Deze sessie sluiten?</value>
+  </data>
+  <data name="ConfirmCloseSessionsHeading" xml:space="preserve">
+    <value>Actieve sessies sluiten?</value>
+  </data>
+  <data name="ConfirmCloseTabHeading" xml:space="preserve">
+    <value>Dit tabblad sluiten?</value>
+  </data>
+  <data name="ConfirmCloseWindowButton" xml:space="preserve">
+    <value>Venster sluiten</value>
+  </data>
+  <data name="ConfirmCloseWindowHeading" xml:space="preserve">
+    <value>Dit venster sluiten?</value>
+  </data>
+  <data name="ConfirmDefinitionDeleteDetail" xml:space="preserve">
+    <value>“{name}” wordt definitief verwijderd. Asura kan dit niet ongedaan maken.</value>
+  </data>
+  <data name="ConfirmDefinitionDeleteNotice" xml:space="preserve">
+    <value>Alles wat nog ergens anders wordt gebruikt, blijft behouden.</value>
+  </data>
+  <data name="ConfirmDeleteAccessibleName" xml:space="preserve">
+    <value>Verwijderen bevestigen</value>
+  </data>
+  <data name="ConfirmDeleteAiProviderHeading" xml:space="preserve">
+    <value>AI-provider verwijderen?</value>
+  </data>
+  <data name="ConfirmDeleteBrowserProfileHeading" xml:space="preserve">
+    <value>Browserprofiel verwijderen?</value>
+  </data>
+  <data name="ConfirmDeleteCredentialHeading" xml:space="preserve">
+    <value>Inloggegevens verwijderen?</value>
+  </data>
+  <data name="ConfirmDeleteFileHeading" xml:space="preserve">
+    <value>Bestand verwijderen?</value>
+  </data>
+  <data name="ConfirmDeleteFolderHeading" xml:space="preserve">
+    <value>Map verwijderen?</value>
+  </data>
+  <data name="ConfirmDeleteMcpServerHeading" xml:space="preserve">
+    <value>MCP-server verwijderen?</value>
+  </data>
+  <data name="ConfirmDeleteRouteHeading" xml:space="preserve">
+    <value>Route verwijderen?</value>
+  </data>
+  <data name="ConfirmDiscardAccessibleName" xml:space="preserve">
+    <value>Niet-opgeslagen wijzigingen verwerpen</value>
+  </data>
+  <data name="ConfirmDiscardLayoutDetail" xml:space="preserve">
+    <value>Niet-opgeslagen wijzigingen aan het raster, paneelgroottes, volgorde en minimumgroottes gaan verloren.</value>
+  </data>
+  <data name="ConfirmDiscardLayoutHeading" xml:space="preserve">
+    <value>Indelingswijzigingen verwerpen?</value>
+  </data>
+  <data name="ConfirmDismissErrorAccessibleName" xml:space="preserve">
+    <value>Foutmelding sluiten</value>
+  </data>
+  <data name="ConfirmDontAskAgain" xml:space="preserve">
+    <value>Niet meer vragen</value>
+  </data>
+  <data name="ConfirmDontSave" xml:space="preserve">
+    <value>Niet opslaan</value>
+  </data>
+  <data name="ConfirmFileDeleteButton" xml:space="preserve">
+    <value>Definitief verwijderen</value>
+  </data>
+  <data name="ConfirmFileDeleteDetail" xml:space="preserve">
+    <value>“{name}” wordt verwijderd uit {provider}.</value>
+  </data>
+  <data name="ConfirmFileDeleteNoticePermanent" xml:space="preserve">
+    <value>Deze locatie heeft geen Prullenbak of versiegeschiedenis, dus het verwijderen is definitief. Asura kan dit niet ongedaan maken.</value>
+  </data>
+  <data name="ConfirmFileDeleteNoticeVersioned" xml:space="preserve">
+    <value>Asura kan dit niet ongedaan maken. De locatie bewaart versiegeschiedenis, zodat een beheerder mogelijk een oudere versie kan herstellen.</value>
+  </data>
+  <data name="ConfirmForceCloseAccessibleName" xml:space="preserve">
+    <value>Geforceerd sluiten bevestigen</value>
+  </data>
+  <data name="ConfirmGitDeleteBranchAccessibleName" xml:space="preserve">
+    <value>Verwijderen van branch bevestigen</value>
+  </data>
+  <data name="ConfirmGitDeleteBranchButton" xml:space="preserve">
+    <value>Branch verwijderen</value>
+  </data>
+  <data name="ConfirmGitDeleteBranchDetail" xml:space="preserve">
+    <value>De branch wordt ook verwijderd als deze niet is samengevoegd, zodat commits die alleen via deze branch bereikbaar zijn achterblijven.</value>
+  </data>
+  <data name="ConfirmGitDeleteBranchHeading" xml:space="preserve">
+    <value>Branch “{name}” verwijderen?</value>
+  </data>
+  <data name="ConfirmGitDeleteBranchNotice" xml:space="preserve">
+    <value>Asura kan dit verwijderen niet ongedaan maken; een niet-samengevoegde tip blijft alleen in de reflog bestaan totdat Git deze opschoont.</value>
+  </data>
+  <data name="ConfirmGitDiscardAccessibleName" xml:space="preserve">
+    <value>Verwerpen van wijziging bevestigen</value>
+  </data>
+  <data name="ConfirmGitDiscardNotice" xml:space="preserve">
+    <value>Asura kan een verworpen wijziging in de werkmap niet ongedaan maken.</value>
+  </data>
+  <data name="ConfirmGitDropStashAccessibleName" xml:space="preserve">
+    <value>Verwijderen van stash bevestigen</value>
+  </data>
+  <data name="ConfirmGitDropStashButton" xml:space="preserve">
+    <value>Stash verwijderen</value>
+  </data>
+  <data name="ConfirmGitDropStashDetail" xml:space="preserve">
+    <value>“{subject}” wordt uit de stashlijst verwijderd zonder te worden toegepast.</value>
+  </data>
+  <data name="ConfirmGitDropStashHeading" xml:space="preserve">
+    <value>Deze stash verwijderen?</value>
+  </data>
+  <data name="ConfirmGitDropStashNotice" xml:space="preserve">
+    <value>Asura kan een verwijderde stash niet ongedaan maken; het record blijft alleen bestaan totdat Git het opschoont.</value>
+  </data>
+  <data name="ConfirmGitMergeAccessibleName" xml:space="preserve">
+    <value>Samenvoegen van branch bevestigen</value>
+  </data>
+  <data name="ConfirmGitMergeButton" xml:space="preserve">
+    <value>Samenvoegen</value>
+  </data>
+  <data name="ConfirmGitMergeDetail" xml:space="preserve">
+    <value>De merge maakt een commit in de huidige branch en herschrijft de werkmap.</value>
+  </data>
+  <data name="ConfirmGitMergeHeading" xml:space="preserve">
+    <value>“{source}” samenvoegen met “{target}”?</value>
+  </data>
+  <data name="ConfirmGitMergeNotice" xml:space="preserve">
+    <value>Conflicterende bestanden blijven in de werkset gemarkeerd als conflicten totdat ze zijn opgelost en gecommit.</value>
+  </data>
+  <data name="ConfirmGitPushAccessibleName" xml:space="preserve">
+    <value>Pushen van branch bevestigen</value>
+  </data>
+  <data name="ConfirmGitPushButton" xml:space="preserve">
+    <value>Pushen</value>
+  </data>
+  <data name="ConfirmGitPushDetail" xml:space="preserve">
+    <value>De lokale commits van de branch worden geüpload naar de remote en de bijbehorende remote-tracking-ref verplaatst mee.</value>
+  </data>
+  <data name="ConfirmGitPushHeading" xml:space="preserve">
+    <value>“{branch}” pushen naar “{remote}”?</value>
+  </data>
+  <data name="ConfirmGitRebaseAccessibleName" xml:space="preserve">
+    <value>Rebasen van branch bevestigen</value>
+  </data>
+  <data name="ConfirmGitRebaseButton" xml:space="preserve">
+    <value>Rebasen</value>
+  </data>
+  <data name="ConfirmGitRebaseDetail" xml:space="preserve">
+    <value>De commits die uniek zijn voor “{current}” worden opnieuw afgespeeld boven op “{onto}”, waarbij hun identiteit wordt herschreven.</value>
+  </data>
+  <data name="ConfirmGitRebaseHeading" xml:space="preserve">
+    <value>“{current}” rebasen op “{onto}”?</value>
+  </data>
+  <data name="ConfirmGitRebaseNotice" xml:space="preserve">
+    <value>Een rebase die op conflicten stuit, wordt automatisch afgebroken, zodat de branch blijft zoals hij was.</value>
+  </data>
+  <data name="ConfirmGitRemoveRemoteAccessibleName" xml:space="preserve">
+    <value>Verwijderen van remote bevestigen</value>
+  </data>
+  <data name="ConfirmGitRemoveRemoteButton" xml:space="preserve">
+    <value>Remote verwijderen</value>
+  </data>
+  <data name="ConfirmGitRemoveRemoteDetail" xml:space="preserve">
+    <value>De remote en de bijbehorende remote-tracking-branches worden uit deze repository verwijderd.</value>
+  </data>
+  <data name="ConfirmGitRemoveRemoteHeading" xml:space="preserve">
+    <value>Remote “{name}” verwijderen?</value>
+  </data>
+  <data name="ConfirmGitRemoveRemoteNotice" xml:space="preserve">
+    <value>Op de remoteserver zelf wordt niets gewijzigd; door de remote opnieuw toe te voegen wordt deze hersteld.</value>
+  </data>
+  <data name="ConfirmGitTrustAccessibleName" xml:space="preserve">
+    <value>Vertrouwen van repository bevestigen</value>
+  </data>
+  <data name="ConfirmGitTrustButton" xml:space="preserve">
+    <value>Repository vertrouwen</value>
+  </data>
+  <data name="ConfirmGitTrustDetail" xml:space="preserve">
+    <value>“{path}” is eigendom van een andere gebruiker dan waarmee deze verbinding inlogt, dus Git weigert deze te openen. Asura voert git config --global --add safe.directory {path} uit voor de ingelogde gebruiker op die machine.</value>
+  </data>
+  <data name="ConfirmGitTrustHeading" xml:space="preserve">
+    <value>Deze repository vertrouwen?</value>
+  </data>
+  <data name="ConfirmGitTrustNotice" xml:space="preserve">
+    <value>Git vertrouwt dan de lokale configuratie van de repository. Vertrouw alleen repository's die je zelf beheert.</value>
+  </data>
+  <data name="ConfirmHistoryClearAccessibleName" xml:space="preserve">
+    <value>Wissen van geschiedenis bevestigen</value>
+  </data>
+  <data name="ConfirmHistoryClearDetail" xml:space="preserve">
+    <value>De lijst met recent geopende werkruimten, schermen en verbindingen wordt gewist.</value>
+  </data>
+  <data name="ConfirmHistoryClearHeading" xml:space="preserve">
+    <value>Recente sessies wissen?</value>
+  </data>
+  <data name="ConfirmHistoryClearNotice" xml:space="preserve">
+    <value>Dit sluit geen actieve sessies en verwijdert geen opgeslagen verbindingen, schermen of werkruimten. Terminalinhoud en opdrachten zijn hier nooit opgeslagen.</value>
+  </data>
+  <data name="ConfirmHistoryResetAccessibleName" xml:space="preserve">
+    <value>Opnieuw instellen van onleesbare geschiedenis bevestigen</value>
+  </data>
+  <data name="ConfirmHistoryResetButton" xml:space="preserve">
+    <value>Geschiedenis opnieuw instellen</value>
+  </data>
+  <data name="ConfirmHistoryResetDetail" xml:space="preserve">
+    <value>Asura kon de opgeslagen sessiegeschiedenis niet lezen. Opnieuw instellen verwijdert alles, inclusief de beschadigde vermeldingen, zodat de geschiedenis opnieuw kan beginnen.</value>
+  </data>
+  <data name="ConfirmHistoryResetHeading" xml:space="preserve">
+    <value>Onleesbare geschiedenis opnieuw instellen?</value>
+  </data>
+  <data name="ConfirmHistoryResetNotice" xml:space="preserve">
+    <value>Dit sluit geen actieve sessies en verwijdert geen opgeslagen verbindingen, schermen of werkruimten. Het kan niet worden beperkt tot de getoonde vermeldingen, omdat de beschadigde vermeldingen niet kunnen worden getoond.</value>
+  </data>
+  <data name="ConfirmHistoryRetentionAccessibleName" xml:space="preserve">
+    <value>Wijziging van bewaarperiode voor geschiedenis bevestigen</value>
+  </data>
+  <data name="ConfirmHistoryRetentionHeading" xml:space="preserve">
+    <value>Strengere bewaarperiode voor geschiedenis toepassen?</value>
+  </data>
+  <data name="ConfirmHistoryRetentionNotice" xml:space="preserve">
+    <value>Geschiedenis buiten de nieuwe limiet wordt direct verwijderd en kan niet worden hersteld. Actieve sessies blijven open, en opgeslagen verbindingen, schermen en werkruimten veranderen niet.</value>
+  </data>
+  <data name="ConfirmKeepEditingAccessibleName" xml:space="preserve">
+    <value>Blijven bewerken</value>
+  </data>
+  <data name="ConfirmQuitAccessibleName" xml:space="preserve">
+    <value>Asura afsluiten en actieve sessies beëindigen</value>
+  </data>
+  <data name="ConfirmQuitButton" xml:space="preserve">
+    <value>Afsluiten</value>
+  </data>
+  <data name="ConfirmQuitHeading" xml:space="preserve">
+    <value>Asura afsluiten?</value>
+  </data>
+  <data name="ConfirmRecoveryClearAccessibleName" xml:space="preserve">
+    <value>Wissen van crashherstelgegevens bevestigen</value>
+  </data>
+  <data name="ConfirmRecoveryClearButton" xml:space="preserve">
+    <value>Herstelgegevens wissen</value>
+  </data>
+  <data name="ConfirmRecoveryClearDetail" xml:space="preserve">
+    <value>Herstelsnapshots van eerdere uitvoeringen worden definitief verwijderd.</value>
+  </data>
+  <data name="ConfirmRecoveryClearHeading" xml:space="preserve">
+    <value>Opgeslagen crashherstelgegevens wissen?</value>
+  </data>
+  <data name="ConfirmRecoveryClearNotice" xml:space="preserve">
+    <value>Opgeslagen verbindingen, schermen, werkruimten, geheimen, sessiegeschiedenis, actieve sessies en de eigen herstelsnapshot van deze uitvoering blijven onaangetast.</value>
+  </data>
+  <data name="ConfirmRecreateEnvironmentAccessibleName" xml:space="preserve">
+    <value>Opnieuw aanmaken van werkruimteomgeving bevestigen</value>
+  </data>
+  <data name="ConfirmRecreateEnvironmentButton" xml:space="preserve">
+    <value>Omgeving opnieuw aanmaken</value>
+  </data>
+  <data name="ConfirmRecreateEnvironmentDetail" xml:space="preserve">
+    <value>De werkruimte wordt gesloten en opnieuw gestart in een nieuwe omgeving.</value>
+  </data>
+  <data name="ConfirmRecreateEnvironmentHeading" xml:space="preserve">
+    <value>De omgeving van “{workspace}” opnieuw aanmaken?</value>
+  </data>
+  <data name="ConfirmRecreateEnvironmentNotice" xml:space="preserve">
+    <value>Geïnstalleerde pakketten en bestanden die alleen in de gastomgeving staan worden definitief verwijderd. Op de host gemounte bestanden worden niet verwijderd.</value>
+  </data>
+  <data name="ConfirmSaveChangesAccessibleName" xml:space="preserve">
+    <value>Wijzigingen opslaan</value>
+  </data>
+  <data name="ConfirmSaveLayoutHeading" xml:space="preserve">
+    <value>Wil je de wijzigingen aan de indeling “{name}” opslaan?</value>
+  </data>
+  <data name="ConfirmSaveNewLayoutHeading" xml:space="preserve">
+    <value>Wil je de wijzigingen aan de nieuwe indeling opslaan?</value>
+  </data>
+  <data name="ConfirmSaveNewWorkspaceHeading" xml:space="preserve">
+    <value>Wil je de wijzigingen aan de nieuwe werkruimte opslaan?</value>
+  </data>
+  <data name="ConfirmSaveWorkspaceHeading" xml:space="preserve">
+    <value>Wil je de wijzigingen aan de werkruimte “{name}” opslaan?</value>
+  </data>
+  <data name="ConfirmTerminateButton" xml:space="preserve">
+    <value>Beëindigen</value>
+  </data>
+  <data name="ConfirmTerminateThisWorkspaceHeading" xml:space="preserve">
+    <value>Deze werkruimte beëindigen?</value>
+  </data>
+  <data name="ConfirmTerminateWorkspaceAccessibleName" xml:space="preserve">
+    <value>Beëindigen van werkruimte bevestigen</value>
+  </data>
+  <data name="ConfirmTerminateWorkspaceDetail" xml:space="preserve">
+    <value>{tabs, plural, =0 {De werkruimte stopt.} one {Het tabblad sluit en elke sessie die erin draait wordt beëindigd.} other {De # tabbladen sluiten en elke sessie die erin draait wordt beëindigd.}} De werkruimte blijft in de zijbalk staan en kan opnieuw worden geopend.</value>
+  </data>
+  <data name="ConfirmTerminateWorkspaceHeading" xml:space="preserve">
+    <value>“{workspace}” beëindigen?</value>
+  </data>
+  <data name="ConfirmWorkspaceRestartAccessibleName" xml:space="preserve">
+    <value>Opnieuw opstarten van werkruimte bevestigen</value>
+  </data>
+  <data name="ConfirmWorkspaceRestartButton" xml:space="preserve">
+    <value>Werkruimte opnieuw opstarten</value>
+  </data>
+  <data name="ConfirmWorkspaceRestartDetail" xml:space="preserve">
+    <value>De werkruimte wordt opnieuw opgestart om de nieuwe isolatie-instellingen toe te passen.</value>
+  </data>
+  <data name="ConfirmWorkspaceRestartHeading" xml:space="preserve">
+    <value>“{workspace}” opnieuw opstarten?</value>
+  </data>
+  <data name="ConfirmWorkspaceRestartNotice" xml:space="preserve">
+    <value>Alle verbindingen en lokale terminals die in deze werkruimte draaien worden gestopt. De werkruimte opent opnieuw met de opgeslagen instellingen.</value>
+  </data>
+  <data name="ConfirmWorkspaceRestartNoticeRebuild" xml:space="preserve">
+    <value>Alle werkruimteverbindingen worden gestopt. Als je de runtime-image wijzigt, worden geïnstalleerde pakketten en bestanden die alleen in de gastomgeving staan verwijderd voordat de werkruimte opnieuw opent. Op de host gemounte bestanden worden niet verwijderd.</value>
+  </data>
+  <data name="ConfirmationDefaultDetail" xml:space="preserve">
+    <value>Deze actie vereist een tweede controle voordat deze wordt uitgevoerd.</value>
+  </data>
+  <data name="ConfirmationDefaultHeading" xml:space="preserve">
+    <value>Weet je het zeker?</value>
+  </data>
+  <data name="DatabaseDiscardManyMessage" xml:space="preserve">
+    <value>{count, plural, one {Niet-opgeslagen rijwijzigingen in # databasepaneel gaan verloren.} other {Niet-opgeslagen rijwijzigingen in # databasepanelen gaan verloren.}}</value>
+  </data>
+  <data name="DatabaseDiscardOneMessage" xml:space="preserve">
+    <value>De niet-opgeslagen rijwijzigingen in {name} gaan verloren.</value>
+  </data>
+  <data name="DatabaseDiscardTitle" xml:space="preserve">
+    <value>Databasewijzigingen verwerpen?</value>
+  </data>
+  <data name="DefinitionBundleAiProviderDetached" xml:space="preserve">
+    <value>De geïmporteerde AI-provider is uitgeschakeld en de koppeling met de API-sleutel of OAuth is losgekoppeld. Controleer het endpoint, model, de mogelijkheden en de authenticatie in Instellingen voordat je deze inschakelt.</value>
+  </data>
+  <data name="DefinitionBundleAppNetworkingDisabled" xml:space="preserve">
+    <value>Geïmporteerde applicatienetwerkinstellingen zijn uitgeschakeld. Controleer de geselecteerde verbinding en inloggegevens in Instellingen voordat je deze inschakelt.</value>
+  </data>
+  <data name="DefinitionBundleApprovalRequired" xml:space="preserve">
+    <value>Controleer en keur de uitvoerbare inhoud en verbindingsautoriteit van deze import expliciet goed voordat je deze toepast.</value>
+  </data>
+  <data name="DefinitionBundleBrowserProfileDetached" xml:space="preserve">
+    <value>Het geïmporteerde browserprofiel is uitgeschakeld en de machine-lokale koppeling met inloggegevens is losgekoppeld. Webinhoud wordt nooit opgenomen in een configuratie-export.</value>
+  </data>
+  <data name="DefinitionBundleCheckFailed" xml:space="preserve">
+    <value>Asura kon deze import niet controleren. Probeer het opnieuw.</value>
+  </data>
+  <data name="DefinitionBundleDatabaseSessionsLocal" xml:space="preserve">
+    <value>Deze werkruimte bevat apparaatspecifieke databasesessies. De vertrouwelijke doelen en inloggegevens worden niet geïmporteerd; kies die databaseverbindingen opnieuw na het openen.</value>
+  </data>
+  <data name="DefinitionBundleDuplicateItem" xml:space="preserve">
+    <value>Het bestand bevat hetzelfde item meer dan eens.</value>
+  </data>
+  <data name="DefinitionBundleEmptyItem" xml:space="preserve">
+    <value>Het bestand bevat een leeg item.</value>
+  </data>
+  <data name="DefinitionBundleFileChanged" xml:space="preserve">
+    <value>Het bestand is gewijzigd terwijl Asura het aan het lezen was. Probeer het opnieuw.</value>
+  </data>
+  <data name="DefinitionBundleImportFailed" xml:space="preserve">
+    <value>Asura kon de import niet voltooien, dus er is niets gewijzigd. Probeer het opnieuw.</value>
+  </data>
+  <data name="DefinitionBundleItemCount" xml:space="preserve">
+    <value>Het bestand bevat geen items, of meer items dan Asura in één keer kan importeren.</value>
+  </data>
+  <data name="DefinitionBundleItemsExist" xml:space="preserve">
+    <value>Sommige items bestaan al, dus er is niets geïmporteerd.</value>
+  </data>
+  <data name="DefinitionBundleKubernetesDetached" xml:space="preserve">
+    <value>Het geïmporteerde Kubernetes-profiel is uitgeschakeld; beheerde inloggegevens en vertrouwen voor uitvoerbare bestanden zijn losgekoppeld. Controleer het gekoppelde bestand, de expliciete context en de credentialhelper voordat je verbinding maakt.</value>
+  </data>
+  <data name="DefinitionBundleLegacyDatabaseTarget" xml:space="preserve">
+    <value>Een verouderd databasedoel kan niet worden gecontroleerd op veilige export. Open dat paneel en maak opnieuw verbinding voordat je exporteert; er is geen export gemaakt.</value>
+  </data>
+  <data name="DefinitionBundleLinkedScreenCaptured" xml:space="preserve">
+    <value>Een gekoppeld lokaal scherm is vastgelegd als een afzonderlijke snapshot. De databasesessies moeten opnieuw verbinding maken en het scherm volgt geen updates van het oorspronkelijke opgeslagen scherm meer.</value>
+  </data>
+  <data name="DefinitionBundleMcpServerDisabled" xml:space="preserve">
+    <value>De geïmporteerde MCP-server is uitgeschakeld. Controleer het programma, de argumenten, geheimen en toegestane tools in Instellingen voordat je deze inschakelt.</value>
+  </data>
+  <data name="DefinitionBundleModeRefused" xml:space="preserve">
+    <value>Asura kan het bestand niet op die manier importeren.</value>
+  </data>
+  <data name="DefinitionBundleRouteDetached" xml:space="preserve">
+    <value>De machine-lokale koppelingen voor inloggegevens van de geïmporteerde route zijn losgekoppeld. Voeg de inloggegevens toe in Instellingen voordat je de route gebruikt.</value>
+  </data>
+  <data name="DefinitionBundleSetupChanged" xml:space="preserve">
+    <value>Je configuratie is gewijzigd nadat je de import hebt gecontroleerd. Importeer het bestand opnieuw om de wijzigingen te bekijken.</value>
+  </data>
+  <data name="DefinitionBundleTooManyScreens" xml:space="preserve">
+    <value>De import zou meer schermen aanmaken dan Asura kan bevatten. Importeer minder werkruimten tegelijk.</value>
+  </data>
+  <data name="DefinitionBundleUnknownFormat" xml:space="preserve">
+    <value>Het bestand gebruikt een indeling die deze versie van Asura niet kan lezen.</value>
+  </data>
+  <data name="DefinitionBundleUnreadable" xml:space="preserve">
+    <value>Asura kon het bestand niet lezen. Mogelijk is het beschadigd.</value>
+  </data>
+  <data name="DefinitionBundleWorkspaceNetworkingDisabled" xml:space="preserve">
+    <value>Geïmporteerde werkruimtenetwerkinstellingen zijn uitgeschakeld. Controleer de geselecteerde verbinding en inloggegevens in Instellingen voordat je deze inschakelt.</value>
+  </data>
+  <data name="DefinitionBundlesUnavailable" xml:space="preserve">
+    <value>Exporteren en importeren zijn niet beschikbaar in deze versie van Asura.</value>
+  </data>
+  <data name="DefinitionDeleteDismissName" xml:space="preserve">
+    <value>Verwijdermelding sluiten</value>
+  </data>
+  <data name="DefinitionDeleteUndoHelp" xml:space="preserve">
+    <value>Herstel precies wat zojuist is verwijderd.</value>
+  </data>
+  <data name="DefinitionDeleteUndoName" xml:space="preserve">
+    <value>Verwijderen ongedaan maken</value>
+  </data>
+  <data name="DefinitionDeleteUndoNoticeHelp" xml:space="preserve">
+    <value>Ongedaan maken herstelt precies wat is verwijderd.</value>
+  </data>
+  <data name="DefinitionExportBadLocation" xml:space="preserve">
+    <value>Asura kan niet opslaan op die locatie. Kies een andere bestandsnaam of map.</value>
+  </data>
+  <data name="DefinitionExportCanceled" xml:space="preserve">
+    <value>De export is geannuleerd.</value>
+  </data>
+  <data name="DefinitionExportDone" xml:space="preserve">
+    <value>{count, plural, =0 {Geen items} one {# item} other {# items}} geëxporteerd naar “{file}”.</value>
+  </data>
+  <data name="DefinitionExportPrepareFailed" xml:space="preserve">
+    <value>Asura kon de export niet voorbereiden. Probeer het opnieuw.</value>
+  </data>
+  <data name="DefinitionExportReconnectWarning" xml:space="preserve">
+    <value>{count, plural, one {Voor # ouder databasepaneel in deze export moet de verbinding opnieuw worden gekozen} other {Voor # oudere databasepanelen in deze export moeten de verbindingen opnieuw worden gekozen}} omdat de opgeslagen verbindingen inloggegevens bevatten. De opgeslagen verbindingen op deze computer blijven ongewijzigd.</value>
+  </data>
+  <data name="DefinitionExportUnwritableValue" xml:space="preserve">
+    <value>Je configuratie bevat een waarde die Asura niet naar een exportbestand kan schrijven.</value>
+  </data>
+  <data name="DefinitionExportWriteFailed" xml:space="preserve">
+    <value>Asura kon het exportbestand niet schrijven. Controleer of je naar die map kunt schrijven en probeer het daarna opnieuw.</value>
+  </data>
+  <data name="DefinitionGraphAgentProviderMissing" xml:space="preserve">
+    <value>De agentinstellingen voor {item} gebruiken een AI-provider die niet meer bestaat. Kies een andere AI-provider en sla opnieuw op.</value>
+  </data>
+  <data name="DefinitionGraphAgentProviderOff" xml:space="preserve">
+    <value>De agentinstellingen voor {item} gebruiken de AI-provider “{provider}”, die is uitgeschakeld. Schakel deze in of kies een andere AI-provider.</value>
+  </data>
+  <data name="DefinitionGraphAiProviderDamaged" xml:space="preserve">
+    <value>Een opgeslagen AI-provider is beschadigd en kan niet worden gelezen. Verwijder deze in Instellingen › AI-providers en voeg hem daarna opnieuw toe.</value>
+  </data>
+  <data name="DefinitionGraphAiProviderOrder" xml:space="preserve">
+    <value>De AI-providers “{first}” en “{second}” staan op dezelfde plaats in de lijst. Verplaats er een en sla opnieuw op.</value>
+  </data>
+  <data name="DefinitionGraphFileProviderNeedsSsh" xml:space="preserve">
+    <value>{item} heeft een SSH-verbinding nodig, maar gebruikt {connection}. Kies een SSH-verbinding en sla opnieuw op.</value>
+  </data>
+  <data name="DefinitionGraphHopNested" xml:space="preserve">
+    <value>{item}, die zelf via een andere host loopt</value>
+  </data>
+  <data name="DefinitionGraphHopNotSsh" xml:space="preserve">
+    <value>{item}, die geen SSH-verbinding is</value>
+  </data>
+  <data name="DefinitionGraphHostHop" xml:space="preserve">
+    <value>{item} loopt via {hop}. Kies een SSH-verbinding die rechtstreeks als host verbinding maakt.</value>
+  </data>
+  <data name="DefinitionGraphKeymapBaseKind" xml:space="preserve">
+    <value>{item} kan alleen gebaseerd zijn op een toetstoewijzing van hetzelfde type, en “{keymap}” is dat niet. Kies een andere basistoetstoewijzing.</value>
+  </data>
+  <data name="DefinitionGraphKeymapBaseMissing" xml:space="preserve">
+    <value>{item} is gebaseerd op een toetstoewijzing die niet meer bestaat. Kies een andere basistoetstoewijzing.</value>
+  </data>
+  <data name="DefinitionGraphKeymapCycle" xml:space="preserve">
+    <value>{item} kan niet op zichzelf gebaseerd zijn, niet rechtstreeks en niet via een andere toetstoewijzing. Kies een andere basistoetstoewijzing.</value>
+  </data>
+  <data name="DefinitionGraphMissingConnection" xml:space="preserve">
+    <value>een verbinding die niet meer bestaat</value>
+  </data>
+  <data name="DefinitionGraphMissingReference" xml:space="preserve">
+    <value>{item} gebruikt {target}; dit onderdeel bestaat niet meer. Kies een alternatief ({noun}) en sla opnieuw op.</value>
+  </data>
+  <data name="DefinitionGraphOwnerMissing" xml:space="preserve">
+    <value>Asura kon {item} waarin dit item wordt gebruikt niet vinden. Probeer het opnieuw. Start Asura opnieuw op als dit blijft gebeuren.</value>
+  </data>
+  <data name="DefinitionGraphScreenLayoutMissing" xml:space="preserve">
+    <value>{item} gebruikt een indeling die niet meer bestaat. Kies een andere indeling.</value>
+  </data>
+  <data name="DefinitionGraphTabLayoutMissing" xml:space="preserve">
+    <value>Het tabblad “{tab}” in {workspace} gebruikt een indeling die niet meer bestaat. Kies een andere indeling.</value>
+  </data>
+  <data name="DefinitionGraphTerminalNeedsKeymap" xml:space="preserve">
+    <value>{item} heeft een terminaltoetstoewijzing nodig. Kies er een en sla opnieuw op.</value>
+  </data>
+  <data name="DefinitionGraphTunnelHop" xml:space="preserve">
+    <value>{item} tunnelt via {hop}. Kies een SSH-verbinding die rechtstreeks als tunnel verbinding maakt.</value>
+  </data>
+  <data name="DefinitionGraphUsesItself" xml:space="preserve">
+    <value>{item} kan zichzelf niet gebruiken.</value>
+  </data>
+  <data name="DefinitionGraphWouldBreak" xml:space="preserve">
+    <value>Door deze wijziging werkt {item} niet meer, omdat dit item daarin wordt gebruikt. {reason}</value>
+  </data>
+  <data name="DefinitionImportBadLayout" xml:space="preserve">
+    <value>Het geselecteerde bestand bevat een indeling die te groot of beschadigd is.</value>
+  </data>
+  <data name="DefinitionImportBadLocation" xml:space="preserve">
+    <value>Asura kan die locatie niet openen. Kies een ander bestand.</value>
+  </data>
+  <data name="DefinitionImportBlockedHint" xml:space="preserve">
+    <value>Los de blokkerende problemen op of kies een ander bestand. Dit bestand kan niet worden geïmporteerd.</value>
+  </data>
+  <data name="DefinitionImportCanceled" xml:space="preserve">
+    <value>De import is geannuleerd.</value>
+  </data>
+  <data name="DefinitionImportCanceledUnchanged" xml:space="preserve">
+    <value>De import is geannuleerd. Er is niets gewijzigd.</value>
+  </data>
+  <data name="DefinitionImportChooseFile" xml:space="preserve">
+    <value>Kies bestand…</value>
+  </data>
+  <data name="DefinitionImportCloseWorkspaces" xml:space="preserve">
+    <value>Sluit de werkruimten die door deze import worden gewijzigd en importeer daarna opnieuw.</value>
+  </data>
+  <data name="DefinitionImportCommandsHeading" xml:space="preserve">
+    <value>Opdrachten en verbindingen</value>
+  </data>
+  <data name="DefinitionImportDefaultFileName" xml:space="preserve">
+    <value>Asura-configuratie</value>
+  </data>
+  <data name="DefinitionImportModeSubtitle" xml:space="preserve">
+    <value>Kies wat er gebeurt met items die je al hebt. Asura controleert het bestand voordat er iets verandert.</value>
+  </data>
+  <data name="DefinitionImportModeTitle" xml:space="preserve">
+    <value>Configuratie importeren</value>
+  </data>
+  <data name="DefinitionImportNeedsReview" xml:space="preserve">
+    <value>Controleer en keur de opdrachten en verbindingen in deze import goed voordat je deze importeert.</value>
+  </data>
+  <data name="DefinitionImportNoIssues" xml:space="preserve">
+    <value>Er zijn geen conflicten of compatibiliteitsproblemen gevonden.</value>
+  </data>
+  <data name="DefinitionImportNotAnExport" xml:space="preserve">
+    <value>Het geselecteerde bestand is geen Asura-configuratie-export.</value>
+  </data>
+  <data name="DefinitionImportReadFailed" xml:space="preserve">
+    <value>Asura kon het geselecteerde bestand niet lezen. Controleer of het nog bestaat en probeer het opnieuw.</value>
+  </data>
+  <data name="DefinitionImportRefreshFailed" xml:space="preserve">
+    <value>Je configuratie is geïmporteerd, maar Asura kon de lijsten niet vernieuwen.</value>
+  </data>
+  <data name="DefinitionImportReplaceHint" xml:space="preserve">
+    <value>Overeenkomende items worden in één keer vervangen. Imports bevatten nooit geheime waarden: AI-inloggegevens blijven niet toegewezen, en AI-providers en MCP-servers blijven uitgeschakeld totdat je ze hebt gecontroleerd.</value>
+  </data>
+  <data name="DefinitionImportReplaceMatching" xml:space="preserve">
+    <value>Overeenkomende items vervangen</value>
+  </data>
+  <data name="DefinitionImportReplaceMatchingDescription" xml:space="preserve">
+    <value>Items die je al hebt worden vervangen door de geïmporteerde items nadat je de import hebt gecontroleerd.</value>
+  </data>
+  <data name="DefinitionImportResult" xml:space="preserve">
+    <value>{inserted, plural, =0 {{replaced, plural, =0 {Er is niets geïmporteerd} one {# item vervangen} other {# items vervangen}}} one {# nieuw item geïmporteerd{replaced, plural, =0 {} one { en # item vervangen} other { en # items vervangen}}} other {# nieuwe items geïmporteerd{replaced, plural, =0 {} one { en # item vervangen} other { en # items vervangen}}}}{outcome, select, reloaded {.} unavailable {, maar Asura kon de instellingen niet opnieuw laden. Geïmporteerde werkruimten blijven onbeschikbaar totdat Asura ze opnieuw laadt of opnieuw wordt opgestart.} failed {, maar Asura kon de instellingen niet opnieuw laden.} other {}}</value>
+  </data>
+  <data name="DefinitionImportReviewSubtitle" xml:space="preserve">
+    <value>Asura heeft het bestand gecontroleerd. Er is nog niets geïmporteerd.</value>
+  </data>
+  <data name="DefinitionImportReviewTitle" xml:space="preserve">
+    <value>Import controleren</value>
+  </data>
+  <data name="DefinitionImportStopHint" xml:space="preserve">
+    <value>Alles wordt in één keer geïmporteerd en items die je al hebt blijven zoals ze zijn. AI-inloggegevens blijven niet toegewezen, en AI-providers en MCP-servers blijven uitgeschakeld totdat je ze hebt gecontroleerd.</value>
+  </data>
+  <data name="DefinitionImportStopOnConflicts" xml:space="preserve">
+    <value>Stoppen bij conflicten</value>
+  </data>
+  <data name="DefinitionImportStopOnConflictsDescription" xml:space="preserve">
+    <value>Veiligst. Items die je al hebt worden nooit vervangen.</value>
+  </data>
+  <data name="DefinitionImportTrustConfirmation" xml:space="preserve">
+    <value>Ik heb deze opdrachten, images, host-mounts en verbindingsbestemmingen gecontroleerd en vertrouw ze. Het openen van een geïmporteerde werkruimte of paneel kan deze code uitvoeren of met deze instellingen verbinding maken.</value>
+  </data>
+  <data name="DefinitionImportUnknownFormat" xml:space="preserve">
+    <value>Het geselecteerde bestand gebruikt een indeling die deze versie van Asura niet kan lezen.</value>
+  </data>
+  <data name="DefinitionImportWorkspacesAfterRestart" xml:space="preserve">
+    <value>{reason} De geïmporteerde werkruimten openen nadat Asura opnieuw is opgestart.</value>
+  </data>
+  <data name="DefinitionIssueAiProviderDisabled" xml:space="preserve">
+    <value>AI-provider uitgeschakeld voor controle</value>
+  </data>
+  <data name="DefinitionIssueBlocking" xml:space="preserve">
+    <value>Blokkerend</value>
+  </data>
+  <data name="DefinitionIssueDamagedFile" xml:space="preserve">
+    <value>Beschadigd bestand</value>
+  </data>
+  <data name="DefinitionIssueDuplicateIdentity" xml:space="preserve">
+    <value>Dubbel item</value>
+  </data>
+  <data name="DefinitionIssueExistingIdentity" xml:space="preserve">
+    <value>Bestaat al</value>
+  </data>
+  <data name="DefinitionIssueInvalidPayload" xml:space="preserve">
+    <value>Beschadigd item</value>
+  </data>
+  <data name="DefinitionIssueMcpDisabled" xml:space="preserve">
+    <value>MCP-server uitgeschakeld voor controle</value>
+  </data>
+  <data name="DefinitionIssueMissingDependency" xml:space="preserve">
+    <value>Ontbrekende afhankelijkheid</value>
+  </data>
+  <data name="DefinitionIssueNotice" xml:space="preserve">
+    <value>Melding</value>
+  </data>
+  <data name="DefinitionIssueUnsafePayload" xml:space="preserve">
+    <value>Onveilige inhoud geweigerd</value>
+  </data>
+  <data name="DefinitionIssueUnsupportedKind" xml:space="preserve">
+    <value>Niet-ondersteund itemtype</value>
+  </data>
+  <data name="DefinitionIssueUnsupportedSchema" xml:space="preserve">
+    <value>Niet-ondersteunde bestandsversie</value>
+  </data>
+  <data name="DefinitionItemAgentPermissionsUnknown" xml:space="preserve">
+    <value>De agentinstellingen gebruiken machtigingen die deze versie van Asura niet herkent.</value>
+  </data>
+  <data name="DefinitionItemBrowserDefaultUnusable" xml:space="preserve">
+    <value>Het standaard browserprofiel heeft instellingen die deze versie van Asura niet kan gebruiken.</value>
+  </data>
+  <data name="DefinitionItemDamaged" xml:space="preserve">
+    <value>Een item is beschadigd en kan niet worden gelezen.</value>
+  </data>
+  <data name="DefinitionItemEnterName" xml:space="preserve">
+    <value>Voer een naam in.</value>
+  </data>
+  <data name="DefinitionItemHasSecret" xml:space="preserve">
+    <value>Een item bevat geheime gegevens, die Asura nooit importeert of exporteert.</value>
+  </data>
+  <data name="DefinitionItemKeymapUnusable" xml:space="preserve">
+    <value>De toetstoewijzing heeft een sneltoets of basistoetstoewijzing die deze versie van Asura niet kan gebruiken.</value>
+  </data>
+  <data name="DefinitionItemNamed" xml:space="preserve">
+    <value>{kind, select, connection {de verbinding “{name}”} layout {de indeling “{name}”} screen {het scherm “{name}”} workspace {de werkruimte “{name}”} theme {het thema “{name}”} terminalProfile {het terminalprofiel “{name}”} keymap {de toetstoewijzing “{name}”} fileProvider {de bestandsprovider “{name}”} aiProvider {de AI-provider “{name}”} mcpServer {de MCP-server “{name}”} browserProfile {het browserprofiel “{name}”} kubernetesConnection {de Kubernetes-verbinding “{name}”} databaseConnection {de databaseverbinding “{name}”} quickTerminal {de Quick Terminal-instelling “{name}”} route {de route “{name}”} networkSettings {de netwerkinstelling “{name}”} other {het item “{name}”}}</value>
+  </data>
+  <data name="DefinitionItemNamedAtStart" xml:space="preserve">
+    <value>{kind, select, connection {De verbinding “{name}”} layout {De indeling “{name}”} screen {Het scherm “{name}”} workspace {De werkruimte “{name}”} theme {Het thema “{name}”} terminalProfile {Het terminalprofiel “{name}”} keymap {De toetstoewijzing “{name}”} fileProvider {De bestandsprovider “{name}”} aiProvider {De AI-provider “{name}”} mcpServer {De MCP-server “{name}”} browserProfile {Het browserprofiel “{name}”} kubernetesConnection {De Kubernetes-verbinding “{name}”} databaseConnection {De databaseverbinding “{name}”} quickTerminal {De Quick Terminal-instelling “{name}”} route {De route “{name}”} networkSettings {De netwerkinstelling “{name}”} other {Het item “{name}”}}</value>
+  </data>
+  <data name="DefinitionItemNeedsUpdate" xml:space="preserve">
+    <value>Deze versie van Asura kan een van de items niet lezen. Werk Asura bij en probeer het opnieuw.</value>
+  </data>
+  <data name="DefinitionItemNoun" xml:space="preserve">
+    <value>{kind, select, connection {verbinding} layout {indeling} screen {scherm} workspace {werkruimte} theme {thema} terminalProfile {terminalprofiel} keymap {toetstoewijzing} fileProvider {bestandsprovider} aiProvider {AI-provider} mcpServer {MCP-server} browserProfile {browserprofiel} kubernetesConnection {Kubernetes-verbinding} databaseConnection {databaseverbinding} quickTerminal {Quick Terminal-instelling} route {route} networkSettings {netwerkinstelling} other {item}}</value>
+  </data>
+  <data name="DefinitionItemScreenIncomplete" xml:space="preserve">
+    <value>Het scherm gebruikt een indeling, paneel of verbinding die niet beschikbaar is.</value>
+  </data>
+  <data name="DefinitionItemSettingsConflict" xml:space="preserve">
+    <value>Sommige instellingen passen niet bij elkaar. Controleer ze en sla opnieuw op.</value>
+  </data>
+  <data name="DefinitionItemTerminalNeedsKeymap" xml:space="preserve">
+    <value>Het terminalprofiel heeft een toetstoewijzing nodig. Kies er een en sla opnieuw op.</value>
+  </data>
+  <data name="DefinitionItemThis" xml:space="preserve">
+    <value>{kind, select, connection {Deze verbinding} layout {Deze indeling} screen {Dit scherm} workspace {Deze werkruimte} theme {Dit thema} terminalProfile {Dit terminalprofiel} keymap {Deze toetstoewijzing} fileProvider {Deze bestandsprovider} aiProvider {Deze AI-provider} mcpServer {Deze MCP-server} browserProfile {Dit browserprofiel} kubernetesConnection {Deze Kubernetes-verbinding} databaseConnection {Deze databaseverbinding} quickTerminal {Deze Quick Terminal-instelling} route {Deze route} networkSettings {Deze netwerkinstelling} other {Dit item}}</value>
+  </data>
+  <data name="DefinitionItemTooLarge" xml:space="preserve">
+    <value>Een item is te groot om te importeren of exporteren.</value>
+  </data>
+  <data name="DefinitionItemUnknownSetting" xml:space="preserve">
+    <value>Het gebruikt een instelling die deze versie van Asura niet herkent.</value>
+  </data>
+  <data name="DefinitionItemWithArticle" xml:space="preserve">
+    <value>{kind, select, connection {een verbinding} layout {een indeling} screen {een scherm} workspace {een werkruimte} theme {een thema} terminalProfile {een terminalprofiel} keymap {een toetstoewijzing} fileProvider {een bestandsprovider} aiProvider {een AI-provider} mcpServer {een MCP-server} browserProfile {een browserprofiel} kubernetesConnection {een Kubernetes-verbinding} databaseConnection {een databaseverbinding} quickTerminal {een Quick Terminal-instelling} route {een route} networkSettings {een netwerkinstelling} other {een item}}</value>
+  </data>
+  <data name="DefinitionItemWithArticleAtStart" xml:space="preserve">
+    <value>{kind, select, connection {Een verbinding} layout {Een indeling} screen {Een scherm} workspace {Een werkruimte} theme {Een thema} terminalProfile {Een terminalprofiel} keymap {Een toetstoewijzing} fileProvider {Een bestandsprovider} aiProvider {Een AI-provider} mcpServer {Een MCP-server} browserProfile {Een browserprofiel} kubernetesConnection {Een Kubernetes-verbinding} databaseConnection {Een databaseverbinding} quickTerminal {Een Quick Terminal-instelling} route {Een route} networkSettings {Een netwerkinstelling} other {Een item}}</value>
+  </data>
+  <data name="DefinitionItemYoloNotSaved" xml:space="preserve">
+    <value>De YOLO-modus geldt alleen voor één uitvoering en kan niet worden opgeslagen in een agentbeleid.</value>
+  </data>
+  <data name="DefinitionReviewAuthenticationAgent" xml:space="preserve">
+    <value>host-SSH-agent (kan authenticeren met geladen sleutels)</value>
+  </data>
+  <data name="DefinitionReviewAuthenticationKey" xml:space="preserve">
+    <value>opgeslagen privésleutelreferentie {reference}</value>
+  </data>
+  <data name="DefinitionReviewAuthenticationNone" xml:space="preserve">
+    <value>geen opgeslagen inloggegevens</value>
+  </data>
+  <data name="DefinitionReviewAuthenticationPassword" xml:space="preserve">
+    <value>opgeslagen wachtwoordreferentie {reference}</value>
+  </data>
+  <data name="DefinitionReviewAuthenticationUnknown" xml:space="preserve">
+    <value>onbekende authenticatie</value>
+  </data>
+  <data name="DefinitionReviewBootsImage" xml:space="preserve">
+    <value>Als je deze werkruimte opent, wordt code uit die image opgestart.</value>
+  </data>
+  <data name="DefinitionReviewBrowserStartupDetails" xml:space="preserve">
+    <value>Paneel: {panelId}; verbinding: {connection}
+Bestemming: {address}
+Als je deze werkruimte of dit scherm opent, wordt dit adres automatisch geladen, ook in achtergrondtabbladen voordat ze worden geselecteerd.</value>
+  </data>
+  <data name="DefinitionReviewBrowserStartupHeading" xml:space="preserve">
+    <value>Browseropstart — {owner} / {panel}</value>
+  </data>
+  <data name="DefinitionReviewConnectionHeading" xml:space="preserve">
+    <value>Verbindingsautoriteit en opstart — {name}</value>
+  </data>
+  <data name="DefinitionReviewConnectionLine" xml:space="preserve">
+    <value>Verbinding: {id}</value>
+  </data>
+  <data name="DefinitionReviewCredentialLine" xml:space="preserve">
+    <value>Opgeslagen inloggegevenreferentie: {reference}</value>
+  </data>
+  <data name="DefinitionReviewDatabaseAutoConnectDetails" xml:space="preserve">
+    <value>Doel/opties: {target}
+Als je dit paneel opent, wordt er automatisch verbinding gemaakt; geïntegreerde authenticatie kan de accountautoriteit van deze computer gebruiken.</value>
+  </data>
+  <data name="DefinitionReviewDatabaseAutoConnectHeading" xml:space="preserve">
+    <value>Automatisch verbinden met database — {owner} / {panel}</value>
+  </data>
+  <data name="DefinitionReviewDatabaseConnects" xml:space="preserve">
+    <value>Het openen van een databasepaneel kan automatisch verbinding maken. Geïntegreerde authenticatie gebruikt de accountautoriteit van deze computer wanneer dit is geconfigureerd.</value>
+  </data>
+  <data name="DefinitionReviewDatabaseHeading" xml:space="preserve">
+    <value>Databaseverbinding — {name}</value>
+  </data>
+  <data name="DefinitionReviewDatabaseReconnectDetails" xml:space="preserve">
+    <value>Het apparaatspecifieke vertrouwelijke doel wordt niet geïmporteerd. Kies deze databaseverbinding opnieuw nadat je de werkruimte hebt geopend. Dit geïmporteerde paneel heeft geen toegang tot opgeslagen database- of SSH-inloggegevens.</value>
+  </data>
+  <data name="DefinitionReviewDatabaseReconnectHeading" xml:space="preserve">
+    <value>Opnieuw verbinden met database vereist — {owner} / {panel}</value>
+  </data>
+  <data name="DefinitionReviewDriverLine" xml:space="preserve">
+    <value>Driver: {driver}</value>
+  </data>
+  <data name="DefinitionReviewEndpointLine" xml:space="preserve">
+    <value>Endpoint: {endpoint}; authenticatie: {authentication}</value>
+  </data>
+  <data name="DefinitionReviewEndpointLocal" xml:space="preserve">
+    <value>Lokale shell {shell}</value>
+  </data>
+  <data name="DefinitionReviewEnvironmentLine" xml:space="preserve">
+    <value>Omgeving: {name}={value}</value>
+  </data>
+  <data name="DefinitionReviewGuestImageLine" xml:space="preserve">
+    <value>Gast-image: {image}</value>
+  </data>
+  <data name="DefinitionReviewInlineSshEndpointLine" xml:space="preserve">
+    <value>Inline SSH-endpoint: {endpoint}; authenticatie: {authentication}</value>
+  </data>
+  <data name="DefinitionReviewIsolatedHeading" xml:space="preserve">
+    <value>Geïsoleerde werkruimte — {name}</value>
+  </data>
+  <data name="DefinitionReviewKubernetesDetails" xml:space="preserve">
+    <value>Context: {context}
+Configuratie: {configuration}
+Geïmporteerde profielen blijven uitgeschakeld. Controleer uitvoerbare bestanden voor inloggegevens en lokale bestandstoegang voordat je verbinding maakt.</value>
+  </data>
+  <data name="DefinitionReviewKubernetesHeading" xml:space="preserve">
+    <value>Kubernetes-verbinding — {name}</value>
+  </data>
+  <data name="DefinitionReviewKubernetesManagedConfiguration" xml:space="preserve">
+    <value>beheerde configuratie moet worden opgegeven</value>
+  </data>
+  <data name="DefinitionReviewLocalConnection" xml:space="preserve">
+    <value>lokaal</value>
+  </data>
+  <data name="DefinitionReviewMountReadOnly" xml:space="preserve">
+    <value>Alleen-lezen host-mount: {hostPath} → {guestPath}</value>
+  </data>
+  <data name="DefinitionReviewMountWritable" xml:space="preserve">
+    <value>SCHRIJFBARE host-mount: {hostPath} → {guestPath}</value>
+  </data>
+  <data name="DefinitionReviewPanelStartupDetails" xml:space="preserve">
+    <value>Paneel: {panelId}; verbinding: {connection}
+Voert automatisch uit:
+{commands}</value>
+  </data>
+  <data name="DefinitionReviewPanelStartupHeading" xml:space="preserve">
+    <value>Paneelopstart — {owner} / {panel}</value>
+  </data>
+  <data name="DefinitionReviewRunsLine" xml:space="preserve">
+    <value>Voert automatisch uit: {command}</value>
+  </data>
+  <data name="DefinitionReviewScreenCopyDetails" xml:space="preserve">
+    <value>Dit geïmporteerde item gebruikt een afzonderlijke kopie van het opgeslagen scherm, losgekoppeld van toekomstige updates aan het oorspronkelijke scherm. De kopie behoudt het schermspecifieke agentbeleid en de indeling, maar de apparaatspecifieke databasesessies moeten opnieuw verbinding maken; het oorspronkelijke opgeslagen scherm blijft ongewijzigd.</value>
+  </data>
+  <data name="DefinitionReviewScreenSnapshotDetails" xml:space="preserve">
+    <value>Dit geïmporteerde item wordt een werkruimtelokale snapshot, losgekoppeld van toekomstige updates aan het gekoppelde opgeslagen scherm. De apparaatspecifieke databasesessies moeten opnieuw verbinding maken; het oorspronkelijke opgeslagen scherm blijft ongewijzigd.</value>
+  </data>
+  <data name="DefinitionReviewScreenSnapshotHeading" xml:space="preserve">
+    <value>Lokale schermsnapshot — {workspace} / {screen}</value>
+  </data>
+  <data name="DefinitionReviewSshEndpointLine" xml:space="preserve">
+    <value>SSH-endpoint: {endpoint}; authenticatie: {authentication}</value>
+  </data>
+  <data name="DefinitionReviewSshRouteLine" xml:space="preserve">
+    <value>Gebruikt opgeslagen SSH-route: {route}</value>
+  </data>
+  <data name="DefinitionReviewSystemDefaultShell" xml:space="preserve">
+    <value>(systeemstandaard)</value>
+  </data>
+  <data name="DefinitionReviewTargetLine" xml:space="preserve">
+    <value>Doel/opties: {target}</value>
+  </data>
+  <data name="DefinitionStillUsedFrom" xml:space="preserve">
+    <value>“{target}” wordt nog gebruikt door {owner}. Verwijder dit eerst uit “{ownerName}” en verwijder het daarna.</value>
+  </data>
+  <data name="DefinitionStillUsedThere" xml:space="preserve">
+    <value>“{target}” wordt nog gebruikt door {owner}. Verwijder het daar eerst en verwijder het daarna.</value>
+  </data>
+  <data name="DefinitionStoreAlreadyExists" xml:space="preserve">
+    <value>Het bestaat al. Open het opnieuw en probeer het nog eens.</value>
+  </data>
+  <data name="DefinitionStoreDeleteCanceled" xml:space="preserve">
+    <value>Verwijderen is geannuleerd.</value>
+  </data>
+  <data name="DefinitionStoreDeleteFailed" xml:space="preserve">
+    <value>Asura kon het niet verwijderen. Probeer het opnieuw.</value>
+  </data>
+  <data name="DefinitionStoreDeleteFailedReopen" xml:space="preserve">
+    <value>Asura kon het niet verwijderen. Open het opnieuw en probeer het nog eens.</value>
+  </data>
+  <data name="DefinitionStoreDependenciesCorrupt" xml:space="preserve">
+    <value>Opgeslagen afhankelijkheidsmetadata is beschadigd.</value>
+  </data>
+  <data name="DefinitionStoreGraphSaveCanceled" xml:space="preserve">
+    <value>Het opslaan van de indeling en bijbehorende items is geannuleerd en teruggedraaid.</value>
+  </data>
+  <data name="DefinitionStoreItemDamaged" xml:space="preserve">
+    <value>Een opgeslagen item is beschadigd en kan niet worden gelezen.</value>
+  </data>
+  <data name="DefinitionStoreLayoutSaveCanceled" xml:space="preserve">
+    <value>Het opslaan van de indeling is geannuleerd en teruggedraaid.</value>
+  </data>
+  <data name="DefinitionStoreLayoutSaveFailed" xml:space="preserve">
+    <value>Asura kon de indeling niet opslaan. Probeer het opnieuw.</value>
+  </data>
+  <data name="DefinitionStoreLayoutUnwritable" xml:space="preserve">
+    <value>Deze versie van Asura kan deze indeling niet opslaan.</value>
+  </data>
+  <data name="DefinitionStoreLoadCanceled" xml:space="preserve">
+    <value>Laden is geannuleerd.</value>
+  </data>
+  <data name="DefinitionStoreReadFailed" xml:space="preserve">
+    <value>Asura kon de opgeslagen instellingen niet lezen. Probeer het opnieuw.</value>
+  </data>
+  <data name="DefinitionStoreSaveCanceled" xml:space="preserve">
+    <value>Opslaan is geannuleerd.</value>
+  </data>
+  <data name="DefinitionStoreSaveFailed" xml:space="preserve">
+    <value>Asura kon de wijziging niet opslaan. Probeer het opnieuw.</value>
+  </data>
+  <data name="DefinitionStoreSaveFailedReopen" xml:space="preserve">
+    <value>Asura kon de wijziging niet opslaan. Open het opnieuw en probeer het nog eens.</value>
+  </data>
+  <data name="DefinitionStoreScreenUnwritable" xml:space="preserve">
+    <value>Deze versie van Asura kan een van de schermen die deze indeling gebruiken niet opslaan.</value>
+  </data>
+  <data name="DefinitionStoreUnsupportedKind" xml:space="preserve">
+    <value>Asura kan dit soort item niet opslaan.</value>
+  </data>
+  <data name="DefinitionStoreVersionCantSave" xml:space="preserve">
+    <value>Deze versie van Asura kan dit item niet opslaan.</value>
+  </data>
+  <data name="DefinitionThisStillUsedFrom" xml:space="preserve">
+    <value>{item} wordt nog gebruikt door {owner}. Verwijder dit eerst uit “{ownerName}” en verwijder het daarna.</value>
+  </data>
+  <data name="DefinitionThisStillUsedThere" xml:space="preserve">
+    <value>{item} wordt nog gebruikt door {owner}. Verwijder het daar eerst en verwijder het daarna.</value>
+  </data>
+  <data name="DeleteChangedMeanwhile" xml:space="preserve">
+    <value>“{name}” is gewijzigd voordat het kon worden verwijderd.</value>
+  </data>
+  <data name="DeleteUndoAlreadyRestoring" xml:space="preserve">
+    <value>Het verwijderde item wordt al hersteld.</value>
+  </data>
+  <data name="DeleteUndoConnectionGone" xml:space="preserve">
+    <value>Die verbinding bestaat niet meer.</value>
+  </data>
+  <data name="DeleteUndoDeleted" xml:space="preserve">
+    <value>“{name}” verwijderd.</value>
+  </data>
+  <data name="DeleteUndoIsolateKept" xml:space="preserve">
+    <value>De geïsoleerde omgeving en geïnstalleerde pakketten blijven behouden; verwijder ze met de platformruntime.</value>
+  </data>
+  <data name="DeleteUndoNothing" xml:space="preserve">
+    <value>Er is geen verwijdering om ongedaan te maken.</value>
+  </data>
+  <data name="DeleteUndoRestoreCanceled" xml:space="preserve">
+    <value>Herstellen van “{name}” is geannuleerd. Probeer het opnieuw of sluit deze ongedaanmaking.</value>
+  </data>
+  <data name="DeleteUndoRestoreFailed" xml:space="preserve">
+    <value>Asura kon “{name}” niet herstellen. Probeer het opnieuw of sluit deze ongedaanmaking.</value>
+  </data>
+  <data name="DeleteUndoRestored" xml:space="preserve">
+    <value>“{name}” is hersteld.</value>
+  </data>
+  <data name="DeleteUndoRestoring" xml:space="preserve">
+    <value>“{name}” herstellen…</value>
+  </data>
+  <data name="DeleteUndoTabsKeepRunning" xml:space="preserve">
+    <value>De geopende tabbladen blijven actief totdat ze worden gesloten.</value>
+  </data>
+  <data name="DeleteUndoWorkspaceGone" xml:space="preserve">
+    <value>Die werkruimte bestaat niet meer.</value>
+  </data>
+  <data name="DeleteWaitForRestore" xml:space="preserve">
+    <value>Wacht totdat het vorige item is hersteld voordat je een ander verwijdert.</value>
+  </data>
+  <data name="DraggedItemName" xml:space="preserve">
+    <value>Versleept item</value>
+  </data>
+  <data name="EditSessionNotEditable" xml:space="preserve">
+    <value>Dit item kan hier niet worden bewerkt.</value>
+  </data>
+  <data name="EditSessionNothingChosen" xml:space="preserve">
+    <value>Kies een werkruimte of opgeslagen scherm om te bewerken.</value>
+  </data>
+  <data name="EditSessionScreenGone" xml:space="preserve">
+    <value>Dat opgeslagen scherm bestaat niet meer.</value>
+  </data>
+  <data name="EditorTitleEditSavedScreen" xml:space="preserve">
+    <value>Opgeslagen scherm bewerken</value>
+  </data>
+  <data name="EditorTitleLayout" xml:space="preserve">
+    <value>Indeling</value>
+  </data>
+  <data name="EditorTitleLayoutDesigner" xml:space="preserve">
+    <value>Indelingsontwerper</value>
+  </data>
+  <data name="EditorTitleNewLayout" xml:space="preserve">
+    <value>Nieuwe indeling</value>
+  </data>
+  <data name="EditorTitleNewWorkspace" xml:space="preserve">
+    <value>Nieuwe werkruimte</value>
+  </data>
+  <data name="EditorTitleWorkspace" xml:space="preserve">
+    <value>Werkruimte</value>
+  </data>
+  <data name="EditorTitleWorkspaceSettings" xml:space="preserve">
+    <value>Werkruimte-instellingen</value>
+  </data>
+  <data name="EncryptionChangeFailed" xml:space="preserve">
+    <value>Asura kon de toepassingsversleuteling niet wijzigen. Je gegevens zijn ongewijzigd. Probeer het opnieuw.</value>
+  </data>
+  <data name="EncryptionDecrypting" xml:space="preserve">
+    <value>Configuratiedatabase ontsleutelen…</value>
+  </data>
+  <data name="EncryptionEncrypting" xml:space="preserve">
+    <value>Configuratiedatabase versleutelen…</value>
+  </data>
+  <data name="EncryptionKeysKeptIn" xml:space="preserve">
+    <value>De versleutelingssleutels worden bewaard in {store}, nooit naast de gegevens.</value>
+  </data>
+  <data name="EncryptionNeedsPin" xml:space="preserve">
+    <value>Voer eerst je huidige pincode in onder Opstarten beveiligen: de nieuwe sleutels worden daarmee verzegeld.</value>
+  </data>
+  <data name="EncryptionUnavailable" xml:space="preserve">
+    <value>Toepassingsversleuteling is niet beschikbaar in deze versie van Asura.</value>
+  </data>
+  <data name="EncryptionVaultKeys" xml:space="preserve">
+    <value>Je kluiswachtwoordzin beschermt de versleutelingssleutels. Opstartbeveiliging en versleuteling zijn vereist voor deze werkruimte.</value>
+  </data>
+  <data name="ErrorNoticeDismiss" xml:space="preserve">
+    <value>Foutmelding sluiten</value>
+  </data>
+  <data name="FailureAiProviderEditor" xml:space="preserve">
+    <value>Asura kon de AI-provider niet openen of opslaan. Probeer het opnieuw.</value>
+  </data>
+  <data name="FailureBrowserNavigation" xml:space="preserve">
+    <value>De browser kon dat nu niet uitvoeren. Wacht tot de pagina is geladen en probeer het opnieuw.</value>
+  </data>
+  <data name="FailureCommand" xml:space="preserve">
+    <value>Asura kon die opdracht niet voltooien. Probeer het opnieuw.</value>
+  </data>
+  <data name="FailureConnectionEditor" xml:space="preserve">
+    <value>Asura kon het bewerken van de verbinding niet voltooien. Controleer de instellingen en probeer het opnieuw.</value>
+  </data>
+  <data name="FailureFileGone" xml:space="preserve">
+    <value>Het bestand of de map bestaat niet meer. Kies het opnieuw.</value>
+  </data>
+  <data name="FailureFileIo" xml:space="preserve">
+    <value>Het bestand kon niet worden gelezen of geschreven. Controleer of de schijf beschikbaar is en probeer het opnieuw.</value>
+  </data>
+  <data name="FailureFileTransfer" xml:space="preserve">
+    <value>Asura kon de overdracht niet in de wachtrij zetten. Controleer de bestemming en probeer het opnieuw.</value>
+  </data>
+  <data name="FailureMcpServerEditor" xml:space="preserve">
+    <value>Asura kon de MCP-server niet openen of opslaan. Probeer het opnieuw.</value>
+  </data>
+  <data name="FailureNoPermission" xml:space="preserve">
+    <value>Asura heeft geen toestemming om dat bestand te gebruiken. Kies een andere locatie of controleer de bestandsmachtigingen.</value>
+  </data>
+  <data name="FailureNotUtf8" xml:space="preserve">
+    <value>Het bestand is geen UTF-8-tekst.</value>
+  </data>
+  <data name="FailurePanelConnection" xml:space="preserve">
+    <value>Asura kon het paneel niet overschakelen naar die verbinding. Kies de verbinding opnieuw in het verbindingsmenu van het paneel.</value>
+  </data>
+  <data name="FailurePathTooLong" xml:space="preserve">
+    <value>Het bestandspad is te lang. Kies een locatie met een korter pad.</value>
+  </data>
+  <data name="FailureSavedScreenEditor" xml:space="preserve">
+    <value>Asura kon het scherm niet openen. Probeer het opnieuw.</value>
+  </data>
+  <data name="FailureUnexpected" xml:space="preserve">
+    <value>Er is iets onverwachts misgegaan. Probeer het opnieuw.</value>
+  </data>
+  <data name="FailureWorkspaceSave" xml:space="preserve">
+    <value>Asura kon de werkruimte niet opslaan. Controleer de instellingen en sla opnieuw op.</value>
+  </data>
+  <data name="HistoryChangeAlreadyRunning" xml:space="preserve">
+    <value>Er wordt al een andere wijziging in de sessiegeschiedenis uitgevoerd.</value>
+  </data>
+  <data name="HistoryExportCanceled" xml:space="preserve">
+    <value>Export van sessiegeschiedenis geannuleerd.</value>
+  </data>
+  <data name="HistoryExportCleanupFailed" xml:space="preserve">
+    <value>De sessiegeschiedenis is niet geëxporteerd en er is een tijdelijk bestand achtergebleven in de gekozen map. Verwijder het en probeer het opnieuw.</value>
+  </data>
+  <data name="HistoryExportDamaged" xml:space="preserve">
+    <value>De sessiegeschiedenis kon niet worden geëxporteerd omdat een vermelding beschadigd is.</value>
+  </data>
+  <data name="HistoryExportDone" xml:space="preserve">
+    <value>{count, plural, =0 {Geen vermeldingen uit de sessiegeschiedenis} one {# vermelding uit de sessiegeschiedenis} other {# vermeldingen uit de sessiegeschiedenis}} geëxporteerd naar “{file}”.</value>
+  </data>
+  <data name="HistoryExportFailed" xml:space="preserve">
+    <value>De sessiegeschiedenis kon niet worden geëxporteerd. Kies een andere bestemming en probeer het opnieuw.</value>
+  </data>
+  <data name="HistoryExportLocalOnly" xml:space="preserve">
+    <value>Sessiegeschiedenis moet worden geëxporteerd naar een lokaal bestandssysteempad.</value>
+  </data>
+  <data name="HistoryExportNothing" xml:space="preserve">
+    <value>Er is geen sessiegeschiedenis om te exporteren.</value>
+  </data>
+  <data name="HistoryExportPreparing" xml:space="preserve">
+    <value>Geschiedenisexport met alleen metagegevens voorbereiden…</value>
+  </data>
+  <data name="HistoryExportPrivacyNote" xml:space="preserve">
+    <value>Geschiedenisexports bevatten alleen namen, tijdstippen en vergelijkbare gegevens. Terminalopdrachten en -uitvoer worden weggelaten.</value>
+  </data>
+  <data name="HistoryExportTooMany" xml:space="preserve">
+    <value>Er is meer sessiegeschiedenis dan in één export past.</value>
+  </data>
+  <data name="HistoryExportUnavailable" xml:space="preserve">
+    <value>Export van sessiegeschiedenis is niet beschikbaar.</value>
+  </data>
+  <data name="HistoryFileCleanupFailed" xml:space="preserve">
+    <value>De export is niet voltooid en Asura kon het tijdelijke bestand “{file}” niet verwijderen. Verwijder het uit de gekozen map en probeer het opnieuw.</value>
+  </data>
+  <data name="HistoryFileExportCanceled" xml:space="preserve">
+    <value>De export van de sessiegeschiedenis is geannuleerd.</value>
+  </data>
+  <data name="HistoryFileSaveFailed" xml:space="preserve">
+    <value>Asura kon het geschiedenisbestand niet opslaan. Kies een andere locatie en probeer het opnieuw.</value>
+  </data>
+  <data name="HistoryInProgress" xml:space="preserve">
+    <value>Bezig</value>
+  </data>
+  <data name="HistoryOutcomeActive" xml:space="preserve">
+    <value>Actief</value>
+  </data>
+  <data name="HistoryOutcomeCanceled" xml:space="preserve">
+    <value>Geannuleerd</value>
+  </data>
+  <data name="HistoryOutcomeClosed" xml:space="preserve">
+    <value>Gesloten</value>
+  </data>
+  <data name="HistoryOutcomeFailed" xml:space="preserve">
+    <value>Mislukt</value>
+  </data>
+  <data name="HistoryOutcomeForceTerminated" xml:space="preserve">
+    <value>Geforceerd beëindigd</value>
+  </data>
+  <data name="HistoryOutcomeInterrupted" xml:space="preserve">
+    <value>Onderbroken</value>
+  </data>
+  <data name="HistoryPersistenceFailed" xml:space="preserve">
+    <value>Asura kon het opslaan van de recente geschiedenis niet voltooien. Probeer het opnieuw.</value>
+  </data>
+  <data name="HistoryPersistenceWaitCanceled" xml:space="preserve">
+    <value>Het wachten op het opslaan van recente sessies is geannuleerd.</value>
+  </data>
+  <data name="HistoryPickerFileType" xml:space="preserve">
+    <value>Asura-sessiegeschiedenis</value>
+  </data>
+  <data name="HistoryReconcileCanceled" xml:space="preserve">
+    <value>Het afstemmen van onderbroken recente sessies is geannuleerd.</value>
+  </data>
+  <data name="HistoryReopenAvailable" xml:space="preserve">
+    <value>Opnieuw openen opent de werkruimte of het scherm zoals het nu is opgeslagen. De geschiedenis bewaart namen en tijdstippen, niet wat er op het scherm stond.</value>
+  </data>
+  <data name="HistoryReopenUnavailable" xml:space="preserve">
+    <value>De werkruimte of het scherm waaruit die sessie afkomstig was, bestaat niet meer of is niet beschikbaar op deze computer. De details blijven hier ter inzage staan.</value>
+  </data>
+  <data name="HistoryResultCountMatched" xml:space="preserve">
+    <value>{count, number} overeenkomend</value>
+  </data>
+  <data name="HistoryResultCountRetained" xml:space="preserve">
+    <value>{count, number} bewaard</value>
+  </data>
+  <data name="HistoryRetentionChangedElsewhere" xml:space="preserve">
+    <value>De privacyinstellingen voor geschiedenis zijn elders gewijzigd; het huidige beleid is opnieuw geladen.</value>
+  </data>
+  <data name="HistoryRetentionCustom" xml:space="preserve">
+    <value>Aangepast · {entries, number} / {days} dagen</value>
+  </data>
+  <data name="HistoryRetentionCustomDescription" xml:space="preserve">
+    <value>Bewaar maximaal {entries, number} vermeldingen tot {days} dagen.</value>
+  </data>
+  <data name="HistoryRetentionDisabledSummary" xml:space="preserve">
+    <value>Sessiegeschiedenis is uitgeschakeld; nieuw geopende sessies worden niet bewaard.</value>
+  </data>
+  <data name="HistoryRetentionExtended" xml:space="preserve">
+    <value>Uitgebreid · 500 / 90 dagen</value>
+  </data>
+  <data name="HistoryRetentionExtendedDescription" xml:space="preserve">
+    <value>Bewaar maximaal 500 vermeldingen tot 90 dagen.</value>
+  </data>
+  <data name="HistoryRetentionLoading" xml:space="preserve">
+    <value>Lokale privacyinstellingen voor geschiedenis laden…</value>
+  </data>
+  <data name="HistoryRetentionMaximum" xml:space="preserve">
+    <value>Maximum · 1.000 / 365 dagen</value>
+  </data>
+  <data name="HistoryRetentionMaximumDescription" xml:space="preserve">
+    <value>Bewaar maximaal 1.000 vermeldingen tot 365 dagen.</value>
+  </data>
+  <data name="HistoryRetentionOffDescription" xml:space="preserve">
+    <value>Bewaar geen sessiemetagegevens. Bestaande geschiedenis wordt verwijderd.</value>
+  </data>
+  <data name="HistoryRetentionPrivate" xml:space="preserve">
+    <value>Privé · 20 / 7 dagen</value>
+  </data>
+  <data name="HistoryRetentionPrivateDescription" xml:space="preserve">
+    <value>Bewaar maximaal 20 vermeldingen tot 7 dagen.</value>
+  </data>
+  <data name="HistoryRetentionSaveCanceled" xml:space="preserve">
+    <value>Het opslaan van het bewaarbeleid voor recente sessies is geannuleerd.</value>
+  </data>
+  <data name="HistoryRetentionSaveFailed" xml:space="preserve">
+    <value>Asura kon de privacyinstellingen voor geschiedenis niet opslaan. Probeer het opnieuw.</value>
+  </data>
+  <data name="HistoryRetentionSaved" xml:space="preserve">
+    <value>Privacyinstellingen voor geschiedenis opgeslagen.</value>
+  </data>
+  <data name="HistoryRetentionSavedPruned" xml:space="preserve">
+    <value>Privacyinstellingen voor geschiedenis opgeslagen; {count, plural, one {# bewaarde vermelding} other {# bewaarde vermeldingen}} verwijderd.</value>
+  </data>
+  <data name="HistoryRetentionSettingsUnavailable" xml:space="preserve">
+    <value>Instellingen voor het bewaren van recente sessies zijn niet beschikbaar.</value>
+  </data>
+  <data name="HistoryRetentionStandard" xml:space="preserve">
+    <value>Standaard · 100 / 30 dagen</value>
+  </data>
+  <data name="HistoryRetentionStandardDescription" xml:space="preserve">
+    <value>Bewaar maximaal 100 vermeldingen tot 30 dagen.</value>
+  </data>
+  <data name="HistoryRetentionSummary" xml:space="preserve">
+    <value>Lokale opslag van metagegevens: maximaal {entries, number} vermeldingen gedurende {days} dagen.</value>
+  </data>
+  <data name="HistoryRetentionUnavailable" xml:space="preserve">
+    <value>Privacyinstellingen voor geschiedenis zijn niet beschikbaar ({code}).</value>
+  </data>
+  <data name="HistorySaveListFailed" xml:space="preserve">
+    <value>Asura kon de lijst met recente sessies niet opslaan. {reason}</value>
+  </data>
+  <data name="HistorySearchNoMatch" xml:space="preserve">
+    <value>Geen bewaarde sessies komen overeen met “{query}”.</value>
+  </data>
+  <data name="HistorySourceConnection" xml:space="preserve">
+    <value>Verbinding</value>
+  </data>
+  <data name="HistorySourceScreen" xml:space="preserve">
+    <value>Scherm</value>
+  </data>
+  <data name="HistorySourceWorkspace" xml:space="preserve">
+    <value>Werkruimte</value>
+  </data>
+  <data name="HistoryStatusDisabled" xml:space="preserve">
+    <value>Sessiegeschiedenis is uitgeschakeld in de lokale privacyinstellingen.</value>
+  </data>
+  <data name="HistoryStatusEmpty" xml:space="preserve">
+    <value>Sessies die je opent verschijnen hier zonder terminalinhoud of opdrachten op te slaan.</value>
+  </data>
+  <data name="HistoryStatusListed" xml:space="preserve">
+    <value>Recente sessies bewaren alleen namen, tijdstippen en vergelijkbare gegevens. Terminalopdrachten en -uitvoer worden niet opgeslagen.</value>
+  </data>
+  <data name="HistoryTemporarilyUnavailable" xml:space="preserve">
+    <value>Metagegevens van recente sessies zijn tijdelijk niet beschikbaar ({code}).</value>
+  </data>
+  <data name="HistoryUnavailable" xml:space="preserve">
+    <value>Metagegevens van recente sessies zijn niet beschikbaar ({code}).</value>
+  </data>
+  <data name="HostRefusedCanceled" xml:space="preserve">
+    <value>Het is geannuleerd.</value>
+  </data>
+  <data name="HostRefusedChangedMeanwhile" xml:space="preserve">
+    <value>De werkruimte is gewijzigd terwijl Asura eraan werkte. Probeer het opnieuw.</value>
+  </data>
+  <data name="HostRefusedDeadline" xml:space="preserve">
+    <value>Het is niet op tijd voltooid. Probeer het opnieuw.</value>
+  </data>
+  <data name="HostRefusedInUse" xml:space="preserve">
+    <value>Iets anders gebruikt dat deel van de werkruimte. Probeer het over een moment opnieuw.</value>
+  </data>
+  <data name="HostRefusedNoLongerOpen" xml:space="preserve">
+    <value>Een deel van de werkruimte is niet meer geopend. Controleer wat er geopend is en probeer het opnieuw.</value>
+  </data>
+  <data name="HostRefusedUnsupported" xml:space="preserve">
+    <value>De werkruimte kan die wijziging niet doorvoeren.</value>
+  </data>
+  <data name="ImageFitName" xml:space="preserve">
+    <value>Afbeelding passend maken in het voorvertoningsgebied</value>
+  </data>
+  <data name="ImageFitTooltip" xml:space="preserve">
+    <value>Passend maken in voorvertoningsgebied</value>
+  </data>
+  <data name="ImageRotateLeft" xml:space="preserve">
+    <value>Linksom draaien</value>
+  </data>
+  <data name="ImageRotateRight" xml:space="preserve">
+    <value>Rechtsom draaien</value>
+  </data>
+  <data name="ImageZoomIn" xml:space="preserve">
+    <value>Inzoomen</value>
+  </data>
+  <data name="ImageZoomOut" xml:space="preserve">
+    <value>Uitzoomen</value>
+  </data>
+  <data name="KeySequenceSendFailed" xml:space="preserve">
+    <value>Asura kon die sneltoets niet naar het paneel sturen. Probeer het opnieuw.</value>
+  </data>
+  <data name="KeySequenceStatusName" xml:space="preserve">
+    <value>Status van toetsenreeks voor toepassing</value>
+  </data>
+  <data name="KeySequenceUnbound" xml:space="preserve">
+    <value>Die toets is niet toegewezen na de toepassingsprefix.</value>
+  </data>
+  <data name="KeySequenceWaiting" xml:space="preserve">
+    <value>{prefix} — wacht op een opdracht · {profile}</value>
+  </data>
+  <data name="KindBadgeLocal" xml:space="preserve">
+    <value>Lokaal</value>
+  </data>
+  <data name="KindBadgeNewPanel" xml:space="preserve">
+    <value>Nieuw paneel</value>
+  </data>
+  <data name="KubernetesDiscardMessage" xml:space="preserve">
+    <value>{count, plural, one {Niet-opgeslagen manifestbewerkingen in # Kubernetes-paneel gaan verloren.} other {Niet-opgeslagen manifestbewerkingen in # Kubernetes-panelen gaan verloren.}}</value>
+  </data>
+  <data name="KubernetesDiscardTitle" xml:space="preserve">
+    <value>Kubernetes-manifestbewerkingen negeren?</value>
+  </data>
+  <data name="LauncherAddConnection" xml:space="preserve">
+    <value>Verbinding toevoegen…</value>
+  </data>
+  <data name="LauncherCloseName" xml:space="preserve">
+    <value>Nieuw tabblad of sessie-launcher sluiten</value>
+  </data>
+  <data name="LauncherCloseTooltip" xml:space="preserve">
+    <value>Launcher sluiten</value>
+  </data>
+  <data name="LauncherDefaultTerminal" xml:space="preserve">
+    <value>Standaardterminal</value>
+  </data>
+  <data name="LauncherGettingStartedName" xml:space="preserve">
+    <value>Aan de slag</value>
+  </data>
+  <data name="LauncherGettingStartedStatusName" xml:space="preserve">
+    <value>Status van Aan de slag</value>
+  </data>
+  <data name="LauncherHistoryFilterHelp" xml:space="preserve">
+    <value>Komt overeen met titel, bron, type, resultaat of sessie-ID.</value>
+  </data>
+  <data name="LauncherHistoryFilterName" xml:space="preserve">
+    <value>Sessiegeschiedenis filteren</value>
+  </data>
+  <data name="LauncherHistoryFilterTooltip" xml:space="preserve">
+    <value>Filteren op titel, bron, type, resultaat of sessie-ID</value>
+  </data>
+  <data name="LauncherHistoryFilterWatermark" xml:space="preserve">
+    <value>Geschiedenis filteren</value>
+  </data>
+  <data name="LauncherLayoutDesigner" xml:space="preserve">
+    <value>Indelingsontwerper…</value>
+  </data>
+  <data name="LauncherManageConnections" xml:space="preserve">
+    <value>Verbindingen beheren…</value>
+  </data>
+  <data name="LauncherNoHistoryResults" xml:space="preserve">
+    <value>Geen geschiedenisresultaten</value>
+  </data>
+  <data name="LauncherNoSavedWorkspaces" xml:space="preserve">
+    <value>Nog geen opgeslagen werkruimtes.</value>
+  </data>
+  <data name="LauncherOpenSavedScreenName" xml:space="preserve">
+    <value>Opgeslagen scherm {name} openen in een tabblad</value>
+  </data>
+  <data name="LauncherReopenSessionName" xml:space="preserve">
+    <value>Sessie {title} opnieuw openen</value>
+  </data>
+  <data name="LauncherSavedConnectionsHeading" xml:space="preserve">
+    <value>Opgeslagen verbindingen</value>
+  </data>
+  <data name="LauncherSavedScreensHeading" xml:space="preserve">
+    <value>Opgeslagen schermen</value>
+  </data>
+  <data name="LauncherSavedWorkspacesName" xml:space="preserve">
+    <value>Opgeslagen werkruimtes</value>
+  </data>
+  <data name="LauncherSearchName" xml:space="preserve">
+    <value>Zoeken in opdrachten, verbindingen, schermen, werkruimtes en sessiegeschiedenis</value>
+  </data>
+  <data name="LauncherSearchPrompt" xml:space="preserve">
+    <value>Zoeken…</value>
+  </data>
+  <data name="LauncherSecurePasswordStorage" xml:space="preserve">
+    <value>Veilige wachtwoordopslag</value>
+  </data>
+  <data name="LauncherSetupCheckFailed" xml:space="preserve">
+    <value>Configuratiecontrole mislukt</value>
+  </data>
+  <data name="LauncherStartSomethingNew" xml:space="preserve">
+    <value>Iets nieuws starten</value>
+  </data>
+  <data name="LauncherWorkspacesHeading" xml:space="preserve">
+    <value>Werkruimtes</value>
+  </data>
+  <data name="LockBiometricReason" xml:space="preserve">
+    <value>Asura ontgrendelen</value>
+  </data>
+  <data name="LockEnrollAction" xml:space="preserve">
+    <value>Versleutelde kluis aanmaken</value>
+  </data>
+  <data name="LockEnrollHeading" xml:space="preserve">
+    <value>Bescherm je lokale kluis</value>
+  </data>
+  <data name="LockEnrollPrompt" xml:space="preserve">
+    <value>Asura kon {store} niet bereiken. Kies een wachtwoordzin van ten minste {length, number} tekens om de inloggegevens van deze werkruimte te versleutelen. Als je deze kwijtraakt, kunnen ze niet worden hersteld.</value>
+  </data>
+  <data name="LockHeading" xml:space="preserve">
+    <value>Asura is vergrendeld</value>
+  </data>
+  <data name="LockPassphraseLabel" xml:space="preserve">
+    <value>Kluiswachtwoordzin</value>
+  </data>
+  <data name="LockPassphraseMismatch" xml:space="preserve">
+    <value>De wachtwoordzinnen komen niet overeen.</value>
+  </data>
+  <data name="LockPassphrasePrompt" xml:space="preserve">
+    <value>Voer je wachtwoordzin in om de lokale kluis te ontgrendelen.</value>
+  </data>
+  <data name="LockPinLabel" xml:space="preserve">
+    <value>Ontgrendelpincode</value>
+  </data>
+  <data name="LockPinMismatch" xml:space="preserve">
+    <value>De twee ingevoerde pincodes komen niet overeen.</value>
+  </data>
+  <data name="LockPinPrompt" xml:space="preserve">
+    <value>Voer je pincode in om door te gaan.</value>
+  </data>
+  <data name="LockPinRefused" xml:space="preserve">
+    <value>Die pincode is niet geaccepteerd.</value>
+  </data>
+  <data name="LockRepeatPassphraseName" xml:space="preserve">
+    <value>Kluiswachtwoordzin herhalen</value>
+  </data>
+  <data name="LockRepeatPassphraseWatermark" xml:space="preserve">
+    <value>Wachtwoordzin herhalen</value>
+  </data>
+  <data name="LockRetryWait" xml:space="preserve">
+    <value>Wacht {seconds, number} s vóór de volgende poging.</value>
+  </data>
+  <data name="LockTimeoutFifteenMinutes" xml:space="preserve">
+    <value>Na 15 minuten</value>
+  </data>
+  <data name="LockTimeoutFiveMinutes" xml:space="preserve">
+    <value>Na 5 minuten</value>
+  </data>
+  <data name="LockTimeoutNever" xml:space="preserve">
+    <value>Nooit</value>
+  </data>
+  <data name="LockTimeoutOneHour" xml:space="preserve">
+    <value>Na 1 uur</value>
+  </data>
+  <data name="LockTimeoutOneMinute" xml:space="preserve">
+    <value>Na 1 minuut</value>
+  </data>
+  <data name="LockUnlockAction" xml:space="preserve">
+    <value>Ontgrendelen</value>
+  </data>
+  <data name="LockUnlockBiometricsName" xml:space="preserve">
+    <value>Ontgrendelen met biometrie</value>
+  </data>
+  <data name="LockUnlockName" xml:space="preserve">
+    <value>Asura ontgrendelen</value>
+  </data>
+  <data name="LockUnlockWith" xml:space="preserve">
+    <value>Ontgrendelen met {method}</value>
+  </data>
+  <data name="LockVaultFileFailed" xml:space="preserve">
+    <value>Asura kon de kluis niet openen of opslaan. Controleer de profielbestanden en probeer het opnieuw.</value>
+  </data>
+  <data name="LockedDiscardMessage" xml:space="preserve">
+    <value>Niet-opgeslagen wijzigingen gaan verloren.</value>
+  </data>
+  <data name="LockedDiscardTitle" xml:space="preserve">
+    <value>Niet-opgeslagen wijzigingen negeren?</value>
+  </data>
+  <data name="LockedErrorHidden" xml:space="preserve">
+    <value>Ontgrendel Asura om te zien waarom.</value>
+  </data>
+  <data name="MainAgentChooseModels" xml:space="preserve">
+    <value>Kies de modellen die de agent gebruikt in AI-instellingen en verstuur opnieuw.</value>
+  </data>
+  <data name="MainAgentFinishedBody" xml:space="preserve">
+    <value>De agent in “{workspace}” heeft zijn taak voltooid en is klaar voor beoordeling.</value>
+  </data>
+  <data name="MainAgentFinishedTitle" xml:space="preserve">
+    <value>Agent voltooid</value>
+  </data>
+  <data name="MainAgentMixedPolicies" xml:space="preserve">
+    <value>Sommige tabbladen hier volgen het eigen agentbeleid van een opgeslagen scherm en andere volgen AI-instellingen, dus de agent kan er niet tegelijk in werken. Sluit de tabbladen waarvoor je de agent niet nodig hebt, of geef hun opgeslagen schermen hetzelfde agentbeleid.</value>
+  </data>
+  <data name="MainAgentNoTabs" xml:space="preserve">
+    <value>Er zijn geen tabbladen geopend waarin de agent kan werken. Open een tabblad en verstuur opnieuw.</value>
+  </data>
+  <data name="MainAgentPanelPinTip" xml:space="preserve">
+    <value>Vastmaken aan de werkruimte-indeling</value>
+  </data>
+  <data name="MainAgentPanelUnpinTip" xml:space="preserve">
+    <value>Losmaken — zwevend boven de werkruimte</value>
+  </data>
+  <data name="MainAgentPanelsClosed" xml:space="preserve">
+    <value>Sommige panelen waarin de agent moest werken zijn gesloten. Kies waar de agent moet werken en verstuur opnieuw.</value>
+  </data>
+  <data name="MainAgentPoliciesConflict" xml:space="preserve">
+    <value>Het agentbeleid van de hier geopende opgeslagen schermen kan niet worden gecombineerd. Sluit de tabbladen waarvoor je de agent niet nodig hebt, of bewerk het agentbeleid van hun opgeslagen schermen.</value>
+  </data>
+  <data name="MainAgentPolicyModelsDiffer" xml:space="preserve">
+    <value>Tabbladen hier zijn afkomstig van opgeslagen schermen waarvan het agentbeleid verschillende AI-providers of modellen gebruikt. Sluit de tabbladen waarvoor je de agent niet nodig hebt, of kies dezelfde provider en hetzelfde model voor die opgeslagen schermen.</value>
+  </data>
+  <data name="MainAgentRunFailedBody" xml:space="preserve">
+    <value>De agent in “{workspace}” is gestopt met een fout. Open het agentpaneel om te zien wat er misging.</value>
+  </data>
+  <data name="MainAgentRunFailedTitle" xml:space="preserve">
+    <value>Agentuitvoering mislukt</value>
+  </data>
+  <data name="MainAgentRunning" xml:space="preserve">
+    <value>Actief</value>
+  </data>
+  <data name="MainAgentScreenAllowBeforeSending" xml:space="preserve">
+    <value>Open het opgeslagen scherm in een tabblad, controleer het en geef de agent toestemming om het te gebruiken voordat je verstuurt.</value>
+  </data>
+  <data name="MainAgentScreenAllowed" xml:space="preserve">
+    <value>De agent kan “{tab}” en zijn {panels} gebruiken. Latere wijzigingen aan het opgeslagen scherm veranderen niet welk tabblad de agent gebruikt.</value>
+  </data>
+  <data name="MainAgentScreenChanged" xml:space="preserve">
+    <value>Het opgeslagen scherm is gewijzigd of verwijderd. Kies het opnieuw en controleer het.</value>
+  </data>
+  <data name="MainAgentScreenChangedBeforeOpening" xml:space="preserve">
+    <value>Het opgeslagen scherm is gewijzigd of verwijderd. Kies het opnieuw voordat je het in een tabblad opent.</value>
+  </data>
+  <data name="MainAgentScreenMismatch" xml:space="preserve">
+    <value>Het nieuwe tabblad komt niet meer overeen met het opgeslagen scherm, dus de agent heeft geen toegang. Kies het opgeslagen scherm opnieuw.</value>
+  </data>
+  <data name="MainAgentScreenNoAccess" xml:space="preserve">
+    <value>Het kiezen van een opgeslagen scherm geeft de agent geen toegang. Open het in een tabblad, controleer het tabblad en geef de agent vervolgens toestemming om het te gebruiken.</value>
+  </data>
+  <data name="MainAgentScreenOpenCanceled" xml:space="preserve">
+    <value>Het openen van het opgeslagen scherm is geannuleerd. De agent heeft geen toegang.</value>
+  </data>
+  <data name="MainAgentScreenOpenFailed" xml:space="preserve">
+    <value>Asura kon het opgeslagen scherm niet in een tabblad openen, dus de agent heeft geen toegang. Probeer het opnieuw.</value>
+  </data>
+  <data name="MainAgentScreenOpenFailedWithReason" xml:space="preserve">
+    <value>Asura kon het opgeslagen scherm niet in een tabblad openen, dus de agent heeft geen toegang. {reason}</value>
+  </data>
+  <data name="MainAgentScreenOpenFirst" xml:space="preserve">
+    <value>Open het opgeslagen scherm in een tabblad voordat je de agent toestemming geeft om het te gebruiken.</value>
+  </data>
+  <data name="MainAgentScreenOpened" xml:space="preserve">
+    <value>“{tab}” geopend met {panels}. Controleer het tabblad en geef de agent vervolgens toestemming om het te gebruiken.</value>
+  </data>
+  <data name="MainAgentScreenOpening" xml:space="preserve">
+    <value>“{screen}” openen in een nieuw tabblad. De agent heeft nog geen toegang.</value>
+  </data>
+  <data name="MainAgentScreenSelected" xml:space="preserve">
+    <value>“{screen}” geselecteerd. De agent heeft nog geen toegang. Open het in een tabblad, controleer het tabblad en geef de agent vervolgens toestemming om het te gebruiken.</value>
+  </data>
+  <data name="MainAgentScreenTabClosed" xml:space="preserve">
+    <value>Het tabblad dat de agent mocht gebruiken is niet meer geopend. Open het opgeslagen scherm opnieuw en controleer het.</value>
+  </data>
+  <data name="MainAgentScreenTabNotVisible" xml:space="preserve">
+    <value>Het tabblad dat je hebt gecontroleerd is niet meer het zichtbare tabblad. Ga ernaar terug of open het opgeslagen scherm opnieuw.</value>
+  </data>
+  <data name="MainAgentScreenUnavailable" xml:space="preserve">
+    <value>Dat opgeslagen scherm is niet meer beschikbaar. Kies een ander.</value>
+  </data>
+  <data name="MainAgentTabClosed" xml:space="preserve">
+    <value>Het tabblad waarin de agent moest werken is gesloten. Kies waar de agent moet werken en verstuur opnieuw.</value>
+  </data>
+  <data name="MainAgentWaitingForAnswer" xml:space="preserve">
+    <value>Wachten op je antwoord</value>
+  </data>
+  <data name="MainAgentWaitingForApproval" xml:space="preserve">
+    <value>Wachten op goedkeuring</value>
+  </data>
+  <data name="MainAgentWaitingForPermission" xml:space="preserve">
+    <value>Wachten op systeemtoestemming</value>
+  </data>
+  <data name="MainAgentWorkingInPanel" xml:space="preserve">
+    <value>AI-agent actief in dit paneel</value>
+  </data>
+  <data name="MainAppearanceAppPreviewActive" xml:space="preserve">
+    <value>Voorvertoning van toepassingsweergave actief.</value>
+  </data>
+  <data name="MainAppearanceAppRestored" xml:space="preserve">
+    <value>Opgeslagen toepassingsweergave hersteld.</value>
+  </data>
+  <data name="MainAppearanceAppSaved" xml:space="preserve">
+    <value>Toepassingsweergave opgeslagen.</value>
+  </data>
+  <data name="MainAppearanceAppSavedAutomatically" xml:space="preserve">
+    <value>Toepassingsweergave automatisch opgeslagen.</value>
+  </data>
+  <data name="MainAppearancePreviewIntro" xml:space="preserve">
+    <value>Bekijk een voorvertoning van wijzigingen en pas elke sectie onafhankelijk toe of annuleer deze.</value>
+  </data>
+  <data name="MainAppearanceSavesAutomatically" xml:space="preserve">
+    <value>Weergave wordt automatisch opgeslagen.</value>
+  </data>
+  <data name="MainAppearanceTerminalPreviewActive" xml:space="preserve">
+    <value>Voorvertoning van terminalweergave actief.</value>
+  </data>
+  <data name="MainAppearanceTerminalRestored" xml:space="preserve">
+    <value>Opgeslagen terminalweergave hersteld.</value>
+  </data>
+  <data name="MainBrowserConnectionNotInCatalog" xml:space="preserve">
+    <value>De browserverbinding staat niet meer in de catalogus. Herstel het opgeslagen scherm met een lokale of SSH-verbinding.</value>
+  </data>
+  <data name="MainBrowserEngineMissing" xml:space="preserve">
+    <value>Deze build van Asura bevat de browser-engine niet. Installeer de volledige build om browserpanelen toe te voegen.</value>
+  </data>
+  <data name="MainBrowserLinkFailed" xml:space="preserve">
+    <value>De browser kon de koppeling niet openen. Probeer deze opnieuw te openen.</value>
+  </data>
+  <data name="MainBrowserNeedsLocalOrSsh" xml:space="preserve">
+    <value>Een browser kan alleen een lokale of SSH-verbinding gebruiken.</value>
+  </data>
+  <data name="MainBrowserNeedsTab" xml:space="preserve">
+    <value>Open eerst een tabblad en voeg er daarna een browserpaneel aan toe.</value>
+  </data>
+  <data name="MainBrowserRouteGone" xml:space="preserve">
+    <value>De browserroute die door deze pagina wordt gebruikt is niet meer beschikbaar.</value>
+  </data>
+  <data name="MainBrowserRouteNotLocalOrSsh" xml:space="preserve">
+    <value>Deze browserroute is geen lokale of SSH-verbinding.</value>
+  </data>
+  <data name="MainBrowserStartFailedReopen" xml:space="preserve">
+    <value>De browser kon niet starten. Sluit het paneel en open het opnieuw.</value>
+  </data>
+  <data name="MainBrowserStartFailedRestart" xml:space="preserve">
+    <value>De browser kon niet starten. Start Asura opnieuw op en probeer het nogmaals.</value>
+  </data>
+  <data name="MainBrowserTitle" xml:space="preserve">
+    <value>Browser</value>
+  </data>
+  <data name="MainBrowserUnavailable" xml:space="preserve">
+    <value>De ingesloten browser is niet beschikbaar in deze build.</value>
+  </data>
+  <data name="MainBuildLacksDatabase" xml:space="preserve">
+    <value>Deze build van Asura bevat geen databasestuurprogramma’s.</value>
+  </data>
+  <data name="MainBuildLacksDocker" xml:space="preserve">
+    <value>Deze build van Asura bevat geen Docker-ondersteuning.</value>
+  </data>
+  <data name="MainBuildLacksGit" xml:space="preserve">
+    <value>Deze build van Asura bevat geen Git-ondersteuning.</value>
+  </data>
+  <data name="MainChooseDatabaseConnection" xml:space="preserve">
+    <value>Kies een databaseverbinding in de paneelselector.</value>
+  </data>
+  <data name="MainChooseIsolatedWorkspace" xml:space="preserve">
+    <value>Kies een opgeslagen geïsoleerde werkruimte om de omgeving opnieuw aan te maken.</value>
+  </data>
+  <data name="MainCloseEditorBeforeSavedTab" xml:space="preserve">
+    <value>Sluit de huidige editor voordat je een opgeslagen tabblad toevoegt.</value>
+  </data>
+  <data name="MainCloseOverlayBeforeChangingTabs" xml:space="preserve">
+    <value>Sluit de huidige overlay voordat je van tabblad wisselt.</value>
+  </data>
+  <data name="MainCloseOverlayBeforeCreatingTab" xml:space="preserve">
+    <value>Sluit de huidige overlay voordat je een tabblad aanmaakt.</value>
+  </data>
+  <data name="MainCloseOverlayBeforeTerminalTab" xml:space="preserve">
+    <value>Sluit de huidige overlay voordat je een terminaltabblad aanmaakt.</value>
+  </data>
+  <data name="MainCommandNotAvailableHere" xml:space="preserve">
+    <value>Hier niet beschikbaar</value>
+  </data>
+  <data name="MainCommandPaletteAction" xml:space="preserve">
+    <value>{shortcut}  Zoeken</value>
+  </data>
+  <data name="MainCommandPaletteSettingsAction" xml:space="preserve">
+    <value>{shortcut}  Zoeken en opdrachten</value>
+  </data>
+  <data name="MainConfiguredRoot" xml:space="preserve">
+    <value>Geconfigureerde hoofdmap</value>
+  </data>
+  <data name="MainConnectionCannotOpenPanel" xml:space="preserve">
+    <value>“{connection}” kan {panel} niet openen. Kies een andere verbinding.</value>
+  </data>
+  <data name="MainConnectionCantOpenFiles" xml:space="preserve">
+    <value>Die verbinding kan geen Bestanden-paneel openen. Kies een bestandsverbinding in de paneelselector.</value>
+  </data>
+  <data name="MainConnectionMissing" xml:space="preserve">
+    <value>Die verbinding bestaat niet meer.</value>
+  </data>
+  <data name="MainConnectionStillStarting" xml:space="preserve">
+    <value>De verbinding wordt nog gestart.</value>
+  </data>
+  <data name="MainConnectionUnavailableOnPlatform" xml:space="preserve">
+    <value>Die verbinding is niet beschikbaar op dit platform.</value>
+  </data>
+  <data name="MainDatabaseConnectionMissing" xml:space="preserve">
+    <value>Die databaseverbinding bestaat niet meer.</value>
+  </data>
+  <data name="MainDatabaseDriversUnavailable" xml:space="preserve">
+    <value>De databasestuurprogramma’s zijn niet beschikbaar in deze build.</value>
+  </data>
+  <data name="MainDatabaseDriversUnavailableStatus" xml:space="preserve">
+    <value>Databasestuurprogramma’s zijn niet beschikbaar in deze build</value>
+  </data>
+  <data name="MainDatabasePanelChangedBeforeSwitch" xml:space="preserve">
+    <value>Het databasepaneel is gewijzigd voordat de verbinding kon worden omgeschakeld.</value>
+  </data>
+  <data name="MainDatabasePanelClosed" xml:space="preserve">
+    <value>Dat databasepaneel is niet meer geopend.</value>
+  </data>
+  <data name="MainDatabaseTitle" xml:space="preserve">
+    <value>Database</value>
+  </data>
+  <data name="MainDefaultLocalShell" xml:space="preserve">
+    <value>Standaard lokale shell</value>
+  </data>
+  <data name="MainDefinitionBundleIntro" xml:space="preserve">
+    <value>Exports bevatten opgeslagen instellingen, maar geen inloggegevens of terminalinhoud.</value>
+  </data>
+  <data name="MainDockerContainerDetail" xml:space="preserve">
+    <value>Container {container}</value>
+  </data>
+  <data name="MainDockerNeedsLocalOrSsh" xml:space="preserve">
+    <value>Een Docker-paneel kan alleen een lokale of SSH-verbinding gebruiken.</value>
+  </data>
+  <data name="MainDockerPanelClosed" xml:space="preserve">
+    <value>Dat Docker-paneel is niet meer geopend.</value>
+  </data>
+  <data name="MainDockerPanelConnectionUnavailable" xml:space="preserve">
+    <value>De verbinding van het Docker-paneel is niet meer beschikbaar.</value>
+  </data>
+  <data name="MainDockerPanelsNeedLocalOrSsh" xml:space="preserve">
+    <value>Docker-panelen kunnen alleen een lokale of SSH-verbinding gebruiken.</value>
+  </data>
+  <data name="MainDockerUnavailable" xml:space="preserve">
+    <value>Docker-ondersteuning is niet beschikbaar in deze build.</value>
+  </data>
+  <data name="MainEnvironmentRecreateCanceled" xml:space="preserve">
+    <value>Het opnieuw aanmaken van de werkruimteomgeving is geannuleerd.</value>
+  </data>
+  <data name="MainEnvironmentRecreateFailed" xml:space="preserve">
+    <value>Asura kon de werkruimte niet opnieuw instellen. Sluit de werkruimte en open deze opnieuw.</value>
+  </data>
+  <data name="MainFileConnectionMissing" xml:space="preserve">
+    <value>Die bestandsverbinding bestaat niet meer.</value>
+  </data>
+  <data name="MainFileConnectionNotReady" xml:space="preserve">
+    <value>Die bestandsverbinding is nog niet gereed.</value>
+  </data>
+  <data name="MainFileConnectionsUnavailable" xml:space="preserve">
+    <value>Bestandsverbindingen zijn niet beschikbaar in deze build</value>
+  </data>
+  <data name="MainFilesNeedWorkspaceOrConnection" xml:space="preserve">
+    <value>Open eerst een werkruimte of sla een verbinding op.</value>
+  </data>
+  <data name="MainFilesPanelChangedBeforeSwitch" xml:space="preserve">
+    <value>Het Bestanden-paneel is gewijzigd voordat de verbinding kon worden omgeschakeld.</value>
+  </data>
+  <data name="MainFilesPanelClosed" xml:space="preserve">
+    <value>Dat Bestanden-paneel is niet meer geopend.</value>
+  </data>
+  <data name="MainFilesPanelNoSession" xml:space="preserve">
+    <value>Dit Bestanden-paneel heeft geen gehoste sessie om te sluiten.</value>
+  </data>
+  <data name="MainGitHostConnectionMissing" xml:space="preserve">
+    <value>De opgeslagen verbinding die deze Git-verbinding gebruikt bestaat niet meer. Bewerk de Git-verbinding en kies de bijbehorende SSH-verbinding opnieuw.</value>
+  </data>
+  <data name="MainGitNeedsLocalOrSsh" xml:space="preserve">
+    <value>Een Git-paneel kan alleen een lokale of SSH-verbinding gebruiken.</value>
+  </data>
+  <data name="MainGitPanelConnectionUnavailable" xml:space="preserve">
+    <value>De verbinding van het Git-paneel is niet meer beschikbaar.</value>
+  </data>
+  <data name="MainGitPanelsNeedLocalOrSsh" xml:space="preserve">
+    <value>Git-panelen kunnen alleen een lokale of SSH-verbinding gebruiken.</value>
+  </data>
+  <data name="MainGitUnavailable" xml:space="preserve">
+    <value>Git-ondersteuning is niet beschikbaar in deze build.</value>
+  </data>
+  <data name="MainInvalidStartupLocation" xml:space="preserve">
+    <value>Dit paneel heeft een ongeldige opstartlocatie. Herstel het opgeslagen scherm met een locatie die wordt ondersteund door de bestandsprovider.</value>
+  </data>
+  <data name="MainInvalidStartupUrl" xml:space="preserve">
+    <value>Dit paneel heeft een ongeldige opstart-URL. Herstel het opgeslagen scherm met een volledig HTTP- of HTTPS-adres.</value>
+  </data>
+  <data name="MainIsolationChangedWhileOpen" xml:space="preserve">
+    <value>Werkruimte-isolatie is gewijzigd terwijl deze werkruimte geopend was. Sluit en heropen de werkruimte om de nieuwe isolatie-instelling toe te passen.</value>
+  </data>
+  <data name="MainIsolationChangedWhileOpening" xml:space="preserve">
+    <value>Werkruimte-isolatie of host-mounts zijn gewijzigd terwijl de werkruimte werd geopend. Open de werkruimte opnieuw om de opgeslagen configuratie te gebruiken.</value>
+  </data>
+  <data name="MainIsolationChangedWhileRecovering" xml:space="preserve">
+    <value>Werkruimte-isolatie of host-mounts zijn gewijzigd terwijl herstel werd voorbereid. Negeer de herstelsnapshot of herstel deze opnieuw met de opgeslagen configuratie.</value>
+  </data>
+  <data name="MainIsolationChangedWhileRestoring" xml:space="preserve">
+    <value>Werkruimte-isolatie of host-mounts zijn gewijzigd terwijl de werkruimte werd hersteld. Herstel de werkruimte opnieuw om de opgeslagen configuratie te gebruiken.</value>
+  </data>
+  <data name="MainIsolationRestartFailed" xml:space="preserve">
+    <value>Asura kon de werkruimte niet opnieuw opstarten om de nieuwe isolatie-instellingen toe te passen. Sluit de werkruimte en open deze opnieuw.</value>
+  </data>
+  <data name="MainIsolationServicesUnavailable" xml:space="preserve">
+    <value>Werkruimte-isolatieservices zijn niet beschikbaar in deze app-build. Er is geen proces op de host gestart.</value>
+  </data>
+  <data name="MainIsolationUnavailableOnHost" xml:space="preserve">
+    <value>Werkruimte-isolatie is niet beschikbaar op deze host.</value>
+  </data>
+  <data name="MainLauncherShortcutSummary" xml:space="preserve">
+    <value>{workspaces} werkruimtes   {settings} instellingen   {search} zoeken</value>
+  </data>
+  <data name="MainLayoutSaveFailed" xml:space="preserve">
+    <value>Asura kon de werkruimte-indeling niet opslaan. Probeer het opnieuw.</value>
+  </data>
+  <data name="MainLocalConnectionMissing" xml:space="preserve">
+    <value>De lokale verbinding bestaat niet meer.</value>
+  </data>
+  <data name="MainLocalSystemWorkspaceName" xml:space="preserve">
+    <value>Lokaal systeem</value>
+  </data>
+  <data name="MainMcpAddMissingCredentials" xml:space="preserve">
+    <value>{count, plural, one {Voeg het ontbrekende toegangsgegeven toe.} other {Voeg # ontbrekende toegangsgegevens toe.}}</value>
+  </data>
+  <data name="MainMcpChangedBeforeTest" xml:space="preserve">
+    <value>De MCP-server is gewijzigd voordat de test kon starten.</value>
+  </data>
+  <data name="MainMcpChooseTool" xml:space="preserve">
+    <value>Kies ten minste één tool voordat je deze server inschakelt.</value>
+  </data>
+  <data name="MainMcpCleanupUncertain" xml:space="preserve">
+    <value>Opschoning onzeker</value>
+  </data>
+  <data name="MainMcpCleanupUncertainDetail" xml:space="preserve">
+    <value>Een vorig MCP-proces is mogelijk nog actief. Start Asura opnieuw op voordat je het opnieuw probeert.</value>
+  </data>
+  <data name="MainMcpCredentialMissing" xml:space="preserve">
+    <value>Toegangsgegeven ontbreekt</value>
+  </data>
+  <data name="MainMcpDegraded" xml:space="preserve">
+    <value>Verminderd</value>
+  </data>
+  <data name="MainMcpEnabledForRuns" xml:space="preserve">
+    <value>Ingeschakeld voor nieuwe uitvoeringen</value>
+  </data>
+  <data name="MainMcpFailed" xml:space="preserve">
+    <value>Mislukt</value>
+  </data>
+  <data name="MainMcpHealthy" xml:space="preserve">
+    <value>Gezond</value>
+  </data>
+  <data name="MainMcpLastTestPassed" xml:space="preserve">
+    <value>Laatste test geslaagd</value>
+  </data>
+  <data name="MainMcpNoTools" xml:space="preserve">
+    <value>Geen tools ingeschakeld</value>
+  </data>
+  <data name="MainMcpReady" xml:space="preserve">
+    <value>Gereed.</value>
+  </data>
+  <data name="MainMcpReviewSettings" xml:space="preserve">
+    <value>Controleer de instellingen van deze server voordat je deze test of inschakelt.</value>
+  </data>
+  <data name="MainMcpStarting" xml:space="preserve">
+    <value>Starten</value>
+  </data>
+  <data name="MainMcpStopped" xml:space="preserve">
+    <value>Gestopt</value>
+  </data>
+  <data name="MainMcpTestCanceled" xml:space="preserve">
+    <value>De MCP-servertest is geannuleerd.</value>
+  </data>
+  <data name="MainMcpTestFailed" xml:space="preserve">
+    <value>Asura kon het testen van de MCP-server niet voltooien. Probeer het opnieuw.</value>
+  </data>
+  <data name="MainMcpTestMismatch" xml:space="preserve">
+    <value>Het testresultaat kwam niet overeen met de opgeslagen serverinstellingen.</value>
+  </data>
+  <data name="MainMcpTestOnly" xml:space="preserve">
+    <value>Je kunt deze server testen, maar de agent kan hem niet gebruiken.</value>
+  </data>
+  <data name="MainMcpTestPassedDetail" xml:space="preserve">
+    <value>Getest: {completed}. {discovered} gevonden; {enabled}</value>
+  </data>
+  <data name="MainMcpTestPassedDetailNoTools" xml:space="preserve">
+    <value>Getest: {completed}. {discovered} gevonden; {enabled} Er zijn geen tools ingeschakeld voor agentuitvoeringen.</value>
+  </data>
+  <data name="MainMcpTestUnavailable" xml:space="preserve">
+    <value>Test niet beschikbaar</value>
+  </data>
+  <data name="MainMcpTesting" xml:space="preserve">
+    <value>Testen</value>
+  </data>
+  <data name="MainMcpTestingDetail" xml:space="preserve">
+    <value>Verbinding testen en tools laden…</value>
+  </data>
+  <data name="MainMcpTrustedDisabled" xml:space="preserve">
+    <value>Vertrouwd · uitgeschakeld voor uitvoeringen</value>
+  </data>
+  <data name="MainMcpUntrusted" xml:space="preserve">
+    <value>Niet vertrouwd</value>
+  </data>
+  <data name="MainMonitoredConnectionNotInCatalog" xml:space="preserve">
+    <value>De verbinding die dit paneel bewaakt staat niet meer in de catalogus. Herstel het opgeslagen scherm met een verbinding die nog bestaat, of verwijder deze uit het paneel om de lokale host te bewaken.</value>
+  </data>
+  <data name="MainNewWorkspace" xml:space="preserve">
+    <value>Nieuwe werkruimte</value>
+  </data>
+  <data name="MainOpenDocker" xml:space="preserve">
+    <value>Docker openen</value>
+  </data>
+  <data name="MainOpenFiles" xml:space="preserve">
+    <value>Bestanden openen</value>
+  </data>
+  <data name="MainOpenGit" xml:space="preserve">
+    <value>Git openen</value>
+  </data>
+  <data name="MainOpenKubernetes" xml:space="preserve">
+    <value>Kubernetes openen</value>
+  </data>
+  <data name="MainOpenLocalWorkspaceBeforeCreatingTab" xml:space="preserve">
+    <value>Open een werkruimte met een lokale verbinding voordat je een tabblad aanmaakt.</value>
+  </data>
+  <data name="MainOpenProcesses" xml:space="preserve">
+    <value>Processen openen</value>
+  </data>
+  <data name="MainOpenStatistics" xml:space="preserve">
+    <value>Statistieken openen</value>
+  </data>
+  <data name="MainOpenTabBeforeAddingBrowser" xml:space="preserve">
+    <value>Open een werkruimtetabblad voordat je een browserpaneel toevoegt.</value>
+  </data>
+  <data name="MainOpenTabBeforeAddingDatabase" xml:space="preserve">
+    <value>Open een werkruimtetabblad voordat je een databasepaneel toevoegt.</value>
+  </data>
+  <data name="MainOpenTabBeforeAddingDocker" xml:space="preserve">
+    <value>Open een werkruimtetabblad voordat je een Docker-paneel toevoegt.</value>
+  </data>
+  <data name="MainOpenTabBeforeAddingFiles" xml:space="preserve">
+    <value>Open een werkruimtetabblad voordat je een Bestanden-paneel toevoegt.</value>
+  </data>
+  <data name="MainOpenTabBeforeAddingGit" xml:space="preserve">
+    <value>Open een werkruimtetabblad voordat je een Git-paneel toevoegt.</value>
+  </data>
+  <data name="MainOpenTabBeforeAddingPanel" xml:space="preserve">
+    <value>Open een werkruimtetabblad voordat je een paneel toevoegt.</value>
+  </data>
+  <data name="MainOpenTabBeforeAddingProcesses" xml:space="preserve">
+    <value>Open een werkruimtetabblad voordat je een Processen-paneel toevoegt.</value>
+  </data>
+  <data name="MainOpenTabBeforeAddingStatistics" xml:space="preserve">
+    <value>Open een werkruimtetabblad voordat je een Statistieken-paneel toevoegt.</value>
+  </data>
+  <data name="MainOpenTabBeforeSplittingPanel" xml:space="preserve">
+    <value>Open een werkruimtetabblad voordat je een paneel splitst.</value>
+  </data>
+  <data name="MainOpenTerminal" xml:space="preserve">
+    <value>Terminal openen</value>
+  </data>
+  <data name="MainOpenWorkspaceBeforeAddingPanel" xml:space="preserve">
+    <value>Open een werkruimte voordat je een paneel toevoegt.</value>
+  </data>
+  <data name="MainOpenWorkspaceBeforeConnectionTab" xml:space="preserve">
+    <value>Open een werkruimte voordat je een opgeslagen verbinding als tabblad toevoegt.</value>
+  </data>
+  <data name="MainOpenWorkspaceBeforeCreatingTab" xml:space="preserve">
+    <value>Open een werkruimte voordat je een tabblad aanmaakt.</value>
+  </data>
+  <data name="MainOpenWorkspaceBeforeDatabaseTab" xml:space="preserve">
+    <value>Open een werkruimte voordat je een databasetabblad opent.</value>
+  </data>
+  <data name="MainOpenWorkspaceBeforeObjectPanel" xml:space="preserve">
+    <value>Open een werkruimte voordat je een object in een paneel opent.</value>
+  </data>
+  <data name="MainOpenWorkspaceBeforeObjectTab" xml:space="preserve">
+    <value>Open een werkruimte voordat je een object in een tabblad opent.</value>
+  </data>
+  <data name="MainOpenWorkspaceBeforeScreenTab" xml:space="preserve">
+    <value>Open een werkruimte voordat je een opgeslagen scherm als tabblad toevoegt.</value>
+  </data>
+  <data name="MainPanelCantSwitchConnection" xml:space="preserve">
+    <value>Dit type paneel ondersteunt geen omschakeling van verbinding.</value>
+  </data>
+  <data name="MainPanelChangedBeforeSwitch" xml:space="preserve">
+    <value>Het paneel is gewijzigd voordat de verbinding kon worden omgeschakeld.</value>
+  </data>
+  <data name="MainPanelClosed" xml:space="preserve">
+    <value>Dat paneel is niet meer geopend.</value>
+  </data>
+  <data name="MainPanelConnectionUnavailable" xml:space="preserve">
+    <value>Dit paneel verwijst naar een verbinding die niet beschikbaar is. Herstel het opgeslagen scherm in Instellingen.</value>
+  </data>
+  <data name="MainPanelFallbackTitle" xml:space="preserve">
+    <value>Paneel</value>
+  </data>
+  <data name="MainPanelTypeUnavailableInBuild" xml:space="preserve">
+    <value>{panel}-panelen zijn niet beschikbaar in deze versie van Asura.</value>
+  </data>
+  <data name="MainRecentKindUnsupported" xml:space="preserve">
+    <value>Dat type recente sessie kan hier niet opnieuw worden geopend.</value>
+  </data>
+  <data name="MainRecentSourceUnavailable" xml:space="preserve">
+    <value>De werkruimte of het scherm waaruit die sessie afkomstig was, bestaat niet meer of is niet beschikbaar op deze computer.</value>
+  </data>
+  <data name="MainRecoveredBrowserAddressInvalid" xml:space="preserve">
+    <value>Het herstelde browseradres is ongeldig.</value>
+  </data>
+  <data name="MainRecoveredBrowserConnectionUnavailable" xml:space="preserve">
+    <value>De herstelde browserverbinding is niet meer beschikbaar.</value>
+  </data>
+  <data name="MainRecoveredBrowserProfileUnavailable" xml:space="preserve">
+    <value>Hersteld browserprofiel niet beschikbaar. {reason}</value>
+  </data>
+  <data name="MainRecoveredDockerUnavailable" xml:space="preserve">
+    <value>De herstelde Docker-verbinding is niet meer beschikbaar.</value>
+  </data>
+  <data name="MainRecoveredGitUnavailable" xml:space="preserve">
+    <value>De herstelde Git-verbinding is niet meer beschikbaar.</value>
+  </data>
+  <data name="MainRecoveredLayoutName" xml:space="preserve">
+    <value>Herstelde runtime-indeling</value>
+  </data>
+  <data name="MainRecoveredMonitorUnavailable" xml:space="preserve">
+    <value>De herstelde bewakingsverbinding is niet meer beschikbaar.</value>
+  </data>
+  <data name="MainRecoveredPanelTypeUnavailable" xml:space="preserve">
+    <value>Dit herstelde type paneel is niet beschikbaar in de huidige build.</value>
+  </data>
+  <data name="MainRecoveredTerminalUnavailable" xml:space="preserve">
+    <value>De herstelde terminalverbinding is niet meer beschikbaar. Herstel of maak de verbinding opnieuw aan en open het paneel daarna opnieuw.</value>
+  </data>
+  <data name="MainRecoveryInvalidTarget" xml:space="preserve">
+    <value>De herstelstatus bevat een ongeldig doel.</value>
+  </data>
+  <data name="MainRecoveryReopenFailed" xml:space="preserve">
+    <value>Asura kon niet opnieuw openen wat eerder geopend was. Open je werkruimtes opnieuw via de zijbalk.</value>
+  </data>
+  <data name="MainRedisUnavailable" xml:space="preserve">
+    <value>Redis-ondersteuning is niet beschikbaar in deze build.</value>
+  </data>
+  <data name="MainRestorePreferenceLoadFailed" xml:space="preserve">
+    <value>Asura kon de instelling voor het herstellen van vensters niet laden. Controleer deze in Instellingen.</value>
+  </data>
+  <data name="MainRestorePreferenceSaveFailed" xml:space="preserve">
+    <value>Asura kon de instelling voor het herstellen van vensters niet opslaan. Probeer het opnieuw.</value>
+  </data>
+  <data name="MainRestoreReadFailed" xml:space="preserve">
+    <value>Asura kon niet lezen wat er eerder geopend was. Open je werkruimtes opnieuw via de zijbalk.</value>
+  </data>
+  <data name="MainRestoreWindowsFailed" xml:space="preserve">
+    <value>Asura kon je vorige vensters niet herstellen. Open je werkruimtes opnieuw via de zijbalk.</value>
+  </data>
+  <data name="MainRestoringWorkspace" xml:space="preserve">
+    <value>Werkruimtepanelen en -verbindingen herstellen…</value>
+  </data>
+  <data name="MainRouteMissing" xml:space="preserve">
+    <value>Die route bestaat niet meer.</value>
+  </data>
+  <data name="MainSavedDatabaseConnectionMissing" xml:space="preserve">
+    <value>De opgeslagen databaseverbinding bestaat niet meer.</value>
+  </data>
+  <data name="MainScreenDefaultDescription" xml:space="preserve">
+    <value>Herbruikbaar scherm</value>
+  </data>
+  <data name="MainScreenMissing" xml:space="preserve">
+    <value>Dat opgeslagen scherm bestaat niet meer.</value>
+  </data>
+  <data name="MainScreenMissingLayout" xml:space="preserve">
+    <value>Ontbrekende indeling</value>
+  </data>
+  <data name="MainSearchConnectionCategory" xml:space="preserve">
+    <value>Verbinding · {kind}</value>
+  </data>
+  <data name="MainSearchRecentCategory" xml:space="preserve">
+    <value>Recente sessie · {kind}</value>
+  </data>
+  <data name="MainSearchScreenCategory" xml:space="preserve">
+    <value>Opgeslagen scherm · {layout}</value>
+  </data>
+  <data name="MainSelectRunningContainer" xml:space="preserve">
+    <value>Selecteer een actieve container voordat je een shell opent.</value>
+  </data>
+  <data name="MainSftpDetail" xml:space="preserve">
+    <value>SSH-verbinding {connection} · {root}</value>
+  </data>
+  <data name="MainSshTunnelMissing" xml:space="preserve">
+    <value>Die SSH-tunnelverbinding bestaat niet meer.</value>
+  </data>
+  <data name="MainTabMoved" xml:space="preserve">
+    <value>Tabblad “{tab}” verplaatst naar positie {position, number} van {count, number}.</value>
+  </data>
+  <data name="MainTerminalAddNeedsLocal" xml:space="preserve">
+    <value>Open een werkruimte met een lokale verbinding voordat je een terminalpaneel toevoegt.</value>
+  </data>
+  <data name="MainTerminalChangedBeforeSwitch" xml:space="preserve">
+    <value>De terminal is gewijzigd voordat de verbinding kon worden omgeschakeld.</value>
+  </data>
+  <data name="MainTerminalPanelClosed" xml:space="preserve">
+    <value>Dat terminalpaneel is niet meer geopend.</value>
+  </data>
+  <data name="MainTerminalSplitNeedsLocal" xml:space="preserve">
+    <value>Open een werkruimte met een lokale verbinding voordat je een terminalpaneel splitst.</value>
+  </data>
+  <data name="MainTerminalTitle" xml:space="preserve">
+    <value>Terminal</value>
+  </data>
+  <data name="MainTunnelPasswordNeedsSave" xml:space="preserve">
+    <value>Tunnelwachtwoorden worden bewaard in {store}. Sla de verbinding op om een wachtwoordtunnel te gebruiken.</value>
+  </data>
+  <data name="MainTurnedOffInSettings" xml:space="preserve">
+    <value>Uitgeschakeld in Instellingen</value>
+  </data>
+  <data name="MainUnavailableOnPlatform" xml:space="preserve">
+    <value>Niet beschikbaar op dit platform</value>
+  </data>
+  <data name="MainUnknownPlatform" xml:space="preserve">
+    <value>Onbekend platform</value>
+  </data>
+  <data name="MainUnsupportedEndpoint" xml:space="preserve">
+    <value>Niet-ondersteund eindpunt</value>
+  </data>
+  <data name="MainUnsupportedProvider" xml:space="preserve">
+    <value>Niet-ondersteunde provider</value>
+  </data>
+  <data name="MainValidatedOnConnect" xml:space="preserve">
+    <value>Gevalideerd bij verbinden</value>
+  </data>
+  <data name="MainValidatedOnOpen" xml:space="preserve">
+    <value>Gevalideerd bij openen</value>
+  </data>
+  <data name="MainVersion" xml:space="preserve">
+    <value>Versie {version}</value>
+  </data>
+  <data name="MainVersionWithBuild" xml:space="preserve">
+    <value>Versie {version} ({build})</value>
+  </data>
+  <data name="MainWorkspaceBusyRestoreAgain" xml:space="preserve">
+    <value>Deze werkruimte wordt al geopend in dit venster, of de isolatie-instellingen worden opgeslagen. Wacht tot die bewerking is voltooid en herstel daarna opnieuw.</value>
+  </data>
+  <data name="MainWorkspaceBusyTryAgain" xml:space="preserve">
+    <value>Deze werkruimte wordt al geopend in dit venster, of de isolatie-instellingen worden opgeslagen. Wacht tot die bewerking is voltooid en probeer het daarna opnieuw.</value>
+  </data>
+  <data name="MainWorkspaceConnectionName" xml:space="preserve">
+    <value>Werkruimte</value>
+  </data>
+  <data name="MainWorkspaceEnvironmentName" xml:space="preserve">
+    <value>Werkruimteomgeving</value>
+  </data>
+  <data name="MainWorkspaceMissing" xml:space="preserve">
+    <value>Die werkruimte bestaat niet meer.</value>
+  </data>
+  <data name="MainWorkspaceNoDescription" xml:space="preserve">
+    <value>Geen beschrijving</value>
+  </data>
+  <data name="MainWorkspacePanelLimit" xml:space="preserve">
+    <value>{count, plural, one {Een werkruimte kan maximaal # paneel bevatten.} other {Een werkruimte kan maximaal # panelen bevatten.}}</value>
+  </data>
+  <data name="MainWorkspacePositionUnavailable" xml:space="preserve">
+    <value>Werkruimtepositie {position, number} is niet beschikbaar.</value>
+  </data>
+  <data name="MainWorkspaceSettingsChangedWhileOpening" xml:space="preserve">
+    <value>De instellingen van de werkruimte zijn gewijzigd terwijl deze werd geopend. Probeer de werkruimte opnieuw te openen.</value>
+  </data>
+  <data name="MainWorkspacesMenuName" xml:space="preserve">
+    <value>Werkruimtes</value>
+  </data>
+  <data name="MainWslDistributionDetail" xml:space="preserve">
+    <value>Distributie {distribution}</value>
+  </data>
+  <data name="MarkdownCopyLink" xml:space="preserve">
+    <value>Koppeling kopiëren</value>
+  </data>
+  <data name="MarkdownOpenLink" xml:space="preserve">
+    <value>Koppeling openen</value>
+  </data>
+  <data name="McpBindingEnvironment" xml:space="preserve">
+    <value>Omgeving</value>
+  </data>
+  <data name="McpBindingHttpHeader" xml:space="preserve">
+    <value>HTTP-header</value>
+  </data>
+  <data name="McpTestButton" xml:space="preserve">
+    <value>Testen</value>
+  </data>
+  <data name="McpTestingButton" xml:space="preserve">
+    <value>Testen…</value>
+  </data>
+  <data name="McpTransportStdio" xml:space="preserve">
+    <value>Lokale stdio</value>
+  </data>
+  <data name="McpTransportStreamableHttp" xml:space="preserve">
+    <value>Streamable HTTP</value>
+  </data>
+  <data name="NeedsAttentionCount" xml:space="preserve">
+    <value>{count, plural, one {{name}, # vereist aandacht} other {{name}, # vereisen aandacht}}</value>
+  </data>
+  <data name="OpenFolderAsFilesDescription" xml:space="preserve">
+    <value>Blader door deze map</value>
+  </data>
+  <data name="OpenFolderAsListName" xml:space="preserve">
+    <value>Map openen als</value>
+  </data>
+  <data name="OpenFolderAsNamedTitle" xml:space="preserve">
+    <value>“{name}” openen als</value>
+  </data>
+  <data name="OpenFolderAsNotRepository" xml:space="preserve">
+    <value>Niet in een Git-repository</value>
+  </data>
+  <data name="OpenFolderAsRepositoryAt" xml:space="preserve">
+    <value>De repository op {path}</value>
+  </data>
+  <data name="OpenFolderAsTerminalDescription" xml:space="preserve">
+    <value>Een shell in deze map</value>
+  </data>
+  <data name="OpenFolderAsTitle" xml:space="preserve">
+    <value>Map openen als</value>
+  </data>
+  <data name="OpenFolderCreateWorkspace" xml:space="preserve">
+    <value>Maak een werkruimte aan voordat je een map opent.</value>
+  </data>
+  <data name="OpenFolderMissing" xml:space="preserve">
+    <value>Er is geen map op {path}.</value>
+  </data>
+  <data name="OpenFolderNoWorkspace" xml:space="preserve">
+    <value>Open een werkruimte voordat je een map opent.</value>
+  </data>
+  <data name="OpenFolderNotRepository" xml:space="preserve">
+    <value>{path} bevindt zich niet in een Git-repository.</value>
+  </data>
+  <data name="PaletteCloseName" xml:space="preserve">
+    <value>Opdrachtenpalet sluiten</value>
+  </data>
+  <data name="PaletteDimmedResultsHint" xml:space="preserve">
+    <value>Gedimde resultaten kunnen nu niet worden gebruikt.</value>
+  </data>
+  <data name="PaletteKeyHint" xml:space="preserve">
+    <value>{choose} om te kiezen · {open} om te openen · {close} om te sluiten</value>
+  </data>
+  <data name="PaletteListName" xml:space="preserve">
+    <value>Opdrachten en startdoelen</value>
+  </data>
+  <data name="PaletteNoMatch" xml:space="preserve">
+    <value>Geen opdrachten of startdoelen komen overeen met “{query}”.</value>
+  </data>
+  <data name="PaletteNoResults" xml:space="preserve">
+    <value>Geen resultaten</value>
+  </data>
+  <data name="PaletteNoResultsName" xml:space="preserve">
+    <value>Zoekopdracht in starter heeft geen resultaten</value>
+  </data>
+  <data name="PaletteNoTargets" xml:space="preserve">
+    <value>Er zijn geen opdrachten of opgeslagen startdoelen beschikbaar.</value>
+  </data>
+  <data name="PaletteSearchName" xml:space="preserve">
+    <value>Zoeken naar opdrachten en startdoelen</value>
+  </data>
+  <data name="PaletteSearchWatermark" xml:space="preserve">
+    <value>Zoek opdrachten, verbindingen, schermen, werkruimtes en sessies</value>
+  </data>
+  <data name="PanelCloseName" xml:space="preserve">
+    <value>Paneel sluiten</value>
+  </data>
+  <data name="PanelCollapseMenuItem" xml:space="preserve">
+    <value>Paneel samenvouwen</value>
+  </data>
+  <data name="PanelCollapseName" xml:space="preserve">
+    <value>Dit paneel samenvouwen</value>
+  </data>
+  <data name="PanelCollapseTooltip" xml:space="preserve">
+    <value>Paneel samenvouwen</value>
+  </data>
+  <data name="PanelDockBackMenuItem" xml:space="preserve">
+    <value>Terugplaatsen in werkruimte</value>
+  </data>
+  <data name="PanelDockBackName" xml:space="preserve">
+    <value>Dit paneel terugplaatsen in de werkruimte</value>
+  </data>
+  <data name="PanelDockBackTooltip" xml:space="preserve">
+    <value>Terugplaatsen in werkruimte</value>
+  </data>
+  <data name="PanelDockHandleName" xml:space="preserve">
+    <value>Paneel herschikken</value>
+  </data>
+  <data name="PanelDockHandleTooltip" xml:space="preserve">
+    <value>Sleep om te herschikken</value>
+  </data>
+  <data name="PanelExpandMenuItem" xml:space="preserve">
+    <value>Paneel uitvouwen</value>
+  </data>
+  <data name="PanelExpandName" xml:space="preserve">
+    <value>Dit paneel uitvouwen</value>
+  </data>
+  <data name="PanelMoreActions" xml:space="preserve">
+    <value>Meer paneelacties</value>
+  </data>
+  <data name="PanelMoveChangedMeanwhile" xml:space="preserve">
+    <value>De werkruimte is gewijzigd voordat het paneel kon worden verplaatst. Sleep het opnieuw.</value>
+  </data>
+  <data name="PanelMoveToTabFailed" xml:space="preserve">
+    <value>Kan het paneel niet naar dat tabblad verplaatsen. Probeer het opnieuw.</value>
+  </data>
+  <data name="PanelPopOutMenuItem" xml:space="preserve">
+    <value>Verplaatsen naar eigen venster</value>
+  </data>
+  <data name="PanelPopOutName" xml:space="preserve">
+    <value>Dit paneel verplaatsen naar een eigen venster</value>
+  </data>
+  <data name="PanelPopOutTooltip" xml:space="preserve">
+    <value>Verplaatsen naar eigen venster</value>
+  </data>
+  <data name="PanelResizeName" xml:space="preserve">
+    <value>Grootte van dit paneel wijzigen</value>
+  </data>
+  <data name="PanelRestoreAllMenuItem" xml:space="preserve">
+    <value>Alle panelen herstellen</value>
+  </data>
+  <data name="PanelRestoreAllName" xml:space="preserve">
+    <value>Alle panelen herstellen</value>
+  </data>
+  <data name="PanelSplitHorizontalMenuItem" xml:space="preserve">
+    <value>Links en rechts splitsen</value>
+  </data>
+  <data name="PanelSplitHorizontalName" xml:space="preserve">
+    <value>Dit paneel links en rechts splitsen</value>
+  </data>
+  <data name="PanelSplitHorizontalTooltip" xml:space="preserve">
+    <value>Links/rechts splitsen</value>
+  </data>
+  <data name="PanelSplitVerticalMenuItem" xml:space="preserve">
+    <value>Boven en onder splitsen</value>
+  </data>
+  <data name="PanelSplitVerticalName" xml:space="preserve">
+    <value>Dit paneel boven en onder splitsen</value>
+  </data>
+  <data name="PanelSplitVerticalTooltip" xml:space="preserve">
+    <value>Boven/onder splitsen</value>
+  </data>
+  <data name="PanelTypeBrowser" xml:space="preserve">
+    <value>Browser</value>
+  </data>
+  <data name="PanelTypeBrowserDescription" xml:space="preserve">
+    <value>Webpagina's in een paneel naast je werk</value>
+  </data>
+  <data name="PanelTypeDatabase" xml:space="preserve">
+    <value>Database</value>
+  </data>
+  <data name="PanelTypeDatabaseDescription" xml:space="preserve">
+    <value>Query's uitvoeren op SQLite, PostgreSQL of MySQL</value>
+  </data>
+  <data name="PanelTypeDockerDescription" xml:space="preserve">
+    <value>Containers, images, volumes en netwerken</value>
+  </data>
+  <data name="PanelTypeFiles" xml:space="preserve">
+    <value>Bestanden</value>
+  </data>
+  <data name="PanelTypeFilesDescription" xml:space="preserve">
+    <value>Blader door bestanden hier of op een opgeslagen verbinding</value>
+  </data>
+  <data name="PanelTypeGitDescription" xml:space="preserve">
+    <value>Stagen, committen en geschiedenis bekijken</value>
+  </data>
+  <data name="PanelTypeKubernetesDescription" xml:space="preserve">
+    <value>Clusterresources, manifesten en podlogs</value>
+  </data>
+  <data name="PanelTypeProcesses" xml:space="preserve">
+    <value>Processen</value>
+  </data>
+  <data name="PanelTypeProcessesDescription" xml:space="preserve">
+    <value>Bekijk de processen die op deze computer draaien</value>
+  </data>
+  <data name="PanelTypeStatistics" xml:space="preserve">
+    <value>Statistieken</value>
+  </data>
+  <data name="PanelTypeStatisticsDescription" xml:space="preserve">
+    <value>Live CPU-, geheugen-, schijf- en netwerkgebruik</value>
+  </data>
+  <data name="PanelTypeTerminal" xml:space="preserve">
+    <value>Terminal</value>
+  </data>
+  <data name="PanelTypeTerminalDescription" xml:space="preserve">
+    <value>Je standaardshell op deze computer</value>
+  </data>
+  <data name="PanelUnreadNotificationTooltip" xml:space="preserve">
+    <value>Dit paneel heeft een ongelezen melding</value>
+  </data>
+  <data name="PathFieldChooseFileName" xml:space="preserve">
+    <value>Kies een bestand</value>
+  </data>
+  <data name="PathFieldChooseFolderName" xml:space="preserve">
+    <value>Kies een map</value>
+  </data>
+  <data name="PathFieldChooseNamed" xml:space="preserve">
+    <value>Kies {name}</value>
+  </data>
+  <data name="PathFieldFilePickerTitle" xml:space="preserve">
+    <value>Bestand kiezen</value>
+  </data>
+  <data name="PathFieldFolderPickerTitle" xml:space="preserve">
+    <value>Map kiezen</value>
+  </data>
+  <data name="PlaceholderPanelCloseName" xml:space="preserve">
+    <value>Nieuw paneel sluiten</value>
+  </data>
+  <data name="PlaceholderPanelName" xml:space="preserve">
+    <value>Nieuw paneel</value>
+  </data>
+  <data name="PortRequirement" xml:space="preserve">
+    <value>De poort moet een getal zijn van 1 tot en met 65535.</value>
+  </data>
+  <data name="RecentSessionGone" xml:space="preserve">
+    <value>Die recente sessie is niet meer beschikbaar.</value>
+  </data>
+  <data name="RecoveryAlreadyRemoved" xml:space="preserve">
+    <value>De {subject, select, run {opgeslagen hersteluitvoering was} other {opgeslagen herstelgegevens waren}} al verwijderd.</value>
+  </data>
+  <data name="RecoveryClearAllButton" xml:space="preserve">
+    <value>Alles wissen…</value>
+  </data>
+  <data name="RecoveryClearAllName" xml:space="preserve">
+    <value>Alle eerdere crashherstelgegevens wissen</value>
+  </data>
+  <data name="RecoveryClearFailed" xml:space="preserve">
+    <value>Asura kan de {subject, select, run {opgeslagen hersteluitvoering} other {opgeslagen herstelgegevens}} niet wissen. Probeer het opnieuw.</value>
+  </data>
+  <data name="RecoveryClearSnapshotButton" xml:space="preserve">
+    <value>Wissen…</value>
+  </data>
+  <data name="RecoveryClearSnapshotButton2" xml:space="preserve">
+    <value>Snapshot wissen</value>
+  </data>
+  <data name="RecoveryClearSnapshotDetail" xml:space="preserve">
+    <value>{count, plural, one {# snapshot van één vorige uitvoering wordt definitief verwijderd.} other {# snapshots van één vorige uitvoering worden definitief verwijderd.}}</value>
+  </data>
+  <data name="RecoveryClearSnapshotTitle" xml:space="preserve">
+    <value>Deze herstelsnapshot wissen?</value>
+  </data>
+  <data name="RecoveryClearedReloadFailed" xml:space="preserve">
+    <value>{status} Asura kan de details over de resterende herstelgegevens niet laden. Vernieuw om het opnieuw te proberen.</value>
+  </data>
+  <data name="RecoveryClearedReloading" xml:space="preserve">
+    <value>{status} Resterende herstelmetadata laden…</value>
+  </data>
+  <data name="RecoveryClearing" xml:space="preserve">
+    <value>{subject, select, run {Opgeslagen hersteluitvoering} other {Opgeslagen herstelgegevens}} wissen…</value>
+  </data>
+  <data name="RecoveryDescription" xml:space="preserve">
+    <value>Bekijk herstelsnapshots van vorige uitvoeringen.</value>
+  </data>
+  <data name="RecoveryEmptyBody" xml:space="preserve">
+    <value>De eigen snapshot van deze uitvoering is beveiligd en wordt daarom niet weergegeven.</value>
+  </data>
+  <data name="RecoveryEmptyHeading" xml:space="preserve">
+    <value>Geen snapshots van eerdere uitvoeringen</value>
+  </data>
+  <data name="RecoveryFootnote" xml:space="preserve">
+    <value>Asura bewaart deze om je werk na een crash opnieuw te openen. De eigen snapshot van deze uitvoering wordt niet weergegeven.</value>
+  </data>
+  <data name="RecoveryHeading" xml:space="preserve">
+    <value>Crashherstelgegevens</value>
+  </data>
+  <data name="RecoveryInventory" xml:space="preserve">
+    <value>{snapshots, plural, one {# snapshot} other {# snapshots}} van {runs, plural, one {# vorige uitvoering} other {# vorige uitvoeringen}}.</value>
+  </data>
+  <data name="RecoveryInventoryPartial" xml:space="preserve">
+    <value>Toont {snapshots, plural, one {# snapshot} other {# snapshots}} van de nieuwste {runs, plural, one {# vorige uitvoering} other {# vorige uitvoeringen}}. Oudere hersteluitvoeringen zijn ook opgeslagen.</value>
+  </data>
+  <data name="RecoveryLoadFailed" xml:space="preserve">
+    <value>Asura kan de details over de crashherstelgegevens niet laden. Probeer het opnieuw.</value>
+  </data>
+  <data name="RecoveryLoadFailedBody" xml:space="preserve">
+    <value>Er is niets verwijderd. Klik op Vernieuwen om het opnieuw te proberen.</value>
+  </data>
+  <data name="RecoveryLoadFailedHeading" xml:space="preserve">
+    <value>Kan herstelsnapshots niet laden</value>
+  </data>
+  <data name="RecoveryLoadingBody" xml:space="preserve">
+    <value>De eigen snapshot van deze uitvoering blijft beveiligd terwijl eerdere worden geladen.</value>
+  </data>
+  <data name="RecoveryLoadingHeading" xml:space="preserve">
+    <value>Herstelsnapshots laden…</value>
+  </data>
+  <data name="RecoveryLoadingMetadata" xml:space="preserve">
+    <value>Opgeslagen herstelmetadata laden…</value>
+  </data>
+  <data name="RecoveryMetadataUnavailable" xml:space="preserve">
+    <value>Crashherstelmetadata is niet beschikbaar. Er zijn geen herstelgegevens gewijzigd.</value>
+  </data>
+  <data name="RecoveryNoData" xml:space="preserve">
+    <value>Geen opgeslagen crashherstelgegevens van vorige uitvoeringen.</value>
+  </data>
+  <data name="RecoveryOperationCanceled" xml:space="preserve">
+    <value>De bewerking voor herstelgegevens is geannuleerd.</value>
+  </data>
+  <data name="RecoveryRefreshName" xml:space="preserve">
+    <value>Crashherstelgegevens vernieuwen</value>
+  </data>
+  <data name="RecoveryRunClearName" xml:space="preserve">
+    <value>Opgeslagen herstel {number} wissen</value>
+  </data>
+  <data name="RecoveryRunLastSaved" xml:space="preserve">
+    <value>Laatst opgeslagen {date}</value>
+  </data>
+  <data name="RecoveryRunTitle" xml:space="preserve">
+    <value>Opgeslagen herstel {number}</value>
+  </data>
+  <data name="RecoveryStatusName" xml:space="preserve">
+    <value>Status van crashherstelgegevens: {status}</value>
+  </data>
+  <data name="RouteDirect" xml:space="preserve">
+    <value>Direct</value>
+  </data>
+  <data name="RouteKindMissing" xml:space="preserve">
+    <value>Ontbrekend</value>
+  </data>
+  <data name="RouteKindProxy" xml:space="preserve">
+    <value>Proxy</value>
+  </data>
+  <data name="RouteMissingDetail" xml:space="preserve">
+    <value>Verwijder deze niet-beschikbare route voordat je opslaat.</value>
+  </data>
+  <data name="RouteMissingName" xml:space="preserve">
+    <value>Ontbrekende route ({id})</value>
+  </data>
+  <data name="RouteOpenVpnSummary" xml:space="preserve">
+    <value>OpenVPN-profiel uit {store}</value>
+  </data>
+  <data name="RouteRemoveMissingFirst" xml:space="preserve">
+    <value>Verwijder de ontbrekende routes en kies daarna een beschikbare route voordat je opslaat.</value>
+  </data>
+  <data name="RouteSummaryDirect" xml:space="preserve">
+    <value>Verkeer maakt rechtstreeks verbinding.</value>
+  </data>
+  <data name="RouteSummaryUses" xml:space="preserve">
+    <value>Verkeer gebruikt {name}.</value>
+  </data>
+  <data name="RouteTailscaleSummary" xml:space="preserve">
+    <value>Exit-node {node}</value>
+  </data>
+  <data name="RouteWireGuardSummary" xml:space="preserve">
+    <value>WireGuard-configuratie uit {store}</value>
+  </data>
+  <data name="RunningInQuickTerminal" xml:space="preserve">
+    <value> in Quick Terminal</value>
+  </data>
+  <data name="RunningInWindows" xml:space="preserve">
+    <value>{count, plural, one { in # venster} other { in # vensters}}</value>
+  </data>
+  <data name="RunningInWindowsAndQuickTerminal" xml:space="preserve">
+    <value>{count, plural, one { in # venster en Quick Terminal} other { in # vensters en Quick Terminal}}</value>
+  </data>
+  <data name="SaveChangesInvalidDetail" xml:space="preserve">
+    <value>Deze wijzigingen kunnen nog niet worden opgeslagen: {problems}</value>
+  </data>
+  <data name="SaveChangesLostDetail" xml:space="preserve">
+    <value>Je wijzigingen gaan verloren als je ze niet opslaat.</value>
+  </data>
+  <data name="SaveFailureNoPermission" xml:space="preserve">
+    <value>Asura heeft geen toestemming om daar op te slaan. Kies een andere map.</value>
+  </data>
+  <data name="SaveFailureUnsupportedLocation" xml:space="preserve">
+    <value>Asura kan niet op die locatie opslaan. Kies een map op deze computer.</value>
+  </data>
+  <data name="SaveFailureWriteFailed" xml:space="preserve">
+    <value>Kan het bestand niet schrijven. Controleer of er voldoende schijfruimte is en probeer het opnieuw.</value>
+  </data>
+  <data name="SearchFieldClearName" xml:space="preserve">
+    <value>Zoekopdracht wissen</value>
+  </data>
+  <data name="SessionCloseFailed" xml:space="preserve">
+    <value>Kan een sessie niet sluiten, dus deze is nog geopend. Probeer deze opnieuw te sluiten.</value>
+  </data>
+  <data name="SessionCloseNeedsConfirmation" xml:space="preserve">
+    <value>Er draait nog werk in een sessie, dus deze is niet gesloten. Sluit opnieuw om te bevestigen.</value>
+  </data>
+  <data name="SessionsStillRunning" xml:space="preserve">
+    <value>{count, plural, one {Er draait nog # sessie{place}.} other {Er draaien nog # sessies{place}.}}</value>
+  </data>
+  <data name="ShortcutsDiscardOnClose" xml:space="preserve">
+    <value>De niet-opgeslagen sneltoetsen, het voorvoegsel en de conflictoplossingen gaan verloren wanneer {closing, select, quit {Asura wordt afgesloten} other {dit venster wordt gesloten}}.</value>
+  </data>
+  <data name="ShortcutsDiscardTitle" xml:space="preserve">
+    <value>Wijzigingen in sneltoetsen verwerpen?</value>
+  </data>
+  <data name="SingleInstanceActivationCanceled" xml:space="preserve">
+    <value>De activering van de applicatie is geannuleerd.</value>
+  </data>
+  <data name="SingleInstanceActivationUnavailable" xml:space="preserve">
+    <value>Een ander Asura-proces heeft je profiel nog geopend en reageert niet. Stop het in Activiteitenweergave en probeer het opnieuw.</value>
+  </data>
+  <data name="SingleInstanceProfileUnavailable" xml:space="preserve">
+    <value>Asura kan de map met je profiel niet openen. Controleer of de schijf beschikbaar is en probeer het opnieuw.</value>
+  </data>
+  <data name="SliderRangeHelp" xml:space="preserve">
+    <value>Van {start} tot {end}</value>
+  </data>
+  <data name="StartupAuditTrailUnavailable" xml:space="preserve">
+    <value>Het lokale auditlogboek van de agent is niet beschikbaar of ongeldig.</value>
+  </data>
+  <data name="StartupCatalogUnavailable" xml:space="preserve">
+    <value>Opgeslagen verbindingen en werkruimtes zijn niet beschikbaar ({code}).</value>
+  </data>
+  <data name="StartupChooseRecoveryTitle" xml:space="preserve">
+    <value>Kies een werkruimte om te herstellen</value>
+  </data>
+  <data name="StartupLocalDataUnavailable" xml:space="preserve">
+    <value>Lokale applicatiegegevens zijn niet beschikbaar ({code}).</value>
+  </data>
+  <data name="StartupLocalVaultUnreadable" xml:space="preserve">
+    <value>Asura kan deze lokale kluis niet lezen. Controleer de profielbestanden of herstel ze vanuit een back-up en open Asura opnieuw.</value>
+  </data>
+  <data name="StartupOpenFolderFailed" xml:space="preserve">
+    <value>Kan Asura niet starten om de map te openen.</value>
+  </data>
+  <data name="StartupOpenRecoveryAutomationName" xml:space="preserve">
+    <value>Een aparte herstelwerkruimte openen</value>
+  </data>
+  <data name="StartupOpenRecoveryButton" xml:space="preserve">
+    <value>Herstelwerkruimte openen</value>
+  </data>
+  <data name="StartupProfileFailedTitle" xml:space="preserve">
+    <value>Asura kan dit profiel niet openen</value>
+  </data>
+  <data name="StartupProfileKeptDetail" xml:space="preserve">
+    <value>Je opgeslagen profiel blijft behouden. Je kunt het opnieuw proberen of een aparte herstelwerkruimte gebruiken. Werk dat daar wordt gedaan, wordt apart opgeslagen.</value>
+  </data>
+  <data name="StartupQuitAutomationName" xml:space="preserve">
+    <value>Asura afsluiten</value>
+  </data>
+  <data name="StartupRecoverTitle" xml:space="preserve">
+    <value>Asura moet worden hersteld</value>
+  </data>
+  <data name="StartupRecoveryLaunchFailed" xml:space="preserve">
+    <value>Asura kan geen nieuw venster starten. Controleer de beschikbare schijfruimte en toegang tot de app en probeer het opnieuw.</value>
+  </data>
+  <data name="StartupRecoveryWindowQualifier" xml:space="preserve">
+    <value>Herstelwerkruimte</value>
+  </data>
+  <data name="StartupSavedDataFailed" xml:space="preserve">
+    <value>Kan opgeslagen gegevens niet openen. Je profiel blijft behouden. Probeer het opnieuw of gebruik een aparte herstelwerkruimte.</value>
+  </data>
+  <data name="StartupSelectedWorkspaceFailedDetail" xml:space="preserve">
+    <value>Kan de geselecteerde werkruimte niet openen. Je opgeslagen gegevens blijven behouden.</value>
+  </data>
+  <data name="StartupTryAgainAutomationName" xml:space="preserve">
+    <value>Opnieuw proberen het opgeslagen profiel te openen</value>
+  </data>
+  <data name="StartupWorkspaceFailed" xml:space="preserve">
+    <value>Kan de werkruimte niet openen. Probeer het opnieuw of gebruik een aparte herstelwerkruimte.</value>
+  </data>
+  <data name="StartupWorkspaceHasSavedData" xml:space="preserve">
+    <value>Deze werkruimte bevat al opgeslagen gegevens. Herstel de oorspronkelijke referentieopslag of de header van de lokale kluis en open Asura opnieuw.</value>
+  </data>
+  <data name="StartupWorkspaceStoppedDetail" xml:space="preserve">
+    <value>De werkruimte is onverwacht gestopt. Je opgeslagen profiel blijft behouden.</value>
+  </data>
+  <data name="StateConflict" xml:space="preserve">
+    <value>Conflict</value>
+  </data>
+  <data name="StateDestructive" xml:space="preserve">
+    <value>Destructieve actie</value>
+  </data>
+  <data name="StateEmpty" xml:space="preserve">
+    <value>Leeg</value>
+  </data>
+  <data name="StateFailed" xml:space="preserve">
+    <value>Mislukt</value>
+  </data>
+  <data name="StateNoResults" xml:space="preserve">
+    <value>Geen resultaten</value>
+  </data>
+  <data name="StateOffline" xml:space="preserve">
+    <value>Offline</value>
+  </data>
+  <data name="StatePartial" xml:space="preserve">
+    <value>Gedeeltelijk voltooid</value>
+  </data>
+  <data name="StatePermissionRequired" xml:space="preserve">
+    <value>Toestemming vereist</value>
+  </data>
+  <data name="StateRetry" xml:space="preserve">
+    <value>Opnieuw proberen beschikbaar</value>
+  </data>
+  <data name="StateStale" xml:space="preserve">
+    <value>Verouderd</value>
+  </data>
+  <data name="StateUnsupported" xml:space="preserve">
+    <value>Niet ondersteund</value>
+  </data>
+  <data name="SwatchPickerOtherColorGenericName" xml:space="preserve">
+    <value>Een andere kleur</value>
+  </data>
+  <data name="SwatchPickerOtherColorTooltip" xml:space="preserve">
+    <value>Een andere kleur</value>
+  </data>
+  <data name="SwatchPickerOtherWorkspaceColorName" xml:space="preserve">
+    <value>Een andere werkruimtekleur</value>
+  </data>
+  <data name="SwatchPickerSampleColorGenericName" xml:space="preserve">
+    <value>Kleur van het scherm overnemen</value>
+  </data>
+  <data name="SwatchPickerSampleColorTooltip" xml:space="preserve">
+    <value>Een kleur van het scherm overnemen</value>
+  </data>
+  <data name="SwatchPickerSampleWorkspaceColorName" xml:space="preserve">
+    <value>De werkruimtekleur van het scherm overnemen</value>
+  </data>
+  <data name="TabButtonHelp" xml:space="preserve">
+    <value>Sleep om de volgorde te wijzigen of klik met de middelste muisknop om te sluiten. Open het contextmenu om het tabblad te hernoemen, het pictogram te wijzigen, te verplaatsen of te sluiten.</value>
+  </data>
+  <data name="TabCloseButtonHelp" xml:space="preserve">
+    <value>Sluit dit tabblad. Bij een tabblad met actieve sessies wordt eerst om bevestiging gevraagd.</value>
+  </data>
+  <data name="TabCloseName" xml:space="preserve">
+    <value>{title} sluiten</value>
+  </data>
+  <data name="TabDragGhostAction" xml:space="preserve">
+    <value>Tabblad verplaatsen</value>
+  </data>
+  <data name="TabIconNeedsTabBar" xml:space="preserve">
+    <value>Toon de tabbladbalk om het pictogram van een tabblad te wijzigen.</value>
+  </data>
+  <data name="TabIconTooltip" xml:space="preserve">
+    <value>Dubbelklik om pictogram te wijzigen</value>
+  </data>
+  <data name="TabMenuChangeIcon" xml:space="preserve">
+    <value>Pictogram wijzigen…</value>
+  </data>
+  <data name="TabMenuClose" xml:space="preserve">
+    <value>Tabblad sluiten</value>
+  </data>
+  <data name="TabMenuCloseOthers" xml:space="preserve">
+    <value>Andere tabbladen sluiten</value>
+  </data>
+  <data name="TabMenuLastTabHint" xml:space="preserve">
+    <value>Een werkruimte behoudt het laatste tabblad</value>
+  </data>
+  <data name="TabMenuLastTabTooltip" xml:space="preserve">
+    <value>Een werkruimte behoudt het laatste tabblad</value>
+  </data>
+  <data name="TabMenuMoveToNewWindow" xml:space="preserve">
+    <value>Verplaatsen naar nieuw venster</value>
+  </data>
+  <data name="TabMenuMoveToWorkspace" xml:space="preserve">
+    <value>Verplaatsen naar werkruimte</value>
+  </data>
+  <data name="TabMenuNoOtherWorkspaces" xml:space="preserve">
+    <value>Geen andere open werkruimtes</value>
+  </data>
+  <data name="TabMenuRename" xml:space="preserve">
+    <value>Tabblad hernoemen…</value>
+  </data>
+  <data name="TabMoveFailed" xml:space="preserve">
+    <value>Kan het tabblad daar niet naartoe verplaatsen. Probeer het opnieuw.</value>
+  </data>
+  <data name="TabMoveToNewWindowFailed" xml:space="preserve">
+    <value>Asura kan het tabblad niet naar een nieuw venster verplaatsen. Probeer het opnieuw.</value>
+  </data>
+  <data name="TabNameEditorName" xml:space="preserve">
+    <value>Tabbladnaam</value>
+  </data>
+  <data name="TabStripOpenTabsName" xml:space="preserve">
+    <value>Open tabbladen</value>
+  </data>
+  <data name="TabStripShowAllTabs" xml:space="preserve">
+    <value>Alle tabbladen tonen</value>
+  </data>
+  <data name="TabStripTabsName" xml:space="preserve">
+    <value>Tabbladen</value>
+  </data>
+  <data name="TerminalTranslucencyEnabled" xml:space="preserve">
+    <value>Laat het materiaal van het venster door terminals heen schijnen, met de dekking van de achtergrond.</value>
+  </data>
+  <data name="TerminalTranslucencyHighContrast" xml:space="preserve">
+    <value>Niet beschikbaar terwijl Verhoog contrast is ingeschakeld.</value>
+  </data>
+  <data name="TerminalTranslucencyNotRequested" xml:space="preserve">
+    <value>Niet beschikbaar terwijl vensterdoorschijnendheid is uitgeschakeld.</value>
+  </data>
+  <data name="TerminalTranslucencyReducedTransparency" xml:space="preserve">
+    <value>Niet beschikbaar terwijl Verminder doorzichtigheid is ingeschakeld.</value>
+  </data>
+  <data name="TerminalTranslucencyUnsupported" xml:space="preserve">
+    <value>Niet beschikbaar omdat dit systeem geen vensterdoorschijnendheid ondersteunt.</value>
+  </data>
+  <data name="WorkspaceCardAgentActive" xml:space="preserve">
+    <value>AI-agent actief in deze werkruimte</value>
+  </data>
+  <data name="WorkspaceCardIsolationEnabled" xml:space="preserve">
+    <value>Werkruimte-isolatie ingeschakeld</value>
+  </data>
+  <data name="WorkspaceCardOpenName" xml:space="preserve">
+    <value>Deze werkruimte openen</value>
+  </data>
+  <data name="WorkspaceCardSaveLayout" xml:space="preserve">
+    <value>Werkruimte-indeling opslaan</value>
+  </data>
+  <data name="WorkspaceCardTerminateName" xml:space="preserve">
+    <value>Deze werkruimte beëindigen</value>
+  </data>
+  <data name="WorkspaceCardTerminateTooltip" xml:space="preserve">
+    <value>Deze werkruimte en alles wat erin draait beëindigen</value>
+  </data>
+  <data name="WorkspaceDiscardChangesMessage" xml:space="preserve">
+    <value>De niet-opgeslagen werkruimtevolgorde, tabbladen, panelen en opstartinstellingen gaan verloren.</value>
+  </data>
+  <data name="WorkspaceDiscardChangesTitle" xml:space="preserve">
+    <value>Werkruimtewijzigingen verwerpen?</value>
+  </data>
+  <data name="WorkspaceDiscardInvalidChanges" xml:space="preserve">
+    <value>Deze wijzigingen kunnen nog niet worden opgeslagen en gaan verloren als je van werkruimte wisselt.
+
+{problems}</value>
+  </data>
+  <data name="WorkspaceDiscardOnClose" xml:space="preserve">
+    <value>De niet-opgeslagen werkruimtevolgorde, tabbladen, panelen en opstartinstellingen gaan verloren wanneer {closing, select, quit {Asura wordt afgesloten} other {dit venster wordt gesloten}}.</value>
+  </data>
+  <data name="WorkspaceIsolationChangeCanceled" xml:space="preserve">
+    <value>De wijziging van werkruimte-isolatie is geannuleerd.</value>
+  </data>
+  <data name="WorkspaceSaveBeforeRecreate" xml:space="preserve">
+    <value>Sla de werkruimtewijzigingen op voordat je de omgeving opnieuw aanmaakt.</value>
+  </data>
+  <data name="WorkspaceStartCancelName" xml:space="preserve">
+    <value>Starten van de werkruimte annuleren</value>
+  </data>
+</root>

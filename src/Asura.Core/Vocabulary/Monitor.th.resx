@@ -1,0 +1,249 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="CapturedAt" xml:space="preserve">
+    <value>บันทึกเมื่อ {time}</value>
+  </data>
+  <data name="ChartLastTwoMinutes" xml:space="preserve">
+    <value>2 นาทีล่าสุด</value>
+  </data>
+  <data name="ChartNow" xml:space="preserve">
+    <value>ตอนนี้</value>
+  </data>
+  <data name="CloseProcessesPanel" xml:space="preserve">
+    <value>ปิดแผงโปรเซส</value>
+  </data>
+  <data name="CloseStatisticsPanel" xml:space="preserve">
+    <value>ปิดแผงสถิติ</value>
+  </data>
+  <data name="CollectingStatistics" xml:space="preserve">
+    <value>กำลังรวบรวมสถิติทรัพยากร…</value>
+  </data>
+  <data name="CopyProcessId" xml:space="preserve">
+    <value>คัดลอกรหัสโปรเซส</value>
+  </data>
+  <data name="CpuHistoryName" xml:space="preserve">
+    <value>ประวัติการใช้งาน CPU ในช่วงสองนาทีที่ผ่านมา</value>
+  </data>
+  <data name="CpuUsageDescription" xml:space="preserve">
+    <value>ปรับค่ามาตรฐานตามโปรเซสเซอร์เชิงตรรกะ</value>
+  </data>
+  <data name="CpuUsageHeading" xml:space="preserve">
+    <value>การใช้งาน CPU</value>
+  </data>
+  <data name="HostUptimeLabel" xml:space="preserve">
+    <value>เวลาทำงานของโฮสต์</value>
+  </data>
+  <data name="LiveStatus" xml:space="preserve">
+    <value>สด · {connection}</value>
+  </data>
+  <data name="LogicalProcessorCount" xml:space="preserve">
+    <value>{count} โปรเซสเซอร์เชิงตรรกะ</value>
+  </data>
+  <data name="MonitorErrorAccessDenied" xml:space="preserve">
+    <value>ระบบปฏิบัติการปฏิเสธการเข้าถึงการตรวจสอบระบบ</value>
+  </data>
+  <data name="MonitorErrorCancelled" xml:space="preserve">
+    <value>ยกเลิกการตรวจสอบระบบแล้ว</value>
+  </data>
+  <data name="MonitorErrorCaptureFailed" xml:space="preserve">
+    <value>ไม่สามารถเก็บสแนปช็อตของระบบได้</value>
+  </data>
+  <data name="MonitorErrorInvalidQuery" xml:space="preserve">
+    <value>คิวรีการตรวจสอบระบบไม่ถูกต้อง</value>
+  </data>
+  <data name="MonitorErrorSessionClosed" xml:space="preserve">
+    <value>เซสชันการตรวจสอบระบบถูกปิดแล้ว</value>
+  </data>
+  <data name="MonitorErrorUnavailable" xml:space="preserve">
+    <value>ไม่สามารถใช้งานการตรวจสอบระบบได้</value>
+  </data>
+  <data name="MonitoringStopped" xml:space="preserve">
+    <value>หยุดการตรวจสอบระบบแล้ว</value>
+  </data>
+  <data name="NetworkAcrossInterfaces" xml:space="preserve">
+    <value>รวมทุกอินเทอร์เฟซที่ไม่ใช่ loopback</value>
+  </data>
+  <data name="NetworkReceiveHeading" xml:space="preserve">
+    <value>รับข้อมูลเครือข่าย</value>
+  </data>
+  <data name="NetworkReceiveHistoryName" xml:space="preserve">
+    <value>ประวัติการรับข้อมูลเครือข่ายในช่วงสองนาทีที่ผ่านมา</value>
+  </data>
+  <data name="NetworkSendHeading" xml:space="preserve">
+    <value>ส่งข้อมูลเครือข่าย</value>
+  </data>
+  <data name="NetworkSendHistoryName" xml:space="preserve">
+    <value>ประวัติการส่งข้อมูลเครือข่ายในช่วงสองนาทีที่ผ่านมา</value>
+  </data>
+  <data name="NoProcesses" xml:space="preserve">
+    <value>ไม่มีโปรเซส</value>
+  </data>
+  <data name="NoProcessesMatch" xml:space="preserve">
+    <value>ไม่พบโปรเซสที่ตรงกัน</value>
+  </data>
+  <data name="NoProcessesMatchBody" xml:space="preserve">
+    <value>ตรวจสอบตัวสะกด หรือค้นหาด้วยชื่ออื่นหรือรหัสโปรเซส</value>
+  </data>
+  <data name="NoReadableProcesses" xml:space="preserve">
+    <value>โฮสต์ไม่ได้รายงานโปรเซสใดที่ Asura สามารถอ่านได้</value>
+  </data>
+  <data name="NoSampleCaptured" xml:space="preserve">
+    <value>ยังไม่ได้เก็บตัวอย่าง</value>
+  </data>
+  <data name="PidColumn" xml:space="preserve">
+    <value>PID</value>
+  </data>
+  <data name="ProcessAccessibleSummary" xml:space="preserve">
+    <value>PID {pid}, {name}, CPU {cpu}, หน่วยความจำ {memory}, เริ่มทำงานเมื่อ {started}</value>
+  </data>
+  <data name="ProcessColumnSortedAscending" xml:space="preserve">
+    <value>{column} เรียงจากน้อยไปมาก</value>
+  </data>
+  <data name="ProcessColumnSortedDescending" xml:space="preserve">
+    <value>{column} เรียงจากมากไปน้อย</value>
+  </data>
+  <data name="ProcessCount" xml:space="preserve">
+    <value>{count, plural, other {# โปรเซส}}</value>
+  </data>
+  <data name="ProcessDetailsUnavailable" xml:space="preserve">
+    <value>รายละเอียดโปรเซสไม่พร้อมใช้งาน</value>
+  </data>
+  <data name="ProcessFilterName" xml:space="preserve">
+    <value>กรองโปรเซส</value>
+  </data>
+  <data name="ProcessFilterWatermark" xml:space="preserve">
+    <value>กรองตามชื่อหรือ PID</value>
+  </data>
+  <data name="ProcessListName" xml:space="preserve">
+    <value>รายการโปรเซส</value>
+  </data>
+  <data name="ProcessMemoryDescription" xml:space="preserve">
+    <value>หน่วยความจำที่ถูกใช้โดยโปรเซสที่ Asura สามารถอ่านได้</value>
+  </data>
+  <data name="ProcessMemoryHeading" xml:space="preserve">
+    <value>หน่วยความจำของโปรเซส</value>
+  </data>
+  <data name="ProcessMemoryHistoryName" xml:space="preserve">
+    <value>ประวัติการใช้หน่วยความจำของโปรเซสในช่วงสองนาทีที่ผ่านมา</value>
+  </data>
+  <data name="ProcessRefreshFailed" xml:space="preserve">
+    <value>รีเฟรชโปรเซสล้มเหลว</value>
+  </data>
+  <data name="ProcessRefreshStatusName" xml:space="preserve">
+    <value>สถานะการรีเฟรชโปรเซส</value>
+  </data>
+  <data name="ProcessesLoadFailed" xml:space="preserve">
+    <value>Asura ไม่สามารถโหลดโปรเซสบน “{connection}” ได้ ตรวจสอบการเชื่อมต่อแล้วลองอีกครั้ง</value>
+  </data>
+  <data name="ProcessesLoadingName" xml:space="preserve">
+    <value>กำลังโหลดโปรเซส</value>
+  </data>
+  <data name="ProcessesPanelName" xml:space="preserve">
+    <value>แผงโปรเซส</value>
+  </data>
+  <data name="ProcessesPrivacyNote" xml:space="preserve">
+    <value>ไม่แสดงบรรทัดคำสั่ง ผู้ใช้ ตัวแปรสภาพแวดล้อม และไฟล์ที่เปิดอยู่</value>
+  </data>
+  <data name="ProcessesStartFailed" xml:space="preserve">
+    <value>Asura ไม่สามารถเริ่มแผงโปรเซสสำหรับ “{connection}” ได้ ตรวจสอบการเชื่อมต่อแล้วลองอีกครั้ง</value>
+  </data>
+  <data name="ProcessesStateName" xml:space="preserve">
+    <value>สถานะโปรเซส</value>
+  </data>
+  <data name="ProcessesStopped" xml:space="preserve">
+    <value>แผงโปรเซสหยุดทำงานแล้ว</value>
+  </data>
+  <data name="ProcessesStoppedBody" xml:space="preserve">
+    <value>แผงนี้หยุดทำงานก่อนที่จะได้ตัวอย่างแรก เปิดแผงโปรเซสใหม่เพื่อเริ่มต้นอีกครั้ง</value>
+  </data>
+  <data name="ProcessesUnavailableName" xml:space="preserve">
+    <value>โปรเซสไม่พร้อมใช้งาน</value>
+  </data>
+  <data name="ProcessesUnavailableTitle" xml:space="preserve">
+    <value>โปรเซสไม่พร้อมใช้งาน</value>
+  </data>
+  <data name="RefreshProcesses" xml:space="preserve">
+    <value>รีเฟรชโปรเซส</value>
+  </data>
+  <data name="RefreshStatistics" xml:space="preserve">
+    <value>รีเฟรชสถิติ</value>
+  </data>
+  <data name="ResourceDetailsForAll" xml:space="preserve">
+    <value>มีรายละเอียดทรัพยากรสำหรับทุกโปรเซส</value>
+  </data>
+  <data name="ResourceDetailsForSome" xml:space="preserve">
+    <value>มีรายละเอียดทรัพยากรสำหรับ {observed, number} จาก {total, number} โปรเซส</value>
+  </data>
+  <data name="RetryProcessListName" xml:space="preserve">
+    <value>ลองโหลดรายการโปรเซสอีกครั้ง</value>
+  </data>
+  <data name="RetryStatisticsName" xml:space="preserve">
+    <value>ลองโหลดสถิติอีกครั้ง</value>
+  </data>
+  <data name="RunningProcessesLabel" xml:space="preserve">
+    <value>โปรเซสที่กำลังทำงาน</value>
+  </data>
+  <data name="SpokenUnavailable" xml:space="preserve">
+    <value>ไม่พร้อมใช้งาน</value>
+  </data>
+  <data name="StaleStatus" xml:space="preserve">
+    <value>ข้อมูลเก่า · ลองใหม่ได้</value>
+  </data>
+  <data name="StartedColumn" xml:space="preserve">
+    <value>เริ่มเมื่อ</value>
+  </data>
+  <data name="StartingProcesses" xml:space="preserve">
+    <value>กำลังเริ่มโปรเซส · {connection}…</value>
+  </data>
+  <data name="StartingStatistics" xml:space="preserve">
+    <value>กำลังเริ่มสถิติ · {connection}…</value>
+  </data>
+  <data name="StatisticsLoadingName" xml:space="preserve">
+    <value>กำลังโหลดสถิติ</value>
+  </data>
+  <data name="StatisticsPanelName" xml:space="preserve">
+    <value>แผงสถิติ</value>
+  </data>
+  <data name="StatisticsReadFailed" xml:space="preserve">
+    <value>Asura ไม่สามารถอ่านสถิติจาก “{connection}” ได้ ตรวจสอบการเชื่อมต่อแล้วลองอีกครั้ง</value>
+  </data>
+  <data name="StatisticsRefreshFailed" xml:space="preserve">
+    <value>รีเฟรชสถิติล้มเหลว</value>
+  </data>
+  <data name="StatisticsRefreshStatusName" xml:space="preserve">
+    <value>สถานะการรีเฟรชสถิติ</value>
+  </data>
+  <data name="StatisticsStartFailed" xml:space="preserve">
+    <value>Asura ไม่สามารถเริ่มแผงสถิติสำหรับ “{connection}” ได้ ตรวจสอบการเชื่อมต่อแล้วลองอีกครั้ง</value>
+  </data>
+  <data name="StatisticsStateName" xml:space="preserve">
+    <value>สถานะสถิติ</value>
+  </data>
+  <data name="StatisticsStopped" xml:space="preserve">
+    <value>แผงสถิติหยุดทำงานแล้ว</value>
+  </data>
+  <data name="StatisticsStoppedBody" xml:space="preserve">
+    <value>แผงนี้หยุดทำงานก่อนที่จะได้ตัวอย่างแรก เปิดแผงสถิติใหม่เพื่อเริ่มต้นอีกครั้ง</value>
+  </data>
+  <data name="StatisticsUnavailableName" xml:space="preserve">
+    <value>สถิติไม่พร้อมใช้งาน</value>
+  </data>
+  <data name="StatisticsUnavailableTitle" xml:space="preserve">
+    <value>สถิติไม่พร้อมใช้งาน</value>
+  </data>
+  <data name="WaitingForFirstSample" xml:space="preserve">
+    <value>กำลังรอตัวอย่างแรก…</value>
+  </data>
+</root>

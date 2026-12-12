@@ -1,0 +1,651 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="ActionCanceled" xml:space="preserve">
+    <value>Η ενέργεια του προγράμματος περιήγησης ακυρώθηκε.</value>
+  </data>
+  <data name="ActionFailed" xml:space="preserve">
+    <value>Το πρόγραμμα περιήγησης δεν μπόρεσε να ολοκληρώσει αυτή την ενέργεια.</value>
+  </data>
+  <data name="ActionFailedTryAgain" xml:space="preserve">
+    <value>Το πρόγραμμα περιήγησης δεν μπόρεσε να ολοκληρώσει αυτή την ενέργεια. Δοκιμάστε ξανά.</value>
+  </data>
+  <data name="ActionTimedOut" xml:space="preserve">
+    <value>Το πρόγραμμα περιήγησης δεν ολοκλήρωσε έγκαιρα αυτή την ενέργεια. Δοκιμάστε ξανά.</value>
+  </data>
+  <data name="ActionsMenu" xml:space="preserve">
+    <value>Ενέργειες προγράμματος περιήγησης</value>
+  </data>
+  <data name="AddressName" xml:space="preserve">
+    <value>Διεύθυνση προγράμματος περιήγησης</value>
+  </data>
+  <data name="AddressSuggestionsName" xml:space="preserve">
+    <value>Προτάσεις διεύθυνσης προγράμματος περιήγησης</value>
+  </data>
+  <data name="AuthenticationAdded" xml:space="preserve">
+    <value>Προστέθηκε έλεγχος ταυτότητας HTTP. Ο κωδικός πρόσβασης αποθηκεύεται μόνο στο {store}.</value>
+  </data>
+  <data name="AuthenticationDetached" xml:space="preserve">
+    <value>Ο έλεγχος ταυτότητας HTTP αποσυνδέθηκε από αυτό το προφίλ.</value>
+  </data>
+  <data name="AuthenticationPasswordRequired" xml:space="preserve">
+    <value>Εισαγάγετε έναν κωδικό πρόσβασης πριν συνδέσετε τον έλεγχο ταυτότητας HTTP.</value>
+  </data>
+  <data name="AuthenticationPasswordTooLong" xml:space="preserve">
+    <value>{max, plural, one {Οι κωδικοί πρόσβασης ελέγχου ταυτότητας HTTP δεν μπορούν να υπερβαίνουν το # UTF-8 byte.} other {Οι κωδικοί πρόσβασης ελέγχου ταυτότητας HTTP δεν μπορούν να υπερβαίνουν τα # UTF-8 bytes.}}</value>
+  </data>
+  <data name="AuthenticationPortInvalid" xml:space="preserve">
+    <value>Η θύρα ελέγχου ταυτότητας HTTP πρέπει να είναι κενή ή ένας αριθμός από 1 έως 65535.</value>
+  </data>
+  <data name="AuthenticationRefused" xml:space="preserve">
+    <value>Το Asura δεν μπορεί να αποθηκεύσει τη σύνδεση με αυτές τις τιμές. Ελέγξτε τον κεντρικό υπολογιστή, τη θύρα, το realm και το όνομα χρήστη και αποθηκεύστε ξανά.</value>
+  </data>
+  <data name="AuthenticationRemovedSecretKept" xml:space="preserve">
+    <value>Ο έλεγχος ταυτότητας HTTP καταργήθηκε, αλλά δεν ήταν δυνατή η κατάργηση του κωδικού πρόσβασης από το {store}. Διαγράψτε τον από Ρυθμίσεις › Ασφάλεια &amp; μυστικά.</value>
+  </data>
+  <data name="AuthenticationRouteRequired" xml:space="preserve">
+    <value>Επιλέξτε τη διαδρομή δικτύου που έχει εξουσιοδότηση να χρησιμοποιεί αυτόν τον κωδικό πρόσβασης.</value>
+  </data>
+  <data name="AuthenticationUpdated" xml:space="preserve">
+    <value>Ο έλεγχος ταυτότητας HTTP ενημερώθηκε. Τα ανοιχτά πάνελ προγράμματος περιήγησης διατηρούν την καρφιτσωμένη αναθεώρηση προφίλ τους.</value>
+  </data>
+  <data name="AuthenticationUpdatedSecretKept" xml:space="preserve">
+    <value>Ο έλεγχος ταυτότητας HTTP ενημερώθηκε, αλλά δεν ήταν δυνατή η κατάργηση του προηγούμενου κωδικού πρόσβασης από το {store}. Διαγράψτε τον από Ρυθμίσεις › Ασφάλεια &amp; μυστικά.</value>
+  </data>
+  <data name="AutomationPausedNewTab" xml:space="preserve">
+    <value>Η αυτοματοποίηση του προγράμματος περιήγησης τέθηκε σε παύση έπειτα από μια αβέβαιη ή μη επιτρεπόμενη ενέργεια. Η σελίδα διατηρήθηκε· ανοίξτε μια νέα καρτέλα για να συνεχίσετε την αυτοματοποίηση.</value>
+  </data>
+  <data name="BrowserAuthenticationSchemeBasic" xml:space="preserve">
+    <value>Basic</value>
+  </data>
+  <data name="BrowserAuthenticationSchemeDigest" xml:space="preserve">
+    <value>Digest</value>
+  </data>
+  <data name="BrowserCouldNotStart" xml:space="preserve">
+    <value>Δεν ήταν δυνατή η εκκίνηση του προγράμματος περιήγησης.</value>
+  </data>
+  <data name="BrowserStateUnavailable" xml:space="preserve">
+    <value>Η κατάσταση του προγράμματος περιήγησης δεν είναι διαθέσιμη.</value>
+  </data>
+  <data name="BrowserStopped" xml:space="preserve">
+    <value>Το πρόγραμμα περιήγησης διακόπηκε.</value>
+  </data>
+  <data name="BuiltInProfilePerWorkspace" xml:space="preserve">
+    <value>Το ενσωματωμένο προφίλ διαθέτει μία κρυπτογραφημένη συνεδρία προγράμματος περιήγησης ανά χώρο εργασίας. Οι ρυθμίσεις δεν εκκαθαρίζουν δεδομένα σε άλλους χώρους εργασίας.</value>
+  </data>
+  <data name="CatalogDefaultProfileRules" xml:space="preserve">
+    <value>Το προεπιλεγμένο προφίλ προγράμματος περιήγησης πρέπει να παραμένει ενεργό και δεν μπορεί να χρησιμοποιεί αποθηκευμένα διαπιστευτήρια.</value>
+  </data>
+  <data name="CatalogDefaultProfileUndeletable" xml:space="preserve">
+    <value>Το προεπιλεγμένο προφίλ προγράμματος περιήγησης δεν μπορεί να διαγραφεί.</value>
+  </data>
+  <data name="CertificateRejectedBody" xml:space="preserve">
+    <value>Το Asura δεν εμπιστεύεται το πιστοποιητικό για τη διεύθυνση {address}.</value>
+  </data>
+  <data name="CertificateRejectedTitle" xml:space="preserve">
+    <value>Το πιστοποιητικό απορρίφθηκε</value>
+  </data>
+  <data name="ChooseDownloadLocationBody" xml:space="preserve">
+    <value>Επιλέξτε πού θα αποθηκευτεί το αρχείο {fileName}. Το αποθηκευμένο αρχείο βρίσκεται εκτός του κρυπτογραφημένου προφίλ προγράμματος περιήγησης.</value>
+  </data>
+  <data name="ChooseDownloadLocationTitle" xml:space="preserve">
+    <value>Επιλογή τοποθεσίας λήψης</value>
+  </data>
+  <data name="ClearCategoriesDone" xml:space="preserve">
+    <value>Οι επιλεγμένες κατηγορίες δεδομένων προγράμματος περιήγησης εκκαθαρίστηκαν από αυτή την ακριβή αναθεώρηση προφίλ.</value>
+  </data>
+  <data name="ClearCloseTabsFirst" xml:space="preserve">
+    <value>Κλείστε τις καρτέλες προγράμματος περιήγησης που χρησιμοποιούν αυτό το ακριβές προφίλ και, στη συνέχεια, επαναφέρετε το αποθηκευμένο περιεχόμενο ιστού του.</value>
+  </data>
+  <data name="ClearCookiesDone" xml:space="preserve">
+    <value>Τα cookies εκκαθαρίστηκαν από αυτή την ακριβή αναθεώρηση προφίλ προγράμματος περιήγησης.</value>
+  </data>
+  <data name="ClearDataCanceled" xml:space="preserve">
+    <value>Η εκκαθάριση δεδομένων προγράμματος περιήγησης ακυρώθηκε.</value>
+  </data>
+  <data name="ClearDataKeptWhileRecoveryPending" xml:space="preserve">
+    <value>Τα αποθηκευμένα δεδομένα προγράμματος περιήγησης διατηρούνται όσο εκκρεμεί η ανάκτηση. Δοκιμάστε ξανά την ανάκτηση πριν τα εκκαθαρίσετε.</value>
+  </data>
+  <data name="ClearDataUnavailable" xml:space="preserve">
+    <value>Η εκκαθάριση δεδομένων προγράμματος περιήγησης δεν είναι διαθέσιμη σε αυτή την έκδοση του Asura.</value>
+  </data>
+  <data name="ClearEncryptedStateDeleted" xml:space="preserve">
+    <value>Η κρυπτογραφημένη κατάσταση προγράμματος περιήγησης του επιλεγμένου προφίλ διαγράφηκε.</value>
+  </data>
+  <data name="ClearHistory" xml:space="preserve">
+    <value>Εκκαθάριση ιστορικού περιήγησης</value>
+  </data>
+  <data name="ClearHistoryCanceled" xml:space="preserve">
+    <value>Τα δεδομένα προγράμματος περιήγησης εκκαθαρίστηκαν· η εκκαθάριση του ιστορικού περιήγησης ακυρώθηκε.</value>
+  </data>
+  <data name="ClearHistoryFailed" xml:space="preserve">
+    <value>Τα δεδομένα προγράμματος περιήγησης εκκαθαρίστηκαν, αλλά το Asura δεν μπόρεσε να εκκαθαρίσει το ιστορικό περιήγησης. Δοκιμάστε να το εκκαθαρίσετε ξανά.</value>
+  </data>
+  <data name="ClearHttpAuthenticationDone" xml:space="preserve">
+    <value>Ο έλεγχος ταυτότητας HTTP εκκαθαρίστηκε από αυτή την ακριβή αναθεώρηση προφίλ προγράμματος περιήγησης.</value>
+  </data>
+  <data name="ClearNoData" xml:space="preserve">
+    <value>Αυτή η ακριβής αναθεώρηση προφίλ δεν έχει δεδομένα προγράμματος περιήγησης.</value>
+  </data>
+  <data name="ClearNotConfirmed" xml:space="preserve">
+    <value>Το ενσωματωμένο πρόγραμμα περιήγησης δεν επιβεβαίωσε την εκκαθάριση των δεδομένων του προφίλ.</value>
+  </data>
+  <data name="ClearOtherRevisionOpen" xml:space="preserve">
+    <value>Ένα ανοιχτό πρόγραμμα περιήγησης εξακολουθεί να χρησιμοποιεί μια άλλη αναθεώρηση αυτού του προφίλ. Κλείστε το πριν εκκαθαρίσετε τα δεδομένα.</value>
+  </data>
+  <data name="ClearProfileCanceled" xml:space="preserve">
+    <value>Η εκκαθάριση του προφίλ προγράμματος περιήγησης ακυρώθηκε.</value>
+  </data>
+  <data name="ClearProfileNotOpened" xml:space="preserve">
+    <value>Δεν ήταν δυνατό το άνοιγμα του κρυπτογραφημένου προφίλ προγράμματος περιήγησης για εκκαθάριση.</value>
+  </data>
+  <data name="ClearRevisionFailed" xml:space="preserve">
+    <value>Το ενσωματωμένο πρόγραμμα περιήγησης δεν μπόρεσε να εκκαθαρίσει αυτή την ακριβή αναθεώρηση προφίλ.</value>
+  </data>
+  <data name="CloseFindName" xml:space="preserve">
+    <value>Κλείσιμο εύρεσης στη σελίδα</value>
+  </data>
+  <data name="CloseFindTooltip" xml:space="preserve">
+    <value>Κλείσιμο εύρεσης</value>
+  </data>
+  <data name="ClosePanel" xml:space="preserve">
+    <value>Κλείσιμο πάνελ προγράμματος περιήγησης</value>
+  </data>
+  <data name="ConnectionFailedTitle" xml:space="preserve">
+    <value>Αποτυχία σύνδεσης προγράμματος περιήγησης</value>
+  </data>
+  <data name="ContextCopyImageAddress" xml:space="preserve">
+    <value>Αντιγραφή διεύθυνσης εικόνας</value>
+  </data>
+  <data name="ContextCopyLinkAddress" xml:space="preserve">
+    <value>Αντιγραφή διεύθυνσης συνδέσμου</value>
+  </data>
+  <data name="ContextDeveloperTools" xml:space="preserve">
+    <value>Εργαλεία προγραμματιστή</value>
+  </data>
+  <data name="ContextOpenImageInNewTab" xml:space="preserve">
+    <value>Άνοιγμα εικόνας σε νέα καρτέλα</value>
+  </data>
+  <data name="ContextOpenLinkInNewPanel" xml:space="preserve">
+    <value>Άνοιγμα συνδέσμου σε νέο πάνελ</value>
+  </data>
+  <data name="DataKeptWhileUnavailable" xml:space="preserve">
+    <value>Τα αποθηκευμένα δεδομένα προγράμματος περιήγησης διατηρούνται όσο το πρόγραμμα περιήγησης δεν είναι διαθέσιμο. Χρησιμοποιήστε την επιλογή «Επανάληψη προγράμματος περιήγησης» για να τα ανακτήσετε.</value>
+  </data>
+  <data name="DevToolsTooltip" xml:space="preserve">
+    <value>Εργαλεία προγραμματιστή</value>
+  </data>
+  <data name="DevToolsUnavailable" xml:space="preserve">
+    <value>Τα εργαλεία προγραμματιστή δεν είναι διαθέσιμα μέχρι να είναι έτοιμο το πρόγραμμα περιήγησης.</value>
+  </data>
+  <data name="DialogBlockedBody" xml:space="preserve">
+    <value>Αυτή η σελίδα προσπάθησε να διακόψει το πρόγραμμα περιήγησης με ένα παράθυρο διαλόγου.</value>
+  </data>
+  <data name="DialogBlockedTitle" xml:space="preserve">
+    <value>Το παράθυρο διαλόγου της σελίδας αποκλείστηκε</value>
+  </data>
+  <data name="DismissEventNoticeName" xml:space="preserve">
+    <value>Απόρριψη ειδοποίησης συμβάντος προγράμματος περιήγησης</value>
+  </data>
+  <data name="DocumentChangedAfterNavigation" xml:space="preserve">
+    <value>Το έγγραφο του προγράμματος περιήγησης άλλαξε αφού εξουσιοδοτήθηκε η πλοήγηση.</value>
+  </data>
+  <data name="DownloadCanceledBody" xml:space="preserve">
+    <value>Δεν αποθηκεύτηκε κανένα αρχείο.</value>
+  </data>
+  <data name="DownloadCanceledTitle" xml:space="preserve">
+    <value>Η λήψη ακυρώθηκε</value>
+  </data>
+  <data name="DownloadCompleteBody" xml:space="preserve">
+    <value>Το αρχείο αποθηκεύτηκε στην τοποθεσία που επιλέξατε.</value>
+  </data>
+  <data name="DownloadCompleteNamedBody" xml:space="preserve">
+    <value>Το αρχείο {fileName} αποθηκεύτηκε στην τοποθεσία που επιλέξατε.</value>
+  </data>
+  <data name="DownloadCompleteTitle" xml:space="preserve">
+    <value>Η λήψη ολοκληρώθηκε</value>
+  </data>
+  <data name="DownloadProgressName" xml:space="preserve">
+    <value>Πρόοδος λήψης</value>
+  </data>
+  <data name="DownloadReceived" xml:space="preserve">
+    <value>Λήφθηκαν {received}.</value>
+  </data>
+  <data name="DownloadReceivedOfTotal" xml:space="preserve">
+    <value>Λήφθηκαν {received} από {total}.</value>
+  </data>
+  <data name="DownloadingTitle" xml:space="preserve">
+    <value>Λήψη του {fileName}</value>
+  </data>
+  <data name="DurableDataEncrypted" xml:space="preserve">
+    <value>Τα διατηρήσιμα δεδομένα συνεδρίας προγράμματος περιήγησης κρυπτογραφούνται μεταξύ των εκτελέσεων της εφαρμογής.</value>
+  </data>
+  <data name="EngineFailed" xml:space="preserve">
+    <value>Η ενσωματωμένη μηχανή προγράμματος περιήγησης απέτυχε.</value>
+  </data>
+  <data name="EnterCompleteAddress" xml:space="preserve">
+    <value>Εισαγάγετε μια πλήρη διεύθυνση HTTP ή HTTPS, όπως https://example.com.</value>
+  </data>
+  <data name="EventNoticeName" xml:space="preserve">
+    <value>Ειδοποίηση συμβάντος προγράμματος περιήγησης</value>
+  </data>
+  <data name="FileTypeAudio" xml:space="preserve">
+    <value>Ήχος</value>
+  </data>
+  <data name="FileTypeVideos" xml:space="preserve">
+    <value>Βίντεο</value>
+  </data>
+  <data name="FindInPage" xml:space="preserve">
+    <value>Εύρεση στη σελίδα</value>
+  </data>
+  <data name="FindInPageWatermark" xml:space="preserve">
+    <value>Εύρεση στη σελίδα</value>
+  </data>
+  <data name="FindMatchOrdinal" xml:space="preserve">
+    <value>{ordinal, number} από {count, number}</value>
+  </data>
+  <data name="FindNoMatches" xml:space="preserve">
+    <value>Καμία αντιστοιχία</value>
+  </data>
+  <data name="FindResultCountName" xml:space="preserve">
+    <value>Πλήθος αποτελεσμάτων εύρεσης</value>
+  </data>
+  <data name="FindSearching" xml:space="preserve">
+    <value>Αναζήτηση…</value>
+  </data>
+  <data name="FindTextInPageName" xml:space="preserve">
+    <value>Εύρεση κειμένου στη σελίδα</value>
+  </data>
+  <data name="ForwardTooltip" xml:space="preserve">
+    <value>Μπροστά</value>
+  </data>
+  <data name="GoBackName" xml:space="preserve">
+    <value>Μετάβαση πίσω</value>
+  </data>
+  <data name="GoForwardName" xml:space="preserve">
+    <value>Μετάβαση μπροστά</value>
+  </data>
+  <data name="HistoryClearFailed" xml:space="preserve">
+    <value>Το Asura δεν μπόρεσε να εκκαθαρίσει το ιστορικό περιήγησης. Δοκιμάστε ξανά.</value>
+  </data>
+  <data name="HistoryNoNext" xml:space="preserve">
+    <value>Δεν υπάρχει επόμενη καταχώριση στο ιστορικό περιήγησης.</value>
+  </data>
+  <data name="HistoryNoPrevious" xml:space="preserve">
+    <value>Δεν υπάρχει προηγούμενη καταχώριση στο ιστορικό περιήγησης.</value>
+  </data>
+  <data name="HistoryUnavailableNotSaving" xml:space="preserve">
+    <value>Το ιστορικό περιήγησης δεν είναι διαθέσιμο αυτή τη στιγμή. Οι σελίδες που επισκέπτεστε δεν αποθηκεύονται σε αυτό.</value>
+  </data>
+  <data name="HistoryUnavailableRetry" xml:space="preserve">
+    <value>Το ιστορικό περιήγησης δεν είναι διαθέσιμο αυτή τη στιγμή. Δοκιμάστε ξανά.</value>
+  </data>
+  <data name="NavigateNotReady" xml:space="preserve">
+    <value>Το πρόγραμμα περιήγησης δεν μπορεί να πλοηγηθεί πριν είναι έτοιμη η εγγενής μηχανή απόδοσης.</value>
+  </data>
+  <data name="NavigationAddressMissing" xml:space="preserve">
+    <value>Το πρόγραμμα περιήγησης δεν ανέφερε την ολοκληρωμένη διεύθυνση ανώτατου επιπέδου.</value>
+  </data>
+  <data name="NavigationAlreadyInProgress" xml:space="preserve">
+    <value>Το πρόγραμμα περιήγησης έχει ήδη μια πλοήγηση ανώτατου επιπέδου σε εξέλιξη.</value>
+  </data>
+  <data name="NavigationCertificateRejected" xml:space="preserve">
+    <value>Η σελίδα αποκλείστηκε επειδή το πιστοποιητικό της δεν ήταν αξιόπιστο.</value>
+  </data>
+  <data name="NavigationLoadFailed" xml:space="preserve">
+    <value>Το πρόγραμμα περιήγησης δεν μπόρεσε να φορτώσει τη σελίδα που ζητήθηκε.</value>
+  </data>
+  <data name="NavigationNetworkUnavailable" xml:space="preserve">
+    <value>Η σελίδα δεν είναι διαθέσιμη επειδή δεν ήταν δυνατή η πρόσβαση στο δίκτυο.</value>
+  </data>
+  <data name="NavigationPolicyBlocked" xml:space="preserve">
+    <value>Το πρόγραμμα περιήγησης απέκλεισε μια πλοήγηση ανώτατου επιπέδου εκτός της εγκεκριμένης πολιτικής προορισμών.</value>
+  </data>
+  <data name="NavigationTimedOut" xml:space="preserve">
+    <value>Η σελίδα άργησε πολύ να ανταποκριθεί.</value>
+  </data>
+  <data name="NavigationUnsupportedAddress" xml:space="preserve">
+    <value>Το πρόγραμμα περιήγησης απέκλεισε μια μη υποστηριζόμενη διεύθυνση ανώτατου επιπέδου.</value>
+  </data>
+  <data name="NextFindMatchName" xml:space="preserve">
+    <value>Επόμενη αντιστοιχία εύρεσης</value>
+  </data>
+  <data name="NextMatchTooltip" xml:space="preserve">
+    <value>Επόμενη αντιστοιχία</value>
+  </data>
+  <data name="NoWebData" xml:space="preserve">
+    <value>Δεν υπάρχουν αποθηκευμένα ή ενεργά δεδομένα ιστού για αυτό το προφίλ.</value>
+  </data>
+  <data name="OpenDevToolsName" xml:space="preserve">
+    <value>Άνοιγμα εργαλείων προγραμματιστή προγράμματος περιήγησης</value>
+  </data>
+  <data name="OpenInSystemBrowserName" xml:space="preserve">
+    <value>Άνοιγμα τρέχουσας σελίδας στο πρόγραμμα περιήγησης συστήματος</value>
+  </data>
+  <data name="OpenInSystemBrowserTooltip" xml:space="preserve">
+    <value>Άνοιγμα στο πρόγραμμα περιήγησης συστήματος για σύνδεση</value>
+  </data>
+  <data name="OperationCanceled" xml:space="preserve">
+    <value>Η λειτουργία του προγράμματος περιήγησης ακυρώθηκε.</value>
+  </data>
+  <data name="OverflowFindInPage" xml:space="preserve">
+    <value>Εύρεση στη σελίδα…</value>
+  </data>
+  <data name="OverflowOpenInSystemBrowser" xml:space="preserve">
+    <value>Άνοιγμα στο πρόγραμμα περιήγησης συστήματος</value>
+  </data>
+  <data name="PageRestartedBody" xml:space="preserve">
+    <value>Η σελίδα διακόπηκε απροσδόκητα και επανεκκινήθηκε. Τα cookies και τα αποθηκευμένα δεδομένα ιστοτόπων παραμένουν, αλλά οι μη αποθηκευμένες καταχωρίσεις φορμών και η υπόλοιπη κατάσταση της σελίδας χάθηκαν.</value>
+  </data>
+  <data name="PageRestartedTitle" xml:space="preserve">
+    <value>Η σελίδα επανεκκινήθηκε</value>
+  </data>
+  <data name="PageStoppedBody" xml:space="preserve">
+    <value>Το πρόγραμμα περιήγησης δεν μπόρεσε να επανεκκινήσει τη σελίδα. Η μη αποθηκευμένη κατάσταση της σελίδας χάθηκε.</value>
+  </data>
+  <data name="PageStoppedTitle" xml:space="preserve">
+    <value>Η σελίδα διακόπηκε</value>
+  </data>
+  <data name="PanelClosed" xml:space="preserve">
+    <value>Αυτό το πάνελ προγράμματος περιήγησης έκλεισε. Ανοίξτε ένα νέο πάνελ προγράμματος περιήγησης και δοκιμάστε ξανά.</value>
+  </data>
+  <data name="PanelStatusDescription" xml:space="preserve">
+    <value>Πρόγραμμα περιήγησης: {status}</value>
+  </data>
+  <data name="PermissionAny" xml:space="preserve">
+    <value>μία άδεια του προγράμματος περιήγησης</value>
+  </data>
+  <data name="PermissionCamera" xml:space="preserve">
+    <value>την κάμερα</value>
+  </data>
+  <data name="PermissionClipboard" xml:space="preserve">
+    <value>το πρόχειρο</value>
+  </data>
+  <data name="PermissionDeniedBody" xml:space="preserve">
+    <value>{origin} ζήτησε να χρησιμοποιήσει {permissions}. Το Asura δεν το επέτρεψε.</value>
+  </data>
+  <data name="PermissionDeniedTitle" xml:space="preserve">
+    <value>Η άδεια απορρίφθηκε</value>
+  </data>
+  <data name="PermissionDevice" xml:space="preserve">
+    <value>μία συνδεδεμένη συσκευή</value>
+  </data>
+  <data name="PermissionFileSystem" xml:space="preserve">
+    <value>αρχεία σε αυτόν τον υπολογιστή</value>
+  </data>
+  <data name="PermissionLocation" xml:space="preserve">
+    <value>την τοποθεσία σας</value>
+  </data>
+  <data name="PermissionMicrophone" xml:space="preserve">
+    <value>το μικρόφωνο</value>
+  </data>
+  <data name="PermissionNotifications" xml:space="preserve">
+    <value>ειδοποιήσεις</value>
+  </data>
+  <data name="PermissionOther" xml:space="preserve">
+    <value>μία άλλη λειτουργία του προγράμματος περιήγησης</value>
+  </data>
+  <data name="PermissionScreenCapture" xml:space="preserve">
+    <value>εγγραφή οθόνης</value>
+  </data>
+  <data name="PermissionStorage" xml:space="preserve">
+    <value>τον χώρο αποθήκευσης του ιστοτόπου</value>
+  </data>
+  <data name="PersistenceDurable" xml:space="preserve">
+    <value>Κρυπτογραφημένη συνεδρία, επαναφέρεται μεταξύ εκτελέσεων</value>
+  </data>
+  <data name="PersistencePrivate" xml:space="preserve">
+    <value>Ιδιωτική συνεδρία, απορρίπτεται όταν κλείνει το πάνελ</value>
+  </data>
+  <data name="PersistenceUnsupported" xml:space="preserve">
+    <value>Μη υποστηριζόμενη πολιτική</value>
+  </data>
+  <data name="PinnedProfileLabel" xml:space="preserve">
+    <value>Προφίλ: {profile}</value>
+  </data>
+  <data name="PinnedProfileName" xml:space="preserve">
+    <value>Καρφιτσωμένο προφίλ προγράμματος περιήγησης</value>
+  </data>
+  <data name="PopupClose" xml:space="preserve">
+    <value>Κλείσιμο αναδυόμενου παραθύρου</value>
+  </data>
+  <data name="PopupOrigin" xml:space="preserve">
+    <value>Αναδυόμενο παράθυρο · {origin}</value>
+  </data>
+  <data name="PreviousFindMatchName" xml:space="preserve">
+    <value>Προηγούμενη αντιστοιχία εύρεσης</value>
+  </data>
+  <data name="PreviousMatchTooltip" xml:space="preserve">
+    <value>Προηγούμενη αντιστοιχία</value>
+  </data>
+  <data name="PrivatePanelsOwnContext" xml:space="preserve">
+    <value>Κάθε ιδιωτικό πάνελ χρησιμοποιεί τη δική του συνεδρία στη μνήμη. Κλείστε το πάνελ για να εκκαθαρίσετε τα cookies, την προσωρινή μνήμη και τα δεδομένα ιστοτόπων του.</value>
+  </data>
+  <data name="PrivateProfileCreated" xml:space="preserve">
+    <value>Δημιουργήθηκε ιδιωτικό προφίλ προγράμματος περιήγησης. Η συνεδρία του απορρίπτεται όταν κλείσει το πάνελ του.</value>
+  </data>
+  <data name="ProcessStoppedUnexpectedly" xml:space="preserve">
+    <value>Η διεργασία του ενσωματωμένου προγράμματος περιήγησης διακόπηκε απροσδόκητα.</value>
+  </data>
+  <data name="ProfileChoiceDurable" xml:space="preserve">
+    <value>Κρυπτογραφημένη συνεδρία που επαναφέρεται μεταξύ εκτελέσεων</value>
+  </data>
+  <data name="ProfileChoicePrivate" xml:space="preserve">
+    <value>Ιδιωτικό για αυτό το νέο πάνελ προγράμματος περιήγησης</value>
+  </data>
+  <data name="ProfileChoiceUnsupported" xml:space="preserve">
+    <value>Μη υποστηριζόμενη πολιτική προγράμματος περιήγησης</value>
+  </data>
+  <data name="ProfileCreated" xml:space="preserve">
+    <value>Δημιουργήθηκε προφίλ προγράμματος περιήγησης. Η συνεδρία του θα επαναφερθεί από τον κρυπτογραφημένο χώρο αποθήκευσης.</value>
+  </data>
+  <data name="ProfileDataState" xml:space="preserve">
+    <value>{sessions, plural, one {# ανοιχτή συνεδρία προγράμματος περιήγησης} other {# ανοιχτές συνεδρίες προγράμματος περιήγησης}}, {panels, plural, one {# πάνελ που το χρησιμοποιεί} other {# πάνελ που το χρησιμοποιούν}}, {bytes, plural, one {# κρυπτογραφημένο byte αποθηκευμένο} other {# κρυπτογραφημένα bytes αποθηκευμένα}} μεταξύ εκτελέσεων.</value>
+  </data>
+  <data name="ProfileDeleted" xml:space="preserve">
+    <value>Τα μεταδεδομένα του προφίλ προγράμματος περιήγησης διαγράφηκαν. Τα ανοιχτά πάνελ διατηρούν την καρφιτσωμένη αναθεώρησή τους μέχρι να κλείσουν.</value>
+  </data>
+  <data name="ProfileDeletedSecretKept" xml:space="preserve">
+    <value>Το προφίλ προγράμματος περιήγησης διαγράφηκε, αλλά δεν ήταν δυνατή η κατάργηση του παλιού κωδικού πρόσβασης από το {store}. Διαγράψτε τον από Ρυθμίσεις › Ασφάλεια &amp; μυστικά.</value>
+  </data>
+  <data name="ProfileDisabled" xml:space="preserve">
+    <value>Το προφίλ προγράμματος περιήγησης απενεργοποιήθηκε. Τα ανοιχτά πάνελ διατηρούν την καρφιτσωμένη αναθεώρησή τους.</value>
+  </data>
+  <data name="ProfileEnabled" xml:space="preserve">
+    <value>Το προφίλ προγράμματος περιήγησης ενεργοποιήθηκε για νέα πάνελ.</value>
+  </data>
+  <data name="ProfileGone" xml:space="preserve">
+    <value>Αυτό το προφίλ προγράμματος περιήγησης δεν υπάρχει πλέον.</value>
+  </data>
+  <data name="ProfileIsolatedWorkspace" xml:space="preserve">
+    <value>{profile} · Απομονωμένος χώρος εργασίας</value>
+  </data>
+  <data name="ProfileNameInvalid" xml:space="preserve">
+    <value>{max, plural, one {Εισαγάγετε ένα όνομα προφίλ έως # χαρακτήρα χωρίς αλλαγές γραμμής και δημιουργήστε το ξανά.} other {Εισαγάγετε ένα όνομα προφίλ έως # χαρακτήρες χωρίς αλλαγές γραμμής και δημιουργήστε το ξανά.}}</value>
+  </data>
+  <data name="ProfilePinDisabled" xml:space="preserve">
+    <value>Το προφίλ προγράμματος περιήγησης «{name}» είναι απενεργοποιημένο. Ενεργοποιήστε το ή επιλέξτε άλλο προφίλ και, στη συνέχεια, ανοίξτε ξανά αυτό το πάνελ.</value>
+  </data>
+  <data name="ProfilePinMissing" xml:space="preserve">
+    <value>Το επιλεγμένο προφίλ προγράμματος περιήγησης δεν υπάρχει πλέον. Επιλέξτε άλλο προφίλ στις ρυθμίσεις Προγράμματος περιήγησης και, στη συνέχεια, ανοίξτε ξανά αυτό το πάνελ.</value>
+  </data>
+  <data name="RecoveringFromSnapshot" xml:space="preserve">
+    <value>Η μηχανή απόδοσης του ενσωματωμένου προγράμματος περιήγησης πραγματοποιεί ανάκτηση από ένα στιγμιότυπο εγγράφου που έληξε χρονικά.</value>
+  </data>
+  <data name="ReloadNotReady" xml:space="preserve">
+    <value>Το πρόγραμμα περιήγησης δεν μπορεί να επαναφορτωθεί πριν είναι έτοιμη η εγγενής μηχανή απόδοσης.</value>
+  </data>
+  <data name="ReloadPage" xml:space="preserve">
+    <value>Επαναφόρτωση σελίδας</value>
+  </data>
+  <data name="ReloadPageName" xml:space="preserve">
+    <value>Επαναφόρτωση σελίδας</value>
+  </data>
+  <data name="ReloadTooltip" xml:space="preserve">
+    <value>Επαναφόρτωση</value>
+  </data>
+  <data name="RendererDetached" xml:space="preserve">
+    <value>Η μηχανή απόδοσης του προγράμματος περιήγησης έχει αποσυνδεθεί.</value>
+  </data>
+  <data name="RendererFailed" xml:space="preserve">
+    <value>Η μηχανή απόδοσης του προγράμματος περιήγησης απέτυχε.</value>
+  </data>
+  <data name="RestartAsura" xml:space="preserve">
+    <value>Επανεκκίνηση Asura</value>
+  </data>
+  <data name="Retrying" xml:space="preserve">
+    <value>Επανάληψη…</value>
+  </data>
+  <data name="RouteDirect" xml:space="preserve">
+    <value>Απευθείας</value>
+  </data>
+  <data name="RouteSsh" xml:space="preserve">
+    <value>SSH · {connection}</value>
+  </data>
+  <data name="RouteWorkspaceNetwork" xml:space="preserve">
+    <value>Δίκτυο χώρου εργασίας · {route}</value>
+  </data>
+  <data name="RunRecoveryActionName" xml:space="preserve">
+    <value>Εκτέλεση ενέργειας ανάκτησης προγράμματος περιήγησης</value>
+  </data>
+  <data name="SandboxHelperNotSetUp" xml:space="preserve">
+    <value>Το βοηθητικό πρόγραμμα sandbox του προγράμματος περιήγησης δεν έχει ρυθμιστεί και αυτό το σύστημα δεν επιτρέπει μη προνομιούχους χώρους ονομάτων χρηστών (user namespaces). Ορίστε ως κάτοχο του {path} τον root με δικαιώματα 4755 ή επιτρέψτε τα user namespaces για το Asura· η ενότητα Linux του README περιέχει και τις δύο οδηγίες.</value>
+  </data>
+  <data name="SandboxNoUserNamespaces" xml:space="preserve">
+    <value>Το πρόγραμμα περιήγησης χρειάζεται μη προνομιούχους χώρους ονομάτων χρηστών (user namespaces), τους οποίους αυτό το σύστημα δεν επιτρέπει. Εγκαταστήστε αντ' αυτού το πακέτο .deb ή .rpm ή επιτρέψτε τα user namespaces για το Asura· η ενότητα Linux του README περιέχει και τις δύο οδηγίες.</value>
+  </data>
+  <data name="SandboxRunningAsRoot" xml:space="preserve">
+    <value>Το πρόγραμμα περιήγησης δεν μπορεί να εκτελεστεί όσο το Asura εκτελείται ως root. Εκκινήστε το Asura ως κανονικός χρήστης.</value>
+  </data>
+  <data name="SessionClosed" xml:space="preserve">
+    <value>Η συνεδρία του προγράμματος περιήγησης είναι κλειστή.</value>
+  </data>
+  <data name="SessionStatusName" xml:space="preserve">
+    <value>Κατάσταση συνεδρίας προγράμματος περιήγησης</value>
+  </data>
+  <data name="SharingPerWorkspace" xml:space="preserve">
+    <value>Ξεχωριστά ανά χώρο εργασίας</value>
+  </data>
+  <data name="SharingPerWorkspaceDescription" xml:space="preserve">
+    <value>Τα προεπιλεγμένα πάνελ παλαιού τύπου διατηρούν ξεχωριστή κρυπτογραφημένη συνεδρία προγράμματος περιήγησης για κάθε χώρο εργασίας.</value>
+  </data>
+  <data name="SharingShared" xml:space="preserve">
+    <value>Κοινόχρηστη σε όλους τους χώρους εργασίας</value>
+  </data>
+  <data name="SharingSharedDescription" xml:space="preserve">
+    <value>Τα προεπιλεγμένα πάνελ παλαιού τύπου μοιράζονται μία κρυπτογραφημένη συνεδρία προγράμματος περιήγησης.</value>
+  </data>
+  <data name="SocksProxyUnsupported" xml:space="preserve">
+    <value>Αυτό το πρόγραμμα περιήγησης δεν μπορεί να χρησιμοποιήσει διακομιστή μεσολάβησης SOCKS. Επιλέξτε άλλη διαδρομή.</value>
+  </data>
+  <data name="StartFailed" xml:space="preserve">
+    <value>Το Asura δεν μπόρεσε να εκκινήσει το πρόγραμμα περιήγησης σε αυτή τη σύνδεση. Δοκιμάστε ξανά ή επιλέξτε άλλη σύνδεση από το μενού συνδέσεων.</value>
+  </data>
+  <data name="StartTimedOut" xml:space="preserve">
+    <value>Το πρόγραμμα περιήγησης δεν εκκινήθηκε έγκαιρα. Δοκιμάστε ξανά ή επιλέξτε άλλη σύνδεση από το μενού συνδέσεων.</value>
+  </data>
+  <data name="StartingBrowser" xml:space="preserve">
+    <value>Εκκίνηση προγράμματος περιήγησης…</value>
+  </data>
+  <data name="StartupClosing" xml:space="preserve">
+    <value>Το πρόγραμμα περιήγησης κλείνει.</value>
+  </data>
+  <data name="StartupCouldNotStart" xml:space="preserve">
+    <value>Δεν ήταν δυνατή η εκκίνηση του προγράμματος περιήγησης.</value>
+  </data>
+  <data name="StartupCouldNotStartRestart" xml:space="preserve">
+    <value>Δεν ήταν δυνατή η εκκίνηση του προγράμματος περιήγησης. Μπορείτε να χρησιμοποιήσετε τα υπόλοιπα εργαλεία και να επανεκκινήσετε το Asura για να δοκιμάσετε ξανά το πρόγραμμα περιήγησης.</value>
+  </data>
+  <data name="StartupFailedTitle" xml:space="preserve">
+    <value>Αποτυχία εκκίνησης προγράμματος περιήγησης</value>
+  </data>
+  <data name="StartupProfileRecoveryUnfinished" xml:space="preserve">
+    <value>Η ανάκτηση του προφίλ προγράμματος περιήγησης δεν έχει ολοκληρωθεί.</value>
+  </data>
+  <data name="StartupSavedDataUnavailable" xml:space="preserve">
+    <value>Τα αποθηκευμένα δεδομένα προγράμματος περιήγησης δεν είναι διαθέσιμα.</value>
+  </data>
+  <data name="StartupSessionsNeedRecovery" xml:space="preserve">
+    <value>Οι αποθηκευμένες συνεδρίες προγράμματος περιήγησης χρειάζονται ανάκτηση. Δοκιμάστε ξανά το πρόγραμμα περιήγησης όταν ολοκληρωθεί το άνοιγμα αυτού του χώρου εργασίας.</value>
+  </data>
+  <data name="StartupStarting" xml:space="preserve">
+    <value>Το πρόγραμμα περιήγησης εκκινείται. Δοκιμάστε να ανοίξετε ξανά αυτό το πάνελ.</value>
+  </data>
+  <data name="StartupStillUnavailable" xml:space="preserve">
+    <value>Το πρόγραμμα περιήγησης εξακολουθεί να μην είναι διαθέσιμο. Μπορείτε να χρησιμοποιήσετε τα υπόλοιπα εργαλεία και να δοκιμάσετε ξανά.</value>
+  </data>
+  <data name="StartupUnavailableRetry" xml:space="preserve">
+    <value>Το πρόγραμμα περιήγησης δεν είναι διαθέσιμο. Μπορείτε να χρησιμοποιήσετε τα υπόλοιπα εργαλεία και να δοκιμάσετε ξανά αφού ελέγξετε τον διαθέσιμο χώρο στον δίσκο.</value>
+  </data>
+  <data name="StartupWebsiteDataNotRestored" xml:space="preserve">
+    <value>Δεν ήταν δυνατή η επαναφορά των αποθηκευμένων δεδομένων ιστοτόπων. Ενδέχεται να χρειαστεί να συνδεθείτε ξανά.</value>
+  </data>
+  <data name="StatusBlocked" xml:space="preserve">
+    <value>Αποκλείστηκε</value>
+  </data>
+  <data name="StatusFailed" xml:space="preserve">
+    <value>Απέτυχε</value>
+  </data>
+  <data name="StatusOffline" xml:space="preserve">
+    <value>Εκτός σύνδεσης</value>
+  </data>
+  <data name="StatusProcessStopped" xml:space="preserve">
+    <value>Η διεργασία διακόπηκε</value>
+  </data>
+  <data name="StatusStarting" xml:space="preserve">
+    <value>Εκκίνηση</value>
+  </data>
+  <data name="StatusStopped" xml:space="preserve">
+    <value>Διακόπηκε</value>
+  </data>
+  <data name="StatusTimedOut" xml:space="preserve">
+    <value>Έληξε το χρονικό όριο</value>
+  </data>
+  <data name="StatusWaiting" xml:space="preserve">
+    <value>Αναμονή</value>
+  </data>
+  <data name="StopLoadingPageName" xml:space="preserve">
+    <value>Διακοπή φόρτωσης σελίδας</value>
+  </data>
+  <data name="StopLoadingTooltip" xml:space="preserve">
+    <value>Διακοπή φόρτωσης</value>
+  </data>
+  <data name="StopNotReady" xml:space="preserve">
+    <value>Το πρόγραμμα περιήγησης δεν μπορεί να διακοπεί πριν είναι έτοιμη η εγγενής μηχανή απόδοσης.</value>
+  </data>
+  <data name="SurfaceDisposedBeforeNavigation" xml:space="preserve">
+    <value>Η επιφάνεια του ενσωματωμένου προγράμματος περιήγησης αποδεσμεύτηκε πριν ολοκληρωθεί η πλοήγηση.</value>
+  </data>
+  <data name="SurfaceHelpText" xml:space="preserve">
+    <value>Ενσωματωμένο περιεχόμενο Chromium για το ενεργό πάνελ προγράμματος περιήγησης.</value>
+  </data>
+  <data name="SystemBrowserFailed" xml:space="preserve">
+    <value>Δεν ήταν δυνατό το άνοιγμα του προγράμματος περιήγησης συστήματος.</value>
+  </data>
+  <data name="SystemBrowserNeedsWebPage" xml:space="preserve">
+    <value>Πλοηγηθείτε σε μια σελίδα HTTP ή HTTPS σε αυτό το πάνελ πριν την ανοίξετε στο πρόγραμμα περιήγησης συστήματος.</value>
+  </data>
+  <data name="UnavailableHeading" xml:space="preserve">
+    <value>Μη διαθέσιμο πρόγραμμα περιήγησης</value>
+  </data>
+  <data name="WaitingForBrowserStart" xml:space="preserve">
+    <value>Αναμονή εκκίνησης του προγράμματος περιήγησης…</value>
+  </data>
+  <data name="WebBrowserHelp" xml:space="preserve">
+    <value>Περιεχόμενο ιστού για αυτό το πάνελ προγράμματος περιήγησης.</value>
+  </data>
+  <data name="WebBrowserName" xml:space="preserve">
+    <value>Πρόγραμμα περιήγησης ιστού</value>
+  </data>
+</root>

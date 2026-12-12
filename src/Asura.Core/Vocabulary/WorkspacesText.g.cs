@@ -343,7 +343,7 @@ public static partial class WorkspacesText
     /// <summary>Asura Workspace</summary>
     public static string DockRootTitle => Catalog.Get(nameof(DockRootTitle));
 
-    /// <summary>The Docker installation guide couldn’t be opened.</summary>
+    /// <summary>Couldn't open the Docker installation guide.</summary>
     public static string DockerGuideOpenFailed => Catalog.Get(nameof(DockerGuideOpenFailed));
 
     /// <summary>{name} copy</summary>
@@ -355,7 +355,7 @@ public static partial class WorkspacesText
     /// <summary>Add Browser</summary>
     public static string EditorAddBrowser => Catalog.Get(nameof(EditorAddBrowser));
 
-    /// <summary>Add Connection to This Workspace…</summary>
+    /// <summary>Add a connection to this workspace</summary>
     public static string EditorAddConnectionAccessibleName => Catalog.Get(nameof(EditorAddConnectionAccessibleName));
 
     /// <summary>Add connection…</summary>
@@ -859,7 +859,7 @@ public static partial class WorkspacesText
     /// <summary>Terminal continuity</summary>
     public static string EditorTerminalContinuityLabel => Catalog.Get(nameof(EditorTerminalContinuityLabel));
 
-    /// <summary>Use App Default follows the setting in Settings for every workspace.</summary>
+    /// <summary>Use App Default follows the app-wide setting in Settings.</summary>
     public static string EditorTerminalsBrowserDescription => Catalog.Get(nameof(EditorTerminalsBrowserDescription));
 
     /// <summary>Terminals and browser</summary>
@@ -880,7 +880,7 @@ public static partial class WorkspacesText
     /// <summary>Use App Default</summary>
     public static string EditorUseAppDefault => Catalog.Get(nameof(EditorUseAppDefault));
 
-    /// <summary>The item couldn’t be added to the workspace.</summary>
+    /// <summary>Couldn't add the item to the workspace.</summary>
     public static string EntryAddFailed => Catalog.Get(nameof(EntryAddFailed));
 
     /// <summary>The entry is already first or is no longer available.</summary>
@@ -913,7 +913,7 @@ public static partial class WorkspacesText
     /// <summary>Missing saved screen</summary>
     public static string EntryMissingScreen => Catalog.Get(nameof(EntryMissingScreen));
 
-    /// <summary>The item couldn’t be removed from the workspace.</summary>
+    /// <summary>Couldn't remove the item from the workspace.</summary>
     public static string EntryRemoveFailed => Catalog.Get(nameof(EntryRemoveFailed));
 
     /// <summary>Select a connection</summary>
@@ -937,7 +937,7 @@ public static partial class WorkspacesText
     /// <summary>agent panel creation</summary>
     public static string GraphOperationAgentPanelCreation => Catalog.Get(nameof(GraphOperationAgentPanelCreation));
 
-    /// <summary>agent panel readiness</summary>
+    /// <summary>agent panel setup</summary>
     public static string GraphOperationAgentPanelReadiness => Catalog.Get(nameof(GraphOperationAgentPanelReadiness));
 
     /// <summary>agent panel split</summary>
@@ -1012,19 +1012,19 @@ public static partial class WorkspacesText
     /// <summary>Kubernetes connection tab creation</summary>
     public static string GraphOperationKubernetesConnectionTabCreation => Catalog.Get(nameof(GraphOperationKubernetesConnectionTabCreation));
 
-    /// <summary>Kubernetes container files</summary>
+    /// <summary>Kubernetes container files creation</summary>
     public static string GraphOperationKubernetesContainerFiles => Catalog.Get(nameof(GraphOperationKubernetesContainerFiles));
 
-    /// <summary>Kubernetes forward browser</summary>
+    /// <summary>Kubernetes forwarded browser creation</summary>
     public static string GraphOperationKubernetesForwardBrowser => Catalog.Get(nameof(GraphOperationKubernetesForwardBrowser));
 
-    /// <summary>Kubernetes forward database</summary>
+    /// <summary>Kubernetes forwarded database creation</summary>
     public static string GraphOperationKubernetesForwardDatabase => Catalog.Get(nameof(GraphOperationKubernetesForwardDatabase));
 
     /// <summary>Kubernetes panel creation</summary>
     public static string GraphOperationKubernetesPanelCreation => Catalog.Get(nameof(GraphOperationKubernetesPanelCreation));
 
-    /// <summary>Kubernetes pod terminal</summary>
+    /// <summary>Kubernetes pod terminal creation</summary>
     public static string GraphOperationKubernetesPodTerminal => Catalog.Get(nameof(GraphOperationKubernetesPodTerminal));
 
     /// <summary>last tab removal</summary>
@@ -1324,7 +1324,7 @@ public static partial class WorkspacesText
     /// <summary>Checking the prepared {image} workspace image…</summary>
     public static string IsolationProgressCheckingPreparedImage(string image) => Catalog.Format(nameof(IsolationProgressCheckingPreparedImage), MessageArgument.Of(image));
 
-    /// <summary>Could not copy saved workspace files: {detail}</summary>
+    /// <summary>Couldn't copy saved workspace files: {detail}</summary>
     public static string IsolationProgressCopySavedFilesFailed(string detail) => Catalog.Format(nameof(IsolationProgressCopySavedFilesFailed), MessageArgument.Of(detail));
 
     /// <summary>Copying the saved workspace files…</summary>
@@ -1384,7 +1384,7 @@ public static partial class WorkspacesText
     /// <summary>Replacing the workspace isolate with the updated configuration…</summary>
     public static string IsolationProgressReplacingIsolate => Catalog.Get(nameof(IsolationProgressReplacingIsolate));
 
-    /// <summary>Could not save workspace files: {detail}</summary>
+    /// <summary>Couldn't save workspace files: {detail}</summary>
     public static string IsolationProgressSaveFilesFailed(string detail) => Catalog.Format(nameof(IsolationProgressSaveFilesFailed), MessageArgument.Of(detail));
 
     /// <summary>Saving installed packages and guest files…</summary>
@@ -1393,7 +1393,7 @@ public static partial class WorkspacesText
     /// <summary>Starting Apple container services…</summary>
     public static string IsolationProgressStartingAppleServices => Catalog.Get(nameof(IsolationProgressStartingAppleServices));
 
-    /// <summary>Starting Apple container services and checking its Linux kernel…</summary>
+    /// <summary>Starting Apple container services and checking the Linux kernel…</summary>
     public static string IsolationProgressStartingAppleServicesKernel => Catalog.Get(nameof(IsolationProgressStartingAppleServicesKernel));
 
     /// <summary>Starting the persistent workspace isolate…</summary>
@@ -1429,10 +1429,10 @@ public static partial class WorkspacesText
     /// <summary>Container relay</summary>
     public static string IsolationProviderContainerRelay => Catalog.Get(nameof(IsolationProviderContainerRelay));
 
-    /// <summary>Asura couldn't install the workspace's base tools. Check your internet connection, then try again. Asura continues from the disk it already prepared.</summary>
+    /// <summary>Asura couldn't install the workspace's base tools. Check your internet connection, then try again. Asura will continue from the disk it already prepared.</summary>
     public static string IsolationRefusalBaseToolsInstallFailed => Catalog.Get(nameof(IsolationRefusalBaseToolsInstallFailed));
 
-    /// <summary>The network connection Asura uses to install the workspace's base tools stopped. Try again. Asura continues from the disk it already prepared.</summary>
+    /// <summary>The network connection Asura uses to install the workspace's base tools stopped. Try again. Asura will continue from the disk it already prepared.</summary>
     public static string IsolationRefusalBaseToolsNetworkStopped => Catalog.Get(nameof(IsolationRefusalBaseToolsNetworkStopped));
 
     /// <summary>This workspace's saved boot image identity is invalid. Restore it from a backup, or choose Recreate Environment in the workspace's settings.</summary>
@@ -1489,7 +1489,7 @@ public static partial class WorkspacesText
     /// <summary>Asura workspace runtime</summary>
     public static string IsolationRuntimeAsuraName => Catalog.Get(nameof(IsolationRuntimeAsuraName));
 
-    /// <summary>Asura could not open the application download page.</summary>
+    /// <summary>Asura couldn't open the application download page.</summary>
     public static string IsolationRuntimeDownloadPageFailed => Catalog.Get(nameof(IsolationRuntimeDownloadPageFailed));
 
     /// <summary>Isolated workspaces need a runtime that isn’t installed.</summary>
@@ -1645,7 +1645,7 @@ public static partial class WorkspacesText
     /// <summary>Layout slot IDs must be present and unique.</summary>
     public static string LayoutValidationSlotIdsUnique => Catalog.Get(nameof(LayoutValidationSlotIdsUnique));
 
-    /// <summary>A layout slot minimum size must be finite and positive.</summary>
+    /// <summary>A layout slot's minimum size must be finite and positive.</summary>
     public static string LayoutValidationSlotMinimumSize => Catalog.Get(nameof(LayoutValidationSlotMinimumSize));
 
     /// <summary>A layout slot extends beyond the logical grid.</summary>
@@ -2356,7 +2356,7 @@ public static partial class WorkspacesText
     /// <summary>Missing · {name}</summary>
     public static string MissingOption(string name) => Catalog.Format(nameof(MissingOption), MessageArgument.Of(name));
 
-    /// <summary>Remove the missing routes, then choose one that is available.</summary>
+    /// <summary>Remove the missing routes, then choose an available one.</summary>
     public static string MissingRoutes => Catalog.Get(nameof(MissingRoutes));
 
     /// <summary>{count, plural, one {Choose {choices} for the panel that's missing one, then save again.} other {Choose {choices} for each of the # panels that are missing one, then save again.}}</summary>
@@ -2806,16 +2806,16 @@ public static partial class WorkspacesText
     /// <summary>No saved-screen deletion is available to undo.</summary>
     public static string ScreenUndoUnavailable => Catalog.Get(nameof(ScreenUndoUnavailable));
 
-    /// <summary>A saved screen agent policy must be structurally valid. YOLO is run-local and cannot be persisted.</summary>
+    /// <summary>A saved screen agent policy must be valid. YOLO only applies to the current run and can't be saved.</summary>
     public static string ScreenValidationAgentPolicy => Catalog.Get(nameof(ScreenValidationAgentPolicy));
 
-    /// <summary>A panel connection reference cannot be empty.</summary>
+    /// <summary>A panel connection reference can't be empty.</summary>
     public static string ScreenValidationConnectionEmpty => Catalog.Get(nameof(ScreenValidationConnectionEmpty));
 
     /// <summary>Only terminal panels support a non-default startup-command delivery failure policy.</summary>
     public static string ScreenValidationDeliveryPolicyKind => Catalog.Get(nameof(ScreenValidationDeliveryPolicyKind));
 
-    /// <summary>A panel file-provider profile reference cannot be empty.</summary>
+    /// <summary>A panel file-provider profile reference can't be empty.</summary>
     public static string ScreenValidationFileProviderEmpty => Catalog.Get(nameof(ScreenValidationFileProviderEmpty));
 
     /// <summary>Only Files panels can bind a file-provider profile.</summary>
@@ -2827,7 +2827,7 @@ public static partial class WorkspacesText
     /// <summary>Only Kubernetes panels can bind a Kubernetes target, and they require a valid target without a shell connection.</summary>
     public static string ScreenValidationKubernetesTarget => Catalog.Get(nameof(ScreenValidationKubernetesTarget));
 
-    /// <summary>The supplied layout does not match the screen's layout ID.</summary>
+    /// <summary>The supplied layout doesn't match the screen's layout ID.</summary>
     public static string ScreenValidationLayoutMismatch => Catalog.Get(nameof(ScreenValidationLayoutMismatch));
 
     /// <summary>A screen requires a layout reference.</summary>
@@ -2842,7 +2842,7 @@ public static partial class WorkspacesText
     /// <summary>Screen panel IDs must be present and unique.</summary>
     public static string ScreenValidationPanelIdsUnique => Catalog.Get(nameof(ScreenValidationPanelIdsUnique));
 
-    /// <summary>A screen panel kind is not recognized.</summary>
+    /// <summary>A screen panel kind isn't recognized.</summary>
     public static string ScreenValidationPanelKindUnknown => Catalog.Get(nameof(ScreenValidationPanelKindUnknown));
 
     /// <summary>A screen schema version must be at least one.</summary>
@@ -2857,13 +2857,13 @@ public static partial class WorkspacesText
     /// <summary>Every layout slot must have a screen panel mapping.</summary>
     public static string ScreenValidationSlotUnmapped => Catalog.Get(nameof(ScreenValidationSlotUnmapped));
 
-    /// <summary>Panel startup commands cannot be empty.</summary>
+    /// <summary>Panel startup commands can't be empty.</summary>
     public static string ScreenValidationStartupCommandsEmpty => Catalog.Get(nameof(ScreenValidationStartupCommandsEmpty));
 
     /// <summary>Only terminal panels support startup commands.</summary>
     public static string ScreenValidationStartupCommandsKind => Catalog.Get(nameof(ScreenValidationStartupCommandsKind));
 
-    /// <summary>This panel kind does not support a startup location.</summary>
+    /// <summary>This panel kind doesn't support a startup location.</summary>
     public static string ScreenValidationStartupLocationKind => Catalog.Get(nameof(ScreenValidationStartupLocationKind));
 
     /// <summary>A screen panel requires startup behavior.</summary>
@@ -2878,7 +2878,7 @@ public static partial class WorkspacesText
     /// <summary>Open {name}'s {section} settings</summary>
     public static string SettingsLinkAccessibleName(string name, string section) => Catalog.Format(nameof(SettingsLinkAccessibleName), MessageArgument.Of(name), MessageArgument.Of(section));
 
-    /// <summary>{count, plural, =0 {No connection is shared yet.} one {# connection is shared by all workspaces, this one included.} other {# connections are shared by all workspaces, this one included.}}</summary>
+    /// <summary>{count, plural, =0 {No connections are shared yet.} one {# connection is shared by all workspaces, this one included.} other {# connections are shared by all workspaces, this one included.}}</summary>
     public static string SharedConnectionsSummary(long count) => Catalog.Format(nameof(SharedConnectionsSummary), MessageArgument.Of(count));
 
     /// <summary>Show in {section}</summary>
@@ -2905,7 +2905,7 @@ public static partial class WorkspacesText
     /// <summary>The workspaces changed while the tab was moving, so it stayed where it was. Try moving it again.</summary>
     public static string TabStayedWorkspacesChanged => Catalog.Get(nameof(TabStayedWorkspacesChanged));
 
-    /// <summary>The runtime workspaces changed before the tab transfer could start.</summary>
+    /// <summary>The workspaces changed before the tab transfer could start.</summary>
     public static string TabTransferWorkspacesChanged => Catalog.Get(nameof(TabTransferWorkspacesChanged));
 
     /// <summary>The workspace changed before the tab could move to the new window.</summary>
@@ -2926,7 +2926,7 @@ public static partial class WorkspacesText
     /// <summary>Off for This Workspace</summary>
     public static string TerminalContinuityOffOption => Catalog.Get(nameof(TerminalContinuityOffOption));
 
-    /// <summary>Create an available connection before opening a terminal.</summary>
+    /// <summary>Create a connection before opening a terminal.</summary>
     public static string TerminalNeedsConnection => Catalog.Get(nameof(TerminalNeedsConnection));
 
     /// <summary>{count, plural, one {A workspace can contain at most # panel.} other {A workspace can contain at most # panels.}}</summary>
@@ -2950,7 +2950,7 @@ public static partial class WorkspacesText
     /// <summary>AI agent announcements</summary>
     public static string ViewAgentAnnouncements => Catalog.Get(nameof(ViewAgentAnnouncements));
 
-    /// <summary>Cancel Transfer</summary>
+    /// <summary>Cancel transfer</summary>
     public static string ViewCancelTransferAccessibleName => Catalog.Get(nameof(ViewCancelTransferAccessibleName));
 
     /// <summary>Cancel transfer</summary>
@@ -2977,7 +2977,7 @@ public static partial class WorkspacesText
     /// <summary>Open transfer manager</summary>
     public static string ViewOpenTransfers => Catalog.Get(nameof(ViewOpenTransfers));
 
-    /// <summary>Retry Transfer</summary>
+    /// <summary>Retry transfer</summary>
     public static string ViewRetryTransferAccessibleName => Catalog.Get(nameof(ViewRetryTransferAccessibleName));
 
     /// <summary>Retry transfer</summary>
@@ -3016,7 +3016,7 @@ public static partial class WorkspacesText
     /// <summary>The AI agent can use workspace isolation only when the workspace is isolated.</summary>
     public static string WorkspaceValidationAgentIsolation => Catalog.Get(nameof(WorkspaceValidationAgentIsolation));
 
-    /// <summary>A saved workspace agent policy must be structurally valid. YOLO is run-local and cannot be persisted.</summary>
+    /// <summary>A saved workspace agent policy must be valid. YOLO only applies to the current run and can't be saved.</summary>
     public static string WorkspaceValidationAgentPolicy => Catalog.Get(nameof(WorkspaceValidationAgentPolicy));
 
     /// <summary>A workspace connection entry requires a connection ID.</summary>

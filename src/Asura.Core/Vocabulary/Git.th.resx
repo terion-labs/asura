@@ -1,0 +1,3151 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="AbortOperationConfirm" xml:space="preserve">
+    <value>ยกเลิกการดำเนินการ</value>
+  </data>
+  <data name="AbortOperationDetail" xml:space="preserve">
+    <value>Git จะกู้คืนสถานะก่อนหน้าการดำเนินการนี้ การแก้ไขข้อขัดแย้งที่ทำไว้อาจสูญหาย</value>
+  </data>
+  <data name="AbortOperationHeading" xml:space="preserve">
+    <value>{kind, select, Merge {ยกเลิก Merge?} Rebase {ยกเลิก Rebase?} CherryPick {ยกเลิก Cherry-Pick?} Revert {ยกเลิก Revert?} Bisect {ยกเลิก Bisect?} other {ยกเลิกการดำเนินการ?}}</value>
+  </data>
+  <data name="ActivityFailureOutcome" xml:space="preserve">
+    <value>{code, select, Unsupported {Unsupported} GitUnavailable {GitUnavailable} NotARepository {NotARepository} CommandFailed {CommandFailed} InvalidResponse {InvalidResponse} ConnectionFailed {ConnectionFailed} TimedOut {TimedOut} Cancelled {Cancelled} OwnershipUntrusted {OwnershipUntrusted} CredentialStorageFailed {CredentialStorageFailed} AuthenticationRequired {AuthenticationRequired} other {{identifier}}}</value>
+  </data>
+  <data name="ActivityLogEmpty" xml:space="preserve">
+    <value>ยังไม่มีการดำเนินการในแผงนี้</value>
+  </data>
+  <data name="ActivityLogTitle" xml:space="preserve">
+    <value>กิจกรรม Git</value>
+  </data>
+  <data name="ActivityRefreshed" xml:space="preserve">
+    <value>รีเฟรชสถานะ repository แล้ว</value>
+  </data>
+  <data name="ActivitySucceeded" xml:space="preserve">
+    <value>สำเร็จ</value>
+  </data>
+  <data name="AddRemoteAction" xml:space="preserve">
+    <value>เพิ่ม Remote</value>
+  </data>
+  <data name="AddRemoteTitle" xml:space="preserve">
+    <value>เพิ่ม Remote</value>
+  </data>
+  <data name="AddWorktreeAction" xml:space="preserve">
+    <value>เพิ่ม Worktree</value>
+  </data>
+  <data name="AddWorktreeDetail" xml:space="preserve">
+    <value>Git จะสร้าง linked worktree ที่พาธนี้และ check out รีวิชันเริ่มต้นที่นั่น</value>
+  </data>
+  <data name="AddWorktreeTitle" xml:space="preserve">
+    <value>เพิ่ม Worktree</value>
+  </data>
+  <data name="AuthorEmailField" xml:space="preserve">
+    <value>อีเมลผู้เขียน</value>
+  </data>
+  <data name="AuthorNameField" xml:space="preserve">
+    <value>ชื่อผู้เขียน</value>
+  </data>
+  <data name="BaseRevisionField" xml:space="preserve">
+    <value>รีวิชันฐาน</value>
+  </data>
+  <data name="BisectBadRevisionField" xml:space="preserve">
+    <value>รีวิชันที่ทราบว่ามีปัญหา</value>
+  </data>
+  <data name="BisectCandidate" xml:space="preserve">
+    <value>รายการทดสอบ Bisect: {sha}</value>
+  </data>
+  <data name="BisectFirstBad" xml:space="preserve">
+    <value>Bisect พบ commit แรกที่มีปัญหา: {sha}</value>
+  </data>
+  <data name="BisectGoodRevisionField" xml:space="preserve">
+    <value>รีวิชันที่ทราบว่าใช้งานได้</value>
+  </data>
+  <data name="BranchNameField" xml:space="preserve">
+    <value>ชื่อ branch</value>
+  </data>
+  <data name="ChangeAccessibleSummary" xml:space="preserve">
+    <value>{kind, select, Modified {แก้ไขแล้ว {path}} Added {เพิ่มแล้ว {path}} Deleted {ลบแล้ว {path}} Renamed {เปลี่ยนชื่อแล้ว {path}} Copied {คัดลอกแล้ว {path}} TypeChanged {เปลี่ยนชนิดแล้ว {path}} Untracked {ยังไม่ได้ติดตาม {path}} Conflicted {มีข้อขัดแย้ง {path}} other {เปลี่ยนแปลงแล้ว {path}}}</value>
+  </data>
+  <data name="ChangeCount" xml:space="preserve">
+    <value>{count, plural, =0 {ไม่มีการเปลี่ยนแปลง} other {มีการเปลี่ยนแปลง # รายการ}}</value>
+  </data>
+  <data name="ChangeKindAdded" xml:space="preserve">
+    <value>เพิ่มแล้ว</value>
+  </data>
+  <data name="ChangeKindChanged" xml:space="preserve">
+    <value>เปลี่ยนแปลงแล้ว</value>
+  </data>
+  <data name="ChangeKindConflicted" xml:space="preserve">
+    <value>มีข้อขัดแย้ง</value>
+  </data>
+  <data name="ChangeKindCopied" xml:space="preserve">
+    <value>คัดลอกแล้ว</value>
+  </data>
+  <data name="ChangeKindDeleted" xml:space="preserve">
+    <value>ลบแล้ว</value>
+  </data>
+  <data name="ChangeKindModified" xml:space="preserve">
+    <value>แก้ไขแล้ว</value>
+  </data>
+  <data name="ChangeKindRenamed" xml:space="preserve">
+    <value>เปลี่ยนชื่อแล้ว</value>
+  </data>
+  <data name="ChangeKindTypeChanged" xml:space="preserve">
+    <value>เปลี่ยนชนิดแล้ว</value>
+  </data>
+  <data name="ChangeKindUntracked" xml:space="preserve">
+    <value>ยังไม่ได้ติดตาม</value>
+  </data>
+  <data name="ChangeOriginDetail" xml:space="preserve">
+    <value>จาก {path}</value>
+  </data>
+  <data name="CheckoutWorktreeAction" xml:space="preserve">
+    <value>สร้าง Worktree</value>
+  </data>
+  <data name="CheckoutWorktreeDescription" xml:space="preserve">
+    <value>“{branch}” จะถูก check out ไปยัง linked worktree ใหม่ที่พาธนี้</value>
+  </data>
+  <data name="CheckoutWorktreeTitle" xml:space="preserve">
+    <value>Check Out เป็น Worktree</value>
+  </data>
+  <data name="ClientAuthenticationFailed" xml:space="preserve">
+    <value>Git ไม่สามารถดำเนินการที่ต้องยืนยันตัวตนให้เสร็จสมบูรณ์ได้ โปรดตรวจสอบข้อมูลรับรองและสิทธิ์การเข้าถึง repository ของคุณ</value>
+  </data>
+  <data name="ClientCanceled" xml:space="preserve">
+    <value>ยกเลิกการดำเนินการแล้ว</value>
+  </data>
+  <data name="ClientComparisonCommitInvalid" xml:space="preserve">
+    <value>Git ส่งคืน commit สำหรับการเปรียบเทียบที่ไม่ถูกต้อง</value>
+  </data>
+  <data name="ClientConflictChanged" xml:space="preserve">
+    <value>ข้อขัดแย้งมีการเปลี่ยนแปลงหลังจากเปิดเครื่องมือแก้ไข โปรดเปิดใหม่อีกครั้งก่อนบันทึกการแก้ไข</value>
+  </data>
+  <data name="ClientConflictResolved" xml:space="preserve">
+    <value>ไฟล์นี้ไม่มีข้อขัดแย้งที่ยังไม่ได้แก้ไขอีกต่อไป</value>
+  </data>
+  <data name="ClientConflictTooLarge" xml:space="preserve">
+    <value>การแก้ไขนี้มีขนาดเกินขีดจำกัดเนื้อหาที่แก้ไขได้ 1 MiB โปรดใช้เครื่องมือ merge ภายนอก</value>
+  </data>
+  <data name="ClientConflictUnreadable" xml:space="preserve">
+    <value>ไม่สามารถอ่านรายการ index ของข้อขัดแย้งได้</value>
+  </data>
+  <data name="ClientConnectionFailed" xml:space="preserve">
+    <value>การเชื่อมต่อล้มเหลว</value>
+  </data>
+  <data name="ClientCredentialsNotSaved" xml:space="preserve">
+    <value>การดำเนินการ Git สำเร็จแล้ว แต่ไม่สามารถบันทึกข้อมูลรับรองได้</value>
+  </data>
+  <data name="ClientExitCode" xml:space="preserve">
+    <value>Git จบการทำงานด้วยรหัส {code}</value>
+  </data>
+  <data name="ClientFlowFinishPending" xml:space="preserve">
+    <value>มีการ finish ของ Git Flow อื่นค้างอยู่ใน worktree นี้ โปรดทำต่อหรือละทิ้งแผน finish นั้นก่อน</value>
+  </data>
+  <data name="ClientFlowFinishStopped" xml:space="preserve">
+    <value>การ finish ของ Git Flow หยุดลงหลังจากเสร็จสิ้น {count, plural, other {# ขั้นตอน}} โปรดดำเนินการ finish เดิมต่อหลังจากแก้ไขปัญหาแล้ว {reason}</value>
+  </data>
+  <data name="ClientFlowPlanInvalid" xml:space="preserve">
+    <value>แผน finish ของ Git Flow ที่บันทึกไว้ไม่ถูกต้อง</value>
+  </data>
+  <data name="ClientFlowPlanUnreadable" xml:space="preserve">
+    <value>ไม่สามารถอ่านแผน finish ของ Git Flow ที่บันทึกไว้ได้</value>
+  </data>
+  <data name="ClientFlowRequestInvalid" xml:space="preserve">
+    <value>คำขอ finish ของ Git Flow ที่บันทึกไว้ไม่ถูกต้อง</value>
+  </data>
+  <data name="ClientFlowResolveFirst" xml:space="preserve">
+    <value>โปรดแก้ไขและดำเนินการต่อ หรือยกเลิกการดำเนินการ Git ปัจจุบันก่อนทำ Git Flow finish นี้ต่อ</value>
+  </data>
+  <data name="ClientFlowSourceInvalid" xml:space="preserve">
+    <value>source commit ของ Git Flow ที่บันทึกไว้ไม่ถูกต้อง</value>
+  </data>
+  <data name="ClientFlowSourceMoved" xml:space="preserve">
+    <value>branch ต้นทางของ Git Flow ถูกย้ายหลังจากเริ่ม finish โดยระบบได้เก็บรักษาไว้แล้ว</value>
+  </data>
+  <data name="ClientFlowStopped" xml:space="preserve">
+    <value>Git Flow หยุดลงหลังจากเสร็จสิ้น {count, plural, other {# ขั้นตอน}} {reason}</value>
+  </data>
+  <data name="ClientFlowTagMoved" xml:space="preserve">
+    <value>แท็กเวอร์ชันชี้ไปยัง commit อื่นอยู่แล้ว โดยระบบได้เก็บรักษาไว้</value>
+  </data>
+  <data name="ClientFlowTargetInvalid" xml:space="preserve">
+    <value>target commit ของ Git Flow ที่บันทึกไว้ไม่ถูกต้อง</value>
+  </data>
+  <data name="ClientFlowTargetMoved" xml:space="preserve">
+    <value>branch เป้าหมายของ Git Flow ถูกย้ายนอกเหนือจาก merge ที่ค้างอยู่ โปรดละทิ้งแผน finish และตรวจสอบการ finish ใหม่ก่อนดำเนินการต่อ</value>
+  </data>
+  <data name="ClientFlowTopicBranchSame" xml:space="preserve">
+    <value>topic branch ของ Git Flow ต้องแตกต่างจาก branch หลัก (main) และ branch พัฒนา (develop)</value>
+  </data>
+  <data name="ClientFlowVersionTargetInvalid" xml:space="preserve">
+    <value>เป้าหมายเวอร์ชันของ Git Flow ที่บันทึกไว้ไม่ถูกต้อง</value>
+  </data>
+  <data name="ClientFolderUnavailable" xml:space="preserve">
+    <value>ไม่สามารถเปิดโฟลเดอร์นั้นบนการเชื่อมต่อนี้ได้</value>
+  </data>
+  <data name="ClientFolderUnreadable" xml:space="preserve">
+    <value>Asura ไม่สามารถอ่านโฟลเดอร์นั้นได้ โปรดลองอีกครั้ง</value>
+  </data>
+  <data name="ClientForcePushNeedsBranch" xml:space="preserve">
+    <value>เลือก branch ปลายทางสำหรับการ force push</value>
+  </data>
+  <data name="ClientForcePushNeedsReview" xml:space="preserve">
+    <value>การ force push ต้องระบุ branch ปลายทางและ remote commit ที่ตรวจสอบแล้ว โปรดรีเฟรชและตรวจสอบปลายทางก่อน</value>
+  </data>
+  <data name="ClientHostingAccountNotSaved" xml:space="preserve">
+    <value>ลงชื่อเข้าใช้สำเร็จแล้ว แต่ไม่สามารถบันทึกบัญชีได้</value>
+  </data>
+  <data name="ClientHostingAccountUnavailable" xml:space="preserve">
+    <value>บัญชีนี้ไม่พร้อมใช้งานในเวิร์กสเปซนี้</value>
+  </data>
+  <data name="ClientHostingAccountsUnreadable" xml:space="preserve">
+    <value>Asura ไม่สามารถอ่านบัญชีโฮสติ้งของคุณจาก {store} ได้ โปรดตรวจสอบว่าปลดล็อกอยู่ แล้วลองอีกครั้ง</value>
+  </data>
+  <data name="ClientHostingApiAddress" xml:space="preserve">
+    <value>ใช้ HTTPS API base URL ที่ไม่มีข้อมูลรับรอง, query หรือ fragment</value>
+  </data>
+  <data name="ClientHostingCloneMismatch" xml:space="preserve">
+    <value>ที่อยู่สำหรับ clone ไม่ได้เป็นของบัญชีโฮสติ้งที่เลือก</value>
+  </data>
+  <data name="ClientHostingCredentialsInvalid" xml:space="preserve">
+    <value>ข้อมูลรับรองบัญชีที่จัดเก็บไว้ไม่ถูกต้อง</value>
+  </data>
+  <data name="ClientHostingHttpStatus" xml:space="preserve">
+    <value>ผู้ให้บริการโฮสติ้งส่งคืน HTTP {status}</value>
+  </data>
+  <data name="ClientHostingListUnreadable" xml:space="preserve">
+    <value>ไม่สามารถอ่านรายการ repository ของโฮสติ้งได้ โปรดตรวจสอบการเชื่อมต่อและที่อยู่ API</value>
+  </data>
+  <data name="ClientHostingRemoveFailed" xml:space="preserve">
+    <value>ไม่สามารถลบข้อมูลรับรองโฮสติ้งได้</value>
+  </data>
+  <data name="ClientHostingResponseTooLarge" xml:space="preserve">
+    <value>การตอบกลับจากผู้ให้บริการมีขนาดเกินขีดจำกัดของตัวเรียกดู repository</value>
+  </data>
+  <data name="ClientHostingSignInCanceled" xml:space="preserve">
+    <value>ยกเลิกการลงชื่อเข้าใช้โฮสติ้งแล้ว</value>
+  </data>
+  <data name="ClientHostingSignInFailed" xml:space="preserve">
+    <value>การลงชื่อเข้าใช้โฮสติ้งล้มเหลว</value>
+  </data>
+  <data name="ClientHostingTokenRejected" xml:space="preserve">
+    <value>ผู้ให้บริการโฮสติ้งปฏิเสธโทเค็นนี้ โปรดตรวจสอบสิทธิ์การอ่าน repository ของโทเค็น</value>
+  </data>
+  <data name="ClientHostingUnavailable" xml:space="preserve">
+    <value>ไม่สามารถเข้าถึงโฮสติ้งบนการเชื่อมต่อนี้ได้</value>
+  </data>
+  <data name="ClientIdentityPartlySaved" xml:space="preserve">
+    <value>ไม่สามารถบันทึก {setting} ได้ ช่องข้อมูลก่อนหน้านี้อาจถูกบันทึกไปแล้ว {reason}</value>
+  </data>
+  <data name="ClientIdentityRequired" xml:space="preserve">
+    <value>ต้องระบุชื่อและอีเมล</value>
+  </data>
+  <data name="ClientImageIndex" xml:space="preserve">
+    <value>Index</value>
+  </data>
+  <data name="ClientImageTooLarge" xml:space="preserve">
+    <value>รูปภาพมีขนาดเกินขีดจำกัดการแสดงตัวอย่าง 16 MiB</value>
+  </data>
+  <data name="ClientImageWorkingTree" xml:space="preserve">
+    <value>Working tree</value>
+  </data>
+  <data name="ClientLfsForceReviewedOnly" xml:space="preserve">
+    <value>การบังคับใช้ได้เฉพาะกับการปลดล็อกรายการล็อกที่ตรวจสอบแล้วเท่านั้น</value>
+  </data>
+  <data name="ClientLfsLockChanged" xml:space="preserve">
+    <value>รายการล็อกที่ตรวจสอบแล้วมีการเปลี่ยนแปลง โปรดรีเฟรชรายการล็อกก่อนปลดล็อก</value>
+  </data>
+  <data name="ClientLfsLockOwned" xml:space="preserve">
+    <value>ล็อกนี้เป็นของ {owner} โปรดตรวจสอบการบังคับปลดล็อกเพื่อนำออก</value>
+  </data>
+  <data name="ClientLfsLocksInvalid" xml:space="preserve">
+    <value>Git LFS ส่งคืนรายการล็อกที่ไม่ถูกต้อง</value>
+  </data>
+  <data name="ClientLfsNoRemote" xml:space="preserve">
+    <value>ยังไม่ได้กำหนดค่า Git remote สำหรับ LFS โปรดเพิ่ม remote ก่อนดาวน์โหลดออบเจ็กต์หรือจัดการล็อก</value>
+  </data>
+  <data name="ClientLfsRemoteAmbiguous" xml:space="preserve">
+    <value>LFS remote ไม่ชัดเจน โปรดเลือก remote หรือกำหนดค่า remote.lfsdefault</value>
+  </data>
+  <data name="ClientLfsRemoteGone" xml:space="preserve">
+    <value>LFS remote ที่เลือกไม่มีอยู่อีกต่อไป</value>
+  </data>
+  <data name="ClientLfsReviewLock" xml:space="preserve">
+    <value>เลือกและตรวจสอบรายการล็อกปัจจุบันก่อนปลดล็อก</value>
+  </data>
+  <data name="ClientLfsStatusInvalid" xml:space="preserve">
+    <value>Git LFS ส่งคืนรายการสถานะที่ไม่ถูกต้อง</value>
+  </data>
+  <data name="ClientLfsUnknownOwner" xml:space="preserve">
+    <value>ไม่ทราบเจ้าของ</value>
+  </data>
+  <data name="ClientNotSigned" xml:space="preserve">
+    <value>ไม่ได้ลงนาม</value>
+  </data>
+  <data name="ClientOperationChanged" xml:space="preserve">
+    <value>การดำเนินการ Git เปลี่ยนแปลงไป โปรดรีเฟรชก่อนดำเนินการต่อ</value>
+  </data>
+  <data name="ClientOperationUnreadable" xml:space="preserve">
+    <value>ไม่สามารถอ่านสถานะการดำเนินการ Git ได้</value>
+  </data>
+  <data name="ClientOutputTooLarge" xml:space="preserve">
+    <value>Git สร้างผลลัพธ์มากกว่าที่แผงนี้สามารถอ่านได้</value>
+  </data>
+  <data name="ClientOutputUnreadable" xml:space="preserve">
+    <value>Git ตอบกลับด้วยผลลัพธ์ที่ Asura ไม่สามารถอ่านได้ โปรดรีเฟรชแล้วลองอีกครั้ง</value>
+  </data>
+  <data name="ClientPanelConnectionUnsupported" xml:space="preserve">
+    <value>แผง Git รองรับการเชื่อมต่อแบบในเครื่องและ SSH</value>
+  </data>
+  <data name="ClientPatchDiffChanged" xml:space="preserve">
+    <value>diff มีการเปลี่ยนแปลงหรือไม่สามารถนำไปใช้บางส่วนได้ โปรดรีเฟรชและเลือกบรรทัดใหม่อีกครั้ง</value>
+  </data>
+  <data name="ClientPatchNeedsCanonicalDiff" xml:space="preserve">
+    <value>การดำเนินการบางส่วนต้องใช้ diff มาตรฐานของ working tree โปรดแสดงการเปลี่ยนแปลงของช่องว่างก่อน</value>
+  </data>
+  <data name="ClientPatchTooLarge" xml:space="preserve">
+    <value>แพตช์ที่เลือกมีขนาดเกินขีดจำกัดอินพุต 1 MiB โปรดใช้การดำเนินการแบบทั้งไฟล์สำหรับการเปลี่ยนแปลงนี้</value>
+  </data>
+  <data name="ClientPatchWrongSide" xml:space="preserve">
+    <value>การดำเนินการนี้ไม่สามารถใช้กับด้านของ diff ที่เลือกได้</value>
+  </data>
+  <data name="ClientRebaseHeadChanged" xml:space="preserve">
+    <value>HEAD เปลี่ยนแปลงหลังจากเปิดแผน rebase โปรดเปิดแผนใหม่อีกครั้งก่อนนำไปใช้</value>
+  </data>
+  <data name="ClientRebaseRangeChanged" xml:space="preserve">
+    <value>ช่วงของ rebase เปลี่ยนแปลงหลังจากเปิดแผน โปรดเปิดแผนใหม่อีกครั้งก่อนนำไปใช้</value>
+  </data>
+  <data name="ClientReflogMalformed" xml:space="preserve">
+    <value>รายการ reflog มีรูปแบบไม่ถูกต้อง</value>
+  </data>
+  <data name="ClientRepositoryConnectionUnsupported" xml:space="preserve">
+    <value>Git repository ต้องใช้การเชื่อมต่อแบบในเครื่องหรือ SSH</value>
+  </data>
+  <data name="ClientSignInCanceled" xml:space="preserve">
+    <value>ยกเลิกการลงชื่อเข้าใช้ Git แล้ว</value>
+  </data>
+  <data name="ClientSignatureExpired" xml:space="preserve">
+    <value>ลายเซ็นหมดอายุแล้ว</value>
+  </data>
+  <data name="ClientSignatureInvalid" xml:space="preserve">
+    <value>ลายเซ็นไม่ถูกต้อง</value>
+  </data>
+  <data name="ClientSignatureUnavailable" xml:space="preserve">
+    <value>ไม่มีข้อมูลสถานะลายเซ็น</value>
+  </data>
+  <data name="ClientSignatureUntrusted" xml:space="preserve">
+    <value>ลายเซ็นถูกต้อง แต่ไม่ทราบความน่าเชื่อถือของคีย์</value>
+  </data>
+  <data name="ClientSignatureUnverified" xml:space="preserve">
+    <value>ไม่สามารถยืนยันลายเซ็นได้</value>
+  </data>
+  <data name="ClientSignatureValid" xml:space="preserve">
+    <value>ลายเซ็นถูกต้อง</value>
+  </data>
+  <data name="ClientSigningKeyExpired" xml:space="preserve">
+    <value>คีย์สำหรับลงนามหมดอายุแล้ว</value>
+  </data>
+  <data name="ClientSigningKeyRevoked" xml:space="preserve">
+    <value>คีย์สำหรับลงนามถูกเพิกถอนแล้ว</value>
+  </data>
+  <data name="ClientSubmoduleGone" xml:space="preserve">
+    <value>พาธที่เลือกไม่ได้เป็น submodule ที่บันทึกไว้อีกต่อไป</value>
+  </data>
+  <data name="ClientSubmoduleIndexInvalid" xml:space="preserve">
+    <value>Git ส่งคืนรายการ index ของ submodule ที่ไม่ถูกต้อง</value>
+  </data>
+  <data name="ClientSubmoduleIndexTooLarge" xml:space="preserve">
+    <value>index ของ submodule เกินขีดจำกัดผลลัพธ์</value>
+  </data>
+  <data name="ClientSubmoduleNotInitialized" xml:space="preserve">
+    <value>เริ่มต้นใช้งาน (initialize) submodule ก่อนเปิดหรือเปรียบเทียบรีวิชัน</value>
+  </data>
+  <data name="ClientSubmoduleReplaced" xml:space="preserve">
+    <value>โฟลเดอร์ submodule ถูกแทนที่หรือเป็น symbolic link โปรดรีเฟรชก่อนเปิด</value>
+  </data>
+  <data name="ClientTaskAuthenticated" xml:space="preserve">
+    <value>Git ดำเนินการที่ต้องยืนยันตัวตนเสร็จสมบูรณ์แล้ว</value>
+  </data>
+  <data name="ClientTaskOneIgnorePattern" xml:space="preserve">
+    <value>ป้อนรูปแบบการละเว้นหนึ่งรายการ</value>
+  </data>
+  <data name="ClientTaskPastePatch" xml:space="preserve">
+    <value>วางแพตช์ก่อน</value>
+  </data>
+  <data name="ClientTaskPatchTooLarge" xml:space="preserve">
+    <value>แพตช์นี้มีขนาดเกินขีดจำกัดอินพุต 1 MiB</value>
+  </data>
+  <data name="ClientTaskStatusTiming" xml:space="preserve">
+    <value>เวลาอ่านสถานะ: {milliseconds} ms</value>
+  </data>
+  <data name="ClientTimedOut" xml:space="preserve">
+    <value>Git ไม่ตอบสนองภายในเวลาที่กำหนด</value>
+  </data>
+  <data name="ClientTreeEntryMalformed" xml:space="preserve">
+    <value>รายการ tree มีรูปแบบไม่ถูกต้อง</value>
+  </data>
+  <data name="ClientUnavailable" xml:space="preserve">
+    <value>ไม่สามารถเริ่มการทำงานของ Git บนการเชื่อมต่อนี้ได้</value>
+  </data>
+  <data name="CloneAction" xml:space="preserve">
+    <value>Clone</value>
+  </data>
+  <data name="CloneChooseFolderTitle" xml:space="preserve">
+    <value>เลือกโฟลเดอร์สำหรับ Clone</value>
+  </data>
+  <data name="CloneDestinationField" xml:space="preserve">
+    <value>พาธปลายทาง</value>
+  </data>
+  <data name="CloneDestinationNotEmpty" xml:space="preserve">
+    <value>โฟลเดอร์นี้ไม่ว่างเปล่า โปรดเลือกโฟลเดอร์ที่ว่างเปล่าหรือชื่อโฟลเดอร์ใหม่</value>
+  </data>
+  <data name="CloneDestinationNotEmptyUseFolder" xml:space="preserve">
+    <value>โฟลเดอร์นี้ไม่ว่างเปล่า หากต้องการ clone ไปยังโฟลเดอร์ใหม่ภายในนี้ ให้ใช้ {path}</value>
+  </data>
+  <data name="CloneFormTitle" xml:space="preserve">
+    <value>Clone Repository</value>
+  </data>
+  <data name="CloneProtocolField" xml:space="preserve">
+    <value>โปรโตคอล</value>
+  </data>
+  <data name="CommitAccessibleSummary" xml:space="preserve">
+    <value>{subject} โดย {author}, {date}, {sha}</value>
+  </data>
+  <data name="CommitCountInSentence" xml:space="preserve">
+    <value>{count, plural, =0 {ไม่มี commit} other {# commit}}</value>
+  </data>
+  <data name="CommitNoSubject" xml:space="preserve">
+    <value>(ไม่มีหัวข้อ)</value>
+  </data>
+  <data name="CommitSpellingTitle" xml:space="preserve">
+    <value>ตรวจตัวสะกด Commit</value>
+  </data>
+  <data name="CommitSubjectGuide" xml:space="preserve">
+    <value>{length}/{guide} อักขระ · เป็นเพียงแนวทาง</value>
+  </data>
+  <data name="CompareAction" xml:space="preserve">
+    <value>เปรียบเทียบ</value>
+  </data>
+  <data name="CompareFormDetail" xml:space="preserve">
+    <value>มุมมองการเปลี่ยนแปลงจะแสดงเป้าหมายเทียบกับฐาน</value>
+  </data>
+  <data name="CompareFormTitle" xml:space="preserve">
+    <value>เปรียบเทียบรีวิชัน</value>
+  </data>
+  <data name="ComparisonLabel" xml:space="preserve">
+    <value>กำลังเปรียบเทียบ {baseRevision} → {target}</value>
+  </data>
+  <data name="ComparisonLocalChanges" xml:space="preserve">
+    <value>การเปลี่ยนแปลงในเครื่อง</value>
+  </data>
+  <data name="ConflictAcceptCurrentDeletionButton" xml:space="preserve">
+    <value>ยอมรับการลบฝั่งปัจจุบัน</value>
+  </data>
+  <data name="ConflictAcceptIncomingDeletionButton" xml:space="preserve">
+    <value>ยอมรับการลบฝั่งที่เข้ามา</value>
+  </data>
+  <data name="ConflictBaseIdentity" xml:space="preserve">
+    <value>ออบเจ็กต์ไฟล์บรรพบุรุษร่วม, stage 1: {fileObject}</value>
+  </data>
+  <data name="ConflictBaseMissing" xml:space="preserve">
+    <value>ไฟล์นี้ไม่มีอยู่ในบรรพบุรุษร่วม</value>
+  </data>
+  <data name="ConflictBaseName" xml:space="preserve">
+    <value>ฐาน</value>
+  </data>
+  <data name="ConflictBaseSegment" xml:space="preserve">
+    <value>ฐาน</value>
+  </data>
+  <data name="ConflictBaseTab" xml:space="preserve">
+    <value>ฐาน</value>
+  </data>
+  <data name="ConflictBinaryPath" xml:space="preserve">
+    <value>{path} · ไฟล์ไบนารี; เก็บไว้หนึ่งเวอร์ชันหรือลบทิ้ง</value>
+  </data>
+  <data name="ConflictCombineCurrentAndIncomingButton" xml:space="preserve">
+    <value>รวมฝั่งปัจจุบันและฝั่งที่เข้ามา</value>
+  </data>
+  <data name="ConflictCombineTooltip" xml:space="preserve">
+    <value>แทนที่ผลลัพธ์ด้วยเวอร์ชันปัจจุบันตามด้วยเวอร์ชันที่เข้ามา</value>
+  </data>
+  <data name="ConflictCommonAncestorFileObjectName" xml:space="preserve">
+    <value>ออบเจ็กต์ไฟล์บรรพบุรุษร่วม</value>
+  </data>
+  <data name="ConflictCommonAncestorName" xml:space="preserve">
+    <value>บรรพบุรุษร่วม</value>
+  </data>
+  <data name="ConflictConflictVersionName" xml:space="preserve">
+    <value>เวอร์ชันที่มีข้อขัดแย้ง</value>
+  </data>
+  <data name="ConflictCurrentDeleted" xml:space="preserve">
+    <value>ไฟล์นี้ถูกลบในเวอร์ชันปัจจุบัน</value>
+  </data>
+  <data name="ConflictCurrentIdentity" xml:space="preserve">
+    <value>รีวิชัน: {revision}\nออบเจ็กต์ไฟล์, stage 2: {fileObject}</value>
+  </data>
+  <data name="ConflictCurrentName" xml:space="preserve">
+    <value>ปัจจุบัน</value>
+  </data>
+  <data name="ConflictCurrentRebaseTip" xml:space="preserve">
+    <value>branch ที่ “{branch}” กำลังถูก rebase ทับลงไป</value>
+  </data>
+  <data name="ConflictCurrentRebaseTipNoBranch" xml:space="preserve">
+    <value>branch ที่ branch ซึ่ง check out ไว้กำลังถูก rebase ทับลงไป</value>
+  </data>
+  <data name="ConflictCurrentRevisionAndFileObjectName" xml:space="preserve">
+    <value>รีวิชันและออบเจ็กต์ไฟล์ปัจจุบัน</value>
+  </data>
+  <data name="ConflictCurrentSegment" xml:space="preserve">
+    <value>ปัจจุบัน</value>
+  </data>
+  <data name="ConflictCurrentTab" xml:space="preserve">
+    <value>ปัจจุบัน</value>
+  </data>
+  <data name="ConflictCurrentTip" xml:space="preserve">
+    <value>เวอร์ชันบน “{branch}”</value>
+  </data>
+  <data name="ConflictCurrentTipNoBranch" xml:space="preserve">
+    <value>เวอร์ชันบน branch ที่ check out ไว้</value>
+  </data>
+  <data name="ConflictCurrentVersionName" xml:space="preserve">
+    <value>เวอร์ชันปัจจุบัน</value>
+  </data>
+  <data name="ConflictDeleteConfirm" xml:space="preserve">
+    <value>ลบไฟล์</value>
+  </data>
+  <data name="ConflictDeleteDetail" xml:space="preserve">
+    <value>ไฟล์จะถูกลบออกจาก working tree และการลบนี้จะถูกทำเครื่องหมายว่าเป็นการแก้ไขข้อขัดแย้ง</value>
+  </data>
+  <data name="ConflictDeleteFileButton" xml:space="preserve">
+    <value>ลบไฟล์…</value>
+  </data>
+  <data name="ConflictDeleteHeading" xml:space="preserve">
+    <value>ลบ “{name}”?</value>
+  </data>
+  <data name="ConflictDeleteNotice" xml:space="preserve">
+    <value>ทั้งสองเวอร์ชันจะยังคงอยู่ในประวัติของ repository</value>
+  </data>
+  <data name="ConflictIncomingDeleted" xml:space="preserve">
+    <value>ไฟล์นี้ถูกลบในเวอร์ชันที่เข้ามา</value>
+  </data>
+  <data name="ConflictIncomingIdentity" xml:space="preserve">
+    <value>รีวิชัน: {revision}\nออบเจ็กต์ไฟล์, stage 3: {fileObject}</value>
+  </data>
+  <data name="ConflictIncomingName" xml:space="preserve">
+    <value>ที่เข้ามา</value>
+  </data>
+  <data name="ConflictIncomingRebaseTip" xml:space="preserve">
+    <value>commit ที่กำลังถูกเล่นซ้ำ (replay)</value>
+  </data>
+  <data name="ConflictIncomingRevisionAndFileObjectName" xml:space="preserve">
+    <value>รีวิชันและออบเจ็กต์ไฟล์ที่เข้ามา</value>
+  </data>
+  <data name="ConflictIncomingSegment" xml:space="preserve">
+    <value>ที่เข้ามา</value>
+  </data>
+  <data name="ConflictIncomingTab" xml:space="preserve">
+    <value>ที่เข้ามา</value>
+  </data>
+  <data name="ConflictIncomingTip" xml:space="preserve">
+    <value>เวอร์ชันจากอีกฝั่งของข้อขัดแย้ง</value>
+  </data>
+  <data name="ConflictIncomingVersionName" xml:space="preserve">
+    <value>เวอร์ชันที่เข้ามา</value>
+  </data>
+  <data name="ConflictKeepCurrentButton" xml:space="preserve">
+    <value>เก็บฝั่งปัจจุบัน</value>
+  </data>
+  <data name="ConflictKeepIncomingButton" xml:space="preserve">
+    <value>เก็บฝั่งที่เข้ามา</value>
+  </data>
+  <data name="ConflictNoIncomingCommit" xml:space="preserve">
+    <value>ไม่ได้เชื่อมโยงกับ incoming commit ที่ทราบ</value>
+  </data>
+  <data name="ConflictNotAvailable" xml:space="preserve">
+    <value>ไม่มีข้อมูล</value>
+  </data>
+  <data name="ConflictObjectAbsent" xml:space="preserve">
+    <value>ไม่มีอยู่</value>
+  </data>
+  <data name="ConflictResolveConflictTitle" xml:space="preserve">
+    <value>แก้ไขข้อขัดแย้ง</value>
+  </data>
+  <data name="ConflictResolvedFileContentName" xml:space="preserve">
+    <value>เนื้อหาไฟล์ที่แก้ไขข้อขัดแย้งแล้ว</value>
+  </data>
+  <data name="ConflictResultName" xml:space="preserve">
+    <value>ผลลัพธ์</value>
+  </data>
+  <data name="ConflictResultSegment" xml:space="preserve">
+    <value>ผลลัพธ์</value>
+  </data>
+  <data name="ConflictResultTab" xml:space="preserve">
+    <value>ผลลัพธ์</value>
+  </data>
+  <data name="ConflictSaveAndMarkResolvedButton" xml:space="preserve">
+    <value>บันทึกและทำเครื่องหมายว่าแก้ไขแล้ว</value>
+  </data>
+  <data name="ConflictTheFileAsItWasWhereTooltip" xml:space="preserve">
+    <value>ไฟล์ในสภาพเดิม ณ จุดที่ทั้งสองฝั่งแยกออกจากกัน</value>
+  </data>
+  <data name="CreateBranchAction" xml:space="preserve">
+    <value>สร้าง Branch</value>
+  </data>
+  <data name="CreateBranchFormDetail" xml:space="preserve">
+    <value>สร้าง branch ที่รีวิชันที่เลือก พร้อมตัวเลือกในการ check out</value>
+  </data>
+  <data name="CreateBranchFormTitle" xml:space="preserve">
+    <value>สร้าง Branch ที่รีวิชัน</value>
+  </data>
+  <data name="CreateRepositoryConnectionDetail" xml:space="preserve">
+    <value>การเชื่อมต่อ: {name}</value>
+  </data>
+  <data name="CredentialGitPasswordOrAccessTokenName" xml:space="preserve">
+    <value>รหัสผ่าน Git หรือ access token</value>
+  </data>
+  <data name="CredentialGitUsernameName" xml:space="preserve">
+    <value>ชื่อผู้ใช้ Git</value>
+  </data>
+  <data name="CredentialPasswordEmpty" xml:space="preserve">
+    <value>ป้อนรหัสผ่านหรือโทเค็น</value>
+  </data>
+  <data name="CredentialPasswordLineBreak" xml:space="preserve">
+    <value>ป้อนรหัสผ่านหรือโทเค็นโดยไม่มีการขึ้นบรรทัดใหม่</value>
+  </data>
+  <data name="CredentialPasswordOrAccessTokenLabel" xml:space="preserve">
+    <value>รหัสผ่านหรือ access token</value>
+  </data>
+  <data name="CredentialRejectedSubtitle" xml:space="preserve">
+    <value>ข้อมูลรับรองที่บันทึกไว้สำหรับ {host} ใช้งานไม่ได้ โปรดป้อนชื่อผู้ใช้และรหัสผ่านหรือ access token เพื่อลองใหม่</value>
+  </data>
+  <data name="CredentialSignInButton" xml:space="preserve">
+    <value>ลงชื่อเข้าใช้</value>
+  </data>
+  <data name="CredentialSignInToGitTitle" xml:space="preserve">
+    <value>ลงชื่อเข้าใช้ Git</value>
+  </data>
+  <data name="CredentialSubtitle" xml:space="preserve">
+    <value>ป้อนชื่อผู้ใช้และรหัสผ่านหรือ personal access token ของคุณสำหรับ {host} เพื่อดำเนินการต่อ</value>
+  </data>
+  <data name="CredentialUsernameEmpty" xml:space="preserve">
+    <value>ป้อนชื่อผู้ใช้</value>
+  </data>
+  <data name="CredentialUsernameLineBreak" xml:space="preserve">
+    <value>ป้อนชื่อผู้ใช้โดยไม่มีการขึ้นบรรทัดใหม่</value>
+  </data>
+  <data name="CurrentRevisionField" xml:space="preserve">
+    <value>รีวิชันปัจจุบัน</value>
+  </data>
+  <data name="CustomCommandArgumentsField" xml:space="preserve">
+    <value>อาร์กิวเมนต์ บรรทัดละหนึ่งรายการ</value>
+  </data>
+  <data name="CustomCommandDeleteAction" xml:space="preserve">
+    <value>ลบคำสั่ง</value>
+  </data>
+  <data name="CustomCommandDeleteChoice" xml:space="preserve">
+    <value>ลบคำสั่งที่บันทึกไว้</value>
+  </data>
+  <data name="CustomCommandExecutableField" xml:space="preserve">
+    <value>โปรแกรมที่เรียกใช้</value>
+  </data>
+  <data name="CustomCommandField" xml:space="preserve">
+    <value>คำสั่ง</value>
+  </data>
+  <data name="CustomCommandFormDetail" xml:space="preserve">
+    <value>การเชื่อมต่อ: {name} Repository: {path} อาร์กิวเมนต์แต่ละตัวแยกคนละบรรทัด ตัวแทนค่า (Placeholder): '{repository}', '{path}', '{revision}' รันในโฟลเดอร์ repository โดยตรง โปรดตรวจสอบก่อนรัน</value>
+  </data>
+  <data name="CustomCommandFormTitle" xml:space="preserve">
+    <value>รันคำสั่ง Repository</value>
+  </data>
+  <data name="CustomCommandNewChoice" xml:space="preserve">
+    <value>คำสั่งใหม่</value>
+  </data>
+  <data name="CustomCommandOutputTitle" xml:space="preserve">
+    <value>ผลลัพธ์คำสั่ง Repository</value>
+  </data>
+  <data name="CustomCommandPickAction" xml:space="preserve">
+    <value>ดำเนินการต่อ…</value>
+  </data>
+  <data name="CustomCommandPickDetail" xml:space="preserve">
+    <value>เลือกคำสั่งที่บันทึกไว้หรือกำหนดค่าคำสั่งใหม่</value>
+  </data>
+  <data name="CustomCommandPickTitle" xml:space="preserve">
+    <value>คำสั่ง Repository</value>
+  </data>
+  <data name="CustomCommandRunAction" xml:space="preserve">
+    <value>รัน</value>
+  </data>
+  <data name="CustomCommandRunChoice" xml:space="preserve">
+    <value>รัน</value>
+  </data>
+  <data name="CustomCommandSaveAsField" xml:space="preserve">
+    <value>บันทึกเป็น (ไม่บังคับ)</value>
+  </data>
+  <data name="CustomCommandSaveChoice" xml:space="preserve">
+    <value>บันทึกโดยไม่รัน</value>
+  </data>
+  <data name="CustomCommandWhenDoneField" xml:space="preserve">
+    <value>เมื่อเสร็จสิ้น</value>
+  </data>
+  <data name="DiffAddedLineSummary" xml:space="preserve">
+    <value>บรรทัดที่เพิ่ม {line}: {text}</value>
+  </data>
+  <data name="DiffBinaryFileDetail" xml:space="preserve">
+    <value>การเปลี่ยนแปลงนี้ไม่มีการเปรียบเทียบทีละบรรทัด</value>
+  </data>
+  <data name="DiffBinaryFileTitle" xml:space="preserve">
+    <value>ไฟล์ไบนารี</value>
+  </data>
+  <data name="DiffContextLineSummary" xml:space="preserve">
+    <value>บริบท, บรรทัดเดิม {oldLine}, บรรทัดใหม่ {newLine}: {text}</value>
+  </data>
+  <data name="DiffDiffLinesName" xml:space="preserve">
+    <value>บรรทัด Diff</value>
+  </data>
+  <data name="DiffDiscardLinesConfirm" xml:space="preserve">
+    <value>ละทิ้งส่วนที่เลือก</value>
+  </data>
+  <data name="DiffDiscardLinesDetail" xml:space="preserve">
+    <value>การแก้ไขที่เลือกใน “{name}” จะกลับไปเป็นเนื้อหาที่ stage หรือ commit ล่าสุด</value>
+  </data>
+  <data name="DiffDiscardLinesDetailNoName" xml:space="preserve">
+    <value>การแก้ไขที่เลือกในไฟล์นี้จะกลับไปเป็นเนื้อหาที่ stage หรือ commit ล่าสุด</value>
+  </data>
+  <data name="DiffDiscardLinesHeading" xml:space="preserve">
+    <value>ละทิ้งบรรทัดที่เลือก?</value>
+  </data>
+  <data name="DiffDiscardLinesNotice" xml:space="preserve">
+    <value>คุณไม่สามารถเลิกทำการดำเนินการนี้ได้</value>
+  </data>
+  <data name="DiffDiscardSelectionButton" xml:space="preserve">
+    <value>ละทิ้งส่วนที่เลือก…</value>
+  </data>
+  <data name="DiffFindInDiffName" xml:space="preserve">
+    <value>ค้นหาใน diff</value>
+  </data>
+  <data name="DiffFindInDiffWatermark" xml:space="preserve">
+    <value>ค้นหาใน diff</value>
+  </data>
+  <data name="DiffHighlightWordChangesMenu" xml:space="preserve">
+    <value>เน้นการเปลี่ยนแปลงระดับคำ</value>
+  </data>
+  <data name="DiffHowTheComparisonIsDrawnTooltip" xml:space="preserve">
+    <value>รูปแบบการแสดงผลการเปรียบเทียบ</value>
+  </data>
+  <data name="DiffHunkHeaderSummary" xml:space="preserve">
+    <value>ส่วนหัว Hunk: {text}</value>
+  </data>
+  <data name="DiffHunkSummary" xml:space="preserve">
+    <value>Hunk {number, number}: {text}</value>
+  </data>
+  <data name="DiffIgnoreWhitespaceChangesName" xml:space="preserve">
+    <value>ละเว้นการเปลี่ยนแปลงช่องว่าง</value>
+  </data>
+  <data name="DiffIgnoreWhitespaceChangesTooltip" xml:space="preserve">
+    <value>ละเว้นการเปลี่ยนแปลงช่องว่าง</value>
+  </data>
+  <data name="DiffNextChangeName" xml:space="preserve">
+    <value>การเปลี่ยนแปลงถัดไป</value>
+  </data>
+  <data name="DiffNextFileName" xml:space="preserve">
+    <value>ไฟล์ถัดไป</value>
+  </data>
+  <data name="DiffNextMatchName" xml:space="preserve">
+    <value>รายการที่ตรงกันถัดไป</value>
+  </data>
+  <data name="DiffNoDiffSelectedBody" xml:space="preserve">
+    <value>เลือกการเปลี่ยนแปลงเพื่อเปรียบเทียบเวอร์ชัน</value>
+  </data>
+  <data name="DiffNoDiffSelectedHeading" xml:space="preserve">
+    <value>ไม่ได้เลือก diff</value>
+  </data>
+  <data name="DiffPreviousChangeName" xml:space="preserve">
+    <value>การเปลี่ยนแปลงก่อนหน้า</value>
+  </data>
+  <data name="DiffPreviousFileName" xml:space="preserve">
+    <value>ไฟล์ก่อนหน้า</value>
+  </data>
+  <data name="DiffPreviousMatchName" xml:space="preserve">
+    <value>รายการที่ตรงกันก่อนหน้า</value>
+  </data>
+  <data name="DiffReadingDiffHeading" xml:space="preserve">
+    <value>กำลังอ่าน diff…</value>
+  </data>
+  <data name="DiffRemovedLineSummary" xml:space="preserve">
+    <value>บรรทัดที่ลบ {line}: {text}</value>
+  </data>
+  <data name="DiffShowInvisibleCharactersMenu" xml:space="preserve">
+    <value>แสดงอักขระที่มองไม่เห็น</value>
+  </data>
+  <data name="DiffShowWholeFileMenu" xml:space="preserve">
+    <value>แสดงทั้งไฟล์</value>
+  </data>
+  <data name="DiffSideAddedNewLine" xml:space="preserve">
+    <value>เพิ่มบรรทัดใหม่ {line}: {text}</value>
+  </data>
+  <data name="DiffSideBySideComparisonName" xml:space="preserve">
+    <value>เปรียบเทียบแบบเคียงข้าง</value>
+  </data>
+  <data name="DiffSideBySideComparisonTooltip" xml:space="preserve">
+    <value>เปรียบเทียบแบบเคียงข้าง</value>
+  </data>
+  <data name="DiffSideBySideDiffLinesName" xml:space="preserve">
+    <value>บรรทัด diff แบบเคียงข้าง</value>
+  </data>
+  <data name="DiffSideContextNewLine" xml:space="preserve">
+    <value>บริบทบรรทัดใหม่ {line}: {text}</value>
+  </data>
+  <data name="DiffSideContextOldLine" xml:space="preserve">
+    <value>บริบทบรรทัดเดิม {line}: {text}</value>
+  </data>
+  <data name="DiffSideRemovedOldLine" xml:space="preserve">
+    <value>ลบบรรทัดเดิม {line}: {text}</value>
+  </data>
+  <data name="DiffStageSelectionButton" xml:space="preserve">
+    <value>Stage ส่วนที่เลือก</value>
+  </data>
+  <data name="DiffTruncatedChip" xml:space="preserve">
+    <value>ตัดทอนบางส่วน</value>
+  </data>
+  <data name="DiffUnstageSelectionButton" xml:space="preserve">
+    <value>Unstage ส่วนที่เลือก</value>
+  </data>
+  <data name="DiffViewLabel" xml:space="preserve">
+    <value>มุมมอง</value>
+  </data>
+  <data name="DiffViewName" xml:space="preserve">
+    <value>มุมมอง</value>
+  </data>
+  <data name="DiffWrapLinesMenu" xml:space="preserve">
+    <value>ตัดบรรทัด</value>
+  </data>
+  <data name="DiscardChangesButton" xml:space="preserve">
+    <value>{count, plural, other {ละทิ้งการเปลี่ยนแปลง}}</value>
+  </data>
+  <data name="DiscardChangesDetail" xml:space="preserve">
+    <value>{count, plural, other {“{path}” และอีก {more, number} รายการจะกลับไปเป็นเนื้อหาที่ stage หรือ commit ล่าสุด ส่วนไฟล์ที่ยังไม่ได้ติดตามจะถูกลบ}}</value>
+  </data>
+  <data name="DiscardChangesHeading" xml:space="preserve">
+    <value>{count, plural, other {ละทิ้งการเปลี่ยนแปลง # รายการ?}}</value>
+  </data>
+  <data name="DraftRestoreFailed" xml:space="preserve">
+    <value>Asura ไม่สามารถกู้คืนข้อความ commit ที่คุณกำลังเขียนอยู่ได้</value>
+  </data>
+  <data name="DraftSaveFailed" xml:space="preserve">
+    <value>ข้อความ commit ของคุณยังคงอยู่ในแผงนี้ แต่ Asura ไม่สามารถบันทึกสำเนาไว้ได้ โปรด commit หรือคัดลอกไว้ก่อนปิดแผง</value>
+  </data>
+  <data name="EditRemoteTitle" xml:space="preserve">
+    <value>แก้ไข Remote</value>
+  </data>
+  <data name="ExecutableEmpty" xml:space="preserve">
+    <value>ป้อนชื่อคำสั่ง เช่น git หรือพาธแบบเต็ม</value>
+  </data>
+  <data name="ExecutableHyphen" xml:space="preserve">
+    <value>ป้อนชื่อคำสั่งหรือพาธ โดยต้องไม่ขึ้นต้นด้วยเครื่องหมายยัติภังค์ (-)</value>
+  </data>
+  <data name="ExecutableLineBreak" xml:space="preserve">
+    <value>ป้อนชื่อคำสั่งหรือพาธในบรรทัดเดียว</value>
+  </data>
+  <data name="FetchPruneOption" xml:space="preserve">
+    <value>ลบ remote branch ที่ถูกลบไปแล้วออก (Prune)</value>
+  </data>
+  <data name="FileHistoryAction" xml:space="preserve">
+    <value>แสดงประวัติ</value>
+  </data>
+  <data name="FileHistoryBinary" xml:space="preserve">
+    <value>ไฟล์ไบนารี โปรดใช้การเปรียบเทียบรูปภาพหรือบันทึกรีวิชันนี้</value>
+  </data>
+  <data name="FileHistoryBlameName" xml:space="preserve">
+    <value>Blame</value>
+  </data>
+  <data name="FileHistoryBlameSegment" xml:space="preserve">
+    <value>Blame</value>
+  </data>
+  <data name="FileHistoryBlameTab" xml:space="preserve">
+    <value>Blame</value>
+  </data>
+  <data name="FileHistoryChangesName" xml:space="preserve">
+    <value>การเปลี่ยนแปลง</value>
+  </data>
+  <data name="FileHistoryChangesSegment" xml:space="preserve">
+    <value>การเปลี่ยนแปลง</value>
+  </data>
+  <data name="FileHistoryChangesTab" xml:space="preserve">
+    <value>การเปลี่ยนแปลง</value>
+  </data>
+  <data name="FileHistoryCopyPatchButton" xml:space="preserve">
+    <value>คัดลอก Patch</value>
+  </data>
+  <data name="FileHistoryFileHistoryTitle" xml:space="preserve">
+    <value>ประวัติไฟล์</value>
+  </data>
+  <data name="FileHistoryFileName" xml:space="preserve">
+    <value>ไฟล์</value>
+  </data>
+  <data name="FileHistoryFileRevisionsName" xml:space="preserve">
+    <value>รีวิชันของไฟล์</value>
+  </data>
+  <data name="FileHistoryFileSegment" xml:space="preserve">
+    <value>ไฟล์</value>
+  </data>
+  <data name="FileHistoryFileTab" xml:space="preserve">
+    <value>ไฟล์</value>
+  </data>
+  <data name="FileHistoryFolder" xml:space="preserve">
+    <value>ประวัติโฟลเดอร์ เลือกไฟล์ใน Git tree เพื่อตรวจสอบเนื้อหาที่บันทึกไว้หรือ blame</value>
+  </data>
+  <data name="FileHistoryFormDetail" xml:space="preserve">
+    <value>ติดตามไฟล์ที่อยู่ในการติดตามหนึ่งไฟล์ผ่านการเปลี่ยนชื่อ</value>
+  </data>
+  <data name="FileHistoryFormTitle" xml:space="preserve">
+    <value>ประวัติไฟล์</value>
+  </data>
+  <data name="FileHistoryHistoryOfSelectedLinesButton" xml:space="preserve">
+    <value>ประวัติของบรรทัดที่เลือก…</value>
+  </data>
+  <data name="FileHistoryLineAttributionName" xml:space="preserve">
+    <value>ผู้แก้ไขแต่ละบรรทัด</value>
+  </data>
+  <data name="FileHistoryLoadMoreRevisionsButton" xml:space="preserve">
+    <value>โหลดรีวิชันเพิ่มเติม</value>
+  </data>
+  <data name="FileHistoryOpenResponsibleCommitName" xml:space="preserve">
+    <value>เปิด commit ที่เกี่ยวข้อง</value>
+  </data>
+  <data name="FileHistoryRevisionViewName" xml:space="preserve">
+    <value>มุมมองรีวิชัน</value>
+  </data>
+  <data name="FileHistorySaveRevisionButton" xml:space="preserve">
+    <value>บันทึกรีวิชัน…</value>
+  </data>
+  <data name="FileHistoryShowCommitInPanelButton" xml:space="preserve">
+    <value>แสดง Commit ในแผง</value>
+  </data>
+  <data name="FileHistoryStartingRevisionName" xml:space="preserve">
+    <value>รีวิชันเริ่มต้นของประวัติไฟล์</value>
+  </data>
+  <data name="FileHistorySubtitle" xml:space="preserve">
+    <value>ติดตามรีวิชัน เปรียบเทียบการเปลี่ยนแปลง และสืบย้อนบรรทัดไปยัง commit</value>
+  </data>
+  <data name="FilePathField" xml:space="preserve">
+    <value>พาธไฟล์</value>
+  </data>
+  <data name="FirstLineField" xml:space="preserve">
+    <value>บรรทัดแรก</value>
+  </data>
+  <data name="FolderPickerChooseButton" xml:space="preserve">
+    <value>เลือก</value>
+  </data>
+  <data name="FolderSummaryCollapsed" xml:space="preserve">
+    <value>โฟลเดอร์ {path}, ยุบอยู่</value>
+  </data>
+  <data name="FolderSummaryExpanded" xml:space="preserve">
+    <value>โฟลเดอร์ {path}, ขยายอยู่</value>
+  </data>
+  <data name="ForcePushConfirm" xml:space="preserve">
+    <value>Force Push</value>
+  </data>
+  <data name="ForcePushDetail" xml:space="preserve">
+    <value>{source} จะเขียนทับ remote branch ส่วน commit บน remote ที่ไม่ได้อยู่ในนี้จะถูกลบออกจาก branch</value>
+  </data>
+  <data name="ForcePushEllipsisAction" xml:space="preserve">
+    <value>Force Push…</value>
+  </data>
+  <data name="ForcePushExpectedNotice" xml:space="preserve">
+    <value>รีวิชัน remote ที่คาดหวัง: {sha} Git จะปฏิเสธการ push หากรีวิชันนั้นเปลี่ยนแปลง</value>
+  </data>
+  <data name="ForcePushHeading" xml:space="preserve">
+    <value>Force Push ไปยัง “{remote}/{branch}”?</value>
+  </data>
+  <data name="ForcePushNeedsDestination" xml:space="preserve">
+    <value>Force with lease ต้องระบุ branch ปลายทางเพื่อให้คุณตรวจสอบรีวิชัน remote ที่คาดหวังได้</value>
+  </data>
+  <data name="ForcePushNewBranchNotice" xml:space="preserve">
+    <value>ยังไม่มี branch นี้บน remote Git จะปฏิเสธการ push หาก branch ปรากฏขึ้นก่อนหน้านั้น</value>
+  </data>
+  <data name="GitFlowActionContinue" xml:space="preserve">
+    <value>ดำเนินการต่อ</value>
+  </data>
+  <data name="GitFlowActionDiscardFinish" xml:space="preserve">
+    <value>ละทิ้งการ Finish</value>
+  </data>
+  <data name="GitFlowActionFinish" xml:space="preserve">
+    <value>Finish</value>
+  </data>
+  <data name="GitFlowActionHeading" xml:space="preserve">
+    <value>{action, select, Initialize {เริ่มต้น {topic}?} Start {เริ่ม {topic}?} Finish {Finish {topic}?} Publish {เผยแพร่ {topic}?} CancelFinish {ละทิ้งการ finish สำหรับ {topic}?} other {ดำเนินการ {topic} ต่อ?}}</value>
+  </data>
+  <data name="GitFlowActionInitialize" xml:space="preserve">
+    <value>เริ่มต้น</value>
+  </data>
+  <data name="GitFlowActionPublish" xml:space="preserve">
+    <value>เผยแพร่</value>
+  </data>
+  <data name="GitFlowActionStart" xml:space="preserve">
+    <value>เริ่ม</value>
+  </data>
+  <data name="GitFlowBranchKindField" xml:space="preserve">
+    <value>ชนิดของ branch</value>
+  </data>
+  <data name="GitFlowCompletedSteps" xml:space="preserve">
+    <value>{total, plural, other {เสร็จสิ้นแล้ว {completed, number} จาก # ขั้นตอน}}</value>
+  </data>
+  <data name="GitFlowDevelopBranchField" xml:space="preserve">
+    <value>Branch พัฒนา</value>
+  </data>
+  <data name="GitFlowDiscardPendingHeading" xml:space="preserve">
+    <value>{kind, select, Feature {ละทิ้งการ finish feature “{name}” ที่ค้างอยู่?} Release {ละทิ้งการ finish release “{name}” ที่ค้างอยู่?} Hotfix {ละทิ้งการ finish hotfix “{name}” ที่ค้างอยู่?} other {ละทิ้งการ finish branch “{name}” ที่ค้างอยู่?}}</value>
+  </data>
+  <data name="GitFlowDiscardPendingNotice" xml:space="preserve">
+    <value>การดำเนินการนี้จะละทิ้งแผน finish ที่บันทึกไว้ ส่วน merge และแท็กที่เสร็จสิ้นแล้วจะยังคงอยู่ โปรดยกเลิกการดำเนินการ Git ที่ค้างอยู่แยกต่างหาก</value>
+  </data>
+  <data name="GitFlowDiscardPlanConfirm" xml:space="preserve">
+    <value>ละทิ้งแผน</value>
+  </data>
+  <data name="GitFlowFeaturePrefixField" xml:space="preserve">
+    <value>คำนำหน้า Feature</value>
+  </data>
+  <data name="GitFlowFormDetail" xml:space="preserve">
+    <value>การ Finish จะ merge feature branch เข้าสู่ develop ส่วนการ finish release หรือ hotfix จะ merge เข้าสู่ main และสร้างแท็กเวอร์ชันด้วย แต่ละขั้นตอนจะหยุดเมื่อเกิดข้อผิดพลาด โปรดแก้ไขข้อขัดแย้งก่อนดำเนินการต่อ</value>
+  </data>
+  <data name="GitFlowFormTitle" xml:space="preserve">
+    <value>{action, select, Initialize {Git Flow · เริ่มต้น} Start {Git Flow · เริ่ม} Finish {Git Flow · Finish} Publish {Git Flow · เผยแพร่} CancelFinish {Git Flow · ละทิ้งการ Finish} other {Git Flow · ดำเนินการต่อ}}</value>
+  </data>
+  <data name="GitFlowHotfixPrefixField" xml:space="preserve">
+    <value>คำนำหน้า Hotfix</value>
+  </data>
+  <data name="GitFlowKindFeature" xml:space="preserve">
+    <value>Feature</value>
+  </data>
+  <data name="GitFlowKindHotfix" xml:space="preserve">
+    <value>Hotfix</value>
+  </data>
+  <data name="GitFlowKindRelease" xml:space="preserve">
+    <value>Release</value>
+  </data>
+  <data name="GitFlowMainBranchField" xml:space="preserve">
+    <value>Branch หลัก</value>
+  </data>
+  <data name="GitFlowNameField" xml:space="preserve">
+    <value>ชื่อ / เวอร์ชัน</value>
+  </data>
+  <data name="GitFlowPendingLabel" xml:space="preserve">
+    <value>{kind, select, Feature {Git Flow finish · Feature {name} · เสร็จสิ้น {completed}/{total} ขั้นตอน} Release {Git Flow finish · Release {name} · เสร็จสิ้น {completed}/{total} ขั้นตอน} Hotfix {Git Flow finish · Hotfix {name} · เสร็จสิ้น {completed}/{total} ขั้นตอน} other {Git Flow finish · {identifier} {name} · เสร็จสิ้น {completed}/{total} ขั้นตอน}}</value>
+  </data>
+  <data name="GitFlowPendingReadFailed" xml:space="preserve">
+    <value>ไม่สามารถอ่านข้อมูล Git Flow finish ได้</value>
+  </data>
+  <data name="GitFlowPreviewNotice" xml:space="preserve">
+    <value>Repository: {path}\nGit Flow จะหยุดเมื่อเกิดข้อผิดพลาด โปรดแก้ไขและดำเนินการ merge ที่ค้างอยู่ให้เสร็จก่อนทำแผนที่บันทึกไว้นี้ต่อ</value>
+  </data>
+  <data name="GitFlowReleasePrefixField" xml:space="preserve">
+    <value>คำนำหน้า Release</value>
+  </data>
+  <data name="GitFlowRemoteField" xml:space="preserve">
+    <value>Remote สำหรับเผยแพร่</value>
+  </data>
+  <data name="GitFlowResumeFinishConfirm" xml:space="preserve">
+    <value>ทำ Finish ต่อ</value>
+  </data>
+  <data name="GitFlowResumeHeading" xml:space="preserve">
+    <value>{kind, select, Feature {ทำ finish feature “{name}” ต่อ?} Release {ทำ finish release “{name}” ต่อ?} Hotfix {ทำ finish hotfix “{name}” ต่อ?} other {ทำ finish branch “{name}” ต่อ?}}</value>
+  </data>
+  <data name="GitFlowReviewAction" xml:space="preserve">
+    <value>ตรวจสอบขั้นตอน…</value>
+  </data>
+  <data name="GitFlowReviewedSource" xml:space="preserve">
+    <value>ต้นทางที่ตรวจสอบแล้ว: {revision}</value>
+  </data>
+  <data name="GitFlowStepCheckOut" xml:space="preserve">
+    <value>Check out {branch}</value>
+  </data>
+  <data name="GitFlowStepCompleted" xml:space="preserve">
+    <value>เสร็จสิ้น · {step}</value>
+  </data>
+  <data name="GitFlowStepConfigure" xml:space="preserve">
+    <value>กำหนดค่า Git Flow: หลัก {main}, พัฒนา {develop}</value>
+  </data>
+  <data name="GitFlowStepCreateDevelop" xml:space="preserve">
+    <value>สร้าง {develop} จาก {main} หากยังไม่มีอยู่</value>
+  </data>
+  <data name="GitFlowStepCreateTopic" xml:space="preserve">
+    <value>สร้างและ check out {topic} จาก {start}</value>
+  </data>
+  <data name="GitFlowStepDeleteBranch" xml:space="preserve">
+    <value>ลบ branch ในเครื่อง {topic}</value>
+  </data>
+  <data name="GitFlowStepMerge" xml:space="preserve">
+    <value>Merge {topic} เข้าสู่ {branch} ด้วย merge commit</value>
+  </data>
+  <data name="GitFlowStepPublish" xml:space="preserve">
+    <value>Push {topic} ไปยัง {remote} และตั้งค่า upstream</value>
+  </data>
+  <data name="GitFlowStepTag" xml:space="preserve">
+    <value>สร้าง annotated tag {name} ที่ main merge ที่เสร็จสมบูรณ์</value>
+  </data>
+  <data name="GitHostingProviderGitHub" xml:space="preserve">
+    <value>GitHub</value>
+  </data>
+  <data name="GitHostingProviderGitLab" xml:space="preserve">
+    <value>GitLab</value>
+  </data>
+  <data name="GitRebaseActionDrop" xml:space="preserve">
+    <value>Drop</value>
+  </data>
+  <data name="GitRebaseActionEdit" xml:space="preserve">
+    <value>Edit</value>
+  </data>
+  <data name="GitRebaseActionFixup" xml:space="preserve">
+    <value>Fixup</value>
+  </data>
+  <data name="GitRebaseActionPick" xml:space="preserve">
+    <value>Pick</value>
+  </data>
+  <data name="GitRebaseActionReword" xml:space="preserve">
+    <value>Reword</value>
+  </data>
+  <data name="GitRebaseActionSquash" xml:space="preserve">
+    <value>Squash</value>
+  </data>
+  <data name="HistoryActionNotice" xml:space="preserve">
+    <value>การดำเนินการนี้มีผลกับ checkout ปัจจุบัน {branch} ข้อขัดแย้งใดๆ จะยังคงอยู่ในแผงเพื่อให้คุณแก้ไข</value>
+  </data>
+  <data name="HistoryConfirmHeading" xml:space="preserve">
+    <value>{action, select, SoftReset {{count, plural, =1 {Soft Reset {sha}?} other {Soft Reset # commit?}}} MixedReset {{count, plural, =1 {Mixed Reset {sha}?} other {Mixed Reset # commit?}}} HardReset {{count, plural, =1 {Hard Reset {sha}?} other {Hard Reset # commit?}}} CherryPick {{count, plural, =1 {Cherry-Pick {sha}?} other {Cherry-Pick # commit?}}} Checkout {{count, plural, =1 {Check Out {sha}?} other {Check Out # commit?}}} other {{count, plural, =1 {Revert {sha}?} other {Revert # commit?}}}}</value>
+  </data>
+  <data name="HistoryConfirmVerb" xml:space="preserve">
+    <value>{action, select, SoftReset {Soft Reset} MixedReset {Mixed Reset} HardReset {Hard Reset} CherryPick {Cherry-Pick} Checkout {Check Out} other {Revert}}</value>
+  </data>
+  <data name="HostingAccountRemoved" xml:space="preserve">
+    <value>นำบัญชีออกจาก Asura แล้ว</value>
+  </data>
+  <data name="HostingCloneRepositoryButton" xml:space="preserve">
+    <value>Clone Repository…</value>
+  </data>
+  <data name="HostingCloneTitle" xml:space="preserve">
+    <value>Clone {name}</value>
+  </data>
+  <data name="HostingEnterApiAddress" xml:space="preserve">
+    <value>ป้อน HTTPS API base URL ของผู้ให้บริการ</value>
+  </data>
+  <data name="HostingFilterHostingRepositoriesName" xml:space="preserve">
+    <value>กรอง repository บนโฮสติ้ง</value>
+  </data>
+  <data name="HostingFilterRepositoriesWatermark" xml:space="preserve">
+    <value>กรอง repository</value>
+  </data>
+  <data name="HostingHostingAccountName" xml:space="preserve">
+    <value>บัญชีโฮสติ้ง</value>
+  </data>
+  <data name="HostingHostingProviderName" xml:space="preserve">
+    <value>ผู้ให้บริการโฮสติ้ง</value>
+  </data>
+  <data name="HostingHostingRepositoriesName" xml:space="preserve">
+    <value>Repository บนโฮสติ้ง</value>
+  </data>
+  <data name="HostingLoadHint" xml:space="preserve">
+    <value>เลือก โหลด Repository เพื่อแสดงรายการ repository ของบัญชีนี้</value>
+  </data>
+  <data name="HostingLoadMoreButton" xml:space="preserve">
+    <value>โหลดเพิ่มเติม</value>
+  </data>
+  <data name="HostingLoadRepositoriesButton" xml:space="preserve">
+    <value>โหลด Repository</value>
+  </data>
+  <data name="HostingLoadStarredHint" xml:space="preserve">
+    <value>เลือก โหลด Repository เพื่อแสดงรายการ repository ที่ติดดาวของบัญชีนี้</value>
+  </data>
+  <data name="HostingNoMatches" xml:space="preserve">
+    <value>ไม่พบ repository ที่ตรงกับ “{filter}”</value>
+  </data>
+  <data name="HostingNoRepositories" xml:space="preserve">
+    <value>บัญชีนี้ไม่มี repository</value>
+  </data>
+  <data name="HostingNoStarred" xml:space="preserve">
+    <value>บัญชีนี้ยังไม่ได้ติดดาว repository ใดๆ</value>
+  </data>
+  <data name="HostingPrivateLabel" xml:space="preserve">
+    <value>ส่วนตัว</value>
+  </data>
+  <data name="HostingProviderAPIBaseURLName" xml:space="preserve">
+    <value>API base URL ของผู้ให้บริการ</value>
+  </data>
+  <data name="HostingRemoveAccountButton" xml:space="preserve">
+    <value>นำบัญชีออก…</value>
+  </data>
+  <data name="HostingRemoveAccountConfirm" xml:space="preserve">
+    <value>นำบัญชีออก</value>
+  </data>
+  <data name="HostingRemoveAccountDetail" xml:space="preserve">
+    <value>Asura จะลบบัญชี {provider} นี้ออกและลบโทเค็นออกจาก {store}</value>
+  </data>
+  <data name="HostingRemoveAccountHeading" xml:space="preserve">
+    <value>นำ “{username}” ออกจาก Asura?</value>
+  </data>
+  <data name="HostingRemoveAccountNotice" xml:space="preserve">
+    <value>บัญชีบนโฮสต์จะไม่มีการเปลี่ยนแปลง ลงชื่อเข้าใช้อีกครั้งเพื่อเพิ่มกลับมา</value>
+  </data>
+  <data name="HostingRepositoriesMoreAvailable" xml:space="preserve">
+    <value>{repositories} · มีเพิ่มเติม</value>
+  </data>
+  <data name="HostingRequestCanceled" xml:space="preserve">
+    <value>คำขอ repository ถูกยกเลิกหรือหมดเวลา</value>
+  </data>
+  <data name="HostingSavedHostingAccountWatermark" xml:space="preserve">
+    <value>บัญชีโฮสติ้งที่บันทึกไว้</value>
+  </data>
+  <data name="HostingSignInButton" xml:space="preserve">
+    <value>ลงชื่อเข้าใช้…</value>
+  </data>
+  <data name="HostingSignInHint" xml:space="preserve">
+    <value>ลงชื่อเข้าใช้บัญชีโฮสติ้งเพื่อแสดงรายการ repository</value>
+  </data>
+  <data name="HostingStarredOnlyOption" xml:space="preserve">
+    <value>เฉพาะที่ติดดาว</value>
+  </data>
+  <data name="HostingSubtitle" xml:space="preserve">
+    <value>เรียกดู repository และโปรเจกต์ที่ติดดาวของบัญชีคุณ ข้อมูลรับรองจะถูกเก็บไว้ใน {store} และคำขอจะใช้เส้นทางเครือข่ายของการเชื่อมต่อนี้</value>
+  </data>
+  <data name="HostingTitle" xml:space="preserve">
+    <value>บัญชีโฮสติ้งและ Repository</value>
+  </data>
+  <data name="IdentityFormDetail" xml:space="preserve">
+    <value>นี่คือการตั้งค่า Git ที่มีผลใช้อยู่ รวมถึงค่าส่วนกลาง การแทนที่ระดับ repository จะมีผลเฉพาะกับ repository นี้เท่านั้น หากการลงนามล้มเหลว ข้อความ commit ของคุณจะยังคงอยู่</value>
+  </data>
+  <data name="IdentityFormTitle" xml:space="preserve">
+    <value>ข้อมูลประจำตัวและการลงนามของ Repository</value>
+  </data>
+  <data name="IdentityInheritGlobal" xml:space="preserve">
+    <value>สืบทอดการตั้งค่าส่วนกลาง</value>
+  </data>
+  <data name="IdentityRepositoryOverrides" xml:space="preserve">
+    <value>การแทนที่ระดับ Repository</value>
+  </data>
+  <data name="IdentitySourceField" xml:space="preserve">
+    <value>แหล่งที่มาของการตั้งค่า</value>
+  </data>
+  <data name="IgnoreFilesAction" xml:space="preserve">
+    <value>เพิ่มไปยัง .gitignore</value>
+  </data>
+  <data name="IgnoreFilesFormDetail" xml:space="preserve">
+    <value>เพิ่มรูปแบบนี้ต่อท้าย .gitignore ไฟล์ที่ติดตามอยู่แล้วจะยังคงถูกติดตามต่อไป</value>
+  </data>
+  <data name="IgnoreFilesFormTitle" xml:space="preserve">
+    <value>ละเว้นไฟล์ที่กำลังทำงาน</value>
+  </data>
+  <data name="IgnorePatternField" xml:space="preserve">
+    <value>รูปแบบการละเว้น</value>
+  </data>
+  <data name="ImageDiffChangedPixels" xml:space="preserve">
+    <value>พิกเซลที่เปลี่ยนแปลงในภาพตัวอย่างที่แสดง รวมถึงความโปร่งใส</value>
+  </data>
+  <data name="ImageDiffComparing" xml:space="preserve">
+    <value>กำลังเปรียบเทียบพิกเซลตัวอย่าง…</value>
+  </data>
+  <data name="ImageDiffComparisonUnavailable" xml:space="preserve">
+    <value>การเปรียบเทียบพิกเซลต้องมีขนาดภาพเท่ากันและมีพิกเซลไม่เกินสี่ล้านพิกเซล</value>
+  </data>
+  <data name="ImageDiffDescription" xml:space="preserve">
+    <value>{width} × {height}, {bytes, plural, other {# ไบต์}} · {format}</value>
+  </data>
+  <data name="ImageDiffDownloadLFSObjectsButton" xml:space="preserve">
+    <value>ดาวน์โหลดออบเจ็กต์ LFS</value>
+  </data>
+  <data name="ImageDiffFormatFallback" xml:space="preserve">
+    <value>รูปภาพ</value>
+  </data>
+  <data name="ImageDiffImageComparisonModeName" xml:space="preserve">
+    <value>โหมดเปรียบเทียบรูปภาพ</value>
+  </data>
+  <data name="ImageDiffImageOverlayOpacityName" xml:space="preserve">
+    <value>ความทึบแสงของการซ้อนทับรูปภาพ</value>
+  </data>
+  <data name="ImageDiffImageZoomName" xml:space="preserve">
+    <value>การซูมรูปภาพ</value>
+  </data>
+  <data name="ImageDiffInfo" xml:space="preserve">
+    <value>ก่อน: {before} · หลัง: {after}</value>
+  </data>
+  <data name="ImageDiffLfsPointer" xml:space="preserve">
+    <value>อยู่ใน Git LFS ยังไม่ได้ดาวน์โหลด</value>
+  </data>
+  <data name="ImageDiffModeOnionSkin" xml:space="preserve">
+    <value>ซ้อนโปร่งแสง</value>
+  </data>
+  <data name="ImageDiffModePixelDifference" xml:space="preserve">
+    <value>ความต่างของพิกเซล</value>
+  </data>
+  <data name="ImageDiffModeSideBySide" xml:space="preserve">
+    <value>เคียงข้างกัน</value>
+  </data>
+  <data name="ImageDiffModeSwipe" xml:space="preserve">
+    <value>ปัดเปรียบเทียบ</value>
+  </data>
+  <data name="ImageDiffNoPreview" xml:space="preserve">
+    <value>ใหญ่เกินกว่าจะแสดงตัวอย่าง หรือไม่ใช่รูปภาพที่รองรับ</value>
+  </data>
+  <data name="ImageDiffNone" xml:space="preserve">
+    <value>ไม่มี</value>
+  </data>
+  <data name="ImageDiffUnreadable" xml:space="preserve">
+    <value>ไม่สามารถแสดงไฟล์นี้เป็นรูปภาพได้ หากจัดเก็บไว้ใน Git LFS ให้ดาวน์โหลดผ่าน Tools › Git LFS › Download Checkout Objects</value>
+  </data>
+  <data name="IncomingRevisionField" xml:space="preserve">
+    <value>รีวิชันที่เข้ามา</value>
+  </data>
+  <data name="InitAction" xml:space="preserve">
+    <value>เริ่มต้น</value>
+  </data>
+  <data name="InitChooseFolderTitle" xml:space="preserve">
+    <value>เลือกโฟลเดอร์เพื่อเริ่มต้น</value>
+  </data>
+  <data name="InitFormTitle" xml:space="preserve">
+    <value>เริ่มต้น Repository</value>
+  </data>
+  <data name="InitialBranchField" xml:space="preserve">
+    <value>Branch เริ่มต้น</value>
+  </data>
+  <data name="IssueActionNotStarted" xml:space="preserve">
+    <value>การดำเนินการ Git ยังไม่ได้เริ่ม</value>
+  </data>
+  <data name="IssueBrowseRepositories" xml:space="preserve">
+    <value>ไม่สามารถเรียกดู repository ได้</value>
+  </data>
+  <data name="IssueChooseLines" xml:space="preserve">
+    <value>เลือกบรรทัด</value>
+  </data>
+  <data name="IssueCloneCredentialsNotSaved" xml:space="preserve">
+    <value>Clone repository แล้ว แต่ไม่สามารถบันทึกข้อมูลรับรองได้</value>
+  </data>
+  <data name="IssueCloneRepository" xml:space="preserve">
+    <value>ไม่สามารถ clone repository ได้</value>
+  </data>
+  <data name="IssueCommitSavedPushFailed" xml:space="preserve">
+    <value>บันทึก commit แล้ว แต่การ push ล้มเหลว</value>
+  </data>
+  <data name="IssueCompareRevisions" xml:space="preserve">
+    <value>ไม่สามารถเปรียบเทียบรีวิชันได้</value>
+  </data>
+  <data name="IssueCreateRepository" xml:space="preserve">
+    <value>ไม่สามารถสร้าง repository ได้</value>
+  </data>
+  <data name="IssueDraftStorage" xml:space="preserve">
+    <value>ที่จัดเก็บฉบับร่างไม่พร้อมใช้งาน</value>
+  </data>
+  <data name="IssueExportStash" xml:space="preserve">
+    <value>ไม่สามารถส่งออก stash ได้</value>
+  </data>
+  <data name="IssueFindCommit" xml:space="preserve">
+    <value>ไม่พบ commit</value>
+  </data>
+  <data name="IssueGitUnavailable" xml:space="preserve">
+    <value>Git ไม่พร้อมใช้งาน</value>
+  </data>
+  <data name="IssueInitializeRepository" xml:space="preserve">
+    <value>ไม่สามารถเริ่มต้น repository ได้</value>
+  </data>
+  <data name="IssueInspectStash" xml:space="preserve">
+    <value>ไม่สามารถตรวจสอบ stash ได้</value>
+  </data>
+  <data name="IssueOpenRepository" xml:space="preserve">
+    <value>ไม่สามารถเปิด repository ได้</value>
+  </data>
+  <data name="IssueOperationCanceled" xml:space="preserve">
+    <value>ยกเลิกการทำงานของ Git แล้ว</value>
+  </data>
+  <data name="IssueOperationCanceledDetail" xml:space="preserve">
+    <value>ยกเลิกการทำงานแล้ว รีเฟรชรีโพสิทอรีเรียบร้อย โปรดตรวจสอบสถานะก่อนลองอีกครั้ง</value>
+  </data>
+  <data name="IssueOperationFailed" xml:space="preserve">
+    <value>การทำงานของ Git ล้มเหลว</value>
+  </data>
+  <data name="IssuePatchIncomplete" xml:space="preserve">
+    <value>แพตช์ไม่สมบูรณ์</value>
+  </data>
+  <data name="IssuePlanRebase" xml:space="preserve">
+    <value>วางแผนการรีเบสไม่ได้</value>
+  </data>
+  <data name="IssuePrepareRebase" xml:space="preserve">
+    <value>เตรียมการรีเบสไม่ได้</value>
+  </data>
+  <data name="IssueReadCommit" xml:space="preserve">
+    <value>อ่านคอมมิตไม่ได้</value>
+  </data>
+  <data name="IssueReadConflict" xml:space="preserve">
+    <value>อ่านข้อขัดแย้งไม่ได้</value>
+  </data>
+  <data name="IssueReadDiff" xml:space="preserve">
+    <value>อ่าน diff ไม่ได้</value>
+  </data>
+  <data name="IssueReadFile" xml:space="preserve">
+    <value>อ่านไฟล์ไม่ได้</value>
+  </data>
+  <data name="IssueReadGitFlowSettings" xml:space="preserve">
+    <value>อ่านการตั้งค่า Git Flow ไม่ได้</value>
+  </data>
+  <data name="IssueReadHistory" xml:space="preserve">
+    <value>อ่านประวัติไม่ได้</value>
+  </data>
+  <data name="IssueReadIdentity" xml:space="preserve">
+    <value>อ่านข้อมูลประจำตัว Git ไม่ได้</value>
+  </data>
+  <data name="IssueReadOperationState" xml:space="preserve">
+    <value>อ่านสถานะการทำงานไม่ได้</value>
+  </data>
+  <data name="IssueReadPatch" xml:space="preserve">
+    <value>อ่านแพตช์ไม่ได้</value>
+  </data>
+  <data name="IssueReadRebaseHead" xml:space="preserve">
+    <value>อ่าน HEAD ของการรีเบสไม่ได้</value>
+  </data>
+  <data name="IssueReadRebaseMessage" xml:space="preserve">
+    <value>อ่านข้อความคอมมิตของการรีเบสไม่ได้</value>
+  </data>
+  <data name="IssueReadRebaseRange" xml:space="preserve">
+    <value>อ่านช่วงของการรีเบสไม่ได้</value>
+  </data>
+  <data name="IssueReadReflog" xml:space="preserve">
+    <value>อ่าน reflog ไม่ได้</value>
+  </data>
+  <data name="IssueReadStagedChanges" xml:space="preserve">
+    <value>อ่านการเปลี่ยนแปลงที่สเตจแล้วไม่ได้</value>
+  </data>
+  <data name="IssueReadStatistics" xml:space="preserve">
+    <value>อ่านสถิติไม่ได้</value>
+  </data>
+  <data name="IssueReadTree" xml:space="preserve">
+    <value>อ่าน tree ไม่ได้</value>
+  </data>
+  <data name="IssueRecentRepositories" xml:space="preserve">
+    <value>ไม่สามารถใช้รีโพสิทอรีล่าสุดได้</value>
+  </data>
+  <data name="IssueRepositoryCreationCanceled" xml:space="preserve">
+    <value>ยกเลิกการสร้างรีโพสิทอรีแล้ว</value>
+  </data>
+  <data name="IssueSearchHistory" xml:space="preserve">
+    <value>ค้นหาประวัติไม่ได้</value>
+  </data>
+  <data name="IssueStagedDiffTooLarge" xml:space="preserve">
+    <value>diff ที่สเตจแล้วมีขนาดใหญ่เกินไป</value>
+  </data>
+  <data name="IssueStashNoNewFiles" xml:space="preserve">
+    <value>สแตชนี้ไม่มีรีวิชันสำหรับไฟล์ใหม่</value>
+  </data>
+  <data name="IssueTrustRepository" xml:space="preserve">
+    <value>เชื่อถือรีโพสิทอรีไม่ได้</value>
+  </data>
+  <data name="LastLineField" xml:space="preserve">
+    <value>บรรทัดสุดท้าย</value>
+  </data>
+  <data name="LfsChangedFilesSegment" xml:space="preserve">
+    <value>ไฟล์ที่เปลี่ยนแปลง</value>
+  </data>
+  <data name="LfsChangedLFSFilesName" xml:space="preserve">
+    <value>ไฟล์ LFS ที่เปลี่ยนแปลง</value>
+  </data>
+  <data name="LfsChangedLFSFilesTab" xml:space="preserve">
+    <value>ไฟล์ LFS ที่เปลี่ยนแปลง</value>
+  </data>
+  <data name="LfsEnterPath" xml:space="preserve">
+    <value>ป้อนพาธของไฟล์ที่ต้องการล็อก</value>
+  </data>
+  <data name="LfsFilePathToLockName" xml:space="preserve">
+    <value>พาธของไฟล์ที่จะล็อก</value>
+  </data>
+  <data name="LfsFilePathToLockWatermark" xml:space="preserve">
+    <value>พาธของไฟล์ที่จะล็อก</value>
+  </data>
+  <data name="LfsForceUnlockConfirm" xml:space="preserve">
+    <value>บังคับปลดล็อก</value>
+  </data>
+  <data name="LfsForceUnlockDetail" xml:space="preserve">
+    <value>เจ้าของ: {owner}
+รหัสล็อก: {id}
+รีโมต: {remote}</value>
+  </data>
+  <data name="LfsForceUnlockHeading" xml:space="preserve">
+    <value>บังคับปลดล็อก “{path}” หรือไม่</value>
+  </data>
+  <data name="LfsForceUnlockNotice" xml:space="preserve">
+    <value>การดำเนินการนี้จะลบล็อกออกแม้ว่าบัญชีอื่นจะเป็นเจ้าของอยู่ และงานของบุคคลนั้นในไฟล์นี้จะไม่ได้รับการป้องกันอีกต่อไป</value>
+  </data>
+  <data name="LfsForceUnlockSelectedButton" xml:space="preserve">
+    <value>บังคับปลดล็อกรายการที่เลือก…</value>
+  </data>
+  <data name="LfsLFSRemoteName" xml:space="preserve">
+    <value>รีโมต LFS</value>
+  </data>
+  <data name="LfsLFSStatusAndPendingUploadsName" xml:space="preserve">
+    <value>สถานะ LFS และไฟล์ที่รออัปโหลด</value>
+  </data>
+  <data name="LfsLFSViewName" xml:space="preserve">
+    <value>มุมมอง LFS</value>
+  </data>
+  <data name="LfsLockChangeFailed" xml:space="preserve">
+    <value>เปลี่ยนสถานะล็อกไม่ได้ รีเฟรชแล้วลองอีกครั้ง</value>
+  </data>
+  <data name="LfsLockFileButton" xml:space="preserve">
+    <value>ล็อกไฟล์</value>
+  </data>
+  <data name="LfsLockIdTooltip" xml:space="preserve">
+    <value>รหัสล็อก {id}</value>
+  </data>
+  <data name="LfsLockOther" xml:space="preserve">
+    <value>ล็อกของบัญชีอื่น</value>
+  </data>
+  <data name="LfsLockOwnerUnknown" xml:space="preserve">
+    <value>ไม่ทราบเจ้าของ</value>
+  </data>
+  <data name="LfsLockYours" xml:space="preserve">
+    <value>ล็อกของคุณ</value>
+  </data>
+  <data name="LfsLocksName" xml:space="preserve">
+    <value>รายการล็อก</value>
+  </data>
+  <data name="LfsLocksSegment" xml:space="preserve">
+    <value>รายการล็อก</value>
+  </data>
+  <data name="LfsLocksTab" xml:space="preserve">
+    <value>รายการล็อก</value>
+  </data>
+  <data name="LfsNoLocks" xml:space="preserve">
+    <value>ไม่มีรายการล็อกบนรีโมตนี้</value>
+  </data>
+  <data name="LfsPendingUploadsAndSummaryName" xml:space="preserve">
+    <value>ไฟล์ที่รออัปโหลดและสรุป</value>
+  </data>
+  <data name="LfsPendingUploadsAndSummaryTab" xml:space="preserve">
+    <value>ไฟล์ที่รออัปโหลดและสรุป</value>
+  </data>
+  <data name="LfsSubtitle" xml:space="preserve">
+    <value>ล็อกจะถูกตรวจสอบกับรีโมต คุณสามารถปลดล็อกได้เฉพาะไฟล์ที่บัญชีของคุณเป็นเจ้าของเท่านั้น</value>
+  </data>
+  <data name="LfsSummarySegment" xml:space="preserve">
+    <value>สรุป</value>
+  </data>
+  <data name="LfsTitle" xml:space="preserve">
+    <value>Git LFS</value>
+  </data>
+  <data name="LfsUnlockSelectedButton" xml:space="preserve">
+    <value>ปลดล็อกรายการที่เลือก</value>
+  </data>
+  <data name="LfsVerifiedLFSLocksName" xml:space="preserve">
+    <value>ล็อก LFS ที่ตรวจสอบแล้ว</value>
+  </data>
+  <data name="LineHistoryFormDetail" xml:space="preserve">
+    <value>ติดตามบรรทัดเหล่านี้ใน {path} จากรีวิชันที่เลือก</value>
+  </data>
+  <data name="LineHistoryFormTitle" xml:space="preserve">
+    <value>ประวัติบรรทัด</value>
+  </data>
+  <data name="LineNumberTooSmall" xml:space="preserve">
+    <value>ป้อนหมายเลขบรรทัดตั้งแต่ 1 ขึ้นไป</value>
+  </data>
+  <data name="LineRangePathEmpty" xml:space="preserve">
+    <value>ป้อนพาธของไฟล์ในรีโพสิทอรี</value>
+  </data>
+  <data name="LineRangePathOutside" xml:space="preserve">
+    <value>ป้อนพาธของไฟล์ภายในรีโพสิทอรี เช่น src/app.cs</value>
+  </data>
+  <data name="LineRangeReversed" xml:space="preserve">
+    <value>ป้อนบรรทัดสุดท้ายที่อยู่ตำแหน่งเดียวกับหรือถัดจากบรรทัดแรก</value>
+  </data>
+  <data name="LinesNotSelectedDetail" xml:space="preserve">
+    <value>เลือกบรรทัดที่เปลี่ยนแปลงหรือส่วนหัวของ hunk ก่อน</value>
+  </data>
+  <data name="LocalBranchField" xml:space="preserve">
+    <value>แบรนช์โลคอล</value>
+  </data>
+  <data name="LocalConnectionName" xml:space="preserve">
+    <value>โลคอล</value>
+  </data>
+  <data name="MainlineAction" xml:space="preserve">
+    <value>ใช้พาเรนต์</value>
+  </data>
+  <data name="MainlineField" xml:space="preserve">
+    <value>พาเรนต์หลัก</value>
+  </data>
+  <data name="MainlineFormDetail" xml:space="preserve">
+    <value>ระบบจะคำนวณการเปลี่ยนแปลงเทียบกับพาเรนต์นี้ของแต่ละเมิร์จคอมมิตที่เลือก พาเรนต์ 1 จะตามแบรนช์ที่รับการเมิร์จ คอมมิตที่เลือกจะทำงานเป็นลำดับเดียวกันและหยุดเมื่อพบข้อขัดแย้ง</value>
+  </data>
+  <data name="MainlineFormTitle" xml:space="preserve">
+    <value>เลือกพาเรนต์ของการเมิร์จ</value>
+  </data>
+  <data name="MainlineRootCommitDetail" xml:space="preserve">
+    <value>รูตคอมมิตและเมิร์จคอมมิตไม่สามารถใช้ตัวเลือกพาเรนต์หลักร่วมกันได้ โปรดนำรูตคอมมิตไปใช้แยกต่างหาก</value>
+  </data>
+  <data name="MainlineRootCommitTitle" xml:space="preserve">
+    <value>เลือกลำดับคอมมิตอื่น</value>
+  </data>
+  <data name="MergeAction" xml:space="preserve">
+    <value>เมิร์จ</value>
+  </data>
+  <data name="MergeBranchField" xml:space="preserve">
+    <value>แบรนช์ที่จะเมิร์จ</value>
+  </data>
+  <data name="MergeFormDetail" xml:space="preserve">
+    <value>การดำเนินการนี้จะเมิร์จเข้าสู่แบรนช์ปัจจุบันและเขียน working tree ใหม่ ไฟล์ที่ขัดแย้งจะยังคงถูกทำเครื่องหมายไว้จนกว่าคุณจะแก้ไขและคอมมิต</value>
+  </data>
+  <data name="MergeFormTitle" xml:space="preserve">
+    <value>เมิร์จเข้าสู่ “{branch}”</value>
+  </data>
+  <data name="MessageField" xml:space="preserve">
+    <value>ข้อความ</value>
+  </data>
+  <data name="NetworkAction" xml:space="preserve">
+    <value>{action, select, Fetch {เฟตช์} Pull {พูล} other {พุช}}</value>
+  </data>
+  <data name="NetworkFormDetail" xml:space="preserve">
+    <value>รีโพสิทอรี: {path} ตรวจสอบต้นทางและปลายทางก่อนดำเนินการต่อ</value>
+  </data>
+  <data name="NetworkIncludeTagsOption" xml:space="preserve">
+    <value>รวมแท็กด้วย</value>
+  </data>
+  <data name="NewBranchDescription" xml:space="preserve">
+    <value>แบรนช์จะถูกสร้างที่ HEAD และเช็กเอาต์ให้ทันที Git จะตรวจสอบความถูกต้องของชื่อ</value>
+  </data>
+  <data name="NewBranchNameField" xml:space="preserve">
+    <value>ชื่อแบรนช์ใหม่ (ไม่บังคับ)</value>
+  </data>
+  <data name="NewBranchTitle" xml:space="preserve">
+    <value>สร้างแบรนช์ใหม่</value>
+  </data>
+  <data name="NoLinkedWorktreesDetail" xml:space="preserve">
+    <value>รีโพสิทอรีนี้มีเพียง worktree หลักเท่านั้น ซึ่ง Git ไม่อนุญาตให้ล็อกหรือลบ โปรดเพิ่ม worktree ก่อน</value>
+  </data>
+  <data name="NoLinkedWorktreesTitle" xml:space="preserve">
+    <value>ไม่มี worktree ที่ลิงก์ไว้</value>
+  </data>
+  <data name="OpenContextFileMissing" xml:space="preserve">
+    <value>ไฟล์ที่เลือกไม่อยู่ใน working tree ปัจจุบัน</value>
+  </data>
+  <data name="OpenContextNoRepository" xml:space="preserve">
+    <value>เปิดรีโพสิทอรี Git ก่อนเปิดไฟล์หรือเทอร์มินัลของรีโพสิทอรีนั้น</value>
+  </data>
+  <data name="OpenRepositoryPickerTitle" xml:space="preserve">
+    <value>เปิดรีโพสิทอรี</value>
+  </data>
+  <data name="OperationInProgress" xml:space="preserve">
+    <value>{kind, select, Normal {กำลังดำเนินการ Normal · {files}} Merge {กำลังดำเนินการ Merge · {files}} Rebase {กำลังดำเนินการ Rebase · {files}} CherryPick {กำลังดำเนินการ CherryPick · {files}} Revert {กำลังดำเนินการ Revert · {files}} other {กำลังดำเนินการ Bisect · {files}}}</value>
+  </data>
+  <data name="OutputGitOperationOutputName" xml:space="preserve">
+    <value>ผลลัพธ์การทำงานของ Git</value>
+  </data>
+  <data name="OutputSaveButton" xml:space="preserve">
+    <value>บันทึก…</value>
+  </data>
+  <data name="OutputSavePickerTitle" xml:space="preserve">
+    <value>บันทึกผลลัพธ์ Git</value>
+  </data>
+  <data name="PanelAbortButton" xml:space="preserve">
+    <value>ยุติ…</value>
+  </data>
+  <data name="PanelAccountsAndRepositoriesButton" xml:space="preserve">
+    <value>บัญชีและรีโพสิทอรี…</value>
+  </data>
+  <data name="PanelAccountsAndRepositoriesMenu" xml:space="preserve">
+    <value>บัญชีและรีโพสิทอรี…</value>
+  </data>
+  <data name="PanelActivityLogMenu" xml:space="preserve">
+    <value>บันทึกกิจกรรม…</value>
+  </data>
+  <data name="PanelAddIgnorePatternMenu" xml:space="preserve">
+    <value>เพิ่มรูปแบบที่ละเว้น…</value>
+  </data>
+  <data name="PanelAddRemoteName" xml:space="preserve">
+    <value>เพิ่มรีโมต</value>
+  </data>
+  <data name="PanelAddRemoteTooltip" xml:space="preserve">
+    <value>เพิ่มรีโมต…</value>
+  </data>
+  <data name="PanelAddSubmoduleMenu" xml:space="preserve">
+    <value>เพิ่ม Submodule…</value>
+  </data>
+  <data name="PanelAddWorktreeMenu" xml:space="preserve">
+    <value>เพิ่ม Worktree…</value>
+  </data>
+  <data name="PanelAllCommitsLabel" xml:space="preserve">
+    <value>คอมมิตทั้งหมด</value>
+  </data>
+  <data name="PanelAllCommitsName" xml:space="preserve">
+    <value>คอมมิตทั้งหมด</value>
+  </data>
+  <data name="PanelAllCommitsSegment" xml:space="preserve">
+    <value>คอมมิตทั้งหมด</value>
+  </data>
+  <data name="PanelAmendOption" xml:space="preserve">
+    <value>แก้ไขคอมมิตเดิม (Amend)</value>
+  </data>
+  <data name="PanelApplyPatchMenu" xml:space="preserve">
+    <value>ใช้แพตช์…</value>
+  </data>
+  <data name="PanelAuthorLabel" xml:space="preserve">
+    <value>ผู้เขียน</value>
+  </data>
+  <data name="PanelBadButton" xml:space="preserve">
+    <value>มีปัญหา (Bad)</value>
+  </data>
+  <data name="PanelBinaryFileDetail" xml:space="preserve">
+    <value>ไฟล์นี้ไม่มีตัวอย่างข้อความ</value>
+  </data>
+  <data name="PanelBinaryFileTitle" xml:space="preserve">
+    <value>ไฟล์ไบนารี</value>
+  </data>
+  <data name="PanelBranchLabel" xml:space="preserve">
+    <value>แบรนช์</value>
+  </data>
+  <data name="PanelBranchMenuTooltip" xml:space="preserve">
+    <value>คำสั่งแบรนช์ ประวัติ และ worktree</value>
+  </data>
+  <data name="PanelBranchName" xml:space="preserve">
+    <value>แบรนช์</value>
+  </data>
+  <data name="PanelBranchesLabel" xml:space="preserve">
+    <value>แบรนช์</value>
+  </data>
+  <data name="PanelBranchesName" xml:space="preserve">
+    <value>แบรนช์</value>
+  </data>
+  <data name="PanelCancelOperationButton" xml:space="preserve">
+    <value>ยกเลิกการทำงาน</value>
+  </data>
+  <data name="PanelChangesSegment" xml:space="preserve">
+    <value>การเปลี่ยนแปลง</value>
+  </data>
+  <data name="PanelChooseRepositoryFolderName" xml:space="preserve">
+    <value>เลือกโฟลเดอร์รีโพสิทอรี</value>
+  </data>
+  <data name="PanelCloneButton" xml:space="preserve">
+    <value>โคลน…</value>
+  </data>
+  <data name="PanelCloseGitPanelCloseName" xml:space="preserve">
+    <value>ปิดแผง Git</value>
+  </data>
+  <data name="PanelCommitButton" xml:space="preserve">
+    <value>คอมมิต</value>
+  </data>
+  <data name="PanelCommitChangesName" xml:space="preserve">
+    <value>คอมมิตการเปลี่ยนแปลง</value>
+  </data>
+  <data name="PanelCommitDescriptionName" xml:space="preserve">
+    <value>คำอธิบายคอมมิต</value>
+  </data>
+  <data name="PanelCommitDetailViewName" xml:space="preserve">
+    <value>มุมมองรายละเอียดคอมมิต</value>
+  </data>
+  <data name="PanelCommitFileTreeName" xml:space="preserve">
+    <value>ผังไฟล์ของคอมมิต</value>
+  </data>
+  <data name="PanelCommitHistoryName" xml:space="preserve">
+    <value>ประวัติคอมมิต</value>
+  </data>
+  <data name="PanelCommitSegment" xml:space="preserve">
+    <value>คอมมิต</value>
+  </data>
+  <data name="PanelCommitSignatureMenu" xml:space="preserve">
+    <value>ลายเซ็นคอมมิต…</value>
+  </data>
+  <data name="PanelCommitSubjectName" xml:space="preserve">
+    <value>หัวข้อคอมมิต</value>
+  </data>
+  <data name="PanelCommitSubjectWatermark" xml:space="preserve">
+    <value>หัวข้อคอมมิต</value>
+  </data>
+  <data name="PanelCompareRevisionsMenu" xml:space="preserve">
+    <value>เปรียบเทียบรีวิชัน…</value>
+  </data>
+  <data name="PanelCopySelectedPatchMenu" xml:space="preserve">
+    <value>คัดลอกแพตช์ที่เลือก</value>
+  </data>
+  <data name="PanelCreateTagName" xml:space="preserve">
+    <value>สร้างแท็ก</value>
+  </data>
+  <data name="PanelCreateTagTooltip" xml:space="preserve">
+    <value>สร้างแท็ก…</value>
+  </data>
+  <data name="PanelCurrentBranchTooltip" xml:space="preserve">
+    <value>แบรนช์ปัจจุบัน</value>
+  </data>
+  <data name="PanelDescriptionOptionalWatermark" xml:space="preserve">
+    <value>คำอธิบาย (ไม่บังคับ)</value>
+  </data>
+  <data name="PanelDiffToolMenu" xml:space="preserve">
+    <value>เครื่องมือ Diff…</value>
+  </data>
+  <data name="PanelDiffToolTooltip" xml:space="preserve">
+    <value>เปรียบเทียบรายการที่เลือกในเครื่องมือ diff ที่ตั้งค่าไว้</value>
+  </data>
+  <data name="PanelDiscardPendingFinishMenu" xml:space="preserve">
+    <value>ละทิ้งการจบที่ค้างอยู่…</value>
+  </data>
+  <data name="PanelDiscardPendingPlanButton" xml:space="preserve">
+    <value>ละทิ้งแผนที่ค้างอยู่…</value>
+  </data>
+  <data name="PanelDiscardSelectedChangesName" xml:space="preserve">
+    <value>ละทิ้งการเปลี่ยนแปลงที่เลือก</value>
+  </data>
+  <data name="PanelDiscardSelectedChangesTooltip" xml:space="preserve">
+    <value>ละทิ้งการเปลี่ยนแปลงที่เลือก</value>
+  </data>
+  <data name="PanelDownloadCheckoutObjectsMenu" xml:space="preserve">
+    <value>ดาวน์โหลดอ็อบเจกต์สำหรับการเช็กเอาต์</value>
+  </data>
+  <data name="PanelExpandFolderName" xml:space="preserve">
+    <value>ขยายโฟลเดอร์</value>
+  </data>
+  <data name="PanelExportPatchMenu" xml:space="preserve">
+    <value>ส่งออกแพตช์…</value>
+  </data>
+  <data name="PanelFetchMenu" xml:space="preserve">
+    <value>เฟตช์…</value>
+  </data>
+  <data name="PanelFetchObjectsMenu" xml:space="preserve">
+    <value>เฟตช์อ็อบเจกต์</value>
+  </data>
+  <data name="PanelFileHistoryAndBlameMenu" xml:space="preserve">
+    <value>ประวัติไฟล์และ Blame…</value>
+  </data>
+  <data name="PanelFileTreeSegment" xml:space="preserve">
+    <value>ผังไฟล์</value>
+  </data>
+  <data name="PanelFilesMenu" xml:space="preserve">
+    <value>ไฟล์</value>
+  </data>
+  <data name="PanelFilterBranchesAndTagsName" xml:space="preserve">
+    <value>กรองแบรนช์และแท็ก</value>
+  </data>
+  <data name="PanelFilterBranchesAndTagsWatermark" xml:space="preserve">
+    <value>กรองแบรนช์และแท็ก</value>
+  </data>
+  <data name="PanelFinishMenu" xml:space="preserve">
+    <value>จบ…</value>
+  </data>
+  <data name="PanelFooterConnection" xml:space="preserve">
+    <value>การเชื่อมต่อ · {name}</value>
+  </data>
+  <data name="PanelFooterGitUser" xml:space="preserve">
+    <value>· git ในชื่อ {user}</value>
+  </data>
+  <data name="PanelGitFlowMenu" xml:space="preserve">
+    <value>Git Flow</value>
+  </data>
+  <data name="PanelGitLFSMenu" xml:space="preserve">
+    <value>Git LFS</value>
+  </data>
+  <data name="PanelGitPanelName" xml:space="preserve">
+    <value>แผง Git</value>
+  </data>
+  <data name="PanelGitSettingsMenu" xml:space="preserve">
+    <value>การตั้งค่า Git…</value>
+  </data>
+  <data name="PanelGitSettingsTooltip" xml:space="preserve">
+    <value>การตั้งค่า Git ที่ใช้ร่วมกันในทุกแผง Git</value>
+  </data>
+  <data name="PanelGoodButton" xml:space="preserve">
+    <value>ปกติ (Good)</value>
+  </data>
+  <data name="PanelInitializeButton" xml:space="preserve">
+    <value>เริ่มต้น…</value>
+  </data>
+  <data name="PanelInitializeMenu" xml:space="preserve">
+    <value>เริ่มต้น…</value>
+  </data>
+  <data name="PanelInitializeSubmodulesMenu" xml:space="preserve">
+    <value>เริ่มต้น Submodule…</value>
+  </data>
+  <data name="PanelInteractiveRebaseMenu" xml:space="preserve">
+    <value>รีเบสแบบโต้ตอบ…</value>
+  </data>
+  <data name="PanelInvestigateMenu" xml:space="preserve">
+    <value>ตรวจสอบ</value>
+  </data>
+  <data name="PanelLineHistoryMenu" xml:space="preserve">
+    <value>ประวัติบรรทัด…</value>
+  </data>
+  <data name="PanelLoadMoreCommitsButton" xml:space="preserve">
+    <value>โหลดคอมมิตเพิ่มเติม</value>
+  </data>
+  <data name="PanelLocalChangesLabel" xml:space="preserve">
+    <value>การเปลี่ยนแปลงในเครื่อง</value>
+  </data>
+  <data name="PanelLocalChangesName" xml:space="preserve">
+    <value>การเปลี่ยนแปลงในเครื่อง</value>
+  </data>
+  <data name="PanelLocalChangesSegment" xml:space="preserve">
+    <value>การเปลี่ยนแปลงในเครื่อง</value>
+  </data>
+  <data name="PanelLockFileMenu" xml:space="preserve">
+    <value>ล็อกไฟล์…</value>
+  </data>
+  <data name="PanelLockWorktreeMenu" xml:space="preserve">
+    <value>ล็อก Worktree…</value>
+  </data>
+  <data name="PanelMeasureStatusReadTimeMenu" xml:space="preserve">
+    <value>วัดเวลาการอ่านสถานะ…</value>
+  </data>
+  <data name="PanelMergeToolMenu" xml:space="preserve">
+    <value>เครื่องมือเมิร์จ…</value>
+  </data>
+  <data name="PanelMergeToolTooltip" xml:space="preserve">
+    <value>แก้ไขข้อขัดแย้งที่เลือกในเครื่องมือเมิร์จที่ตั้งค่าไว้</value>
+  </data>
+  <data name="PanelNewBranchAtRevisionMenu" xml:space="preserve">
+    <value>สร้างแบรนช์ใหม่ที่รีวิชัน…</value>
+  </data>
+  <data name="PanelNextConflictName" xml:space="preserve">
+    <value>ข้อขัดแย้งถัดไป</value>
+  </data>
+  <data name="PanelNextConflictTooltip" xml:space="preserve">
+    <value>ข้อขัดแย้งถัดไป</value>
+  </data>
+  <data name="PanelNoFileSelectedBody" xml:space="preserve">
+    <value>เลือกไฟล์เพื่อดูเนื้อหาในคอมมิตนี้</value>
+  </data>
+  <data name="PanelNoFileSelectedHeading" xml:space="preserve">
+    <value>ไม่ได้เลือกไฟล์</value>
+  </data>
+  <data name="PanelOpenARecentlyUsedRepositoryTooltip" xml:space="preserve">
+    <value>เปิดรีโพสิทอรีที่ใช้ล่าสุด</value>
+  </data>
+  <data name="PanelOpenARepositoryLabel" xml:space="preserve">
+    <value>เปิดรีโพสิทอรี</value>
+  </data>
+  <data name="PanelOpenCurrentBranchOnHostMenu" xml:space="preserve">
+    <value>เปิดแบรนช์ปัจจุบันบนโฮสต์</value>
+  </data>
+  <data name="PanelOpenInMenu" xml:space="preserve">
+    <value>เปิดใน</value>
+  </data>
+  <data name="PanelOpenNotificationsMenu" xml:space="preserve">
+    <value>เปิดการแจ้งเตือน</value>
+  </data>
+  <data name="PanelOpenPullRequestMenu" xml:space="preserve">
+    <value>เปิด Pull Request…</value>
+  </data>
+  <data name="PanelOpenRecentLabel" xml:space="preserve">
+    <value>เปิดล่าสุด</value>
+  </data>
+  <data name="PanelOpenRecentName" xml:space="preserve">
+    <value>เปิดล่าสุด</value>
+  </data>
+  <data name="PanelOpenRepositoryButton" xml:space="preserve">
+    <value>เปิดรีโพสิทอรี</value>
+  </data>
+  <data name="PanelOpenRepositoryDescription" xml:space="preserve">
+    <value>เลือกโฟลเดอร์รีโพสิทอรีในการเชื่อมต่อนี้ Asura จะใช้ Git ที่ติดตั้งอยู่ที่นั่น</value>
+  </data>
+  <data name="PanelOpenRepositoryOnHostMenu" xml:space="preserve">
+    <value>เปิดรีโพสิทอรีบนโฮสต์</value>
+  </data>
+  <data name="PanelOpenSelectedCommitOnHostMenu" xml:space="preserve">
+    <value>เปิดคอมมิตที่เลือกบนโฮสต์</value>
+  </data>
+  <data name="PanelParentsLabel" xml:space="preserve">
+    <value>พาเรนต์</value>
+  </data>
+  <data name="PanelPatchesMenu" xml:space="preserve">
+    <value>แพตช์</value>
+  </data>
+  <data name="PanelPreviewMergeConflictsMenu" xml:space="preserve">
+    <value>ดูตัวอย่างข้อขัดแย้งจากการเมิร์จ…</value>
+  </data>
+  <data name="PanelPreviousConflictName" xml:space="preserve">
+    <value>ข้อขัดแย้งก่อนหน้า</value>
+  </data>
+  <data name="PanelPreviousConflictTooltip" xml:space="preserve">
+    <value>ข้อขัดแย้งก่อนหน้า</value>
+  </data>
+  <data name="PanelPruneStaleRemoteBranchesMenu" xml:space="preserve">
+    <value>ล้างแบรนช์รีโมตที่ค้าง…</value>
+  </data>
+  <data name="PanelPublishMenu" xml:space="preserve">
+    <value>เผยแพร่…</value>
+  </data>
+  <data name="PanelPullMenu" xml:space="preserve">
+    <value>พูล…</value>
+  </data>
+  <data name="PanelPullName" xml:space="preserve">
+    <value>พูล</value>
+  </data>
+  <data name="PanelPullThenPushName" xml:space="preserve">
+    <value>พูล แล้วพุช</value>
+  </data>
+  <data name="PanelPullThenPushTooltip" xml:space="preserve">
+    <value>พูล แล้วพุช</value>
+  </data>
+  <data name="PanelPullTooltip" xml:space="preserve">
+    <value>พูล</value>
+  </data>
+  <data name="PanelPushMenu" xml:space="preserve">
+    <value>พุช…</value>
+  </data>
+  <data name="PanelPushName" xml:space="preserve">
+    <value>พุช</value>
+  </data>
+  <data name="PanelPushTooltip" xml:space="preserve">
+    <value>พุช</value>
+  </data>
+  <data name="PanelReadingFileHeading" xml:space="preserve">
+    <value>กำลังอ่านไฟล์…</value>
+  </data>
+  <data name="PanelRecoverFromReflogMenu" xml:space="preserve">
+    <value>กู้คืนจาก Reflog…</value>
+  </data>
+  <data name="PanelRefreshRepositoryStateName" xml:space="preserve">
+    <value>รีเฟรชสถานะรีโพสิทอรี</value>
+  </data>
+  <data name="PanelRefreshRepositoryStateTooltip" xml:space="preserve">
+    <value>รีเฟรชสถานะรีโพสิทอรี</value>
+  </data>
+  <data name="PanelRefsLabel" xml:space="preserve">
+    <value>Refs</value>
+  </data>
+  <data name="PanelRemoteLabel" xml:space="preserve">
+    <value>รีโมต</value>
+  </data>
+  <data name="PanelRemoteMenuTooltip" xml:space="preserve">
+    <value>คำสั่งรีโมตและโฮสติ้ง</value>
+  </data>
+  <data name="PanelRemoteName" xml:space="preserve">
+    <value>รีโมต</value>
+  </data>
+  <data name="PanelRemotesLabel" xml:space="preserve">
+    <value>รีโมต</value>
+  </data>
+  <data name="PanelRemotesName" xml:space="preserve">
+    <value>รีโมต</value>
+  </data>
+  <data name="PanelRemoveSubmoduleMenu" xml:space="preserve">
+    <value>ลบ Submodule…</value>
+  </data>
+  <data name="PanelRemoveUpstreamMenu" xml:space="preserve">
+    <value>ลบอัปสตรีม…</value>
+  </data>
+  <data name="PanelRemoveWorktreeMenu" xml:space="preserve">
+    <value>ลบ Worktree…</value>
+  </data>
+  <data name="PanelRepositoryIdentityAndSigningMenu" xml:space="preserve">
+    <value>ข้อมูลประจำตัวและการเซ็นชื่อของรีโพสิทอรี…</value>
+  </data>
+  <data name="PanelRepositoryMenu" xml:space="preserve">
+    <value>รีโพสิทอรี</value>
+  </data>
+  <data name="PanelRepositoryPathLabel" xml:space="preserve">
+    <value>พาธรีโพสิทอรี</value>
+  </data>
+  <data name="PanelRepositoryPathName" xml:space="preserve">
+    <value>พาธรีโพสิทอรี</value>
+  </data>
+  <data name="PanelRepositoryPathPlaceholder" xml:space="preserve">
+    <value>/พาธ/ไปยัง/รีโพสิทอรี</value>
+  </data>
+  <data name="PanelRepositorySectionName" xml:space="preserve">
+    <value>ส่วนรีโพสิทอรี</value>
+  </data>
+  <data name="PanelRepositorySectionsName" xml:space="preserve">
+    <value>ส่วนต่างๆ ของรีโพสิทอรี</value>
+  </data>
+  <data name="PanelRepositoryStatisticsMenu" xml:space="preserve">
+    <value>สถิติรีโพสิทอรี…</value>
+  </data>
+  <data name="PanelResetBisectButton" xml:space="preserve">
+    <value>รีเซ็ต Bisect</value>
+  </data>
+  <data name="PanelResizeCommitDetailsName" xml:space="preserve">
+    <value>ปรับขนาดรายละเอียดคอมมิต</value>
+  </data>
+  <data name="PanelResizeCommitDiffName" xml:space="preserve">
+    <value>ปรับขนาด diff ของคอมมิต</value>
+  </data>
+  <data name="PanelResizeDiffName" xml:space="preserve">
+    <value>ปรับขนาด diff</value>
+  </data>
+  <data name="PanelResizeRepositorySidebarName" xml:space="preserve">
+    <value>ปรับขนาดแถบด้านข้างรีโพสิทอรี</value>
+  </data>
+  <data name="PanelResolveConflictButton" xml:space="preserve">
+    <value>แก้ไขข้อขัดแย้ง…</value>
+  </data>
+  <data name="PanelRestoreFileFromRevisionMenu" xml:space="preserve">
+    <value>กู้คืนไฟล์จากรีวิชัน…</value>
+  </data>
+  <data name="PanelResumePendingFinishMenu" xml:space="preserve">
+    <value>ดำเนินการจบที่ค้างอยู่ต่อ…</value>
+  </data>
+  <data name="PanelReviewAndResumeFinishButton" xml:space="preserve">
+    <value>ตรวจสอบและดำเนินการจบต่อ…</value>
+  </data>
+  <data name="PanelReviewSelectionWithAgentMenu" xml:space="preserve">
+    <value>ตรวจสอบรายการที่เลือกด้วย Agent</value>
+  </data>
+  <data name="PanelRunCustomCommandMenu" xml:space="preserve">
+    <value>รันคำสั่งกำหนดเอง…</value>
+  </data>
+  <data name="PanelSHALabel" xml:space="preserve">
+    <value>SHA</value>
+  </data>
+  <data name="PanelSaveSelectedPatchMenu" xml:space="preserve">
+    <value>บันทึกแพตช์ที่เลือก…</value>
+  </data>
+  <data name="PanelSelectedFileMenu" xml:space="preserve">
+    <value>ไฟล์ที่เลือก</value>
+  </data>
+  <data name="PanelSetUpForRepositoryMenu" xml:space="preserve">
+    <value>ตั้งค่าสำหรับรีโพสิทอรี</value>
+  </data>
+  <data name="PanelSetUpstreamMenu" xml:space="preserve">
+    <value>ตั้งค่าอัปสตรีม…</value>
+  </data>
+  <data name="PanelShowOrHideThisFoldersChangesTooltip" xml:space="preserve">
+    <value>แสดงหรือซ่อนการเปลี่ยนแปลงของโฟลเดอร์นี้</value>
+  </data>
+  <data name="PanelShowOrHideThisFoldersFilesTooltip" xml:space="preserve">
+    <value>แสดงหรือซ่อนไฟล์ของโฟลเดอร์นี้</value>
+  </data>
+  <data name="PanelShowOrHideThisFoldersRefsTooltip" xml:space="preserve">
+    <value>แสดงหรือซ่อน ref ของโฟลเดอร์นี้</value>
+  </data>
+  <data name="PanelSkipButton" xml:space="preserve">
+    <value>ข้าม</value>
+  </data>
+  <data name="PanelSkipCandidateButton" xml:space="preserve">
+    <value>ข้ามรายการที่ทดสอบ</value>
+  </data>
+  <data name="PanelStageAllButton" xml:space="preserve">
+    <value>สเตจทั้งหมด</value>
+  </data>
+  <data name="PanelStageAllName" xml:space="preserve">
+    <value>สเตจทั้งหมด</value>
+  </data>
+  <data name="PanelStageButton" xml:space="preserve">
+    <value>สเตจ</value>
+  </data>
+  <data name="PanelStageEveryUnstagedChangeTooltip" xml:space="preserve">
+    <value>สเตจการเปลี่ยนแปลงที่ยังไม่ได้สเตจทั้งหมด</value>
+  </data>
+  <data name="PanelStageSelectedChangesName" xml:space="preserve">
+    <value>สเตจการเปลี่ยนแปลงที่เลือก</value>
+  </data>
+  <data name="PanelStageSelectedChangesTooltip" xml:space="preserve">
+    <value>สเตจการเปลี่ยนแปลงที่เลือก</value>
+  </data>
+  <data name="PanelStagedChangesName" xml:space="preserve">
+    <value>การเปลี่ยนแปลงที่สเตจแล้ว</value>
+  </data>
+  <data name="PanelStagedChangesTreeName" xml:space="preserve">
+    <value>ผังการเปลี่ยนแปลงที่สเตจแล้ว</value>
+  </data>
+  <data name="PanelStagedLabel" xml:space="preserve">
+    <value>สเตจแล้ว</value>
+  </data>
+  <data name="PanelStartBisectMenu" xml:space="preserve">
+    <value>เริ่ม Bisect…</value>
+  </data>
+  <data name="PanelStartMenu" xml:space="preserve">
+    <value>เริ่ม…</value>
+  </data>
+  <data name="PanelStashSelectedFilesMenu" xml:space="preserve">
+    <value>สแตชไฟล์ที่เลือก…</value>
+  </data>
+  <data name="PanelStashWorkingChangesName" xml:space="preserve">
+    <value>สแตชการเปลี่ยนแปลงในพื้นที่ทำงาน</value>
+  </data>
+  <data name="PanelStashWorkingChangesTooltip" xml:space="preserve">
+    <value>สแตชการเปลี่ยนแปลงในพื้นที่ทำงาน</value>
+  </data>
+  <data name="PanelStashesLabel" xml:space="preserve">
+    <value>สแตช</value>
+  </data>
+  <data name="PanelStashesName" xml:space="preserve">
+    <value>สแตช</value>
+  </data>
+  <data name="PanelStatusAndLocksMenu" xml:space="preserve">
+    <value>สถานะและรายการล็อก…</value>
+  </data>
+  <data name="PanelStatusNoRepository" xml:space="preserve">
+    <value>เปิดรีโพสิทอรี</value>
+  </data>
+  <data name="PanelSubmodulesLabel" xml:space="preserve">
+    <value>Submodule</value>
+  </data>
+  <data name="PanelSubmodulesMenu" xml:space="preserve">
+    <value>Submodule</value>
+  </data>
+  <data name="PanelSubmodulesName" xml:space="preserve">
+    <value>Submodule</value>
+  </data>
+  <data name="PanelSyncSubmodulesMenu" xml:space="preserve">
+    <value>ซิงก์ Submodule…</value>
+  </data>
+  <data name="PanelTagsLabel" xml:space="preserve">
+    <value>แท็ก</value>
+  </data>
+  <data name="PanelTagsName" xml:space="preserve">
+    <value>แท็ก</value>
+  </data>
+  <data name="PanelTerminalMenu" xml:space="preserve">
+    <value>เทอร์มินัล</value>
+  </data>
+  <data name="PanelToolsLabel" xml:space="preserve">
+    <value>เครื่องมือ</value>
+  </data>
+  <data name="PanelToolsMenuTooltip" xml:space="preserve">
+    <value>เครื่องมือตรวจสอบ แพตช์ และรีโพสิทอรี</value>
+  </data>
+  <data name="PanelToolsName" xml:space="preserve">
+    <value>เครื่องมือ</value>
+  </data>
+  <data name="PanelTrackPatternMenu" xml:space="preserve">
+    <value>ติดตามรูปแบบ…</value>
+  </data>
+  <data name="PanelTrackingMenu" xml:space="preserve">
+    <value>การติดตาม</value>
+  </data>
+  <data name="PanelTrustRepositoryButton" xml:space="preserve">
+    <value>เชื่อถือรีโพสิทอรี…</value>
+  </data>
+  <data name="PanelUnlockFileMenu" xml:space="preserve">
+    <value>ปลดล็อกไฟล์…</value>
+  </data>
+  <data name="PanelUnlockWorktreeMenu" xml:space="preserve">
+    <value>ปลดล็อก Worktree…</value>
+  </data>
+  <data name="PanelUnstageAllButton" xml:space="preserve">
+    <value>ยกเลิกสเตจทั้งหมด</value>
+  </data>
+  <data name="PanelUnstageAllName" xml:space="preserve">
+    <value>ยกเลิกสเตจทั้งหมด</value>
+  </data>
+  <data name="PanelUnstageButton" xml:space="preserve">
+    <value>ยกเลิกสเตจ</value>
+  </data>
+  <data name="PanelUnstageEveryStagedChangeTooltip" xml:space="preserve">
+    <value>ยกเลิกสเตจการเปลี่ยนแปลงที่สเตจแล้วทั้งหมด</value>
+  </data>
+  <data name="PanelUnstageSelectedChangesName" xml:space="preserve">
+    <value>ยกเลิกสเตจการเปลี่ยนแปลงที่เลือก</value>
+  </data>
+  <data name="PanelUnstageSelectedChangesTooltip" xml:space="preserve">
+    <value>ยกเลิกสเตจการเปลี่ยนแปลงที่เลือก</value>
+  </data>
+  <data name="PanelUnstagedChangesName" xml:space="preserve">
+    <value>การเปลี่ยนแปลงที่ยังไม่ได้สเตจ</value>
+  </data>
+  <data name="PanelUnstagedChangesTreeName" xml:space="preserve">
+    <value>ผังการเปลี่ยนแปลงที่ยังไม่ได้สเตจ</value>
+  </data>
+  <data name="PanelUnstagedLabel" xml:space="preserve">
+    <value>ยังไม่ได้สเตจ</value>
+  </data>
+  <data name="PanelUntrackPatternMenu" xml:space="preserve">
+    <value>เลิกติดตามรูปแบบ…</value>
+  </data>
+  <data name="PanelUpdateSubmodulesMenu" xml:space="preserve">
+    <value>อัปเดต Submodule…</value>
+  </data>
+  <data name="PanelWorktreesLabel" xml:space="preserve">
+    <value>Worktree</value>
+  </data>
+  <data name="PanelWorktreesMenu" xml:space="preserve">
+    <value>Worktree</value>
+  </data>
+  <data name="PanelWorktreesName" xml:space="preserve">
+    <value>Worktree</value>
+  </data>
+  <data name="PatchContentField" xml:space="preserve">
+    <value>เนื้อหาแพตช์</value>
+  </data>
+  <data name="PatchTooLargeDetail" xml:space="preserve">
+    <value>แพตช์นี้มีขนาดเกินขีดจำกัดการแสดงตัวอย่าง โปรดส่งออกช่วงคอมมิตแทน</value>
+  </data>
+  <data name="PathPatternField" xml:space="preserve">
+    <value>รูปแบบพาธ</value>
+  </data>
+  <data name="PickerBrowsingConnection" xml:space="preserve">
+    <value>กำลังเรียกดู “{name}”</value>
+  </data>
+  <data name="PickerBrowsingThisComputer" xml:space="preserve">
+    <value>กำลังเรียกดูคอมพิวเตอร์เครื่องนี้</value>
+  </data>
+  <data name="PickerBrowsingThisMac" xml:space="preserve">
+    <value>กำลังเรียกดู Mac เครื่องนี้</value>
+  </data>
+  <data name="PickerFolderRow" xml:space="preserve">
+    <value>โฟลเดอร์ {name}</value>
+  </data>
+  <data name="PickerNewFolderNote" xml:space="preserve">
+    <value>ระบบจะสร้างโฟลเดอร์ใหม่ชื่อ “{name}” ภายในโฟลเดอร์ที่คุณเลือก</value>
+  </data>
+  <data name="PickerRepositoriesMarked" xml:space="preserve">
+    <value>โฟลเดอร์ที่มีรีโพสิทอรีอยู่จะมีเครื่องหมายกำกับไว้</value>
+  </data>
+  <data name="PickerRepositoryRow" xml:space="preserve">
+    <value>รีโพสิทอรี {name}</value>
+  </data>
+  <data name="PullAutostashOption" xml:space="preserve">
+    <value>สแตชการแก้ไขในเครื่องก่อน แล้วกู้คืนกลับในภายหลัง</value>
+  </data>
+  <data name="PullRequestAction" xml:space="preserve">
+    <value>เปิด Pull Request</value>
+  </data>
+  <data name="PullRequestFormDetail" xml:space="preserve">
+    <value>เว็บไซต์โฮสติ้งจะเปิดขึ้นพร้อมแบรนช์เหล่านี้ โปรดตรวจสอบและส่ง Pull Request ที่นั่น</value>
+  </data>
+  <data name="PullRequestFormTitle" xml:space="preserve">
+    <value>เปิด Pull Request</value>
+  </data>
+  <data name="PullRequestSourceField" xml:space="preserve">
+    <value>แบรนช์ต้นทาง</value>
+  </data>
+  <data name="PullRequestTargetField" xml:space="preserve">
+    <value>แบรนช์ปลายทาง</value>
+  </data>
+  <data name="PullSourceField" xml:space="preserve">
+    <value>แบรนช์รีโมต (ไม่บังคับ)</value>
+  </data>
+  <data name="PullStrategyFastForward" xml:space="preserve">
+    <value>Fast-Forward เท่านั้น</value>
+  </data>
+  <data name="PullStrategyField" xml:space="preserve">
+    <value>กลยุทธ์การพูล</value>
+  </data>
+  <data name="PullStrategyMerge" xml:space="preserve">
+    <value>เมิร์จ</value>
+  </data>
+  <data name="PullStrategyRebase" xml:space="preserve">
+    <value>รีเบส</value>
+  </data>
+  <data name="PushDestinationField" xml:space="preserve">
+    <value>แบรนช์ปลายทาง (ไม่บังคับ)</value>
+  </data>
+  <data name="PushForceOption" xml:space="preserve">
+    <value>บังคับพุช (Force with lease)</value>
+  </data>
+  <data name="PushSourceField" xml:space="preserve">
+    <value>แบรนช์ต้นทางหรือรีวิชัน (ไม่บังคับ)</value>
+  </data>
+  <data name="RebaseAction" xml:space="preserve">
+    <value>รีเบส</value>
+  </data>
+  <data name="RebaseDialogAutostashOption" xml:space="preserve">
+    <value>สแตชการแก้ไขในเครื่องแล้วกู้คืนในภายหลัง</value>
+  </data>
+  <data name="RebaseDialogBaseLabel" xml:space="preserve">
+    <value>รีเบสไปยัง {revision}</value>
+  </data>
+  <data name="RebaseDialogCommitMessageName" xml:space="preserve">
+    <value>ข้อความคอมมิต</value>
+  </data>
+  <data name="RebaseDialogDragHandleTooltip" xml:space="preserve">
+    <value>ลากเพื่อจัดลำดับคอมมิตนี้ใหม่ หรือใช้ปุ่มลูกศร</value>
+  </data>
+  <data name="RebaseDialogDragHint" xml:space="preserve">
+    <value>ย้าย “{subject}” ไปที่ “{target}” แล้วปล่อยเพื่ออัปเดตแผน</value>
+  </data>
+  <data name="RebaseDialogInteractiveRebaseTitle" xml:space="preserve">
+    <value>รีเบสแบบโต้ตอบ</value>
+  </data>
+  <data name="RebaseDialogInvalidPlan" xml:space="preserve">
+    <value>Squash และ fixup ต้องมีคอมมิตก่อนหน้า ส่วน reword ต้องมีข้อความ</value>
+  </data>
+  <data name="RebaseDialogMoveEarlierTooltip" xml:space="preserve">
+    <value>เลื่อนขึ้นก่อนหน้า</value>
+  </data>
+  <data name="RebaseDialogMoveLaterTooltip" xml:space="preserve">
+    <value>เลื่อนไปภายหลัง</value>
+  </data>
+  <data name="RebaseDialogRebaseActionName" xml:space="preserve">
+    <value>การดำเนินการรีเบส</value>
+  </data>
+  <data name="RebaseDialogRebaseButton" xml:space="preserve">
+    <value>รีเบส</value>
+  </data>
+  <data name="RebaseDialogRebaseStepsName" xml:space="preserve">
+    <value>ขั้นตอนการรีเบส</value>
+  </data>
+  <data name="RebaseDialogSubtitle" xml:space="preserve">
+    <value>คอมมิตจะทำงานจากบนลงล่าง การทำเช่นนี้จะเขียนประวัติใหม่ คอมมิตที่เผยแพร่แล้วอาจต้องใช้การพุชแบบ force-with-lease</value>
+  </data>
+  <data name="RebaseDialogUpdateAffectedBranchesOption" xml:space="preserve">
+    <value>อัปเดตแบรนช์ที่ได้รับผลกระทบ</value>
+  </data>
+  <data name="RebaseFormDetail" xml:space="preserve">
+    <value>คอมมิตที่มีเฉพาะใน “{branch}” จะถูกนำมาเล่นซ้ำต่อจากแบรนช์ที่เลือก ซึ่งจะเขียนตัวตนของคอมมิตใหม่ หากการรีเบสพบข้อขัดแย้ง ระบบจะยุติการทำงานและคงแบรนช์ไว้ตามเดิม</value>
+  </data>
+  <data name="RebaseFormTitle" xml:space="preserve">
+    <value>รีเบส “{branch}”</value>
+  </data>
+  <data name="RebaseMoveEarlierName" xml:space="preserve">
+    <value>เลื่อน “{subject}” ขึ้นก่อนหน้า</value>
+  </data>
+  <data name="RebaseMoveLaterName" xml:space="preserve">
+    <value>เลื่อน “{subject}” ไปภายหลัง</value>
+  </data>
+  <data name="RebaseOntoField" xml:space="preserve">
+    <value>ไปยังแบรนช์</value>
+  </data>
+  <data name="RebaseRangeAction" xml:space="preserve">
+    <value>แก้ไขแผนการรีเบส…</value>
+  </data>
+  <data name="RebaseRangeDetail" xml:space="preserve">
+    <value>คอมมิตที่อยู่หลังฐานนี้จนถึง HEAD จะเปิดในตัวแก้ไขแผนการรีเบส</value>
+  </data>
+  <data name="RebaseRangeTitle" xml:space="preserve">
+    <value>เลือกช่วงการรีเบส</value>
+  </data>
+  <data name="RebaseRangeUnsupported" xml:space="preserve">
+    <value>เลือกได้สูงสุด 1,000 คอมมิตโดยต้องไม่มีเมิร์จคอมมิตปะปนอยู่ หากต้องการรีเบสเมิร์จคอมมิต ให้รันคำสั่งรีเบสในเทอร์มินัล</value>
+  </data>
+  <data name="RecoveryBranchField" xml:space="preserve">
+    <value>ชื่อแบรนช์กู้คืน</value>
+  </data>
+  <data name="RefCurrentBranch" xml:space="preserve">
+    <value>แบรนช์ปัจจุบัน</value>
+  </data>
+  <data name="ReflogCreateBranchAction" xml:space="preserve">
+    <value>สร้างแบรนช์</value>
+  </data>
+  <data name="ReflogEntryField" xml:space="preserve">
+    <value>รายการ Reflog</value>
+  </data>
+  <data name="ReflogFormDetail" xml:space="preserve">
+    <value>เลือกรายการที่ต้องการเก็บรักษาไว้เป็นแบรนช์ใหม่</value>
+  </data>
+  <data name="ReflogFormTitle" xml:space="preserve">
+    <value>กู้คืนจาก Reflog</value>
+  </data>
+  <data name="RefusalCommit" xml:space="preserve">
+    <value>Asura ไม่พบคอมมิตนั้น ตรวจสอบรหัสแล้วลองอีกครั้ง</value>
+  </data>
+  <data name="RefusalComparison" xml:space="preserve">
+    <value>Asura เปรียบเทียบรีวิชันเหล่านั้นไม่ได้ เลือกใหม่อีกครั้งแล้วลองใหม่</value>
+  </data>
+  <data name="RefusalFileHistory" xml:space="preserve">
+    <value>Asura อ่านประวัติของไฟล์นี้ที่รีวิชันนั้นไม่ได้ เลือกรีวิชันอื่นแล้วลองอีกครั้ง</value>
+  </data>
+  <data name="RefusalHistoryFilter" xml:space="preserve">
+    <value>Asura ค้นหาประวัติด้วยตัวกรองนั้นไม่ได้ ตรวจสอบแบรนช์ ผู้เขียน พาธ และข้อความ แล้วลองอีกครั้ง</value>
+  </data>
+  <data name="RefusalHostedRepositories" xml:space="preserve">
+    <value>Asura แสดงรายการรีโพสิทอรีสำหรับบัญชีนี้ไม่ได้ ตรวจสอบที่อยู่ HTTPS API และบัญชี แล้วลองอีกครั้ง</value>
+  </data>
+  <data name="RefusalOpenRepository" xml:space="preserve">
+    <value>Asura เปิดรีโพสิทอรีที่พาธนั้นไม่ได้ เลือกโฟลเดอร์ของรีโพสิทอรีแล้วลองอีกครั้ง</value>
+  </data>
+  <data name="RefusalOperation" xml:space="preserve">
+    <value>Asura ไม่ได้เริ่มการทำงาน Git นั้นเนื่องจากบางส่วนไม่สอดคล้องกับรีโพสิทอรีอีกต่อไป รีเฟรช ตรวจสอบแบรนช์ คอมมิต หรือไฟล์ที่เลือก แล้วลองอีกครั้ง</value>
+  </data>
+  <data name="RefusalRebaseRange" xml:space="preserve">
+    <value>Asura วางแผนการรีเบสสำหรับคอมมิตเหล่านั้นไม่ได้ เลือกคอมมิตใหม่อีกครั้งแล้วลองใหม่</value>
+  </data>
+  <data name="RefusalRecentRepositories" xml:space="preserve">
+    <value>Asura อ่านรายการรีโพสิทอรีล่าสุดไม่ได้ โปรดเปิดรีโพสิทอรีโดยเลือกโฟลเดอร์แทน</value>
+  </data>
+  <data name="RefusalRepositoryDestination" xml:space="preserve">
+    <value>Asura สร้างรีโพสิทอรีที่นั่นไม่ได้ เลือกโฟลเดอร์ว่างที่เขียนได้และชื่อแบรนช์ที่ถูกต้อง แล้วลองอีกครั้ง</value>
+  </data>
+  <data name="RefusalSpecialist" xml:space="preserve">
+    <value>Asura โหลดมุมมองนี้สำหรับรายการที่เลือกปัจจุบันไม่ได้ รีเฟรชแล้วเลือกใหม่อีกครั้ง</value>
+  </data>
+  <data name="RemoteEditorNameEmpty" xml:space="preserve">
+    <value>ป้อนชื่อสำหรับรีโมต</value>
+  </data>
+  <data name="RemoteEditorNameName" xml:space="preserve">
+    <value>ชื่อรีโมต</value>
+  </data>
+  <data name="RemoteEditorRemoteURLName" xml:space="preserve">
+    <value>URL ของรีโมต</value>
+  </data>
+  <data name="RemoteEditorSubtitle" xml:space="preserve">
+    <value>Git จะตรวจสอบว่า URL ของรีโมตเข้าถึงได้หรือไม่ในครั้งถัดไปที่มีการใช้งาน</value>
+  </data>
+  <data name="RemoteEditorURLLabel" xml:space="preserve">
+    <value>URL</value>
+  </data>
+  <data name="RemoteEditorUrlEmpty" xml:space="preserve">
+    <value>ป้อน URL ของรีโมต</value>
+  </data>
+  <data name="RemoteField" xml:space="preserve">
+    <value>รีโมต</value>
+  </data>
+  <data name="RenameBranchAction" xml:space="preserve">
+    <value>เปลี่ยนชื่อ</value>
+  </data>
+  <data name="RenameBranchDescription" xml:space="preserve">
+    <value>มีเพียงชื่อของแบรนช์เองเท่านั้นที่จะเปลี่ยน อัปสตรีมของแบรนช์จะยังคงชี้ไปที่เดิม</value>
+  </data>
+  <data name="RenameBranchTitle" xml:space="preserve">
+    <value>เปลี่ยนชื่อแบรนช์</value>
+  </data>
+  <data name="RepositoryBrowserEmptyBody" xml:space="preserve">
+    <value>เปิดโฟลเดอร์นี้เป็นรีโพสิทอรี หรือขึ้นไปหนึ่งระดับ</value>
+  </data>
+  <data name="RepositoryBrowserFolderPathName" xml:space="preserve">
+    <value>พาธโฟลเดอร์</value>
+  </data>
+  <data name="RepositoryBrowserFoldersName" xml:space="preserve">
+    <value>โฟลเดอร์</value>
+  </data>
+  <data name="RepositoryBrowserGoToParentFolderName" xml:space="preserve">
+    <value>ไปยังโฟลเดอร์ระดับบน</value>
+  </data>
+  <data name="RepositoryBrowserNoFoldersHereHeading" xml:space="preserve">
+    <value>ไม่มีโฟลเดอร์ที่นี่</value>
+  </data>
+  <data name="RepositoryBrowserParentFolderTooltip" xml:space="preserve">
+    <value>โฟลเดอร์ระดับบน</value>
+  </data>
+  <data name="RepositoryBrowserReadingFolderHeading" xml:space="preserve">
+    <value>กำลังอ่านโฟลเดอร์…</value>
+  </data>
+  <data name="RepositoryBrowserRepositoryChip" xml:space="preserve">
+    <value>รีโพสิทอรี</value>
+  </data>
+  <data name="RepositoryCount" xml:space="preserve">
+    <value>{count, plural, =0 {ไม่มีรีโพสิทอรี} other {# รีโพสิทอรี}}</value>
+  </data>
+  <data name="RepositoryCreationCanceledDetail" xml:space="preserve">
+    <value>ยกเลิกการสร้างรีโพสิทอรีแล้ว ตรวจสอบปลายทางก่อนลองอีกครั้ง</value>
+  </data>
+  <data name="RepositoryFilesTitle" xml:space="preserve">
+    <value>ไฟล์รีโพสิทอรี</value>
+  </data>
+  <data name="RepositoryPickerOpenGitRepositoryTitle" xml:space="preserve">
+    <value>เปิดรีโพสิทอรี Git</value>
+  </data>
+  <data name="RepositoryStatusAccessibleName" xml:space="preserve">
+    <value>สถานะรีโพสิทอรี: {status}</value>
+  </data>
+  <data name="RepositoryStatusConflicts" xml:space="preserve">
+    <value>ข้อขัดแย้งที่ยังไม่ถูกแก้ไข</value>
+  </data>
+  <data name="RepositoryStatusNone" xml:space="preserve">
+    <value>ไม่ได้เปิดรีโพสิทอรี</value>
+  </data>
+  <data name="RepositoryStatusOpening" xml:space="preserve">
+    <value>กำลังเปิดรีโพสิทอรี</value>
+  </data>
+  <data name="RepositoryStatusReady" xml:space="preserve">
+    <value>รีโพสิทอรีพร้อมใช้งาน</value>
+  </data>
+  <data name="RepositoryStatusRunning" xml:space="preserve">
+    <value>กำลังทำงาน Git</value>
+  </data>
+  <data name="RepositoryStatusUnavailable" xml:space="preserve">
+    <value>รีโพสิทอรีไม่พร้อมใช้งาน</value>
+  </data>
+  <data name="RepositoryTerminalTitle" xml:space="preserve">
+    <value>เทอร์มินัลรีโพสิทอรี</value>
+  </data>
+  <data name="RepositoryUrlField" xml:space="preserve">
+    <value>URL ของรีโพสิทอรี</value>
+  </data>
+  <data name="ResetNotice" xml:space="preserve">
+    <value>{mode, select, Soft {การรีเซ็ตแบบ Soft จะย้าย {branch} ส่วนการรีเซ็ตแบบ Hard จะละทิ้งการแก้ไขไฟล์ที่ติดตามอยู่ด้วย ประวัติที่เผยแพร่แล้วอาจต้องใช้การพุชแบบ force-with-lease} Mixed {การรีเซ็ตแบบ Mixed จะย้าย {branch} ส่วนการรีเซ็ตแบบ Hard จะละทิ้งการแก้ไขไฟล์ที่ติดตามอยู่ด้วย ประวัติที่เผยแพร่แล้วอาจต้องใช้การพุชแบบ force-with-lease} other {การรีเซ็ตแบบ Hard จะย้าย {branch} และละทิ้งการแก้ไขไฟล์ที่ติดตามอยู่ด้วย ประวัติที่เผยแพร่แล้วอาจต้องใช้การพุชแบบ force-with-lease}}</value>
+  </data>
+  <data name="RestoreFileAction" xml:space="preserve">
+    <value>กู้คืนไฟล์</value>
+  </data>
+  <data name="RestoreFileFormDetail" xml:space="preserve">
+    <value>การดำเนินการนี้จะแทนที่ไฟล์ใน working tree ด้วยเวอร์ชันที่บันทึกไว้ โดยไม่เปลี่ยนแปลง index</value>
+  </data>
+  <data name="RestoreFileFormTitle" xml:space="preserve">
+    <value>กู้คืนไฟล์จากรีวิชัน</value>
+  </data>
+  <data name="RevisionCount" xml:space="preserve">
+    <value>{count, plural, =0 {ไม่มีรีวิชัน} other {# รีวิชัน}}</value>
+  </data>
+  <data name="RevisionField" xml:space="preserve">
+    <value>รีวิชัน</value>
+  </data>
+  <data name="RevisionRangeField" xml:space="preserve">
+    <value>ช่วงรีวิชัน</value>
+  </data>
+  <data name="RevisionsMoreAvailable" xml:space="preserve">
+    <value>{revisions} · มีเพิ่มเติม</value>
+  </data>
+  <data name="SavePatchFailed" xml:space="preserve">
+    <value>บันทึกแพตช์ไม่ได้</value>
+  </data>
+  <data name="SavePatchPickerTitle" xml:space="preserve">
+    <value>บันทึกแพตช์</value>
+  </data>
+  <data name="SaveRevisionFailed" xml:space="preserve">
+    <value>บันทึกรีวิชันไม่ได้</value>
+  </data>
+  <data name="SaveRevisionPickerTitle" xml:space="preserve">
+    <value>บันทึกรีวิชัน</value>
+  </data>
+  <data name="SaveStashAction" xml:space="preserve">
+    <value>บันทึกสแตช</value>
+  </data>
+  <data name="SaveStashDetail" xml:space="preserve">
+    <value>{count, plural, =0 {สแตชการเปลี่ยนแปลงทั้งหมดในพื้นที่ทำงาน} other {สแตช # ไฟล์ที่เลือก}}</value>
+  </data>
+  <data name="SaveStashTitle" xml:space="preserve">
+    <value>บันทึกสแตช</value>
+  </data>
+  <data name="SettingsBackgroundFetchDescription" xml:space="preserve">
+    <value>เฟตช์จากทุกรีโมตทุกๆ 5 นาทีขณะที่เปิดรีโพสิทอรีอยู่</value>
+  </data>
+  <data name="SettingsCharactersLabel" xml:space="preserve">
+    <value>ตัวอักษร</value>
+  </data>
+  <data name="SettingsChooseSpellingDictionaryFileName" xml:space="preserve">
+    <value>เลือกไฟล์พจนานุกรมตรวจการสะกด</value>
+  </data>
+  <data name="SettingsCommitMessagesHeading" xml:space="preserve">
+    <value>ข้อความคอมมิต</value>
+  </data>
+  <data name="SettingsDeleteCommandTooltip" xml:space="preserve">
+    <value>ลบคำสั่ง</value>
+  </data>
+  <data name="SettingsDeleteSelectedCommandName" xml:space="preserve">
+    <value>ลบคำสั่งที่เลือก</value>
+  </data>
+  <data name="SettingsDiffsDescription" xml:space="preserve">
+    <value>วิธีที่แผง Git แสดงการเปลี่ยนแปลง เมนูมุมมองของแต่ละแผงจะอัปเดตการตั้งค่าเดียวกันนี้</value>
+  </data>
+  <data name="SettingsDiffsHeading" xml:space="preserve">
+    <value>Diff</value>
+  </data>
+  <data name="SettingsFetchInTheBackgroundLabel" xml:space="preserve">
+    <value>เฟตช์ในเบื้องหลัง</value>
+  </data>
+  <data name="SettingsFetchInTheBackgroundName" xml:space="preserve">
+    <value>เฟตช์ในเบื้องหลัง</value>
+  </data>
+  <data name="SettingsGitCommandDescription" xml:space="preserve">
+    <value>ตัวเลือกที่นี่จะมีผลกับทุกแผง Git ข้อมูลประจำตัวและการเซ็นชื่อของรีโพสิทอรีจะตั้งค่าในแผงของรีโพสิทอรีนั้นที่ เครื่องมือ ▸ รีโพสิทอรี</value>
+  </data>
+  <data name="SettingsGitCommandHeading" xml:space="preserve">
+    <value>คำสั่ง Git</value>
+  </data>
+  <data name="SettingsGitExecutableDescription" xml:space="preserve">
+    <value>โปรแกรมที่แต่ละแผง Git ใช้รันบนการเชื่อมต่อของแผงนั้นเอง เช่น ชื่อคำสั่งอย่าง git หรือพาธแบบเต็ม</value>
+  </data>
+  <data name="SettingsGitExecutableLabel" xml:space="preserve">
+    <value>ไฟล์ปฏิบัติการ Git</value>
+  </data>
+  <data name="SettingsGitExecutableName" xml:space="preserve">
+    <value>ไฟล์ปฏิบัติการ Git</value>
+  </data>
+  <data name="SettingsHighlightChangedWordsInDiffsName" xml:space="preserve">
+    <value>ไฮไลต์คำที่เปลี่ยนแปลงใน diff</value>
+  </data>
+  <data name="SettingsHighlightChangedWordsLabel" xml:space="preserve">
+    <value>ไฮไลต์คำที่เปลี่ยนแปลง</value>
+  </data>
+  <data name="SettingsIgnoreWhitespaceChangesInDiffsName" xml:space="preserve">
+    <value>ละเว้นการเปลี่ยนแปลงช่องว่างใน diff</value>
+  </data>
+  <data name="SettingsIgnoreWhitespaceChangesLabel" xml:space="preserve">
+    <value>ละเว้นการเปลี่ยนแปลงช่องว่าง</value>
+  </data>
+  <data name="SettingsNoSavedCommandsLabel" xml:space="preserve">
+    <value>ไม่มีคำสั่งที่บันทึกไว้</value>
+  </data>
+  <data name="SettingsPageDescription" xml:space="preserve">
+    <value>ตัวเลือกที่มีผลกับทุกแผง Git ข้อมูลประจำตัวและการเซ็นชื่อของรีโพสิทอรีจะตั้งค่าในแผงของรีโพสิทอรีนั้นที่ เครื่องมือ ▸ รีโพสิทอรี</value>
+  </data>
+  <data name="SettingsSavedCommandsDescription" xml:space="preserve">
+    <value>คำสั่งที่บันทึกจาก รันคำสั่งกำหนดเอง… ในแผง Git ทุกแผง Git จะมีคำสั่งเหล่านี้ให้เลือกใช้</value>
+  </data>
+  <data name="SettingsSavedCommandsHeading" xml:space="preserve">
+    <value>คำสั่งที่บันทึกไว้</value>
+  </data>
+  <data name="SettingsSavedCommandsName" xml:space="preserve">
+    <value>คำสั่งที่บันทึกไว้</value>
+  </data>
+  <data name="SettingsShowDiffsSideBySideName" xml:space="preserve">
+    <value>แสดง diff แบบเคียงข้างกัน</value>
+  </data>
+  <data name="SettingsShowSideBySideLabel" xml:space="preserve">
+    <value>แสดงแบบเคียงข้างกัน</value>
+  </data>
+  <data name="SettingsShowWhitespaceCharactersInDiffsName" xml:space="preserve">
+    <value>แสดงอักขระช่องว่างใน diff</value>
+  </data>
+  <data name="SettingsShowWhitespaceCharactersLabel" xml:space="preserve">
+    <value>แสดงอักขระช่องว่าง</value>
+  </data>
+  <data name="SettingsSpellingDictionaryDescription" xml:space="preserve">
+    <value>ไฟล์ข้อความ UTF-8 บนคอมพิวเตอร์เครื่องนี้ที่มีหนึ่งคำต่อบรรทัด การตรวจการสะกดจะค้นหาคำในข้อความคอมมิตจากไฟล์นี้</value>
+  </data>
+  <data name="SettingsSpellingDictionaryFileName" xml:space="preserve">
+    <value>ไฟล์พจนานุกรมตรวจการสะกด</value>
+  </data>
+  <data name="SettingsSpellingDictionaryLabel" xml:space="preserve">
+    <value>พจนานุกรมตรวจการสะกด</value>
+  </data>
+  <data name="SettingsSubjectLengthGuideDescription" xml:space="preserve">
+    <value>ตัวเลขที่แสดงขณะคุณพิมพ์หัวข้อ ใช้เป็นแนวทางเท่านั้นและจะไม่บล็อกการคอมมิต</value>
+  </data>
+  <data name="SettingsSubjectLengthGuideInCharactersName" xml:space="preserve">
+    <value>แนวทางความยาวหัวข้อเป็นจำนวนตัวอักษร</value>
+  </data>
+  <data name="SettingsSubjectLengthGuideLabel" xml:space="preserve">
+    <value>แนวทางความยาวหัวข้อ</value>
+  </data>
+  <data name="SettingsWrapLongLinesInDiffsName" xml:space="preserve">
+    <value>ตัดบรรทัดยาวใน diff</value>
+  </data>
+  <data name="SettingsWrapLongLinesLabel" xml:space="preserve">
+    <value>ตัดบรรทัดยาว</value>
+  </data>
+  <data name="SignCommitsOption" xml:space="preserve">
+    <value>เซ็นชื่อคอมมิต</value>
+  </data>
+  <data name="SignatureUnavailable" xml:space="preserve">
+    <value>ไม่สามารถตรวจสอบลายเซ็นได้</value>
+  </data>
+  <data name="SigningKeyField" xml:space="preserve">
+    <value>ลายนิ้วมือหรือตัวระบุคีย์สำหรับเซ็นชื่อ</value>
+  </data>
+  <data name="SigningKeyManualChoice" xml:space="preserve">
+    <value>ป้อนคีย์ด้านล่าง</value>
+  </data>
+  <data name="SigningKeysField" xml:space="preserve">
+    <value>คีย์สำหรับลงนามที่ใช้ได้</value>
+  </data>
+  <data name="SourceRevisionField" xml:space="preserve">
+    <value>รีวิชันต้นทาง</value>
+  </data>
+  <data name="SpecialistLoadingCanceled" xml:space="preserve">
+    <value>ยกเลิกการโหลดแล้ว</value>
+  </data>
+  <data name="SpecialistRepositoryChanged" xml:space="preserve">
+    <value>รีโพสิทอรีมีการเปลี่ยนแปลงขณะกำลังโหลด โปรดรีเฟรชมุมมองนี้</value>
+  </data>
+  <data name="SpecialistRepositoryClosed" xml:space="preserve">
+    <value>รีโพสิทอรีไม่ได้เปิดอยู่อีกต่อไป</value>
+  </data>
+  <data name="SpellingAllFound" xml:space="preserve">
+    <value>พบทุกคำในพจนานุกรมนี้</value>
+  </data>
+  <data name="SpellingDictionaryMissing" xml:space="preserve">
+    <value>ไม่พบไฟล์ที่เส้นทางนี้ เลือกไฟล์ข้อความ UTF-8 ที่มีหนึ่งคำต่อบรรทัด</value>
+  </data>
+  <data name="SpellingDictionaryPickerTitle" xml:space="preserve">
+    <value>เลือกพจนานุกรมตรวจตัวสะกด</value>
+  </data>
+  <data name="SpellingDictionaryTooLarge" xml:space="preserve">
+    <value>เลือกพจนานุกรมตรวจตัวสะกดที่มีขนาดเล็กกว่า 8 MiB</value>
+  </data>
+  <data name="SpellingNoDictionary" xml:space="preserve">
+    <value>เลือกพจนานุกรมตรวจตัวสะกดใน การตั้งค่า ▸ Git ใช้ไฟล์ UTF-8 ที่มีหนึ่งคำต่อบรรทัด</value>
+  </data>
+  <data name="SpellingReadFailed" xml:space="preserve">
+    <value>Asura ไม่สามารถอ่านพจนานุกรมตรวจตัวสะกดได้ ตรวจสอบว่าไฟล์พจนานุกรมยังคงอยู่ แล้วลองอีกครั้ง</value>
+  </data>
+  <data name="SpellingWordsToReview" xml:space="preserve">
+    <value>คำที่ควรตรวจสอบ (ชื่อเฉพาะและตัวระบุในโค้ดอาจตั้งใจใช้):
+
+{words}</value>
+  </data>
+  <data name="StagedDiffTooLargeDetail" xml:space="preserve">
+    <value>การเปลี่ยนแปลงที่ stage ไว้เกินขีดจำกัดความช่วยเหลือ เลือกคอมมิตที่มีขนาดเล็กกว่า</value>
+  </data>
+  <data name="StagedShowListTooltip" xml:space="preserve">
+    <value>ดูที่ stage ไว้แบบรายการ</value>
+  </data>
+  <data name="StagedShowTreeTooltip" xml:space="preserve">
+    <value>ดูที่ stage ไว้แบบต้นไม้</value>
+  </data>
+  <data name="StartingBranchField" xml:space="preserve">
+    <value>แบรนช์หรือรีวิชันเริ่มต้น</value>
+  </data>
+  <data name="StartingRevisionField" xml:space="preserve">
+    <value>รีวิชันเริ่มต้น</value>
+  </data>
+  <data name="StashIncludeNewFilesOption" xml:space="preserve">
+    <value>รวมไฟล์ใหม่ด้วย</value>
+  </data>
+  <data name="StashKeepStagedOption" xml:space="preserve">
+    <value>เก็บการเปลี่ยนแปลงที่ stage ไว้</value>
+  </data>
+  <data name="StashPatchTitle" xml:space="preserve">
+    <value>แพตช์ Stash · {reference}</value>
+  </data>
+  <data name="StashPushMessageOptionalLabel" xml:space="preserve">
+    <value>ข้อความ (ไม่บังคับ)</value>
+  </data>
+  <data name="StashPushStashButton" xml:space="preserve">
+    <value>Stash</value>
+  </data>
+  <data name="StashPushStashChangesTitle" xml:space="preserve">
+    <value>Stash การเปลี่ยนแปลง</value>
+  </data>
+  <data name="StashPushStashMessageName" xml:space="preserve">
+    <value>ข้อความ Stash</value>
+  </data>
+  <data name="StashPushSubtitle" xml:space="preserve">
+    <value>การเปลี่ยนแปลงที่กำลังทำงานจะถูกย้ายไปยังรายการ stash และ working tree จะกลับไปที่ HEAD</value>
+  </data>
+  <data name="StatisticsCommitsLabel" xml:space="preserve">
+    <value>คอมมิต</value>
+  </data>
+  <data name="StatisticsContributorLabel" xml:space="preserve">
+    <value>ผู้ร่วมพัฒนา</value>
+  </data>
+  <data name="StatisticsContributorsByCommitCountName" xml:space="preserve">
+    <value>ผู้ร่วมพัฒนาตามจำนวนคอมมิต</value>
+  </data>
+  <data name="StatisticsNoCommitsYetLabel" xml:space="preserve">
+    <value>ยังไม่มีคอมมิต</value>
+  </data>
+  <data name="StatisticsRepositorySizeTreemapName" xml:space="preserve">
+    <value>แผนผัง treemap แสดงขนาดรีโพสิทอรี</value>
+  </data>
+  <data name="StatisticsRepositoryStatisticsTitle" xml:space="preserve">
+    <value>สถิติรีโพสิทอรี</value>
+  </data>
+  <data name="StatisticsSubtitle" xml:space="preserve">
+    <value>ขนาด blob ที่ติดตามอยู่ที่ HEAD สี่เหลี่ยมแต่ละรูปแทนโฟลเดอร์ระดับบนสุด เนื้อหาของ submodule จะถูกนับในรีโพสิทอรีของตัวเอง</value>
+  </data>
+  <data name="SubjectGuideRange" xml:space="preserve">
+    <value>ป้อนจำนวนเต็มตั้งแต่ {minimum} ถึง {maximum}</value>
+  </data>
+  <data name="SubmoduleAction" xml:space="preserve">
+    <value>{action, select, Add {เพิ่ม} Initialize {เริ่มต้น} Update {อัปเดต} Sync {ซิงค์} other {ลบ}}</value>
+  </data>
+  <data name="SubmoduleActionFailed" xml:space="preserve">
+    <value>ไม่สามารถดำเนินการกับ submodule ให้เสร็จสิ้นได้ โปรดรีเฟรชแล้วลองอีกครั้ง</value>
+  </data>
+  <data name="SubmoduleActionsLabel" xml:space="preserve">
+    <value>การดำเนินการ</value>
+  </data>
+  <data name="SubmoduleActionsName" xml:space="preserve">
+    <value>การดำเนินการ</value>
+  </data>
+  <data name="SubmoduleActionsTooltip" xml:space="preserve">
+    <value>รีเฟรช อัปเดต หรือเปรียบเทียบ submodule นี้</value>
+  </data>
+  <data name="SubmoduleCheckedOutRevisionLabel" xml:space="preserve">
+    <value>รีวิชันที่เช็กเอาต์</value>
+  </data>
+  <data name="SubmoduleCheckoutRevisionName" xml:space="preserve">
+    <value>รีวิชันที่เช็กเอาต์ของ submodule</value>
+  </data>
+  <data name="SubmoduleCompareHint" xml:space="preserve">
+    <value>เลือก เปรียบเทียบรีวิชันที่บันทึกกับเช็กเอาต์ จาก การดำเนินการ เพื่อแสดงรายการไฟล์ที่แตกต่างกัน</value>
+  </data>
+  <data name="SubmoduleCompareRecordedAndCheckoutMenu" xml:space="preserve">
+    <value>เปรียบเทียบรีวิชันที่บันทึกกับเช็กเอาต์</value>
+  </data>
+  <data name="SubmoduleComparisonNote" xml:space="preserve">
+    <value>กำลังแสดงรีวิชันที่เช็กเอาต์เทียบกับรีวิชันที่บันทึกไว้ การแก้ไขในเครื่องที่ยังไม่ได้คอมมิตจะแสดงในแผง submodule ที่เปิดอยู่</value>
+  </data>
+  <data name="SubmoduleConfirmHeading" xml:space="preserve">
+    <value>{action, select, Add {เพิ่ม submodule “{path}” หรือไม่} Initialize {เริ่มต้น submodule “{path}” หรือไม่} Update {อัปเดต submodule “{path}” หรือไม่} Sync {ซิงค์ submodule “{path}” หรือไม่} other {ลบ submodule “{path}” หรือไม่}}</value>
+  </data>
+  <data name="SubmoduleDialogTitle" xml:space="preserve">
+    <value>Submodule {path}</value>
+  </data>
+  <data name="SubmoduleDirtyNotice" xml:space="preserve">
+    <value>submodule นี้มีการแก้ไขในเครื่อง Git อาจปฏิเสธการย้ายเช็กเอาต์จนกว่าจะบันทึกการแก้ไขเหล่านั้น</value>
+  </data>
+  <data name="SubmoduleField" xml:space="preserve">
+    <value>Submodule</value>
+  </data>
+  <data name="SubmoduleFormDetail" xml:space="preserve">
+    <value>การอัปเดตและการเริ่มต้นจะทำงานแบบวนซ้ำ (recursive) การลบ submodule จะ stage การลบนั้นไว้ในรีโพสิทอรีหลัก</value>
+  </data>
+  <data name="SubmoduleFormTitle" xml:space="preserve">
+    <value>{action, select, Add {เพิ่ม Submodule} Initialize {เริ่มต้น Submodule} Update {อัปเดต Submodule} Sync {ซิงค์ Submodule} other {ลบ Submodule}}</value>
+  </data>
+  <data name="SubmoduleInitializeMenu" xml:space="preserve">
+    <value>เริ่มต้น…</value>
+  </data>
+  <data name="SubmoduleNoLongerRecorded" xml:space="preserve">
+    <value>submodule นี้ไม่ได้ถูกบันทึกไว้ในรีโพสิทอรีอีกต่อไป</value>
+  </data>
+  <data name="SubmoduleNotCheckedOut" xml:space="preserve">
+    <value>ยังไม่ได้เช็กเอาต์</value>
+  </data>
+  <data name="SubmoduleOpenFailed" xml:space="preserve">
+    <value>ไม่สามารถเปิด Submodule ได้</value>
+  </data>
+  <data name="SubmoduleOpenSubmoduleButton" xml:space="preserve">
+    <value>เปิด Submodule</value>
+  </data>
+  <data name="SubmodulePathField" xml:space="preserve">
+    <value>เส้นทาง Submodule</value>
+  </data>
+  <data name="SubmoduleRecordedRevisionDetail" xml:space="preserve">
+    <value>รีวิชันที่บันทึกไว้: {revision}</value>
+  </data>
+  <data name="SubmoduleRecordedRevisionLabel" xml:space="preserve">
+    <value>รีวิชันที่บันทึกไว้</value>
+  </data>
+  <data name="SubmoduleRecordedRevisionName" xml:space="preserve">
+    <value>รีวิชันของ submodule ที่บันทึกไว้ใน index หลัก</value>
+  </data>
+  <data name="SubmoduleRecursiveNotice" xml:space="preserve">
+    <value>การดำเนินการนี้จะมีผลแบบวนซ้ำกับ submodule นี้</value>
+  </data>
+  <data name="SubmoduleSameFiles" xml:space="preserve">
+    <value>รีวิชันที่บันทึกไว้และรีวิชันที่เช็กเอาต์มีไฟล์เหมือนกัน</value>
+  </data>
+  <data name="SubmoduleSelectFileHint" xml:space="preserve">
+    <value>เลือกไฟล์เพื่อดูการเปลี่ยนแปลง</value>
+  </data>
+  <data name="SubmoduleSelectedSubmoduleFilePatchName" xml:space="preserve">
+    <value>แพตช์ไฟล์ submodule ที่เลือก</value>
+  </data>
+  <data name="SubmoduleStateClean" xml:space="preserve">
+    <value>เริ่มต้นแล้ว · ไม่มีการเปลี่ยนแปลง</value>
+  </data>
+  <data name="SubmoduleStateCleanMoved" xml:space="preserve">
+    <value>เริ่มต้นแล้ว · ไม่มีการเปลี่ยนแปลง · เช็กเอาต์ต่างจากรีวิชันที่บันทึกไว้</value>
+  </data>
+  <data name="SubmoduleStateDirty" xml:space="preserve">
+    <value>เริ่มต้นแล้ว · มีการเปลี่ยนแปลงในเครื่อง</value>
+  </data>
+  <data name="SubmoduleStateDirtyMoved" xml:space="preserve">
+    <value>เริ่มต้นแล้ว · มีการเปลี่ยนแปลงในเครื่อง · เช็กเอาต์ต่างจากรีวิชันที่บันทึกไว้</value>
+  </data>
+  <data name="SubmoduleStateNotInitialized" xml:space="preserve">
+    <value>ยังไม่ได้เริ่มต้น</value>
+  </data>
+  <data name="SubmoduleSubmoduleRevisionChangesName" xml:space="preserve">
+    <value>การเปลี่ยนแปลงรีวิชันของ submodule</value>
+  </data>
+  <data name="SubmoduleSubmoduleTitle" xml:space="preserve">
+    <value>Submodule</value>
+  </data>
+  <data name="SubmoduleSyncConfiguredURLMenu" xml:space="preserve">
+    <value>ซิงค์ URL ที่กำหนดค่าไว้…</value>
+  </data>
+  <data name="SubmoduleUpdateCheckoutMenu" xml:space="preserve">
+    <value>อัปเดตเช็กเอาต์…</value>
+  </data>
+  <data name="SwitchToNewBranchOption" xml:space="preserve">
+    <value>สลับไปยังแบรนช์ใหม่</value>
+  </data>
+  <data name="TagCreateCreateTagButton" xml:space="preserve">
+    <value>สร้างแท็ก</value>
+  </data>
+  <data name="TagCreateCreateTagTitle" xml:space="preserve">
+    <value>สร้างแท็ก</value>
+  </data>
+  <data name="TagCreateMessageOptionalLabel" xml:space="preserve">
+    <value>ข้อความ (ไม่บังคับ)</value>
+  </data>
+  <data name="TagCreateNameEmpty" xml:space="preserve">
+    <value>ป้อนชื่อสำหรับแท็ก</value>
+  </data>
+  <data name="TagCreateSubtitle" xml:space="preserve">
+    <value>แท็กจะทำเครื่องหมายที่คอมมิต HEAD ปัจจุบัน การใส่ข้อความจะทำให้เป็น annotated tag</value>
+  </data>
+  <data name="TagCreateTagMessageName" xml:space="preserve">
+    <value>ข้อความแท็ก</value>
+  </data>
+  <data name="TagCreateTagNameName" xml:space="preserve">
+    <value>ชื่อแท็ก</value>
+  </data>
+  <data name="TagDeleteAlsoDeleteTheTagOnRemotesName" xml:space="preserve">
+    <value>ลบแท็กบนรีโมตด้วย</value>
+  </data>
+  <data name="TagDeleteConfirmDeleteTagName" xml:space="preserve">
+    <value>ยืนยันการลบแท็ก</value>
+  </data>
+  <data name="TagDeleteDeleteTagButton" xml:space="preserve">
+    <value>ลบแท็ก</value>
+  </data>
+  <data name="TagDeleteDetail" xml:space="preserve">
+    <value>ลบแท็กออกจากรีโพสิทอรีนี้โดยไม่ส่งผลกระทบต่อคอมมิตที่แท็กชี้ไป</value>
+  </data>
+  <data name="TagDeleteRemotesOption" xml:space="preserve">
+    <value>ลบบนรีโมตด้วย ({remotes})</value>
+  </data>
+  <data name="TagDeleteTitle" xml:space="preserve">
+    <value>ลบแท็ก “{name}” หรือไม่</value>
+  </data>
+  <data name="TargetRevisionField" xml:space="preserve">
+    <value>รีวิชันปลายทาง</value>
+  </data>
+  <data name="TaskAddPatternAction" xml:space="preserve">
+    <value>เพิ่มรูปแบบ</value>
+  </data>
+  <data name="TaskApplyPatchAction" xml:space="preserve">
+    <value>ใช้แพตช์</value>
+  </data>
+  <data name="TaskApplyPatchDetail" xml:space="preserve">
+    <value>ใช้ unified patch กับ working tree โดย Git จะตรวจสอบบริบทก่อนเขียนไฟล์</value>
+  </data>
+  <data name="TaskApplyPatchTitle" xml:space="preserve">
+    <value>ใช้แพตช์</value>
+  </data>
+  <data name="TaskBenchmarkTitle" xml:space="preserve">
+    <value>เวลาในการอ่านสถานะ</value>
+  </data>
+  <data name="TaskBisectStartAction" xml:space="preserve">
+    <value>เริ่ม Bisect</value>
+  </data>
+  <data name="TaskBisectStartDetail" xml:space="preserve">
+    <value>Git จะเช็กเอาต์ตัวเลือกที่อยู่ระหว่างรีวิชันเหล่านี้ ให้ทำเครื่องหมายแต่ละรายการว่าดี ไม่ดี หรือข้ามในการควบคุมการทำงาน</value>
+  </data>
+  <data name="TaskBisectStartTitle" xml:space="preserve">
+    <value>เริ่ม Bisect</value>
+  </data>
+  <data name="TaskBlameAction" xml:space="preserve">
+    <value>แสดง Blame</value>
+  </data>
+  <data name="TaskBlameTitle" xml:space="preserve">
+    <value>Blame ของไฟล์</value>
+  </data>
+  <data name="TaskConflictForecastDetail" xml:space="preserve">
+    <value>ทดลอง merge โดยไม่ย้ายแบรนช์หรือเปลี่ยนแปลง index หรือ working tree</value>
+  </data>
+  <data name="TaskConflictForecastTitle" xml:space="preserve">
+    <value>ดูตัวอย่างความขัดแย้งของการ Merge</value>
+  </data>
+  <data name="TaskDefaultDetail" xml:space="preserve">
+    <value>ตรวจสอบขอบเขตของการดำเนินการนี้ก่อนเรียกใช้</value>
+  </data>
+  <data name="TaskExportPatchAction" xml:space="preserve">
+    <value>ส่งออกแพตช์</value>
+  </data>
+  <data name="TaskExportPatchTitle" xml:space="preserve">
+    <value>ส่งออกแพตช์</value>
+  </data>
+  <data name="TaskExternalDiffAction" xml:space="preserve">
+    <value>เปิดเครื่องมือ Diff</value>
+  </data>
+  <data name="TaskExternalDiffTitle" xml:space="preserve">
+    <value>เครื่องมือ Diff ภายนอก</value>
+  </data>
+  <data name="TaskExternalMergeAction" xml:space="preserve">
+    <value>เปิดเครื่องมือ Merge</value>
+  </data>
+  <data name="TaskExternalMergeTitle" xml:space="preserve">
+    <value>เครื่องมือ Merge ภายนอก</value>
+  </data>
+  <data name="TaskIgnorePatternDetail" xml:space="preserve">
+    <value>ต่อท้ายรูปแบบหนึ่งรายการลงใน .gitignore ไฟล์ที่ติดตามอยู่จะยังคงถูกติดตามต่อไป</value>
+  </data>
+  <data name="TaskIgnorePatternTitle" xml:space="preserve">
+    <value>เพิ่มรูปแบบละเว้น</value>
+  </data>
+  <data name="TaskLfsLockAction" xml:space="preserve">
+    <value>ล็อก</value>
+  </data>
+  <data name="TaskLfsTitle" xml:space="preserve">
+    <value>{task, select, LfsInstall {Git LFS · ติดตั้ง} LfsFetch {Git LFS · Fetch} LfsPull {Git LFS · Pull} LfsTrack {Git LFS · ติดตาม} LfsUntrack {Git LFS · เลิกติดตาม} LfsLock {Git LFS · ล็อก} LfsUnlock {Git LFS · ปลดล็อก} other {Git LFS · สถานะ}}</value>
+  </data>
+  <data name="TaskLfsTrackAction" xml:space="preserve">
+    <value>ติดตาม</value>
+  </data>
+  <data name="TaskLfsUnlockAction" xml:space="preserve">
+    <value>ปลดล็อก</value>
+  </data>
+  <data name="TaskLfsUntrackAction" xml:space="preserve">
+    <value>เลิกติดตาม</value>
+  </data>
+  <data name="TaskPreviewAction" xml:space="preserve">
+    <value>ดูตัวอย่าง</value>
+  </data>
+  <data name="TaskPruneAction" xml:space="preserve">
+    <value>Prune</value>
+  </data>
+  <data name="TaskPruneRemoteTitle" xml:space="preserve">
+    <value>ล้างแบรนช์รีโมตที่ล้าสมัย</value>
+  </data>
+  <data name="TaskRangeHistoryAction" xml:space="preserve">
+    <value>แสดงประวัติ</value>
+  </data>
+  <data name="TaskRangeHistoryTitle" xml:space="preserve">
+    <value>ประวัติของบรรทัด</value>
+  </data>
+  <data name="TaskRunAction" xml:space="preserve">
+    <value>เรียกใช้</value>
+  </data>
+  <data name="TaskSetUpstreamAction" xml:space="preserve">
+    <value>ตั้งค่าแบรนช์ที่ติดตาม</value>
+  </data>
+  <data name="TaskSetUpstreamTitle" xml:space="preserve">
+    <value>ตั้งค่าแบรนช์ที่ติดตาม</value>
+  </data>
+  <data name="TaskSignatureAction" xml:space="preserve">
+    <value>ยืนยันลายเซ็น</value>
+  </data>
+  <data name="TaskSignatureTitle" xml:space="preserve">
+    <value>ลายเซ็นคอมมิต</value>
+  </data>
+  <data name="TaskStatisticsTitle" xml:space="preserve">
+    <value>สถิติรีโพสิทอรี</value>
+  </data>
+  <data name="TaskUnsetUpstreamAction" xml:space="preserve">
+    <value>ลบแบรนช์ที่ติดตาม</value>
+  </data>
+  <data name="TaskUnsetUpstreamTitle" xml:space="preserve">
+    <value>ลบแบรนช์ที่ติดตาม</value>
+  </data>
+  <data name="TrackingBranchField" xml:space="preserve">
+    <value>แบรนช์ที่ติดตาม</value>
+  </data>
+  <data name="UnbornBranchStatus" xml:space="preserve">
+    <value>{branch} (ยังไม่มีคอมมิต)</value>
+  </data>
+  <data name="UnresolvedFileCount" xml:space="preserve">
+    <value>{count, plural, =0 {ไม่มีไฟล์ที่ยังไม่ได้แก้ไขความขัดแย้ง} other {ไฟล์ที่ยังไม่ได้แก้ไขความขัดแย้ง # ไฟล์}}</value>
+  </data>
+  <data name="UnstagedShowListTooltip" xml:space="preserve">
+    <value>ดูการเปลี่ยนแปลงที่ยังไม่ได้ stage แบบรายการ</value>
+  </data>
+  <data name="UnstagedShowTreeTooltip" xml:space="preserve">
+    <value>ดูการเปลี่ยนแปลงที่ยังไม่ได้ stage แบบต้นไม้</value>
+  </data>
+  <data name="WorkflowChooseFieldName" xml:space="preserve">
+    <value>เลือก {field}</value>
+  </data>
+  <data name="WorkflowValueRequired" xml:space="preserve">
+    <value>ป้อนค่าเพื่อดำเนินการต่อ</value>
+  </data>
+  <data name="WorktreeChooseFolderForBranchTitle" xml:space="preserve">
+    <value>เลือกโฟลเดอร์สำหรับ “{branch}”</value>
+  </data>
+  <data name="WorktreeChooseFolderTitle" xml:space="preserve">
+    <value>เลือกโฟลเดอร์สำหรับ Worktree</value>
+  </data>
+  <data name="WorktreeField" xml:space="preserve">
+    <value>Worktree</value>
+  </data>
+  <data name="WorktreeFormTitle" xml:space="preserve">
+    <value>{action, select, Lock {ล็อก Worktree} Unlock {ปลดล็อก Worktree} other {ลบ Worktree}}</value>
+  </data>
+  <data name="WorktreeLockAction" xml:space="preserve">
+    <value>ล็อก</value>
+  </data>
+  <data name="WorktreeLockDetail" xml:space="preserve">
+    <value>worktree ที่ถูกล็อกจะยังคงลงทะเบียนอยู่ แม้ว่าโฟลเดอร์จะอยู่ในไดรฟ์ที่ไม่ได้เชื่อมต่อก็ตาม</value>
+  </data>
+  <data name="WorktreePathField" xml:space="preserve">
+    <value>เส้นทาง Worktree</value>
+  </data>
+  <data name="WorktreeRemoveAction" xml:space="preserve">
+    <value>ลบ Worktree</value>
+  </data>
+  <data name="WorktreeRemoveDetail" xml:space="preserve">
+    <value>Git จะลบเฉพาะ worktree ที่ไม่มีการเปลี่ยนแปลงเท่านั้น worktree ที่มีการแก้ไขในเครื่องหรือถูกล็อกจะไม่ถูกลบ</value>
+  </data>
+  <data name="WorktreeRemoveVerb" xml:space="preserve">
+    <value>ลบ</value>
+  </data>
+  <data name="WorktreeUnlockAction" xml:space="preserve">
+    <value>ปลดล็อก</value>
+  </data>
+</root>

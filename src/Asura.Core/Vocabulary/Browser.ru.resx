@@ -1,0 +1,651 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="ActionCanceled" xml:space="preserve">
+    <value>Действие браузера отменено.</value>
+  </data>
+  <data name="ActionFailed" xml:space="preserve">
+    <value>Браузеру не удалось завершить это действие.</value>
+  </data>
+  <data name="ActionFailedTryAgain" xml:space="preserve">
+    <value>Браузеру не удалось завершить это действие. Повторите попытку.</value>
+  </data>
+  <data name="ActionTimedOut" xml:space="preserve">
+    <value>Браузер не успел завершить это действие вовремя. Повторите попытку.</value>
+  </data>
+  <data name="ActionsMenu" xml:space="preserve">
+    <value>Действия браузера</value>
+  </data>
+  <data name="AddressName" xml:space="preserve">
+    <value>Адрес браузера</value>
+  </data>
+  <data name="AddressSuggestionsName" xml:space="preserve">
+    <value>Подсказки адреса браузера</value>
+  </data>
+  <data name="AuthenticationAdded" xml:space="preserve">
+    <value>HTTP-аутентификация добавлена. Пароль хранится только в {store}.</value>
+  </data>
+  <data name="AuthenticationDetached" xml:space="preserve">
+    <value>HTTP-аутентификация откреплена от этого профиля.</value>
+  </data>
+  <data name="AuthenticationPasswordRequired" xml:space="preserve">
+    <value>Введите пароль перед прикреплением HTTP-аутентификации.</value>
+  </data>
+  <data name="AuthenticationPasswordTooLong" xml:space="preserve">
+    <value>{max, plural, one {Пароли HTTP-аутентификации не могут превышать # байт UTF-8.} few {Пароли HTTP-аутентификации не могут превышать # байта UTF-8.} many {Пароли HTTP-аутентификации не могут превышать # байтов UTF-8.} other {Пароли HTTP-аутентификации не могут превышать # байтов UTF-8.}}</value>
+  </data>
+  <data name="AuthenticationPortInvalid" xml:space="preserve">
+    <value>Порт HTTP-аутентификации должен быть пустым или представлять собой число от 1 до 65535.</value>
+  </data>
+  <data name="AuthenticationRefused" xml:space="preserve">
+    <value>Asura не может сохранить данные для входа с этими значениями. Проверьте хост, порт, область (realm) и имя пользователя, затем повторите сохранение.</value>
+  </data>
+  <data name="AuthenticationRemovedSecretKept" xml:space="preserve">
+    <value>HTTP-аутентификация удалена, но её пароль не удалось удалить из {store}. Удалите его в разделе «Настройки › Безопасность и секреты».</value>
+  </data>
+  <data name="AuthenticationRouteRequired" xml:space="preserve">
+    <value>Выберите сетевой маршрут, которому разрешено использовать этот пароль.</value>
+  </data>
+  <data name="AuthenticationUpdated" xml:space="preserve">
+    <value>HTTP-аутентификация обновлена. Открытые панели браузера сохраняют свою закреплённую ревизию профиля.</value>
+  </data>
+  <data name="AuthenticationUpdatedSecretKept" xml:space="preserve">
+    <value>HTTP-аутентификация обновлена, но предыдущий пароль не удалось удалить из {store}. Удалите его в разделе «Настройки › Безопасность и секреты».</value>
+  </data>
+  <data name="AutomationPausedNewTab" xml:space="preserve">
+    <value>Автоматизация браузера приостановлена после неоднозначного или запрещённого действия. Страница сохранена; откройте новую вкладку, чтобы продолжить автоматизацию.</value>
+  </data>
+  <data name="BrowserAuthenticationSchemeBasic" xml:space="preserve">
+    <value>Basic</value>
+  </data>
+  <data name="BrowserAuthenticationSchemeDigest" xml:space="preserve">
+    <value>Digest</value>
+  </data>
+  <data name="BrowserCouldNotStart" xml:space="preserve">
+    <value>Не удалось запустить браузер.</value>
+  </data>
+  <data name="BrowserStateUnavailable" xml:space="preserve">
+    <value>Состояние браузера недоступно.</value>
+  </data>
+  <data name="BrowserStopped" xml:space="preserve">
+    <value>Браузер остановлен.</value>
+  </data>
+  <data name="BuiltInProfilePerWorkspace" xml:space="preserve">
+    <value>Встроенный профиль использует по одному зашифрованному сеансу браузера на каждую рабочую область. Очистка в настройках не затрагивает данные в других рабочих областях.</value>
+  </data>
+  <data name="CatalogDefaultProfileRules" xml:space="preserve">
+    <value>Профиль браузера по умолчанию должен оставаться включённым и не может использовать сохранённые учётные данные.</value>
+  </data>
+  <data name="CatalogDefaultProfileUndeletable" xml:space="preserve">
+    <value>Профиль браузера по умолчанию нельзя удалить.</value>
+  </data>
+  <data name="CertificateRejectedBody" xml:space="preserve">
+    <value>Asura не доверяет сертификату для {address}.</value>
+  </data>
+  <data name="CertificateRejectedTitle" xml:space="preserve">
+    <value>Сертификат отклонён</value>
+  </data>
+  <data name="ChooseDownloadLocationBody" xml:space="preserve">
+    <value>Выберите, куда сохранить {fileName}. Сохранённый файл будет находиться вне зашифрованного профиля браузера.</value>
+  </data>
+  <data name="ChooseDownloadLocationTitle" xml:space="preserve">
+    <value>Выберите место сохранения</value>
+  </data>
+  <data name="ClearCategoriesDone" xml:space="preserve">
+    <value>Выбранные категории данных браузера очищены из этой конкретной ревизии профиля.</value>
+  </data>
+  <data name="ClearCloseTabsFirst" xml:space="preserve">
+    <value>Закройте вкладки браузера, использующие этот конкретный профиль, затем сбросьте его сохранённое веб-содержимое.</value>
+  </data>
+  <data name="ClearCookiesDone" xml:space="preserve">
+    <value>Файлы cookie удалены из этой конкретной ревизии профиля браузера.</value>
+  </data>
+  <data name="ClearDataCanceled" xml:space="preserve">
+    <value>Очистка данных браузера отменена.</value>
+  </data>
+  <data name="ClearDataKeptWhileRecoveryPending" xml:space="preserve">
+    <value>Сохранённые данные браузера не удаляются, пока ожидается восстановление. Повторите восстановление перед их очисткой.</value>
+  </data>
+  <data name="ClearDataUnavailable" xml:space="preserve">
+    <value>Очистка данных браузера недоступна в этой версии Asura.</value>
+  </data>
+  <data name="ClearEncryptedStateDeleted" xml:space="preserve">
+    <value>Зашифрованное состояние браузера для выбранного профиля удалено.</value>
+  </data>
+  <data name="ClearHistory" xml:space="preserve">
+    <value>Очистить историю просмотров</value>
+  </data>
+  <data name="ClearHistoryCanceled" xml:space="preserve">
+    <value>Данные браузера очищены; очистка истории просмотров отменена.</value>
+  </data>
+  <data name="ClearHistoryFailed" xml:space="preserve">
+    <value>Данные браузера очищены, но Asura не удалось очистить историю просмотров. Попробуйте очистить её снова.</value>
+  </data>
+  <data name="ClearHttpAuthenticationDone" xml:space="preserve">
+    <value>HTTP-аутентификация очищена из этой конкретной ревизии профиля браузера.</value>
+  </data>
+  <data name="ClearNoData" xml:space="preserve">
+    <value>В этой конкретной ревизии профиля нет данных браузера.</value>
+  </data>
+  <data name="ClearNotConfirmed" xml:space="preserve">
+    <value>Встроенный браузер не подтвердил очистку данных профиля.</value>
+  </data>
+  <data name="ClearOtherRevisionOpen" xml:space="preserve">
+    <value>Открытый браузер всё ещё использует другую ревизию этого профиля. Закройте его перед очисткой данных.</value>
+  </data>
+  <data name="ClearProfileCanceled" xml:space="preserve">
+    <value>Очистка профиля браузера отменена.</value>
+  </data>
+  <data name="ClearProfileNotOpened" xml:space="preserve">
+    <value>Не удалось открыть зашифрованный профиль браузера для его очистки.</value>
+  </data>
+  <data name="ClearRevisionFailed" xml:space="preserve">
+    <value>Встроенному браузеру не удалось очистить эту конкретную ревизию профиля.</value>
+  </data>
+  <data name="CloseFindName" xml:space="preserve">
+    <value>Закрыть поиск на странице</value>
+  </data>
+  <data name="CloseFindTooltip" xml:space="preserve">
+    <value>Закрыть поиск</value>
+  </data>
+  <data name="ClosePanel" xml:space="preserve">
+    <value>Закрыть панель браузера</value>
+  </data>
+  <data name="ConnectionFailedTitle" xml:space="preserve">
+    <value>Сбой подключения браузера</value>
+  </data>
+  <data name="ContextCopyImageAddress" xml:space="preserve">
+    <value>Копировать адрес изображения</value>
+  </data>
+  <data name="ContextCopyLinkAddress" xml:space="preserve">
+    <value>Копировать адрес ссылки</value>
+  </data>
+  <data name="ContextDeveloperTools" xml:space="preserve">
+    <value>Инструменты разработчика</value>
+  </data>
+  <data name="ContextOpenImageInNewTab" xml:space="preserve">
+    <value>Открыть изображение в новой вкладке</value>
+  </data>
+  <data name="ContextOpenLinkInNewPanel" xml:space="preserve">
+    <value>Открыть ссылку в новой панели</value>
+  </data>
+  <data name="DataKeptWhileUnavailable" xml:space="preserve">
+    <value>Сохранённые данные браузера не удаляются, пока браузер недоступен. Используйте «Повторить запуск браузера», чтобы восстановить их.</value>
+  </data>
+  <data name="DevToolsTooltip" xml:space="preserve">
+    <value>Инструменты разработчика</value>
+  </data>
+  <data name="DevToolsUnavailable" xml:space="preserve">
+    <value>Инструменты разработчика недоступны, пока браузер не готов.</value>
+  </data>
+  <data name="DialogBlockedBody" xml:space="preserve">
+    <value>Эта страница попыталась прервать работу браузера диалоговым окном.</value>
+  </data>
+  <data name="DialogBlockedTitle" xml:space="preserve">
+    <value>Диалоговое окно страницы заблокировано</value>
+  </data>
+  <data name="DismissEventNoticeName" xml:space="preserve">
+    <value>Закрыть уведомление о событии браузера</value>
+  </data>
+  <data name="DocumentChangedAfterNavigation" xml:space="preserve">
+    <value>Документ браузера изменился после авторизации перехода.</value>
+  </data>
+  <data name="DownloadCanceledBody" xml:space="preserve">
+    <value>Файл не был сохранён.</value>
+  </data>
+  <data name="DownloadCanceledTitle" xml:space="preserve">
+    <value>Загрузка отменена</value>
+  </data>
+  <data name="DownloadCompleteBody" xml:space="preserve">
+    <value>Файл сохранён в выбранное вами место.</value>
+  </data>
+  <data name="DownloadCompleteNamedBody" xml:space="preserve">
+    <value>Файл {fileName} сохранён в выбранное вами место.</value>
+  </data>
+  <data name="DownloadCompleteTitle" xml:space="preserve">
+    <value>Загрузка завершена</value>
+  </data>
+  <data name="DownloadProgressName" xml:space="preserve">
+    <value>Ход загрузки</value>
+  </data>
+  <data name="DownloadReceived" xml:space="preserve">
+    <value>Получено {received}.</value>
+  </data>
+  <data name="DownloadReceivedOfTotal" xml:space="preserve">
+    <value>Получено {received} из {total}.</value>
+  </data>
+  <data name="DownloadingTitle" xml:space="preserve">
+    <value>Загрузка {fileName}</value>
+  </data>
+  <data name="DurableDataEncrypted" xml:space="preserve">
+    <value>Данные постоянных сеансов браузера шифруются между запусками приложения.</value>
+  </data>
+  <data name="EngineFailed" xml:space="preserve">
+    <value>Сбой движка встроенного браузера.</value>
+  </data>
+  <data name="EnterCompleteAddress" xml:space="preserve">
+    <value>Введите полный адрес HTTP или HTTPS, например https://example.com.</value>
+  </data>
+  <data name="EventNoticeName" xml:space="preserve">
+    <value>Уведомление о событии браузера</value>
+  </data>
+  <data name="FileTypeAudio" xml:space="preserve">
+    <value>Аудио</value>
+  </data>
+  <data name="FileTypeVideos" xml:space="preserve">
+    <value>Видео</value>
+  </data>
+  <data name="FindInPage" xml:space="preserve">
+    <value>Найти на странице</value>
+  </data>
+  <data name="FindInPageWatermark" xml:space="preserve">
+    <value>Поиск на странице</value>
+  </data>
+  <data name="FindMatchOrdinal" xml:space="preserve">
+    <value>{ordinal, number} из {count, number}</value>
+  </data>
+  <data name="FindNoMatches" xml:space="preserve">
+    <value>Нет совпадений</value>
+  </data>
+  <data name="FindResultCountName" xml:space="preserve">
+    <value>Количество результатов поиска</value>
+  </data>
+  <data name="FindSearching" xml:space="preserve">
+    <value>Поиск…</value>
+  </data>
+  <data name="FindTextInPageName" xml:space="preserve">
+    <value>Найти текст на странице</value>
+  </data>
+  <data name="ForwardTooltip" xml:space="preserve">
+    <value>Вперёд</value>
+  </data>
+  <data name="GoBackName" xml:space="preserve">
+    <value>Назад</value>
+  </data>
+  <data name="GoForwardName" xml:space="preserve">
+    <value>Вперёд</value>
+  </data>
+  <data name="HistoryClearFailed" xml:space="preserve">
+    <value>Asura не удалось очистить историю просмотров. Повторите попытку.</value>
+  </data>
+  <data name="HistoryNoNext" xml:space="preserve">
+    <value>В истории браузера нет следующей записи.</value>
+  </data>
+  <data name="HistoryNoPrevious" xml:space="preserve">
+    <value>В истории браузера нет предыдущей записи.</value>
+  </data>
+  <data name="HistoryUnavailableNotSaving" xml:space="preserve">
+    <value>История просмотров сейчас недоступна. Посещаемые страницы в неё не сохраняются.</value>
+  </data>
+  <data name="HistoryUnavailableRetry" xml:space="preserve">
+    <value>История просмотров сейчас недоступна. Повторите попытку.</value>
+  </data>
+  <data name="NavigateNotReady" xml:space="preserve">
+    <value>Браузер не может выполнить переход, пока его нативный рендерер не готов.</value>
+  </data>
+  <data name="NavigationAddressMissing" xml:space="preserve">
+    <value>Браузер не сообщил итоговый адрес верхнего уровня.</value>
+  </data>
+  <data name="NavigationAlreadyInProgress" xml:space="preserve">
+    <value>В браузере уже выполняется переход верхнего уровня.</value>
+  </data>
+  <data name="NavigationCertificateRejected" xml:space="preserve">
+    <value>Страница заблокирована, так как её сертификату нельзя доверять.</value>
+  </data>
+  <data name="NavigationLoadFailed" xml:space="preserve">
+    <value>Браузеру не удалось загрузить запрошенную страницу.</value>
+  </data>
+  <data name="NavigationNetworkUnavailable" xml:space="preserve">
+    <value>Страница недоступна, так как не удалось подключиться к сети.</value>
+  </data>
+  <data name="NavigationPolicyBlocked" xml:space="preserve">
+    <value>Браузер заблокировал переход верхнего уровня, нарушающий политику разрешённых назначений.</value>
+  </data>
+  <data name="NavigationTimedOut" xml:space="preserve">
+    <value>Страница слишком долго не отвечает.</value>
+  </data>
+  <data name="NavigationUnsupportedAddress" xml:space="preserve">
+    <value>Браузер заблокировал неподдерживаемый адрес верхнего уровня.</value>
+  </data>
+  <data name="NextFindMatchName" xml:space="preserve">
+    <value>Следующее совпадение</value>
+  </data>
+  <data name="NextMatchTooltip" xml:space="preserve">
+    <value>Следующее совпадение</value>
+  </data>
+  <data name="NoWebData" xml:space="preserve">
+    <value>Нет сохранённых или активных веб-данных для этого профиля.</value>
+  </data>
+  <data name="OpenDevToolsName" xml:space="preserve">
+    <value>Открыть инструменты разработчика браузера</value>
+  </data>
+  <data name="OpenInSystemBrowserName" xml:space="preserve">
+    <value>Открыть текущую страницу в системном браузере</value>
+  </data>
+  <data name="OpenInSystemBrowserTooltip" xml:space="preserve">
+    <value>Открыть в системном браузере для входа</value>
+  </data>
+  <data name="OperationCanceled" xml:space="preserve">
+    <value>Операция браузера отменена.</value>
+  </data>
+  <data name="OverflowFindInPage" xml:space="preserve">
+    <value>Найти на странице…</value>
+  </data>
+  <data name="OverflowOpenInSystemBrowser" xml:space="preserve">
+    <value>Открыть в системном браузере</value>
+  </data>
+  <data name="PageRestartedBody" xml:space="preserve">
+    <value>Работа страницы неожиданно остановилась, и она была перезапущена. Файлы cookie и сохранённые данные сайта остались, но несохранённый ввод в формах и другое состояние страницы были потеряны.</value>
+  </data>
+  <data name="PageRestartedTitle" xml:space="preserve">
+    <value>Страница перезапущена</value>
+  </data>
+  <data name="PageStoppedBody" xml:space="preserve">
+    <value>Браузеру не удалось перезапустить страницу. Несохранённое состояние страницы было потеряно.</value>
+  </data>
+  <data name="PageStoppedTitle" xml:space="preserve">
+    <value>Страница остановлена</value>
+  </data>
+  <data name="PanelClosed" xml:space="preserve">
+    <value>Эта панель браузера закрылась. Откройте новую панель браузера и повторите попытку.</value>
+  </data>
+  <data name="PanelStatusDescription" xml:space="preserve">
+    <value>Браузер: {status}</value>
+  </data>
+  <data name="PermissionAny" xml:space="preserve">
+    <value>разрешению браузера</value>
+  </data>
+  <data name="PermissionCamera" xml:space="preserve">
+    <value>камере</value>
+  </data>
+  <data name="PermissionClipboard" xml:space="preserve">
+    <value>буферу обмена</value>
+  </data>
+  <data name="PermissionDeniedBody" xml:space="preserve">
+    <value>{origin} запросил доступ к {permissions}. Asura отклонила запрос.</value>
+  </data>
+  <data name="PermissionDeniedTitle" xml:space="preserve">
+    <value>Доступ запрещён</value>
+  </data>
+  <data name="PermissionDevice" xml:space="preserve">
+    <value>подключённому устройству</value>
+  </data>
+  <data name="PermissionFileSystem" xml:space="preserve">
+    <value>файлам на этом компьютере</value>
+  </data>
+  <data name="PermissionLocation" xml:space="preserve">
+    <value>вашему местоположению</value>
+  </data>
+  <data name="PermissionMicrophone" xml:space="preserve">
+    <value>микрофону</value>
+  </data>
+  <data name="PermissionNotifications" xml:space="preserve">
+    <value>уведомлениям</value>
+  </data>
+  <data name="PermissionOther" xml:space="preserve">
+    <value>другой функции браузера</value>
+  </data>
+  <data name="PermissionScreenCapture" xml:space="preserve">
+    <value>записи экрана</value>
+  </data>
+  <data name="PermissionStorage" xml:space="preserve">
+    <value>хранилищу сайта</value>
+  </data>
+  <data name="PersistenceDurable" xml:space="preserve">
+    <value>Зашифрованный сеанс, восстанавливается между запусками</value>
+  </data>
+  <data name="PersistencePrivate" xml:space="preserve">
+    <value>Приватный сеанс, удаляется при закрытии панели</value>
+  </data>
+  <data name="PersistenceUnsupported" xml:space="preserve">
+    <value>Неподдерживаемая политика</value>
+  </data>
+  <data name="PinnedProfileLabel" xml:space="preserve">
+    <value>Профиль: {profile}</value>
+  </data>
+  <data name="PinnedProfileName" xml:space="preserve">
+    <value>Закреплённый профиль браузера</value>
+  </data>
+  <data name="PopupClose" xml:space="preserve">
+    <value>Закрыть всплывающее окно</value>
+  </data>
+  <data name="PopupOrigin" xml:space="preserve">
+    <value>Всплывающее окно · {origin}</value>
+  </data>
+  <data name="PreviousFindMatchName" xml:space="preserve">
+    <value>Предыдущее совпадение</value>
+  </data>
+  <data name="PreviousMatchTooltip" xml:space="preserve">
+    <value>Предыдущее совпадение</value>
+  </data>
+  <data name="PrivatePanelsOwnContext" xml:space="preserve">
+    <value>Каждая приватная панель использует собственный сеанс в оперативной памяти. Закройте панель, чтобы очистить её файлы cookie, кэш и данные сайтов.</value>
+  </data>
+  <data name="PrivateProfileCreated" xml:space="preserve">
+    <value>Создан приватный профиль браузера. Его сеанс удаляется при закрытии панели.</value>
+  </data>
+  <data name="ProcessStoppedUnexpectedly" xml:space="preserve">
+    <value>Процесс встроенного браузера неожиданно завершился.</value>
+  </data>
+  <data name="ProfileChoiceDurable" xml:space="preserve">
+    <value>Зашифрованный сеанс, восстанавливаемый между запусками</value>
+  </data>
+  <data name="ProfileChoicePrivate" xml:space="preserve">
+    <value>Приватный для этой новой панели браузера</value>
+  </data>
+  <data name="ProfileChoiceUnsupported" xml:space="preserve">
+    <value>Неподдерживаемая политика браузера</value>
+  </data>
+  <data name="ProfileCreated" xml:space="preserve">
+    <value>Профиль браузера создан. Его сеанс будет восстанавливаться из зашифрованного хранилища.</value>
+  </data>
+  <data name="ProfileDataState" xml:space="preserve">
+    <value>{sessions, plural, one {# открытый сеанс браузера} few {# открытых сеанса браузера} many {# открытых сеансов браузера} other {# открытых сеансов браузера}}, {panels, plural, one {# использующая его панель} few {# использующие его панели} many {# использующих его панелей} other {# использующих его панелей}}, {bytes, plural, one {# зашифрованный байт сохранён между запусками.} few {# зашифрованных байта сохранены между запусками.} many {# зашифрованных байтов сохранено между запусками.} other {# зашифрованных байтов сохранено между запусками.}}</value>
+  </data>
+  <data name="ProfileDeleted" xml:space="preserve">
+    <value>Метаданные профиля браузера удалены. Открытые панели сохраняют свою закреплённую ревизию до закрытия.</value>
+  </data>
+  <data name="ProfileDeletedSecretKept" xml:space="preserve">
+    <value>Профиль браузера удалён, но его старый пароль не удалось удалить из {store}. Удалите его в разделе «Настройки › Безопасность и секреты».</value>
+  </data>
+  <data name="ProfileDisabled" xml:space="preserve">
+    <value>Профиль браузера отключён. Открытые панели сохраняют свою закреплённую ревизию.</value>
+  </data>
+  <data name="ProfileEnabled" xml:space="preserve">
+    <value>Профиль браузера включён для новых панелей.</value>
+  </data>
+  <data name="ProfileGone" xml:space="preserve">
+    <value>Этот профиль браузера больше не существует.</value>
+  </data>
+  <data name="ProfileIsolatedWorkspace" xml:space="preserve">
+    <value>{profile} · Изолированная рабочая область</value>
+  </data>
+  <data name="ProfileNameInvalid" xml:space="preserve">
+    <value>{max, plural, one {Введите название профиля длиной до # символа без переносов строк и повторите создание.} few {Введите название профиля длиной до # символов без переносов строк и повторите создание.} many {Введите название профиля длиной до # символов без переносов строк и повторите создание.} other {Введите название профиля длиной до # символов без переносов строк и повторите создание.}}</value>
+  </data>
+  <data name="ProfilePinDisabled" xml:space="preserve">
+    <value>Профиль браузера «{name}» отключён. Включите его или выберите другой профиль, затем повторно откройте эту панель.</value>
+  </data>
+  <data name="ProfilePinMissing" xml:space="preserve">
+    <value>Выбранный профиль браузера больше не существует. Выберите другой профиль в настройках браузера, затем повторно откройте эту панель.</value>
+  </data>
+  <data name="RecoveringFromSnapshot" xml:space="preserve">
+    <value>Рендерер встроенного браузера восстанавливается после превышения времени ожидания снимка документа.</value>
+  </data>
+  <data name="ReloadNotReady" xml:space="preserve">
+    <value>Браузер не может выполнить перезагрузку, пока его нативный рендерер не готов.</value>
+  </data>
+  <data name="ReloadPage" xml:space="preserve">
+    <value>Перезагрузить страницу</value>
+  </data>
+  <data name="ReloadPageName" xml:space="preserve">
+    <value>Перезагрузить страницу</value>
+  </data>
+  <data name="ReloadTooltip" xml:space="preserve">
+    <value>Перезагрузить</value>
+  </data>
+  <data name="RendererDetached" xml:space="preserve">
+    <value>Рендерер браузера отсоединён.</value>
+  </data>
+  <data name="RendererFailed" xml:space="preserve">
+    <value>Сбой рендерера браузера.</value>
+  </data>
+  <data name="RestartAsura" xml:space="preserve">
+    <value>Перезапустить Asura</value>
+  </data>
+  <data name="Retrying" xml:space="preserve">
+    <value>Повторная попытка…</value>
+  </data>
+  <data name="RouteDirect" xml:space="preserve">
+    <value>Напрямую</value>
+  </data>
+  <data name="RouteSsh" xml:space="preserve">
+    <value>SSH · {connection}</value>
+  </data>
+  <data name="RouteWorkspaceNetwork" xml:space="preserve">
+    <value>Сеть рабочей области · {route}</value>
+  </data>
+  <data name="RunRecoveryActionName" xml:space="preserve">
+    <value>Выполнить действие по восстановлению браузера</value>
+  </data>
+  <data name="SandboxHelperNotSetUp" xml:space="preserve">
+    <value>Вспомогательный модуль песочницы браузера не настроен, а эта система не разрешает непривилегированные пространства имён пользователей. Назначьте владельцем {path} пользователя root с правами 4755 или разрешите пространства имён пользователей для Asura; оба способа описаны в разделе Linux файла README.</value>
+  </data>
+  <data name="SandboxNoUserNamespaces" xml:space="preserve">
+    <value>Браузеру требуются непривилегированные пространства имён пользователей, которые не разрешены в этой системе. Установите пакет .deb или .rpm либо разрешите пространства имён пользователей для Asura; оба способа описаны в разделе Linux файла README.</value>
+  </data>
+  <data name="SandboxRunningAsRoot" xml:space="preserve">
+    <value>Браузер не может работать, пока Asura запущена от имени root. Запустите Asura от имени обычного пользователя.</value>
+  </data>
+  <data name="SessionClosed" xml:space="preserve">
+    <value>Сеанс браузера закрыт.</value>
+  </data>
+  <data name="SessionStatusName" xml:space="preserve">
+    <value>Состояние сеанса браузера</value>
+  </data>
+  <data name="SharingPerWorkspace" xml:space="preserve">
+    <value>Раздельно по рабочим областям</value>
+  </data>
+  <data name="SharingPerWorkspaceDescription" xml:space="preserve">
+    <value>Устаревшие панели по умолчанию используют отдельный зашифрованный сеанс браузера для каждой рабочей области.</value>
+  </data>
+  <data name="SharingShared" xml:space="preserve">
+    <value>Общий для всех рабочих областей</value>
+  </data>
+  <data name="SharingSharedDescription" xml:space="preserve">
+    <value>Устаревшие панели по умолчанию используют один общий зашифрованный сеанс браузера.</value>
+  </data>
+  <data name="SocksProxyUnsupported" xml:space="preserve">
+    <value>Этот браузер не может использовать SOCKS-прокси. Выберите другой маршрут.</value>
+  </data>
+  <data name="StartFailed" xml:space="preserve">
+    <value>Asura не удалось запустить браузер на этом подключении. Повторите попытку или выберите другое подключение в меню подключений.</value>
+  </data>
+  <data name="StartTimedOut" xml:space="preserve">
+    <value>Браузер не успел запуститься вовремя. Повторите попытку или выберите другое подключение в меню подключений.</value>
+  </data>
+  <data name="StartingBrowser" xml:space="preserve">
+    <value>Запуск браузера…</value>
+  </data>
+  <data name="StartupClosing" xml:space="preserve">
+    <value>Браузер закрывается.</value>
+  </data>
+  <data name="StartupCouldNotStart" xml:space="preserve">
+    <value>Не удалось запустить браузер.</value>
+  </data>
+  <data name="StartupCouldNotStartRestart" xml:space="preserve">
+    <value>Не удалось запустить браузер. Вы можете пользоваться другими инструментами и перезапустить Asura, чтобы снова попробовать запустить браузер.</value>
+  </data>
+  <data name="StartupFailedTitle" xml:space="preserve">
+    <value>Сбой запуска браузера</value>
+  </data>
+  <data name="StartupProfileRecoveryUnfinished" xml:space="preserve">
+    <value>Восстановление профиля браузера ещё не завершено.</value>
+  </data>
+  <data name="StartupSavedDataUnavailable" xml:space="preserve">
+    <value>Сохранённые данные браузера недоступны.</value>
+  </data>
+  <data name="StartupSessionsNeedRecovery" xml:space="preserve">
+    <value>Сохранённые сеансы браузера требуют восстановления. Повторите запуск браузера после завершения открытия этой рабочей области.</value>
+  </data>
+  <data name="StartupStarting" xml:space="preserve">
+    <value>Браузер запускается. Попробуйте открыть эту панель снова.</value>
+  </data>
+  <data name="StartupStillUnavailable" xml:space="preserve">
+    <value>Браузер всё ещё недоступен. Вы можете пользоваться другими инструментами и повторить попытку.</value>
+  </data>
+  <data name="StartupUnavailableRetry" xml:space="preserve">
+    <value>Браузер недоступен. Вы можете пользоваться другими инструментами и повторить попытку после проверки свободного места на диске.</value>
+  </data>
+  <data name="StartupWebsiteDataNotRestored" xml:space="preserve">
+    <value>Не удалось восстановить сохранённые данные сайтов. Возможно, потребуется войти снова.</value>
+  </data>
+  <data name="StatusBlocked" xml:space="preserve">
+    <value>Заблокирован</value>
+  </data>
+  <data name="StatusFailed" xml:space="preserve">
+    <value>Сбой</value>
+  </data>
+  <data name="StatusOffline" xml:space="preserve">
+    <value>Не в сети</value>
+  </data>
+  <data name="StatusProcessStopped" xml:space="preserve">
+    <value>Процесс остановлен</value>
+  </data>
+  <data name="StatusStarting" xml:space="preserve">
+    <value>Запуск</value>
+  </data>
+  <data name="StatusStopped" xml:space="preserve">
+    <value>Остановлен</value>
+  </data>
+  <data name="StatusTimedOut" xml:space="preserve">
+    <value>Время ожидания истекло</value>
+  </data>
+  <data name="StatusWaiting" xml:space="preserve">
+    <value>Ожидание</value>
+  </data>
+  <data name="StopLoadingPageName" xml:space="preserve">
+    <value>Остановить загрузку страницы</value>
+  </data>
+  <data name="StopLoadingTooltip" xml:space="preserve">
+    <value>Остановить загрузку</value>
+  </data>
+  <data name="StopNotReady" xml:space="preserve">
+    <value>Браузер не может остановить загрузку, пока его нативный рендерер не готов.</value>
+  </data>
+  <data name="SurfaceDisposedBeforeNavigation" xml:space="preserve">
+    <value>Область встроенного браузера была освобождена до завершения перехода.</value>
+  </data>
+  <data name="SurfaceHelpText" xml:space="preserve">
+    <value>Встроенное содержимое Chromium для активной панели браузера.</value>
+  </data>
+  <data name="SystemBrowserFailed" xml:space="preserve">
+    <value>Не удалось открыть системный браузер.</value>
+  </data>
+  <data name="SystemBrowserNeedsWebPage" xml:space="preserve">
+    <value>Откройте в этой панели страницу HTTP или HTTPS, прежде чем открывать её в системном браузере.</value>
+  </data>
+  <data name="UnavailableHeading" xml:space="preserve">
+    <value>Браузер недоступен</value>
+  </data>
+  <data name="WaitingForBrowserStart" xml:space="preserve">
+    <value>Ожидание запуска браузера…</value>
+  </data>
+  <data name="WebBrowserHelp" xml:space="preserve">
+    <value>Веб-содержимое для этой панели браузера.</value>
+  </data>
+  <data name="WebBrowserName" xml:space="preserve">
+    <value>Веб-браузер</value>
+  </data>
+</root>

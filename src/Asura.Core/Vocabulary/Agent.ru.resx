@@ -1,0 +1,3531 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="ActiveToolName" xml:space="preserve">
+    <value>Инструмент: {tool}</value>
+  </data>
+  <data name="ActiveToolRunningIn" xml:space="preserve">
+    <value>Выполняется в {target}</value>
+  </data>
+  <data name="ActiveToolTarget" xml:space="preserve">
+    <value>Цель: {target}</value>
+  </data>
+  <data name="AgentActivityName" xml:space="preserve">
+    <value>Активность ИИ-агента</value>
+  </data>
+  <data name="AgentHistoryLoading" xml:space="preserve">
+    <value>Загрузка элементов управления историей агента…</value>
+  </data>
+  <data name="AgentPanelTitle" xml:space="preserve">
+    <value>ИИ-агент</value>
+  </data>
+  <data name="AgentProgressHeading" xml:space="preserve">
+    <value>Ход работы агента</value>
+  </data>
+  <data name="AgentProgressHelp" xml:space="preserve">
+    <value>Текущий статус ИИ-модели</value>
+  </data>
+  <data name="AgentProgressName" xml:space="preserve">
+    <value>Ход работы ИИ-агента</value>
+  </data>
+  <data name="AgentStateChipName" xml:space="preserve">
+    <value>Состояние ИИ-агента</value>
+  </data>
+  <data name="AgentStatusName" xml:space="preserve">
+    <value>Статус ИИ-агента</value>
+  </data>
+  <data name="AgentWorkingName" xml:space="preserve">
+    <value>ИИ-агент работает</value>
+  </data>
+  <data name="AgentWorkingStatusName" xml:space="preserve">
+    <value>Статус работы ИИ-агента</value>
+  </data>
+  <data name="AiProviderKindAnthropic" xml:space="preserve">
+    <value>Anthropic</value>
+  </data>
+  <data name="AiProviderKindBedrock" xml:space="preserve">
+    <value>Bedrock</value>
+  </data>
+  <data name="AiProviderKindDeepSeek" xml:space="preserve">
+    <value>DeepSeek</value>
+  </data>
+  <data name="AiProviderKindGitHubCopilot" xml:space="preserve">
+    <value>GitHub Copilot</value>
+  </data>
+  <data name="AiProviderKindGoogle" xml:space="preserve">
+    <value>Google</value>
+  </data>
+  <data name="AiProviderKindMoonshotAi" xml:space="preserve">
+    <value>Moonshot AI</value>
+  </data>
+  <data name="AiProviderKindOllama" xml:space="preserve">
+    <value>Ollama</value>
+  </data>
+  <data name="AiProviderKindOpenAi" xml:space="preserve">
+    <value>OpenAI</value>
+  </data>
+  <data name="AiProviderKindOpenAiCompatible" xml:space="preserve">
+    <value>OpenAI-совместимый</value>
+  </data>
+  <data name="AiProviderKindOpenRouter" xml:space="preserve">
+    <value>OpenRouter</value>
+  </data>
+  <data name="AiProviderKindXAi" xml:space="preserve">
+    <value>xAI</value>
+  </data>
+  <data name="AiProviderProtocolAmazonBedrockConverse" xml:space="preserve">
+    <value>Amazon Bedrock Converse</value>
+  </data>
+  <data name="AiProviderProtocolAnthropicMessages" xml:space="preserve">
+    <value>Anthropic Messages</value>
+  </data>
+  <data name="AiProviderProtocolGitHubCopilot" xml:space="preserve">
+    <value>GitHub Copilot</value>
+  </data>
+  <data name="AiProviderProtocolGoogleGenerativeAi" xml:space="preserve">
+    <value>Google Generative AI</value>
+  </data>
+  <data name="AiProviderProtocolOpenAiChatCompletions" xml:space="preserve">
+    <value>OpenAI Chat Completions</value>
+  </data>
+  <data name="AiProviderProtocolOpenAiResponses" xml:space="preserve">
+    <value>OpenAI Responses API</value>
+  </data>
+  <data name="AiSettingsButton" xml:space="preserve">
+    <value>Настройки ИИ…</value>
+  </data>
+  <data name="AnnounceApproval" xml:space="preserve">
+    <value>Требуется одобрение: {tool} в {target}</value>
+  </data>
+  <data name="AnnouncePermission" xml:space="preserve">
+    <value>Запрошено разрешение: {title}</value>
+  </data>
+  <data name="AnnounceQuestion" xml:space="preserve">
+    <value>Агент спрашивает: {question}</value>
+  </data>
+  <data name="AnnounceResponseComplete" xml:space="preserve">
+    <value>Ответ завершён</value>
+  </data>
+  <data name="AnnounceRunStarted" xml:space="preserve">
+    <value>Запуск агента начат</value>
+  </data>
+  <data name="AnnounceRunStopped" xml:space="preserve">
+    <value>Запуск остановлен</value>
+  </data>
+  <data name="ApprovalApproveOnceButton" xml:space="preserve">
+    <value>Одобрить один раз</value>
+  </data>
+  <data name="ApprovalApproveOnceName" xml:space="preserve">
+    <value>Однократно одобрить действие ИИ-агента</value>
+  </data>
+  <data name="ApprovalArgumentChange" xml:space="preserve">
+    <value>Изменение</value>
+  </data>
+  <data name="ApprovalArgumentDestination" xml:space="preserve">
+    <value>Назначение</value>
+  </data>
+  <data name="ApprovalArgumentPanel" xml:space="preserve">
+    <value>Панель</value>
+  </data>
+  <data name="ApprovalArgumentPreview" xml:space="preserve">
+    <value>Предпросмотр</value>
+  </data>
+  <data name="ApprovalArgumentResource" xml:space="preserve">
+    <value>Ресурс</value>
+  </data>
+  <data name="ApprovalArgumentReviewedJson" xml:space="preserve">
+    <value>Проверенное изменение (JSON)</value>
+  </data>
+  <data name="ApprovalArgumentSession" xml:space="preserve">
+    <value>Сеанс</value>
+  </data>
+  <data name="ApprovalArgumentSplit" xml:space="preserve">
+    <value>Разделение</value>
+  </data>
+  <data name="ApprovalArgumentStartingAt" xml:space="preserve">
+    <value>Начиная с</value>
+  </data>
+  <data name="ApprovalArgumentTab" xml:space="preserve">
+    <value>Вкладка</value>
+  </data>
+  <data name="ApprovalArgumentUrlPattern" xml:space="preserve">
+    <value>Шаблон URL</value>
+  </data>
+  <data name="ApprovalArgumentWindow" xml:space="preserve">
+    <value>Окно</value>
+  </data>
+  <data name="ApprovalCardHeading" xml:space="preserve">
+    <value>Требуется одобрение</value>
+  </data>
+  <data name="ApprovalCardHelp" xml:space="preserve">
+    <value>Перед выбором проверьте действие, место его выполнения и аргументы. Точные идентификаторы указаны в разделе «Технические сведения». Одобрение действует один раз только для этого действия.</value>
+  </data>
+  <data name="ApprovalCardName" xml:space="preserve">
+    <value>Требуется одобрение · {tool} · в {target} · {risk}</value>
+  </data>
+  <data name="ApprovalDenyButton" xml:space="preserve">
+    <value>Отклонить</value>
+  </data>
+  <data name="ApprovalDenyName" xml:space="preserve">
+    <value>Отклонить действие ИИ-агента</value>
+  </data>
+  <data name="ApprovalExactTargetLabel" xml:space="preserve">
+    <value>Точная цель</value>
+  </data>
+  <data name="ApprovalExpiresLabel" xml:space="preserve">
+    <value>Истекает</value>
+  </data>
+  <data name="ApprovalModeAskMenu" xml:space="preserve">
+    <value>Запрашивать одобрение</value>
+  </data>
+  <data name="ApprovalModeAskTooltip" xml:space="preserve">
+    <value>Запрашивать перед каждым действием агента, вносящим изменения</value>
+  </data>
+  <data name="ApprovalModeButtonName" xml:space="preserve">
+    <value>Выберите способ одобрения действий ИИ</value>
+  </data>
+  <data name="ApprovalModeFullAccessMenu" xml:space="preserve">
+    <value>Полный доступ</value>
+  </data>
+  <data name="ApprovalModeFullAccessTooltip" xml:space="preserve">
+    <value>Разрешить агенту действовать без запросов до конца текущего запуска</value>
+  </data>
+  <data name="ApprovalPermissionLabel" xml:space="preserve">
+    <value>Разрешение</value>
+  </data>
+  <data name="ApprovalRiskLabel" xml:space="preserve">
+    <value>Риск</value>
+  </data>
+  <data name="ApprovalRuntimeTargetLabel" xml:space="preserve">
+    <value>Цель выполнения</value>
+  </data>
+  <data name="ApprovalScopeNote" xml:space="preserve">
+    <value>Одобрение распространяется только на это действие.</value>
+  </data>
+  <data name="ApprovalTargetFact" xml:space="preserve">
+    <value>Цель</value>
+  </data>
+  <data name="ApprovalTargetIn" xml:space="preserve">
+    <value>В {target}</value>
+  </data>
+  <data name="ApprovalTechnicalDetails" xml:space="preserve">
+    <value>Технические сведения</value>
+  </data>
+  <data name="ApprovalToolIdLabel" xml:space="preserve">
+    <value>ID инструмента</value>
+  </data>
+  <data name="ArgumentCount" xml:space="preserve">
+    <value>{count, plural, one {# аргумент} few {# аргумента} many {# аргументов} other {# аргументов}}</value>
+  </data>
+  <data name="AttachFileName" xml:space="preserve">
+    <value>Прикрепить файл к запросу ИИ-агента</value>
+  </data>
+  <data name="AttachFileTooltip" xml:space="preserve">
+    <value>Прикрепить файл</value>
+  </data>
+  <data name="AttachFilesTitle" xml:space="preserve">
+    <value>Прикрепить файлы</value>
+  </data>
+  <data name="AttachedFilesName" xml:space="preserve">
+    <value>Файлы, прикреплённые к следующему сообщению</value>
+  </data>
+  <data name="AttachedImagesName" xml:space="preserve">
+    <value>Изображения, прикреплённые к следующему сообщению</value>
+  </data>
+  <data name="AttachmentBadName" xml:space="preserve">
+    <value>Один из файлов нельзя прикрепить из-за его имени. Переименуйте его, задав простое имя длиной до 255 символов, и прикрепите снова.</value>
+  </data>
+  <data name="AttachmentClipboardTimeout" xml:space="preserve">
+    <value>Буфер обмена не ответил вовремя. Скопируйте элементы снова и вставьте их.</value>
+  </data>
+  <data name="AttachmentComposerChanged" xml:space="preserve">
+    <value>Поле ввода изменилось во время импорта файлов. Прикрепите их снова.</value>
+  </data>
+  <data name="AttachmentFailed" xml:space="preserve">
+    <value>Asura не удалось прикрепить файлы. Повторите попытку.</value>
+  </data>
+  <data name="AttachmentFileGone" xml:space="preserve">
+    <value>Один из файлов больше не найден на месте. Выберите его снова.</value>
+  </data>
+  <data name="AttachmentFilesNotFolders" xml:space="preserve">
+    <value>Выберите файлы, а не папки.</value>
+  </data>
+  <data name="AttachmentImageLimit" xml:space="preserve">
+    <value>К одному запросу можно прикрепить до четырёх изображений общим размером не более 8 МиБ.</value>
+  </data>
+  <data name="AttachmentIoFailed" xml:space="preserve">
+    <value>Не удалось прочитать или сохранить один из файлов. Убедитесь, что он всё ещё существует и на диске достаточно свободного места, затем прикрепите его снова.</value>
+  </data>
+  <data name="AttachmentLimit" xml:space="preserve">
+    <value>К одному запросу можно добавить до восьми вложений.</value>
+  </data>
+  <data name="AttachmentNoPermission" xml:space="preserve">
+    <value>У Asura нет прав на чтение одного из файлов. Проверьте права доступа и прикрепите файл снова.</value>
+  </data>
+  <data name="AttachmentProviderNoImages" xml:space="preserve">
+    <value>Выбранный провайдер не поддерживает изображения. Выберите провайдера с поддержкой изображений.</value>
+  </data>
+  <data name="AttachmentStorageFull" xml:space="preserve">
+    <value>Беседы с агентом в этом рабочем пространстве заняли весь 1 ГиБ хранилища вложений. Удалите старые беседы из истории бесед и прикрепите файлы снова.</value>
+  </data>
+  <data name="AttachmentTooLarge" xml:space="preserve">
+    <value>Размер одного вложения не может превышать 50 МиБ.</value>
+  </data>
+  <data name="AttachmentTotalTooLarge" xml:space="preserve">
+    <value>Общий размер вложений не может превышать 200 МиБ. Удалите часть из них и повторите попытку.</value>
+  </data>
+  <data name="AttachmentWaitForRun" xml:space="preserve">
+    <value>Дождитесь завершения текущего запуска, прежде чем прикреплять файлы.</value>
+  </data>
+  <data name="AttachmentWaitForRunImages" xml:space="preserve">
+    <value>Дождитесь завершения текущего запуска или остановите его, прежде чем прикреплять изображения.</value>
+  </data>
+  <data name="AuditAccessEnds" xml:space="preserve">
+    <value>Доступ завершится {time}</value>
+  </data>
+  <data name="AuditChanged" xml:space="preserve">
+    <value>Список записанных действий изменился. Обновите, чтобы увидеть последние записи.</value>
+  </data>
+  <data name="AuditEmpty" xml:space="preserve">
+    <value>В этой беседе пока нет записанных действий.</value>
+  </data>
+  <data name="AuditEntryCount" xml:space="preserve">
+    <value>{count, plural, =0 {Нет действий} one {# запись} few {# записи} many {# записей} other {# записей}}</value>
+  </data>
+  <data name="AuditEntryDetailsName" xml:space="preserve">
+    <value>Сведения для {entry}</value>
+  </data>
+  <data name="AuditErrorCode" xml:space="preserve">
+    <value>Код ошибки</value>
+  </data>
+  <data name="AuditExpandToLoad" xml:space="preserve">
+    <value>Разверните, чтобы загрузить записанные действия этой беседы.</value>
+  </data>
+  <data name="AuditExpanderHelp" xml:space="preserve">
+    <value>Показать записанные действия для этой беседы</value>
+  </data>
+  <data name="AuditExpanderName" xml:space="preserve">
+    <value>Просмотреть активность ИИ-агента</value>
+  </data>
+  <data name="AuditHeading" xml:space="preserve">
+    <value>Записанные действия</value>
+  </data>
+  <data name="AuditKindAction" xml:space="preserve">
+    <value>Действие</value>
+  </data>
+  <data name="AuditKindPermissions" xml:space="preserve">
+    <value>Разрешения</value>
+  </data>
+  <data name="AuditLoadCanceled" xml:space="preserve">
+    <value>Загрузка записанных действий отменена.</value>
+  </data>
+  <data name="AuditLoadOlderButton" xml:space="preserve">
+    <value>Загрузить более старые</value>
+  </data>
+  <data name="AuditLoadOlderName" xml:space="preserve">
+    <value>Загрузить более старые записанные действия агента</value>
+  </data>
+  <data name="AuditLoading" xml:space="preserve">
+    <value>Загрузка записанных действий…</value>
+  </data>
+  <data name="AuditLoadingName" xml:space="preserve">
+    <value>Загрузка активности агента</value>
+  </data>
+  <data name="AuditLoadingOlder" xml:space="preserve">
+    <value>Загрузка более старых действий…</value>
+  </data>
+  <data name="AuditNotRun" xml:space="preserve">
+    <value>Не выполнено · {reason}</value>
+  </data>
+  <data name="AuditOutcomeApproved" xml:space="preserve">
+    <value>Одобрено</value>
+  </data>
+  <data name="AuditOutcomeDenied" xml:space="preserve">
+    <value>Отклонено</value>
+  </data>
+  <data name="AuditOutcomeFailed" xml:space="preserve">
+    <value>Ошибка</value>
+  </data>
+  <data name="AuditOutcomeRequested" xml:space="preserve">
+    <value>Запрошено</value>
+  </data>
+  <data name="AuditOutcomeStarted" xml:space="preserve">
+    <value>Запущено</value>
+  </data>
+  <data name="AuditOutcomeSucceeded" xml:space="preserve">
+    <value>Успешно</value>
+  </data>
+  <data name="AuditPolicyGeneration" xml:space="preserve">
+    <value>Версия политики</value>
+  </data>
+  <data name="AuditPrivacyNote" xml:space="preserve">
+    <value>Записываются только действия. Конфиденциальные данные не отображаются.</value>
+  </data>
+  <data name="AuditReadFailed" xml:space="preserve">
+    <value>Asura не удалось прочитать записанные действия этого запуска, поэтому они скрыты.</value>
+  </data>
+  <data name="AuditRefreshName" xml:space="preserve">
+    <value>Обновить записанные действия агента</value>
+  </data>
+  <data name="AuditResultCode" xml:space="preserve">
+    <value>Код результата</value>
+  </data>
+  <data name="AuditResultUnknown" xml:space="preserve">
+    <value>Результат неизвестен · Asura завершила работу до окончания действия</value>
+  </data>
+  <data name="AuditSendToRecord" xml:space="preserve">
+    <value>Отправьте сообщение, чтобы записывать действия агента.</value>
+  </data>
+  <data name="AuditShowingAll" xml:space="preserve">
+    <value>Показаны все записанные действия.</value>
+  </data>
+  <data name="AuditShowingNewest" xml:space="preserve">
+    <value>Показаны самые новые действия. Доступны более старые записи.</value>
+  </data>
+  <data name="AuditStatusName" xml:space="preserve">
+    <value>Статус записанных действий агента</value>
+  </data>
+  <data name="AuditTook" xml:space="preserve">
+    <value>Заняло {duration}</value>
+  </data>
+  <data name="AuditUnavailable" xml:space="preserve">
+    <value>Записанные действия временно недоступны.</value>
+  </data>
+  <data name="AuditVerifiedTarget" xml:space="preserve">
+    <value>Проверенная цель</value>
+  </data>
+  <data name="AuthorYou" xml:space="preserve">
+    <value>Вы</value>
+  </data>
+  <data name="AuthorizationErrorAlreadyCompleted" xml:space="preserve">
+    <value>Оно повторяло уже завершённое действие</value>
+  </data>
+  <data name="AuthorizationErrorApprovalActorMismatch" xml:space="preserve">
+    <value>Ответ поступил не из этой беседы</value>
+  </data>
+  <data name="AuthorizationErrorApprovalDenied" xml:space="preserve">
+    <value>Вы отклонили действие</value>
+  </data>
+  <data name="AuthorizationErrorApprovalExpired" xml:space="preserve">
+    <value>Срок действия одобрения истёк</value>
+  </data>
+  <data name="AuthorizationErrorApprovalNotFound" xml:space="preserve">
+    <value>Запрос на одобрение больше не ожидал ответа</value>
+  </data>
+  <data name="AuthorizationErrorAuditUnavailable" xml:space="preserve">
+    <value>Asura не удалось записать действие</value>
+  </data>
+  <data name="AuthorizationErrorAuthorizationExpired" xml:space="preserve">
+    <value>Срок действия разрешения истёк</value>
+  </data>
+  <data name="AuthorizationErrorAuthorizationMismatch" xml:space="preserve">
+    <value>Действие изменилось после того, как было разрешено</value>
+  </data>
+  <data name="AuthorizationErrorAuthorizationNotFound" xml:space="preserve">
+    <value>Разрешение стало недоступно</value>
+  </data>
+  <data name="AuthorizationErrorCancelled" xml:space="preserve">
+    <value>Действие было отменено</value>
+  </data>
+  <data name="AuthorizationErrorCapacityExceeded" xml:space="preserve">
+    <value>В очереди накопилось слишком много действий</value>
+  </data>
+  <data name="AuthorizationErrorDuplicateAction" xml:space="preserve">
+    <value>Такое же действие уже было запрошено</value>
+  </data>
+  <data name="AuthorizationErrorInvalidRequest" xml:space="preserve">
+    <value>Не удалось прочитать запрос</value>
+  </data>
+  <data name="AuthorizationErrorPolicyChanged" xml:space="preserve">
+    <value>Разрешения агента изменились до запуска действия</value>
+  </data>
+  <data name="AuthorizationErrorPolicyDenied" xml:space="preserve">
+    <value>Разрешения агента не допускают это действие</value>
+  </data>
+  <data name="AuthorizationErrorRunActorMismatch" xml:space="preserve">
+    <value>Запрос поступил из другой беседы</value>
+  </data>
+  <data name="AuthorizationErrorRunAlreadyRegistered" xml:space="preserve">
+    <value>Беседа была запущена дважды</value>
+  </data>
+  <data name="AuthorizationErrorRunCancelled" xml:space="preserve">
+    <value>Беседа была остановлена</value>
+  </data>
+  <data name="AuthorizationErrorRunNotFound" xml:space="preserve">
+    <value>Беседа уже завершилась</value>
+  </data>
+  <data name="AuthorizationErrorRunSuspended" xml:space="preserve">
+    <value>Беседа была приостановлена</value>
+  </data>
+  <data name="AuthorizationErrorTargetOutsideRunScope" xml:space="preserve">
+    <value>Цель находилась вне области доступа агента</value>
+  </data>
+  <data name="AuthorizationErrorUnknownTool" xml:space="preserve">
+    <value>Агент запросил инструмент, которого нет в Asura</value>
+  </data>
+  <data name="AuthorizationErrorYoloConfirmationRequired" xml:space="preserve">
+    <value>Полный доступ не был подтверждён</value>
+  </data>
+  <data name="AuthorizedByAutoPolicy" xml:space="preserve">
+    <value>Разрешено автоматически</value>
+  </data>
+  <data name="AuthorizedByHumanApproval" xml:space="preserve">
+    <value>Одобрено вами</value>
+  </data>
+  <data name="AuthorizedByYoloPolicy" xml:space="preserve">
+    <value>Разрешено полным доступом</value>
+  </data>
+  <data name="BrowserToolsAvailableNotice" xml:space="preserve">
+    <value>Инструменты браузера доступны.</value>
+  </data>
+  <data name="CancelAction" xml:space="preserve">
+    <value>Отменить действие</value>
+  </data>
+  <data name="CancelActionName" xml:space="preserve">
+    <value>ИИ-агент · {action}</value>
+  </data>
+  <data name="CancelTerminalActionHelp" xml:space="preserve">
+    <value>Отменить текущее действие в терминале</value>
+  </data>
+  <data name="CancelingAction" xml:space="preserve">
+    <value>Отмена действия…</value>
+  </data>
+  <data name="CapabilityArtifactTransfer" xml:space="preserve">
+    <value>Передача артефактов</value>
+  </data>
+  <data name="CapabilityBrowserData" xml:space="preserve">
+    <value>Данные браузера</value>
+  </data>
+  <data name="CapabilityBrowserDiagnostics" xml:space="preserve">
+    <value>Диагностика браузера</value>
+  </data>
+  <data name="CapabilityBrowserInteraction" xml:space="preserve">
+    <value>Взаимодействие с браузером</value>
+  </data>
+  <data name="CapabilityBrowserNavigation" xml:space="preserve">
+    <value>Навигация в браузере</value>
+  </data>
+  <data name="CapabilityBrowserScripting" xml:space="preserve">
+    <value>Скрипты в браузере</value>
+  </data>
+  <data name="CapabilityCheck" xml:space="preserve">
+    <value>Проверка возможностей</value>
+  </data>
+  <data name="CapabilityDatabaseRead" xml:space="preserve">
+    <value>Чтение баз данных</value>
+  </data>
+  <data name="CapabilityDatabaseWrite" xml:space="preserve">
+    <value>Запись в базы данных</value>
+  </data>
+  <data name="CapabilityDescriptionArtifactTransfer" xml:space="preserve">
+    <value>Передавать одобренные артефакты браузера и между панелями.</value>
+  </data>
+  <data name="CapabilityDescriptionBrowserData" xml:space="preserve">
+    <value>Читать состояние страниц браузера.</value>
+  </data>
+  <data name="CapabilityDescriptionBrowserDiagnostics" xml:space="preserve">
+    <value>Использовать консоль браузера, сеть и одобренную диагностику DevTools.</value>
+  </data>
+  <data name="CapabilityDescriptionBrowserInteraction" xml:space="preserve">
+    <value>Взаимодействовать с элементами управления на странице.</value>
+  </data>
+  <data name="CapabilityDescriptionBrowserNavigation" xml:space="preserve">
+    <value>Выполнять навигацию в панелях браузера.</value>
+  </data>
+  <data name="CapabilityDescriptionBrowserScripting" xml:space="preserve">
+    <value>Выполнять JavaScript в конкретном документе браузера.</value>
+  </data>
+  <data name="CapabilityDescriptionDatabaseRead" xml:space="preserve">
+    <value>Читать ограниченные объёмы данных реляционных баз данных и Redis.</value>
+  </data>
+  <data name="CapabilityDescriptionDatabaseWrite" xml:space="preserve">
+    <value>Изменять данные реляционных баз данных и Redis.</value>
+  </data>
+  <data name="CapabilityDescriptionDesktopControl" xml:space="preserve">
+    <value>Открывать, переводить фокус, закрывать и нажимать клавиши в других приложениях.</value>
+  </data>
+  <data name="CapabilityDescriptionDesktopData" xml:space="preserve">
+    <value>Считывать элементы управления других приложений на этом компьютере через специальные возможности.</value>
+  </data>
+  <data name="CapabilityDescriptionDesktopInteraction" xml:space="preserve">
+    <value>Нажимать, вводить текст и прокручивать элементы в других приложениях без перемещения указателя.</value>
+  </data>
+  <data name="CapabilityDescriptionDestructiveTerminalActions" xml:space="preserve">
+    <value>Выполнять действия в терминале, классифицированные как деструктивные.</value>
+  </data>
+  <data name="CapabilityDescriptionDocker" xml:space="preserve">
+    <value>Управлять жизненным циклом рабочих нагрузок Docker.</value>
+  </data>
+  <data name="CapabilityDescriptionDockerData" xml:space="preserve">
+    <value>Просматривать рабочие нагрузки Docker без управления жизненным циклом.</value>
+  </data>
+  <data name="CapabilityDescriptionEditFiles" xml:space="preserve">
+    <value>Создавать, изменять и удалять файлы.</value>
+  </data>
+  <data name="CapabilityDescriptionGit" xml:space="preserve">
+    <value>Вносить изменения в репозитории Git.</value>
+  </data>
+  <data name="CapabilityDescriptionGitData" xml:space="preserve">
+    <value>Просматривать репозитории Git без внесения изменений.</value>
+  </data>
+  <data name="CapabilityDescriptionKubernetesControl" xml:space="preserve">
+    <value>Выполнять пробный прогон и применять проверенные изменения ресурсов.</value>
+  </data>
+  <data name="CapabilityDescriptionKubernetesData" xml:space="preserve">
+    <value>Читать ресурсы Kubernetes и ограниченные журналы без изменения кластера.</value>
+  </data>
+  <data name="CapabilityDescriptionKubernetesExec" xml:space="preserve">
+    <value>Отправлять ввод в явно открытые терминалы подов.</value>
+  </data>
+  <data name="CapabilityDescriptionMcpTools" xml:space="preserve">
+    <value>Использовать инструменты настроенных серверов MCP.</value>
+  </data>
+  <data name="CapabilityDescriptionProcessControl" xml:space="preserve">
+    <value>Управлять локальными процессами при наличии инструментов изменения.</value>
+  </data>
+  <data name="CapabilityDescriptionProcessData" xml:space="preserve">
+    <value>Читать ограниченную информацию о локальных процессах.</value>
+  </data>
+  <data name="CapabilityDescriptionReadFiles" xml:space="preserve">
+    <value>Читать файлы и просматривать содержимое папок.</value>
+  </data>
+  <data name="CapabilityDescriptionRunCommands" xml:space="preserve">
+    <value>Отправлять команды в сеансы терминала.</value>
+  </data>
+  <data name="CapabilityDescriptionSearch" xml:space="preserve">
+    <value>Искать по содержимому файлов и путям.</value>
+  </data>
+  <data name="CapabilityDescriptionSecretUse" xml:space="preserve">
+    <value>Подставлять одобренные ссылки на секреты для инструментов.</value>
+  </data>
+  <data name="CapabilityDescriptionSystemData" xml:space="preserve">
+    <value>Читать сводную статистику локальной системы.</value>
+  </data>
+  <data name="CapabilityDescriptionTerminalRead" xml:space="preserve">
+    <value>Читать видимый вывод терминала.</value>
+  </data>
+  <data name="CapabilityDescriptionWebFetch" xml:space="preserve">
+    <value>Выполнять поиск и загрузку интернет-ресурсов.</value>
+  </data>
+  <data name="CapabilityDescriptionWorkspaceLayout" xml:space="preserve">
+    <value>Создавать, разделять и закрывать вкладки и панели в этом рабочем пространстве.</value>
+  </data>
+  <data name="CapabilityDesktopControl" xml:space="preserve">
+    <value>Управление настольными приложениями</value>
+  </data>
+  <data name="CapabilityDesktopData" xml:space="preserve">
+    <value>Данные настольных приложений</value>
+  </data>
+  <data name="CapabilityDesktopInteraction" xml:space="preserve">
+    <value>Взаимодействие с настольными приложениями</value>
+  </data>
+  <data name="CapabilityDestructiveTerminalActions" xml:space="preserve">
+    <value>Деструктивные действия в терминале</value>
+  </data>
+  <data name="CapabilityDockerData" xml:space="preserve">
+    <value>Данные Docker</value>
+  </data>
+  <data name="CapabilityEditFiles" xml:space="preserve">
+    <value>Редактирование файлов</value>
+  </data>
+  <data name="CapabilityEnableAskButton" xml:space="preserve">
+    <value>Включить «Запрашивать» для этого запуска</value>
+  </data>
+  <data name="CapabilityEnableAskHelp" xml:space="preserve">
+    <value>Переключает это разрешение с «Выкл.» на «Запрашивать» на текущий запуск без одобрения каких-либо действий</value>
+  </data>
+  <data name="CapabilityEnableAskName" xml:space="preserve">
+    <value>Включить режим «Запрашивать» для этого разрешения на текущий запуск</value>
+  </data>
+  <data name="CapabilityGitData" xml:space="preserve">
+    <value>Данные Git</value>
+  </data>
+  <data name="CapabilityGrantWarning" xml:space="preserve">
+    <value>Включение режима «Запрашивать» не одобряет ни одного действия. Каждое действие с терминалом, файлами, браузером или процессами по-прежнему требует отдельного одобрения.</value>
+  </data>
+  <data name="CapabilityKeepOffButton" xml:space="preserve">
+    <value>Оставить выкл.</value>
+  </data>
+  <data name="CapabilityKeepOffHelp" xml:space="preserve">
+    <value>Отклонить этот запрос</value>
+  </data>
+  <data name="CapabilityKeepOffName" xml:space="preserve">
+    <value>Оставить это разрешение ИИ-агента в состоянии «Выкл.»</value>
+  </data>
+  <data name="CapabilityKubernetesControl" xml:space="preserve">
+    <value>Изменения Kubernetes</value>
+  </data>
+  <data name="CapabilityKubernetesData" xml:space="preserve">
+    <value>Данные Kubernetes</value>
+  </data>
+  <data name="CapabilityKubernetesExec" xml:space="preserve">
+    <value>Команды в подах Kubernetes</value>
+  </data>
+  <data name="CapabilityMcpTools" xml:space="preserve">
+    <value>Инструменты MCP</value>
+  </data>
+  <data name="CapabilityProcessControl" xml:space="preserve">
+    <value>Управление процессами</value>
+  </data>
+  <data name="CapabilityProcessData" xml:space="preserve">
+    <value>Данные о процессах</value>
+  </data>
+  <data name="CapabilityReadFiles" xml:space="preserve">
+    <value>Чтение файлов</value>
+  </data>
+  <data name="CapabilityRequestAllowsLabel" xml:space="preserve">
+    <value>Позволяет запрашивать:</value>
+  </data>
+  <data name="CapabilityRequestChange" xml:space="preserve">
+    <value>Выкл. → Запрашивать</value>
+  </data>
+  <data name="CapabilityRequestDetailsName" xml:space="preserve">
+    <value>Подробности запроса</value>
+  </data>
+  <data name="CapabilityRequestExpires" xml:space="preserve">
+    <value>Истекает {time}</value>
+  </data>
+  <data name="CapabilityRequestHeading" xml:space="preserve">
+    <value>Запрос разрешения</value>
+  </data>
+  <data name="CapabilityRequestName" xml:space="preserve">
+    <value>Запрос разрешения ИИ-агента · {title} · с «Выкл.» на «Запрашивать» на этот запуск · цель {target} · истекает {time}</value>
+  </data>
+  <data name="CapabilityRunCommands" xml:space="preserve">
+    <value>Выполнение команд</value>
+  </data>
+  <data name="CapabilitySearch" xml:space="preserve">
+    <value>Поиск</value>
+  </data>
+  <data name="CapabilitySecretUse" xml:space="preserve">
+    <value>Использование секретов</value>
+  </data>
+  <data name="CapabilitySystemData" xml:space="preserve">
+    <value>Системные данные</value>
+  </data>
+  <data name="CapabilityTerminalAccess" xml:space="preserve">
+    <value>Доступ к терминалу</value>
+  </data>
+  <data name="CapabilityTerminalRead" xml:space="preserve">
+    <value>Чтение терминала</value>
+  </data>
+  <data name="CapabilityWebFetch" xml:space="preserve">
+    <value>Веб-поиск и загрузка</value>
+  </data>
+  <data name="CapabilityWorkspaceLayout" xml:space="preserve">
+    <value>Макет рабочего пространства</value>
+  </data>
+  <data name="CatalogPolicyProviderMissing" xml:space="preserve">
+    <value>Для настроек агента требуется существующий и включённый провайдер ИИ.</value>
+  </data>
+  <data name="CatalogProviderInUseDelete" xml:space="preserve">
+    <value>Сохранённый экран или рабочее пространство использует этого провайдера ИИ для своего агента, поэтому его нельзя удалить.</value>
+  </data>
+  <data name="CatalogProviderInUseDisable" xml:space="preserve">
+    <value>Сохранённый экран или рабочее пространство использует этого провайдера ИИ для своего агента, поэтому его нельзя выключить.</value>
+  </data>
+  <data name="CatalogProviderOrderTaken" xml:space="preserve">
+    <value>У каждого провайдера ИИ должно быть своё место в списке.</value>
+  </data>
+  <data name="ChatSecretPlaceholder" xml:space="preserve">
+    <value>&lt;секрет&gt;</value>
+  </data>
+  <data name="ChooseProviderStatus" xml:space="preserve">
+    <value>Выберите провайдера</value>
+  </data>
+  <data name="ClearAgentSessionButton" xml:space="preserve">
+    <value>Очистить сеанс агента</value>
+  </data>
+  <data name="ClearAgentSessionName" xml:space="preserve">
+    <value>Очистить сеанс агента</value>
+  </data>
+  <data name="ClearFailedRunButton" xml:space="preserve">
+    <value>Очистить неудачный запуск</value>
+  </data>
+  <data name="ClearFailedRunHelp" xml:space="preserve">
+    <value>Сбрасывает этот запуск, чтобы можно было отправить сообщение снова.</value>
+  </data>
+  <data name="ClearFailedRunName" xml:space="preserve">
+    <value>Очистить неудачный запуск ИИ-агента</value>
+  </data>
+  <data name="ClearWhileWorking" xml:space="preserve">
+    <value>Нельзя очистить запуск, пока агент работает. Сначала остановите его.</value>
+  </data>
+  <data name="CloseImagePreview" xml:space="preserve">
+    <value>Закрыть предпросмотр изображения</value>
+  </data>
+  <data name="CompactContextName" xml:space="preserve">
+    <value>Сжать контекст беседы сейчас</value>
+  </data>
+  <data name="CompactContextTooltip" xml:space="preserve">
+    <value>Сформировать сводку более раннего контекста с сохранением последнего шага и истории чата</value>
+  </data>
+  <data name="CompactNowLabel" xml:space="preserve">
+    <value>Сжать сейчас</value>
+  </data>
+  <data name="CompactUnavailableBusy" xml:space="preserve">
+    <value>Сжатие станет доступно после завершения текущего запуска агента.</value>
+  </data>
+  <data name="CompactUnavailableTooShort" xml:space="preserve">
+    <value>В беседе пока недостаточно сообщений для сжатия.</value>
+  </data>
+  <data name="CompactingLabel" xml:space="preserve">
+    <value>Сжатие…</value>
+  </data>
+  <data name="CompactionCanceled" xml:space="preserve">
+    <value>Сжатие отменено.</value>
+  </data>
+  <data name="CompactionFailed" xml:space="preserve">
+    <value>Asura не удалось сжать беседу. Повторите попытку.</value>
+  </data>
+  <data name="CompactionSummarizing" xml:space="preserve">
+    <value>Идёт сжатие более раннего контекста. История чата остаётся доступной.</value>
+  </data>
+  <data name="ConnectProviderBody" xml:space="preserve">
+    <value>Добавьте провайдера моделей, чтобы начать использовать ИИ-агента.</value>
+  </data>
+  <data name="ConnectProviderHeading" xml:space="preserve">
+    <value>Подключить провайдера ИИ</value>
+  </data>
+  <data name="ContextActiveWork" xml:space="preserve">
+    <value>активная работа</value>
+  </data>
+  <data name="ContextBrowserAvailable" xml:space="preserve">
+    <value>Инструменты браузера доступны</value>
+  </data>
+  <data name="ContextFilesRoot" xml:space="preserve">
+    <value>{profile} · доверенный корень {root}</value>
+  </data>
+  <data name="ContextInspectorName" xml:space="preserve">
+    <value>Просмотреть контекст агента · {summary}</value>
+  </data>
+  <data name="ContextItemName" xml:space="preserve">
+    <value>{title}; вкладка {tab}; {state}; точный идентификатор {identity}; контекст {context}; операции {operations}</value>
+  </data>
+  <data name="ContextNoFiles" xml:space="preserve">
+    <value>Нет доступной панели «Файлы»</value>
+  </data>
+  <data name="ContextNoOperations" xml:space="preserve">
+    <value>Нет операций для панели {kind}</value>
+  </data>
+  <data name="ContextNotReported" xml:space="preserve">
+    <value>Подключение и рабочий каталог не указаны</value>
+  </data>
+  <data name="ContextOverBudget" xml:space="preserve">
+    <value>Использовано {used} токенов. Рабочий лимит: {budget}.</value>
+  </data>
+  <data name="ContextProcessesAvailable" xml:space="preserve">
+    <value>Локальные процессы доступны</value>
+  </data>
+  <data name="ContextStatisticsAvailable" xml:space="preserve">
+    <value>Статистика локальных ресурсов доступна</value>
+  </data>
+  <data name="ContextUsage" xml:space="preserve">
+    <value>Использовано {used} / {budget} токенов. Более ранний контекст сжимается автоматически.</value>
+  </data>
+  <data name="ContextUsageLocalBudget" xml:space="preserve">
+    <value>Использовано {used} / {budget} токенов · Локальный рабочий лимит; лимит модели недоступен. Более ранний контекст сжимается автоматически.</value>
+  </data>
+  <data name="ContextWindowLabel" xml:space="preserve">
+    <value>Контекстное окно</value>
+  </data>
+  <data name="ContextWindowName" xml:space="preserve">
+    <value>Контекст: использовано {percent}</value>
+  </data>
+  <data name="ConversationDamaged" xml:space="preserve">
+    <value>Повреждена — не удаётся открыть или экспортировать · {updated}</value>
+  </data>
+  <data name="ConversationDeleteHelp" xml:space="preserve">
+    <value>Нажмите Delete, чтобы удалить эту беседу.</value>
+  </data>
+  <data name="ConversationDeleted" xml:space="preserve">
+    <value>Беседа и её журнал аудита удалены.</value>
+  </data>
+  <data name="ConversationFilterName" xml:space="preserve">
+    <value>Фильтровать сохранённые беседы с ИИ</value>
+  </data>
+  <data name="ConversationFilterWatermark" xml:space="preserve">
+    <value>Фильтр бесед</value>
+  </data>
+  <data name="ConversationPartial" xml:space="preserve">
+    <value>Неполные метаданные · {updated}</value>
+  </data>
+  <data name="ConversationProviderDisabled" xml:space="preserve">
+    <value>Провайдер этой беседы больше не включён. Чтобы продолжить, выберите другого провайдера.</value>
+  </data>
+  <data name="ConversationTemporarilyUnavailable" xml:space="preserve">
+    <value>Временно недоступна · {updated}</value>
+  </data>
+  <data name="ConversationUnavailable" xml:space="preserve">
+    <value>Недоступна · {updated}</value>
+  </data>
+  <data name="ConversationsButtonName" xml:space="preserve">
+    <value>Открыть сохранённые беседы с ИИ</value>
+  </data>
+  <data name="ConversationsEmpty" xml:space="preserve">
+    <value>Сохранённых бесед пока нет</value>
+  </data>
+  <data name="ConversationsNoMatches" xml:space="preserve">
+    <value>Подходящих бесед не найдено</value>
+  </data>
+  <data name="ConversationsTooltip" xml:space="preserve">
+    <value>Беседы</value>
+  </data>
+  <data name="CopyConversationFailed" xml:space="preserve">
+    <value>Asura не удалось скопировать беседу. Повторите попытку.</value>
+  </data>
+  <data name="CopyMessageName" xml:space="preserve">
+    <value>Скопировать это сообщение</value>
+  </data>
+  <data name="CopyMessageTooltip" xml:space="preserve">
+    <value>Копировать сообщение</value>
+  </data>
+  <data name="CopyQuestionName" xml:space="preserve">
+    <value>Копировать вопрос</value>
+  </data>
+  <data name="CopyRevealedContent" xml:space="preserve">
+    <value>Копировать раскрытое содержимое</value>
+  </data>
+  <data name="CopyYourAnswerName" xml:space="preserve">
+    <value>Копировать ваш ответ</value>
+  </data>
+  <data name="CurrentModelStatus" xml:space="preserve">
+    <value>Текущая модель</value>
+  </data>
+  <data name="DefaultPolicyCannotTurnOff" xml:space="preserve">
+    <value>Настройки ИИ по умолчанию нельзя выключить. Сначала выберите другие настройки по умолчанию.</value>
+  </data>
+  <data name="DefaultPolicyLoadBusy" xml:space="preserve">
+    <value>Asura не удалось прочитать настройки ИИ по умолчанию, так как хранилище настроек занято, поэтому возможности агента выключены. Перезапустите Asura либо проверьте и сохраните настройки, чтобы снова включить возможности агента.</value>
+  </data>
+  <data name="DefaultPolicyLoadFailed" xml:space="preserve">
+    <value>Asura не удалось прочитать сохранённые настройки ИИ по умолчанию, поэтому возможности агента выключены. Проверьте и сохраните настройки, чтобы снова включить возможности агента.</value>
+  </data>
+  <data name="DefaultPolicySaveBusy" xml:space="preserve">
+    <value>Asura не удалось сохранить настройки ИИ по умолчанию, так как хранилище настроек занято. Повторите попытку через несколько секунд.</value>
+  </data>
+  <data name="DefaultPolicySaveCanceled" xml:space="preserve">
+    <value>Сохранение настроек ИИ по умолчанию отменено. Ваши изменения не потеряны — сохраните их ещё раз, чтобы применить.</value>
+  </data>
+  <data name="DefaultPolicySaveFailed" xml:space="preserve">
+    <value>Asura не удалось сохранить настройки ИИ по умолчанию. Повторите попытку.</value>
+  </data>
+  <data name="DefaultPolicySaveRefused" xml:space="preserve">
+    <value>Выберите доступного провайдера ИИ, укажите модель и сохраните снова.</value>
+  </data>
+  <data name="DefaultPolicyStorageUnavailable" xml:space="preserve">
+    <value>Хранилище конфигурации ИИ по умолчанию недоступно.</value>
+  </data>
+  <data name="DeleteConversationButton" xml:space="preserve">
+    <value>Удалить беседу…</value>
+  </data>
+  <data name="DeleteConversationFailed" xml:space="preserve">
+    <value>Asura не удалось удалить сохранённую беседу. Повторите попытку.</value>
+  </data>
+  <data name="DeleteConversationHelp" xml:space="preserve">
+    <value>После подтверждения удаляет сохранённую беседу вместе с её неудачным запуском.</value>
+  </data>
+  <data name="DeleteConversationWithFailedRunName" xml:space="preserve">
+    <value>Удалить беседу «{title}» с её неудачным запуском</value>
+  </data>
+  <data name="DesktopAccessAccessNotGranted" xml:space="preserve">
+    <value>Доступ не предоставлен</value>
+  </data>
+  <data name="DesktopAccessChecking" xml:space="preserve">
+    <value>Проверка…</value>
+  </data>
+  <data name="DesktopAccessCheckingDetail" xml:space="preserve">
+    <value>Asura проверяет системный параметр специальных возможностей.</value>
+  </data>
+  <data name="DesktopAccessGrantedDetail" xml:space="preserve">
+    <value>Система разрешает Asura управлять другими приложениями. Агенту также требуются разрешения для настольных приложений в разделе «Разрешения инструментов».</value>
+  </data>
+  <data name="DesktopAccessHeading" xml:space="preserve">
+    <value>Системное разрешение</value>
+  </data>
+  <data name="DesktopAccessInstructionsMac" xml:space="preserve">
+    <value>Агенту нужно использовать другое приложение. Включите Asura в разделе «Системные настройки» › «Конфиденциальность и безопасность» › «{list}». Агент продолжит работу сразу после включения.</value>
+  </data>
+  <data name="DesktopAccessInstructionsOther" xml:space="preserve">
+    <value>Агенту нужно использовать другое приложение, но система пока не разрешает Asura управлять другими приложениями. Включите поддержку специальных возможностей в вашей системе, и агент продолжит работу, как только доступ появится.</value>
+  </data>
+  <data name="DesktopAccessNotGrantedDetail" xml:space="preserve">
+    <value>Система ещё не предоставила Asura доступ к специальным возможностям. Агент запрашивает его, когда ему нужно работать с другим приложением.</value>
+  </data>
+  <data name="DesktopAccessNotNowButton" xml:space="preserve">
+    <value>Не сейчас</value>
+  </data>
+  <data name="DesktopAccessNotNowHelp" xml:space="preserve">
+    <value>Прекращает ожидание; агенту сообщается, что доступ не предоставлен</value>
+  </data>
+  <data name="DesktopAccessNotNowName" xml:space="preserve">
+    <value>Не разрешать Asura управлять другими приложениями сейчас</value>
+  </data>
+  <data name="DesktopAccessOpenListName" xml:space="preserve">
+    <value>Открыть «{list}» в Системных настройках</value>
+  </data>
+  <data name="DesktopAccessOpenSettingsButton" xml:space="preserve">
+    <value>Открыть Системные настройки</value>
+  </data>
+  <data name="DesktopAccessOpenSettingsHelp" xml:space="preserve">
+    <value>Открывает список в Системных настройках, где включается Asura</value>
+  </data>
+  <data name="DesktopAccessReassurance" xml:space="preserve">
+    <value>Это позволяет Asura видеть и использовать другие приложения. Агент по-прежнему будет спрашивать перед каждым действием, вносящим изменения.</value>
+  </data>
+  <data name="DesktopAccessSettingsDidNotOpen" xml:space="preserve">
+    <value>Не удалось открыть «Системные настройки». Откройте их вручную и перейдите в раздел «Конфиденциальность и безопасность».</value>
+  </data>
+  <data name="DesktopAccessSettingsFailedDetail" xml:space="preserve">
+    <value>Asura не удалось открыть «Системные настройки». Откройте их, перейдите в «Конфиденциальность и безопасность» › «{list}» и включите Asura.</value>
+  </data>
+  <data name="DesktopAccessTitle" xml:space="preserve">
+    <value>Разрешить Asura управлять другими приложениями</value>
+  </data>
+  <data name="DesktopAccessTurnOnDetail" xml:space="preserve">
+    <value>Включите Asura в разделе «Конфиденциальность и безопасность» › «{list}» в «Системных настройках». До тех пор агент будет запрашивать доступ, когда ему понадобится другое приложение.</value>
+  </data>
+  <data name="DesktopAccessUnavailableDetail" xml:space="preserve">
+    <value>Эта копия Asura не может управлять другими приложениями на этом компьютере, поэтому агенту не предлагаются инструменты для настольных приложений.</value>
+  </data>
+  <data name="DesktopAccessWaitingChip" xml:space="preserve">
+    <value>Ожидание</value>
+  </data>
+  <data name="EnabledToolCount" xml:space="preserve">
+    <value>{count, plural, =0 {Нет включённых инструментов} one {# включённый инструмент} few {# включённых инструмента} many {# включённых инструментов} other {# включённых инструментов}}</value>
+  </data>
+  <data name="ExportHistoryTitle" xml:space="preserve">
+    <value>Экспорт истории агента</value>
+  </data>
+  <data name="FailureHeadingGeneric" xml:space="preserve">
+    <value>Ошибка ответа</value>
+  </data>
+  <data name="FailureHeadingModel" xml:space="preserve">
+    <value>Модели {model} не удалось ответить</value>
+  </data>
+  <data name="FavoriteAddName" xml:space="preserve">
+    <value>Добавить {model} в избранные модели</value>
+  </data>
+  <data name="FavoriteRemoveName" xml:space="preserve">
+    <value>Удалить {model} из избранных моделей</value>
+  </data>
+  <data name="FavoriteSaveFailed" xml:space="preserve">
+    <value>Asura не удалось сохранить избранную модель. Повторите попытку.</value>
+  </data>
+  <data name="FileAttachmentsUnavailable" xml:space="preserve">
+    <value>Прикрепление файлов недоступно в этом рабочем пространстве.</value>
+  </data>
+  <data name="FileToolsScopeNotice" xml:space="preserve">
+    <value>Файловые инструменты имеют доступ только к папке, открытой в выбранной панели «Файлы».</value>
+  </data>
+  <data name="ForkConversationName" xml:space="preserve">
+    <value>Ответвить беседу от этого сообщения</value>
+  </data>
+  <data name="ForkConversationTooltip" xml:space="preserve">
+    <value>Ответвить беседу здесь</value>
+  </data>
+  <data name="HideRevealedContentName" xml:space="preserve">
+    <value>Скрыть раскрытое содержимое</value>
+  </data>
+  <data name="HistoryControlsCorrupt" xml:space="preserve">
+    <value>Элементы управления историей агента недоступны, так как сохранённые метаданные повреждены.</value>
+  </data>
+  <data name="HistoryControlsUnavailable" xml:space="preserve">
+    <value>Элементы управления историей агента временно недоступны.</value>
+  </data>
+  <data name="HistoryExportCanceled" xml:space="preserve">
+    <value>Экспорт истории агента отменён.</value>
+  </data>
+  <data name="HistoryExportChooseFolder" xml:space="preserve">
+    <value>Выберите папку для экспорта.</value>
+  </data>
+  <data name="HistoryExportCleanupFailed" xml:space="preserve">
+    <value>Asura не удалось экспортировать историю агента и удалить временный файл. Повторите попытку.</value>
+  </data>
+  <data name="HistoryExportFailedNoFile" xml:space="preserve">
+    <value>Не удалось экспортировать историю агента. Файл не был создан.</value>
+  </data>
+  <data name="HistoryExportFailedPreserved" xml:space="preserve">
+    <value>Не удалось экспортировать историю агента. Существующий файл не изменён.</value>
+  </data>
+  <data name="HistoryExportSaveFailed" xml:space="preserve">
+    <value>Asura не удалось сохранить файл истории агента. Выберите другое расположение и повторите попытку.</value>
+  </data>
+  <data name="HistoryExportStoppedCorrupt" xml:space="preserve">
+    <value>Экспорт остановлен: сохранённый журнал аудита неполон или повреждён.</value>
+  </data>
+  <data name="HistoryExported" xml:space="preserve">
+    <value>{count, plural, one {Экспортирован # запуск агента (только метаданные).} few {Экспортировано # запуска агента (только метаданные).} many {Экспортировано # запусков агента (только метаданные).} other {Экспортировано # запусков агента (только метаданные).}}</value>
+  </data>
+  <data name="HistoryFileType" xml:space="preserve">
+    <value>История агента Asura</value>
+  </data>
+  <data name="HistoryOperationActive" xml:space="preserve">
+    <value>Выполняется другая операция с историей агента.</value>
+  </data>
+  <data name="HistoryRetentionApplied" xml:space="preserve">
+    <value>Правила хранения применены, более старые запуски удалены.</value>
+  </data>
+  <data name="HistoryRetentionBalanced" xml:space="preserve">
+    <value>Сбалансированное</value>
+  </data>
+  <data name="HistoryRetentionCompact" xml:space="preserve">
+    <value>Компактное</value>
+  </data>
+  <data name="HistoryRetentionConflict" xml:space="preserve">
+    <value>Параметры хранения истории агента были изменены в другом месте. Обновите данные и повторите попытку.</value>
+  </data>
+  <data name="HistoryRetentionCorrupt" xml:space="preserve">
+    <value>Параметры хранения истории агента повреждены и не были изменены.</value>
+  </data>
+  <data name="HistoryRetentionDescription" xml:space="preserve">
+    <value>{runs, plural, one {# запуск} few {# запуска} many {# запусков} other {# запусков}} · {days, plural, one {# день} few {# дня} many {# дней} other {# дней}}</value>
+  </data>
+  <data name="HistoryRetentionEffect" xml:space="preserve">
+    <value>Применение этого параметра немедленно удалит более старые сохранённые беседы сверх {runs, plural, one {# запуска} few {# запусков} many {# запусков} other {# запусков}} или {days, plural, one {# дня} few {# дней} many {# дней} other {# дней}}. Текущий активный запуск защищён.</value>
+  </data>
+  <data name="HistoryRetentionExtended" xml:space="preserve">
+    <value>Расширенное</value>
+  </data>
+  <data name="HistoryRetentionFailed" xml:space="preserve">
+    <value>Asura не удалось изменить срок хранения истории агента. Повторите попытку.</value>
+  </data>
+  <data name="HistoryRetentionKeeping" xml:space="preserve">
+    <value>Хранение до {runs, plural, one {# запуска} few {# запусков} many {# запусков} other {# запусков}} в течение {days, plural, one {# дня} few {# дней} many {# дней} other {# дней}}.</value>
+  </data>
+  <data name="ImageDefaultName" xml:space="preserve">
+    <value>Изображение</value>
+  </data>
+  <data name="ImageFallback" xml:space="preserve">
+    <value>Изображение · {name}</value>
+  </data>
+  <data name="ImageLimit" xml:space="preserve">
+    <value>К одному запросу можно прикрепить не более четырёх изображений.</value>
+  </data>
+  <data name="ImageLoading" xml:space="preserve">
+    <value>Загрузка изображения…</value>
+  </data>
+  <data name="ImagePreviewUnavailable" xml:space="preserve">
+    <value>Предпросмотр изображения недоступен</value>
+  </data>
+  <data name="ImagePreviewUnavailableNamed" xml:space="preserve">
+    <value>Предпросмотр изображения недоступен · {name}</value>
+  </data>
+  <data name="ImageSizeLimit" xml:space="preserve">
+    <value>Изображения, прикреплённые к одному запросу, превышают ограничение в 8 МиБ.</value>
+  </data>
+  <data name="InputYieldWarning" xml:space="preserve">
+    <value>Одобрение временно передаёт агенту ввод в терминале для этого одного действия. Ваш следующий физический ввод перехватит управление.</value>
+  </data>
+  <data name="LocalMcpAccepting" xml:space="preserve">
+    <value>Принимает подключения от агентов на этом компьютере.</value>
+  </data>
+  <data name="LocalMcpActionFailed" xml:space="preserve">
+    <value>Asura не удалось завершить действие. Повторите попытку.</value>
+  </data>
+  <data name="LocalMcpApplyPortName" xml:space="preserve">
+    <value>Применить порт MCP-сервера Asura или повторить попытку</value>
+  </data>
+  <data name="LocalMcpApplying" xml:space="preserve">
+    <value>Применение настроек MCP…</value>
+  </data>
+  <data name="LocalMcpApplyingDetail" xml:space="preserve">
+    <value>Применение настроек…</value>
+  </data>
+  <data name="LocalMcpCopyTokenButton" xml:space="preserve">
+    <value>Копировать токен</value>
+  </data>
+  <data name="LocalMcpCopyTokenName" xml:space="preserve">
+    <value>Копировать токен аутентификации MCP Asura</value>
+  </data>
+  <data name="LocalMcpCopyUrlName" xml:space="preserve">
+    <value>Копировать URL MCP-сервера Asura</value>
+  </data>
+  <data name="LocalMcpCopyUrlTooltip" xml:space="preserve">
+    <value>Копировать URL сервера</value>
+  </data>
+  <data name="LocalMcpDescription" xml:space="preserve">
+    <value>Разрешите агенту на этом компьютере вызывать инструменты Asura по протоколу MCP. Разрешения рабочей области и запросы подтверждения по-прежнему действуют.</value>
+  </data>
+  <data name="LocalMcpErrorTitle" xml:space="preserve">
+    <value>Ошибка MCP-сервера</value>
+  </data>
+  <data name="LocalMcpHeading" xml:space="preserve">
+    <value>Использование Asura из другого агента</value>
+  </data>
+  <data name="LocalMcpListenFailed" xml:space="preserve">
+    <value>Не удалось запустить MCP-сервер. Возможно, порт уже занят или не удаётся прочитать токен. Выберите другой порт или замените токен, затем повторите попытку.</value>
+  </data>
+  <data name="LocalMcpMessageName" xml:space="preserve">
+    <value>Сообщение MCP-сервера Asura</value>
+  </data>
+  <data name="LocalMcpNotListening" xml:space="preserve">
+    <value>Не прослушивается. Включите сервер, чтобы агент на этом компьютере мог вызывать инструменты Asura.</value>
+  </data>
+  <data name="LocalMcpPortDescription" xml:space="preserve">
+    <value>Прослушивает только этот компьютер. Изменение порта перезапустит сервер.</value>
+  </data>
+  <data name="LocalMcpPortInvalid" xml:space="preserve">
+    <value>Введите порт от 1024 до 65535.</value>
+  </data>
+  <data name="LocalMcpPortName" xml:space="preserve">
+    <value>Порт MCP-сервера Asura</value>
+  </data>
+  <data name="LocalMcpReplaceTokenButton" xml:space="preserve">
+    <value>Заменить токен</value>
+  </data>
+  <data name="LocalMcpReplaceTokenName" xml:space="preserve">
+    <value>Заменить токен аутентификации MCP Asura</value>
+  </data>
+  <data name="LocalMcpRunningStatus" xml:space="preserve">
+    <value>Запущен · принимает подключения на этом компьютере</value>
+  </data>
+  <data name="LocalMcpServerLabel" xml:space="preserve">
+    <value>MCP-сервер</value>
+  </data>
+  <data name="LocalMcpSettingsNotApplied" xml:space="preserve">
+    <value>Не удалось применить настройки MCP. Проверьте порт и повторите попытку.</value>
+  </data>
+  <data name="LocalMcpStartFailed" xml:space="preserve">
+    <value>Не удалось запустить MCP-сервер. Проверьте его настройки и повторите попытку.</value>
+  </data>
+  <data name="LocalMcpStateApplying" xml:space="preserve">
+    <value>Применение</value>
+  </data>
+  <data name="LocalMcpStateRunning" xml:space="preserve">
+    <value>Запущен</value>
+  </data>
+  <data name="LocalMcpStatusName" xml:space="preserve">
+    <value>Состояние MCP-сервера Asura</value>
+  </data>
+  <data name="LocalMcpToggleName" xml:space="preserve">
+    <value>Включить MCP-сервер Asura</value>
+  </data>
+  <data name="LocalMcpTokenCopied" xml:space="preserve">
+    <value>Токен скопирован. Вставьте его в настройки аутентификации MCP вашего агента.</value>
+  </data>
+  <data name="LocalMcpTokenDescription" xml:space="preserve">
+    <value>Отправляется с каждым запросом как токен предъявителя (bearer). Его замена отключит всех подключённых агентов, пока они не начнут использовать новый токен.</value>
+  </data>
+  <data name="LocalMcpTokenLabel" xml:space="preserve">
+    <value>Токен доступа</value>
+  </data>
+  <data name="LocalMcpTokenNotReplaced" xml:space="preserve">
+    <value>Не удалось заменить токен MCP. Повторите попытку.</value>
+  </data>
+  <data name="LocalMcpTokenReplaced" xml:space="preserve">
+    <value>Токен заменён. Скопируйте новый токен, чтобы заново подключить агентов.</value>
+  </data>
+  <data name="LocalMcpUnavailable" xml:space="preserve">
+    <value>MCP-сервер недоступен.</value>
+  </data>
+  <data name="LocalMcpUrlCopied" xml:space="preserve">
+    <value>URL сервера скопирован.</value>
+  </data>
+  <data name="LocalMcpUrlDescription" xml:space="preserve">
+    <value>В настройках MCP агента выберите Streamable HTTP и вставьте этот адрес.</value>
+  </data>
+  <data name="LocalMcpUrlLabel" xml:space="preserve">
+    <value>URL сервера</value>
+  </data>
+  <data name="LocalMcpUrlName" xml:space="preserve">
+    <value>URL MCP-сервера Asura</value>
+  </data>
+  <data name="MacAccessibilityListName" xml:space="preserve">
+    <value>Универсальный доступ</value>
+  </data>
+  <data name="MacDeviceControlListName" xml:space="preserve">
+    <value>Управление устройством и доступ к данным</value>
+  </data>
+  <data name="McpAddArgumentButton" xml:space="preserve">
+    <value>Добавить аргумент</value>
+  </data>
+  <data name="McpAddArgumentName" xml:space="preserve">
+    <value>Добавить аргумент MCP-сервера</value>
+  </data>
+  <data name="McpAddBindingButton" xml:space="preserve">
+    <value>Добавить привязку</value>
+  </data>
+  <data name="McpAddBindingName" xml:space="preserve">
+    <value>Добавить привязку среды MCP</value>
+  </data>
+  <data name="McpAddHeaderButton" xml:space="preserve">
+    <value>Добавить заголовок</value>
+  </data>
+  <data name="McpAddHeaderName" xml:space="preserve">
+    <value>Добавить привязку HTTP-заголовка MCP</value>
+  </data>
+  <data name="McpAddToolButton" xml:space="preserve">
+    <value>Добавить инструмент</value>
+  </data>
+  <data name="McpAddToolName" xml:space="preserve">
+    <value>Добавить включённый инструмент MCP</value>
+  </data>
+  <data name="McpArgumentLimit" xml:space="preserve">
+    <value>{maximum, plural, one {У MCP-сервера не может быть больше # аргумента. Удалите один перед добавлением нового.} few {У MCP-сервера не может быть больше # аргументов. Удалите один перед добавлением нового.} many {У MCP-сервера не может быть больше # аргументов. Удалите один перед добавлением нового.} other {У MCP-сервера не может быть больше # аргументов. Удалите один перед добавлением нового.}}</value>
+  </data>
+  <data name="McpArgumentName" xml:space="preserve">
+    <value>Аргумент {position, number}</value>
+  </data>
+  <data name="McpArgumentWatermark" xml:space="preserve">
+    <value>Один аргумент</value>
+  </data>
+  <data name="McpArgumentsHeading" xml:space="preserve">
+    <value>Упорядоченные аргументы</value>
+  </data>
+  <data name="McpArgumentsInvalid" xml:space="preserve">
+    <value>Сервер отклонил аргументы инструмента.</value>
+  </data>
+  <data name="McpArgumentsNote" xml:space="preserve">
+    <value>Каждая строка передаётся серверу как один аргумент в точности так, как она написана. Строки никогда не объединяются в команду оболочки.</value>
+  </data>
+  <data name="McpChangeAddLocal" xml:space="preserve">
+    <value>Добавить новый локальный процесс MCP-сервера</value>
+  </data>
+  <data name="McpChangeAddRemote" xml:space="preserve">
+    <value>Добавить новый удалённый MCP-сервер Streamable HTTP</value>
+  </data>
+  <data name="McpChangeArguments" xml:space="preserve">
+    <value>Изменить упорядоченный список аргументов</value>
+  </data>
+  <data name="McpChangeEnable" xml:space="preserve">
+    <value>Включить этот сервер</value>
+  </data>
+  <data name="McpChangeEnableTool" xml:space="preserve">
+    <value>Включить инструмент MCP «{tool}»</value>
+  </data>
+  <data name="McpChangeEnableTools" xml:space="preserve">
+    <value>{count, plural, one {Включить # дополнительный инструмент MCP} few {Включить # дополнительных инструмента MCP} many {Включить # дополнительных инструментов MCP} other {Включить # дополнительных инструментов MCP}}</value>
+  </data>
+  <data name="McpChangeEndpoint" xml:space="preserve">
+    <value>Изменить удалённую конечную точку</value>
+  </data>
+  <data name="McpChangeEnvironment" xml:space="preserve">
+    <value>Изменить переменные среды, использующие сохранённые учётные данные</value>
+  </data>
+  <data name="McpChangeExecutable" xml:space="preserve">
+    <value>Изменить исполняемый файл</value>
+  </data>
+  <data name="McpChangeHeaders" xml:space="preserve">
+    <value>Изменить HTTP-заголовки, использующие сохранённые учётные данные</value>
+  </data>
+  <data name="McpChangeRefused" xml:space="preserve">
+    <value>Asura не удалось внести это изменение для MCP-сервера. Повторите попытку.</value>
+  </data>
+  <data name="McpChangeTransport" xml:space="preserve">
+    <value>Изменить транспорт MCP-сервера</value>
+  </data>
+  <data name="McpChangeTrustImported" xml:space="preserve">
+    <value>Доверять этому импортированному серверу</value>
+  </data>
+  <data name="McpChangeWorkingDirectory" xml:space="preserve">
+    <value>Изменить рабочий каталог</value>
+  </data>
+  <data name="McpCleanupUncertain" xml:space="preserve">
+    <value>Asura не удалось подтвердить завершение процесса сервера. Перезапустите Asura перед следующей попыткой.</value>
+  </data>
+  <data name="McpConfirmTrustBeforeSaving" xml:space="preserve">
+    <value>Подтвердите доверенные параметры транспорта MCP перед сохранением этого профиля.</value>
+  </data>
+  <data name="McpConnectedLoadedTools" xml:space="preserve">
+    <value>Подключён, инструменты загружены.</value>
+  </data>
+  <data name="McpCredentialAutomationName" xml:space="preserve">
+    <value>Сохранённые учётные данные для {binding}: {metadata}; {state}</value>
+  </data>
+  <data name="McpCredentialAvailable" xml:space="preserve">
+    <value>Доступны для этого профиля MCP-сервера</value>
+  </data>
+  <data name="McpCredentialIdWatermark" xml:space="preserve">
+    <value>Идентификатор сохранённых учётных данных</value>
+  </data>
+  <data name="McpCredentialMetadataNotFound" xml:space="preserve">
+    <value>Метаданные учётных данных не найдены</value>
+  </data>
+  <data name="McpCredentialMissing" xml:space="preserve">
+    <value>Отсутствующие учётные данные</value>
+  </data>
+  <data name="McpCredentialNotFound" xml:space="preserve">
+    <value>Не найдено</value>
+  </data>
+  <data name="McpCredentialWrongScope" xml:space="preserve">
+    <value>Неверная область действия · недоступны для этого профиля MCP-сервера</value>
+  </data>
+  <data name="McpDegraded" xml:space="preserve">
+    <value>Сбой вызова инструмента. Сервер всё ещё работает.</value>
+  </data>
+  <data name="McpDiscoveryFailed" xml:space="preserve">
+    <value>Сбой сервера при запуске или загрузке инструментов.</value>
+  </data>
+  <data name="McpEditTitle" xml:space="preserve">
+    <value>Изменить MCP-сервер</value>
+  </data>
+  <data name="McpEditorCancelName" xml:space="preserve">
+    <value>Отменить изменения MCP-сервера</value>
+  </data>
+  <data name="McpEditorErrorsName" xml:space="preserve">
+    <value>Ошибки проверки MCP-сервера</value>
+  </data>
+  <data name="McpEditorFooterHint" xml:space="preserve">
+    <value>Настройки сервера и сохранённые учётные данные управляются отдельно.</value>
+  </data>
+  <data name="McpEditorReviewAndSaveButton" xml:space="preserve">
+    <value>Проверить и сохранить…</value>
+  </data>
+  <data name="McpEditorReviewAndSaveName" xml:space="preserve">
+    <value>Проверить и сохранить MCP-сервер</value>
+  </data>
+  <data name="McpEmptyArgument" xml:space="preserve">
+    <value>(пустой аргумент)</value>
+  </data>
+  <data name="McpEnableCheckBox" xml:space="preserve">
+    <value>Включить этот сервер</value>
+  </data>
+  <data name="McpEnabledToolsHeading" xml:space="preserve">
+    <value>Включённые инструменты</value>
+  </data>
+  <data name="McpEnabledToolsMatched" xml:space="preserve">
+    <value>{count, plural, =0 {Ни один включённый инструмент не совпал.} one {Совпал # включённый инструмент.} few {Совпало # включённых инструмента.} many {Совпало # включённых инструментов.} other {Совпало # включённых инструментов.}}</value>
+  </data>
+  <data name="McpEnabledToolsNote" xml:space="preserve">
+    <value>Агенту предлагаются только перечисленные здесь инструменты с точным совпадением имени и регистра.</value>
+  </data>
+  <data name="McpEndpointFieldName" xml:space="preserve">
+    <value>Конечная точка Streamable HTTP для MCP</value>
+  </data>
+  <data name="McpEndpointHint" xml:space="preserve">
+    <value>Используйте HTTPS. Незашифрованный HTTP допускается только для localhost или точного loopback IP-адреса.</value>
+  </data>
+  <data name="McpEndpointLabel" xml:space="preserve">
+    <value>Конечная точка Streamable HTTP</value>
+  </data>
+  <data name="McpEndpointNotAbsolute" xml:space="preserve">
+    <value>Конечная точка Streamable HTTP должна быть абсолютным URI с HTTPS.</value>
+  </data>
+  <data name="McpEndpointNotHttps" xml:space="preserve">
+    <value>Конечная точка Streamable HTTP должна использовать HTTPS; незашифрованный HTTP разрешён только для точного loopback-узла.</value>
+  </data>
+  <data name="McpEndpointRequired" xml:space="preserve">
+    <value>Необходимо указать конечную точку Streamable HTTP.</value>
+  </data>
+  <data name="McpEnvironmentCredentialHelp" xml:space="preserve">
+    <value>Выберите сохранённые учётные данные. Не вводите само секретное значение.</value>
+  </data>
+  <data name="McpEnvironmentHeading" xml:space="preserve">
+    <value>Привязки переменных среды</value>
+  </data>
+  <data name="McpEnvironmentLimit" xml:space="preserve">
+    <value>{maximum, plural, one {У MCP-сервера не может быть больше # привязки среды. Удалите одну перед добавлением новой.} few {У MCP-сервера не может быть больше # привязок среды. Удалите одну перед добавлением новой.} many {У MCP-сервера не может быть больше # привязок среды. Удалите одну перед добавлением новой.} other {У MCP-сервера не может быть больше # привязок среды. Удалите одну перед добавлением новой.}}</value>
+  </data>
+  <data name="McpEnvironmentNameField" xml:space="preserve">
+    <value>Имя переменной для привязки среды {position, number}</value>
+  </data>
+  <data name="McpEnvironmentNameRequired" xml:space="preserve">
+    <value>Необходимо указать имя переменной среды.</value>
+  </data>
+  <data name="McpEnvironmentNote" xml:space="preserve">
+    <value>Укажите имя переменной среды и сохранённые учётные данные, которые она должна использовать.</value>
+  </data>
+  <data name="McpEnvironmentReferenceField" xml:space="preserve">
+    <value>Ссылка на секрет для привязки среды {position, number}</value>
+  </data>
+  <data name="McpEnvironmentReferenceRequired" xml:space="preserve">
+    <value>Необходимо указать ссылку на секрет среды.</value>
+  </data>
+  <data name="McpEnvironmentRemove" xml:space="preserve">
+    <value>Удалить привязку среды {position, number}</value>
+  </data>
+  <data name="McpEnvironmentVariableNamePlaceholder" xml:space="preserve">
+    <value>ИМЯ_ПЕРЕМЕННОЙ</value>
+  </data>
+  <data name="McpExecutableFieldName" xml:space="preserve">
+    <value>Путь к исполняемому файлу MCP-сервера</value>
+  </data>
+  <data name="McpExecutableHint" xml:space="preserve">
+    <value>Введите один полный путь к исполняемому файлу. Asura запускает его напрямую; это поле не является командой оболочки.</value>
+  </data>
+  <data name="McpExecutableLabel" xml:space="preserve">
+    <value>Исполняемый файл</value>
+  </data>
+  <data name="McpExecutableNotFullPath" xml:space="preserve">
+    <value>Путь к исполняемому файлу должен быть полным локальным путём.</value>
+  </data>
+  <data name="McpExecutableRequired" xml:space="preserve">
+    <value>Необходимо указать исполняемый файл.</value>
+  </data>
+  <data name="McpExecutableWatermark" xml:space="preserve">
+    <value>/абсолютный/путь/к/серверу</value>
+  </data>
+  <data name="McpHeaderCredentialHelp" xml:space="preserve">
+    <value>Выберите сохранённые учётные данные. Не вводите значение HTTP-заголовка.</value>
+  </data>
+  <data name="McpHeaderLimit" xml:space="preserve">
+    <value>{maximum, plural, one {У MCP-сервера не может быть больше # привязки HTTP-заголовка. Удалите одну перед добавлением новой.} few {У MCP-сервера не может быть больше # привязок HTTP-заголовков. Удалите одну перед добавлением новой.} many {У MCP-сервера не может быть больше # привязок HTTP-заголовков. Удалите одну перед добавлением новой.} other {У MCP-сервера не может быть больше # привязок HTTP-заголовков. Удалите одну перед добавлением новой.}}</value>
+  </data>
+  <data name="McpHeaderNameField" xml:space="preserve">
+    <value>Имя HTTP-заголовка для привязки {position, number}</value>
+  </data>
+  <data name="McpHeaderNameRequired" xml:space="preserve">
+    <value>Необходимо указать имя HTTP-заголовка.</value>
+  </data>
+  <data name="McpHeaderReferenceField" xml:space="preserve">
+    <value>Ссылка на секрет для привязки HTTP-заголовка {position, number}</value>
+  </data>
+  <data name="McpHeaderReferenceRequired" xml:space="preserve">
+    <value>Необходимо указать ссылку на секрет HTTP-заголовка.</value>
+  </data>
+  <data name="McpHeaderRemove" xml:space="preserve">
+    <value>Удалить привязку HTTP-заголовка {position, number}</value>
+  </data>
+  <data name="McpHeadersHeading" xml:space="preserve">
+    <value>Секретные HTTP-заголовки</value>
+  </data>
+  <data name="McpHeadersNote" xml:space="preserve">
+    <value>Укажите имя HTTP-заголовка и сохранённые учётные данные, которые он должен использовать.</value>
+  </data>
+  <data name="McpLaunchFailed" xml:space="preserve">
+    <value>Не удалось запустить сервер. Проверьте его команду и аргументы.</value>
+  </data>
+  <data name="McpLaunchPathInvalid" xml:space="preserve">
+    <value>Команда и рабочий каталог сервера должны быть указаны как полные пути.</value>
+  </data>
+  <data name="McpLimitExceeded" xml:space="preserve">
+    <value>Сервер превысил ограничение, установленное Asura для его ответов.</value>
+  </data>
+  <data name="McpMessageInvalid" xml:space="preserve">
+    <value>Сервер отправил ответ, который Asura не удалось прочитать.</value>
+  </data>
+  <data name="McpMessageTooLarge" xml:space="preserve">
+    <value>Сервер отправил ответ, превышающий допустимый для Asura размер.</value>
+  </data>
+  <data name="McpMoveArgumentDownTooltip" xml:space="preserve">
+    <value>Переместить аргумент вниз</value>
+  </data>
+  <data name="McpMoveArgumentUpTooltip" xml:space="preserve">
+    <value>Переместить аргумент вверх</value>
+  </data>
+  <data name="McpMoveRowDownName" xml:space="preserve">
+    <value>Переместить {row} вниз</value>
+  </data>
+  <data name="McpMoveRowUpName" xml:space="preserve">
+    <value>Переместить {row} вверх</value>
+  </data>
+  <data name="McpNameFieldName" xml:space="preserve">
+    <value>Имя MCP-сервера</value>
+  </data>
+  <data name="McpNameRequired" xml:space="preserve">
+    <value>Необходимо указать имя сервера.</value>
+  </data>
+  <data name="McpNameWatermark" xml:space="preserve">
+    <value>Локальные инструменты</value>
+  </data>
+  <data name="McpNetworkKillSwitch" xml:space="preserve">
+    <value>Аварийный выключатель сети рабочей области блокирует сервер.</value>
+  </data>
+  <data name="McpNewTitle" xml:space="preserve">
+    <value>Новый MCP-сервер</value>
+  </data>
+  <data name="McpProfileNotFound" xml:space="preserve">
+    <value>Этот сервер был удалён.</value>
+  </data>
+  <data name="McpProfileRevisionMismatch" xml:space="preserve">
+    <value>Настройки сервера изменились во время проверки. Проверьте его снова.</value>
+  </data>
+  <data name="McpProgramFolder" xml:space="preserve">
+    <value>Каталог программы</value>
+  </data>
+  <data name="McpProtocolUnsupported" xml:space="preserve">
+    <value>Сервер использует версию MCP, которую Asura не поддерживает.</value>
+  </data>
+  <data name="McpRemoteError" xml:space="preserve">
+    <value>Сервер сообщил об ошибке.</value>
+  </data>
+  <data name="McpRemoveArgumentTooltip" xml:space="preserve">
+    <value>Удалить аргумент</value>
+  </data>
+  <data name="McpRemoveBindingTooltip" xml:space="preserve">
+    <value>Удалить привязку среды</value>
+  </data>
+  <data name="McpRemoveHeaderTooltip" xml:space="preserve">
+    <value>Удалить привязку HTTP-заголовка</value>
+  </data>
+  <data name="McpRemoveRowName" xml:space="preserve">
+    <value>Удалить {row}</value>
+  </data>
+  <data name="McpRemoveToolTooltip" xml:space="preserve">
+    <value>Удалить включённый инструмент</value>
+  </data>
+  <data name="McpRequestCanceled" xml:space="preserve">
+    <value>Запрос отменён.</value>
+  </data>
+  <data name="McpRunningForAgentRun" xml:space="preserve">
+    <value>Запущен для выполнения агента.</value>
+  </data>
+  <data name="McpSaveRefused" xml:space="preserve">
+    <value>Asura не может сохранить MCP-сервер с этими настройками. Проверьте каждое значение и повторите попытку.</value>
+  </data>
+  <data name="McpSecretInvalid" xml:space="preserve">
+    <value>Учётные данные, используемые этим сервером, имеют формат, который невозможно отправить.</value>
+  </data>
+  <data name="McpSecretLimitExceeded" xml:space="preserve">
+    <value>Учётные данные этого сервера слишком велики для отправки.</value>
+  </data>
+  <data name="McpSecretUnavailable" xml:space="preserve">
+    <value>Учётные данные, используемые этим сервером, недоступны.</value>
+  </data>
+  <data name="McpServerDisabled" xml:space="preserve">
+    <value>Этот сервер отключён для запусков агента.</value>
+  </data>
+  <data name="McpServerExited" xml:space="preserve">
+    <value>Сервер неожиданно завершил работу.</value>
+  </data>
+  <data name="McpServerFailed" xml:space="preserve">
+    <value>Сервер перестал работать. Проверьте его снова.</value>
+  </data>
+  <data name="McpServerNoLongerExists" xml:space="preserve">
+    <value>Этот MCP-сервер больше не существует.</value>
+  </data>
+  <data name="McpServerPickerTitle" xml:space="preserve">
+    <value>Выбор MCP-сервера</value>
+  </data>
+  <data name="McpServerStillRunning" xml:space="preserve">
+    <value>Сервер всё ещё работает.</value>
+  </data>
+  <data name="McpServerStopped" xml:space="preserve">
+    <value>Сервер остановлен.</value>
+  </data>
+  <data name="McpServerStoppedWithErrors" xml:space="preserve">
+    <value>Сервер остановлен после вывода сообщений в поток ошибок.</value>
+  </data>
+  <data name="McpStartingForAgentRun" xml:space="preserve">
+    <value>Запуск сервера для выполнения агента…</value>
+  </data>
+  <data name="McpStartingServer" xml:space="preserve">
+    <value>Запуск сервера…</value>
+  </data>
+  <data name="McpTestCanceled" xml:space="preserve">
+    <value>Проверка отменена.</value>
+  </data>
+  <data name="McpTestTimedOut" xml:space="preserve">
+    <value>Сервер не успел завершить загрузку инструментов вовремя.</value>
+  </data>
+  <data name="McpTestUnfinished" xml:space="preserve">
+    <value>Проверка не завершена. Повторите попытку.</value>
+  </data>
+  <data name="McpTestingConnection" xml:space="preserve">
+    <value>Проверка подключения и загрузка инструментов…</value>
+  </data>
+  <data name="McpToolCallFailed" xml:space="preserve">
+    <value>Сбой вызова инструмента.</value>
+  </data>
+  <data name="McpToolCapacityExceeded" xml:space="preserve">
+    <value>Для одного запуска включено слишком много инструментов. Отключите часть из них.</value>
+  </data>
+  <data name="McpToolCount" xml:space="preserve">
+    <value>{count, plural, =0 {Нет инструментов} one {# инструмент} few {# инструмента} many {# инструментов} other {# инструментов}}</value>
+  </data>
+  <data name="McpToolLimit" xml:space="preserve">
+    <value>{maximum, plural, one {У MCP-сервера не может быть больше # включённого инструмента. Удалите один перед добавлением нового.} few {У MCP-сервера не может быть больше # включённых инструментов. Удалите один перед добавлением нового.} many {У MCP-сервера не может быть больше # включённых инструментов. Удалите один перед добавлением нового.} other {У MCP-сервера не может быть больше # включённых инструментов. Удалите один перед добавлением нового.}}</value>
+  </data>
+  <data name="McpToolNameField" xml:space="preserve">
+    <value>Имя включённого инструмента MCP {position, number}</value>
+  </data>
+  <data name="McpToolNamePlaceholder" xml:space="preserve">
+    <value>точное.имя.инструмента</value>
+  </data>
+  <data name="McpToolNameRequired" xml:space="preserve">
+    <value>Необходимо указать имя включённого инструмента.</value>
+  </data>
+  <data name="McpToolOutcomeUnknown" xml:space="preserve">
+    <value>Asura не удалось подтвердить, завершился ли последний вызов инструмента.</value>
+  </data>
+  <data name="McpToolRemove" xml:space="preserve">
+    <value>Удалить включённый инструмент MCP {position, number}</value>
+  </data>
+  <data name="McpToolsChanged" xml:space="preserve">
+    <value>Инструменты сервера изменились. Проверьте сервер снова, чтобы просмотреть их.</value>
+  </data>
+  <data name="McpToolsUnsupported" xml:space="preserve">
+    <value>Сервер не предоставляет никаких инструментов.</value>
+  </data>
+  <data name="McpTransportClosed" xml:space="preserve">
+    <value>Соединение с сервером потеряно.</value>
+  </data>
+  <data name="McpTransportComboName" xml:space="preserve">
+    <value>Транспорт MCP-сервера</value>
+  </data>
+  <data name="McpTransportHint" xml:space="preserve">
+    <value>Выберите напрямую запускаемый локальный процесс или одну удалённую конечную точку Streamable HTTP.</value>
+  </data>
+  <data name="McpTransportHttp" xml:space="preserve">
+    <value>Удалённый сервер (Streamable HTTP)</value>
+  </data>
+  <data name="McpTransportHttpDetail" xml:space="preserve">
+    <value>Подключение к одной конечной точке HTTPS; незашифрованный HTTP ограничен loopback-адресами.</value>
+  </data>
+  <data name="McpTransportLabel" xml:space="preserve">
+    <value>Транспорт</value>
+  </data>
+  <data name="McpTransportSecurityLocal" xml:space="preserve">
+    <value>Локальный процесс</value>
+  </data>
+  <data name="McpTransportSecurityPlaintext" xml:space="preserve">
+    <value>Незашифрованный loopback · явно подтверждён</value>
+  </data>
+  <data name="McpTransportSecurityTls" xml:space="preserve">
+    <value>HTTPS · требуется TLS</value>
+  </data>
+  <data name="McpTransportStdio" xml:space="preserve">
+    <value>Локальный процесс (stdio)</value>
+  </data>
+  <data name="McpTransportStdioDetail" xml:space="preserve">
+    <value>Прямой запуск одного исполняемого файла по полному пути.</value>
+  </data>
+  <data name="McpTransportUnsupported" xml:space="preserve">
+    <value>Asura не может подключиться к серверу такого типа.</value>
+  </data>
+  <data name="McpTrustAcknowledgeHelp" xml:space="preserve">
+    <value>Требуется перед сохранением этих изменений MCP-сервера</value>
+  </data>
+  <data name="McpTrustAcknowledgeName" xml:space="preserve">
+    <value>Я проверил этот MCP-сервер, его учётные данные и включённые инструменты</value>
+  </data>
+  <data name="McpTrustAcknowledgeText" xml:space="preserve">
+    <value>Я проверил этот MCP-сервер, его учётные данные и включённые инструменты.</value>
+  </data>
+  <data name="McpTrustBeforeTesting" xml:space="preserve">
+    <value>Подтвердите доверие этому серверу перед его проверкой.</value>
+  </data>
+  <data name="McpTrustBeforeUsing" xml:space="preserve">
+    <value>Подтвердите доверие этому серверу перед его использованием.</value>
+  </data>
+  <data name="McpTrustCancelName" xml:space="preserve">
+    <value>Отменить подтверждение доверия MCP</value>
+  </data>
+  <data name="McpTrustChangesHeading" xml:space="preserve">
+    <value>Изменения</value>
+  </data>
+  <data name="McpTrustCredentialReference" xml:space="preserve">
+    <value>Учётные данные · {reference}</value>
+  </data>
+  <data name="McpTrustCredentialValuesHidden" xml:space="preserve">
+    <value>Значения учётных данных никогда не отображаются.</value>
+  </data>
+  <data name="McpTrustDirectLaunch" xml:space="preserve">
+    <value>Прямой запуск</value>
+  </data>
+  <data name="McpTrustEndpointLabel" xml:space="preserve">
+    <value>Конечная точка</value>
+  </data>
+  <data name="McpTrustEndpointName" xml:space="preserve">
+    <value>Доверенная конечная точка Streamable HTTP для MCP</value>
+  </data>
+  <data name="McpTrustEnvironmentCredentials" xml:space="preserve">
+    <value>Учётные данные среды</value>
+  </data>
+  <data name="McpTrustExecutableName" xml:space="preserve">
+    <value>Доверенный исполняемый файл MCP</value>
+  </data>
+  <data name="McpTrustHeaderCredentials" xml:space="preserve">
+    <value>Учётные данные HTTP-заголовков</value>
+  </data>
+  <data name="McpTrustHeaderValuesHidden" xml:space="preserve">
+    <value>Значения заголовков никогда не отображаются.</value>
+  </data>
+  <data name="McpTrustLocalFootnote" xml:space="preserve">
+    <value>Перед разрешением проверьте исполняемый файл, аргументы и имена переменных.</value>
+  </data>
+  <data name="McpTrustLocalText" xml:space="preserve">
+    <value>Asura запустит этот исполняемый файл и передаст выбранные переменные среды.</value>
+  </data>
+  <data name="McpTrustLocalTitle" xml:space="preserve">
+    <value>Запуск локального сервера</value>
+  </data>
+  <data name="McpTrustNoArguments" xml:space="preserve">
+    <value>Без аргументов</value>
+  </data>
+  <data name="McpTrustNoEnvironmentBindings" xml:space="preserve">
+    <value>Нет привязок среды</value>
+  </data>
+  <data name="McpTrustNoHeaders" xml:space="preserve">
+    <value>Нет секретных HTTP-заголовков</value>
+  </data>
+  <data name="McpTrustNoToolsEnabled" xml:space="preserve">
+    <value>Нет включённых инструментов</value>
+  </data>
+  <data name="McpTrustRemoteEndpoint" xml:space="preserve">
+    <value>Удалённая конечная точка</value>
+  </data>
+  <data name="McpTrustRemoteFootnote" xml:space="preserve">
+    <value>Перед разрешением проверьте адрес и имена заголовков.</value>
+  </data>
+  <data name="McpTrustRemoteText" xml:space="preserve">
+    <value>Asura подключится к этому адресу и отправит выбранные HTTP-заголовки.</value>
+  </data>
+  <data name="McpTrustRemoteTitle" xml:space="preserve">
+    <value>Подключение к удалённому серверу</value>
+  </data>
+  <data name="McpTrustSaveButton" xml:space="preserve">
+    <value>Доверять и сохранить</value>
+  </data>
+  <data name="McpTrustSaveName" xml:space="preserve">
+    <value>Доверять и сохранить изменения MCP-сервера</value>
+  </data>
+  <data name="McpTrustSubtitle" xml:space="preserve">
+    <value>Проверьте изменения для «{server}» перед сохранением.</value>
+  </data>
+  <data name="McpTrustTitle" xml:space="preserve">
+    <value>Доверять этим изменениям MCP-сервера?</value>
+  </data>
+  <data name="McpTrustTransportSecurityLabel" xml:space="preserve">
+    <value>Безопасность транспорта</value>
+  </data>
+  <data name="McpTrustTransportSecurityName" xml:space="preserve">
+    <value>Доверенная безопасность транспорта MCP</value>
+  </data>
+  <data name="McpTrustWorkingDirectoryName" xml:space="preserve">
+    <value>Доверенный рабочий каталог MCP</value>
+  </data>
+  <data name="McpWorkingDirectoryFieldName" xml:space="preserve">
+    <value>Рабочий каталог MCP-сервера</value>
+  </data>
+  <data name="McpWorkingDirectoryLabel" xml:space="preserve">
+    <value>Рабочий каталог</value>
+  </data>
+  <data name="McpWorkingDirectoryNotFullPath" xml:space="preserve">
+    <value>Укажите рабочий каталог в виде полного пути на этом компьютере.</value>
+  </data>
+  <data name="McpWorkingDirectoryPickerTitle" xml:space="preserve">
+    <value>Выбор рабочего каталога</value>
+  </data>
+  <data name="McpWorkingDirectoryRequired" xml:space="preserve">
+    <value>Необходимо указать рабочий каталог.</value>
+  </data>
+  <data name="McpWorkingDirectoryWatermark" xml:space="preserve">
+    <value>Необязательный абсолютный путь</value>
+  </data>
+  <data name="McpWorkspaceRouteUnavailable" xml:space="preserve">
+    <value>Серверу не удалось связаться со средой рабочей области.</value>
+  </data>
+  <data name="MessageFiles" xml:space="preserve">
+    <value>Файлы · {files}</value>
+  </data>
+  <data name="ModelFilterName" xml:space="preserve">
+    <value>Фильтровать доступные ИИ-модели</value>
+  </data>
+  <data name="ModelFilterWatermark" xml:space="preserve">
+    <value>Фильтр моделей</value>
+  </data>
+  <data name="ModelListName" xml:space="preserve">
+    <value>Модели</value>
+  </data>
+  <data name="ModelPickerButtonName" xml:space="preserve">
+    <value>Выбрать ИИ-провайдера и модель</value>
+  </data>
+  <data name="ModelRowCurrentName" xml:space="preserve">
+    <value>{model}, {provider}, текущая модель</value>
+  </data>
+  <data name="ModelUnavailable" xml:space="preserve">
+    <value>Модель недоступна</value>
+  </data>
+  <data name="ModelsAvailable" xml:space="preserve">
+    <value>{count, plural, one {Доступна # модель.} few {Доступны # модели.} many {Доступно # моделей.} other {Доступно # моделей.}}</value>
+  </data>
+  <data name="ModelsNoMatches" xml:space="preserve">
+    <value>Нет подходящих моделей</value>
+  </data>
+  <data name="NewConversationButton" xml:space="preserve">
+    <value>Новая беседа</value>
+  </data>
+  <data name="NewConversationButtonName" xml:space="preserve">
+    <value>Начать новую беседу с ИИ</value>
+  </data>
+  <data name="NewConversationWhileWorking" xml:space="preserve">
+    <value>Нельзя начать новую беседу, пока агент работает. Сначала остановите его.</value>
+  </data>
+  <data name="NoModel" xml:space="preserve">
+    <value>Нет модели</value>
+  </data>
+  <data name="NoPanelSelected" xml:space="preserve">
+    <value>Панель не выбрана</value>
+  </data>
+  <data name="NotReported" xml:space="preserve">
+    <value>Не указано</value>
+  </data>
+  <data name="OpenConversationFailed" xml:space="preserve">
+    <value>Asura не удалось открыть сохранённую беседу. Повторите попытку.</value>
+  </data>
+  <data name="OpenConversationName" xml:space="preserve">
+    <value>Открыть беседу {title}</value>
+  </data>
+  <data name="OpenImagePreviewName" xml:space="preserve">
+    <value>Открыть предпросмотр изображения {name}</value>
+  </data>
+  <data name="PastedImageTooBig" xml:space="preserve">
+    <value>Вставленное изображение превышает 4 МиБ. Измените его размер или прикрепите как файл.</value>
+  </data>
+  <data name="PastedImageTooLarge" xml:space="preserve">
+    <value>Вставленное изображение слишком велико. Измените его размер перед повторной вставкой.</value>
+  </data>
+  <data name="PendingCapabilityNotice" xml:space="preserve">
+    <value>Возможности проверяются для области выбранной панели при отправке.</value>
+  </data>
+  <data name="PendingImagesCount" xml:space="preserve">
+    <value>{count, plural, one {Прикреплено # изображение} few {Прикреплено # изображения} many {Прикреплено # изображений} other {Прикреплено # изображений}}</value>
+  </data>
+  <data name="PermissionAsk" xml:space="preserve">
+    <value>Спрашивать</value>
+  </data>
+  <data name="PermissionAuto" xml:space="preserve">
+    <value>Авто</value>
+  </data>
+  <data name="PermissionOff" xml:space="preserve">
+    <value>Выкл</value>
+  </data>
+  <data name="PersistenceConversationNotSaved" xml:space="preserve">
+    <value>Беседа не сохранена</value>
+  </data>
+  <data name="PersistenceHiddenNotSaved" xml:space="preserve">
+    <value>Скрытое содержимое не сохранено</value>
+  </data>
+  <data name="PinAgentPanelName" xml:space="preserve">
+    <value>Закрепить или открепить панель ИИ-агента</value>
+  </data>
+  <data name="PlaceAnotherWindow" xml:space="preserve">
+    <value>Другое окно</value>
+  </data>
+  <data name="PlacePanel" xml:space="preserve">
+    <value>Панель</value>
+  </data>
+  <data name="PlacePanels" xml:space="preserve">
+    <value>Панели</value>
+  </data>
+  <data name="PlaceTab" xml:space="preserve">
+    <value>Вкладка</value>
+  </data>
+  <data name="PlaceThisWindow" xml:space="preserve">
+    <value>Это окно</value>
+  </data>
+  <data name="PlaceUntitledPanel" xml:space="preserve">
+    <value>Безымянная панель</value>
+  </data>
+  <data name="PlaceWindow" xml:space="preserve">
+    <value>Окно</value>
+  </data>
+  <data name="PolicyAppDefault" xml:space="preserve">
+    <value>По умолчанию для приложения: {permission}</value>
+  </data>
+  <data name="PolicyComparisonName" xml:space="preserve">
+    <value>{capability} · базовая {baseline} · запуск {run} · действующая {effective}</value>
+  </data>
+  <data name="PolicyComparisonSummary" xml:space="preserve">
+    <value>Базовая → запуск → действующая · поколение {generation}</value>
+  </data>
+  <data name="PolicyModeFullAccess" xml:space="preserve">
+    <value>Полный доступ</value>
+  </data>
+  <data name="PolicyPermissionsDiffer" xml:space="preserve">
+    <value>{count, plural, =0 {Все разрешения соответствуют значениям приложения по умолчанию.} one {# разрешение отличается от значения приложения по умолчанию и отмечено точкой.} few {# разрешения отличаются от значений приложения по умолчанию и отмечены точкой.} many {# разрешений отличаются от значений приложения по умолчанию и отмечены точкой.} other {# разрешений отличаются от значений приложения по умолчанию и отмечены точкой.}}</value>
+  </data>
+  <data name="PolicyProviderDisabled" xml:space="preserve">
+    <value>Отключён · {name}</value>
+  </data>
+  <data name="PolicyProviderUnavailable" xml:space="preserve">
+    <value>Недоступен · {id}</value>
+  </data>
+  <data name="PolicyTransitionUpdated" xml:space="preserve">
+    <value>Разрешения изменены</value>
+  </data>
+  <data name="PolicyTransitionYoloDisabled" xml:space="preserve">
+    <value>Полный доступ отключён</value>
+  </data>
+  <data name="PolicyTransitionYoloEnabled" xml:space="preserve">
+    <value>Полный доступ включён</value>
+  </data>
+  <data name="PolicyTransitionYoloExpired" xml:space="preserve">
+    <value>Срок действия полного доступа истёк</value>
+  </data>
+  <data name="PresenceBackground" xml:space="preserve">
+    <value>В фоне</value>
+  </data>
+  <data name="PresenceFocused" xml:space="preserve">
+    <value>В фокусе</value>
+  </data>
+  <data name="PresenceVisible" xml:space="preserve">
+    <value>Видима</value>
+  </data>
+  <data name="ProcessAvailableNotice" xml:space="preserve">
+    <value>Доступны сведения о локальных процессах.</value>
+  </data>
+  <data name="ProcessDisabledNotice" xml:space="preserve">
+    <value>Инструменты для работы с процессами отключены в этой рабочей области.</value>
+  </data>
+  <data name="ProgressNameInProgress" xml:space="preserve">
+    <value>Ход работы ИИ-агента · {message} · выполняется</value>
+  </data>
+  <data name="ProgressNamePercent" xml:space="preserve">
+    <value>Ход работы ИИ-агента · {message} · {percent}</value>
+  </data>
+  <data name="PromptBoxName" xml:space="preserve">
+    <value>Запрос для ИИ-агента</value>
+  </data>
+  <data name="PromptPlaceholder" xml:space="preserve">
+    <value>Спросите Asura…</value>
+  </data>
+  <data name="PromptPlaceholderFailed" xml:space="preserve">
+    <value>Очистите неудачный запуск, чтобы написать новое сообщение</value>
+  </data>
+  <data name="ProviderAccessDenied" xml:space="preserve">
+    <value>ИИ-провайдер запретил доступ к этой операции.</value>
+  </data>
+  <data name="ProviderAddApiKeyBelow" xml:space="preserve">
+    <value>Добавьте ключ API ниже</value>
+  </data>
+  <data name="ProviderAddNewApiKeyBelow" xml:space="preserve">
+    <value>Добавьте новый ключ API ниже</value>
+  </data>
+  <data name="ProviderApiKeyWatermark" xml:space="preserve">
+    <value>Вставьте ключ API</value>
+  </data>
+  <data name="ProviderAuthApiKey" xml:space="preserve">
+    <value>Ключ API</value>
+  </data>
+  <data name="ProviderAuthApiKeyDetail" xml:space="preserve">
+    <value>Использовать ключ API, хранящийся в {store}.</value>
+  </data>
+  <data name="ProviderAuthAws" xml:space="preserve">
+    <value>Цепочка учётных данных AWS</value>
+  </data>
+  <data name="ProviderAuthAwsDetail" xml:space="preserve">
+    <value>Только типизированная конфигурация; запросы к Bedrock безопасно отклоняются, пока не станет доступна подпись SigV4.</value>
+  </data>
+  <data name="ProviderAuthBrowser" xml:space="preserve">
+    <value>OAuth в браузере</value>
+  </data>
+  <data name="ProviderAuthBrowserDetail" xml:space="preserve">
+    <value>Войдите через браузер. Asura сохраняет сессию в {store}.</value>
+  </data>
+  <data name="ProviderAuthDevice" xml:space="preserve">
+    <value>Авторизация устройства</value>
+  </data>
+  <data name="ProviderAuthDeviceDetail" xml:space="preserve">
+    <value>Введите короткий код в окне браузера провайдера.</value>
+  </data>
+  <data name="ProviderAuthNone" xml:space="preserve">
+    <value>Без аутентификации</value>
+  </data>
+  <data name="ProviderAuthNoneDetail" xml:space="preserve">
+    <value>Разрешено только для точных конечных точек loopback.</value>
+  </data>
+  <data name="ProviderAuthenticationCanceled" xml:space="preserve">
+    <value>Аутентификация отменена.</value>
+  </data>
+  <data name="ProviderAuthenticationDenied" xml:space="preserve">
+    <value>В аутентификации отказано.</value>
+  </data>
+  <data name="ProviderAuthenticationFailed" xml:space="preserve">
+    <value>Сбой аутентификации.</value>
+  </data>
+  <data name="ProviderAuthenticationFlowUnsupported" xml:space="preserve">
+    <value>Этот провайдер не поддерживает выбранный способ аутентификации.</value>
+  </data>
+  <data name="ProviderAuthenticationLabel" xml:space="preserve">
+    <value>Аутентификация</value>
+  </data>
+  <data name="ProviderAuthenticationPrompt" xml:space="preserve">
+    <value>Выберите способ аутентификации этого провайдера в Asura.</value>
+  </data>
+  <data name="ProviderAvailable" xml:space="preserve">
+    <value>Этот провайдер доступен.</value>
+  </data>
+  <data name="ProviderCategoryDirect" xml:space="preserve">
+    <value>Прямой</value>
+  </data>
+  <data name="ProviderCategoryGateway" xml:space="preserve">
+    <value>Шлюз</value>
+  </data>
+  <data name="ProviderCategoryLocal" xml:space="preserve">
+    <value>Локальный</value>
+  </data>
+  <data name="ProviderChatAlreadyRunning" xml:space="preserve">
+    <value>Встроенный агент уже обрабатывает ответ.</value>
+  </data>
+  <data name="ProviderChatBusy" xml:space="preserve">
+    <value>Дождитесь текущего ответа или отмените его.</value>
+  </data>
+  <data name="ProviderChatCanceledStatus" xml:space="preserve">
+    <value>Ответ отменён.</value>
+  </data>
+  <data name="ProviderChatCancelingStatus" xml:space="preserve">
+    <value>Отмена ответа…</value>
+  </data>
+  <data name="ProviderChatChooseProvider" xml:space="preserve">
+    <value>Выберите провайдера, чтобы начать сессию только в режиме чата.</value>
+  </data>
+  <data name="ProviderChatClearBeforeSwitching" xml:space="preserve">
+    <value>Очистите текущий чат перед переключением провайдера.</value>
+  </data>
+  <data name="ProviderChatInvalidStream" xml:space="preserve">
+    <value>Провайдер вернул некорректный потоковый ответ.</value>
+  </data>
+  <data name="ProviderChatLimitExceeded" xml:space="preserve">
+    <value>Ответ превысил ограничения безопасности встроенного агента.</value>
+  </data>
+  <data name="ProviderChatNotCompleted" xml:space="preserve">
+    <value>Не удалось завершить ответ встроенного чата.</value>
+  </data>
+  <data name="ProviderChatPromptTooLarge" xml:space="preserve">
+    <value>Запрос превышает ограничение на ввод в чате.</value>
+  </data>
+  <data name="ProviderChatReady" xml:space="preserve">
+    <value>Готов · {name}</value>
+  </data>
+  <data name="ProviderChatRequestFailed" xml:space="preserve">
+    <value>Запрос к провайдеру не выполнен. Проверьте конечную точку и учётные данные.</value>
+  </data>
+  <data name="ProviderChatResponseCanceled" xml:space="preserve">
+    <value>Ответ в чате отменён.</value>
+  </data>
+  <data name="ProviderChatResponseCompleted" xml:space="preserve">
+    <value>Ответ завершён.</value>
+  </data>
+  <data name="ProviderChatWaiting" xml:space="preserve">
+    <value>Ожидание {name}…</value>
+  </data>
+  <data name="ProviderChooseAuthentication" xml:space="preserve">
+    <value>Выберите способ аутентификации.</value>
+  </data>
+  <data name="ProviderCodexVersionUnavailable" xml:space="preserve">
+    <value>Не удалось определить установленную версию Codex. Установите Codex и добавьте его в PATH, затем повторите попытку.</value>
+  </data>
+  <data name="ProviderComboName" xml:space="preserve">
+    <value>ИИ-провайдер</value>
+  </data>
+  <data name="ProviderComingSoon" xml:space="preserve">
+    <value>{category} · Скоро</value>
+  </data>
+  <data name="ProviderCompleteInBrowser" xml:space="preserve">
+    <value>Завершите аутентификацию в браузере.</value>
+  </data>
+  <data name="ProviderConfigurationInvalid" xml:space="preserve">
+    <value>Конфигурация ИИ-провайдера недействительна.</value>
+  </data>
+  <data name="ProviderConfigurationValid" xml:space="preserve">
+    <value>Конфигурация действительна</value>
+  </data>
+  <data name="ProviderConnectBeforeSaving" xml:space="preserve">
+    <value>Подключите этого провайдера перед сохранением его способа аутентификации OAuth.</value>
+  </data>
+  <data name="ProviderConnectInBrowser" xml:space="preserve">
+    <value>Подключить в браузере</value>
+  </data>
+  <data name="ProviderConnectWithDeviceCode" xml:space="preserve">
+    <value>Подключить по коду устройства</value>
+  </data>
+  <data name="ProviderConnected" xml:space="preserve">
+    <value>Провайдер подключён</value>
+  </data>
+  <data name="ProviderConnectedModels" xml:space="preserve">
+    <value>Подключено к {name}. {count, plural, one {Доступна # модель.} few {Доступно # модели.} many {Доступно # моделей.} other {Доступно # моделей.}}</value>
+  </data>
+  <data name="ProviderConnectionDropped" xml:space="preserve">
+    <value>Соединение с ИИ-провайдером оборвалось до завершения ответа. Отправьте сообщение повторно.</value>
+  </data>
+  <data name="ProviderCredentialLabel" xml:space="preserve">
+    <value>Учётные данные</value>
+  </data>
+  <data name="ProviderCredentialMissing" xml:space="preserve">
+    <value>Отсутствуют · {reference}</value>
+  </data>
+  <data name="ProviderCredentialMissingStatus" xml:space="preserve">
+    <value>Учётные данные отсутствуют</value>
+  </data>
+  <data name="ProviderCredentialRejected" xml:space="preserve">
+    <value>ИИ-провайдер отклонил свои учётные данные.</value>
+  </data>
+  <data name="ProviderCredentialUnavailable" xml:space="preserve">
+    <value>Учётные данные ИИ-провайдера недоступны.</value>
+  </data>
+  <data name="ProviderDefaultModelLabel" xml:space="preserve">
+    <value>Модель по умолчанию</value>
+  </data>
+  <data name="ProviderDefaultModelNotReturned" xml:space="preserve">
+    <value>Конечная точка доступна, но не вернула настроенную модель по умолчанию.</value>
+  </data>
+  <data name="ProviderDefaultModelRequired" xml:space="preserve">
+    <value>Необходимо указать модель по умолчанию.</value>
+  </data>
+  <data name="ProviderDefaultModelWatermark" xml:space="preserve">
+    <value>Нажмите «Проверить» для поиска моделей или введите идентификатор модели</value>
+  </data>
+  <data name="ProviderDeviceCodeExpired" xml:space="preserve">
+    <value>Срок действия кода устройства истёк.</value>
+  </data>
+  <data name="ProviderDeviceCodeLabel" xml:space="preserve">
+    <value>Код устройства</value>
+  </data>
+  <data name="ProviderDisabledDetail" xml:space="preserve">
+    <value>Этот провайдер отключён.</value>
+  </data>
+  <data name="ProviderDisplayOrderLabel" xml:space="preserve">
+    <value>Порядок отображения</value>
+  </data>
+  <data name="ProviderEditTitle" xml:space="preserve">
+    <value>Изменить ИИ-провайдера</value>
+  </data>
+  <data name="ProviderEditorFooterHint" xml:space="preserve">
+    <value>Проверка загружает список моделей провайдера.</value>
+  </data>
+  <data name="ProviderEnableCheckBox" xml:space="preserve">
+    <value>Включить этого провайдера для дальнейшего выбора агентом</value>
+  </data>
+  <data name="ProviderEndedWithoutReason" xml:space="preserve">
+    <value>ИИ-провайдер завершил ответ с ошибкой и не указал причину. Отправьте сообщение повторно.</value>
+  </data>
+  <data name="ProviderEndpointInvalid" xml:space="preserve">
+    <value>Конечная точка должна быть абсолютным URI HTTP(S).</value>
+  </data>
+  <data name="ProviderEndpointLabel" xml:space="preserve">
+    <value>Базовая конечная точка API</value>
+  </data>
+  <data name="ProviderEndpointPolicy" xml:space="preserve">
+    <value>Требуется HTTPS, за исключением точной локальной конечной точки loopback. Перенаправления, встроенные учётные данные, параметры запроса и фрагменты отклоняются.</value>
+  </data>
+  <data name="ProviderEndpointPolicyOAuth" xml:space="preserve">
+    <value>Адреса запросов OAuth привязаны к официальной конечной точке провайдера.</value>
+  </data>
+  <data name="ProviderEndpointRequired" xml:space="preserve">
+    <value>Необходимо указать конечную точку.</value>
+  </data>
+  <data name="ProviderEnterApiKeyFirst" xml:space="preserve">
+    <value>Введите ключ API перед сохранением.</value>
+  </data>
+  <data name="ProviderEnterDeviceCode" xml:space="preserve">
+    <value>Введите код устройства в браузере, затем вернитесь сюда.</value>
+  </data>
+  <data name="ProviderFieldLabel" xml:space="preserve">
+    <value>Провайдер</value>
+  </data>
+  <data name="ProviderInteractiveUnavailableBuild" xml:space="preserve">
+    <value>Интерактивная аутентификация недоступна в этой сборке.</value>
+  </data>
+  <data name="ProviderInvalidResponse" xml:space="preserve">
+    <value>ИИ-провайдер вернул неподдерживаемый или некорректный ответ.</value>
+  </data>
+  <data name="ProviderKeyStored" xml:space="preserve">
+    <value>Ключ API сохранён в {store} и выбран для этого провайдера.</value>
+  </data>
+  <data name="ProviderLastModelsLabel" xml:space="preserve">
+    <value>Последние обнаруженные модели</value>
+  </data>
+  <data name="ProviderLimitReached" xml:space="preserve">
+    <value>Asura не может добавить больше ИИ-провайдеров. Удалите неиспользуемого провайдера, затем добавьте нового.</value>
+  </data>
+  <data name="ProviderLoadingModels" xml:space="preserve">
+    <value>Загрузка списка моделей провайдера…</value>
+  </data>
+  <data name="ProviderMalformedResponse" xml:space="preserve">
+    <value>ИИ-провайдер вернул ответ, который Asura не смогла прочитать ({site}).</value>
+  </data>
+  <data name="ProviderMissingCredential" xml:space="preserve">
+    <value>Отсутствуют учётные данные</value>
+  </data>
+  <data name="ProviderModelUnavailable" xml:space="preserve">
+    <value>Настроенная модель ИИ недоступна.</value>
+  </data>
+  <data name="ProviderModelsNotLoaded" xml:space="preserve">
+    <value>Не удалось загрузить модели от этого провайдера.</value>
+  </data>
+  <data name="ProviderNameRequired" xml:space="preserve">
+    <value>Необходимо указать имя провайдера.</value>
+  </data>
+  <data name="ProviderNameWatermark" xml:space="preserve">
+    <value>Рабочий OpenAI</value>
+  </data>
+  <data name="ProviderNewApiKeyLabel" xml:space="preserve">
+    <value>Новый ключ API</value>
+  </data>
+  <data name="ProviderNewApiKeyName" xml:space="preserve">
+    <value>Новый ключ API провайдера</value>
+  </data>
+  <data name="ProviderNewTitle" xml:space="preserve">
+    <value>Новый ИИ-провайдер</value>
+  </data>
+  <data name="ProviderNoAuthenticationNotAllowed" xml:space="preserve">
+    <value>Без аутентификации может работать только OpenAI-совместимый провайдер, запущенный на этом компьютере. Выберите способ аутентификации.</value>
+  </data>
+  <data name="ProviderNoImageInput" xml:space="preserve">
+    <value>Выбранный ИИ-провайдер не поддерживает ввод изображений.</value>
+  </data>
+  <data name="ProviderNoLongerExists" xml:space="preserve">
+    <value>Этот ИИ-провайдер больше не существует.</value>
+  </data>
+  <data name="ProviderNotSupported" xml:space="preserve">
+    <value>Asura пока не поддерживает этого ИИ-провайдера, поэтому его нельзя сохранить или проверить.</value>
+  </data>
+  <data name="ProviderOAuthExchangeRejected" xml:space="preserve">
+    <value>OpenAI отклонил обмен токена OAuth. Начните аутентификацию заново.</value>
+  </data>
+  <data name="ProviderOAuthExchangeUnavailable" xml:space="preserve">
+    <value>Обмен токена OAuth в OpenAI временно недоступен.</value>
+  </data>
+  <data name="ProviderOAuthInvalidExpiry" xml:space="preserve">
+    <value>Ответ OAuth от OpenAI содержал недопустимый срок действия токена.</value>
+  </data>
+  <data name="ProviderOAuthInvalidResponse" xml:space="preserve">
+    <value>OpenAI вернул некорректный ответ с токеном OAuth.</value>
+  </data>
+  <data name="ProviderOAuthMissingAccessToken" xml:space="preserve">
+    <value>Ответ OAuth от OpenAI не содержал действительного токена доступа.</value>
+  </data>
+  <data name="ProviderOAuthMissingRefreshToken" xml:space="preserve">
+    <value>Ответ OAuth от OpenAI не содержал токена обновления.</value>
+  </data>
+  <data name="ProviderOAuthPageComplete" xml:space="preserve">
+    <value>Аутентификация завершена. Вернитесь в Asura.</value>
+  </data>
+  <data name="ProviderOAuthPageFailed" xml:space="preserve">
+    <value>{reason} Вернитесь в Asura.</value>
+  </data>
+  <data name="ProviderOAuthResponseMissingAccessToken" xml:space="preserve">
+    <value>Ответ OAuth от OpenAI не содержал действительного токена доступа.</value>
+  </data>
+  <data name="ProviderOAuthResponseMissingRefreshToken" xml:space="preserve">
+    <value>Ответ OAuth от OpenAI не содержал токена обновления.</value>
+  </data>
+  <data name="ProviderOAuthSessionStored" xml:space="preserve">
+    <value>Сеанс OAuth сохранён в {store}.</value>
+  </data>
+  <data name="ProviderOAuthStoreFailed" xml:space="preserve">
+    <value>Asura не смогла сохранить сеанс OAuth в {store}. Убедитесь, что хранилище разблокировано, и повторите попытку.</value>
+  </data>
+  <data name="ProviderProfileDisabledNotSelected" xml:space="preserve">
+    <value>Этот профиль ИИ-провайдера отключён и не будет выбран.</value>
+  </data>
+  <data name="ProviderProtocolNotImplemented" xml:space="preserve">
+    <value>Этот протокол ИИ-провайдера не реализован и не будет выбран.</value>
+  </data>
+  <data name="ProviderQuotaExceeded" xml:space="preserve">
+    <value>На учётной записи ИИ-провайдера исчерпана квота.</value>
+  </data>
+  <data name="ProviderRateLimited" xml:space="preserve">
+    <value>ИИ-провайдер временно ограничил частоту запросов.</value>
+  </data>
+  <data name="ProviderReadyDetail" xml:space="preserve">
+    <value>Готово.</value>
+  </data>
+  <data name="ProviderReadyToAuthenticate" xml:space="preserve">
+    <value>Готово к запуску интерактивной аутентификации.</value>
+  </data>
+  <data name="ProviderRejectedWithCode" xml:space="preserve">
+    <value>ИИ-провайдер отклонил запрос ({code}).</value>
+  </data>
+  <data name="ProviderRequestCanceled" xml:space="preserve">
+    <value>Запрос к ИИ-провайдеру отменён.</value>
+  </data>
+  <data name="ProviderRequestRejected" xml:space="preserve">
+    <value>ИИ-провайдер отклонил запрос.</value>
+  </data>
+  <data name="ProviderRequestTimedOut" xml:space="preserve">
+    <value>Время ожидания запроса к ИИ-провайдеру истекло.</value>
+  </data>
+  <data name="ProviderRequestTooLarge" xml:space="preserve">
+    <value>Диалог и вложения слишком велики для отправки. Начните новый чат или используйте вложения меньшего размера.</value>
+  </data>
+  <data name="ProviderResponseTooLarge" xml:space="preserve">
+    <value>Ответ ИИ-провайдера превысил безопасный предел размера.</value>
+  </data>
+  <data name="ProviderSaveButton" xml:space="preserve">
+    <value>Сохранить провайдера</value>
+  </data>
+  <data name="ProviderSaveRefused" xml:space="preserve">
+    <value>Asura не может сохранить провайдера с этими параметрами. Проверьте каждое значение и повторите попытку.</value>
+  </data>
+  <data name="ProviderSecretKindApiKey" xml:space="preserve">
+    <value>Ключ API</value>
+  </data>
+  <data name="ProviderSelectedProfileUnavailable" xml:space="preserve">
+    <value>Выбранный профиль ИИ-провайдера недоступен.</value>
+  </data>
+  <data name="ProviderSignInPageFailed" xml:space="preserve">
+    <value>Не удалось открыть страницу входа. Повторите попытку.</value>
+  </data>
+  <data name="ProviderSignInSessionStored" xml:space="preserve">
+    <value>Подключено. Сеанс входа сохранён в {store}.</value>
+  </data>
+  <data name="ProviderSignInStartFailed" xml:space="preserve">
+    <value>Asura не смогла начать вход. Повторите попытку.</value>
+  </data>
+  <data name="ProviderStartingAuthentication" xml:space="preserve">
+    <value>Запуск аутентификации…</value>
+  </data>
+  <data name="ProviderStoreApiKeyButton" xml:space="preserve">
+    <value>Сохранить ключ API</value>
+  </data>
+  <data name="ProviderStoreApiKeyName" xml:space="preserve">
+    <value>Сохранить ключ API в {store}</value>
+  </data>
+  <data name="ProviderStoreApiKeyNote" xml:space="preserve">
+    <value>Нажатие «Сохранить ключ API», «Проверить» или «Сохранить провайдера» записывает введённый ключ в {store} и выбирает его здесь. Сохранённый ключ остаётся в {store} при отмене; существующие ключи не перезаписываются.</value>
+  </data>
+  <data name="ProviderStoreKeyBeforeSaving" xml:space="preserve">
+    <value>Сохраните введённый ключ API перед сохранением провайдера.</value>
+  </data>
+  <data name="ProviderStoreKeyBeforeTesting" xml:space="preserve">
+    <value>Сохраните ключ API в {store} перед проверкой.</value>
+  </data>
+  <data name="ProviderStoreKeyCanceled" xml:space="preserve">
+    <value>Сохранение ключа API отменено.</value>
+  </data>
+  <data name="ProviderStoreKeyFailed" xml:space="preserve">
+    <value>Asura не смогла сохранить ключ API. Введите имя провайдера и ключ, затем повторите попытку.</value>
+  </data>
+  <data name="ProviderStoreKeyFailedLocked" xml:space="preserve">
+    <value>Asura не смогла сохранить ключ API. Убедитесь, что хранилище {store} разблокировано, и повторите попытку.</value>
+  </data>
+  <data name="ProviderTestButton" xml:space="preserve">
+    <value>Проверить</value>
+  </data>
+  <data name="ProviderTestCanceledDetail" xml:space="preserve">
+    <value>Проверка провайдера отменена.</value>
+  </data>
+  <data name="ProviderTestCanceledStatus" xml:space="preserve">
+    <value>Проверка отменена</value>
+  </data>
+  <data name="ProviderTestCannotStart" xml:space="preserve">
+    <value>Asura не может проверить провайдера с этими параметрами. Проверьте конечную точку и аутентификацию, затем повторите проверку.</value>
+  </data>
+  <data name="ProviderTestDetailInitial" xml:space="preserve">
+    <value>При проверке используются сохранённые учётные данные для загрузки списка моделей провайдера.</value>
+  </data>
+  <data name="ProviderTestFailed" xml:space="preserve">
+    <value>Ошибка проверки</value>
+  </data>
+  <data name="ProviderTestUnfinished" xml:space="preserve">
+    <value>Asura не смогла завершить проверку ИИ-провайдера. Повторите попытку.</value>
+  </data>
+  <data name="ProviderTesting" xml:space="preserve">
+    <value>Проверка провайдера</value>
+  </data>
+  <data name="ProviderUnavailable" xml:space="preserve">
+    <value>ИИ-провайдер недоступен.</value>
+  </data>
+  <data name="ProviderUnavailableName" xml:space="preserve">
+    <value>Провайдер недоступен</value>
+  </data>
+  <data name="ProviderUnavailableSend" xml:space="preserve">
+    <value>ИИ-провайдер недоступен. Выберите включённого провайдера в списке моделей и отправьте сообщение повторно.</value>
+  </data>
+  <data name="ProviderUnavailableStatus" xml:space="preserve">
+    <value>Провайдер недоступен</value>
+  </data>
+  <data name="ProviderUnavailableWithCode" xml:space="preserve">
+    <value>ИИ-провайдер недоступен ({code}). Отправьте сообщение повторно.</value>
+  </data>
+  <data name="ProviderUnreachable" xml:space="preserve">
+    <value>Asura не смогла связаться с ИИ-провайдером. Проверьте сетевое подключение и отправьте сообщение повторно.</value>
+  </data>
+  <data name="ProviderUnsupportedResponsePart" xml:space="preserve">
+    <value>{kind, select, output {ИИ-провайдер отправил тип вывода, который Asura пока не может прочитать («{identifier}»). Обновите Asura или выберите другую модель.} stop {ИИ-провайдер отправил причину досрочной остановки, которую Asura пока не может прочитать («{identifier}»). Обновите Asura или выберите другую модель.} other {ИИ-провайдер отправил ответ, который Asura пока не может прочитать («{identifier}»). Обновите Asura или выберите другую модель.}}</value>
+  </data>
+  <data name="ProviderUsesProtocol" xml:space="preserve">
+    <value>Использует {protocol}.</value>
+  </data>
+  <data name="ProvidersUnavailable" xml:space="preserve">
+    <value>ИИ-провайдеры недоступны в этой версии Asura.</value>
+  </data>
+  <data name="ProvisionalThought" xml:space="preserve">
+    <value>Обдумано</value>
+  </data>
+  <data name="QuestionAnswerBoxName" xml:space="preserve">
+    <value>Ответить на вопрос ИИ-агента</value>
+  </data>
+  <data name="QuestionAnswerInvalid" xml:space="preserve">
+    <value>Введите однострочный ответ из печатных символов без паролей, токенов, закрытых ключей и других учётных данных.</value>
+  </data>
+  <data name="QuestionAnswerLabel" xml:space="preserve">
+    <value>Ваш ответ</value>
+  </data>
+  <data name="QuestionCardHeading" xml:space="preserve">
+    <value>Требуется ввод</value>
+  </data>
+  <data name="QuestionCardName" xml:space="preserve">
+    <value>Вопрос ИИ-агента · {question} · истекает {time}</value>
+  </data>
+  <data name="QuestionExpires" xml:space="preserve">
+    <value>Истекает · {time}</value>
+  </data>
+  <data name="QuestionLabel" xml:space="preserve">
+    <value>Вопрос</value>
+  </data>
+  <data name="QuestionSendButton" xml:space="preserve">
+    <value>Отправить ответ</value>
+  </data>
+  <data name="QuestionSendName" xml:space="preserve">
+    <value>Отправить ответ ИИ-агенту</value>
+  </data>
+  <data name="QuestionSkipButton" xml:space="preserve">
+    <value>Пропустить</value>
+  </data>
+  <data name="QuestionSkipHelp" xml:space="preserve">
+    <value>Продолжить без ответа</value>
+  </data>
+  <data name="QuestionSkipName" xml:space="preserve">
+    <value>Пропустить вопрос ИИ-агента</value>
+  </data>
+  <data name="QueueBlockedBySecrets" xml:space="preserve">
+    <value>Скройте секреты в сообщении и выключите параметр «Отправлять исходные секреты», чтобы поставить сообщение в очередь, или дождитесь завершения работы агента перед отправкой.</value>
+  </data>
+  <data name="QueueMessageButton" xml:space="preserve">
+    <value>Поставить в очередь</value>
+  </data>
+  <data name="QueueMessageName" xml:space="preserve">
+    <value>Поставить сообщение в очередь для ИИ-агента</value>
+  </data>
+  <data name="QueuedFollowUps" xml:space="preserve">
+    <value>{count, plural, one {# уточнение в очереди} few {# уточнения в очереди} many {# уточнений в очереди} other {# уточнений в очереди}}</value>
+  </data>
+  <data name="QueuedMessageDeleteName" xml:space="preserve">
+    <value>Удалить сообщение агента из очереди</value>
+  </data>
+  <data name="QueuedMessageDeleteTooltip" xml:space="preserve">
+    <value>Удалить сообщение из очереди</value>
+  </data>
+  <data name="QueuedMessageDragName" xml:space="preserve">
+    <value>Перетащите сообщение агента в очереди для изменения порядка</value>
+  </data>
+  <data name="QueuedMessageDragTooltip" xml:space="preserve">
+    <value>Перетащите для изменения порядка</value>
+  </data>
+  <data name="QueuedMessageEditMenu" xml:space="preserve">
+    <value>Редактировать сообщение</value>
+  </data>
+  <data name="QueuedMessageEditName" xml:space="preserve">
+    <value>Редактировать сообщение агента в очереди</value>
+  </data>
+  <data name="QueuedMessageOptionsName" xml:space="preserve">
+    <value>Параметры сообщения агента в очереди</value>
+  </data>
+  <data name="QueuedMessageOptionsTooltip" xml:space="preserve">
+    <value>Параметры сообщения в очереди</value>
+  </data>
+  <data name="QueuedMessageSendNextName" xml:space="preserve">
+    <value>Отправить это сообщение из очереди на следующей безопасной границе</value>
+  </data>
+  <data name="QueuedNextLabel" xml:space="preserve">
+    <value>Следующее</value>
+  </data>
+  <data name="QueuedSteerLabel" xml:space="preserve">
+    <value>Скорректировать</value>
+  </data>
+  <data name="ReasonedEffort" xml:space="preserve">
+    <value>Обдумано · {effort}</value>
+  </data>
+  <data name="ReasonedTokens" xml:space="preserve">
+    <value>Обдумано · токенов: {tokens}</value>
+  </data>
+  <data name="ReasoningEffortAutomatic" xml:space="preserve">
+    <value>Автоматический</value>
+  </data>
+  <data name="ReasoningEffortExtraHigh" xml:space="preserve">
+    <value>Очень высокий</value>
+  </data>
+  <data name="ReasoningEffortHigh" xml:space="preserve">
+    <value>Высокий</value>
+  </data>
+  <data name="ReasoningEffortLow" xml:space="preserve">
+    <value>Низкий</value>
+  </data>
+  <data name="ReasoningEffortMax" xml:space="preserve">
+    <value>Макс.</value>
+  </data>
+  <data name="ReasoningEffortMedium" xml:space="preserve">
+    <value>Средний</value>
+  </data>
+  <data name="ReasoningEffortMinimal" xml:space="preserve">
+    <value>Минимальный</value>
+  </data>
+  <data name="ReasoningEffortName" xml:space="preserve">
+    <value>Уровень рассуждений ИИ</value>
+  </data>
+  <data name="ReasoningEffortOptionExtraHigh" xml:space="preserve">
+    <value>Очень высокий</value>
+  </data>
+  <data name="ReasoningEffortTooltip" xml:space="preserve">
+    <value>Уровень рассуждений</value>
+  </data>
+  <data name="ReasoningInProgressName" xml:space="preserve">
+    <value>Идёт рассуждение</value>
+  </data>
+  <data name="ReasoningInProgressSummaryName" xml:space="preserve">
+    <value>Текущая сводка рассуждений ИИ</value>
+  </data>
+  <data name="ReasoningInProgressToggleName" xml:space="preserve">
+    <value>Показать или скрыть текущие рассуждения</value>
+  </data>
+  <data name="ReasoningOff" xml:space="preserve">
+    <value>Рассуждения выключены</value>
+  </data>
+  <data name="ReasoningRequested" xml:space="preserve">
+    <value>{effort, select, automatic {Запрошен автоматический уровень рассуждений} minimal {Запрошен минимальный уровень рассуждений} low {Запрошен низкий уровень рассуждений} medium {Запрошен средний уровень рассуждений} high {Запрошен высокий уровень рассуждений} extraHigh {Запрошен очень высокий уровень рассуждений} max {Запрошен максимальный уровень рассуждений} other {Запрошены рассуждения}}</value>
+  </data>
+  <data name="ReasoningRequestedReported" xml:space="preserve">
+    <value>{effort, select, automatic {Запрошен автоматический уровень рассуждений} minimal {Запрошен минимальный уровень рассуждений} low {Запрошен низкий уровень рассуждений} medium {Запрошен средний уровень рассуждений} high {Запрошен высокий уровень рассуждений} extraHigh {Запрошен очень высокий уровень рассуждений} max {Запрошен максимальный уровень рассуждений} other {Запрошены рассуждения}} · провайдер указал токенов рассуждений: {tokens}</value>
+  </data>
+  <data name="ReasoningStatusName" xml:space="preserve">
+    <value>Статус рассуждений</value>
+  </data>
+  <data name="ReasoningSummaryName" xml:space="preserve">
+    <value>Сводка рассуждений ИИ</value>
+  </data>
+  <data name="ReasoningSummaryToggleName" xml:space="preserve">
+    <value>Показать или скрыть сводку рассуждений ИИ</value>
+  </data>
+  <data name="ReasoningTitle" xml:space="preserve">
+    <value>Рассуждения</value>
+  </data>
+  <data name="RefreshModelsTooltip" xml:space="preserve">
+    <value>Обновить список моделей от провайдера</value>
+  </data>
+  <data name="RemoveAttachedFileName" xml:space="preserve">
+    <value>Удалить прикреплённый файл {file}</value>
+  </data>
+  <data name="RemoveAttachedImageName" xml:space="preserve">
+    <value>Удалить прикреплённое изображение {file}</value>
+  </data>
+  <data name="RemoveFileTooltip" xml:space="preserve">
+    <value>Удалить файл</value>
+  </data>
+  <data name="RemoveImageTooltip" xml:space="preserve">
+    <value>Удалить изображение</value>
+  </data>
+  <data name="ResizeFloatingPanelHeightName" xml:space="preserve">
+    <value>Изменить высоту плавающей панели агента</value>
+  </data>
+  <data name="ResizePanelHeightTooltip" xml:space="preserve">
+    <value>Изменить высоту</value>
+  </data>
+  <data name="ResizePanelName" xml:space="preserve">
+    <value>Изменить размер панели агента</value>
+  </data>
+  <data name="ResizePanelTooltip" xml:space="preserve">
+    <value>Изменить размер</value>
+  </data>
+  <data name="ResponseInProgressName" xml:space="preserve">
+    <value>Идёт генерация ответа ИИ</value>
+  </data>
+  <data name="ResultCount" xml:space="preserve">
+    <value>{count, plural, one {# результат} few {# результата} many {# результатов} other {# результатов}}</value>
+  </data>
+  <data name="RevealHiddenContentName" xml:space="preserve">
+    <value>Показать скрытое содержимое {reference}</value>
+  </data>
+  <data name="RiskDestructive" xml:space="preserve">
+    <value>Может удалить данные</value>
+  </data>
+  <data name="RiskMutation" xml:space="preserve">
+    <value>Вносит изменения</value>
+  </data>
+  <data name="RiskObservation" xml:space="preserve">
+    <value>Только чтение</value>
+  </data>
+  <data name="RiskPrivileged" xml:space="preserve">
+    <value>Требует повышенных прав</value>
+  </data>
+  <data name="RiskRoutine" xml:space="preserve">
+    <value>Обычное действие</value>
+  </data>
+  <data name="RuntimeActionApprovedOnce" xml:space="preserve">
+    <value>Это действие подтверждено однократно.</value>
+  </data>
+  <data name="RuntimeActionDenied" xml:space="preserve">
+    <value>Это действие отклонено.</value>
+  </data>
+  <data name="RuntimeActionDeniedReturning" xml:space="preserve">
+    <value>Действие отклонено; передача результата провайдеру…</value>
+  </data>
+  <data name="RuntimeActionStillNeedsApproval" xml:space="preserve">
+    <value>Действие по-прежнему требует подтверждения.</value>
+  </data>
+  <data name="RuntimeAlreadyClearing" xml:space="preserve">
+    <value>Запуск агента уже очищается.</value>
+  </data>
+  <data name="RuntimeAnswerAccepted" xml:space="preserve">
+    <value>Ответ принят; агент продолжает работу.</value>
+  </data>
+  <data name="RuntimeAnswerAcceptedChecking" xml:space="preserve">
+    <value>Ответ принят; проверка цели запуска…</value>
+  </data>
+  <data name="RuntimeAnswerAcceptedReturning" xml:space="preserve">
+    <value>Ответ принят; передача провайдеру…</value>
+  </data>
+  <data name="RuntimeApplyingQueuedSteering" xml:space="preserve">
+    <value>Применение отложенной корректировки…</value>
+  </data>
+  <data name="RuntimeApplyingSteering" xml:space="preserve">
+    <value>Применение корректировки…</value>
+  </data>
+  <data name="RuntimeApprovalAcceptedPreparing" xml:space="preserve">
+    <value>Подтверждение принято; подготовка этого действия…</value>
+  </data>
+  <data name="RuntimeApprovalCanceled" xml:space="preserve">
+    <value>Решение о подтверждении отменено.</value>
+  </data>
+  <data name="RuntimeApprovalCouldNotApply" xml:space="preserve">
+    <value>Не удалось применить подтверждение.</value>
+  </data>
+  <data name="RuntimeApprovalExpiredPreparing" xml:space="preserve">
+    <value>Срок подтверждения истёк; подготовка нового запроса…</value>
+  </data>
+  <data name="RuntimeApprovalInProgress" xml:space="preserve">
+    <value>Решение о подтверждении уже применяется.</value>
+  </data>
+  <data name="RuntimeApprovalModeRetry" xml:space="preserve">
+    <value>Не удалось подтвердить смену режима подтверждений. Повторите попытку.</value>
+  </data>
+  <data name="RuntimeApprovalNotApplied" xml:space="preserve">
+    <value>Не удалось применить подтверждение.</value>
+  </data>
+  <data name="RuntimeApprovalNotPending" xml:space="preserve">
+    <value>Этот запрос подтверждения больше не ожидает ответа.</value>
+  </data>
+  <data name="RuntimeApprovalServiceUnavailable" xml:space="preserve">
+    <value>Служба подтверждений временно недоступна.</value>
+  </data>
+  <data name="RuntimeAuditOutcomeUnresolved" xml:space="preserve">
+    <value>Действие могло завершиться, но результат его аудита не определён. Запуск помещён в карантин и должен быть очищен перед повторным использованием.</value>
+  </data>
+  <data name="RuntimeCancelAlreadyRequested" xml:space="preserve">
+    <value>Отмена этого действия агента уже запрошена.</value>
+  </data>
+  <data name="RuntimeCancelRequested" xml:space="preserve">
+    <value>Запрошена отмена этого действия агента.</value>
+  </data>
+  <data name="RuntimeCancelingAction" xml:space="preserve">
+    <value>Отмена этого действия…</value>
+  </data>
+  <data name="RuntimeCapabilityAllowedContinuing" xml:space="preserve">
+    <value>Разрешено для этого запуска. Каждое действие по-прежнему требует подтверждения. Продолжаем…</value>
+  </data>
+  <data name="RuntimeCapabilityArtifactTransfer" xml:space="preserve">
+    <value>Передача артефактов</value>
+  </data>
+  <data name="RuntimeCapabilityAskGranted" xml:space="preserve">
+    <value>Эта возможность теперь использует обычное подтверждение каждого действия для этого запуска.</value>
+  </data>
+  <data name="RuntimeCapabilityAuditNotPersisted" xml:space="preserve">
+    <value>Не удалось сохранить запись аудита запроса возможности.</value>
+  </data>
+  <data name="RuntimeCapabilityAuditUnconfirmed" xml:space="preserve">
+    <value>Не удалось подтвердить запись аудита решения по возможности.</value>
+  </data>
+  <data name="RuntimeCapabilityDatabaseRead" xml:space="preserve">
+    <value>Чтение баз данных</value>
+  </data>
+  <data name="RuntimeCapabilityDatabaseWrite" xml:space="preserve">
+    <value>Изменение баз данных</value>
+  </data>
+  <data name="RuntimeCapabilityDecisionChecking" xml:space="preserve">
+    <value>Решение по возможности принято; проверка цели и политики запуска…</value>
+  </data>
+  <data name="RuntimeCapabilityDecisionDiscarded" xml:space="preserve">
+    <value>Цель запуска изменилась; решение по возможности отклонено.</value>
+  </data>
+  <data name="RuntimeCapabilityDecisionInProgress" xml:space="preserve">
+    <value>Решение по этому запросу возможности уже применяется.</value>
+  </data>
+  <data name="RuntimeCapabilityDocker" xml:space="preserve">
+    <value>Управление Docker</value>
+  </data>
+  <data name="RuntimeCapabilityDockerData" xml:space="preserve">
+    <value>Просмотр Docker</value>
+  </data>
+  <data name="RuntimeCapabilityEditFiles" xml:space="preserve">
+    <value>Изменение файлов</value>
+  </data>
+  <data name="RuntimeCapabilityExpiredBeforeDecision" xml:space="preserve">
+    <value>Срок действия этого запроса возможности истёк до принятия решения.</value>
+  </data>
+  <data name="RuntimeCapabilityExpiredReturning" xml:space="preserve">
+    <value>Срок действия запроса возможности истёк; передача результата провайдеру…</value>
+  </data>
+  <data name="RuntimeCapabilityGit" xml:space="preserve">
+    <value>Изменения Git</value>
+  </data>
+  <data name="RuntimeCapabilityKeptOffContinuing" xml:space="preserve">
+    <value>Возможность оставлена выключенной; продолжаем ход провайдера…</value>
+  </data>
+  <data name="RuntimeCapabilityKeptOffReturning" xml:space="preserve">
+    <value>Возможность оставлена выключенной; передача результата провайдеру…</value>
+  </data>
+  <data name="RuntimeCapabilityNoLongerAvailable" xml:space="preserve">
+    <value>Эта возможность больше недоступна для данного запуска.</value>
+  </data>
+  <data name="RuntimeCapabilityPolicyChanged" xml:space="preserve">
+    <value>Политика запуска изменилась до применения решения.</value>
+  </data>
+  <data name="RuntimeCapabilityPolicyChangedDiscarded" xml:space="preserve">
+    <value>Политика запуска изменилась; решение по возможности отклонено.</value>
+  </data>
+  <data name="RuntimeCapabilityProcessData" xml:space="preserve">
+    <value>Просмотр процессов</value>
+  </data>
+  <data name="RuntimeCapabilityQuarantined" xml:space="preserve">
+    <value>Обновление политики возможностей завершилось с блокировкой при сбое. Запуск помещён в карантин, а его полномочия отозваны.</value>
+  </data>
+  <data name="RuntimeCapabilityQuarantinedClear" xml:space="preserve">
+    <value>Обновление политики возможностей завершилось с блокировкой при сбое. Очистите помещённый в карантин запуск перед продолжением.</value>
+  </data>
+  <data name="RuntimeCapabilityReadFiles" xml:space="preserve">
+    <value>Чтение файлов</value>
+  </data>
+  <data name="RuntimeCapabilityRemainsOff" xml:space="preserve">
+    <value>Возможность остаётся выключенной.</value>
+  </data>
+  <data name="RuntimeCapabilityRequestCanceled" xml:space="preserve">
+    <value>Запрос возможности отменён.</value>
+  </data>
+  <data name="RuntimeCapabilityRequestExpired" xml:space="preserve">
+    <value>Срок действия этого запроса возможности истёк.</value>
+  </data>
+  <data name="RuntimeCapabilityRequestNotPending" xml:space="preserve">
+    <value>Этот запрос возможности больше не ожидает ответа.</value>
+  </data>
+  <data name="RuntimeCapabilityRunCommands" xml:space="preserve">
+    <value>Команды терминала</value>
+  </data>
+  <data name="RuntimeCapabilitySearch" xml:space="preserve">
+    <value>Поиск по рабочему пространству</value>
+  </data>
+  <data name="RuntimeCapabilitySetToAsk" xml:space="preserve">
+    <value>Для возможности установлен режим «Спрашивать» на этот запуск; последующие действия по-прежнему требуют подтверждения.</value>
+  </data>
+  <data name="RuntimeCapabilitySystemData" xml:space="preserve">
+    <value>Системная статистика</value>
+  </data>
+  <data name="RuntimeCapabilityTargetChanged" xml:space="preserve">
+    <value>Цель запуска изменилась до применения решения.</value>
+  </data>
+  <data name="RuntimeCapabilityTerminalRead" xml:space="preserve">
+    <value>Чтение терминала</value>
+  </data>
+  <data name="RuntimeCapabilityUnavailableDiscarded" xml:space="preserve">
+    <value>Возможность больше недоступна; решение отклонено.</value>
+  </data>
+  <data name="RuntimeCapabilityUpdateFailedClosed" xml:space="preserve">
+    <value>Обновление возможности завершилось с блокировкой при сбое; запуск остановлен.</value>
+  </data>
+  <data name="RuntimeCapabilityUpdateUnconfirmed" xml:space="preserve">
+    <value>Не удалось подтвердить обновление политики возможностей.</value>
+  </data>
+  <data name="RuntimeCapabilityWebFetch" xml:space="preserve">
+    <value>Веб-доступ</value>
+  </data>
+  <data name="RuntimeChooseProvider" xml:space="preserve">
+    <value>Выберите включённый профиль ИИ-провайдера.</value>
+  </data>
+  <data name="RuntimeChooseProviderAndTerminal" xml:space="preserve">
+    <value>Выберите ИИ-провайдера и активный терминал.</value>
+  </data>
+  <data name="RuntimeClearBeforePolicyChange" xml:space="preserve">
+    <value>Очистите текущий запуск перед изменением его доверенной политики.</value>
+  </data>
+  <data name="RuntimeClearBeforeScopeChange" xml:space="preserve">
+    <value>Очистите текущий запуск перед изменением области его панелей.</value>
+  </data>
+  <data name="RuntimeClearExternalRunFirst" xml:space="preserve">
+    <value>Очистите внешний запуск MCP перед запуском внутреннего агента.</value>
+  </data>
+  <data name="RuntimeClearFailedRunFirst" xml:space="preserve">
+    <value>Очистите завершившийся с ошибкой запуск перед началом нового.</value>
+  </data>
+  <data name="RuntimeCompactingStatus" xml:space="preserve">
+    <value>Сжатие диалога…</value>
+  </data>
+  <data name="RuntimeCompactionBeforeRequestReasonRetry" xml:space="preserve">
+    <value>Не удалось сжать диалог перед следующим запросом к провайдеру. {reason} Повторите попытку.</value>
+  </data>
+  <data name="RuntimeCompactionBeforeRequestRetry" xml:space="preserve">
+    <value>Не удалось сжать диалог перед следующим запросом к провайдеру. Повторите попытку.</value>
+  </data>
+  <data name="RuntimeCompactionCanceledUnchanged" xml:space="preserve">
+    <value>Сжатие отменено. Диалог не изменён.</value>
+  </data>
+  <data name="RuntimeCompactionCompleted" xml:space="preserve">
+    <value>Контекст сжат. История чата сохранена.</value>
+  </data>
+  <data name="RuntimeCompactionFailedReasonUnchanged" xml:space="preserve">
+    <value>Не удалось сжать диалог. {reason} Диалог не изменён.</value>
+  </data>
+  <data name="RuntimeCompactionFailedTryAgain" xml:space="preserve">
+    <value>Не удалось сжать диалог. Повторите попытку.</value>
+  </data>
+  <data name="RuntimeCompactionFailedUnchanged" xml:space="preserve">
+    <value>Не удалось сжать диалог. Диалог не изменён.</value>
+  </data>
+  <data name="RuntimeCompactionNeedsIdle" xml:space="preserve">
+    <value>Для сжатия требуется неактивный диалог с историей для суммирования.</value>
+  </data>
+  <data name="RuntimeCompactionSaveFailed" xml:space="preserve">
+    <value>Контекст сжат, но не удалось сохранить обновлённый диалог.</value>
+  </data>
+  <data name="RuntimeCompactionToFitReasonStartNew" xml:space="preserve">
+    <value>Не удалось сжать диалог, чтобы уместить его в контекст модели. {reason} Начните новый чат.</value>
+  </data>
+  <data name="RuntimeCompactionToFitStartNew" xml:space="preserve">
+    <value>Не удалось сжать диалог, чтобы уместить его в контекст модели. Начните новый чат.</value>
+  </data>
+  <data name="RuntimeContextOverflowCompacting" xml:space="preserve">
+    <value>Диалог превысил размер контекста модели. Сжатие старых сообщений…</value>
+  </data>
+  <data name="RuntimeContextTerminalConnections" xml:space="preserve">
+    <value>{count, plural, one {# подключение к терминалу} few {# подключения к терминалу} many {# подключений к терминалу} other {# подключений к терминалу}}</value>
+  </data>
+  <data name="RuntimeContextUnavailableRetry" xml:space="preserve">
+    <value>Выбранный контекст рабочего пространства временно недоступен. Повторите попытку.</value>
+  </data>
+  <data name="RuntimeContextWorkingDirectories" xml:space="preserve">
+    <value>{count, plural, one {# рабочий каталог} few {# рабочих каталога} many {# рабочих каталогов} other {# рабочих каталогов}}</value>
+  </data>
+  <data name="RuntimeConversationOtherWorkspace" xml:space="preserve">
+    <value>Диалог агента принадлежит другому рабочему пространству.</value>
+  </data>
+  <data name="RuntimeConversationTitleCorrupt" xml:space="preserve">
+    <value>Повреждённый диалог</value>
+  </data>
+  <data name="RuntimeConversationTitleCorruptMetadata" xml:space="preserve">
+    <value>Повреждённые метаданные диалога</value>
+  </data>
+  <data name="RuntimeConversationTitleImage" xml:space="preserve">
+    <value>Диалог с изображением</value>
+  </data>
+  <data name="RuntimeConversationTitleUnavailable" xml:space="preserve">
+    <value>Недоступный диалог</value>
+  </data>
+  <data name="RuntimeConversationTitleUntitled" xml:space="preserve">
+    <value>Диалог без названия</value>
+  </data>
+  <data name="RuntimeDesktopFaultedRevocationUnconfirmed" xml:space="preserve">
+    <value>Произошёл внутренний сбой автоматизации рабочего стола. Запуск остановлен, но отзыв полномочий агента не удалось подтвердить.</value>
+  </data>
+  <data name="RuntimeDesktopFaultedRevoked" xml:space="preserve">
+    <value>Произошёл внутренний сбой автоматизации рабочего стола. Запуск остановлен, а его полномочия отозваны; проверьте другое приложение перед продолжением.</value>
+  </data>
+  <data name="RuntimeDisposed" xml:space="preserve">
+    <value>Среда выполнения агента освобождена.</value>
+  </data>
+  <data name="RuntimeDisposedAuthorityDiscarded" xml:space="preserve">
+    <value>Среда выполнения агента освобождена; локальные полномочия запуска аннулированы.</value>
+  </data>
+  <data name="RuntimeExternalActionFinished" xml:space="preserve">
+    <value>Внешнее действие MCP завершено.</value>
+  </data>
+  <data name="RuntimeExternalOutcomeUncertain" xml:space="preserve">
+    <value>Результат внешнего действия не определён. Проверьте рабочее пространство и очистите запуск перед продолжением.</value>
+  </data>
+  <data name="RuntimeExternalPolicyRetry" xml:space="preserve">
+    <value>Не удалось обновить политику внешних действий. Повторите действие.</value>
+  </data>
+  <data name="RuntimeFailureRevocationUnconfirmed" xml:space="preserve">
+    <value>{message} Не удалось подтвердить отзыв полномочий агента.</value>
+  </data>
+  <data name="RuntimeFollowUpEditTooLarge" xml:space="preserve">
+    <value>Отредактированное сообщение превышает допустимый размер очереди.</value>
+  </data>
+  <data name="RuntimeFollowUpMoved" xml:space="preserve">
+    <value>Сообщение в очереди перемещено.</value>
+  </data>
+  <data name="RuntimeFollowUpNotFound" xml:space="preserve">
+    <value>Сообщение в очереди больше недоступно.</value>
+  </data>
+  <data name="RuntimeFollowUpPositionUnavailable" xml:space="preserve">
+    <value>Запрошенная позиция в очереди больше недоступна.</value>
+  </data>
+  <data name="RuntimeFollowUpQueueFull" xml:space="preserve">
+    <value>Очередь уточнений заполнена.</value>
+  </data>
+  <data name="RuntimeFollowUpQueued" xml:space="preserve">
+    <value>Уточнение будет выполнено, когда агент остановится.</value>
+  </data>
+  <data name="RuntimeFollowUpRemoved" xml:space="preserve">
+    <value>Сообщение удалено из очереди.</value>
+  </data>
+  <data name="RuntimeFollowUpSteeringAhead" xml:space="preserve">
+    <value>Корректирующие сообщения остаются впереди обычных уточнений.</value>
+  </data>
+  <data name="RuntimeFollowUpSteeringQueued" xml:space="preserve">
+    <value>Сообщение будет отправлено на следующей безопасной границе действий агента.</value>
+  </data>
+  <data name="RuntimeFollowUpTargetRefreshFailed" xml:space="preserve">
+    <value>Не удалось обновить цель отложенного уточнения, и не удалось подтвердить отзыв полномочий агента.</value>
+  </data>
+  <data name="RuntimeFollowUpUnavailable" xml:space="preserve">
+    <value>Сообщения можно ставить в очередь только во время активного управляемого хода.</value>
+  </data>
+  <data name="RuntimeFollowUpUpdated" xml:space="preserve">
+    <value>Сообщение в очереди обновлено.</value>
+  </data>
+  <data name="RuntimeFullAccessAlreadyOn" xml:space="preserve">
+    <value>Полный доступ уже включён для этого запуска.</value>
+  </data>
+  <data name="RuntimeFullAccessEnabled" xml:space="preserve">
+    <value>Полный доступ включён для действий агента в этом запуске.</value>
+  </data>
+  <data name="RuntimeFullAccessEnabledStatus" xml:space="preserve">
+    <value>Полный доступ включён для действий агента в этом запуске. Вы можете отключить его в любой момент или остановить запуск.</value>
+  </data>
+  <data name="RuntimeFullAccessExpiredRetry" xml:space="preserve">
+    <value>Срок действия полного доступа истёк, но не удалось подтвердить изменение политики. Повторите попытку.</value>
+  </data>
+  <data name="RuntimeFullAccessRetry" xml:space="preserve">
+    <value>Не удалось подтвердить полный доступ. Попробуйте изменить режим снова.</value>
+  </data>
+  <data name="RuntimeHiddenContentOtherConversation" xml:space="preserve">
+    <value>Выберите скрытое содержимое из этого диалога рабочего пространства перед отправкой.</value>
+  </data>
+  <data name="RuntimeHiddenContentUnlock" xml:space="preserve">
+    <value>Выбранное скрытое содержимое недоступно. Разблокируйте {secretStore} или отправьте без оригиналов.</value>
+  </data>
+  <data name="RuntimeHiddenOriginalsNotStored" xml:space="preserve">
+    <value>Диалог сохранён со скрытым содержимым, но некоторые оригиналы не удалось сохранить в {secretStore}. Они не будут доступны после перезапуска Asura.</value>
+  </data>
+  <data name="RuntimeManifestNotFrozen" xml:space="preserve">
+    <value>Не удалось безопасно зафиксировать настроенный манифест инструментов MCP.</value>
+  </data>
+  <data name="RuntimeMcpManifestChangedQuarantined" xml:space="preserve">
+    <value>Манифест MCP изменился во время запуска. Сеанс MCP закрыт, а запуск помещён в карантин до очистки.</value>
+  </data>
+  <data name="RuntimeMcpManifestChangedRevocationUnconfirmed" xml:space="preserve">
+    <value>Манифест MCP изменился во время запуска. Сеанс MCP закрыт, но отзыв полномочий агента не удалось подтвердить.</value>
+  </data>
+  <data name="RuntimeNamingConversation" xml:space="preserve">
+    <value>Присвоение названия диалогу…</value>
+  </data>
+  <data name="RuntimeNoActionToCancel" xml:space="preserve">
+    <value>Нет действия агента для отмены.</value>
+  </data>
+  <data name="RuntimeNoLiveRun" xml:space="preserve">
+    <value>Нет активного запуска для обновления; выбранный в поле ввода режим применится к следующему запросу.</value>
+  </data>
+  <data name="RuntimeNoRunToStop" xml:space="preserve">
+    <value>Нет запуска агента для остановки.</value>
+  </data>
+  <data name="RuntimePanelMembershipChanged" xml:space="preserve">
+    <value>Точный состав панелей этого запуска изменился. Очистите его перед продолжением.</value>
+  </data>
+  <data name="RuntimePolicyAlreadyChanging" xml:space="preserve">
+    <value>Уже выполняется другое изменение политики агента.</value>
+  </data>
+  <data name="RuntimePolicyChangeInProgress" xml:space="preserve">
+    <value>Уже выполняется другое изменение жизненного цикла или политики агента.</value>
+  </data>
+  <data name="RuntimePolicyProviderMismatch" xml:space="preserve">
+    <value>Доверенная политика агента не соответствует ни одному доступному профилю провайдера и модели.</value>
+  </data>
+  <data name="RuntimePreparingFollowUp" xml:space="preserve">
+    <value>Подготовка уточнения из очереди…</value>
+  </data>
+  <data name="RuntimeProviderChangedSendAgain" xml:space="preserve">
+    <value>Профиль ИИ-провайдера изменился во время подготовки запроса. Отправьте сообщение повторно.</value>
+  </data>
+  <data name="RuntimeProviderMismatch" xml:space="preserve">
+    <value>Определённый профиль ИИ-провайдера не соответствует выбранному профилю.</value>
+  </data>
+  <data name="RuntimeProviderNotPrepared" xml:space="preserve">
+    <value>Не удалось подготовить выбранного ИИ-провайдера или модель. Проверьте выбор и отправьте сообщение повторно.</value>
+  </data>
+  <data name="RuntimeProviderRequestFailed" xml:space="preserve">
+    <value>Запрос к провайдеру завершился ошибкой до получения полного ответа.</value>
+  </data>
+  <data name="RuntimeQuestionCanceled" xml:space="preserve">
+    <value>Вопрос агента отменён.</value>
+  </data>
+  <data name="RuntimeQuestionExpired" xml:space="preserve">
+    <value>Срок действия этого вопроса агента истёк.</value>
+  </data>
+  <data name="RuntimeQuestionExpiredBeforeResponse" xml:space="preserve">
+    <value>Срок действия этого вопроса истёк до принятия ответа.</value>
+  </data>
+  <data name="RuntimeQuestionExpiredReturning" xml:space="preserve">
+    <value>Срок действия вопроса истёк; передача результата провайдеру…</value>
+  </data>
+  <data name="RuntimeQuestionNotPending" xml:space="preserve">
+    <value>Этот вопрос агента больше не ожидает ответа.</value>
+  </data>
+  <data name="RuntimeQuestionResponseDiscarded" xml:space="preserve">
+    <value>Цель запуска изменилась; ответ отклонён.</value>
+  </data>
+  <data name="RuntimeQuestionResponseInProgress" xml:space="preserve">
+    <value>Ответ на этот вопрос агента уже применяется.</value>
+  </data>
+  <data name="RuntimeQuestionSkipped" xml:space="preserve">
+    <value>Вопрос пропущен.</value>
+  </data>
+  <data name="RuntimeQuestionSkippedContinuing" xml:space="preserve">
+    <value>Вопрос пропущен; продолжаем ход провайдера…</value>
+  </data>
+  <data name="RuntimeQuestionSkippedReturning" xml:space="preserve">
+    <value>Вопрос пропущен; передача результата провайдеру…</value>
+  </data>
+  <data name="RuntimeQuestionTargetChanged" xml:space="preserve">
+    <value>Цель запуска изменилась до применения ответа.</value>
+  </data>
+  <data name="RuntimeRecentMessagesNotSaved" xml:space="preserve">
+    <value>Не удалось сохранить последние сообщения.</value>
+  </data>
+  <data name="RuntimeResolvingScope" xml:space="preserve">
+    <value>Определение выбранной области панелей…</value>
+  </data>
+  <data name="RuntimeResumingConversation" xml:space="preserve">
+    <value>Возобновление диалога…</value>
+  </data>
+  <data name="RuntimeReturningToolResult" xml:space="preserve">
+    <value>Передача результата управляемого инструмента провайдеру…</value>
+  </data>
+  <data name="RuntimeReturningToolResults" xml:space="preserve">
+    <value>Передача результатов управляемых инструментов провайдеру…</value>
+  </data>
+  <data name="RuntimeRouteNotUpdated" xml:space="preserve">
+    <value>Не удалось безопасно обновить маршрут диалога.</value>
+  </data>
+  <data name="RuntimeRunNotRegistered" xml:space="preserve">
+    <value>Не удалось зарегистрировать управляемый запуск агента.</value>
+  </data>
+  <data name="RuntimeRunningTool" xml:space="preserve">
+    <value>Выполнение {tool}…</value>
+  </data>
+  <data name="RuntimeSaveBlockedByCredentialFilter" xml:space="preserve">
+    <value>Фильтр учётных данных заблокировал сохранение части этого диалога.</value>
+  </data>
+  <data name="RuntimeSaveDataInvalid" xml:space="preserve">
+    <value>Не удалось проверить локальные данные диалога.</value>
+  </data>
+  <data name="RuntimeSaveDatabaseFailed" xml:space="preserve">
+    <value>Локальной базе данных не удалось сохранить этот диалог.</value>
+  </data>
+  <data name="RuntimeSaveFailedKeepOpen" xml:space="preserve">
+    <value>{reason} Не закрывайте это рабочее пространство и скопируйте нужные сообщения перед перезапуском.</value>
+  </data>
+  <data name="RuntimeSaveFailedStatus" xml:space="preserve">
+    <value>Не удалось локально сохранить этот диалог.</value>
+  </data>
+  <data name="RuntimeSaveInterrupted" xml:space="preserve">
+    <value>Сохранение диалога было прервано.</value>
+  </data>
+  <data name="RuntimeSaveNotReady" xml:space="preserve">
+    <value>Диалог не был готов к сохранению.</value>
+  </data>
+  <data name="RuntimeSaveOverLimits" xml:space="preserve">
+    <value>Не удалось подготовить диалог в рамках ограничений локального сохранения.</value>
+  </data>
+  <data name="RuntimeSaveRevisionConflict" xml:space="preserve">
+    <value>Конфликт сохранённой версии помешал обновлению этого диалога.</value>
+  </data>
+  <data name="RuntimeSavedContextNotRefreshed" xml:space="preserve">
+    <value>Не удалось безопасно обновить сохранённый системный контекст диалога.</value>
+  </data>
+  <data name="RuntimeSavedNotResumable" xml:space="preserve">
+    <value>Не удалось безопасно возобновить сохранённый диалог.</value>
+  </data>
+  <data name="RuntimeSetupConversationRetry" xml:space="preserve">
+    <value>Не удалось подготовить диалог для этого хода. Повторите попытку.</value>
+  </data>
+  <data name="RuntimeSetupManifestRetry" xml:space="preserve">
+    <value>Агенту не удалось инициализировать манифест инструментов. Повторите попытку.</value>
+  </data>
+  <data name="RuntimeSetupProviderRetry" xml:space="preserve">
+    <value>Не удалось инициализировать выбранного ИИ-провайдера. Повторите попытку.</value>
+  </data>
+  <data name="RuntimeSetupRegisterRetry" xml:space="preserve">
+    <value>Агенту не удалось зарегистрировать этот запуск. Повторите попытку.</value>
+  </data>
+  <data name="RuntimeSetupTurnRetry" xml:space="preserve">
+    <value>Агенту не удалось начать этот ход. Повторите попытку.</value>
+  </data>
+  <data name="RuntimeSteeringAlreadyChecking" xml:space="preserve">
+    <value>Уже проверяется другое обновление корректировки.</value>
+  </data>
+  <data name="RuntimeSteeringApplied" xml:space="preserve">
+    <value>Обновление корректировки применено к этому ответу провайдера.</value>
+  </data>
+  <data name="RuntimeSteeringAppliedWaiting" xml:space="preserve">
+    <value>Корректировка применена · ожидание обновлённого ответа провайдера…</value>
+  </data>
+  <data name="RuntimeSteeringCanceled" xml:space="preserve">
+    <value>Корректировка отменена.</value>
+  </data>
+  <data name="RuntimeSteeringCannotRestart" xml:space="preserve">
+    <value>Провайдер не может начать обновлённый ответ.</value>
+  </data>
+  <data name="RuntimeSteeringChecking" xml:space="preserve">
+    <value>Проверка корректировки для текущего запуска…</value>
+  </data>
+  <data name="RuntimeSteeringEarlierResponse" xml:space="preserve">
+    <value>Эта корректировка относится к предыдущему ответу провайдера.</value>
+  </data>
+  <data name="RuntimeSteeringInputTooLarge" xml:space="preserve">
+    <value>Суммарный ввод пользователя превышает лимит для одного шага провайдера.</value>
+  </data>
+  <data name="RuntimeSteeringLifecycleChanged" xml:space="preserve">
+    <value>Жизненный цикл запуска изменился до применения корректировки.</value>
+  </data>
+  <data name="RuntimeSteeringOnlyWhileStreaming" xml:space="preserve">
+    <value>Корректировка доступна только во время потоковой передачи исходного ответа провайдера.</value>
+  </data>
+  <data name="RuntimeSteeringPolicyChanged" xml:space="preserve">
+    <value>Политика управляемого запуска изменилась до применения корректировки.</value>
+  </data>
+  <data name="RuntimeSteeringProviderChanged" xml:space="preserve">
+    <value>Закреплённый профиль ИИ-провайдера изменился до применения корректировки.</value>
+  </data>
+  <data name="RuntimeSteeringResponseFinished" xml:space="preserve">
+    <value>Исходный ответ провайдера завершился до применения корректировки.</value>
+  </data>
+  <data name="RuntimeSteeringRunInactive" xml:space="preserve">
+    <value>Этот запуск агента больше не активен.</value>
+  </data>
+  <data name="RuntimeSteeringTargetChanged" xml:space="preserve">
+    <value>Цель агента изменилась до применения корректировки.</value>
+  </data>
+  <data name="RuntimeSteeringTargetNotRechecked" xml:space="preserve">
+    <value>Не удалось повторно проверить точную цель агента.</value>
+  </data>
+  <data name="RuntimeSteeringTargetUnavailable" xml:space="preserve">
+    <value>Точная цель агента больше недоступна.</value>
+  </data>
+  <data name="RuntimeSteeringTranscriptChanged" xml:space="preserve">
+    <value>История диалога запуска изменилась до применения корректировки.</value>
+  </data>
+  <data name="RuntimeStopped" xml:space="preserve">
+    <value>Агент остановлен.</value>
+  </data>
+  <data name="RuntimeStoppedBeforeYolo" xml:space="preserve">
+    <value>Запуск остановился до того, как режим YOLO успел активироваться.</value>
+  </data>
+  <data name="RuntimeStoppedNotResumable" xml:space="preserve">
+    <value>Не удалось безопасно возобновить остановленный диалог.</value>
+  </data>
+  <data name="RuntimeStoppedRevocationUnconfirmed" xml:space="preserve">
+    <value>Агент остановлен локально; подтвердить отзыв полномочий не удалось.</value>
+  </data>
+  <data name="RuntimeStoppedRevocationUnconfirmedResult" xml:space="preserve">
+    <value>Агент остановлен, но подтвердить отзыв полномочий не удалось.</value>
+  </data>
+  <data name="RuntimeStoppedRevoked" xml:space="preserve">
+    <value>Агент остановлен. Его полномочия для панелей отозваны.</value>
+  </data>
+  <data name="RuntimeStopping" xml:space="preserve">
+    <value>Остановка агента и отзыв его полномочий…</value>
+  </data>
+  <data name="RuntimeTerminalsPartlyWritable" xml:space="preserve">
+    <value>Управляемый ввод доступен в {available, number} из {total, number} терминалов; остальные остаются в режиме только чтения и ожидания.</value>
+  </data>
+  <data name="RuntimeTerminalsReadOnly" xml:space="preserve">
+    <value>{count, plural, =1 {Этот рендерер терминала сейчас поддерживает только управляемое чтение и ожидание. Ввод агента отключён, пока физический ввод пользователя не сможет безопасно его перехватывать.} one {Все терминалы (#) сейчас поддерживают только управляемое чтение и ожидание. Ввод агента отключён, пока физический ввод пользователя не сможет безопасно его перехватывать.} few {Все # терминала сейчас поддерживают только управляемое чтение и ожидание. Ввод агента отключён, пока физический ввод пользователя не сможет безопасно его перехватывать.} many {Все # терминалов сейчас поддерживают только управляемое чтение и ожидание. Ввод агента отключён, пока физический ввод пользователя не сможет безопасно его перехватывать.} other {Все # терминалов сейчас поддерживают только управляемое чтение и ожидание. Ввод агента отключён, пока физический ввод пользователя не сможет безопасно его перехватывать.}}</value>
+  </data>
+  <data name="RuntimeTopologyRefreshFailed" xml:space="preserve">
+    <value>Не удалось обновить топологию рабочего пространства и подтвердить отзыв полномочий агента.</value>
+  </data>
+  <data name="RuntimeTurnCanceled" xml:space="preserve">
+    <value>Управляемый шаг агента отменён.</value>
+  </data>
+  <data name="RuntimeTurnCompleted" xml:space="preserve">
+    <value>Управляемый шаг агента завершён.</value>
+  </data>
+  <data name="RuntimeTurnStoppedInternally" xml:space="preserve">
+    <value>Внутренний сбой Asura остановил шаг агента. Попробуйте отправить сообщение ещё раз.</value>
+  </data>
+  <data name="RuntimeWaitForCurrentWork" xml:space="preserve">
+    <value>Дождитесь завершения текущего запроса к провайдеру, действия в панели или изменения политики.</value>
+  </data>
+  <data name="RuntimeWaitingForApproval" xml:space="preserve">
+    <value>Ожидание вашего разового одобрения действия…</value>
+  </data>
+  <data name="RuntimeWaitingForCapability" xml:space="preserve">
+    <value>Ожидание вашего решения: разрешить «{title}» или оставить отключённым…</value>
+  </data>
+  <data name="RuntimeWaitingForClarification" xml:space="preserve">
+    <value>Ожидание вашего уточнения без конфиденциальных данных…</value>
+  </data>
+  <data name="RuntimeWaitingForDesktopAccess" xml:space="preserve">
+    <value>Ожидание вашего разрешения на управление другими приложениями из Asura…</value>
+  </data>
+  <data name="RuntimeWorkspaceIdentityChanged" xml:space="preserve">
+    <value>Идентификатор рабочего пространства для этого запуска изменился. Очистите его перед продолжением.</value>
+  </data>
+  <data name="RuntimeYoloDisabled" xml:space="preserve">
+    <value>Режим YOLO отключён.</value>
+  </data>
+  <data name="RuntimeYoloDisabledStatus" xml:space="preserve">
+    <value>Режим YOLO отключён. Снова действует политика подтверждения каждого действия в терминале.</value>
+  </data>
+  <data name="RuntimeYoloExpired" xml:space="preserve">
+    <value>Время действия режима YOLO истекло.</value>
+  </data>
+  <data name="RuntimeYoloExpiredStatus" xml:space="preserve">
+    <value>Срок действия YOLO истёк. Снова действует политика подтверждения каждого действия в терминале.</value>
+  </data>
+  <data name="RuntimeYoloNotEnabled" xml:space="preserve">
+    <value>Режим YOLO не включён для этого запуска.</value>
+  </data>
+  <data name="RuntimeYoloNotExpired" xml:space="preserve">
+    <value>Время действия режима YOLO ещё не истекло.</value>
+  </data>
+  <data name="ScopeActingIn" xml:space="preserve">
+    <value>действует в · {target}</value>
+  </data>
+  <data name="ScopeActivePanel" xml:space="preserve">
+    <value>Активная панель</value>
+  </data>
+  <data name="ScopeChooseTerminals" xml:space="preserve">
+    <value>{maximum, plural, one {Выберите от 1 до # активного терминала из этого рабочего пространства.} few {Выберите от 1 до # активных терминалов из этого рабочего пространства.} many {Выберите от 1 до # активных терминалов из этого рабочего пространства.} other {Выберите от 1 до # активных терминалов из этого рабочего пространства.}}</value>
+  </data>
+  <data name="ScopeCurrentTab" xml:space="preserve">
+    <value>Текущая вкладка</value>
+  </data>
+  <data name="ScopeNoLiveTerminals" xml:space="preserve">
+    <value>В этом рабочем пространстве нет активных сессий терминала.</value>
+  </data>
+  <data name="ScopeNoPanelOpen" xml:space="preserve">
+    <value>Перед отправкой запроса агенту откройте панель «Терминал», «Браузер», «Файлы», «Статистика» или «Процессы».</value>
+  </data>
+  <data name="ScopeSelectAtLeastOne" xml:space="preserve">
+    <value>Перед отправкой выберите хотя бы один активный терминал.</value>
+  </data>
+  <data name="ScopeSelectCapablePanel" xml:space="preserve">
+    <value>Выберите панель «Терминал», «Браузер», «Файлы», «Статистика» или «Процессы», либо выберите более широкую область действия агента.</value>
+  </data>
+  <data name="ScopeSelectNoMore" xml:space="preserve">
+    <value>{maximum, plural, one {Выберите не более # терминала.} few {Выберите не более # терминалов.} many {Выберите не более # терминалов.} other {Выберите не более # терминалов.}}</value>
+  </data>
+  <data name="ScopeSelectPanel" xml:space="preserve">
+    <value>Выберите активную панель</value>
+  </data>
+  <data name="ScopeSelectedCount" xml:space="preserve">
+    <value>{count, plural, one {Выбрано: #} few {Выбрано: #} many {Выбрано: #} other {Выбрано: #}}</value>
+  </data>
+  <data name="ScopeSelectedTerminals" xml:space="preserve">
+    <value>Выбранные терминалы</value>
+  </data>
+  <data name="ScopeTerminalNotLive" xml:space="preserve">
+    <value>Один из выбранных терминалов больше не активен. Проверьте список выбранных терминалов перед отправкой.</value>
+  </data>
+  <data name="ScopeTerminalsSelected" xml:space="preserve">
+    <value>{count, plural, one {Выбран # терминал. Выбор фиксируется при запуске.} few {Выбрано # терминала. Выбор фиксируется при запуске.} many {Выбрано # терминалов. Выбор фиксируется при запуске.} other {Выбрано # терминалов. Выбор фиксируется при запуске.}}</value>
+  </data>
+  <data name="SecretsPreviouslySent" xml:space="preserve">
+    <value>Секреты в открытом виде ранее были отправлены в {destination}.</value>
+  </data>
+  <data name="SecretsWillBeSent" xml:space="preserve">
+    <value>Секреты из этого сообщения будут отправлены в {destination} при следующем запросе. Нажмите, чтобы оставить их скрытыми.</value>
+  </data>
+  <data name="SecretsWillStayHidden" xml:space="preserve">
+    <value>Секреты из этого сообщения останутся скрытыми при следующем запросе. Нажмите, чтобы отправить их один раз.</value>
+  </data>
+  <data name="SelectedProviderFallback" xml:space="preserve">
+    <value>выбранный провайдер</value>
+  </data>
+  <data name="SendButton" xml:space="preserve">
+    <value>Отправить</value>
+  </data>
+  <data name="SendFailed" xml:space="preserve">
+    <value>Asura не удалось отправить это сообщение. Попробуйте снова.</value>
+  </data>
+  <data name="SendPromptName" xml:space="preserve">
+    <value>Отправить запрос ИИ-агенту</value>
+  </data>
+  <data name="SendRawSecretsCheckBox" xml:space="preserve">
+    <value>Отправлять секреты в открытом виде</value>
+  </data>
+  <data name="SendRawSecretsExplanation" xml:space="preserve">
+    <value>Отправить секреты в этом новом сообщении в {provider} / {model}. Отключается после отправки. Используйте кнопку замка у сообщения, чтобы отправить его секреты в следующем запросе. Раскрытие секрета показывает его только локально.</value>
+  </data>
+  <data name="SendRawSecretsHelpOff" xml:space="preserve">
+    <value>Секреты в этом сообщении остаются скрытыми от модели.</value>
+  </data>
+  <data name="SendRawSecretsHelpOn" xml:space="preserve">
+    <value>Секреты из этого сообщения будут переданы в {provider} / {model}. Отключается после отправки.</value>
+  </data>
+  <data name="ServiceTierComboName" xml:space="preserve">
+    <value>Уровень обслуживания ИИ</value>
+  </data>
+  <data name="ServiceTierFlex" xml:space="preserve">
+    <value>Гибкий</value>
+  </data>
+  <data name="ServiceTierLabel" xml:space="preserve">
+    <value>Скорость</value>
+  </data>
+  <data name="ServiceTierPriority" xml:space="preserve">
+    <value>Приоритетный</value>
+  </data>
+  <data name="ServiceTierStandard" xml:space="preserve">
+    <value>Стандартный</value>
+  </data>
+  <data name="SessionClosed" xml:space="preserve">
+    <value>Закрыта</value>
+  </data>
+  <data name="SessionClosing" xml:space="preserve">
+    <value>Закрывается</value>
+  </data>
+  <data name="SessionConnecting" xml:space="preserve">
+    <value>Подключение</value>
+  </data>
+  <data name="SessionDegraded" xml:space="preserve">
+    <value>Нестабильна</value>
+  </data>
+  <data name="SessionEnded" xml:space="preserve">
+    <value>Завершена</value>
+  </data>
+  <data name="SessionFailed" xml:space="preserve">
+    <value>Ошибка</value>
+  </data>
+  <data name="SessionHealthy" xml:space="preserve">
+    <value>В норме</value>
+  </data>
+  <data name="SessionNotResponding" xml:space="preserve">
+    <value>Не отвечает</value>
+  </data>
+  <data name="SessionRunning" xml:space="preserve">
+    <value>Запущена</value>
+  </data>
+  <data name="SessionStarting" xml:space="preserve">
+    <value>Запускается</value>
+  </data>
+  <data name="SetupCredentialsHelp" xml:space="preserve">
+    <value>Выберите параметры агента по умолчанию и подключите ИИ-провайдеров. Учётные данные хранятся в {store}.</value>
+  </data>
+  <data name="SetupRequiredBody" xml:space="preserve">
+    <value>Выберите модели для работы агента в Настройках ИИ.</value>
+  </data>
+  <data name="SetupRequiredHeading" xml:space="preserve">
+    <value>Требуется настройка ИИ</value>
+  </data>
+  <data name="StateApproval" xml:space="preserve">
+    <value>Одобрение</value>
+  </data>
+  <data name="StateCapabilityRequest" xml:space="preserve">
+    <value>Запрос разрешения</value>
+  </data>
+  <data name="StateFailed" xml:space="preserve">
+    <value>Ошибка</value>
+  </data>
+  <data name="StateInputNeeded" xml:space="preserve">
+    <value>Нужен ввод</value>
+  </data>
+  <data name="StateStopped" xml:space="preserve">
+    <value>Остановлен</value>
+  </data>
+  <data name="StateStopping" xml:space="preserve">
+    <value>Остановка</value>
+  </data>
+  <data name="StateThinking" xml:space="preserve">
+    <value>Думает</value>
+  </data>
+  <data name="StateToolActive" xml:space="preserve">
+    <value>Инструмент активен</value>
+  </data>
+  <data name="StatisticsAvailableNotice" xml:space="preserve">
+    <value>Локальная статистика ресурсов доступна.</value>
+  </data>
+  <data name="StatisticsDisabledNotice" xml:space="preserve">
+    <value>Локальная статистика ресурсов отключена в этом рабочем пространстве.</value>
+  </data>
+  <data name="StopRunName" xml:space="preserve">
+    <value>Остановить запуск ИИ-агента</value>
+  </data>
+  <data name="StopRunTooltip" xml:space="preserve">
+    <value>Остановите этот запуск, чтобы сменить модель или отправить новое сообщение</value>
+  </data>
+  <data name="StoredCredentialCount" xml:space="preserve">
+    <value>{count, plural, one {# сохранённая запись учётных данных} few {# сохранённые записи учётных данных} many {# сохранённых записей учётных данных} other {# сохранённых записей учётных данных}}</value>
+  </data>
+  <data name="TargetNounDatabase" xml:space="preserve">
+    <value>базе данных</value>
+  </data>
+  <data name="TargetNounGitRepository" xml:space="preserve">
+    <value>Git-репозитории</value>
+  </data>
+  <data name="TargetNounWeb" xml:space="preserve">
+    <value>интернете</value>
+  </data>
+  <data name="TargetSelectedPanels" xml:space="preserve">
+    <value>выбранных панелях</value>
+  </data>
+  <data name="TargetSelectedPanelsIn" xml:space="preserve">
+    <value>выбранных панелях в {workspace}</value>
+  </data>
+  <data name="TargetThisConnection" xml:space="preserve">
+    <value>этом подключении</value>
+  </data>
+  <data name="TargetThisPanel" xml:space="preserve">
+    <value>этой панели</value>
+  </data>
+  <data name="TargetThisTab" xml:space="preserve">
+    <value>этой вкладке</value>
+  </data>
+  <data name="TargetThisWorkspace" xml:space="preserve">
+    <value>этом рабочем пространстве</value>
+  </data>
+  <data name="TerminalSelectionHelp" xml:space="preserve">
+    <value>Названия терминалов и вкладок не являются доверенными. Точный идентификатор: {identity}.</value>
+  </data>
+  <data name="TerminalSelectionName" xml:space="preserve">
+    <value>Включить терминал {panel} из вкладки {tab} в область действия ИИ-агента</value>
+  </data>
+  <data name="TerminalToolsAvailableNotice" xml:space="preserve">
+    <value>Инструменты терминала доступны.</value>
+  </data>
+  <data name="ThinkingEllipsis" xml:space="preserve">
+    <value>Думает…</value>
+  </data>
+  <data name="TokenCount" xml:space="preserve">
+    <value>{count, plural, one {# токен} few {# токена} many {# токенов} other {# токенов}}</value>
+  </data>
+  <data name="TokenUsageName" xml:space="preserve">
+    <value>Расход токенов ИИ · {usage}</value>
+  </data>
+  <data name="ToolActivityName" xml:space="preserve">
+    <value>Активность инструмента ИИ-агента</value>
+  </data>
+  <data name="ToolDetailsExpanderName" xml:space="preserve">
+    <value>Показать сведения об инструменте ИИ-агента</value>
+  </data>
+  <data name="UntitledPanel" xml:space="preserve">
+    <value>Панель без названия ({kind})</value>
+  </data>
+  <data name="UntitledTab" xml:space="preserve">
+    <value>Вкладка без названия</value>
+  </data>
+  <data name="UsageCached" xml:space="preserve">
+    <value>{tokens} из кэша</value>
+  </data>
+  <data name="UsageReasoning" xml:space="preserve">
+    <value>{tokens} на рассуждения</value>
+  </data>
+  <data name="UsageTotals" xml:space="preserve">
+    <value>{total} · {inputTokens} вх. / {outputTokens} исх.</value>
+  </data>
+  <data name="YoloMinutesWindow" xml:space="preserve">
+    <value>Окно на {minutes} мин</value>
+  </data>
+  <data name="YoloUntilChanged" xml:space="preserve">
+    <value>До изменения или окончания запуска</value>
+  </data>
+  <data name="YoloWarning" xml:space="preserve">
+    <value>Действия агента могут выполняться без подтверждения каждого действия. Выбранная область запуска, типизированные ограничения хоста, перехват управления пользователем, остановка и аудит остаются активными.</value>
+  </data>
+  <data name="YourAnswerLabel" xml:space="preserve">
+    <value>Ваш ответ</value>
+  </data>
+</root>

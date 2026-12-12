@@ -95,7 +95,7 @@ public sealed class KubernetesDrainTextTests
             new KubernetesDrainResult(KubernetesDrainOutcome.Partial, true, [], "drain_cancelled_or_timed_out"));
 
         Assert.Equal(
-            "Drain stopped partway. Review each pod below before another operation. The node is cordoned. Reason: the drain was canceled or timed out.",
+            "Drain stopped partway. Review each pod below before starting another operation. The node is cordoned. Reason: the drain was canceled or timed out.",
             text);
         Assert.DoesNotContain('_', text);
     }

@@ -1,0 +1,3075 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="AccentAmber" xml:space="preserve">
+    <value>Meripihka</value>
+  </data>
+  <data name="AccentBlue" xml:space="preserve">
+    <value>Sininen</value>
+  </data>
+  <data name="AccentBronze" xml:space="preserve">
+    <value>Pronssi</value>
+  </data>
+  <data name="AccentGreen" xml:space="preserve">
+    <value>Vihreä</value>
+  </data>
+  <data name="AccentRose" xml:space="preserve">
+    <value>Ruusu</value>
+  </data>
+  <data name="AccentSlate" xml:space="preserve">
+    <value>Liuske</value>
+  </data>
+  <data name="AccentTeal" xml:space="preserve">
+    <value>Sinivihreä</value>
+  </data>
+  <data name="AccentViolet" xml:space="preserve">
+    <value>Violetti</value>
+  </data>
+  <data name="AddPanelAbove" xml:space="preserve">
+    <value>Yläpuolelle</value>
+  </data>
+  <data name="AddPanelBelow" xml:space="preserve">
+    <value>Alapuolelle</value>
+  </data>
+  <data name="AddPanelConnections" xml:space="preserve">
+    <value>Yhteydet</value>
+  </data>
+  <data name="AddPanelLauncher" xml:space="preserve">
+    <value>Käynnistin</value>
+  </data>
+  <data name="AddPanelNeedsTabBrowser" xml:space="preserve">
+    <value>Avaa työtila tai yhteys ennen Selain-paneelin lisäämistä.</value>
+  </data>
+  <data name="AddPanelNeedsTabDatabase" xml:space="preserve">
+    <value>Avaa työtila tai yhteys ennen Tietokanta-paneelin lisäämistä.</value>
+  </data>
+  <data name="AddPanelNeedsTabFiles" xml:space="preserve">
+    <value>Avaa työtila tai yhteys ennen Tiedostot-paneelin lisäämistä.</value>
+  </data>
+  <data name="AddPanelNeedsWorkspaceDocker" xml:space="preserve">
+    <value>Avaa työtila ennen Docker-paneelin lisäämistä.</value>
+  </data>
+  <data name="AddPanelNeedsWorkspaceGit" xml:space="preserve">
+    <value>Avaa työtila ennen Git-paneelin lisäämistä.</value>
+  </data>
+  <data name="AddPanelToTheLeft" xml:space="preserve">
+    <value>Vasemmalle</value>
+  </data>
+  <data name="AddPanelToTheRight" xml:space="preserve">
+    <value>Oikealle</value>
+  </data>
+  <data name="AddTabCopyScreen" xml:space="preserve">
+    <value>Kopioi se tähän työtilaan</value>
+  </data>
+  <data name="AddTabCopyScreenAccessibleName" xml:space="preserve">
+    <value>Kopioi näkymä tähän työtilaan linkittämisen sijaan</value>
+  </data>
+  <data name="AddTabCopyScreenNote" xml:space="preserve">
+    <value>Linkitettynä näkymä pysyy jaettuna, ja siihen myöhemmin tehdyt muokkaukset koskevat myös tätä työtilaa. Kopioituna tämä työtila pitää oman versionsa.</value>
+  </data>
+  <data name="AddTabFilter" xml:space="preserve">
+    <value>Suodata yhteyksiä ja näkymiä</value>
+  </data>
+  <data name="AddTabListName" xml:space="preserve">
+    <value>Yhteydet ja näkymät</value>
+  </data>
+  <data name="AddTabNewScreenName" xml:space="preserve">
+    <value>Uusi näkymä</value>
+  </data>
+  <data name="AddTabNewScreenRow" xml:space="preserve">
+    <value>Uusi näkymä tälle työtilalle</value>
+  </data>
+  <data name="AddTabNewScreenRowDetail" xml:space="preserve">
+    <value>Valitse asettelu ja valitse sitten yhteys jokaiselle paneelille</value>
+  </data>
+  <data name="AddTabOwnScreenNote" xml:space="preserve">
+    <value>Tämä näkymä kuuluu tälle työtilalle. Mikään muu ei avaa sitä, eikä sen muokkaaminen muuta mitään muuta.</value>
+  </data>
+  <data name="AddTabScreenBadge" xml:space="preserve">
+    <value>Näkymä</value>
+  </data>
+  <data name="AddTabScreenLayoutAccessibleName" xml:space="preserve">
+    <value>Uuden näkymän asettelu</value>
+  </data>
+  <data name="AddTabScreenNameAccessibleName" xml:space="preserve">
+    <value>Uuden näkymän nimi</value>
+  </data>
+  <data name="AddTabSubtitle" xml:space="preserve">
+    <value>Välilehti avaa yhden yhteyden tai yhden näkymän.</value>
+  </data>
+  <data name="AddTabTitle" xml:space="preserve">
+    <value>Lisää välilehti</value>
+  </data>
+  <data name="AiModeCustomSummary" xml:space="preserve">
+    <value>Tällä työtilalla on oma palveluntarjoaja, malli, ohjeet ja työkalujen käyttöoikeudet.</value>
+  </data>
+  <data name="AutoSaveNotReady" xml:space="preserve">
+    <value>Työtilan asettelu ei ole vielä valmis tallennettavaksi. Odota, että sen paneelit avautuvat kokonaan, ja yritä uudelleen.</value>
+  </data>
+  <data name="AutoSaveSecretStoreLocked" xml:space="preserve">
+    <value>Työtilan asettelua ei tallennettu, koska tietokantayhteyttä ei voitu suojata. Avaa {store} tai palauta yhteys ja yritä sitten uudelleen. Aiempi työtila pysyy muuttumattomana.</value>
+  </data>
+  <data name="BrowserProfileDescription" xml:space="preserve">
+    <value>Jaa evästeet ja sivustotallennustila muiden työtilojen kanssa tämän sovellusistunnon ajaksi tai pidä tämä työtila eristettynä.</value>
+  </data>
+  <data name="BrowserProfileDescriptionDefaultIsolated" xml:space="preserve">
+    <value>Jaa evästeet ja sivustotallennustila muiden työtilojen kanssa tämän sovellusistunnon ajaksi tai pidä tämä työtila eristettynä. Sovelluksen oletus eristää kunkin työtilan.</value>
+  </data>
+  <data name="BrowserProfileDescriptionDefaultShared" xml:space="preserve">
+    <value>Jaa evästeet ja sivustotallennustila muiden työtilojen kanssa tämän sovellusistunnon ajaksi tai pidä tämä työtila eristettynä. Sovelluksen oletus jakaa yhden profiilin.</value>
+  </data>
+  <data name="BrowserProfileIsolatedOption" xml:space="preserve">
+    <value>Eristä tämä työtila</value>
+  </data>
+  <data name="BrowserProfileSharedOption" xml:space="preserve">
+    <value>Jaa yleinen profiili</value>
+  </data>
+  <data name="CannotSaveLayoutYet" xml:space="preserve">
+    <value>Asura ei voi vielä tallentaa asettelua. {problems}</value>
+  </data>
+  <data name="CannotSaveYet" xml:space="preserve">
+    <value>Asura ei voi vielä tallentaa työtilaa. {problems}</value>
+  </data>
+  <data name="CatalogDefaultWorkspaceUndeletable" xml:space="preserve">
+    <value>Työtila {name} on aina olemassa, eikä sitä voi poistaa.</value>
+  </data>
+  <data name="CatalogLayoutMissing" xml:space="preserve">
+    <value>Valittua asettelua ei enää ole.</value>
+  </data>
+  <data name="CatalogPanelConnectionMissing" xml:space="preserve">
+    <value>Paneeli käyttää yhteyttä, jota ei enää ole. Valitse sille toinen yhteys.</value>
+  </data>
+  <data name="CatalogScreenWouldBreak" xml:space="preserve">
+    <value>Tämä muutos rikkoisi tallennetun näkymän ”{screen}”. Muuta ensin näkymää ja tallenna sitten asettelu uudelleen.</value>
+  </data>
+  <data name="CatalogWorkspaceDependencyMissing" xml:space="preserve">
+    <value>{kind, select, connection {Työtila käyttää yhteyttä, jota ei enää ole. Valitse toinen yhteys tai poista se työtilasta.} screen {Työtila käyttää tallennettua näkymää, jota ei enää ole. Valitse toinen tallennettu näkymä tai poista se työtilasta.} layout {Työtila käyttää asettelua, jota ei enää ole. Valitse toinen asettelu tai poista se työtilasta.} fileProvider {Työtila käyttää tiedostotarjoajaa, jota ei enää ole. Valitse toinen tiedostotarjoaja tai poista se työtilasta.} other {Työtila käyttää kohdetta, jota ei enää ole. Poista se työtilasta.}}</value>
+  </data>
+  <data name="CatalogWorkspaceGoneNothingAdded" xml:space="preserve">
+    <value>Kyseistä työtilaa ei enää ole, joten siihen ei voi lisätä mitään.</value>
+  </data>
+  <data name="CatalogWorkspaceOrderChanged" xml:space="preserve">
+    <value>Työtilojen luettelo muuttui. Yritä vetää työtila uudelleen.</value>
+  </data>
+  <data name="CatchUpFailed" xml:space="preserve">
+    <value>Asura ei pysynyt työtilaan tehtyjen muutosten tasalla. Sulje ikkuna ja avaa se uudelleen.</value>
+  </data>
+  <data name="ChooseWorkspaceBeforeSaving" xml:space="preserve">
+    <value>Valitse muokattava työtila ennen tallentamista.</value>
+  </data>
+  <data name="CloseBeforeIsolationChange" xml:space="preserve">
+    <value>Sulje tämä työtila ennen eristyksen tai isäntäliitosten muuttamista.</value>
+  </data>
+  <data name="CloseBeforeIsolationChangeDetail" xml:space="preserve">
+    <value>Sulje tämä työtila ennen eristyksen tai isäntäliitosten muuttamista. Jo käynnissä olevat prosessit eivät voi siirtyä uusiin eristysasetuksiin.</value>
+  </data>
+  <data name="CommandClearScreen" xml:space="preserve">
+    <value>Tyhjennä näyttö</value>
+  </data>
+  <data name="CommandDeleteNextWord" xml:space="preserve">
+    <value>Poista seuraava sana</value>
+  </data>
+  <data name="CommandDeletePreviousWord" xml:space="preserve">
+    <value>Poista edellinen sana</value>
+  </data>
+  <data name="CommandFocusPanel" xml:space="preserve">
+    <value>Kohdista paneeliin</value>
+  </data>
+  <data name="CommandGoToTabAt" xml:space="preserve">
+    <value>Siirry välilehteen {position}</value>
+  </data>
+  <data name="CommandGoToTabByPosition" xml:space="preserve">
+    <value>Siirry välilehteen sijainnin perusteella</value>
+  </data>
+  <data name="CommandGoToWorkspaceByPosition" xml:space="preserve">
+    <value>Siirry työtilaan sijainnin perusteella</value>
+  </data>
+  <data name="CommandMovePanelToOpenWorkspace" xml:space="preserve">
+    <value>Siirrä paneeli avoimeen työtilaan</value>
+  </data>
+  <data name="CommandMovePanelToWorkspaceAt" xml:space="preserve">
+    <value>Siirrä paneeli työtilaan {position}</value>
+  </data>
+  <data name="CommandMoveTabToOpenWorkspace" xml:space="preserve">
+    <value>Siirrä välilehti avoimeen työtilaan</value>
+  </data>
+  <data name="CommandMoveTabToWorkspaceAt" xml:space="preserve">
+    <value>Siirrä välilehti työtilaan {position}</value>
+  </data>
+  <data name="CommandMoveToLineEnd" xml:space="preserve">
+    <value>Siirry rivin loppuun</value>
+  </data>
+  <data name="CommandMoveToLineStart" xml:space="preserve">
+    <value>Siirry rivin alkuun</value>
+  </data>
+  <data name="CommandMoveWordLeft" xml:space="preserve">
+    <value>Siirry sana vasemmalle</value>
+  </data>
+  <data name="CommandMoveWordRight" xml:space="preserve">
+    <value>Siirry sana oikealle</value>
+  </data>
+  <data name="CommandSelectVisibleTerminalContent" xml:space="preserve">
+    <value>Valitse päätteen näkyvä sisältö</value>
+  </data>
+  <data name="CommandSendEndOfFile" xml:space="preserve">
+    <value>Lähetä tiedoston loppu</value>
+  </data>
+  <data name="CommandSendInterrupt" xml:space="preserve">
+    <value>Lähetä keskeytys</value>
+  </data>
+  <data name="CommandSendLiteralPrefix" xml:space="preserve">
+    <value>Lähetä kirjaimellinen etuliite</value>
+  </data>
+  <data name="CommandSplitPanel" xml:space="preserve">
+    <value>Jaa paneeli</value>
+  </data>
+  <data name="ConnectionGone" xml:space="preserve">
+    <value>Kyseinen yhteys ei ole enää käytettävissä. Valitse toinen yhteys.</value>
+  </data>
+  <data name="DefaultRouteDirect" xml:space="preserve">
+    <value>Suora. Työtilan liikenne käyttää tämän tietokoneen omaa verkkoa.</value>
+  </data>
+  <data name="DefaultRouteGone" xml:space="preserve">
+    <value>Oletusreitti ei ole enää käytettävissä.</value>
+  </data>
+  <data name="DefaultRouteWithKillSwitch" xml:space="preserve">
+    <value>{name}, katkaisukytkin käytössä.</value>
+  </data>
+  <data name="DefaultWorkspaceDescription" xml:space="preserve">
+    <value>Asura-työtila.</value>
+  </data>
+  <data name="DefaultWorkspaceName" xml:space="preserve">
+    <value>Työtila</value>
+  </data>
+  <data name="DeliveryFailureRetryWhileLive" xml:space="preserve">
+    <value>Yritä uudelleen käynnissä ollessa</value>
+  </data>
+  <data name="DeliveryFailureStopAfterFirst" xml:space="preserve">
+    <value>Pysäytä ensimmäisen toimitusvirheen jälkeen</value>
+  </data>
+  <data name="DesignerAddPanel" xml:space="preserve">
+    <value>Lisää paneeli</value>
+  </data>
+  <data name="DesignerAddPanelAccessibleName" xml:space="preserve">
+    <value>Lisää paneeli</value>
+  </data>
+  <data name="DesignerCanvasName" xml:space="preserve">
+    <value>Muokattava asettelupohja</value>
+  </data>
+  <data name="DesignerGridHint" xml:space="preserve">
+    <value>Jaa paneelin otsikosta · muuta kokoa vetämällä erotinta · järjestä uudelleen vetämällä paneeli toisen päälle</value>
+  </data>
+  <data name="DesignerLayoutName" xml:space="preserve">
+    <value>Asettelun nimi</value>
+  </data>
+  <data name="DesignerLayoutNameWatermark" xml:space="preserve">
+    <value>Oma asettelu</value>
+  </data>
+  <data name="DesignerNeedsOnePanel" xml:space="preserve">
+    <value>Asettelussa on oltava vähintään yksi paneeli.</value>
+  </data>
+  <data name="DesignerNothingToSplit" xml:space="preserve">
+    <value>Asettelussa ei ole jaettavaa paneelia.</value>
+  </data>
+  <data name="DesignerPanelGone" xml:space="preserve">
+    <value>Kyseinen paneeli ei ole enää asettelussa.</value>
+  </data>
+  <data name="DesignerPanelLabel" xml:space="preserve">
+    <value>Paneeli {order}</value>
+  </data>
+  <data name="DesignerPanelTitle" xml:space="preserve">
+    <value>Paneeli</value>
+  </data>
+  <data name="DesignerPanelsNote" xml:space="preserve">
+    <value>Asettelun paneelit alkavat tyhjinä. Valitse kullekin avattava kohde, kun käytät asettelua näkymässä.</value>
+  </data>
+  <data name="DesignerRemovePanelAccessibleName" xml:space="preserve">
+    <value>Poista {panel}</value>
+  </data>
+  <data name="DesignerResetLayout" xml:space="preserve">
+    <value>Palauta asettelu</value>
+  </data>
+  <data name="DesignerResetLayoutTooltip" xml:space="preserve">
+    <value>Palauta tallennettu asettelu</value>
+  </data>
+  <data name="DesignerSavedLayoutsHeading" xml:space="preserve">
+    <value>Tallennetut asettelut</value>
+  </data>
+  <data name="DesignerSelectPanelFirst" xml:space="preserve">
+    <value>Valitse ensin paneeli.</value>
+  </data>
+  <data name="DesignerSplitLeftRight" xml:space="preserve">
+    <value>Jaa vasemmalle/oikealle</value>
+  </data>
+  <data name="DesignerSplitLeftRightAccessibleName" xml:space="preserve">
+    <value>Jaa {panel} vasemmalle ja oikealle</value>
+  </data>
+  <data name="DesignerSplitTopBottom" xml:space="preserve">
+    <value>Jaa ylös/alas</value>
+  </data>
+  <data name="DesignerSplitTopBottomAccessibleName" xml:space="preserve">
+    <value>Jaa {panel} ylös ja alas</value>
+  </data>
+  <data name="DesignerTitle" xml:space="preserve">
+    <value>Asettelusuunnittelija</value>
+  </data>
+  <data name="DirtyStatusNew" xml:space="preserve">
+    <value>Tallentamaton uusi työtila</value>
+  </data>
+  <data name="DirtyStatusNewLayout" xml:space="preserve">
+    <value>Tallentamaton uusi asettelu</value>
+  </data>
+  <data name="DirtyStatusNewScreen" xml:space="preserve">
+    <value>Tallentamaton uusi näkymä</value>
+  </data>
+  <data name="DirtyStatusSaving" xml:space="preserve">
+    <value>Tallennetaan</value>
+  </data>
+  <data name="DirtyStatusUnsaved" xml:space="preserve">
+    <value>Tallentamattomia muutoksia</value>
+  </data>
+  <data name="DockEmptyPanelTitle" xml:space="preserve">
+    <value>Tyhjä paneeli</value>
+  </data>
+  <data name="DockRootTitle" xml:space="preserve">
+    <value>Asura-työtila</value>
+  </data>
+  <data name="DockerGuideOpenFailed" xml:space="preserve">
+    <value>Docker-asennusopasta ei voitu avata.</value>
+  </data>
+  <data name="DuplicateName" xml:space="preserve">
+    <value>{name} (kopio)</value>
+  </data>
+  <data name="DuplicateScreenName" xml:space="preserve">
+    <value>Tallennetun näkymän kopio</value>
+  </data>
+  <data name="EditorAddBrowser" xml:space="preserve">
+    <value>Lisää Selain</value>
+  </data>
+  <data name="EditorAddConnectionAccessibleName" xml:space="preserve">
+    <value>Lisää yhteys tähän työtilaan</value>
+  </data>
+  <data name="EditorAddConnectionTooltip" xml:space="preserve">
+    <value>Lisää yhteys…</value>
+  </data>
+  <data name="EditorAddDatabase" xml:space="preserve">
+    <value>Lisää Tietokanta</value>
+  </data>
+  <data name="EditorAddDocker" xml:space="preserve">
+    <value>Lisää Docker</value>
+  </data>
+  <data name="EditorAddFiles" xml:space="preserve">
+    <value>Lisää Tiedostot</value>
+  </data>
+  <data name="EditorAddFolderAccessibleName" xml:space="preserve">
+    <value>Lisää jaettu kansio</value>
+  </data>
+  <data name="EditorAddFolderButton" xml:space="preserve">
+    <value>Lisää kansio</value>
+  </data>
+  <data name="EditorAddGit" xml:space="preserve">
+    <value>Lisää Git</value>
+  </data>
+  <data name="EditorAddKubernetes" xml:space="preserve">
+    <value>Lisää Kubernetes</value>
+  </data>
+  <data name="EditorAddProcesses" xml:space="preserve">
+    <value>Lisää Prosessit</value>
+  </data>
+  <data name="EditorAddRouteAccessibleName" xml:space="preserve">
+    <value>Lisää reitti vain tälle työtilalle</value>
+  </data>
+  <data name="EditorAddRouteButton" xml:space="preserve">
+    <value>Lisää reitti tähän työtilaan…</value>
+  </data>
+  <data name="EditorAddStatistics" xml:space="preserve">
+    <value>Lisää Tilastot</value>
+  </data>
+  <data name="EditorAddTabAccessibleName" xml:space="preserve">
+    <value>Lisää välilehti tähän työtilaan</value>
+  </data>
+  <data name="EditorAddTabButton" xml:space="preserve">
+    <value>Lisää välilehti…</value>
+  </data>
+  <data name="EditorAddTabHint" xml:space="preserve">
+    <value>Tallennettu yhteys tai näkymä, tai vain tähän työtilaan kuuluva näkymä.</value>
+  </data>
+  <data name="EditorAddTerminal" xml:space="preserve">
+    <value>Lisää Pääte</value>
+  </data>
+  <data name="EditorAgentInEnvironmentDescription" xml:space="preserve">
+    <value>Kun tämä on käytössä, palveluntarjoajaan yhdistetään tämän työtilan reitin kautta, eikä vain tällä tietokoneella käytettävissä olevia palveluntarjoajia voi valita. Kun tämä ei ole käytössä, palveluntarjoajaan yhdistetään tämän tietokoneen verkon kautta.</value>
+  </data>
+  <data name="EditorAgentInEnvironmentLabel" xml:space="preserve">
+    <value>Suorita tekoälyagentti työtilaympäristössä</value>
+  </data>
+  <data name="EditorAiDescription" xml:space="preserve">
+    <value>Palveluntarjoaja, malli, ohjeet ja työkalujen käyttöoikeudet, joita agentti käyttää tässä työtilassa.</value>
+  </data>
+  <data name="EditorAiIncomplete" xml:space="preserve">
+    <value>Valitse käytettävissä ja päällä oleva tekoälypalveluntarjoaja ja anna mallin nimi.</value>
+  </data>
+  <data name="EditorAiIncompleteAccessibleName" xml:space="preserve">
+    <value>Valitse käytettävissä ja päällä oleva tekoälypalveluntarjoaja ja anna mallin nimi</value>
+  </data>
+  <data name="EditorAiSettingsLabel" xml:space="preserve">
+    <value>Tekoälyasetukset</value>
+  </data>
+  <data name="EditorAiTab" xml:space="preserve">
+    <value>Tekoäly</value>
+  </data>
+  <data name="EditorAppearanceDescription" xml:space="preserve">
+    <value>Miten tämä työtila tunnistetaan — välilehdellään, sivupalkissa ja käynnistimessä.</value>
+  </data>
+  <data name="EditorAppearanceHeading" xml:space="preserve">
+    <value>Ulkoasu</value>
+  </data>
+  <data name="EditorAutosaveAccessibleName" xml:space="preserve">
+    <value>Tallenna työtilan muutokset automaattisesti</value>
+  </data>
+  <data name="EditorAutosaveDescription" xml:space="preserve">
+    <value>Tallenna välilehtien ja paneelien muutokset tähän työtilaan työskentelyn aikana.</value>
+  </data>
+  <data name="EditorAutosaveLabel" xml:space="preserve">
+    <value>Automaattinen tallennus</value>
+  </data>
+  <data name="EditorBrowserProfileAccessibleName" xml:space="preserve">
+    <value>Työtilan selainprofiili</value>
+  </data>
+  <data name="EditorBrowserProfileLabel" xml:space="preserve">
+    <value>Selainprofiili</value>
+  </data>
+  <data name="EditorChangeDefaultAiAccessibleName" xml:space="preserve">
+    <value>Muuta oletusta tekoälyasetuksissa</value>
+  </data>
+  <data name="EditorChangeDefaultButton" xml:space="preserve">
+    <value>Muuta oletusta…</value>
+  </data>
+  <data name="EditorChangeDefaultRouteAccessibleName" xml:space="preserve">
+    <value>Muuta oletusreittiä verkkoasetuksissa</value>
+  </data>
+  <data name="EditorChangedBeforeSave" xml:space="preserve">
+    <value>Työtilaeditori muuttui ennen kuin tallennus ehti alkaa.</value>
+  </data>
+  <data name="EditorChooseHostFolder" xml:space="preserve">
+    <value>Valitse isäntäkansio</value>
+  </data>
+  <data name="EditorColorDescription" xml:space="preserve">
+    <value>Tunnusväri, joka näkyy työtilan yhteydessä kaikkialla.</value>
+  </data>
+  <data name="EditorColorLabel" xml:space="preserve">
+    <value>Väri</value>
+  </data>
+  <data name="EditorCompactionModelAccessibleName" xml:space="preserve">
+    <value>Työtilan keskustelun tiivistysmalli</value>
+  </data>
+  <data name="EditorCompactionModelLabel" xml:space="preserve">
+    <value>Tiivistysmalli</value>
+  </data>
+  <data name="EditorConnectionsTab" xml:space="preserve">
+    <value>Yhteydet</value>
+  </data>
+  <data name="EditorCredentialsDescription" xml:space="preserve">
+    <value>Tallennettu kohteeseen {store} tämän työtilan omia yhteyksiä ja reittejä varten.</value>
+  </data>
+  <data name="EditorCredentialsHeading" xml:space="preserve">
+    <value>Tunnistetiedot</value>
+  </data>
+  <data name="EditorDefaultProviderLabel" xml:space="preserve">
+    <value>Oletuspalveluntarjoaja ja -malli</value>
+  </data>
+  <data name="EditorDefaultRouteLabel" xml:space="preserve">
+    <value>Oletusreitti</value>
+  </data>
+  <data name="EditorDeleteConnectionAccessibleName" xml:space="preserve">
+    <value>Poista valittu yhteys</value>
+  </data>
+  <data name="EditorDeleteConnectionTooltip" xml:space="preserve">
+    <value>Poista yhteys</value>
+  </data>
+  <data name="EditorDeleteCredentialAccessibleName" xml:space="preserve">
+    <value>Poista valittu tunnistetieto</value>
+  </data>
+  <data name="EditorDeleteCredentialTooltip" xml:space="preserve">
+    <value>Poista tunnistetieto…</value>
+  </data>
+  <data name="EditorDeleteEllipsis" xml:space="preserve">
+    <value>Poista…</value>
+  </data>
+  <data name="EditorDeliveryFailureAccessibleName" xml:space="preserve">
+    <value>{kind}-paneelin toimitusvirheen käsittely</value>
+  </data>
+  <data name="EditorDeliveryFailureHint" xml:space="preserve">
+    <value>Mitä tapahtuu, kun käynnistyskomentoa ei voida toimittaa käynnissä olevaan päätteeseen tai sen toimitusta ei vahvisteta. Komennon oma paluukoodi ei vaikuta tähän.</value>
+  </data>
+  <data name="EditorDeliveryFailureLabel" xml:space="preserve">
+    <value>Toimitusvirheen sattuessa</value>
+  </data>
+  <data name="EditorDescriptionAccessibleName" xml:space="preserve">
+    <value>Työtilan kuvaus</value>
+  </data>
+  <data name="EditorDescriptionDescription" xml:space="preserve">
+    <value>Mihin tätä työtilaa käytetään. Näkyy käynnistimessä ja asetuksissa.</value>
+  </data>
+  <data name="EditorDescriptionWatermark" xml:space="preserve">
+    <value>Tuotanto-API:n julkaisuseuranta</value>
+  </data>
+  <data name="EditorDragToReorderTooltip" xml:space="preserve">
+    <value>Järjestä uudelleen vetämällä</value>
+  </data>
+  <data name="EditorEditRouteAccessibleName" xml:space="preserve">
+    <value>Muokkaa reittiä {name}</value>
+  </data>
+  <data name="EditorEntryConnectionAccessibleName" xml:space="preserve">
+    <value>Työtilan kohteen yhteys</value>
+  </data>
+  <data name="EditorEntryConnectionHint" xml:space="preserve">
+    <value>Korjaa puuttuva viittaus valitsemalla mikä tahansa käytettävissä oleva yhteys.</value>
+  </data>
+  <data name="EditorFileProviderLabel" xml:space="preserve">
+    <value>Tiedostotarjoaja</value>
+  </data>
+  <data name="EditorGeneralTab" xml:space="preserve">
+    <value>Yleiset</value>
+  </data>
+  <data name="EditorGuestPathAccessibleName" xml:space="preserve">
+    <value>Polku ympäristön sisällä</value>
+  </data>
+  <data name="EditorGuestPathWatermark" xml:space="preserve">
+    <value>Polku sisällä, esim. /workspace</value>
+  </data>
+  <data name="EditorHostFolderAccessibleName" xml:space="preserve">
+    <value>Isäntäkansio</value>
+  </data>
+  <data name="EditorHostFolderWatermark" xml:space="preserve">
+    <value>Kansio tällä tietokoneella, esim. /Users/me/projects</value>
+  </data>
+  <data name="EditorIconDescription" xml:space="preserve">
+    <value>Haettavissa koko valikoimasta; pikavalikoima kattaa yleisimmät työtilojen aiheet.</value>
+  </data>
+  <data name="EditorIconLabel" xml:space="preserve">
+    <value>Kuvake</value>
+  </data>
+  <data name="EditorInstructionsAccessibleName" xml:space="preserve">
+    <value>Työtilan agentin järjestelmäkehote</value>
+  </data>
+  <data name="EditorInstructionsDescription" xml:space="preserve">
+    <value>Lisätään jokaiseen tämän työtilan välilehteen, ellei tallennetulla näkymällä ole omia ohjeita.</value>
+  </data>
+  <data name="EditorInstructionsLabel" xml:space="preserve">
+    <value>Ohjeet</value>
+  </data>
+  <data name="EditorInstructionsWatermark" xml:space="preserve">
+    <value>Jätä tyhjäksi, jos haluat käyttää sovelluksen ohjeita.</value>
+  </data>
+  <data name="EditorIsolateDescription" xml:space="preserve">
+    <value>Tämä työtila toimii omassa Linux-ympäristössään, joka säilyttää asentamasi ohjelmat ja tiedostot. Sen paneelit, yhteydet ja päätteet toimivat siellä ja käyttävät verkkoa sieltä käsin.</value>
+  </data>
+  <data name="EditorIsolateLabel" xml:space="preserve">
+    <value>Eristä työtila</value>
+  </data>
+  <data name="EditorIsolationDescription" xml:space="preserve">
+    <value>Eristys suorittaa tämän työtilan omassa pysyvässä ympäristössään, erillään isäntäkoneesta ja muista työtiloista.</value>
+  </data>
+  <data name="EditorIsolationHeading" xml:space="preserve">
+    <value>Eristys</value>
+  </data>
+  <data name="EditorKillSwitchAccessibleName" xml:space="preserve">
+    <value>Työtilan katkaisukytkin</value>
+  </data>
+  <data name="EditorKillSwitchDescription" xml:space="preserve">
+    <value>Estä reititetty liikenne suoran yhteyden muodostamisen sijaan, jos reitti katkeaa. Eristetty työtila pakottaa kaikki ohjelmat noudattamaan tätä; muut ohjelmat voivat ohittaa välityspalvelinasetukset.</value>
+  </data>
+  <data name="EditorKillSwitchLabel" xml:space="preserve">
+    <value>Katkaisukytkin</value>
+  </data>
+  <data name="EditorKubernetesConnectionLabel" xml:space="preserve">
+    <value>Kubernetes-yhteys</value>
+  </data>
+  <data name="EditorKubernetesNamespaceAccessibleName" xml:space="preserve">
+    <value>Kubernetes-nimiavaruus</value>
+  </data>
+  <data name="EditorLayoutLabel" xml:space="preserve">
+    <value>Asettelu</value>
+  </data>
+  <data name="EditorLayoutMissing" xml:space="preserve">
+    <value>Tallennettu asettelu tai jokin sen paneeleista puuttuu.</value>
+  </data>
+  <data name="EditorLayoutSlotLabel" xml:space="preserve">
+    <value>Asettelupaikka</value>
+  </data>
+  <data name="EditorManageButton" xml:space="preserve">
+    <value>Hallitse…</value>
+  </data>
+  <data name="EditorManageConnectionsAccessibleName" xml:space="preserve">
+    <value>Hallitse jaettuja yhteyksiä asetuksissa</value>
+  </data>
+  <data name="EditorManageRoutesAccessibleName" xml:space="preserve">
+    <value>Hallitse jaettuja reittejä verkkoasetuksissa</value>
+  </data>
+  <data name="EditorManageRoutesButton" xml:space="preserve">
+    <value>Hallitse jaettuja reittejä…</value>
+  </data>
+  <data name="EditorMissingReferences" xml:space="preserve">
+    <value>Valitse korvaaja sille, mikä puuttuu {count, plural, one {# välilehdestä} other {# välilehdestä}}. Korjaa valitsemalla kukin varoituksella merkitty välilehti.</value>
+  </data>
+  <data name="EditorMissingRoutes" xml:space="preserve">
+    <value>Poista puuttuvien reittien valinta ennen tämän työtilan tallentamista.</value>
+  </data>
+  <data name="EditorModelAccessibleName" xml:space="preserve">
+    <value>Työtilan tekoälymalli</value>
+  </data>
+  <data name="EditorModelLabel" xml:space="preserve">
+    <value>Malli</value>
+  </data>
+  <data name="EditorMountAccessAccessibleName" xml:space="preserve">
+    <value>Isäntäkansion käyttöoikeus</value>
+  </data>
+  <data name="EditorMountReadOnly" xml:space="preserve">
+    <value>Vain luku</value>
+  </data>
+  <data name="EditorMountReadOnlyAccessibleName" xml:space="preserve">
+    <value>Liitä isäntäpolku vain luku -tilassa</value>
+  </data>
+  <data name="EditorMountReadWrite" xml:space="preserve">
+    <value>Luku ja kirjoitus</value>
+  </data>
+  <data name="EditorMountReadWriteAccessibleName" xml:space="preserve">
+    <value>Liitä isäntäpolku luku- ja kirjoitustilassa</value>
+  </data>
+  <data name="EditorMovePanelEarlier" xml:space="preserve">
+    <value>Siirrä paneeli aiemmaksi</value>
+  </data>
+  <data name="EditorMovePanelLater" xml:space="preserve">
+    <value>Siirrä paneeli myöhemmäksi</value>
+  </data>
+  <data name="EditorNameAccessibleName" xml:space="preserve">
+    <value>Työtilan nimi</value>
+  </data>
+  <data name="EditorNameWatermark" xml:space="preserve">
+    <value>Ylläpito</value>
+  </data>
+  <data name="EditorNamespaceWatermark" xml:space="preserve">
+    <value>Kaikki sallitut nimiavaruudet</value>
+  </data>
+  <data name="EditorNetworkDescription" xml:space="preserve">
+    <value>Välityspalvelin- tai VPN-reitti, jota tämän työtilan paneelit, yhteydet ja päätteet käyttävät.</value>
+  </data>
+  <data name="EditorNetworkSettingsLabel" xml:space="preserve">
+    <value>Verkkoasetukset</value>
+  </data>
+  <data name="EditorNetworkTab" xml:space="preserve">
+    <value>Verkko</value>
+  </data>
+  <data name="EditorNoOwnConnectionsBody" xml:space="preserve">
+    <value>Lisää yhteys täällä tai napsauta jaettua yhteyttä hiiren kakkospainikkeella kohdassa Asetukset › Yhteydet ja valitse Siirrä työtilaan.</value>
+  </data>
+  <data name="EditorNoOwnConnectionsHeading" xml:space="preserve">
+    <value>Ei omia yhteyksiä</value>
+  </data>
+  <data name="EditorNoProviders" xml:space="preserve">
+    <value>Ei määritetty tekoälyasetuksissa</value>
+  </data>
+  <data name="EditorNoRoutes" xml:space="preserve">
+    <value>Reittejä ei ole vielä tallennettu.</value>
+  </data>
+  <data name="EditorNoSharedFolders" xml:space="preserve">
+    <value>Kansioita ei ole jaettu. Ympäristö pitää tiedostonsa omana tietonaan, kunnes lisäät kansion.</value>
+  </data>
+  <data name="EditorNoTabSelected" xml:space="preserve">
+    <value>Valitse välilehti yltä määrittääksesi sen nimen, avattavan kohteen ja paneelit.</value>
+  </data>
+  <data name="EditorNoTabs" xml:space="preserve">
+    <value>Tämä työtila avautuu tyhjänä. Lisää yhteys tai näkymä alta.</value>
+  </data>
+  <data name="EditorOfferRouteAccessibleName" xml:space="preserve">
+    <value>Tarjoa reittiä {name} tässä työtilassa</value>
+  </data>
+  <data name="EditorOfferedRoutesDescription" xml:space="preserve">
+    <value>Reitit, joiden välillä tämä työtila voi vaihtaa: jaetut reitit sekä kaikki vain tähän työtilaan lisätyt.</value>
+  </data>
+  <data name="EditorOfferedRoutesLabel" xml:space="preserve">
+    <value>Tässä työtilassa tarjotut reitit</value>
+  </data>
+  <data name="EditorOwnAiTooltip" xml:space="preserve">
+    <value>Tällä työtilalla on omat tekoälyasetukset</value>
+  </data>
+  <data name="EditorOwnConnectionsDescription" xml:space="preserve">
+    <value>Yhteydet, jotka näkyvät vain tässä työtilassa. Kukin tallennetaan sitä mukaa kun lisäät tai muutat sitä, erillään muista välilehdistä.</value>
+  </data>
+  <data name="EditorOwnConnectionsListName" xml:space="preserve">
+    <value>Tämän työtilan yhteydet</value>
+  </data>
+  <data name="EditorOwnConnectionsTooltip" xml:space="preserve">
+    <value>Tällä työtilalla on omia yhteyksiä</value>
+  </data>
+  <data name="EditorOwnCredentialsListName" xml:space="preserve">
+    <value>Tämän työtilan tunnistetiedot</value>
+  </data>
+  <data name="EditorOwnNetworkTooltip" xml:space="preserve">
+    <value>Tällä työtilalla on omat verkkoasetukset</value>
+  </data>
+  <data name="EditorOwnScreenDescription" xml:space="preserve">
+    <value>Tämä näkymä kuuluu tälle työtilalle. Mikään muu ei avaa sitä.</value>
+  </data>
+  <data name="EditorOwnScreenHeading" xml:space="preserve">
+    <value>Vain tämän työtilan näkymä</value>
+  </data>
+  <data name="EditorPanelIncomplete" xml:space="preserve">
+    <value>Valitse käytettävissä oleva paikka ja paneelin avattava kohde ennen tallentamista.</value>
+  </data>
+  <data name="EditorPanelTitleLabel" xml:space="preserve">
+    <value>Otsikko</value>
+  </data>
+  <data name="EditorPanelsHeading" xml:space="preserve">
+    <value>Paneelit</value>
+  </data>
+  <data name="EditorProviderProfileAccessibleName" xml:space="preserve">
+    <value>Työtilan tekoälypalveluntarjoajan profiili</value>
+  </data>
+  <data name="EditorProviderProfileLabel" xml:space="preserve">
+    <value>Palveluntarjoajan profiili</value>
+  </data>
+  <data name="EditorReadWriteNote" xml:space="preserve">
+    <value>Luku ja kirjoitus antaa ympäristössä toimivien ohjelmien muokata näitä tiedostoja.</value>
+  </data>
+  <data name="EditorRecreateAccessibleName" xml:space="preserve">
+    <value>Luo työtilaympäristö uudelleen</value>
+  </data>
+  <data name="EditorRecreateButton" xml:space="preserve">
+    <value>Luo ympäristö uudelleen…</value>
+  </data>
+  <data name="EditorRecreateDescription" xml:space="preserve">
+    <value>Aloita uudelleen yllä olevasta näköistiedostosta. Kaikki vain ympäristön sisälle asennettu tai tallennettu poistetaan; tällä tietokoneella olevia kansioitasi ei poisteta.</value>
+  </data>
+  <data name="EditorRecreateLabel" xml:space="preserve">
+    <value>Luo ympäristö uudelleen</value>
+  </data>
+  <data name="EditorRemovePanel" xml:space="preserve">
+    <value>Poista paneeli</value>
+  </data>
+  <data name="EditorRemoveSharedFolderTooltip" xml:space="preserve">
+    <value>Poista tämä jaettu kansio</value>
+  </data>
+  <data name="EditorRemoveTabAccessibleName" xml:space="preserve">
+    <value>Poista tämä välilehti työtilasta</value>
+  </data>
+  <data name="EditorRemoveTabTooltip" xml:space="preserve">
+    <value>Poista tästä työtilasta</value>
+  </data>
+  <data name="EditorReorderTabAccessibleName" xml:space="preserve">
+    <value>Muuta tämän välilehden järjestystä</value>
+  </data>
+  <data name="EditorRepairRequired" xml:space="preserve">
+    <value>Korjaus tarvitaan</value>
+  </data>
+  <data name="EditorRouteAccessibleName" xml:space="preserve">
+    <value>Työtilan reitti</value>
+  </data>
+  <data name="EditorRouteDescription" xml:space="preserve">
+    <value>Suora tai jokin alla tarjotuista reiteistä. Työtilan otsikkopalkista voi vaihtaa niiden välillä avaamatta asetuksia.</value>
+  </data>
+  <data name="EditorRouteLabel" xml:space="preserve">
+    <value>Reitti</value>
+  </data>
+  <data name="EditorRuntimeImageAccessibleName" xml:space="preserve">
+    <value>Työtilaympäristön näköistiedosto</value>
+  </data>
+  <data name="EditorRuntimeImageLabel" xml:space="preserve">
+    <value>Ajonaikainen näköistiedosto</value>
+  </data>
+  <data name="EditorSaveFirstBody" xml:space="preserve">
+    <value>Kun työtila on tallennettu, sillä voi olla omia yhteyksiä.</value>
+  </data>
+  <data name="EditorSaveFirstHeading" xml:space="preserve">
+    <value>Tallenna työtila ensin</value>
+  </data>
+  <data name="EditorSavedScreenAccessibleName" xml:space="preserve">
+    <value>Työtilan kohteen tallennettu näkymä</value>
+  </data>
+  <data name="EditorSavedScreenHint" xml:space="preserve">
+    <value>Linkitetty näkymä pysyy uudelleenkäytettävänä; tulevat näkymän muokkaukset tulevat voimaan, kun tämä työtila avataan.</value>
+  </data>
+  <data name="EditorSavedScreenLabel" xml:space="preserve">
+    <value>Tallennettu näkymä</value>
+  </data>
+  <data name="EditorScreenNameLabel" xml:space="preserve">
+    <value>Näkymän nimi</value>
+  </data>
+  <data name="EditorSectionsName" xml:space="preserve">
+    <value>Työtilan asetukset</value>
+  </data>
+  <data name="EditorShareWithAll" xml:space="preserve">
+    <value>Jaa kaikkien työtilojen kesken</value>
+  </data>
+  <data name="EditorSharedByAllHeading" xml:space="preserve">
+    <value>Kaikkien työtilojen jakamat</value>
+  </data>
+  <data name="EditorSharedConnectionsLabel" xml:space="preserve">
+    <value>Jaetut yhteydet</value>
+  </data>
+  <data name="EditorSharedFoldersDescription" xml:space="preserve">
+    <value>Vain nämä tällä tietokoneella olevat kansiot näkyvät ympäristön sisällä, kukin antamassasi polussa. Muutosten tallentaminen käynnistää avoimen työtilan uudelleen kysyttyään ensin vahvistuksen.</value>
+  </data>
+  <data name="EditorSharedFoldersLabel" xml:space="preserve">
+    <value>Jaetut kansiot</value>
+  </data>
+  <data name="EditorStartupCommandsAccessibleName" xml:space="preserve">
+    <value>{kind}-paneelin käynnistyskomennot</value>
+  </data>
+  <data name="EditorStartupCommandsLabel" xml:space="preserve">
+    <value>Käynnistyskomennot</value>
+  </data>
+  <data name="EditorStartupCommandsWatermark" xml:space="preserve">
+    <value>Yksi komento riviä kohden</value>
+  </data>
+  <data name="EditorStartupLocationLabel" xml:space="preserve">
+    <value>Käynnistyssijainti</value>
+  </data>
+  <data name="EditorStartupLocationWatermark" xml:space="preserve">
+    <value>Valinnainen työhakemisto tai URL</value>
+  </data>
+  <data name="EditorTabNameLabel" xml:space="preserve">
+    <value>Välilehden nimi tässä työtilassa</value>
+  </data>
+  <data name="EditorTabNameWatermark" xml:space="preserve">
+    <value>Valinnainen nimi, jota käytetään vain tässä työtilassa</value>
+  </data>
+  <data name="EditorTabsDescription" xml:space="preserve">
+    <value>Kukin välilehti avaa tallennetun yhteyden tai näkymän tai vain tätä työtilaa varten luodun näkymän. Ne avautuvat tässä järjestyksessä.</value>
+  </data>
+  <data name="EditorTabsListName" xml:space="preserve">
+    <value>Työtilan välilehdet</value>
+  </data>
+  <data name="EditorTabsTab" xml:space="preserve">
+    <value>Välilehdet</value>
+  </data>
+  <data name="EditorTerminalContinuityAccessibleName" xml:space="preserve">
+    <value>Työtilan päätteen jatkuvuus</value>
+  </data>
+  <data name="EditorTerminalContinuityLabel" xml:space="preserve">
+    <value>Päätteen jatkuvuus</value>
+  </data>
+  <data name="EditorTerminalsBrowserDescription" xml:space="preserve">
+    <value>Käytä sovelluksen oletusta noudattaa sovelluksenlaajuista asetusta Asetuksissa.</value>
+  </data>
+  <data name="EditorTerminalsBrowserHeading" xml:space="preserve">
+    <value>Päätteet ja selain</value>
+  </data>
+  <data name="EditorThisWorkspaceOnly" xml:space="preserve">
+    <value>Vain tämä työtila</value>
+  </data>
+  <data name="EditorTitleModelAccessibleName" xml:space="preserve">
+    <value>Työtilan keskustelun otsikkomalli</value>
+  </data>
+  <data name="EditorTitleModelLabel" xml:space="preserve">
+    <value>Otsikkomalli</value>
+  </data>
+  <data name="EditorToolPermissionsHeading" xml:space="preserve">
+    <value>Työkalujen käyttöoikeudet</value>
+  </data>
+  <data name="EditorUseAppDefault" xml:space="preserve">
+    <value>Käytä sovelluksen oletusta</value>
+  </data>
+  <data name="EntryAddFailed" xml:space="preserve">
+    <value>Kohdetta ei voitu lisätä työtilaan.</value>
+  </data>
+  <data name="EntryAlreadyFirst" xml:space="preserve">
+    <value>Kohde on jo ensimmäisenä tai ei ole enää käytettävissä.</value>
+  </data>
+  <data name="EntryAlreadyLast" xml:space="preserve">
+    <value>Kohde on jo viimeisenä tai ei ole enää käytettävissä.</value>
+  </data>
+  <data name="EntryAvailable" xml:space="preserve">
+    <value>Käytettävissä</value>
+  </data>
+  <data name="EntryBadgeSaved" xml:space="preserve">
+    <value>Tallennettu</value>
+  </data>
+  <data name="EntryBadgeWorkspaceOnly" xml:space="preserve">
+    <value>Vain työtilassa</value>
+  </data>
+  <data name="EntryDestinationOutside" xml:space="preserve">
+    <value>Kohde on työtilan merkintäjärjestyksen ulkopuolella.</value>
+  </data>
+  <data name="EntryGone" xml:space="preserve">
+    <value>Kyseinen kohde ei ole enää työtilassa.</value>
+  </data>
+  <data name="EntryMissingConnection" xml:space="preserve">
+    <value>Puuttuva yhteys</value>
+  </data>
+  <data name="EntryMissingReference" xml:space="preserve">
+    <value>”{name}” käyttää näkymää tai asettelua, jota ei enää ole. Valitse toinen tai poista se.</value>
+  </data>
+  <data name="EntryMissingScreen" xml:space="preserve">
+    <value>Puuttuva tallennettu näkymä</value>
+  </data>
+  <data name="EntryRemoveFailed" xml:space="preserve">
+    <value>Kohdetta ei voitu poistaa työtilasta.</value>
+  </data>
+  <data name="EntrySelectConnection" xml:space="preserve">
+    <value>Valitse yhteys</value>
+  </data>
+  <data name="EntrySelectScreen" xml:space="preserve">
+    <value>Valitse tallennettu näkymä</value>
+  </data>
+  <data name="EntryTabUnavailable" xml:space="preserve">
+    <value>Välilehti ei ole käytettävissä</value>
+  </data>
+  <data name="EntryWorkspaceScreen" xml:space="preserve">
+    <value>Työtilanäkymä</value>
+  </data>
+  <data name="FallbackThisConnection" xml:space="preserve">
+    <value>tämä yhteys</value>
+  </data>
+  <data name="FollowsDefaultSummary" xml:space="preserve">
+    <value>Tämä työtila noudattaa kaikkien työtilojen oletusta.</value>
+  </data>
+  <data name="GraphOperationAgentPanelCreation" xml:space="preserve">
+    <value>agenttipaneelin luonti</value>
+  </data>
+  <data name="GraphOperationAgentPanelReadiness" xml:space="preserve">
+    <value>agenttipaneelin käyttöönotto</value>
+  </data>
+  <data name="GraphOperationAgentPanelSplit" xml:space="preserve">
+    <value>agenttipaneelin jakaminen</value>
+  </data>
+  <data name="GraphOperationAgentTabCreation" xml:space="preserve">
+    <value>agenttivälilehden luonti</value>
+  </data>
+  <data name="GraphOperationBrowserCreation" xml:space="preserve">
+    <value>selaimen luonti</value>
+  </data>
+  <data name="GraphOperationBrowserLinkPanelSplit" xml:space="preserve">
+    <value>selaimen linkkipaneelin jakaminen</value>
+  </data>
+  <data name="GraphOperationBrowserNewTabCreation" xml:space="preserve">
+    <value>selaimen uuden välilehden luonti</value>
+  </data>
+  <data name="GraphOperationChangedBeforeRetry" xml:space="preserve">
+    <value>Työtila muuttui, ennen kuin toimintoa ”{operation}” voitiin yrittää uudelleen. Yritä uudelleen.</value>
+  </data>
+  <data name="GraphOperationChangedBeforeStart" xml:space="preserve">
+    <value>Työtila muuttui, ennen kuin toiminto ”{operation}” alkoi. Yritä uudelleen.</value>
+  </data>
+  <data name="GraphOperationChangedDuring" xml:space="preserve">
+    <value>Työtila muuttui toiminnon ”{operation}” aikana. Yritä uudelleen.</value>
+  </data>
+  <data name="GraphOperationClosedTabReopen" xml:space="preserve">
+    <value>suljetun välilehden avaaminen uudelleen</value>
+  </data>
+  <data name="GraphOperationConnectionPanelTabCreation" xml:space="preserve">
+    <value>yhteysvälilehden luonti ({panel})</value>
+  </data>
+  <data name="GraphOperationConnectionTabCreation" xml:space="preserve">
+    <value>yhteysvälilehden luonti</value>
+  </data>
+  <data name="GraphOperationContainerShellTabCreation" xml:space="preserve">
+    <value>säilön komentotulkkivälilehden luonti</value>
+  </data>
+  <data name="GraphOperationDatabaseConnectionTabCreation" xml:space="preserve">
+    <value>tietokantayhteysvälilehden luonti</value>
+  </data>
+  <data name="GraphOperationDatabaseObjectTabCreation" xml:space="preserve">
+    <value>tietokantaobjektivälilehden luonti</value>
+  </data>
+  <data name="GraphOperationDatabasePanelCreation" xml:space="preserve">
+    <value>Tietokanta-paneelin luonti</value>
+  </data>
+  <data name="GraphOperationDatabaseViewerTabCreation" xml:space="preserve">
+    <value>tietokantanäkymävälilehden luonti</value>
+  </data>
+  <data name="GraphOperationDockerPanelCreation" xml:space="preserve">
+    <value>Docker-paneelin luonti</value>
+  </data>
+  <data name="GraphOperationFailed" xml:space="preserve">
+    <value>Asura ei voinut suorittaa toimintoa ”{operation}” loppuun. Yritä uudelleen.</value>
+  </data>
+  <data name="GraphOperationFailedWithReason" xml:space="preserve">
+    <value>Asura ei voinut suorittaa toimintoa ”{operation}” loppuun. {reason}</value>
+  </data>
+  <data name="GraphOperationFileConnectionTabCreation" xml:space="preserve">
+    <value>tiedostoyhteysvälilehden luonti</value>
+  </data>
+  <data name="GraphOperationFilesPanelCreation" xml:space="preserve">
+    <value>Tiedostot-paneelin luonti</value>
+  </data>
+  <data name="GraphOperationFolderTabCreation" xml:space="preserve">
+    <value>kansiovälilehden luonti</value>
+  </data>
+  <data name="GraphOperationGitPanelCreation" xml:space="preserve">
+    <value>Git-paneelin luonti</value>
+  </data>
+  <data name="GraphOperationKubernetesConnectionTabCreation" xml:space="preserve">
+    <value>Kubernetes-yhteysvälilehden luonti</value>
+  </data>
+  <data name="GraphOperationKubernetesContainerFiles" xml:space="preserve">
+    <value>Kubernetes-säilön tiedostojen luonti</value>
+  </data>
+  <data name="GraphOperationKubernetesForwardBrowser" xml:space="preserve">
+    <value>Kubernetes-uudelleenohjatun selaimen luonti</value>
+  </data>
+  <data name="GraphOperationKubernetesForwardDatabase" xml:space="preserve">
+    <value>Kubernetes-uudelleenohjatun tietokannan luonti</value>
+  </data>
+  <data name="GraphOperationKubernetesPanelCreation" xml:space="preserve">
+    <value>Kubernetes-paneelin luonti</value>
+  </data>
+  <data name="GraphOperationKubernetesPodTerminal" xml:space="preserve">
+    <value>Kubernetes-podin päätteen luonti</value>
+  </data>
+  <data name="GraphOperationLastTabRemoval" xml:space="preserve">
+    <value>viimeisen välilehden poisto</value>
+  </data>
+  <data name="GraphOperationLauncherTabCreation" xml:space="preserve">
+    <value>käynnistinvälilehden luonti</value>
+  </data>
+  <data name="GraphOperationNamedPanelCreation" xml:space="preserve">
+    <value>paneelin luonti ({panel})</value>
+  </data>
+  <data name="GraphOperationNotConfirmed" xml:space="preserve">
+    <value>Asura ei voinut vahvistaa toimintoa ”{operation}”. Yritä uudelleen.</value>
+  </data>
+  <data name="GraphOperationPanelActivation" xml:space="preserve">
+    <value>paneelin aktivointi</value>
+  </data>
+  <data name="GraphOperationPanelAddition" xml:space="preserve">
+    <value>paneelin lisäys</value>
+  </data>
+  <data name="GraphOperationPanelCreation" xml:space="preserve">
+    <value>paneelin luonti</value>
+  </data>
+  <data name="GraphOperationPanelPlacement" xml:space="preserve">
+    <value>paneelin sijoitus</value>
+  </data>
+  <data name="GraphOperationPanelRemoval" xml:space="preserve">
+    <value>paneelin poisto</value>
+  </data>
+  <data name="GraphOperationPanelSplit" xml:space="preserve">
+    <value>paneelin jakaminen</value>
+  </data>
+  <data name="GraphOperationPanelTransfer" xml:space="preserve">
+    <value>paneelin siirto</value>
+  </data>
+  <data name="GraphOperationPanelTypeCreation" xml:space="preserve">
+    <value>kohteen {panel} luonti</value>
+  </data>
+  <data name="GraphOperationReconciliation" xml:space="preserve">
+    <value>{operation} (tarkistus)</value>
+  </data>
+  <data name="GraphOperationRepositoryFilesCreation" xml:space="preserve">
+    <value>tietovaraston tiedostojen luonti</value>
+  </data>
+  <data name="GraphOperationRepositoryTerminalCreation" xml:space="preserve">
+    <value>tietovaraston päätteen luonti</value>
+  </data>
+  <data name="GraphOperationResultNotShown" xml:space="preserve">
+    <value>Asura suoritti toiminnon ”{operation}” loppuun, mutta ei voinut näyttää tulosta. Sulje työtila ja avaa se uudelleen.</value>
+  </data>
+  <data name="GraphOperationSavedScreenTabCreation" xml:space="preserve">
+    <value>tallennetun näkymän välilehden luonti</value>
+  </data>
+  <data name="GraphOperationSinglePanelTabCreation" xml:space="preserve">
+    <value>välilehden luonti ({panel})</value>
+  </data>
+  <data name="GraphOperationTabActivation" xml:space="preserve">
+    <value>välilehden aktivointi</value>
+  </data>
+  <data name="GraphOperationTabCreation" xml:space="preserve">
+    <value>välilehden luonti</value>
+  </data>
+  <data name="GraphOperationTabIdentityUpdate" xml:space="preserve">
+    <value>välilehden tunnisteen päivitys</value>
+  </data>
+  <data name="GraphOperationTabRemoval" xml:space="preserve">
+    <value>välilehden poisto</value>
+  </data>
+  <data name="GraphOperationTabReorder" xml:space="preserve">
+    <value>välilehtien uudelleenjärjestely</value>
+  </data>
+  <data name="GraphOperationTabTransfer" xml:space="preserve">
+    <value>välilehden siirto</value>
+  </data>
+  <data name="GraphOperationWorkspaceEvent" xml:space="preserve">
+    <value>työtilatapahtuma</value>
+  </data>
+  <data name="GraphOperationWorkspaceRefresh" xml:space="preserve">
+    <value>työtilan päivitys</value>
+  </data>
+  <data name="GraphOperationWorkspaceRegistration" xml:space="preserve">
+    <value>työtilan rekisteröinti</value>
+  </data>
+  <data name="GraphOperationWorkspaceResynchronization" xml:space="preserve">
+    <value>työtilan uudelleensynkronointi</value>
+  </data>
+  <data name="HomeProviderBadge" xml:space="preserve">
+    <value>PAIKALLINEN</value>
+  </data>
+  <data name="HostFolderPickerTitle" xml:space="preserve">
+    <value>Valitse isäntäkansio</value>
+  </data>
+  <data name="IconArchive" xml:space="preserve">
+    <value>Arkisto</value>
+  </data>
+  <data name="IconBeaker" xml:space="preserve">
+    <value>Kokeilut</value>
+  </data>
+  <data name="IconBook" xml:space="preserve">
+    <value>Dokumentaatio</value>
+  </data>
+  <data name="IconBookmark" xml:space="preserve">
+    <value>Tallennetut</value>
+  </data>
+  <data name="IconBot" xml:space="preserve">
+    <value>Agentti</value>
+  </data>
+  <data name="IconBox" xml:space="preserve">
+    <value>Säilöt</value>
+  </data>
+  <data name="IconBranch" xml:space="preserve">
+    <value>Haara</value>
+  </data>
+  <data name="IconBug" xml:space="preserve">
+    <value>Virheenkorjaus</value>
+  </data>
+  <data name="IconBuilding" xml:space="preserve">
+    <value>Organisaatio</value>
+  </data>
+  <data name="IconCalendar" xml:space="preserve">
+    <value>Aikataulu</value>
+  </data>
+  <data name="IconCloud" xml:space="preserve">
+    <value>Pilvi</value>
+  </data>
+  <data name="IconCode" xml:space="preserve">
+    <value>Koodi</value>
+  </data>
+  <data name="IconDatabase" xml:space="preserve">
+    <value>Tietokanta</value>
+  </data>
+  <data name="IconDesktop" xml:space="preserve">
+    <value>Paikallinen</value>
+  </data>
+  <data name="IconFire" xml:space="preserve">
+    <value>Häiriöt</value>
+  </data>
+  <data name="IconFlag" xml:space="preserve">
+    <value>Virstanpylväät</value>
+  </data>
+  <data name="IconFlash" xml:space="preserve">
+    <value>Automaatio</value>
+  </data>
+  <data name="IconFolder" xml:space="preserve">
+    <value>Kansio</value>
+  </data>
+  <data name="IconGauge" xml:space="preserve">
+    <value>Suorituskyky</value>
+  </data>
+  <data name="IconGlobe" xml:space="preserve">
+    <value>Maapallo</value>
+  </data>
+  <data name="IconGrid" xml:space="preserve">
+    <value>Näkymät</value>
+  </data>
+  <data name="IconHeart" xml:space="preserve">
+    <value>Suosikit</value>
+  </data>
+  <data name="IconHome" xml:space="preserve">
+    <value>Koti</value>
+  </data>
+  <data name="IconKey" xml:space="preserve">
+    <value>Tunnistetiedot</value>
+  </data>
+  <data name="IconLayers" xml:space="preserve">
+    <value>Pino</value>
+  </data>
+  <data name="IconPeople" xml:space="preserve">
+    <value>Tiimi</value>
+  </data>
+  <data name="IconPulse" xml:space="preserve">
+    <value>Seuranta</value>
+  </data>
+  <data name="IconRocket" xml:space="preserve">
+    <value>Raketti</value>
+  </data>
+  <data name="IconServer" xml:space="preserve">
+    <value>Palvelin</value>
+  </data>
+  <data name="IconShield" xml:space="preserve">
+    <value>Tietoturva</value>
+  </data>
+  <data name="IconStar" xml:space="preserve">
+    <value>Tähti</value>
+  </data>
+  <data name="IconStorage" xml:space="preserve">
+    <value>Tallennustila</value>
+  </data>
+  <data name="IconTerminal" xml:space="preserve">
+    <value>Pääte</value>
+  </data>
+  <data name="IconTimer" xml:space="preserve">
+    <value>Ajastimet</value>
+  </data>
+  <data name="IconWorkspace" xml:space="preserve">
+    <value>Työtila</value>
+  </data>
+  <data name="IconWrench" xml:space="preserve">
+    <value>Ylläpito</value>
+  </data>
+  <data name="InvalidAgentPolicy" xml:space="preserve">
+    <value>Valitse tälle työtilalle käytössä oleva tekoälypalveluntarjoaja ja kelvollinen oletusmalli.</value>
+  </data>
+  <data name="InvalidColor" xml:space="preserve">
+    <value>Työtilan värin on sisällettävä kuusi heksadesimaalimerkkiä.</value>
+  </data>
+  <data name="IsolationCancelled" xml:space="preserve">
+    <value>Työtilaympäristön käynnistys peruutettiin.</value>
+  </data>
+  <data name="IsolationDefault" xml:space="preserve">
+    <value>Asura ei voinut käynnistää työtilaympäristöä.</value>
+  </data>
+  <data name="IsolationDefaultWithStep" xml:space="preserve">
+    <value>Asura ei voinut käynnistää työtilaympäristöä. Yritä uudelleen.</value>
+  </data>
+  <data name="IsolationExecutableMappingUnavailable" xml:space="preserve">
+    <value>Tämä ohjelma ei ole käytettävissä työtilaympäristössä.</value>
+  </data>
+  <data name="IsolationExecutableMappingUnavailableWithStep" xml:space="preserve">
+    <value>Tämä ohjelma ei ole käytettävissä työtilaympäristössä. Suorittaaksesi sen poista eristys käytöstä tästä työtilasta.</value>
+  </data>
+  <data name="IsolationHostCredentialBrokerUnavailable" xml:space="preserve">
+    <value>Tämä yhteys kirjautuu sisään tällä tietokoneella olevan apuohjelman avulla, jota työtilaympäristö ei voi käyttää.</value>
+  </data>
+  <data name="IsolationHostCredentialBrokerUnavailableWithStep" xml:space="preserve">
+    <value>Tämä yhteys kirjautuu sisään tällä tietokoneella olevan apuohjelman avulla, jota työtilaympäristö ei voi käyttää. Käyttääksesi sitä poista eristys käytöstä tästä työtilasta.</value>
+  </data>
+  <data name="IsolationImageDescription" xml:space="preserve">
+    <value>Järjestelmän näköistiedosto, josta ympäristö käynnistyy; sen on pystyttävä käynnistymään itsenäisesti. Oletus on {image}. Sen vaihtaminen luo ympäristön uudelleen ja poistaa kaiken vain sen sisälle asennetun tai tallennetun.</value>
+  </data>
+  <data name="IsolationImageNotBootable" xml:space="preserve">
+    <value>Valittu näköistiedosto ei voi käynnistyä työtilaympäristönä.</value>
+  </data>
+  <data name="IsolationImageNotBootableWithStep" xml:space="preserve">
+    <value>Valittu näköistiedosto ei voi käynnistyä työtilaympäristönä. Valitse näköistiedosto, joka käynnistää täyden Linux-järjestelmän.</value>
+  </data>
+  <data name="IsolationInstallNamedRuntimeAccessibleName" xml:space="preserve">
+    <value>Asenna ajoympäristö ({runtime})</value>
+  </data>
+  <data name="IsolationInstallNamedRuntimeButton" xml:space="preserve">
+    <value>Asenna {runtime}…</value>
+  </data>
+  <data name="IsolationInstallRuntimeAccessibleName" xml:space="preserve">
+    <value>Asenna työtilan eristyksen ajoympäristö</value>
+  </data>
+  <data name="IsolationInstallRuntimeButton" xml:space="preserve">
+    <value>Asenna eristyksen ajoympäristö…</value>
+  </data>
+  <data name="IsolationInstallRuntimeDescription" xml:space="preserve">
+    <value>Asura käyttää tuotetta {runtime} tämän työtilan pysyvän eristetyn ympäristön luomiseen. Asenna ja käynnistä se ja käynnistä sitten Asura uudelleen.</value>
+  </data>
+  <data name="IsolationInstallRuntimeLabel" xml:space="preserve">
+    <value>Ota eristys käyttöön asentamalla {runtime}</value>
+  </data>
+  <data name="IsolationNeedsRuntime" xml:space="preserve">
+    <value>Asenna tuettu työtilan eristyksen ajoympäristö ennen eristyksen ottamista käyttöön.</value>
+  </data>
+  <data name="IsolationNoInstaller" xml:space="preserve">
+    <value>Tällä isäntäkoneella ei ole käytettävissä työtilan eristyksen ajoympäristön asennusohjelmaa.</value>
+  </data>
+  <data name="IsolationNoRuntimeDescription" xml:space="preserve">
+    <value>Tälle alustalle ei ole saatavilla työtilan eristyksen ajoympäristöä.</value>
+  </data>
+  <data name="IsolationOpenCanceled" xml:space="preserve">
+    <value>Eristetyn työtilan avaaminen peruutettiin.</value>
+  </data>
+  <data name="IsolationPersistentEnvironmentResetRequired" xml:space="preserve">
+    <value>Työtilaympäristö luotiin vanhemmilla asetuksilla.</value>
+  </data>
+  <data name="IsolationPersistentEnvironmentResetRequiredWithStep" xml:space="preserve">
+    <value>Työtilaympäristö luotiin vanhemmilla asetuksilla. Valitse työtilan asetuksista Luo ympäristö uudelleen. Uudelleenluonti poistaa ympäristöön asennetut paketit ja tiedostot, mutta ei tältä tietokoneelta jaettuja kansioita.</value>
+  </data>
+  <data name="IsolationPrepareFailed" xml:space="preserve">
+    <value>Asura ei voinut valmistella työtilaympäristöä.</value>
+  </data>
+  <data name="IsolationPrepareFailedWithStep" xml:space="preserve">
+    <value>Asura ei voinut valmistella työtilaympäristöä. Yritä uudelleen.</value>
+  </data>
+  <data name="IsolationPreparing" xml:space="preserve">
+    <value>Valmistellaan työtilan eristettyä ympäristöä.</value>
+  </data>
+  <data name="IsolationPreparingNamed" xml:space="preserve">
+    <value>Valmistellaan eristettyä ympäristöä työtilalle ”{name}”.</value>
+  </data>
+  <data name="IsolationProgressBuildingPreservedImage" xml:space="preserve">
+    <value>Kootaan säilytettyä työtilan näköistiedostoa…</value>
+  </data>
+  <data name="IsolationProgressCheckingAppleMachine" xml:space="preserve">
+    <value>Tarkistetaan Applen säilökonepalvelua…</value>
+  </data>
+  <data name="IsolationProgressCheckingAppleRuntime" xml:space="preserve">
+    <value>Tarkistetaan Applen säilöajoympäristöä…</value>
+  </data>
+  <data name="IsolationProgressCheckingIsolate" xml:space="preserve">
+    <value>Tarkistetaan työtilan eristettyä ympäristöä…</value>
+  </data>
+  <data name="IsolationProgressCheckingPreparedImage" xml:space="preserve">
+    <value>Tarkistetaan valmisteltua työtilan näköistiedostoa {image}…</value>
+  </data>
+  <data name="IsolationProgressCopySavedFilesFailed" xml:space="preserve">
+    <value>Tallennettuja työtilan tiedostoja ei voitu kopioida: {detail}</value>
+  </data>
+  <data name="IsolationProgressCopyingSavedFiles" xml:space="preserve">
+    <value>Kopioidaan tallennettuja työtilan tiedostoja…</value>
+  </data>
+  <data name="IsolationProgressCreatingIsolate" xml:space="preserve">
+    <value>Luodaan pysyvää eristettyä työtilaympäristöä…</value>
+  </data>
+  <data name="IsolationProgressDownloadingBootImages" xml:space="preserve">
+    <value>Ladataan työtilan käynnistysnäköistiedostoja ensimmäistä käyttökertaa varten…</value>
+  </data>
+  <data name="IsolationProgressDownloadingBootImagesPercent" xml:space="preserve">
+    <value>Ladataan työtilan käynnistysnäköistiedostoja… {percent} %</value>
+  </data>
+  <data name="IsolationProgressDownloadingImage" xml:space="preserve">
+    <value>Ladataan työtilan näköistiedostoa…</value>
+  </data>
+  <data name="IsolationProgressDownloadingImagePercent" xml:space="preserve">
+    <value>Ladataan työtilan näköistiedostoa… {percent} %</value>
+  </data>
+  <data name="IsolationProgressDownloadingKernel" xml:space="preserve">
+    <value>Ladataan Applen säilön Linux-ydintä…</value>
+  </data>
+  <data name="IsolationProgressDownloadingKernelPercent" xml:space="preserve">
+    <value>Ladataan Applen säilön Linux-ydintä… {percent} %</value>
+  </data>
+  <data name="IsolationProgressDownloadingSelectedImage" xml:space="preserve">
+    <value>Ladataan valittua työtilan näköistiedostoa…</value>
+  </data>
+  <data name="IsolationProgressInstallingBaseTools" xml:space="preserve">
+    <value>Asennetaan työtilan perustyökaluja isäntäyhdyskäytävän kautta…</value>
+  </data>
+  <data name="IsolationProgressInstallingBootImages" xml:space="preserve">
+    <value>Asennetaan vahvistettuja työtilan käynnistysnäköistiedostoja…</value>
+  </data>
+  <data name="IsolationProgressInstallingKernel" xml:space="preserve">
+    <value>Ladataan ja asennetaan Apple container -Linux-ydintä…</value>
+  </data>
+  <data name="IsolationProgressPreparingBootableImage" xml:space="preserve">
+    <value>Valmistellaan käynnistettävää työtilan levykuvaa kohteesta {image}…</value>
+  </data>
+  <data name="IsolationProgressPreparingHostOnlyNetwork" xml:space="preserve">
+    <value>Valmistellaan työtilan vain isännän verkkoa…</value>
+  </data>
+  <data name="IsolationProgressPreparingSdkDisk" xml:space="preserve">
+    <value>Valmistellaan SDK-työtilalevyä…</value>
+  </data>
+  <data name="IsolationProgressPreviousDiskRetained" xml:space="preserve">
+    <value>Aiempi työtilalevy säilytettiin sijainnissa {path}</value>
+  </data>
+  <data name="IsolationProgressRebuildingIsolate" xml:space="preserve">
+    <value>Rakennetaan työtilan eristysympäristöä uudelleen valitulla levykuvalla…</value>
+  </data>
+  <data name="IsolationProgressRemovingEnvironment" xml:space="preserve">
+    <value>Poistetaan nykyistä työtilaympäristöä…</value>
+  </data>
+  <data name="IsolationProgressReplacingIsolate" xml:space="preserve">
+    <value>Korvataan työtilan eristysympäristö päivitetyillä asetuksilla…</value>
+  </data>
+  <data name="IsolationProgressSaveFilesFailed" xml:space="preserve">
+    <value>Työtilan tiedostoja ei voitu tallentaa: {detail}</value>
+  </data>
+  <data name="IsolationProgressSavingFiles" xml:space="preserve">
+    <value>Tallennetaan asennettuja paketteja ja vierasjärjestelmän tiedostoja…</value>
+  </data>
+  <data name="IsolationProgressStartingAppleServices" xml:space="preserve">
+    <value>Käynnistetään Apple container -palveluita…</value>
+  </data>
+  <data name="IsolationProgressStartingAppleServicesKernel" xml:space="preserve">
+    <value>Käynnistetään Apple container -palveluita ja tarkistetaan Linux-ydintä…</value>
+  </data>
+  <data name="IsolationProgressStartingIsolate" xml:space="preserve">
+    <value>Käynnistetään pysyvää työtilan eristysympäristöä…</value>
+  </data>
+  <data name="IsolationProgressStartingSdk" xml:space="preserve">
+    <value>Käynnistetään SDK-työtilaa…</value>
+  </data>
+  <data name="IsolationProgressStartingToSave" xml:space="preserve">
+    <value>Käynnistetään työtilan eristysympäristöä sen tiedostojen tallentamiseksi…</value>
+  </data>
+  <data name="IsolationProgressStoppingToApply" xml:space="preserve">
+    <value>Pysäytetään työtilan eristysympäristöä ennen asetusten käyttöönottoa…</value>
+  </data>
+  <data name="IsolationProgressStoppingToChangeImage" xml:space="preserve">
+    <value>Pysäytetään työtilan eristysympäristöä ennen ajonaikaisen levykuvan vaihtamista…</value>
+  </data>
+  <data name="IsolationProgressUnpackingKernel" xml:space="preserve">
+    <value>Puretaan Apple container -Linux-ydintä…</value>
+  </data>
+  <data name="IsolationProgressVerifyingCachedBootImages" xml:space="preserve">
+    <value>Tarkistetaan välimuistiin tallennettuja työtilan käynnistyslevykuvia…</value>
+  </data>
+  <data name="IsolationProgressVerifyingKernel" xml:space="preserve">
+    <value>Tarkistetaan Apple container -Linux-ydintä…</value>
+  </data>
+  <data name="IsolationProgressVerifyingSavedBootImages" xml:space="preserve">
+    <value>Tarkistetaan tämän työtilan tallennettuja käynnistyslevykuvia…</value>
+  </data>
+  <data name="IsolationProgressWaitingAppleServices" xml:space="preserve">
+    <value>Odotetaan Apple container -palveluita…</value>
+  </data>
+  <data name="IsolationProviderContainerRelay" xml:space="preserve">
+    <value>Säilövälitys</value>
+  </data>
+  <data name="IsolationRefusalBaseToolsInstallFailed" xml:space="preserve">
+    <value>Asura ei voinut asentaa työtilan perustyökaluja. Tarkista internet-yhteytesi ja yritä sitten uudelleen. Asura jatkaa jo valmistellulta levyltä.</value>
+  </data>
+  <data name="IsolationRefusalBaseToolsNetworkStopped" xml:space="preserve">
+    <value>Verkkoyhteys, jota Asura käyttää työtilan perustyökalujen asentamiseen, katkesi. Yritä uudelleen. Asura jatkaa jo valmistellulta levyltä.</value>
+  </data>
+  <data name="IsolationRefusalBootIdentityInvalid" xml:space="preserve">
+    <value>Tämän työtilan tallennetun käynnistyslevykuvan tunniste on virheellinen. Palauta se varmuuskopiosta tai valitse työtilan asetuksista Luo ympäristö uudelleen.</value>
+  </data>
+  <data name="IsolationRefusalBootIdentityMissing" xml:space="preserve">
+    <value>Tämän työtilan tallennetun käynnistyslevykuvan tunniste puuttuu. Palauta se varmuuskopiosta tai valitse työtilan asetuksista Luo ympäristö uudelleen.</value>
+  </data>
+  <data name="IsolationRefusalBootImagesChanged" xml:space="preserve">
+    <value>Tämän työtilan tallennetut käynnistyslevykuvat ovat muuttuneet. Palauta ne varmuuskopiosta tai valitse työtilan asetuksista Luo ympäristö uudelleen.</value>
+  </data>
+  <data name="IsolationRefusalBootImagesDownloadFailed" xml:space="preserve">
+    <value>Asura ei voinut ladata työtilan käynnistyslevykuvia. Muodosta internet-yhteys ja yritä sitten uudelleen. Kun ne on ladattu, ne toimivat myös offline-tilassa.</value>
+  </data>
+  <data name="IsolationRefusalBootImagesDownloadInterrupted" xml:space="preserve">
+    <value>Työtilan käynnistyslevykuvien lataus keskeytyi. Lataa uusi kopio yrittämällä uudelleen.</value>
+  </data>
+  <data name="IsolationRefusalBootImagesIntegrity" xml:space="preserve">
+    <value>Työtilan käynnistyslevykuvien eheystarkistus epäonnistui latauksen jälkeen. Lataa uusi kopio yrittämällä uudelleen.</value>
+  </data>
+  <data name="IsolationRefusalBootImagesInvalid" xml:space="preserve">
+    <value>Tämän työtilan tallennetut käynnistyslevykuvat puuttuvat tai ovat virheellisiä. Palauta ne varmuuskopiosta tai valitse työtilan asetuksista Luo ympäristö uudelleen.</value>
+  </data>
+  <data name="IsolationRefusalBootSettingsDamaged" xml:space="preserve">
+    <value>Asuran työtilan käynnistysasetukset ovat vioittuneet. Asenna Asura uudelleen ja yritä sitten uudelleen.</value>
+  </data>
+  <data name="IsolationRefusalBootSettingsIncomplete" xml:space="preserve">
+    <value>Tämän työtilan tallennetut käynnistysasetukset ovat puutteelliset. Palauta ne varmuuskopiosta tai valitse työtilan asetuksista Luo ympäristö uudelleen.</value>
+  </data>
+  <data name="IsolationRefusalBootSettingsMismatch" xml:space="preserve">
+    <value>Tämän työtilan tallennetut käynnistysasetukset eivät vastaa sen ympäristöä. Palauta ne varmuuskopiosta tai valitse työtilan asetuksista Luo ympäristö uudelleen.</value>
+  </data>
+  <data name="IsolationRefusalDiskMissing" xml:space="preserve">
+    <value>Pysyvä työtilalevy puuttuu. Palauta se varmuuskopiosta tai valitse työtilan asetuksista Luo ympäristö uudelleen.</value>
+  </data>
+  <data name="IsolationRefusalDiskWithoutImageIdentity" xml:space="preserve">
+    <value>Työtilalevyllä ei ole vahvistettua levykuvatunnistetta. Aloita tyhjältä levyltä valitsemalla työtilan asetuksista Luo ympäristö uudelleen.</value>
+  </data>
+  <data name="IsolationRefusalExistingBootIdentityMissing" xml:space="preserve">
+    <value>Nykyisen työtilan käynnistyslevykuvan tunniste puuttuu. Palauta sen tallennetut käynnistystiedostot varmuuskopiosta tai valitse työtilan asetuksista Luo ympäristö uudelleen.</value>
+  </data>
+  <data name="IsolationRefusalImageChangeWhileRunning" xml:space="preserve">
+    <value>Pysäytä työtila ennen sen levykuvan tai liitosten muuttamista.</value>
+  </data>
+  <data name="IsolationRefusalImageUnpackFailed" xml:space="preserve">
+    <value>Asura ei voinut purkaa työtilan levykuvaa, eikä nykyistä työtilalevyä muutettu. Tarkista levykuva työtilan asetuksista ja yritä sitten uudelleen.</value>
+  </data>
+  <data name="IsolationRefusalMadeFromAnotherImage" xml:space="preserve">
+    <value>Tämä työtilaympäristö luotiin toisesta levykuvasta. Vaihda sen levykuva valitsemalla työtilan asetuksista Luo ympäristö uudelleen.</value>
+  </data>
+  <data name="IsolationRefusalServiceCleanupFailed" xml:space="preserve">
+    <value>Yhteyspalvelu ei voinut käynnistyä, eikä Asura voinut poistaa sen yksityisiä tiedostoja. Käynnistä Asura uudelleen ja yritä sitten uudelleen.</value>
+  </data>
+  <data name="IsolationRuntimeAsuraName" xml:space="preserve">
+    <value>Asuran työtilan ajoympäristö</value>
+  </data>
+  <data name="IsolationRuntimeDownloadPageFailed" xml:space="preserve">
+    <value>Asura ei voinut avata sovelluksen lataussivua.</value>
+  </data>
+  <data name="IsolationRuntimeMissing" xml:space="preserve">
+    <value>Eristetyt työtilat tarvitsevat ajoympäristön, jota ei ole asennettu.</value>
+  </data>
+  <data name="IsolationRuntimeMissingWithStep" xml:space="preserve">
+    <value>Eristetyt työtilat tarvitsevat ajoympäristön, jota ei ole asennettu. Asenna se työtilan asetuksista ja yritä sitten uudelleen.</value>
+  </data>
+  <data name="IsolationRuntimeUnavailable" xml:space="preserve">
+    <value>Eristettyjen työtilojen ajoympäristö ei ole käynnissä.</value>
+  </data>
+  <data name="IsolationRuntimeUnavailableWithStep" xml:space="preserve">
+    <value>Eristettyjen työtilojen ajoympäristö ei ole käynnissä. Käynnistä se ja yritä sitten uudelleen.</value>
+  </data>
+  <data name="IsolationRuntimeVersionTooOld" xml:space="preserve">
+    <value>Eristettyjen työtilojen ajoympäristö on vanhentunut.</value>
+  </data>
+  <data name="IsolationRuntimeVersionTooOldWithStep" xml:space="preserve">
+    <value>Eristettyjen työtilojen ajoympäristö on vanhentunut. Päivitä se työtilan asetuksista ja yritä sitten uudelleen.</value>
+  </data>
+  <data name="IsolationSetupFailed" xml:space="preserve">
+    <value>Asura ei voinut määrittää eristettyä työtilaa. Tarkista työtilan eristysasetukset ja yritä sitten uudelleen.</value>
+  </data>
+  <data name="IsolationSshHostKeyTrustUnavailable" xml:space="preserve">
+    <value>Palvelimen isäntäavaimen tarkistavia SSH-yhteyksiä ei voi vielä käyttää eristetyssä työtilassa.</value>
+  </data>
+  <data name="IsolationSshHostKeyTrustUnavailableWithStep" xml:space="preserve">
+    <value>Palvelimen isäntäavaimen tarkistavia SSH-yhteyksiä ei voi vielä käyttää eristetyssä työtilassa. Käytä tätä yhteyttä poistamalla eristys käytöstä tässä työtilassa.</value>
+  </data>
+  <data name="IsolationStartFailed" xml:space="preserve">
+    <value>Asura ei voinut käynnistää eristettyä työtilaa. Sulje työtila ja avaa se uudelleen.</value>
+  </data>
+  <data name="IsolationStartingDefaultRuntime" xml:space="preserve">
+    <value>Käynnistetään työtilan eristyksen ajoympäristöä…</value>
+  </data>
+  <data name="IsolationStartingRuntime" xml:space="preserve">
+    <value>Käynnistetään {runtime}…</value>
+  </data>
+  <data name="IsolationStopFailed" xml:space="preserve">
+    <value>Asura ei voinut pysäyttää työtilaympäristöä.</value>
+  </data>
+  <data name="IsolationStopFailedWithStep" xml:space="preserve">
+    <value>Asura ei voinut pysäyttää työtilaympäristöä. Yritä uudelleen.</value>
+  </data>
+  <data name="IsolationTimeout" xml:space="preserve">
+    <value>Työtilaympäristö ei vastannut ajoissa.</value>
+  </data>
+  <data name="IsolationTimeoutWithStep" xml:space="preserve">
+    <value>Työtilaympäristö ei vastannut ajoissa. Yritä uudelleen.</value>
+  </data>
+  <data name="IsolationUnavailableLabel" xml:space="preserve">
+    <value>Työtilan eristys ei ole käytettävissä</value>
+  </data>
+  <data name="IsolationUnavailableOnPlatform" xml:space="preserve">
+    <value>Työtilan eristys ei ole käytettävissä tällä alustalla.</value>
+  </data>
+  <data name="IsolationUnsupportedConnectionKind" xml:space="preserve">
+    <value>Tämäntyyppistä yhteyttä ei voi käyttää eristetyssä työtilassa.</value>
+  </data>
+  <data name="IsolationUnsupportedConnectionKindWithStep" xml:space="preserve">
+    <value>Tämäntyyppistä yhteyttä ei voi käyttää eristetyssä työtilassa. Käytä sitä poistamalla eristys käytöstä tässä työtilassa.</value>
+  </data>
+  <data name="IsolationWorkingDirectoryNotMounted" xml:space="preserve">
+    <value>Tätä kansiota ei ole jaettu työtilaympäristön kanssa.</value>
+  </data>
+  <data name="IsolationWorkingDirectoryNotMountedWithStep" xml:space="preserve">
+    <value>Tätä kansiota ei ole jaettu työtilaympäristön kanssa. Valitse jaettu kansio tai lisää tämä kansio työtilan asetusten kohtaan Jaetut kansiot.</value>
+  </data>
+  <data name="LauncherTabTitle" xml:space="preserve">
+    <value>Uusi välilehti</value>
+  </data>
+  <data name="LayoutGone" xml:space="preserve">
+    <value>Tämä asettelu ei ole enää käytettävissä. Valitse toinen asettelu.</value>
+  </data>
+  <data name="LayoutGridSummary" xml:space="preserve">
+    <value>{columns} × {rows} -ruudukko · {count, plural, one {# paneeli} other {# paneelia}}</value>
+  </data>
+  <data name="LayoutNameRequired" xml:space="preserve">
+    <value>Asettelun nimi on pakollinen.</value>
+  </data>
+  <data name="LayoutPositionBottom" xml:space="preserve">
+    <value>Alhaalla</value>
+  </data>
+  <data name="LayoutPositionBottomLeft" xml:space="preserve">
+    <value>Alhaalla vasemmalla</value>
+  </data>
+  <data name="LayoutPositionBottomMiddle" xml:space="preserve">
+    <value>Alhaalla keskellä</value>
+  </data>
+  <data name="LayoutPositionBottomRight" xml:space="preserve">
+    <value>Alhaalla oikealla</value>
+  </data>
+  <data name="LayoutPositionCenter" xml:space="preserve">
+    <value>Keskellä</value>
+  </data>
+  <data name="LayoutPositionLeft" xml:space="preserve">
+    <value>Vasemmalla</value>
+  </data>
+  <data name="LayoutPositionMiddleColumn" xml:space="preserve">
+    <value>Keskellä</value>
+  </data>
+  <data name="LayoutPositionMiddleLeft" xml:space="preserve">
+    <value>Keskellä vasemmalla</value>
+  </data>
+  <data name="LayoutPositionMiddleRight" xml:space="preserve">
+    <value>Keskellä oikealla</value>
+  </data>
+  <data name="LayoutPositionMiddleRow" xml:space="preserve">
+    <value>Keskellä</value>
+  </data>
+  <data name="LayoutPositionRight" xml:space="preserve">
+    <value>Oikealla</value>
+  </data>
+  <data name="LayoutPositionTop" xml:space="preserve">
+    <value>Ylhäällä</value>
+  </data>
+  <data name="LayoutPositionTopLeft" xml:space="preserve">
+    <value>Ylhäällä vasemmalla</value>
+  </data>
+  <data name="LayoutPositionTopMiddle" xml:space="preserve">
+    <value>Ylhäällä keskellä</value>
+  </data>
+  <data name="LayoutPositionTopRight" xml:space="preserve">
+    <value>Ylhäällä oikealla</value>
+  </data>
+  <data name="LayoutPositionWholeScreen" xml:space="preserve">
+    <value>Koko näyttö</value>
+  </data>
+  <data name="LayoutSlotOption" xml:space="preserve">
+    <value>Paneeli {number} · {slot}</value>
+  </data>
+  <data name="LayoutSlotsInvalid" xml:space="preserve">
+    <value>Jotkin paneelit menevät päällekkäin tai ruudukon ulkopuolelle. Siirrä niitä tai muuta niiden kokoa niin, että jokainen mahtuu.</value>
+  </data>
+  <data name="LayoutValid" xml:space="preserve">
+    <value>Asettelu on kelvollinen.</value>
+  </data>
+  <data name="LayoutValidationGridEmpty" xml:space="preserve">
+    <value>Asetteluruudukossa on oltava vähintään yksi sarake ja yksi rivi.</value>
+  </data>
+  <data name="LayoutValidationIdRequired" xml:space="preserve">
+    <value>Asettelun tunnus on pakollinen.</value>
+  </data>
+  <data name="LayoutValidationNoSlots" xml:space="preserve">
+    <value>Asettelussa on oltava vähintään yksi paikka.</value>
+  </data>
+  <data name="LayoutValidationSchemaVersion" xml:space="preserve">
+    <value>Asettelun skeemaversion on oltava vähintään yksi.</value>
+  </data>
+  <data name="LayoutValidationSlotBounds" xml:space="preserve">
+    <value>Paikan rajojen alkupisteiden on oltava ei-negatiivisia ja laajuuksien positiivisia.</value>
+  </data>
+  <data name="LayoutValidationSlotIdsUnique" xml:space="preserve">
+    <value>Asettelupaikkojen tunnusten on oltava olemassa ja yksilöllisiä.</value>
+  </data>
+  <data name="LayoutValidationSlotMinimumSize" xml:space="preserve">
+    <value>Asettelupaikan vähimmäiskoon on oltava äärellinen ja positiivinen.</value>
+  </data>
+  <data name="LayoutValidationSlotOutsideGrid" xml:space="preserve">
+    <value>Asettelupaikka ulottuu loogisen ruudukon ulkopuolelle.</value>
+  </data>
+  <data name="LayoutValidationSlotsOverlap" xml:space="preserve">
+    <value>Paikat ”{first}” ja ”{second}” menevät päällekkäin.</value>
+  </data>
+  <data name="LiveUpdatesUnavailable" xml:space="preserve">
+    <value>Työtilan reaaliaikaiset päivitykset eivät ole tilapäisesti käytettävissä.</value>
+  </data>
+  <data name="LostTrackOfPanels" xml:space="preserve">
+    <value>Asura kadotti tämän työtilan paneelien seurannan. Sulje työtila ja avaa se uudelleen.</value>
+  </data>
+  <data name="MenuAboutAsura" xml:space="preserve">
+    <value>Tietoja Asurasta</value>
+  </data>
+  <data name="MenuActualSize" xml:space="preserve">
+    <value>Todellinen koko</value>
+  </data>
+  <data name="MenuAddPanelEllipsis" xml:space="preserve">
+    <value>Lisää paneeli…</value>
+  </data>
+  <data name="MenuAddRow" xml:space="preserve">
+    <value>Lisää rivi</value>
+  </data>
+  <data name="MenuApplyStash" xml:space="preserve">
+    <value>Ota stash käyttöön</value>
+  </data>
+  <data name="MenuAsuraHelp" xml:space="preserve">
+    <value>Asura-ohje</value>
+  </data>
+  <data name="MenuBigger" xml:space="preserve">
+    <value>Suurempi</value>
+  </data>
+  <data name="MenuBranchMenu" xml:space="preserve">
+    <value>Haara</value>
+  </data>
+  <data name="MenuBringAllToFront" xml:space="preserve">
+    <value>Tuo kaikki eteen</value>
+  </data>
+  <data name="MenuBrowseFiles" xml:space="preserve">
+    <value>Selaa tiedostoja</value>
+  </data>
+  <data name="MenuBrowserMenu" xml:space="preserve">
+    <value>Selain</value>
+  </data>
+  <data name="MenuChangeTabIconEllipsis" xml:space="preserve">
+    <value>Vaihda välilehden kuvake…</value>
+  </data>
+  <data name="MenuCheckForUpdatesEllipsis" xml:space="preserve">
+    <value>Tarkista päivitykset…</value>
+  </data>
+  <data name="MenuCheckOutBranch" xml:space="preserve">
+    <value>Ota haara käyttöön</value>
+  </data>
+  <data name="MenuCheckOutBranchAsWorktreeEllipsis" xml:space="preserve">
+    <value>Ota haara käyttöön worktreenä…</value>
+  </data>
+  <data name="MenuCheckOutCommitEllipsis" xml:space="preserve">
+    <value>Ota commit käyttöön…</value>
+  </data>
+  <data name="MenuCherryPickCommitEllipsis" xml:space="preserve">
+    <value>Poimi commit…</value>
+  </data>
+  <data name="MenuCherryPickCommitsEllipsis" xml:space="preserve">
+    <value>Poimi commitit…</value>
+  </data>
+  <data name="MenuClearScrollback" xml:space="preserve">
+    <value>Tyhjennä vierityshistoria</value>
+  </data>
+  <data name="MenuCloseOtherTabs" xml:space="preserve">
+    <value>Sulje muut välilehdet</value>
+  </data>
+  <data name="MenuClosePanel" xml:space="preserve">
+    <value>Sulje paneeli</value>
+  </data>
+  <data name="MenuCloseTab" xml:space="preserve">
+    <value>Sulje välilehti</value>
+  </data>
+  <data name="MenuCloseWindow" xml:space="preserve">
+    <value>Sulje ikkuna</value>
+  </data>
+  <data name="MenuCollapseStack" xml:space="preserve">
+    <value>Tiivistä pino</value>
+  </data>
+  <data name="MenuCommandPaletteEllipsis" xml:space="preserve">
+    <value>Komentovalikko…</value>
+  </data>
+  <data name="MenuCommitMenu" xml:space="preserve">
+    <value>Commit</value>
+  </data>
+  <data name="MenuCommitStagedChanges" xml:space="preserve">
+    <value>Tee commit valmistelluista muutoksista</value>
+  </data>
+  <data name="MenuCompareInExternalDiffToolEllipsis" xml:space="preserve">
+    <value>Vertaa ulkoisessa diff-työkalussa…</value>
+  </data>
+  <data name="MenuCompareRevisionsEllipsis" xml:space="preserve">
+    <value>Vertaa versioita…</value>
+  </data>
+  <data name="MenuCompareWithLocalChanges" xml:space="preserve">
+    <value>Vertaa paikallisiin muutoksiin</value>
+  </data>
+  <data name="MenuCopyAllColumnValues" xml:space="preserve">
+    <value>Kopioi kaikkien sarakkeiden arvot</value>
+  </data>
+  <data name="MenuCopyBranchName" xml:space="preserve">
+    <value>Kopioi haaran nimi</value>
+  </data>
+  <data name="MenuCopyCellValue" xml:space="preserve">
+    <value>Kopioi solun arvo</value>
+  </data>
+  <data name="MenuCopyCommitSha" xml:space="preserve">
+    <value>Kopioi commitin SHA</value>
+  </data>
+  <data name="MenuCopyId" xml:space="preserve">
+    <value>Kopioi tunnus</value>
+  </data>
+  <data name="MenuCopyNames" xml:space="preserve">
+    <value>Kopioi nimet</value>
+  </data>
+  <data name="MenuCopyPatch" xml:space="preserve">
+    <value>Kopioi patch</value>
+  </data>
+  <data name="MenuCopyPath" xml:space="preserve">
+    <value>Kopioi polku</value>
+  </data>
+  <data name="MenuCopyProcessId" xml:space="preserve">
+    <value>Kopioi prosessin PID</value>
+  </data>
+  <data name="MenuCopyRow" xml:space="preserve">
+    <value>Kopioi rivi</value>
+  </data>
+  <data name="MenuCopyRowAsCsv" xml:space="preserve">
+    <value>Kopioi rivi CSV-muodossa</value>
+  </data>
+  <data name="MenuCopyRowAsJson" xml:space="preserve">
+    <value>Kopioi rivi JSON-muodossa</value>
+  </data>
+  <data name="MenuCopyRowAsSqlInsert" xml:space="preserve">
+    <value>Kopioi rivi SQL INSERT -lauseena</value>
+  </data>
+  <data name="MenuCopyTagName" xml:space="preserve">
+    <value>Kopioi tagin nimi</value>
+  </data>
+  <data name="MenuDatabaseMenu" xml:space="preserve">
+    <value>Tietokanta</value>
+  </data>
+  <data name="MenuDeleteBranchEllipsis" xml:space="preserve">
+    <value>Poista haara…</value>
+  </data>
+  <data name="MenuDeleteConversationEllipsis" xml:space="preserve">
+    <value>Poista keskustelu…</value>
+  </data>
+  <data name="MenuDeleteEllipsis" xml:space="preserve">
+    <value>Poista…</value>
+  </data>
+  <data name="MenuDeleteRow" xml:space="preserve">
+    <value>Poista rivi</value>
+  </data>
+  <data name="MenuDeleteRows" xml:space="preserve">
+    <value>Poista rivit</value>
+  </data>
+  <data name="MenuDeleteTagEllipsis" xml:space="preserve">
+    <value>Poista tagi…</value>
+  </data>
+  <data name="MenuDockerMenu" xml:space="preserve">
+    <value>Docker</value>
+  </data>
+  <data name="MenuDownloadEllipsis" xml:space="preserve">
+    <value>Lataa…</value>
+  </data>
+  <data name="MenuDropStashEllipsis" xml:space="preserve">
+    <value>Poista stash…</value>
+  </data>
+  <data name="MenuDuplicateRow" xml:space="preserve">
+    <value>Monista rivi</value>
+  </data>
+  <data name="MenuEditManifestEllipsis" xml:space="preserve">
+    <value>Muokkaa manifestia…</value>
+  </data>
+  <data name="MenuEditMenu" xml:space="preserve">
+    <value>Muokkaa</value>
+  </data>
+  <data name="MenuEditRemoteEllipsis" xml:space="preserve">
+    <value>Muokkaa etävarastoa…</value>
+  </data>
+  <data name="MenuEnterCopyMode" xml:space="preserve">
+    <value>Siirry kopiointitilaan</value>
+  </data>
+  <data name="MenuEnterFullScreen" xml:space="preserve">
+    <value>Siirry koko näytön tilaan</value>
+  </data>
+  <data name="MenuExitFullScreen" xml:space="preserve">
+    <value>Poistu koko näytön tilasta</value>
+  </data>
+  <data name="MenuExpandStack" xml:space="preserve">
+    <value>Laajenna pino</value>
+  </data>
+  <data name="MenuExportPageEllipsis" xml:space="preserve">
+    <value>Vie sivu…</value>
+  </data>
+  <data name="MenuFastForwardToUpstream" xml:space="preserve">
+    <value>Pikakelaa upstreamiin</value>
+  </data>
+  <data name="MenuFetchEllipsis" xml:space="preserve">
+    <value>Nouda…</value>
+  </data>
+  <data name="MenuFetchRemote" xml:space="preserve">
+    <value>Nouda etävarastosta</value>
+  </data>
+  <data name="MenuFileHistoryAndBlameEllipsis" xml:space="preserve">
+    <value>Tiedostohistoria ja blame…</value>
+  </data>
+  <data name="MenuFileMenu" xml:space="preserve">
+    <value>Tiedosto</value>
+  </data>
+  <data name="MenuFilesMenu" xml:space="preserve">
+    <value>Tiedostot</value>
+  </data>
+  <data name="MenuFilterByCellValue" xml:space="preserve">
+    <value>Suodata solun arvon mukaan</value>
+  </data>
+  <data name="MenuFilterContainingCellValue" xml:space="preserve">
+    <value>Suodata: sisältää solun arvon</value>
+  </data>
+  <data name="MenuFilterEndingWithCellValue" xml:space="preserve">
+    <value>Suodata: päättyy solun arvoon</value>
+  </data>
+  <data name="MenuFilterExcludingCellValue" xml:space="preserve">
+    <value>Suodata: ei ole solun arvo</value>
+  </data>
+  <data name="MenuFilterGreaterThanCellValue" xml:space="preserve">
+    <value>Suodata: suurempi kuin solun arvo</value>
+  </data>
+  <data name="MenuFilterGreaterThanOrEqualToCellValue" xml:space="preserve">
+    <value>Suodata: suurempi tai yhtä suuri kuin solun arvo</value>
+  </data>
+  <data name="MenuFilterLessThanCellValue" xml:space="preserve">
+    <value>Suodata: pienempi kuin solun arvo</value>
+  </data>
+  <data name="MenuFilterLessThanOrEqualToCellValue" xml:space="preserve">
+    <value>Suodata: pienempi tai yhtä suuri kuin solun arvo</value>
+  </data>
+  <data name="MenuFilterNotContainingCellValue" xml:space="preserve">
+    <value>Suodata: ei sisällä solun arvoa</value>
+  </data>
+  <data name="MenuFilterStartingWithCellValue" xml:space="preserve">
+    <value>Suodata: alkaa solun arvolla</value>
+  </data>
+  <data name="MenuFilterWhereColumnInCellValue" xml:space="preserve">
+    <value>Suodata: sarake IN solun arvo</value>
+  </data>
+  <data name="MenuFilterWhereColumnIsNotNull" xml:space="preserve">
+    <value>Suodata: sarake ei ole NULL</value>
+  </data>
+  <data name="MenuFilterWhereColumnIsNull" xml:space="preserve">
+    <value>Suodata: sarake on NULL</value>
+  </data>
+  <data name="MenuFilterWhereColumnNotInCellValue" xml:space="preserve">
+    <value>Suodata: sarake NOT IN solun arvo</value>
+  </data>
+  <data name="MenuFindEllipsis" xml:space="preserve">
+    <value>Etsi…</value>
+  </data>
+  <data name="MenuFindMenu" xml:space="preserve">
+    <value>Etsi</value>
+  </data>
+  <data name="MenuFindNext" xml:space="preserve">
+    <value>Etsi seuraava</value>
+  </data>
+  <data name="MenuFindPrevious" xml:space="preserve">
+    <value>Etsi edellinen</value>
+  </data>
+  <data name="MenuFocusNextPanel" xml:space="preserve">
+    <value>Kohdista seuraavaan paneeliin</value>
+  </data>
+  <data name="MenuFocusPanelDown" xml:space="preserve">
+    <value>Kohdista alempaan paneeliin</value>
+  </data>
+  <data name="MenuFocusPanelLeft" xml:space="preserve">
+    <value>Kohdista vasempaan paneeliin</value>
+  </data>
+  <data name="MenuFocusPanelRight" xml:space="preserve">
+    <value>Kohdista oikeaan paneeliin</value>
+  </data>
+  <data name="MenuFocusPanelUp" xml:space="preserve">
+    <value>Kohdista ylempään paneeliin</value>
+  </data>
+  <data name="MenuFocusPreviousPanel" xml:space="preserve">
+    <value>Kohdista edelliseen paneeliin</value>
+  </data>
+  <data name="MenuGitMenu" xml:space="preserve">
+    <value>Git</value>
+  </data>
+  <data name="MenuGoToTabMenu" xml:space="preserve">
+    <value>Siirry välilehteen</value>
+  </data>
+  <data name="MenuGoToWorkspace" xml:space="preserve">
+    <value>Siirry työtilaan {position}</value>
+  </data>
+  <data name="MenuHelpMenu" xml:space="preserve">
+    <value>Ohje</value>
+  </data>
+  <data name="MenuHideAgentPanel" xml:space="preserve">
+    <value>Piilota agenttipaneeli</value>
+  </data>
+  <data name="MenuHideQuickTerminal" xml:space="preserve">
+    <value>Piilota pikapääte</value>
+  </data>
+  <data name="MenuHideSidebar" xml:space="preserve">
+    <value>Piilota sivupalkki</value>
+  </data>
+  <data name="MenuIgnoreExtensionEllipsis" xml:space="preserve">
+    <value>Ohita pääte…</value>
+  </data>
+  <data name="MenuIgnoreFileEllipsis" xml:space="preserve">
+    <value>Ohita tiedosto…</value>
+  </data>
+  <data name="MenuImportCsvEllipsis" xml:space="preserve">
+    <value>Tuo CSV…</value>
+  </data>
+  <data name="MenuInstallCommandLineToolEllipsis" xml:space="preserve">
+    <value>Asenna komentorivityökalu…</value>
+  </data>
+  <data name="MenuInteractiveRebaseEllipsis" xml:space="preserve">
+    <value>Interaktiivinen rebase…</value>
+  </data>
+  <data name="MenuJumpToSelection" xml:space="preserve">
+    <value>Siirry valintaan</value>
+  </data>
+  <data name="MenuKeyboardShortcuts" xml:space="preserve">
+    <value>Pikanäppäimet</value>
+  </data>
+  <data name="MenuKubernetesMenu" xml:space="preserve">
+    <value>Kubernetes</value>
+  </data>
+  <data name="MenuLayoutDesignerEllipsis" xml:space="preserve">
+    <value>Asettelun suunnittelija…</value>
+  </data>
+  <data name="MenuLockWorktreeEllipsis" xml:space="preserve">
+    <value>Lukitse worktree…</value>
+  </data>
+  <data name="MenuMergeBranchEllipsis" xml:space="preserve">
+    <value>Yhdistä haara…</value>
+  </data>
+  <data name="MenuMergeIntoCurrentBranchEllipsis" xml:space="preserve">
+    <value>Yhdistä nykyiseen haaraan…</value>
+  </data>
+  <data name="MenuMinimize" xml:space="preserve">
+    <value>Pienennä</value>
+  </data>
+  <data name="MenuMoveFocusToNextArea" xml:space="preserve">
+    <value>Siirrä kohdistus seuraavaan alueeseen</value>
+  </data>
+  <data name="MenuMoveFocusToPreviousArea" xml:space="preserve">
+    <value>Siirrä kohdistus edelliseen alueeseen</value>
+  </data>
+  <data name="MenuMovePanelToWorkspaceMenu" xml:space="preserve">
+    <value>Siirrä paneeli työtilaan</value>
+  </data>
+  <data name="MenuMoveTabLeft" xml:space="preserve">
+    <value>Siirrä välilehteä vasemmalle</value>
+  </data>
+  <data name="MenuMoveTabRight" xml:space="preserve">
+    <value>Siirrä välilehteä oikealle</value>
+  </data>
+  <data name="MenuMoveTabToNewWindow" xml:space="preserve">
+    <value>Siirrä välilehti uuteen ikkunaan</value>
+  </data>
+  <data name="MenuMoveTabToWorkspaceMenu" xml:space="preserve">
+    <value>Siirrä välilehti työtilaan</value>
+  </data>
+  <data name="MenuMoveToTrash" xml:space="preserve">
+    <value>Siirrä roskakoriin</value>
+  </data>
+  <data name="MenuNewBranchAtCommitEllipsis" xml:space="preserve">
+    <value>Uusi haara commitiin…</value>
+  </data>
+  <data name="MenuNewBranchEllipsis" xml:space="preserve">
+    <value>Uusi haara…</value>
+  </data>
+  <data name="MenuNewFolderEllipsis" xml:space="preserve">
+    <value>Uusi kansio…</value>
+  </data>
+  <data name="MenuNewTabEllipsis" xml:space="preserve">
+    <value>Uusi välilehti…</value>
+  </data>
+  <data name="MenuNewTagAtBranchEllipsis" xml:space="preserve">
+    <value>Uusi tagi haaraan…</value>
+  </data>
+  <data name="MenuNewTagAtCommitEllipsis" xml:space="preserve">
+    <value>Uusi tagi commitiin…</value>
+  </data>
+  <data name="MenuNewTerminalTab" xml:space="preserve">
+    <value>Uusi päätevälilehti</value>
+  </data>
+  <data name="MenuOpenCellEditorEllipsis" xml:space="preserve">
+    <value>Avaa solumuokkain…</value>
+  </data>
+  <data name="MenuOpenCommitOnHost" xml:space="preserve">
+    <value>Avaa commit etäpalvelussa</value>
+  </data>
+  <data name="MenuOpenInNewPanel" xml:space="preserve">
+    <value>Avaa uudessa paneelissa</value>
+  </data>
+  <data name="MenuOpenInNewTab" xml:space="preserve">
+    <value>Avaa uudessa välilehdessä</value>
+  </data>
+  <data name="MenuOpenPodTerminal" xml:space="preserve">
+    <value>Avaa podin pääte</value>
+  </data>
+  <data name="MenuOpenShellInNewTab" xml:space="preserve">
+    <value>Avaa komentotulkki uudessa välilehdessä</value>
+  </data>
+  <data name="MenuOpenStructure" xml:space="preserve">
+    <value>Avaa rakenne</value>
+  </data>
+  <data name="MenuOpenSubmodule" xml:space="preserve">
+    <value>Avaa alimoduuli</value>
+  </data>
+  <data name="MenuOpenWithDefaultApp" xml:space="preserve">
+    <value>Avaa oletussovelluksella</value>
+  </data>
+  <data name="MenuOpenWorktree" xml:space="preserve">
+    <value>Avaa worktree</value>
+  </data>
+  <data name="MenuPanelMenu" xml:space="preserve">
+    <value>Paneeli</value>
+  </data>
+  <data name="MenuPasteAndMatchStyle" xml:space="preserve">
+    <value>Liitä ja sovita tyyli</value>
+  </data>
+  <data name="MenuPause" xml:space="preserve">
+    <value>Keskeytä</value>
+  </data>
+  <data name="MenuPauseRunning" xml:space="preserve">
+    <value>Keskeytä käynnissä olevat</value>
+  </data>
+  <data name="MenuPermissionsEllipsis" xml:space="preserve">
+    <value>Käyttöoikeudet…</value>
+  </data>
+  <data name="MenuPopStash" xml:space="preserve">
+    <value>Palauta ja poista stash</value>
+  </data>
+  <data name="MenuPortForwardEllipsis" xml:space="preserve">
+    <value>Portinohjaus…</value>
+  </data>
+  <data name="MenuProcessesMenu" xml:space="preserve">
+    <value>Prosessit</value>
+  </data>
+  <data name="MenuPull" xml:space="preserve">
+    <value>Pull</value>
+  </data>
+  <data name="MenuPush" xml:space="preserve">
+    <value>Push</value>
+  </data>
+  <data name="MenuPushBranchEllipsis" xml:space="preserve">
+    <value>Lähetä haara…</value>
+  </data>
+  <data name="MenuRebaseBranchEllipsis" xml:space="preserve">
+    <value>Tee rebase haaralle…</value>
+  </data>
+  <data name="MenuRebaseCurrentBranchOntoBranchEllipsis" xml:space="preserve">
+    <value>Tee rebase nykyiselle haaralle haaraan…</value>
+  </data>
+  <data name="MenuReconnect" xml:space="preserve">
+    <value>Yhdistä uudelleen</value>
+  </data>
+  <data name="MenuRedisMenu" xml:space="preserve">
+    <value>Redis</value>
+  </data>
+  <data name="MenuRedo" xml:space="preserve">
+    <value>Tee uudelleen</value>
+  </data>
+  <data name="MenuRefreshRepository" xml:space="preserve">
+    <value>Päivitä tietovarasto</value>
+  </data>
+  <data name="MenuReleaseNotes" xml:space="preserve">
+    <value>Julkaisutiedot</value>
+  </data>
+  <data name="MenuReloadPage" xml:space="preserve">
+    <value>Lataa sivu uudelleen</value>
+  </data>
+  <data name="MenuRemoteMenu" xml:space="preserve">
+    <value>Etävarasto</value>
+  </data>
+  <data name="MenuRemoveEntry" xml:space="preserve">
+    <value>Poista merkintä</value>
+  </data>
+  <data name="MenuRemoveRemoteEllipsis" xml:space="preserve">
+    <value>Poista etävarasto…</value>
+  </data>
+  <data name="MenuRemoveSubmoduleEllipsis" xml:space="preserve">
+    <value>Poista alimoduuli…</value>
+  </data>
+  <data name="MenuRemoveWorktreeEllipsis" xml:space="preserve">
+    <value>Poista worktree…</value>
+  </data>
+  <data name="MenuRenameBranchEllipsis" xml:space="preserve">
+    <value>Nimeä haara uudelleen…</value>
+  </data>
+  <data name="MenuRenameEllipsis" xml:space="preserve">
+    <value>Nimeä uudelleen…</value>
+  </data>
+  <data name="MenuRenameTabEllipsis" xml:space="preserve">
+    <value>Nimeä välilehti uudelleen…</value>
+  </data>
+  <data name="MenuReopenClosedTab" xml:space="preserve">
+    <value>Avaa suljettu välilehti uudelleen</value>
+  </data>
+  <data name="MenuReportAnIssueEllipsis" xml:space="preserve">
+    <value>Ilmoita ongelmasta…</value>
+  </data>
+  <data name="MenuResetBranchToCommitDiscardingTrackedChangesEllipsis" xml:space="preserve">
+    <value>Palauta haara commitiin ja hylkää seuratut muutokset…</value>
+  </data>
+  <data name="MenuResetBranchToCommitKeepingStagedChangesEllipsis" xml:space="preserve">
+    <value>Palauta haara commitiin ja säilytä valmistellut muutokset…</value>
+  </data>
+  <data name="MenuResetBranchToCommitKeepingWorkingChangesEllipsis" xml:space="preserve">
+    <value>Palauta haara commitiin ja säilytä työhakemiston muutokset…</value>
+  </data>
+  <data name="MenuRestartRunning" xml:space="preserve">
+    <value>Käynnistä käynnissä olevat uudelleen</value>
+  </data>
+  <data name="MenuResume" xml:space="preserve">
+    <value>Jatka</value>
+  </data>
+  <data name="MenuResumePaused" xml:space="preserve">
+    <value>Jatka keskeytettyjä</value>
+  </data>
+  <data name="MenuRevertCommitEllipsis" xml:space="preserve">
+    <value>Kumoa commit…</value>
+  </data>
+  <data name="MenuRevertCommitsEllipsis" xml:space="preserve">
+    <value>Kumoa commitit…</value>
+  </data>
+  <data name="MenuSaveCommitAsPatchEllipsis" xml:space="preserve">
+    <value>Tallenna commit patchina…</value>
+  </data>
+  <data name="MenuSavePatchEllipsis" xml:space="preserve">
+    <value>Tallenna patch…</value>
+  </data>
+  <data name="MenuSaveWorkspaceLayout" xml:space="preserve">
+    <value>Tallenna työtilan asettelu</value>
+  </data>
+  <data name="MenuSearchInPanel" xml:space="preserve">
+    <value>Etsi paneelista</value>
+  </data>
+  <data name="MenuSetValueFromFileEllipsis" xml:space="preserve">
+    <value>Aseta arvo tiedostosta…</value>
+  </data>
+  <data name="MenuSetValueToDefault" xml:space="preserve">
+    <value>Aseta arvoksi DEFAULT</value>
+  </data>
+  <data name="MenuSetValueToEmpty" xml:space="preserve">
+    <value>Aseta arvoksi tyhjä</value>
+  </data>
+  <data name="MenuSetValueToNull" xml:space="preserve">
+    <value>Aseta arvoksi NULL</value>
+  </data>
+  <data name="MenuSettingsEllipsis" xml:space="preserve">
+    <value>Asetukset…</value>
+  </data>
+  <data name="MenuShowAgentPanel" xml:space="preserve">
+    <value>Näytä agenttipaneeli</value>
+  </data>
+  <data name="MenuShowJson" xml:space="preserve">
+    <value>Näytä JSON</value>
+  </data>
+  <data name="MenuShowLastActiveTab" xml:space="preserve">
+    <value>Näytä viimeksi aktiivinen välilehti</value>
+  </data>
+  <data name="MenuShowLogs" xml:space="preserve">
+    <value>Näytä lokit</value>
+  </data>
+  <data name="MenuShowNextTab" xml:space="preserve">
+    <value>Näytä seuraava välilehti</value>
+  </data>
+  <data name="MenuShowNextWorkspace" xml:space="preserve">
+    <value>Näytä seuraava työtila</value>
+  </data>
+  <data name="MenuShowPreviousTab" xml:space="preserve">
+    <value>Näytä edellinen välilehti</value>
+  </data>
+  <data name="MenuShowPreviousWorkspace" xml:space="preserve">
+    <value>Näytä edellinen työtila</value>
+  </data>
+  <data name="MenuShowQuickTerminal" xml:space="preserve">
+    <value>Näytä pikapääte</value>
+  </data>
+  <data name="MenuShowSidebar" xml:space="preserve">
+    <value>Näytä sivupalkki</value>
+  </data>
+  <data name="MenuShowStashPatchEllipsis" xml:space="preserve">
+    <value>Näytä stashin patch…</value>
+  </data>
+  <data name="MenuSmaller" xml:space="preserve">
+    <value>Pienempi</value>
+  </data>
+  <data name="MenuSplitDown" xml:space="preserve">
+    <value>Jaa alas</value>
+  </data>
+  <data name="MenuSplitRight" xml:space="preserve">
+    <value>Jaa oikealle</value>
+  </data>
+  <data name="MenuStageAllChanges" xml:space="preserve">
+    <value>Valmistele kaikki muutokset</value>
+  </data>
+  <data name="MenuStageHunk" xml:space="preserve">
+    <value>Valmistele muutoslohko</value>
+  </data>
+  <data name="MenuStartAll" xml:space="preserve">
+    <value>Käynnistä kaikki</value>
+  </data>
+  <data name="MenuStashChangesEllipsis" xml:space="preserve">
+    <value>Tallenna muutokset stashiin…</value>
+  </data>
+  <data name="MenuStashMenu" xml:space="preserve">
+    <value>Stash</value>
+  </data>
+  <data name="MenuStopAll" xml:space="preserve">
+    <value>Pysäytä kaikki</value>
+  </data>
+  <data name="MenuSubmoduleDetailsEllipsis" xml:space="preserve">
+    <value>Alimoduulin tiedot…</value>
+  </data>
+  <data name="MenuSubmoduleMenu" xml:space="preserve">
+    <value>Alimoduuli</value>
+  </data>
+  <data name="MenuSyncSubmoduleEllipsis" xml:space="preserve">
+    <value>Synkronoi alimoduuli…</value>
+  </data>
+  <data name="MenuSyncWithRemote" xml:space="preserve">
+    <value>Synkronoi etävaraston kanssa</value>
+  </data>
+  <data name="MenuTabAtPosition" xml:space="preserve">
+    <value>Välilehti {position}</value>
+  </data>
+  <data name="MenuTagMenu" xml:space="preserve">
+    <value>Tagi</value>
+  </data>
+  <data name="MenuTerminalMenu" xml:space="preserve">
+    <value>Pääte</value>
+  </data>
+  <data name="MenuTerminateWorkspaceEllipsis" xml:space="preserve">
+    <value>Lopeta työtila…</value>
+  </data>
+  <data name="MenuTransferEllipsis" xml:space="preserve">
+    <value>Siirrä…</value>
+  </data>
+  <data name="MenuUnlockWorktreeEllipsis" xml:space="preserve">
+    <value>Avaa worktreen lukitus…</value>
+  </data>
+  <data name="MenuUnstageAllChanges" xml:space="preserve">
+    <value>Poista kaikkien muutosten valmistelu</value>
+  </data>
+  <data name="MenuUnstageHunk" xml:space="preserve">
+    <value>Poista muutoslohkon valmistelu</value>
+  </data>
+  <data name="MenuUpdateSubmoduleEllipsis" xml:space="preserve">
+    <value>Päivitä alimoduuli…</value>
+  </data>
+  <data name="MenuUploadEllipsis" xml:space="preserve">
+    <value>Lähetä…</value>
+  </data>
+  <data name="MenuUseSelectionForFind" xml:space="preserve">
+    <value>Käytä valintaa etsimiseen</value>
+  </data>
+  <data name="MenuViewMenu" xml:space="preserve">
+    <value>Näytä</value>
+  </data>
+  <data name="MenuWindowMenu" xml:space="preserve">
+    <value>Ikkuna</value>
+  </data>
+  <data name="MenuWorkspaceAtPosition" xml:space="preserve">
+    <value>Työtila {position}</value>
+  </data>
+  <data name="MenuWorkspaceMenu" xml:space="preserve">
+    <value>Työtila</value>
+  </data>
+  <data name="MenuWorkspaceSettingsEllipsis" xml:space="preserve">
+    <value>Työtilan asetukset…</value>
+  </data>
+  <data name="MenuWorktreeMenu" xml:space="preserve">
+    <value>Worktree</value>
+  </data>
+  <data name="MenuZoom" xml:space="preserve">
+    <value>Zoomaa</value>
+  </data>
+  <data name="MenuZoomPanel" xml:space="preserve">
+    <value>Suurenna paneeli</value>
+  </data>
+  <data name="MissingChoiceConnection" xml:space="preserve">
+    <value>yhteys</value>
+  </data>
+  <data name="MissingChoiceFileProvider" xml:space="preserve">
+    <value>tiedostotarjoaja</value>
+  </data>
+  <data name="MissingChoiceKubernetes" xml:space="preserve">
+    <value>Kubernetes-yhteys</value>
+  </data>
+  <data name="MissingChoicesOr" xml:space="preserve">
+    <value>{first} tai {rest}</value>
+  </data>
+  <data name="MissingOption" xml:space="preserve">
+    <value>Puuttuu · {name}</value>
+  </data>
+  <data name="MissingRoutes" xml:space="preserve">
+    <value>Poista puuttuvat reitit ja valitse sitten käytettävissä oleva reitti.</value>
+  </data>
+  <data name="MissingSetup" xml:space="preserve">
+    <value>{count, plural, one {Valitse {choices} paneelille, jolta sellainen puuttuu, ja tallenna sitten uudelleen.} other {Valitse {choices} jokaiselle # paneelille, jolta sellainen puuttuu, ja tallenna sitten uudelleen.}}</value>
+  </data>
+  <data name="MountRemoveAccessibleName" xml:space="preserve">
+    <value>Poista isäntäliitos</value>
+  </data>
+  <data name="MountRemoveAtAccessibleName" xml:space="preserve">
+    <value>Poista isäntäliitos polusta {path}</value>
+  </data>
+  <data name="NetworkApplying" xml:space="preserve">
+    <value>Otetaan {route} käyttöön.</value>
+  </data>
+  <data name="NetworkAutomationLabel" xml:space="preserve">
+    <value>Työtilan verkko. {state}. {status}</value>
+  </data>
+  <data name="NetworkBlocked" xml:space="preserve">
+    <value>Työtilan liikenne on estetty.</value>
+  </data>
+  <data name="NetworkBlockedBecause" xml:space="preserve">
+    <value>Työtilan liikenne on estetty. {reason}</value>
+  </data>
+  <data name="NetworkBrowserSignInResetFailed" xml:space="preserve">
+    <value>Liikenne pysyy estettynä, koska Asura ei voinut tyhjentää selaimen tallennettua kirjautumista uutta reittiä varten. Yritä uudelleen valitsemalla reitti uudestaan.</value>
+  </data>
+  <data name="NetworkCompactBlocked" xml:space="preserve">
+    <value>Liikenne estetty</value>
+  </data>
+  <data name="NetworkCompactConnected" xml:space="preserve">
+    <value>{route} · Yhdistetty</value>
+  </data>
+  <data name="NetworkCompactConnecting" xml:space="preserve">
+    <value>{route} · Yhdistetään</value>
+  </data>
+  <data name="NetworkCompactFailed" xml:space="preserve">
+    <value>{route} · Epäonnistui</value>
+  </data>
+  <data name="NetworkConnectedAll" xml:space="preserve">
+    <value>Työtilan liikenne käyttää reittiä {route}.</value>
+  </data>
+  <data name="NetworkConnectedTcpDns" xml:space="preserve">
+    <value>Työtilan TCP-liikenne ja DNS käyttävät reittiä {route}. Tämä reitti ei tue muuta UDP-liikennettä tai ping-kutsuja.</value>
+  </data>
+  <data name="NetworkConnectedTcpUdp" xml:space="preserve">
+    <value>Työtilan TCP- ja UDP-liikenne käyttävät reittiä {route}. Tämä reitti ei tue ping-kutsuja tai muita IP-protokollia.</value>
+  </data>
+  <data name="NetworkConnectingTo" xml:space="preserve">
+    <value>Yhdistetään kohteeseen {route}.</value>
+  </data>
+  <data name="NetworkDirect" xml:space="preserve">
+    <value>Suora</value>
+  </data>
+  <data name="NetworkFallbackName" xml:space="preserve">
+    <value>Verkko</value>
+  </data>
+  <data name="NetworkModeCustomSummary" xml:space="preserve">
+    <value>Tällä työtilalla on oma reitti, turvakatkaisin ja luettelo tarjotuista reiteistä.</value>
+  </data>
+  <data name="NetworkModeDefaultSummary" xml:space="preserve">
+    <value>{count, plural, =0 {Tämä työtila noudattaa kaikkien työtilojen oletusasetusta.} one {Tämä työtila noudattaa kaikkien työtilojen oletusasetusta. Sillä on oma reitti; käytä sitä valitsemalla Mukautettu.} other {Tämä työtila noudattaa kaikkien työtilojen oletusasetusta. Sillä on # omaa reittiä; käytä niitä valitsemalla Mukautettu.}}</value>
+  </data>
+  <data name="NetworkRouteFailed" xml:space="preserve">
+    <value>Reitti epäonnistui.</value>
+  </data>
+  <data name="NetworkStateBlocked" xml:space="preserve">
+    <value>Estetty</value>
+  </data>
+  <data name="NetworkStateConnected" xml:space="preserve">
+    <value>Yhdistetty</value>
+  </data>
+  <data name="NetworkStateConnecting" xml:space="preserve">
+    <value>Yhdistetään</value>
+  </data>
+  <data name="NetworkStateFailed" xml:space="preserve">
+    <value>Epäonnistui</value>
+  </data>
+  <data name="NetworkStatusDirect" xml:space="preserve">
+    <value>Yhtään reittiä ei ole käytössä. Työtilan liikenne yhdistää suoraan.</value>
+  </data>
+  <data name="NetworkSwitchingToDirect" xml:space="preserve">
+    <value>Vaihdetaan suoraan yhteyteen.</value>
+  </data>
+  <data name="NetworkUnavailableInBuild" xml:space="preserve">
+    <value>Työtilan verkko-ominaisuudet eivät ole käytettävissä tässä koontiversiossa.</value>
+  </data>
+  <data name="NewScreenDescription" xml:space="preserve">
+    <value>Uudelleenkäytettävä paneeliasettelu.</value>
+  </data>
+  <data name="NewScreenName" xml:space="preserve">
+    <value>Tallennettu näkymä</value>
+  </data>
+  <data name="NewWindowWorkspaceFailed" xml:space="preserve">
+    <value>Uusi ikkuna ei voinut avata työtilaa välilehdelle. Yritä uudelleen.</value>
+  </data>
+  <data name="NewWorkspaceName" xml:space="preserve">
+    <value>Uusi työtila</value>
+  </data>
+  <data name="NoAiDefault" xml:space="preserve">
+    <value>Oletusta ei ole vielä määritetty. Valitse palveluntarjoaja ja malli tekoälyasetuksista.</value>
+  </data>
+  <data name="OpenFailed" xml:space="preserve">
+    <value>Asura ei voinut avata työtilaa. Yritä uudelleen.</value>
+  </data>
+  <data name="OpenFailedBecause" xml:space="preserve">
+    <value>Asura ei voinut avata työtilaa. {reason}</value>
+  </data>
+  <data name="OpenNotConfirmed" xml:space="preserve">
+    <value>Asura ei voinut vahvistaa työtilan avautumista. Yritä uudelleen.</value>
+  </data>
+  <data name="PanelAlreadyFirst" xml:space="preserve">
+    <value>Paneeli on jo ensimmäisenä.</value>
+  </data>
+  <data name="PanelAlreadyLast" xml:space="preserve">
+    <value>Paneeli on jo viimeisenä.</value>
+  </data>
+  <data name="PanelGoneFromTab" xml:space="preserve">
+    <value>Paneeli ei ole enää osa tätä välilehteä.</value>
+  </data>
+  <data name="PanelMovedBetweenWorkspaces" xml:space="preserve">
+    <value>Siirrettiin paneeli ”{panel}” työtilasta ”{source}” työtilaan ”{destination}”.</value>
+  </data>
+  <data name="PanelNoFreeSlot" xml:space="preserve">
+    <value>Valitussa asettelussa ei ole vapaata paikkaa toiselle paneelille.</value>
+  </data>
+  <data name="PanelTransferWorkspacesChanged" xml:space="preserve">
+    <value>Ajonaikaiset työtilat muuttuivat ennen kuin paneelin siirto ehti alkaa.</value>
+  </data>
+  <data name="PanelUnavailableHeading" xml:space="preserve">
+    <value>Paneeli ei ole käytettävissä</value>
+  </data>
+  <data name="PlaceholderPanelKindLabel" xml:space="preserve">
+    <value>VALITSE</value>
+  </data>
+  <data name="RailOpenThisWorkspace" xml:space="preserve">
+    <value>Avaa tämä työtila</value>
+  </data>
+  <data name="RailOpenWorkspace" xml:space="preserve">
+    <value>Avaa {name}</value>
+  </data>
+  <data name="RailSaveThisWorkspaceLayout" xml:space="preserve">
+    <value>Tallenna tämän työtilan asettelu</value>
+  </data>
+  <data name="RailSaveWorkspaceLayout" xml:space="preserve">
+    <value>Tallenna työtilan {name} asettelu</value>
+  </data>
+  <data name="RailStatusAgentWorking" xml:space="preserve">
+    <value>Agentti työskentelee</value>
+  </data>
+  <data name="RailStatusCurrent" xml:space="preserve">
+    <value>Nykyinen</value>
+  </data>
+  <data name="RailStatusIsolated" xml:space="preserve">
+    <value>Eristetty</value>
+  </data>
+  <data name="RailStatusRunning" xml:space="preserve">
+    <value>Käynnissä</value>
+  </data>
+  <data name="RailTerminateThisWorkspace" xml:space="preserve">
+    <value>Lopeta tämä työtila</value>
+  </data>
+  <data name="RailTerminateWorkspace" xml:space="preserve">
+    <value>Lopeta {name}</value>
+  </data>
+  <data name="RailTileHelp" xml:space="preserve">
+    <value>Järjestä työtilat uudelleen vetämällä. {up} tai {down} siirtää kohdistettua työtilaa. {menu} avaa sen valikon.</value>
+  </data>
+  <data name="RecoveryImageChanged" xml:space="preserve">
+    <value>Työtilan ajonaikainen levykuva on muuttunut tämän palautusvedoksen tallentamisen jälkeen. Hylkää vedos ja avaa työtila uudelleen.</value>
+  </data>
+  <data name="RecoveryIsolationChanged" xml:space="preserve">
+    <value>Työtilan eristys on muuttunut tämän palautusvedoksen tallentamisen jälkeen. Hylkää vedos ja avaa työtila uudelleen.</value>
+  </data>
+  <data name="RecoveryIsolationNoIdentity" xml:space="preserve">
+    <value>Palautetulla eristetyllä työtilalla ei ole tallennettua työtilatunnistetta. Palautus pysäytettiin isäntäkoneessa suorituksen estämiseksi.</value>
+  </data>
+  <data name="RecoveryIsolationSettingsMissing" xml:space="preserve">
+    <value>Asura ei löytänyt tämän eristetyn työtilan tallennettuja asetuksia, joten se ei palauttanut sitä. Sen palauttaminen ilman niitä suorittaisi sen komennot eristetyn ympäristön ulkopuolella.</value>
+  </data>
+  <data name="RecoveryMountsChanged" xml:space="preserve">
+    <value>Työtilan liitokset ovat muuttuneet tämän palautusvedoksen tallentamisen jälkeen. Hylkää vedos ja avaa työtila uudelleen.</value>
+  </data>
+  <data name="RecoveryNoticeMessage" xml:space="preserve">
+    <value>Työtilasi ovat tallessa profiilissasi, jota Asura ei juuri nyt voinut avata. Tässä tekemäsi asiat säilytetään erillään.</value>
+  </data>
+  <data name="RecoveryNoticeOnPurpose" xml:space="preserve">
+    <value>Tämä palautustyötila avattiin tarkoituksella.</value>
+  </data>
+  <data name="RecoveryNoticeOpenProfile" xml:space="preserve">
+    <value>Avaa omat työtilat</value>
+  </data>
+  <data name="RecoveryNoticeTitle" xml:space="preserve">
+    <value>Olet palautustyötilassa</value>
+  </data>
+  <data name="RecoverySaveFailed" xml:space="preserve">
+    <value>Asura ei voinut tallentaa tietoja, joita se tarvitsee välilehtiesi avaamiseen uudelleen käynnistyksen jälkeen. Tämä ei vaikuta työhösi.</value>
+  </data>
+  <data name="RecoveryUnavailable" xml:space="preserve">
+    <value>Ajonaikainen palautus ei ole käytettävissä ({code}).</value>
+  </data>
+  <data name="RefreshFailed" xml:space="preserve">
+    <value>Asura ei voinut päivittää työtilaa. Yritä uudelleen.</value>
+  </data>
+  <data name="RefreshFailedBecause" xml:space="preserve">
+    <value>Asura ei voinut päivittää työtilaa. {reason}</value>
+  </data>
+  <data name="RefreshNotConfirmed" xml:space="preserve">
+    <value>Asura ei voinut vahvistaa työtilan päivitystä. Yritä uudelleen.</value>
+  </data>
+  <data name="RemovalUpdateFailed" xml:space="preserve">
+    <value>Asura ei voinut päivittää ikkunaa työtilan sulkemisen jälkeen. Sulje ikkuna ja avaa se uudelleen.</value>
+  </data>
+  <data name="RenameTabDescription" xml:space="preserve">
+    <value>Tämä nimeää uudelleen vain avoimen välilehden. Tallennettu näkymä säilyttää nimensä.</value>
+  </data>
+  <data name="RenameTabTitle" xml:space="preserve">
+    <value>Nimeä välilehti uudelleen</value>
+  </data>
+  <data name="RouteFallbackName" xml:space="preserve">
+    <value>reitti</value>
+  </data>
+  <data name="RouteKindProxy" xml:space="preserve">
+    <value>Välityspalvelin</value>
+  </data>
+  <data name="SaveBeforeCreatingAnother" xml:space="preserve">
+    <value>Tallenna tai hylkää nykyiset työtilan muutokset ennen toisen työtilan luomista.</value>
+  </data>
+  <data name="SaveBeforeEditingAnother" xml:space="preserve">
+    <value>Tallenna tai hylkää nykyiset työtilan muutokset ennen toisen työtilan muokkaamista.</value>
+  </data>
+  <data name="SaveCanceledDraftOpen" xml:space="preserve">
+    <value>Tallennus peruutettiin. Luonnos pysyy avoinna.</value>
+  </data>
+  <data name="SaveErrorCanceled" xml:space="preserve">
+    <value>Tallennus peruutettu</value>
+  </data>
+  <data name="SaveErrorFailed" xml:space="preserve">
+    <value>Tallennus epäonnistui</value>
+  </data>
+  <data name="SaveErrorMissingDependency" xml:space="preserve">
+    <value>Puuttuva riippuvuus</value>
+  </data>
+  <data name="SaveErrorRevisionConflict" xml:space="preserve">
+    <value>Versioristiriita</value>
+  </data>
+  <data name="SaveErrorStorageFailure" xml:space="preserve">
+    <value>Tallennusvirhe</value>
+  </data>
+  <data name="SaveErrorStorageUnavailable" xml:space="preserve">
+    <value>Tallennustila ei ole käytettävissä</value>
+  </data>
+  <data name="SavedScreenUndoWrongKind" xml:space="preserve">
+    <value>Vain tallennetun näkymän voi poistaa tallennetun näkymän kumoamisella.</value>
+  </data>
+  <data name="ScreenChangedBeforeDelete" xml:space="preserve">
+    <value>Tämä tallennettu näkymä muuttui ennen kuin se ehdittiin poistaa.</value>
+  </data>
+  <data name="ScreenEditorAgentPolicyHeading" xml:space="preserve">
+    <value>Agenttikäytäntö</value>
+  </data>
+  <data name="ScreenEditorBrowserAddress" xml:space="preserve">
+    <value>Syötä täydellinen HTTP- tai HTTPS-URL tai jätä tämä tyhjäksi kohdetta about:blank varten.</value>
+  </data>
+  <data name="ScreenEditorBrowserAddresses" xml:space="preserve">
+    <value>Syötä jokainen selaimen aloitusosoite täydellisenä HTTP- tai HTTPS-URL-osoitteena, kuten https://example.com.</value>
+  </data>
+  <data name="ScreenEditorBrowserAddressesAccessibleName" xml:space="preserve">
+    <value>Syötä jokainen selaimen aloitusosoite täydellisenä HTTP- tai HTTPS-URL-osoitteena</value>
+  </data>
+  <data name="ScreenEditorCancelAccessibleName" xml:space="preserve">
+    <value>Peruuta tallennetun näkymän muokkaus</value>
+  </data>
+  <data name="ScreenEditorCompactionModelAccessibleName" xml:space="preserve">
+    <value>Tallennetun näkymän keskustelun tiivistysmalli</value>
+  </data>
+  <data name="ScreenEditorConnectionAccessibleName" xml:space="preserve">
+    <value>Yhteys paneelille {panel}</value>
+  </data>
+  <data name="ScreenEditorCreateButton" xml:space="preserve">
+    <value>Luo näkymä</value>
+  </data>
+  <data name="ScreenEditorDeliveryFailureAccessibleName" xml:space="preserve">
+    <value>Toimituksen epäonnistuessa paneelille {panel}</value>
+  </data>
+  <data name="ScreenEditorDescriptionAccessibleName" xml:space="preserve">
+    <value>Tallennetun näkymän kuvaus</value>
+  </data>
+  <data name="ScreenEditorDiscardDetail" xml:space="preserve">
+    <value>Tallentamaton nimi, kuvaus, paneelimääritykset ja käynnistysasetukset menetetään.</value>
+  </data>
+  <data name="ScreenEditorDiscardTitle" xml:space="preserve">
+    <value>Hylätäänkö tallennetun näkymän muutokset?</value>
+  </data>
+  <data name="ScreenEditorDuplicateAccessibleName" xml:space="preserve">
+    <value>Monista tallennettu näkymä</value>
+  </data>
+  <data name="ScreenEditorEditTitle" xml:space="preserve">
+    <value>Muokkaa tallennettua näkymää</value>
+  </data>
+  <data name="ScreenEditorFileProviderAccessibleName" xml:space="preserve">
+    <value>Tiedostotarjoaja paneelille {panel}</value>
+  </data>
+  <data name="ScreenEditorFooterHint" xml:space="preserve">
+    <value>Muutokset tulevat voimaan, kun näkymä avataan seuraavan kerran. Jo avoinna olevat välilehdet eivät muutu.</value>
+  </data>
+  <data name="ScreenEditorLayoutAccessibleName" xml:space="preserve">
+    <value>Tallennetun näkymän asettelu</value>
+  </data>
+  <data name="ScreenEditorLayoutUnavailable" xml:space="preserve">
+    <value>Edellinen asettelu ei ole käytettävissä. Valitse käytettävissä oleva asettelu ennen tallennusta.</value>
+  </data>
+  <data name="ScreenEditorLayoutUnavailableAccessibleName" xml:space="preserve">
+    <value>Tallennetun näkymän asettelu ei ole käytettävissä</value>
+  </data>
+  <data name="ScreenEditorLiveStructure" xml:space="preserve">
+    <value>Reaaliaikainen rakenne</value>
+  </data>
+  <data name="ScreenEditorMissingDefinitions" xml:space="preserve">
+    <value>Valitse ennen tallennusta korvaava kohde puuttuvalle määritykselle {count, plural, one {# paneelissa} other {# paneelissa}}.</value>
+  </data>
+  <data name="ScreenEditorMissingDefinitionsAccessibleName" xml:space="preserve">
+    <value>Valitse korvaava kohde puuttuvalle määritykselle {count, plural, one {# paneelissa} other {# paneelissa}}</value>
+  </data>
+  <data name="ScreenEditorNameAccessibleName" xml:space="preserve">
+    <value>Tallennetun näkymän nimi</value>
+  </data>
+  <data name="ScreenEditorNewTitle" xml:space="preserve">
+    <value>Uusi tallennettu näkymä</value>
+  </data>
+  <data name="ScreenEditorOverridePolicy" xml:space="preserve">
+    <value>Ohita tämän tallennetun näkymän agenttikäytäntö</value>
+  </data>
+  <data name="ScreenEditorOverridePolicyAccessibleName" xml:space="preserve">
+    <value>Ohita tämän tallennetun näkymän tekoälyagenttikäytäntö</value>
+  </data>
+  <data name="ScreenEditorPanelTitleAccessibleName" xml:space="preserve">
+    <value>Otsikko paneelille {panel}</value>
+  </data>
+  <data name="ScreenEditorPanelTitleLabel" xml:space="preserve">
+    <value>Paneelin otsikko</value>
+  </data>
+  <data name="ScreenEditorPanelTypeAccessibleName" xml:space="preserve">
+    <value>Paneelityyppi paneelille {panel}</value>
+  </data>
+  <data name="ScreenEditorPanelTypeLabel" xml:space="preserve">
+    <value>Paneelityyppi</value>
+  </data>
+  <data name="ScreenEditorPanelsHeading" xml:space="preserve">
+    <value>Paneelit ja yhteydet</value>
+  </data>
+  <data name="ScreenEditorPolicyModelAccessibleName" xml:space="preserve">
+    <value>Tallennetun näkymän agenttikäytäntömalli</value>
+  </data>
+  <data name="ScreenEditorPolicyModelLabel" xml:space="preserve">
+    <value>Käytäntömalli</value>
+  </data>
+  <data name="ScreenEditorPolicyNote" xml:space="preserve">
+    <value>Pois, Kysy ja Automaattinen tallennetaan tämän näkymän mukana. Täysiä oikeuksia voi muuttaa agentissa.</value>
+  </data>
+  <data name="ScreenEditorProviderProfileAccessibleName" xml:space="preserve">
+    <value>Tallennetun näkymän agenttikäytännön palveluntarjoajaprofiili</value>
+  </data>
+  <data name="ScreenEditorSaveButton" xml:space="preserve">
+    <value>Tallenna näkymä</value>
+  </data>
+  <data name="ScreenEditorSaveRefused" xml:space="preserve">
+    <value>Asura ei voinut tallentaa näkymää. Tarkista sen asettelu ja paneelit ja tallenna sitten uudelleen.</value>
+  </data>
+  <data name="ScreenEditorSavedLayoutLabel" xml:space="preserve">
+    <value>Tallennettu asettelu</value>
+  </data>
+  <data name="ScreenEditorStartupCommandsAccessibleName" xml:space="preserve">
+    <value>Kohteen {panel} käynnistyskomennot</value>
+  </data>
+  <data name="ScreenEditorStartupLocationAccessibleName" xml:space="preserve">
+    <value>Kohteen {panel} käynnistyssijainti</value>
+  </data>
+  <data name="ScreenEditorStartupLocationWatermark" xml:space="preserve">
+    <value>Työhakemisto, URL tai tarjoajan polku</value>
+  </data>
+  <data name="ScreenEditorStatusAccessibleName" xml:space="preserve">
+    <value>Tallennetun näkymän muokkaimen tila: {status}</value>
+  </data>
+  <data name="ScreenEditorSubtitle" xml:space="preserve">
+    <value>Valitse asettelu ja määritä sitten sen jokainen paneeli.</value>
+  </data>
+  <data name="ScreenEditorSystemPromptAccessibleName" xml:space="preserve">
+    <value>Tallennetun näkymän agentin järjestelmäkehote</value>
+  </data>
+  <data name="ScreenEditorSystemPromptLabel" xml:space="preserve">
+    <value>Järjestelmäkehotteen ohitus</value>
+  </data>
+  <data name="ScreenEditorSystemPromptWatermark" xml:space="preserve">
+    <value>Jätä tyhjäksi periäksesi työtilan tai yleiset ohjeet.</value>
+  </data>
+  <data name="ScreenEditorTitleModelAccessibleName" xml:space="preserve">
+    <value>Tallennetun näkymän keskustelun otsikkomalli</value>
+  </data>
+  <data name="ScreenGone" xml:space="preserve">
+    <value>Tämä tallennettu näkymä ei ole enää käytettävissä. Valitse toinen näkymä.</value>
+  </data>
+  <data name="ScreenGoneFromSettings" xml:space="preserve">
+    <value>Tätä tallennettua näkymää ei enää ole.</value>
+  </data>
+  <data name="ScreenInvalidAgentPolicy" xml:space="preserve">
+    <value>Valitse käytettävissä oleva tekoälypalveluntarjoaja ja anna malli näkymän agentille tai poista agentti käytöstä.</value>
+  </data>
+  <data name="ScreenInvalidBrowserAddress" xml:space="preserve">
+    <value>Anna täydellinen HTTP- tai HTTPS-käynnistysosoite jokaiselle selainpaneelille tai jätä osoite tyhjäksi.</value>
+  </data>
+  <data name="ScreenLayoutRequired" xml:space="preserve">
+    <value>Valitse käytettävissä oleva asettelu ennen tallentamista.</value>
+  </data>
+  <data name="ScreenNameRequired" xml:space="preserve">
+    <value>Anna näkymälle nimi.</value>
+  </data>
+  <data name="ScreenNeedsLayout" xml:space="preserve">
+    <value>Luo asettelu ennen tallennetun näkymän luomista.</value>
+  </data>
+  <data name="ScreenSaveFailed" xml:space="preserve">
+    <value>Asura ei voinut tallentaa näkymää. Yritä uudelleen.</value>
+  </data>
+  <data name="ScreenUndoCanceled" xml:space="preserve">
+    <value>Kohteen ”{name}” palauttaminen peruutettiin. Yritä uudelleen tai hylkää tämä kumoaminen.</value>
+  </data>
+  <data name="ScreenUndoDeleted" xml:space="preserve">
+    <value>Poistettiin ”{name}”. Käynnissä olevia esiintymiä ei muutettu. Kumoa palauttaa tämän tallennetun näkymän.</value>
+  </data>
+  <data name="ScreenUndoDismissed" xml:space="preserve">
+    <value>Tallennetun näkymän poiston kumoaminen hylätty.</value>
+  </data>
+  <data name="ScreenUndoFailed" xml:space="preserve">
+    <value>Asura ei voinut palauttaa kohdetta ”{name}”. Yritä uudelleen tai hylkää tämä kumoaminen.</value>
+  </data>
+  <data name="ScreenUndoInProgress" xml:space="preserve">
+    <value>Tallennettua näkymää palautetaan jo.</value>
+  </data>
+  <data name="ScreenUndoNothing" xml:space="preserve">
+    <value>Palautettavaa poistettua näkymää ei ole. Tallennetun näkymän poistaminen ei muuta jo avoinna olevia välilehtiä.</value>
+  </data>
+  <data name="ScreenUndoRestored" xml:space="preserve">
+    <value>Palautettiin ”{name}”.</value>
+  </data>
+  <data name="ScreenUndoRestoring" xml:space="preserve">
+    <value>Palautetaan kohdetta ”{name}”…</value>
+  </data>
+  <data name="ScreenUndoUnavailable" xml:space="preserve">
+    <value>Kumottavaa tallennetun näkymän poistoa ei ole.</value>
+  </data>
+  <data name="ScreenValidationAgentPolicy" xml:space="preserve">
+    <value>Tallennetun näkymän agenttikäytännön on oltava kelvollinen. YOLO koskee vain nykyistä suoritusta, eikä sitä voi tallentaa.</value>
+  </data>
+  <data name="ScreenValidationConnectionEmpty" xml:space="preserve">
+    <value>Paneelin yhteysviittaus ei voi olla tyhjä.</value>
+  </data>
+  <data name="ScreenValidationDeliveryPolicyKind" xml:space="preserve">
+    <value>Vain päätepaneelit tukevat oletuksesta poikkeavaa käynnistyskomentojen toimitusvirhekäytäntöä.</value>
+  </data>
+  <data name="ScreenValidationFileProviderEmpty" xml:space="preserve">
+    <value>Paneelin tiedostontarjoajaprofiilin viittaus ei voi olla tyhjä.</value>
+  </data>
+  <data name="ScreenValidationFileProviderKind" xml:space="preserve">
+    <value>Vain Tiedostot-paneelit voivat sitoa tiedostontarjoajaprofiilin.</value>
+  </data>
+  <data name="ScreenValidationIdRequired" xml:space="preserve">
+    <value>Näkymän tunnus vaaditaan.</value>
+  </data>
+  <data name="ScreenValidationKubernetesTarget" xml:space="preserve">
+    <value>Vain Kubernetes-paneelit voivat sitoa Kubernetes-kohteen, ja ne vaativat kelvollisen kohteen ilman shell-yhteyttä.</value>
+  </data>
+  <data name="ScreenValidationLayoutMismatch" xml:space="preserve">
+    <value>Annettu asettelu ei vastaa näkymän asettelutunnusta.</value>
+  </data>
+  <data name="ScreenValidationLayoutRequired" xml:space="preserve">
+    <value>Näkymä vaatii asetteluviittauksen.</value>
+  </data>
+  <data name="ScreenValidationNameRequired" xml:space="preserve">
+    <value>Näkymän nimi vaaditaan.</value>
+  </data>
+  <data name="ScreenValidationPanelIdentity" xml:space="preserve">
+    <value>Näkymän paneeli vaatii sekä paneelitunnuksen että asettelupaikan tunnuksen.</value>
+  </data>
+  <data name="ScreenValidationPanelIdsUnique" xml:space="preserve">
+    <value>Näkymän paneelitunnusten on oltava määritettyinä ja yksilöllisiä.</value>
+  </data>
+  <data name="ScreenValidationPanelKindUnknown" xml:space="preserve">
+    <value>Näkymän paneelin tyyppiä ei tunnisteta.</value>
+  </data>
+  <data name="ScreenValidationSchemaVersion" xml:space="preserve">
+    <value>Näkymän skeemaversion on oltava vähintään yksi.</value>
+  </data>
+  <data name="ScreenValidationSlotMappedOnce" xml:space="preserve">
+    <value>Kuhunkin asettelupaikkaan voidaan liittää vain yksi näkymäpaneeli.</value>
+  </data>
+  <data name="ScreenValidationSlotNotInLayout" xml:space="preserve">
+    <value>Paneeli käyttää paikkaa, jota ei ole valitussa asettelussa.</value>
+  </data>
+  <data name="ScreenValidationSlotUnmapped" xml:space="preserve">
+    <value>Jokaisella asettelupaikalla on oltava näkymäpaneelin liitos.</value>
+  </data>
+  <data name="ScreenValidationStartupCommandsEmpty" xml:space="preserve">
+    <value>Paneelin käynnistyskomennot eivät voi olla tyhjiä.</value>
+  </data>
+  <data name="ScreenValidationStartupCommandsKind" xml:space="preserve">
+    <value>Vain päätepaneelit tukevat käynnistyskomentoja.</value>
+  </data>
+  <data name="ScreenValidationStartupLocationKind" xml:space="preserve">
+    <value>Tämä paneelityyppi ei tue käynnistyssijaintia.</value>
+  </data>
+  <data name="ScreenValidationStartupRequired" xml:space="preserve">
+    <value>Näkymän paneeli vaatii käynnistystoiminnan.</value>
+  </data>
+  <data name="ScreenValidationTagsUnique" xml:space="preserve">
+    <value>Näkymän tunnisteiden on oltava ei-tyhjiä ja yksilöllisiä.</value>
+  </data>
+  <data name="SelectedLayoutGone" xml:space="preserve">
+    <value>Valittu asettelu ei ole enää käytettävissä.</value>
+  </data>
+  <data name="SettingsLinkAccessibleName" xml:space="preserve">
+    <value>Avaa työtilan {name} {section}-asetukset</value>
+  </data>
+  <data name="SharedConnectionsSummary" xml:space="preserve">
+    <value>{count, plural, =0 {Yhteyksiä ei ole vielä jaettu.} one {# yhteys on jaettu kaikkien työtilojen kesken, tämä mukaan lukien.} other {# yhteyttä on jaettu kaikkien työtilojen kesken, tämä mukaan lukien.}}</value>
+  </data>
+  <data name="ShowProblemIn" xml:space="preserve">
+    <value>Näytä osiossa {section}</value>
+  </data>
+  <data name="StartupCommandAuditUnavailable" xml:space="preserve">
+    <value>Käynnistyskomennon auditointi ei ole käytettävissä</value>
+  </data>
+  <data name="StartupCommandsNotConfirmed" xml:space="preserve">
+    <value>Käynnistyskomentoja ei ole vahvistettu</value>
+  </data>
+  <data name="StartupCommandsRetrying" xml:space="preserve">
+    <value>{message} Yritetään uudelleen tämän istunnon ollessa käynnissä.</value>
+  </data>
+  <data name="StartupCommandsStopped" xml:space="preserve">
+    <value>{message} Tallennettuja käynnistyskomentoja ei yritetä uudelleen automaattisesti. Pääte jää avoimeksi.</value>
+  </data>
+  <data name="TabMovedBetweenWorkspaces" xml:space="preserve">
+    <value>Välilehti ”{tab}” siirrettiin työtilasta ”{source}” työtilaan ”{destination}”.</value>
+  </data>
+  <data name="TabMovedToNewWindow" xml:space="preserve">
+    <value>Välilehti ”{tab}” siirrettiin työtilasta ”{source}” uuteen ikkunaan.</value>
+  </data>
+  <data name="TabStayedWorkspacesChanged" xml:space="preserve">
+    <value>Työtilat muuttuivat välilehteä siirrettäessä, joten se jäi paikalleen. Yritä siirtää se uudelleen.</value>
+  </data>
+  <data name="TabTransferWorkspacesChanged" xml:space="preserve">
+    <value>Työtilat muuttuivat ennen kuin välilehden siirto ehti alkaa.</value>
+  </data>
+  <data name="TabWindowWorkspaceChanged" xml:space="preserve">
+    <value>Työtila muuttui ennen kuin välilehti ehti siirtyä uuteen ikkunaan.</value>
+  </data>
+  <data name="TerminalContinuityAutomaticOption" xml:space="preserve">
+    <value>tmux (varalla Screen)</value>
+  </data>
+  <data name="TerminalContinuityDescription" xml:space="preserve">
+    <value>Valitse, käyttävätkö tämän työtilan SSH-päätteet sovelluksen hallinnoimaa tmuxia ja GNU Screeniä varavaihtoehtona.</value>
+  </data>
+  <data name="TerminalContinuityDescriptionDefaultAutomatic" xml:space="preserve">
+    <value>Valitse, käyttävätkö tämän työtilan SSH-päätteet sovelluksen hallinnoimaa tmuxia ja GNU Screeniä varavaihtoehtona. Sovelluksen oletus on tmux (varalla Screen).</value>
+  </data>
+  <data name="TerminalContinuityDescriptionDefaultOff" xml:space="preserve">
+    <value>Valitse, käyttävätkö tämän työtilan SSH-päätteet sovelluksen hallinnoimaa tmuxia ja GNU Screeniä varavaihtoehtona. Sovelluksen oletus on pois päältä.</value>
+  </data>
+  <data name="TerminalContinuityOffOption" xml:space="preserve">
+    <value>Pois päältä tässä työtilassa</value>
+  </data>
+  <data name="TerminalNeedsConnection" xml:space="preserve">
+    <value>Luo yhteys ennen päätteen avaamista.</value>
+  </data>
+  <data name="TooManyPanels" xml:space="preserve">
+    <value>{count, plural, one {Työtilassa voi olla enintään # paneeli.} other {Työtilassa voi olla enintään # paneelia.}}</value>
+  </data>
+  <data name="TooManySharedFolders" xml:space="preserve">
+    <value>Työtilassa voi olla enintään {count, plural, one {# jaettu kansio} other {# jaettua kansiota}}. Poista yksi ennen tämän lisäämistä.</value>
+  </data>
+  <data name="TransferIsolationMismatch" xml:space="preserve">
+    <value>Avoimia välilehtiä ja paneeleita ei voi siirtää eri tavoin eristettyjen työtilojen välillä. Avaa kohde uudelleen toisessa työtilassa.</value>
+  </data>
+  <data name="UntitledLayoutName" xml:space="preserve">
+    <value>Nimetön asettelu</value>
+  </data>
+  <data name="UntitledWorkspaceName" xml:space="preserve">
+    <value>Nimetön työtila</value>
+  </data>
+  <data name="ViewAddPanel" xml:space="preserve">
+    <value>Lisää paneeli</value>
+  </data>
+  <data name="ViewAgentAnnouncements" xml:space="preserve">
+    <value>Tekoälyagentin ilmoitukset</value>
+  </data>
+  <data name="ViewCancelTransferAccessibleName" xml:space="preserve">
+    <value>Peruuta siirto</value>
+  </data>
+  <data name="ViewCancelTransferTooltip" xml:space="preserve">
+    <value>Peruuta siirto</value>
+  </data>
+  <data name="ViewCloseTransfers" xml:space="preserve">
+    <value>Sulje siirtohallinta</value>
+  </data>
+  <data name="ViewLockAsura" xml:space="preserve">
+    <value>Lukitse Asura</value>
+  </data>
+  <data name="ViewNewWorkspaceAccessibleName" xml:space="preserve">
+    <value>Luo uusi työtila</value>
+  </data>
+  <data name="ViewNewWorkspaceTooltip" xml:space="preserve">
+    <value>Uusi työtila…</value>
+  </data>
+  <data name="ViewNoWorkspace" xml:space="preserve">
+    <value>Avaa työtila käynnistimestä.</value>
+  </data>
+  <data name="ViewOpenLauncher" xml:space="preserve">
+    <value>Avaa käynnistin</value>
+  </data>
+  <data name="ViewOpenTransfers" xml:space="preserve">
+    <value>Avaa siirtohallinta</value>
+  </data>
+  <data name="ViewRetryTransferAccessibleName" xml:space="preserve">
+    <value>Yritä siirtoa uudelleen</value>
+  </data>
+  <data name="ViewRetryTransferTooltip" xml:space="preserve">
+    <value>Yritä siirtoa uudelleen</value>
+  </data>
+  <data name="ViewTabOrderStatusAccessibleName" xml:space="preserve">
+    <value>Välilehtijärjestyksen tila · {status}</value>
+  </data>
+  <data name="ViewToggleAgentPanel" xml:space="preserve">
+    <value>Näytä tai piilota agenttipaneeli</value>
+  </data>
+  <data name="ViewTransferStatusAccessibleName" xml:space="preserve">
+    <value>Työtilan siirron tila · {status}</value>
+  </data>
+  <data name="ViewTransfersDescription" xml:space="preserve">
+    <value>Siirrot kulkevat tämän tietokoneen kautta tiedostontarjoajien välillä.</value>
+  </data>
+  <data name="ViewTransfersHeading" xml:space="preserve">
+    <value>Tiedostonsiirrot</value>
+  </data>
+  <data name="ViewTransfersName" xml:space="preserve">
+    <value>Tiedostonsiirtojen hallinta</value>
+  </data>
+  <data name="ViewWorkspacesTooltip" xml:space="preserve">
+    <value>Työtilat</value>
+  </data>
+  <data name="WindowClosingCannotOpen" xml:space="preserve">
+    <value>Tämä ikkuna suljetaan, joten työtilaa ei voi avata tähän. Avaa se toisessa ikkunassa.</value>
+  </data>
+  <data name="WorkspaceGone" xml:space="preserve">
+    <value>Tätä työtilaa ei enää ole.</value>
+  </data>
+  <data name="WorkspaceValid" xml:space="preserve">
+    <value>Työtila on kelvollinen.</value>
+  </data>
+  <data name="WorkspaceValidationAgentIsolation" xml:space="preserve">
+    <value>Tekoälyagentti voi käyttää työtilan eristystä vain, kun työtila on eristetty.</value>
+  </data>
+  <data name="WorkspaceValidationAgentPolicy" xml:space="preserve">
+    <value>Tallennetun työtilan agenttikäytännön on oltava kelvollinen. YOLO koskee vain nykyistä suoritusta, eikä sitä voi tallentaa.</value>
+  </data>
+  <data name="WorkspaceValidationConnectionEntry" xml:space="preserve">
+    <value>Työtilan yhteystietue vaatii yhteystunnuksen.</value>
+  </data>
+  <data name="WorkspaceValidationEntryIdsUnique" xml:space="preserve">
+    <value>Työtilan tietueiden tunnusten on oltava määritettyinä ja yksilöllisiä.</value>
+  </data>
+  <data name="WorkspaceValidationIconIdentifier" xml:space="preserve">
+    <value>Työtilan kuvakkeen on oltava pienillä kirjaimilla kirjoitettu semanttinen tunniste.</value>
+  </data>
+  <data name="WorkspaceValidationIdRequired" xml:space="preserve">
+    <value>Työtilan tunnus vaaditaan.</value>
+  </data>
+  <data name="WorkspaceValidationIsolationImage" xml:space="preserve">
+    <value>Työtilan eristyslevykuvan on oltava kelvollinen OCI-levykuvaviittaus ilman välilyöntejä tai ohjausmerkkejä.</value>
+  </data>
+  <data name="WorkspaceValidationMountCount" xml:space="preserve">
+    <value>Työtilassa voi olla enintään {count, plural, one {# isäntäliitos} other {# isäntäliitosta}}.</value>
+  </data>
+  <data name="WorkspaceValidationMountGuestPath" xml:space="preserve">
+    <value>Jokainen isäntäliitos tarvitsee absoluuttisen vieraspolun, joka sijaitsee vierasjärjestelmän järjestelmäkansioiden ulkopuolella.</value>
+  </data>
+  <data name="WorkspaceValidationMountGuestPathDuplicate" xml:space="preserve">
+    <value>Useampi kuin yksi isäntäliitos käyttää vieraspolkua ”{path}”.</value>
+  </data>
+  <data name="WorkspaceValidationMountHostPath" xml:space="preserve">
+    <value>Jokainen isäntäliitos tarvitsee absoluuttisen isäntäpolun.</value>
+  </data>
+  <data name="WorkspaceValidationNameRequired" xml:space="preserve">
+    <value>Työtilan nimi vaaditaan.</value>
+  </data>
+  <data name="WorkspaceValidationSchemaVersion" xml:space="preserve">
+    <value>Työtilan skeemaversion on oltava vähintään yksi.</value>
+  </data>
+  <data name="WorkspaceValidationScreenEntry" xml:space="preserve">
+    <value>Työtilan näkymätietue vaatii näkymätunnuksen.</value>
+  </data>
+  <data name="WorkspaceValidationTabIdsUnique" xml:space="preserve">
+    <value>Työtilakohtaisen välilehden paneeli- ja paikkatunnusten on oltava yksilöllisiä.</value>
+  </data>
+  <data name="WorkspaceValidationTabIncomplete" xml:space="preserve">
+    <value>Työtilakohtainen välilehti vaatii nimen, asettelun ja vähintään yhden paneelin.</value>
+  </data>
+  <data name="WorkspacesMenuAgentWorking" xml:space="preserve">
+    <value>agentti työskentelee</value>
+  </data>
+  <data name="WorkspacesMenuTerminate" xml:space="preserve">
+    <value>Lopeta työtila</value>
+  </data>
+  <data name="WorkspacesMenuTerminateItem" xml:space="preserve">
+    <value>Lopeta {name}…</value>
+  </data>
+</root>

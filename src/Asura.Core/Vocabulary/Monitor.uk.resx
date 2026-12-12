@@ -1,0 +1,249 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="CapturedAt" xml:space="preserve">
+    <value>Зафіксовано о {time}</value>
+  </data>
+  <data name="ChartLastTwoMinutes" xml:space="preserve">
+    <value>Останні 2 хв</value>
+  </data>
+  <data name="ChartNow" xml:space="preserve">
+    <value>Зараз</value>
+  </data>
+  <data name="CloseProcessesPanel" xml:space="preserve">
+    <value>Закрити панель «Процеси»</value>
+  </data>
+  <data name="CloseStatisticsPanel" xml:space="preserve">
+    <value>Закрити панель «Статистика»</value>
+  </data>
+  <data name="CollectingStatistics" xml:space="preserve">
+    <value>Збирання статистики ресурсів…</value>
+  </data>
+  <data name="CopyProcessId" xml:space="preserve">
+    <value>Копіювати ID процесу</value>
+  </data>
+  <data name="CpuHistoryName" xml:space="preserve">
+    <value>Історія використання CPU за останні дві хвилини</value>
+  </data>
+  <data name="CpuUsageDescription" xml:space="preserve">
+    <value>Нормалізовано за логічними процесорами</value>
+  </data>
+  <data name="CpuUsageHeading" xml:space="preserve">
+    <value>Використання CPU</value>
+  </data>
+  <data name="HostUptimeLabel" xml:space="preserve">
+    <value>Час роботи хоста</value>
+  </data>
+  <data name="LiveStatus" xml:space="preserve">
+    <value>Наживо · {connection}</value>
+  </data>
+  <data name="LogicalProcessorCount" xml:space="preserve">
+    <value>Логічних процесорів: {count}</value>
+  </data>
+  <data name="MonitorErrorAccessDenied" xml:space="preserve">
+    <value>Операційна система заборонила доступ до моніторингу.</value>
+  </data>
+  <data name="MonitorErrorCancelled" xml:space="preserve">
+    <value>Моніторинг скасовано.</value>
+  </data>
+  <data name="MonitorErrorCaptureFailed" xml:space="preserve">
+    <value>Не вдалося отримати системний знімок.</value>
+  </data>
+  <data name="MonitorErrorInvalidQuery" xml:space="preserve">
+    <value>Некоректний запит моніторингу.</value>
+  </data>
+  <data name="MonitorErrorSessionClosed" xml:space="preserve">
+    <value>Сеанс моніторингу закрито.</value>
+  </data>
+  <data name="MonitorErrorUnavailable" xml:space="preserve">
+    <value>Системний моніторинг недоступний.</value>
+  </data>
+  <data name="MonitoringStopped" xml:space="preserve">
+    <value>Моніторинг зупинено</value>
+  </data>
+  <data name="NetworkAcrossInterfaces" xml:space="preserve">
+    <value>За всіма інтерфейсами, крім loopback</value>
+  </data>
+  <data name="NetworkReceiveHeading" xml:space="preserve">
+    <value>Отримання з мережі</value>
+  </data>
+  <data name="NetworkReceiveHistoryName" xml:space="preserve">
+    <value>Історія отримання з мережі за останні дві хвилини</value>
+  </data>
+  <data name="NetworkSendHeading" xml:space="preserve">
+    <value>Передавання в мережу</value>
+  </data>
+  <data name="NetworkSendHistoryName" xml:space="preserve">
+    <value>Історія передавання в мережу за останні дві хвилини</value>
+  </data>
+  <data name="NoProcesses" xml:space="preserve">
+    <value>Немає процесів</value>
+  </data>
+  <data name="NoProcessesMatch" xml:space="preserve">
+    <value>Немає відповідних процесів</value>
+  </data>
+  <data name="NoProcessesMatchBody" xml:space="preserve">
+    <value>Перевірте написання або виконайте пошук за іншою назвою чи ID процесу.</value>
+  </data>
+  <data name="NoReadableProcesses" xml:space="preserve">
+    <value>Хост не повернув жодного процесу, який Asura може прочитати.</value>
+  </data>
+  <data name="NoSampleCaptured" xml:space="preserve">
+    <value>Замір не зафіксовано</value>
+  </data>
+  <data name="PidColumn" xml:space="preserve">
+    <value>PID</value>
+  </data>
+  <data name="ProcessAccessibleSummary" xml:space="preserve">
+    <value>PID {pid}, {name}, CPU {cpu}, пам’ять {memory}, запущено {started}.</value>
+  </data>
+  <data name="ProcessColumnSortedAscending" xml:space="preserve">
+    <value>{column}, відсортовано за зростанням</value>
+  </data>
+  <data name="ProcessColumnSortedDescending" xml:space="preserve">
+    <value>{column}, відсортовано за спаданням</value>
+  </data>
+  <data name="ProcessCount" xml:space="preserve">
+    <value>{count, plural, one {# процес} few {# процеси} many {# процесів} other {# процесів}}</value>
+  </data>
+  <data name="ProcessDetailsUnavailable" xml:space="preserve">
+    <value>Відомості про процес недоступні</value>
+  </data>
+  <data name="ProcessFilterName" xml:space="preserve">
+    <value>Фільтрувати процеси</value>
+  </data>
+  <data name="ProcessFilterWatermark" xml:space="preserve">
+    <value>Фільтрувати за назвою або PID</value>
+  </data>
+  <data name="ProcessListName" xml:space="preserve">
+    <value>Список процесів</value>
+  </data>
+  <data name="ProcessMemoryDescription" xml:space="preserve">
+    <value>Пам’ять, зайнята процесами, які Asura може прочитати</value>
+  </data>
+  <data name="ProcessMemoryHeading" xml:space="preserve">
+    <value>Пам’ять процесів</value>
+  </data>
+  <data name="ProcessMemoryHistoryName" xml:space="preserve">
+    <value>Історія використання пам’яті процесами за останні дві хвилини</value>
+  </data>
+  <data name="ProcessRefreshFailed" xml:space="preserve">
+    <value>Не вдалося оновити процеси</value>
+  </data>
+  <data name="ProcessRefreshStatusName" xml:space="preserve">
+    <value>Стан оновлення процесів</value>
+  </data>
+  <data name="ProcessesLoadFailed" xml:space="preserve">
+    <value>Asura не вдалося завантажити процеси на «{connection}». Перевірте з’єднання та повторіть спробу.</value>
+  </data>
+  <data name="ProcessesLoadingName" xml:space="preserve">
+    <value>Завантаження процесів</value>
+  </data>
+  <data name="ProcessesPanelName" xml:space="preserve">
+    <value>Панель «Процеси»</value>
+  </data>
+  <data name="ProcessesPrivacyNote" xml:space="preserve">
+    <value>Командні рядки, користувачі, змінні середовища та відкриті файли не відображаються.</value>
+  </data>
+  <data name="ProcessesStartFailed" xml:space="preserve">
+    <value>Asura не вдалося запустити панель «Процеси» для «{connection}». Перевірте з’єднання та повторіть спробу.</value>
+  </data>
+  <data name="ProcessesStateName" xml:space="preserve">
+    <value>Стан панелі «Процеси»</value>
+  </data>
+  <data name="ProcessesStopped" xml:space="preserve">
+    <value>Панель «Процеси» зупинено</value>
+  </data>
+  <data name="ProcessesStoppedBody" xml:space="preserve">
+    <value>Ця панель зупинилася до отримання першого заміру. Відкрийте нову панель «Процеси», щоб почати знову.</value>
+  </data>
+  <data name="ProcessesUnavailableName" xml:space="preserve">
+    <value>Процеси недоступні</value>
+  </data>
+  <data name="ProcessesUnavailableTitle" xml:space="preserve">
+    <value>Процеси недоступні</value>
+  </data>
+  <data name="RefreshProcesses" xml:space="preserve">
+    <value>Оновити процеси</value>
+  </data>
+  <data name="RefreshStatistics" xml:space="preserve">
+    <value>Оновити статистику</value>
+  </data>
+  <data name="ResourceDetailsForAll" xml:space="preserve">
+    <value>Відомості про ресурси доступні для всіх процесів</value>
+  </data>
+  <data name="ResourceDetailsForSome" xml:space="preserve">
+    <value>Відомості про ресурси доступні для {observed, number} з {total, number}</value>
+  </data>
+  <data name="RetryProcessListName" xml:space="preserve">
+    <value>Повторити завантаження списку процесів</value>
+  </data>
+  <data name="RetryStatisticsName" xml:space="preserve">
+    <value>Повторити завантаження статистики</value>
+  </data>
+  <data name="RunningProcessesLabel" xml:space="preserve">
+    <value>Запущені процеси</value>
+  </data>
+  <data name="SpokenUnavailable" xml:space="preserve">
+    <value>недоступно</value>
+  </data>
+  <data name="StaleStatus" xml:space="preserve">
+    <value>Застарілі дані · можна повторити</value>
+  </data>
+  <data name="StartedColumn" xml:space="preserve">
+    <value>Запущено</value>
+  </data>
+  <data name="StartingProcesses" xml:space="preserve">
+    <value>Запуск процесів · {connection}…</value>
+  </data>
+  <data name="StartingStatistics" xml:space="preserve">
+    <value>Запуск статистики · {connection}…</value>
+  </data>
+  <data name="StatisticsLoadingName" xml:space="preserve">
+    <value>Завантаження статистики</value>
+  </data>
+  <data name="StatisticsPanelName" xml:space="preserve">
+    <value>Панель «Статистика»</value>
+  </data>
+  <data name="StatisticsReadFailed" xml:space="preserve">
+    <value>Asura не вдалося прочитати статистику з «{connection}». Перевірте з’єднання та повторіть спробу.</value>
+  </data>
+  <data name="StatisticsRefreshFailed" xml:space="preserve">
+    <value>Не вдалося оновити статистику</value>
+  </data>
+  <data name="StatisticsRefreshStatusName" xml:space="preserve">
+    <value>Стан оновлення статистики</value>
+  </data>
+  <data name="StatisticsStartFailed" xml:space="preserve">
+    <value>Asura не вдалося запустити панель «Статистика» для «{connection}». Перевірте з’єднання та повторіть спробу.</value>
+  </data>
+  <data name="StatisticsStateName" xml:space="preserve">
+    <value>Стан панелі «Статистика»</value>
+  </data>
+  <data name="StatisticsStopped" xml:space="preserve">
+    <value>Панель «Статистика» зупинено</value>
+  </data>
+  <data name="StatisticsStoppedBody" xml:space="preserve">
+    <value>Ця панель зупинилася до отримання першого заміру. Відкрийте нову панель «Статистика», щоб почати знову.</value>
+  </data>
+  <data name="StatisticsUnavailableName" xml:space="preserve">
+    <value>Статистика недоступна</value>
+  </data>
+  <data name="StatisticsUnavailableTitle" xml:space="preserve">
+    <value>Статистика недоступна</value>
+  </data>
+  <data name="WaitingForFirstSample" xml:space="preserve">
+    <value>Очікування першого заміру…</value>
+  </data>
+</root>

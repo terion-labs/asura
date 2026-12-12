@@ -214,7 +214,7 @@ public static partial class ConnectionsText
     /// <summary>Asura can't open this type of connection. Choose a different connection type.</summary>
     public static string ConnectionErrorAdapterUnavailable => Catalog.Get(nameof(ConnectionErrorAdapterUnavailable));
 
-    /// <summary>The server didn't accept the user name, password, or key.</summary>
+    /// <summary>The server didn't accept the username, password, or key.</summary>
     public static string ConnectionErrorAuthenticationFailed => Catalog.Get(nameof(ConnectionErrorAuthenticationFailed));
 
     /// <summary>This connection needs you to sign in.</summary>
@@ -235,7 +235,7 @@ public static partial class ConnectionsText
     /// <summary>The host key review timed out.</summary>
     public static string ConnectionErrorHostKeyReviewExpired => Catalog.Get(nameof(ConnectionErrorHostKeyReviewExpired));
 
-    /// <summary>Some of this connection's settings aren't complete or aren't valid.</summary>
+    /// <summary>Some of this connection's settings are incomplete or invalid.</summary>
     public static string ConnectionErrorInvalidProfile => Catalog.Get(nameof(ConnectionErrorInvalidProfile));
 
     /// <summary>SSH connected, but terminal continuity requires tmux or GNU Screen on the remote host.</summary>
@@ -298,13 +298,13 @@ public static partial class ConnectionsText
     /// <summary>That connection no longer exists.</summary>
     public static string ConnectionNoLongerExists => Catalog.Get(nameof(ConnectionNoLongerExists));
 
-    /// <summary>Authenticating to the connection endpoint.</summary>
+    /// <summary>Authenticating with the endpoint.</summary>
     public static string ConnectionProgressAuthenticating => Catalog.Get(nameof(ConnectionProgressAuthenticating));
 
-    /// <summary>Building a structured launch plan.</summary>
+    /// <summary>Preparing the connection.</summary>
     public static string ConnectionProgressBuildingPlan => Catalog.Get(nameof(ConnectionProgressBuildingPlan));
 
-    /// <summary>Connection operation completed.</summary>
+    /// <summary>Connected.</summary>
     public static string ConnectionProgressCompleted => Catalog.Get(nameof(ConnectionProgressCompleted));
 
     /// <summary>Detecting connection runtime.</summary>
@@ -319,7 +319,7 @@ public static partial class ConnectionsText
     /// <summary>Reconnecting to the endpoint.</summary>
     public static string ConnectionProgressReconnecting => Catalog.Get(nameof(ConnectionProgressReconnecting));
 
-    /// <summary>Resolving scoped credentials.</summary>
+    /// <summary>Resolving credentials.</summary>
     public static string ConnectionProgressResolvingCredentials => Catalog.Get(nameof(ConnectionProgressResolvingCredentials));
 
     /// <summary>Validating connection profile.</summary>
@@ -337,7 +337,7 @@ public static partial class ConnectionsText
     /// <summary>Asura couldn't finish testing the connection. Try again.</summary>
     public static string ConnectionTestCouldNotFinish => Catalog.Get(nameof(ConnectionTestCouldNotFinish));
 
-    /// <summary>Every credential reference is available for this connection scope.</summary>
+    /// <summary>All required credentials are available for this connection.</summary>
     public static string ConnectionTestCredentialsAvailable => Catalog.Get(nameof(ConnectionTestCredentialsAvailable));
 
     /// <summary>Host-key verification is explicitly disabled for this profile.</summary>
@@ -346,13 +346,13 @@ public static partial class ConnectionsText
     /// <summary>The trusted SSH host key is pinned and enforced for this connection.</summary>
     public static string ConnectionTestHostKeyTrusted => Catalog.Get(nameof(ConnectionTestHostKeyTrusted));
 
-    /// <summary>This profile does not require a stored credential.</summary>
+    /// <summary>This profile doesn't require a stored credential.</summary>
     public static string ConnectionTestNoCredentialNeeded => Catalog.Get(nameof(ConnectionTestNoCredentialNeeded));
 
     /// <summary>You can save without testing.</summary>
     public static string ConnectionTestNotTestedDetail => Catalog.Get(nameof(ConnectionTestNotTestedDetail));
 
-    /// <summary>The durable connection profile is valid.</summary>
+    /// <summary>The connection profile is valid.</summary>
     public static string ConnectionTestProfileValid => Catalog.Get(nameof(ConnectionTestProfileValid));
 
     /// <summary>Asura can't test the connection with these settings. Check each value, then test again.</summary>
@@ -568,7 +568,7 @@ public static partial class ConnectionsText
     /// <summary>For a workspace chat</summary>
     public static string CredentialScopeWorkspaceChat => Catalog.Get(nameof(CredentialScopeWorkspaceChat));
 
-    /// <summary>This credential is still referenced by: {items}. Replace the reference before deleting it.</summary>
+    /// <summary>This credential is still used by: {items}. Replace it before deleting.</summary>
     public static string CredentialStillReferenced(string items) => Catalog.Format(nameof(CredentialStillReferenced), MessageArgument.Of(items));
 
     /// <summary>Passphrase-protected vault</summary>
@@ -862,7 +862,7 @@ public static partial class ConnectionsText
     /// <summary>The {kind} connection can't run inside this isolated workspace. Open it from a workspace without isolation.</summary>
     public static string IsolatedConnectionKindUnsupported(string kind) => Catalog.Format(nameof(IsolatedConnectionKindUnsupported), MessageArgument.Of(kind));
 
-    /// <summary>Connection tests are unavailable until they can run inside the workspace isolate.</summary>
+    /// <summary>Connection tests are unavailable until they can run inside the isolated workspace.</summary>
     public static string IsolatedConnectionTestUnavailable => Catalog.Get(nameof(IsolatedConnectionTestUnavailable));
 
     /// <summary>The workspace isolation binding is unavailable. Close and reopen the workspace before starting another terminal.</summary>
@@ -916,10 +916,10 @@ public static partial class ConnectionsText
     /// <summary>Review Configuration</summary>
     public static string KubernetesReviewConfigurationButton => Catalog.Get(nameof(KubernetesReviewConfigurationButton));
 
-    /// <summary>Saving does not connect or run credential plugins. The selected context is bound to this connection; kubectl current-context remains unchanged.</summary>
+    /// <summary>Saving doesn't connect or run credential plugins. The selected context is bound to this connection; kubectl current-context remains unchanged.</summary>
     public static string KubernetesSavingDescription => Catalog.Get(nameof(KubernetesSavingDescription));
 
-    /// <summary>Trust this endpoint, TLS configuration and credential sources</summary>
+    /// <summary>Trust this endpoint, TLS configuration, and credential sources</summary>
     public static string KubernetesTrustConfigurationCheckBox => Catalog.Get(nameof(KubernetesTrustConfigurationCheckBox));
 
     /// <summary>Without workspace isolation, credential files and commands use this computer. Isolated workspaces resolve credentials inside the workspace.</summary>
@@ -964,7 +964,7 @@ public static partial class ConnectionsText
     /// <summary>Connecting Cisco AnyConnect through an app-scoped SOCKS5 proxy…</summary>
     public static string NetworkAnyConnectConnectingProgress => Catalog.Get(nameof(NetworkAnyConnectConnectingProgress));
 
-    /// <summary>The bundled Cisco AnyConnect connection engine is missing or invalid. Reinstall or update Asura to restore the connection engine payload.</summary>
+    /// <summary>The bundled Cisco AnyConnect connection engine is missing or invalid. Reinstall or update Asura to restore it.</summary>
     public static string NetworkAnyConnectEngineMissing => Catalog.Get(nameof(NetworkAnyConnectEngineMissing));
 
     /// <summary>The isolated Cisco AnyConnect route requires OpenConnect and the bundled workspace network helper on the host.</summary>
@@ -976,7 +976,7 @@ public static partial class ConnectionsText
     /// <summary>This workspace environment already has an active host packet gateway.</summary>
     public static string NetworkGatewayAlreadyActive => Catalog.Get(nameof(NetworkGatewayAlreadyActive));
 
-    /// <summary>Cisco AnyConnect currently exposes only a host SOCKS route. Isolated workspaces require the OpenConnect raw-packet adapter, which this build does not include.</summary>
+    /// <summary>Cisco AnyConnect currently exposes only a host SOCKS route. Isolated workspaces require the OpenConnect raw-packet adapter, which this build doesn't include.</summary>
     public static string NetworkGatewayAnyConnectAdapterMissing => Catalog.Get(nameof(NetworkGatewayAnyConnectAdapterMissing));
 
     /// <summary>Connecting the host packet gateway…</summary>
@@ -991,7 +991,7 @@ public static partial class ConnectionsText
     /// <summary>The workspace network helper is missing from this Asura installation.</summary>
     public static string NetworkGatewayHelperMissing => Catalog.Get(nameof(NetworkGatewayHelperMissing));
 
-    /// <summary>Asura could not read the host DNS settings for the isolated workspace.</summary>
+    /// <summary>Asura couldn't read the host DNS settings for the isolated workspace.</summary>
     public static string NetworkGatewayHostDnsMissing => Catalog.Get(nameof(NetworkGatewayHostDnsMissing));
 
     /// <summary>The workspace environment has no host-only network for its packet gateway.</summary>
@@ -1003,10 +1003,10 @@ public static partial class ConnectionsText
     /// <summary>{component, select, router {The workspace packet router stopped unexpectedly. Exit code: {exitCode}.} anyconnect {Cisco AnyConnect stopped unexpectedly. Exit code: {exitCode}.} other {The host packet gateway stopped unexpectedly. Exit code: {exitCode}.}}</summary>
     public static string NetworkGatewayProcessStoppedExitCode(string component, string exitCode) => Catalog.Format(nameof(NetworkGatewayProcessStoppedExitCode), MessageArgument.Of(component), MessageArgument.Of(exitCode));
 
-    /// <summary>The selected connection did not provide DNS settings for the isolated workspace.</summary>
+    /// <summary>The selected connection didn't provide DNS settings for the isolated workspace.</summary>
     public static string NetworkGatewayProviderDnsMissing => Catalog.Get(nameof(NetworkGatewayProviderDnsMissing));
 
-    /// <summary>The selected connection does not expose a host route the workspace gateway can use.</summary>
+    /// <summary>The selected connection doesn't expose a host route the workspace gateway can use.</summary>
     public static string NetworkGatewayProviderRouteUnsupported => Catalog.Get(nameof(NetworkGatewayProviderRouteUnsupported));
 
     /// <summary>The selected workspace network connection stopped unexpectedly.</summary>
@@ -1051,7 +1051,7 @@ public static partial class ConnectionsText
     /// <summary>The VPN-to-workspace packet channel failed.</summary>
     public static string NetworkGatewayReasonVpnChannelFailed => Catalog.Get(nameof(NetworkGatewayReasonVpnChannelFailed));
 
-    /// <summary>The VPN packet channel could not be established.</summary>
+    /// <summary>Couldn't establish the VPN packet channel.</summary>
     public static string NetworkGatewayReasonVpnHandshakeFailed => Catalog.Get(nameof(NetworkGatewayReasonVpnHandshakeFailed));
 
     /// <summary>The VPN packet socket ran out of buffer space.</summary>
@@ -1066,13 +1066,13 @@ public static partial class ConnectionsText
     /// <summary>Starting the workspace packet route was canceled.</summary>
     public static string NetworkGatewayRouteStartCanceled => Catalog.Get(nameof(NetworkGatewayRouteStartCanceled));
 
-    /// <summary>The workspace environment does not expose its packet gateway socket.</summary>
+    /// <summary>The workspace environment doesn't expose its packet gateway socket.</summary>
     public static string NetworkGatewaySocketMissing => Catalog.Get(nameof(NetworkGatewaySocketMissing));
 
     /// <summary>Starting the host packet gateway was canceled.</summary>
     public static string NetworkGatewayStartCanceled => Catalog.Get(nameof(NetworkGatewayStartCanceled));
 
-    /// <summary>The host packet gateway could not be started. No packet route was opened.</summary>
+    /// <summary>Couldn't start the host packet gateway. No packet route was opened.</summary>
     public static string NetworkGatewayStartFailed => Catalog.Get(nameof(NetworkGatewayStartFailed));
 
     /// <summary>The workspace packet route stopped while it was starting.</summary>
@@ -1087,73 +1087,73 @@ public static partial class ConnectionsText
     /// <summary>The workspace image needs iproute2, nftables, procps, redsocks, socat, and ca-certificates to enforce this HTTPS proxy.</summary>
     public static string NetworkGuardHttpsProxyToolsMissing => Catalog.Get(nameof(NetworkGuardHttpsProxyToolsMissing));
 
-    /// <summary>Enabling the isolated workspace proxy was canceled after launch. Direct egress is treated as blocked because the guard state could not be confirmed.</summary>
+    /// <summary>Enabling the isolated workspace proxy was canceled after launch. Direct egress is treated as blocked because the guard state couldn't be confirmed.</summary>
     public static string NetworkGuardProxyCanceled => Catalog.Get(nameof(NetworkGuardProxyCanceled));
 
-    /// <summary>DNS could not pass through the proxy. The proxy must allow TCP connections to a DNS resolver on port 53. Direct egress remains blocked.</summary>
+    /// <summary>DNS couldn't pass through the proxy. The proxy must allow TCP connections to a DNS resolver on port 53. Direct egress remains blocked.</summary>
     public static string NetworkGuardProxyDnsBlocked => Catalog.Get(nameof(NetworkGuardProxyDnsBlocked));
 
-    /// <summary>The isolated workspace could not configure DNS through the proxy. Direct egress remains blocked.</summary>
+    /// <summary>The isolated workspace couldn't configure DNS through the proxy. Direct egress remains blocked.</summary>
     public static string NetworkGuardProxyDnsConfigFailed => Catalog.Get(nameof(NetworkGuardProxyDnsConfigFailed));
 
-    /// <summary>The proxy password cannot contain control characters.</summary>
+    /// <summary>The proxy password can't contain control characters.</summary>
     public static string NetworkGuardProxyPasswordControlCharacters => Catalog.Get(nameof(NetworkGuardProxyPasswordControlCharacters));
 
     /// <summary>The proxy password must be valid UTF-8 text.</summary>
     public static string NetworkGuardProxyPasswordNotUtf8 => Catalog.Get(nameof(NetworkGuardProxyPasswordNotUtf8));
 
-    /// <summary>The workspace user cannot administer the isolated network boundary required by the proxy route.</summary>
+    /// <summary>The workspace user can't administer the isolated network boundary required by the proxy route.</summary>
     public static string NetworkGuardProxyPrivilegesMissing => Catalog.Get(nameof(NetworkGuardProxyPrivilegesMissing));
 
-    /// <summary>The isolated workspace could not resolve the proxy server to an IPv4 address. Direct egress remains blocked.</summary>
+    /// <summary>The isolated workspace couldn't resolve the proxy server to an IPv4 address. Direct egress remains blocked.</summary>
     public static string NetworkGuardProxyResolveFailed => Catalog.Get(nameof(NetworkGuardProxyResolveFailed));
 
-    /// <summary>The isolated workspace could not enforce the proxy route. Direct egress remains blocked.</summary>
+    /// <summary>The isolated workspace couldn't enforce the proxy route. Direct egress remains blocked.</summary>
     public static string NetworkGuardProxyRouteFailed => Catalog.Get(nameof(NetworkGuardProxyRouteFailed));
 
-    /// <summary>The isolated workspace could not start its transparent proxy service. Direct egress remains blocked.</summary>
+    /// <summary>The isolated workspace couldn't start its transparent proxy service. Direct egress remains blocked.</summary>
     public static string NetworkGuardProxyServiceFailed => Catalog.Get(nameof(NetworkGuardProxyServiceFailed));
 
-    /// <summary>The isolated workspace proxy did not finish starting. Direct egress is treated as blocked because the guard state could not be confirmed.</summary>
+    /// <summary>The isolated workspace proxy didn't finish starting. Direct egress is treated as blocked because the guard state couldn't be confirmed.</summary>
     public static string NetworkGuardProxyStartUnconfirmed => Catalog.Get(nameof(NetworkGuardProxyStartUnconfirmed));
 
     /// <summary>The workspace image needs iproute2, nftables, procps, and redsocks to enforce this proxy.</summary>
     public static string NetworkGuardProxyToolsMissing => Catalog.Get(nameof(NetworkGuardProxyToolsMissing));
 
-    /// <summary>{reason} Direct egress is treated as blocked because the guard state could not be confirmed.</summary>
+    /// <summary>{reason} Direct egress is treated as blocked because the guard state couldn't be confirmed.</summary>
     public static string NetworkGuardStateUnconfirmed(string reason) => Catalog.Format(nameof(NetworkGuardStateUnconfirmed), MessageArgument.Of(reason));
 
-    /// <summary>The workspace network kill switch could not be enabled inside the isolate.</summary>
+    /// <summary>Couldn't enable the workspace network kill switch inside the isolate.</summary>
     public static string NetworkKillSwitchArmFailed => Catalog.Get(nameof(NetworkKillSwitchArmFailed));
 
     /// <summary>Changing the workspace network kill switch was canceled.</summary>
     public static string NetworkKillSwitchCanceled => Catalog.Get(nameof(NetworkKillSwitchCanceled));
 
-    /// <summary>Changing the workspace network kill switch was canceled after launch. Direct egress is treated as blocked because the guard state could not be confirmed.</summary>
+    /// <summary>Changing the workspace network kill switch was canceled after launch. Direct egress is treated as blocked because the guard state couldn't be confirmed.</summary>
     public static string NetworkKillSwitchCanceledAfterLaunch => Catalog.Get(nameof(NetworkKillSwitchCanceledAfterLaunch));
 
-    /// <summary>The workspace network kill switch could not restore direct isolate egress.</summary>
+    /// <summary>The workspace network kill switch couldn't restore direct isolate egress.</summary>
     public static string NetworkKillSwitchDisarmFailed => Catalog.Get(nameof(NetworkKillSwitchDisarmFailed));
 
     /// <summary>A VPN kill switch requires workspace isolation; host-wide routing is never changed.</summary>
     public static string NetworkKillSwitchNeedsIsolation => Catalog.Get(nameof(NetworkKillSwitchNeedsIsolation));
 
-    /// <summary>The workspace user cannot administer the isolated network namespace required by the kill switch.</summary>
+    /// <summary>The workspace user can't administer the isolated network namespace required by the kill switch.</summary>
     public static string NetworkKillSwitchPrivilegesMissing => Catalog.Get(nameof(NetworkKillSwitchPrivilegesMissing));
 
     /// <summary>The isolated workspace needs iproute2, nftables, and procps to enforce its network kill switch.</summary>
     public static string NetworkKillSwitchToolsMissing => Catalog.Get(nameof(NetworkKillSwitchToolsMissing));
 
-    /// <summary>This workspace isolation runtime cannot enforce the VPN kill switch.</summary>
+    /// <summary>This workspace isolation runtime can't enforce the VPN kill switch.</summary>
     public static string NetworkKillSwitchUnsupported => Catalog.Get(nameof(NetworkKillSwitchUnsupported));
 
     /// <summary>{name} needs a password to connect.</summary>
     public static string NetworkPasswordNeeded(string name) => Catalog.Format(nameof(NetworkPasswordNeeded), MessageArgument.Of(name));
 
-    /// <summary>The local proxy adapter could not be started.</summary>
+    /// <summary>Couldn't start the local proxy adapter.</summary>
     public static string NetworkProxyAdapterStartFailed => Catalog.Get(nameof(NetworkProxyAdapterStartFailed));
 
-    /// <summary>The selected network connection is not a proxy configuration.</summary>
+    /// <summary>The selected network connection isn't a proxy configuration.</summary>
     public static string NetworkProxyConfigurationInvalid => Catalog.Get(nameof(NetworkProxyConfigurationInvalid));
 
     /// <summary>Authentication is required to access the proxy credential.</summary>
@@ -1171,7 +1171,7 @@ public static partial class ConnectionsText
     /// <summary>The proxy is enforced inside the workspace environment.</summary>
     public static string NetworkProxyEnforcedInWorkspace => Catalog.Get(nameof(NetworkProxyEnforcedInWorkspace));
 
-    /// <summary>Proxy routing cannot yet cover all traffic from an isolated workspace.</summary>
+    /// <summary>Proxy routing can't yet cover all traffic from an isolated workspace.</summary>
     public static string NetworkProxyIsolatedUnavailable => Catalog.Get(nameof(NetworkProxyIsolatedUnavailable));
 
     /// <summary>The proxy rejected the supplied password.</summary>
@@ -1183,7 +1183,7 @@ public static partial class ConnectionsText
     /// <summary>The proxy rejected connections to the public health-check peers. Check its allowed destinations and access policy.</summary>
     public static string NetworkProxyProbeDestinationRejected => Catalog.Get(nameof(NetworkProxyProbeDestinationRejected));
 
-    /// <summary>The proxy could not carry the public health check. Check its address, credentials, allowed destinations, and firewall.</summary>
+    /// <summary>The proxy couldn't carry the public health check. Check its address, credentials, allowed destinations, and firewall.</summary>
     public static string NetworkProxyProbeFailed => Catalog.Get(nameof(NetworkProxyProbeFailed));
 
     /// <summary>The proxy rejected Asura's SOCKS5 health check.</summary>
@@ -1210,7 +1210,7 @@ public static partial class ConnectionsText
     /// <summary>{reason} Reconnecting automatically.</summary>
     public static string NetworkReconnectingAutomatically(string reason) => Catalog.Format(nameof(NetworkReconnectingAutomatically), MessageArgument.Of(reason));
 
-    /// <summary>The previous route could not be closed safely.</summary>
+    /// <summary>Couldn't close the previous route safely.</summary>
     public static string NetworkRouteCleanupFailed => Catalog.Get(nameof(NetworkRouteCleanupFailed));
 
     /// <summary>Connecting the route was canceled.</summary>
@@ -1219,19 +1219,19 @@ public static partial class ConnectionsText
     /// <summary>The route lost its connection.</summary>
     public static string NetworkRouteConnectionLost => Catalog.Get(nameof(NetworkRouteConnectionLost));
 
-    /// <summary>The isolated workspace network gateway did not become ready.</summary>
+    /// <summary>The isolated workspace network gateway didn't become ready.</summary>
     public static string NetworkRouteGatewayNotReady => Catalog.Get(nameof(NetworkRouteGatewayNotReady));
 
-    /// <summary>This installation cannot start the isolated workspace network gateway.</summary>
+    /// <summary>This installation can't start the isolated workspace network gateway.</summary>
     public static string NetworkRouteGatewayUnavailable => Catalog.Get(nameof(NetworkRouteGatewayUnavailable));
 
     /// <summary>Stored password rejected. Waiting for a replacement…</summary>
     public static string NetworkRoutePasswordRejectedWaiting => Catalog.Get(nameof(NetworkRoutePasswordRejectedWaiting));
 
-    /// <summary>The {kind} network provider is not available.</summary>
+    /// <summary>The {kind} network provider isn't available.</summary>
     public static string NetworkRouteProviderNotAvailable(string kind) => Catalog.Format(nameof(NetworkRouteProviderNotAvailable), MessageArgument.Of(kind));
 
-    /// <summary>The network provider did not return a usable workspace route.</summary>
+    /// <summary>The network provider didn't return a usable workspace route.</summary>
     public static string NetworkRouteProviderUnusable => Catalog.Get(nameof(NetworkRouteProviderUnusable));
 
     /// <summary>Automatic network reconnection stopped unexpectedly. Select the route again to retry.</summary>
@@ -1240,7 +1240,7 @@ public static partial class ConnectionsText
     /// <summary>Waiting for password…</summary>
     public static string NetworkRouteWaitingForPassword => Catalog.Get(nameof(NetworkRouteWaitingForPassword));
 
-    /// <summary>The workspace packet router could not be started because a required helper is missing.</summary>
+    /// <summary>Couldn't start the workspace packet router because a required helper is missing.</summary>
     public static string NetworkRouterHelperMissing => Catalog.Get(nameof(NetworkRouterHelperMissing));
 
     /// <summary>Starting the workspace packet router…</summary>
@@ -1294,13 +1294,13 @@ public static partial class ConnectionsText
     /// <summary>Complete Tailscale sign-in in your browser. Waiting for authentication…</summary>
     public static string NetworkTailscaleAwaitingSignIn => Catalog.Get(nameof(NetworkTailscaleAwaitingSignIn));
 
-    /// <summary>Asura could not open the Tailscale sign-in page. Check your default browser and retry, or add an auth key in connection settings.</summary>
+    /// <summary>Asura couldn't open the Tailscale sign-in page. Check your default browser and retry, or add an auth key in connection settings.</summary>
     public static string NetworkTailscaleBrowserUnavailable => Catalog.Get(nameof(NetworkTailscaleBrowserUnavailable));
 
-    /// <summary>The private Tailscale daemon did not create its local control socket.</summary>
+    /// <summary>The private Tailscale daemon didn't create its local control socket.</summary>
     public static string NetworkTailscaleControlSocketMissing => Catalog.Get(nameof(NetworkTailscaleControlSocketMissing));
 
-    /// <summary>The bundled Tailscale connection engine is missing or invalid. Reinstall or update Asura to restore the connection engine payload.</summary>
+    /// <summary>The bundled Tailscale connection engine is missing or invalid. Reinstall or update Asura to restore it.</summary>
     public static string NetworkTailscaleEngineMissing => Catalog.Get(nameof(NetworkTailscaleEngineMissing));
 
     /// <summary>More than one visible device matches this exit-node name. Use its Tailscale IP or full MagicDNS name.</summary>
@@ -1309,25 +1309,25 @@ public static partial class ConnectionsText
     /// <summary>Check that its name matches a visible, approved exit node in this client's tailnet.</summary>
     public static string NetworkTailscaleExitNodeCheckName => Catalog.Get(nameof(NetworkTailscaleExitNodeCheckName));
 
-    /// <summary>Tailscale logged in, but could not select the exit node (exit code {exitCode}). {reason}</summary>
+    /// <summary>Tailscale signed in, but couldn't select the exit node (exit code {exitCode}). {reason}</summary>
     public static string NetworkTailscaleExitNodeFailed(string exitCode, string reason) => Catalog.Format(nameof(NetworkTailscaleExitNodeFailed), MessageArgument.Of(exitCode), MessageArgument.Of(reason));
 
     /// <summary>The selected address belongs to Asura's private Tailscale client itself. Select a different Tailscale device as the exit node.</summary>
     public static string NetworkTailscaleExitNodeIsSelf => Catalog.Get(nameof(NetworkTailscaleExitNodeIsSelf));
 
-    /// <summary>Tailscale found the device, but it does not offer an exit node to this client. Check exit-node advertisement and route approval.</summary>
+    /// <summary>Tailscale found the device, but it doesn't offer an exit node to this client. Check exit-node advertisement and route approval.</summary>
     public static string NetworkTailscaleExitNodeNotAdvertised => Catalog.Get(nameof(NetworkTailscaleExitNodeNotAdvertised));
 
-    /// <summary>The selected name or IP is absent from this client's peer map. Check device visibility and exit-node access in the tailnet policy, or try the node's Tailscale IP.</summary>
+    /// <summary>The selected name or IP isn't in this client's peer map. Check device visibility and exit-node access in the tailnet policy, or try the node's Tailscale IP.</summary>
     public static string NetworkTailscaleExitNodeNotVisible => Catalog.Get(nameof(NetworkTailscaleExitNodeNotVisible));
 
-    /// <summary>Tailscale exit-node selection did not finish the current connection step in time.</summary>
+    /// <summary>Tailscale exit-node selection didn't finish the current connection step in time.</summary>
     public static string NetworkTailscaleExitNodeTimedOut => Catalog.Get(nameof(NetworkTailscaleExitNodeTimedOut));
 
-    /// <summary>The private Tailscale client could not log in (exit code {exitCode}). Check the auth key, control server, and device approval.</summary>
+    /// <summary>The private Tailscale client couldn't sign in (exit code {exitCode}). Check the auth key, control server, and device approval.</summary>
     public static string NetworkTailscaleLoginFailed(string exitCode) => Catalog.Format(nameof(NetworkTailscaleLoginFailed), MessageArgument.Of(exitCode));
 
-    /// <summary>Tailscale has not reported a running session. Check device approval in the tailnet admin console, then retry.</summary>
+    /// <summary>Tailscale hasn't reported a running session. Check device approval in the tailnet admin console, then retry.</summary>
     public static string NetworkTailscaleNotRunning => Catalog.Get(nameof(NetworkTailscaleNotRunning));
 
     /// <summary>Selecting the Tailscale exit node…</summary>
@@ -1336,7 +1336,7 @@ public static partial class ConnectionsText
     /// <summary>Tailscale returned an invalid sign-in link. Check the control server in the route’s settings.</summary>
     public static string NetworkTailscaleSignInLinkInvalid => Catalog.Get(nameof(NetworkTailscaleSignInLinkInvalid));
 
-    /// <summary>The Tailscale sign-in process could not run. Retry the connection.</summary>
+    /// <summary>The Tailscale sign-in process couldn't run. Try connecting again.</summary>
     public static string NetworkTailscaleSignInProcessFailed => Catalog.Get(nameof(NetworkTailscaleSignInProcessFailed));
 
     /// <summary>Signed in to tailnet “{tailnet}”.</summary>
@@ -1351,19 +1351,19 @@ public static partial class ConnectionsText
     /// <summary>Starting a private Tailscale userspace network…</summary>
     public static string NetworkTailscaleStartingProgress => Catalog.Get(nameof(NetworkTailscaleStartingProgress));
 
-    /// <summary>Tailscale setup completed, but its local status could not be read.</summary>
+    /// <summary>Tailscale setup completed, but its local status couldn't be read.</summary>
     public static string NetworkTailscaleStatusUnreadable => Catalog.Get(nameof(NetworkTailscaleStatusUnreadable));
 
     /// <summary>Still waiting for Tailscale to approve this device. If the sign-in page used a different Tailscale account, or a tailnet whose plan has ended, Tailscale won't approve it. Switch accounts on the page, then sign in again.</summary>
     public static string NetworkTailscaleStillAwaitingSignIn => Catalog.Get(nameof(NetworkTailscaleStillAwaitingSignIn));
 
-    /// <summary>A private app-scoped tailscaled control socket is not yet available on Windows in this build. Asura will not reuse the system-wide Tailscale service.</summary>
+    /// <summary>A private app-scoped tailscaled control socket isn't yet available on Windows in this build. Asura won't reuse the system-wide Tailscale service.</summary>
     public static string NetworkTailscaleWindowsUnavailable => Catalog.Get(nameof(NetworkTailscaleWindowsUnavailable));
 
     /// <summary>{name} rejected the supplied authentication.</summary>
     public static string NetworkVpnAuthenticationRejected(string name) => Catalog.Format(nameof(NetworkVpnAuthenticationRejected), MessageArgument.Of(name));
 
-    /// <summary>The selected connection does not contain a {name} configuration.</summary>
+    /// <summary>The selected connection doesn't contain a {name} configuration.</summary>
     public static string NetworkVpnConfigurationMissing(string name) => Catalog.Format(nameof(NetworkVpnConfigurationMissing), MessageArgument.Of(name));
 
     /// <summary>Connecting {name} was canceled.</summary>
@@ -1384,13 +1384,13 @@ public static partial class ConnectionsText
     /// <summary>Isolated workspace connections must use the host packet gateway. No VPN software is required inside the workspace image.</summary>
     public static string NetworkVpnIsolatedNeedsGateway => Catalog.Get(nameof(NetworkVpnIsolatedNeedsGateway));
 
-    /// <summary>The workspace VPN kill switch could not restore direct isolate egress.</summary>
+    /// <summary>The workspace VPN kill switch couldn't restore direct isolate egress.</summary>
     public static string NetworkVpnKillSwitchDisarmFailed => Catalog.Get(nameof(NetworkVpnKillSwitchDisarmFailed));
 
-    /// <summary>{name} could not establish the workspace packet route.</summary>
+    /// <summary>{name} couldn't establish the workspace packet route.</summary>
     public static string NetworkVpnPacketRouteFailed(string name) => Catalog.Format(nameof(NetworkVpnPacketRouteFailed), MessageArgument.Of(name));
 
-    /// <summary>The {name} userspace process could not be started.</summary>
+    /// <summary>Couldn't start the {name} userspace process.</summary>
     public static string NetworkVpnProcessStartFailed(string name) => Catalog.Format(nameof(NetworkVpnProcessStartFailed), MessageArgument.Of(name));
 
     /// <summary>The app-scoped VPN process stopped unexpectedly. Exit code: {exitCode}.</summary>
@@ -1405,10 +1405,10 @@ public static partial class ConnectionsText
     /// <summary>{name} established its app-scoped VPN session.</summary>
     public static string NetworkVpnSessionEstablished(string name) => Catalog.Format(nameof(NetworkVpnSessionEstablished), MessageArgument.Of(name));
 
-    /// <summary>{name} did not expose a ready app-scoped SOCKS5 route.</summary>
+    /// <summary>{name} didn't expose a ready app-scoped SOCKS5 route.</summary>
     public static string NetworkVpnSocksRouteNotReady(string name) => Catalog.Format(nameof(NetworkVpnSocksRouteNotReady), MessageArgument.Of(name));
 
-    /// <summary>{name} did not finish the current connection step in time.</summary>
+    /// <summary>{name} didn't finish the current connection step in time.</summary>
     public static string NetworkVpnStepTimedOut(string name) => Catalog.Format(nameof(NetworkVpnStepTimedOut), MessageArgument.Of(name));
 
     /// <summary>Add a route</summary>
@@ -1537,7 +1537,7 @@ public static partial class ConnectionsText
     /// <summary>The client configuration file, stored in {store}.</summary>
     public static string OpenVpnConfigurationHint(string store) => Catalog.Format(nameof(OpenVpnConfigurationHint), MessageArgument.Of(store));
 
-    /// <summary>Optional. Without a stored password you are prompted each time the route connects.</summary>
+    /// <summary>Optional. Without a stored password, you're prompted each time the route connects.</summary>
     public static string OpenVpnPasswordHint => Catalog.Get(nameof(OpenVpnPasswordHint));
 
     /// <summary>OpenVPN profile credential</summary>
@@ -1954,10 +1954,10 @@ public static partial class ConnectionsText
     /// <summary>Credential ID</summary>
     public static string SecretEditorCredentialIdLabel => Catalog.Get(nameof(SecretEditorCredentialIdLabel));
 
-    /// <summary>Changing the label does not change where this credential is used.</summary>
+    /// <summary>Changing the label doesn't change where this credential is used.</summary>
     public static string SecretEditorLabelHint => Catalog.Get(nameof(SecretEditorLabelHint));
 
-    /// <summary>Rotation replaces the stored value in place, so dependencies do not need editing.</summary>
+    /// <summary>Rotation replaces the stored value in place, so dependencies don't need editing.</summary>
     public static string SecretEditorReplacementValueHint => Catalog.Get(nameof(SecretEditorReplacementValueHint));
 
     /// <summary>Replacement value</summary>
@@ -1981,7 +1981,7 @@ public static partial class ConnectionsText
     /// <summary>the local vault</summary>
     public static string SecretStoreLocalVault => Catalog.Get(nameof(SecretStoreLocalVault));
 
-    /// <summary>Asura couldn't read {store}. Check that it is unlocked, then try again.</summary>
+    /// <summary>Asura couldn't read {store}. Check that it's unlocked, then try again.</summary>
     public static string SecretStoreReadFailed(string store) => Catalog.Format(nameof(SecretStoreReadFailed), MessageArgument.Of(store));
 
     /// <summary>Save in {store}</summary>
@@ -2005,7 +2005,7 @@ public static partial class ConnectionsText
     /// <summary>Guest</summary>
     public static string SmbCredentialModeGuest => Catalog.Get(nameof(SmbCredentialModeGuest));
 
-    /// <summary>Username Password</summary>
+    /// <summary>Username and Password</summary>
     public static string SmbCredentialModeUsernamePassword => Catalog.Get(nameof(SmbCredentialModeUsernamePassword));
 
     /// <summary>Domain</summary>
@@ -2023,7 +2023,7 @@ public static partial class ConnectionsText
     /// <summary>Accept New</summary>
     public static string SshHostKeyPolicyAcceptNew => Catalog.Get(nameof(SshHostKeyPolicyAcceptNew));
 
-    /// <summary>Insecure Ignore</summary>
+    /// <summary>Ignore (Insecure)</summary>
     public static string SshHostKeyPolicyInsecureIgnore => Catalog.Get(nameof(SshHostKeyPolicyInsecureIgnore));
 
     /// <summary>Not Applicable</summary>
@@ -2041,10 +2041,10 @@ public static partial class ConnectionsText
     /// <summary>The SSH server host key changed. Review the connection before routing the browser.</summary>
     public static string SshTunnelBrowserHostKeyChanged => Catalog.Get(nameof(SshTunnelBrowserHostKeyChanged));
 
-    /// <summary>The SSH server host key is not trusted. Review the connection before routing the browser.</summary>
+    /// <summary>The SSH server host key isn't trusted. Review the connection before routing the browser.</summary>
     public static string SshTunnelBrowserHostKeyUntrusted => Catalog.Get(nameof(SshTunnelBrowserHostKeyUntrusted));
 
-    /// <summary>The SSH server identity was not verified.</summary>
+    /// <summary>The SSH server identity wasn't verified.</summary>
     public static string SshTunnelBrowserIdentityUnverified => Catalog.Get(nameof(SshTunnelBrowserIdentityUnverified));
 
     /// <summary>No SSH identity is available to route the browser.</summary>
@@ -2056,7 +2056,7 @@ public static partial class ConnectionsText
     /// <summary>The SSH profile requires an explicit username to route a browser.</summary>
     public static string SshTunnelBrowserUsernameRequired => Catalog.Get(nameof(SshTunnelBrowserUsernameRequired));
 
-    /// <summary>Asura couldn't read the SSH credential from {store}. Check that it is unlocked, then try again.</summary>
+    /// <summary>Asura couldn't read the SSH credential from {store}. Check that it's unlocked, then try again.</summary>
     public static string SshTunnelCredentialReadFailed(string store) => Catalog.Format(nameof(SshTunnelCredentialReadFailed), MessageArgument.Of(store));
 
     /// <summary>The server didn't accept the credentials. Check the username and password or key in the connection, then try again.</summary>
@@ -2065,7 +2065,7 @@ public static partial class ConnectionsText
     /// <summary>The SSH server host key changed. Review the connection before tunneling.</summary>
     public static string SshTunnelDatabaseHostKeyChanged => Catalog.Get(nameof(SshTunnelDatabaseHostKeyChanged));
 
-    /// <summary>The SSH server host key is not trusted. Review the connection before tunneling.</summary>
+    /// <summary>The SSH server host key isn't trusted. Review the connection before tunneling.</summary>
     public static string SshTunnelDatabaseHostKeyUntrusted => Catalog.Get(nameof(SshTunnelDatabaseHostKeyUntrusted));
 
     /// <summary>No SSH identity is available to tunnel this connection.</summary>
@@ -2107,7 +2107,7 @@ public static partial class ConnectionsText
     /// <summary>Asura couldn't update the password for “{name}”. The route may have changed while this window was open, or {store} may be locked.</summary>
     public static string StoredPasswordNotUpdatedDetail(string name, string store) => Catalog.Format(nameof(StoredPasswordNotUpdatedDetail), MessageArgument.Of(name), MessageArgument.Of(store));
 
-    /// <summary>Stored Password Not Updated</summary>
+    /// <summary>Stored password not updated</summary>
     public static string StoredPasswordNotUpdatedHeading => Catalog.Get(nameof(StoredPasswordNotUpdatedHeading));
 
     /// <summary>The route stays connected. You can replace the stored password in Settings › Networking.</summary>
@@ -2260,7 +2260,7 @@ public static partial class ConnectionsText
     /// <summary>Base URI</summary>
     public static string WebDavBaseUriLabel => Catalog.Get(nameof(WebDavBaseUriLabel));
 
-    /// <summary>Blank when authentication is not required</summary>
+    /// <summary>Blank when authentication isn't required</summary>
     public static string WebDavUsernamePlaceholder => Catalog.Get(nameof(WebDavUsernamePlaceholder));
 
     /// <summary>WireGuard configuration credential</summary>

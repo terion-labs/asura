@@ -1,0 +1,2286 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="AddAnyConnectPasswordTitle" xml:space="preserve">
+    <value>Legg til AnyConnect-passord</value>
+  </data>
+  <data name="AddClientCertificateTitle" xml:space="preserve">
+    <value>Legg til klientsertifikat</value>
+  </data>
+  <data name="AddCredentialTitle" xml:space="preserve">
+    <value>Legg til legitimasjon</value>
+  </data>
+  <data name="AddCredentialToRouteButton" xml:space="preserve">
+    <value>Legg til i rute</value>
+  </data>
+  <data name="AddCredentialToRouteButtonName" xml:space="preserve">
+    <value>Legg til legitimasjonen i ruten</value>
+  </data>
+  <data name="AddEllipsis" xml:space="preserve">
+    <value>Legg til…</value>
+  </data>
+  <data name="AddNewCredentialName" xml:space="preserve">
+    <value>Legg til ny: {label}</value>
+  </data>
+  <data name="AddOpenVpnPasswordTitle" xml:space="preserve">
+    <value>Legg til OpenVPN-passord</value>
+  </data>
+  <data name="AddOpenVpnProfileTitle" xml:space="preserve">
+    <value>Legg til OpenVPN-profil</value>
+  </data>
+  <data name="AddPrivateKeyTitle" xml:space="preserve">
+    <value>Legg til privat nøkkel</value>
+  </data>
+  <data name="AddProxyPasswordTitle" xml:space="preserve">
+    <value>Legg til proxy-passord</value>
+  </data>
+  <data name="AddTailscaleAuthKeyTitle" xml:space="preserve">
+    <value>Legg til Tailscale-autentiseringsnøkkel</value>
+  </data>
+  <data name="AddWireGuardConfigurationTitle" xml:space="preserve">
+    <value>Legg til WireGuard-konfigurasjon</value>
+  </data>
+  <data name="AiProviderUnauthenticated" xml:space="preserve">
+    <value>Denne leverandøren er konfigurert for lokal uautentisert tilgang.</value>
+  </data>
+  <data name="AllowUnencryptedHttpCheckBox" xml:space="preserve">
+    <value>Tillat ukryptert HTTP</value>
+  </data>
+  <data name="AnyConnectAuthenticationGroupFieldName" xml:space="preserve">
+    <value>AnyConnect-autentiseringsgruppe</value>
+  </data>
+  <data name="AnyConnectAuthenticationGroupHint" xml:space="preserve">
+    <value>Valgfri gateway-gruppe.</value>
+  </data>
+  <data name="AnyConnectAuthenticationGroupLabel" xml:space="preserve">
+    <value>Autentiseringsgruppe</value>
+  </data>
+  <data name="AnyConnectClientCertificateLabel" xml:space="preserve">
+    <value>Klientsertifikat</value>
+  </data>
+  <data name="AnyConnectGatewayFieldName" xml:space="preserve">
+    <value>AnyConnect-gateway</value>
+  </data>
+  <data name="AnyConnectGatewayHint" xml:space="preserve">
+    <value>Absolutt HTTPS-URL.</value>
+  </data>
+  <data name="AnyConnectGatewayLabel" xml:space="preserve">
+    <value>Gateway</value>
+  </data>
+  <data name="AnyConnectUsernameFieldName" xml:space="preserve">
+    <value>AnyConnect-brukernavn</value>
+  </data>
+  <data name="AuthenticationLabel" xml:space="preserve">
+    <value>Autentisering</value>
+  </data>
+  <data name="CancelCredentialDraftButtonName" xml:space="preserve">
+    <value>Avbryt tillegging av legitimasjon</value>
+  </data>
+  <data name="CancelTestBeforeAddingRoute" xml:space="preserve">
+    <value>Avbryt testen før du legger til en ny rute.</value>
+  </data>
+  <data name="CancelTestBeforeChangingCredentials" xml:space="preserve">
+    <value>Avbryt testen før du endrer legitimasjon.</value>
+  </data>
+  <data name="CancelTestBeforeDeletingRoute" xml:space="preserve">
+    <value>Avbryt testen før du sletter en rute.</value>
+  </data>
+  <data name="CancelTestBeforeEditingRoute" xml:space="preserve">
+    <value>Avbryt testen før du redigerer en annen rute.</value>
+  </data>
+  <data name="CancelTestBeforeSavingRoute" xml:space="preserve">
+    <value>Avbryt testen før du lagrer ruten.</value>
+  </data>
+  <data name="CancelTestButton" xml:space="preserve">
+    <value>Avbryt test</value>
+  </data>
+  <data name="CatalogConnectsThroughOwned" xml:space="preserve">
+    <value>Denne kobler til gjennom «{connection}», som bare arbeidsområdet «{workspace}» kan bruke. Flytt «{connection}» først, eller velg en annen tilkobling.</value>
+  </data>
+  <data name="CatalogNetworkRouteMissing" xml:space="preserve">
+    <value>Nettverksinnstillingene bruker en rute som ikke lenger finnes. Velg en annen rute.</value>
+  </data>
+  <data name="CatalogNetworkSettingsDamaged" xml:space="preserve">
+    <value>Asuras nettverksinnstillinger er skadet og kan ikke leses.</value>
+  </data>
+  <data name="CatalogNetworkSettingsUndeletable" xml:space="preserve">
+    <value>Asuras nettverksinnstillinger finnes alltid og kan ikke slettes.</value>
+  </data>
+  <data name="CatalogOnlyConnectionsAndRoutes" xml:space="preserve">
+    <value>Bare tilkoblinger og ruter kan tilhøre et arbeidsområde.</value>
+  </data>
+  <data name="CatalogRouteInUse" xml:space="preserve">
+    <value>Standardruten eller nettverksinnstillingene til et arbeidsområde bruker denne ruten, så den kan ikke slettes.</value>
+  </data>
+  <data name="CatalogRouteOfferedElsewhere" xml:space="preserve">
+    <value>Arbeidsområdet «{workspace}» tilbyr «{route}». Fjern valget i det arbeidsområdets nettverksinnstillinger først.</value>
+  </data>
+  <data name="CatalogRouteOwnedElsewhere" xml:space="preserve">
+    <value>Bare arbeidsområdet «{workspace}» kan bruke ruten «{route}». Velg en annen rute, eller del «{route}» med alle arbeidsområder.</value>
+  </data>
+  <data name="CatalogTunnelMissing" xml:space="preserve">
+    <value>Tunneltilkoblingen finnes ikke lenger. Velg en annen tilkobling.</value>
+  </data>
+  <data name="CheckingSecretStore" xml:space="preserve">
+    <value>Sjekker {store}…</value>
+  </data>
+  <data name="CheckingStoredCredentialOption" xml:space="preserve">
+    <value>Sjekker lagret legitimasjon…</value>
+  </data>
+  <data name="ChooseCredentialOption" xml:space="preserve">
+    <value>Velg legitimasjon</value>
+  </data>
+  <data name="ChooseDatabaseFileButtonName" xml:space="preserve">
+    <value>Velg en databasefil</value>
+  </data>
+  <data name="ChooseDatabaseFilePickerTitle" xml:space="preserve">
+    <value>Velg {driver}-database</value>
+  </data>
+  <data name="ChooseExistingAiProviderForCredential" xml:space="preserve">
+    <value>Velg en eksisterende profil for AI-leverandør for denne legitimasjonen.</value>
+  </data>
+  <data name="ChooseExistingConnectionForCredential" xml:space="preserve">
+    <value>Velg en eksisterende tilkobling for denne legitimasjonen.</value>
+  </data>
+  <data name="ChooseExistingFileProviderForCredential" xml:space="preserve">
+    <value>Velg en eksisterende profil for filleverandør for denne legitimasjonen.</value>
+  </data>
+  <data name="ChooseKubeconfigFilePickerTitle" xml:space="preserve">
+    <value>Velg kubeconfig-fil</value>
+  </data>
+  <data name="ChooseRepositoryPickerTitle" xml:space="preserve">
+    <value>Velg repository</value>
+  </data>
+  <data name="ChooseRouteOrDirect" xml:space="preserve">
+    <value>Velg en rute, eller velg Direkte.</value>
+  </data>
+  <data name="ChooseShellPickerTitle" xml:space="preserve">
+    <value>Velg skall</value>
+  </data>
+  <data name="ChooseWorkingDirectoryPickerTitle" xml:space="preserve">
+    <value>Velg arbeidsmappe</value>
+  </data>
+  <data name="CloseFolderBrowserButtonName" xml:space="preserve">
+    <value>Lukk mappeutforskeren</value>
+  </data>
+  <data name="ConfigurationValidatedStatus" xml:space="preserve">
+    <value>Konfigurasjonen er validert</value>
+  </data>
+  <data name="ConnectInWorkspaceFirstDetail" xml:space="preserve">
+    <value>Ingen arbeidsområder er koblet til via en rute med disse innstillingene. Lagre ruten og koble til fra et arbeidsområde for å logge inn, og test deretter her. Testing oppretter ikke en ny Tailscale-enhet.</value>
+  </data>
+  <data name="ConnectInWorkspaceFirstStatus" xml:space="preserve">
+    <value>Koble til i et arbeidsområde først</value>
+  </data>
+  <data name="ConnectWorkspaceRouteName" xml:space="preserve">
+    <value>Koble til arbeidsområdets rute</value>
+  </data>
+  <data name="ConnectionActionsName" xml:space="preserve">
+    <value>Handlinger for {name}</value>
+  </data>
+  <data name="ConnectionActionsTooltip" xml:space="preserve">
+    <value>Tilkoblingshandlinger</value>
+  </data>
+  <data name="ConnectionAuthenticationChoicePassword" xml:space="preserve">
+    <value>Passord</value>
+  </data>
+  <data name="ConnectionAuthenticationChoicePrivateKey" xml:space="preserve">
+    <value>Privat nøkkel</value>
+  </data>
+  <data name="ConnectionAuthenticationChoiceSshAgent" xml:space="preserve">
+    <value>SSH-agent</value>
+  </data>
+  <data name="ConnectionAuthenticationChoiceSystemConfiguration" xml:space="preserve">
+    <value>Systemkonfigurasjon</value>
+  </data>
+  <data name="ConnectionCredentialPickerName" xml:space="preserve">
+    <value>Tilkoblingslegitimasjon</value>
+  </data>
+  <data name="ConnectionCredentialStorageHint" xml:space="preserve">
+    <value>Lagret legitimasjon blir værende i {store} hvis du avbryter tilkoblingen. Administrer den under Innstillinger › Sikkerhet og hemmeligheter, eller i arbeidsområdets innstillinger når tilkoblingen tilhører et arbeidsområde.</value>
+  </data>
+  <data name="ConnectionEditorSubtitle" xml:space="preserve">
+    <value>Konfigurer tilkoblingen og tilhørende legitimasjon.</value>
+  </data>
+  <data name="ConnectionErrorAdapterUnavailable" xml:space="preserve">
+    <value>Asura kan ikke åpne denne typen tilkobling. Velg en annen tilkoblingstype.</value>
+  </data>
+  <data name="ConnectionErrorAuthenticationFailed" xml:space="preserve">
+    <value>Serveren godtok ikke brukernavnet, passordet eller nøkkelen.</value>
+  </data>
+  <data name="ConnectionErrorAuthenticationRequired" xml:space="preserve">
+    <value>Denne tilkoblingen krever at du logger inn.</value>
+  </data>
+  <data name="ConnectionErrorCancelled" xml:space="preserve">
+    <value>Tilkoblingen ble avbrutt.</value>
+  </data>
+  <data name="ConnectionErrorContainerNotFound" xml:space="preserve">
+    <value>Den valgte containeren finnes ikke eller kjører ikke.</value>
+  </data>
+  <data name="ConnectionErrorDistributionNotFound" xml:space="preserve">
+    <value>Den valgte WSL-distribusjonen er ikke installert.</value>
+  </data>
+  <data name="ConnectionErrorHostKeyChanged" xml:space="preserve">
+    <value>Serverens vertsnøkkel har endret seg siden forrige tilkobling.</value>
+  </data>
+  <data name="ConnectionErrorHostKeyReviewExpired" xml:space="preserve">
+    <value>Kontrollen av vertsnøkkelen fikk tidsavbrudd.</value>
+  </data>
+  <data name="ConnectionErrorInvalidProfile" xml:space="preserve">
+    <value>Noen av innstillingene for denne tilkoblingen er ufullstendige eller ugyldige.</value>
+  </data>
+  <data name="ConnectionErrorMultiplexerMissing" xml:space="preserve">
+    <value>SSH koblet til, men terminalkontinuitet krever tmux eller GNU Screen på den eksterne verten.</value>
+  </data>
+  <data name="ConnectionErrorMultiplexerSessionMissing" xml:space="preserve">
+    <value>SSH koblet til, men Asura fant ikke den lagrede tmux- eller GNU Screen-økten. Den kan ha blitt avsluttet, eller serveren kan ha startet på nytt.</value>
+  </data>
+  <data name="ConnectionErrorOffline" xml:space="preserve">
+    <value>Asura nådde ikke serveren. Den kan være frakoblet, eller adressen kan være feil.</value>
+  </data>
+  <data name="ConnectionErrorPermissionDenied" xml:space="preserve">
+    <value>Asura har ikke tillatelse til å åpne denne tilkoblingen.</value>
+  </data>
+  <data name="ConnectionErrorProcessFailed" xml:space="preserve">
+    <value>Tilkoblingen stoppet uventet.</value>
+  </data>
+  <data name="ConnectionErrorRuntimeMissing" xml:space="preserve">
+    <value>Et program denne tilkoblingen trenger, er ikke installert eller kan ikke kjøre.</value>
+  </data>
+  <data name="ConnectionErrorSecretAccessDenied" xml:space="preserve">
+    <value>{store} tillot ikke at Asura leste et passord eller en nøkkel denne tilkoblingen trenger.</value>
+  </data>
+  <data name="ConnectionErrorSecretInvalid" xml:space="preserve">
+    <value>Et passord eller en nøkkel denne tilkoblingen trenger, er skadet eller i feil format.</value>
+  </data>
+  <data name="ConnectionErrorSecretNotFound" xml:space="preserve">
+    <value>Et passord eller en nøkkel denne tilkoblingen trenger, mangler.</value>
+  </data>
+  <data name="ConnectionErrorSecretStoreFailure" xml:space="preserve">
+    <value>{store} kunne ikke fullføre forespørselen.</value>
+  </data>
+  <data name="ConnectionErrorSecretStoreUnavailable" xml:space="preserve">
+    <value>Asura kunne ikke nå {store}.</value>
+  </data>
+  <data name="ConnectionErrorTimeout" xml:space="preserve">
+    <value>Serveren svarte ikke i tide.</value>
+  </data>
+  <data name="ConnectionErrorUnknownHostKey" xml:space="preserve">
+    <value>Asura gjenkjenner ikke serverens vertsnøkkel ennå.</value>
+  </data>
+  <data name="ConnectionErrorUnsupportedPlatform" xml:space="preserve">
+    <value>Denne typen tilkobling er ikke tilgjengelig på denne datamaskinen. Velg en annen tilkoblingstype.</value>
+  </data>
+  <data name="ConnectionFamilyDatabase" xml:space="preserve">
+    <value>Database</value>
+  </data>
+  <data name="ConnectionFamilyFiles" xml:space="preserve">
+    <value>Filer</value>
+  </data>
+  <data name="ConnectionFamilyTerminal" xml:space="preserve">
+    <value>Terminal</value>
+  </data>
+  <data name="ConnectionNameFieldName" xml:space="preserve">
+    <value>Tilkoblingsnavn</value>
+  </data>
+  <data name="ConnectionNameRequired" xml:space="preserve">
+    <value>Tilkoblingsnavn er påkrevd.</value>
+  </data>
+  <data name="ConnectionNoLongerExists" xml:space="preserve">
+    <value>Denne tilkoblingen finnes ikke lenger.</value>
+  </data>
+  <data name="ConnectionProgressAuthenticating" xml:space="preserve">
+    <value>Autentiserer mot endepunktet.</value>
+  </data>
+  <data name="ConnectionProgressBuildingPlan" xml:space="preserve">
+    <value>Forbereder tilkoblingen.</value>
+  </data>
+  <data name="ConnectionProgressCompleted" xml:space="preserve">
+    <value>Tilkoblet.</value>
+  </data>
+  <data name="ConnectionProgressDetectingRuntime" xml:space="preserve">
+    <value>Oppdager kjøremiljø for tilkoblingen.</value>
+  </data>
+  <data name="ConnectionProgressInspectingHostKey" xml:space="preserve">
+    <value>Undersøker den eksterne SSH-vertsnøkkelen.</value>
+  </data>
+  <data name="ConnectionProgressProbing" xml:space="preserve">
+    <value>Tester tilkoblingsendepunktet.</value>
+  </data>
+  <data name="ConnectionProgressReconnecting" xml:space="preserve">
+    <value>Kobler til endepunktet på nytt.</value>
+  </data>
+  <data name="ConnectionProgressResolvingCredentials" xml:space="preserve">
+    <value>Henter legitimasjon.</value>
+  </data>
+  <data name="ConnectionProgressValidating" xml:space="preserve">
+    <value>Validerer tilkoblingsprofil.</value>
+  </data>
+  <data name="ConnectionSaveRefusedFallback" xml:space="preserve">
+    <value>Asura kan ikke lagre tilkoblingen med disse innstillingene. Kontroller hver verdi, og prøv på nytt.</value>
+  </data>
+  <data name="ConnectionSucceededStatus" xml:space="preserve">
+    <value>Tilkoblingen lyktes</value>
+  </data>
+  <data name="ConnectionTestCanceledDetail" xml:space="preserve">
+    <value>Tilkoblingstesten ble avbrutt.</value>
+  </data>
+  <data name="ConnectionTestCouldNotFinish" xml:space="preserve">
+    <value>Asura kunne ikke fullføre testingen av tilkoblingen. Prøv på nytt.</value>
+  </data>
+  <data name="ConnectionTestCredentialsAvailable" xml:space="preserve">
+    <value>All nødvendig legitimasjon er tilgjengelig for denne tilkoblingen.</value>
+  </data>
+  <data name="ConnectionTestHostKeyCheckOff" xml:space="preserve">
+    <value>Verifisering av vertsnøkkel er eksplisitt deaktivert for denne profilen.</value>
+  </data>
+  <data name="ConnectionTestHostKeyTrusted" xml:space="preserve">
+    <value>Den klarerte SSH-vertsnøkkelen er festet og håndheves for denne tilkoblingen.</value>
+  </data>
+  <data name="ConnectionTestNoCredentialNeeded" xml:space="preserve">
+    <value>Denne profilen krever ikke lagret legitimasjon.</value>
+  </data>
+  <data name="ConnectionTestNotTestedDetail" xml:space="preserve">
+    <value>Du kan lagre uten å teste.</value>
+  </data>
+  <data name="ConnectionTestProfileValid" xml:space="preserve">
+    <value>Tilkoblingsprofilen er gyldig.</value>
+  </data>
+  <data name="ConnectionTestRefusedFallback" xml:space="preserve">
+    <value>Asura kan ikke teste tilkoblingen med disse innstillingene. Kontroller hver verdi, og test på nytt.</value>
+  </data>
+  <data name="ConnectionTestRuntimeAvailable" xml:space="preserve">
+    <value>Det nødvendige kjøremiljøet for tilkoblingen er tilgjengelig.</value>
+  </data>
+  <data name="ConnectionTestVerifiedConfiguration" xml:space="preserve">
+    <value>Tilkoblingskonfigurasjonen er gyldig.</value>
+  </data>
+  <data name="ConnectionTestVerifiedDocker" xml:space="preserve">
+    <value>Docker-containeren kan nås.</value>
+  </data>
+  <data name="ConnectionTestVerifiedRuntime" xml:space="preserve">
+    <value>Det nødvendige kjøremiljøet er tilgjengelig.</value>
+  </data>
+  <data name="ConnectionTestVerifiedSsh" xml:space="preserve">
+    <value>SSH-endepunktet godtok autentiseringen.</value>
+  </data>
+  <data name="ConnectionTestVerifiedWsl" xml:space="preserve">
+    <value>WSL-distribusjonen kan nås.</value>
+  </data>
+  <data name="ConnectionTypeKubeconfigContext" xml:space="preserve">
+    <value>Kubeconfig-kontekst</value>
+  </data>
+  <data name="ConnectionTypeLocal" xml:space="preserve">
+    <value>Lokal</value>
+  </data>
+  <data name="ConnectionTypeLocalFolder" xml:space="preserve">
+    <value>Lokal mappe</value>
+  </data>
+  <data name="ConnectionTypeLocalRepository" xml:space="preserve">
+    <value>Lokalt repository</value>
+  </data>
+  <data name="ControlServerInvalid" xml:space="preserve">
+    <value>Skriv inn kontrollserveren som en fullstendig HTTPS-adresse, for eksempel https://login.example.com, eller la feltet stå tomt.</value>
+  </data>
+  <data name="CredentialAvailableDetail" xml:space="preserve">
+    <value>{kind} · {storage} · Oppdatert {updated}</value>
+  </data>
+  <data name="CredentialDependentAiProvider" xml:space="preserve">
+    <value>AI-leverandør {name}</value>
+  </data>
+  <data name="CredentialDependentBrowserProfile" xml:space="preserve">
+    <value>nettleserprofil {name}</value>
+  </data>
+  <data name="CredentialDependentConnection" xml:space="preserve">
+    <value>tilkobling {name}</value>
+  </data>
+  <data name="CredentialDependentDatabase" xml:space="preserve">
+    <value>database {name}</value>
+  </data>
+  <data name="CredentialDependentFileProvider" xml:space="preserve">
+    <value>filleverandør {name}</value>
+  </data>
+  <data name="CredentialDependentKubernetesConnection" xml:space="preserve">
+    <value>Kubernetes-tilkobling {name}</value>
+  </data>
+  <data name="CredentialDependentMcpServer" xml:space="preserve">
+    <value>MCP-server {name}</value>
+  </data>
+  <data name="CredentialDependentRoute" xml:space="preserve">
+    <value>rute {name}</value>
+  </data>
+  <data name="CredentialDetailsUnavailableDetail" xml:space="preserve">
+    <value>Detaljer utilgjengelig</value>
+  </data>
+  <data name="CredentialDetailsUnavailableProblem" xml:space="preserve">
+    <value>{store} kunne ikke hente detaljer for denne legitimasjonen.</value>
+  </data>
+  <data name="CredentialDraftCancelButtonName" xml:space="preserve">
+    <value>Avbryt den nye legitimasjonen</value>
+  </data>
+  <data name="CredentialDraftDescription" xml:space="preserve">
+    <value>Verdien holdes i minnet til du lagrer tilkoblingen, flyttes deretter til {store} og tømmes fra dette skjemaet.</value>
+  </data>
+  <data name="CredentialDraftDocumentFieldName" xml:space="preserve">
+    <value>Legitimasjonsdokument</value>
+  </data>
+  <data name="CredentialDraftDocumentPlaceholder" xml:space="preserve">
+    <value>Lim inn filinnholdet</value>
+  </data>
+  <data name="CredentialDraftIncomplete" xml:space="preserve">
+    <value>Velg en legitimasjonstype, gi den en etikett og skriv inn verdien.</value>
+  </data>
+  <data name="CredentialDraftLabelFieldName" xml:space="preserve">
+    <value>Legitimasjonsetikett</value>
+  </data>
+  <data name="CredentialDraftLabelHint" xml:space="preserve">
+    <value>Hvordan denne legitimasjonen vises her og under Innstillinger › Sikkerhet og hemmeligheter.</value>
+  </data>
+  <data name="CredentialDraftLabelPlaceholder" xml:space="preserve">
+    <value>Kontorets VPN-passord</value>
+  </data>
+  <data name="CredentialDraftNewValueFieldName" xml:space="preserve">
+    <value>Ny legitimasjonsverdi</value>
+  </data>
+  <data name="CredentialDraftSecretValueLabel" xml:space="preserve">
+    <value>Hemmelig verdi</value>
+  </data>
+  <data name="CredentialDraftValueFieldName" xml:space="preserve">
+    <value>Legitimasjonsverdi</value>
+  </data>
+  <data name="CredentialHint" xml:space="preserve">
+    <value>Velg en lagret legitimasjon for denne tilkoblingen, eller legg til en ny.</value>
+  </data>
+  <data name="CredentialKindApiKey" xml:space="preserve">
+    <value>API-nøkkel</value>
+  </data>
+  <data name="CredentialKindCertificate" xml:space="preserve">
+    <value>Sertifikat</value>
+  </data>
+  <data name="CredentialKindConfiguration" xml:space="preserve">
+    <value>Konfigurasjon</value>
+  </data>
+  <data name="CredentialKindCredential" xml:space="preserve">
+    <value>Legitimasjon</value>
+  </data>
+  <data name="CredentialKindOther" xml:space="preserve">
+    <value>Annet</value>
+  </data>
+  <data name="CredentialKindPassphrase" xml:space="preserve">
+    <value>Passordfrase</value>
+  </data>
+  <data name="CredentialKindPrivateKey" xml:space="preserve">
+    <value>Privat nøkkel</value>
+  </data>
+  <data name="CredentialKindToken" xml:space="preserve">
+    <value>Token</value>
+  </data>
+  <data name="CredentialLabel" xml:space="preserve">
+    <value>Legitimasjon</value>
+  </data>
+  <data name="CredentialLabelAndValueRequired" xml:space="preserve">
+    <value>Skriv inn en etikett og en legitimasjonsverdi.</value>
+  </data>
+  <data name="CredentialLabelAndValueRequiredShort" xml:space="preserve">
+    <value>Etikett og verdi for legitimasjon er påkrevd.</value>
+  </data>
+  <data name="CredentialLabelRequired" xml:space="preserve">
+    <value>Skriv inn en etikett for legitimasjonen.</value>
+  </data>
+  <data name="CredentialLabelRequiredTryAgain" xml:space="preserve">
+    <value>Skriv inn en etikett for legitimasjonen, og prøv på nytt.</value>
+  </data>
+  <data name="CredentialLabelTooLong" xml:space="preserve">
+    <value>Denne etiketten er for lang. Bruk 256 tegn eller færre, og prøv på nytt.</value>
+  </data>
+  <data name="CredentialMetadataUnavailableOption" xml:space="preserve">
+    <value>Metadata for legitimasjon utilgjengelig</value>
+  </data>
+  <data name="CredentialMissingDetail" xml:space="preserve">
+    <value>Mangler</value>
+  </data>
+  <data name="CredentialNeverUsed" xml:space="preserve">
+    <value>Aldri</value>
+  </data>
+  <data name="CredentialNoLongerInStore" xml:space="preserve">
+    <value>Denne legitimasjonen finnes ikke lenger i {store}. Velg en annen, eller legg til en ny.</value>
+  </data>
+  <data name="CredentialNotAddedDetail" xml:space="preserve">
+    <value>Legg den angitte legitimasjonen til i ruteutkastet før du tester.</value>
+  </data>
+  <data name="CredentialNotAddedStatus" xml:space="preserve">
+    <value>Legitimasjon ikke lagt til</value>
+  </data>
+  <data name="CredentialNotUsedBySavedItem" xml:space="preserve">
+    <value>Ikke brukt av noen lagrede elementer</value>
+  </data>
+  <data name="CredentialOptionPending" xml:space="preserve">
+    <value>{label} · Klar til lagring</value>
+  </data>
+  <data name="CredentialPendingDetail" xml:space="preserve">
+    <value>{kind} · Lagres når ruten lagres</value>
+  </data>
+  <data name="CredentialSaveFailed" xml:space="preserve">
+    <value>Asura kunne ikke lagre legitimasjonen. Kontroller at {store} er låst opp, og prøv på nytt.</value>
+  </data>
+  <data name="CredentialScopeAiProvider" xml:space="preserve">
+    <value>For en AI-leverandør</value>
+  </data>
+  <data name="CredentialScopeBrowserProfile" xml:space="preserve">
+    <value>For en nettleserprofil</value>
+  </data>
+  <data name="CredentialScopeConnection" xml:space="preserve">
+    <value>For en tilkobling</value>
+  </data>
+  <data name="CredentialScopeDatabaseConnection" xml:space="preserve">
+    <value>For en databasetilkobling</value>
+  </data>
+  <data name="CredentialScopeDatabaseRecovery" xml:space="preserve">
+    <value>For databasegjenoppretting</value>
+  </data>
+  <data name="CredentialScopeFileProvider" xml:space="preserve">
+    <value>For en filtilkobling</value>
+  </data>
+  <data name="CredentialScopeGlobal" xml:space="preserve">
+    <value>Global</value>
+  </data>
+  <data name="CredentialScopeKubernetesConnection" xml:space="preserve">
+    <value>For en Kubernetes-tilkobling</value>
+  </data>
+  <data name="CredentialScopeMcpServer" xml:space="preserve">
+    <value>For en MCP-server</value>
+  </data>
+  <data name="CredentialScopeNetworkConnection" xml:space="preserve">
+    <value>For en rute</value>
+  </data>
+  <data name="CredentialScopeOther" xml:space="preserve">
+    <value>For et annet element</value>
+  </data>
+  <data name="CredentialScopeWorkspaceChat" xml:space="preserve">
+    <value>For en chat i arbeidsområdet</value>
+  </data>
+  <data name="CredentialStillReferenced" xml:space="preserve">
+    <value>Denne legitimasjonen brukes fortsatt av: {items}. Erstatt den før du sletter.</value>
+  </data>
+  <data name="CredentialStoragePassphraseVault" xml:space="preserve">
+    <value>Passordfrasebeskyttet hvelv</value>
+  </data>
+  <data name="CredentialStorageThisSession" xml:space="preserve">
+    <value>Denne økten</value>
+  </data>
+  <data name="CredentialStorageUnavailable" xml:space="preserve">
+    <value>Lagring utilgjengelig</value>
+  </data>
+  <data name="CredentialStoreUnavailableFallback" xml:space="preserve">
+    <value>Asura kan ikke lagre legitimasjon for denne tilkoblingen akkurat nå. Prøv på nytt.</value>
+  </data>
+  <data name="CredentialTargetAnyConnectPassword" xml:space="preserve">
+    <value>AnyConnect-passord</value>
+  </data>
+  <data name="CredentialTargetOpenVpnPassword" xml:space="preserve">
+    <value>OpenVPN-passord</value>
+  </data>
+  <data name="CredentialTargetOpenVpnProfile" xml:space="preserve">
+    <value>OpenVPN-profil</value>
+  </data>
+  <data name="CredentialTargetProxyPassword" xml:space="preserve">
+    <value>Proxy-passord</value>
+  </data>
+  <data name="CredentialTargetTailscaleAuthKey" xml:space="preserve">
+    <value>Tailscale-autentiseringsnøkkel</value>
+  </data>
+  <data name="CredentialTargetWireGuardConfiguration" xml:space="preserve">
+    <value>WireGuard-konfigurasjon</value>
+  </data>
+  <data name="CredentialUnavailableOption" xml:space="preserve">
+    <value>Legitimasjon utilgjengelig</value>
+  </data>
+  <data name="CredentialUnavailableStatus" xml:space="preserve">
+    <value>Legitimasjon utilgjengelig</value>
+  </data>
+  <data name="CredentialUpdateRefusedFallback" xml:space="preserve">
+    <value>Asura kunne ikke oppdatere legitimasjonen. Kontroller etiketten og verdien, og prøv på nytt.</value>
+  </data>
+  <data name="CredentialUpdatedUnknown" xml:space="preserve">
+    <value>ukjent</value>
+  </data>
+  <data name="CredentialUsedBy" xml:space="preserve">
+    <value>Brukes av: {items}</value>
+  </data>
+  <data name="CurrentLocalUserPlaceholder" xml:space="preserve">
+    <value>Gjeldende lokal bruker</value>
+  </data>
+  <data name="DatabaseConnectionStringFieldName" xml:space="preserve">
+    <value>Tilkoblingsstreng eller URL for database</value>
+  </data>
+  <data name="DatabaseConnectionStringHint" xml:space="preserve">
+    <value>En URL (postgresql://…, mysql://…) eller en nøkkelordstreng. Når du lagrer den, legges et passord i strengen i {store}, aldri i den lagrede tilkoblingen.</value>
+  </data>
+  <data name="DatabaseFilePathFieldName" xml:space="preserve">
+    <value>Filbane til database</value>
+  </data>
+  <data name="DatabaseFileType" xml:space="preserve">
+    <value>{driver}-databaser</value>
+  </data>
+  <data name="DatabaseHostFieldName" xml:space="preserve">
+    <value>Databasevert</value>
+  </data>
+  <data name="DatabaseInputModeConnectionString" xml:space="preserve">
+    <value>Tilkoblingsstreng</value>
+  </data>
+  <data name="DatabaseInputModeConnectionStringName" xml:space="preserve">
+    <value>Beskriv tilkoblingen med én streng</value>
+  </data>
+  <data name="DatabaseInputModeParameters" xml:space="preserve">
+    <value>Parametere</value>
+  </data>
+  <data name="DatabaseInputModeParametersName" xml:space="preserve">
+    <value>Beskriv tilkoblingen med felter</value>
+  </data>
+  <data name="DatabaseNameFieldName" xml:space="preserve">
+    <value>Databasenavn</value>
+  </data>
+  <data name="DatabaseNamePlaceholder" xml:space="preserve">
+    <value>Databasenavn</value>
+  </data>
+  <data name="DatabaseOptionsFieldName" xml:space="preserve">
+    <value>Flere tilkoblingsalternativer</value>
+  </data>
+  <data name="DatabaseOptionsLabel" xml:space="preserve">
+    <value>Alternativer</value>
+  </data>
+  <data name="DatabasePasswordFieldName" xml:space="preserve">
+    <value>Databasepassord</value>
+  </data>
+  <data name="DatabasePasswordNote" xml:space="preserve">
+    <value>Den lagrede tilkoblingen inneholder aldri passordet. Hvis det ikke er lagret, spør Asura om det hver gang du kobler til.</value>
+  </data>
+  <data name="DatabasePortFieldName" xml:space="preserve">
+    <value>Databaseport</value>
+  </data>
+  <data name="DatabaseUsernameFieldName" xml:space="preserve">
+    <value>Databasebrukernavn</value>
+  </data>
+  <data name="DefaultRouteDeleted" xml:space="preserve">
+    <value>Standardruten ble slettet. Velg en annen rute, eller velg Direkte.</value>
+  </data>
+  <data name="DefaultRouteSaved" xml:space="preserve">
+    <value>Standardruten er lagret.</value>
+  </data>
+  <data name="DeleteConnectionMenuItem" xml:space="preserve">
+    <value>Slett tilkobling</value>
+  </data>
+  <data name="DeleteEllipsis" xml:space="preserve">
+    <value>Slett…</value>
+  </data>
+  <data name="DockerContainerLabel" xml:space="preserve">
+    <value>Container</value>
+  </data>
+  <data name="DockerContainerRequired" xml:space="preserve">
+    <value>Docker-container er påkrevd.</value>
+  </data>
+  <data name="DockerContextOptionalLabel" xml:space="preserve">
+    <value>Docker-kontekst (valgfri)</value>
+  </data>
+  <data name="EditConnectionMenuItem" xml:space="preserve">
+    <value>Rediger tilkobling…</value>
+  </data>
+  <data name="EditConnectionTitle" xml:space="preserve">
+    <value>Rediger tilkobling</value>
+  </data>
+  <data name="EditConnectionTooltip" xml:space="preserve">
+    <value>Rediger tilkobling…</value>
+  </data>
+  <data name="EditNamedItemName" xml:space="preserve">
+    <value>Rediger {name}</value>
+  </data>
+  <data name="EditRouteTitle" xml:space="preserve">
+    <value>Rediger rute</value>
+  </data>
+  <data name="EditorEndpointSummary" xml:space="preserve">
+    <value>{endpoint} · port {port}</value>
+  </data>
+  <data name="ExitNodeRequired" xml:space="preserve">
+    <value>Skriv inn navnet eller adressen til utgangsnoden.</value>
+  </data>
+  <data name="FailureAuthenticationFailed" xml:space="preserve">
+    <value>Autentisering mislyktes</value>
+  </data>
+  <data name="FailureAuthenticationRequired" xml:space="preserve">
+    <value>Autentisering kreves</value>
+  </data>
+  <data name="FailureHostKeyChanged" xml:space="preserve">
+    <value>Vertsnøkkel endret</value>
+  </data>
+  <data name="FailureOffline" xml:space="preserve">
+    <value>Tilkobling utilgjengelig</value>
+  </data>
+  <data name="FailureOther" xml:space="preserve">
+    <value>Testen fant et problem</value>
+  </data>
+  <data name="FailurePermissionDenied" xml:space="preserve">
+    <value>Tilgang nektet</value>
+  </data>
+  <data name="FailureTimeout" xml:space="preserve">
+    <value>Tidsavbrudd for tilkobling</value>
+  </data>
+  <data name="FailureUnknownHostKey" xml:space="preserve">
+    <value>Ukjent vertsnøkkel</value>
+  </data>
+  <data name="FileCredentialDescription" xml:space="preserve">
+    <value>Velg en legitimasjon som er lagret for denne tilkoblingen. En S3-legitimasjon er JSON med accessKeyId, secretAccessKey og et valgfritt sessionToken.</value>
+  </data>
+  <data name="FileTransferFailedTitle" xml:space="preserve">
+    <value>Filoverføring mislyktes</value>
+  </data>
+  <data name="FinishRouteBeforeAdding" xml:space="preserve">
+    <value>Lagre eller avbryt den åpne ruten før du legger til en ny.</value>
+  </data>
+  <data name="FinishRouteBeforeEditing" xml:space="preserve">
+    <value>Lagre eller avbryt den åpne ruten før du redigerer en annen.</value>
+  </data>
+  <data name="FromSavedConnectionLabel" xml:space="preserve">
+    <value>Fra lagret tilkobling</value>
+  </data>
+  <data name="FtpAllowPlaintextCheckBox" xml:space="preserve">
+    <value>Jeg forstår at FTP i klartekst eksponerer legitimasjon og filer</value>
+  </data>
+  <data name="FtpConnectionModeActive" xml:space="preserve">
+    <value>Aktiv</value>
+  </data>
+  <data name="FtpConnectionModeAutoPassive" xml:space="preserve">
+    <value>Auto passiv</value>
+  </data>
+  <data name="FtpConnectionModePassive" xml:space="preserve">
+    <value>Passiv</value>
+  </data>
+  <data name="FtpDataConnectionLabel" xml:space="preserve">
+    <value>Datatilkobling</value>
+  </data>
+  <data name="FtpSecurityModeExplicitTls" xml:space="preserve">
+    <value>Eksplisitt TLS</value>
+  </data>
+  <data name="FtpSecurityModeImplicitTls" xml:space="preserve">
+    <value>Implisitt TLS</value>
+  </data>
+  <data name="FtpSecurityModePlaintext" xml:space="preserve">
+    <value>Klartekst</value>
+  </data>
+  <data name="FtpTlsModeLabel" xml:space="preserve">
+    <value>TLS-modus</value>
+  </data>
+  <data name="FtpUsernamePlaceholder" xml:space="preserve">
+    <value>Tomt for anonym</value>
+  </data>
+  <data name="GatewayInvalid" xml:space="preserve">
+    <value>Skriv inn gatewayen som en fullstendig HTTPS-adresse, for eksempel https://vpn.example.com.</value>
+  </data>
+  <data name="GitUnavailableForBrowsing" xml:space="preserve">
+    <value>Git er ikke tilgjengelig i denne versjonen av Asura, så det går ikke an å bla i repositories.</value>
+  </data>
+  <data name="HostKeyAlgorithmHeading" xml:space="preserve">
+    <value>Algoritme</value>
+  </data>
+  <data name="HostKeyChangedDialogTitle" xml:space="preserve">
+    <value>SSH-vertsnøkkelen ble endret</value>
+  </data>
+  <data name="HostKeyChangedExplanation" xml:space="preserve">
+    <value>Serveren presenterte en annen identitet enn den du stolte på tidligere. Dette kan tyde på en gjenoppbygd server, et endret endepunkt eller et forsøk på avlytting.</value>
+  </data>
+  <data name="HostKeyCurrentlyTrustedHeading" xml:space="preserve">
+    <value>Klarert nå</value>
+  </data>
+  <data name="HostKeyFirstSeenExplanation" xml:space="preserve">
+    <value>Dette er den første vertsnøkkelen Asura har sett for denne lagrede tilkoblingen.</value>
+  </data>
+  <data name="HostKeyNotTrustedStatus" xml:space="preserve">
+    <value>Vertsnøkkel ikke klarert</value>
+  </data>
+  <data name="HostKeyPolicyLabel" xml:space="preserve">
+    <value>Retningslinje for vertsnøkkel</value>
+  </data>
+  <data name="HostKeyPresentedHeading" xml:space="preserve">
+    <value>Presentert</value>
+  </data>
+  <data name="HostKeyPreviousHeading" xml:space="preserve">
+    <value>Forrige</value>
+  </data>
+  <data name="HostKeyReviewCanceledDetail" xml:space="preserve">
+    <value>Den klarerte vertsnøkkelen ble ikke endret.</value>
+  </data>
+  <data name="HostKeyReviewCanceledStatus" xml:space="preserve">
+    <value>Kontroll av vertsnøkkel avbrutt</value>
+  </data>
+  <data name="HostKeyReviewChangedTitle" xml:space="preserve">
+    <value>SSH-vertsnøkkel endret</value>
+  </data>
+  <data name="HostKeyReviewEndpointLabel" xml:space="preserve">
+    <value>Endepunkt</value>
+  </data>
+  <data name="HostKeyReviewPresentedLabel" xml:space="preserve">
+    <value>Presentert vertsnøkkel</value>
+  </data>
+  <data name="HostKeyReviewPreviouslyTrustedLabel" xml:space="preserve">
+    <value>Tidligere klarert</value>
+  </data>
+  <data name="HostKeyReviewTrustedTitle" xml:space="preserve">
+    <value>SSH-vertsnøkkel klarert</value>
+  </data>
+  <data name="HostKeyReviewUnknownTitle" xml:space="preserve">
+    <value>Ukjent SSH-vertsnøkkel</value>
+  </data>
+  <data name="HostKeyReviewVerificationDisabledTitle" xml:space="preserve">
+    <value>Verifisering av SSH-vertsnøkkel deaktivert</value>
+  </data>
+  <data name="HostKeyReviewVerifyNotice" xml:space="preserve">
+    <value>Bekreft dette fingeravtrykket gjennom en separat klarert kanal før du fortsetter. Asura vil aldri erstatte en endret nøkkel automatisk.</value>
+  </data>
+  <data name="HostKeyTrustCouldNotSave" xml:space="preserve">
+    <value>Asura kunne ikke lagre valget ditt om å stole på denne vertsnøkkelen. Prøv på nytt.</value>
+  </data>
+  <data name="HostKeyTrustedDetail" xml:space="preserve">
+    <value>Vertsnøkkelen er klarert. Test på nytt for å kontrollere tilkoblingen.</value>
+  </data>
+  <data name="HostKeyTrustedStatus" xml:space="preserve">
+    <value>Vertsnøkkel klarert</value>
+  </data>
+  <data name="HostProviderReadyStatus" xml:space="preserve">
+    <value>Vertsleverandør klar</value>
+  </data>
+  <data name="HostVpnReadyDetail" xml:space="preserve">
+    <value>Vertens VPN-økt er klar. Tilknytning til isolert arbeidsområde verifiseres når ruten velges i et arbeidsområde.</value>
+  </data>
+  <data name="IsolatedConnectionKindUnsupported" xml:space="preserve">
+    <value>{kind}-tilkoblingen kan ikke kjøre inne i dette isolerte arbeidsområdet. Åpne den fra et arbeidsområde uten isolasjon.</value>
+  </data>
+  <data name="IsolatedConnectionTestUnavailable" xml:space="preserve">
+    <value>Tilkoblingstester er utilgjengelige til de kan kjøre inne i det isolerte arbeidsområdet.</value>
+  </data>
+  <data name="IsolationBindingMissing" xml:space="preserve">
+    <value>Isolasjonsbindingen for arbeidsområdet er utilgjengelig. Lukk og åpne arbeidsområdet på nytt før du starter en annen terminal.</value>
+  </data>
+  <data name="IsolationScopeChanged" xml:space="preserve">
+    <value>Arbeidsområdeisolasjonen ble endret mens dette arbeidsområdet var åpent. Lukk og åpne det på nytt før du starter en annen terminal.</value>
+  </data>
+  <data name="KeepAliveCheckBox" xml:space="preserve">
+    <value>Hold tilkoblingen i live</value>
+  </data>
+  <data name="KeepAliveDescription" xml:space="preserve">
+    <value>Asura kontrollerer tilkoblingen med dette intervallet og kobler fra etter så mange ubesvarte kontroller.</value>
+  </data>
+  <data name="KeepAliveIntervalLabel" xml:space="preserve">
+    <value>Intervall (sekunder)</value>
+  </data>
+  <data name="KeepAliveMaxFailuresLabel" xml:space="preserve">
+    <value>Maks antall feil</value>
+  </data>
+  <data name="KillSwitchBlockingTraffic" xml:space="preserve">
+    <value>Nettverkets kill switch for arbeidsområdet blokkerer trafikk.</value>
+  </data>
+  <data name="KillSwitchOnMenuItem" xml:space="preserve">
+    <value>Kill switch på</value>
+  </data>
+  <data name="KillSwitchOnTooltip" xml:space="preserve">
+    <value>Trafikken forblir blokkert hvis ruten feiler.</value>
+  </data>
+  <data name="KubeconfigFileLabel" xml:space="preserve">
+    <value>Kubeconfig-fil</value>
+  </data>
+  <data name="KubernetesContextFieldName" xml:space="preserve">
+    <value>Kubernetes-kontekst</value>
+  </data>
+  <data name="KubernetesContextLabel" xml:space="preserve">
+    <value>Kontekst</value>
+  </data>
+  <data name="KubernetesContextPlaceholder" xml:space="preserve">
+    <value>Nøyaktig kontekstnavn i kubeconfig</value>
+  </data>
+  <data name="KubernetesContextsPickerName" xml:space="preserve">
+    <value>Oppdagede Kubernetes-kontekster</value>
+  </data>
+  <data name="KubernetesDefaultNamespaceFieldName" xml:space="preserve">
+    <value>Standard Kubernetes-navnerom</value>
+  </data>
+  <data name="KubernetesDefaultNamespaceLabel" xml:space="preserve">
+    <value>Standard navnerom</value>
+  </data>
+  <data name="KubernetesReviewConfigurationButton" xml:space="preserve">
+    <value>Gjennomgå konfigurasjon</value>
+  </data>
+  <data name="KubernetesSavingDescription" xml:space="preserve">
+    <value>Lagring kobler ikke til og kjører ikke programtillegg for legitimasjon. Den valgte konteksten er bundet til denne tilkoblingen; kubectl current-context forblir uendret.</value>
+  </data>
+  <data name="KubernetesTrustConfigurationCheckBox" xml:space="preserve">
+    <value>Stol på dette endepunktet, TLS-konfigurasjonen og legitimasjonskildene</value>
+  </data>
+  <data name="KubernetesTrustConfigurationDescription" xml:space="preserve">
+    <value>Uten arbeidsområdeisolasjon bruker legitimasjonsfiler og -kommandoer denne datamaskinen. Isolerte arbeidsområder løser legitimasjon inne i arbeidsområdet.</value>
+  </data>
+  <data name="KubernetesTrustCredentialCommandCheckBox" xml:space="preserve">
+    <value>Stol på denne nøyaktige legitimasjonskommandoen ved tilkobling</value>
+  </data>
+  <data name="KubernetesTrustCredentialCommandDescription" xml:space="preserve">
+    <value>Uten arbeidsområdeisolasjon kjører autentiseringen på denne datamaskinen ved bruk av installerte verktøy, innloggingsfiler og nettverk. Kubernetes-trafikk bruker arbeidsområdets nettverkstilkobling. I isolerte arbeidsområder kjører autentiseringen inne i arbeidsområdet.</value>
+  </data>
+  <data name="LocalFolderHint" xml:space="preserve">
+    <value>Asura holder seg inne i denne mappen og følger ikke koblinger som fører utenfor den.</value>
+  </data>
+  <data name="McpCredentialBindingChanged" xml:space="preserve">
+    <value>Den MCP-legitimasjonsbindingen ble endret. Åpne serverinnstillingene på nytt.</value>
+  </data>
+  <data name="NamePlaceholderDevelopmentContainer" xml:space="preserve">
+    <value>Utviklingscontainer</value>
+  </data>
+  <data name="NamePlaceholderLocalShell" xml:space="preserve">
+    <value>Lokalt skall</value>
+  </data>
+  <data name="NamePlaceholderProductionCluster" xml:space="preserve">
+    <value>Produksjonsklynge</value>
+  </data>
+  <data name="NamePlaceholderProductionDatabase" xml:space="preserve">
+    <value>Produksjonsdatabase</value>
+  </data>
+  <data name="NamePlaceholderProductionServer" xml:space="preserve">
+    <value>Produksjonsserver</value>
+  </data>
+  <data name="NamePlaceholderProjectFiles" xml:space="preserve">
+    <value>Prosjektfiler</value>
+  </data>
+  <data name="NamePlaceholderProjectRepository" xml:space="preserve">
+    <value>Prosjektrepository</value>
+  </data>
+  <data name="NamePlaceholderSharedFiles" xml:space="preserve">
+    <value>Delte filer</value>
+  </data>
+  <data name="NetworkAnyConnectConnectingProgress" xml:space="preserve">
+    <value>Kobler til Cisco AnyConnect via en app-avgrenset SOCKS5-proxy…</value>
+  </data>
+  <data name="NetworkAnyConnectEngineMissing" xml:space="preserve">
+    <value>Den medfølgende Cisco AnyConnect-tilkoblingsmotoren mangler eller er ugyldig. Installer Asura på nytt eller oppdater for å gjenopprette den.</value>
+  </data>
+  <data name="NetworkAnyConnectIsolatedRuntimeMissing" xml:space="preserve">
+    <value>Den isolerte Cisco AnyConnect-ruten krever OpenConnect og den medfølgende nettverkshjelperen for arbeidsområdet på verten.</value>
+  </data>
+  <data name="NetworkAnyConnectWindowsUnavailable" xml:space="preserve">
+    <value>App-avgrenset Cisco AnyConnect krever OpenConnect script-tun og den medfølgende pakkehjelperen, og socket-transporten i brukerområdet er ikke tilgjengelig på Windows.</value>
+  </data>
+  <data name="NetworkGatewayAlreadyActive" xml:space="preserve">
+    <value>Dette arbeidsområdemiljøet har allerede en aktiv pakkegateway på verten.</value>
+  </data>
+  <data name="NetworkGatewayAnyConnectAdapterMissing" xml:space="preserve">
+    <value>Cisco AnyConnect tilbyr for øyeblikket bare en SOCKS-rute på verten. Isolerte arbeidsområder krever OpenConnect-adapteren for rå pakker, som ikke følger med denne versjonen.</value>
+  </data>
+  <data name="NetworkGatewayConnectingProgress" xml:space="preserve">
+    <value>Kobler til vertens pakkegateway…</value>
+  </data>
+  <data name="NetworkGatewayHelperFailed" xml:space="preserve">
+    <value>Nettverksruten for arbeidsområdet kunne ikke starte. Start arbeidsområdet på nytt, og prøv deretter igjen.</value>
+  </data>
+  <data name="NetworkGatewayHelperFailedWithGuest" xml:space="preserve">
+    <value>Nettverksruten for arbeidsområdet kunne ikke starte. Start arbeidsområdet på nytt, og prøv deretter igjen. Gjesteruter: {detail}</value>
+  </data>
+  <data name="NetworkGatewayHelperMissing" xml:space="preserve">
+    <value>Nettverkshjelperen for arbeidsområdet mangler i denne Asura-installasjonen.</value>
+  </data>
+  <data name="NetworkGatewayHostDnsMissing" xml:space="preserve">
+    <value>Asura kunne ikke lese vertens DNS-innstillinger for det isolerte arbeidsområdet.</value>
+  </data>
+  <data name="NetworkGatewayHostOnlyMissing" xml:space="preserve">
+    <value>Arbeidsområdemiljøet har ikke noe rent vertsnettverk (host-only) for pakkegatewayen.</value>
+  </data>
+  <data name="NetworkGatewayProcessStopped" xml:space="preserve">
+    <value>{component, select, router {Arbeidsområdets pakkeruter stoppet uventet.} anyconnect {Cisco AnyConnect stoppet uventet.} other {Vertens pakkegateway stoppet uventet.}}</value>
+  </data>
+  <data name="NetworkGatewayProcessStoppedExitCode" xml:space="preserve">
+    <value>{component, select, router {Arbeidsområdets pakkeruter stoppet uventet. Avslutningskode: {exitCode}.} anyconnect {Cisco AnyConnect stoppet uventet. Avslutningskode: {exitCode}.} other {Vertens pakkegateway stoppet uventet. Avslutningskode: {exitCode}.}}</value>
+  </data>
+  <data name="NetworkGatewayProviderDnsMissing" xml:space="preserve">
+    <value>Den valgte tilkoblingen oppga ikke DNS-innstillinger for det isolerte arbeidsområdet.</value>
+  </data>
+  <data name="NetworkGatewayProviderRouteUnsupported" xml:space="preserve">
+    <value>Den valgte tilkoblingen tilbyr ikke en vertsrute som arbeidsområdets gateway kan bruke.</value>
+  </data>
+  <data name="NetworkGatewayProviderStopped" xml:space="preserve">
+    <value>Den valgte nettverkstilkoblingen for arbeidsområdet stoppet uventet.</value>
+  </data>
+  <data name="NetworkGatewayProviderUnavailable" xml:space="preserve">
+    <value>Nettverksleverandøren {kind} er utilgjengelig.</value>
+  </data>
+  <data name="NetworkGatewayReasonChannelAuthentication" xml:space="preserve">
+    <value>Pakkekanalen mislyktes i autentiseringen.</value>
+  </data>
+  <data name="NetworkGatewayReasonChannelMalformed" xml:space="preserve">
+    <value>Pakkekanalen mottok en ugyldig utformet pakke.</value>
+  </data>
+  <data name="NetworkGatewayReasonChannelSequence" xml:space="preserve">
+    <value>Pakkekanalen mistet rekkefølgen på pakkene.</value>
+  </data>
+  <data name="NetworkGatewayReasonGatewayCrashed" xml:space="preserve">
+    <value>Vertens Ethernet-gateway krasjet.</value>
+  </data>
+  <data name="NetworkGatewayReasonGuestNicUnresponsive" xml:space="preserve">
+    <value>Gjestens nettverksgrensesnitt sluttet å svare.</value>
+  </data>
+  <data name="NetworkGatewayReasonGuestRejectedPacket" xml:space="preserve">
+    <value>Gjesten avviste en innkommende nettverkspakke.</value>
+  </data>
+  <data name="NetworkGatewayReasonHostChannelClosed" xml:space="preserve">
+    <value>Pakkekanalen mellom vert og arbeidsområde ble lukket.</value>
+  </data>
+  <data name="NetworkGatewayReasonNicCongestion" xml:space="preserve">
+    <value>Vertens nettverksgrensesnitt for arbeidsområdet gikk tom for bufferplass.</value>
+  </data>
+  <data name="NetworkGatewayReasonNicFailed" xml:space="preserve">
+    <value>Vertens nettverksgrensesnitt for arbeidsområdet feilet.</value>
+  </data>
+  <data name="NetworkGatewayReasonShortBuffer" xml:space="preserve">
+    <value>En nettverkspakke overskred rutens bufferstørrelse.</value>
+  </data>
+  <data name="NetworkGatewayReasonVpnChannelClosed" xml:space="preserve">
+    <value>Pakkekanalen mellom VPN og arbeidsområde ble lukket.</value>
+  </data>
+  <data name="NetworkGatewayReasonVpnChannelFailed" xml:space="preserve">
+    <value>Pakkekanalen mellom VPN og arbeidsområde feilet.</value>
+  </data>
+  <data name="NetworkGatewayReasonVpnHandshakeFailed" xml:space="preserve">
+    <value>Kunne ikke opprette VPN-pakkekanalen.</value>
+  </data>
+  <data name="NetworkGatewayReasonVpnSocketCongestion" xml:space="preserve">
+    <value>VPN-pakkesocketen gikk tom for bufferplass.</value>
+  </data>
+  <data name="NetworkGatewayReasonVpnSocketUnresponsive" xml:space="preserve">
+    <value>VPN-pakkesocketen sluttet å svare.</value>
+  </data>
+  <data name="NetworkGatewayRouteIncomplete" xml:space="preserve">
+    <value>Vertsruten må frakte TCP-trafikk for alle forhandlede adressefamilier i arbeidsområdet.</value>
+  </data>
+  <data name="NetworkGatewayRouteStartCanceled" xml:space="preserve">
+    <value>Start av arbeidsområdets pakkerute ble avbrutt.</value>
+  </data>
+  <data name="NetworkGatewaySocketMissing" xml:space="preserve">
+    <value>Arbeidsområdemiljøet eksponerer ikke socketen for pakkegatewayen.</value>
+  </data>
+  <data name="NetworkGatewayStartCanceled" xml:space="preserve">
+    <value>Start av vertens pakkegateway ble avbrutt.</value>
+  </data>
+  <data name="NetworkGatewayStartFailed" xml:space="preserve">
+    <value>Kunne ikke starte vertens pakkegateway. Ingen pakkerute ble åpnet.</value>
+  </data>
+  <data name="NetworkGatewayStartRace" xml:space="preserve">
+    <value>Arbeidsområdets pakkerute stoppet mens den startet.</value>
+  </data>
+  <data name="NetworkGatewayStartingProgress" xml:space="preserve">
+    <value>Starter vertens pakkegateway…</value>
+  </data>
+  <data name="NetworkGuardHttpsProxyHostInvalid" xml:space="preserve">
+    <value>En HTTPS-proxy som brukes av et isolert arbeidsområde, må ha et DNS-navn eller en IPv4-adresse.</value>
+  </data>
+  <data name="NetworkGuardHttpsProxyToolsMissing" xml:space="preserve">
+    <value>Arbeidsområdeavbildningen trenger iproute2, nftables, procps, redsocks, socat og ca-certificates for å håndheve denne HTTPS-proxyen.</value>
+  </data>
+  <data name="NetworkGuardProxyCanceled" xml:space="preserve">
+    <value>Aktivering av proxyen for det isolerte arbeidsområdet ble avbrutt etter oppstart. Direkte utgående trafikk behandles som blokkert fordi vaktstatusen ikke kunne bekreftes.</value>
+  </data>
+  <data name="NetworkGuardProxyDnsBlocked" xml:space="preserve">
+    <value>DNS kom ikke gjennom proxyen. Proxyen må tillate TCP-tilkoblinger til en DNS-resolver på port 53. Direkte utgående trafikk forblir blokkert.</value>
+  </data>
+  <data name="NetworkGuardProxyDnsConfigFailed" xml:space="preserve">
+    <value>Det isolerte arbeidsområdet kunne ikke konfigurere DNS gjennom proxyen. Direkte utgående trafikk forblir blokkert.</value>
+  </data>
+  <data name="NetworkGuardProxyPasswordControlCharacters" xml:space="preserve">
+    <value>Proxy-passordet kan ikke inneholde kontrolltegn.</value>
+  </data>
+  <data name="NetworkGuardProxyPasswordNotUtf8" xml:space="preserve">
+    <value>Proxy-passordet må være gyldig UTF-8-tekst.</value>
+  </data>
+  <data name="NetworkGuardProxyPrivilegesMissing" xml:space="preserve">
+    <value>Arbeidsområdebrukeren kan ikke administrere den isolerte nettverksgrensen som proxy-ruten krever.</value>
+  </data>
+  <data name="NetworkGuardProxyResolveFailed" xml:space="preserve">
+    <value>Det isolerte arbeidsområdet kunne ikke slå opp proxy-serveren til en IPv4-adresse. Direkte utgående trafikk forblir blokkert.</value>
+  </data>
+  <data name="NetworkGuardProxyRouteFailed" xml:space="preserve">
+    <value>Det isolerte arbeidsområdet kunne ikke håndheve proxy-ruten. Direkte utgående trafikk forblir blokkert.</value>
+  </data>
+  <data name="NetworkGuardProxyServiceFailed" xml:space="preserve">
+    <value>Det isolerte arbeidsområdet kunne ikke starte sin transparente proxy-tjeneste. Direkte utgående trafikk forblir blokkert.</value>
+  </data>
+  <data name="NetworkGuardProxyStartUnconfirmed" xml:space="preserve">
+    <value>Proxyen for det isolerte arbeidsområdet ble ikke ferdig med å starte. Direkte utgående trafikk behandles som blokkert fordi vaktstatusen ikke kunne bekreftes.</value>
+  </data>
+  <data name="NetworkGuardProxyToolsMissing" xml:space="preserve">
+    <value>Arbeidsområdeavbildningen trenger iproute2, nftables, procps og redsocks for å håndheve denne proxyen.</value>
+  </data>
+  <data name="NetworkGuardStateUnconfirmed" xml:space="preserve">
+    <value>{reason} Direkte utgående trafikk behandles som blokkert fordi vaktstatusen ikke kunne bekreftes.</value>
+  </data>
+  <data name="NetworkKillSwitchArmFailed" xml:space="preserve">
+    <value>Kunne ikke aktivere arbeidsområdets kill switch for nettverk inne i det isolerte miljøet.</value>
+  </data>
+  <data name="NetworkKillSwitchCanceled" xml:space="preserve">
+    <value>Endring av arbeidsområdets kill switch for nettverk ble avbrutt.</value>
+  </data>
+  <data name="NetworkKillSwitchCanceledAfterLaunch" xml:space="preserve">
+    <value>Endring av arbeidsområdets kill switch for nettverk ble avbrutt etter oppstart. Direkte utgående trafikk behandles som blokkert fordi vaktstatusen ikke kunne bekreftes.</value>
+  </data>
+  <data name="NetworkKillSwitchDisarmFailed" xml:space="preserve">
+    <value>Arbeidsområdets kill switch for nettverk kunne ikke gjenopprette direkte utgående trafikk fra det isolerte miljøet.</value>
+  </data>
+  <data name="NetworkKillSwitchNeedsIsolation" xml:space="preserve">
+    <value>En VPN-kill switch krever arbeidsområdeisolasjon; ruting for hele verten endres aldri.</value>
+  </data>
+  <data name="NetworkKillSwitchPrivilegesMissing" xml:space="preserve">
+    <value>Arbeidsområdebrukeren kan ikke administrere det isolerte nettverksnavnerommet som kill switch krever.</value>
+  </data>
+  <data name="NetworkKillSwitchToolsMissing" xml:space="preserve">
+    <value>Det isolerte arbeidsområdet trenger iproute2, nftables og procps for å håndheve nettverkets kill switch.</value>
+  </data>
+  <data name="NetworkKillSwitchUnsupported" xml:space="preserve">
+    <value>Dette kjøremiljøet for arbeidsområdeisolasjon kan ikke håndheve VPN-kill switch.</value>
+  </data>
+  <data name="NetworkPasswordNeeded" xml:space="preserve">
+    <value>{name} trenger et passord for å koble til.</value>
+  </data>
+  <data name="NetworkProxyAdapterStartFailed" xml:space="preserve">
+    <value>Kunne ikke starte den lokale proxy-adapteren.</value>
+  </data>
+  <data name="NetworkProxyConfigurationInvalid" xml:space="preserve">
+    <value>Den valgte nettverkstilkoblingen er ikke en proxy-konfigurasjon.</value>
+  </data>
+  <data name="NetworkProxyCredentialAuthenticationRequired" xml:space="preserve">
+    <value>Autentisering kreves for å få tilgang til proxy-legitimasjonen.</value>
+  </data>
+  <data name="NetworkProxyCredentialCanceled" xml:space="preserve">
+    <value>Tilgang til proxy-legitimasjon ble avbrutt.</value>
+  </data>
+  <data name="NetworkProxyCredentialUnavailable" xml:space="preserve">
+    <value>Proxy-legitimasjonen er utilgjengelig.</value>
+  </data>
+  <data name="NetworkProxyEnabledStatus" xml:space="preserve">
+    <value>Proxy aktivert</value>
+  </data>
+  <data name="NetworkProxyEnforcedInWorkspace" xml:space="preserve">
+    <value>Proxyen håndheves inne i arbeidsområdemiljøet.</value>
+  </data>
+  <data name="NetworkProxyIsolatedUnavailable" xml:space="preserve">
+    <value>Proxy-ruting kan ennå ikke dekke all trafikk fra et isolert arbeidsområde.</value>
+  </data>
+  <data name="NetworkProxyPasswordRejected" xml:space="preserve">
+    <value>Proxyen avviste det oppgitte passordet.</value>
+  </data>
+  <data name="NetworkProxyPreparingProgress" xml:space="preserve">
+    <value>Forbereder proxy-adapteren…</value>
+  </data>
+  <data name="NetworkProxyProbeDestinationRejected" xml:space="preserve">
+    <value>Proxyen avviste tilkoblinger til de offentlige motpartene for tilstandskontroll. Kontroller tillatte mål og tilgangsretningslinjer.</value>
+  </data>
+  <data name="NetworkProxyProbeFailed" xml:space="preserve">
+    <value>Proxyen kunne ikke utføre den offentlige tilstandskontrollen. Kontroller adresse, legitimasjon, tillatte mål og brannmur.</value>
+  </data>
+  <data name="NetworkProxyProbeHandshakeRejected" xml:space="preserve">
+    <value>Proxyen avviste Asuras SOCKS5-tilstandskontroll.</value>
+  </data>
+  <data name="NetworkProxyProbeInvalidResponse" xml:space="preserve">
+    <value>Trafikken gikk gjennom proxyen, men den offentlige motparten for tilstandskontroll returnerte et ugyldig svar.</value>
+  </data>
+  <data name="NetworkProxyProbeListenerUnavailable" xml:space="preserve">
+    <value>Den lokale proxy-adapteren stoppet før Asura rakk å teste den.</value>
+  </data>
+  <data name="NetworkProxyProbeTimedOut" xml:space="preserve">
+    <value>Proxyen fikk tidsavbrudd under forsøk på å nå de offentlige motpartene for tilstandskontroll. Kontroller adresse, brannmur og tilgangsretningslinjer.</value>
+  </data>
+  <data name="NetworkProxyProbeTlsRejected" xml:space="preserve">
+    <value>Trafikken gikk gjennom proxyen, men TLS-validering mislyktes. Se etter TLS-avskjæring på ruten.</value>
+  </data>
+  <data name="NetworkProxyTestCanceled" xml:space="preserve">
+    <value>Testing av proxy-rute ble avbrutt.</value>
+  </data>
+  <data name="NetworkProxyVerifyingProgress" xml:space="preserve">
+    <value>Verifiserer tilgjengelighet for proxy-rute…</value>
+  </data>
+  <data name="NetworkReconnectingAutomatically" xml:space="preserve">
+    <value>{reason} Kobler til på nytt automatisk.</value>
+  </data>
+  <data name="NetworkRouteCleanupFailed" xml:space="preserve">
+    <value>Kunne ikke lukke den forrige ruten på en trygg måte.</value>
+  </data>
+  <data name="NetworkRouteConnectCanceled" xml:space="preserve">
+    <value>Tilkobling av ruten ble avbrutt.</value>
+  </data>
+  <data name="NetworkRouteConnectionLost" xml:space="preserve">
+    <value>Ruten mistet tilkoblingen.</value>
+  </data>
+  <data name="NetworkRouteGatewayNotReady" xml:space="preserve">
+    <value>Nettverksgatewayen for det isolerte arbeidsområdet ble ikke klar.</value>
+  </data>
+  <data name="NetworkRouteGatewayUnavailable" xml:space="preserve">
+    <value>Denne installasjonen kan ikke starte nettverksgatewayen for det isolerte arbeidsområdet.</value>
+  </data>
+  <data name="NetworkRoutePasswordRejectedWaiting" xml:space="preserve">
+    <value>Lagret passord ble avvist. Venter på et nytt…</value>
+  </data>
+  <data name="NetworkRouteProviderNotAvailable" xml:space="preserve">
+    <value>Nettverksleverandøren {kind} er ikke tilgjengelig.</value>
+  </data>
+  <data name="NetworkRouteProviderUnusable" xml:space="preserve">
+    <value>Nettverksleverandøren returnerte ikke en brukbar arbeidsområderute.</value>
+  </data>
+  <data name="NetworkRouteReconnectStopped" xml:space="preserve">
+    <value>Automatisk nettverkstilkobling på nytt stoppet uventet. Velg ruten på nytt for å prøve igjen.</value>
+  </data>
+  <data name="NetworkRouteWaitingForPassword" xml:space="preserve">
+    <value>Venter på passord…</value>
+  </data>
+  <data name="NetworkRouterHelperMissing" xml:space="preserve">
+    <value>Kunne ikke starte arbeidsområdets pakkeruter fordi en nødvendig hjelper mangler.</value>
+  </data>
+  <data name="NetworkRouterStartingProgress" xml:space="preserve">
+    <value>Starter arbeidsområdets pakkeruter…</value>
+  </data>
+  <data name="NetworkSecretAccessCanceled" xml:space="preserve">
+    <value>Tilgang til {secret} ble avbrutt.</value>
+  </data>
+  <data name="NetworkSecretAnyConnectCertificate" xml:space="preserve">
+    <value>Cisco AnyConnect-klientsertifikatet</value>
+  </data>
+  <data name="NetworkSecretAnyConnectPassword" xml:space="preserve">
+    <value>Cisco AnyConnect-passordet</value>
+  </data>
+  <data name="NetworkSecretAuthenticationRequired" xml:space="preserve">
+    <value>Autentisering kreves for å få tilgang til {secret}.</value>
+  </data>
+  <data name="NetworkSecretOpenVpnPassword" xml:space="preserve">
+    <value>OpenVPN-passordet</value>
+  </data>
+  <data name="NetworkSecretTailscaleAuthKey" xml:space="preserve">
+    <value>Tailscale-autentiseringsnøkkelen</value>
+  </data>
+  <data name="NetworkSecretUnavailable" xml:space="preserve">
+    <value>{secret} er utilgjengelig eller ugyldig.</value>
+  </data>
+  <data name="NetworkSecretVpnConfiguration" xml:space="preserve">
+    <value>{name}-konfigurasjonen</value>
+  </data>
+  <data name="NetworkSelectRouteToReconnect" xml:space="preserve">
+    <value>{reason} Velg ruten på nytt for å koble til igjen.</value>
+  </data>
+  <data name="NetworkSettingsMenuItem" xml:space="preserve">
+    <value>Nettverksinnstillinger…</value>
+  </data>
+  <data name="NetworkSettingsSaveFailed" xml:space="preserve">
+    <value>Asura kunne ikke lagre nettverksinnstillingene. Prøv på nytt.</value>
+  </data>
+  <data name="NetworkSettingsSaveRefusedFallback" xml:space="preserve">
+    <value>Asura kan ikke lagre nettverksinnstillingene ennå. Velg en tilgjengelig rute, og prøv på nytt.</value>
+  </data>
+  <data name="NetworkTailscaleApprovalTimedOut" xml:space="preserve">
+    <value>Tailscale godkjente ikke denne enheten innen fem minutter. Kontroller at innloggingssiden brukte kontoen for dette tailnettet og at abonnementet er aktivt, og koble deretter til på nytt. En autentiseringsnøkkel i tilkoblingsinnstillingene logger inn uten nettleseren.</value>
+  </data>
+  <data name="NetworkTailscaleAuthenticatingProgress" xml:space="preserve">
+    <value>Autentiserer det private Tailscale-nettverket…</value>
+  </data>
+  <data name="NetworkTailscaleAwaitingApproval" xml:space="preserve">
+    <value>Godkjenn denne enheten i Tailscales administrasjonskonsoll. Venter på godkjenning av enheten…</value>
+  </data>
+  <data name="NetworkTailscaleAwaitingSignIn" xml:space="preserve">
+    <value>Fullfør Tailscale-innloggingen i nettleseren din. Venter på autentisering…</value>
+  </data>
+  <data name="NetworkTailscaleBrowserUnavailable" xml:space="preserve">
+    <value>Asura kunne ikke åpne innloggingssiden for Tailscale. Kontroller standardnettleseren og prøv på nytt, eller legg til en autentiseringsnøkkel i tilkoblingsinnstillingene.</value>
+  </data>
+  <data name="NetworkTailscaleControlSocketMissing" xml:space="preserve">
+    <value>Den private Tailscale-bakgrunnstjenesten opprettet ikke sin lokale kontrollsocket.</value>
+  </data>
+  <data name="NetworkTailscaleEngineMissing" xml:space="preserve">
+    <value>Den medfølgende Tailscale-tilkoblingsmotoren mangler eller er ugyldig. Installer Asura på nytt eller oppdater for å gjenopprette den.</value>
+  </data>
+  <data name="NetworkTailscaleExitNodeAmbiguous" xml:space="preserve">
+    <value>Mer enn én synlig enhet samsvarer med dette navnet på utgangsnoden. Bruk enhetens Tailscale-IP eller fulle MagicDNS-navn.</value>
+  </data>
+  <data name="NetworkTailscaleExitNodeCheckName" xml:space="preserve">
+    <value>Kontroller at navnet samsvarer med en synlig, godkjent utgangsnode i denne klientens tailnet.</value>
+  </data>
+  <data name="NetworkTailscaleExitNodeFailed" xml:space="preserve">
+    <value>Tailscale logget inn, men kunne ikke velge utgangsnoden (avslutningskode {exitCode}). {reason}</value>
+  </data>
+  <data name="NetworkTailscaleExitNodeIsSelf" xml:space="preserve">
+    <value>Den valgte adressen tilhører Asuras egen private Tailscale-klient. Velg en annen Tailscale-enhet som utgangsnode.</value>
+  </data>
+  <data name="NetworkTailscaleExitNodeNotAdvertised" xml:space="preserve">
+    <value>Tailscale fant enheten, men den tilbyr ikke en utgangsnode til denne klienten. Kontroller annonsering av utgangsnode og rutegodkjenning.</value>
+  </data>
+  <data name="NetworkTailscaleExitNodeNotVisible" xml:space="preserve">
+    <value>Det valgte navnet eller IP-adressen finnes ikke i denne klientens nodeoversikt. Kontroller enhetssynlighet og tilgang til utgangsnode i tailnet-retningslinjene, eller prøv nodens Tailscale-IP.</value>
+  </data>
+  <data name="NetworkTailscaleExitNodeTimedOut" xml:space="preserve">
+    <value>Valg av Tailscale-utgangsnode ble ikke ferdig med det gjeldende tilkoblingstrinnet i tide.</value>
+  </data>
+  <data name="NetworkTailscaleLoginFailed" xml:space="preserve">
+    <value>Den private Tailscale-klienten kunne ikke logge inn (avslutningskode {exitCode}). Kontroller autentiseringsnøkkel, kontrollserver og enhetsgodkjenning.</value>
+  </data>
+  <data name="NetworkTailscaleNotRunning" xml:space="preserve">
+    <value>Tailscale har ikke rapportert en kjørende økt. Kontroller enhetsgodkjenning i administrasjonskonsollen for tailnettet, og prøv på nytt.</value>
+  </data>
+  <data name="NetworkTailscaleSelectingExitNodeProgress" xml:space="preserve">
+    <value>Velger Tailscale-utgangsnoden…</value>
+  </data>
+  <data name="NetworkTailscaleSignInLinkInvalid" xml:space="preserve">
+    <value>Tailscale returnerte en ugyldig innloggingslenke. Kontroller kontrollserveren i rutens innstillinger.</value>
+  </data>
+  <data name="NetworkTailscaleSignInProcessFailed" xml:space="preserve">
+    <value>Kunne ikke kjøre innloggingsprosessen for Tailscale. Prøv å koble til på nytt.</value>
+  </data>
+  <data name="NetworkTailscaleSignedIn" xml:space="preserve">
+    <value>Logget inn på tailnet «{tailnet}».</value>
+  </data>
+  <data name="NetworkTailscaleSignedInDifferent" xml:space="preserve">
+    <value>Logget inn på tailnet «{tailnet}», ikke «{previous}», som denne ruten brukte før.</value>
+  </data>
+  <data name="NetworkTailscaleSocksUnavailable" xml:space="preserve">
+    <value>Tailscale rapporterer en kjørende økt, men den lokale SOCKS-lytteren er utilgjengelig.</value>
+  </data>
+  <data name="NetworkTailscaleStartingProgress" xml:space="preserve">
+    <value>Starter et privat Tailscale-nettverk i brukerområdet…</value>
+  </data>
+  <data name="NetworkTailscaleStatusUnreadable" xml:space="preserve">
+    <value>Tailscale-oppsettet ble fullført, men den lokale statusen kunne ikke leses.</value>
+  </data>
+  <data name="NetworkTailscaleStillAwaitingSignIn" xml:space="preserve">
+    <value>Venter fortsatt på at Tailscale skal godkjenne denne enheten. Hvis innloggingssiden brukte en annen Tailscale-konto, eller et tailnet med utløpt abonnement, vil ikke Tailscale godkjenne den. Bytt konto på siden, og logg deretter inn på nytt.</value>
+  </data>
+  <data name="NetworkTailscaleWindowsUnavailable" xml:space="preserve">
+    <value>En privat, app-avgrenset tailscaled-kontrollsocket er ennå ikke tilgjengelig på Windows i denne versjonen. Asura vil ikke gjenbruke den systemomfattende Tailscale-tjenesten.</value>
+  </data>
+  <data name="NetworkVpnAuthenticationRejected" xml:space="preserve">
+    <value>{name} avviste den oppgitte autentiseringen.</value>
+  </data>
+  <data name="NetworkVpnConfigurationMissing" xml:space="preserve">
+    <value>Den valgte tilkoblingen inneholder ikke en {name}-konfigurasjon.</value>
+  </data>
+  <data name="NetworkVpnConnectCanceled" xml:space="preserve">
+    <value>Tilkobling til {name} ble avbrutt.</value>
+  </data>
+  <data name="NetworkVpnConnectingPacketRouteProgress" xml:space="preserve">
+    <value>Kobler {name} til arbeidsområdets pakkerute…</value>
+  </data>
+  <data name="NetworkVpnConnectingUserspaceProgress" xml:space="preserve">
+    <value>Kobler til {name} gjennom det app-avgrensede userspace-nettverket…</value>
+  </data>
+  <data name="NetworkVpnEngineMissing" xml:space="preserve">
+    <value>Den medfølgende {name}-motoren mangler. Installer Asura på nytt eller oppdater den.</value>
+  </data>
+  <data name="NetworkVpnEngineMissingOrInvalid" xml:space="preserve">
+    <value>Den medfølgende {name}-motoren mangler eller er ugyldig. Installer Asura på nytt eller oppdater den.</value>
+  </data>
+  <data name="NetworkVpnIsolatedNeedsGateway" xml:space="preserve">
+    <value>Isolerte arbeidsområdetilkoblinger må bruke vertens pakkegateway. Ingen VPN-programvare er nødvendig inne i arbeidsområdets image.</value>
+  </data>
+  <data name="NetworkVpnKillSwitchDisarmFailed" xml:space="preserve">
+    <value>Arbeidsområdets VPN-kill switch kunne ikke gjenopprette direkte utgående trafikk for det isolerte arbeidsområdet.</value>
+  </data>
+  <data name="NetworkVpnPacketRouteFailed" xml:space="preserve">
+    <value>{name} kunne ikke opprette arbeidsområdets pakkerute.</value>
+  </data>
+  <data name="NetworkVpnProcessStartFailed" xml:space="preserve">
+    <value>Kunne ikke starte userspace-prosessen for {name}.</value>
+  </data>
+  <data name="NetworkVpnProcessStopped" xml:space="preserve">
+    <value>Den app-avgrensede VPN-prosessen stoppet uventet. Avslutningskode: {exitCode}.</value>
+  </data>
+  <data name="NetworkVpnProcessStoppedRejected" xml:space="preserve">
+    <value>Den app-avgrensede VPN-prosessen stoppet uventet. Avslutningskode: {exitCode}. VPN-serveren avviste autentiseringen.</value>
+  </data>
+  <data name="NetworkVpnProcessUnmonitored" xml:space="preserve">
+    <value>Den app-avgrensede VPN-prosessen kunne ikke lenger overvåkes.</value>
+  </data>
+  <data name="NetworkVpnSessionEstablished" xml:space="preserve">
+    <value>{name} opprettet sin app-avgrensede VPN-økt.</value>
+  </data>
+  <data name="NetworkVpnSocksRouteNotReady" xml:space="preserve">
+    <value>{name} eksponerte ikke en klar app-avgrenset SOCKS5-rute.</value>
+  </data>
+  <data name="NetworkVpnStepTimedOut" xml:space="preserve">
+    <value>{name} fullførte ikke det gjeldende tilkoblingstrinnet i tide.</value>
+  </data>
+  <data name="NetworkingAddRouteButtonName" xml:space="preserve">
+    <value>Legg til en rute</value>
+  </data>
+  <data name="NetworkingDefaultGroupDescription" xml:space="preserve">
+    <value>Alle arbeidsområder bruker denne med mindre egne innstillinger erstatter den.</value>
+  </data>
+  <data name="NetworkingDefaultGroupHeading" xml:space="preserve">
+    <value>Standard for arbeidsområder</value>
+  </data>
+  <data name="NetworkingDefaultRouteDescription" xml:space="preserve">
+    <value>Direkte bruker denne datamaskinens eget nettverk.</value>
+  </data>
+  <data name="NetworkingDefaultRouteLabel" xml:space="preserve">
+    <value>Rute</value>
+  </data>
+  <data name="NetworkingDefaultRouteName" xml:space="preserve">
+    <value>Standardrute</value>
+  </data>
+  <data name="NetworkingDefaultRouteProblemName" xml:space="preserve">
+    <value>Problem med standardruten</value>
+  </data>
+  <data name="NetworkingDeleteRouteButtonName" xml:space="preserve">
+    <value>Slett valgt rute</value>
+  </data>
+  <data name="NetworkingDeleteRouteTooltip" xml:space="preserve">
+    <value>Slett rute…</value>
+  </data>
+  <data name="NetworkingDescription" xml:space="preserve">
+    <value>Send arbeidsområdetrafikk gjennom en lagret proxy eller VPN. Hvert arbeidsområde følger standarden nedenfor eller velger sin egen rute.</value>
+  </data>
+  <data name="NetworkingHeading" xml:space="preserve">
+    <value>Nettverk</value>
+  </data>
+  <data name="NetworkingKillSwitchDescription" xml:space="preserve">
+    <value>Blokker rutet trafikk når ruten feiler i stedet for å koble til direkte. Programmer som ignorerer proxyinnstillinger, holdes ikke tilbake; isoler et arbeidsområde når alle prosesser må begrenses.</value>
+  </data>
+  <data name="NetworkingKillSwitchLabel" xml:space="preserve">
+    <value>Kill switch</value>
+  </data>
+  <data name="NetworkingKillSwitchName" xml:space="preserve">
+    <value>Standard kill switch</value>
+  </data>
+  <data name="NetworkingMoveRouteToWorkspace" xml:space="preserve">
+    <value>Flytt til arbeidsområde</value>
+  </data>
+  <data name="NetworkingNewRouteTooltip" xml:space="preserve">
+    <value>Ny rute…</value>
+  </data>
+  <data name="NetworkingNoRoutesText" xml:space="preserve">
+    <value>Legg til en proxy eller VPN, og velg den deretter som standard eller tilby den til et arbeidsområde.</value>
+  </data>
+  <data name="NetworkingNoRoutesTitle" xml:space="preserve">
+    <value>Ingen ruter ennå</value>
+  </data>
+  <data name="NetworkingOwnRoutesWorkspacesDescription" xml:space="preserve">
+    <value>Disse har ruter som bare de kan bruke. Åpne et arbeidsområdes nettverksinnstillinger for å se dem.</value>
+  </data>
+  <data name="NetworkingOwnRoutesWorkspacesLabel" xml:space="preserve">
+    <value>Arbeidsområder med egne ruter</value>
+  </data>
+  <data name="NetworkingOwnSettingsWorkspacesDescription" xml:space="preserve">
+    <value>Disse har egne nettverksinnstillinger, så endringer her når ikke dem.</value>
+  </data>
+  <data name="NetworkingOwnSettingsWorkspacesLabel" xml:space="preserve">
+    <value>Arbeidsområder med egne innstillinger</value>
+  </data>
+  <data name="NetworkingRoutesDescription" xml:space="preserve">
+    <value>Lagrede proxyer og VPN-er som alle arbeidsområder kan tilbys. Legitimasjonen blir i {store}.</value>
+  </data>
+  <data name="NetworkingRoutesHeading" xml:space="preserve">
+    <value>Ruter</value>
+  </data>
+  <data name="NewConnectionCredentialButtonName" xml:space="preserve">
+    <value>Ny tilkoblingslegitimasjon</value>
+  </data>
+  <data name="NewConnectionEllipsis" xml:space="preserve">
+    <value>Ny tilkobling…</value>
+  </data>
+  <data name="NewConnectionTitle" xml:space="preserve">
+    <value>Ny tilkobling</value>
+  </data>
+  <data name="NewCredentialButton" xml:space="preserve">
+    <value>Ny legitimasjon…</value>
+  </data>
+  <data name="NewFileCredentialButtonName" xml:space="preserve">
+    <value>Ny filtilkoblingslegitimasjon</value>
+  </data>
+  <data name="NewPassphraseButton" xml:space="preserve">
+    <value>Ny passordfrase…</value>
+  </data>
+  <data name="NewPassphraseButtonName" xml:space="preserve">
+    <value>Ny passordfrase for privat nøkkel</value>
+  </data>
+  <data name="NewRouteDefaultName" xml:space="preserve">
+    <value>Ny rute</value>
+  </data>
+  <data name="NewRouteTitle" xml:space="preserve">
+    <value>Ny rute</value>
+  </data>
+  <data name="NoCredentialDetail" xml:space="preserve">
+    <value>Ikke bruk legitimasjon for dette feltet.</value>
+  </data>
+  <data name="NoPassphraseOption" xml:space="preserve">
+    <value>Ingen passordfrase</value>
+  </data>
+  <data name="NoPreviouslyTrustedKey" xml:space="preserve">
+    <value>Ingen tidligere klarert nøkkel</value>
+  </data>
+  <data name="NoRoutesOfferedMenuItem" xml:space="preserve">
+    <value>Ingen ruter tilbudt</value>
+  </data>
+  <data name="NoStoredCredentialOption" xml:space="preserve">
+    <value>Ingen lagret legitimasjon</value>
+  </data>
+  <data name="OpenNetworkingSettingsName" xml:space="preserve">
+    <value>Åpne nettverksinnstillinger</value>
+  </data>
+  <data name="OpenRouteBeforeSaving" xml:space="preserve">
+    <value>Åpne en rute før du lagrer den.</value>
+  </data>
+  <data name="OpenRouteBeforeTesting" xml:space="preserve">
+    <value>Åpne en rute før du tester den.</value>
+  </data>
+  <data name="OpenVpnConfigurationHint" xml:space="preserve">
+    <value>Klientkonfigurasjonsfilen, lagret i {store}.</value>
+  </data>
+  <data name="OpenVpnPasswordHint" xml:space="preserve">
+    <value>Valgfritt. Uten et lagret passord blir du spurt hver gang ruten kobler til.</value>
+  </data>
+  <data name="OpenVpnProfileCredentialLabel" xml:space="preserve">
+    <value>Legitimasjon for OpenVPN-profil</value>
+  </data>
+  <data name="OpenVpnProfileReferenceRequired" xml:space="preserve">
+    <value>Skriv inn legitimasjonsreferansen for OpenVPN-profilen.</value>
+  </data>
+  <data name="OpenVpnUsernameFieldName" xml:space="preserve">
+    <value>OpenVPN-brukernavn</value>
+  </data>
+  <data name="OpenVpnUsernameHint" xml:space="preserve">
+    <value>For passordautentisering, for eksempel Proton VPN. La stå tomt for profiler med bare sertifikat.</value>
+  </data>
+  <data name="OpeningRepositoryStatus" xml:space="preserve">
+    <value>Åpner repository</value>
+  </data>
+  <data name="OptionalHint" xml:space="preserve">
+    <value>Valgfritt.</value>
+  </data>
+  <data name="OptionalPlaceholder" xml:space="preserve">
+    <value>Valgfritt</value>
+  </data>
+  <data name="PanelConnectionFilterName" xml:space="preserve">
+    <value>Filtrer lagrede tilkoblinger</value>
+  </data>
+  <data name="PanelConnectionFilterPlaceholder" xml:space="preserve">
+    <value>Filtrer tilkoblinger</value>
+  </data>
+  <data name="PanelConnectionNewButtonName" xml:space="preserve">
+    <value>Opprett og koble til en ny tilkobling</value>
+  </data>
+  <data name="PanelConnectionNoMatches" xml:space="preserve">
+    <value>Ingen samsvarende lagrede tilkoblinger.</value>
+  </data>
+  <data name="PanelConnectionSelectorName" xml:space="preserve">
+    <value>Tilkobling: {name}</value>
+  </data>
+  <data name="PassphraseOptionalLabel" xml:space="preserve">
+    <value>Passordfrase (valgfritt)</value>
+  </data>
+  <data name="PassphraseValueHint" xml:space="preserve">
+    <value>Skriv inn passordfrasen som låser opp den private nøkkelen.</value>
+  </data>
+  <data name="PasswordNeedsUsername" xml:space="preserve">
+    <value>Et passord krever et brukernavn. Skriv inn brukernavnet, eller fjern passordet.</value>
+  </data>
+  <data name="PasswordPromptCanceled" xml:space="preserve">
+    <value>Passordforespørselen ble avbrutt.</value>
+  </data>
+  <data name="PasswordPromptFailed" xml:space="preserve">
+    <value>Asura kunne ikke vise passordforespørselen. Prøv å koble til igjen.</value>
+  </data>
+  <data name="PasswordPromptNoWindow" xml:space="preserve">
+    <value>«{name}» trenger et passord, men det er ikke noe åpent Asura-vindu som kan be om det. Åpne et vindu, og koble til igjen.</value>
+  </data>
+  <data name="PasswordRequiredToConnect" xml:space="preserve">
+    <value>Skriv inn et passord for å koble til «{name}».</value>
+  </data>
+  <data name="PasswordSecretReferenceRequired" xml:space="preserve">
+    <value>Hemmelighetsreferanse for passord er påkrevd.</value>
+  </data>
+  <data name="PasswordValueHint" xml:space="preserve">
+    <value>Skriv inn passordet for denne tilkoblingen.</value>
+  </data>
+  <data name="PreparingCredentialsDetail" xml:space="preserve">
+    <value>Klargjør legitimasjon…</value>
+  </data>
+  <data name="PreviousCredentialNotReplaced" xml:space="preserve">
+    <value>Den forrige legitimasjonen kunne ikke erstattes fordi {store} ikke fjernet den. Prøv igjen.</value>
+  </data>
+  <data name="PrivateKeyPassphrasePickerName" xml:space="preserve">
+    <value>Passordfrase for privat nøkkel</value>
+  </data>
+  <data name="PrivateKeySecretReferenceRequired" xml:space="preserve">
+    <value>Hemmelighetsreferanse for privat nøkkel er påkrevd.</value>
+  </data>
+  <data name="PrivateKeyValueHint" xml:space="preserve">
+    <value>Lim inn hele den private nøkkelen, inkludert BEGIN- og END-linjene.</value>
+  </data>
+  <data name="ProgressAuthenticating" xml:space="preserve">
+    <value>Autentiserer</value>
+  </data>
+  <data name="ProgressBuildingLaunchPlan" xml:space="preserve">
+    <value>Bygger oppstartsplan</value>
+  </data>
+  <data name="ProgressCheckingCredentials" xml:space="preserve">
+    <value>Kontrollerer legitimasjon</value>
+  </data>
+  <data name="ProgressDetectingRuntime" xml:space="preserve">
+    <value>Finner kjøretidsmiljø</value>
+  </data>
+  <data name="ProgressInspectingHostKey" xml:space="preserve">
+    <value>Inspiserer vertsnøkkel</value>
+  </data>
+  <data name="ProgressProbingEndpoint" xml:space="preserve">
+    <value>Kontrollerer endepunkt</value>
+  </data>
+  <data name="ProgressReconnecting" xml:space="preserve">
+    <value>Kobler til på nytt</value>
+  </data>
+  <data name="ProgressTestComplete" xml:space="preserve">
+    <value>Test fullført</value>
+  </data>
+  <data name="ProgressValidatingProfile" xml:space="preserve">
+    <value>Validerer profil</value>
+  </data>
+  <data name="PromptCredentialDetail" xml:space="preserve">
+    <value>Passordet brukes bare for den tilkoblingen og lagres ikke.</value>
+  </data>
+  <data name="PromptOnEachConnectionOption" xml:space="preserve">
+    <value>Spør ved hver tilkobling</value>
+  </data>
+  <data name="ProxyHostFieldName" xml:space="preserve">
+    <value>Proxyvert</value>
+  </data>
+  <data name="ProxyHostInvalid" xml:space="preserve">
+    <value>Skriv inn proxyens vertsnavn eller IP-adresse, uten mellomrom, skråstreker eller et skjema som http://.</value>
+  </data>
+  <data name="ProxyPortFieldName" xml:space="preserve">
+    <value>Proxyport</value>
+  </data>
+  <data name="ProxyPortInvalid" xml:space="preserve">
+    <value>Skriv inn en proxyport mellom 1 og 65535.</value>
+  </data>
+  <data name="ProxyProtocolLabel" xml:space="preserve">
+    <value>Protokoll</value>
+  </data>
+  <data name="ProxyProtocolPickerName" xml:space="preserve">
+    <value>Proxyprotokoll</value>
+  </data>
+  <data name="ProxyReadyDetail" xml:space="preserve">
+    <value>Proxyen besto kontrollen på denne datamaskinen. Tilknytning til isolerte arbeidsområder verifiseres når ruten velges i et arbeidsområde.</value>
+  </data>
+  <data name="ProxyUsernameFieldName" xml:space="preserve">
+    <value>Proxybrukernavn</value>
+  </data>
+  <data name="ProxyUsernameHint" xml:space="preserve">
+    <value>Påkrevd når du bruker et passord.</value>
+  </data>
+  <data name="ReadingRouteCredentialsDetail" xml:space="preserve">
+    <value>Leser legitimasjonen for denne ruten fra {store}…</value>
+  </data>
+  <data name="RecoveryEditProfile" xml:space="preserve">
+    <value>Rediger tilkoblingen, og prøv igjen.</value>
+  </data>
+  <data name="RecoveryGrantPermission" xml:space="preserve">
+    <value>Tillat tilgang i systeminnstillingene, og prøv igjen.</value>
+  </data>
+  <data name="RecoveryInstallRuntime" xml:space="preserve">
+    <value>Installer det, og prøv igjen.</value>
+  </data>
+  <data name="RecoveryProvideAuthentication" xml:space="preserve">
+    <value>Kontroller påloggingsinnstillingene, og prøv igjen.</value>
+  </data>
+  <data name="RecoveryReviewHostKey" xml:space="preserve">
+    <value>Gjennomgå vertsnøkkelen, og koble til igjen.</value>
+  </data>
+  <data name="RecoverySelectContainer" xml:space="preserve">
+    <value>Velg en kjørende container, og prøv igjen.</value>
+  </data>
+  <data name="RecoverySelectDistribution" xml:space="preserve">
+    <value>Velg en installert WSL-distribusjon, og prøv igjen.</value>
+  </data>
+  <data name="RecoveryUnlockSecretStore" xml:space="preserve">
+    <value>Lås opp {store}, og prøv igjen.</value>
+  </data>
+  <data name="ReferencedConnectionMissingDetail" xml:space="preserve">
+    <value>Den lagrede SSH-tilkoblingen denne profilen refererte til, finnes ikke lenger. Skriv inn endepunktet manuelt eller velg en annen lagret tilkobling.</value>
+  </data>
+  <data name="ReferencedConnectionMissingStatus" xml:space="preserve">
+    <value>Referert tilkobling mangler</value>
+  </data>
+  <data name="ReferencedConnectionNoLongerExists" xml:space="preserve">
+    <value>Den refererte tilkoblingen finnes ikke lenger.</value>
+  </data>
+  <data name="RemoteRootLabel" xml:space="preserve">
+    <value>Ekstern rot</value>
+  </data>
+  <data name="ReopenSignInMenuItem" xml:space="preserve">
+    <value>Åpne påloggingssiden på nytt</value>
+  </data>
+  <data name="ReopenSignInName" xml:space="preserve">
+    <value>Åpne nettverkets påloggingsside på nytt</value>
+  </data>
+  <data name="ReplaceTrustedKeyButton" xml:space="preserve">
+    <value>Erstatt klarert nøkkel…</value>
+  </data>
+  <data name="ReplaceTrustedKeyConfirm" xml:space="preserve">
+    <value>Erstatt klarert nøkkel</value>
+  </data>
+  <data name="ReplacementValueRequired" xml:space="preserve">
+    <value>Skriv inn en erstatningsverdi før du roterer legitimasjonen.</value>
+  </data>
+  <data name="RepositoryBrowseRefusedFallback" xml:space="preserve">
+    <value>Asura kan ikke bla etter et repository med disse innstillingene. Kontroller verts- og påloggingsverdiene, og prøv igjen.</value>
+  </data>
+  <data name="RepositoryNotOpenedStatus" xml:space="preserve">
+    <value>Repository ikke åpnet</value>
+  </data>
+  <data name="RepositoryOpenedDetail" xml:space="preserve">
+    <value>Git-repository på {path}.</value>
+  </data>
+  <data name="RepositoryOpenedStatus" xml:space="preserve">
+    <value>Repository åpnet</value>
+  </data>
+  <data name="RepositoryPathFieldName" xml:space="preserve">
+    <value>Bane til Git-repository</value>
+  </data>
+  <data name="RepositoryPathHint" xml:space="preserve">
+    <value>Tilkoblingen åpnes i dette repositoryet.</value>
+  </data>
+  <data name="RepositoryPathLabel" xml:space="preserve">
+    <value>Repository-bane</value>
+  </data>
+  <data name="RepositoryPathRequired" xml:space="preserve">
+    <value>Repository-bane er påkrevd.</value>
+  </data>
+  <data name="ResolvingRepositoryDetail" xml:space="preserve">
+    <value>Løser opp {path} på målet…</value>
+  </data>
+  <data name="ReviewHostKeyButton" xml:space="preserve">
+    <value>Gjennomgå vertsnøkkel…</value>
+  </data>
+  <data name="RouteAlreadyConnectedDetail" xml:space="preserve">
+    <value>Et arbeidsområde er koblet til med disse Tailscale-innstillingene. Den autentiserte økten er aktiv; ingen ekstra pålogging er nødvendig.</value>
+  </data>
+  <data name="RouteAlreadyConnectedStatus" xml:space="preserve">
+    <value>Ruten er allerede tilkoblet</value>
+  </data>
+  <data name="RouteConnectFailed" xml:space="preserve">
+    <value>Asura kunne ikke koble til. Kontroller rutens innstillinger, og prøv igjen.</value>
+  </data>
+  <data name="RouteConnectionTestUnavailable" xml:space="preserve">
+    <value>Tilkoblingstester er utilgjengelige inntil de kan bruke den aktive nettverksruten til arbeidsområdet.</value>
+  </data>
+  <data name="RouteCredentialDetailsUnavailable" xml:space="preserve">
+    <value>{store} kunne ikke oppgi legitimasjonsdetaljene for denne ruten.</value>
+  </data>
+  <data name="RouteDeleteFailed" xml:space="preserve">
+    <value>Asura kunne ikke slette ruten. Prøv igjen.</value>
+  </data>
+  <data name="RouteDeleted" xml:space="preserve">
+    <value>Slettet {name}.</value>
+  </data>
+  <data name="RouteDeletedCredentialNotRemoved" xml:space="preserve">
+    <value>Slettet «{name}», men en legitimasjon kunne ikke fjernes fra {store}. Slett den under Innstillinger › Sikkerhet og hemmeligheter.</value>
+  </data>
+  <data name="RouteDraftDiscardedCredentialNotRemoved" xml:space="preserve">
+    <value>Ruteutkastet ble forkastet, men en ubrukt legitimasjon kunne ikke fjernes fra {store}. Slett den under Innstillinger › Sikkerhet og hemmeligheter.</value>
+  </data>
+  <data name="RouteEditorSubtitle" xml:space="preserve">
+    <value>Tilkoblingen lagrer referanser til legitimasjon; verdiene forblir i {store}.</value>
+  </data>
+  <data name="RouteKindAnyConnectDescription" xml:space="preserve">
+    <value>Cisco AnyConnect-kompatibel gateway gjennom OpenConnect.</value>
+  </data>
+  <data name="RouteKindOpenVpnDescription" xml:space="preserve">
+    <value>OpenVPN-klientprofil lagret i {store}.</value>
+  </data>
+  <data name="RouteKindProxy" xml:space="preserve">
+    <value>Proxy</value>
+  </data>
+  <data name="RouteKindProxyDescription" xml:space="preserve">
+    <value>SOCKS5-, HTTP- eller HTTPS-proxy.</value>
+  </data>
+  <data name="RouteKindTailscaleDescription" xml:space="preserve">
+    <value>Tailscale-utgangsnode for arbeidsområdetrafikk.</value>
+  </data>
+  <data name="RouteKindWireGuardDescription" xml:space="preserve">
+    <value>WireGuard-klientkonfigurasjon lagret i {store}.</value>
+  </data>
+  <data name="RouteNameFieldName" xml:space="preserve">
+    <value>Rutenavn</value>
+  </data>
+  <data name="RouteNamePlaceholder" xml:space="preserve">
+    <value>Kontor-VPN</value>
+  </data>
+  <data name="RouteNameRequired" xml:space="preserve">
+    <value>Skriv inn et navn for denne ruten.</value>
+  </data>
+  <data name="RouteNoLongerExists" xml:space="preserve">
+    <value>Den ruten finnes ikke lenger.</value>
+  </data>
+  <data name="RoutePasswordHint" xml:space="preserve">
+    <value>Et lagret passord, eller en forespørsel hver gang ruten kobler til.</value>
+  </data>
+  <data name="RouteSaveFailed" xml:space="preserve">
+    <value>Asura kunne ikke lagre ruten. Prøv igjen.</value>
+  </data>
+  <data name="RouteSaveFailedCredentialNotRemoved" xml:space="preserve">
+    <value>{message} En ubrukt legitimasjon kunne ikke fjernes fra {store}.</value>
+  </data>
+  <data name="RouteSaveRefusedFallback" xml:space="preserve">
+    <value>Asura kan ikke lagre ruten med disse innstillingene. Kontroller hver verdi, og lagre på nytt.</value>
+  </data>
+  <data name="RouteSaved" xml:space="preserve">
+    <value>Lagret {name}.</value>
+  </data>
+  <data name="RouteSavedCredentialNotRemoved" xml:space="preserve">
+    <value>Lagret «{name}», men en gammel legitimasjon kunne ikke fjernes fra {store}. Slett den under Innstillinger › Sikkerhet og hemmeligheter.</value>
+  </data>
+  <data name="RouteSettingsControlCharacters" xml:space="preserve">
+    <value>Fjern linjeskift og andre kontrolltegn fra rutens innstillinger.</value>
+  </data>
+  <data name="RouteSettingsNeedAttentionStatus" xml:space="preserve">
+    <value>Innstillingene krever oppmerksomhet</value>
+  </data>
+  <data name="RouteSettingsUnusable" xml:space="preserve">
+    <value>Asura kan ikke bruke disse ruteinnstillingene. Kontroller hvert felt, og prøv igjen.</value>
+  </data>
+  <data name="RouteSettingsValid" xml:space="preserve">
+    <value>Rutens innstillinger er gyldige.</value>
+  </data>
+  <data name="RouteStatusValid" xml:space="preserve">
+    <value>Gyldig</value>
+  </data>
+  <data name="RouteTestCanceledDetail" xml:space="preserve">
+    <value>Testen ble avbrutt og den midlertidige tilkoblingen ble lukket.</value>
+  </data>
+  <data name="RouteTestCleanupFailedDetail" xml:space="preserve">
+    <value>Asura kunne ikke lukke testtilkoblingen fullstendig. Start Asura på nytt før du bruker denne ruten.</value>
+  </data>
+  <data name="RouteTestCleanupFailedStatus" xml:space="preserve">
+    <value>Opprydding mislyktes</value>
+  </data>
+  <data name="RouteTestCouldNotFinish" xml:space="preserve">
+    <value>Asura kunne ikke fullføre testingen av ruten. Prøv igjen.</value>
+  </data>
+  <data name="RouteTestCredentialCleanupFailedDetail" xml:space="preserve">
+    <value>En midlertidig testlegitimasjon kunne ikke fjernes fra {store}. Avbryt utkastet for å prøve igjen.</value>
+  </data>
+  <data name="RouteTestCredentialCleanupFailedStatus" xml:space="preserve">
+    <value>Opprydding av legitimasjon mislyktes</value>
+  </data>
+  <data name="RouteTestNotTestedDetail" xml:space="preserve">
+    <value>Tester det gjeldende utkastet uten å lagre det.</value>
+  </data>
+  <data name="RouteTestRefusedFallback" xml:space="preserve">
+    <value>Asura kan ikke teste ruten med disse innstillingene. Kontroller hver verdi, og test på nytt.</value>
+  </data>
+  <data name="RouteTestResultName" xml:space="preserve">
+    <value>Resultat av rutetest</value>
+  </data>
+  <data name="RouteTestUnavailableDetail" xml:space="preserve">
+    <value>Testing av en rute er ikke tilgjengelig i denne versjonen av Asura.</value>
+  </data>
+  <data name="RouteTestUnavailableStatus" xml:space="preserve">
+    <value>Test utilgjengelig</value>
+  </data>
+  <data name="RouteTypePickerName" xml:space="preserve">
+    <value>Rutetype</value>
+  </data>
+  <data name="RouteUsageDefaultRoute" xml:space="preserve">
+    <value>Standardrute</value>
+  </data>
+  <data name="RouteUsageUsedBy" xml:space="preserve">
+    <value>Brukes av {names}</value>
+  </data>
+  <data name="S3BucketLabel" xml:space="preserve">
+    <value>Bucket</value>
+  </data>
+  <data name="S3CredentialValueHint" xml:space="preserve">
+    <value>For S3 skriver du inn JSON med accessKeyId, secretAccessKey og eventuelt sessionToken.</value>
+  </data>
+  <data name="S3ForcePathStyleCheckBox" xml:space="preserve">
+    <value>Tving path-style-forespørsler</value>
+  </data>
+  <data name="S3Heading" xml:space="preserve">
+    <value>S3 / S3-kompatibel</value>
+  </data>
+  <data name="S3InitialPrefixLabel" xml:space="preserve">
+    <value>Startprefiks</value>
+  </data>
+  <data name="S3InitialPrefixPlaceholder" xml:space="preserve">
+    <value>Valgfri/sti/prefiks</value>
+  </data>
+  <data name="S3RegionLabel" xml:space="preserve">
+    <value>Region</value>
+  </data>
+  <data name="S3ServiceUriLabel" xml:space="preserve">
+    <value>Tjeneste-URI</value>
+  </data>
+  <data name="S3ServiceUriPlaceholder" xml:space="preserve">
+    <value>Valgfritt HTTPS-endepunkt for kompatible tjenester</value>
+  </data>
+  <data name="SaveConnectionCheckBox" xml:space="preserve">
+    <value>Lagre tilkobling</value>
+  </data>
+  <data name="SaveConnectionCheckBoxName" xml:space="preserve">
+    <value>Lagre denne tilkoblingen til senere</value>
+  </data>
+  <data name="SaveRouteButton" xml:space="preserve">
+    <value>Lagre rute</value>
+  </data>
+  <data name="SavedCredentialHeading" xml:space="preserve">
+    <value>Lagret legitimasjon</value>
+  </data>
+  <data name="SavedCredentialUnavailableOption" xml:space="preserve">
+    <value>Lagret legitimasjon utilgjengelig</value>
+  </data>
+  <data name="SavedSshConnectionPickerName" xml:space="preserve">
+    <value>Bruk en lagret SSH-tilkobling</value>
+  </data>
+  <data name="SavedSshSourceManual" xml:space="preserve">
+    <value>Skriv inn manuelt</value>
+  </data>
+  <data name="SavedSshSourceManualHint" xml:space="preserve">
+    <value>Skriv inn vert og legitimasjon nedenfor.</value>
+  </data>
+  <data name="SavedSshSourceReferenceHint" xml:space="preserve">
+    <value>Bruker denne tilkoblingens vert og legitimasjon. Endringer i den gjelder også her.</value>
+  </data>
+  <data name="SecretEditorCredentialIdLabel" xml:space="preserve">
+    <value>Legitimasjons-ID</value>
+  </data>
+  <data name="SecretEditorLabelHint" xml:space="preserve">
+    <value>Endring av etiketten endrer ikke hvor denne legitimasjonen brukes.</value>
+  </data>
+  <data name="SecretEditorReplacementValueHint" xml:space="preserve">
+    <value>Rotering erstatter den lagrede verdien på stedet, slik at avhengigheter ikke trenger å redigeres.</value>
+  </data>
+  <data name="SecretEditorReplacementValueLabel" xml:space="preserve">
+    <value>Erstatningsverdi</value>
+  </data>
+  <data name="SecretEditorReplacementValuePlaceholder" xml:space="preserve">
+    <value>Skriv inn en ny verdi for å rotere</value>
+  </data>
+  <data name="SecretEditorRotateValueButton" xml:space="preserve">
+    <value>Roter verdi</value>
+  </data>
+  <data name="SecretEditorSaveLabelButton" xml:space="preserve">
+    <value>Lagre etikett</value>
+  </data>
+  <data name="SecretEditorSubtitle" xml:space="preserve">
+    <value>Verdiene blir i {store} og vises aldri.</value>
+  </data>
+  <data name="SecretEditorTitle" xml:space="preserve">
+    <value>Administrer legitimasjon</value>
+  </data>
+  <data name="SecretStoreLocalVault" xml:space="preserve">
+    <value>det lokale hvelvet</value>
+  </data>
+  <data name="SecretStoreReadFailed" xml:space="preserve">
+    <value>Asura kunne ikke lese {store}. Kontroller at det er låst opp, og prøv igjen.</value>
+  </data>
+  <data name="SecretStoreSaveIn" xml:space="preserve">
+    <value>Lagre i {store}</value>
+  </data>
+  <data name="SecretStoreStoredIn" xml:space="preserve">
+    <value>Lagret i {store}</value>
+  </data>
+  <data name="SecretStoreUnreachable" xml:space="preserve">
+    <value>Asura får ikke kontakt med {store}, og kan derfor ikke lagre legitimasjonen. Prøv igjen senere.</value>
+  </data>
+  <data name="SftpDescription" xml:space="preserve">
+    <value>SFTP bruker samme SSH-tilkobling og legitimasjon som terminalen.</value>
+  </data>
+  <data name="ShellExecutableHint" xml:space="preserve">
+    <value>La stå tomt for å bruke vertens standardskall.</value>
+  </data>
+  <data name="ShellExecutableLabel" xml:space="preserve">
+    <value>Kjørbar skallfil</value>
+  </data>
+  <data name="SmbCredentialModeGuest" xml:space="preserve">
+    <value>Gjest</value>
+  </data>
+  <data name="SmbCredentialModeUsernamePassword" xml:space="preserve">
+    <value>Brukernavn og passord</value>
+  </data>
+  <data name="SmbDomainLabel" xml:space="preserve">
+    <value>Domene</value>
+  </data>
+  <data name="SmbServerLabel" xml:space="preserve">
+    <value>Server</value>
+  </data>
+  <data name="SmbShareLabel" xml:space="preserve">
+    <value>Delt ressurs</value>
+  </data>
+  <data name="SshConnectionLabel" xml:space="preserve">
+    <value>SSH-tilkobling</value>
+  </data>
+  <data name="SshHostKeyPolicyAcceptNew" xml:space="preserve">
+    <value>Godta ny</value>
+  </data>
+  <data name="SshHostKeyPolicyInsecureIgnore" xml:space="preserve">
+    <value>Ignorer (usikker)</value>
+  </data>
+  <data name="SshHostKeyPolicyNotApplicable" xml:space="preserve">
+    <value>Ikke aktuelt</value>
+  </data>
+  <data name="SshHostKeyPolicyStrict" xml:space="preserve">
+    <value>Streng</value>
+  </data>
+  <data name="SshHostRequired" xml:space="preserve">
+    <value>SSH-vert er påkrevd.</value>
+  </data>
+  <data name="SshServerIdentityNeedsReview" xml:space="preserve">
+    <value>SSH-serverens identitet må gjennomgås</value>
+  </data>
+  <data name="SshTunnelBrowserHostKeyChanged" xml:space="preserve">
+    <value>SSH-serverens vertsnøkkel er endret. Gjennomgå tilkoblingen før du ruter nettleseren.</value>
+  </data>
+  <data name="SshTunnelBrowserHostKeyUntrusted" xml:space="preserve">
+    <value>SSH-serverens vertsnøkkel er ikke klarert. Gjennomgå tilkoblingen før du ruter nettleseren.</value>
+  </data>
+  <data name="SshTunnelBrowserIdentityUnverified" xml:space="preserve">
+    <value>SSH-serverens identitet ble ikke verifisert.</value>
+  </data>
+  <data name="SshTunnelBrowserNoIdentity" xml:space="preserve">
+    <value>Ingen SSH-identitet er tilgjengelig for å rute nettleseren.</value>
+  </data>
+  <data name="SshTunnelBrowserNotSsh" xml:space="preserve">
+    <value>«{connection}» er ikke en SSH-tilkobling, så nettleseren kan ikke gå gjennom den.</value>
+  </data>
+  <data name="SshTunnelBrowserUsernameRequired" xml:space="preserve">
+    <value>SSH-profilen krever et eksplisitt brukernavn for å rute en nettleser.</value>
+  </data>
+  <data name="SshTunnelCredentialReadFailed" xml:space="preserve">
+    <value>Asura kunne ikke lese SSH-legitimasjonen fra {store}. Kontroller at det er låst opp, og prøv igjen.</value>
+  </data>
+  <data name="SshTunnelCredentialsRejected" xml:space="preserve">
+    <value>Serveren godtok ikke legitimasjonen. Kontroller brukernavnet og passordet eller nøkkelen i tilkoblingen, og prøv igjen.</value>
+  </data>
+  <data name="SshTunnelDatabaseHostKeyChanged" xml:space="preserve">
+    <value>SSH-serverens vertsnøkkel er endret. Gjennomgå tilkoblingen før tunnelering.</value>
+  </data>
+  <data name="SshTunnelDatabaseHostKeyUntrusted" xml:space="preserve">
+    <value>SSH-serverens vertsnøkkel er ikke klarert. Gjennomgå tilkoblingen før tunnelering.</value>
+  </data>
+  <data name="SshTunnelDatabaseNoIdentity" xml:space="preserve">
+    <value>Ingen SSH-identitet er tilgjengelig for å tunnelere denne tilkoblingen.</value>
+  </data>
+  <data name="SshTunnelDatabaseUsernameRequired" xml:space="preserve">
+    <value>SSH-profilen krever et eksplisitt brukernavn for å tunnelere en database.</value>
+  </data>
+  <data name="SshTunnelHostKeyStoreInvalid" xml:space="preserve">
+    <value>Lageret for klarerte SSH-vertsnøkler er utilgjengelig eller ugyldig utformet.</value>
+  </data>
+  <data name="SshTunnelLabel" xml:space="preserve">
+    <value>SSH-tunnel</value>
+  </data>
+  <data name="SshTunnelNoResponse" xml:space="preserve">
+    <value>Serveren svarte ikke. Kontroller at verten kan nås, og prøv igjen.</value>
+  </data>
+  <data name="SshTunnelOpenFailed" xml:space="preserve">
+    <value>{target, select, browser {Asura kunne ikke åpne nettleserruten gjennom «{connection}».} other {Asura kunne ikke åpne SSH-tunnelen gjennom «{connection}».}}</value>
+  </data>
+  <data name="SshTunnelPickerName" xml:space="preserve">
+    <value>SSH-tunneltilkobling</value>
+  </data>
+  <data name="SshTunnelRetry" xml:space="preserve">
+    <value>Prøv igjen. Hvis det fortsetter å mislykkes, kan du teste tilkoblingen i Innstillinger.</value>
+  </data>
+  <data name="StartupCommandLabel" xml:space="preserve">
+    <value>Oppstartskommando</value>
+  </data>
+  <data name="StartupCommandPlaceholder" xml:space="preserve">
+    <value>Valgfri kommando som kjøres i skallet</value>
+  </data>
+  <data name="StartupCommandSingleLine" xml:space="preserve">
+    <value>Oppstartskommandoen må være på én linje. Fjern linjeskift og tabulatorer fra den.</value>
+  </data>
+  <data name="StorePasswordInSecretStore" xml:space="preserve">
+    <value>Lagre passordet i {store}</value>
+  </data>
+  <data name="StoredPasswordNotUpdatedDetail" xml:space="preserve">
+    <value>Asura kunne ikke oppdatere passordet for «{name}». Ruten kan ha blitt endret mens dette vinduet var åpent, eller {store} kan være låst.</value>
+  </data>
+  <data name="StoredPasswordNotUpdatedHeading" xml:space="preserve">
+    <value>Lagret passord ble ikke oppdatert</value>
+  </data>
+  <data name="StoredPasswordNotUpdatedNotice" xml:space="preserve">
+    <value>Ruten forblir tilkoblet. Du kan erstatte det lagrede passordet under Innstillinger › Nettverk.</value>
+  </data>
+  <data name="StoredPasswordNote" xml:space="preserve">
+    <value>Det er lagret et passord for denne tilkoblingen. Hvis du lar feltet stå tomt, beholdes det; hvis du lagrer et nytt, erstattes det.</value>
+  </data>
+  <data name="StoredPasswordRejected" xml:space="preserve">
+    <value>Det lagrede passordet ble avvist. Skriv inn et nytt for å prøve igjen. Etter at det fungerer, kan du velge om du vil oppdatere det lagrede passordet.</value>
+  </data>
+  <data name="StoredTunnelPasswordNote" xml:space="preserve">
+    <value>Det er lagret et tunnelpassord for denne tilkoblingen. Hvis du lar feltet stå tomt, beholdes det; hvis du lagrer et nytt, erstattes det.</value>
+  </data>
+  <data name="TailscaleAuthKeyHint" xml:space="preserve">
+    <value>Valgfritt. Uten en lagret nøkkel logger du inn med standardnettleseren når du kobler til.</value>
+  </data>
+  <data name="TailscaleAuthKeyLabel" xml:space="preserve">
+    <value>Autentiseringsnøkkel</value>
+  </data>
+  <data name="TailscaleControlServerFieldName" xml:space="preserve">
+    <value>Tailscale-kontrollserver</value>
+  </data>
+  <data name="TailscaleControlServerHint" xml:space="preserve">
+    <value>Valgfri HTTPS-URL for Headscale eller en annen kontrollserver.</value>
+  </data>
+  <data name="TailscaleControlServerLabel" xml:space="preserve">
+    <value>Kontrollserver</value>
+  </data>
+  <data name="TailscaleExitNodeFieldName" xml:space="preserve">
+    <value>Tailscale-utgangsnode</value>
+  </data>
+  <data name="TailscaleExitNodeLabel" xml:space="preserve">
+    <value>Utgangsnode</value>
+  </data>
+  <data name="TailscaleExitNodePlaceholder" xml:space="preserve">
+    <value>utgangsnode-navn</value>
+  </data>
+  <data name="TestButton" xml:space="preserve">
+    <value>Test</value>
+  </data>
+  <data name="TestFailureDetailsName" xml:space="preserve">
+    <value>Detaljer om testfeil</value>
+  </data>
+  <data name="TestPassedStatus" xml:space="preserve">
+    <value>Test bestått</value>
+  </data>
+  <data name="TestRouteButton" xml:space="preserve">
+    <value>Test rute</value>
+  </data>
+  <data name="TestRouteButtonName" xml:space="preserve">
+    <value>Test ruten</value>
+  </data>
+  <data name="TestingConnectionStatus" xml:space="preserve">
+    <value>Tester tilkobling</value>
+  </data>
+  <data name="TestingEllipsis" xml:space="preserve">
+    <value>Tester…</value>
+  </data>
+  <data name="TestingRouteStatus" xml:space="preserve">
+    <value>Tester rute</value>
+  </data>
+  <data name="TrustHostKeyButton" xml:space="preserve">
+    <value>Klarer vertsnøkkel…</value>
+  </data>
+  <data name="TrustHostKeyConfirm" xml:space="preserve">
+    <value>Klarer vertsnøkkel</value>
+  </data>
+  <data name="TrustHostKeyDialogTitle" xml:space="preserve">
+    <value>Vil du klarere denne SSH-vertsnøkkelen?</value>
+  </data>
+  <data name="TunnelAuthenticationChoicePassword" xml:space="preserve">
+    <value>Passord</value>
+  </data>
+  <data name="TunnelAuthenticationChoiceSshAgent" xml:space="preserve">
+    <value>SSH-agent</value>
+  </data>
+  <data name="TunnelAuthenticationPickerName" xml:space="preserve">
+    <value>Tunnelautentisering</value>
+  </data>
+  <data name="TunnelHostFieldName" xml:space="preserve">
+    <value>Tunnelvert</value>
+  </data>
+  <data name="TunnelPasswordFieldName" xml:space="preserve">
+    <value>Tunnelpassord</value>
+  </data>
+  <data name="TunnelPortFieldName" xml:space="preserve">
+    <value>Tunnelport</value>
+  </data>
+  <data name="TunnelUsernameFieldName" xml:space="preserve">
+    <value>Tunnelbrukernavn</value>
+  </data>
+  <data name="TurnOffWorkspaceRouteName" xml:space="preserve">
+    <value>Slå av arbeidsområdets rute</value>
+  </data>
+  <data name="UnsupportedUrlParameterUnnamed" xml:space="preserve">
+    <value>{engine}-driveren i denne versjonen kan ikke bruke en parameter i URL-en. Skriv tilkoblingen som nøkkelord=verdi-par i stedet.</value>
+  </data>
+  <data name="UnsupportedUrlParameters" xml:space="preserve">
+    <value>{engine}-driveren i denne versjonen forstår ikke {names}. Fjern {count, plural, one {den} other {dem}} fra URL-en, eller skriv tilkoblingen som nøkkelord=verdi-par i stedet.</value>
+  </data>
+  <data name="UpdatePasswordButton" xml:space="preserve">
+    <value>Oppdater passord</value>
+  </data>
+  <data name="UpdateStoredPasswordDetail" xml:space="preserve">
+    <value>Erstatningspassordet fungerte.</value>
+  </data>
+  <data name="UpdateStoredPasswordHeading" xml:space="preserve">
+    <value>Oppdatere det lagrede passordet for «{name}»?</value>
+  </data>
+  <data name="UpdateStoredPasswordNotice" xml:space="preserve">
+    <value>Det lagrede passordet forblir ellers som det er, og denne ruten bruker erstatningen til den kobler fra.</value>
+  </data>
+  <data name="UseConnectionName" xml:space="preserve">
+    <value>Bruk tilkobling {name}</value>
+  </data>
+  <data name="UseFolderButton" xml:space="preserve">
+    <value>Bruk mappe</value>
+  </data>
+  <data name="UseRouteName" xml:space="preserve">
+    <value>Bruk rute {name}</value>
+  </data>
+  <data name="UsernameOptionalLabel" xml:space="preserve">
+    <value>Brukernavn (valgfritt)</value>
+  </data>
+  <data name="ValidatingProfileDetail" xml:space="preserve">
+    <value>Validerer profil…</value>
+  </data>
+  <data name="VerificationAllChecksPassed" xml:space="preserve">
+    <value>Alle fullførte kontroller ble bestått.</value>
+  </data>
+  <data name="VerificationConfigurationValid" xml:space="preserve">
+    <value>Tilkoblingskonfigurasjonen er gyldig.</value>
+  </data>
+  <data name="VerificationConfigurationValidatedTerminal" xml:space="preserve">
+    <value>Referanser til kjøretidsmiljø og legitimasjon er gyldige. Den lagrede legitimasjonen hentes først når en terminal starter.</value>
+  </data>
+  <data name="VerificationContainerReachable" xml:space="preserve">
+    <value>Docker-containeren kan nås.</value>
+  </data>
+  <data name="VerificationDistributionReachable" xml:space="preserve">
+    <value>WSL-distribusjonen kan nås.</value>
+  </data>
+  <data name="VerificationEndpointAuthenticated" xml:space="preserve">
+    <value>SSH-endepunktet godtok autentiseringen.</value>
+  </data>
+  <data name="VerificationRuntimeAvailable" xml:space="preserve">
+    <value>Det nødvendige lokale kjøretidsmiljøet er tilgjengelig.</value>
+  </data>
+  <data name="WebDavBaseUriLabel" xml:space="preserve">
+    <value>Basis-URI</value>
+  </data>
+  <data name="WebDavUsernamePlaceholder" xml:space="preserve">
+    <value>Tomt når autentisering ikke er påkrevd</value>
+  </data>
+  <data name="WireGuardConfigurationCredentialLabel" xml:space="preserve">
+    <value>Legitimasjon for WireGuard-konfigurasjon</value>
+  </data>
+  <data name="WireGuardConfigurationReferenceRequired" xml:space="preserve">
+    <value>Skriv inn legitimasjonsreferansen for WireGuard-konfigurasjonen.</value>
+  </data>
+  <data name="WorkingDirectoryLabel" xml:space="preserve">
+    <value>Arbeidsmappe</value>
+  </data>
+  <data name="WorkspaceNetworkStatusName" xml:space="preserve">
+    <value>Nettverksstatus for arbeidsområde: {status}</value>
+  </data>
+  <data name="WslDistributionLabel" xml:space="preserve">
+    <value>Distribusjon</value>
+  </data>
+  <data name="WslDistributionRequired" xml:space="preserve">
+    <value>WSL-distribusjon er påkrevd.</value>
+  </data>
+</root>

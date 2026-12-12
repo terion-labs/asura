@@ -1,0 +1,948 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="AgentAnnouncementsName" xml:space="preserve">
+    <value>AI-ügynök bejelentései</value>
+  </data>
+  <data name="AgentChooseTerminals" xml:space="preserve">
+    <value>{max, plural, other {Válasszon legalább 1, legfeljebb # terminált ebből a munkaterületből.}}</value>
+  </data>
+  <data name="AgentScopeActivePanel" xml:space="preserve">
+    <value>Aktív panel</value>
+  </data>
+  <data name="AgentScopeCurrentTab" xml:space="preserve">
+    <value>Aktuális lap</value>
+  </data>
+  <data name="AgentScopeSelectedTerminals" xml:space="preserve">
+    <value>Kiválasztott terminálok</value>
+  </data>
+  <data name="AgentScopeUnavailable" xml:space="preserve">
+    <value>A kiválasztott ügynökhatókör nem érhető el.</value>
+  </data>
+  <data name="AgentScopeWorkspace" xml:space="preserve">
+    <value>Munkaterület</value>
+  </data>
+  <data name="AgentSelectAtLeastOne" xml:space="preserve">
+    <value>Küldés előtt válasszon ki legalább egy csatlakoztatott terminált.</value>
+  </data>
+  <data name="AgentSelectNoMore" xml:space="preserve">
+    <value>{max, plural, other {Legfeljebb # terminált válasszon ki.}}</value>
+  </data>
+  <data name="AgentSelectedCount" xml:space="preserve">
+    <value>{count, plural, other {# kiválasztva}}</value>
+  </data>
+  <data name="AgentSelectionStale" xml:space="preserve">
+    <value>Az egyik kiválasztott terminál már nem csatlakozik. Küldés előtt ellenőrizze a kiválasztást.</value>
+  </data>
+  <data name="AgentTerminalsSelected" xml:space="preserve">
+    <value>{count, plural, one {# terminál kiválasztva. A kiválasztás a futtatás indításakor zárolódik.} other {# terminál kiválasztva. A kiválasztás a futtatás indításakor zárolódik.}}</value>
+  </data>
+  <data name="AgentWorkingInPanel" xml:space="preserve">
+    <value>AI-ügynök dolgozik ebben a panelben</value>
+  </data>
+  <data name="AnsiBlack" xml:space="preserve">
+    <value>Fekete</value>
+  </data>
+  <data name="AnsiBlue" xml:space="preserve">
+    <value>Kék</value>
+  </data>
+  <data name="AnsiCyan" xml:space="preserve">
+    <value>Cián</value>
+  </data>
+  <data name="AnsiGreen" xml:space="preserve">
+    <value>Zöld</value>
+  </data>
+  <data name="AnsiMagenta" xml:space="preserve">
+    <value>Magenta</value>
+  </data>
+  <data name="AnsiRed" xml:space="preserve">
+    <value>Piros</value>
+  </data>
+  <data name="AnsiWhite" xml:space="preserve">
+    <value>Fehér</value>
+  </data>
+  <data name="AnsiYellow" xml:space="preserve">
+    <value>Sárga</value>
+  </data>
+  <data name="BackgroundColorInvalid" xml:space="preserve">
+    <value>Adja meg a háttérszínt hat hexadecimális számjeggyel, például: #1E1E2E.</value>
+  </data>
+  <data name="BlankLine" xml:space="preserve">
+    <value>Üres sor</value>
+  </data>
+  <data name="CancelConnection" xml:space="preserve">
+    <value>Csatlakozás megszakítása</value>
+  </data>
+  <data name="CancelReconnect" xml:space="preserve">
+    <value>Újracsatlakozás megszakítása</value>
+  </data>
+  <data name="CanceledDetail" xml:space="preserve">
+    <value>A terminál továbbra is le van választva. Próbálja újra, amikor készen áll.</value>
+  </data>
+  <data name="CannotClearScrollback" xml:space="preserve">
+    <value>Ez a terminál nem tudja törölni a görgetési előzményeit.</value>
+  </data>
+  <data name="CatalogKeymapMissing" xml:space="preserve">
+    <value>A kiválasztott terminál-billentyűkiosztás már nem létezik. Válasszon másik billentyűkiosztást.</value>
+  </data>
+  <data name="ChooseConnectionToStart" xml:space="preserve">
+    <value>Válasszon egy kapcsolatot a terminál indításához.</value>
+  </data>
+  <data name="ChooseFont" xml:space="preserve">
+    <value>Válasszon betűtípust.</value>
+  </data>
+  <data name="ChooseSavedConnection" xml:space="preserve">
+    <value>Válasszon egy mentett kapcsolatot a választóból a lap elindításához.</value>
+  </data>
+  <data name="ClipboardAllow" xml:space="preserve">
+    <value>Engedélyezés</value>
+  </data>
+  <data name="ClipboardDeny" xml:space="preserve">
+    <value>Elutasítás</value>
+  </data>
+  <data name="ClipboardEmptyOrOff" xml:space="preserve">
+    <value>A vágólap üres, vagy a vágólap olvasása ki van kapcsolva ehhez a terminálhoz a Beállításokban.</value>
+  </data>
+  <data name="ClipboardWriteDetail" xml:space="preserve">
+    <value>A terminálban futó program le akarja cserélni a vágólapon lévő szöveget.</value>
+  </data>
+  <data name="ClipboardWriteHeading" xml:space="preserve">
+    <value>Engedélyezi a vágólapra írást?</value>
+  </data>
+  <data name="CloseFindTip" xml:space="preserve">
+    <value>Keresősáv bezárása ({key})</value>
+  </data>
+  <data name="CommandNotAvailable" xml:space="preserve">
+    <value>Ez a parancs nem érhető el az Asura ebben a verziójában.</value>
+  </data>
+  <data name="CommandNotInTerminal" xml:space="preserve">
+    <value>A(z) {command} parancs még nem érhető el a terminálban.</value>
+  </data>
+  <data name="CommandStatusName" xml:space="preserve">
+    <value>Terminálparancs állapota</value>
+  </data>
+  <data name="ConfigureAgentModels" xml:space="preserve">
+    <value>Állítsa be az elsődleges, a tömörítési és a címadó modellt az AI-beállításokban.</value>
+  </data>
+  <data name="ConnectedDetail" xml:space="preserve">
+    <value>A terminál-munkamenet aktív.</value>
+  </data>
+  <data name="ConnectedStatus" xml:space="preserve">
+    <value>Csatlakozva</value>
+  </data>
+  <data name="ConnectionCanceledStatus" xml:space="preserve">
+    <value>Csatlakozás megszakítva</value>
+  </data>
+  <data name="ConnectionFailedStatus" xml:space="preserve">
+    <value>Csatlakozás sikertelen</value>
+  </data>
+  <data name="ConnectionFailedTitle" xml:space="preserve">
+    <value>A terminál csatlakozása sikertelen</value>
+  </data>
+  <data name="ConnectionUnavailableStatus" xml:space="preserve">
+    <value>Kapcsolat nem érhető el</value>
+  </data>
+  <data name="ContainerShellName" xml:space="preserve">
+    <value>Konténer-shell</value>
+  </data>
+  <data name="ContinuityCleanupPending" xml:space="preserve">
+    <value>Tisztítás függőben</value>
+  </data>
+  <data name="ContinuityConnectionUnavailable" xml:space="preserve">
+    <value>Ehhez a kezelt távoli munkamenethez tartozó kapcsolat nem érhető el.</value>
+  </data>
+  <data name="ContinuityDetachedOrActive" xml:space="preserve">
+    <value>Leválasztva vagy aktív</value>
+  </data>
+  <data name="ContinuityEnabled" xml:space="preserve">
+    <value>Folytonosság engedélyezve</value>
+  </data>
+  <data name="ContinuityLoadFailed" xml:space="preserve">
+    <value>Az Asura nem tudta betölteni a terminálfolytonossági beállításokat. Zárja be a Beállításokat, majd nyissa meg újra.</value>
+  </data>
+  <data name="ContinuitySaveFailed" xml:space="preserve">
+    <value>Az Asura nem tudta menteni a terminálfolytonossági beállításokat. Próbálja újra.</value>
+  </data>
+  <data name="ContinuityUnavailable" xml:space="preserve">
+    <value>A terminálfolytonosság nem érhető el</value>
+  </data>
+  <data name="ContrastAnsi" xml:space="preserve">
+    <value>{count, plural, other {# ANSI-szín kontrasztja 4,5:1 alatt van a háttérhez képest}}</value>
+  </data>
+  <data name="ContrastCursor" xml:space="preserve">
+    <value>a kurzor {ratio}:1; az ajánlott 3:1</value>
+  </data>
+  <data name="ContrastSelectedText" xml:space="preserve">
+    <value>a kijelölt szöveg {ratio}:1; az ajánlott 4,5:1</value>
+  </data>
+  <data name="ContrastSelectionEdge" xml:space="preserve">
+    <value>a kijelölés széle {ratio}:1; az ajánlott 3:1</value>
+  </data>
+  <data name="ContrastText" xml:space="preserve">
+    <value>a szöveg {ratio}:1; az ajánlott 4,5:1</value>
+  </data>
+  <data name="ContrastWarning" xml:space="preserve">
+    <value>Kontrasztfigyelmeztetés: {warnings}.</value>
+  </data>
+  <data name="Copied" xml:space="preserve">
+    <value>Másolva</value>
+  </data>
+  <data name="CopyModeHint" xml:space="preserve">
+    <value>Másolási mód: {up} {down} mozgás  ·  {selectUp} {selectDown} sorok kijelölése  ·  {copyKey} másolás  ·  {exitKey} kilépés</value>
+  </data>
+  <data name="CopyModeOff" xml:space="preserve">
+    <value>Másolási mód kikapcsolva</value>
+  </data>
+  <data name="CopyModeOn" xml:space="preserve">
+    <value>Másolási mód. {line}</value>
+  </data>
+  <data name="CopyTurnedOff" xml:space="preserve">
+    <value>A vágólapra másolás ki van kapcsolva ehhez a terminálhoz a Beállításokban.</value>
+  </data>
+  <data name="CredentialDeliveryUnavailable" xml:space="preserve">
+    <value>Hitelesítő adatok átadása nem érhető el</value>
+  </data>
+  <data name="CredentialDeliveryUnavailableDetail" xml:space="preserve">
+    <value>A mentett jelszó készen áll, de az Asura ezen verziója nem tudja felfedés nélkül átadni egy SSH-terminálnak. A kapcsolat tesztelése a Beállításokban továbbra is bejelentkezik vele.</value>
+  </data>
+  <data name="CursorColorInvalid" xml:space="preserve">
+    <value>Adja meg a kurzorszínt hat hexadecimális számjeggyel, például: #1E1E2E.</value>
+  </data>
+  <data name="DismissWithEscape" xml:space="preserve">
+    <value>Rejtse el a panelt a globális billentyűparancsával, a(z) {closeKey} paranccsal vagy az Escape billentyűvel.</value>
+  </data>
+  <data name="DismissWithoutEscape" xml:space="preserve">
+    <value>Rejtse el a panelt a globális billentyűparancsával vagy a(z) {closeKey} paranccsal. Az Escape a terminálba kerül.</value>
+  </data>
+  <data name="DisplayActiveWindow" xml:space="preserve">
+    <value>Aktív ablak</value>
+  </data>
+  <data name="DisplayAsuraWindow" xml:space="preserve">
+    <value>Asura ablak</value>
+  </data>
+  <data name="DisplayPrimary" xml:space="preserve">
+    <value>Elsődleges kijelző</value>
+  </data>
+  <data name="FindInTerminalName" xml:space="preserve">
+    <value>Keresés a terminálban</value>
+  </data>
+  <data name="FindMatchOrdinal" xml:space="preserve">
+    <value>Találat: {ordinal, number} / {count, number}</value>
+  </data>
+  <data name="FindMatchOrdinalTruncated" xml:space="preserve">
+    <value>Találat: {ordinal, number} / {count, number} (a keresés csonkolva)</value>
+  </data>
+  <data name="FindNextTip" xml:space="preserve">
+    <value>Következő találat ({key} vagy {returnKey})</value>
+  </data>
+  <data name="FindNoMatches" xml:space="preserve">
+    <value>Nincs találat</value>
+  </data>
+  <data name="FindNoMatchesInPart" xml:space="preserve">
+    <value>Nincs találat az átvizsgált részben</value>
+  </data>
+  <data name="FindNotAvailable" xml:space="preserve">
+    <value>A keresés nem érhető el ehhez a terminálhoz.</value>
+  </data>
+  <data name="FindPreviousTip" xml:space="preserve">
+    <value>Előző találat ({key} vagy {returnKey})</value>
+  </data>
+  <data name="FindQueryTooLong" xml:space="preserve">
+    <value>A keresés legfeljebb {count, plural, other {# karakter}} hosszú lehet.</value>
+  </data>
+  <data name="FindResultName" xml:space="preserve">
+    <value>Keresési eredmény</value>
+  </data>
+  <data name="FindSearching" xml:space="preserve">
+    <value>Keresés…</value>
+  </data>
+  <data name="FindUnavailable" xml:space="preserve">
+    <value>A keresés nem érhető el ehhez a terminálhoz.</value>
+  </data>
+  <data name="FindWatermark" xml:space="preserve">
+    <value>Keresés</value>
+  </data>
+  <data name="FontNameOneLine" xml:space="preserve">
+    <value>A betűtípus nevének egy sorban kell elférnie. Válassza ki újra a betűtípust.</value>
+  </data>
+  <data name="FontSizeRange" xml:space="preserve">
+    <value>Válasszon 6 és 96 pont közötti betűméretet.</value>
+  </data>
+  <data name="HideQuickTerminal" xml:space="preserve">
+    <value>Gyors terminál elrejtése</value>
+  </data>
+  <data name="InteractiveTerminalHelp" xml:space="preserve">
+    <value>Az aktív panel terminálbemenete és -kimenete. A terminál állapotváltozásai nem tolakodó módon kerülnek bejelentésre.</value>
+  </data>
+  <data name="InteractiveTerminalName" xml:space="preserve">
+    <value>Interaktív terminál</value>
+  </data>
+  <data name="KeySequenceUnassigned" xml:space="preserve">
+    <value>Ez a billentyűsorozat nincs parancshoz rendelve.</value>
+  </data>
+  <data name="KeymapMissing" xml:space="preserve">
+    <value>{name} (hiányzik)</value>
+  </data>
+  <data name="LeaveCopyModeToType" xml:space="preserve">
+    <value>Lépjen ki a másolási módból, hogy gépelhessen vagy beilleszthessen a terminálba.</value>
+  </data>
+  <data name="LineHeightRange" xml:space="preserve">
+    <value>Válasszon 0,8 és 3 közötti sormagasságot.</value>
+  </data>
+  <data name="LinkAddressName" xml:space="preserve">
+    <value>Hivatkozás címe</value>
+  </data>
+  <data name="MenuClearScrollback" xml:space="preserve">
+    <value>Görgetési előzmények törlése</value>
+  </data>
+  <data name="MenuFind" xml:space="preserve">
+    <value>Keresés…</value>
+  </data>
+  <data name="MenuSplitDown" xml:space="preserve">
+    <value>Felosztás lefelé</value>
+  </data>
+  <data name="MenuSplitRight" xml:space="preserve">
+    <value>Felosztás jobbra</value>
+  </data>
+  <data name="MillisecondsUnit" xml:space="preserve">
+    <value>ms</value>
+  </data>
+  <data name="MultiplexerAlreadyEnded" xml:space="preserve">
+    <value>A távoli multiplexer-munkamenet már véget ért.</value>
+  </data>
+  <data name="MultiplexerSshOnly" xml:space="preserve">
+    <value>Csak SSH-terminálok tudnak kezelt multiplexer-munkameneteket futtatni.</value>
+  </data>
+  <data name="MultiplexerTerminated" xml:space="preserve">
+    <value>A távoli multiplexer-munkamenet le lett állítva.</value>
+  </data>
+  <data name="MultiplexerUnreachable" xml:space="preserve">
+    <value>A távoli munkamenet nem érhető el. Az Asura újra megpróbálja a tisztítást a Kezelt távoli munkamenetek részből.</value>
+  </data>
+  <data name="NewLinesEndingWith" xml:space="preserve">
+    <value>{count, plural, one {# új sor, vége: {text}} other {# új sor, vége: {text}}}</value>
+  </data>
+  <data name="NextMatch" xml:space="preserve">
+    <value>Következő találat</value>
+  </data>
+  <data name="NoConnectedTerminals" xml:space="preserve">
+    <value>Nincs elérhető csatlakoztatott terminál-munkamenet a gyors terminálban.</value>
+  </data>
+  <data name="NoConnection" xml:space="preserve">
+    <value>Nincs kapcsolat</value>
+  </data>
+  <data name="NoProfileToEdit" xml:space="preserve">
+    <value>Nincs szerkeszthető terminálprofil.</value>
+  </data>
+  <data name="NoSelection" xml:space="preserve">
+    <value>Nincs kijelölve szöveg a terminálban.</value>
+  </data>
+  <data name="NoSelectionMouse" xml:space="preserve">
+    <value>Nincs kijelölve szöveg a terminálban. Tartsa lenyomva a Shift billentyűt húzás közben, ha a futó alkalmazás kezeli az egeret.</value>
+  </data>
+  <data name="NotReadyToSelect" xml:space="preserve">
+    <value>A terminál még nem áll készen a szöveg kijelölésére.</value>
+  </data>
+  <data name="NothingToCopy" xml:space="preserve">
+    <value>Nincs mit másolni</value>
+  </data>
+  <data name="OpenLinkName" xml:space="preserve">
+    <value>Hivatkozás megnyitása</value>
+  </data>
+  <data name="OpenLinkPrompt" xml:space="preserve">
+    <value>Megnyitja ezt a hivatkozást?</value>
+  </data>
+  <data name="OpenTerminalBeforeAgent" xml:space="preserve">
+    <value>Nyisson meg egy terminált, mielőtt kérést küld az ügynöknek.</value>
+  </data>
+  <data name="OutputName" xml:space="preserve">
+    <value>Terminálkimenet</value>
+  </data>
+  <data name="OutputReadOnly" xml:space="preserve">
+    <value>A terminálkimenet csak olvasható. Gépeljen a bemenet küldéséhez a munkamenetbe.</value>
+  </data>
+  <data name="PaletteInvalid" xml:space="preserve">
+    <value>A paletta mentése előtt adjon meg érvényes hatjegyű RGB-értékeket.</value>
+  </data>
+  <data name="PanelStatusDescription" xml:space="preserve">
+    <value>Terminál-munkamenet: {status}</value>
+  </data>
+  <data name="PinAgentPanel" xml:space="preserve">
+    <value>Rögzítés a gyors terminál elrendezéséhez</value>
+  </data>
+  <data name="PlanReadyDetail" xml:space="preserve">
+    <value>A kapcsolati terv elkészült.</value>
+  </data>
+  <data name="PlatformDefaults" xml:space="preserve">
+    <value>Platform alapértelmezései</value>
+  </data>
+  <data name="PrepareFailedDetail" xml:space="preserve">
+    <value>Az Asura nem tudta előkészíteni a kapcsolatot. Próbálja újra.</value>
+  </data>
+  <data name="PreparingConnection" xml:space="preserve">
+    <value>Kapcsolat előkészítése…</value>
+  </data>
+  <data name="PreparingConnectionStatus" xml:space="preserve">
+    <value>Kapcsolat előkészítése</value>
+  </data>
+  <data name="PreparingQuickTerminal" xml:space="preserve">
+    <value>Gyors terminál előkészítése</value>
+  </data>
+  <data name="PreviousMatch" xml:space="preserve">
+    <value>Előző találat</value>
+  </data>
+  <data name="ProceedWithoutContinuity" xml:space="preserve">
+    <value>Folytatás folytonosság nélkül</value>
+  </data>
+  <data name="ProfileSaveRefused" xml:space="preserve">
+    <value>Az Asura nem tudta menteni a terminálprofilt ezekkel a beállításokkal. Ellenőrizze a betűtípust, a méreteket és a színeket, majd próbálja újra.</value>
+  </data>
+  <data name="ProgressBuildingLaunchPlan" xml:space="preserve">
+    <value>Terminál előkészítése</value>
+  </data>
+  <data name="ProgressCompleted" xml:space="preserve">
+    <value>Kapcsolat előkészítve</value>
+  </data>
+  <data name="ProgressProbingEndpoint" xml:space="preserve">
+    <value>Végpont tesztelése</value>
+  </data>
+  <data name="ProgressValidatingProfile" xml:space="preserve">
+    <value>Kapcsolat ellenőrzése</value>
+  </data>
+  <data name="QuickTerminal" xml:space="preserve">
+    <value>Gyors terminál</value>
+  </data>
+  <data name="QuickTerminalActivationDescription" xml:space="preserve">
+    <value>A billentyűparancs, amely bármely alkalmazásból megjeleníti vagy elrejti a gyors terminált.</value>
+  </data>
+  <data name="QuickTerminalActivationHeading" xml:space="preserve">
+    <value>Aktiválás</value>
+  </data>
+  <data name="QuickTerminalAnimateDescription" xml:space="preserve">
+    <value>A panel becsúsztatása és kicsúsztatása hirtelen megjelenés helyett.</value>
+  </data>
+  <data name="QuickTerminalAnimateLabel" xml:space="preserve">
+    <value>Legördülő panel animálása</value>
+  </data>
+  <data name="QuickTerminalAnimateName" xml:space="preserve">
+    <value>Gyors terminál animálása</value>
+  </data>
+  <data name="QuickTerminalAnimationDurationDescription" xml:space="preserve">
+    <value>A csúsztatás időtartama milliszekundumban, ha az animáció engedélyezve van.</value>
+  </data>
+  <data name="QuickTerminalAnimationDurationLabel" xml:space="preserve">
+    <value>Animáció időtartama</value>
+  </data>
+  <data name="QuickTerminalAnimationDurationName" xml:space="preserve">
+    <value>Gyors terminál animációjának időtartama</value>
+  </data>
+  <data name="QuickTerminalBackgroundDescription" xml:space="preserve">
+    <value>Mennyire látszik át az asztal a gyors terminálon keresztül.</value>
+  </data>
+  <data name="QuickTerminalBackgroundHeading" xml:space="preserve">
+    <value>Háttér</value>
+  </data>
+  <data name="QuickTerminalBlurNote" xml:space="preserve">
+    <value>Egyes platformok csak be- és kikapcsolható elmosást támogatnak, ezért az Asura a mentett sugarat a legközelebbi támogatott szinten alkalmazza.</value>
+  </data>
+  <data name="QuickTerminalConnectFailed" xml:space="preserve">
+    <value>Az Asura nem tudta csatlakoztatni a gyors terminált. Ellenőrizze a kapcsolatát a Beállításokban, majd próbálja újra.</value>
+  </data>
+  <data name="QuickTerminalDisplayDescription" xml:space="preserve">
+    <value>Válassza ki, melyik kijelzőn jelenjen meg a panel, és a munkaterületének mekkora részét fedje le.</value>
+  </data>
+  <data name="QuickTerminalDisplayHeading" xml:space="preserve">
+    <value>Kijelző és méret</value>
+  </data>
+  <data name="QuickTerminalDisplayName" xml:space="preserve">
+    <value>Gyors terminál kijelzője</value>
+  </data>
+  <data name="QuickTerminalEscapeHides" xml:space="preserve">
+    <value>Az Escape elrejti a gyors terminált</value>
+  </data>
+  <data name="QuickTerminalEscapeHidesDescription" xml:space="preserve">
+    <value>A panel elrejtése az Escape billentyűvel. Kikapcsolva az Escape a terminálban futó programhoz jut el, például a vimhez vagy a lesshez.</value>
+  </data>
+  <data name="QuickTerminalGlobalShortcutLabel" xml:space="preserve">
+    <value>Globális billentyűparancs</value>
+  </data>
+  <data name="QuickTerminalGlobalShortcutName" xml:space="preserve">
+    <value>Gyors terminál globális billentyűparancsa</value>
+  </data>
+  <data name="QuickTerminalHeightDescription" xml:space="preserve">
+    <value>A kiválasztott kijelző munkaterületének százalékos aránya.</value>
+  </data>
+  <data name="QuickTerminalHeightLabel" xml:space="preserve">
+    <value>Panel magassága</value>
+  </data>
+  <data name="QuickTerminalHeightName" xml:space="preserve">
+    <value>Gyors terminál panelmagassága</value>
+  </data>
+  <data name="QuickTerminalHideOnFocusLossDescription" xml:space="preserve">
+    <value>A panel elrejtése, amikor a fókusz egy másik alkalmazásra kerül.</value>
+  </data>
+  <data name="QuickTerminalHideOnFocusLossLabel" xml:space="preserve">
+    <value>Elrejtés fókuszvesztéskor</value>
+  </data>
+  <data name="QuickTerminalHideOnFocusLossName" xml:space="preserve">
+    <value>Gyors terminál elrejtése fókuszvesztéskor</value>
+  </data>
+  <data name="QuickTerminalKeepSessionDescription" xml:space="preserve">
+    <value>A terminál és a görgetési előzmények megőrzése a megnyitások között. Ha kikapcsolja, legközelebb új shell indul.</value>
+  </data>
+  <data name="QuickTerminalKeepSessionLabel" xml:space="preserve">
+    <value>Terminál-munkamenet megőrzése</value>
+  </data>
+  <data name="QuickTerminalKeepSessionName" xml:space="preserve">
+    <value>Gyors terminál munkamenetének megőrzése</value>
+  </data>
+  <data name="QuickTerminalMotionDescription" xml:space="preserve">
+    <value>Szabályozza, hogyan jelenik meg, tűnik el a panel, és hogyan őrzi meg a terminál-munkamenetet.</value>
+  </data>
+  <data name="QuickTerminalMotionHeading" xml:space="preserve">
+    <value>Mozgás és viselkedés</value>
+  </data>
+  <data name="QuickTerminalOpacityDescription" xml:space="preserve">
+    <value>A terminál hátterének átlátszatlansága; a szöveg, a kurzor és a vezérlők élesek maradnak.</value>
+  </data>
+  <data name="QuickTerminalOpacityLabel" xml:space="preserve">
+    <value>Háttér átlátszatlansága</value>
+  </data>
+  <data name="QuickTerminalOpacityName" xml:space="preserve">
+    <value>Gyors terminál hátterének átlátszatlansága</value>
+  </data>
+  <data name="QuickTerminalPageDescription" xml:space="preserve">
+    <value>Globális legördülő terminál, amely egyetlen gombnyomással elérhető. Állítsa be, hol jelenjen meg és hogyan viselkedjen.</value>
+  </data>
+  <data name="QuickTerminalReduceMotionDescription" xml:space="preserve">
+    <value>A csúsztatási animáció letiltása akkor is, ha az animáció engedélyezve van.</value>
+  </data>
+  <data name="QuickTerminalReduceMotionLabel" xml:space="preserve">
+    <value>Mozgás csökkentése</value>
+  </data>
+  <data name="QuickTerminalReduceMotionName" xml:space="preserve">
+    <value>Gyors terminál mozgásának csökkentése</value>
+  </data>
+  <data name="QuickTerminalRestoreOnStartDescription" xml:space="preserve">
+    <value>Az Asura indításakor nyissa meg újra a gyors terminál lapjait és kapcsolatait, a főablak munkamenet-visszaállításához hasonlóan.</value>
+  </data>
+  <data name="QuickTerminalRestoreOnStartLabel" xml:space="preserve">
+    <value>Visszaállítás indításkor</value>
+  </data>
+  <data name="QuickTerminalRestoreOnStartName" xml:space="preserve">
+    <value>Gyors terminál visszaállítása indításkor</value>
+  </data>
+  <data name="QuickTerminalSaveRefused" xml:space="preserve">
+    <value>Az Asura nem tudta menteni a gyors terminál beállításait. Ellenőrizze a billentyűparancsot, a magasságot és az átlátszatlanságot, majd próbálja újra.</value>
+  </data>
+  <data name="QuickTerminalSettingsUnavailable" xml:space="preserve">
+    <value>A gyors terminál beállításai nem érhetők el.</value>
+  </data>
+  <data name="QuickTerminalShowOnDisplayDescription" xml:space="preserve">
+    <value>Az Aktív ablak az előtérben lévő alkalmazást követi, vagy az Asurát, ahol ez nem lehetséges. Az Asura ablak az Asurát követi. Az Elsődleges kijelző mindig a fő kijelzőt használja.</value>
+  </data>
+  <data name="QuickTerminalShowOnDisplayLabel" xml:space="preserve">
+    <value>Megjelenítés ezen a kijelzőn</value>
+  </data>
+  <data name="QuickTerminalStartFailed" xml:space="preserve">
+    <value>A gyors terminál nem tudott elindulni. Rejtse el, majd jelenítse meg újra.</value>
+  </data>
+  <data name="QuickTerminalTabsName" xml:space="preserve">
+    <value>Gyors terminál lapjai</value>
+  </data>
+  <data name="QuickTerminalTranslucencyDescription" xml:space="preserve">
+    <value>Használja a rendszer áttetsző anyagát, hogy az asztal áttűnjön a terminálon. Az elmosás mértékét a platform szabályozza.</value>
+  </data>
+  <data name="QuickTerminalTranslucencyLabel" xml:space="preserve">
+    <value>Áttetszőség</value>
+  </data>
+  <data name="QuickTerminalTranslucencyName" xml:space="preserve">
+    <value>Gyors terminál áttetszősége</value>
+  </data>
+  <data name="QuickTerminalUnavailable" xml:space="preserve">
+    <value>A gyors terminál nem érhető el</value>
+  </data>
+  <data name="ReconnectAttempting" xml:space="preserve">
+    <value>Újracsatlakozás ({attempt}/{maximum}) folyamatban</value>
+  </data>
+  <data name="ReconnectCanceled" xml:space="preserve">
+    <value>Automatikus újracsatlakozás megszakítva</value>
+  </data>
+  <data name="ReconnectCanceledStatus" xml:space="preserve">
+    <value>Újracsatlakozás megszakítva</value>
+  </data>
+  <data name="ReconnectConnected" xml:space="preserve">
+    <value>A kapcsolat helyreállt</value>
+  </data>
+  <data name="ReconnectExhausted" xml:space="preserve">
+    <value>Az automatikus újracsatlakozási kísérletek elfogytak</value>
+  </data>
+  <data name="ReconnectExhaustedDetail" xml:space="preserve">
+    <value>Az összes automatikus újracsatlakozási kísérlet sikertelen volt.</value>
+  </data>
+  <data name="ReconnectWaiting" xml:space="preserve">
+    <value>Újracsatlakozás ({attempt}/{maximum}) {seconds} mp múlva</value>
+  </data>
+  <data name="ReconnectWaitingForSession" xml:space="preserve">
+    <value>Várakozás az újracsatlakoztatott terminálra</value>
+  </data>
+  <data name="RecordQuickTerminalShortcutName" xml:space="preserve">
+    <value>Gyors terminál globális billentyűparancsának rögzítése</value>
+  </data>
+  <data name="RecordShortcut" xml:space="preserve">
+    <value>Rögzítés…</value>
+  </data>
+  <data name="RecoveryInstallRuntime" xml:space="preserve">
+    <value>Telepítse a kapcsolathoz szükséges programot, majd próbálja újra.</value>
+  </data>
+  <data name="RecoveryMultiplexerMissing" xml:space="preserve">
+    <value>Folytassa folytonosság nélkül egy egyszerű terminál megnyitásához, és telepítse a tmux vagy a GNU Screen programot a távoli gépre. Ezután nyisson egy új terminált a folytonosság használatához. A Folytatás folytonosság nélkül csak erre a lapra vonatkozik. A munkaterület beállítása változatlan marad.</value>
+  </data>
+  <data name="RecoveryProvideAuthentication" xml:space="preserve">
+    <value>Ellenőrizze a kapcsolat bejelentkezési beállításait, majd próbálja újra.</value>
+  </data>
+  <data name="RecoverySelectContainer" xml:space="preserve">
+    <value>Szerkessze a kapcsolatot egy futó konténer kiválasztásához.</value>
+  </data>
+  <data name="RecoverySelectDistribution" xml:space="preserve">
+    <value>Szerkessze a kapcsolatot egy telepített WSL-disztribúció kiválasztásához.</value>
+  </data>
+  <data name="RecoverySessionMissing" xml:space="preserve">
+    <value>Új munkamenet indításához zárja be ezt a sikertelen lapot, és nyissa meg újra a kapcsolatot. A Folytatás folytonosság nélkül csak erre a lapra vonatkozik. A munkaterület beállítása változatlan marad.</value>
+  </data>
+  <data name="ResizeQuickTerminalName" xml:space="preserve">
+    <value>Gyors terminál átméretezése</value>
+  </data>
+  <data name="ResizeQuickTerminalTooltip" xml:space="preserve">
+    <value>Húzza a gyors terminál átméretezéséhez</value>
+  </data>
+  <data name="RestoredConnectionGone" xml:space="preserve">
+    <value>A visszaállított kapcsolat már nem érhető el. Válasszon másik kapcsolatot.</value>
+  </data>
+  <data name="RetryConnection" xml:space="preserve">
+    <value>Csatlakozás újrapróbálása</value>
+  </data>
+  <data name="SavedSessionUnavailable" xml:space="preserve">
+    <value>A mentett terminál-munkamenet nem érhető el</value>
+  </data>
+  <data name="ScrollbackRange" xml:space="preserve">
+    <value>Válasszon 0 és 10 000 000 sor közötti görgetési előzményhosszt.</value>
+  </data>
+  <data name="SecretBrokerRequired" xml:space="preserve">
+    <value>Ehhez a kapcsolathoz titkok átadása szükséges, amely addig nem érhető el, amíg a biztonságos hitelesítőadat-közvetítő nincs telepítve.</value>
+  </data>
+  <data name="SelectionColorInvalid" xml:space="preserve">
+    <value>Adja meg a kijelölési színt hat hexadecimális számjeggyel, például: #1E1E2E.</value>
+  </data>
+  <data name="SessionClosedStatus" xml:space="preserve">
+    <value>A terminál-munkamenet bezárult.</value>
+  </data>
+  <data name="SessionEndedStatus" xml:space="preserve">
+    <value>Munkamenet véget ért</value>
+  </data>
+  <data name="SessionInputFailed" xml:space="preserve">
+    <value>Az Asura nem tudott bemenetet küldeni ebbe a terminálba. Ha nem csatlakozik újra, zárja be a lapot, és nyisson egy új terminált.</value>
+  </data>
+  <data name="SessionIsClosed" xml:space="preserve">
+    <value>A terminál-munkamenet zárva van.</value>
+  </data>
+  <data name="SessionOutputFailed" xml:space="preserve">
+    <value>Az Asura már nem kap kimenetet ettől a termináltól. Ha nem csatlakozik újra, zárja be a lapot, és nyisson egy új terminált.</value>
+  </data>
+  <data name="SessionSshEnded" xml:space="preserve">
+    <value>Az SSH-munkamenet véget ért.</value>
+  </data>
+  <data name="SessionSshEndedNormally" xml:space="preserve">
+    <value>Az SSH-munkamenet rendben véget ért.</value>
+  </data>
+  <data name="SessionSshExited" xml:space="preserve">
+    <value>Az OpenSSH-folyamat kilépett.</value>
+  </data>
+  <data name="SessionSshExitedWithCode" xml:space="preserve">
+    <value>Az OpenSSH-folyamat kilépett a következő kóddal: {code}.</value>
+  </data>
+  <data name="SessionTerminalExited" xml:space="preserve">
+    <value>A terminálfolyamat kilépett.</value>
+  </data>
+  <data name="SessionTerminalExitedWithCode" xml:space="preserve">
+    <value>A terminálfolyamat kilépett a következő kóddal: {code}.</value>
+  </data>
+  <data name="ShortcutBackendUnsupported" xml:space="preserve">
+    <value>A gyors terminál globális billentyűparancsai nem érhetők el ezen az asztali háttérrendszeren.</value>
+  </data>
+  <data name="ShortcutEmpty" xml:space="preserve">
+    <value>Adjon meg egy billentyűparancsot a gyors terminálhoz, például: {example}.</value>
+  </data>
+  <data name="ShortcutInUse" xml:space="preserve">
+    <value>Egy másik alkalmazás már használja ezt a billentyűparancsot.</value>
+  </data>
+  <data name="ShortcutNeedsModifier" xml:space="preserve">
+    <value>Használjon legalább egy módosító billentyűt a billentyűvel együtt, például: {example}.</value>
+  </data>
+  <data name="ShortcutNotChecked" xml:space="preserve">
+    <value>A billentyűparancs regisztrálása még nem lett ellenőrizve.</value>
+  </data>
+  <data name="ShortcutNotPassed" xml:space="preserve">
+    <value>A billentyűparancsot nem sikerült biztonságosan átadni a terminálnak.</value>
+  </data>
+  <data name="ShortcutPending" xml:space="preserve">
+    <value>Várakozás a terminál-billentyűparancs fennmaradó részére.</value>
+  </data>
+  <data name="ShortcutRegistered" xml:space="preserve">
+    <value>A(z) {shortcut} globálisan regisztrálva van.</value>
+  </data>
+  <data name="ShortcutRegistrationFailed" xml:space="preserve">
+    <value>Az Asura nem tudta beállítani a(z) {shortcut} parancsot globális billentyűparancsként. {reason} A gyors terminálnak nincs globális billentyűparancsa, amíg nem választ egy másikat. Addig a Nézet menüből jelenítheti meg.</value>
+  </data>
+  <data name="ShortcutReservedByMenu" xml:space="preserve">
+    <value>A(z) {shortcut} az Asura menüparancsa ehhez: {owner}. Egy globális billentyűparancs elvenné a menütől, ezért válasszon másik billentyűparancsot.</value>
+  </data>
+  <data name="ShortcutReservedBySystem" xml:space="preserve">
+    <value>A(z) {shortcut} a macOS által van fenntartva ehhez: {owner}. Egy globális billentyűparancs minden alkalmazástól elvenné, ezért válasszon másik billentyűparancsot.</value>
+  </data>
+  <data name="ShortcutTimedOut" xml:space="preserve">
+    <value>A billentyűparancs időtúllépés miatt nem volt átadható biztonságosan a terminálnak.</value>
+  </data>
+  <data name="ShortcutUnreadable" xml:space="preserve">
+    <value>Adjon meg egy billentyűt legalább egy módosító billentyűvel, például: {example}.</value>
+  </data>
+  <data name="ShortcutWaylandUnsupported" xml:space="preserve">
+    <value>A gyors terminál globális billentyűparancsaihoz X11-munkamenet szükséges; ez a Wayland-kompozitor nem biztosít biztonságos globális billentyűparancs-protokollt az Asura számára.</value>
+  </data>
+  <data name="ShortcutWindowsNotGlobal" xml:space="preserve">
+    <value>A Windows nem tudja globális billentyűparancsként használni ezt a billentyűkombinációt. Válasszon másikat.</value>
+  </data>
+  <data name="ShortcutWindowsRejected" xml:space="preserve">
+    <value>A Windows nem fogadta el ezt a billentyűparancsot. Válasszon másikat.</value>
+  </data>
+  <data name="ShortcutWindowsRejectedRetry" xml:space="preserve">
+    <value>A Windows nem fogadta el ezt a billentyűparancsot. Próbálja újra, vagy válasszon másikat.</value>
+  </data>
+  <data name="ShortcutX11DisplayUnavailable" xml:space="preserve">
+    <value>A gyors terminál globális billentyűparancsaihoz elérhető X11 DISPLAY szükséges.</value>
+  </data>
+  <data name="ShortcutX11NotGlobal" xml:space="preserve">
+    <value>Az ablakkezelő rendszer nem tudja globális billentyűparancsként használni ezt a billentyűparancsot. Válasszon másikat.</value>
+  </data>
+  <data name="ShortcutX11Rejected" xml:space="preserve">
+    <value>Az ablakkezelő rendszer nem fogadta el ezt a billentyűparancsot. Válasszon másikat.</value>
+  </data>
+  <data name="ShortcutX11RejectedRetry" xml:space="preserve">
+    <value>Az ablakkezelő rendszer nem fogadta el ezt a billentyűparancsot. Próbálja újra, vagy válasszon másikat.</value>
+  </data>
+  <data name="Starting" xml:space="preserve">
+    <value>Terminál indítása</value>
+  </data>
+  <data name="StartingReconnected" xml:space="preserve">
+    <value>Újracsatlakoztatott terminál indítása</value>
+  </data>
+  <data name="StartingTerminal" xml:space="preserve">
+    <value>Terminál indítása</value>
+  </data>
+  <data name="StartupCommandsAuditUnavailable" xml:space="preserve">
+    <value>Az indítási parancsok nem lettek elküldve, mert az ellenőrzési napló nem érhető el.</value>
+  </data>
+  <data name="StartupCommandsCanceled" xml:space="preserve">
+    <value>A mentett indítási parancsok küldése meg lett szakítva.</value>
+  </data>
+  <data name="StartupCommandsNotAcknowledged" xml:space="preserve">
+    <value>A terminál nem nyugtázta a mentett indítási parancsokat. Az Asura újrapróbálja ugyanazt a köteget.</value>
+  </data>
+  <data name="StartupCommandsRejected" xml:space="preserve">
+    <value>Az aktív terminál elutasította a mentett indítási parancsokat.</value>
+  </data>
+  <data name="StartupCommandsSentAuditFailed" xml:space="preserve">
+    <value>Az indítási parancsok el lettek küldve, de az ellenőrzési rekordjukat nem sikerült menteni. Nem lesznek újra elküldve.</value>
+  </data>
+  <data name="StatusAlternateScreen" xml:space="preserve">
+    <value>alternatív képernyő</value>
+  </data>
+  <data name="StatusCopyMode" xml:space="preserve">
+    <value>másolási mód</value>
+  </data>
+  <data name="StatusExited" xml:space="preserve">
+    <value>Kilépett</value>
+  </data>
+  <data name="StatusFind" xml:space="preserve">
+    <value>keresési lekérdezés: ''{query}'', {status}</value>
+  </data>
+  <data name="StatusInputReady" xml:space="preserve">
+    <value>bemenet kész</value>
+  </data>
+  <data name="StatusInputUnavailable" xml:space="preserve">
+    <value>bemenet nem elérhető</value>
+  </data>
+  <data name="StatusLive" xml:space="preserve">
+    <value>Aktív</value>
+  </data>
+  <data name="StatusNormalScreen" xml:space="preserve">
+    <value>normál képernyő</value>
+  </data>
+  <data name="StatusSize" xml:space="preserve">
+    <value>{rows, plural, other {# sor}}, {columns, plural, other {# oszlop}}</value>
+  </data>
+  <data name="StatusStarting" xml:space="preserve">
+    <value>Indul</value>
+  </data>
+  <data name="StatusStopped" xml:space="preserve">
+    <value>Leállítva</value>
+  </data>
+  <data name="StatusWaiting" xml:space="preserve">
+    <value>Várakozik</value>
+  </data>
+  <data name="SurfaceHelp" xml:space="preserve">
+    <value>A terminál szövege az értéke. Az új kimenet érkezéskor bejelentésre kerül. Lépjen másolási módba a kimenet soronkénti áttekintéséhez a nyílbillentyűkkel.</value>
+  </data>
+  <data name="TabOpenFailed" xml:space="preserve">
+    <value>A gyors terminál nem tudta megnyitni ezt a lapot. Zárja be, és próbálja újra.</value>
+  </data>
+  <data name="TerminalAccessibleName" xml:space="preserve">
+    <value>Terminál</value>
+  </data>
+  <data name="TerminalBellModeDisabled" xml:space="preserve">
+    <value>Letiltva</value>
+  </data>
+  <data name="TerminalBellModeSystem" xml:space="preserve">
+    <value>Rendszer</value>
+  </data>
+  <data name="TerminalBellModeSystemAndVisual" xml:space="preserve">
+    <value>Rendszer és vizuális</value>
+  </data>
+  <data name="TerminalBellModeVisual" xml:space="preserve">
+    <value>Vizuális</value>
+  </data>
+  <data name="TerminalClipboardAccessAllow" xml:space="preserve">
+    <value>Engedélyezés</value>
+  </data>
+  <data name="TerminalClipboardAccessAsk" xml:space="preserve">
+    <value>Rákérdezés</value>
+  </data>
+  <data name="TerminalClipboardAccessDeny" xml:space="preserve">
+    <value>Tiltás</value>
+  </data>
+  <data name="TerminalCompatibilityProfileGhostty" xml:space="preserve">
+    <value>Ghostty</value>
+  </data>
+  <data name="TerminalCompatibilityProfileLegacy" xml:space="preserve">
+    <value>Hagyományos</value>
+  </data>
+  <data name="TerminalCompatibilityProfileXterm256Color" xml:space="preserve">
+    <value>xterm-256color</value>
+  </data>
+  <data name="TerminalCouldNotStart" xml:space="preserve">
+    <value>A terminál nem tudott elindulni.</value>
+  </data>
+  <data name="TerminalCursorStyleBar" xml:space="preserve">
+    <value>Függőleges vonal</value>
+  </data>
+  <data name="TerminalCursorStyleBlock" xml:space="preserve">
+    <value>Blokk</value>
+  </data>
+  <data name="TerminalCursorStyleUnderline" xml:space="preserve">
+    <value>Aláhúzás</value>
+  </data>
+  <data name="TerminalDrawFailed" xml:space="preserve">
+    <value>A terminál nem tudta elkezdeni a szöveg kirajzolását.</value>
+  </data>
+  <data name="TerminalLinkPolicyConfirmBeforeOpen" xml:space="preserve">
+    <value>Megerősítés megnyitás előtt</value>
+  </data>
+  <data name="TerminalLinkPolicyDisabled" xml:space="preserve">
+    <value>Letiltva</value>
+  </data>
+  <data name="TerminalLinkPolicyOpen" xml:space="preserve">
+    <value>Megnyitás</value>
+  </data>
+  <data name="TerminalNotAvailable" xml:space="preserve">
+    <value>A terminál nem érhető el.</value>
+  </data>
+  <data name="TerminalNotResponding" xml:space="preserve">
+    <value>A terminál nem válaszol. Zárja be ezt a panelt, és nyisson egy új terminált.</value>
+  </data>
+  <data name="TerminalPanelTitle" xml:space="preserve">
+    <value>Terminál</value>
+  </data>
+  <data name="TerminalSessionEnded" xml:space="preserve">
+    <value>A terminál-munkamenet véget ért.</value>
+  </data>
+  <data name="TerminalShellIntegrationModeBash" xml:space="preserve">
+    <value>Bash</value>
+  </data>
+  <data name="TerminalShellIntegrationModeDetect" xml:space="preserve">
+    <value>Felismerés</value>
+  </data>
+  <data name="TerminalShellIntegrationModeDisabled" xml:space="preserve">
+    <value>Letiltva</value>
+  </data>
+  <data name="TerminalShellIntegrationModeElvish" xml:space="preserve">
+    <value>Elvish</value>
+  </data>
+  <data name="TerminalShellIntegrationModeFish" xml:space="preserve">
+    <value>Fish</value>
+  </data>
+  <data name="TerminalShellIntegrationModeNushell" xml:space="preserve">
+    <value>Nushell</value>
+  </data>
+  <data name="TerminalShellIntegrationModeZsh" xml:space="preserve">
+    <value>Zsh</value>
+  </data>
+  <data name="TerminalStartFailedClose" xml:space="preserve">
+    <value>A terminál nem tudott elindulni. Zárja be ezt a panelt, és nyisson egy új terminált.</value>
+  </data>
+  <data name="TextColorInvalid" xml:space="preserve">
+    <value>Adja meg a szövegszínt hat hexadecimális számjeggyel, például: #1E1E2E.</value>
+  </data>
+  <data name="TextSizeNotReady" xml:space="preserve">
+    <value>A szövegméret nem módosítható, amíg a terminál nem áll készen.</value>
+  </data>
+  <data name="ToggleAgentPanel" xml:space="preserve">
+    <value>Az ügynökpanel megjelenítése vagy elrejtése</value>
+  </data>
+  <data name="UnpinAgentPanel" xml:space="preserve">
+    <value>Rögzítés feloldása — lebegés a gyors terminál felett</value>
+  </data>
+  <data name="UseDefaultQuickTerminalShortcutName" xml:space="preserve">
+    <value>A gyors terminál alapértelmezett globális billentyűparancsának használata</value>
+  </data>
+  <data name="UseDefaultShortcut" xml:space="preserve">
+    <value>Alapértelmezett használata</value>
+  </data>
+  <data name="ValidatingProfileDetail" xml:space="preserve">
+    <value>A mentett kapcsolati profil ellenőrzése…</value>
+  </data>
+  <data name="WaitForActiveTerminal" xml:space="preserve">
+    <value>Várja meg, amíg az aktív terminál csatlakozik, vagy válasszon tágabb hatókört.</value>
+  </data>
+  <data name="WaitingToReconnect" xml:space="preserve">
+    <value>Várakozás az újracsatlakozásra</value>
+  </data>
+  <data name="WarningHostKeyVerificationDisabled" xml:space="preserve">
+    <value>Az SSH kiszolgálókulcs-ellenőrzés le van tiltva.</value>
+  </data>
+  <data name="WarningRemoteEnvironment" xml:space="preserve">
+    <value>Az SSH környezeti változók továbbításához megfelelő AcceptEnv szabályokra van szükség a távoli kiszolgálón.</value>
+  </data>
+  <data name="WarningSecretBrokerRequired" xml:space="preserve">
+    <value>Ehhez a kapcsolathoz a biztonságos hitelesítőadat-közvetítő szükséges.</value>
+  </data>
+  <data name="WarningStartupDirectory" xml:space="preserve">
+    <value>A munkakönyvtárban történő indításhoz SSH-n keresztül olyan kiszolgáló szükséges, amelyen van /bin/sh. A Windows OpenSSH-t futtató kiszolgálók nem támogatják ezt a beállítást.</value>
+  </data>
+  <data name="WorkspaceContextUnavailable" xml:space="preserve">
+    <value>A gyors terminál munkaterületi környezete átmenetileg nem érhető el.</value>
+  </data>
+  <data name="WorkspaceReopenFailed" xml:space="preserve">
+    <value>A gyors terminál nem tudta újra megnyitni a munkaterületét. Nyissa meg újra a gyors terminált.</value>
+  </data>
+</root>

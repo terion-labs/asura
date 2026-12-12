@@ -1,0 +1,2934 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="AboutAboutAsuraTitle" xml:space="preserve">
+    <value>Σχετικά με το Asura</value>
+  </data>
+  <data name="AboutAcknowledgmentsButton" xml:space="preserve">
+    <value>Ευχαριστίες…</value>
+  </data>
+  <data name="AboutAcknowledgmentsMissing" xml:space="preserve">
+    <value>Το Asura δεν μπόρεσε να βρει το αρχείο ευχαριστιών του. Επανεγκαταστήστε το Asura για να το επαναφέρετε.</value>
+  </data>
+  <data name="AboutAcknowledgmentsNoApp" xml:space="preserve">
+    <value>Το Asura δεν μπόρεσε να βρει μια εφαρμογή για το άνοιγμα του αρχείου ευχαριστιών.</value>
+  </data>
+  <data name="AboutApplicationUpdateStatusAccessibleName" xml:space="preserve">
+    <value>Κατάσταση ενημέρωσης εφαρμογής</value>
+  </data>
+  <data name="AboutBundledText" xml:space="preserve">
+    <value>Ενσωματωμένο</value>
+  </data>
+  <data name="AboutChannelDevelopment" xml:space="preserve">
+    <value>Έκδοση ανάπτυξης</value>
+  </data>
+  <data name="AboutChannelGitHub" xml:space="preserve">
+    <value>Απευθείας · GitHub · {channel}</value>
+  </data>
+  <data name="AboutChannelLinuxPackageManager" xml:space="preserve">
+    <value>Διαχειριστής πακέτων Linux</value>
+  </data>
+  <data name="AboutChannelMacAppStore" xml:space="preserve">
+    <value>Mac App Store</value>
+  </data>
+  <data name="AboutChannelMicrosoftStore" xml:space="preserve">
+    <value>Microsoft Store</value>
+  </data>
+  <data name="AboutCheckApplicationUpdatesAccessibleName" xml:space="preserve">
+    <value>Έλεγχος για ενημερώσεις εφαρμογής</value>
+  </data>
+  <data name="AboutCheckUpdatesButton" xml:space="preserve">
+    <value>Έλεγχος για ενημερώσεις</value>
+  </data>
+  <data name="AboutDownloadApplicationUpdateAccessibleName" xml:space="preserve">
+    <value>Λήψη ενημέρωσης εφαρμογής</value>
+  </data>
+  <data name="AboutDownloadUpdateButton" xml:space="preserve">
+    <value>Λήψη ενημέρωσης</value>
+  </data>
+  <data name="AboutOpenSourceComponentsHeading" xml:space="preserve">
+    <value>Στοιχεία ανοιχτού κώδικα</value>
+  </data>
+  <data name="AboutPreparingUpdateRestartAccessibleName" xml:space="preserve">
+    <value>Προετοιμασία επανεκκίνησης για ενημέρωση</value>
+  </data>
+  <data name="AboutRestartApplyApplicationUpdateAccessibleName" xml:space="preserve">
+    <value>Επανεκκίνηση για εφαρμογή της ενημέρωσης εφαρμογής</value>
+  </data>
+  <data name="AboutRestartUpdateButton" xml:space="preserve">
+    <value>Επανεκκίνηση για ενημέρωση</value>
+  </data>
+  <data name="AboutUpToDate" xml:space="preserve">
+    <value>Το Asura είναι ενημερωμένο.</value>
+  </data>
+  <data name="AboutUpdateApplyFailed" xml:space="preserve">
+    <value>Το Asura δεν μπόρεσε να επανεκκινήσει για να ολοκληρώσει την ενημέρωση, επομένως δεν εφαρμόστηκε. Δοκιμάστε ξανά.</value>
+  </data>
+  <data name="AboutUpdateAvailable" xml:space="preserve">
+    <value>Η έκδοση {version} είναι διαθέσιμη.</value>
+  </data>
+  <data name="AboutUpdateCheckFailed" xml:space="preserve">
+    <value>Ο έλεγχος ενημερώσεων απέτυχε. Ελέγξτε τη σύνδεσή σας και δοκιμάστε ξανά.</value>
+  </data>
+  <data name="AboutUpdateChecking" xml:space="preserve">
+    <value>Έλεγχος για ενημερώσεις…</value>
+  </data>
+  <data name="AboutUpdateDownloadFailed" xml:space="preserve">
+    <value>Δεν ήταν δυνατή η λήψη της ενημέρωσης. Δοκιμάστε ξανά.</value>
+  </data>
+  <data name="AboutUpdateDownloadProgressAccessibleName" xml:space="preserve">
+    <value>Πρόοδος λήψης ενημέρωσης</value>
+  </data>
+  <data name="AboutUpdateDownloading" xml:space="preserve">
+    <value>Λήψη έκδοσης {version} · {percent}</value>
+  </data>
+  <data name="AboutUpdateFailed" xml:space="preserve">
+    <value>Το Asura δεν μπόρεσε να ενημερωθεί. Δοκιμάστε ξανά.</value>
+  </data>
+  <data name="AboutUpdateIdle" xml:space="preserve">
+    <value>Το Asura δεν έχει ελέγξει ακόμη για ενημερώσεις. Ελέγχει λίγο μετά την εκκίνηση και έπειτα κάθε λίγες ώρες.</value>
+  </data>
+  <data name="AboutUpdateManagedExternally" xml:space="preserve">
+    <value>Η πηγή εγκατάστασής σας ελέγχει, κατεβάζει και εφαρμόζει τις ενημερώσεις.</value>
+  </data>
+  <data name="AboutUpdateNotInstalledByInstaller" xml:space="preserve">
+    <value>Αυτό το αντίγραφο του Asura δεν εγκαταστάθηκε με το πρόγραμμα εγκατάστασης του Asura, οπότε δεν μπορεί να ενημερωθεί αυτόματα. Αντ’ αυτού, κατεβάστε την πιο πρόσφατη έκδοση.</value>
+  </data>
+  <data name="AboutUpdateNowTooltip" xml:space="preserve">
+    <value>Ενημέρωση στην έκδοση {version} και επανεκκίνηση</value>
+  </data>
+  <data name="AboutUpdatePreparingRestart" xml:space="preserve">
+    <value>Κλείσιμο συνεδριών και αποθήκευση κατάστασης χώρου εργασίας πριν από την επανεκκίνηση…</value>
+  </data>
+  <data name="AboutUpdateReady" xml:space="preserve">
+    <value>Η έκδοση {version} είναι έτοιμη. Επανεκκινήστε για να την εφαρμόσετε.</value>
+  </data>
+  <data name="AboutUpdateUnavailable" xml:space="preserve">
+    <value>Οι ενημερώσεις δεν είναι διαθέσιμες για αυτή την έκδοση.</value>
+  </data>
+  <data name="AboutVersionUpdatesOpenSourceDescription" xml:space="preserve">
+    <value>Έκδοση, ενημερώσεις και τα στοιχεία ανοιχτού κώδικα που ενσωματώνει το Asura.</value>
+  </data>
+  <data name="AiAIProvidersAccessibleName" xml:space="preserve">
+    <value>Πάροχοι AI</value>
+  </data>
+  <data name="AiAPIKeyLabel" xml:space="preserve">
+    <value>Κλειδί API</value>
+  </data>
+  <data name="AiAddAIProviderAccessibleName" xml:space="preserve">
+    <value>Προσθήκη παρόχου AI</value>
+  </data>
+  <data name="AiAddFirstAIProviderAccessibleName" xml:space="preserve">
+    <value>Προσθήκη πρώτου παρόχου AI</value>
+  </data>
+  <data name="AiAddInstructionsHowAgentWatermark" xml:space="preserve">
+    <value>Προσθέστε οδηγίες για το πώς πρέπει να λειτουργεί ο πράκτορας…</value>
+  </data>
+  <data name="AiAddLocalRemoteMCPDescription" xml:space="preserve">
+    <value>Προσθέστε έναν τοπικό ή απομακρυσμένο διακομιστή MCP για να κάνετε τα επιλεγμένα εργαλεία του διαθέσιμα στον πράκτορα.</value>
+  </data>
+  <data name="AiAddMCPServerAccessibleName" xml:space="preserve">
+    <value>Προσθήκη διακομιστή MCP</value>
+  </data>
+  <data name="AiAddProviderBelowThenText" xml:space="preserve">
+    <value>Προσθέστε έναν πάροχο παρακάτω και έπειτα επιλέξτε τον προεπιλεγμένο πάροχο και το μοντέλο εδώ.</value>
+  </data>
+  <data name="AiAddProviderButton" xml:space="preserve">
+    <value>Προσθήκη παρόχου…</value>
+  </data>
+  <data name="AiAddProviderStartUsingDescription" xml:space="preserve">
+    <value>Προσθέστε έναν πάροχο για να αρχίσετε να χρησιμοποιείτε τον πράκτορα AI.</value>
+  </data>
+  <data name="AiAddProviderTooltip" xml:space="preserve">
+    <value>Προσθήκη παρόχου…</value>
+  </data>
+  <data name="AiAddServerTooltip" xml:space="preserve">
+    <value>Προσθήκη διακομιστή…</value>
+  </data>
+  <data name="AiAgentCanReadOperateDescription" xml:space="preserve">
+    <value>Ο πράκτορας μπορεί να διαβάζει και να χειρίζεται άλλες εφαρμογές μέσω της προσβασιμότητας, εφόσον το επιτρέψει το σύστημα και ενεργοποιήσετε τα δικαιώματα εφαρμογών επιφάνειας εργασίας.</value>
+  </data>
+  <data name="AiAgentHistoryHeading" xml:space="preserve">
+    <value>Ιστορικό πράκτορα</value>
+  </data>
+  <data name="AiAgentHistoryRetentionAccessibleName" xml:space="preserve">
+    <value>Διατήρηση ιστορικού πράκτορα</value>
+  </data>
+  <data name="AiAgentHistoryStatusAccessibleName" xml:space="preserve">
+    <value>Κατάσταση ιστορικού πράκτορα</value>
+  </data>
+  <data name="AiAskButton" xml:space="preserve">
+    <value>Ερώτηση</value>
+  </data>
+  <data name="AiBaseInstructionsAddedEveryDescription" xml:space="preserve">
+    <value>Βασικές οδηγίες που προστίθενται σε κάθε νέα συνομιλία πράκτορα. Ένας χώρος εργασίας ή μια αποθηκευμένη οθόνη μπορεί να τις παρακάμψει.</value>
+  </data>
+  <data name="AiCapabilityPermissionAccessibleName" xml:space="preserve">
+    <value>Δικαίωμα {name}</value>
+  </data>
+  <data name="AiChooseAgentDefaultsConnectDescription" xml:space="preserve">
+    <value>Επιλέξτε προεπιλογές πράκτορα, συνδέστε παρόχους μοντέλων και διαχειριστείτε διακομιστές MCP. Οι χώροι εργασίας και οι αποθηκευμένες οθόνες μπορούν να παρακάμψουν τις προεπιλογές πράκτορα.</value>
+  </data>
+  <data name="AiChooseAvailableProviderValidText" xml:space="preserve">
+    <value>Επιλέξτε έναν διαθέσιμο πάροχο και ένα έγκυρο μοντέλο. Η προεπιλογή αποθηκεύεται μόλις οριστούν και τα δύο.</value>
+  </data>
+  <data name="AiChooseCredentialBindingAboveText" xml:space="preserve">
+    <value>Επιλέξτε μια σύνδεση διαπιστευτηρίων παραπάνω.</value>
+  </data>
+  <data name="AiChooseHowMuchAgentDescription" xml:space="preserve">
+    <value>Επιλέξτε πόσο ιστορικό πράκτορα θα διατηρείται ή εξαγάγετε ένα αρχείο προηγούμενων εκτελέσεων.</value>
+  </data>
+  <data name="AiChooseProviderError" xml:space="preserve">
+    <value>Επιλέξτε τον πάροχο για τον οποίο προορίζεται αυτό το κλειδί API.</value>
+  </data>
+  <data name="AiChooseProviderWatermark" xml:space="preserve">
+    <value>Επιλέξτε πάροχο</value>
+  </data>
+  <data name="AiChooseServerSettingError" xml:space="preserve">
+    <value>Επιλέξτε τη ρύθμιση διακομιστή που συμπληρώνει αυτό το διαπιστευτήριο.</value>
+  </data>
+  <data name="AiChooseServerSettingWatermark" xml:space="preserve">
+    <value>Επιλέξτε διακομιστή και ρύθμιση</value>
+  </data>
+  <data name="AiClearHistoryButton" xml:space="preserve">
+    <value>Εκκαθάριση ιστορικού</value>
+  </data>
+  <data name="AiClearMCPDiagnosticHistoryAccessibleName" xml:space="preserve">
+    <value>Εκκαθάριση διαγνωστικού ιστορικού MCP</value>
+  </data>
+  <data name="AiCompactionModelLabel" xml:space="preserve">
+    <value>Μοντέλο συμπύκνωσης</value>
+  </data>
+  <data name="AiConnectLocalRemoteMCPText" xml:space="preserve">
+    <value>Συνδέστε τοπικούς ή απομακρυσμένους διακομιστές MCP και επιλέξτε ποια εργαλεία παρέχουν, ή επιτρέψτε σε έναν άλλο πράκτορα σε αυτόν τον υπολογιστή να χρησιμοποιεί τα εργαλεία του Asura.</value>
+  </data>
+  <data name="AiConnectedMCPServersAccessibleName" xml:space="preserve">
+    <value>Συνδεδεμένοι διακομιστές MCP</value>
+  </data>
+  <data name="AiConnectedServersHeading" xml:space="preserve">
+    <value>Συνδεδεμένοι διακομιστές</value>
+  </data>
+  <data name="AiCredentialBindingLabel" xml:space="preserve">
+    <value>Σύνδεση διαπιστευτηρίων</value>
+  </data>
+  <data name="AiDefaultAIModelAccessibleName" xml:space="preserve">
+    <value>Προεπιλεγμένο μοντέλο AI</value>
+  </data>
+  <data name="AiDefaultAIProviderProfileAccessibleName" xml:space="preserve">
+    <value>Προεπιλεγμένο προφίλ παρόχου AI</value>
+  </data>
+  <data name="AiDefaultAgentConfigurationHeading" xml:space="preserve">
+    <value>Προεπιλεγμένη διαμόρφωση πράκτορα</value>
+  </data>
+  <data name="AiDefaultAgentSystemPromptAccessibleName" xml:space="preserve">
+    <value>Προεπιλεγμένη προτροπή συστήματος πράκτορα</value>
+  </data>
+  <data name="AiDefaultAgentToolPermissionsAccessibleName" xml:space="preserve">
+    <value>Προεπιλεγμένα δικαιώματα εργαλείων πράκτορα</value>
+  </data>
+  <data name="AiDefaultEveryWorkspaceAgentDescription" xml:space="preserve">
+    <value>Η προεπιλογή για κάθε χώρο εργασίας. Ο πράκτορας τη χρησιμοποιεί, εκτός αν ο τρέχων χώρος εργασίας ή η αποθηκευμένη οθόνη έχει δικές της ρυθμίσεις AI.</value>
+  </data>
+  <data name="AiDefaultModelLabel" xml:space="preserve">
+    <value>Προεπιλεγμένο μοντέλο</value>
+  </data>
+  <data name="AiDeleteProviderTooltip" xml:space="preserve">
+    <value>Διαγραφή παρόχου…</value>
+  </data>
+  <data name="AiDeleteSelectedAIProviderAccessibleName" xml:space="preserve">
+    <value>Διαγραφή επιλεγμένου παρόχου AI</value>
+  </data>
+  <data name="AiDeleteSelectedMCPServerAccessibleName" xml:space="preserve">
+    <value>Διαγραφή επιλεγμένου διακομιστή MCP</value>
+  </data>
+  <data name="AiDeleteServerTooltip" xml:space="preserve">
+    <value>Διαγραφή διακομιστή…</value>
+  </data>
+  <data name="AiDesktopAutomationHeading" xml:space="preserve">
+    <value>Αυτοματισμός επιφάνειας εργασίας</value>
+  </data>
+  <data name="AiEditMcpServerAccessibleName" xml:space="preserve">
+    <value>Επεξεργασία διακομιστή MCP {name}</value>
+  </data>
+  <data name="AiEditProviderAccessibleName" xml:space="preserve">
+    <value>Επεξεργασία παρόχου AI {name}</value>
+  </data>
+  <data name="AiExpandEditOffAskHelpText" xml:space="preserve">
+    <value>Αναπτύξτε για να επεξεργαστείτε τα δικαιώματα «Ανενεργό», «Ερώτηση» και «Αυτόματο» για κάθε δυνατότητα.</value>
+  </data>
+  <data name="AiExportAgentHistoryAccessibleName" xml:space="preserve">
+    <value>Εξαγωγή ιστορικού πράκτορα</value>
+  </data>
+  <data name="AiExportHistoryLabel" xml:space="preserve">
+    <value>Εξαγωγή ιστορικού</value>
+  </data>
+  <data name="AiKeepHistoryLabel" xml:space="preserve">
+    <value>Διατήρηση ιστορικού</value>
+  </data>
+  <data name="AiLongConversationsCompactAutomaticallyDescription" xml:space="preserve">
+    <value>Οι μεγάλες συνομιλίες συμπυκνώνονται αυτόματα πριν φτάσουν το όριο πλαισίου του παρόχου.</value>
+  </data>
+  <data name="AiMCPCredentialBindingAccessibleName" xml:space="preserve">
+    <value>Σύνδεση διαπιστευτηρίων MCP</value>
+  </data>
+  <data name="AiMCPCredentialKindAccessibleName" xml:space="preserve">
+    <value>Τύπος διαπιστευτηρίου MCP</value>
+  </data>
+  <data name="AiMCPCredentialLabelAccessibleName" xml:space="preserve">
+    <value>Ετικέτα διαπιστευτηρίου MCP</value>
+  </data>
+  <data name="AiMCPCredentialValueAccessibleName" xml:space="preserve">
+    <value>Τιμή διαπιστευτηρίου MCP</value>
+  </data>
+  <data name="AiMcpCredentialDescription" xml:space="preserve">
+    <value>Αποθηκεύστε ένα διαπιστευτήριο για έναν αποθηκευμένο διακομιστή MCP. Οι τιμές παραμένουν στο {store}.</value>
+  </data>
+  <data name="AiMcpServerAccessibleName" xml:space="preserve">
+    <value>Διακομιστής MCP {name}</value>
+  </data>
+  <data name="AiMcpServerStatusAccessibleName" xml:space="preserve">
+    <value>Κατάσταση διακομιστή MCP · {status}</value>
+  </data>
+  <data name="AiModelProvidersSharedAllWorkspacesDescription" xml:space="preserve">
+    <value>Πάροχοι μοντέλων, κοινόχρηστοι σε όλους τους χώρους εργασίας.</value>
+  </data>
+  <data name="AiModelUsedCompactLongAccessibleName" xml:space="preserve">
+    <value>Μοντέλο που χρησιμοποιείται για τη συμπύκνωση μεγάλων συνομιλιών AI</value>
+  </data>
+  <data name="AiModelUsedGenerateAIAccessibleName" xml:space="preserve">
+    <value>Μοντέλο που χρησιμοποιείται για τη δημιουργία τίτλων συνομιλιών AI</value>
+  </data>
+  <data name="AiNoMCPServerConfiguredHeading" xml:space="preserve">
+    <value>Δεν έχει ρυθμιστεί διακομιστής MCP</value>
+  </data>
+  <data name="AiNoProviderConfiguredHeading" xml:space="preserve">
+    <value>Δεν έχει ρυθμιστεί πάροχος</value>
+  </data>
+  <data name="AiOpenSystemSettingsButton" xml:space="preserve">
+    <value>Άνοιγμα Ρυθμίσεων συστήματος…</value>
+  </data>
+  <data name="AiProviderAPIKeyHeading" xml:space="preserve">
+    <value>Κλειδί API παρόχου</value>
+  </data>
+  <data name="AiProviderApiKeyDescription" xml:space="preserve">
+    <value>Αποθηκεύστε ένα κλειδί API για έναν αποθηκευμένο πάροχο. Τα κλειδιά παραμένουν στο {store}.</value>
+  </data>
+  <data name="AiProviderDefaultModel" xml:space="preserve">
+    <value>Προεπιλεγμένο μοντέλο: {model}</value>
+  </data>
+  <data name="AiProviderLabel" xml:space="preserve">
+    <value>Πάροχος</value>
+  </data>
+  <data name="AiProviderOrder" xml:space="preserve">
+    <value>Σειρά {order}</value>
+  </data>
+  <data name="AiProviderProfileLabel" xml:space="preserve">
+    <value>Προφίλ παρόχου</value>
+  </data>
+  <data name="AiProvidersHeading" xml:space="preserve">
+    <value>Πάροχοι</value>
+  </data>
+  <data name="AiRecordPastRunsOneFileDescription" xml:space="preserve">
+    <value>Ένα αρχείο καταγραφής προηγούμενων εκτελέσεων, σε ένα αρχείο.</value>
+  </data>
+  <data name="AiServerTokenWatermark" xml:space="preserve">
+    <value>Token διακομιστή</value>
+  </data>
+  <data name="AiServersAgentCanCallDescription" xml:space="preserve">
+    <value>Διακομιστές που μπορεί να καλεί ο πράκτορας. Ο καθένας παραθέτει τα εργαλεία που προσφέρει· ενεργοποιήστε μόνο όσα θέλετε.</value>
+  </data>
+  <data name="AiStoreAIProviderCredentialAccessibleName" xml:space="preserve">
+    <value>Αποθήκευση διαπιστευτηρίου παρόχου AI</value>
+  </data>
+  <data name="AiStoreMCPCredentialHeading" xml:space="preserve">
+    <value>Αποθήκευση διαπιστευτηρίου MCP</value>
+  </data>
+  <data name="AiSystemPromptHeading" xml:space="preserve">
+    <value>Προτροπή συστήματος</value>
+  </data>
+  <data name="AiTestMcpServerAccessibleName" xml:space="preserve">
+    <value>Δοκιμή διακομιστή MCP {name}</value>
+  </data>
+  <data name="AiTheseKeepAISettingsDescription" xml:space="preserve">
+    <value>Αυτά διαθέτουν τις δικές τους ρυθμίσεις AI, επομένως οι αλλαγές εδώ δεν τα επηρεάζουν.</value>
+  </data>
+  <data name="AiTitleModelLabel" xml:space="preserve">
+    <value>Μοντέλο τίτλων</value>
+  </data>
+  <data name="AiToolPermissionsMenuItem" xml:space="preserve">
+    <value>Δικαιώματα εργαλείων</value>
+  </data>
+  <data name="AiWhenConfiguredTitleGenerationDescription" xml:space="preserve">
+    <value>Όταν ρυθμιστεί, η δημιουργία τίτλου εκτελείται μία φορά μετά την πρώτη ολοκληρωμένη απάντηση.</value>
+  </data>
+  <data name="AiWorkspacesTheirOwnSettingsLabel" xml:space="preserve">
+    <value>Χώροι εργασίας με δικές τους ρυθμίσεις</value>
+  </data>
+  <data name="AppearanceAccentFollowSystem" xml:space="preserve">
+    <value>Ακολούθηση χρώματος έμφασης συστήματος</value>
+  </data>
+  <data name="AppearanceAccentHeading" xml:space="preserve">
+    <value>Χρώμα έμφασης</value>
+  </data>
+  <data name="AppearanceAccentModeAccessibleName" xml:space="preserve">
+    <value>Λειτουργία χρώματος έμφασης</value>
+  </data>
+  <data name="AppearanceAccentSourceBrand" xml:space="preserve">
+    <value>χρώμα επωνυμίας Asura</value>
+  </data>
+  <data name="AppearanceAccentSourceCustom" xml:space="preserve">
+    <value>προσαρμοσμένο χρώμα έμφασης</value>
+  </data>
+  <data name="AppearanceAccentSourceHost" xml:space="preserve">
+    <value>χρώμα έμφασης συστήματος</value>
+  </data>
+  <data name="AppearanceAccentStatus" xml:space="preserve">
+    <value>Χρώμα έμφασης: {source}</value>
+  </data>
+  <data name="AppearanceAccentStatusAdjusted" xml:space="preserve">
+    <value>Χρώμα έμφασης: {source} · προσαρμοσμένη αντίθεση</value>
+  </data>
+  <data name="AppearanceAppearanceValidationStatusAccessibleName" xml:space="preserve">
+    <value>Κατάσταση επικύρωσης εμφάνισης</value>
+  </data>
+  <data name="AppearanceApplicationSavesAutomatically" xml:space="preserve">
+    <value>Η εμφάνιση της εφαρμογής αποθηκεύεται αυτόματα.</value>
+  </data>
+  <data name="AppearanceApplicationTextSizeLabel" xml:space="preserve">
+    <value>Μέγεθος κειμένου εφαρμογής</value>
+  </data>
+  <data name="AppearanceAppliesOnlyWhenSourceCustomDescription" xml:space="preserve">
+    <value>Εφαρμόζεται μόνο όταν η πηγή είναι «Προσαρμοσμένο».</value>
+  </data>
+  <data name="AppearanceAsuraFollowsSystemsAppearanceDescription" xml:space="preserve">
+    <value>Το Asura ακολουθεί την εμφάνιση του συστήματος. Παρακάμψτε την μόνο όταν θέλετε το Asura να έχει διαφορετική όψη.</value>
+  </data>
+  <data name="AppearanceAsuraOrangeButton" xml:space="preserve">
+    <value>Πορτοκαλί Asura</value>
+  </data>
+  <data name="AppearanceBackgroundLabel" xml:space="preserve">
+    <value>Φόντο</value>
+  </data>
+  <data name="AppearanceBackgroundOpacityLabel" xml:space="preserve">
+    <value>Αδιαφάνεια φόντου</value>
+  </data>
+  <data name="AppearanceBackgroundOpacityRange" xml:space="preserve">
+    <value>Η αδιαφάνεια φόντου πρέπει να είναι από {minimum}% έως {maximum}%.</value>
+  </data>
+  <data name="AppearanceBottomText" xml:space="preserve">
+    <value>Κάτω</value>
+  </data>
+  <data name="AppearanceColorFormatInvalid" xml:space="preserve">
+    <value>Εισαγάγετε κάθε χρώμα ως έξι δεκαεξαδικά ψηφία, όπως #FF8800.</value>
+  </data>
+  <data name="AppearanceColorModeDarkAccessibleName" xml:space="preserve">
+    <value>Λειτουργία χρώματος Σκούρο</value>
+  </data>
+  <data name="AppearanceColorModeLightAccessibleName" xml:space="preserve">
+    <value>Λειτουργία χρώματος Ανοιχτό</value>
+  </data>
+  <data name="AppearanceColorModeSystemAccessibleName" xml:space="preserve">
+    <value>Λειτουργία χρώματος Συστήματος</value>
+  </data>
+  <data name="AppearanceColorsHeading" xml:space="preserve">
+    <value>Χρώματα</value>
+  </data>
+  <data name="AppearanceCompactButton" xml:space="preserve">
+    <value>Συμπαγής</value>
+  </data>
+  <data name="AppearanceCompactDensityAccessibleName" xml:space="preserve">
+    <value>Συμπαγής πυκνότητα</value>
+  </data>
+  <data name="AppearanceContentGlass" xml:space="preserve">
+    <value>γυάλινο περιεχόμενο</value>
+  </data>
+  <data name="AppearanceContentOpaque" xml:space="preserve">
+    <value>αδιαφανές περιεχόμενο</value>
+  </data>
+  <data name="AppearanceContrastAccentWarning" xml:space="preserve">
+    <value>το προσαρμοσμένο χρώμα έμφασης ενδέχεται να είναι δυσδιάκριτο σε μία λειτουργία χρώματος</value>
+  </data>
+  <data name="AppearanceContrastAnsiWarning" xml:space="preserve">
+    <value>{count, plural, one {# χρώμα ANSI είναι κάτω από 4,5:1 σε σχέση με το φόντο του τερματικού} other {# χρώματα ANSI είναι κάτω από 4,5:1 σε σχέση με το φόντο του τερματικού}}</value>
+  </data>
+  <data name="AppearanceContrastCursorWarning" xml:space="preserve">
+    <value>η αντίθεση του δρομέα τερματικού είναι {ratio}:1 (συνιστάται 3:1)</value>
+  </data>
+  <data name="AppearanceContrastSelectedTextWarning" xml:space="preserve">
+    <value>η αντίθεση του επιλεγμένου κειμένου τερματικού είναι {ratio}:1 (συνιστάται 4,5:1)</value>
+  </data>
+  <data name="AppearanceContrastSelectionEdgeWarning" xml:space="preserve">
+    <value>η αντίθεση του περιγράμματος επιλογής τερματικού είναι {ratio}:1 (συνιστάται 3:1)</value>
+  </data>
+  <data name="AppearanceContrastTextWarning" xml:space="preserve">
+    <value>η αντίθεση του κειμένου τερματικού είναι {ratio}:1 (συνιστάται 4,5:1)</value>
+  </data>
+  <data name="AppearanceContrastWarning" xml:space="preserve">
+    <value>Προειδοποίηση αντίθεσης: {warnings}.</value>
+  </data>
+  <data name="AppearanceCornersUIHeading" xml:space="preserve">
+    <value>Γωνίες &amp; διεπαφή</value>
+  </data>
+  <data name="AppearanceCursorLabel" xml:space="preserve">
+    <value>Δρομέας</value>
+  </data>
+  <data name="AppearanceCustomAccentColorAccessibleName" xml:space="preserve">
+    <value>Προσαρμοσμένο χρώμα έμφασης</value>
+  </data>
+  <data name="AppearanceCustomColorLabel" xml:space="preserve">
+    <value>Προσαρμοσμένο χρώμα</value>
+  </data>
+  <data name="AppearanceCustomizeHowAppLooksDescription" xml:space="preserve">
+    <value>Προσαρμόστε την όψη της εφαρμογής — χρωματικό συνδυασμό, χρώμα έμφασης και στυλ παραθύρου.</value>
+  </data>
+  <data name="AppearanceDarkText" xml:space="preserve">
+    <value>Σκούρο</value>
+  </data>
+  <data name="AppearanceDensityLabel" xml:space="preserve">
+    <value>Πυκνότητα</value>
+  </data>
+  <data name="AppearanceDensityTranslucencyHasBeenTooltip" xml:space="preserve">
+    <value>Η πυκνότητα ή η ημιδιαφάνεια διαφέρει από τις προεπιλογές αυτού του προφίλ.</value>
+  </data>
+  <data name="AppearanceDiscardChangesButton" xml:space="preserve">
+    <value>Απόρριψη αλλαγών</value>
+  </data>
+  <data name="AppearanceDiscardChangesDetail" xml:space="preserve">
+    <value>Ορισμένες αλλαγές εμφάνισης δεν ήταν δυνατό να αποθηκευτούν. Η απόρριψή τους επαναφέρει την τελευταία αποθηκευμένη εμφάνιση.</value>
+  </data>
+  <data name="AppearanceDiscardChangesHeading" xml:space="preserve">
+    <value>Απόρριψη αλλαγών εμφάνισης;</value>
+  </data>
+  <data name="AppearanceDiscardUnsavedAppearanceChangesAccessibleName" xml:space="preserve">
+    <value>Απόρριψη μη αποθηκευμένων αλλαγών εμφάνισης</value>
+  </data>
+  <data name="AppearanceEffectiveAccentStatusAccessibleName" xml:space="preserve">
+    <value>Ενεργή κατάσταση χρώματος έμφασης</value>
+  </data>
+  <data name="AppearanceEffectiveAppearanceStatusAccessibleName" xml:space="preserve">
+    <value>Ενεργή κατάσταση εμφάνισης</value>
+  </data>
+  <data name="AppearanceEffectiveMaterialStatusAccessibleName" xml:space="preserve">
+    <value>Ενεργή κατάσταση υλικού</value>
+  </data>
+  <data name="AppearanceEffectiveStatus" xml:space="preserve">
+    <value>Ενεργό: {profile} · {mode}</value>
+  </data>
+  <data name="AppearanceEffectiveStatusHighContrast" xml:space="preserve">
+    <value>Ενεργό: {profile} · {mode} · Υψηλή αντίθεση</value>
+  </data>
+  <data name="AppearanceExportDialogTitle" xml:space="preserve">
+    <value>Εξαγωγή εμφάνισης</value>
+  </data>
+  <data name="AppearanceExportFailed" xml:space="preserve">
+    <value>Δεν ήταν δυνατή η εξαγωγή του θέματος εμφάνισης.</value>
+  </data>
+  <data name="AppearanceExportWaitForSave" xml:space="preserve">
+    <value>Περιμένετε να ολοκληρωθεί η αποθήκευση της εμφάνισης και έπειτα εξαγάγετέ την.</value>
+  </data>
+  <data name="AppearanceExported" xml:space="preserve">
+    <value>Εξήχθη φορητό θέμα εμφάνισης.</value>
+  </data>
+  <data name="AppearanceFamilyLabel" xml:space="preserve">
+    <value>Οικογένεια</value>
+  </data>
+  <data name="AppearanceFileInvalid" xml:space="preserve">
+    <value>Αυτό το αρχείο δεν είναι θέμα εμφάνισης του Asura ή είναι κατεστραμμένο.</value>
+  </data>
+  <data name="AppearanceFileNoPermission" xml:space="preserve">
+    <value>Το Asura δεν έχει άδεια να ανοίξει αυτό το αρχείο.</value>
+  </data>
+  <data name="AppearanceFileUnreadable" xml:space="preserve">
+    <value>Δεν ήταν δυνατή η ανάγνωση του θέματος εμφάνισης. Βεβαιωθείτε ότι το αρχείο εξακολουθεί να υπάρχει και δοκιμάστε ξανά.</value>
+  </data>
+  <data name="AppearanceFineTuneTerminalPaletteDescription" xml:space="preserve">
+    <value>Ρυθμίστε με ακρίβεια την παλέτα του τερματικού και ελέγξτε τα χρώματα ANSI.</value>
+  </data>
+  <data name="AppearanceFollowSystemButton" xml:space="preserve">
+    <value>Ακολούθηση συστήματος</value>
+  </data>
+  <data name="AppearanceFollowSystemUsesSystemsDescription" xml:space="preserve">
+    <value>Η επιλογή «Ακολούθηση συστήματος» χρησιμοποιεί το μέγεθος κειμένου του συστήματος. Οι αλλαγές εφαρμόζονται αμέσως.</value>
+  </data>
+  <data name="AppearanceFontFamilyInvalid" xml:space="preserve">
+    <value>Εισαγάγετε ένα όνομα οικογένειας γραμματοσειράς σε μία γραμμή.</value>
+  </data>
+  <data name="AppearanceFontHeading" xml:space="preserve">
+    <value>Γραμματοσειρά</value>
+  </data>
+  <data name="AppearanceFontSizeRange" xml:space="preserve">
+    <value>Το μέγεθος γραμματοσειράς πρέπει να είναι από 6 έως 96 στιγμές.</value>
+  </data>
+  <data name="AppearanceForegroundLabel" xml:space="preserve">
+    <value>Προσκήνιο</value>
+  </data>
+  <data name="AppearanceGlassPanelsLabel" xml:space="preserve">
+    <value>Γυάλινα πλαίσια</value>
+  </data>
+  <data name="AppearanceImportDialogTitle" xml:space="preserve">
+    <value>Εισαγωγή εμφάνισης</value>
+  </data>
+  <data name="AppearanceLeftText" xml:space="preserve">
+    <value>Αριστερά</value>
+  </data>
+  <data name="AppearanceLetDesktopShowThroughDescription" xml:space="preserve">
+    <value>Επιτρέψτε να φαίνεται η επιφάνεια εργασίας και μέσα από τα πλαίσια, όχι μόνο από τις πλευρικές γραμμές και τη γραμμή τίτλου.</value>
+  </data>
+  <data name="AppearanceLightText" xml:space="preserve">
+    <value>Ανοιχτό</value>
+  </data>
+  <data name="AppearanceLineHeightLabel" xml:space="preserve">
+    <value>Ύψος γραμμής</value>
+  </data>
+  <data name="AppearanceLineHeightLoose" xml:space="preserve">
+    <value>Αραιό</value>
+  </data>
+  <data name="AppearanceLineHeightRange" xml:space="preserve">
+    <value>Το ύψος γραμμής πρέπει να είναι από 0,8 έως 3.</value>
+  </data>
+  <data name="AppearanceLineHeightTight" xml:space="preserve">
+    <value>Πυκνό</value>
+  </data>
+  <data name="AppearanceLiquidGlassUnavailable" xml:space="preserve">
+    <value>Το Liquid Glass δεν είναι διαθέσιμο· χρήση macOS Classic</value>
+  </data>
+  <data name="AppearanceMaterialActive" xml:space="preserve">
+    <value>Υλικό παραθύρου: ενεργό · {content}</value>
+  </data>
+  <data name="AppearanceMaterialGlassSidebar" xml:space="preserve">
+    <value>Υλικό παραθύρου: γυάλινη πλευρική γραμμή και μπάρα · {content}</value>
+  </data>
+  <data name="AppearanceMaterialHighContrast" xml:space="preserve">
+    <value>Υλικό παραθύρου: αδιαφανής εφεδρική όψη (υψηλή αντίθεση)</value>
+  </data>
+  <data name="AppearanceMaterialOff" xml:space="preserve">
+    <value>Υλικό παραθύρου: ανενεργό</value>
+  </data>
+  <data name="AppearanceMaterialReducedTransparency" xml:space="preserve">
+    <value>Υλικό παραθύρου: αδιαφανής εφεδρική όψη (μειωμένη διαφάνεια)</value>
+  </data>
+  <data name="AppearanceMaterialUnsupported" xml:space="preserve">
+    <value>Υλικό παραθύρου: αδιαφανής εφεδρική όψη (δεν υποστηρίζεται από αυτό το σύστημα)</value>
+  </data>
+  <data name="AppearanceModeMatchSystem" xml:space="preserve">
+    <value>Αντιστοίχιση με σύστημα</value>
+  </data>
+  <data name="AppearanceModeSummary" xml:space="preserve">
+    <value>Λειτουργία: {mode}</value>
+  </data>
+  <data name="AppearanceNoTerminalProfile" xml:space="preserve">
+    <value>Δεν υπάρχει προφίλ τερματικού για προεπισκόπηση.</value>
+  </data>
+  <data name="AppearanceNormalButton" xml:space="preserve">
+    <value>Κανονική</value>
+  </data>
+  <data name="AppearanceNormalDensityAccessibleName" xml:space="preserve">
+    <value>Κανονική πυκνότητα</value>
+  </data>
+  <data name="AppearanceOffLeavesMaterialsOwnDescription" xml:space="preserve">
+    <value>Η απενεργοποίηση αφήνει ανέπαφη τη φυσική ημιδιαφάνεια του υλικού. Η ενεργοποίηση εφαρμόζει από πάνω το χρώμα του παραθύρου: οι χαμηλότερες τιμές αφήνουν να φαίνεται περισσότερο η επιφάνεια εργασίας· στο μέγιστο, μοιάζει περισσότερο με πλαίσιο γύρω από τα τμήματα παρά με γυαλί.</value>
+  </data>
+  <data name="AppearanceOpacityClear" xml:space="preserve">
+    <value>Διαφανές</value>
+  </data>
+  <data name="AppearanceOpacityOpaque" xml:space="preserve">
+    <value>Αδιαφανές</value>
+  </data>
+  <data name="AppearanceOverrideBackgroundOpacityAccessibleName" xml:space="preserve">
+    <value>Παράκαμψη αδιαφάνειας φόντου</value>
+  </data>
+  <data name="AppearanceOverrideSystemAppearanceAccessibleName" xml:space="preserve">
+    <value>Παράκαμψη εμφάνισης συστήματος</value>
+  </data>
+  <data name="AppearancePaddingSpacingCornerRoundingDescription" xml:space="preserve">
+    <value>Εσωτερικά περιθώρια, αποστάσεις και στρογγύλεμα γωνιών σε όλη τη διεπαφή.</value>
+  </data>
+  <data name="AppearancePaletteLabel" xml:space="preserve">
+    <value>Παλέτα</value>
+  </data>
+  <data name="AppearancePickCustomAccentColorAccessibleName" xml:space="preserve">
+    <value>Επιλογή προσαρμοσμένου χρώματος έμφασης</value>
+  </data>
+  <data name="AppearancePickPresetStartCustomDescription" xml:space="preserve">
+    <value>Επιλέξτε μια προρύθμιση ή ξεκινήστε από μια προσαρμοσμένη παλέτα. Οι αλλαγές εφαρμόζονται αμέσως σε όλα τα τερματικά.</value>
+  </data>
+  <data name="AppearancePickTerminalBackgroundColorAccessibleName" xml:space="preserve">
+    <value>Επιλογή χρώματος φόντου τερματικού</value>
+  </data>
+  <data name="AppearancePickTerminalCursorColorAccessibleName" xml:space="preserve">
+    <value>Επιλογή χρώματος δρομέα τερματικού</value>
+  </data>
+  <data name="AppearancePickTerminalForegroundColorAccessibleName" xml:space="preserve">
+    <value>Επιλογή χρώματος προσκηνίου τερματικού</value>
+  </data>
+  <data name="AppearancePickTerminalSelectionColorAccessibleName" xml:space="preserve">
+    <value>Επιλογή χρώματος επιλογής τερματικού</value>
+  </data>
+  <data name="AppearancePlatformProfileLabel" xml:space="preserve">
+    <value>Προφίλ πλατφόρμας</value>
+  </data>
+  <data name="AppearancePlatformSummary" xml:space="preserve">
+    <value>Πλατφόρμα: {platform}</value>
+  </data>
+  <data name="AppearancePreviewFailed" xml:space="preserve">
+    <value>Δεν είναι δυνατή η προεπισκόπηση αυτών των ρυθμίσεων. Ελέγξτε τις τιμές και δοκιμάστε ξανά.</value>
+  </data>
+  <data name="AppearancePreviewHeading" xml:space="preserve">
+    <value>Προεπισκόπηση</value>
+  </data>
+  <data name="AppearancePreviewInUse" xml:space="preserve">
+    <value>Η εμφάνιση επεξεργάζεται ήδη σε άλλο παράθυρο. Εφαρμόστε ή ακυρώστε εκείνη την προεπισκόπηση πριν επεξεργαστείτε εδώ.</value>
+  </data>
+  <data name="AppearanceProfileMacOsClassic" xml:space="preserve">
+    <value>macOS Classic</value>
+  </data>
+  <data name="AppearanceProfileMacOsLiquidGlass" xml:space="preserve">
+    <value>macOS Liquid Glass</value>
+  </data>
+  <data name="AppearanceProfileSettingsChangedAccessibleName" xml:space="preserve">
+    <value>Οι ρυθμίσεις προφίλ άλλαξαν</value>
+  </data>
+  <data name="AppearancePutsBackTerminalPaletteHelpText" xml:space="preserve">
+    <value>Επαναφέρει την παλέτα και τη γραμματοσειρά τερματικού όπως ήταν όταν άνοιξε αυτή η σελίδα.</value>
+  </data>
+  <data name="AppearanceResetAppDefaultsButton" xml:space="preserve">
+    <value>Επαναφορά προεπιλογών εφαρμογής</value>
+  </data>
+  <data name="AppearanceResetApplicationAppearanceDefaultsAccessibleName" xml:space="preserve">
+    <value>Επαναφορά εμφάνισης εφαρμογής στις προεπιλογές</value>
+  </data>
+  <data name="AppearanceRetrySavingAppearanceChangesAccessibleName" xml:space="preserve">
+    <value>Επανάληψη αποθήκευσης αλλαγών εμφάνισης</value>
+  </data>
+  <data name="AppearanceRevertButton" xml:space="preserve">
+    <value>Επαναφορά</value>
+  </data>
+  <data name="AppearanceRevertTerminalPaletteFontAccessibleName" xml:space="preserve">
+    <value>Επαναφορά παλέτας και γραμματοσειράς τερματικού</value>
+  </data>
+  <data name="AppearanceRightText" xml:space="preserve">
+    <value>Δεξιά</value>
+  </data>
+  <data name="AppearanceSampleAccentColorScreenAccessibleName" xml:space="preserve">
+    <value>Δειγματοληψία χρώματος έμφασης από την οθόνη</value>
+  </data>
+  <data name="AppearanceSampleColorHint" xml:space="preserve">
+    <value>Κάντε κλικ οπουδήποτε για δειγματοληψία του χρώματος {field} · Esc για ακύρωση</value>
+  </data>
+  <data name="AppearanceSampleColorScreenTooltip" xml:space="preserve">
+    <value>Δειγματοληψία χρώματος από την οθόνη</value>
+  </data>
+  <data name="AppearanceSampleColorWindowTooltip" xml:space="preserve">
+    <value>Δειγματοληψία χρώματος από το παράθυρο</value>
+  </data>
+  <data name="AppearanceSampleTerminalBackgroundColorWindowAccessibleName" xml:space="preserve">
+    <value>Δειγματοληψία χρώματος φόντου τερματικού από το παράθυρο</value>
+  </data>
+  <data name="AppearanceSampleTerminalCursorColorWindowAccessibleName" xml:space="preserve">
+    <value>Δειγματοληψία χρώματος δρομέα τερματικού από το παράθυρο</value>
+  </data>
+  <data name="AppearanceSampleTerminalForegroundColorWindowAccessibleName" xml:space="preserve">
+    <value>Δειγματοληψία χρώματος προσκηνίου τερματικού από το παράθυρο</value>
+  </data>
+  <data name="AppearanceSampleTerminalSelectionColorWindowAccessibleName" xml:space="preserve">
+    <value>Δειγματοληψία χρώματος επιλογής τερματικού από το παράθυρο</value>
+  </data>
+  <data name="AppearanceSaveCanceled" xml:space="preserve">
+    <value>Ακυρώθηκε η αποθήκευση των αλλαγών εμφάνισης.</value>
+  </data>
+  <data name="AppearanceSaveChangesFailed" xml:space="preserve">
+    <value>Το Asura δεν μπόρεσε να αποθηκεύσει τις αλλαγές εμφάνισης. Δοκιμάστε ξανά.</value>
+  </data>
+  <data name="AppearanceSaveFailed" xml:space="preserve">
+    <value>Δεν είναι δυνατή η αποθήκευση της εμφάνισης. Ελέγξτε τις τιμές και δοκιμάστε ξανά.</value>
+  </data>
+  <data name="AppearanceSaved" xml:space="preserve">
+    <value>Η εμφάνιση αποθηκεύτηκε.</value>
+  </data>
+  <data name="AppearanceSavedAppearanceHeading" xml:space="preserve">
+    <value>Αποθηκευμένη εμφάνιση</value>
+  </data>
+  <data name="AppearanceSavedConnectionsText" xml:space="preserve">
+    <value>Αποθηκευμένες συνδέσεις</value>
+  </data>
+  <data name="AppearanceSavedProfileShellRendersDescription" xml:space="preserve">
+    <value>Το αποθηκευμένο προφίλ όπως το αποδίδει το κέλυφος αυτή τη στιγμή.</value>
+  </data>
+  <data name="AppearanceSavedRestored" xml:space="preserve">
+    <value>Επαναφέρθηκε η αποθηκευμένη εμφάνιση.</value>
+  </data>
+  <data name="AppearanceScaleApplicationTextAcrossDescription" xml:space="preserve">
+    <value>Κλιμάκωση του κειμένου της εφαρμογής σε κάθε παράθυρο του Asura.</value>
+  </data>
+  <data name="AppearanceScreensText" xml:space="preserve">
+    <value>Οθόνες</value>
+  </data>
+  <data name="AppearanceScrollbackRange" xml:space="preserve">
+    <value>Το ιστορικό κύλισης πρέπει να είναι από 0 έως 10.000.000 γραμμές.</value>
+  </data>
+  <data name="AppearanceSelectionLabel" xml:space="preserve">
+    <value>Επιλογή</value>
+  </data>
+  <data name="AppearanceSetBackgroundOpacityLabel" xml:space="preserve">
+    <value>Ορισμός αδιαφάνειας φόντου</value>
+  </data>
+  <data name="AppearanceSettingsText" xml:space="preserve">
+    <value>Ρυθμίσεις</value>
+  </data>
+  <data name="AppearanceShowDesktopThroughWindowsDescription" xml:space="preserve">
+    <value>Εμφάνιση της επιφάνειας εργασίας μέσα από τις πλευρικές γραμμές και τη γραμμή τίτλου του παραθύρου.</value>
+  </data>
+  <data name="AppearanceShowTabBarLabel" xml:space="preserve">
+    <value>Εμφάνιση γραμμής καρτελών</value>
+  </data>
+  <data name="AppearanceShowWorkspacesPanelLabel" xml:space="preserve">
+    <value>Εμφάνιση πλαισίου χώρων εργασίας</value>
+  </data>
+  <data name="AppearanceSizeLabel" xml:space="preserve">
+    <value>Μέγεθος</value>
+  </data>
+  <data name="AppearanceSourceLabel" xml:space="preserve">
+    <value>Πηγή</value>
+  </data>
+  <data name="AppearanceSpaciousButton" xml:space="preserve">
+    <value>Ευρύχωρη</value>
+  </data>
+  <data name="AppearanceSpaciousDensityAccessibleName" xml:space="preserve">
+    <value>Ευρύχωρη πυκνότητα</value>
+  </data>
+  <data name="AppearanceSystemText" xml:space="preserve">
+    <value>Σύστημα</value>
+  </data>
+  <data name="AppearanceTabPlacementLabel" xml:space="preserve">
+    <value>Θέση καρτελών</value>
+  </data>
+  <data name="AppearanceTabStripBottomAccessibleName" xml:space="preserve">
+    <value>Γραμμή καρτελών στο κάτω μέρος</value>
+  </data>
+  <data name="AppearanceTabStripOnLeftAccessibleName" xml:space="preserve">
+    <value>Γραμμή καρτελών στα αριστερά</value>
+  </data>
+  <data name="AppearanceTabStripOnRightAccessibleName" xml:space="preserve">
+    <value>Γραμμή καρτελών στα δεξιά</value>
+  </data>
+  <data name="AppearanceTabStripTopAccessibleName" xml:space="preserve">
+    <value>Γραμμή καρτελών στο επάνω μέρος</value>
+  </data>
+  <data name="AppearanceTabsWorkspacesHeading" xml:space="preserve">
+    <value>Καρτέλες &amp; χώροι εργασίας</value>
+  </data>
+  <data name="AppearanceTerminalBackgroundColorAccessibleName" xml:space="preserve">
+    <value>Χρώμα φόντου τερματικού</value>
+  </data>
+  <data name="AppearanceTerminalContrastStatusAccessibleName" xml:space="preserve">
+    <value>Κατάσταση αντίθεσης τερματικού</value>
+  </data>
+  <data name="AppearanceTerminalCursorColorAccessibleName" xml:space="preserve">
+    <value>Χρώμα δρομέα τερματικού</value>
+  </data>
+  <data name="AppearanceTerminalFontFamilyAccessibleName" xml:space="preserve">
+    <value>Οικογένεια γραμματοσειράς τερματικού</value>
+  </data>
+  <data name="AppearanceTerminalFontSizeAccessibleName" xml:space="preserve">
+    <value>Μέγεθος γραμματοσειράς τερματικού</value>
+  </data>
+  <data name="AppearanceTerminalForegroundColorAccessibleName" xml:space="preserve">
+    <value>Χρώμα προσκηνίου τερματικού</value>
+  </data>
+  <data name="AppearanceTerminalLineHeightAccessibleName" xml:space="preserve">
+    <value>Ύψος γραμμής τερματικού</value>
+  </data>
+  <data name="AppearanceTerminalPaletteHeading" xml:space="preserve">
+    <value>Παλέτα τερματικού</value>
+  </data>
+  <data name="AppearanceTerminalProfilesTypefaceSizeDescription" xml:space="preserve">
+    <value>Η γραμματοσειρά, το μέγεθος και το ύψος γραμμής του προφίλ τερματικού.</value>
+  </data>
+  <data name="AppearanceTerminalSaveFailed" xml:space="preserve">
+    <value>Δεν ήταν δυνατή η αποθήκευση της εμφάνισης τερματικού.</value>
+  </data>
+  <data name="AppearanceTerminalSaveRefused" xml:space="preserve">
+    <value>Το Asura δεν μπόρεσε να αποθηκεύσει την εμφάνιση του τερματικού. Ελέγξτε τη γραμματοσειρά, τα μεγέθη και τα χρώματα και δοκιμάστε ξανά.</value>
+  </data>
+  <data name="AppearanceTerminalSavesAutomatically" xml:space="preserve">
+    <value>Η εμφάνιση του τερματικού αποθηκεύεται αυτόματα. Η επαναφορά αποκαθιστά την παλέτα και τη γραμματοσειρά από τη στιγμή που άνοιξε αυτή η σελίδα.</value>
+  </data>
+  <data name="AppearanceTerminalSelectionColorAccessibleName" xml:space="preserve">
+    <value>Χρώμα επιλογής τερματικού</value>
+  </data>
+  <data name="AppearanceTextScaleFollowHost" xml:space="preserve">
+    <value>Ακολούθηση συστήματος</value>
+  </data>
+  <data name="AppearanceTextSizeRange" xml:space="preserve">
+    <value>Το μέγεθος κειμένου πρέπει να είναι από 50% έως 400%.</value>
+  </data>
+  <data name="AppearanceTextSizeSummary" xml:space="preserve">
+    <value>Μέγεθος κειμένου: {size}</value>
+  </data>
+  <data name="AppearanceThemeFileType" xml:space="preserve">
+    <value>Θέμα εμφάνισης Asura</value>
+  </data>
+  <data name="AppearanceThemeHeading" xml:space="preserve">
+    <value>Θέμα</value>
+  </data>
+  <data name="AppearanceTopText" xml:space="preserve">
+    <value>Επάνω</value>
+  </data>
+  <data name="AppearanceTranslucencyLabel" xml:space="preserve">
+    <value>Ημιδιαφάνεια</value>
+  </data>
+  <data name="AppearanceTranslucentTerminalBackgroundLabel" xml:space="preserve">
+    <value>Ημιδιαφανές φόντο τερματικού</value>
+  </data>
+  <data name="AppearanceTryAgainButton" xml:space="preserve">
+    <value>Δοκιμάστε ξανά</value>
+  </data>
+  <data name="AppearanceTypographyHeading" xml:space="preserve">
+    <value>Τυπογραφία</value>
+  </data>
+  <data name="AppearanceUsePaletteAccessibleName" xml:space="preserve">
+    <value>Χρήση της παλέτας {name}</value>
+  </data>
+  <data name="AppearanceWhereInterfaceAccentComesDescription" xml:space="preserve">
+    <value>Από πού προέρχεται το χρώμα έμφασης της διεπαφής.</value>
+  </data>
+  <data name="AppearanceWhereTabStripSitsDescription" xml:space="preserve">
+    <value>Πού τοποθετείται η γραμμή καρτελών και πώς διατάσσεται το πλαίσιο χώρων εργασίας.</value>
+  </data>
+  <data name="AppearanceWhereTabStripSitsDescription2" xml:space="preserve">
+    <value>Πού τοποθετείται η γραμμή καρτελών</value>
+  </data>
+  <data name="AppearanceWhichEdgeWorkspacesPanelDescription" xml:space="preserve">
+    <value>Σε ποια πλευρά τοποθετείται το πλαίσιο χώρων εργασίας</value>
+  </data>
+  <data name="AppearanceWhichSystemsLookMatchDescription" xml:space="preserve">
+    <value>Ποιου συστήματος η όψη να ακολουθείται: κουμπιά παραθύρου, ακτίνα γωνιών και πυκνότητα.</value>
+  </data>
+  <data name="AppearanceWindowCornersDensityInterfaceBehaviorDescription" xml:space="preserve">
+    <value>Γωνίες παραθύρων, πυκνότητα και συμπεριφορά διεπαφής.</value>
+  </data>
+  <data name="AppearanceWorkspacesPanelOnLeftAccessibleName" xml:space="preserve">
+    <value>Πλαίσιο χώρων εργασίας στα αριστερά</value>
+  </data>
+  <data name="AppearanceWorkspacesPanelOnRightAccessibleName" xml:space="preserve">
+    <value>Πλαίσιο χώρων εργασίας στα δεξιά</value>
+  </data>
+  <data name="AppearanceWorkspacesPanelPlacementLabel" xml:space="preserve">
+    <value>Θέση πλαισίου χώρων εργασίας</value>
+  </data>
+  <data name="ArtifactCount" xml:space="preserve">
+    <value>{count, plural, one {# στοιχείο} other {# στοιχεία}}</value>
+  </data>
+  <data name="BrowserAddBrowserProfileAccessibleName" xml:space="preserve">
+    <value>Προσθήκη προφίλ προγράμματος περιήγησης</value>
+  </data>
+  <data name="BrowserAddPersistentBrowserProfileAccessibleName" xml:space="preserve">
+    <value>Προσθήκη μόνιμου προφίλ προγράμματος περιήγησης</value>
+  </data>
+  <data name="BrowserAddPersistentButton" xml:space="preserve">
+    <value>Προσθήκη μόνιμου</value>
+  </data>
+  <data name="BrowserAddPrivateButton" xml:space="preserve">
+    <value>Προσθήκη ιδιωτικού</value>
+  </data>
+  <data name="BrowserAddPrivateSessionBrowserProfileAccessibleName" xml:space="preserve">
+    <value>Προσθήκη προφίλ προγράμματος περιήγησης ιδιωτικής συνεδρίας</value>
+  </data>
+  <data name="BrowserAddProfileTooltip" xml:space="preserve">
+    <value>Προσθήκη προφίλ…</value>
+  </data>
+  <data name="BrowserBrowserHTTPAuthenticationHostAccessibleName" xml:space="preserve">
+    <value>Κεντρικός υπολογιστής ελέγχου ταυτότητας HTTP προγράμματος περιήγησης</value>
+  </data>
+  <data name="BrowserBrowserHTTPAuthenticationNetworkRouteAccessibleName" xml:space="preserve">
+    <value>Διαδρομή δικτύου ελέγχου ταυτότητας HTTP προγράμματος περιήγησης</value>
+  </data>
+  <data name="BrowserBrowserHTTPAuthenticationPasswordAccessibleName" xml:space="preserve">
+    <value>Κωδικός πρόσβασης ελέγχου ταυτότητας HTTP προγράμματος περιήγησης</value>
+  </data>
+  <data name="BrowserBrowserHTTPAuthenticationPortAccessibleName" xml:space="preserve">
+    <value>Θύρα ελέγχου ταυτότητας HTTP προγράμματος περιήγησης</value>
+  </data>
+  <data name="BrowserBrowserHTTPAuthenticationProtocolAccessibleName" xml:space="preserve">
+    <value>Πρωτόκολλο ελέγχου ταυτότητας HTTP προγράμματος περιήγησης</value>
+  </data>
+  <data name="BrowserBrowserHTTPAuthenticationRealmAccessibleName" xml:space="preserve">
+    <value>Περιοχή (realm) ελέγχου ταυτότητας HTTP προγράμματος περιήγησης</value>
+  </data>
+  <data name="BrowserBrowserHTTPAuthenticationSchemeAccessibleName" xml:space="preserve">
+    <value>Σχήμα ελέγχου ταυτότητας HTTP προγράμματος περιήγησης</value>
+  </data>
+  <data name="BrowserBrowserHTTPAuthenticationUsernameAccessibleName" xml:space="preserve">
+    <value>Όνομα χρήστη ελέγχου ταυτότητας HTTP προγράμματος περιήγησης</value>
+  </data>
+  <data name="BrowserBrowsingDataHeading" xml:space="preserve">
+    <value>Δεδομένα περιήγησης</value>
+  </data>
+  <data name="BrowserCancelBrowserProfileClearingAccessibleName" xml:space="preserve">
+    <value>Ακύρωση εκκαθάρισης προφίλ προγράμματος περιήγησης</value>
+  </data>
+  <data name="BrowserClearCookiesButton" xml:space="preserve">
+    <value>Εκκαθάριση cookies</value>
+  </data>
+  <data name="BrowserClearCookiesHTTPAuthenticationDescription" xml:space="preserve">
+    <value>Εκκαθαρίστε ξεχωριστά τα cookies ή τον έλεγχο ταυτότητας HTTP για το επιλεγμένο προφίλ. Για να επαναφέρετε όλα τα δεδομένα του, κλείστε πρώτα κάθε πλαίσιο προγράμματος περιήγησης που το χρησιμοποιεί. Οι λήψεις αποκλείονται και η εκκαθάριση δεν αγγίζει ποτέ τα δικά σας αρχεία.</value>
+  </data>
+  <data name="BrowserClearCookiesSelectedBrowserProfileAccessibleName" xml:space="preserve">
+    <value>Εκκαθάριση cookies για το επιλεγμένο προφίλ προγράμματος περιήγησης</value>
+  </data>
+  <data name="BrowserClearHTTPAuthenticationButton" xml:space="preserve">
+    <value>Εκκαθάριση ελέγχου ταυτότητας HTTP</value>
+  </data>
+  <data name="BrowserClearHTTPAuthenticationSelectedAccessibleName" xml:space="preserve">
+    <value>Εκκαθάριση ελέγχου ταυτότητας HTTP για το επιλεγμένο προφίλ προγράμματος περιήγησης</value>
+  </data>
+  <data name="BrowserConnectThroughLabel" xml:space="preserve">
+    <value>Σύνδεση μέσω</value>
+  </data>
+  <data name="BrowserDefaultBrowserProfileSharingAccessibleName" xml:space="preserve">
+    <value>Κοινή χρήση προεπιλεγμένου προφίλ προγράμματος περιήγησης</value>
+  </data>
+  <data name="BrowserDefaultNamedBrowserProfileAccessibleName" xml:space="preserve">
+    <value>Προεπιλεγμένο επώνυμο προφίλ προγράμματος περιήγησης</value>
+  </data>
+  <data name="BrowserDefaultNamedProfileLabel" xml:space="preserve">
+    <value>Προεπιλεγμένο επώνυμο προφίλ</value>
+  </data>
+  <data name="BrowserDefaultProfileSharingLabel" xml:space="preserve">
+    <value>Κοινή χρήση προεπιλεγμένου προφίλ</value>
+  </data>
+  <data name="BrowserDefaultsHeading" xml:space="preserve">
+    <value>Προεπιλογές</value>
+  </data>
+  <data name="BrowserDeleteMenuItem" xml:space="preserve">
+    <value>Διαγραφή…</value>
+  </data>
+  <data name="BrowserDeleteProfileTooltip" xml:space="preserve">
+    <value>Διαγραφή προφίλ…</value>
+  </data>
+  <data name="BrowserDeleteSelectedBrowserProfileAccessibleName" xml:space="preserve">
+    <value>Διαγραφή επιλεγμένου προφίλ προγράμματος περιήγησης</value>
+  </data>
+  <data name="BrowserDetachButton" xml:space="preserve">
+    <value>Αποσύνδεση</value>
+  </data>
+  <data name="BrowserDetachSelectedBrowserProfileAccessibleName" xml:space="preserve">
+    <value>Αποσύνδεση ελέγχου ταυτότητας HTTP του επιλεγμένου προφίλ προγράμματος περιήγησης</value>
+  </data>
+  <data name="BrowserDiscardAuthenticationDetail" xml:space="preserve">
+    <value>Ο έλεγχος ταυτότητας HTTP που εισαγάγατε για αυτό το προφίλ προγράμματος περιήγησης δεν έχει αποθηκευτεί. Αν τον απορρίψετε, το προφίλ διατηρεί τον έλεγχο ταυτότητας που είχε.</value>
+  </data>
+  <data name="BrowserDiscardAuthenticationHeading" xml:space="preserve">
+    <value>Απόρριψη αλλαγών ελέγχου ταυτότητας HTTP;</value>
+  </data>
+  <data name="BrowserDiscardedWhenPanelClosesTooltip" xml:space="preserve">
+    <value>Απορρίπτεται όταν κλείνει το πλαίσιό του</value>
+  </data>
+  <data name="BrowserEnableProfileAccessibleName" xml:space="preserve">
+    <value>Ενεργοποίηση προφίλ προγράμματος περιήγησης {name}</value>
+  </data>
+  <data name="BrowserHTTPAuthenticationHeading" xml:space="preserve">
+    <value>Έλεγχος ταυτότητας HTTP</value>
+  </data>
+  <data name="BrowserHttpAuthenticationDescription" xml:space="preserve">
+    <value>Απαντά σε αιτήματα σύνδεσης Basic ή Digest από έναν ιστότοπο, μέσω μίας διαδρομής, για το επιλεγμένο προφίλ. Ο κωδικός πρόσβασης παραμένει στο {store}.</value>
+  </data>
+  <data name="BrowserKeptBetweenRunsEncryptedTooltip" xml:space="preserve">
+    <value>Διατηρείται μεταξύ εκτελέσεων, κρυπτογραφείται κατά την έξοδο από το Asura</value>
+  </data>
+  <data name="BrowserLeavePasswordEmptyKeepText" xml:space="preserve">
+    <value>Αφήστε κενό τον κωδικό πρόσβασης για να διατηρήσετε τον αποθηκευμένο. Το ενσωματωμένο προφίλ δεν μπορεί να αποθηκεύσει έλεγχο ταυτότητας. Τα ανοιχτά πλαίσια προγράμματος περιήγησης διατηρούν τις ρυθμίσεις προφίλ με τις οποίες ξεκίνησαν μέχρι να κλείσουν.</value>
+  </data>
+  <data name="BrowserManageBrowserProfilesPersistentDescription" xml:space="preserve">
+    <value>Διαχειριστείτε τα προφίλ προγράμματος περιήγησης. Τα μόνιμα προφίλ διατηρούν cookies, αποθηκευτικό χώρο ιστοτόπων, προσωρινή μνήμη και ιστορικό σε κρυπτογραφημένο χώρο αποθήκευσης μεταξύ εκτελέσεων. Τα αιτήματα αδειών και οι λήψεις αποκλείονται.</value>
+  </data>
+  <data name="BrowserNamedBrowserProfilesAccessibleName" xml:space="preserve">
+    <value>Επώνυμα προφίλ προγράμματος περιήγησης</value>
+  </data>
+  <data name="BrowserNamedProfilesHeading" xml:space="preserve">
+    <value>Επώνυμα προφίλ</value>
+  </data>
+  <data name="BrowserNewBrowserProfileNameAccessibleName" xml:space="preserve">
+    <value>Όνομα νέου προφίλ προγράμματος περιήγησης</value>
+  </data>
+  <data name="BrowserNewProfileNameWatermark" xml:space="preserve">
+    <value>Όνομα νέου προφίλ</value>
+  </data>
+  <data name="BrowserOperationsWatermark" xml:space="preserve">
+    <value>Λειτουργίες</value>
+  </data>
+  <data name="BrowserPersistentProfilesEncryptedWhenDescription" xml:space="preserve">
+    <value>Τα μόνιμα προφίλ κρυπτογραφούνται όταν κλείνει το Asura και επαναφέρονται την επόμενη φορά που ανοίγει. Τα ιδιωτικά προφίλ απορρίπτονται όταν κλείνει το πλαίσιό τους. Επιλέξτε ένα προφίλ για να διαχειριστείτε τον έλεγχο ταυτότητας και τα αποθηκευμένα δεδομένα του παρακάτω.</value>
+  </data>
+  <data name="BrowserPersistentProfilesKeepCookiesDescription" xml:space="preserve">
+    <value>Τα μόνιμα προφίλ διατηρούν cookies, αποθηκευτικό χώρο ιστοτόπων, προσωρινή μνήμη και ιστορικό σε κρυπτογραφημένο χώρο αποθήκευσης μεταξύ εκτελέσεων. Τα αιτήματα αδειών και οι λήψεις αποκλείονται.</value>
+  </data>
+  <data name="BrowserProfileNameLabel" xml:space="preserve">
+    <value>Όνομα προφίλ</value>
+  </data>
+  <data name="BrowserProtocolLabel" xml:space="preserve">
+    <value>Πρωτόκολλο</value>
+  </data>
+  <data name="BrowserRealmOptionalLabel" xml:space="preserve">
+    <value>Περιοχή / realm (προαιρετικό)</value>
+  </data>
+  <data name="BrowserRequiredWhenAttachingLeaveHelpText" xml:space="preserve">
+    <value>Απαιτείται κατά τη σύνδεση· αφήστε το κενό για να διατηρηθεί ο αποθηκευμένος κωδικός πρόσβασης.</value>
+  </data>
+  <data name="BrowserRequiredWhenAttachingWatermark" xml:space="preserve">
+    <value>Απαιτείται κατά τη σύνδεση</value>
+  </data>
+  <data name="BrowserResetAllDataButton" xml:space="preserve">
+    <value>Επαναφορά όλων των δεδομένων</value>
+  </data>
+  <data name="BrowserResetAllDataSelectedAccessibleName" xml:space="preserve">
+    <value>Επαναφορά όλων των δεδομένων για το επιλεγμένο προφίλ προγράμματος περιήγησης</value>
+  </data>
+  <data name="BrowserSaveAuthenticationButton" xml:space="preserve">
+    <value>Αποθήκευση ελέγχου ταυτότητας</value>
+  </data>
+  <data name="BrowserSaveSelectedBrowserProfileAccessibleName" xml:space="preserve">
+    <value>Αποθήκευση ελέγχου ταυτότητας HTTP του επιλεγμένου προφίλ προγράμματος περιήγησης</value>
+  </data>
+  <data name="BrowserSavedDataLabel" xml:space="preserve">
+    <value>Αποθηκευμένα δεδομένα</value>
+  </data>
+  <data name="BrowserSchemeLabel" xml:space="preserve">
+    <value>Σχήμα</value>
+  </data>
+  <data name="BrowserUsedNewBrowserPanelsDescription" xml:space="preserve">
+    <value>Χρησιμοποιείται από νέα πλαίσια προγράμματος περιήγησης. Αν είναι απενεργοποιημένο ή λείπει, το πλαίσιο το αναφέρει αντί να χρησιμοποιήσει άλλο προφίλ.</value>
+  </data>
+  <data name="BrowserWhetherBrowserPanelsUseDescription" xml:space="preserve">
+    <value>Αν τα πλαίσια προγράμματος περιήγησης που χρησιμοποιούν το ενσωματωμένο προεπιλεγμένο προφίλ μοιράζονται μία συνεδρία σε όλους τους χώρους εργασίας ή διατηρούν ξεχωριστή για κάθε χώρο εργασίας.</value>
+  </data>
+  <data name="ClearedSnapshots" xml:space="preserve">
+    <value>{count, plural, one {Εκκαθαρίστηκε # στιγμιότυπο.} other {Εκκαθαρίστηκαν # στιγμιότυπα.}}</value>
+  </data>
+  <data name="ConflictCountOrNone" xml:space="preserve">
+    <value>{count, plural, =0 {Χωρίς διενέξεις} one {# διένεξη} other {# διενέξεις}}</value>
+  </data>
+  <data name="ConnectionsAddConnectionAccessibleName" xml:space="preserve">
+    <value>Προσθήκη σύνδεσης</value>
+  </data>
+  <data name="ConnectionsAddConnectionReachServerDescription" xml:space="preserve">
+    <value>Προσθέστε μια σύνδεση για πρόσβαση σε διακομιστή, σύμπλεγμα, βάση δεδομένων ή απομακρυσμένα αρχεία.</value>
+  </data>
+  <data name="ConnectionsAddConnectionTooltip" xml:space="preserve">
+    <value>Προσθήκη σύνδεσης…</value>
+  </data>
+  <data name="ConnectionsCredentialsStayIn" xml:space="preserve">
+    <value>Τα διαπιστευτήρια για αποθηκευμένες συνδέσεις παραμένουν στο {store}.</value>
+  </data>
+  <data name="ConnectionsDeleteConnectionTooltip" xml:space="preserve">
+    <value>Διαγραφή σύνδεσης</value>
+  </data>
+  <data name="ConnectionsDeleteSelectedConnectionAccessibleName" xml:space="preserve">
+    <value>Διαγραφή επιλεγμένης σύνδεσης</value>
+  </data>
+  <data name="ConnectionsEditConnectionAccessibleName" xml:space="preserve">
+    <value>Επεξεργασία σύνδεσης {name}</value>
+  </data>
+  <data name="ConnectionsFilterConnectionsWatermark" xml:space="preserve">
+    <value>Φιλτράρισμα συνδέσεων</value>
+  </data>
+  <data name="ConnectionsFilterSavedConnectionsAccessibleName" xml:space="preserve">
+    <value>Φιλτράρισμα αποθηκευμένων συνδέσεων</value>
+  </data>
+  <data name="ConnectionsManageSavedTerminalFileDescription" xml:space="preserve">
+    <value>Διαχειριστείτε τις αποθηκευμένες συνδέσεις τερματικού, αρχείων, βάσεων δεδομένων και Kubernetes.</value>
+  </data>
+  <data name="ConnectionsMoveWorkspaceMenuItem" xml:space="preserve">
+    <value>Μετακίνηση σε χώρο εργασίας</value>
+  </data>
+  <data name="ConnectionsNoMatchesHeading" xml:space="preserve">
+    <value>Δεν βρέθηκαν αντιστοιχίες</value>
+  </data>
+  <data name="ConnectionsNoSavedConnectionMatchesFilterDescription" xml:space="preserve">
+    <value>Καμία αποθηκευμένη σύνδεση δεν ταιριάζει με το φίλτρο.</value>
+  </data>
+  <data name="ConnectionsNoSavedConnectionsHeading" xml:space="preserve">
+    <value>Δεν υπάρχουν αποθηκευμένες συνδέσεις</value>
+  </data>
+  <data name="ConnectionsSavedConnectionsHeading" xml:space="preserve">
+    <value>Αποθηκευμένες συνδέσεις</value>
+  </data>
+  <data name="ConnectionsSharedAllWorkspacesAnyDescription" xml:space="preserve">
+    <value>Κοινόχρηστες σε όλους τους χώρους εργασίας: κάθε χώρος εργασίας μπορεί να ανοίξει μία σε καρτέλα ή πλαίσιο.</value>
+  </data>
+  <data name="ConnectionsTheseKeepConnectionsOnlyDescription" xml:space="preserve">
+    <value>Αυτοί οι χώροι εργασίας διατηρούν τις δικές τους συνδέσεις. Ανοίξτε τις ρυθμίσεις ενός χώρου εργασίας για να τις δείτε.</value>
+  </data>
+  <data name="ConnectionsWorkspacesTheirOwnConnectionsLabel" xml:space="preserve">
+    <value>Χώροι εργασίας με δικές τους συνδέσεις</value>
+  </data>
+  <data name="DataCurrentSessionHistoryPrivacyAccessibleName" xml:space="preserve">
+    <value>Τρέχον απόρρητο ιστορικού συνεδριών</value>
+  </data>
+  <data name="DataExportSupportInformationWithoutDescription" xml:space="preserve">
+    <value>Εξαγωγή πληροφοριών υποστήριξης χωρίς περιεχόμενο τερματικού, εντολές, διαπιστευτήρια ή τιμές περιβάλλοντος.</value>
+  </data>
+  <data name="DataGettingStartedLocalPrivacyLabel" xml:space="preserve">
+    <value>Πρώτα βήματα &amp; τοπικό απόρρητο</value>
+  </data>
+  <data name="DataOpenSessionHistoryPrivacyControlsAccessibleName" xml:space="preserve">
+    <value>Άνοιγμα στοιχείων ελέγχου απορρήτου ιστορικού συνεδριών</value>
+  </data>
+  <data name="DataReviewGettingStartedSetupAccessibleName" xml:space="preserve">
+    <value>Έλεγχος αρχικής ρύθμισης</value>
+  </data>
+  <data name="DataReviewSetupButton" xml:space="preserve">
+    <value>Έλεγχος ρύθμισης…</value>
+  </data>
+  <data name="DataReviewSetupImportExportDescription" xml:space="preserve">
+    <value>Ελέγξτε την αρχική ρύθμιση, εισαγάγετε ή εξαγάγετε ρυθμίσεις και διαχειριστείτε τη διατήρηση του ιστορικού συνεδριών.</value>
+  </data>
+  <data name="DataSessionHistoryButton" xml:space="preserve">
+    <value>Ιστορικό συνεδριών</value>
+  </data>
+  <data name="DataSetupPrivacyHeading" xml:space="preserve">
+    <value>Ρύθμιση &amp; απόρρητο</value>
+  </data>
+  <data name="DiagnosticsActionUnavailable" xml:space="preserve">
+    <value>Αυτό δεν είναι διαθέσιμο σε αυτόν τον υπολογιστή.</value>
+  </data>
+  <data name="DiagnosticsBundleActionCanceled" xml:space="preserve">
+    <value>Η ενέργεια πακέτου ακυρώθηκε.</value>
+  </data>
+  <data name="DiagnosticsBundleCreated" xml:space="preserve">
+    <value>Το πακέτο διαγνωστικών {name} δημιουργήθηκε.</value>
+  </data>
+  <data name="DiagnosticsBundleFileType" xml:space="preserve">
+    <value>Πακέτο διαγνωστικών Asura</value>
+  </data>
+  <data name="DiagnosticsCancelDiagnosticsExportAccessibleName" xml:space="preserve">
+    <value>Ακύρωση εξαγωγής διαγνωστικών</value>
+  </data>
+  <data name="DiagnosticsChooseDetailMessage" xml:space="preserve">
+    <value>Επιλέξτε πόσες επιλέξιμες διαγνωστικές λεπτομέρειες θα συμπεριληφθούν. Το φιλτράρισμα μυστικών εφαρμόζεται πάντα.</value>
+  </data>
+  <data name="DiagnosticsCollecting" xml:space="preserve">
+    <value>Συλλογή των επιλεγμένων διαγνωστικών.</value>
+  </data>
+  <data name="DiagnosticsCompleteSaveDialog" xml:space="preserve">
+    <value>Ολοκληρώστε ή κλείστε το παράθυρο διαλόγου αποθήκευσης του συστήματος για να συνεχίσετε.</value>
+  </data>
+  <data name="DiagnosticsCreateBundleButton" xml:space="preserve">
+    <value>Δημιουργία πακέτου…</value>
+  </data>
+  <data name="DiagnosticsCreateDiagnosticsBundleAccessibleName" xml:space="preserve">
+    <value>Δημιουργία πακέτου διαγνωστικών</value>
+  </data>
+  <data name="DiagnosticsCreateFailed" xml:space="preserve">
+    <value>Το Asura δεν μπόρεσε να δημιουργήσει το αρχείο διαγνωστικών. Δοκιμάστε ξανά.</value>
+  </data>
+  <data name="DiagnosticsCreateFailedNothingShared" xml:space="preserve">
+    <value>Το Asura δεν μπόρεσε να δημιουργήσει το αρχείο διαγνωστικών. Δεν κοινοποιήθηκαν διαγνωστικές λεπτομέρειες. Δοκιμάστε ξανά.</value>
+  </data>
+  <data name="DiagnosticsCreateSupportArchiveAfterDescription" xml:space="preserve">
+    <value>Δημιουργήστε ένα αρχείο υποστήριξης αφού ελέγξετε τα περιεχόμενά του.</value>
+  </data>
+  <data name="DiagnosticsDestinationUnavailable" xml:space="preserve">
+    <value>Ο επιλεγμένος προορισμός διαγνωστικών δεν είναι διαθέσιμος ή δεν είναι εγγράψιμος.</value>
+  </data>
+  <data name="DiagnosticsDiagnosticDetailLabel" xml:space="preserve">
+    <value>Λεπτομέρειες διαγνωστικών</value>
+  </data>
+  <data name="DiagnosticsDiagnosticsBundleHeading" xml:space="preserve">
+    <value>Πακέτο διαγνωστικών</value>
+  </data>
+  <data name="DiagnosticsDiagnosticsDetailRedactionLevelAccessibleName" xml:space="preserve">
+    <value>Λεπτομέρειες διαγνωστικών και επίπεδο απόκρυψης</value>
+  </data>
+  <data name="DiagnosticsDiagnosticsExportProgressAccessibleName" xml:space="preserve">
+    <value>Πρόοδος εξαγωγής διαγνωστικών</value>
+  </data>
+  <data name="DiagnosticsExportCanceled" xml:space="preserve">
+    <value>Η εξαγωγή διαγνωστικών ακυρώθηκε.</value>
+  </data>
+  <data name="DiagnosticsExportDialogTitle" xml:space="preserve">
+    <value>Εξαγωγή διαγνωστικών</value>
+  </data>
+  <data name="DiagnosticsFullDescription" xml:space="preserve">
+    <value>Προσθέτει επιλέξιμα αρχεία καταγραφής εφαρμογής και αναφορές σφαλμάτων· το υποχρεωτικό φιλτράρισμα μυστικών εξακολουθεί να ισχύει.</value>
+  </data>
+  <data name="DiagnosticsFullOption" xml:space="preserve">
+    <value>Πλήρη διαγνωστικά</value>
+  </data>
+  <data name="DiagnosticsInvalidRequest" xml:space="preserve">
+    <value>Η πηγή διαγνωστικών δημιούργησε ένα μη έγκυρο αίτημα εξαγωγής.</value>
+  </data>
+  <data name="DiagnosticsLastExportedBundleHeading" xml:space="preserve">
+    <value>Τελευταίο εξαγόμενο πακέτο</value>
+  </data>
+  <data name="DiagnosticsOpenLastDiagnosticsBundleAccessibleName" xml:space="preserve">
+    <value>Άνοιγμα τελευταίου πακέτου διαγνωστικών</value>
+  </data>
+  <data name="DiagnosticsOpenedBundle" xml:space="preserve">
+    <value>Άνοιξε το τελευταίο πακέτο διαγνωστικών.</value>
+  </data>
+  <data name="DiagnosticsReceiptSummary" xml:space="preserve">
+    <value>{artifacts} · αρχείο {size}</value>
+  </data>
+  <data name="DiagnosticsRevealLastDiagnosticsBundleAccessibleName" xml:space="preserve">
+    <value>Εμφάνιση τελευταίου πακέτου διαγνωστικών στον διαχειριστή αρχείων</value>
+  </data>
+  <data name="DiagnosticsRevealedBundle" xml:space="preserve">
+    <value>Εμφανίστηκε το τελευταίο πακέτο διαγνωστικών στον διαχειριστή αρχείων.</value>
+  </data>
+  <data name="DiagnosticsSafeOnlyMessage" xml:space="preserve">
+    <value>Αυτή η εγκατάσταση υποστηρίζει μόνο εξαγωγή ασφαλούς σύνοψης. Το φιλτράρισμα μυστικών εφαρμόζεται πάντα.</value>
+  </data>
+  <data name="DiagnosticsSafeSummaryDescription" xml:space="preserve">
+    <value>Εξάγει την κατάσταση στοιχείων και συνόψεις επιδόσεων με τις ελάχιστες διαγνωστικές λεπτομέρειες.</value>
+  </data>
+  <data name="DiagnosticsSafeSummaryOption" xml:space="preserve">
+    <value>Ασφαλής σύνοψη</value>
+  </data>
+  <data name="DiagnosticsSecretsNeverIncludedTitle" xml:space="preserve">
+    <value>Τα μυστικά δεν συμπεριλαμβάνονται ποτέ</value>
+  </data>
+  <data name="DiagnosticsShowFailed" xml:space="preserve">
+    <value>Το Asura δεν μπόρεσε να εμφανίσει το αρχείο διαγνωστικών. Βρείτε το στον φάκελο που επιλέξατε.</value>
+  </data>
+  <data name="DiagnosticsShowFolderButton" xml:space="preserve">
+    <value>Εμφάνιση στον φάκελο</value>
+  </data>
+  <data name="DiagnosticsStatusAccessibleName" xml:space="preserve">
+    <value>Κατάσταση εξαγωγής διαγνωστικών</value>
+  </data>
+  <data name="DiagnosticsStatusCanceled" xml:space="preserve">
+    <value>Ακυρώθηκε</value>
+  </data>
+  <data name="DiagnosticsStatusChoosing" xml:space="preserve">
+    <value>Επιλογή</value>
+  </data>
+  <data name="DiagnosticsStatusCollecting" xml:space="preserve">
+    <value>Συλλογή</value>
+  </data>
+  <data name="DiagnosticsStatusCreated" xml:space="preserve">
+    <value>Δημιουργήθηκε</value>
+  </data>
+  <data name="DiagnosticsStatusError" xml:space="preserve">
+    <value>Σφάλμα</value>
+  </data>
+  <data name="DiagnosticsStatusExporting" xml:space="preserve">
+    <value>Εξαγωγή</value>
+  </data>
+  <data name="DiagnosticsStatusWithMessageAccessibleName" xml:space="preserve">
+    <value>Κατάσταση εξαγωγής διαγνωστικών: {message}</value>
+  </data>
+  <data name="DiagnosticsTerminalContentsCommandsCredentialsFootnote" xml:space="preserve">
+    <value>Περιεχόμενα τερματικού, εντολές, διαπιστευτήρια, τιμές περιβάλλοντος και άλλα μυστικά δεν προστίθενται ποτέ στο πακέτο.</value>
+  </data>
+  <data name="DiagnosticsTooLarge" xml:space="preserve">
+    <value>Τα επιλεγμένα διαγνωστικά υπερβαίνουν τα ασφαλή όρια μεγέθους εξαγωγής.</value>
+  </data>
+  <data name="DiagnosticsUnsafeContent" xml:space="preserve">
+    <value>Η εξαγωγή διακόπηκε επειδή τα διαγνωστικά δεν πέρασαν τον υποχρεωτικό έλεγχο ασφαλείας.</value>
+  </data>
+  <data name="DiagnosticsWritingBundle" xml:space="preserve">
+    <value>Έλεγχος και εγγραφή του πακέτου διαγνωστικών.</value>
+  </data>
+  <data name="ExportSessionHistoryTitle" xml:space="preserve">
+    <value>{count, plural, one {Εξαγωγή ιστορικού συνεδριών (# συνεδρία)} other {Εξαγωγή ιστορικού συνεδριών (# συνεδρίες)}}</value>
+  </data>
+  <data name="FailedSequenceBehaviorDiscardAndShowHint" xml:space="preserve">
+    <value>Απόρριψη και εμφάνιση υπόδειξης</value>
+  </data>
+  <data name="FailedSequenceBehaviorPassThrough" xml:space="preserve">
+    <value>Διέλευση</value>
+  </data>
+  <data name="FileCount" xml:space="preserve">
+    <value>{count, plural, one {# αρχείο} other {# αρχεία}}</value>
+  </data>
+  <data name="FilesAutoLoadPreviewThresholdMegabytesAccessibleName" xml:space="preserve">
+    <value>Όριο αυτόματης φόρτωσης προεπισκόπησης σε megabyte</value>
+  </data>
+  <data name="FilesAutoLoadPreviewsUpLabel" xml:space="preserve">
+    <value>Αυτόματη φόρτωση προεπισκοπήσεων έως</value>
+  </data>
+  <data name="FilesChooseHowRemoteFilesDescription" xml:space="preserve">
+    <value>Επιλέξτε πώς γίνεται η προεπισκόπηση και η προσωρινή αποθήκευση των απομακρυσμένων αρχείων. Οι συνδέσεις αρχείων βρίσκονται στη σελίδα «Συνδέσεις».</value>
+  </data>
+  <data name="FilesClearCacheButton" xml:space="preserve">
+    <value>Εκκαθάριση προσωρινής μνήμης</value>
+  </data>
+  <data name="FilesClearPreviewCacheAccessibleName" xml:space="preserve">
+    <value>Εκκαθάριση προσωρινής μνήμης προεπισκοπήσεων</value>
+  </data>
+  <data name="FilesKeepDownloadedPreviewsBetweenRunsLabel" xml:space="preserve">
+    <value>Διατήρηση ληφθέντων προεπισκοπήσεων μεταξύ εκτελέσεων</value>
+  </data>
+  <data name="FilesMBText" xml:space="preserve">
+    <value>MB</value>
+  </data>
+  <data name="FilesMostDiskPreviewCacheDescription" xml:space="preserve">
+    <value>Μέγιστος χώρος δίσκου που μπορεί να χρησιμοποιεί η προσωρινή μνήμη προεπισκοπήσεων. Όταν γεμίσει, αφαιρούνται πρώτα τα αντίγραφα που προβλήθηκαν παλαιότερα. Αυτό περιορίζει το μέγεθος της προσωρινής μνήμης και δεν εμποδίζει ποτέ μια προεπισκόπηση.</value>
+  </data>
+  <data name="FilesPreviewCacheLabel" xml:space="preserve">
+    <value>Προσωρινή μνήμη προεπισκοπήσεων</value>
+  </data>
+  <data name="FilesPreviewCacheSizeLimitLabel" xml:space="preserve">
+    <value>Όριο μεγέθους προσωρινής μνήμης προεπισκοπήσεων</value>
+  </data>
+  <data name="FilesPreviewCacheSizeLimitMegabytesAccessibleName" xml:space="preserve">
+    <value>Όριο μεγέθους προσωρινής μνήμης προεπισκοπήσεων σε megabyte</value>
+  </data>
+  <data name="FilesRemotePreviewsHeading" xml:space="preserve">
+    <value>Απομακρυσμένες προεπισκοπήσεις</value>
+  </data>
+  <data name="FilesSelectingRemoteFileDownloadsDescription" xml:space="preserve">
+    <value>Η επιλογή ενός απομακρυσμένου αρχείου το κατεβάζει για προεπισκόπηση. Αρχεία έως αυτό το μέγεθος ανακτώνται τη στιγμή που επιλέγονται· τα μεγαλύτερα εμφανίζουν αντ’ αυτού μια ενέργεια λήψης, ώστε η κύλιση σε μια λίστα να μην καταναλώνει ποτέ εύρος ζώνης που δεν ζητήσατε. Τα τοπικά αρχεία δεν επηρεάζονται — δεν γίνεται καμία λήψη γι’ αυτά.</value>
+  </data>
+  <data name="FilesWhenOnDownloadedFilesDescription" xml:space="preserve">
+    <value>Όταν είναι ενεργό, τα αρχεία που λήφθηκαν παραμένουν στον δίσκο ώστε το εκ νέου άνοιγμά τους να είναι άμεσο, ακόμη και μετά από επανεκκίνηση. Όταν είναι ανενεργό, οι προεπισκοπήσεις διατηρούνται μόνο όσο εκτελείται το Asura, στη μνήμη ή σε κρυπτογραφημένο αρχείο, και διαγράφονται κατά τον τερματισμό. Αν το Asura τερματιστεί απροσδόκητα, τυχόν αντίγραφο που απομένει δεν μπορεί να αναγνωστεί.</value>
+  </data>
+  <data name="FormatSample" xml:space="preserve">
+    <value>{date} · {time} · {number} · {size}</value>
+  </data>
+  <data name="FormatSampleName" xml:space="preserve">
+    <value>Δείγμα μορφοποίησης</value>
+  </data>
+  <data name="IconPickerAllText" xml:space="preserve">
+    <value>Όλα</value>
+  </data>
+  <data name="IconPickerFilterIconsWatermark" xml:space="preserve">
+    <value>Φιλτράρισμα εικονιδίων</value>
+  </data>
+  <data name="IconPickerIconCount" xml:space="preserve">
+    <value>{count, plural, one {# εικονίδιο} other {# εικονίδια}}</value>
+  </data>
+  <data name="IconPickerNoMatches" xml:space="preserve">
+    <value>Κανένα εικονίδιο δεν ταιριάζει με αυτή την αναζήτηση.</value>
+  </data>
+  <data name="IconPickerPickOrNarrow" xml:space="preserve">
+    <value>Επιλέξτε ένα ή περιορίστε την αναζήτηση.</value>
+  </data>
+  <data name="IconPickerSearchForMore" xml:space="preserve">
+    <value>Κάντε αναζήτηση για να δείτε τα υπόλοιπα εικονίδια.</value>
+  </data>
+  <data name="IconPickerShowEveryIconTooltip" xml:space="preserve">
+    <value>Εμφάνιση όλων των εικονιδίων</value>
+  </data>
+  <data name="KeybindingConflictsBeforeSave" xml:space="preserve">
+    <value>{count, plural, one {Επιλύστε # διένεξη συντόμευσης πριν από την αποθήκευση. {issues}} other {Επιλύστε # διενέξεις συντομεύσεων πριν από την αποθήκευση. {issues}}}</value>
+  </data>
+  <data name="KeymapIssueExactBinding" xml:space="preserve">
+    <value>Η συντόμευση «{shortcut}» έχει εκχωρηθεί περισσότερες από μία φορές σε: {contexts}.</value>
+  </data>
+  <data name="KeymapIssueMenuShortcut" xml:space="preserve">
+    <value>Η συντόμευση «{shortcut}» αντιστοιχεί στο μενού «{owner}», οπότε εκτελείται το μενού αντί γι’ αυτή την εντολή.</value>
+  </data>
+  <data name="KeymapIssueOverlappingContexts" xml:space="preserve">
+    <value>Η συντόμευση «{shortcut}» είναι ασαφής σε πλαίσια που μπορούν να είναι ενεργά ταυτόχρονα.</value>
+  </data>
+  <data name="KeymapIssuePrefixCollision" xml:space="preserve">
+    <value>Οι συντομεύσεις «{first}» και «{second}» δεν μπορούν να επιλυθούν ταυτόχρονα όσο τα πλαίσιά τους αλληλεπικαλύπτονται.</value>
+  </data>
+  <data name="KeymapIssueShadowedBinding" xml:space="preserve">
+    <value>Η συντόμευση «{shortcut}» στο πλαίσιο χαμηλότερης προτεραιότητας επισκιάζεται όποτε είναι ενεργά και τα δύο πλαίσια.</value>
+  </data>
+  <data name="KeymapIssueSystemShortcut" xml:space="preserve">
+    <value>Η συντόμευση «{shortcut}» δεσμεύεται από το macOS για «{owner}», οπότε δεν φτάνει ποτέ στο Asura.</value>
+  </data>
+  <data name="KeymapIssueTerminalSequence" xml:space="preserve">
+    <value>Η συντόμευση τερματικού «{shortcut}» πρέπει να περιέχει ακριβώς έναν συνδυασμό πλήκτρων. Οι ακολουθίες πολλαπλών πατημάτων διατίθενται στις αντιστοιχίσεις πλήκτρων της εφαρμογής.</value>
+  </data>
+  <data name="KeymapIssueUnknownCommand" xml:space="preserve">
+    <value>Αυτή η έκδοση του Asura δεν διαθέτει την εντολή «{command}». Η συντόμευσή της διατηρείται για μεταγενέστερες εκδόσεις.</value>
+  </data>
+  <data name="KeymapIssueUnsupportedTerminalKey" xml:space="preserve">
+    <value>Το πλήκτρο τερματικού «{key}» δεν υποστηρίζεται από κάθε μηχανή απόδοσης επιφάνειας εργασίας.</value>
+  </data>
+  <data name="LanguageLabel" xml:space="preserve">
+    <value>Γλώσσα</value>
+  </data>
+  <data name="LanguageRegionDescription" xml:space="preserve">
+    <value>Η γλώσσα των κειμένων του Asura και η περιοχή που ακολουθούν οι ημερομηνίες, οι ώρες και οι αριθμοί του.</value>
+  </data>
+  <data name="LanguageRegionHeading" xml:space="preserve">
+    <value>Γλώσσα και περιοχή</value>
+  </data>
+  <data name="NavAILabel" xml:space="preserve">
+    <value>AI</value>
+  </data>
+  <data name="NavAboutLabel" xml:space="preserve">
+    <value>Σχετικά</value>
+  </data>
+  <data name="NavAppearanceLabel" xml:space="preserve">
+    <value>Εμφάνιση</value>
+  </data>
+  <data name="NavBackToAccessibleName" xml:space="preserve">
+    <value>Πίσω στη σελίδα «{page}»</value>
+  </data>
+  <data name="NavBackToTooltip" xml:space="preserve">
+    <value>Πίσω στη σελίδα «{page}» (⌘[)</value>
+  </data>
+  <data name="NavBackTooltip" xml:space="preserve">
+    <value>Πίσω (⌘[)</value>
+  </data>
+  <data name="NavBrowserLabel" xml:space="preserve">
+    <value>Πρόγραμμα περιήγησης</value>
+  </data>
+  <data name="NavConnectionsLabel" xml:space="preserve">
+    <value>Συνδέσεις</value>
+  </data>
+  <data name="NavDataDiagnosticsLabel" xml:space="preserve">
+    <value>Δεδομένα και διαγνωστικά</value>
+  </data>
+  <data name="NavFilesTransfersLabel" xml:space="preserve">
+    <value>Αρχεία και μεταφορές</value>
+  </data>
+  <data name="NavForwardAccessibleName" xml:space="preserve">
+    <value>Μπροστά</value>
+  </data>
+  <data name="NavForwardToTooltip" xml:space="preserve">
+    <value>Μπροστά στη σελίδα «{page}» (⌘])</value>
+  </data>
+  <data name="NavForwardTooltip" xml:space="preserve">
+    <value>Μπροστά (⌘])</value>
+  </data>
+  <data name="NavGeneralText" xml:space="preserve">
+    <value>Γενικά</value>
+  </data>
+  <data name="NavKeyboardShortcutsLabel" xml:space="preserve">
+    <value>Συντομεύσεις πληκτρολογίου</value>
+  </data>
+  <data name="NavNetworkingLabel" xml:space="preserve">
+    <value>Δικτύωση</value>
+  </data>
+  <data name="NavNoResultsOnPageText" xml:space="preserve">
+    <value>Κανένα αποτέλεσμα σε αυτή τη σελίδα</value>
+  </data>
+  <data name="NavNoResultsText" xml:space="preserve">
+    <value>Κανένα αποτέλεσμα</value>
+  </data>
+  <data name="NavNotificationsLabel" xml:space="preserve">
+    <value>Ειδοποιήσεις</value>
+  </data>
+  <data name="NavPanelsText" xml:space="preserve">
+    <value>Πίνακες</value>
+  </data>
+  <data name="NavQuickTerminalLabel" xml:space="preserve">
+    <value>Γρήγορο τερματικό</value>
+  </data>
+  <data name="NavSearchSettingsAccessibleName" xml:space="preserve">
+    <value>Αναζήτηση ρυθμίσεων</value>
+  </data>
+  <data name="NavSecuritySecretsLabel" xml:space="preserve">
+    <value>Ασφάλεια και μυστικά</value>
+  </data>
+  <data name="NavSettingsPagesAccessibleName" xml:space="preserve">
+    <value>Σελίδες ρυθμίσεων</value>
+  </data>
+  <data name="NavSharedAllWorkspacesText" xml:space="preserve">
+    <value>Κοινόχρηστα σε όλους τους χώρους εργασίας</value>
+  </data>
+  <data name="NavTerminalLabel" xml:space="preserve">
+    <value>Τερματικό</value>
+  </data>
+  <data name="NavWorkspacesScreensLabel" xml:space="preserve">
+    <value>Χώροι εργασίας και οθόνες</value>
+  </data>
+  <data name="NetworkConnectionMovedToWorkspace" xml:space="preserve">
+    <value>Η σύνδεση «{connection}» ανήκει πλέον στον χώρο εργασίας «{workspace}».</value>
+  </data>
+  <data name="NetworkConnectionNowShared" xml:space="preserve">
+    <value>Η σύνδεση «{connection}» είναι πλέον κοινόχρηστη σε όλους τους χώρους εργασίας.</value>
+  </data>
+  <data name="NetworkCredentialReady" xml:space="preserve">
+    <value>Το διαπιστευτήριο ({credential}) είναι έτοιμο. Αποθηκεύστε τη διαδρομή για να αποθηκευτεί ({store}).</value>
+  </data>
+  <data name="NotificationsAgentCompletedBody" xml:space="preserve">
+    <value>Ο πράκτορας ολοκλήρωσε την εργασία του.</value>
+  </data>
+  <data name="NotificationsAgentFailedBody" xml:space="preserve">
+    <value>Η εκτέλεση του πράκτορα απέτυχε.</value>
+  </data>
+  <data name="NotificationsAgentRunFinishesFailsDescription" xml:space="preserve">
+    <value>Εκτέλεση πράκτορα που ολοκληρώνεται ή αποτυγχάνει ενώ ο πίνακάς της δεν είναι ορατός.</value>
+  </data>
+  <data name="NotificationsAgentRunNotificationsAccessibleName" xml:space="preserve">
+    <value>Ειδοποιήσεις εκτέλεσης πράκτορα</value>
+  </data>
+  <data name="NotificationsAgentRunsLabel" xml:space="preserve">
+    <value>Εκτελέσεις πράκτορα</value>
+  </data>
+  <data name="NotificationsAllowed" xml:space="preserve">
+    <value>Επιτρέπονται</value>
+  </data>
+  <data name="NotificationsAsuraPostsSystemsNotificationDescription" xml:space="preserve">
+    <value>Το Asura αποστέλλει ειδοποιήσεις στο κέντρο ειδοποιήσεων του συστήματος ενώ εργάζεστε σε άλλη εφαρμογή. Όσο το Asura βρίσκεται στο προσκήνιο, εμφανίζει ενδείξεις προσοχής στον πίνακα, την καρτέλα και τον χώρο εργασίας αντί για πλαίσιο ειδοποίησης.</value>
+  </data>
+  <data name="NotificationsAuthorizedDetail" xml:space="preserve">
+    <value>Το σύστημα εμφανίζει τις ειδοποιήσεις του Asura. Η εμφάνισή τους ορίζεται στις Ρυθμίσεις συστήματος.</value>
+  </data>
+  <data name="NotificationsBackgroundWorkBody" xml:space="preserve">
+    <value>Η εργασία στον χώρο εργασίας «{workspace}» ολοκληρώθηκε.</value>
+  </data>
+  <data name="NotificationsBackgroundWorkTitle" xml:space="preserve">
+    <value>Ολοκληρώθηκε εργασία στο παρασκήνιο</value>
+  </data>
+  <data name="NotificationsBellBody" xml:space="preserve">
+    <value>Το τερματικό ήχησε το κουδούνι του.</value>
+  </data>
+  <data name="NotificationsChooseWhatAsuraPostsDescription" xml:space="preserve">
+    <value>Επιλέξτε τι αποστέλλει το Asura στο κέντρο ειδοποιήσεων του συστήματος ενώ εργάζεστε σε άλλη εφαρμογή. Όσο το Asura βρίσκεται στο προσκήνιο, εμφανίζει ενδείξεις προσοχής στον πίνακα, την καρτέλα και τον χώρο εργασίας αντί για πλαίσιο ειδοποίησης.</value>
+  </data>
+  <data name="NotificationsDefaultBody" xml:space="preserve">
+    <value>Νέα ειδοποίηση</value>
+  </data>
+  <data name="NotificationsDeniedDetail" xml:space="preserve">
+    <value>Οι ειδοποιήσεις για το Asura είναι απενεργοποιημένες στις Ρυθμίσεις συστήματος, επομένως καμία από τις παρακάτω πηγές δεν μπορεί να στείλει ειδοποιήσεις. Οι ενδείξεις προσοχής εντός του Asura εξακολουθούν να εμφανίζονται.</value>
+  </data>
+  <data name="NotificationsEachSourcePostsOnDescription" xml:space="preserve">
+    <value>Κάθε πηγή δημοσιεύει αυτόνομα. Η απενεργοποίηση μιας πηγής διακόπτει τα πλαίσια ειδοποίησής της· οι ενδείξεις προσοχής της εντός του Asura παραμένουν.</value>
+  </data>
+  <data name="NotificationsFileTransferFinishesFailsDescription" xml:space="preserve">
+    <value>Μεταφορά αρχείου που ολοκληρώνεται ή αποτυγχάνει.</value>
+  </data>
+  <data name="NotificationsFileTransferNotificationsAccessibleName" xml:space="preserve">
+    <value>Ειδοποιήσεις μεταφοράς αρχείων</value>
+  </data>
+  <data name="NotificationsFileTransfersLabel" xml:space="preserve">
+    <value>Μεταφορές αρχείων</value>
+  </data>
+  <data name="NotificationsNotDeterminedDetail" xml:space="preserve">
+    <value>Το σύστημα ζητά άδεια την πρώτη φορά που το Asura έχει κάτι να σας ειδοποιήσει.</value>
+  </data>
+  <data name="NotificationsNotYetAsked" xml:space="preserve">
+    <value>Δεν ζητήθηκε ακόμη</value>
+  </data>
+  <data name="NotificationsNotificationsAsuraLabel" xml:space="preserve">
+    <value>Ειδοποιήσεις για το Asura</value>
+  </data>
+  <data name="NotificationsNotificationsProgramsSendTerminalDescription" xml:space="preserve">
+    <value>Ειδοποιήσεις που στέλνουν προγράμματα από το τερματικό, το κουδούνι όταν το προφίλ τερματικού το αποστέλλει στο σύστημα, καθώς και εργασίες που ολοκληρώνονται σε χώρο εργασίας στο παρασκήνιο.</value>
+  </data>
+  <data name="NotificationsOpenNotificationSettingsAsuraAccessibleName" xml:space="preserve">
+    <value>Άνοιγμα ρυθμίσεων ειδοποιήσεων για το Asura στις Ρυθμίσεις συστήματος</value>
+  </data>
+  <data name="NotificationsSourcesHeading" xml:space="preserve">
+    <value>Πηγές</value>
+  </data>
+  <data name="NotificationsSystemPermissionHeading" xml:space="preserve">
+    <value>Άδεια συστήματος</value>
+  </data>
+  <data name="NotificationsTerminalNotificationsAccessibleName" xml:space="preserve">
+    <value>Ειδοποιήσεις τερματικού</value>
+  </data>
+  <data name="NotificationsTransferCompletedBody" xml:space="preserve">
+    <value>Η μεταφορά αρχείου ολοκληρώθηκε.</value>
+  </data>
+  <data name="NotificationsTransferFailedBody" xml:space="preserve">
+    <value>Η μεταφορά αρχείου απέτυχε.</value>
+  </data>
+  <data name="NotificationsTurnedOff" xml:space="preserve">
+    <value>Απενεργοποιημένες</value>
+  </data>
+  <data name="NotificationsUnavailableDetail" xml:space="preserve">
+    <value>Αυτό το σύστημα δεν διαθέτει κέντρο ειδοποιήσεων στο οποίο να μπορεί να δημοσιεύει το Asura. Οι ενδείξεις προσοχής εντός του Asura εξακολουθούν να εμφανίζονται.</value>
+  </data>
+  <data name="NotificationsUnknownDetail" xml:space="preserve">
+    <value>Το σύστημα δεν ανέφερε αν το Asura επιτρέπεται να δημοσιεύει ειδοποιήσεις.</value>
+  </data>
+  <data name="OnboardingCheckFailed" xml:space="preserve">
+    <value>Δεν ήταν δυνατός ο έλεγχος της εγκατάστασής σας. Δεν άλλαξε τίποτα.</value>
+  </data>
+  <data name="OnboardingCheckingSetup" xml:space="preserve">
+    <value>Έλεγχος της εγκατάστασής σας…</value>
+  </data>
+  <data name="OnboardingCheckingShell" xml:space="preserve">
+    <value>Έλεγχος διαθεσιμότητας του προεπιλεγμένου κελύφους σας.</value>
+  </data>
+  <data name="OnboardingCheckingState" xml:space="preserve">
+    <value>Γίνεται έλεγχος</value>
+  </data>
+  <data name="OnboardingCheckingVault" xml:space="preserve">
+    <value>Έλεγχος διαθεσιμότητας της ασφαλούς αποθήκευσης κωδικών πρόσβασης.</value>
+  </data>
+  <data name="OnboardingLoadFailed" xml:space="preserve">
+    <value>Δεν ήταν δυνατή η φόρτωση της κατάστασης εγκατάστασής σας. Δοκιμάστε ξανά.</value>
+  </data>
+  <data name="OnboardingNeedsAttention" xml:space="preserve">
+    <value>Κάτι παρακάτω χρειάζεται προσοχή, αλλά μπορείτε να χρησιμοποιήσετε κανονικά τον εκκινητή.</value>
+  </data>
+  <data name="OnboardingNoLocalTerminal" xml:space="preserve">
+    <value>Δεν έχει ρυθμιστεί τοπικό τερματικό. Προσθέστε ένα στις Συνδέσεις.</value>
+  </data>
+  <data name="OnboardingNothingAccessed" xml:space="preserve">
+    <value>Δεν ανοίχθηκε κανένα τερματικό και δεν έγινε πρόσβαση σε κανέναν κωδικό πρόσβασης κατά τη διάρκεια αυτών των ελέγχων.</value>
+  </data>
+  <data name="OnboardingReviewIntroduction" xml:space="preserve">
+    <value>Βεβαιωθείτε ότι το τερματικό και η ασφαλής αποθήκευση κωδικών πρόσβασης είναι έτοιμα για χρήση.</value>
+  </data>
+  <data name="OnboardingReviewTitle" xml:space="preserve">
+    <value>Έλεγχος της εγκατάστασής σας</value>
+  </data>
+  <data name="OnboardingSaveStepFailed" xml:space="preserve">
+    <value>Δεν ήταν δυνατή η αποθήκευση αυτού του βήματος. Δοκιμάστε ξανά.</value>
+  </data>
+  <data name="OnboardingSaveStepFailedNothingChanged" xml:space="preserve">
+    <value>Δεν ήταν δυνατή η αποθήκευση αυτού του βήματος. Δεν άλλαξε τίποτα άλλο.</value>
+  </data>
+  <data name="OnboardingSaving" xml:space="preserve">
+    <value>Αποθήκευση…</value>
+  </data>
+  <data name="OnboardingSetupReady" xml:space="preserve">
+    <value>Η εγκατάστασή σας είναι έτοιμη.</value>
+  </data>
+  <data name="OnboardingShellAvailable" xml:space="preserve">
+    <value>Το προεπιλεγμένο κέλυφός σας είναι διαθέσιμο.</value>
+  </data>
+  <data name="OnboardingShellFailed" xml:space="preserve">
+    <value>{error} Ανοίξτε τις Συνδέσεις για να το διορθώσετε.</value>
+  </data>
+  <data name="OnboardingStillLoading" xml:space="preserve">
+    <value>Η κατάσταση της εγκατάστασής σας φορτώνεται ακόμη. Δοκιμάστε ξανά σε λίγο.</value>
+  </data>
+  <data name="OnboardingVaultMemoryOnly" xml:space="preserve">
+    <value>Μόνο στη μνήμη</value>
+  </data>
+  <data name="OnboardingVaultMemoryOnlyDetail" xml:space="preserve">
+    <value>Οι κωδικοί πρόσβασης θα διατηρούνται μόνο μέχρι να κλείσει το Asura.</value>
+  </data>
+  <data name="OnboardingVaultPassphrase" xml:space="preserve">
+    <value>Η φράση πρόσβασής σας προστατεύει τους κωδικούς πρόσβασης που αποθηκεύονται σε αυτόν τον χώρο εργασίας.</value>
+  </data>
+  <data name="OnboardingVaultSystem" xml:space="preserve">
+    <value>Οι κωδικοί πρόσβασης μπορούν να αποθηκεύονται με ασφάλεια από το λειτουργικό σας σύστημα.</value>
+  </data>
+  <data name="OnboardingVaultUnavailableDetail" xml:space="preserve">
+    <value>Το Asura δεν μπορεί να αποθηκεύσει κωδικούς πρόσβασης με ασφάλεια. Τα τερματικά που δεν χρειάζονται αποθηκευμένο κωδικό πρόσβασης θα εξακολουθούν να λειτουργούν.</value>
+  </data>
+  <data name="OnboardingWelcomeIntroduction" xml:space="preserve">
+    <value>Το Asura έλεγξε τα βασικά στοιχεία που χρειάζεστε για να ξεκινήσετε.</value>
+  </data>
+  <data name="OnboardingWelcomeTitle" xml:space="preserve">
+    <value>Καλώς ήρθατε στο Asura</value>
+  </data>
+  <data name="OwnedNowShared" xml:space="preserve">
+    <value>{connections, plural, =0 {{routes, plural, one {Η διαδρομή του είναι πλέον κοινόχρηστη σε όλους τους χώρους εργασίας.} other {Οι # διαδρομές του είναι πλέον κοινόχρηστες σε όλους τους χώρους εργασίας.}}} one {{routes, plural, =0 {Η σύνδεσή του είναι πλέον κοινόχρηστη σε όλους τους χώρους εργασίας.} one {Η σύνδεση και η διαδρομή του είναι πλέον κοινόχρηστες σε όλους τους χώρους εργασίας.} other {Η σύνδεσή του και οι # διαδρομές του είναι πλέον κοινόχρηστες σε όλους τους χώρους εργασίας.}}} other {{routes, plural, =0 {Οι {connectionTotal, number} συνδέσεις του είναι πλέον κοινόχρηστες σε όλους τους χώρους εργασίας.} one {Οι {connectionTotal, number} συνδέσεις του και η διαδρομή του είναι πλέον κοινόχρηστες σε όλους τους χώρους εργασίας.} other {Οι {connectionTotal, number} συνδέσεις του και οι # διαδρομές του είναι πλέον κοινόχρηστες σε όλους τους χώρους εργασίας.}}}}</value>
+  </data>
+  <data name="PlatformProfileAsura" xml:space="preserve">
+    <value>Asura</value>
+  </data>
+  <data name="PlatformProfileAutomatic" xml:space="preserve">
+    <value>Αυτόματο</value>
+  </data>
+  <data name="PlatformProfileCustom" xml:space="preserve">
+    <value>Προσαρμοσμένο</value>
+  </data>
+  <data name="PlatformProfileGnome" xml:space="preserve">
+    <value>GNOME</value>
+  </data>
+  <data name="PlatformProfileKde" xml:space="preserve">
+    <value>KDE</value>
+  </data>
+  <data name="PlatformProfileMacOsClassic" xml:space="preserve">
+    <value>macOS Classic</value>
+  </data>
+  <data name="PlatformProfileMacOsLiquidGlass" xml:space="preserve">
+    <value>macOS Liquid Glass</value>
+  </data>
+  <data name="PlatformProfileWindows11" xml:space="preserve">
+    <value>Windows 11</value>
+  </data>
+  <data name="PseudoLanguageName" xml:space="preserve">
+    <value>Ψευδοτοπικοποιημένα Αγγλικά</value>
+  </data>
+  <data name="RecordStrokesSubtitle" xml:space="preserve">
+    <value>{maximum, plural, one {Καταγράψτε ένα πάτημα πλήκτρων τερματικού. Οι διενέξεις ελέγχονται πριν από την αποθήκευση του προφίλ.} other {Καταγράψτε έως # πατήματα πλήκτρων. Οι διενέξεις ελέγχονται πριν από την αποθήκευση του προφίλ.}}</value>
+  </data>
+  <data name="RecorderAddNonModifierKey" xml:space="preserve">
+    <value>Προσθέστε ένα μη τροποποιητικό πλήκτρο για να ολοκληρώσετε το πάτημα.</value>
+  </data>
+  <data name="RecorderClickHereThenPressShortcutText" xml:space="preserve">
+    <value>Κάντε κλικ εδώ και έπειτα πατήστε τη συντόμευση</value>
+  </data>
+  <data name="RecorderConflictsCheckedBeforeProfileSubtitle" xml:space="preserve">
+    <value>Οι διενέξεις ελέγχονται πριν από την αποθήκευση του προφίλ.</value>
+  </data>
+  <data name="RecorderMenuShortcut" xml:space="preserve">
+    <value>Η συντόμευση «{shortcut}» αντιστοιχεί στο μενού «{owner}».</value>
+  </data>
+  <data name="RecorderNoKeysRecordedText" xml:space="preserve">
+    <value>Δεν καταγράφηκαν πλήκτρα</value>
+  </data>
+  <data name="RecorderPressKeys" xml:space="preserve">
+    <value>Πατήστε τα πλήκτρα για τη συντόμευση. Το Escape ακυρώνει.</value>
+  </data>
+  <data name="RecorderPressToAddStroke" xml:space="preserve">
+    <value>Πατήστε άλλον συνδυασμό πλήκτρων για να προσθέσετε πάτημα ή επιλέξτε «Χρήση συντόμευσης».</value>
+  </data>
+  <data name="RecorderPressToReplace" xml:space="preserve">
+    <value>Πατήστε μια νέα συντόμευση για να αντικαταστήσετε αυτήν ή επιλέξτε «Χρήση συντόμευσης».</value>
+  </data>
+  <data name="RecorderRecordShortcutTitle" xml:space="preserve">
+    <value>Καταγραφή συντόμευσης</value>
+  </data>
+  <data name="RecorderRemoveLastButton" xml:space="preserve">
+    <value>Αφαίρεση τελευταίου</value>
+  </data>
+  <data name="RecorderReservedBySystem" xml:space="preserve">
+    <value>Η συντόμευση «{shortcut}» δεσμεύεται από το macOS για «{owner}». Το Asura δεν τη λαμβάνει ποτέ.</value>
+  </data>
+  <data name="RecorderShortcutCaptureAreaAccessibleName" xml:space="preserve">
+    <value>Περιοχή καταγραφής συντόμευσης</value>
+  </data>
+  <data name="RecorderShortcutReady" xml:space="preserve">
+    <value>Η συντόμευση είναι έτοιμη για χρήση.</value>
+  </data>
+  <data name="RecorderTabMovesControlsEscapeCancelsText" xml:space="preserve">
+    <value>Το Tab μετακινεί την εστίαση στα στοιχεία ελέγχου· το Escape ακυρώνει.</value>
+  </data>
+  <data name="RecorderTooManyStrokes" xml:space="preserve">
+    <value>Μια συντόμευση δεν μπορεί να έχει περισσότερα από {maximum, number} πατήματα.</value>
+  </data>
+  <data name="RecorderUseShortcutButton" xml:space="preserve">
+    <value>Χρήση συντόμευσης</value>
+  </data>
+  <data name="RegionLabel" xml:space="preserve">
+    <value>Περιοχή</value>
+  </data>
+  <data name="RemoveExtraStrokes" xml:space="preserve">
+    <value>{extra, plural, one {Αυτή η εισηγμένη συντόμευση έχει υπερβολικά πολλά πατήματα. Αφαιρέστε # πάτημα για να την επιδιορθώσετε.} other {Αυτή η εισηγμένη συντόμευση έχει υπερβολικά πολλά πατήματα. Αφαιρέστε # πατήματα για να την επιδιορθώσετε.}}</value>
+  </data>
+  <data name="RestartNote" xml:space="preserve">
+    <value>Οι αλλαγές γλώσσας και περιοχής εφαρμόζονται μετά την επανεκκίνηση του Asura.</value>
+  </data>
+  <data name="SecretKindApiKey" xml:space="preserve">
+    <value>Κλειδί API</value>
+  </data>
+  <data name="SecretKindCertificate" xml:space="preserve">
+    <value>Πιστοποιητικό</value>
+  </data>
+  <data name="SecretKindOther" xml:space="preserve">
+    <value>Άλλο</value>
+  </data>
+  <data name="SecretKindPassphrase" xml:space="preserve">
+    <value>Φράση πρόσβασης</value>
+  </data>
+  <data name="SecretKindPassword" xml:space="preserve">
+    <value>Κωδικός πρόσβασης</value>
+  </data>
+  <data name="SecretKindPrivateKey" xml:space="preserve">
+    <value>Ιδιωτικό κλειδί</value>
+  </data>
+  <data name="SecretKindToken" xml:space="preserve">
+    <value>Διακριτικό</value>
+  </data>
+  <data name="SecretVaultAccessDenied" xml:space="preserve">
+    <value>Απορρίφθηκε η πρόσβαση στο διαπιστευτήριο ({store}).</value>
+  </data>
+  <data name="SecretVaultAlreadyExists" xml:space="preserve">
+    <value>Αυτό το διαπιστευτήριο υπάρχει ήδη ({store}). Επιλέξτε το αντί να το προσθέσετε ξανά.</value>
+  </data>
+  <data name="SecretVaultAuditFailed" xml:space="preserve">
+    <value>Η αλλαγή του διαπιστευτηρίου ολοκληρώθηκε, αλλά το Asura δεν μπόρεσε να την καταγράψει στο αρχείο ελέγχου. Ελέγξτε το διαπιστευτήριο στις Ρυθμίσεις › Ασφάλεια και μυστικά πριν δοκιμάσετε ξανά.</value>
+  </data>
+  <data name="SecretVaultAuthenticationRequired" xml:space="preserve">
+    <value>Απαιτείται ξεκλείδωμα ({store}) για να συνεχίσετε.</value>
+  </data>
+  <data name="SecretVaultCancelled" xml:space="preserve">
+    <value>Το αίτημα διαπιστευτηρίου ακυρώθηκε.</value>
+  </data>
+  <data name="SecretVaultCorruptEntry" xml:space="preserve">
+    <value>Το διαπιστευτήριο που είναι αποθηκευμένο ({store}) είναι κατεστραμμένο. Διαγράψτε το και αποθηκεύστε το ξανά.</value>
+  </data>
+  <data name="SecretVaultInvalidRequest" xml:space="preserve">
+    <value>Λείπουν ορισμένα στοιχεία του διαπιστευτηρίου. Ελέγξτε τα και δοκιμάστε ξανά.</value>
+  </data>
+  <data name="SecretVaultNotFound" xml:space="preserve">
+    <value>Αυτό το διαπιστευτήριο δεν υπάρχει πλέον ({store}). Αποθηκεύστε το ξανά.</value>
+  </data>
+  <data name="SecretVaultPlatformFailure" xml:space="preserve">
+    <value>Δεν ήταν δυνατή η ολοκλήρωση του αιτήματος ({store}). Δοκιμάστε ξανά.</value>
+  </data>
+  <data name="SecretVaultUnavailable" xml:space="preserve">
+    <value>Μη διαθέσιμο ({store}). Βεβαιωθείτε ότι έχει ρυθμιστεί και ξεκλειδωθεί και δοκιμάστε ξανά.</value>
+  </data>
+  <data name="SecurityApplicationSecurityHeading" xml:space="preserve">
+    <value>Ασφάλεια εφαρμογής</value>
+  </data>
+  <data name="SecurityBackupKeyMissing" xml:space="preserve">
+    <value>Υπάρχουν κρυπτογραφημένα αντίγραφα ασφαλείας μετεγκατάστασης, αλλά το κλειδί ανάκτησής τους λείπει από: {store}. Επαναφέρετε αυτό το κλειδί πριν ενεργοποιήσετε την κρυπτογράφηση εφαρμογής.</value>
+  </data>
+  <data name="SecurityBackupKeyNotKept" xml:space="preserve">
+    <value>Τα κρυπτογραφημένα αντίγραφα ασφαλείας μετεγκατάστασης εξακολουθούν να εξαρτώνται από το ενεργό κλειδί διαμόρφωσης, το οποίο δεν διατηρήθηκε ({store}). Βεβαιωθείτε ότι είναι ξεκλείδωτο και δοκιμάστε ξανά.</value>
+  </data>
+  <data name="SecurityCancelExportButton" xml:space="preserve">
+    <value>Ακύρωση εξαγωγής</value>
+  </data>
+  <data name="SecurityCancelSessionHistoryExportAccessibleName" xml:space="preserve">
+    <value>Ακύρωση εξαγωγής ιστορικού συνεδριών</value>
+  </data>
+  <data name="SecurityChooseConnectionError" xml:space="preserve">
+    <value>Επιλέξτε τη σύνδεση για την οποία προορίζεται αυτό το διαπιστευτήριο.</value>
+  </data>
+  <data name="SecurityChooseConnectionWatermark" xml:space="preserve">
+    <value>Επιλέξτε σύνδεση</value>
+  </data>
+  <data name="SecurityChooseFileProviderError" xml:space="preserve">
+    <value>Επιλέξτε τον πάροχο αρχείων για τον οποίο προορίζεται αυτό το διαπιστευτήριο.</value>
+  </data>
+  <data name="SecurityChooseFileProviderWatermark" xml:space="preserve">
+    <value>Επιλέξτε πάροχο αρχείων</value>
+  </data>
+  <data name="SecurityChooseKindError" xml:space="preserve">
+    <value>Επιλέξτε τι είδους διαπιστευτήριο είναι αυτό.</value>
+  </data>
+  <data name="SecurityChoosePINLabel" xml:space="preserve">
+    <value>Επιλέξτε PIN</value>
+  </data>
+  <data name="SecurityClearHistoryButton" xml:space="preserve">
+    <value>Εκκαθάριση ιστορικού…</value>
+  </data>
+  <data name="SecurityClearSessionHistoryAccessibleName" xml:space="preserve">
+    <value>Εκκαθάριση ιστορικού συνεδριών</value>
+  </data>
+  <data name="SecurityConfigKeyUnavailable" xml:space="preserve">
+    <value>Το κλειδί της βάσης δεδομένων διαμόρφωσης δεν είναι διαθέσιμο.</value>
+  </data>
+  <data name="SecurityConfirmLockAppNowDescription" xml:space="preserve">
+    <value>Επιβεβαιώστε το για να κλειδώσετε την εφαρμογή τώρα ή να απενεργοποιήσετε την προστασία.</value>
+  </data>
+  <data name="SecurityConnectionsRoutesProvidersEveryDescription" xml:space="preserve">
+    <value>Για τις συνδέσεις, τις διαδρομές και τους παρόχους που μοιράζονται όλοι οι χώροι εργασίας.</value>
+  </data>
+  <data name="SecurityCredentialIDAccessibleName" xml:space="preserve">
+    <value>Αναγνωριστικό διαπιστευτηρίου</value>
+  </data>
+  <data name="SecurityCredentialLastUsed" xml:space="preserve">
+    <value>Τελευταία χρήση: {time}</value>
+  </data>
+  <data name="SecurityCredentialsWorkspacesOwnConnectionsDescription" xml:space="preserve">
+    <value>Τα διαπιστευτήρια για τις συνδέσεις και τις διαδρομές του κάθε χώρου εργασίας παρατίθενται στις ρυθμίσεις του.</value>
+  </data>
+  <data name="SecurityCurrentPINLabel" xml:space="preserve">
+    <value>Τρέχον PIN</value>
+  </data>
+  <data name="SecurityCurrentStartupPINAccessibleName" xml:space="preserve">
+    <value>Τρέχον PIN εκκίνησης</value>
+  </data>
+  <data name="SecurityDecryptFailed" xml:space="preserve">
+    <value>Το Asura δεν μπόρεσε να αποκρυπτογραφήσει τη βάση δεδομένων ρυθμίσεων. Δεν άλλαξε τίποτα. Δοκιμάστε ξανά.</value>
+  </data>
+  <data name="SecurityDecryptFailedKeptKeys" xml:space="preserve">
+    <value>Το Asura δεν μπόρεσε να αποκρυπτογραφήσει τη βάση δεδομένων ρυθμίσεων, οπότε διατήρησε τα κλειδιά του. Επανεκκινήστε το Asura για να ελέγξει ποιο κλειδί χρησιμοποιεί η βάση δεδομένων.</value>
+  </data>
+  <data name="SecurityDeleteCredentialTooltip" xml:space="preserve">
+    <value>Διαγραφή διαπιστευτηρίου…</value>
+  </data>
+  <data name="SecurityDeleteSelectedCredentialAccessibleName" xml:space="preserve">
+    <value>Διαγραφή επιλεγμένου διαπιστευτηρίου</value>
+  </data>
+  <data name="SecurityEditCredentialAccessibleName" xml:space="preserve">
+    <value>Επεξεργασία διαπιστευτηρίου «{label}»</value>
+  </data>
+  <data name="SecurityEnableAppEncryptionLabel" xml:space="preserve">
+    <value>Ενεργοποίηση κρυπτογράφησης εφαρμογής</value>
+  </data>
+  <data name="SecurityEncryptFailed" xml:space="preserve">
+    <value>Το Asura δεν μπόρεσε να κρυπτογραφήσει τη βάση δεδομένων ρυθμίσεων. Δεν άλλαξε τίποτα. Δοκιμάστε ξανά.</value>
+  </data>
+  <data name="SecurityEncryptFailedKeptKeys" xml:space="preserve">
+    <value>Το Asura δεν μπόρεσε να κρυπτογραφήσει τη βάση δεδομένων ρυθμίσεων, οπότε διατήρησε τα κλειδιά του. Επανεκκινήστε το Asura για να ελέγξει ποιο κλειδί χρησιμοποιεί η βάση δεδομένων.</value>
+  </data>
+  <data name="SecurityEncryptionNeedsStore" xml:space="preserve">
+    <value>Η κρυπτογράφηση εφαρμογής απαιτεί πρόσβαση σε: {store}, που δεν είναι διαθέσιμο. {reason}</value>
+  </data>
+  <data name="SecurityEncryptionRequiredForVault" xml:space="preserve">
+    <value>Η κρυπτογράφηση εφαρμογής απαιτείται για τοπικό θησαυροφυλάκιο.</value>
+  </data>
+  <data name="SecurityEncryptionUnverified" xml:space="preserve">
+    <value>Το Asura δεν μπόρεσε να επαληθεύσει την προηγούμενη αλλαγή κρυπτογράφησης. Επανεκκινήστε το Asura για να συγχρονίσει με ασφάλεια τη βάση δεδομένων και τα διατηρημένα κλειδιά.</value>
+  </data>
+  <data name="SecurityEncryptsConfigurationDatabasePreviewDescription" xml:space="preserve">
+    <value>Κρυπτογραφεί τη βάση δεδομένων διαμόρφωσης, την προσωρινή μνήμη προεπισκοπήσεων και τις αποθηκευμένες συνεδρίες προγράμματος περιήγησης. Η απενεργοποίηση της κρυπτογράφησης καταργεί τις αποθηκευμένες συνεδρίες προγράμματος περιήγησης.</value>
+  </data>
+  <data name="SecurityEnterTwiceTurnStartupDescription" xml:space="preserve">
+    <value>Εισαγάγετέ το δύο φορές για να ενεργοποιήσετε την προστασία εκκίνησης.</value>
+  </data>
+  <data name="SecurityExportAllButton" xml:space="preserve">
+    <value>Εξαγωγή όλων…</value>
+  </data>
+  <data name="SecurityExportAllSessionHistoryAccessibleName" xml:space="preserve">
+    <value>Εξαγωγή όλου του ιστορικού συνεδριών</value>
+  </data>
+  <data name="SecurityFileProviderLabel" xml:space="preserve">
+    <value>Πάροχος αρχείων</value>
+  </data>
+  <data name="SecurityHistoryExportStatusAccessibleName" xml:space="preserve">
+    <value>Κατάσταση εξαγωγής ιστορικού</value>
+  </data>
+  <data name="SecurityHistoryRetentionStatusAccessibleName" xml:space="preserve">
+    <value>Κατάσταση διατήρησης ιστορικού</value>
+  </data>
+  <data name="SecurityHistorySettingsBecomeAvailableDescription" xml:space="preserve">
+    <value>Οι ρυθμίσεις ιστορικού γίνονται διαθέσιμες μόλις φορτωθεί η αποθηκευμένη ρύθμιση.</value>
+  </data>
+  <data name="SecurityHowLongAppMayDescription" xml:space="preserve">
+    <value>Πόσο χρόνο μπορεί η εφαρμογή να παραμείνει αδρανής πριν κλειδώσει αυτόματα. Κάθε είσοδος πληκτρολογίου ή δείκτη μετράει ως δραστηριότητα.</value>
+  </data>
+  <data name="SecurityHowLongLauncherKeepsDescription" xml:space="preserve">
+    <value>Πόσο χρόνο διατηρεί ο εκκινητής αρχείο με όσα ανοίχθηκαν.</value>
+  </data>
+  <data name="SecurityKeepSessionHistoryLabel" xml:space="preserve">
+    <value>Διατήρηση ιστορικού συνεδριών</value>
+  </data>
+  <data name="SecurityKeysNotAccepted" xml:space="preserve">
+    <value>{store}: δεν έγιναν αποδεκτά τα κλειδιά κρυπτογράφησης. Βεβαιωθείτε ότι είναι ξεκλείδωτο και δοκιμάστε ξανά.</value>
+  </data>
+  <data name="SecurityKeysNotSaved" xml:space="preserve">
+    <value>Το Asura δεν μπόρεσε να αποθηκεύσει τα κλειδιά κρυπτογράφησης. Βεβαιωθείτε ότι ο φάκελος προφίλ είναι εγγράψιμος και δοκιμάστε ξανά.</value>
+  </data>
+  <data name="SecurityKeysNotTakenBack" xml:space="preserve">
+    <value>{store}: δεν έγιναν ξανά αποδεκτά τα κλειδιά κρυπτογράφησης, επομένως η προστασία με PIN παραμένει ενεργή.</value>
+  </data>
+  <data name="SecurityKeysProtectedCopiesRemain" xml:space="preserve">
+    <value>Τα κλειδιά κρυπτογράφησης προστατεύτηκαν, αλλά δεν ήταν δυνατή η αφαίρεση κάθε απροστάτευτου αντιγράφου ({store}). Η προστασία με PIN δεν έχει ολοκληρωθεί ακόμη. Δοκιμάστε ξανά όταν είναι διαθέσιμο ({store}).</value>
+  </data>
+  <data name="SecurityLoadingSessionHistoryHeading" xml:space="preserve">
+    <value>Φόρτωση ιστορικού συνεδριών…</value>
+  </data>
+  <data name="SecurityLocalVaultLabel" xml:space="preserve">
+    <value>Τοπικό θησαυροφυλάκιο</value>
+  </data>
+  <data name="SecurityLockAsuraNowAccessibleName" xml:space="preserve">
+    <value>Κλείδωμα του Asura τώρα</value>
+  </data>
+  <data name="SecurityLockLocalVaultAccessibleName" xml:space="preserve">
+    <value>Κλείδωμα τοπικού θησαυροφυλακίου</value>
+  </data>
+  <data name="SecurityLockNowButton" xml:space="preserve">
+    <value>Κλείδωμα τώρα</value>
+  </data>
+  <data name="SecurityLockTimeoutLabel" xml:space="preserve">
+    <value>Χρονικό όριο κλειδώματος</value>
+  </data>
+  <data name="SecurityLocksAsuraOnStartupDescription" xml:space="preserve">
+    <value>Κλειδώνει το Asura κατά την εκκίνηση και μετά το επιλεγμένο χρονικό όριο αδράνειας.</value>
+  </data>
+  <data name="SecurityManageAppEncryptionSavedCredentialsDescription" xml:space="preserve">
+    <value>Διαχείριση κρυπτογράφησης εφαρμογής και αποθηκευμένων διαπιστευτηρίων.</value>
+  </data>
+  <data name="SecurityNeverDisplayedAgainWatermark" xml:space="preserve">
+    <value>Δεν εμφανίζεται ξανά</value>
+  </data>
+  <data name="SecurityNewConnectionCredentialHeading" xml:space="preserve">
+    <value>Νέο διαπιστευτήριο σύνδεσης</value>
+  </data>
+  <data name="SecurityNewFileProviderCredentialHeading" xml:space="preserve">
+    <value>Νέο διαπιστευτήριο παρόχου αρχείων</value>
+  </data>
+  <data name="SecurityNewStartupPINAccessibleName" xml:space="preserve">
+    <value>Νέο PIN εκκίνησης</value>
+  </data>
+  <data name="SecurityNoStoredCredentialsHeading" xml:space="preserve">
+    <value>Δεν υπάρχουν αποθηκευμένα διαπιστευτήρια</value>
+  </data>
+  <data name="SecurityOffUnlessTurnOnDescription" xml:space="preserve">
+    <value>Ανενεργό αν δεν το ενεργοποιήσετε. Όταν είναι ενεργό, ο εκκινητής θυμάται τι ανοίξατε: μόνο ονόματα και τοποθεσίες, ποτέ εντολές, έξοδο, τιμές περιβάλλοντος ή διαπιστευτήρια.</value>
+  </data>
+  <data name="SecurityPassphraseRefused" xml:space="preserve">
+    <value>Η φράση πρόσβασης δεν μπόρεσε να ξεκλειδώσει αυτό το θησαυροφυλάκιο.</value>
+  </data>
+  <data name="SecurityPassphraseTooShort" xml:space="preserve">
+    <value>Χρησιμοποιήστε φράση πρόσβασης τουλάχιστον {count, plural, one {# χαρακτήρα} other {# χαρακτήρων}}.</value>
+  </data>
+  <data name="SecurityPinKeyMissing" xml:space="preserve">
+    <value>{store}: δεν επιστράφηκε το κλειδί προστασίας PIN. Βεβαιωθείτε ότι είναι ξεκλείδωτο και δοκιμάστε ξανά.</value>
+  </data>
+  <data name="SecurityPinKeyNotAccepted" xml:space="preserve">
+    <value>{store}: δεν έγινε αποδεκτό το κλειδί προστασίας PIN. Βεβαιωθείτε ότι είναι ξεκλείδωτο και δοκιμάστε ξανά.</value>
+  </data>
+  <data name="SecurityPinRefused" xml:space="preserve">
+    <value>Εσφαλμένο PIN.</value>
+  </data>
+  <data name="SecurityPinRefusedRetry" xml:space="preserve">
+    <value>Εσφαλμένο PIN. Δοκιμάστε ξανά σε {seconds} δευτ.</value>
+  </data>
+  <data name="SecurityPinSavedCopiesRemain" xml:space="preserve">
+    <value>Το PIN αποθηκεύτηκε, αλλά δεν ήταν δυνατή η αφαίρεση κάθε απροστάτευτου αντιγράφου των κλειδιών κρυπτογράφησης ({store}). Η προστασία με PIN δεν έχει ολοκληρωθεί ακόμη. Αποθηκεύστε ξανά το PIN όταν είναι διαθέσιμο ({store}).</value>
+  </data>
+  <data name="SecurityPinTooOld" xml:space="preserve">
+    <value>Αυτό το PIN ορίστηκε πριν υπάρξουν σφραγισμένα κλειδιά· απενεργοποιήστε και ενεργοποιήστε ξανά την προστασία για να το ανανεώσετε.</value>
+  </data>
+  <data name="SecurityPinTooShort" xml:space="preserve">
+    <value>Το PIN χρειάζεται τουλάχιστον τέσσερις χαρακτήρες.</value>
+  </data>
+  <data name="SecurityProductionPasswordWatermark" xml:space="preserve">
+    <value>Κωδικός πρόσβασης παραγωγής</value>
+  </data>
+  <data name="SecurityProductionProviderCredentialWatermark" xml:space="preserve">
+    <value>Διαπιστευτήριο παρόχου παραγωγής</value>
+  </data>
+  <data name="SecurityProtectionNeedsStore" xml:space="preserve">
+    <value>Η προστασία εκκίνησης απαιτεί πρόσβαση σε: {store}, που δεν είναι διαθέσιμο. {reason}</value>
+  </data>
+  <data name="SecurityProtectionRequiredForVault" xml:space="preserve">
+    <value>Η προστασία εκκίνησης απαιτείται για τοπικό θησαυροφυλάκιο.</value>
+  </data>
+  <data name="SecurityRepeatPINWatermark" xml:space="preserve">
+    <value>Επαναλάβετε το PIN</value>
+  </data>
+  <data name="SecurityRepeatStartupPINAccessibleName" xml:space="preserve">
+    <value>Επανάληψη PIN εκκίνησης</value>
+  </data>
+  <data name="SecurityResetUnreadableHistoryButton" xml:space="preserve">
+    <value>Επαναφορά μη αναγνώσιμου ιστορικού…</value>
+  </data>
+  <data name="SecurityResetUnreadableSessionHistoryAccessibleName" xml:space="preserve">
+    <value>Επαναφορά μη αναγνώσιμου ιστορικού συνεδριών</value>
+  </data>
+  <data name="SecuritySaveProviderFirstThenText" xml:space="preserve">
+    <value>Αποθηκεύστε πρώτα τον πάροχο και έπειτα αποθηκεύστε και επιλέξτε το διαπιστευτήριό του.</value>
+  </data>
+  <data name="SecuritySavedCredentialsAppearHereDescription" xml:space="preserve">
+    <value>Τα αποθηκευμένα διαπιστευτήρια εμφανίζονται εδώ.</value>
+  </data>
+  <data name="SecuritySavedCredentialsHeading" xml:space="preserve">
+    <value>Αποθηκευμένα διαπιστευτήρια</value>
+  </data>
+  <data name="SecuritySessionHistoryHeading" xml:space="preserve">
+    <value>Ιστορικό συνεδριών</value>
+  </data>
+  <data name="SecuritySessionHistoryRetentionAccessibleName" xml:space="preserve">
+    <value>Διατήρηση ιστορικού συνεδριών</value>
+  </data>
+  <data name="SecuritySessionHistoryUnavailableHeading" xml:space="preserve">
+    <value>Μη διαθέσιμο ιστορικό συνεδριών</value>
+  </data>
+  <data name="SecurityStartupCacheKeyUnreadable" xml:space="preserve">
+    <value>Το τοπικό θησαυροφυλάκιο δεν μπόρεσε να διαβάσει το κλειδί προσωρινής μνήμης. Επαναφέρετε τα αρχεία προφίλ από αντίγραφο ασφαλείας.</value>
+  </data>
+  <data name="SecurityStartupConfigKeyMissing" xml:space="preserve">
+    <value>Η βάση δεδομένων διαμόρφωσης είναι κρυπτογραφημένη, αλλά το κλειδί της δεν βρίσκεται σε: {store}. Τα δεδομένα σας διατηρούνται. Δοκιμάστε ξανά ή ανοίξτε έναν ξεχωριστό χώρο εργασίας ανάκτησης.</value>
+  </data>
+  <data name="SecurityStartupConfigKeyUnreadable" xml:space="preserve">
+    <value>Το τοπικό θησαυροφυλάκιο δεν μπόρεσε να διαβάσει το κλειδί διαμόρφωσης. Επαναφέρετε τα αρχεία προφίλ από αντίγραφο ασφαλείας.</value>
+  </data>
+  <data name="SecurityStartupDatabaseTruncated" xml:space="preserve">
+    <value>Η βάση δεδομένων διαμόρφωσης είναι περικομμένη και δεν μπορεί να ανοιχθεί με ασφάλεια. Τα δεδομένα σας διατηρούνται. Δοκιμάστε ξανά ή ανοίξτε έναν ξεχωριστό χώρο εργασίας ανάκτησης.</value>
+  </data>
+  <data name="SecurityStartupDatabaseUnencrypted" xml:space="preserve">
+    <value>Η βάση δεδομένων διαμόρφωσης του τοπικού θησαυροφυλακίου είναι απροσδόκητα μη κρυπτογραφημένη. Επαναφέρετε το κρυπτογραφημένο προφίλ για να συνεχίσετε.</value>
+  </data>
+  <data name="SecurityStartupProtectionHeading" xml:space="preserve">
+    <value>Προστασία εκκίνησης</value>
+  </data>
+  <data name="SecurityStartupProtectionIsntAvailableText" xml:space="preserve">
+    <value>Η προστασία εκκίνησης δεν είναι διαθέσιμη σε αυτή την έκδοση του Asura.</value>
+  </data>
+  <data name="SecurityStartupProtectionOnText" xml:space="preserve">
+    <value>Η προστασία εκκίνησης είναι ενεργή.</value>
+  </data>
+  <data name="SecurityStoreConnectionCredentialAccessibleName" xml:space="preserve">
+    <value>Αποθήκευση διαπιστευτηρίου σύνδεσης</value>
+  </data>
+  <data name="SecurityStoreCredentialButton" xml:space="preserve">
+    <value>Αποθήκευση διαπιστευτηρίου</value>
+  </data>
+  <data name="SecurityStoreFileProviderCredentialAccessibleName" xml:space="preserve">
+    <value>Αποθήκευση διαπιστευτηρίου παρόχου αρχείων</value>
+  </data>
+  <data name="SecurityStoredCredentialsAccessibleName" xml:space="preserve">
+    <value>Αποθηκευμένα διαπιστευτήρια</value>
+  </data>
+  <data name="SecurityTurnOffButton" xml:space="preserve">
+    <value>Απενεργοποίηση</value>
+  </data>
+  <data name="SecurityTurnOffStartupProtectionAccessibleName" xml:space="preserve">
+    <value>Απενεργοποίηση προστασίας εκκίνησης</value>
+  </data>
+  <data name="SecurityTurnOnButton" xml:space="preserve">
+    <value>Ενεργοποίηση</value>
+  </data>
+  <data name="SecurityTurnOnStartupProtectionAccessibleName" xml:space="preserve">
+    <value>Ενεργοποίηση προστασίας εκκίνησης</value>
+  </data>
+  <data name="SecurityUseCredentialWhenEditingConnectionText" xml:space="preserve">
+    <value>Χρησιμοποιήστε αυτό το διαπιστευτήριο κατά την επεξεργασία μιας σύνδεσης.</value>
+  </data>
+  <data name="SecurityVaultAlreadyOpening" xml:space="preserve">
+    <value>Το θησαυροφυλάκιο ανοίγει ήδη.</value>
+  </data>
+  <data name="SecurityVaultLocked" xml:space="preserve">
+    <value>Το θησαυροφυλάκιο είναι κλειδωμένο.</value>
+  </data>
+  <data name="SecurityWorkspacesTheirOwnCredentialsLabel" xml:space="preserve">
+    <value>Χώροι εργασίας με δικά τους διαπιστευτήρια</value>
+  </data>
+  <data name="SettingsWindowTitle" xml:space="preserve">
+    <value>Ρυθμίσεις</value>
+  </data>
+  <data name="ShortcutContextBrowser" xml:space="preserve">
+    <value>Πρόγραμμα περιήγησης</value>
+  </data>
+  <data name="ShortcutContextGlobal" xml:space="preserve">
+    <value>Καθολικό</value>
+  </data>
+  <data name="ShortcutContextModal" xml:space="preserve">
+    <value>Παράθυρο διαλόγου</value>
+  </data>
+  <data name="ShortcutContextPanel" xml:space="preserve">
+    <value>Πίνακας</value>
+  </data>
+  <data name="ShortcutContextQuickTerminal" xml:space="preserve">
+    <value>Γρήγορο τερματικό</value>
+  </data>
+  <data name="ShortcutContextTab" xml:space="preserve">
+    <value>Καρτέλα</value>
+  </data>
+  <data name="ShortcutContextTerminal" xml:space="preserve">
+    <value>Τερματικό</value>
+  </data>
+  <data name="ShortcutContextTextEditing" xml:space="preserve">
+    <value>Επεξεργασία κειμένου</value>
+  </data>
+  <data name="ShortcutContextWindow" xml:space="preserve">
+    <value>Παράθυρο</value>
+  </data>
+  <data name="ShortcutContextWorkspace" xml:space="preserve">
+    <value>Χώρος εργασίας</value>
+  </data>
+  <data name="ShortcutOwnerApplicationWindows" xml:space="preserve">
+    <value>Παράθυρα εφαρμογής</value>
+  </data>
+  <data name="ShortcutOwnerBrowserReload" xml:space="preserve">
+    <value>Επαναφόρτωση σελίδας σε πίνακα Προγράμματος περιήγησης</value>
+  </data>
+  <data name="ShortcutOwnerCharacterViewer" xml:space="preserve">
+    <value>Πρόγραμμα προβολής χαρακτήρων</value>
+  </data>
+  <data name="ShortcutOwnerDatabaseAddRow" xml:space="preserve">
+    <value>Προσθήκη γραμμής σε πίνακα Βάσης δεδομένων</value>
+  </data>
+  <data name="ShortcutOwnerDatabaseCellEditor" xml:space="preserve">
+    <value>Άνοιγμα επεξεργαστή κελιών… σε πίνακα Βάσης δεδομένων</value>
+  </data>
+  <data name="ShortcutOwnerDatabaseCopyCell" xml:space="preserve">
+    <value>Αντιγραφή τιμής κελιού σε πίνακα Βάσης δεδομένων</value>
+  </data>
+  <data name="ShortcutOwnerDatabaseRefresh" xml:space="preserve">
+    <value>Ανανέωση σε πίνακα Βάσης δεδομένων</value>
+  </data>
+  <data name="ShortcutOwnerDock" xml:space="preserve">
+    <value>Εμφάνιση ή απόκρυψη του Dock</value>
+  </data>
+  <data name="ShortcutOwnerFilesMoveToTrash" xml:space="preserve">
+    <value>Μετακίνηση στον Κάδο απορριμμάτων σε πίνακα Αρχείων</value>
+  </data>
+  <data name="ShortcutOwnerFilesNewFolder" xml:space="preserve">
+    <value>Νέος φάκελος… σε πίνακα Αρχείων</value>
+  </data>
+  <data name="ShortcutOwnerFilesOpen" xml:space="preserve">
+    <value>Άνοιγμα σε πίνακα Αρχείων</value>
+  </data>
+  <data name="ShortcutOwnerFocusDock" xml:space="preserve">
+    <value>Μετακίνηση εστίασης στο Dock</value>
+  </data>
+  <data name="ShortcutOwnerFocusMenuBar" xml:space="preserve">
+    <value>Μετακίνηση εστίασης στη γραμμή μενού</value>
+  </data>
+  <data name="ShortcutOwnerFocusStatusMenus" xml:space="preserve">
+    <value>Μετακίνηση εστίασης στα μενού κατάστασης</value>
+  </data>
+  <data name="ShortcutOwnerFocusToolbar" xml:space="preserve">
+    <value>Μετακίνηση εστίασης στη γραμμή εργαλείων παραθύρου</value>
+  </data>
+  <data name="ShortcutOwnerFocusWindow" xml:space="preserve">
+    <value>Μετακίνηση εστίασης στο ενεργό ή επόμενο παράθυρο</value>
+  </data>
+  <data name="ShortcutOwnerForceQuit" xml:space="preserve">
+    <value>Επιβολή τερματισμού</value>
+  </data>
+  <data name="ShortcutOwnerHelp" xml:space="preserve">
+    <value>Βοήθεια</value>
+  </data>
+  <data name="ShortcutOwnerHideAsura" xml:space="preserve">
+    <value>Απόκρυψη Asura</value>
+  </data>
+  <data name="ShortcutOwnerHideOthers" xml:space="preserve">
+    <value>Απόκρυψη άλλων</value>
+  </data>
+  <data name="ShortcutOwnerKeyboardAccess" xml:space="preserve">
+    <value>Ενεργοποίηση ή απενεργοποίηση πρόσβασης πληκτρολογίου</value>
+  </data>
+  <data name="ShortcutOwnerLockScreen" xml:space="preserve">
+    <value>Κλείδωμα οθόνης</value>
+  </data>
+  <data name="ShortcutOwnerLogOut" xml:space="preserve">
+    <value>Αποσύνδεση</value>
+  </data>
+  <data name="ShortcutOwnerLookUp" xml:space="preserve">
+    <value>Εύρεση</value>
+  </data>
+  <data name="ShortcutOwnerMinimizeAll" xml:space="preserve">
+    <value>Ελαχιστοποίηση όλων</value>
+  </data>
+  <data name="ShortcutOwnerNextInputSource" xml:space="preserve">
+    <value>Επιλογή επόμενης πηγής εισόδου</value>
+  </data>
+  <data name="ShortcutOwnerNextWindow" xml:space="preserve">
+    <value>Μετακίνηση εστίασης στο επόμενο παράθυρο</value>
+  </data>
+  <data name="ShortcutOwnerPreviousInputSource" xml:space="preserve">
+    <value>Επιλογή προηγούμενης πηγής εισόδου</value>
+  </data>
+  <data name="ShortcutOwnerPreviousWindow" xml:space="preserve">
+    <value>Μετακίνηση εστίασης στο προηγούμενο παράθυρο</value>
+  </data>
+  <data name="ShortcutOwnerQuitAsura" xml:space="preserve">
+    <value>Τερματισμός Asura</value>
+  </data>
+  <data name="ShortcutOwnerScreenshot" xml:space="preserve">
+    <value>Στιγμιότυπο οθόνης</value>
+  </data>
+  <data name="ShortcutOwnerScreenshotOptions" xml:space="preserve">
+    <value>Επιλογές στιγμιότυπου οθόνης και εγγραφής</value>
+  </data>
+  <data name="ShortcutOwnerScreenshotSelection" xml:space="preserve">
+    <value>Στιγμιότυπο οθόνης επιλογής</value>
+  </data>
+  <data name="ShortcutOwnerScreenshotToClipboard" xml:space="preserve">
+    <value>Στιγμιότυπο οθόνης στο πρόχειρο</value>
+  </data>
+  <data name="ShortcutOwnerScreenshotTouchBar" xml:space="preserve">
+    <value>Στιγμιότυπο οθόνης του Touch Bar</value>
+  </data>
+  <data name="ShortcutOwnerSelectionScreenshotToClipboard" xml:space="preserve">
+    <value>Στιγμιότυπο οθόνης επιλογής στο πρόχειρο</value>
+  </data>
+  <data name="ShortcutOwnerSpaceLeft" xml:space="preserve">
+    <value>Μετακίνηση ενός χώρου αριστερά</value>
+  </data>
+  <data name="ShortcutOwnerSpaceRight" xml:space="preserve">
+    <value>Μετακίνηση ενός χώρου δεξιά</value>
+  </data>
+  <data name="ShortcutOwnerSpotlightInFinder" xml:space="preserve">
+    <value>Spotlight στο Finder</value>
+  </data>
+  <data name="ShortcutOwnerSwitchApps" xml:space="preserve">
+    <value>Εναλλαγή εφαρμογών</value>
+  </data>
+  <data name="ShortcutOwnerTabFocusMode" xml:space="preserve">
+    <value>Αλλαγή του τρόπου μετακίνησης εστίασης με το Tab</value>
+  </data>
+  <data name="ShortcutsActionsText" xml:space="preserve">
+    <value>Ενέργειες</value>
+  </data>
+  <data name="ShortcutsActiveApplicationProfile" xml:space="preserve">
+    <value>Ενεργό προφίλ εφαρμογής · {name}</value>
+  </data>
+  <data name="ShortcutsApplicationPrefixHeading" xml:space="preserve">
+    <value>Πρόθεμα εφαρμογής</value>
+  </data>
+  <data name="ShortcutsCantSave" xml:space="preserve">
+    <value>Το Asura δεν μπορεί να αποθηκεύσει ακόμα τις συντομεύσεις. Επιλύστε τυχόν διενέξεις και αποθηκεύστε ξανά.</value>
+  </data>
+  <data name="ShortcutsCategoryText" xml:space="preserve">
+    <value>Κατηγορία</value>
+  </data>
+  <data name="ShortcutsChangeSearchQueryChooseDescription" xml:space="preserve">
+    <value>Αλλάξτε το ερώτημα αναζήτησης ή επιλέξτε άλλο προφίλ.</value>
+  </data>
+  <data name="ShortcutsClearApplicationPrefixAccessibleName" xml:space="preserve">
+    <value>Εκκαθάριση προθέματος εφαρμογής</value>
+  </data>
+  <data name="ShortcutsClonePresetButton" xml:space="preserve">
+    <value>Κλωνοποίηση προεπιλογής</value>
+  </data>
+  <data name="ShortcutsClonePresetToEdit" xml:space="preserve">
+    <value>Επιλέξτε «Κλωνοποίηση προεπιλογής» για να επεξεργαστείτε ένα αντίγραφο των ενσωματωμένων συντομεύσεων.</value>
+  </data>
+  <data name="ShortcutsClonedProfileName" xml:space="preserve">
+    <value>{name} (αντίγραφο)</value>
+  </data>
+  <data name="ShortcutsCommandText" xml:space="preserve">
+    <value>Εντολή</value>
+  </data>
+  <data name="ShortcutsContextText" xml:space="preserve">
+    <value>Πλαίσιο</value>
+  </data>
+  <data name="ShortcutsDiscardChangesDetail" xml:space="preserve">
+    <value>Οι μη αποθηκευμένες συντομεύσεις, το πρόθεμα και οι επιλύσεις διενέξεων θα χαθούν.</value>
+  </data>
+  <data name="ShortcutsDiscardChangesHeading" xml:space="preserve">
+    <value>Απόρριψη αλλαγών συντομεύσεων πληκτρολογίου;</value>
+  </data>
+  <data name="ShortcutsFilterCommandsShortcutsWatermark" xml:space="preserve">
+    <value>Φιλτράρισμα εντολών ή συντομεύσεων</value>
+  </data>
+  <data name="ShortcutsFilterKeyboardShortcutsAccessibleName" xml:space="preserve">
+    <value>Φιλτράρισμα συντομεύσεων πληκτρολογίου</value>
+  </data>
+  <data name="ShortcutsKeyboardShortcutProfileAccessibleName" xml:space="preserve">
+    <value>Προφίλ συντομεύσεων πληκτρολογίου</value>
+  </data>
+  <data name="ShortcutsMsText" xml:space="preserve">
+    <value>ms</value>
+  </data>
+  <data name="ShortcutsNewProfileUnsaved" xml:space="preserve">
+    <value>Το νέο προφίλ συντομεύσεων δεν έχει αποθηκευτεί.</value>
+  </data>
+  <data name="ShortcutsNewestCustomApplicationProfileText" xml:space="preserve">
+    <value>Το πιο πρόσφατο προσαρμοσμένο προφίλ εφαρμογής σας είναι το ενεργό. Για να χρησιμοποιήσετε το πρόθεμα τύπου tmux, επιλέξτε την προεπιλογή του και κλωνοποιήστε την.</value>
+  </data>
+  <data name="ShortcutsNoMatchingShortcutsHeading" xml:space="preserve">
+    <value>Δεν υπάρχουν συντομεύσεις που να ταιριάζουν</value>
+  </data>
+  <data name="ShortcutsNoPrefix" xml:space="preserve">
+    <value>Χωρίς πρόθεμα</value>
+  </data>
+  <data name="ShortcutsOnUnknownSequenceLabel" xml:space="preserve">
+    <value>Σε άγνωστη ακολουθία</value>
+  </data>
+  <data name="ShortcutsPrefixSingleKeystroke" xml:space="preserve">
+    <value>Το πρόθεμα πρέπει να είναι ένας μόνο συνδυασμός πλήκτρων.</value>
+  </data>
+  <data name="ShortcutsPrefixTimeoutMillisecondsAccessibleName" xml:space="preserve">
+    <value>Χρονικό όριο προθέματος σε χιλιοστά του δευτερολέπτου</value>
+  </data>
+  <data name="ShortcutsPresetMissing" xml:space="preserve">
+    <value>Αυτή η ενσωματωμένη προεπιλογή συντομεύσεων δεν υπάρχει πλέον.</value>
+  </data>
+  <data name="ShortcutsPresetReadOnly" xml:space="preserve">
+    <value>Οι ενσωματωμένες προεπιλογές είναι μόνο για ανάγνωση. Κλωνοποιήστε αυτή την προεπιλογή για να την προσαρμόσετε.</value>
+  </data>
+  <data name="ShortcutsProfileHeading" xml:space="preserve">
+    <value>Προφίλ</value>
+  </data>
+  <data name="ShortcutsProfileMissing" xml:space="preserve">
+    <value>Αυτό το προφίλ συντομεύσεων δεν υπάρχει πλέον.</value>
+  </data>
+  <data name="ShortcutsProfileSaved" xml:space="preserve">
+    <value>Το προφίλ συντομεύσεων αποθηκεύτηκε.</value>
+  </data>
+  <data name="ShortcutsProfileStatePreset" xml:space="preserve">
+    <value>Προεπιλογή</value>
+  </data>
+  <data name="ShortcutsProfileStateUnsaved" xml:space="preserve">
+    <value>Μη αποθηκευμένο</value>
+  </data>
+  <data name="ShortcutsRecordButton" xml:space="preserve">
+    <value>Καταγραφή…</value>
+  </data>
+  <data name="ShortcutsRecordForCommandAccessibleName" xml:space="preserve">
+    <value>Καταγραφή συντόμευσης για «{command}»</value>
+  </data>
+  <data name="ShortcutsRecordPrefixButton" xml:space="preserve">
+    <value>Καταγραφή προθέματος…</value>
+  </data>
+  <data name="ShortcutsRecordUnbindResetCheckDescription" xml:space="preserve">
+    <value>Καταγράψτε, αποσυνδέστε, επαναφέρετε και ελέγξτε τις συντομεύσεις εφαρμογής και τερματικού. Οι συντομεύσεις με διενέξεις αποκλεισμού δεν μπορούν να αποθηκευτούν.</value>
+  </data>
+  <data name="ShortcutsRepeatableLabel" xml:space="preserve">
+    <value>Επαναλαμβανόμενο</value>
+  </data>
+  <data name="ShortcutsRepeatablePrefixAccessibleName" xml:space="preserve">
+    <value>Επαναλαμβανόμενο πρόθεμα</value>
+  </data>
+  <data name="ShortcutsResetButton" xml:space="preserve">
+    <value>Επαναφορά</value>
+  </data>
+  <data name="ShortcutsResetProfileButton" xml:space="preserve">
+    <value>Επαναφορά προφίλ</value>
+  </data>
+  <data name="ShortcutsResolveConflicts" xml:space="preserve">
+    <value>{count, plural, one {Επιλύστε # διένεξη πριν από την αποθήκευση.} other {Επιλύστε # διενέξεις πριν από την αποθήκευση.}}</value>
+  </data>
+  <data name="ShortcutsRowStateActive" xml:space="preserve">
+    <value>Ενεργή</value>
+  </data>
+  <data name="ShortcutsRowStateConflict" xml:space="preserve">
+    <value>Διένεξη</value>
+  </data>
+  <data name="ShortcutsRowStateNeverFires" xml:space="preserve">
+    <value>Δεν ενεργοποιείται ποτέ</value>
+  </data>
+  <data name="ShortcutsRowStateUnbound" xml:space="preserve">
+    <value>Χωρίς αντιστοίχιση</value>
+  </data>
+  <data name="ShortcutsSaveShortcutsButton" xml:space="preserve">
+    <value>Αποθήκευση συντομεύσεων</value>
+  </data>
+  <data name="ShortcutsSelectPresetToClone" xml:space="preserve">
+    <value>Επιλέξτε μια ενσωματωμένη προεπιλογή συντομεύσεων για κλωνοποίηση.</value>
+  </data>
+  <data name="ShortcutsSelectProfileBeforeSaving" xml:space="preserve">
+    <value>Επιλέξτε ένα προφίλ συντομεύσεων πριν από την αποθήκευση.</value>
+  </data>
+  <data name="ShortcutsShortcutConflictsBlockSavingHeading" xml:space="preserve">
+    <value>Οι διενέξεις συντομεύσεων εμποδίζουν την αποθήκευση</value>
+  </data>
+  <data name="ShortcutsShortcutProfileLabel" xml:space="preserve">
+    <value>Προφίλ συντομεύσεων</value>
+  </data>
+  <data name="ShortcutsShortcutText" xml:space="preserve">
+    <value>Συντόμευση</value>
+  </data>
+  <data name="ShortcutsShortcutsBlockingConflictsCantSavedDescription" xml:space="preserve">
+    <value>Οι συντομεύσεις με διενέξεις αποκλεισμού δεν μπορούν να αποθηκευτούν.</value>
+  </data>
+  <data name="ShortcutsShortcutsCommandsVersionDoesntText" xml:space="preserve">
+    <value>Οι συντομεύσεις για εντολές που δεν αναγνωρίζει αυτή η έκδοση διατηρούνται, ώστε μια παλαιότερη έκδοση να μην τις διαγράφει ποτέ.</value>
+  </data>
+  <data name="ShortcutsShortcutsText" xml:space="preserve">
+    <value>Συντομεύσεις</value>
+  </data>
+  <data name="ShortcutsStatusText" xml:space="preserve">
+    <value>Κατάσταση</value>
+  </data>
+  <data name="ShortcutsTimeoutLabel" xml:space="preserve">
+    <value>Χρονικό όριο</value>
+  </data>
+  <data name="ShortcutsUnbindButton" xml:space="preserve">
+    <value>Αποσύνδεση</value>
+  </data>
+  <data name="ShortcutsUnsavedChanges" xml:space="preserve">
+    <value>Μη αποθηκευμένες αλλαγές συντομεύσεων.</value>
+  </data>
+  <data name="ShortcutsUnsavedShortcutsRemainEditorDescription" xml:space="preserve">
+    <value>Οι μη αποθηκευμένες συντομεύσεις σας παραμένουν στον επεξεργαστή. Επιλύστε τις επισημασμένες διενέξεις και αποθηκεύστε το ίδιο προσχέδιο.</value>
+  </data>
+  <data name="ShortcutsUntilTimeoutPassesFurtherDescription" xml:space="preserve">
+    <value>Μέχρι να παρέλθει το χρονικό όριο, οι επόμενες συντομεύσεις λειτουργούν χωρίς να πατήσετε ξανά το πρόθεμα.</value>
+  </data>
+  <data name="SlotCountOrNone" xml:space="preserve">
+    <value>{count, plural, =0 {Καμία θέση} one {# θέση} other {# θέσεις}}</value>
+  </data>
+  <data name="SnapshotCount" xml:space="preserve">
+    <value>{count, plural, one {# στιγμιότυπο} other {# στιγμιότυπα}}</value>
+  </data>
+  <data name="StorageAlreadyEmpty" xml:space="preserve">
+    <value>Ο επιλεγμένος χώρος αποθήκευσης που διαχειρίζεται η εφαρμογή ήταν ήδη κενός.</value>
+  </data>
+  <data name="StorageAppManagedCacheLogsHeading" xml:space="preserve">
+    <value>Προσωρινή μνήμη και αρχεία καταγραφής εφαρμογής</value>
+  </data>
+  <data name="StorageCacheDescription" xml:space="preserve">
+    <value>Προσωρινά αρχεία που αποθηκεύονται στην ειδική τοποθεσία προσωρινής μνήμης του Asura.</value>
+  </data>
+  <data name="StorageCacheTitle" xml:space="preserve">
+    <value>Προσωρινή μνήμη εφαρμογής</value>
+  </data>
+  <data name="StorageCanceled" xml:space="preserve">
+    <value>Η λειτουργία αποθήκευσης που διαχειρίζεται η εφαρμογή ακυρώθηκε.</value>
+  </data>
+  <data name="StorageCanceledBeforeRemoval" xml:space="preserve">
+    <value>Η λειτουργία αποθήκευσης που διαχειρίζεται η εφαρμογή ακυρώθηκε πριν αφαιρεθούν αρχεία.</value>
+  </data>
+  <data name="StorageClearButton" xml:space="preserve">
+    <value>Εκκαθάριση…</value>
+  </data>
+  <data name="StorageClearCacheAccessibleName" xml:space="preserve">
+    <value>Εκκαθάριση προσωρινής μνήμης εφαρμογής του Asura</value>
+  </data>
+  <data name="StorageClearFailed" xml:space="preserve">
+    <value>Το Asura δεν μπόρεσε να εκκαθαρίσει τα επιλεγμένα αρχεία. Δοκιμάστε ξανά.</value>
+  </data>
+  <data name="StorageClearLogsAccessibleName" xml:space="preserve">
+    <value>Εκκαθάριση ανενεργών αρχείων καταγραφής εφαρμογής του Asura</value>
+  </data>
+  <data name="StorageCleared" xml:space="preserve">
+    <value>Έγινε εκκαθάριση: {files} ({size}).</value>
+  </data>
+  <data name="StorageClearedReloading" xml:space="preserve">
+    <value>{status} Φόρτωση τρεχόντων μεταδεδομένων αποθήκευσης εφαρμογής…</value>
+  </data>
+  <data name="StorageClearing" xml:space="preserve">
+    <value>Εκκαθάριση: {name}…</value>
+  </data>
+  <data name="StorageClickRefreshSeeWhatDescription" xml:space="preserve">
+    <value>Κάντε κλικ στην «Ανανέωση» για να δείτε τι έχει αποθηκεύσει το Asura.</value>
+  </data>
+  <data name="StorageFilesAsuraKeepsOwnDescription" xml:space="preserve">
+    <value>Αρχεία που διατηρεί το Asura στους δικούς του φακέλους προσωρινής μνήμης και καταγραφής. Το αρχείο καταγραφής που χρησιμοποιείται δεν περιλαμβάνεται στη λίστα.</value>
+  </data>
+  <data name="StorageFilesTakeUp" xml:space="preserve">
+    <value>{count, plural, one {# αρχείο καταλαμβάνει συνολικά {size}.} other {# αρχεία καταλαμβάνουν συνολικά {size}.}}</value>
+  </data>
+  <data name="StorageLoadFailed" xml:space="preserve">
+    <value>Το Asura δεν μπόρεσε να φορτώσει λεπτομέρειες για τις προσωρινές μνήμες και τα αρχεία καταγραφής του. Δοκιμάστε ξανά.</value>
+  </data>
+  <data name="StorageLoading" xml:space="preserve">
+    <value>Φόρτωση μεταδεδομένων προσωρινής μνήμης και αρχείων καταγραφής εφαρμογής…</value>
+  </data>
+  <data name="StorageLoadingCacheLogDetailsHeading" xml:space="preserve">
+    <value>Φόρτωση λεπτομερειών προσωρινής μνήμης και καταγραφής…</value>
+  </data>
+  <data name="StorageLogsDescription" xml:space="preserve">
+    <value>Αρχεία καταγραφής που αποθηκεύτηκαν από προηγούμενες εκτελέσεις του Asura. Αυτή η έκδοση του Asura δεν διατηρεί αρχείο καταγραφής της τρέχουσας εκτέλεσης.</value>
+  </data>
+  <data name="StorageLogsTitle" xml:space="preserve">
+    <value>Ανενεργά αρχεία καταγραφής εφαρμογής</value>
+  </data>
+  <data name="StorageMetadataUnavailable" xml:space="preserve">
+    <value>Τα μεταδεδομένα προσωρινής μνήμης και αρχείων καταγραφής εφαρμογής δεν είναι διαθέσιμα. Δεν αφαιρέθηκαν άλλα αρχεία.</value>
+  </data>
+  <data name="StorageNothingListedYetHeading" xml:space="preserve">
+    <value>Δεν υπάρχει τίποτα στη λίστα ακόμη</value>
+  </data>
+  <data name="StorageNothingRemovedWhileAsuraDescription" xml:space="preserve">
+    <value>Δεν αφαιρείται τίποτα όσο το Asura ελέγχει τον χώρο αποθήκευσής του.</value>
+  </data>
+  <data name="StorageNothingStored" xml:space="preserve">
+    <value>Δεν υπάρχουν αποθηκευμένα αρχεία προσωρινής μνήμης εφαρμογής ή ανενεργά μόνιμα αρχεία καταγραφής.</value>
+  </data>
+  <data name="StorageNothingWasRemovedClickDescription" xml:space="preserve">
+    <value>Δεν αφαιρέθηκε τίποτα. Κάντε κλικ στην «Ανανέωση» για να δοκιμάσετε ξανά.</value>
+  </data>
+  <data name="StoragePartialRemoval" xml:space="preserve">
+    <value>Αφαιρέθηκαν: {files}, αλλά η εκκαθάριση δεν ολοκληρώθηκε. Κάντε ανανέωση πριν δοκιμάσετε ξανά.</value>
+  </data>
+  <data name="StorageRefreshCacheLogListAccessibleName" xml:space="preserve">
+    <value>Ανανέωση της λίστας προσωρινής μνήμης και καταγραφής</value>
+  </data>
+  <data name="StorageReloadFailed" xml:space="preserve">
+    <value>{status} Το Asura δεν μπόρεσε να φορτώσει τις τρέχουσες λεπτομέρειες για τις προσωρινές μνήμες και τα αρχεία καταγραφής του. Κάντε ανανέωση για να δοκιμάσετε ξανά.</value>
+  </data>
+  <data name="StorageSavedWorkspacesScreensConnectionsText" xml:space="preserve">
+    <value>Οι αποθηκευμένοι χώροι εργασίας, οι οθόνες, οι συνδέσεις, τα μυστικά, το ιστορικό, τα στιγμιότυπα ανάκτησης, το περιεχόμενο τερματικού, οι προσωρινές μνήμες συστήματος, τα ίχνη αποσφαλμάτωσης και το αρχείο καταγραφής που χρησιμοποιείται δεν εκκαθαρίζονται ποτέ από εδώ.</value>
+  </data>
+  <data name="StorageStatusAccessibleName" xml:space="preserve">
+    <value>Κατάσταση αποθήκευσης εφαρμογής: {status}</value>
+  </data>
+  <data name="StorageStorageCouldntCheckedHeading" xml:space="preserve">
+    <value>Δεν ήταν δυνατός ο έλεγχος του χώρου αποθήκευσης</value>
+  </data>
+  <data name="StrokesOfMaximum" xml:space="preserve">
+    <value>{count, number} από {maximum, plural, one {# πάτημα} other {# πατήματα}}</value>
+  </data>
+  <data name="SystemDefault" xml:space="preserve">
+    <value>Προεπιλογή συστήματος</value>
+  </data>
+  <data name="SystemDefaultWithValue" xml:space="preserve">
+    <value>Προεπιλογή συστήματος ({value})</value>
+  </data>
+  <data name="TabCountOrNone" xml:space="preserve">
+    <value>{count, plural, =0 {Καμία καρτέλα} one {# καρτέλα} other {# καρτέλες}}</value>
+  </data>
+  <data name="TerminalAskBeforeClosingRunningSessionsLabel" xml:space="preserve">
+    <value>Ερώτηση πριν από το κλείσιμο ενεργών συνεδριών</value>
+  </data>
+  <data name="TerminalBellLabel" xml:space="preserve">
+    <value>Κουδούνι</value>
+  </data>
+  <data name="TerminalBlinkCursorLabel" xml:space="preserve">
+    <value>Αναβοσβήσιμο δρομέα</value>
+  </data>
+  <data name="TerminalClipboardReadLabel" xml:space="preserve">
+    <value>Ανάγνωση προχείρου</value>
+  </data>
+  <data name="TerminalClipboardWriteLabel" xml:space="preserve">
+    <value>Εγγραφή στο πρόχειρο</value>
+  </data>
+  <data name="TerminalCompatibilityLabel" xml:space="preserve">
+    <value>Συμβατότητα</value>
+  </data>
+  <data name="TerminalConnectionStartupSettingsLiveText" xml:space="preserve">
+    <value>Οι ρυθμίσεις εκκίνησης σύνδεσης βρίσκονται σε κάθε αποθηκευμένη σύνδεση ή πίνακα αποθηκευμένης οθόνης· αυτό το προφίλ ελέγχει μόνο τη συμπεριφορά και την απόδοση του τερματικού.</value>
+  </data>
+  <data name="TerminalContinuityHeading" xml:space="preserve">
+    <value>Συνέχεια</value>
+  </data>
+  <data name="TerminalCursorBufferHeading" xml:space="preserve">
+    <value>Δρομέας και ενδιάμεση μνήμη</value>
+  </data>
+  <data name="TerminalCursorShapeLabel" xml:space="preserve">
+    <value>Σχήμα δρομέα</value>
+  </data>
+  <data name="TerminalCustomizeTerminalBehaviorAppearanceDescription" xml:space="preserve">
+    <value>Προσαρμόστε τη συμπεριφορά και την εμφάνιση του τερματικού. Οι αλλαγές εφαρμόζονται στις νέες συνεδρίες.</value>
+  </data>
+  <data name="TerminalEnableIMEInputLabel" xml:space="preserve">
+    <value>Ενεργοποίηση εισόδου IME</value>
+  </data>
+  <data name="TerminalEndManagedRemoteSessionAccessibleName" xml:space="preserve">
+    <value>Τερματισμός διαχειριζόμενης απομακρυσμένης συνεδρίας</value>
+  </data>
+  <data name="TerminalEndSessionButton" xml:space="preserve">
+    <value>Τερματισμός συνεδρίας</value>
+  </data>
+  <data name="TerminalForgetButton" xml:space="preserve">
+    <value>Αγνόηση</value>
+  </data>
+  <data name="TerminalForgetManagedRemoteSessionRecordAccessibleName" xml:space="preserve">
+    <value>Αγνόηση εγγραφής διαχειριζόμενης απομακρυσμένης συνεδρίας</value>
+  </data>
+  <data name="TerminalHowCaretDrawnHowDescription" xml:space="preserve">
+    <value>Πώς σχεδιάζεται ο δρομέας και πόσο ιστορικό διατηρεί κάθε συνεδρία.</value>
+  </data>
+  <data name="TerminalInputSafetyHeading" xml:space="preserve">
+    <value>Είσοδος και ασφάλεια</value>
+  </data>
+  <data name="TerminalIntegrationCompatibilityHeading" xml:space="preserve">
+    <value>Ενσωμάτωση και συμβατότητα</value>
+  </data>
+  <data name="TerminalManagedRemoteSessionsHeading" xml:space="preserve">
+    <value>Διαχειριζόμενες απομακρυσμένες συνεδρίες</value>
+  </data>
+  <data name="TerminalMultiplexSSHTerminalsLabel" xml:space="preserve">
+    <value>Πολυπλεξία τερματικών SSH</value>
+  </data>
+  <data name="TerminalNewSSHTerminalsUseDescription" xml:space="preserve">
+    <value>Τα νέα τερματικά SSH χρησιμοποιούν μια συνεδρία tmux που διαχειρίζεται η εφαρμογή, με το GNU Screen ως εφεδρική λύση. Η αποσύνδεση ή το κλείσιμο του Asura τη διατηρεί· το ρητό κλείσιμο του πίνακα, της καρτέλας ή του χώρου εργασίας την τερματίζει.</value>
+  </data>
+  <data name="TerminalNoManagedRemoteSessionsText" xml:space="preserve">
+    <value>Δεν υπάρχουν διαχειριζόμενες απομακρυσμένες συνεδρίες</value>
+  </data>
+  <data name="TerminalOpenTerminalLinksLabel" xml:space="preserve">
+    <value>Άνοιγμα συνδέσμων τερματικού</value>
+  </data>
+  <data name="TerminalScrollbackLinesLabel" xml:space="preserve">
+    <value>Γραμμές κύλισης ιστορικού</value>
+  </data>
+  <data name="TerminalSessionsCreatedAsuraRemainDescription" xml:space="preserve">
+    <value>Οι συνεδρίες που δημιουργούνται από το Asura παραμένουν εδώ μέχρι να τις τερματίσετε ή να τις αγνοήσετε.</value>
+  </data>
+  <data name="TerminalShellIntegrationLabel" xml:space="preserve">
+    <value>Ενσωμάτωση κελύφους</value>
+  </data>
+  <data name="TerminalTerminalKeymapLabel" xml:space="preserve">
+    <value>Αντιστοίχιση πλήκτρων τερματικού</value>
+  </data>
+  <data name="TerminalTerminalSettingsApplyNewSessionsDescription" xml:space="preserve">
+    <value>Οι ρυθμίσεις τερματικού εφαρμόζονται στις νέες συνεδρίες.</value>
+  </data>
+  <data name="TimeFormatLabel" xml:space="preserve">
+    <value>Μορφή ώρας</value>
+  </data>
+  <data name="TipAddPanel" xml:space="preserve">
+    <value>Προσθήκη πίνακα</value>
+  </data>
+  <data name="TipCloseTab" xml:space="preserve">
+    <value>Κλείσιμο καρτέλας</value>
+  </data>
+  <data name="TipNewTab" xml:space="preserve">
+    <value>Νέα καρτέλα</value>
+  </data>
+  <data name="TipRunStatement" xml:space="preserve">
+    <value>Εκτέλεση της πρότασης</value>
+  </data>
+  <data name="TipToggleAgentPanel" xml:space="preserve">
+    <value>Εμφάνιση ή απόκρυψη του πίνακα agent</value>
+  </data>
+  <data name="TwelveHour" xml:space="preserve">
+    <value>12ωρη</value>
+  </data>
+  <data name="TwentyFourHour" xml:space="preserve">
+    <value>24ωρη</value>
+  </data>
+  <data name="VaultDpapiStatus" xml:space="preserve">
+    <value>Τα διαπιστευτήρια κρυπτογραφούνται για τον λογαριασμό χρήστη σας στα Windows.</value>
+  </data>
+  <data name="VaultDpapiUnavailable" xml:space="preserve">
+    <value>Η κρυπτοθήκη DPAPI των Windows είναι διαθέσιμη μόνο στα Windows.</value>
+  </data>
+  <data name="VaultInstallSecretTool" xml:space="preserve">
+    <value>Για να αποθηκεύετε κωδικούς πρόσβασης στο {store}, εγκαταστήστε την εντολή secret-tool από το libsecret και έπειτα επανεκκινήστε το Asura.</value>
+  </data>
+  <data name="VaultKeychainUnavailable" xml:space="preserve">
+    <value>Το Keychain Services είναι διαθέσιμο μόνο στο macOS.</value>
+  </data>
+  <data name="VaultMemoryOnlyStatus" xml:space="preserve">
+    <value>Τα διαπιστευτήρια είναι διαθέσιμα μόνο για την τρέχουσα διεργασία και δεν διατηρούνται μετά από επανεκκίνηση.</value>
+  </data>
+  <data name="VaultOpenFailed" xml:space="preserve">
+    <value>Το Asura δεν μπόρεσε να ανοίξει το {store}. Επανεκκινήστε το Asura και δοκιμάστε ξανά.</value>
+  </data>
+  <data name="VaultPassphraseStatus" xml:space="preserve">
+    <value>Τα διαπιστευτήρια κρυπτογραφούνται με τη φράση πρόσβασης της κρυπτοθήκης σας.</value>
+  </data>
+  <data name="VaultPlatformUnsupported" xml:space="preserve">
+    <value>Το Asura δεν μπορεί να αποθηκεύσει κωδικούς πρόσβασης και κλειδιά σε αυτό το λειτουργικό σύστημα.</value>
+  </data>
+  <data name="VaultSecretServiceUnavailable" xml:space="preserve">
+    <value>Το Secret Service απαιτεί Linux και ένα διαθέσιμο εκτελέσιμο secret-tool.</value>
+  </data>
+  <data name="VaultStoredInLoginStatus" xml:space="preserve">
+    <value>Τα διαπιστευτήρια αποθηκεύονται στο {store} σύνδεσής σας.</value>
+  </data>
+  <data name="VaultStoredInStatus" xml:space="preserve">
+    <value>Τα διαπιστευτήρια αποθηκεύονται στο {store}.</value>
+  </data>
+  <data name="VaultWindowsOnly" xml:space="preserve">
+    <value>Το {store} είναι διαθέσιμο μόνο στα Windows.</value>
+  </data>
+  <data name="WarningCountOrNone" xml:space="preserve">
+    <value>{count, plural, =0 {Καμία προειδοποίηση} one {# προειδοποίηση} other {# προειδοποιήσεις}}</value>
+  </data>
+  <data name="WorkspacesAsuraUsesAppleContainerText" xml:space="preserve">
+    <value>Το Asura χρησιμοποιεί το Apple container σε αυτό το Mac για να εκτελεί κάθε απομονωμένο χώρο εργασίας στο δικό του μόνιμο περιβάλλον. Εγκαταστήστε και ξεκινήστε το Apple container και έπειτα επανεκκινήστε το Asura.</value>
+  </data>
+  <data name="WorkspacesCustomAIButton" xml:space="preserve">
+    <value>Προσαρμοσμένο AI</value>
+  </data>
+  <data name="WorkspacesCustomNetworkButton" xml:space="preserve">
+    <value>Προσαρμοσμένο δίκτυο</value>
+  </data>
+  <data name="WorkspacesDeleteSavedScreenTooltip" xml:space="preserve">
+    <value>Διαγραφή αποθηκευμένης οθόνης</value>
+  </data>
+  <data name="WorkspacesDeleteSelectedSavedScreenAccessibleName" xml:space="preserve">
+    <value>Διαγραφή επιλεγμένης αποθηκευμένης οθόνης</value>
+  </data>
+  <data name="WorkspacesDeleteSelectedWorkspaceAccessibleName" xml:space="preserve">
+    <value>Διαγραφή επιλεγμένου χώρου εργασίας</value>
+  </data>
+  <data name="WorkspacesDeleteWorkspaceTooltip" xml:space="preserve">
+    <value>Διαγραφή χώρου εργασίας</value>
+  </data>
+  <data name="WorkspacesDismissButton" xml:space="preserve">
+    <value>Παράβλεψη</value>
+  </data>
+  <data name="WorkspacesDismissSavedScreenDeleteNoticeAccessibleName" xml:space="preserve">
+    <value>Παράβλεψη ειδοποίησης διαγραφής αποθηκευμένης οθόνης</value>
+  </data>
+  <data name="WorkspacesEditLayoutAccessibleName" xml:space="preserve">
+    <value>Επεξεργασία διάταξης {name}</value>
+  </data>
+  <data name="WorkspacesEditScreenAccessibleName" xml:space="preserve">
+    <value>Επεξεργασία αποθηκευμένης οθόνης {name}</value>
+  </data>
+  <data name="WorkspacesEditWorkspaceAccessibleName" xml:space="preserve">
+    <value>Επεξεργασία χώρου εργασίας {name}</value>
+  </data>
+  <data name="WorkspacesExportAsuraSetupAccessibleName" xml:space="preserve">
+    <value>Εξαγωγή της διαμόρφωσής σας στο Asura</value>
+  </data>
+  <data name="WorkspacesExportButton" xml:space="preserve">
+    <value>Εξαγωγή…</value>
+  </data>
+  <data name="WorkspacesExportImportConnectionsScreensDescription" xml:space="preserve">
+    <value>Εξαγάγετε ή εισαγάγετε συνδέσεις, οθόνες, διατάξεις, προφίλ, θέματα και συντομεύσεις πληκτρολογίου ως ένα αρχείο JSON.</value>
+  </data>
+  <data name="WorkspacesExportImportHeading" xml:space="preserve">
+    <value>Εξαγωγή και εισαγωγή</value>
+  </data>
+  <data name="WorkspacesHasAISettingsOwnTooltip" xml:space="preserve">
+    <value>Χρησιμοποιεί τις δικές του ρυθμίσεις AI αντί για τις προεπιλεγμένες της εφαρμογής</value>
+  </data>
+  <data name="WorkspacesHasNetworkSettingsOwnTooltip" xml:space="preserve">
+    <value>Χρησιμοποιεί τις δικές του ρυθμίσεις δικτύου αντί για τις προεπιλεγμένες της εφαρμογής</value>
+  </data>
+  <data name="WorkspacesImportAsuraSetupAccessibleName" xml:space="preserve">
+    <value>Εισαγωγή διαμόρφωσης Asura</value>
+  </data>
+  <data name="WorkspacesImportButton" xml:space="preserve">
+    <value>Εισαγωγή…</value>
+  </data>
+  <data name="WorkspacesInstallAppleContainerButton" xml:space="preserve">
+    <value>Εγκατάσταση Apple container…</value>
+  </data>
+  <data name="WorkspacesInstallAppleContainerEnableTitle" xml:space="preserve">
+    <value>Εγκαταστήστε το Apple container για να ενεργοποιήσετε την απομόνωση χώρων εργασίας</value>
+  </data>
+  <data name="WorkspacesInstallAppleContainerRuntimeAccessibleName" xml:space="preserve">
+    <value>Εγκατάσταση runtime του Apple container</value>
+  </data>
+  <data name="WorkspacesIsolatedText" xml:space="preserve">
+    <value>Απομονωμένος</value>
+  </data>
+  <data name="WorkspacesIsolatedWorkspaceAccessibleName" xml:space="preserve">
+    <value>Ο χώρος εργασίας {name} είναι απομονωμένος</value>
+  </data>
+  <data name="WorkspacesLayoutCantSave" xml:space="preserve">
+    <value>Το Asura δεν μπορεί να αποθηκεύσει ακόμα τη διάταξη. Βεβαιωθείτε ότι κάθε θέση έχει οριστεί στο πλέγμα και αποθηκεύστε ξανά.</value>
+  </data>
+  <data name="WorkspacesLayoutChangesPending" xml:space="preserve">
+    <value>Αποθηκεύστε ή απορρίψτε πρώτα τις τρέχουσες αλλαγές διάταξης.</value>
+  </data>
+  <data name="WorkspacesLayoutDefaultName" xml:space="preserve">
+    <value>Διάταξη</value>
+  </data>
+  <data name="WorkspacesLayoutDesignerButton" xml:space="preserve">
+    <value>Σχεδιαστής διάταξης…</value>
+  </data>
+  <data name="WorkspacesLayoutGridRange" xml:space="preserve">
+    <value>Οι γραμμές και οι στήλες της διάταξης πρέπει να είναι από μία έως τέσσερις.</value>
+  </data>
+  <data name="WorkspacesLayoutMissing" xml:space="preserve">
+    <value>Αυτή η διάταξη δεν υπάρχει πλέον.</value>
+  </data>
+  <data name="WorkspacesLayoutsHeading" xml:space="preserve">
+    <value>Διατάξεις</value>
+  </data>
+  <data name="WorkspacesManageSavedWorkspacesScreensDescription" xml:space="preserve">
+    <value>Διαχειριστείτε τους αποθηκευμένους χώρους εργασίας, τις οθόνες που ανοίγουν και τις διατάξεις εκκίνησης.</value>
+  </data>
+  <data name="WorkspacesMoveAsuraSetupLabel" xml:space="preserve">
+    <value>Μεταφορά της διαμόρφωσής σας στο Asura</value>
+  </data>
+  <data name="WorkspacesNewSavedScreenAccessibleName" xml:space="preserve">
+    <value>Νέα αποθηκευμένη οθόνη</value>
+  </data>
+  <data name="WorkspacesNewSavedScreenTooltip" xml:space="preserve">
+    <value>Νέα αποθηκευμένη οθόνη…</value>
+  </data>
+  <data name="WorkspacesNewWorkspaceAccessibleName" xml:space="preserve">
+    <value>Νέος χώρος εργασίας</value>
+  </data>
+  <data name="WorkspacesNewWorkspaceTooltip" xml:space="preserve">
+    <value>Νέος χώρος εργασίας…</value>
+  </data>
+  <data name="WorkspacesNoLayoutsHeading" xml:space="preserve">
+    <value>Καμία διάταξη</value>
+  </data>
+  <data name="WorkspacesOpenLayoutDesignerFirst" xml:space="preserve">
+    <value>Ανοίξτε τον σχεδιαστή διάταξης πριν αποθηκεύσετε μια διάταξη.</value>
+  </data>
+  <data name="WorkspacesOpenLayoutDesignerMakeOneDescription" xml:space="preserve">
+    <value>Ανοίξτε τον Σχεδιαστή διάταξης για να δημιουργήσετε μία.</value>
+  </data>
+  <data name="WorkspacesOwnAiAccessibleName" xml:space="preserve">
+    <value>Ο χώρος εργασίας {name} έχει τις δικές του ρυθμίσεις AI</value>
+  </data>
+  <data name="WorkspacesOwnNetworkAccessibleName" xml:space="preserve">
+    <value>Ο χώρος εργασίας {name} έχει τις δικές του ρυθμίσεις δικτύου</value>
+  </data>
+  <data name="WorkspacesReopenTabsPanelsConnectionsDescription" xml:space="preserve">
+    <value>Επαναφορά των καρτελών, των πινάκων, των συνδέσεων και των τοποθεσιών από την προηγούμενη συνεδρία.</value>
+  </data>
+  <data name="WorkspacesRestoreSavedScreenJustDeletedHelpText" xml:space="preserve">
+    <value>Επαναφέρετε την αποθηκευμένη οθόνη που μόλις διαγράψατε.</value>
+  </data>
+  <data name="WorkspacesRestoreSessionsOnStartLabel" xml:space="preserve">
+    <value>Επαναφορά συνεδριών κατά την εκκίνηση</value>
+  </data>
+  <data name="WorkspacesRunsOwnPersistentEnvironmentTooltip" xml:space="preserve">
+    <value>Εκτελείται στο δικό του μόνιμο περιβάλλον</value>
+  </data>
+  <data name="WorkspacesSavedScreensHeading" xml:space="preserve">
+    <value>Αποθηκευμένες οθόνες</value>
+  </data>
+  <data name="WorkspacesStartupHeading" xml:space="preserve">
+    <value>Εκκίνηση</value>
+  </data>
+  <data name="WorkspacesUndoBringsBackSavedHelpText" xml:space="preserve">
+    <value>Η αναίρεση επαναφέρει την αποθηκευμένη οθόνη ακριβώς όπως ήταν. Οι καρτέλες που την εμφανίζουν ήδη δεν αλλάζουν.</value>
+  </data>
+  <data name="WorkspacesUndoButton" xml:space="preserve">
+    <value>Αναίρεση</value>
+  </data>
+  <data name="WorkspacesUndoDeletedSavedScreenAccessibleName" xml:space="preserve">
+    <value>Αναίρεση διαγραφής αποθηκευμένης οθόνης</value>
+  </data>
+  <data name="WorkspacesWorkspacesHeading" xml:space="preserve">
+    <value>Χώροι εργασίας</value>
+  </data>
+</root>

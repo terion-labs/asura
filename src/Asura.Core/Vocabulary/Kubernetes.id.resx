@@ -1,0 +1,1608 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="ActionsTab" xml:space="preserve">
+    <value>Tindakan</value>
+  </data>
+  <data name="AddConnection" xml:space="preserve">
+    <value>Tambah koneksi Kubernetes…</value>
+  </data>
+  <data name="AgeColumn" xml:space="preserve">
+    <value>Usia</value>
+  </data>
+  <data name="AgeJustNow" xml:space="preserve">
+    <value>baru saja</value>
+  </data>
+  <data name="AllNamespaces" xml:space="preserve">
+    <value>Semua namespace</value>
+  </data>
+  <data name="AllowEmptyDirDeletion" xml:space="preserve">
+    <value>Izinkan penghapusan data emptyDir</value>
+  </data>
+  <data name="AllowUnmanagedPods" xml:space="preserve">
+    <value>Izinkan pod tak terkelola</value>
+  </data>
+  <data name="AnnotationsToggle" xml:space="preserve">
+    <value>Anotasi</value>
+  </data>
+  <data name="ApplyOrDiscardBeforeNamespace" xml:space="preserve">
+    <value>Terapkan atau buang suntingan manifes Anda sebelum mengganti namespace.</value>
+  </data>
+  <data name="ApplyOrDiscardBeforeNavigating" xml:space="preserve">
+    <value>Terapkan atau buang suntingan manifes Anda sebelum berpindah.</value>
+  </data>
+  <data name="BackToResources" xml:space="preserve">
+    <value>Kembali ke sumber daya</value>
+  </data>
+  <data name="BrowseContainerFiles" xml:space="preserve">
+    <value>Jelajahi file kontainer</value>
+  </data>
+  <data name="CatalogPanelConnectionMissing" xml:space="preserve">
+    <value>Sebuah panel menggunakan koneksi Kubernetes yang sudah tidak ada. Pilih koneksi lain untuk panel tersebut.</value>
+  </data>
+  <data name="CatalogTunnelInvalid" xml:space="preserve">
+    <value>Tunnel SSH untuk Kubernetes harus berupa koneksi SSH yang tidak melewati host lain.</value>
+  </data>
+  <data name="ChangeReleaseTab" xml:space="preserve">
+    <value>Ubah rilis</value>
+  </data>
+  <data name="ChartReferenceHint" xml:space="preserve">
+    <value>Referensi OCI yang disematkan dengan @sha256:…</value>
+  </data>
+  <data name="ChartReferenceLabel" xml:space="preserve">
+    <value>Referensi chart</value>
+  </data>
+  <data name="ChartReferenceName" xml:space="preserve">
+    <value>Chart OCI Helm yang disematkan</value>
+  </data>
+  <data name="ChartVersionHint" xml:space="preserve">
+    <value>Versi persis yang akan diinstal.</value>
+  </data>
+  <data name="ChartVersionLabel" xml:space="preserve">
+    <value>Versi chart</value>
+  </data>
+  <data name="ChartVersionName" xml:space="preserve">
+    <value>Versi chart Helm</value>
+  </data>
+  <data name="ChooseContainerWatermark" xml:space="preserve">
+    <value>Pilih kontainer</value>
+  </data>
+  <data name="ChooseNamespaceTooltip" xml:space="preserve">
+    <value>Pilih namespace</value>
+  </data>
+  <data name="CloseDetailsName" xml:space="preserve">
+    <value>Tutup detail sumber daya</value>
+  </data>
+  <data name="CloseDetailsTooltip" xml:space="preserve">
+    <value>Tutup detail</value>
+  </data>
+  <data name="ClosePanel" xml:space="preserve">
+    <value>Tutup panel Kubernetes</value>
+  </data>
+  <data name="ConditionsHeading" xml:space="preserve">
+    <value>Kondisi</value>
+  </data>
+  <data name="ConfirmHelmChange" xml:space="preserve">
+    <value>Konfirmasi perubahan Helm</value>
+  </data>
+  <data name="ConfirmNodeButton" xml:space="preserve">
+    <value>Konfirmasi</value>
+  </data>
+  <data name="ConfirmOperationButton" xml:space="preserve">
+    <value>Konfirmasi</value>
+  </data>
+  <data name="ConflictError" xml:space="preserve">
+    <value>Sumber daya berubah di klaster setelah Anda memuatnya. Segarkan, tinjau kembali, lalu coba lagi.</value>
+  </data>
+  <data name="ConnectBody" xml:space="preserve">
+    <value>Pilih koneksi tersimpan dari menu koneksi, atau tambahkan konteks kubeconfig secara eksplisit. Konteks kubectl Anda saat ini tidak akan berubah.</value>
+  </data>
+  <data name="ConnectHeading" xml:space="preserve">
+    <value>Hubungkan klaster Kubernetes</value>
+  </data>
+  <data name="ConnectSettingsError" xml:space="preserve">
+    <value>Asura tidak dapat terhubung dengan pengaturan Kubernetes koneksi ini. Edit koneksi untuk memeriksa konteks, kredensial, dan server-nya, lalu segarkan.</value>
+  </data>
+  <data name="ConnectionFailedError" xml:space="preserve">
+    <value>Asura tidak dapat menjangkau klaster. Periksa koneksi jaringan ruang kerja dan alamat klaster, lalu segarkan.</value>
+  </data>
+  <data name="ConnectionFieldsInvalid" xml:space="preserve">
+    <value>Masukkan nama, path kubeconfig, konteks eksplisit, dan namespace yang valid.</value>
+  </data>
+  <data name="ConnectionGone" xml:space="preserve">
+    <value>Koneksi Kubernetes tersebut sudah tidak ada.</value>
+  </data>
+  <data name="ContainerLabel" xml:space="preserve">
+    <value>Kontainer</value>
+  </data>
+  <data name="ContainerNotReady" xml:space="preserve">
+    <value>Belum siap</value>
+  </data>
+  <data name="ContainerReady" xml:space="preserve">
+    <value>Siap</value>
+  </data>
+  <data name="ContainerRestarts" xml:space="preserve">
+    <value>Restart: {count}</value>
+  </data>
+  <data name="ContainerStateExit" xml:space="preserve">
+    <value>{state} · Kode keluar {code}</value>
+  </data>
+  <data name="ContainersHeading" xml:space="preserve">
+    <value>Kontainer</value>
+  </data>
+  <data name="ContextDescriptionInsecure" xml:space="preserve">
+    <value>{server} · {authentication} · Verifikasi TLS dinonaktifkan dalam konfigurasi</value>
+  </data>
+  <data name="ContextName" xml:space="preserve">
+    <value>Konteks Kubernetes</value>
+  </data>
+  <data name="ControlledByColumn" xml:space="preserve">
+    <value>Dikendalikan oleh</value>
+  </data>
+  <data name="CordonNodeButton" xml:space="preserve">
+    <value>Cordon node</value>
+  </data>
+  <data name="CordonReviewed" xml:space="preserve">
+    <value>Cordon {node}. Dry run server berhasil.</value>
+  </data>
+  <data name="CpuHistoryName" xml:space="preserve">
+    <value>Riwayat CPU kontainer {container} selama satu jam terakhir</value>
+  </data>
+  <data name="CredentialCommandDetails" xml:space="preserve">
+    <value>{command}
+Nama variabel lingkungan: {names}
+Sidik jari: {fingerprint}</value>
+  </data>
+  <data name="CredentialFilesList" xml:space="preserve">
+    <value>File kredensial yang dibaca saat menghubungkan:
+{paths}</value>
+  </data>
+  <data name="CurrentResourceHeading" xml:space="preserve">
+    <value>Sumber daya saat ini</value>
+  </data>
+  <data name="CurrentResourceName" xml:space="preserve">
+    <value>Sumber daya Kubernetes saat ini</value>
+  </data>
+  <data name="CurrentUsageUnavailable" xml:space="preserve">
+    <value>Penggunaan saat ini tidak tersedia. {reason}</value>
+  </data>
+  <data name="DeclaredPorts" xml:space="preserve">
+    <value>Port yang dideklarasikan: {ports}</value>
+  </data>
+  <data name="DefaultContainer" xml:space="preserve">
+    <value>kontainer default</value>
+  </data>
+  <data name="DeleteDescription" xml:space="preserve">
+    <value>Hapus</value>
+  </data>
+  <data name="DetailsSecretHidden" xml:space="preserve">
+    <value>Nilai secret disembunyikan.</value>
+  </data>
+  <data name="DetailsSelectPrompt" xml:space="preserve">
+    <value>Pilih sumber daya untuk memeriksa propertinya.</value>
+  </data>
+  <data name="DetailsTooLarge" xml:space="preserve">
+    <value>Sumber daya terlalu besar untuk tampilan properti.</value>
+  </data>
+  <data name="DetailsUnavailable" xml:space="preserve">
+    <value>Properti terstruktur tidak tersedia untuk sumber daya ini.</value>
+  </data>
+  <data name="Discard" xml:space="preserve">
+    <value>Buang</value>
+  </data>
+  <data name="DiscardBeforeNamespaceChange" xml:space="preserve">
+    <value>Buang atau terapkan suntingan manifes sebelum mengganti namespace.</value>
+  </data>
+  <data name="DiscardBeforeResourceChange" xml:space="preserve">
+    <value>Buang atau terapkan suntingan manifes sebelum mengganti sumber daya.</value>
+  </data>
+  <data name="DiscardBeforeTypeChange" xml:space="preserve">
+    <value>Buang atau terapkan suntingan manifes sebelum mengganti jenis sumber daya.</value>
+  </data>
+  <data name="DiskColumn" xml:space="preserve">
+    <value>Disk</value>
+  </data>
+  <data name="DiskRootFilesystem" xml:space="preserve">
+    <value>Disk · sistem file root (/)</value>
+  </data>
+  <data name="DiskUsageDetail" xml:space="preserve">
+    <value>{used} / {capacity} digunakan · Sistem file root (/)</value>
+  </data>
+  <data name="DiskUsageUnavailable" xml:space="preserve">
+    <value>Penggunaan sistem file root (/) tidak tersedia</value>
+  </data>
+  <data name="DrainBlockEmptyDir" xml:space="preserve">
+    <value>Diblokir: menggunakan data emptyDir</value>
+  </data>
+  <data name="DrainBlockUnmanaged" xml:space="preserve">
+    <value>Diblokir: tidak dikelola oleh controller</value>
+  </data>
+  <data name="DrainBlocked" xml:space="preserve">
+    <value>Drain tidak dimulai: beberapa pod memblokirnya.</value>
+  </data>
+  <data name="DrainCompleted" xml:space="preserve">
+    <value>Drain selesai. Setiap pod telah dieviksi atau dilewati.</value>
+  </data>
+  <data name="DrainHeading" xml:space="preserve">
+    <value>Drain</value>
+  </data>
+  <data name="DrainNodeButton" xml:space="preserve">
+    <value>Drain node</value>
+  </data>
+  <data name="DrainNotDispatched" xml:space="preserve">
+    <value>Drain tidak dimulai: tidak dapat melakukan cordon pada node.</value>
+  </data>
+  <data name="DrainOutcomeUnknown" xml:space="preserve">
+    <value>Hasil drain tidak diketahui. Periksa node sebelum mencoba lagi.</value>
+  </data>
+  <data name="DrainPartial" xml:space="preserve">
+    <value>Drain terhenti di tengah jalan. Tinjau setiap pod di bawah sebelum memulai operasi lain.</value>
+  </data>
+  <data name="DrainPodBlocked" xml:space="preserve">
+    <value>Diblokir</value>
+  </data>
+  <data name="DrainPodEvicted" xml:space="preserve">
+    <value>Dieviksi</value>
+  </data>
+  <data name="DrainPodEvictionAccepted" xml:space="preserve">
+    <value>Eviksi diterima</value>
+  </data>
+  <data name="DrainPodNotEvicted" xml:space="preserve">
+    <value>Tidak dieviksi</value>
+  </data>
+  <data name="DrainPodOutcomeUnknown" xml:space="preserve">
+    <value>Hasil tidak diketahui</value>
+  </data>
+  <data name="DrainPodOutcomeWithReason" xml:space="preserve">
+    <value>{outcome}: {reason}</value>
+  </data>
+  <data name="DrainPodSkipped" xml:space="preserve">
+    <value>Dilewati</value>
+  </data>
+  <data name="DrainReasonBlockers" xml:space="preserve">
+    <value>pratinjau memiliki pod yang memblokir drain</value>
+  </data>
+  <data name="DrainReasonBudget" xml:space="preserve">
+    <value>disruption budget atau batas laju menolak eviksi</value>
+  </data>
+  <data name="DrainReasonCanceled" xml:space="preserve">
+    <value>drain dibatalkan atau kehabisan waktu</value>
+  </data>
+  <data name="DrainReasonConflict" xml:space="preserve">
+    <value>berubah di server</value>
+  </data>
+  <data name="DrainReasonFinalCheck" xml:space="preserve">
+    <value>pemeriksaan akhir node tidak dapat dijalankan</value>
+  </data>
+  <data name="DrainReasonForbidden" xml:space="preserve">
+    <value>akses ditolak</value>
+  </data>
+  <data name="DrainReasonNoAnswer" xml:space="preserve">
+    <value>koneksi berakhir sebelum klaster menjawab</value>
+  </data>
+  <data name="DrainReasonNotFound" xml:space="preserve">
+    <value>sudah tidak ada</value>
+  </data>
+  <data name="DrainReasonOther" xml:space="preserve">
+    <value>klaster melaporkan kesalahan</value>
+  </data>
+  <data name="DrainReasonRateLimited" xml:space="preserve">
+    <value>klaster sedang membatasi laju permintaan</value>
+  </data>
+  <data name="DrainReasonStillOnNode" xml:space="preserve">
+    <value>masih berjalan di node</value>
+  </data>
+  <data name="DrainReasonUncordoned" xml:space="preserve">
+    <value>node di-uncordon selama proses drain</value>
+  </data>
+  <data name="DrainReasonUnreachable" xml:space="preserve">
+    <value>klaster tidak dapat dijangkau</value>
+  </data>
+  <data name="DrainResultWithReason" xml:space="preserve">
+    <value>{result} Alasan: {reason}.</value>
+  </data>
+  <data name="DrainReviewed" xml:space="preserve">
+    <value>Drain {node}. Pratinjau kedaluwarsa pada {time}. Drain melakukan cordon pada node dan mengeviksi pod; proses dapat selesai sebagian dan mematuhi disruption budget.</value>
+  </data>
+  <data name="DrainSkipCompleted" xml:space="preserve">
+    <value>Dilewati (sudah selesai)</value>
+  </data>
+  <data name="DrainSkipDaemonSet" xml:space="preserve">
+    <value>Dilewati (daemon set)</value>
+  </data>
+  <data name="DrainSkipStaticPod" xml:space="preserve">
+    <value>Dilewati (pod statis)</value>
+  </data>
+  <data name="DrainSummaryWithCordon" xml:space="preserve">
+    <value>{summary} {cordon}</value>
+  </data>
+  <data name="DrainWillEvict" xml:space="preserve">
+    <value>Akan dieviksi</value>
+  </data>
+  <data name="DryRun" xml:space="preserve">
+    <value>Dry run</value>
+  </data>
+  <data name="DryRunResultHeading" xml:space="preserve">
+    <value>Hasil dry run server</value>
+  </data>
+  <data name="EmptyScopeBody" xml:space="preserve">
+    <value>Pilih namespace lain atau bersihkan filter.</value>
+  </data>
+  <data name="EmptyScopeHeading" xml:space="preserve">
+    <value>Tidak ada sumber daya dalam cakupan ini</value>
+  </data>
+  <data name="EphemeralContainerName" xml:space="preserve">
+    <value>Ephemeral · {name}</value>
+  </data>
+  <data name="ErrorNoticeTitle" xml:space="preserve">
+    <value>Kesalahan Kubernetes</value>
+  </data>
+  <data name="ErrorStatusBusy" xml:space="preserve">
+    <value>Klaster sedang sibuk</value>
+  </data>
+  <data name="ErrorStatusConfiguration" xml:space="preserve">
+    <value>Pengaturan koneksi perlu diperhatikan</value>
+  </data>
+  <data name="ErrorStatusConflict" xml:space="preserve">
+    <value>Berubah di server</value>
+  </data>
+  <data name="ErrorStatusConnectionFailed" xml:space="preserve">
+    <value>Tidak dapat terhubung ke klaster</value>
+  </data>
+  <data name="ErrorStatusExpired" xml:space="preserve">
+    <value>Tidak mutakhir</value>
+  </data>
+  <data name="ErrorStatusFailed" xml:space="preserve">
+    <value>Permintaan gagal</value>
+  </data>
+  <data name="ErrorStatusForbidden" xml:space="preserve">
+    <value>Akses ditolak</value>
+  </data>
+  <data name="ErrorStatusInvalidResponse" xml:space="preserve">
+    <value>Respons tak terduga dari klaster</value>
+  </data>
+  <data name="ErrorStatusNotFound" xml:space="preserve">
+    <value>Tidak ditemukan</value>
+  </data>
+  <data name="ErrorStatusTargetChanged" xml:space="preserve">
+    <value>Klaster berubah</value>
+  </data>
+  <data name="ErrorStatusTooLarge" xml:space="preserve">
+    <value>Respons terlalu besar</value>
+  </data>
+  <data name="ErrorStatusUnauthorized" xml:space="preserve">
+    <value>Perlu masuk</value>
+  </data>
+  <data name="ErrorStatusUnavailable" xml:space="preserve">
+    <value>Klaster tidak tersedia</value>
+  </data>
+  <data name="ErrorStatusUnsupported" xml:space="preserve">
+    <value>Tidak didukung oleh klaster ini</value>
+  </data>
+  <data name="EventsFirstHundred" xml:space="preserve">
+    <value>Menampilkan 100 event terkait pertama.</value>
+  </data>
+  <data name="EventsForbidden" xml:space="preserve">
+    <value>Anda tidak memiliki izin untuk membaca event di namespace ini.</value>
+  </data>
+  <data name="EventsHeading" xml:space="preserve">
+    <value>Event</value>
+  </data>
+  <data name="EventsLoading" xml:space="preserve">
+    <value>Memuat event terkait…</value>
+  </data>
+  <data name="EventsNeedIdentity" xml:space="preserve">
+    <value>Event memerlukan identitas sumber daya yang valid.</value>
+  </data>
+  <data name="EventsNotDiscovered" xml:space="preserve">
+    <value>Event tidak tersedia dalam penemuan API.</value>
+  </data>
+  <data name="EventsSelectPrompt" xml:space="preserve">
+    <value>Pilih sumber daya untuk memeriksa event-nya.</value>
+  </data>
+  <data name="EventsUnavailable" xml:space="preserve">
+    <value>Event terkait tidak tersedia. Segarkan sumber daya untuk mencoba lagi.</value>
+  </data>
+  <data name="FilesAccessDenied" xml:space="preserve">
+    <value>Pengguna kontainer tidak dapat membaca lokasi ini.</value>
+  </data>
+  <data name="FilesCommandFailed" xml:space="preserve">
+    <value>Perintah file kontainer gagal. Periksa path dan alat kontainer yang diperlukan.</value>
+  </data>
+  <data name="FilesExecUnavailable" xml:space="preserve">
+    <value>Asura tidak dapat membaca kontainer ini. Pastikan pod masih ada, Anda diizinkan menjalankan perintah di dalamnya, dan ruang kerja terhubung.</value>
+  </data>
+  <data name="FilesFolderTooLarge" xml:space="preserve">
+    <value>Folder ini melebihi batas penjelajahan 10.000 entri.</value>
+  </data>
+  <data name="FilesLocationOutside" xml:space="preserve">
+    <value>Lokasi file atau respons bukan milik kontainer ini.</value>
+  </data>
+  <data name="FilesPathMissing" xml:space="preserve">
+    <value>Path tidak ditemukan atau bukan file maupun folder biasa.</value>
+  </data>
+  <data name="FilesReadOnly" xml:space="preserve">
+    <value>Penjelajahan kontainer Kubernetes bersifat hanya-baca.</value>
+  </data>
+  <data name="FilesReadTimedOut" xml:space="preserve">
+    <value>Pembacaan file kontainer kehabisan waktu. Periksa kontainer dan coba lagi.</value>
+  </data>
+  <data name="FilesStreamFailed" xml:space="preserve">
+    <value>Aliran file kontainer gagal atau melebihi batas ukuran.</value>
+  </data>
+  <data name="FilesToolsMissing" xml:space="preserve">
+    <value>File kontainer memerlukan /bin/sh dan head di kontainer yang dipilih.</value>
+  </data>
+  <data name="FindBackingPods" xml:space="preserve">
+    <value>Temukan pod pendukung yang siap</value>
+  </data>
+  <data name="FollowLogs" xml:space="preserve">
+    <value>Ikuti</value>
+  </data>
+  <data name="FollowLogsName" xml:space="preserve">
+    <value>Ikuti log pod</value>
+  </data>
+  <data name="FollowLogsTooltip" xml:space="preserve">
+    <value>Terus tampilkan baris log baru saat masuk</value>
+  </data>
+  <data name="ForbiddenError" xml:space="preserve">
+    <value>Akses ditolak untuk cakupan ini. Masukkan namespace yang diizinkan lalu segarkan, atau tinjau izin Kubernetes Anda.</value>
+  </data>
+  <data name="ForceOwnership" xml:space="preserve">
+    <value>Paksa kepemilikan field</value>
+  </data>
+  <data name="ForceOwnershipTooltip" xml:space="preserve">
+    <value>Ganti kepemilikan field yang berkonflik secara eksplisit. Diperlukan dry run baru.</value>
+  </data>
+  <data name="ForwardAddressName" xml:space="preserve">
+    <value>Alamat lokal penerusan</value>
+  </data>
+  <data name="ForwardConnectionLostError" xml:space="preserve">
+    <value>Penerusan berhenti karena koneksi ke klaster terputus. Mulai kembali.</value>
+  </data>
+  <data name="ForwardDatabaseCredentialsInvalid" xml:space="preserve">
+    <value>Tinjau nama database dan nama pengguna untuk driver ini.</value>
+  </data>
+  <data name="ForwardDatabaseDriverName" xml:space="preserve">
+    <value>Driver database yang diteruskan</value>
+  </data>
+  <data name="ForwardDatabaseName" xml:space="preserve">
+    <value>Nama database yang diteruskan</value>
+  </data>
+  <data name="ForwardDatabaseNote" xml:space="preserve">
+    <value>Koneksi sementara. Buka ulang penerusan setelah memulai ulang Asura. Kredensial tidak disimpan.</value>
+  </data>
+  <data name="ForwardDatabaseWatermark" xml:space="preserve">
+    <value>Database</value>
+  </data>
+  <data name="ForwardDestinationInvalid" xml:space="preserve">
+    <value>Pilih tujuan Service tertentu atau masukkan port pod antara 1 dan 65535.</value>
+  </data>
+  <data name="ForwardForbiddenError" xml:space="preserve">
+    <value>Penerusan berhenti karena klaster menolak akses ke pod. Periksa izin Anda, lalu mulai kembali.</value>
+  </data>
+  <data name="ForwardHint" xml:space="preserve">
+    <value>Asura memilih port lokal yang tersedia. Penerusan tetap aktif hingga Anda menghentikannya atau menutup ruang kerja.</value>
+  </data>
+  <data name="ForwardOpenFailed" xml:space="preserve">
+    <value>Jaringan ruang kerja tidak dapat membuka penerusan ini. Periksa koneksi jaringan ruang kerja, lalu coba lagi.</value>
+  </data>
+  <data name="ForwardPasswordName" xml:space="preserve">
+    <value>Kata sandi sesi database yang diteruskan</value>
+  </data>
+  <data name="ForwardPasswordWatermark" xml:space="preserve">
+    <value>Kata sandi sesi</value>
+  </data>
+  <data name="ForwardStatusActive" xml:space="preserve">
+    <value>Aktif</value>
+  </data>
+  <data name="ForwardStatusConnectionClosed" xml:space="preserve">
+    <value>Koneksi ditutup</value>
+  </data>
+  <data name="ForwardStatusEnded" xml:space="preserve">
+    <value>Koneksi penerusan berakhir</value>
+  </data>
+  <data name="ForwardStatusStopped" xml:space="preserve">
+    <value>Dihentikan</value>
+  </data>
+  <data name="ForwardStoppedError" xml:space="preserve">
+    <value>Penerusan berhenti. Mulai kembali.</value>
+  </data>
+  <data name="ForwardTargetGoneError" xml:space="preserve">
+    <value>Penerusan berhenti karena pod-nya diganti atau dihapus. Mulai penerusan baru.</value>
+  </data>
+  <data name="ForwardUsernameName" xml:space="preserve">
+    <value>Nama pengguna database yang diteruskan</value>
+  </data>
+  <data name="ForwardedDatabaseTitle" xml:space="preserve">
+    <value>Database yang diteruskan</value>
+  </data>
+  <data name="GroupAccessControl" xml:space="preserve">
+    <value>Kontrol akses</value>
+  </data>
+  <data name="GroupCluster" xml:space="preserve">
+    <value>Klaster</value>
+  </data>
+  <data name="GroupConfig" xml:space="preserve">
+    <value>Konfigurasi</value>
+  </data>
+  <data name="GroupCustomResources" xml:space="preserve">
+    <value>Sumber daya kustom</value>
+  </data>
+  <data name="GroupNetwork" xml:space="preserve">
+    <value>Jaringan</value>
+  </data>
+  <data name="GroupStorage" xml:space="preserve">
+    <value>Penyimpanan</value>
+  </data>
+  <data name="GroupWorkloads" xml:space="preserve">
+    <value>Beban kerja</value>
+  </data>
+  <data name="HelmApplied" xml:space="preserve">
+    <value>Perubahan Helm telah diterapkan. Muat ulang rilis untuk memeriksa hasilnya.</value>
+  </data>
+  <data name="HelmChangeInputError" xml:space="preserve">
+    <value>Asura tidak dapat menyiapkan perubahan Helm ini. Untuk upgrade, masukkan referensi chart OCI yang disematkan dengan @sha256 beserta digest lengkapnya, versi chart yang tepat, dan nilai sebagai satu pemetaan YAML atau JSON. Lalu tinjau kembali perubahannya.</value>
+  </data>
+  <data name="HelmChangeLabel" xml:space="preserve">
+    <value>Perubahan</value>
+  </data>
+  <data name="HelmChangeName" xml:space="preserve">
+    <value>Perubahan Helm</value>
+  </data>
+  <data name="HelmChangeOther" xml:space="preserve">
+    <value>Perubahan Helm</value>
+  </data>
+  <data name="HelmChangeRollBack" xml:space="preserve">
+    <value>Roll back</value>
+  </data>
+  <data name="HelmChangeStatusInitial" xml:space="preserve">
+    <value>Tinjau perubahan rilis secara saksama sebelum mengonfirmasi.</value>
+  </data>
+  <data name="HelmChangeUninstall" xml:space="preserve">
+    <value>Hapus instalasi</value>
+  </data>
+  <data name="HelmChangeUpgrade" xml:space="preserve">
+    <value>Upgrade</value>
+  </data>
+  <data name="HelmCheckedNotApplied" xml:space="preserve">
+    <value>Perubahan Helm telah diperiksa tetapi belum diterapkan. Tinjau kembali untuk menerapkannya.</value>
+  </data>
+  <data name="HelmForbiddenError" xml:space="preserve">
+    <value>Anda tidak memiliki izin untuk membaca rilis Helm di namespace ini. Pilih namespace lain, atau tinjau izin Kubernetes Anda.</value>
+  </data>
+  <data name="HelmHooksRun" xml:space="preserve">
+    <value>Hook dijalankan</value>
+  </data>
+  <data name="HelmHooksSkipped" xml:space="preserve">
+    <value>Hook dilewati</value>
+  </data>
+  <data name="HelmInputError" xml:space="preserve">
+    <value>Asura tidak dapat membaca rilis Helm ini. Periksa namespace yang Anda masukkan, lalu segarkan.</value>
+  </data>
+  <data name="HelmNoValues" xml:space="preserve">
+    <value>tidak ada</value>
+  </data>
+  <data name="HelmNotDispatched" xml:space="preserve">
+    <value>Perubahan Helm tidak dikirim ke klaster. Tinjau kembali untuk mencoba lagi.</value>
+  </data>
+  <data name="HelmOutcomeUnknown" xml:space="preserve">
+    <value>Hasil Helm tidak diketahui. Muat ulang riwayat rilis sebelum mencoba lagi.</value>
+  </data>
+  <data name="HelmReleaseCount" xml:space="preserve">
+    <value>{count, plural, =0 {Tidak ada rilis Helm} other {# rilis Helm}}</value>
+  </data>
+  <data name="HelmReleasesTitle" xml:space="preserve">
+    <value>Rilis Helm</value>
+  </data>
+  <data name="HelmReviewChart" xml:space="preserve">
+    <value>Chart: {chart} · versi {version}</value>
+  </data>
+  <data name="HelmReviewChartRollback" xml:space="preserve">
+    <value>Chart: {chart} · versi {version} · Roll back ke revisi {revision}</value>
+  </data>
+  <data name="HelmReviewFooter" xml:space="preserve">
+    <value>{hooks} · {values} · Kedaluwarsa {time}. Helm memeriksa revisi sebelum mengirim; perubahan rilis yang bersamaan masih dapat mengalami race condition.</value>
+  </data>
+  <data name="HelmReviewHeader" xml:space="preserve">
+    <value>{change}: {release} · revisi {revision}.</value>
+  </data>
+  <data name="HelmRevisionNumber" xml:space="preserve">
+    <value>Revisi {number}</value>
+  </data>
+  <data name="HelmRollbackRevisionInvalid" xml:space="preserve">
+    <value>Masukkan nomor revisi rollback positif dari riwayat rilis ini.</value>
+  </data>
+  <data name="HelmUnavailableError" xml:space="preserve">
+    <value>Helm tidak tersedia di tempat ruang kerja ini menjalankan perintah. Instal Helm di sana, lalu segarkan.</value>
+  </data>
+  <data name="HelmUnchanged" xml:space="preserve">
+    <value>tidak berubah</value>
+  </data>
+  <data name="HelmValuesHash" xml:space="preserve">
+    <value>SHA256 nilai: {hash}</value>
+  </data>
+  <data name="HelmValuesKept" xml:space="preserve">
+    <value>Nilai saat ini dipertahankan</value>
+  </data>
+  <data name="HelmValuesReplaced" xml:space="preserve">
+    <value>Nilai saat ini diganti</value>
+  </data>
+  <data name="HelmViewName" xml:space="preserve">
+    <value>Tampilan rilis Helm</value>
+  </data>
+  <data name="HistoryCanceled" xml:space="preserve">
+    <value>Permintaan riwayat dibatalkan atau kehabisan waktu.</value>
+  </data>
+  <data name="HistoryExpiredFinishEdits" xml:space="preserve">
+    <value>Riwayat sumber daya kedaluwarsa. Selesaikan suntingan manifes Anda, lalu segarkan.</value>
+  </data>
+  <data name="HistoryExpiredReloading" xml:space="preserve">
+    <value>Riwayat sumber daya kedaluwarsa. Memuat ulang…</value>
+  </data>
+  <data name="HistoryForbidden" xml:space="preserve">
+    <value>Akses riwayat ditolak untuk layanan ini.</value>
+  </data>
+  <data name="HistoryLoading" xml:space="preserve">
+    <value>Memuat satu jam terakhir…</value>
+  </data>
+  <data name="HistoryNone" xml:space="preserve">
+    <value>Tidak ada riwayat yang tersedia dari layanan ini untuk pod ini.</value>
+  </data>
+  <data name="HistoryRange" xml:space="preserve">
+    <value>{start}–{end} · Sampel 1 menit · Dapat menyertakan pod sebelumnya dengan nama ini.</value>
+  </data>
+  <data name="HistoryStatusInitial" xml:space="preserve">
+    <value>Pilih layanan Prometheus di dalam klaster. Riwayat mencakup nama pod ini, termasuk penggantinya.</value>
+  </data>
+  <data name="InitContainerName" xml:space="preserve">
+    <value>Init · {name}</value>
+  </data>
+  <data name="InspectorViewName" xml:space="preserve">
+    <value>Tampilan detail sumber daya</value>
+  </data>
+  <data name="InvalidResponseError" xml:space="preserve">
+    <value>Klaster mengirim respons yang tidak dapat dibaca Asura. Segarkan untuk mencoba lagi.</value>
+  </data>
+  <data name="KubeconfigReviewFailedError" xml:space="preserve">
+    <value>Asura tidak dapat meninjau file kubeconfig tersebut. Coba lagi.</value>
+  </data>
+  <data name="KubeconfigReviewUnsupportedError" xml:space="preserve">
+    <value>Peninjauan file kubeconfig tidak tersedia di tempat ruang kerja ini menjalankan perintah.</value>
+  </data>
+  <data name="KubeconfigUnreadableError" xml:space="preserve">
+    <value>Asura tidak dapat membaca file kubeconfig tersebut. Pastikan path mengarah ke file kubeconfig yang dapat dibaca, lalu tinjau kembali.</value>
+  </data>
+  <data name="KubernetesProfileValidationConfigurationTrust" xml:space="preserve">
+    <value>Kepercayaan konfigurasi Kubernetes harus berupa sidik jari SHA-256.</value>
+  </data>
+  <data name="KubernetesProfileValidationCredentialTrust" xml:space="preserve">
+    <value>Kepercayaan eksekutabel kredensial harus berupa sidik jari SHA-256.</value>
+  </data>
+  <data name="KubernetesProfileValidationIdentity" xml:space="preserve">
+    <value>Profil Kubernetes memerlukan identitas, nama, dan konteks eksplisit.</value>
+  </data>
+  <data name="KubernetesProfileValidationKubeconfigPath" xml:space="preserve">
+    <value>Path kubeconfig tertaut tidak valid.</value>
+  </data>
+  <data name="KubernetesProfileValidationManagedReference" xml:space="preserve">
+    <value>Referensi konfigurasi terkelola tidak valid.</value>
+  </data>
+  <data name="KubernetesProfileValidationNamespace" xml:space="preserve">
+    <value>Namespace default Kubernetes tidak valid.</value>
+  </data>
+  <data name="KubernetesProfileValidationSchema" xml:space="preserve">
+    <value>Skema profil Kubernetes tidak didukung.</value>
+  </data>
+  <data name="KubernetesProfileValidationSource" xml:space="preserve">
+    <value>Profil Kubernetes yang diaktifkan memerlukan tepat satu sumber konfigurasi tertaut atau terkelola.</value>
+  </data>
+  <data name="KubernetesProfileValidationSshHop" xml:space="preserve">
+    <value>Referensi hop SSH Kubernetes tidak valid.</value>
+  </data>
+  <data name="KubernetesReviewAuthenticationAnonymous" xml:space="preserve">
+    <value>Anonim</value>
+  </data>
+  <data name="KubernetesReviewAuthenticationCertificate" xml:space="preserve">
+    <value>Sertifikat klien</value>
+  </data>
+  <data name="KubernetesReviewAuthenticationExec" xml:space="preserve">
+    <value>Eksekutabel kredensial</value>
+  </data>
+  <data name="KubernetesReviewAuthenticationToken" xml:space="preserve">
+    <value>Bearer token</value>
+  </data>
+  <data name="LabelsToggle" xml:space="preserve">
+    <value>Label</value>
+  </data>
+  <data name="LiveUpdatesStopped" xml:space="preserve">
+    <value>Pembaruan langsung berhenti. Segarkan untuk menghubungkan kembali.</value>
+  </data>
+  <data name="LoadMore" xml:space="preserve">
+    <value>Muat lebih banyak</value>
+  </data>
+  <data name="LoadMoreResources" xml:space="preserve">
+    <value>Muat lebih banyak sumber daya</value>
+  </data>
+  <data name="LoadRecentLogs" xml:space="preserve">
+    <value>Muat terbaru</value>
+  </data>
+  <data name="LoadReleases" xml:space="preserve">
+    <value>Muat rilis</value>
+  </data>
+  <data name="LoadingMetricHistoryName" xml:space="preserve">
+    <value>Memuat riwayat metrik</value>
+  </data>
+  <data name="LoadingMetricsName" xml:space="preserve">
+    <value>Memuat metrik sumber daya</value>
+  </data>
+  <data name="LoadingResourcesName" xml:space="preserve">
+    <value>Memuat sumber daya Kubernetes</value>
+  </data>
+  <data name="LogContainerHint" xml:space="preserve">
+    <value>Opsional untuk pod berkontainer tunggal</value>
+  </data>
+  <data name="LogContainerName" xml:space="preserve">
+    <value>Kontainer log pod</value>
+  </data>
+  <data name="LogsName" xml:space="preserve">
+    <value>Log pod</value>
+  </data>
+  <data name="LogsRecent" xml:space="preserve">
+    <value>Menampilkan baris log terbaru</value>
+  </data>
+  <data name="LogsRecentTruncated" xml:space="preserve">
+    <value>Menampilkan baris log terbaru · Baris lama dihilangkan</value>
+  </data>
+  <data name="LogsTab" xml:space="preserve">
+    <value>Log</value>
+  </data>
+  <data name="ManifestEditMode" xml:space="preserve">
+    <value>Edit</value>
+  </data>
+  <data name="ManifestEditingUnsupported" xml:space="preserve">
+    <value>Pengeditan manifes tidak tersedia untuk koneksi ini.</value>
+  </data>
+  <data name="ManifestEditorName" xml:space="preserve">
+    <value>Manifes sumber daya Kubernetes, YAML atau JSON</value>
+  </data>
+  <data name="ManifestInputError" xml:space="preserve">
+    <value>Asura tidak dapat menerapkan manifes ini. Pastikan manifes berupa satu dokumen YAML atau JSON untuk sumber daya yang dipilih, dengan kind, nama, dan versi API yang sama. Beri tanda kutip pada nilai seperti 0123 atau yes yang dapat dibaca YAML sebagai angka atau true/false, lalu tinjau kembali.</value>
+  </data>
+  <data name="ManifestReviewMode" xml:space="preserve">
+    <value>Tinjauan</value>
+  </data>
+  <data name="ManifestReviewTooltip" xml:space="preserve">
+    <value>Dry run server di samping sumber daya saat ini</value>
+  </data>
+  <data name="ManifestTab" xml:space="preserve">
+    <value>Manifes</value>
+  </data>
+  <data name="ManifestTabTooltip" xml:space="preserve">
+    <value>Sumber daya sebagai YAML atau JSON</value>
+  </data>
+  <data name="ManifestViewName" xml:space="preserve">
+    <value>Tampilan manifes</value>
+  </data>
+  <data name="MemoryHistoryName" xml:space="preserve">
+    <value>Riwayat memori kontainer {container} selama satu jam terakhir</value>
+  </data>
+  <data name="MetricHistoryName" xml:space="preserve">
+    <value>Seri riwayat metrik</value>
+  </data>
+  <data name="MetricsCanceled" xml:space="preserve">
+    <value>Permintaan metrik dibatalkan atau kehabisan waktu.</value>
+  </data>
+  <data name="MetricsForbidden" xml:space="preserve">
+    <value>Akses metrik ditolak. Penjelajahan sumber daya tetap berfungsi.</value>
+  </data>
+  <data name="MetricsForbiddenError" xml:space="preserve">
+    <value>Anda tidak memiliki izin untuk membaca penggunaan sumber daya. Penjelajahan sumber daya tetap berfungsi.</value>
+  </data>
+  <data name="MetricsHeading" xml:space="preserve">
+    <value>Metrik</value>
+  </data>
+  <data name="MetricsInputError" xml:space="preserve">
+    <value>Asura tidak dapat membaca penggunaan dari layanan metrik yang dipilih. Pilih layanan metrik lain, lalu segarkan.</value>
+  </data>
+  <data name="MetricsLoading" xml:space="preserve">
+    <value>Memuat penggunaan saat ini…</value>
+  </data>
+  <data name="MetricsProviderName" xml:space="preserve">
+    <value>Penyedia metrik Kubernetes</value>
+  </data>
+  <data name="MetricsProviderWatermark" xml:space="preserve">
+    <value>Pilih penyedia metrik</value>
+  </data>
+  <data name="MetricsStatusInitial" xml:space="preserve">
+    <value>Muat penggunaan saat ini dari API metrik klaster.</value>
+  </data>
+  <data name="MetricsTimeUnknown" xml:space="preserve">
+    <value>Waktu tidak diketahui</value>
+  </data>
+  <data name="MetricsTimedOut" xml:space="preserve">
+    <value>Klaster tidak melaporkan penggunaan tepat waktu. Segarkan untuk mencoba lagi.</value>
+  </data>
+  <data name="MetricsUnavailableError" xml:space="preserve">
+    <value>Klaster ini tidak menyediakan penggunaan sumber daya. Instal server metrik di klaster, atau pilih layanan metrik, lalu segarkan.</value>
+  </data>
+  <data name="MutationApplied" xml:space="preserve">
+    <value>Perubahan diterapkan.</value>
+  </data>
+  <data name="MutationDryRunSucceeded" xml:space="preserve">
+    <value>Dry run server berhasil. Terapkan mengirim suntingan persis ini ke konteks ini.</value>
+  </data>
+  <data name="MutationNotDispatched" xml:space="preserve">
+    <value>Perubahan tidak dikirim. Tinjau kesalahannya dan coba lagi.</value>
+  </data>
+  <data name="MutationOutcomeUnknown" xml:space="preserve">
+    <value>Koneksi berakhir setelah perubahan dikirim. Periksa sumber daya sebelum membuat perubahan lain.</value>
+  </data>
+  <data name="MutationStatusInitial" xml:space="preserve">
+    <value>Edit YAML atau JSON. Tinjau dry run server sebelum menerapkan.</value>
+  </data>
+  <data name="NamespaceButtonName" xml:space="preserve">
+    <value>Namespace Kubernetes</value>
+  </data>
+  <data name="NamespaceFilterName" xml:space="preserve">
+    <value>Saring namespace Kubernetes</value>
+  </data>
+  <data name="NamespaceFilterWatermark" xml:space="preserve">
+    <value>Saring namespace</value>
+  </data>
+  <data name="NamespaceListName" xml:space="preserve">
+    <value>Namespace Kubernetes</value>
+  </data>
+  <data name="NewForwardHeading" xml:space="preserve">
+    <value>Penerusan baru</value>
+  </data>
+  <data name="NoContextSelected" xml:space="preserve">
+    <value>Tidak ada konteks yang dipilih</value>
+  </data>
+  <data name="NoCredentialFiles" xml:space="preserve">
+    <value>Tidak ada file kredensial eksternal.</value>
+  </data>
+  <data name="NoListableTypes" xml:space="preserve">
+    <value>Tidak ada jenis sumber daya yang dapat didaftarkan ditemukan.</value>
+  </data>
+  <data name="NoResourceTypesMatch" xml:space="preserve">
+    <value>Tidak ada jenis sumber daya yang cocok.</value>
+  </data>
+  <data name="NodeAllocatable" xml:space="preserve">
+    <value>Dapat dialokasikan · {resource}</value>
+  </data>
+  <data name="NodeCapacity" xml:space="preserve">
+    <value>Kapasitas · {resource}</value>
+  </data>
+  <data name="NodeChangeInputError" xml:space="preserve">
+    <value>Asura tidak dapat menyiapkan perubahan node ini. Segarkan, pilih node, lalu tinjau kembali perubahannya.</value>
+  </data>
+  <data name="NodeChangeNotSent" xml:space="preserve">
+    <value>Perubahan tidak dikirim. Tinjau kembali untuk mencoba lagi.</value>
+  </data>
+  <data name="NodeColumn" xml:space="preserve">
+    <value>Node</value>
+  </data>
+  <data name="NodeCordoned" xml:space="preserve">
+    <value>Di-cordon</value>
+  </data>
+  <data name="NodeCordonedNote" xml:space="preserve">
+    <value>Node dalam status cordon.</value>
+  </data>
+  <data name="NodeCordonedResult" xml:space="preserve">
+    <value>Node di-cordon. Pod baru tidak akan dijadwalkan di atasnya.</value>
+  </data>
+  <data name="NodeHintAllowEmptyDir" xml:space="preserve">
+    <value>Izinkan penghapusan data emptyDir untuk melanjutkan.</value>
+  </data>
+  <data name="NodeHintAllowUnmanaged" xml:space="preserve">
+    <value>Izinkan pod tak terkelola untuk melanjutkan.</value>
+  </data>
+  <data name="NodeHintCordonOrDrain" xml:space="preserve">
+    <value>Tinjau Cordon atau Pratinjau drain untuk melanjutkan.</value>
+  </data>
+  <data name="NodeHintPreviewExpired" xml:space="preserve">
+    <value>Pratinjau kedaluwarsa. Lakukan pratinjau drain lagi untuk melanjutkan.</value>
+  </data>
+  <data name="NodeHintUncordonOrDrain" xml:space="preserve">
+    <value>Tinjau Uncordon atau Pratinjau drain untuk melanjutkan.</value>
+  </data>
+  <data name="NodeNotCordonedNote" xml:space="preserve">
+    <value>Node tidak dalam status cordon.</value>
+  </data>
+  <data name="NodeReady" xml:space="preserve">
+    <value>Siap</value>
+  </data>
+  <data name="NodeReadyCordoned" xml:space="preserve">
+    <value>Siap / Di-cordon</value>
+  </data>
+  <data name="NodeSchedulable" xml:space="preserve">
+    <value>Dapat dijadwalkan</value>
+  </data>
+  <data name="NodeStatusInitial" xml:space="preserve">
+    <value>Pratinjau operasi node secara persis sebelum mengonfirmasi.</value>
+  </data>
+  <data name="NodeUncordonedResult" xml:space="preserve">
+    <value>Node di-uncordon. Pod baru dapat dijadwalkan di atasnya.</value>
+  </data>
+  <data name="NodeUsageUnavailable" xml:space="preserve">
+    <value>Penggunaan node tidak tersedia. Layanan metrik memerlukan sampel node-exporter yang tertaut ke node Kubernetes.</value>
+  </data>
+  <data name="NotAvailable" xml:space="preserve">
+    <value>N/A</value>
+  </data>
+  <data name="NotFoundError" xml:space="preserve">
+    <value>Sumber daya tersebut sudah tidak ada di klaster. Segarkan untuk melihat apa yang ada sekarang.</value>
+  </data>
+  <data name="NotReadyStatus" xml:space="preserve">
+    <value>Belum siap</value>
+  </data>
+  <data name="NotReported" xml:space="preserve">
+    <value>Tidak dilaporkan</value>
+  </data>
+  <data name="OpenDatabase" xml:space="preserve">
+    <value>Buka database</value>
+  </data>
+  <data name="OpenDatabaseThroughForward" xml:space="preserve">
+    <value>Buka database melalui penerusan ini</value>
+  </data>
+  <data name="OpenInBrowser" xml:space="preserve">
+    <value>Buka di browser</value>
+  </data>
+  <data name="OpenPodTerminal" xml:space="preserve">
+    <value>Buka terminal pod</value>
+  </data>
+  <data name="OpenTabFirst" xml:space="preserve">
+    <value>Buka tab ruang kerja sebelum menambahkan panel Kubernetes.</value>
+  </data>
+  <data name="OperationCompleted" xml:space="preserve">
+    <value>Operasi selesai. Segarkan untuk memeriksa sumber daya saat ini.</value>
+  </data>
+  <data name="OperationNotDispatched" xml:space="preserve">
+    <value>Operasi tidak dikirim.</value>
+  </data>
+  <data name="OperationOutcomeUnknown" xml:space="preserve">
+    <value>Koneksi berakhir setelah operasi dikirim. Periksa sumber daya sebelum mencoba operasi lain.</value>
+  </data>
+  <data name="OperationReviewFailed" xml:space="preserve">
+    <value>Asura tidak dapat menyiapkan tinjauan perubahan ini, sehingga tidak dapat dikonfirmasi. Coba lagi.</value>
+  </data>
+  <data name="OperationReviewed" xml:space="preserve">
+    <value>{operation}: {resource}. Dry run server berhasil.</value>
+  </data>
+  <data name="OperationsHeading" xml:space="preserve">
+    <value>Operasi</value>
+  </data>
+  <data name="OperationsHint" xml:space="preserve">
+    <value>Setiap operasi menjalankan dry run server sebelum konfirmasi.</value>
+  </data>
+  <data name="OptionalHint" xml:space="preserve">
+    <value>Opsional.</value>
+  </data>
+  <data name="OverviewTab" xml:space="preserve">
+    <value>Ringkasan</value>
+  </data>
+  <data name="PanelName" xml:space="preserve">
+    <value>Panel Kubernetes</value>
+  </data>
+  <data name="PanelOrConnectionGone" xml:space="preserve">
+    <value>Panel atau koneksi Kubernetes sudah tidak tersedia.</value>
+  </data>
+  <data name="PodFilesTitle" xml:space="preserve">
+    <value>File {name}</value>
+  </data>
+  <data name="PodForwardTitle" xml:space="preserve">
+    <value>Penerusan pod</value>
+  </data>
+  <data name="PodRunningNotReady" xml:space="preserve">
+    <value>Berjalan / Belum siap</value>
+  </data>
+  <data name="PortsTab" xml:space="preserve">
+    <value>Port</value>
+  </data>
+  <data name="PreviewDrain" xml:space="preserve">
+    <value>Pratinjau drain</value>
+  </data>
+  <data name="PreviousContainerLogs" xml:space="preserve">
+    <value>Kontainer sebelumnya</value>
+  </data>
+  <data name="PrometheusUsageWindow" xml:space="preserve">
+    <value>Laju CPU selama 5m; memori saat ini</value>
+  </data>
+  <data name="PropertiesHeading" xml:space="preserve">
+    <value>Properti</value>
+  </data>
+  <data name="PropertyArchitecture" xml:space="preserve">
+    <value>Arsitektur</value>
+  </data>
+  <data name="PropertyAvailableReplicas" xml:space="preserve">
+    <value>Replika tersedia</value>
+  </data>
+  <data name="PropertyClusterIP" xml:space="preserve">
+    <value>IP Cluster</value>
+  </data>
+  <data name="PropertyContainerRuntime" xml:space="preserve">
+    <value>Runtime kontainer</value>
+  </data>
+  <data name="PropertyControlledBy" xml:space="preserve">
+    <value>Dikendalikan oleh</value>
+  </data>
+  <data name="PropertyCreated" xml:space="preserve">
+    <value>Dibuat</value>
+  </data>
+  <data name="PropertyDesiredReplicas" xml:space="preserve">
+    <value>Replika diinginkan</value>
+  </data>
+  <data name="PropertyDesiredScheduled" xml:space="preserve">
+    <value>Target terjadwal</value>
+  </data>
+  <data name="PropertyExternalIPs" xml:space="preserve">
+    <value>IP eksternal</value>
+  </data>
+  <data name="PropertyExternalName" xml:space="preserve">
+    <value>Nama eksternal</value>
+  </data>
+  <data name="PropertyExternalTrafficPolicy" xml:space="preserve">
+    <value>Kebijakan lalu lintas eksternal</value>
+  </data>
+  <data name="PropertyHostIP" xml:space="preserve">
+    <value>IP Host</value>
+  </data>
+  <data name="PropertyKernel" xml:space="preserve">
+    <value>Kernel</value>
+  </data>
+  <data name="PropertyLoadBalancer" xml:space="preserve">
+    <value>Load balancer</value>
+  </data>
+  <data name="PropertyNode" xml:space="preserve">
+    <value>Node</value>
+  </data>
+  <data name="PropertyNodeSelector" xml:space="preserve">
+    <value>Selektor node</value>
+  </data>
+  <data name="PropertyOperatingSystem" xml:space="preserve">
+    <value>Sistem operasi</value>
+  </data>
+  <data name="PropertyOwner" xml:space="preserve">
+    <value>Pemilik</value>
+  </data>
+  <data name="PropertyPodCIDR" xml:space="preserve">
+    <value>CIDR Pod</value>
+  </data>
+  <data name="PropertyPodIP" xml:space="preserve">
+    <value>IP Pod</value>
+  </data>
+  <data name="PropertyPodIPs" xml:space="preserve">
+    <value>IP Pod</value>
+  </data>
+  <data name="PropertyPorts" xml:space="preserve">
+    <value>Port</value>
+  </data>
+  <data name="PropertyPriority" xml:space="preserve">
+    <value>Prioritas</value>
+  </data>
+  <data name="PropertyQoSClass" xml:space="preserve">
+    <value>Kelas QoS</value>
+  </data>
+  <data name="PropertyReady" xml:space="preserve">
+    <value>Siap</value>
+  </data>
+  <data name="PropertyReadyReplicas" xml:space="preserve">
+    <value>Replika siap</value>
+  </data>
+  <data name="PropertyResourceVersion" xml:space="preserve">
+    <value>Versi sumber daya</value>
+  </data>
+  <data name="PropertyRestartPolicy" xml:space="preserve">
+    <value>Kebijakan restart</value>
+  </data>
+  <data name="PropertyScheduling" xml:space="preserve">
+    <value>Penjadwalan</value>
+  </data>
+  <data name="PropertySelector" xml:space="preserve">
+    <value>Selektor</value>
+  </data>
+  <data name="PropertyServiceAccount" xml:space="preserve">
+    <value>Service account</value>
+  </data>
+  <data name="PropertySessionAffinity" xml:space="preserve">
+    <value>Afinitas sesi</value>
+  </data>
+  <data name="PropertyStatus" xml:space="preserve">
+    <value>Status</value>
+  </data>
+  <data name="PropertyStrategy" xml:space="preserve">
+    <value>Strategi</value>
+  </data>
+  <data name="PropertyTaints" xml:space="preserve">
+    <value>Taint</value>
+  </data>
+  <data name="PropertyTolerations" xml:space="preserve">
+    <value>Tolerasi</value>
+  </data>
+  <data name="PropertyUpdatedReplicas" xml:space="preserve">
+    <value>Replika diperbarui</value>
+  </data>
+  <data name="ProviderChoose" xml:space="preserve">
+    <value>Pilih layanan metrik untuk mengizinkan kueri penggunaan dan riwayat.</value>
+  </data>
+  <data name="ProviderDiscoveryCanceled" xml:space="preserve">
+    <value>Penemuan penyedia metrik dibatalkan atau kehabisan waktu.</value>
+  </data>
+  <data name="ProviderDiscoveryForbidden" xml:space="preserve">
+    <value>Penemuan metrik memerlukan akses daftar layanan dan proksi.</value>
+  </data>
+  <data name="ProviderDiscoveryUnavailable" xml:space="preserve">
+    <value>Penemuan layanan metrik tidak tersedia. Segarkan untuk mencoba lagi.</value>
+  </data>
+  <data name="ProviderLooking" xml:space="preserve">
+    <value>Mencari layanan metrik di dalam klaster.</value>
+  </data>
+  <data name="ProviderNoneFound" xml:space="preserve">
+    <value>Tidak ditemukan layanan kueri Prometheus atau VictoriaMetrics.</value>
+  </data>
+  <data name="ProviderWithTenant" xml:space="preserve">
+    <value>{service} · tenant {tenant}</value>
+  </data>
+  <data name="QosColumn" xml:space="preserve">
+    <value>QoS</value>
+  </data>
+  <data name="ReadyColumn" xml:space="preserve">
+    <value>Siap</value>
+  </data>
+  <data name="RedactedValue" xml:space="preserve">
+    <value>[disamarkan]</value>
+  </data>
+  <data name="RefreshResourcesName" xml:space="preserve">
+    <value>Segarkan sumber daya Kubernetes</value>
+  </data>
+  <data name="RefreshResourcesTooltip" xml:space="preserve">
+    <value>Segarkan sumber daya</value>
+  </data>
+  <data name="RelatedEventCount" xml:space="preserve">
+    <value>{count, plural, =0 {Tidak ada event yang dilaporkan untuk sumber daya ini.} other {# event terkait}}</value>
+  </data>
+  <data name="RelatedResourceReplaced" xml:space="preserve">
+    <value>Sumber daya terkait telah diganti. Segarkan sebelum membukanya.</value>
+  </data>
+  <data name="RemotePortName" xml:space="preserve">
+    <value>Port pod jarak jauh</value>
+  </data>
+  <data name="RemotePortWatermark" xml:space="preserve">
+    <value>Port pod jarak jauh, 1–65535</value>
+  </data>
+  <data name="ReplicaCountInvalid" xml:space="preserve">
+    <value>Masukkan jumlah replika non-negatif.</value>
+  </data>
+  <data name="ReplicasLabel" xml:space="preserve">
+    <value>Replika</value>
+  </data>
+  <data name="ReplicasName" xml:space="preserve">
+    <value>Jumlah replika yang diinginkan</value>
+  </data>
+  <data name="RequestFailedError" xml:space="preserve">
+    <value>Permintaan klaster tidak selesai. Segarkan untuk mencoba lagi.</value>
+  </data>
+  <data name="RequestInputError" xml:space="preserve">
+    <value>Asura tidak dapat mengirim permintaan ini. Periksa namespace dan selektor label yang Anda masukkan, lalu segarkan.</value>
+  </data>
+  <data name="ResizeNavigatorName" xml:space="preserve">
+    <value>Ubah ukuran navigator Kubernetes</value>
+  </data>
+  <data name="ResourceApiUnavailable" xml:space="preserve">
+    <value>API sumber daya ini tidak tersedia di klaster saat ini.</value>
+  </data>
+  <data name="ResourceChangeInputError" xml:space="preserve">
+    <value>Asura tidak dapat menyiapkan perubahan ini untuk sumber daya yang dipilih. Segarkan, pilih sumber daya, lalu coba lagi.</value>
+  </data>
+  <data name="ResourceChangedDraftKept" xml:space="preserve">
+    <value>Sumber daya berubah di server. Draf Anda masih menyimpan versi aslinya; salin jika perlu, lalu buang suntingan Anda untuk memuat sumber daya saat ini.</value>
+  </data>
+  <data name="ResourceCount" xml:space="preserve">
+    <value>{count, plural, =0 {Tidak ada sumber daya} other {# sumber daya}}</value>
+  </data>
+  <data name="ResourceCountMore" xml:space="preserve">
+    <value>{count, plural, other {#+ sumber daya}}</value>
+  </data>
+  <data name="ResourceCountOf" xml:space="preserve">
+    <value>{shown, number} dari {total, plural, other {# sumber daya}}</value>
+  </data>
+  <data name="ResourceDetailsTitle" xml:space="preserve">
+    <value>Detail sumber daya</value>
+  </data>
+  <data name="ResourceExpiredError" xml:space="preserve">
+    <value>Daftar sudah tidak mutakhir. Segarkan untuk memuatnya kembali.</value>
+  </data>
+  <data name="ResourceFilterName" xml:space="preserve">
+    <value>Saring sumber daya Kubernetes</value>
+  </data>
+  <data name="ResourceFilterWatermark" xml:space="preserve">
+    <value>Saring sumber daya</value>
+  </data>
+  <data name="ResourceGridName" xml:space="preserve">
+    <value>Sumber daya Kubernetes</value>
+  </data>
+  <data name="ResourceLimitReached" xml:space="preserve">
+    <value>Persempit namespace atau jenis sumber daya untuk melihat lebih banyak</value>
+  </data>
+  <data name="ResourceTypeCSIDrivers" xml:space="preserve">
+    <value>CSI Drivers</value>
+  </data>
+  <data name="ResourceTypeCSINodes" xml:space="preserve">
+    <value>CSI Nodes</value>
+  </data>
+  <data name="ResourceTypeClusterRoleBindings" xml:space="preserve">
+    <value>Cluster Role Bindings</value>
+  </data>
+  <data name="ResourceTypeClusterRoles" xml:space="preserve">
+    <value>Cluster Roles</value>
+  </data>
+  <data name="ResourceTypeConfigMaps" xml:space="preserve">
+    <value>Config Maps</value>
+  </data>
+  <data name="ResourceTypeCronJobs" xml:space="preserve">
+    <value>Cron Jobs</value>
+  </data>
+  <data name="ResourceTypeDaemonSets" xml:space="preserve">
+    <value>Daemon Sets</value>
+  </data>
+  <data name="ResourceTypeDeployments" xml:space="preserve">
+    <value>Deployments</value>
+  </data>
+  <data name="ResourceTypeEndpointSlices" xml:space="preserve">
+    <value>Endpoint Slices</value>
+  </data>
+  <data name="ResourceTypeEndpoints" xml:space="preserve">
+    <value>Endpoints</value>
+  </data>
+  <data name="ResourceTypeEvents" xml:space="preserve">
+    <value>Events</value>
+  </data>
+  <data name="ResourceTypeFilterName" xml:space="preserve">
+    <value>Saring jenis sumber daya Kubernetes</value>
+  </data>
+  <data name="ResourceTypeFilterWatermark" xml:space="preserve">
+    <value>Saring jenis sumber daya</value>
+  </data>
+  <data name="ResourceTypeHorizontalPodAutoscalers" xml:space="preserve">
+    <value>Horizontal Pod Autoscalers</value>
+  </data>
+  <data name="ResourceTypeIngressClasses" xml:space="preserve">
+    <value>Ingress Classes</value>
+  </data>
+  <data name="ResourceTypeIngresses" xml:space="preserve">
+    <value>Ingresses</value>
+  </data>
+  <data name="ResourceTypeJobs" xml:space="preserve">
+    <value>Jobs</value>
+  </data>
+  <data name="ResourceTypeLimitRanges" xml:space="preserve">
+    <value>Limit Ranges</value>
+  </data>
+  <data name="ResourceTypeNamespaces" xml:space="preserve">
+    <value>Namespaces</value>
+  </data>
+  <data name="ResourceTypeNetworkPolicies" xml:space="preserve">
+    <value>Network Policies</value>
+  </data>
+  <data name="ResourceTypeNodes" xml:space="preserve">
+    <value>Nodes</value>
+  </data>
+  <data name="ResourceTypePersistentVolumeClaims" xml:space="preserve">
+    <value>Persistent Volume Claims</value>
+  </data>
+  <data name="ResourceTypePersistentVolumes" xml:space="preserve">
+    <value>Persistent Volumes</value>
+  </data>
+  <data name="ResourceTypePodDisruptionBudgets" xml:space="preserve">
+    <value>Pod Disruption Budgets</value>
+  </data>
+  <data name="ResourceTypePods" xml:space="preserve">
+    <value>Pods</value>
+  </data>
+  <data name="ResourceTypeReplicaSets" xml:space="preserve">
+    <value>Replica Sets</value>
+  </data>
+  <data name="ResourceTypeReplicationControllers" xml:space="preserve">
+    <value>Replication Controllers</value>
+  </data>
+  <data name="ResourceTypeResourceQuotas" xml:space="preserve">
+    <value>Resource Quotas</value>
+  </data>
+  <data name="ResourceTypeRoleBindings" xml:space="preserve">
+    <value>Role Bindings</value>
+  </data>
+  <data name="ResourceTypeRoles" xml:space="preserve">
+    <value>Roles</value>
+  </data>
+  <data name="ResourceTypeSecrets" xml:space="preserve">
+    <value>Secrets</value>
+  </data>
+  <data name="ResourceTypeServiceAccounts" xml:space="preserve">
+    <value>Service Accounts</value>
+  </data>
+  <data name="ResourceTypeServices" xml:space="preserve">
+    <value>Services</value>
+  </data>
+  <data name="ResourceTypeStatefulSets" xml:space="preserve">
+    <value>Stateful Sets</value>
+  </data>
+  <data name="ResourceTypeStorageClasses" xml:space="preserve">
+    <value>Storage Classes</value>
+  </data>
+  <data name="ResourceTypeVolumeAttachments" xml:space="preserve">
+    <value>Volume Attachments</value>
+  </data>
+  <data name="ResourcesTitle" xml:space="preserve">
+    <value>Sumber daya</value>
+  </data>
+  <data name="ResponseTooLargeError" xml:space="preserve">
+    <value>Respons klaster terlalu besar untuk ditampilkan. Persempit dengan namespace atau selektor label, lalu segarkan.</value>
+  </data>
+  <data name="RestartRolloutButton" xml:space="preserve">
+    <value>Restart rollout</value>
+  </data>
+  <data name="RestartRolloutDescription" xml:space="preserve">
+    <value>Restart rollout</value>
+  </data>
+  <data name="RestartsColumn" xml:space="preserve">
+    <value>Restart</value>
+  </data>
+  <data name="ResultsLimited" xml:space="preserve">
+    <value>Hasil dibatasi</value>
+  </data>
+  <data name="ReuseValues" xml:space="preserve">
+    <value>Gunakan kembali nilai rilis</value>
+  </data>
+  <data name="ReviewCordon" xml:space="preserve">
+    <value>Tinjau Cordon</value>
+  </data>
+  <data name="ReviewDelete" xml:space="preserve">
+    <value>Tinjau Penghapusan</value>
+  </data>
+  <data name="ReviewHelmChange" xml:space="preserve">
+    <value>Tinjau Perubahan Helm</value>
+  </data>
+  <data name="ReviewRolloutRestart" xml:space="preserve">
+    <value>Tinjau Rollout Restart</value>
+  </data>
+  <data name="ReviewScale" xml:space="preserve">
+    <value>Tinjau Penskalaan</value>
+  </data>
+  <data name="ReviewStatusChanged" xml:space="preserve">
+    <value>Konfigurasi berubah. Tinjau endpoint, pengaturan TLS, dan sumber kredensialnya sebelum terhubung.</value>
+  </data>
+  <data name="ReviewStatusContextsFound" xml:space="preserve">
+    <value>{count, plural, =0 {Tidak ada konteks ditemukan} other {# konteks ditemukan}}. Peninjauan tidak menjalankan perintah kredensial atau membuat koneksi.</value>
+  </data>
+  <data name="ReviewStatusInitial" xml:space="preserve">
+    <value>Tinjau file untuk memilih konteks dan memeriksa autentikasinya.</value>
+  </data>
+  <data name="ReviewUnavailable" xml:space="preserve">
+    <value>Peninjauan konfigurasi tidak tersedia di lingkungan eksekusi ini.</value>
+  </data>
+  <data name="ReviewUncordon" xml:space="preserve">
+    <value>Tinjau Uncordon</value>
+  </data>
+  <data name="RolesColumn" xml:space="preserve">
+    <value>Peran</value>
+  </data>
+  <data name="RollbackRevisionLabel" xml:space="preserve">
+    <value>Revisi rollback</value>
+  </data>
+  <data name="RollbackRevisionName" xml:space="preserve">
+    <value>Revisi rollback Helm</value>
+  </data>
+  <data name="RunChartHooks" xml:space="preserve">
+    <value>Jalankan hook chart</value>
+  </data>
+  <data name="SampleLine" xml:space="preserve">
+    <value>{time} · Jendela {window}</value>
+  </data>
+  <data name="SavedConnectionUnavailable" xml:space="preserve">
+    <value>Koneksi Kubernetes yang disimpan tidak lagi tersedia.</value>
+  </data>
+  <data name="ScaleToReplicas" xml:space="preserve">
+    <value>{count, plural, other {Skalakan ke # replika}}</value>
+  </data>
+  <data name="ScaleToReplicasTitle" xml:space="preserve">
+    <value>{count, plural, other {Skalakan ke # Replika}}</value>
+  </data>
+  <data name="SchedulingHeading" xml:space="preserve">
+    <value>Penjadwalan</value>
+  </data>
+  <data name="SchedulingOutcomeUnknown" xml:space="preserve">
+    <value>Hasil penjadwalan tidak diketahui. Periksa node sebelum mencoba lagi.</value>
+  </data>
+  <data name="ScreenConnectionMissing" xml:space="preserve">
+    <value>Hilang atau dinonaktifkan · {name}</value>
+  </data>
+  <data name="SelectConnectionLabel" xml:space="preserve">
+    <value>Pilih koneksi</value>
+  </data>
+  <data name="SelectResourcePrompt" xml:space="preserve">
+    <value>Pilih resource untuk memeriksanya.</value>
+  </data>
+  <data name="SelectedResourceDeleted" xml:space="preserve">
+    <value>Resource yang dipilih telah dihapus. Draf manifes Anda tetap disimpan agar dapat disalin.</value>
+  </data>
+  <data name="ServerUnavailableError" xml:space="preserve">
+    <value>Server API klaster tidak merespons. Pastikan klaster sedang berjalan, lalu segarkan.</value>
+  </data>
+  <data name="ServiceForwardChoiceLabel" xml:space="preserve">
+    <value>{pod} · Service {servicePort} → Pod {targetPort}</value>
+  </data>
+  <data name="ServiceForwardChoices" xml:space="preserve">
+    <value>{count, plural, other {# pilihan pod/port siap}}. Pilih tujuan yang tepat.</value>
+  </data>
+  <data name="ServiceForwardChoicesFirstPage" xml:space="preserve">
+    <value>{count, plural, other {# pilihan pod/port siap}} · Hanya halaman pertama. Pilih tujuan yang tepat.</value>
+  </data>
+  <data name="ServiceForwardName" xml:space="preserve">
+    <value>Tujuan forward Service</value>
+  </data>
+  <data name="ServiceForwardWatermark" xml:space="preserve">
+    <value>Pilih pod dan port target</value>
+  </data>
+  <data name="ServiceNoPorts" xml:space="preserve">
+    <value>Service ini tidak mendeklarasikan port apa pun.</value>
+  </data>
+  <data name="ServiceNoReadyPods" xml:space="preserve">
+    <value>Tidak ada pod siap yang mengekspos port target TCP yang cocok untuk Service ini.</value>
+  </data>
+  <data name="ServiceNoSelector" xml:space="preserve">
+    <value>Service ini tidak memiliki selector pod. Pilih pod pendukungnya secara eksplisit untuk meneruskan port.</value>
+  </data>
+  <data name="ServicePortWithNodePort" xml:space="preserve">
+    <value>{port} → {target}/{protocol} · Node {nodePort}</value>
+  </data>
+  <data name="ShellLabel" xml:space="preserve">
+    <value>Shell</value>
+  </data>
+  <data name="ShellName" xml:space="preserve">
+    <value>Executable shell pod</value>
+  </data>
+  <data name="ShowDryRunResult" xml:space="preserve">
+    <value>Tampilkan Hasil Dry Run</value>
+  </data>
+  <data name="ShowForwardsName" xml:space="preserve">
+    <value>Tampilkan port forward Kubernetes yang aktif</value>
+  </data>
+  <data name="ShowForwardsTooltip" xml:space="preserve">
+    <value>Tampilkan port forward yang aktif</value>
+  </data>
+  <data name="ShowNamespaceTooltip" xml:space="preserve">
+    <value>Tampilkan namespace {name}</value>
+  </data>
+  <data name="ShowNodeTooltip" xml:space="preserve">
+    <value>Tampilkan node {name}</value>
+  </data>
+  <data name="ShowOwnerTooltip" xml:space="preserve">
+    <value>Tampilkan {owner}</value>
+  </data>
+  <data name="SomeKindsUnlisted" xml:space="preserve">
+    <value>Asura tidak dapat mencantumkan beberapa jenis resource. Menampilkan yang tersedia.</value>
+  </data>
+  <data name="StartForward" xml:space="preserve">
+    <value>Mulai Forward</value>
+  </data>
+  <data name="StateName" xml:space="preserve">
+    <value>Status Kubernetes</value>
+  </data>
+  <data name="StatusColumn" xml:space="preserve">
+    <value>Status</value>
+  </data>
+  <data name="StatusConnected" xml:space="preserve">
+    <value>Terhubung ke {context}</value>
+  </data>
+  <data name="StatusConnectedWithProblem" xml:space="preserve">
+    <value>Terhubung ke {context} dengan masalah</value>
+  </data>
+  <data name="StatusConnecting" xml:space="preserve">
+    <value>Menghubungkan…</value>
+  </data>
+  <data name="StatusConnectingTo" xml:space="preserve">
+    <value>Menghubungkan ke {context}…</value>
+  </data>
+  <data name="StatusLoadingKind" xml:space="preserve">
+    <value>Memuat {kind}…</value>
+  </data>
+  <data name="StatusNoConnection" xml:space="preserve">
+    <value>Tidak ada koneksi Kubernetes</value>
+  </data>
+  <data name="StatusNotConnected" xml:space="preserve">
+    <value>Tidak terhubung ke {context}</value>
+  </data>
+  <data name="StatusRequestNotSent" xml:space="preserve">
+    <value>Permintaan tidak terkirim</value>
+  </data>
+  <data name="StatusSelectConnection" xml:space="preserve">
+    <value>Pilih koneksi Kubernetes yang disimpan.</value>
+  </data>
+  <data name="StatusUnreachable" xml:space="preserve">
+    <value>Tidak dapat menjangkau “{context}”</value>
+  </data>
+  <data name="StopForward" xml:space="preserve">
+    <value>Hentikan Forward</value>
+  </data>
+  <data name="TableStatusAllNamespaces" xml:space="preserve">
+    <value>{resources} di semua namespace</value>
+  </data>
+  <data name="TableStatusCluster" xml:space="preserve">
+    <value>{resources} di seluruh klaster</value>
+  </data>
+  <data name="TableStatusInNamespace" xml:space="preserve">
+    <value>{resources} di {namespaceName}</value>
+  </data>
+  <data name="TableStatusLive" xml:space="preserve">
+    <value>Langsung</value>
+  </data>
+  <data name="TaintsColumn" xml:space="preserve">
+    <value>Taints</value>
+  </data>
+  <data name="TargetChangedError" xml:space="preserve">
+    <value>Resource telah diganti di klaster. Pilih kembali sebelum melanjutkan.</value>
+  </data>
+  <data name="TerminalContainerName" xml:space="preserve">
+    <value>Kontainer terminal pod</value>
+  </data>
+  <data name="TerminalHeading" xml:space="preserve">
+    <value>Terminal</value>
+  </data>
+  <data name="TerminalHint" xml:space="preserve">
+    <value>Membuka terminal di pod ini. Perintah dijalankan di kontainer yang dipilih.</value>
+  </data>
+  <data name="TimestampUnavailable" xml:space="preserve">
+    <value>Timestamp tidak tersedia</value>
+  </data>
+  <data name="ToggleNavigatorName" xml:space="preserve">
+    <value>Tampilkan atau sembunyikan navigator Kubernetes</value>
+  </data>
+  <data name="ToggleNavigatorTooltip" xml:space="preserve">
+    <value>Tampilkan atau sembunyikan navigator</value>
+  </data>
+  <data name="TooManyRequestsError" xml:space="preserve">
+    <value>Klaster sedang sibuk dan meminta Asura untuk memperlambat permintaan. Tunggu sebentar, lalu segarkan.</value>
+  </data>
+  <data name="UnauthorizedError" xml:space="preserve">
+    <value>Klaster tidak menerima kredensial koneksi ini. Masuk kembali menggunakan alat baris perintah klaster tempat workspace ini menjalankan perintah, lalu segarkan.</value>
+  </data>
+  <data name="UnavailableInEnvironment" xml:space="preserve">
+    <value>Kubernetes tidak tersedia di lingkungan eksekusi workspace ini.</value>
+  </data>
+  <data name="UncordonNodeButton" xml:space="preserve">
+    <value>Uncordon Node</value>
+  </data>
+  <data name="UncordonReviewed" xml:space="preserve">
+    <value>Uncordon {node}. Dry run server berhasil.</value>
+  </data>
+  <data name="UnsupportedError" xml:space="preserve">
+    <value>Klaster atau koneksi ini tidak mendukung tindakan tersebut.</value>
+  </data>
+  <data name="UsageLine" xml:space="preserve">
+    <value>CPU {cpu} · Memori {memory}</value>
+  </data>
+  <data name="UsageValueUnavailable" xml:space="preserve">
+    <value>tidak tersedia</value>
+  </data>
+  <data name="ValuesYamlLabel" xml:space="preserve">
+    <value>Values YAML</value>
+  </data>
+  <data name="ValuesYamlName" xml:space="preserve">
+    <value>YAML values Helm</value>
+  </data>
+  <data name="VersionColumn" xml:space="preserve">
+    <value>Versi</value>
+  </data>
+</root>

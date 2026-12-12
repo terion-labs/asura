@@ -1,0 +1,3075 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="AccentAmber" xml:space="preserve">
+    <value>Borostyán</value>
+  </data>
+  <data name="AccentBlue" xml:space="preserve">
+    <value>Kék</value>
+  </data>
+  <data name="AccentBronze" xml:space="preserve">
+    <value>Bronz</value>
+  </data>
+  <data name="AccentGreen" xml:space="preserve">
+    <value>Zöld</value>
+  </data>
+  <data name="AccentRose" xml:space="preserve">
+    <value>Rózsa</value>
+  </data>
+  <data name="AccentSlate" xml:space="preserve">
+    <value>Palaszürke</value>
+  </data>
+  <data name="AccentTeal" xml:space="preserve">
+    <value>Türkiz</value>
+  </data>
+  <data name="AccentViolet" xml:space="preserve">
+    <value>Ibolya</value>
+  </data>
+  <data name="AddPanelAbove" xml:space="preserve">
+    <value>Fölé</value>
+  </data>
+  <data name="AddPanelBelow" xml:space="preserve">
+    <value>Alá</value>
+  </data>
+  <data name="AddPanelConnections" xml:space="preserve">
+    <value>Kapcsolatok</value>
+  </data>
+  <data name="AddPanelLauncher" xml:space="preserve">
+    <value>Indító</value>
+  </data>
+  <data name="AddPanelNeedsTabBrowser" xml:space="preserve">
+    <value>Böngésző panel hozzáadása előtt nyisson meg egy munkaterületet vagy kapcsolatot.</value>
+  </data>
+  <data name="AddPanelNeedsTabDatabase" xml:space="preserve">
+    <value>Adatbázis panel hozzáadása előtt nyisson meg egy munkaterületet vagy kapcsolatot.</value>
+  </data>
+  <data name="AddPanelNeedsTabFiles" xml:space="preserve">
+    <value>Fájlok panel hozzáadása előtt nyisson meg egy munkaterületet vagy kapcsolatot.</value>
+  </data>
+  <data name="AddPanelNeedsWorkspaceDocker" xml:space="preserve">
+    <value>Docker panel hozzáadása előtt nyisson meg egy munkaterületet.</value>
+  </data>
+  <data name="AddPanelNeedsWorkspaceGit" xml:space="preserve">
+    <value>Git panel hozzáadása előtt nyisson meg egy munkaterületet.</value>
+  </data>
+  <data name="AddPanelToTheLeft" xml:space="preserve">
+    <value>Balra</value>
+  </data>
+  <data name="AddPanelToTheRight" xml:space="preserve">
+    <value>Jobbra</value>
+  </data>
+  <data name="AddTabCopyScreen" xml:space="preserve">
+    <value>Másolás ebbe a munkaterületbe</value>
+  </data>
+  <data name="AddTabCopyScreenAccessibleName" xml:space="preserve">
+    <value>A képernyő másolása ebbe a munkaterületbe csatolás helyett</value>
+  </data>
+  <data name="AddTabCopyScreenNote" xml:space="preserve">
+    <value>Csatolva a képernyő megosztott marad, és a későbbi módosítások itt is megjelennek. Másolva ez a munkaterület saját példányt tart meg.</value>
+  </data>
+  <data name="AddTabFilter" xml:space="preserve">
+    <value>Kapcsolatok és képernyők szűrése</value>
+  </data>
+  <data name="AddTabListName" xml:space="preserve">
+    <value>Kapcsolatok és képernyők</value>
+  </data>
+  <data name="AddTabNewScreenName" xml:space="preserve">
+    <value>Új képernyő</value>
+  </data>
+  <data name="AddTabNewScreenRow" xml:space="preserve">
+    <value>Új képernyő ehhez a munkaterülethez</value>
+  </data>
+  <data name="AddTabNewScreenRowDetail" xml:space="preserve">
+    <value>Válasszon elrendezést, majd válasszon kapcsolatot minden panelhez</value>
+  </data>
+  <data name="AddTabOwnScreenNote" xml:space="preserve">
+    <value>Ez a képernyő ehhez a munkaterülethez tartozik. Más nem nyitja meg, és a szerkesztése semmi mást nem módosít.</value>
+  </data>
+  <data name="AddTabScreenBadge" xml:space="preserve">
+    <value>Képernyő</value>
+  </data>
+  <data name="AddTabScreenLayoutAccessibleName" xml:space="preserve">
+    <value>Elrendezés az új képernyőhöz</value>
+  </data>
+  <data name="AddTabScreenNameAccessibleName" xml:space="preserve">
+    <value>Az új képernyő neve</value>
+  </data>
+  <data name="AddTabSubtitle" xml:space="preserve">
+    <value>Egy lap egy kapcsolatot vagy egy képernyőt nyit meg.</value>
+  </data>
+  <data name="AddTabTitle" xml:space="preserve">
+    <value>Lap hozzáadása</value>
+  </data>
+  <data name="AiModeCustomSummary" xml:space="preserve">
+    <value>Ez a munkaterület saját szolgáltatóval, modellel, utasításokkal és eszközengedélyekkel rendelkezik.</value>
+  </data>
+  <data name="AutoSaveNotReady" xml:space="preserve">
+    <value>A munkaterület-elrendezés még nem áll készen a mentésre. Várja meg, amíg a panelek megnyílnak, majd próbálja újra.</value>
+  </data>
+  <data name="AutoSaveSecretStoreLocked" xml:space="preserve">
+    <value>A munkaterület-elrendezés mentése sikertelen volt, mert egy adatbázis-kapcsolat védelme nem sikerült. Oldja fel a(z) {store} zárolását vagy állítsa helyre a kapcsolatot, majd próbálja újra. A korábbi munkaterület változatlan maradt.</value>
+  </data>
+  <data name="BrowserProfileDescription" xml:space="preserve">
+    <value>Ossza meg a sütiket és a webhelytárolót más munkaterületekkel az alkalmazás jelenlegi munkamenetében, vagy tartsa elkülönítve ezt a munkaterületet.</value>
+  </data>
+  <data name="BrowserProfileDescriptionDefaultIsolated" xml:space="preserve">
+    <value>Ossza meg a sütiket és a webhelytárolót más munkaterületekkel az alkalmazás jelenlegi munkamenetében, vagy tartsa elkülönítve ezt a munkaterületet. Az alkalmazás alapértelmezése minden munkaterületet elkülönít.</value>
+  </data>
+  <data name="BrowserProfileDescriptionDefaultShared" xml:space="preserve">
+    <value>Ossza meg a sütiket és a webhelytárolót más munkaterületekkel az alkalmazás jelenlegi munkamenetében, vagy tartsa elkülönítve ezt a munkaterületet. Az alkalmazás alapértelmezése egy közös profilt használ.</value>
+  </data>
+  <data name="BrowserProfileIsolatedOption" xml:space="preserve">
+    <value>Munkaterület elkülönítése</value>
+  </data>
+  <data name="BrowserProfileSharedOption" xml:space="preserve">
+    <value>Globális profil megosztása</value>
+  </data>
+  <data name="CannotSaveLayoutYet" xml:space="preserve">
+    <value>Az Asura még nem tudja menteni az elrendezést. {problems}</value>
+  </data>
+  <data name="CannotSaveYet" xml:space="preserve">
+    <value>Az Asura még nem tudja menteni a munkaterületet. {problems}</value>
+  </data>
+  <data name="CatalogDefaultWorkspaceUndeletable" xml:space="preserve">
+    <value>A(z) {name} munkaterület mindig létezik, és nem törölhető.</value>
+  </data>
+  <data name="CatalogLayoutMissing" xml:space="preserve">
+    <value>A kijelölt elrendezés már nem létezik.</value>
+  </data>
+  <data name="CatalogPanelConnectionMissing" xml:space="preserve">
+    <value>Az egyik panel olyan kapcsolatot használ, amely már nem létezik. Válasszon hozzá másik kapcsolatot.</value>
+  </data>
+  <data name="CatalogScreenWouldBreak" xml:space="preserve">
+    <value>Ez a módosítás hibássá tenné a(z) „{screen}” mentett képernyőt. Előbb módosítsa a képernyőt, majd mentse újra az elrendezést.</value>
+  </data>
+  <data name="CatalogWorkspaceDependencyMissing" xml:space="preserve">
+    <value>{kind, select, connection {A munkaterület olyan kapcsolatot használ, amely már nem létezik. Válasszon másik kapcsolatot, vagy távolítsa el a munkaterületből.} screen {A munkaterület olyan mentett képernyőt használ, amely már nem létezik. Válasszon másik mentett képernyőt, vagy távolítsa el a munkaterületből.} layout {A munkaterület olyan elrendezést használ, amely már nem létezik. Válasszon másik elrendezést, vagy távolítsa el a munkaterületből.} fileProvider {A munkaterület olyan fájlszolgáltatót használ, amely már nem létezik. Válasszon másik fájlszolgáltatót, vagy távolítsa el a munkaterületből.} other {A munkaterület olyan elemet használ, amely már nem létezik. Távolítsa el a munkaterületből.}}</value>
+  </data>
+  <data name="CatalogWorkspaceGoneNothingAdded" xml:space="preserve">
+    <value>Ez a munkaterület már nem létezik, ezért semmi sem adható hozzá.</value>
+  </data>
+  <data name="CatalogWorkspaceOrderChanged" xml:space="preserve">
+    <value>A munkaterületek listája megváltozott. Próbálja meg újra áthúzni a munkaterületet.</value>
+  </data>
+  <data name="CatchUpFailed" xml:space="preserve">
+    <value>Az Asura nem tudta követni a munkaterület módosításait. Zárja be az ablakot, majd nyissa meg újra.</value>
+  </data>
+  <data name="ChooseWorkspaceBeforeSaving" xml:space="preserve">
+    <value>Mentés előtt válassza ki a szerkesztendő munkaterületet.</value>
+  </data>
+  <data name="CloseBeforeIsolationChange" xml:space="preserve">
+    <value>Az elkülönítés vagy a gazdagép-csatolások módosítása előtt zárja be ezt a munkaterületet.</value>
+  </data>
+  <data name="CloseBeforeIsolationChangeDetail" xml:space="preserve">
+    <value>Az elkülönítés vagy a gazdagép-csatolások módosítása előtt zárja be ezt a munkaterületet. A már futó folyamatok nem helyezhetők át az új elkülönítési beállítások alá.</value>
+  </data>
+  <data name="CommandClearScreen" xml:space="preserve">
+    <value>Képernyő törlése</value>
+  </data>
+  <data name="CommandDeleteNextWord" xml:space="preserve">
+    <value>Következő szó törlése</value>
+  </data>
+  <data name="CommandDeletePreviousWord" xml:space="preserve">
+    <value>Előző szó törlése</value>
+  </data>
+  <data name="CommandFocusPanel" xml:space="preserve">
+    <value>Panel fókuszálása</value>
+  </data>
+  <data name="CommandGoToTabAt" xml:space="preserve">
+    <value>Ugrás a(z) {position}. lapra</value>
+  </data>
+  <data name="CommandGoToTabByPosition" xml:space="preserve">
+    <value>Ugrás lapra sorszám alapján</value>
+  </data>
+  <data name="CommandGoToWorkspaceByPosition" xml:space="preserve">
+    <value>Ugrás munkaterületre sorszám alapján</value>
+  </data>
+  <data name="CommandMovePanelToOpenWorkspace" xml:space="preserve">
+    <value>Panel áthelyezése megnyitott munkaterületre</value>
+  </data>
+  <data name="CommandMovePanelToWorkspaceAt" xml:space="preserve">
+    <value>Panel áthelyezése a(z) {position}. munkaterületre</value>
+  </data>
+  <data name="CommandMoveTabToOpenWorkspace" xml:space="preserve">
+    <value>Lap áthelyezése megnyitott munkaterületre</value>
+  </data>
+  <data name="CommandMoveTabToWorkspaceAt" xml:space="preserve">
+    <value>Lap áthelyezése a(z) {position}. munkaterületre</value>
+  </data>
+  <data name="CommandMoveToLineEnd" xml:space="preserve">
+    <value>Ugrás a sor végére</value>
+  </data>
+  <data name="CommandMoveToLineStart" xml:space="preserve">
+    <value>Ugrás a sor elejére</value>
+  </data>
+  <data name="CommandMoveWordLeft" xml:space="preserve">
+    <value>Lépés egy szóval balra</value>
+  </data>
+  <data name="CommandMoveWordRight" xml:space="preserve">
+    <value>Lépés egy szóval jobbra</value>
+  </data>
+  <data name="CommandSelectVisibleTerminalContent" xml:space="preserve">
+    <value>Látható termináltartalom kijelölése</value>
+  </data>
+  <data name="CommandSendEndOfFile" xml:space="preserve">
+    <value>Fájlvége jel (EOF) küldése</value>
+  </data>
+  <data name="CommandSendInterrupt" xml:space="preserve">
+    <value>Megszakítás küldése</value>
+  </data>
+  <data name="CommandSendLiteralPrefix" xml:space="preserve">
+    <value>Szó szerinti előtag küldése</value>
+  </data>
+  <data name="CommandSplitPanel" xml:space="preserve">
+    <value>Panel felosztása</value>
+  </data>
+  <data name="ConnectionGone" xml:space="preserve">
+    <value>Ez a kapcsolat már nem érhető el. Válasszon másik kapcsolatot.</value>
+  </data>
+  <data name="DefaultRouteDirect" xml:space="preserve">
+    <value>Közvetlen. A munkaterület forgalma a számítógép saját hálózatát használja.</value>
+  </data>
+  <data name="DefaultRouteGone" xml:space="preserve">
+    <value>Az alapértelmezett útvonal már nem érhető el.</value>
+  </data>
+  <data name="DefaultRouteWithKillSwitch" xml:space="preserve">
+    <value>{name}, bekapcsolt vészkapcsolóval.</value>
+  </data>
+  <data name="DefaultWorkspaceDescription" xml:space="preserve">
+    <value>Egy Asura-munkaterület.</value>
+  </data>
+  <data name="DefaultWorkspaceName" xml:space="preserve">
+    <value>Munkaterület</value>
+  </data>
+  <data name="DeliveryFailureRetryWhileLive" xml:space="preserve">
+    <value>Újrapróbálás élő munkamenet közben</value>
+  </data>
+  <data name="DeliveryFailureStopAfterFirst" xml:space="preserve">
+    <value>Leállítás az első kézbesítési hiba után</value>
+  </data>
+  <data name="DesignerAddPanel" xml:space="preserve">
+    <value>Panel hozzáadása</value>
+  </data>
+  <data name="DesignerAddPanelAccessibleName" xml:space="preserve">
+    <value>Panel hozzáadása</value>
+  </data>
+  <data name="DesignerCanvasName" xml:space="preserve">
+    <value>Szerkeszthető elrendezésvászon</value>
+  </data>
+  <data name="DesignerGridHint" xml:space="preserve">
+    <value>Felosztás a panel fejlécéből · elválasztó húzása az átméretezéshez · panel áthúzása egy másikra az átrendezéshez</value>
+  </data>
+  <data name="DesignerLayoutName" xml:space="preserve">
+    <value>Elrendezés neve</value>
+  </data>
+  <data name="DesignerLayoutNameWatermark" xml:space="preserve">
+    <value>Saját elrendezés</value>
+  </data>
+  <data name="DesignerNeedsOnePanel" xml:space="preserve">
+    <value>Az elrendezésnek legalább egy panelt kell tartalmaznia.</value>
+  </data>
+  <data name="DesignerNothingToSplit" xml:space="preserve">
+    <value>Az elrendezésben nincs felosztható panel.</value>
+  </data>
+  <data name="DesignerPanelGone" xml:space="preserve">
+    <value>Ez a panel már nincs az elrendezésben.</value>
+  </data>
+  <data name="DesignerPanelLabel" xml:space="preserve">
+    <value>{order}. panel</value>
+  </data>
+  <data name="DesignerPanelTitle" xml:space="preserve">
+    <value>Panel</value>
+  </data>
+  <data name="DesignerPanelsNote" xml:space="preserve">
+    <value>Az elrendezés paneljei üresen indulnak. Amikor az elrendezést egy képernyőben használja, válassza ki, hogy melyik mit nyisson meg.</value>
+  </data>
+  <data name="DesignerRemovePanelAccessibleName" xml:space="preserve">
+    <value>{panel} eltávolítása</value>
+  </data>
+  <data name="DesignerResetLayout" xml:space="preserve">
+    <value>Elrendezés visszaállítása</value>
+  </data>
+  <data name="DesignerResetLayoutTooltip" xml:space="preserve">
+    <value>Mentett elrendezés visszaállítása</value>
+  </data>
+  <data name="DesignerSavedLayoutsHeading" xml:space="preserve">
+    <value>Mentett elrendezések</value>
+  </data>
+  <data name="DesignerSelectPanelFirst" xml:space="preserve">
+    <value>Előbb válasszon ki egy panelt.</value>
+  </data>
+  <data name="DesignerSplitLeftRight" xml:space="preserve">
+    <value>Felosztás balra/jobbra</value>
+  </data>
+  <data name="DesignerSplitLeftRightAccessibleName" xml:space="preserve">
+    <value>{panel} felosztása bal és jobb oldalra</value>
+  </data>
+  <data name="DesignerSplitTopBottom" xml:space="preserve">
+    <value>Felosztás felül/alul</value>
+  </data>
+  <data name="DesignerSplitTopBottomAccessibleName" xml:space="preserve">
+    <value>{panel} felosztása felső és alsó részre</value>
+  </data>
+  <data name="DesignerTitle" xml:space="preserve">
+    <value>Elrendezéstervező</value>
+  </data>
+  <data name="DirtyStatusNew" xml:space="preserve">
+    <value>Mentetlen új munkaterület</value>
+  </data>
+  <data name="DirtyStatusNewLayout" xml:space="preserve">
+    <value>Mentetlen új elrendezés</value>
+  </data>
+  <data name="DirtyStatusNewScreen" xml:space="preserve">
+    <value>Mentetlen új képernyő</value>
+  </data>
+  <data name="DirtyStatusSaving" xml:space="preserve">
+    <value>Mentés folyamatban</value>
+  </data>
+  <data name="DirtyStatusUnsaved" xml:space="preserve">
+    <value>Mentetlen módosítások</value>
+  </data>
+  <data name="DockEmptyPanelTitle" xml:space="preserve">
+    <value>Üres panel</value>
+  </data>
+  <data name="DockRootTitle" xml:space="preserve">
+    <value>Asura munkaterület</value>
+  </data>
+  <data name="DockerGuideOpenFailed" xml:space="preserve">
+    <value>Nem sikerült megnyitni a Docker telepítési útmutatóját.</value>
+  </data>
+  <data name="DuplicateName" xml:space="preserve">
+    <value>{name} másolata</value>
+  </data>
+  <data name="DuplicateScreenName" xml:space="preserve">
+    <value>Mentett képernyő másolata</value>
+  </data>
+  <data name="EditorAddBrowser" xml:space="preserve">
+    <value>Böngésző hozzáadása</value>
+  </data>
+  <data name="EditorAddConnectionAccessibleName" xml:space="preserve">
+    <value>Kapcsolat hozzáadása ehhez a munkaterülethez</value>
+  </data>
+  <data name="EditorAddConnectionTooltip" xml:space="preserve">
+    <value>Kapcsolat hozzáadása…</value>
+  </data>
+  <data name="EditorAddDatabase" xml:space="preserve">
+    <value>Adatbázis hozzáadása</value>
+  </data>
+  <data name="EditorAddDocker" xml:space="preserve">
+    <value>Docker hozzáadása</value>
+  </data>
+  <data name="EditorAddFiles" xml:space="preserve">
+    <value>Fájlok hozzáadása</value>
+  </data>
+  <data name="EditorAddFolderAccessibleName" xml:space="preserve">
+    <value>Megosztott mappa hozzáadása</value>
+  </data>
+  <data name="EditorAddFolderButton" xml:space="preserve">
+    <value>Mappa hozzáadása</value>
+  </data>
+  <data name="EditorAddGit" xml:space="preserve">
+    <value>Git hozzáadása</value>
+  </data>
+  <data name="EditorAddKubernetes" xml:space="preserve">
+    <value>Kubernetes hozzáadása</value>
+  </data>
+  <data name="EditorAddProcesses" xml:space="preserve">
+    <value>Folyamatok hozzáadása</value>
+  </data>
+  <data name="EditorAddRouteAccessibleName" xml:space="preserve">
+    <value>Útvonal hozzáadása csak ehhez a munkaterülethez</value>
+  </data>
+  <data name="EditorAddRouteButton" xml:space="preserve">
+    <value>Útvonal hozzáadása ehhez a munkaterülethez…</value>
+  </data>
+  <data name="EditorAddStatistics" xml:space="preserve">
+    <value>Statisztikák hozzáadása</value>
+  </data>
+  <data name="EditorAddTabAccessibleName" xml:space="preserve">
+    <value>Lap hozzáadása ehhez a munkaterülethez</value>
+  </data>
+  <data name="EditorAddTabButton" xml:space="preserve">
+    <value>Lap hozzáadása…</value>
+  </data>
+  <data name="EditorAddTabHint" xml:space="preserve">
+    <value>Mentett kapcsolat vagy képernyő, esetleg csak ehhez a munkaterülethez tartozó képernyő.</value>
+  </data>
+  <data name="EditorAddTerminal" xml:space="preserve">
+    <value>Terminál hozzáadása</value>
+  </data>
+  <data name="EditorAgentInEnvironmentDescription" xml:space="preserve">
+    <value>Ha be van kapcsolva, a szolgáltató elérése a munkaterület útvonalán keresztül történik, és a csak ezen a számítógépen elérhető szolgáltatók nem választhatók. Ha ki van kapcsolva, a szolgáltató a számítógép hálózatán keresztül érhető el.</value>
+  </data>
+  <data name="EditorAgentInEnvironmentLabel" xml:space="preserve">
+    <value>AI-ügynök futtatása a munkaterület környezetében</value>
+  </data>
+  <data name="EditorAiDescription" xml:space="preserve">
+    <value>Az ügynök által ebben a munkaterületben használt szolgáltató, modell, utasítások és eszközengedélyek.</value>
+  </data>
+  <data name="EditorAiIncomplete" xml:space="preserve">
+    <value>Válasszon egy elérhető és bekapcsolt AI-szolgáltatót, majd adjon meg egy modellnevet.</value>
+  </data>
+  <data name="EditorAiIncompleteAccessibleName" xml:space="preserve">
+    <value>Válasszon egy elérhető és bekapcsolt AI-szolgáltatót, majd adjon meg egy modellnevet</value>
+  </data>
+  <data name="EditorAiSettingsLabel" xml:space="preserve">
+    <value>AI-beállítások</value>
+  </data>
+  <data name="EditorAiTab" xml:space="preserve">
+    <value>AI</value>
+  </data>
+  <data name="EditorAppearanceDescription" xml:space="preserve">
+    <value>Ahogyan ez a munkaterület megjelenik – a lapján, az oldalsávon és az indítóban.</value>
+  </data>
+  <data name="EditorAppearanceHeading" xml:space="preserve">
+    <value>Megjelenés</value>
+  </data>
+  <data name="EditorAutosaveAccessibleName" xml:space="preserve">
+    <value>Munkaterület módosításainak automatikus mentése</value>
+  </data>
+  <data name="EditorAutosaveDescription" xml:space="preserve">
+    <value>A lapok és panelek módosításainak automatikus mentése ebbe a munkaterületbe munka közben.</value>
+  </data>
+  <data name="EditorAutosaveLabel" xml:space="preserve">
+    <value>Automatikus mentés</value>
+  </data>
+  <data name="EditorBrowserProfileAccessibleName" xml:space="preserve">
+    <value>Munkaterület böngészőprofilja</value>
+  </data>
+  <data name="EditorBrowserProfileLabel" xml:space="preserve">
+    <value>Böngészőprofil</value>
+  </data>
+  <data name="EditorChangeDefaultAiAccessibleName" xml:space="preserve">
+    <value>Alapértelmezés módosítása az AI-beállításokban</value>
+  </data>
+  <data name="EditorChangeDefaultButton" xml:space="preserve">
+    <value>Alapértelmezés módosítása…</value>
+  </data>
+  <data name="EditorChangeDefaultRouteAccessibleName" xml:space="preserve">
+    <value>Alapértelmezett útvonal módosítása a Hálózat beállításaiban</value>
+  </data>
+  <data name="EditorChangedBeforeSave" xml:space="preserve">
+    <value>A munkaterület-szerkesztő tartalma megváltozott a mentés megkezdése előtt.</value>
+  </data>
+  <data name="EditorChooseHostFolder" xml:space="preserve">
+    <value>Gazdagépmappa kiválasztása</value>
+  </data>
+  <data name="EditorColorDescription" xml:space="preserve">
+    <value>Az a színjelzés, amely minden megjelenési helyen azonosítja ezt a munkaterületet.</value>
+  </data>
+  <data name="EditorColorLabel" xml:space="preserve">
+    <value>Szín</value>
+  </data>
+  <data name="EditorCompactionModelAccessibleName" xml:space="preserve">
+    <value>Munkaterület beszélgetéstömörítő modellje</value>
+  </data>
+  <data name="EditorCompactionModelLabel" xml:space="preserve">
+    <value>Tömörítő modell</value>
+  </data>
+  <data name="EditorConnectionsTab" xml:space="preserve">
+    <value>Kapcsolatok</value>
+  </data>
+  <data name="EditorCredentialsDescription" xml:space="preserve">
+    <value>A(z) {store} tárolóban őrizve a munkaterület saját kapcsolataihoz és útvonalaihoz.</value>
+  </data>
+  <data name="EditorCredentialsHeading" xml:space="preserve">
+    <value>Hitelesítő adatok</value>
+  </data>
+  <data name="EditorDefaultProviderLabel" xml:space="preserve">
+    <value>Alapértelmezett szolgáltató és modell</value>
+  </data>
+  <data name="EditorDefaultRouteLabel" xml:space="preserve">
+    <value>Alapértelmezett útvonal</value>
+  </data>
+  <data name="EditorDeleteConnectionAccessibleName" xml:space="preserve">
+    <value>Kijelölt kapcsolat törlése</value>
+  </data>
+  <data name="EditorDeleteConnectionTooltip" xml:space="preserve">
+    <value>Kapcsolat törlése</value>
+  </data>
+  <data name="EditorDeleteCredentialAccessibleName" xml:space="preserve">
+    <value>Kijelölt hitelesítő adat törlése</value>
+  </data>
+  <data name="EditorDeleteCredentialTooltip" xml:space="preserve">
+    <value>Hitelesítő adat törlése…</value>
+  </data>
+  <data name="EditorDeleteEllipsis" xml:space="preserve">
+    <value>Törlés…</value>
+  </data>
+  <data name="EditorDeliveryFailureAccessibleName" xml:space="preserve">
+    <value>Kézbesítési hiba esetén a(z) {kind} panelnél</value>
+  </data>
+  <data name="EditorDeliveryFailureHint" xml:space="preserve">
+    <value>Mi történjen, ha egy indítási parancsot nem sikerül kézbesíteni a futó terminálnak, vagy a kézbesítése nem megerősített. Maga a parancs kilépési kódja nem számít.</value>
+  </data>
+  <data name="EditorDeliveryFailureLabel" xml:space="preserve">
+    <value>Kézbesítési hiba esetén</value>
+  </data>
+  <data name="EditorDescriptionAccessibleName" xml:space="preserve">
+    <value>Munkaterület leírása</value>
+  </data>
+  <data name="EditorDescriptionDescription" xml:space="preserve">
+    <value>Mire szolgál ez a munkaterület. Megjelenik az indítóban és a beállításokban.</value>
+  </data>
+  <data name="EditorDescriptionWatermark" xml:space="preserve">
+    <value>Kiadásfigyelés az éles API-hoz</value>
+  </data>
+  <data name="EditorDragToReorderTooltip" xml:space="preserve">
+    <value>Húzza az átrendezéshez</value>
+  </data>
+  <data name="EditorEditRouteAccessibleName" xml:space="preserve">
+    <value>{name} útvonal szerkesztése</value>
+  </data>
+  <data name="EditorEntryConnectionAccessibleName" xml:space="preserve">
+    <value>Munkaterület-bejegyzés kapcsolata</value>
+  </data>
+  <data name="EditorEntryConnectionHint" xml:space="preserve">
+    <value>Válasszon bármely elérhető kapcsolatot a hiányzó hivatkozás javításához.</value>
+  </data>
+  <data name="EditorFileProviderLabel" xml:space="preserve">
+    <value>Fájlszolgáltató</value>
+  </data>
+  <data name="EditorGeneralTab" xml:space="preserve">
+    <value>Általános</value>
+  </data>
+  <data name="EditorGuestPathAccessibleName" xml:space="preserve">
+    <value>Elérési út a környezeten belül</value>
+  </data>
+  <data name="EditorGuestPathWatermark" xml:space="preserve">
+    <value>Belső elérési út, például /workspace</value>
+  </data>
+  <data name="EditorHostFolderAccessibleName" xml:space="preserve">
+    <value>Gazdagépmappa</value>
+  </data>
+  <data name="EditorHostFolderWatermark" xml:space="preserve">
+    <value>Mappa ezen a számítógépen, például /Users/me/projects</value>
+  </data>
+  <data name="EditorIconDescription" xml:space="preserve">
+    <value>A teljes készletben kereshető; a rövid lista a munkaterületek leggyakoribb témáit fedi le.</value>
+  </data>
+  <data name="EditorIconLabel" xml:space="preserve">
+    <value>Ikon</value>
+  </data>
+  <data name="EditorInstructionsAccessibleName" xml:space="preserve">
+    <value>Munkaterület-ügynök rendszerutasítása</value>
+  </data>
+  <data name="EditorInstructionsDescription" xml:space="preserve">
+    <value>Minden laphoz hozzáadódik ebben a munkaterületben, hacsak egy mentett képernyőnek nincs saját utasítása.</value>
+  </data>
+  <data name="EditorInstructionsLabel" xml:space="preserve">
+    <value>Utasítások</value>
+  </data>
+  <data name="EditorInstructionsWatermark" xml:space="preserve">
+    <value>Hagyja üresen az alkalmazás utasításainak használatához.</value>
+  </data>
+  <data name="EditorIsolateDescription" xml:space="preserve">
+    <value>Ez a munkaterület saját Linux-környezetben fut, amely megőrzi a telepített csomagokat. A paneljei, kapcsolatai és termináljai ott futnak, és onnan érik el a hálózatot.</value>
+  </data>
+  <data name="EditorIsolateLabel" xml:space="preserve">
+    <value>Munkaterület elkülönítése</value>
+  </data>
+  <data name="EditorIsolationDescription" xml:space="preserve">
+    <value>Az elkülönítés saját, tartós környezetben futtatja ezt a munkaterületet, elszigetelve a gazdagéptől és a többi munkaterülettől.</value>
+  </data>
+  <data name="EditorIsolationHeading" xml:space="preserve">
+    <value>Elkülönítés</value>
+  </data>
+  <data name="EditorKillSwitchAccessibleName" xml:space="preserve">
+    <value>Munkaterület vészkapcsolója</value>
+  </data>
+  <data name="EditorKillSwitchDescription" xml:space="preserve">
+    <value>Az útvonal meghibásodása esetén közvetlen csatlakozás helyett letiltja az irányított forgalmat. Az elkülönített munkaterület minden programra kényszeríti ezt; más programok figyelmen kívül hagyhatják a proxybeállításokat.</value>
+  </data>
+  <data name="EditorKillSwitchLabel" xml:space="preserve">
+    <value>Vészkapcsoló</value>
+  </data>
+  <data name="EditorKubernetesConnectionLabel" xml:space="preserve">
+    <value>Kubernetes-kapcsolat</value>
+  </data>
+  <data name="EditorKubernetesNamespaceAccessibleName" xml:space="preserve">
+    <value>Kubernetes-névtér</value>
+  </data>
+  <data name="EditorLayoutLabel" xml:space="preserve">
+    <value>Elrendezés</value>
+  </data>
+  <data name="EditorLayoutMissing" xml:space="preserve">
+    <value>A mentett elrendezés vagy annak egyik panelje hiányzik.</value>
+  </data>
+  <data name="EditorLayoutSlotLabel" xml:space="preserve">
+    <value>Elrendezési hely</value>
+  </data>
+  <data name="EditorManageButton" xml:space="preserve">
+    <value>Kezelés…</value>
+  </data>
+  <data name="EditorManageConnectionsAccessibleName" xml:space="preserve">
+    <value>Megosztott kapcsolatok kezelése a Beállításokban</value>
+  </data>
+  <data name="EditorManageRoutesAccessibleName" xml:space="preserve">
+    <value>Megosztott útvonalak kezelése a Hálózat beállításaiban</value>
+  </data>
+  <data name="EditorManageRoutesButton" xml:space="preserve">
+    <value>Megosztott útvonalak kezelése…</value>
+  </data>
+  <data name="EditorMissingReferences" xml:space="preserve">
+    <value>Válasszon pótlást a hiányzó elemek helyett {count, plural, one {# lapon} other {# lapon}}. A javításhoz jelöljön ki minden figyelmeztetéssel jelölt lapot.</value>
+  </data>
+  <data name="EditorMissingRoutes" xml:space="preserve">
+    <value>A munkaterület mentése előtt törölje a hiányzó útvonalak kijelölését.</value>
+  </data>
+  <data name="EditorModelAccessibleName" xml:space="preserve">
+    <value>Munkaterület AI-modellje</value>
+  </data>
+  <data name="EditorModelLabel" xml:space="preserve">
+    <value>Modell</value>
+  </data>
+  <data name="EditorMountAccessAccessibleName" xml:space="preserve">
+    <value>Hozzáférés a gazdagépmappához</value>
+  </data>
+  <data name="EditorMountReadOnly" xml:space="preserve">
+    <value>Csak olvasható</value>
+  </data>
+  <data name="EditorMountReadOnlyAccessibleName" xml:space="preserve">
+    <value>Gazdagép elérési útjának csatolása csak olvashatóként</value>
+  </data>
+  <data name="EditorMountReadWrite" xml:space="preserve">
+    <value>Olvasás és írás</value>
+  </data>
+  <data name="EditorMountReadWriteAccessibleName" xml:space="preserve">
+    <value>Gazdagép elérési útjának csatolása olvasásra és írásra</value>
+  </data>
+  <data name="EditorMovePanelEarlier" xml:space="preserve">
+    <value>Panel mozgatása előrébb</value>
+  </data>
+  <data name="EditorMovePanelLater" xml:space="preserve">
+    <value>Panel mozgatása hátrébb</value>
+  </data>
+  <data name="EditorNameAccessibleName" xml:space="preserve">
+    <value>Munkaterület neve</value>
+  </data>
+  <data name="EditorNameWatermark" xml:space="preserve">
+    <value>Üzemeltetés</value>
+  </data>
+  <data name="EditorNamespaceWatermark" xml:space="preserve">
+    <value>Minden engedélyezett névtér</value>
+  </data>
+  <data name="EditorNetworkDescription" xml:space="preserve">
+    <value>A munkaterület paneljei, kapcsolatai és termináljai által használt proxy- vagy VPN-útvonal.</value>
+  </data>
+  <data name="EditorNetworkSettingsLabel" xml:space="preserve">
+    <value>Hálózati beállítások</value>
+  </data>
+  <data name="EditorNetworkTab" xml:space="preserve">
+    <value>Hálózat</value>
+  </data>
+  <data name="EditorNoOwnConnectionsBody" xml:space="preserve">
+    <value>Adjon hozzá egyet itt, vagy kattintson a jobb gombbal egy megosztott kapcsolatra a Beállítások › Kapcsolatok menüben, és válassza az Áthelyezés munkaterületre parancsot.</value>
+  </data>
+  <data name="EditorNoOwnConnectionsHeading" xml:space="preserve">
+    <value>Nincsenek saját kapcsolatok</value>
+  </data>
+  <data name="EditorNoProviders" xml:space="preserve">
+    <value>Nincs beállítva az AI-beállításokban</value>
+  </data>
+  <data name="EditorNoRoutes" xml:space="preserve">
+    <value>Még nincsenek mentett útvonalak.</value>
+  </data>
+  <data name="EditorNoSharedFolders" xml:space="preserve">
+    <value>Nincsenek megosztott mappák. A környezet csak a saját fájljait látja, amíg nem ad hozzá egyet.</value>
+  </data>
+  <data name="EditorNoTabSelected" xml:space="preserve">
+    <value>Válasszon ki egy fenti lapot a nevének, a megnyitott tartalomnak és a paneljeinek a beállításához.</value>
+  </data>
+  <data name="EditorNoTabs" xml:space="preserve">
+    <value>Ez a munkaterület üresen nyílik meg. Adjon hozzá alább egy kapcsolatot vagy egy képernyőt.</value>
+  </data>
+  <data name="EditorOfferRouteAccessibleName" xml:space="preserve">
+    <value>{name} felkínálása ebben a munkaterületben</value>
+  </data>
+  <data name="EditorOfferedRoutesDescription" xml:space="preserve">
+    <value>Az útvonalak, amelyek között ez a munkaterület válthat: a megosztottak, valamint az itt csak ehhez a munkaterülethez hozzáadottak.</value>
+  </data>
+  <data name="EditorOfferedRoutesLabel" xml:space="preserve">
+    <value>Ebben a munkaterületben elérhető útvonalak</value>
+  </data>
+  <data name="EditorOwnAiTooltip" xml:space="preserve">
+    <value>Ez a munkaterület saját AI-beállításokkal rendelkezik</value>
+  </data>
+  <data name="EditorOwnConnectionsDescription" xml:space="preserve">
+    <value>Csak ebben a munkaterületben listázott kapcsolatok. Mindegyik a hozzáadáskor vagy módosításkor mentődik, a többi laptól függetlenül.</value>
+  </data>
+  <data name="EditorOwnConnectionsListName" xml:space="preserve">
+    <value>A munkaterület kapcsolatai</value>
+  </data>
+  <data name="EditorOwnConnectionsTooltip" xml:space="preserve">
+    <value>Ez a munkaterület saját kapcsolatokkal rendelkezik</value>
+  </data>
+  <data name="EditorOwnCredentialsListName" xml:space="preserve">
+    <value>A munkaterület hitelesítő adatai</value>
+  </data>
+  <data name="EditorOwnNetworkTooltip" xml:space="preserve">
+    <value>Ez a munkaterület saját hálózati beállításokkal rendelkezik</value>
+  </data>
+  <data name="EditorOwnScreenDescription" xml:space="preserve">
+    <value>Ez a képernyő a munkaterülethez tartozik. Más nem nyitja meg.</value>
+  </data>
+  <data name="EditorOwnScreenHeading" xml:space="preserve">
+    <value>Csak munkaterülethez tartozó képernyő</value>
+  </data>
+  <data name="EditorPanelIncomplete" xml:space="preserve">
+    <value>Mentés előtt válasszon ki egy elérhető helyet, és adja meg, mit nyisson meg a panel.</value>
+  </data>
+  <data name="EditorPanelTitleLabel" xml:space="preserve">
+    <value>Cím</value>
+  </data>
+  <data name="EditorPanelsHeading" xml:space="preserve">
+    <value>Panelek</value>
+  </data>
+  <data name="EditorProviderProfileAccessibleName" xml:space="preserve">
+    <value>Munkaterület AI-szolgáltatói profilja</value>
+  </data>
+  <data name="EditorProviderProfileLabel" xml:space="preserve">
+    <value>Szolgáltatói profil</value>
+  </data>
+  <data name="EditorReadWriteNote" xml:space="preserve">
+    <value>Az Olvasás és írás lehetővé teszi a környezetben futó programoknak ezen fájlok módosítását.</value>
+  </data>
+  <data name="EditorRecreateAccessibleName" xml:space="preserve">
+    <value>Munkaterület környezetének újbóli létrehozása</value>
+  </data>
+  <data name="EditorRecreateButton" xml:space="preserve">
+    <value>Környezet újbóli létrehozása…</value>
+  </data>
+  <data name="EditorRecreateDescription" xml:space="preserve">
+    <value>Kezdje elölről a fenti rendszerképről. Minden, ami csak a környezeten belül lett telepítve vagy mentve, törlődik; a számítógépén lévő mappái megmaradnak.</value>
+  </data>
+  <data name="EditorRecreateLabel" xml:space="preserve">
+    <value>Környezet újbóli létrehozása</value>
+  </data>
+  <data name="EditorRemovePanel" xml:space="preserve">
+    <value>Panel eltávolítása</value>
+  </data>
+  <data name="EditorRemoveSharedFolderTooltip" xml:space="preserve">
+    <value>Megosztott mappa eltávolítása</value>
+  </data>
+  <data name="EditorRemoveTabAccessibleName" xml:space="preserve">
+    <value>Lap eltávolítása a munkaterületből</value>
+  </data>
+  <data name="EditorRemoveTabTooltip" xml:space="preserve">
+    <value>Eltávolítás ebből a munkaterületből</value>
+  </data>
+  <data name="EditorReorderTabAccessibleName" xml:space="preserve">
+    <value>Lap átrendezése</value>
+  </data>
+  <data name="EditorRepairRequired" xml:space="preserve">
+    <value>Javítás szükséges</value>
+  </data>
+  <data name="EditorRouteAccessibleName" xml:space="preserve">
+    <value>Munkaterület útvonala</value>
+  </data>
+  <data name="EditorRouteDescription" xml:space="preserve">
+    <value>Közvetlen, vagy az alább felkínált útvonalak egyike. A munkaterület címsorából a beállítások megnyitása nélkül válthat közöttük.</value>
+  </data>
+  <data name="EditorRouteLabel" xml:space="preserve">
+    <value>Útvonal</value>
+  </data>
+  <data name="EditorRuntimeImageAccessibleName" xml:space="preserve">
+    <value>Munkaterület-környezet rendszerképe</value>
+  </data>
+  <data name="EditorRuntimeImageLabel" xml:space="preserve">
+    <value>Futási rendszerkép</value>
+  </data>
+  <data name="EditorSaveFirstBody" xml:space="preserve">
+    <value>Mentés után a munkaterület saját kapcsolatokkal rendelkezhet.</value>
+  </data>
+  <data name="EditorSaveFirstHeading" xml:space="preserve">
+    <value>Előbb mentse a munkaterületet</value>
+  </data>
+  <data name="EditorSavedScreenAccessibleName" xml:space="preserve">
+    <value>Munkaterület-bejegyzés mentett képernyője</value>
+  </data>
+  <data name="EditorSavedScreenHint" xml:space="preserve">
+    <value>A csatolt képernyő továbbra is újrahasználható marad; a képernyő jövőbeli módosításai a munkaterület megnyitásakor lépnek életbe.</value>
+  </data>
+  <data name="EditorSavedScreenLabel" xml:space="preserve">
+    <value>Mentett képernyő</value>
+  </data>
+  <data name="EditorScreenNameLabel" xml:space="preserve">
+    <value>Képernyő neve</value>
+  </data>
+  <data name="EditorSectionsName" xml:space="preserve">
+    <value>Munkaterület beállításai</value>
+  </data>
+  <data name="EditorShareWithAll" xml:space="preserve">
+    <value>Megosztás minden munkaterülettel</value>
+  </data>
+  <data name="EditorSharedByAllHeading" xml:space="preserve">
+    <value>Minden munkaterület által megosztva</value>
+  </data>
+  <data name="EditorSharedConnectionsLabel" xml:space="preserve">
+    <value>Megosztott kapcsolatok</value>
+  </data>
+  <data name="EditorSharedFoldersDescription" xml:space="preserve">
+    <value>A számítógépen lévő mappák közül csak ezek láthatók a környezeten belül, mindegyik a megadott elérési úton. A módosítások mentése megerősítés után újraindítja a megnyitott munkaterületet.</value>
+  </data>
+  <data name="EditorSharedFoldersLabel" xml:space="preserve">
+    <value>Megosztott mappák</value>
+  </data>
+  <data name="EditorStartupCommandsAccessibleName" xml:space="preserve">
+    <value>Indítási parancsok a(z) {kind} panelhez</value>
+  </data>
+  <data name="EditorStartupCommandsLabel" xml:space="preserve">
+    <value>Indítási parancsok</value>
+  </data>
+  <data name="EditorStartupCommandsWatermark" xml:space="preserve">
+    <value>Soronként egy parancs</value>
+  </data>
+  <data name="EditorStartupLocationLabel" xml:space="preserve">
+    <value>Kezdőhely</value>
+  </data>
+  <data name="EditorStartupLocationWatermark" xml:space="preserve">
+    <value>Opcionális munkakönyvtár vagy URL</value>
+  </data>
+  <data name="EditorTabNameLabel" xml:space="preserve">
+    <value>Lap neve ebben a munkaterületben</value>
+  </data>
+  <data name="EditorTabNameWatermark" xml:space="preserve">
+    <value>Opcionális, csak ebben a munkaterületben használt címke</value>
+  </data>
+  <data name="EditorTabsDescription" xml:space="preserve">
+    <value>Minden lap egy mentett kapcsolatot vagy képernyőt, illetve egy csak ehhez a munkaterülethez létrehozott képernyőt nyit meg. Ebben a sorrendben nyílnak meg.</value>
+  </data>
+  <data name="EditorTabsListName" xml:space="preserve">
+    <value>Munkaterület lapjai</value>
+  </data>
+  <data name="EditorTabsTab" xml:space="preserve">
+    <value>Lapok</value>
+  </data>
+  <data name="EditorTerminalContinuityAccessibleName" xml:space="preserve">
+    <value>Munkaterület terminálfolytonossága</value>
+  </data>
+  <data name="EditorTerminalContinuityLabel" xml:space="preserve">
+    <value>Terminálfolytonosság</value>
+  </data>
+  <data name="EditorTerminalsBrowserDescription" xml:space="preserve">
+    <value>Az Alkalmazás alapértelmezése a Beállításokban megadott globális beállítást követi.</value>
+  </data>
+  <data name="EditorTerminalsBrowserHeading" xml:space="preserve">
+    <value>Terminálok és böngésző</value>
+  </data>
+  <data name="EditorThisWorkspaceOnly" xml:space="preserve">
+    <value>Csak ez a munkaterület</value>
+  </data>
+  <data name="EditorTitleModelAccessibleName" xml:space="preserve">
+    <value>Munkaterület beszélgetéscímadó modellje</value>
+  </data>
+  <data name="EditorTitleModelLabel" xml:space="preserve">
+    <value>Címadó modell</value>
+  </data>
+  <data name="EditorToolPermissionsHeading" xml:space="preserve">
+    <value>Eszközengedélyek</value>
+  </data>
+  <data name="EditorUseAppDefault" xml:space="preserve">
+    <value>Alkalmazás alapértelmezése</value>
+  </data>
+  <data name="EntryAddFailed" xml:space="preserve">
+    <value>Nem sikerült hozzáadni az elemet a munkaterülethez.</value>
+  </data>
+  <data name="EntryAlreadyFirst" xml:space="preserve">
+    <value>A bejegyzés már az első helyen van, vagy már nem érhető el.</value>
+  </data>
+  <data name="EntryAlreadyLast" xml:space="preserve">
+    <value>A bejegyzés már az utolsó helyen van, vagy már nem érhető el.</value>
+  </data>
+  <data name="EntryAvailable" xml:space="preserve">
+    <value>Elérhető</value>
+  </data>
+  <data name="EntryBadgeSaved" xml:space="preserve">
+    <value>Mentett</value>
+  </data>
+  <data name="EntryBadgeWorkspaceOnly" xml:space="preserve">
+    <value>Csak munkaterülethez</value>
+  </data>
+  <data name="EntryDestinationOutside" xml:space="preserve">
+    <value>A célhely a munkaterület bejegyzési sorrendjén kívül esik.</value>
+  </data>
+  <data name="EntryGone" xml:space="preserve">
+    <value>Ez az elem már nincs a munkaterületben.</value>
+  </data>
+  <data name="EntryMissingConnection" xml:space="preserve">
+    <value>Hiányzó kapcsolat</value>
+  </data>
+  <data name="EntryMissingReference" xml:space="preserve">
+    <value>A(z) „{name}” olyan képernyőt vagy elrendezést használ, amely már nem létezik. Válasszon másikat, vagy távolítsa el.</value>
+  </data>
+  <data name="EntryMissingScreen" xml:space="preserve">
+    <value>Hiányzó mentett képernyő</value>
+  </data>
+  <data name="EntryRemoveFailed" xml:space="preserve">
+    <value>Nem sikerült eltávolítani az elemet a munkaterületből.</value>
+  </data>
+  <data name="EntrySelectConnection" xml:space="preserve">
+    <value>Válasszon kapcsolatot</value>
+  </data>
+  <data name="EntrySelectScreen" xml:space="preserve">
+    <value>Válasszon mentett képernyőt</value>
+  </data>
+  <data name="EntryTabUnavailable" xml:space="preserve">
+    <value>A lap nem érhető el</value>
+  </data>
+  <data name="EntryWorkspaceScreen" xml:space="preserve">
+    <value>Munkaterület-képernyő</value>
+  </data>
+  <data name="FallbackThisConnection" xml:space="preserve">
+    <value>ez a kapcsolat</value>
+  </data>
+  <data name="FollowsDefaultSummary" xml:space="preserve">
+    <value>Ez a munkaterület az összes munkaterületre érvényes alapértelmezést követi.</value>
+  </data>
+  <data name="GraphOperationAgentPanelCreation" xml:space="preserve">
+    <value>ügynökpanel létrehozása</value>
+  </data>
+  <data name="GraphOperationAgentPanelReadiness" xml:space="preserve">
+    <value>ügynökpanel előkészítése</value>
+  </data>
+  <data name="GraphOperationAgentPanelSplit" xml:space="preserve">
+    <value>ügynökpanel felosztása</value>
+  </data>
+  <data name="GraphOperationAgentTabCreation" xml:space="preserve">
+    <value>ügynöklap létrehozása</value>
+  </data>
+  <data name="GraphOperationBrowserCreation" xml:space="preserve">
+    <value>böngésző létrehozása</value>
+  </data>
+  <data name="GraphOperationBrowserLinkPanelSplit" xml:space="preserve">
+    <value>böngészőhivatkozási panel felosztása</value>
+  </data>
+  <data name="GraphOperationBrowserNewTabCreation" xml:space="preserve">
+    <value>új böngészőlap létrehozása</value>
+  </data>
+  <data name="GraphOperationChangedBeforeRetry" xml:space="preserve">
+    <value>A munkaterület megváltozott a művelet ({operation}) újrapróbálása előtt. Próbálja újra.</value>
+  </data>
+  <data name="GraphOperationChangedBeforeStart" xml:space="preserve">
+    <value>A munkaterület megváltozott a művelet ({operation}) indítása előtt. Próbálja újra.</value>
+  </data>
+  <data name="GraphOperationChangedDuring" xml:space="preserve">
+    <value>A munkaterület megváltozott a művelet ({operation}) közben. Próbálja újra.</value>
+  </data>
+  <data name="GraphOperationClosedTabReopen" xml:space="preserve">
+    <value>bezárt lap újranyitása</value>
+  </data>
+  <data name="GraphOperationConnectionPanelTabCreation" xml:space="preserve">
+    <value>{panel} kapcsolatlap létrehozása</value>
+  </data>
+  <data name="GraphOperationConnectionTabCreation" xml:space="preserve">
+    <value>kapcsolatlap létrehozása</value>
+  </data>
+  <data name="GraphOperationContainerShellTabCreation" xml:space="preserve">
+    <value>konténerhéj-lap létrehozása</value>
+  </data>
+  <data name="GraphOperationDatabaseConnectionTabCreation" xml:space="preserve">
+    <value>adatbázis-kapcsolatlap létrehozása</value>
+  </data>
+  <data name="GraphOperationDatabaseObjectTabCreation" xml:space="preserve">
+    <value>adatbázis-objektum lap létrehozása</value>
+  </data>
+  <data name="GraphOperationDatabasePanelCreation" xml:space="preserve">
+    <value>Adatbázis panel létrehozása</value>
+  </data>
+  <data name="GraphOperationDatabaseViewerTabCreation" xml:space="preserve">
+    <value>adatbázis-megtekintő lap létrehozása</value>
+  </data>
+  <data name="GraphOperationDockerPanelCreation" xml:space="preserve">
+    <value>Docker panel létrehozása</value>
+  </data>
+  <data name="GraphOperationFailed" xml:space="preserve">
+    <value>Az Asura nem tudta befejezni a műveletet ({operation}). Próbálja újra.</value>
+  </data>
+  <data name="GraphOperationFailedWithReason" xml:space="preserve">
+    <value>Az Asura nem tudta befejezni a műveletet ({operation}). {reason}</value>
+  </data>
+  <data name="GraphOperationFileConnectionTabCreation" xml:space="preserve">
+    <value>fájlkapcsolat-lap létrehozása</value>
+  </data>
+  <data name="GraphOperationFilesPanelCreation" xml:space="preserve">
+    <value>Fájlok panel létrehozása</value>
+  </data>
+  <data name="GraphOperationFolderTabCreation" xml:space="preserve">
+    <value>mappalap létrehozása</value>
+  </data>
+  <data name="GraphOperationGitPanelCreation" xml:space="preserve">
+    <value>Git panel létrehozása</value>
+  </data>
+  <data name="GraphOperationKubernetesConnectionTabCreation" xml:space="preserve">
+    <value>Kubernetes-kapcsolatlap létrehozása</value>
+  </data>
+  <data name="GraphOperationKubernetesContainerFiles" xml:space="preserve">
+    <value>Kubernetes-konténerfájlok létrehozása</value>
+  </data>
+  <data name="GraphOperationKubernetesForwardBrowser" xml:space="preserve">
+    <value>Kubernetes továbbított böngésző létrehozása</value>
+  </data>
+  <data name="GraphOperationKubernetesForwardDatabase" xml:space="preserve">
+    <value>Kubernetes továbbított adatbázis létrehozása</value>
+  </data>
+  <data name="GraphOperationKubernetesPanelCreation" xml:space="preserve">
+    <value>Kubernetes panel létrehozása</value>
+  </data>
+  <data name="GraphOperationKubernetesPodTerminal" xml:space="preserve">
+    <value>Kubernetes podterminál létrehozása</value>
+  </data>
+  <data name="GraphOperationLastTabRemoval" xml:space="preserve">
+    <value>utolsó lap eltávolítása</value>
+  </data>
+  <data name="GraphOperationLauncherTabCreation" xml:space="preserve">
+    <value>indítólap létrehozása</value>
+  </data>
+  <data name="GraphOperationNamedPanelCreation" xml:space="preserve">
+    <value>{panel} panel létrehozása</value>
+  </data>
+  <data name="GraphOperationNotConfirmed" xml:space="preserve">
+    <value>Az Asura nem tudta megerősíteni a műveletet ({operation}). Próbálja újra.</value>
+  </data>
+  <data name="GraphOperationPanelActivation" xml:space="preserve">
+    <value>panel aktiválása</value>
+  </data>
+  <data name="GraphOperationPanelAddition" xml:space="preserve">
+    <value>panel hozzáadása</value>
+  </data>
+  <data name="GraphOperationPanelCreation" xml:space="preserve">
+    <value>panel létrehozása</value>
+  </data>
+  <data name="GraphOperationPanelPlacement" xml:space="preserve">
+    <value>panel elhelyezése</value>
+  </data>
+  <data name="GraphOperationPanelRemoval" xml:space="preserve">
+    <value>panel eltávolítása</value>
+  </data>
+  <data name="GraphOperationPanelSplit" xml:space="preserve">
+    <value>panel felosztása</value>
+  </data>
+  <data name="GraphOperationPanelTransfer" xml:space="preserve">
+    <value>panel áthelyezése</value>
+  </data>
+  <data name="GraphOperationPanelTypeCreation" xml:space="preserve">
+    <value>{panel} létrehozása</value>
+  </data>
+  <data name="GraphOperationReconciliation" xml:space="preserve">
+    <value>{operation} egyeztetése</value>
+  </data>
+  <data name="GraphOperationRepositoryFilesCreation" xml:space="preserve">
+    <value>tárolófájlok létrehozása</value>
+  </data>
+  <data name="GraphOperationRepositoryTerminalCreation" xml:space="preserve">
+    <value>tárolóterminál létrehozása</value>
+  </data>
+  <data name="GraphOperationResultNotShown" xml:space="preserve">
+    <value>Az Asura befejezte a műveletet ({operation}), de nem tudta megjeleníteni az eredményt. Zárja be a munkaterületet, majd nyissa meg újra.</value>
+  </data>
+  <data name="GraphOperationSavedScreenTabCreation" xml:space="preserve">
+    <value>mentett képernyő lapjának létrehozása</value>
+  </data>
+  <data name="GraphOperationSinglePanelTabCreation" xml:space="preserve">
+    <value>{panel} lap létrehozása</value>
+  </data>
+  <data name="GraphOperationTabActivation" xml:space="preserve">
+    <value>lap aktiválása</value>
+  </data>
+  <data name="GraphOperationTabCreation" xml:space="preserve">
+    <value>lap létrehozása</value>
+  </data>
+  <data name="GraphOperationTabIdentityUpdate" xml:space="preserve">
+    <value>lap azonosítójának frissítése</value>
+  </data>
+  <data name="GraphOperationTabRemoval" xml:space="preserve">
+    <value>lap eltávolítása</value>
+  </data>
+  <data name="GraphOperationTabReorder" xml:space="preserve">
+    <value>lap átrendezése</value>
+  </data>
+  <data name="GraphOperationTabTransfer" xml:space="preserve">
+    <value>lap áthelyezése</value>
+  </data>
+  <data name="GraphOperationWorkspaceEvent" xml:space="preserve">
+    <value>munkaterület-esemény</value>
+  </data>
+  <data name="GraphOperationWorkspaceRefresh" xml:space="preserve">
+    <value>munkaterület frissítése</value>
+  </data>
+  <data name="GraphOperationWorkspaceRegistration" xml:space="preserve">
+    <value>munkaterület regisztrálása</value>
+  </data>
+  <data name="GraphOperationWorkspaceResynchronization" xml:space="preserve">
+    <value>munkaterület újraszinkronizálása</value>
+  </data>
+  <data name="HomeProviderBadge" xml:space="preserve">
+    <value>HELYI</value>
+  </data>
+  <data name="HostFolderPickerTitle" xml:space="preserve">
+    <value>Gazdagépmappa kiválasztása</value>
+  </data>
+  <data name="IconArchive" xml:space="preserve">
+    <value>Archívum</value>
+  </data>
+  <data name="IconBeaker" xml:space="preserve">
+    <value>Kísérletek</value>
+  </data>
+  <data name="IconBook" xml:space="preserve">
+    <value>Dokumentáció</value>
+  </data>
+  <data name="IconBookmark" xml:space="preserve">
+    <value>Mentett</value>
+  </data>
+  <data name="IconBot" xml:space="preserve">
+    <value>Ügynök</value>
+  </data>
+  <data name="IconBox" xml:space="preserve">
+    <value>Konténerek</value>
+  </data>
+  <data name="IconBranch" xml:space="preserve">
+    <value>Ág</value>
+  </data>
+  <data name="IconBug" xml:space="preserve">
+    <value>Hibakeresés</value>
+  </data>
+  <data name="IconBuilding" xml:space="preserve">
+    <value>Szervezet</value>
+  </data>
+  <data name="IconCalendar" xml:space="preserve">
+    <value>Ütemezés</value>
+  </data>
+  <data name="IconCloud" xml:space="preserve">
+    <value>Felhő</value>
+  </data>
+  <data name="IconCode" xml:space="preserve">
+    <value>Kód</value>
+  </data>
+  <data name="IconDatabase" xml:space="preserve">
+    <value>Adatbázis</value>
+  </data>
+  <data name="IconDesktop" xml:space="preserve">
+    <value>Helyi</value>
+  </data>
+  <data name="IconFire" xml:space="preserve">
+    <value>Incidensek</value>
+  </data>
+  <data name="IconFlag" xml:space="preserve">
+    <value>Mérföldkövek</value>
+  </data>
+  <data name="IconFlash" xml:space="preserve">
+    <value>Automatizálás</value>
+  </data>
+  <data name="IconFolder" xml:space="preserve">
+    <value>Mappa</value>
+  </data>
+  <data name="IconGauge" xml:space="preserve">
+    <value>Teljesítmény</value>
+  </data>
+  <data name="IconGlobe" xml:space="preserve">
+    <value>Földgömb</value>
+  </data>
+  <data name="IconGrid" xml:space="preserve">
+    <value>Képernyők</value>
+  </data>
+  <data name="IconHeart" xml:space="preserve">
+    <value>Kedvencek</value>
+  </data>
+  <data name="IconHome" xml:space="preserve">
+    <value>Kezdőlap</value>
+  </data>
+  <data name="IconKey" xml:space="preserve">
+    <value>Hitelesítő adatok</value>
+  </data>
+  <data name="IconLayers" xml:space="preserve">
+    <value>Verem</value>
+  </data>
+  <data name="IconPeople" xml:space="preserve">
+    <value>Csapat</value>
+  </data>
+  <data name="IconPulse" xml:space="preserve">
+    <value>Monitorozás</value>
+  </data>
+  <data name="IconRocket" xml:space="preserve">
+    <value>Rakéta</value>
+  </data>
+  <data name="IconServer" xml:space="preserve">
+    <value>Szerver</value>
+  </data>
+  <data name="IconShield" xml:space="preserve">
+    <value>Biztonság</value>
+  </data>
+  <data name="IconStar" xml:space="preserve">
+    <value>Csillag</value>
+  </data>
+  <data name="IconStorage" xml:space="preserve">
+    <value>Tárhely</value>
+  </data>
+  <data name="IconTerminal" xml:space="preserve">
+    <value>Terminál</value>
+  </data>
+  <data name="IconTimer" xml:space="preserve">
+    <value>Időzítők</value>
+  </data>
+  <data name="IconWorkspace" xml:space="preserve">
+    <value>Munkaterület</value>
+  </data>
+  <data name="IconWrench" xml:space="preserve">
+    <value>Karbantartás</value>
+  </data>
+  <data name="InvalidAgentPolicy" xml:space="preserve">
+    <value>Válasszon egy engedélyezett AI-szolgáltatót és egy érvényes alapértelmezett modellt ehhez a munkaterülethez.</value>
+  </data>
+  <data name="InvalidColor" xml:space="preserve">
+    <value>A munkaterület színének hat hexadecimális számjegyből kell állnia.</value>
+  </data>
+  <data name="IsolationCancelled" xml:space="preserve">
+    <value>A munkaterület környezetének indítása meg lett szakítva.</value>
+  </data>
+  <data name="IsolationDefault" xml:space="preserve">
+    <value>Az Asura nem tudta elindítani a munkaterület környezetét.</value>
+  </data>
+  <data name="IsolationDefaultWithStep" xml:space="preserve">
+    <value>Az Asura nem tudta elindítani a munkaterület környezetét. Próbálja újra.</value>
+  </data>
+  <data name="IsolationExecutableMappingUnavailable" xml:space="preserve">
+    <value>Ez a program nem érhető el a munkaterület környezetében.</value>
+  </data>
+  <data name="IsolationExecutableMappingUnavailableWithStep" xml:space="preserve">
+    <value>Ez a program nem érhető el a munkaterület környezetében. A futtatásához kapcsolja ki az elkülönítést ennél a munkaterületnél.</value>
+  </data>
+  <data name="IsolationHostCredentialBrokerUnavailable" xml:space="preserve">
+    <value>Ez a kapcsolat a számítógépen található segédprogrammal jelentkezik be, amelyet a munkaterület környezete nem tud használni.</value>
+  </data>
+  <data name="IsolationHostCredentialBrokerUnavailableWithStep" xml:space="preserve">
+    <value>Ez a kapcsolat a számítógépen található segédprogrammal jelentkezik be, amelyet a munkaterület környezete nem tud használni. A használatához kapcsolja ki az elkülönítést ennél a munkaterületnél.</value>
+  </data>
+  <data name="IsolationImageDescription" xml:space="preserve">
+    <value>Az a rendszerkép, amelyről a környezet elindul; önállóan is indíthatónak kell lennie. Az alapértelmezett: {image}. A módosítása újraépíti a környezetet, és eltávolít mindent, ami csak azon belül lett telepítve vagy mentve.</value>
+  </data>
+  <data name="IsolationImageNotBootable" xml:space="preserve">
+    <value>A kiválasztott rendszerkép nem indítható el munkaterület-környezetként.</value>
+  </data>
+  <data name="IsolationImageNotBootableWithStep" xml:space="preserve">
+    <value>A kiválasztott rendszerkép nem indítható el munkaterület-környezetként. Válasszon olyan rendszerképet, amely teljes Linux-rendszert indít.</value>
+  </data>
+  <data name="IsolationInstallNamedRuntimeAccessibleName" xml:space="preserve">
+    <value>{runtime} futtatókörnyezet telepítése</value>
+  </data>
+  <data name="IsolationInstallNamedRuntimeButton" xml:space="preserve">
+    <value>{runtime} telepítése…</value>
+  </data>
+  <data name="IsolationInstallRuntimeAccessibleName" xml:space="preserve">
+    <value>Munkaterület-elkülönítő futtatókörnyezet telepítése</value>
+  </data>
+  <data name="IsolationInstallRuntimeButton" xml:space="preserve">
+    <value>Elkülönítő futtatókörnyezet telepítése…</value>
+  </data>
+  <data name="IsolationInstallRuntimeDescription" xml:space="preserve">
+    <value>Az Asura a(z) {runtime} használatával hozza létre a munkaterület tartós, elkülönített környezetét. Telepítse és indítsa el, majd indítsa újra az Asurát.</value>
+  </data>
+  <data name="IsolationInstallRuntimeLabel" xml:space="preserve">
+    <value>Az elkülönítés engedélyezéséhez telepítse a(z) {runtime} futtatókörnyezetet</value>
+  </data>
+  <data name="IsolationNeedsRuntime" xml:space="preserve">
+    <value>Az elkülönítés engedélyezése előtt telepítsen egy támogatott munkaterület-elkülönítő futtatókörnyezetet.</value>
+  </data>
+  <data name="IsolationNoInstaller" xml:space="preserve">
+    <value>Ezen a gazdagépen nem érhető el munkaterület-elkülönítő futtatókörnyezet-telepítő.</value>
+  </data>
+  <data name="IsolationNoRuntimeDescription" xml:space="preserve">
+    <value>Ehhez a platformhoz nem érhető el munkaterület-elkülönítő futtatókörnyezet.</value>
+  </data>
+  <data name="IsolationOpenCanceled" xml:space="preserve">
+    <value>Az elkülönített munkaterület megnyitása meg lett szakítva.</value>
+  </data>
+  <data name="IsolationPersistentEnvironmentResetRequired" xml:space="preserve">
+    <value>A munkaterület környezete régebbi beállításokkal készült.</value>
+  </data>
+  <data name="IsolationPersistentEnvironmentResetRequiredWithStep" xml:space="preserve">
+    <value>A munkaterület környezete régebbi beállításokkal készült. Válassza a Környezet újbóli létrehozása lehetőséget a munkaterület beállításaiban. Az újbóli létrehozás eltávolítja a környezetbe telepített csomagokat és fájlokat, de az erről a számítógépről megosztott mappákat nem.</value>
+  </data>
+  <data name="IsolationPrepareFailed" xml:space="preserve">
+    <value>Az Asura nem tudta előkészíteni a munkaterület környezetét.</value>
+  </data>
+  <data name="IsolationPrepareFailedWithStep" xml:space="preserve">
+    <value>Az Asura nem tudta előkészíteni a munkaterület környezetét. Próbálja újra.</value>
+  </data>
+  <data name="IsolationPreparing" xml:space="preserve">
+    <value>A munkaterület elkülönített környezetének előkészítése.</value>
+  </data>
+  <data name="IsolationPreparingNamed" xml:space="preserve">
+    <value>A(z) „{name}” elkülönített környezetének előkészítése.</value>
+  </data>
+  <data name="IsolationProgressBuildingPreservedImage" xml:space="preserve">
+    <value>A megőrzött munkaterület-rendszerkép építése…</value>
+  </data>
+  <data name="IsolationProgressCheckingAppleMachine" xml:space="preserve">
+    <value>Az Apple konténergép-szolgáltatás ellenőrzése…</value>
+  </data>
+  <data name="IsolationProgressCheckingAppleRuntime" xml:space="preserve">
+    <value>Az Apple konténer-futtatókörnyezet ellenőrzése…</value>
+  </data>
+  <data name="IsolationProgressCheckingIsolate" xml:space="preserve">
+    <value>A munkaterület-izolátum ellenőrzése…</value>
+  </data>
+  <data name="IsolationProgressCheckingPreparedImage" xml:space="preserve">
+    <value>Az előkészített {image} munkaterület-rendszerkép ellenőrzése…</value>
+  </data>
+  <data name="IsolationProgressCopySavedFilesFailed" xml:space="preserve">
+    <value>Nem sikerült átmásolni a mentett munkaterület-fájlokat: {detail}</value>
+  </data>
+  <data name="IsolationProgressCopyingSavedFiles" xml:space="preserve">
+    <value>Mentett munkaterület-fájlok másolása…</value>
+  </data>
+  <data name="IsolationProgressCreatingIsolate" xml:space="preserve">
+    <value>Tartós munkaterület-izolátum létrehozása…</value>
+  </data>
+  <data name="IsolationProgressDownloadingBootImages" xml:space="preserve">
+    <value>Munkaterület-indító rendszerképek letöltése az első használathoz…</value>
+  </data>
+  <data name="IsolationProgressDownloadingBootImagesPercent" xml:space="preserve">
+    <value>Munkaterület-indító rendszerképek letöltése… {percent}%</value>
+  </data>
+  <data name="IsolationProgressDownloadingImage" xml:space="preserve">
+    <value>Munkaterület-rendszerkép letöltése…</value>
+  </data>
+  <data name="IsolationProgressDownloadingImagePercent" xml:space="preserve">
+    <value>Munkaterület-rendszerkép letöltése… {percent}%</value>
+  </data>
+  <data name="IsolationProgressDownloadingKernel" xml:space="preserve">
+    <value>Az Apple konténer Linux-kernelének letöltése…</value>
+  </data>
+  <data name="IsolationProgressDownloadingKernelPercent" xml:space="preserve">
+    <value>Az Apple konténer Linux-kernelének letöltése… {percent}%</value>
+  </data>
+  <data name="IsolationProgressDownloadingSelectedImage" xml:space="preserve">
+    <value>A kiválasztott munkaterület-rendszerkép letöltése…</value>
+  </data>
+  <data name="IsolationProgressInstallingBaseTools" xml:space="preserve">
+    <value>A munkaterület alapeszközeinek telepítése a gazdagép-átjárón keresztül…</value>
+  </data>
+  <data name="IsolationProgressInstallingBootImages" xml:space="preserve">
+    <value>Ellenőrzött munkaterület-indító rendszerképek telepítése…</value>
+  </data>
+  <data name="IsolationProgressInstallingKernel" xml:space="preserve">
+    <value>Az Apple-konténer Linux-kernel letöltése és telepítése…</value>
+  </data>
+  <data name="IsolationProgressPreparingBootableImage" xml:space="preserve">
+    <value>Indítható munkaterület-képfájl előkészítése a(z) {image} alapján…</value>
+  </data>
+  <data name="IsolationProgressPreparingHostOnlyNetwork" xml:space="preserve">
+    <value>A munkaterület csak gazdagépes (host-only) hálózatának előkészítése…</value>
+  </data>
+  <data name="IsolationProgressPreparingSdkDisk" xml:space="preserve">
+    <value>Az SDK-munkaterület lemezének előkészítése…</value>
+  </data>
+  <data name="IsolationProgressPreviousDiskRetained" xml:space="preserve">
+    <value>Az előző munkaterület-lemez megőrizve itt: {path}</value>
+  </data>
+  <data name="IsolationProgressRebuildingIsolate" xml:space="preserve">
+    <value>A munkaterület-izolátum újraépítése a kiválasztott képfájllal…</value>
+  </data>
+  <data name="IsolationProgressRemovingEnvironment" xml:space="preserve">
+    <value>A meglévő munkaterületi környezet eltávolítása…</value>
+  </data>
+  <data name="IsolationProgressReplacingIsolate" xml:space="preserve">
+    <value>A munkaterület-izolátum cseréje a frissített konfigurációval…</value>
+  </data>
+  <data name="IsolationProgressSaveFilesFailed" xml:space="preserve">
+    <value>Nem sikerült menteni a munkaterület fájljait: {detail}</value>
+  </data>
+  <data name="IsolationProgressSavingFiles" xml:space="preserve">
+    <value>Telepített csomagok és vendégfájlok mentése…</value>
+  </data>
+  <data name="IsolationProgressStartingAppleServices" xml:space="preserve">
+    <value>Az Apple konténerszolgáltatások indítása…</value>
+  </data>
+  <data name="IsolationProgressStartingAppleServicesKernel" xml:space="preserve">
+    <value>Az Apple konténerszolgáltatások indítása és a Linux-kernel ellenőrzése…</value>
+  </data>
+  <data name="IsolationProgressStartingIsolate" xml:space="preserve">
+    <value>A tartós munkaterület-izolátum indítása…</value>
+  </data>
+  <data name="IsolationProgressStartingSdk" xml:space="preserve">
+    <value>Az SDK-munkaterület indítása…</value>
+  </data>
+  <data name="IsolationProgressStartingToSave" xml:space="preserve">
+    <value>A munkaterület-izolátum indítása a fájljai mentéséhez…</value>
+  </data>
+  <data name="IsolationProgressStoppingToApply" xml:space="preserve">
+    <value>A munkaterület-izolátum leállítása a konfiguráció alkalmazása előtt…</value>
+  </data>
+  <data name="IsolationProgressStoppingToChangeImage" xml:space="preserve">
+    <value>A munkaterület-izolátum leállítása a futtatókörnyezet képfájljának cseréje előtt…</value>
+  </data>
+  <data name="IsolationProgressUnpackingKernel" xml:space="preserve">
+    <value>Az Apple-konténer Linux-kernel kicsomagolása…</value>
+  </data>
+  <data name="IsolationProgressVerifyingCachedBootImages" xml:space="preserve">
+    <value>A gyorsítótárazott munkaterület-indítási képfájlok ellenőrzése…</value>
+  </data>
+  <data name="IsolationProgressVerifyingKernel" xml:space="preserve">
+    <value>Az Apple-konténer Linux-kernel ellenőrzése…</value>
+  </data>
+  <data name="IsolationProgressVerifyingSavedBootImages" xml:space="preserve">
+    <value>A munkaterület mentett indítási képfájljainak ellenőrzése…</value>
+  </data>
+  <data name="IsolationProgressWaitingAppleServices" xml:space="preserve">
+    <value>Várakozás az Apple konténerszolgáltatásokra…</value>
+  </data>
+  <data name="IsolationProviderContainerRelay" xml:space="preserve">
+    <value>Konténertovábbító</value>
+  </data>
+  <data name="IsolationRefusalBaseToolsInstallFailed" xml:space="preserve">
+    <value>Az Asura nem tudta telepíteni a munkaterület alapeszközeit. Ellenőrizze az internetkapcsolatot, majd próbálja újra. Az Asura a már előkészített lemezről folytatja.</value>
+  </data>
+  <data name="IsolationRefusalBaseToolsNetworkStopped" xml:space="preserve">
+    <value>Megszakadt a hálózati kapcsolat, amelyet az Asura a munkaterület alapeszközeinek telepítéséhez használ. Próbálja újra. Az Asura a már előkészített lemezről folytatja.</value>
+  </data>
+  <data name="IsolationRefusalBootIdentityInvalid" xml:space="preserve">
+    <value>A munkaterület mentett indítási képfájl-azonosítója érvénytelen. Állítsa vissza biztonsági mentésből, vagy válassza a Környezet újralétrehozása lehetőséget a munkaterület beállításaiban.</value>
+  </data>
+  <data name="IsolationRefusalBootIdentityMissing" xml:space="preserve">
+    <value>A munkaterület mentett indítási képfájl-azonosítója hiányzik. Állítsa vissza biztonsági mentésből, vagy válassza a Környezet újralétrehozása lehetőséget a munkaterület beállításaiban.</value>
+  </data>
+  <data name="IsolationRefusalBootImagesChanged" xml:space="preserve">
+    <value>A munkaterület mentett indítási képfájljai megváltoztak. Állítsa vissza őket biztonsági mentésből, vagy válassza a Környezet újralétrehozása lehetőséget a munkaterület beállításaiban.</value>
+  </data>
+  <data name="IsolationRefusalBootImagesDownloadFailed" xml:space="preserve">
+    <value>Az Asura nem tudta letölteni a munkaterület indítási képfájljait. Csatlakozzon az internethez, majd próbálja újra. Letöltés után offline is működnek.</value>
+  </data>
+  <data name="IsolationRefusalBootImagesDownloadInterrupted" xml:space="preserve">
+    <value>A munkaterület indítási képfájljainak letöltése megszakadt. Próbálja újra egy friss másolat letöltéséhez.</value>
+  </data>
+  <data name="IsolationRefusalBootImagesIntegrity" xml:space="preserve">
+    <value>A munkaterület indítási képfájljai a letöltés utáni integritásellenőrzésen megbuktak. Próbálja újra egy friss másolat letöltéséhez.</value>
+  </data>
+  <data name="IsolationRefusalBootImagesInvalid" xml:space="preserve">
+    <value>A munkaterület mentett indítási képfájljai hiányoznak vagy érvénytelenek. Állítsa vissza őket biztonsági mentésből, vagy válassza a Környezet újralétrehozása lehetőséget a munkaterület beállításaiban.</value>
+  </data>
+  <data name="IsolationRefusalBootSettingsDamaged" xml:space="preserve">
+    <value>Az Asura munkaterület-indítási beállításai sérültek. Telepítse újra az Asurát, majd próbálja újra.</value>
+  </data>
+  <data name="IsolationRefusalBootSettingsIncomplete" xml:space="preserve">
+    <value>A munkaterület mentett indítási beállításai hiányosak. Állítsa vissza őket biztonsági mentésből, vagy válassza a Környezet újralétrehozása lehetőséget a munkaterület beállításaiban.</value>
+  </data>
+  <data name="IsolationRefusalBootSettingsMismatch" xml:space="preserve">
+    <value>A munkaterület mentett indítási beállításai nem egyeznek a környezetével. Állítsa vissza őket biztonsági mentésből, vagy válassza a Környezet újralétrehozása lehetőséget a munkaterület beállításaiban.</value>
+  </data>
+  <data name="IsolationRefusalDiskMissing" xml:space="preserve">
+    <value>A tartós munkaterület-lemez hiányzik. Állítsa vissza biztonsági mentésből, vagy válassza a Környezet újralétrehozása lehetőséget a munkaterület beállításaiban.</value>
+  </data>
+  <data name="IsolationRefusalDiskWithoutImageIdentity" xml:space="preserve">
+    <value>A munkaterület-lemeznek nincs ellenőrzött képfájl-azonosítója. Tiszta lemezzel való indításhoz válassza a Környezet újralétrehozása lehetőséget a munkaterület beállításaiban.</value>
+  </data>
+  <data name="IsolationRefusalExistingBootIdentityMissing" xml:space="preserve">
+    <value>A meglévő munkaterület indítási képfájl-azonosítója hiányzik. Állítsa vissza a mentett indítási fájlokat biztonsági mentésből, vagy válassza a Környezet újralétrehozása lehetőséget a munkaterület beállításaiban.</value>
+  </data>
+  <data name="IsolationRefusalImageChangeWhileRunning" xml:space="preserve">
+    <value>Állítsa le a munkaterületet a képfájl vagy a csatolások módosítása előtt.</value>
+  </data>
+  <data name="IsolationRefusalImageUnpackFailed" xml:space="preserve">
+    <value>Az Asura nem tudta kicsomagolni a munkaterület képfájlját, így a meglévő munkaterület-lemez változatlan maradt. Ellenőrizze a képfájlt a munkaterület beállításaiban, majd próbálja újra.</value>
+  </data>
+  <data name="IsolationRefusalMadeFromAnotherImage" xml:space="preserve">
+    <value>Ez a munkaterületi környezet egy másik képfájlból készült. A képfájl cseréjéhez válassza a Környezet újralétrehozása lehetőséget a munkaterület beállításaiban.</value>
+  </data>
+  <data name="IsolationRefusalServiceCleanupFailed" xml:space="preserve">
+    <value>A kapcsolatszolgáltatás nem tudott elindulni, és az Asura nem tudta eltávolítani annak privát fájljait. Indítsa újra az Asurát, majd próbálja újra.</value>
+  </data>
+  <data name="IsolationRuntimeAsuraName" xml:space="preserve">
+    <value>Asura munkaterület-futtatókörnyezet</value>
+  </data>
+  <data name="IsolationRuntimeDownloadPageFailed" xml:space="preserve">
+    <value>Az Asura nem tudta megnyitni az alkalmazás letöltési oldalát.</value>
+  </data>
+  <data name="IsolationRuntimeMissing" xml:space="preserve">
+    <value>Az elkülönített munkaterületekhez egy olyan futtatókörnyezet szükséges, amely nincs telepítve.</value>
+  </data>
+  <data name="IsolationRuntimeMissingWithStep" xml:space="preserve">
+    <value>Az elkülönített munkaterületekhez egy olyan futtatókörnyezet szükséges, amely nincs telepítve. Telepítse a munkaterület beállításaiból, majd próbálja újra.</value>
+  </data>
+  <data name="IsolationRuntimeUnavailable" xml:space="preserve">
+    <value>Az elkülönített munkaterületek futtatókörnyezete nem fut.</value>
+  </data>
+  <data name="IsolationRuntimeUnavailableWithStep" xml:space="preserve">
+    <value>Az elkülönített munkaterületek futtatókörnyezete nem fut. Indítsa el, majd próbálja újra.</value>
+  </data>
+  <data name="IsolationRuntimeVersionTooOld" xml:space="preserve">
+    <value>Az elkülönített munkaterületek futtatókörnyezete elavult.</value>
+  </data>
+  <data name="IsolationRuntimeVersionTooOldWithStep" xml:space="preserve">
+    <value>Az elkülönített munkaterületek futtatókörnyezete elavult. Frissítse a munkaterület beállításaiból, majd próbálja újra.</value>
+  </data>
+  <data name="IsolationSetupFailed" xml:space="preserve">
+    <value>Az Asura nem tudta beállítani az elkülönített munkaterületet. Ellenőrizze a munkaterület elkülönítési beállításait, majd próbálja újra.</value>
+  </data>
+  <data name="IsolationSshHostKeyTrustUnavailable" xml:space="preserve">
+    <value>A kiszolgáló gazdagépkulcsát ellenőrző SSH-kapcsolatok még nem futtathatók elkülönített munkaterületben.</value>
+  </data>
+  <data name="IsolationSshHostKeyTrustUnavailableWithStep" xml:space="preserve">
+    <value>A kiszolgáló gazdagépkulcsát ellenőrző SSH-kapcsolatok még nem futtathatók elkülönített munkaterületben. A kapcsolat használatához kapcsolja ki az elkülönítést ennél a munkaterületnél.</value>
+  </data>
+  <data name="IsolationStartFailed" xml:space="preserve">
+    <value>Az Asura nem tudta elindítani az elkülönített munkaterületet. Zárja be a munkaterületet, majd nyissa meg újra.</value>
+  </data>
+  <data name="IsolationStartingDefaultRuntime" xml:space="preserve">
+    <value>A munkaterület-elkülönítési futtatókörnyezet indítása…</value>
+  </data>
+  <data name="IsolationStartingRuntime" xml:space="preserve">
+    <value>A(z) {runtime} indítása…</value>
+  </data>
+  <data name="IsolationStopFailed" xml:space="preserve">
+    <value>Az Asura nem tudta leállítani a munkaterületi környezetet.</value>
+  </data>
+  <data name="IsolationStopFailedWithStep" xml:space="preserve">
+    <value>Az Asura nem tudta leállítani a munkaterületi környezetet. Próbálja újra.</value>
+  </data>
+  <data name="IsolationTimeout" xml:space="preserve">
+    <value>A munkaterületi környezet nem válaszolt időben.</value>
+  </data>
+  <data name="IsolationTimeoutWithStep" xml:space="preserve">
+    <value>A munkaterületi környezet nem válaszolt időben. Próbálja újra.</value>
+  </data>
+  <data name="IsolationUnavailableLabel" xml:space="preserve">
+    <value>A munkaterület-elkülönítés nem érhető el</value>
+  </data>
+  <data name="IsolationUnavailableOnPlatform" xml:space="preserve">
+    <value>A munkaterület-elkülönítés nem érhető el ezen a platformon.</value>
+  </data>
+  <data name="IsolationUnsupportedConnectionKind" xml:space="preserve">
+    <value>Ez a kapcsolattípus nem futtatható elkülönített munkaterületben.</value>
+  </data>
+  <data name="IsolationUnsupportedConnectionKindWithStep" xml:space="preserve">
+    <value>Ez a kapcsolattípus nem futtatható elkülönített munkaterületben. A használatához kapcsolja ki az elkülönítést ennél a munkaterületnél.</value>
+  </data>
+  <data name="IsolationWorkingDirectoryNotMounted" xml:space="preserve">
+    <value>Ez a mappa nincs megosztva a munkaterületi környezettel.</value>
+  </data>
+  <data name="IsolationWorkingDirectoryNotMountedWithStep" xml:space="preserve">
+    <value>Ez a mappa nincs megosztva a munkaterületi környezettel. Válasszon egy megosztott mappát, vagy adja hozzá ezt a Megosztott mappák alatt a munkaterület beállításaiban.</value>
+  </data>
+  <data name="LauncherTabTitle" xml:space="preserve">
+    <value>Új lap</value>
+  </data>
+  <data name="LayoutGone" xml:space="preserve">
+    <value>Ez az elrendezés már nem érhető el. Válasszon másik elrendezést.</value>
+  </data>
+  <data name="LayoutGridSummary" xml:space="preserve">
+    <value>{columns} × {rows} rács · {count, plural, one {# panel} other {# panel}}</value>
+  </data>
+  <data name="LayoutNameRequired" xml:space="preserve">
+    <value>Az elrendezés neve kötelező.</value>
+  </data>
+  <data name="LayoutPositionBottom" xml:space="preserve">
+    <value>Lent</value>
+  </data>
+  <data name="LayoutPositionBottomLeft" xml:space="preserve">
+    <value>Balra lent</value>
+  </data>
+  <data name="LayoutPositionBottomMiddle" xml:space="preserve">
+    <value>Lent középen</value>
+  </data>
+  <data name="LayoutPositionBottomRight" xml:space="preserve">
+    <value>Jobbra lent</value>
+  </data>
+  <data name="LayoutPositionCenter" xml:space="preserve">
+    <value>Középen</value>
+  </data>
+  <data name="LayoutPositionLeft" xml:space="preserve">
+    <value>Balra</value>
+  </data>
+  <data name="LayoutPositionMiddleColumn" xml:space="preserve">
+    <value>Középen</value>
+  </data>
+  <data name="LayoutPositionMiddleLeft" xml:space="preserve">
+    <value>Balra középen</value>
+  </data>
+  <data name="LayoutPositionMiddleRight" xml:space="preserve">
+    <value>Jobbra középen</value>
+  </data>
+  <data name="LayoutPositionMiddleRow" xml:space="preserve">
+    <value>Középen</value>
+  </data>
+  <data name="LayoutPositionRight" xml:space="preserve">
+    <value>Jobbra</value>
+  </data>
+  <data name="LayoutPositionTop" xml:space="preserve">
+    <value>Fent</value>
+  </data>
+  <data name="LayoutPositionTopLeft" xml:space="preserve">
+    <value>Balra fent</value>
+  </data>
+  <data name="LayoutPositionTopMiddle" xml:space="preserve">
+    <value>Fent középen</value>
+  </data>
+  <data name="LayoutPositionTopRight" xml:space="preserve">
+    <value>Jobbra fent</value>
+  </data>
+  <data name="LayoutPositionWholeScreen" xml:space="preserve">
+    <value>Teljes képernyő</value>
+  </data>
+  <data name="LayoutSlotOption" xml:space="preserve">
+    <value>{number}. panel · {slot}</value>
+  </data>
+  <data name="LayoutSlotsInvalid" xml:space="preserve">
+    <value>Néhány panel átfedésben van vagy kilóg a rácsból. Helyezze át vagy méretezze át őket úgy, hogy mindegyik elférjen.</value>
+  </data>
+  <data name="LayoutValid" xml:space="preserve">
+    <value>Az elrendezés érvényes.</value>
+  </data>
+  <data name="LayoutValidationGridEmpty" xml:space="preserve">
+    <value>Az elrendezési rácsnak legalább egy oszlopot és egy sort kell tartalmaznia.</value>
+  </data>
+  <data name="LayoutValidationIdRequired" xml:space="preserve">
+    <value>Az elrendezés-azonosító kötelező.</value>
+  </data>
+  <data name="LayoutValidationNoSlots" xml:space="preserve">
+    <value>Az elrendezésnek legalább egy panelhelyet kell tartalmaznia.</value>
+  </data>
+  <data name="LayoutValidationSchemaVersion" xml:space="preserve">
+    <value>Az elrendezési séma verziójának legalább egynek kell lennie.</value>
+  </data>
+  <data name="LayoutValidationSlotBounds" xml:space="preserve">
+    <value>A panelhely határai nemnegatív kezdőpozíciót és pozitív kiterjedést igényelnek.</value>
+  </data>
+  <data name="LayoutValidationSlotIdsUnique" xml:space="preserve">
+    <value>A panelhely-azonosítóknak megadottnak és egyedinek kell lenniük.</value>
+  </data>
+  <data name="LayoutValidationSlotMinimumSize" xml:space="preserve">
+    <value>A panelhely minimális méretének végesnek és pozitívnak kell lennie.</value>
+  </data>
+  <data name="LayoutValidationSlotOutsideGrid" xml:space="preserve">
+    <value>Egy panelhely túlnyúlik a logikai rácson.</value>
+  </data>
+  <data name="LayoutValidationSlotsOverlap" xml:space="preserve">
+    <value>A(z) „{first}” és „{second}” panelhelyek átfedik egymást.</value>
+  </data>
+  <data name="LiveUpdatesUnavailable" xml:space="preserve">
+    <value>Az élő munkaterület-frissítések átmenetileg nem érhetők el.</value>
+  </data>
+  <data name="LostTrackOfPanels" xml:space="preserve">
+    <value>Az Asura elvesztette a munkaterület paneljeinek követését. Zárja be a munkaterületet, majd nyissa meg újra.</value>
+  </data>
+  <data name="MenuAboutAsura" xml:space="preserve">
+    <value>Az Asura névjegye</value>
+  </data>
+  <data name="MenuActualSize" xml:space="preserve">
+    <value>Valódi méret</value>
+  </data>
+  <data name="MenuAddPanelEllipsis" xml:space="preserve">
+    <value>Panel hozzáadása…</value>
+  </data>
+  <data name="MenuAddRow" xml:space="preserve">
+    <value>Sor hozzáadása</value>
+  </data>
+  <data name="MenuApplyStash" xml:space="preserve">
+    <value>Stash alkalmazása</value>
+  </data>
+  <data name="MenuAsuraHelp" xml:space="preserve">
+    <value>Asura súgó</value>
+  </data>
+  <data name="MenuBigger" xml:space="preserve">
+    <value>Nagyobb</value>
+  </data>
+  <data name="MenuBranchMenu" xml:space="preserve">
+    <value>Ág</value>
+  </data>
+  <data name="MenuBringAllToFront" xml:space="preserve">
+    <value>Összes előrehozása</value>
+  </data>
+  <data name="MenuBrowseFiles" xml:space="preserve">
+    <value>Fájlok tallózása</value>
+  </data>
+  <data name="MenuBrowserMenu" xml:space="preserve">
+    <value>Böngésző</value>
+  </data>
+  <data name="MenuChangeTabIconEllipsis" xml:space="preserve">
+    <value>Lap ikonjának módosítása…</value>
+  </data>
+  <data name="MenuCheckForUpdatesEllipsis" xml:space="preserve">
+    <value>Frissítések keresése…</value>
+  </data>
+  <data name="MenuCheckOutBranch" xml:space="preserve">
+    <value>Ág kivétele</value>
+  </data>
+  <data name="MenuCheckOutBranchAsWorktreeEllipsis" xml:space="preserve">
+    <value>Ág kivétele worktree-ként…</value>
+  </data>
+  <data name="MenuCheckOutCommitEllipsis" xml:space="preserve">
+    <value>Commit kivétele…</value>
+  </data>
+  <data name="MenuCherryPickCommitEllipsis" xml:space="preserve">
+    <value>Commit cherry-pickelése…</value>
+  </data>
+  <data name="MenuCherryPickCommitsEllipsis" xml:space="preserve">
+    <value>Commitok cherry-pickelése…</value>
+  </data>
+  <data name="MenuClearScrollback" xml:space="preserve">
+    <value>Görgetési előzmények törlése</value>
+  </data>
+  <data name="MenuCloseOtherTabs" xml:space="preserve">
+    <value>Többi lap bezárása</value>
+  </data>
+  <data name="MenuClosePanel" xml:space="preserve">
+    <value>Panel bezárása</value>
+  </data>
+  <data name="MenuCloseTab" xml:space="preserve">
+    <value>Lap bezárása</value>
+  </data>
+  <data name="MenuCloseWindow" xml:space="preserve">
+    <value>Ablak bezárása</value>
+  </data>
+  <data name="MenuCollapseStack" xml:space="preserve">
+    <value>Verem összecsukása</value>
+  </data>
+  <data name="MenuCommandPaletteEllipsis" xml:space="preserve">
+    <value>Parancspaletta…</value>
+  </data>
+  <data name="MenuCommitMenu" xml:space="preserve">
+    <value>Commit</value>
+  </data>
+  <data name="MenuCommitStagedChanges" xml:space="preserve">
+    <value>Előjegyzett módosítások commitolása</value>
+  </data>
+  <data name="MenuCompareInExternalDiffToolEllipsis" xml:space="preserve">
+    <value>Összehasonlítás külső diff eszközzel…</value>
+  </data>
+  <data name="MenuCompareRevisionsEllipsis" xml:space="preserve">
+    <value>Változatok összehasonlítása…</value>
+  </data>
+  <data name="MenuCompareWithLocalChanges" xml:space="preserve">
+    <value>Összehasonlítás a helyi módosításokkal</value>
+  </data>
+  <data name="MenuCopyAllColumnValues" xml:space="preserve">
+    <value>Összes oszlopérték másolása</value>
+  </data>
+  <data name="MenuCopyBranchName" xml:space="preserve">
+    <value>Ág nevének másolása</value>
+  </data>
+  <data name="MenuCopyCellValue" xml:space="preserve">
+    <value>Cellaérték másolása</value>
+  </data>
+  <data name="MenuCopyCommitSha" xml:space="preserve">
+    <value>Commit SHA másolása</value>
+  </data>
+  <data name="MenuCopyId" xml:space="preserve">
+    <value>Azonosító másolása</value>
+  </data>
+  <data name="MenuCopyNames" xml:space="preserve">
+    <value>Nevek másolása</value>
+  </data>
+  <data name="MenuCopyPatch" xml:space="preserve">
+    <value>Patch másolása</value>
+  </data>
+  <data name="MenuCopyPath" xml:space="preserve">
+    <value>Elérési út másolása</value>
+  </data>
+  <data name="MenuCopyProcessId" xml:space="preserve">
+    <value>Folyamatazonosító másolása</value>
+  </data>
+  <data name="MenuCopyRow" xml:space="preserve">
+    <value>Sor másolása</value>
+  </data>
+  <data name="MenuCopyRowAsCsv" xml:space="preserve">
+    <value>Sor másolása CSV-ként</value>
+  </data>
+  <data name="MenuCopyRowAsJson" xml:space="preserve">
+    <value>Sor másolása JSON-ként</value>
+  </data>
+  <data name="MenuCopyRowAsSqlInsert" xml:space="preserve">
+    <value>Sor másolása SQL INSERT-ként</value>
+  </data>
+  <data name="MenuCopyTagName" xml:space="preserve">
+    <value>Címke nevének másolása</value>
+  </data>
+  <data name="MenuDatabaseMenu" xml:space="preserve">
+    <value>Adatbázis</value>
+  </data>
+  <data name="MenuDeleteBranchEllipsis" xml:space="preserve">
+    <value>Ág törlése…</value>
+  </data>
+  <data name="MenuDeleteConversationEllipsis" xml:space="preserve">
+    <value>Beszélgetés törlése…</value>
+  </data>
+  <data name="MenuDeleteEllipsis" xml:space="preserve">
+    <value>Törlés…</value>
+  </data>
+  <data name="MenuDeleteRow" xml:space="preserve">
+    <value>Sor törlése</value>
+  </data>
+  <data name="MenuDeleteRows" xml:space="preserve">
+    <value>Sorok törlése</value>
+  </data>
+  <data name="MenuDeleteTagEllipsis" xml:space="preserve">
+    <value>Címke törlése…</value>
+  </data>
+  <data name="MenuDockerMenu" xml:space="preserve">
+    <value>Docker</value>
+  </data>
+  <data name="MenuDownloadEllipsis" xml:space="preserve">
+    <value>Letöltés…</value>
+  </data>
+  <data name="MenuDropStashEllipsis" xml:space="preserve">
+    <value>Stash eldobása…</value>
+  </data>
+  <data name="MenuDuplicateRow" xml:space="preserve">
+    <value>Sor duplikálása</value>
+  </data>
+  <data name="MenuEditManifestEllipsis" xml:space="preserve">
+    <value>Manifest szerkesztése…</value>
+  </data>
+  <data name="MenuEditMenu" xml:space="preserve">
+    <value>Szerkesztés</value>
+  </data>
+  <data name="MenuEditRemoteEllipsis" xml:space="preserve">
+    <value>Távoli tároló szerkesztése…</value>
+  </data>
+  <data name="MenuEnterCopyMode" xml:space="preserve">
+    <value>Belépés másolási módba</value>
+  </data>
+  <data name="MenuEnterFullScreen" xml:space="preserve">
+    <value>Teljes képernyőre váltás</value>
+  </data>
+  <data name="MenuExitFullScreen" xml:space="preserve">
+    <value>Kilépés a teljes képernyőből</value>
+  </data>
+  <data name="MenuExpandStack" xml:space="preserve">
+    <value>Verem kibontása</value>
+  </data>
+  <data name="MenuExportPageEllipsis" xml:space="preserve">
+    <value>Oldal exportálása…</value>
+  </data>
+  <data name="MenuFastForwardToUpstream" xml:space="preserve">
+    <value>Gyors előretekerés az upstreamre</value>
+  </data>
+  <data name="MenuFetchEllipsis" xml:space="preserve">
+    <value>Fetch…</value>
+  </data>
+  <data name="MenuFetchRemote" xml:space="preserve">
+    <value>Távoli tároló fetch-elése</value>
+  </data>
+  <data name="MenuFileHistoryAndBlameEllipsis" xml:space="preserve">
+    <value>Fájlelőzmények és blame…</value>
+  </data>
+  <data name="MenuFileMenu" xml:space="preserve">
+    <value>Fájl</value>
+  </data>
+  <data name="MenuFilesMenu" xml:space="preserve">
+    <value>Fájlok</value>
+  </data>
+  <data name="MenuFilterByCellValue" xml:space="preserve">
+    <value>Szűrés cellaérték szerint</value>
+  </data>
+  <data name="MenuFilterContainingCellValue" xml:space="preserve">
+    <value>Szűrés a cellaértéket tartalmazókra</value>
+  </data>
+  <data name="MenuFilterEndingWithCellValue" xml:space="preserve">
+    <value>Szűrés a cellaértékkel végződőkre</value>
+  </data>
+  <data name="MenuFilterExcludingCellValue" xml:space="preserve">
+    <value>Szűrés a cellaérték kizárásával</value>
+  </data>
+  <data name="MenuFilterGreaterThanCellValue" xml:space="preserve">
+    <value>Szűrés a cellaértéknél nagyobbakra</value>
+  </data>
+  <data name="MenuFilterGreaterThanOrEqualToCellValue" xml:space="preserve">
+    <value>Szűrés a cellaértéknél nagyobb vagy azzal egyenlőkre</value>
+  </data>
+  <data name="MenuFilterLessThanCellValue" xml:space="preserve">
+    <value>Szűrés a cellaértéknél kisebbekre</value>
+  </data>
+  <data name="MenuFilterLessThanOrEqualToCellValue" xml:space="preserve">
+    <value>Szűrés a cellaértéknél kisebb vagy azzal egyenlőkre</value>
+  </data>
+  <data name="MenuFilterNotContainingCellValue" xml:space="preserve">
+    <value>Szűrés a cellaértéket nem tartalmazókra</value>
+  </data>
+  <data name="MenuFilterStartingWithCellValue" xml:space="preserve">
+    <value>Szűrés a cellaértékkel kezdődőkre</value>
+  </data>
+  <data name="MenuFilterWhereColumnInCellValue" xml:space="preserve">
+    <value>Szűrés, ahol az oszlop IN cellaérték</value>
+  </data>
+  <data name="MenuFilterWhereColumnIsNotNull" xml:space="preserve">
+    <value>Szűrés, ahol az oszlop nem NULL</value>
+  </data>
+  <data name="MenuFilterWhereColumnIsNull" xml:space="preserve">
+    <value>Szűrés, ahol az oszlop NULL</value>
+  </data>
+  <data name="MenuFilterWhereColumnNotInCellValue" xml:space="preserve">
+    <value>Szűrés, ahol az oszlop NOT IN cellaérték</value>
+  </data>
+  <data name="MenuFindEllipsis" xml:space="preserve">
+    <value>Keresés…</value>
+  </data>
+  <data name="MenuFindMenu" xml:space="preserve">
+    <value>Keresés</value>
+  </data>
+  <data name="MenuFindNext" xml:space="preserve">
+    <value>Következő keresése</value>
+  </data>
+  <data name="MenuFindPrevious" xml:space="preserve">
+    <value>Előző keresése</value>
+  </data>
+  <data name="MenuFocusNextPanel" xml:space="preserve">
+    <value>Fókusz a következő panelre</value>
+  </data>
+  <data name="MenuFocusPanelDown" xml:space="preserve">
+    <value>Fókusz az alsó panelre</value>
+  </data>
+  <data name="MenuFocusPanelLeft" xml:space="preserve">
+    <value>Fókusz a bal oldali panelre</value>
+  </data>
+  <data name="MenuFocusPanelRight" xml:space="preserve">
+    <value>Fókusz a jobb oldali panelre</value>
+  </data>
+  <data name="MenuFocusPanelUp" xml:space="preserve">
+    <value>Fókusz a felső panelre</value>
+  </data>
+  <data name="MenuFocusPreviousPanel" xml:space="preserve">
+    <value>Fókusz az előző panelre</value>
+  </data>
+  <data name="MenuGitMenu" xml:space="preserve">
+    <value>Git</value>
+  </data>
+  <data name="MenuGoToTabMenu" xml:space="preserve">
+    <value>Ugrás lapra</value>
+  </data>
+  <data name="MenuGoToWorkspace" xml:space="preserve">
+    <value>Ugrás a(z) {position}. munkaterületre</value>
+  </data>
+  <data name="MenuHelpMenu" xml:space="preserve">
+    <value>Súgó</value>
+  </data>
+  <data name="MenuHideAgentPanel" xml:space="preserve">
+    <value>Ügynökpanel elrejtése</value>
+  </data>
+  <data name="MenuHideQuickTerminal" xml:space="preserve">
+    <value>Gyorsterminál elrejtése</value>
+  </data>
+  <data name="MenuHideSidebar" xml:space="preserve">
+    <value>Oldalsáv elrejtése</value>
+  </data>
+  <data name="MenuIgnoreExtensionEllipsis" xml:space="preserve">
+    <value>Kiterjesztés figyelmen kívül hagyása…</value>
+  </data>
+  <data name="MenuIgnoreFileEllipsis" xml:space="preserve">
+    <value>Fájl figyelmen kívül hagyása…</value>
+  </data>
+  <data name="MenuImportCsvEllipsis" xml:space="preserve">
+    <value>CSV importálása…</value>
+  </data>
+  <data name="MenuInstallCommandLineToolEllipsis" xml:space="preserve">
+    <value>Parancssori eszköz telepítése…</value>
+  </data>
+  <data name="MenuInteractiveRebaseEllipsis" xml:space="preserve">
+    <value>Interaktív rebase…</value>
+  </data>
+  <data name="MenuJumpToSelection" xml:space="preserve">
+    <value>Ugrás a kijelölésre</value>
+  </data>
+  <data name="MenuKeyboardShortcuts" xml:space="preserve">
+    <value>Billentyűparancsok</value>
+  </data>
+  <data name="MenuKubernetesMenu" xml:space="preserve">
+    <value>Kubernetes</value>
+  </data>
+  <data name="MenuLayoutDesignerEllipsis" xml:space="preserve">
+    <value>Elrendezéstervező…</value>
+  </data>
+  <data name="MenuLockWorktreeEllipsis" xml:space="preserve">
+    <value>Worktree zárolása…</value>
+  </data>
+  <data name="MenuMergeBranchEllipsis" xml:space="preserve">
+    <value>Ág összefésülése…</value>
+  </data>
+  <data name="MenuMergeIntoCurrentBranchEllipsis" xml:space="preserve">
+    <value>Összefésülés az aktuális ágba…</value>
+  </data>
+  <data name="MenuMinimize" xml:space="preserve">
+    <value>Kis méret</value>
+  </data>
+  <data name="MenuMoveFocusToNextArea" xml:space="preserve">
+    <value>Fókusz áthelyezése a következő területre</value>
+  </data>
+  <data name="MenuMoveFocusToPreviousArea" xml:space="preserve">
+    <value>Fókusz áthelyezése az előző területre</value>
+  </data>
+  <data name="MenuMovePanelToWorkspaceMenu" xml:space="preserve">
+    <value>Panel áthelyezése munkaterületre</value>
+  </data>
+  <data name="MenuMoveTabLeft" xml:space="preserve">
+    <value>Lap áthelyezése balra</value>
+  </data>
+  <data name="MenuMoveTabRight" xml:space="preserve">
+    <value>Lap áthelyezése jobbra</value>
+  </data>
+  <data name="MenuMoveTabToNewWindow" xml:space="preserve">
+    <value>Lap áthelyezése új ablakba</value>
+  </data>
+  <data name="MenuMoveTabToWorkspaceMenu" xml:space="preserve">
+    <value>Lap áthelyezése munkaterületre</value>
+  </data>
+  <data name="MenuMoveToTrash" xml:space="preserve">
+    <value>Áthelyezés a Kukába</value>
+  </data>
+  <data name="MenuNewBranchAtCommitEllipsis" xml:space="preserve">
+    <value>Új ág a commitnál…</value>
+  </data>
+  <data name="MenuNewBranchEllipsis" xml:space="preserve">
+    <value>Új ág…</value>
+  </data>
+  <data name="MenuNewFolderEllipsis" xml:space="preserve">
+    <value>Új mappa…</value>
+  </data>
+  <data name="MenuNewTabEllipsis" xml:space="preserve">
+    <value>Új lap…</value>
+  </data>
+  <data name="MenuNewTagAtBranchEllipsis" xml:space="preserve">
+    <value>Új címke az ágnál…</value>
+  </data>
+  <data name="MenuNewTagAtCommitEllipsis" xml:space="preserve">
+    <value>Új címke a commitnál…</value>
+  </data>
+  <data name="MenuNewTerminalTab" xml:space="preserve">
+    <value>Új terminállap</value>
+  </data>
+  <data name="MenuOpenCellEditorEllipsis" xml:space="preserve">
+    <value>Cellaszerkesztő megnyitása…</value>
+  </data>
+  <data name="MenuOpenCommitOnHost" xml:space="preserve">
+    <value>Commit megnyitása a kiszolgálón</value>
+  </data>
+  <data name="MenuOpenInNewPanel" xml:space="preserve">
+    <value>Megnyitás új panelen</value>
+  </data>
+  <data name="MenuOpenInNewTab" xml:space="preserve">
+    <value>Megnyitás új lapon</value>
+  </data>
+  <data name="MenuOpenPodTerminal" xml:space="preserve">
+    <value>Pod terminál megnyitása</value>
+  </data>
+  <data name="MenuOpenShellInNewTab" xml:space="preserve">
+    <value>Shell megnyitása új lapon</value>
+  </data>
+  <data name="MenuOpenStructure" xml:space="preserve">
+    <value>Struktúra megnyitása</value>
+  </data>
+  <data name="MenuOpenSubmodule" xml:space="preserve">
+    <value>Almodul megnyitása</value>
+  </data>
+  <data name="MenuOpenWithDefaultApp" xml:space="preserve">
+    <value>Megnyitás az alapértelmezett alkalmazással</value>
+  </data>
+  <data name="MenuOpenWorktree" xml:space="preserve">
+    <value>Worktree megnyitása</value>
+  </data>
+  <data name="MenuPanelMenu" xml:space="preserve">
+    <value>Panel</value>
+  </data>
+  <data name="MenuPasteAndMatchStyle" xml:space="preserve">
+    <value>Beillesztés és stílus egyeztetése</value>
+  </data>
+  <data name="MenuPause" xml:space="preserve">
+    <value>Szüneteltetés</value>
+  </data>
+  <data name="MenuPauseRunning" xml:space="preserve">
+    <value>Futók szüneteltetése</value>
+  </data>
+  <data name="MenuPermissionsEllipsis" xml:space="preserve">
+    <value>Jogosultságok…</value>
+  </data>
+  <data name="MenuPopStash" xml:space="preserve">
+    <value>Stash alkalmazása és eltávolítása</value>
+  </data>
+  <data name="MenuPortForwardEllipsis" xml:space="preserve">
+    <value>Porttovábbítás…</value>
+  </data>
+  <data name="MenuProcessesMenu" xml:space="preserve">
+    <value>Folyamatok</value>
+  </data>
+  <data name="MenuPull" xml:space="preserve">
+    <value>Pull</value>
+  </data>
+  <data name="MenuPush" xml:space="preserve">
+    <value>Push</value>
+  </data>
+  <data name="MenuPushBranchEllipsis" xml:space="preserve">
+    <value>Ág pusholása…</value>
+  </data>
+  <data name="MenuRebaseBranchEllipsis" xml:space="preserve">
+    <value>Ág rebase-elése…</value>
+  </data>
+  <data name="MenuRebaseCurrentBranchOntoBranchEllipsis" xml:space="preserve">
+    <value>Aktuális ág rebase-elése másik ágra…</value>
+  </data>
+  <data name="MenuReconnect" xml:space="preserve">
+    <value>Újracsatlakozás</value>
+  </data>
+  <data name="MenuRedisMenu" xml:space="preserve">
+    <value>Redis</value>
+  </data>
+  <data name="MenuRedo" xml:space="preserve">
+    <value>Újra</value>
+  </data>
+  <data name="MenuRefreshRepository" xml:space="preserve">
+    <value>Tároló frissítése</value>
+  </data>
+  <data name="MenuReleaseNotes" xml:space="preserve">
+    <value>Kiadási megjegyzések</value>
+  </data>
+  <data name="MenuReloadPage" xml:space="preserve">
+    <value>Oldal újratöltése</value>
+  </data>
+  <data name="MenuRemoteMenu" xml:space="preserve">
+    <value>Távoli tároló</value>
+  </data>
+  <data name="MenuRemoveEntry" xml:space="preserve">
+    <value>Bejegyzés eltávolítása</value>
+  </data>
+  <data name="MenuRemoveRemoteEllipsis" xml:space="preserve">
+    <value>Távoli tároló eltávolítása…</value>
+  </data>
+  <data name="MenuRemoveSubmoduleEllipsis" xml:space="preserve">
+    <value>Almodul eltávolítása…</value>
+  </data>
+  <data name="MenuRemoveWorktreeEllipsis" xml:space="preserve">
+    <value>Worktree eltávolítása…</value>
+  </data>
+  <data name="MenuRenameBranchEllipsis" xml:space="preserve">
+    <value>Ág átnevezése…</value>
+  </data>
+  <data name="MenuRenameEllipsis" xml:space="preserve">
+    <value>Átnevezés…</value>
+  </data>
+  <data name="MenuRenameTabEllipsis" xml:space="preserve">
+    <value>Lap átnevezése…</value>
+  </data>
+  <data name="MenuReopenClosedTab" xml:space="preserve">
+    <value>Bezárt lap újranyitása</value>
+  </data>
+  <data name="MenuReportAnIssueEllipsis" xml:space="preserve">
+    <value>Hiba jelentése…</value>
+  </data>
+  <data name="MenuResetBranchToCommitDiscardingTrackedChangesEllipsis" xml:space="preserve">
+    <value>Ág visszaállítása commitra a követett módosítások elvetésével…</value>
+  </data>
+  <data name="MenuResetBranchToCommitKeepingStagedChangesEllipsis" xml:space="preserve">
+    <value>Ág visszaállítása commitra az előjegyzett módosítások megtartásával…</value>
+  </data>
+  <data name="MenuResetBranchToCommitKeepingWorkingChangesEllipsis" xml:space="preserve">
+    <value>Ág visszaállítása commitra a munkakönyvtári módosítások megtartásával…</value>
+  </data>
+  <data name="MenuRestartRunning" xml:space="preserve">
+    <value>Futók újraindítása</value>
+  </data>
+  <data name="MenuResume" xml:space="preserve">
+    <value>Folytatás</value>
+  </data>
+  <data name="MenuResumePaused" xml:space="preserve">
+    <value>Szüneteltetettek folytatása</value>
+  </data>
+  <data name="MenuRevertCommitEllipsis" xml:space="preserve">
+    <value>Commit visszavonása…</value>
+  </data>
+  <data name="MenuRevertCommitsEllipsis" xml:space="preserve">
+    <value>Commitok visszavonása…</value>
+  </data>
+  <data name="MenuSaveCommitAsPatchEllipsis" xml:space="preserve">
+    <value>Commit mentése patchként…</value>
+  </data>
+  <data name="MenuSavePatchEllipsis" xml:space="preserve">
+    <value>Patch mentése…</value>
+  </data>
+  <data name="MenuSaveWorkspaceLayout" xml:space="preserve">
+    <value>Munkaterület elrendezésének mentése</value>
+  </data>
+  <data name="MenuSearchInPanel" xml:space="preserve">
+    <value>Keresés a panelben</value>
+  </data>
+  <data name="MenuSetValueFromFileEllipsis" xml:space="preserve">
+    <value>Érték beállítása fájlból…</value>
+  </data>
+  <data name="MenuSetValueToDefault" xml:space="preserve">
+    <value>Érték beállítása DEFAULT-ra</value>
+  </data>
+  <data name="MenuSetValueToEmpty" xml:space="preserve">
+    <value>Érték beállítása üresre</value>
+  </data>
+  <data name="MenuSetValueToNull" xml:space="preserve">
+    <value>Érték beállítása NULL-ra</value>
+  </data>
+  <data name="MenuSettingsEllipsis" xml:space="preserve">
+    <value>Beállítások…</value>
+  </data>
+  <data name="MenuShowAgentPanel" xml:space="preserve">
+    <value>Ügynökpanel megjelenítése</value>
+  </data>
+  <data name="MenuShowJson" xml:space="preserve">
+    <value>JSON megjelenítése</value>
+  </data>
+  <data name="MenuShowLastActiveTab" xml:space="preserve">
+    <value>Utolsó aktív lap megjelenítése</value>
+  </data>
+  <data name="MenuShowLogs" xml:space="preserve">
+    <value>Naplók megjelenítése</value>
+  </data>
+  <data name="MenuShowNextTab" xml:space="preserve">
+    <value>Következő lap megjelenítése</value>
+  </data>
+  <data name="MenuShowNextWorkspace" xml:space="preserve">
+    <value>Következő munkaterület megjelenítése</value>
+  </data>
+  <data name="MenuShowPreviousTab" xml:space="preserve">
+    <value>Előző lap megjelenítése</value>
+  </data>
+  <data name="MenuShowPreviousWorkspace" xml:space="preserve">
+    <value>Előző munkaterület megjelenítése</value>
+  </data>
+  <data name="MenuShowQuickTerminal" xml:space="preserve">
+    <value>Gyorsterminál megjelenítése</value>
+  </data>
+  <data name="MenuShowSidebar" xml:space="preserve">
+    <value>Oldalsáv megjelenítése</value>
+  </data>
+  <data name="MenuShowStashPatchEllipsis" xml:space="preserve">
+    <value>Stash patch megjelenítése…</value>
+  </data>
+  <data name="MenuSmaller" xml:space="preserve">
+    <value>Kisebb</value>
+  </data>
+  <data name="MenuSplitDown" xml:space="preserve">
+    <value>Felosztás lefelé</value>
+  </data>
+  <data name="MenuSplitRight" xml:space="preserve">
+    <value>Felosztás jobbra</value>
+  </data>
+  <data name="MenuStageAllChanges" xml:space="preserve">
+    <value>Összes módosítás előjegyzése</value>
+  </data>
+  <data name="MenuStageHunk" xml:space="preserve">
+    <value>Hunk előjegyzése</value>
+  </data>
+  <data name="MenuStartAll" xml:space="preserve">
+    <value>Összes indítása</value>
+  </data>
+  <data name="MenuStashChangesEllipsis" xml:space="preserve">
+    <value>Módosítások stashbe helyezése…</value>
+  </data>
+  <data name="MenuStashMenu" xml:space="preserve">
+    <value>Stash</value>
+  </data>
+  <data name="MenuStopAll" xml:space="preserve">
+    <value>Összes leállítása</value>
+  </data>
+  <data name="MenuSubmoduleDetailsEllipsis" xml:space="preserve">
+    <value>Almodul részletei…</value>
+  </data>
+  <data name="MenuSubmoduleMenu" xml:space="preserve">
+    <value>Almodul</value>
+  </data>
+  <data name="MenuSyncSubmoduleEllipsis" xml:space="preserve">
+    <value>Almodul szinkronizálása…</value>
+  </data>
+  <data name="MenuSyncWithRemote" xml:space="preserve">
+    <value>Szinkronizálás a távoli tárolóval</value>
+  </data>
+  <data name="MenuTabAtPosition" xml:space="preserve">
+    <value>{position}. lap</value>
+  </data>
+  <data name="MenuTagMenu" xml:space="preserve">
+    <value>Címke</value>
+  </data>
+  <data name="MenuTerminalMenu" xml:space="preserve">
+    <value>Terminál</value>
+  </data>
+  <data name="MenuTerminateWorkspaceEllipsis" xml:space="preserve">
+    <value>Munkaterület leállítása…</value>
+  </data>
+  <data name="MenuTransferEllipsis" xml:space="preserve">
+    <value>Átvitel…</value>
+  </data>
+  <data name="MenuUnlockWorktreeEllipsis" xml:space="preserve">
+    <value>Worktree feloldása…</value>
+  </data>
+  <data name="MenuUnstageAllChanges" xml:space="preserve">
+    <value>Összes előjegyzés visszavonása</value>
+  </data>
+  <data name="MenuUnstageHunk" xml:space="preserve">
+    <value>Hunk előjegyzésének visszavonása</value>
+  </data>
+  <data name="MenuUpdateSubmoduleEllipsis" xml:space="preserve">
+    <value>Almodul frissítése…</value>
+  </data>
+  <data name="MenuUploadEllipsis" xml:space="preserve">
+    <value>Feltöltés…</value>
+  </data>
+  <data name="MenuUseSelectionForFind" xml:space="preserve">
+    <value>Kijelölés használata kereséshez</value>
+  </data>
+  <data name="MenuViewMenu" xml:space="preserve">
+    <value>Nézet</value>
+  </data>
+  <data name="MenuWindowMenu" xml:space="preserve">
+    <value>Ablak</value>
+  </data>
+  <data name="MenuWorkspaceAtPosition" xml:space="preserve">
+    <value>{position}. munkaterület</value>
+  </data>
+  <data name="MenuWorkspaceMenu" xml:space="preserve">
+    <value>Munkaterület</value>
+  </data>
+  <data name="MenuWorkspaceSettingsEllipsis" xml:space="preserve">
+    <value>Munkaterület beállításai…</value>
+  </data>
+  <data name="MenuWorktreeMenu" xml:space="preserve">
+    <value>Worktree</value>
+  </data>
+  <data name="MenuZoom" xml:space="preserve">
+    <value>Nagyítás</value>
+  </data>
+  <data name="MenuZoomPanel" xml:space="preserve">
+    <value>Panel nagyítása</value>
+  </data>
+  <data name="MissingChoiceConnection" xml:space="preserve">
+    <value>egy kapcsolatot</value>
+  </data>
+  <data name="MissingChoiceFileProvider" xml:space="preserve">
+    <value>egy fájlszolgáltatót</value>
+  </data>
+  <data name="MissingChoiceKubernetes" xml:space="preserve">
+    <value>egy Kubernetes-kapcsolatot</value>
+  </data>
+  <data name="MissingChoicesOr" xml:space="preserve">
+    <value>{first} vagy {rest}</value>
+  </data>
+  <data name="MissingOption" xml:space="preserve">
+    <value>Hiányzik · {name}</value>
+  </data>
+  <data name="MissingRoutes" xml:space="preserve">
+    <value>Távolítsa el a hiányzó útvonalakat, majd válasszon egy elérhetőt.</value>
+  </data>
+  <data name="MissingSetup" xml:space="preserve">
+    <value>{count, plural, one {Válasszon {choices} ahhoz a panelhez, amelyikből hiányzik, majd mentse újra.} other {Válasszon {choices} mind a(z) # panelhez, amelyikből hiányzik, majd mentse újra.}}</value>
+  </data>
+  <data name="MountRemoveAccessibleName" xml:space="preserve">
+    <value>Gazdagépi csatolás eltávolítása</value>
+  </data>
+  <data name="MountRemoveAtAccessibleName" xml:space="preserve">
+    <value>Gazdagépi csatolás eltávolítása itt: {path}</value>
+  </data>
+  <data name="NetworkApplying" xml:space="preserve">
+    <value>A(z) {route} alkalmazása.</value>
+  </data>
+  <data name="NetworkAutomationLabel" xml:space="preserve">
+    <value>Munkaterületi hálózat. {state}. {status}</value>
+  </data>
+  <data name="NetworkBlocked" xml:space="preserve">
+    <value>A munkaterület forgalma blokkolva van.</value>
+  </data>
+  <data name="NetworkBlockedBecause" xml:space="preserve">
+    <value>A munkaterület forgalma blokkolva van. {reason}</value>
+  </data>
+  <data name="NetworkBrowserSignInResetFailed" xml:space="preserve">
+    <value>A forgalom blokkolva marad, mert az Asura nem tudta törölni a böngésző mentett bejelentkezését az új útvonalhoz. Az újrapróbálkozáshoz válassza ki újra az útvonalat.</value>
+  </data>
+  <data name="NetworkCompactBlocked" xml:space="preserve">
+    <value>Forgalom blokkolva</value>
+  </data>
+  <data name="NetworkCompactConnected" xml:space="preserve">
+    <value>{route} · Csatlakozva</value>
+  </data>
+  <data name="NetworkCompactConnecting" xml:space="preserve">
+    <value>{route} · Csatlakozás</value>
+  </data>
+  <data name="NetworkCompactFailed" xml:space="preserve">
+    <value>{route} · Sikertelen</value>
+  </data>
+  <data name="NetworkConnectedAll" xml:space="preserve">
+    <value>A munkaterület forgalma a(z) {route} útvonalat használja.</value>
+  </data>
+  <data name="NetworkConnectedTcpDns" xml:space="preserve">
+    <value>A munkaterület TCP-forgalma és DNS-e a(z) {route} útvonalat használja. Ez az útvonal nem támogat más UDP-forgalmat vagy pinget.</value>
+  </data>
+  <data name="NetworkConnectedTcpUdp" xml:space="preserve">
+    <value>A munkaterület TCP- és UDP-forgalma a(z) {route} útvonalat használja. Ez az útvonal nem támogatja a pinget vagy más IP-protokollokat.</value>
+  </data>
+  <data name="NetworkConnectingTo" xml:space="preserve">
+    <value>Csatlakozás a(z) {route} útvonalhoz.</value>
+  </data>
+  <data name="NetworkDirect" xml:space="preserve">
+    <value>Közvetlen</value>
+  </data>
+  <data name="NetworkFallbackName" xml:space="preserve">
+    <value>Hálózat</value>
+  </data>
+  <data name="NetworkModeCustomSummary" xml:space="preserve">
+    <value>Ez a munkaterület megtartja a saját útvonalát, kill switch beállítását és felkínált útvonalainak listáját.</value>
+  </data>
+  <data name="NetworkModeDefaultSummary" xml:space="preserve">
+    <value>{count, plural, =0 {Ez a munkaterület az összes munkaterület alapértelmezését követi.} one {Ez a munkaterület az összes munkaterület alapértelmezését követi. Saját útvonallal rendelkezik; a használatához válassza az Egyéni lehetőséget.} other {Ez a munkaterület az összes munkaterület alapértelmezését követi. # saját útvonallal rendelkezik; a használatukhoz válassza az Egyéni lehetőséget.}}</value>
+  </data>
+  <data name="NetworkRouteFailed" xml:space="preserve">
+    <value>Az útvonal sikertelen.</value>
+  </data>
+  <data name="NetworkStateBlocked" xml:space="preserve">
+    <value>Blokkolva</value>
+  </data>
+  <data name="NetworkStateConnected" xml:space="preserve">
+    <value>Csatlakozva</value>
+  </data>
+  <data name="NetworkStateConnecting" xml:space="preserve">
+    <value>Csatlakozás</value>
+  </data>
+  <data name="NetworkStateFailed" xml:space="preserve">
+    <value>Sikertelen</value>
+  </data>
+  <data name="NetworkStatusDirect" xml:space="preserve">
+    <value>Nincs útvonal használatban. A munkaterület forgalma közvetlenül csatlakozik.</value>
+  </data>
+  <data name="NetworkSwitchingToDirect" xml:space="preserve">
+    <value>Váltás közvetlen kapcsolatra.</value>
+  </data>
+  <data name="NetworkUnavailableInBuild" xml:space="preserve">
+    <value>A munkaterületi hálózatkezelés nem érhető el ebben a buildben.</value>
+  </data>
+  <data name="NewScreenDescription" xml:space="preserve">
+    <value>Újrahasználható panelelrendezés.</value>
+  </data>
+  <data name="NewScreenName" xml:space="preserve">
+    <value>Mentett képernyő</value>
+  </data>
+  <data name="NewWindowWorkspaceFailed" xml:space="preserve">
+    <value>Az új ablak nem tudott munkaterületet megnyitni a laphoz. Próbálja újra.</value>
+  </data>
+  <data name="NewWorkspaceName" xml:space="preserve">
+    <value>Új munkaterület</value>
+  </data>
+  <data name="NoAiDefault" xml:space="preserve">
+    <value>Még nincs alapértelmezett beállítva. Válasszon egy szolgáltatót és modellt az AI-beállításokban.</value>
+  </data>
+  <data name="OpenFailed" xml:space="preserve">
+    <value>Az Asura nem tudta megnyitni a munkaterületet. Próbálja újra.</value>
+  </data>
+  <data name="OpenFailedBecause" xml:space="preserve">
+    <value>Az Asura nem tudta megnyitni a munkaterületet. {reason}</value>
+  </data>
+  <data name="OpenNotConfirmed" xml:space="preserve">
+    <value>Az Asura nem tudta megerősíteni, hogy a munkaterület megnyílt. Próbálja újra.</value>
+  </data>
+  <data name="PanelAlreadyFirst" xml:space="preserve">
+    <value>A panel már az első helyen van.</value>
+  </data>
+  <data name="PanelAlreadyLast" xml:space="preserve">
+    <value>A panel már az utolsó helyen van.</value>
+  </data>
+  <data name="PanelGoneFromTab" xml:space="preserve">
+    <value>A panel már nem része ennek a lapnak.</value>
+  </data>
+  <data name="PanelMovedBetweenWorkspaces" xml:space="preserve">
+    <value>A(z) „{panel}” panel áthelyezve innen: „{source}” ide: „{destination}”.</value>
+  </data>
+  <data name="PanelNoFreeSlot" xml:space="preserve">
+    <value>A kiválasztott elrendezésben nincs szabad hely egy újabb panel számára.</value>
+  </data>
+  <data name="PanelTransferWorkspacesChanged" xml:space="preserve">
+    <value>A futó munkaterületek megváltoztak, mielőtt a panelátvitel elindulhatott volna.</value>
+  </data>
+  <data name="PanelUnavailableHeading" xml:space="preserve">
+    <value>A panel nem érhető el</value>
+  </data>
+  <data name="PlaceholderPanelKindLabel" xml:space="preserve">
+    <value>VÁLASSZ</value>
+  </data>
+  <data name="RailOpenThisWorkspace" xml:space="preserve">
+    <value>Munkaterület megnyitása</value>
+  </data>
+  <data name="RailOpenWorkspace" xml:space="preserve">
+    <value>A(z) {name} megnyitása</value>
+  </data>
+  <data name="RailSaveThisWorkspaceLayout" xml:space="preserve">
+    <value>A munkaterület elrendezésének mentése</value>
+  </data>
+  <data name="RailSaveWorkspaceLayout" xml:space="preserve">
+    <value>A(z) {name} elrendezésének mentése</value>
+  </data>
+  <data name="RailStatusAgentWorking" xml:space="preserve">
+    <value>Az ügynök dolgozik</value>
+  </data>
+  <data name="RailStatusCurrent" xml:space="preserve">
+    <value>Jelenlegi</value>
+  </data>
+  <data name="RailStatusIsolated" xml:space="preserve">
+    <value>Elkülönített</value>
+  </data>
+  <data name="RailStatusRunning" xml:space="preserve">
+    <value>Fut</value>
+  </data>
+  <data name="RailTerminateThisWorkspace" xml:space="preserve">
+    <value>Munkaterület leállítása</value>
+  </data>
+  <data name="RailTerminateWorkspace" xml:space="preserve">
+    <value>A(z) {name} leállítása</value>
+  </data>
+  <data name="RailTileHelp" xml:space="preserve">
+    <value>Húzza a munkaterületek átrendezéséhez. A(z) {up} vagy {down} mozgatja a fókuszált munkaterületet. A(z) {menu} megnyitja a menüjét.</value>
+  </data>
+  <data name="RecoveryImageChanged" xml:space="preserve">
+    <value>A munkaterület futtatókörnyezeti képfájlja megváltozott a helyreállítási pillanatkép létrehozása óta. Vesse el a pillanatképet, és nyissa meg újra a munkaterületet.</value>
+  </data>
+  <data name="RecoveryIsolationChanged" xml:space="preserve">
+    <value>A munkaterület-elkülönítés megváltozott a helyreállítási pillanatkép létrehozása óta. Vesse el a pillanatképet, és nyissa meg újra a munkaterületet.</value>
+  </data>
+  <data name="RecoveryIsolationNoIdentity" xml:space="preserve">
+    <value>A helyreállított elkülönített munkaterülethez nem tartozik mentett munkaterület-azonosító. A helyreállítás leállt a gazdagépen történő futtatás megelőzése érdekében.</value>
+  </data>
+  <data name="RecoveryIsolationSettingsMissing" xml:space="preserve">
+    <value>Az Asura nem találta ennek az elkülönített munkaterületnek a mentett beállításait, ezért nem állította helyre. Ezek nélküli helyreállítása az elkülönített környezeten kívül futtatná a parancsait.</value>
+  </data>
+  <data name="RecoveryMountsChanged" xml:space="preserve">
+    <value>A munkaterület csatolásai megváltoztak a helyreállítási pillanatkép létrehozása óta. Vesse el a pillanatképet, és nyissa meg újra a munkaterületet.</value>
+  </data>
+  <data name="RecoveryNoticeMessage" xml:space="preserve">
+    <value>A munkaterületei biztonságban vannak a profiljában, amelyet az Asura most nem tudott megnyitni. Az itt végzett műveletek külön kerülnek tárolásra.</value>
+  </data>
+  <data name="RecoveryNoticeOnPurpose" xml:space="preserve">
+    <value>Ez a helyreállítási munkaterület szándékosan lett megnyitva.</value>
+  </data>
+  <data name="RecoveryNoticeOpenProfile" xml:space="preserve">
+    <value>Munkaterületeim megnyitása</value>
+  </data>
+  <data name="RecoveryNoticeTitle" xml:space="preserve">
+    <value>Helyreállítási munkaterületen tartózkodik</value>
+  </data>
+  <data name="RecoverySaveFailed" xml:space="preserve">
+    <value>Az Asura nem tudta elmenteni az újraindítás utáni lap-újranyitáshoz szükséges adatokat. A munkája nincs veszélyben.</value>
+  </data>
+  <data name="RecoveryUnavailable" xml:space="preserve">
+    <value>A futásidejű helyreállítás nem érhető el ({code}).</value>
+  </data>
+  <data name="RefreshFailed" xml:space="preserve">
+    <value>Az Asura nem tudta frissíteni a munkaterületet. Próbálja újra.</value>
+  </data>
+  <data name="RefreshFailedBecause" xml:space="preserve">
+    <value>Az Asura nem tudta frissíteni a munkaterületet. {reason}</value>
+  </data>
+  <data name="RefreshNotConfirmed" xml:space="preserve">
+    <value>Az Asura nem tudta megerősíteni a munkaterület frissítését. Próbálja újra.</value>
+  </data>
+  <data name="RemovalUpdateFailed" xml:space="preserve">
+    <value>Az Asura nem tudta frissíteni az ablakot egy munkaterület bezárása után. Zárja be az ablakot, és nyissa meg újra.</value>
+  </data>
+  <data name="RenameTabDescription" xml:space="preserve">
+    <value>Ez csak a nyitott lapot nevezi át. A mentett képernyő megtartja a nevét.</value>
+  </data>
+  <data name="RenameTabTitle" xml:space="preserve">
+    <value>Lap átnevezése</value>
+  </data>
+  <data name="RouteFallbackName" xml:space="preserve">
+    <value>útvonal</value>
+  </data>
+  <data name="RouteKindProxy" xml:space="preserve">
+    <value>Proxy</value>
+  </data>
+  <data name="SaveBeforeCreatingAnother" xml:space="preserve">
+    <value>Mentse vagy vesse el az aktuális munkaterület módosításait egy új munkaterület létrehozása előtt.</value>
+  </data>
+  <data name="SaveBeforeEditingAnother" xml:space="preserve">
+    <value>Mentse vagy vesse el az aktuális munkaterület módosításait egy másik munkaterület szerkesztése előtt.</value>
+  </data>
+  <data name="SaveCanceledDraftOpen" xml:space="preserve">
+    <value>A mentés megszakadt. A piszkozat nyitva marad.</value>
+  </data>
+  <data name="SaveErrorCanceled" xml:space="preserve">
+    <value>Mentés megszakítva</value>
+  </data>
+  <data name="SaveErrorFailed" xml:space="preserve">
+    <value>A mentés sikertelen</value>
+  </data>
+  <data name="SaveErrorMissingDependency" xml:space="preserve">
+    <value>Hiányzó függőség</value>
+  </data>
+  <data name="SaveErrorRevisionConflict" xml:space="preserve">
+    <value>Verzióütközés</value>
+  </data>
+  <data name="SaveErrorStorageFailure" xml:space="preserve">
+    <value>Tárolási hiba</value>
+  </data>
+  <data name="SaveErrorStorageUnavailable" xml:space="preserve">
+    <value>A tárhely nem érhető el</value>
+  </data>
+  <data name="SavedScreenUndoWrongKind" xml:space="preserve">
+    <value>A mentett képernyő visszavonásával csak mentett képernyő törölhető.</value>
+  </data>
+  <data name="ScreenChangedBeforeDelete" xml:space="preserve">
+    <value>Ez a mentett képernyő megváltozott, mielőtt törölni lehetett volna.</value>
+  </data>
+  <data name="ScreenEditorAgentPolicyHeading" xml:space="preserve">
+    <value>Ügynökszabályzat</value>
+  </data>
+  <data name="ScreenEditorBrowserAddress" xml:space="preserve">
+    <value>Adjon meg egy teljes HTTP vagy HTTPS URL-címet, vagy hagyja üresen az about:blank oldalhoz.</value>
+  </data>
+  <data name="ScreenEditorBrowserAddresses" xml:space="preserve">
+    <value>Adja meg a böngésző minden indítási címét teljes HTTP vagy HTTPS URL-ként, például: https://example.com.</value>
+  </data>
+  <data name="ScreenEditorBrowserAddressesAccessibleName" xml:space="preserve">
+    <value>Adja meg a böngésző minden indítási címét teljes HTTP vagy HTTPS URL-ként</value>
+  </data>
+  <data name="ScreenEditorCancelAccessibleName" xml:space="preserve">
+    <value>Mentett képernyő szerkesztésének megszakítása</value>
+  </data>
+  <data name="ScreenEditorCompactionModelAccessibleName" xml:space="preserve">
+    <value>Mentett képernyő beszélgetéstömörítési modellje</value>
+  </data>
+  <data name="ScreenEditorConnectionAccessibleName" xml:space="preserve">
+    <value>Kapcsolat ehhez: {panel}</value>
+  </data>
+  <data name="ScreenEditorCreateButton" xml:space="preserve">
+    <value>Képernyő létrehozása</value>
+  </data>
+  <data name="ScreenEditorDeliveryFailureAccessibleName" xml:space="preserve">
+    <value>Kézbesítési hiba esetén ehhez: {panel}</value>
+  </data>
+  <data name="ScreenEditorDescriptionAccessibleName" xml:space="preserve">
+    <value>Mentett képernyő leírása</value>
+  </data>
+  <data name="ScreenEditorDiscardDetail" xml:space="preserve">
+    <value>A nem mentett név, leírás, panel-hozzárendelések és indítási beállítások elvesznek.</value>
+  </data>
+  <data name="ScreenEditorDiscardTitle" xml:space="preserve">
+    <value>Elveti a mentett képernyő módosításait?</value>
+  </data>
+  <data name="ScreenEditorDuplicateAccessibleName" xml:space="preserve">
+    <value>Mentett képernyő duplikálása</value>
+  </data>
+  <data name="ScreenEditorEditTitle" xml:space="preserve">
+    <value>Mentett képernyő szerkesztése</value>
+  </data>
+  <data name="ScreenEditorFileProviderAccessibleName" xml:space="preserve">
+    <value>Fájlszolgáltató ehhez: {panel}</value>
+  </data>
+  <data name="ScreenEditorFooterHint" xml:space="preserve">
+    <value>A módosítások a képernyő következő megnyitásakor lépnek életbe. A már nyitott lapok nem változnak.</value>
+  </data>
+  <data name="ScreenEditorLayoutAccessibleName" xml:space="preserve">
+    <value>Mentett képernyő elrendezése</value>
+  </data>
+  <data name="ScreenEditorLayoutUnavailable" xml:space="preserve">
+    <value>Az előző elrendezés nem érhető el. Mentés előtt válasszon egy elérhető elrendezést.</value>
+  </data>
+  <data name="ScreenEditorLayoutUnavailableAccessibleName" xml:space="preserve">
+    <value>A mentett képernyő elrendezése nem érhető el</value>
+  </data>
+  <data name="ScreenEditorLiveStructure" xml:space="preserve">
+    <value>Élő struktúra</value>
+  </data>
+  <data name="ScreenEditorMissingDefinitions" xml:space="preserve">
+    <value>Mentés előtt válasszon pótlást a hiányzó beállításhoz {count, plural, one {# panelben} other {# panelben}}.</value>
+  </data>
+  <data name="ScreenEditorMissingDefinitionsAccessibleName" xml:space="preserve">
+    <value>Válasszon pótlást a hiányzó beállításhoz {count, plural, one {# panelben} other {# panelben}}</value>
+  </data>
+  <data name="ScreenEditorNameAccessibleName" xml:space="preserve">
+    <value>Mentett képernyő neve</value>
+  </data>
+  <data name="ScreenEditorNewTitle" xml:space="preserve">
+    <value>Új mentett képernyő</value>
+  </data>
+  <data name="ScreenEditorOverridePolicy" xml:space="preserve">
+    <value>Az ügynökszabályzat felülbírálása ennél a mentett képernyőnél</value>
+  </data>
+  <data name="ScreenEditorOverridePolicyAccessibleName" xml:space="preserve">
+    <value>Az AI-ügynökszabályzat felülbírálása ennél a mentett képernyőnél</value>
+  </data>
+  <data name="ScreenEditorPanelTitleAccessibleName" xml:space="preserve">
+    <value>Cím ehhez: {panel}</value>
+  </data>
+  <data name="ScreenEditorPanelTitleLabel" xml:space="preserve">
+    <value>Panel címe</value>
+  </data>
+  <data name="ScreenEditorPanelTypeAccessibleName" xml:space="preserve">
+    <value>Paneltípus ehhez: {panel}</value>
+  </data>
+  <data name="ScreenEditorPanelTypeLabel" xml:space="preserve">
+    <value>Paneltípus</value>
+  </data>
+  <data name="ScreenEditorPanelsHeading" xml:space="preserve">
+    <value>Panelek és kapcsolatok</value>
+  </data>
+  <data name="ScreenEditorPolicyModelAccessibleName" xml:space="preserve">
+    <value>Mentett képernyő ügynökszabályzat-modellje</value>
+  </data>
+  <data name="ScreenEditorPolicyModelLabel" xml:space="preserve">
+    <value>Szabályzatmodell</value>
+  </data>
+  <data name="ScreenEditorPolicyNote" xml:space="preserve">
+    <value>A Ki, Kérdezés és Automatikus beállításokat a rendszer a képernyővel együtt menti. A teljes hozzáférés az ügynökben módosítható.</value>
+  </data>
+  <data name="ScreenEditorProviderProfileAccessibleName" xml:space="preserve">
+    <value>Mentett képernyő ügynökszabályzatának szolgáltatói profilja</value>
+  </data>
+  <data name="ScreenEditorSaveButton" xml:space="preserve">
+    <value>Képernyő mentése</value>
+  </data>
+  <data name="ScreenEditorSaveRefused" xml:space="preserve">
+    <value>Az Asura nem tudta menteni a képernyőt. Ellenőrizd az elrendezést és a paneleket, majd mentsd újra.</value>
+  </data>
+  <data name="ScreenEditorSavedLayoutLabel" xml:space="preserve">
+    <value>Mentett elrendezés</value>
+  </data>
+  <data name="ScreenEditorStartupCommandsAccessibleName" xml:space="preserve">
+    <value>Indítási parancsok: {panel}</value>
+  </data>
+  <data name="ScreenEditorStartupLocationAccessibleName" xml:space="preserve">
+    <value>Indítási hely: {panel}</value>
+  </data>
+  <data name="ScreenEditorStartupLocationWatermark" xml:space="preserve">
+    <value>Munkakönyvtár, URL vagy szolgáltatói útvonal</value>
+  </data>
+  <data name="ScreenEditorStatusAccessibleName" xml:space="preserve">
+    <value>Mentett képernyőszerkesztő állapota: {status}</value>
+  </data>
+  <data name="ScreenEditorSubtitle" xml:space="preserve">
+    <value>Válassz egy elrendezést, majd állítsd be az egyes paneleket.</value>
+  </data>
+  <data name="ScreenEditorSystemPromptAccessibleName" xml:space="preserve">
+    <value>Mentett képernyő ügynökének rendszerpromptja</value>
+  </data>
+  <data name="ScreenEditorSystemPromptLabel" xml:space="preserve">
+    <value>Rendszerprompt felülbírálása</value>
+  </data>
+  <data name="ScreenEditorSystemPromptWatermark" xml:space="preserve">
+    <value>Hagyd üresen a munkaterületi vagy globális utasítások örökléséhez.</value>
+  </data>
+  <data name="ScreenEditorTitleModelAccessibleName" xml:space="preserve">
+    <value>Mentett képernyő beszélgetéscím-modellje</value>
+  </data>
+  <data name="ScreenGone" xml:space="preserve">
+    <value>Ez a mentett képernyő már nem érhető el. Válassz másik képernyőt.</value>
+  </data>
+  <data name="ScreenGoneFromSettings" xml:space="preserve">
+    <value>Ez a mentett képernyő már nem létezik.</value>
+  </data>
+  <data name="ScreenInvalidAgentPolicy" xml:space="preserve">
+    <value>Válassz egy elérhető AI-szolgáltatót, és adj meg egy modellt a képernyő ügynökéhez, vagy kapcsold ki az ügynököt.</value>
+  </data>
+  <data name="ScreenInvalidBrowserAddress" xml:space="preserve">
+    <value>Adj meg teljes HTTP vagy HTTPS indítási címet minden böngészőpanelhez, vagy hagyd üresen a címet.</value>
+  </data>
+  <data name="ScreenLayoutRequired" xml:space="preserve">
+    <value>Mentés előtt válassz egy elérhető elrendezést.</value>
+  </data>
+  <data name="ScreenNameRequired" xml:space="preserve">
+    <value>Adj meg nevet a képernyőnek.</value>
+  </data>
+  <data name="ScreenNeedsLayout" xml:space="preserve">
+    <value>Mentett képernyő létrehozása előtt hozz létre egy elrendezést.</value>
+  </data>
+  <data name="ScreenSaveFailed" xml:space="preserve">
+    <value>Az Asura nem tudta menteni a képernyőt. Próbáld újra.</value>
+  </data>
+  <data name="ScreenUndoCanceled" xml:space="preserve">
+    <value>A(z) „{name}” visszaállítása megszakadt. Próbáld újra, vagy vesd el ezt a visszavonást.</value>
+  </data>
+  <data name="ScreenUndoDeleted" xml:space="preserve">
+    <value>A(z) „{name}” törölve. A futó példányok nem változtak. A visszavonás visszaállítja ezt a mentett képernyőt.</value>
+  </data>
+  <data name="ScreenUndoDismissed" xml:space="preserve">
+    <value>A mentett képernyő törlésének visszavonása elvetve.</value>
+  </data>
+  <data name="ScreenUndoFailed" xml:space="preserve">
+    <value>Az Asura nem tudta visszaállítani a(z) „{name}” képernyőt. Próbáld újra, vagy vesd el ezt a visszavonást.</value>
+  </data>
+  <data name="ScreenUndoInProgress" xml:space="preserve">
+    <value>A mentett képernyő visszaállítása már folyamatban van.</value>
+  </data>
+  <data name="ScreenUndoNothing" xml:space="preserve">
+    <value>Nincs visszaállítható törölt képernyő. Egy mentett képernyő törlése nem módosítja a már nyitott lapokat.</value>
+  </data>
+  <data name="ScreenUndoRestored" xml:space="preserve">
+    <value>A(z) „{name}” visszaállítva.</value>
+  </data>
+  <data name="ScreenUndoRestoring" xml:space="preserve">
+    <value>A(z) „{name}” visszaállítása…</value>
+  </data>
+  <data name="ScreenUndoUnavailable" xml:space="preserve">
+    <value>Egyetlen mentett képernyő törlése sem vonható vissza.</value>
+  </data>
+  <data name="ScreenValidationAgentPolicy" xml:space="preserve">
+    <value>A mentett képernyő ügynökszabályzatának érvényesnek kell lennie. A YOLO csak az aktuális futtatásra vonatkozik, és nem menthető.</value>
+  </data>
+  <data name="ScreenValidationConnectionEmpty" xml:space="preserve">
+    <value>A panel kapcsolati hivatkozása nem lehet üres.</value>
+  </data>
+  <data name="ScreenValidationDeliveryPolicyKind" xml:space="preserve">
+    <value>Csak a terminálpanelek támogatják az alapértelmezettől eltérő indításiparancs-kézbesítési hibaszabályzatot.</value>
+  </data>
+  <data name="ScreenValidationFileProviderEmpty" xml:space="preserve">
+    <value>A panel fájlszolgáltatói profilhivatkozása nem lehet üres.</value>
+  </data>
+  <data name="ScreenValidationFileProviderKind" xml:space="preserve">
+    <value>Csak a Fájlok panelekhez köthető fájlszolgáltatói profil.</value>
+  </data>
+  <data name="ScreenValidationIdRequired" xml:space="preserve">
+    <value>Képernyő-azonosító megadása kötelező.</value>
+  </data>
+  <data name="ScreenValidationKubernetesTarget" xml:space="preserve">
+    <value>Csak a Kubernetes panelekhez köthető Kubernetes-cél, és ezekhez shellkapcsolat nélküli, érvényes cél szükséges.</value>
+  </data>
+  <data name="ScreenValidationLayoutMismatch" xml:space="preserve">
+    <value>A megadott elrendezés nem egyezik a képernyő elrendezés-azonosítójával.</value>
+  </data>
+  <data name="ScreenValidationLayoutRequired" xml:space="preserve">
+    <value>A képernyőhöz elrendezési hivatkozás szükséges.</value>
+  </data>
+  <data name="ScreenValidationNameRequired" xml:space="preserve">
+    <value>Képernyőnév megadása kötelező.</value>
+  </data>
+  <data name="ScreenValidationPanelIdentity" xml:space="preserve">
+    <value>A képernyőpanelhez panelazonosító és elrendezési helyazonosító is szükséges.</value>
+  </data>
+  <data name="ScreenValidationPanelIdsUnique" xml:space="preserve">
+    <value>A képernyőpanel-azonosítóknak létezniük kell, és egyedieknek kell lenniük.</value>
+  </data>
+  <data name="ScreenValidationPanelKindUnknown" xml:space="preserve">
+    <value>A képernyőpanel típusa nem felismerhető.</value>
+  </data>
+  <data name="ScreenValidationSchemaVersion" xml:space="preserve">
+    <value>A képernyő sémaverziójának legalább egynek kell lennie.</value>
+  </data>
+  <data name="ScreenValidationSlotMappedOnce" xml:space="preserve">
+    <value>Minden elrendezési helyhez legfeljebb egy képernyőpanel rendelhető.</value>
+  </data>
+  <data name="ScreenValidationSlotNotInLayout" xml:space="preserve">
+    <value>Egy panel olyan elrendezési helyet használ, amely nem szerepel a kiválasztott elrendezésben.</value>
+  </data>
+  <data name="ScreenValidationSlotUnmapped" xml:space="preserve">
+    <value>Minden elrendezési helyhez kell tartoznia képernyőpanel-hozzárendelésnek.</value>
+  </data>
+  <data name="ScreenValidationStartupCommandsEmpty" xml:space="preserve">
+    <value>A panel indítási parancsai nem lehetnek üresek.</value>
+  </data>
+  <data name="ScreenValidationStartupCommandsKind" xml:space="preserve">
+    <value>Csak a terminálpanelek támogatják az indítási parancsokat.</value>
+  </data>
+  <data name="ScreenValidationStartupLocationKind" xml:space="preserve">
+    <value>Ez a paneltípus nem támogatja az indítási helyet.</value>
+  </data>
+  <data name="ScreenValidationStartupRequired" xml:space="preserve">
+    <value>A képernyőpanelhez indítási viselkedés szükséges.</value>
+  </data>
+  <data name="ScreenValidationTagsUnique" xml:space="preserve">
+    <value>A képernyőcímkéknek nem üreseknek és egyedieknek kell lenniük.</value>
+  </data>
+  <data name="SelectedLayoutGone" xml:space="preserve">
+    <value>A kiválasztott elrendezés már nem érhető el.</value>
+  </data>
+  <data name="SettingsLinkAccessibleName" xml:space="preserve">
+    <value>A(z) {name} {section} beállításainak megnyitása</value>
+  </data>
+  <data name="SharedConnectionsSummary" xml:space="preserve">
+    <value>{count, plural, =0 {Még nincs megosztott kapcsolat.} one {# kapcsolat van megosztva az összes munkaterülettel, beleértve ezt is.} other {# kapcsolat van megosztva az összes munkaterülettel, beleértve ezt is.}}</value>
+  </data>
+  <data name="ShowProblemIn" xml:space="preserve">
+    <value>Megjelenítés itt: {section}</value>
+  </data>
+  <data name="StartupCommandAuditUnavailable" xml:space="preserve">
+    <value>Az indításiparancs-audit nem érhető el</value>
+  </data>
+  <data name="StartupCommandsNotConfirmed" xml:space="preserve">
+    <value>Az indítási parancsok nincsenek megerősítve</value>
+  </data>
+  <data name="StartupCommandsRetrying" xml:space="preserve">
+    <value>{message} Újrapróbálkozás, amíg ez a munkamenet aktív.</value>
+  </data>
+  <data name="StartupCommandsStopped" xml:space="preserve">
+    <value>{message} A rendszer nem próbálja újra automatikusan a mentett indítási parancsokat. A terminál nyitva marad.</value>
+  </data>
+  <data name="TabMovedBetweenWorkspaces" xml:space="preserve">
+    <value>A(z) „{tab}” lap áthelyezve a(z) „{source}” munkaterületről a(z) „{destination}” munkaterületre.</value>
+  </data>
+  <data name="TabMovedToNewWindow" xml:space="preserve">
+    <value>A(z) „{tab}” lap áthelyezve a(z) „{source}” munkaterületről egy új ablakba.</value>
+  </data>
+  <data name="TabStayedWorkspacesChanged" xml:space="preserve">
+    <value>A munkaterületek megváltoztak a lap áthelyezése közben, így a lap a helyén maradt. Próbáld meg újra áthelyezni.</value>
+  </data>
+  <data name="TabTransferWorkspacesChanged" xml:space="preserve">
+    <value>A munkaterületek megváltoztak, mielőtt a lapátvitel elindulhatott volna.</value>
+  </data>
+  <data name="TabWindowWorkspaceChanged" xml:space="preserve">
+    <value>A munkaterület megváltozott, mielőtt a lap átkerülhetett volna az új ablakba.</value>
+  </data>
+  <data name="TerminalContinuityAutomaticOption" xml:space="preserve">
+    <value>tmux Screen tartalékkal</value>
+  </data>
+  <data name="TerminalContinuityDescription" xml:space="preserve">
+    <value>Válaszd ki, hogy az ebben a munkaterületben lévő SSH-terminálok használjanak-e az alkalmazás által kezelt tmuxot, tartalékmegoldásként GNU Screennel.</value>
+  </data>
+  <data name="TerminalContinuityDescriptionDefaultAutomatic" xml:space="preserve">
+    <value>Válaszd ki, hogy az ebben a munkaterületben lévő SSH-terminálok használjanak-e az alkalmazás által kezelt tmuxot, tartalékmegoldásként GNU Screennel. Az alkalmazás alapértelmezése a tmux Screen tartalékkal.</value>
+  </data>
+  <data name="TerminalContinuityDescriptionDefaultOff" xml:space="preserve">
+    <value>Válaszd ki, hogy az ebben a munkaterületben lévő SSH-terminálok használjanak-e az alkalmazás által kezelt tmuxot, tartalékmegoldásként GNU Screennel. Az alkalmazás alapértelmezése a kikapcsolt állapot.</value>
+  </data>
+  <data name="TerminalContinuityOffOption" xml:space="preserve">
+    <value>Kikapcsolva ennél a munkaterületnél</value>
+  </data>
+  <data name="TerminalNeedsConnection" xml:space="preserve">
+    <value>Terminál megnyitása előtt hozz létre egy kapcsolatot.</value>
+  </data>
+  <data name="TooManyPanels" xml:space="preserve">
+    <value>{count, plural, one {Egy munkaterület legfeljebb # panelt tartalmazhat.} other {Egy munkaterület legfeljebb # panelt tartalmazhat.}}</value>
+  </data>
+  <data name="TooManySharedFolders" xml:space="preserve">
+    <value>Egy munkaterületnek legfeljebb {count, plural, one {# megosztott mappája} other {# megosztott mappája}} lehet. Távolíts el egyet, majd add hozzá ezt.</value>
+  </data>
+  <data name="TransferIsolationMismatch" xml:space="preserve">
+    <value>A nyitott lapok és panelek nem helyezhetők át eltérően elkülönített munkaterületek között. Nyisd meg újra az elemet a másik munkaterületben.</value>
+  </data>
+  <data name="UntitledLayoutName" xml:space="preserve">
+    <value>Névtelen elrendezés</value>
+  </data>
+  <data name="UntitledWorkspaceName" xml:space="preserve">
+    <value>Névtelen munkaterület</value>
+  </data>
+  <data name="ViewAddPanel" xml:space="preserve">
+    <value>Panel hozzáadása</value>
+  </data>
+  <data name="ViewAgentAnnouncements" xml:space="preserve">
+    <value>AI-ügynök bejelentései</value>
+  </data>
+  <data name="ViewCancelTransferAccessibleName" xml:space="preserve">
+    <value>Átvitel megszakítása</value>
+  </data>
+  <data name="ViewCancelTransferTooltip" xml:space="preserve">
+    <value>Átvitel megszakítása</value>
+  </data>
+  <data name="ViewCloseTransfers" xml:space="preserve">
+    <value>Átvitelkezelő bezárása</value>
+  </data>
+  <data name="ViewLockAsura" xml:space="preserve">
+    <value>Asura zárolása</value>
+  </data>
+  <data name="ViewNewWorkspaceAccessibleName" xml:space="preserve">
+    <value>Új munkaterület létrehozása</value>
+  </data>
+  <data name="ViewNewWorkspaceTooltip" xml:space="preserve">
+    <value>Új munkaterület…</value>
+  </data>
+  <data name="ViewNoWorkspace" xml:space="preserve">
+    <value>Nyiss meg egy munkaterületet az indítóból.</value>
+  </data>
+  <data name="ViewOpenLauncher" xml:space="preserve">
+    <value>Indító megnyitása</value>
+  </data>
+  <data name="ViewOpenTransfers" xml:space="preserve">
+    <value>Átvitelkezelő megnyitása</value>
+  </data>
+  <data name="ViewRetryTransferAccessibleName" xml:space="preserve">
+    <value>Átvitel újrapróbálása</value>
+  </data>
+  <data name="ViewRetryTransferTooltip" xml:space="preserve">
+    <value>Átvitel újrapróbálása</value>
+  </data>
+  <data name="ViewTabOrderStatusAccessibleName" xml:space="preserve">
+    <value>Lapsorrend állapota · {status}</value>
+  </data>
+  <data name="ViewToggleAgentPanel" xml:space="preserve">
+    <value>Ügynökpanel megjelenítése vagy elrejtése</value>
+  </data>
+  <data name="ViewTransferStatusAccessibleName" xml:space="preserve">
+    <value>Munkaterület-átvitel állapota · {status}</value>
+  </data>
+  <data name="ViewTransfersDescription" xml:space="preserve">
+    <value>Az átvitelek ezen a számítógépen keresztül áramlanak a fájlszolgáltatók között.</value>
+  </data>
+  <data name="ViewTransfersHeading" xml:space="preserve">
+    <value>Fájlátvitelek</value>
+  </data>
+  <data name="ViewTransfersName" xml:space="preserve">
+    <value>Fájlátvitel-kezelő</value>
+  </data>
+  <data name="ViewWorkspacesTooltip" xml:space="preserve">
+    <value>Munkaterületek</value>
+  </data>
+  <data name="WindowClosingCannotOpen" xml:space="preserve">
+    <value>Ez az ablak bezáródik, így a munkaterület nem nyitható meg itt. Nyisd meg egy másik ablakban.</value>
+  </data>
+  <data name="WorkspaceGone" xml:space="preserve">
+    <value>Ez a munkaterület már nem létezik.</value>
+  </data>
+  <data name="WorkspaceValid" xml:space="preserve">
+    <value>A munkaterület érvényes.</value>
+  </data>
+  <data name="WorkspaceValidationAgentIsolation" xml:space="preserve">
+    <value>Az AI-ügynök csak akkor használhatja a munkaterület-elkülönítést, ha maga a munkaterület is el van különítve.</value>
+  </data>
+  <data name="WorkspaceValidationAgentPolicy" xml:space="preserve">
+    <value>A mentett munkaterület ügynökszabályzatának érvényesnek kell lennie. A YOLO csak az aktuális futtatásra vonatkozik, és nem menthető.</value>
+  </data>
+  <data name="WorkspaceValidationConnectionEntry" xml:space="preserve">
+    <value>A munkaterület kapcsolatbejegyzéséhez kapcsolatazonosító szükséges.</value>
+  </data>
+  <data name="WorkspaceValidationEntryIdsUnique" xml:space="preserve">
+    <value>A munkaterület-bejegyzések azonosítóinak létezniük kell, és egyedieknek kell lenniük.</value>
+  </data>
+  <data name="WorkspaceValidationIconIdentifier" xml:space="preserve">
+    <value>A munkaterület ikonjának kisbetűs szemantikus azonosítónak kell lennie.</value>
+  </data>
+  <data name="WorkspaceValidationIdRequired" xml:space="preserve">
+    <value>Munkaterület-azonosító megadása kötelező.</value>
+  </data>
+  <data name="WorkspaceValidationIsolationImage" xml:space="preserve">
+    <value>A munkaterület-elkülönítési lemezképnek érvényes, szóköz és vezérlőkarakterek nélküli OCI-lemezképhivatkozásnak kell lennie.</value>
+  </data>
+  <data name="WorkspaceValidationMountCount" xml:space="preserve">
+    <value>Egy munkaterülethez legfeljebb {count, plural, one {# gazdacsatolás} other {# gazdacsatolás}} tartozhat.</value>
+  </data>
+  <data name="WorkspaceValidationMountGuestPath" xml:space="preserve">
+    <value>Minden gazdacsatoláshoz a vendég rendszermappáin kívüli abszolút vendégútvonal szükséges.</value>
+  </data>
+  <data name="WorkspaceValidationMountGuestPathDuplicate" xml:space="preserve">
+    <value>Több gazdacsatolás is használja a(z) „{path}” vendégútvonalat.</value>
+  </data>
+  <data name="WorkspaceValidationMountHostPath" xml:space="preserve">
+    <value>Minden gazdacsatoláshoz abszolút gazdaútvonal szükséges.</value>
+  </data>
+  <data name="WorkspaceValidationNameRequired" xml:space="preserve">
+    <value>Munkaterületnév megadása kötelező.</value>
+  </data>
+  <data name="WorkspaceValidationSchemaVersion" xml:space="preserve">
+    <value>A munkaterület sémaverziójának legalább egynek kell lennie.</value>
+  </data>
+  <data name="WorkspaceValidationScreenEntry" xml:space="preserve">
+    <value>A munkaterület képernyőbejegyzéséhez képernyő-azonosító szükséges.</value>
+  </data>
+  <data name="WorkspaceValidationTabIdsUnique" xml:space="preserve">
+    <value>A kizárólag munkaterületi lapok panel- és helyazonosítóinak egyedieknek kell lenniük.</value>
+  </data>
+  <data name="WorkspaceValidationTabIncomplete" xml:space="preserve">
+    <value>A kizárólag munkaterületi laphoz név, elrendezés és legalább egy panel szükséges.</value>
+  </data>
+  <data name="WorkspacesMenuAgentWorking" xml:space="preserve">
+    <value>az ügynök dolgozik</value>
+  </data>
+  <data name="WorkspacesMenuTerminate" xml:space="preserve">
+    <value>Munkaterület leállítása</value>
+  </data>
+  <data name="WorkspacesMenuTerminateItem" xml:space="preserve">
+    <value>{name} leállítása…</value>
+  </data>
+</root>

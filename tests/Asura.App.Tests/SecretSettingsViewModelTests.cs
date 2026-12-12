@@ -34,7 +34,7 @@ public sealed class SecretSettingsViewModelTests
     [Fact]
     public async Task Credential_dates_read_in_the_readers_culture()
     {
-        using var culture = new CultureScope("de-DE");
+        using var culture = new CultureScope("de-DE", "en-US");
         var fixture = CreateFixture(DefinitionCatalogSnapshot.Empty);
         using var viewModel = fixture.CreateViewModel();
         var profileId = AiProviderProfileId.New();

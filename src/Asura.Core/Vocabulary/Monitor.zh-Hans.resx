@@ -1,0 +1,249 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="CapturedAt" xml:space="preserve">
+    <value>采集于 {time}</value>
+  </data>
+  <data name="ChartLastTwoMinutes" xml:space="preserve">
+    <value>过去 2 分钟</value>
+  </data>
+  <data name="ChartNow" xml:space="preserve">
+    <value>现在</value>
+  </data>
+  <data name="CloseProcessesPanel" xml:space="preserve">
+    <value>关闭进程面板</value>
+  </data>
+  <data name="CloseStatisticsPanel" xml:space="preserve">
+    <value>关闭统计信息面板</value>
+  </data>
+  <data name="CollectingStatistics" xml:space="preserve">
+    <value>正在收集资源统计信息…</value>
+  </data>
+  <data name="CopyProcessId" xml:space="preserve">
+    <value>复制进程 ID</value>
+  </data>
+  <data name="CpuHistoryName" xml:space="preserve">
+    <value>过去两分钟的 CPU 使用率历史记录</value>
+  </data>
+  <data name="CpuUsageDescription" xml:space="preserve">
+    <value>按逻辑处理器数量归一化</value>
+  </data>
+  <data name="CpuUsageHeading" xml:space="preserve">
+    <value>CPU 使用率</value>
+  </data>
+  <data name="HostUptimeLabel" xml:space="preserve">
+    <value>主机运行时间</value>
+  </data>
+  <data name="LiveStatus" xml:space="preserve">
+    <value>实时 · {connection}</value>
+  </data>
+  <data name="LogicalProcessorCount" xml:space="preserve">
+    <value>{count} 个逻辑处理器</value>
+  </data>
+  <data name="MonitorErrorAccessDenied" xml:space="preserve">
+    <value>操作系统拒绝了监控访问权限。</value>
+  </data>
+  <data name="MonitorErrorCancelled" xml:space="preserve">
+    <value>监控已取消。</value>
+  </data>
+  <data name="MonitorErrorCaptureFailed" xml:space="preserve">
+    <value>无法采集系统快照。</value>
+  </data>
+  <data name="MonitorErrorInvalidQuery" xml:space="preserve">
+    <value>监控查询无效。</value>
+  </data>
+  <data name="MonitorErrorSessionClosed" xml:space="preserve">
+    <value>监控会话已关闭。</value>
+  </data>
+  <data name="MonitorErrorUnavailable" xml:space="preserve">
+    <value>系统监控不可用。</value>
+  </data>
+  <data name="MonitoringStopped" xml:space="preserve">
+    <value>监控已停止</value>
+  </data>
+  <data name="NetworkAcrossInterfaces" xml:space="preserve">
+    <value>跨非回环接口</value>
+  </data>
+  <data name="NetworkReceiveHeading" xml:space="preserve">
+    <value>网络接收</value>
+  </data>
+  <data name="NetworkReceiveHistoryName" xml:space="preserve">
+    <value>过去两分钟的网络接收历史记录</value>
+  </data>
+  <data name="NetworkSendHeading" xml:space="preserve">
+    <value>网络发送</value>
+  </data>
+  <data name="NetworkSendHistoryName" xml:space="preserve">
+    <value>过去两分钟的网络发送历史记录</value>
+  </data>
+  <data name="NoProcesses" xml:space="preserve">
+    <value>暂无进程</value>
+  </data>
+  <data name="NoProcessesMatch" xml:space="preserve">
+    <value>没有匹配的进程</value>
+  </data>
+  <data name="NoProcessesMatchBody" xml:space="preserve">
+    <value>请检查拼写，或尝试使用其他名称或进程 ID 进行搜索。</value>
+  </data>
+  <data name="NoReadableProcesses" xml:space="preserve">
+    <value>主机未报告任何 Asura 可读取的进程。</value>
+  </data>
+  <data name="NoSampleCaptured" xml:space="preserve">
+    <value>尚未采集样本</value>
+  </data>
+  <data name="PidColumn" xml:space="preserve">
+    <value>PID</value>
+  </data>
+  <data name="ProcessAccessibleSummary" xml:space="preserve">
+    <value>PID {pid}，{name}，CPU {cpu}，内存 {memory}，启动于 {started}。</value>
+  </data>
+  <data name="ProcessColumnSortedAscending" xml:space="preserve">
+    <value>{column}，按升序排列</value>
+  </data>
+  <data name="ProcessColumnSortedDescending" xml:space="preserve">
+    <value>{column}，按降序排列</value>
+  </data>
+  <data name="ProcessCount" xml:space="preserve">
+    <value>{count, plural, other {# 个进程}}</value>
+  </data>
+  <data name="ProcessDetailsUnavailable" xml:space="preserve">
+    <value>进程详细信息不可用</value>
+  </data>
+  <data name="ProcessFilterName" xml:space="preserve">
+    <value>筛选进程</value>
+  </data>
+  <data name="ProcessFilterWatermark" xml:space="preserve">
+    <value>按名称或 PID 筛选</value>
+  </data>
+  <data name="ProcessListName" xml:space="preserve">
+    <value>进程列表</value>
+  </data>
+  <data name="ProcessMemoryDescription" xml:space="preserve">
+    <value>Asura 可读取的进程所使用的内存</value>
+  </data>
+  <data name="ProcessMemoryHeading" xml:space="preserve">
+    <value>进程内存</value>
+  </data>
+  <data name="ProcessMemoryHistoryName" xml:space="preserve">
+    <value>过去两分钟的进程内存历史记录</value>
+  </data>
+  <data name="ProcessRefreshFailed" xml:space="preserve">
+    <value>刷新进程失败</value>
+  </data>
+  <data name="ProcessRefreshStatusName" xml:space="preserve">
+    <value>进程刷新状态</value>
+  </data>
+  <data name="ProcessesLoadFailed" xml:space="preserve">
+    <value>Asura 无法加载“{connection}”上的进程。请检查连接后重试。</value>
+  </data>
+  <data name="ProcessesLoadingName" xml:space="preserve">
+    <value>正在加载进程</value>
+  </data>
+  <data name="ProcessesPanelName" xml:space="preserve">
+    <value>进程面板</value>
+  </data>
+  <data name="ProcessesPrivacyNote" xml:space="preserve">
+    <value>不显示命令行、用户、环境变量和已打开的文件。</value>
+  </data>
+  <data name="ProcessesStartFailed" xml:space="preserve">
+    <value>Asura 无法为“{connection}”启动“进程”。请检查连接后重试。</value>
+  </data>
+  <data name="ProcessesStateName" xml:space="preserve">
+    <value>进程状态</value>
+  </data>
+  <data name="ProcessesStopped" xml:space="preserve">
+    <value>进程已停止</value>
+  </data>
+  <data name="ProcessesStoppedBody" xml:space="preserve">
+    <value>此面板在采集到首个样本前已停止。请打开一个新的“进程”面板以重新开始。</value>
+  </data>
+  <data name="ProcessesUnavailableName" xml:space="preserve">
+    <value>进程不可用</value>
+  </data>
+  <data name="ProcessesUnavailableTitle" xml:space="preserve">
+    <value>进程不可用</value>
+  </data>
+  <data name="RefreshProcesses" xml:space="preserve">
+    <value>刷新进程</value>
+  </data>
+  <data name="RefreshStatistics" xml:space="preserve">
+    <value>刷新统计信息</value>
+  </data>
+  <data name="ResourceDetailsForAll" xml:space="preserve">
+    <value>所有进程的资源详细信息均可用</value>
+  </data>
+  <data name="ResourceDetailsForSome" xml:space="preserve">
+    <value>{total, number} 个进程中有 {observed, number} 个的资源详细信息可用</value>
+  </data>
+  <data name="RetryProcessListName" xml:space="preserve">
+    <value>重试进程列表</value>
+  </data>
+  <data name="RetryStatisticsName" xml:space="preserve">
+    <value>重试统计信息</value>
+  </data>
+  <data name="RunningProcessesLabel" xml:space="preserve">
+    <value>运行中的进程</value>
+  </data>
+  <data name="SpokenUnavailable" xml:space="preserve">
+    <value>不可用</value>
+  </data>
+  <data name="StaleStatus" xml:space="preserve">
+    <value>已过期 · 可重试</value>
+  </data>
+  <data name="StartedColumn" xml:space="preserve">
+    <value>启动时间</value>
+  </data>
+  <data name="StartingProcesses" xml:space="preserve">
+    <value>正在启动进程 · {connection}…</value>
+  </data>
+  <data name="StartingStatistics" xml:space="preserve">
+    <value>正在启动统计信息 · {connection}…</value>
+  </data>
+  <data name="StatisticsLoadingName" xml:space="preserve">
+    <value>正在加载统计信息</value>
+  </data>
+  <data name="StatisticsPanelName" xml:space="preserve">
+    <value>统计信息面板</value>
+  </data>
+  <data name="StatisticsReadFailed" xml:space="preserve">
+    <value>Asura 无法从“{connection}”读取统计信息。请检查连接后重试。</value>
+  </data>
+  <data name="StatisticsRefreshFailed" xml:space="preserve">
+    <value>刷新统计信息失败</value>
+  </data>
+  <data name="StatisticsRefreshStatusName" xml:space="preserve">
+    <value>统计信息刷新状态</value>
+  </data>
+  <data name="StatisticsStartFailed" xml:space="preserve">
+    <value>Asura 无法为“{connection}”启动“统计信息”。请检查连接后重试。</value>
+  </data>
+  <data name="StatisticsStateName" xml:space="preserve">
+    <value>统计信息状态</value>
+  </data>
+  <data name="StatisticsStopped" xml:space="preserve">
+    <value>统计信息已停止</value>
+  </data>
+  <data name="StatisticsStoppedBody" xml:space="preserve">
+    <value>此面板在采集到首个样本前已停止。请打开一个新的“统计信息”面板以重新开始。</value>
+  </data>
+  <data name="StatisticsUnavailableName" xml:space="preserve">
+    <value>统计信息不可用</value>
+  </data>
+  <data name="StatisticsUnavailableTitle" xml:space="preserve">
+    <value>统计信息不可用</value>
+  </data>
+  <data name="WaitingForFirstSample" xml:space="preserve">
+    <value>正在等待首个样本…</value>
+  </data>
+</root>

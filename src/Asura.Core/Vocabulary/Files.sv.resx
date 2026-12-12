@@ -1,0 +1,2691 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="AccessControlExecuteColumn" xml:space="preserve">
+    <value>Körning</value>
+  </data>
+  <data name="AccessControlPrivilegeColumn" xml:space="preserve">
+    <value>Behörighet</value>
+  </data>
+  <data name="AccessListOn" xml:space="preserve">
+    <value>Åtkomstkontrollista för {connection}</value>
+  </data>
+  <data name="AccessReadOnlyReason" xml:space="preserve">
+    <value>Den här anslutningen visar vem som har åtkomst men tillåter inte ändringar här.</value>
+  </data>
+  <data name="AccountCanRunName" xml:space="preserve">
+    <value>{name} kan köra detta</value>
+  </data>
+  <data name="ActionCopyDescription" xml:space="preserve">
+    <value>Kopiera markerade objekt för att klistra in i en annan mapp</value>
+  </data>
+  <data name="ActionCopyNameDescription" xml:space="preserve">
+    <value>Kopiera namnet på det markerade objektet</value>
+  </data>
+  <data name="ActionCopyPath" xml:space="preserve">
+    <value>Kopiera sökväg</value>
+  </data>
+  <data name="ActionCopyPathDescription" xml:space="preserve">
+    <value>Kopiera sökvägen till det markerade objektet</value>
+  </data>
+  <data name="ActionCutDescription" xml:space="preserve">
+    <value>Klipp ut markerade objekt för att flytta till en annan mapp</value>
+  </data>
+  <data name="ActionDelete" xml:space="preserve">
+    <value>Ta bort…</value>
+  </data>
+  <data name="ActionDeleteDescription" xml:space="preserve">
+    <value>Ta bort det markerade objektet permanent</value>
+  </data>
+  <data name="ActionDownload" xml:space="preserve">
+    <value>Ladda ner…</value>
+  </data>
+  <data name="ActionDownloadDescription" xml:space="preserve">
+    <value>Ladda ner markerade objekt till en mapp</value>
+  </data>
+  <data name="ActionMoveToTrash" xml:space="preserve">
+    <value>Flytta till papperskorgen</value>
+  </data>
+  <data name="ActionMoveToTrashDescription" xml:space="preserve">
+    <value>Flytta markerade objekt till papperskorgen</value>
+  </data>
+  <data name="ActionNewFolder" xml:space="preserve">
+    <value>Ny mapp…</value>
+  </data>
+  <data name="ActionNewFolderDescription" xml:space="preserve">
+    <value>Skapa en mapp här</value>
+  </data>
+  <data name="ActionOpenDescription" xml:space="preserve">
+    <value>Öppna det markerade objektet</value>
+  </data>
+  <data name="ActionOpenExternally" xml:space="preserve">
+    <value>Öppna med förvald app</value>
+  </data>
+  <data name="ActionOpenExternallyDescription" xml:space="preserve">
+    <value>Öppna den markerade filen i sin förvalda app</value>
+  </data>
+  <data name="ActionPasteDescription" xml:space="preserve">
+    <value>Klistra in det som kopierats eller klippts ut i den här mappen</value>
+  </data>
+  <data name="ActionPermissions" xml:space="preserve">
+    <value>Behörigheter…</value>
+  </data>
+  <data name="ActionPermissionsDescription" xml:space="preserve">
+    <value>Visa vem som kan läsa eller ändra det markerade objektet</value>
+  </data>
+  <data name="ActionRefreshDescription" xml:space="preserve">
+    <value>Läs in den här mappen igen</value>
+  </data>
+  <data name="ActionRename" xml:space="preserve">
+    <value>Byt namn…</value>
+  </data>
+  <data name="ActionRenameDescription" xml:space="preserve">
+    <value>Byt namn på det markerade objektet</value>
+  </data>
+  <data name="ActionTransfer" xml:space="preserve">
+    <value>Överför…</value>
+  </data>
+  <data name="ActionTransferDescription" xml:space="preserve">
+    <value>Överför det markerade objektet</value>
+  </data>
+  <data name="ActionUpload" xml:space="preserve">
+    <value>Ladda upp…</value>
+  </data>
+  <data name="ActionUploadDescription" xml:space="preserve">
+    <value>Ladda upp en fil från den här datorn</value>
+  </data>
+  <data name="AdapterLoaded" xml:space="preserve">
+    <value>Adaptern har lästs in; inloggningsuppgifter hämtas först när leverantören används.</value>
+  </data>
+  <data name="AddProviderFirst" xml:space="preserve">
+    <value>Lägg till en filleverantörsprofil innan du öppnar panelen Filer.</value>
+  </data>
+  <data name="ApplyPermissionChangesName" xml:space="preserve">
+    <value>Verkställ behörighetsändringar</value>
+  </data>
+  <data name="ArchiveFileCount" xml:space="preserve">
+    <value>{count, plural, one {# fil} other {# filer}}</value>
+  </data>
+  <data name="ArchivePageSummary" xml:space="preserve">
+    <value>Sida {page, number} · {summary}</value>
+  </data>
+  <data name="ArchivePermissionDenied" xml:space="preserve">
+    <value>Du har inte behörighet att läsa det här arkivet.</value>
+  </data>
+  <data name="ArchivePreviewUnavailable" xml:space="preserve">
+    <value>Förhandsvisning av arkiv är inte tillgänglig på den här datorn.</value>
+  </data>
+  <data name="ArchiveReadFailed" xml:space="preserve">
+    <value>Asura kunde inte läsa det här arkivet. Det kan vara skadat eller ha ändrats. Försök igen.</value>
+  </data>
+  <data name="ArchiveSummaryUnpacked" xml:space="preserve">
+    <value>{files}, {size} uppackat</value>
+  </data>
+  <data name="ArchiveUnreadable" xml:space="preserve">
+    <value>Asura kunde inte läsa den här filen som ett arkiv. Den kan vara skadad eller ha ett format som Asura inte stöder.</value>
+  </data>
+  <data name="AutoPreviewName" xml:space="preserve">
+    <value>Förhandsvisa automatiskt filer under storleksgränsen</value>
+  </data>
+  <data name="AutoPreviewThreshold" xml:space="preserve">
+    <value>Förhandsvisa automatiskt filer &lt; {size}</value>
+  </data>
+  <data name="BrowserPreviewFailed" xml:space="preserve">
+    <value>Webbläsarförhandsvisningen kunde inte startas.</value>
+  </data>
+  <data name="BucketNameRequired" xml:space="preserve">
+    <value>Bucket-namn krävs.</value>
+  </data>
+  <data name="CannotCreateFolderHere" xml:space="preserve">
+    <value>Du kan inte skapa en mapp här. Välj en annan plats.</value>
+  </data>
+  <data name="CannotUploadHere" xml:space="preserve">
+    <value>Du kan inte ladda upp filer här. Välj en annan plats.</value>
+  </data>
+  <data name="CatalogPanelProviderMissing" xml:space="preserve">
+    <value>En panel använder en filleverantör som inte längre finns. Välj en annan filleverantör för den.</value>
+  </data>
+  <data name="CatalogSftpNeedsSsh" xml:space="preserve">
+    <value>En SFTP-filleverantör kräver en SSH-anslutning. Välj en och spara igen.</value>
+  </data>
+  <data name="ChooseAnotherLocation" xml:space="preserve">
+    <value>Välj en annan plats.</value>
+  </data>
+  <data name="ChooseDeletableItem" xml:space="preserve">
+    <value>Välj ett objekt som den här leverantören kan ta bort.</value>
+  </data>
+  <data name="ChooseProviderFirst" xml:space="preserve">
+    <value>Välj en filleverantörsprofil först.</value>
+  </data>
+  <data name="ChooseRegularFileForDownload" xml:space="preserve">
+    <value>Välj en vanlig fil innan du skapar en nedladdning.</value>
+  </data>
+  <data name="ChooseRenamableItem" xml:space="preserve">
+    <value>Välj ett objekt som den här leverantören kan byta namn på.</value>
+  </data>
+  <data name="ChooseSftpConnection" xml:space="preserve">
+    <value>Välj vilken SSH-anslutning som SFTP ska använda.</value>
+  </data>
+  <data name="ChooseSmbCredential" xml:space="preserve">
+    <value>Välj den sparade inloggningsuppgift som innehåller SMB-lösenordet.</value>
+  </data>
+  <data name="ChooseTransferSource" xml:space="preserve">
+    <value>Välj en fil eller mapp innan du skapar en överföring.</value>
+  </data>
+  <data name="ChooseTrashableItem" xml:space="preserve">
+    <value>Välj ett objekt som kan flyttas till papperskorgen.</value>
+  </data>
+  <data name="ClearFilterAction" xml:space="preserve">
+    <value>Rensa eller ändra filtret för att se objekten på den här platsen.</value>
+  </data>
+  <data name="ClosePanel" xml:space="preserve">
+    <value>Stäng panelen Filer</value>
+  </data>
+  <data name="CompareFingerprints" xml:space="preserve">
+    <value>Jämför båda fingeravtrycken innan du uttryckligen ersätter den betrodda nyckeln.</value>
+  </data>
+  <data name="ConfirmFingerprint" xml:space="preserve">
+    <value>Bekräfta det här fingeravtrycket via en separat betrodd kanal innan du godkänner det.</value>
+  </data>
+  <data name="ConflictKeepBoth" xml:space="preserve">
+    <value>Behåll båda</value>
+  </data>
+  <data name="ConflictReplace" xml:space="preserve">
+    <value>Ersätt</value>
+  </data>
+  <data name="ConflictSkip" xml:space="preserve">
+    <value>Hoppa över objektet</value>
+  </data>
+  <data name="ConflictStop" xml:space="preserve">
+    <value>Stoppa överföringen</value>
+  </data>
+  <data name="ConnectedTo" xml:space="preserve">
+    <value>Ansluten till {connection}</value>
+  </data>
+  <data name="ConnectingToStatus" xml:space="preserve">
+    <value>Ansluter till {connection}</value>
+  </data>
+  <data name="ConnectionGone" xml:space="preserve">
+    <value>Den filanslutningen finns inte längre.</value>
+  </data>
+  <data name="ConnectionTrustChanged" xml:space="preserve">
+    <value>{detail} Anslutningens förtroendestatus ändrades; kör testet igen.</value>
+  </data>
+  <data name="ConnectionUnavailable" xml:space="preserve">
+    <value>{connection} är inte tillgänglig</value>
+  </data>
+  <data name="ConnectionsUnavailable" xml:space="preserve">
+    <value>Filanslutningar är inte tillgängliga i den här versionen av Asura.</value>
+  </data>
+  <data name="DatabaseOpenFailed" xml:space="preserve">
+    <value>Asura kunde inte öppna databasen. Den kan vara skadad eller användas.</value>
+  </data>
+  <data name="DatabasePreviewReadOnly" xml:space="preserve">
+    <value>Förhandsvisning av databasfiler är skrivskyddad.</value>
+  </data>
+  <data name="DatabasePreviewUnavailable" xml:space="preserve">
+    <value>Databasförhandsvisning är inte tillgänglig i den här versionen av Asura.</value>
+  </data>
+  <data name="DestinationCannotHold" xml:space="preserve">
+    <value>Den här destinationen kan inte innehålla filer eller mappar. Välj en annan.</value>
+  </data>
+  <data name="DestinationCannotHoldItem" xml:space="preserve">
+    <value>Den destinationen kan inte innehålla den här typen av objekt. Välj en annan destination.</value>
+  </data>
+  <data name="DestinationIsItself" xml:space="preserve">
+    <value>Destinationen är själva objektet. Välj en annan destination.</value>
+  </data>
+  <data name="DownloadAndPreviewName" xml:space="preserve">
+    <value>Ladda ner den här filen och förhandsvisa den</value>
+  </data>
+  <data name="DownloadAndPreviewTooltip" xml:space="preserve">
+    <value>Ladda ner och förhandsvisa (Mellanslag)</value>
+  </data>
+  <data name="DownloadItemsToFolder" xml:space="preserve">
+    <value>{count, plural, one {Ladda ner # objekt till en mapp} other {Ladda ner # objekt till en mapp}}</value>
+  </data>
+  <data name="DownloadNamedToFolder" xml:space="preserve">
+    <value>Ladda ner ”{name}” till en mapp</value>
+  </data>
+  <data name="DownloadPickerTitle" xml:space="preserve">
+    <value>Ladda ner till mapp</value>
+  </data>
+  <data name="DownloadSelectedItems" xml:space="preserve">
+    <value>Ladda ner markerade objekt</value>
+  </data>
+  <data name="DragFrom" xml:space="preserve">
+    <value>Från {source}</value>
+  </data>
+  <data name="DropFolderOutsideDestination" xml:space="preserve">
+    <value>Släppmappen tillhör inte den valda destinationen.</value>
+  </data>
+  <data name="EditConnectionTitle" xml:space="preserve">
+    <value>Redigera filanslutning</value>
+  </data>
+  <data name="EditableLocationName" xml:space="preserve">
+    <value>Redigerbar filplats</value>
+  </data>
+  <data name="EmptyLocationBody" xml:space="preserve">
+    <value>Inga filer eller mappar finns lagrade här.</value>
+  </data>
+  <data name="EmptyLocationCreateAction" xml:space="preserve">
+    <value>Skapa en mapp här eller välj en annan plats.</value>
+  </data>
+  <data name="EmptyLocationName" xml:space="preserve">
+    <value>Tom plats i Filer</value>
+  </data>
+  <data name="EnterName" xml:space="preserve">
+    <value>Ange ett namn.</value>
+  </data>
+  <data name="EntriesCompactListName" xml:space="preserve">
+    <value>Filer och mappar, kompakt lista</value>
+  </data>
+  <data name="EntriesGridName" xml:space="preserve">
+    <value>Filer och mappar, rutnät</value>
+  </data>
+  <data name="EntriesListName" xml:space="preserve">
+    <value>Filer och mappar</value>
+  </data>
+  <data name="EnvironmentCommandFailed" xml:space="preserve">
+    <value>Arbetsytans miljö kunde inte slutföra filåtgärden.</value>
+  </data>
+  <data name="EnvironmentInvalidMetadata" xml:space="preserve">
+    <value>Miljön returnerade ogiltiga filmetadata.</value>
+  </data>
+  <data name="EnvironmentOutsideLocation" xml:space="preserve">
+    <value>Den här platsen tillhör inte arbetsytans miljö.</value>
+  </data>
+  <data name="EnvironmentPreviewFailed" xml:space="preserve">
+    <value>Kunde inte läsa filen från arbetsytans miljö.</value>
+  </data>
+  <data name="EnvironmentRootFixed" xml:space="preserve">
+    <value>Arbetsytans miljörot kan inte ändras.</value>
+  </data>
+  <data name="FallbackThisProvider" xml:space="preserve">
+    <value>den här leverantören</value>
+  </data>
+  <data name="FileAccessControlUnsupported" xml:space="preserve">
+    <value>Den här anslutningen beskriver inte vem som kan läsa eller ändra dess filer.</value>
+  </data>
+  <data name="FileBackendListingExpired" xml:space="preserve">
+    <value>Fillistan upphörde att gälla när anslutningen stängdes. Uppdatera mappen för att fortsätta.</value>
+  </data>
+  <data name="FileBackendListingStale" xml:space="preserve">
+    <value>Fillistan tillhör en tidigare anslutning. Uppdatera mappen för att fortsätta.</value>
+  </data>
+  <data name="FileBackendMutationUnconfirmed" xml:space="preserve">
+    <value>Filmotorn stoppade innan ändringen bekräftades. Ändringar kan ha slutförts. Uppdatera och kontrollera innan du försöker igen.</value>
+  </data>
+  <data name="FileBackendReadFailed" xml:space="preserve">
+    <value>Filmotorn kunde inte slutföra läsåtgärden.</value>
+  </data>
+  <data name="FileBrowserViewModeDetails" xml:space="preserve">
+    <value>Detaljer</value>
+  </data>
+  <data name="FileBrowserViewModeGrid" xml:space="preserve">
+    <value>Rutnät</value>
+  </data>
+  <data name="FileBrowserViewModeList" xml:space="preserve">
+    <value>Lista</value>
+  </data>
+  <data name="FileCountOrNone" xml:space="preserve">
+    <value>{count, plural, =0 {Inga filer} one {# fil} other {# filer}}</value>
+  </data>
+  <data name="FileEntrySortDirectionAscending" xml:space="preserve">
+    <value>Stigande</value>
+  </data>
+  <data name="FileEntrySortDirectionDescending" xml:space="preserve">
+    <value>Fallande</value>
+  </data>
+  <data name="FileEntrySortFieldKind" xml:space="preserve">
+    <value>Typ</value>
+  </data>
+  <data name="FileEntrySortFieldModified" xml:space="preserve">
+    <value>Ändrad</value>
+  </data>
+  <data name="FileEntrySortFieldName" xml:space="preserve">
+    <value>Namn</value>
+  </data>
+  <data name="FileEntrySortFieldSize" xml:space="preserve">
+    <value>Storlek</value>
+  </data>
+  <data name="FileKindAacAudio" xml:space="preserve">
+    <value>AAC-ljud</value>
+  </data>
+  <data name="FileKindAiffAudio" xml:space="preserve">
+    <value>AIFF-ljud</value>
+  </data>
+  <data name="FileKindAviVideo" xml:space="preserve">
+    <value>AVI-video</value>
+  </data>
+  <data name="FileKindBinaryData" xml:space="preserve">
+    <value>Binärdata</value>
+  </data>
+  <data name="FileKindBmpImage" xml:space="preserve">
+    <value>BMP-bild</value>
+  </data>
+  <data name="FileKindByExtension" xml:space="preserve">
+    <value>{extension}-fil</value>
+  </data>
+  <data name="FileKindBzip2Archive" xml:space="preserve">
+    <value>Bzip2-arkiv</value>
+  </data>
+  <data name="FileKindCSharpSource" xml:space="preserve">
+    <value>C#-källkod</value>
+  </data>
+  <data name="FileKindCSource" xml:space="preserve">
+    <value>C-källkod</value>
+  </data>
+  <data name="FileKindCppSource" xml:space="preserve">
+    <value>C++-källkod</value>
+  </data>
+  <data name="FileKindCssStyleSheet" xml:space="preserve">
+    <value>CSS-formatmall</value>
+  </data>
+  <data name="FileKindCsvDocument" xml:space="preserve">
+    <value>CSV-dokument</value>
+  </data>
+  <data name="FileKindDiskImage" xml:space="preserve">
+    <value>Skivavbild</value>
+  </data>
+  <data name="FileKindDocument" xml:space="preserve">
+    <value>Dokument</value>
+  </data>
+  <data name="FileKindDynamicLibrary" xml:space="preserve">
+    <value>Dynamiskt bibliotek</value>
+  </data>
+  <data name="FileKindExcelSpreadsheet" xml:space="preserve">
+    <value>Excel-kalkylblad</value>
+  </data>
+  <data name="FileKindExecutable" xml:space="preserve">
+    <value>Körbar fil</value>
+  </data>
+  <data name="FileKindFigmaDocument" xml:space="preserve">
+    <value>Figma-dokument</value>
+  </data>
+  <data name="FileKindFlacAudio" xml:space="preserve">
+    <value>FLAC-ljud</value>
+  </data>
+  <data name="FileKindGifImage" xml:space="preserve">
+    <value>GIF-bild</value>
+  </data>
+  <data name="FileKindGimpImage" xml:space="preserve">
+    <value>GIMP-bild</value>
+  </data>
+  <data name="FileKindGitPack" xml:space="preserve">
+    <value>Git-paket</value>
+  </data>
+  <data name="FileKindGoSource" xml:space="preserve">
+    <value>Go-källkod</value>
+  </data>
+  <data name="FileKindGzipArchive" xml:space="preserve">
+    <value>Gzip-arkiv</value>
+  </data>
+  <data name="FileKindGzippedTarArchive" xml:space="preserve">
+    <value>Gzip-komprimerat tar-arkiv</value>
+  </data>
+  <data name="FileKindHeicImage" xml:space="preserve">
+    <value>HEIC-bild</value>
+  </data>
+  <data name="FileKindHtmlDocument" xml:space="preserve">
+    <value>HTML-dokument</value>
+  </data>
+  <data name="FileKindIcon" xml:space="preserve">
+    <value>Ikon</value>
+  </data>
+  <data name="FileKindIllustratorDocument" xml:space="preserve">
+    <value>Illustrator-dokument</value>
+  </data>
+  <data name="FileKindJavaArchive" xml:space="preserve">
+    <value>Java-arkiv</value>
+  </data>
+  <data name="FileKindJavaScript" xml:space="preserve">
+    <value>JavaScript</value>
+  </data>
+  <data name="FileKindJavaSource" xml:space="preserve">
+    <value>Java-källkod</value>
+  </data>
+  <data name="FileKindJpegImage" xml:space="preserve">
+    <value>JPEG-bild</value>
+  </data>
+  <data name="FileKindJsonDocument" xml:space="preserve">
+    <value>JSON-dokument</value>
+  </data>
+  <data name="FileKindMSBuildProject" xml:space="preserve">
+    <value>MSBuild-projekt</value>
+  </data>
+  <data name="FileKindMarkdownDocument" xml:space="preserve">
+    <value>Markdown-dokument</value>
+  </data>
+  <data name="FileKindMatroskaVideo" xml:space="preserve">
+    <value>Matroska-video</value>
+  </data>
+  <data name="FileKindMp3Audio" xml:space="preserve">
+    <value>MP3-ljud</value>
+  </data>
+  <data name="FileKindMpeg4Movie" xml:space="preserve">
+    <value>MPEG-4-film</value>
+  </data>
+  <data name="FileKindObjectFile" xml:space="preserve">
+    <value>Objektfil</value>
+  </data>
+  <data name="FileKindObjectiveCSource" xml:space="preserve">
+    <value>Objective-C-källkod</value>
+  </data>
+  <data name="FileKindOggAudio" xml:space="preserve">
+    <value>Ogg-ljud</value>
+  </data>
+  <data name="FileKindOpenDocumentSpreadsheet" xml:space="preserve">
+    <value>OpenDocument-kalkylblad</value>
+  </data>
+  <data name="FileKindOpenDocumentText" xml:space="preserve">
+    <value>OpenDocument-textdokument</value>
+  </data>
+  <data name="FileKindOpenTypeFont" xml:space="preserve">
+    <value>OpenType-typsnitt</value>
+  </data>
+  <data name="FileKindPdfDocument" xml:space="preserve">
+    <value>PDF-dokument</value>
+  </data>
+  <data name="FileKindPhotoshopDocument" xml:space="preserve">
+    <value>Photoshop-dokument</value>
+  </data>
+  <data name="FileKindPlainTextDocument" xml:space="preserve">
+    <value>Oformaterat textdokument</value>
+  </data>
+  <data name="FileKindPngImage" xml:space="preserve">
+    <value>PNG-bild</value>
+  </data>
+  <data name="FileKindPowerPointPresentation" xml:space="preserve">
+    <value>PowerPoint-presentation</value>
+  </data>
+  <data name="FileKindPythonScript" xml:space="preserve">
+    <value>Python-skript</value>
+  </data>
+  <data name="FileKindQuickTimeMovie" xml:space="preserve">
+    <value>QuickTime-film</value>
+  </data>
+  <data name="FileKindRarArchive" xml:space="preserve">
+    <value>RAR-arkiv</value>
+  </data>
+  <data name="FileKindRichTextDocument" xml:space="preserve">
+    <value>Formaterat textdokument</value>
+  </data>
+  <data name="FileKindRustSource" xml:space="preserve">
+    <value>Rust-källkod</value>
+  </data>
+  <data name="FileKindSQLiteDatabase" xml:space="preserve">
+    <value>SQLite-databas</value>
+  </data>
+  <data name="FileKindSevenZipArchive" xml:space="preserve">
+    <value>7-Zip-arkiv</value>
+  </data>
+  <data name="FileKindShellScript" xml:space="preserve">
+    <value>Skalskript</value>
+  </data>
+  <data name="FileKindSketchDocument" xml:space="preserve">
+    <value>Sketch-dokument</value>
+  </data>
+  <data name="FileKindSqlFile" xml:space="preserve">
+    <value>SQL-fil</value>
+  </data>
+  <data name="FileKindStaticLibrary" xml:space="preserve">
+    <value>Statiskt bibliotek</value>
+  </data>
+  <data name="FileKindSvgImage" xml:space="preserve">
+    <value>SVG-bild</value>
+  </data>
+  <data name="FileKindSwiftSource" xml:space="preserve">
+    <value>Swift-källkod</value>
+  </data>
+  <data name="FileKindTarArchive" xml:space="preserve">
+    <value>Tar-arkiv</value>
+  </data>
+  <data name="FileKindTiffImage" xml:space="preserve">
+    <value>TIFF-bild</value>
+  </data>
+  <data name="FileKindTomlDocument" xml:space="preserve">
+    <value>TOML-dokument</value>
+  </data>
+  <data name="FileKindTrueTypeFont" xml:space="preserve">
+    <value>TrueType-typsnitt</value>
+  </data>
+  <data name="FileKindTsvDocument" xml:space="preserve">
+    <value>TSV-dokument</value>
+  </data>
+  <data name="FileKindTypeScript" xml:space="preserve">
+    <value>TypeScript</value>
+  </data>
+  <data name="FileKindWavAudio" xml:space="preserve">
+    <value>WAV-ljud</value>
+  </data>
+  <data name="FileKindWebAssemblyModule" xml:space="preserve">
+    <value>WebAssembly-modul</value>
+  </data>
+  <data name="FileKindWebFont" xml:space="preserve">
+    <value>Webbtypsnitt</value>
+  </data>
+  <data name="FileKindWebMVideo" xml:space="preserve">
+    <value>WebM-video</value>
+  </data>
+  <data name="FileKindWebPImage" xml:space="preserve">
+    <value>WebP-bild</value>
+  </data>
+  <data name="FileKindWindowsMediaVideo" xml:space="preserve">
+    <value>Windows Media-video</value>
+  </data>
+  <data name="FileKindWordDocument" xml:space="preserve">
+    <value>Word-dokument</value>
+  </data>
+  <data name="FileKindXmlDocument" xml:space="preserve">
+    <value>XML-dokument</value>
+  </data>
+  <data name="FileKindXzArchive" xml:space="preserve">
+    <value>XZ-arkiv</value>
+  </data>
+  <data name="FileKindYamlDocument" xml:space="preserve">
+    <value>YAML-dokument</value>
+  </data>
+  <data name="FileKindZipArchive" xml:space="preserve">
+    <value>ZIP-arkiv</value>
+  </data>
+  <data name="FileListContinuationRepeated" xml:space="preserve">
+    <value>Filleverantören upprepade en fortsättningstoken när platsen genomsöktes.</value>
+  </data>
+  <data name="FileMutationUnsupported" xml:space="preserve">
+    <value>Den här anslutningen stöder inte den här filåtgärden.</value>
+  </data>
+  <data name="FileNameDialogSubtitle" xml:space="preserve">
+    <value>Platsen kontrollerar namnet innan något ändras.</value>
+  </data>
+  <data name="FileOperationFailedTitle" xml:space="preserve">
+    <value>Filåtgärden misslyckades</value>
+  </data>
+  <data name="FilePreviewBinaryFile" xml:space="preserve">
+    <value>Binärfil</value>
+  </data>
+  <data name="FilePreviewHexFirstPart" xml:space="preserve">
+    <value>Första {size} av filen</value>
+  </data>
+  <data name="FilePreviewNoPreview" xml:space="preserve">
+    <value>Ingen förhandsvisning för den här filtypen</value>
+  </data>
+  <data name="FilterFolderName" xml:space="preserve">
+    <value>Filtrera den här mappen</value>
+  </data>
+  <data name="FilterWatermark" xml:space="preserve">
+    <value>Filtrera</value>
+  </data>
+  <data name="FolderIntoItself" xml:space="preserve">
+    <value>En mapp kan inte kopieras eller flyttas in i sig själv. Välj en annan destination.</value>
+  </data>
+  <data name="FtpHostRequired" xml:space="preserve">
+    <value>FTP-värd krävs.</value>
+  </data>
+  <data name="FtpSessionAdapterFailed" xml:space="preserve">
+    <value>FTP-adaptern misslyckades.</value>
+  </data>
+  <data name="FtpSessionAmbiguousRejection" xml:space="preserve">
+    <value>FTP-servern avvisade filåtgärden med ett tvetydigt svar.</value>
+  </data>
+  <data name="FtpSessionAuthenticationFailed" xml:space="preserve">
+    <value>FTP-autentiseringen misslyckades.</value>
+  </data>
+  <data name="FtpSessionAuthenticationRejected" xml:space="preserve">
+    <value>FTP-servern avvisade autentiseringen.</value>
+  </data>
+  <data name="FtpSessionCertificateRejected" xml:space="preserve">
+    <value>FTPS-certifikatet avvisades.</value>
+  </data>
+  <data name="FtpSessionCreateFolderFailed" xml:space="preserve">
+    <value>Kunde inte skapa FTP-mappen.</value>
+  </data>
+  <data name="FtpSessionCredentialEncoding" xml:space="preserve">
+    <value>FTP-inloggningsuppgiften är inte kompatibel med den konfigurerade teckenkodningen för styrkanalen.</value>
+  </data>
+  <data name="FtpSessionCredentialUnresolved" xml:space="preserve">
+    <value>Kunde inte hämta FTP-inloggningsuppgiften.</value>
+  </data>
+  <data name="FtpSessionHandshakeFailed" xml:space="preserve">
+    <value>FTPS-handskakningen misslyckades.</value>
+  </data>
+  <data name="FtpSessionNetworkFailed" xml:space="preserve">
+    <value>FTP-nätverksanslutningen misslyckades.</value>
+  </data>
+  <data name="FtpSessionNoTls" xml:space="preserve">
+    <value>FTP-servern upprättade inte den nödvändiga TLS-transporten.</value>
+  </data>
+  <data name="FtpSessionPathNotFound" xml:space="preserve">
+    <value>FTP-sökvägen hittades inte.</value>
+  </data>
+  <data name="FtpSessionRangeOffset" xml:space="preserve">
+    <value>FTP-servern kan inte hantera den begärda intervallförskjutningen effektivt.</value>
+  </data>
+  <data name="FtpSessionRejected" xml:space="preserve">
+    <value>FTP-servern avvisade åtgärden.</value>
+  </data>
+  <data name="FtpSessionRemoveFolderRefused" xml:space="preserve">
+    <value>FTP-servern nekade att ta bort den tomma mappen.</value>
+  </data>
+  <data name="FtpSessionScanLimit" xml:space="preserve">
+    <value>FTP-mappen överskrider gränsen för metadatasökning.</value>
+  </data>
+  <data name="FtpSessionStreamFailed" xml:space="preserve">
+    <value>FTP-strömmen misslyckades.</value>
+  </data>
+  <data name="FtpSessionTemporaryRejection" xml:space="preserve">
+    <value>FTP-servern avvisade åtgärden tillfälligt.</value>
+  </data>
+  <data name="FtpSessionTimedOut" xml:space="preserve">
+    <value>Tidsgränsen för FTP-åtgärden överskreds.</value>
+  </data>
+  <data name="FtpSessionTlsModeUnsupported" xml:space="preserve">
+    <value>FTP-servern stöder inte det nödvändiga TLS-läget.</value>
+  </data>
+  <data name="FtpSessionUnsupported" xml:space="preserve">
+    <value>FTP-servern stöder inte åtgärden.</value>
+  </data>
+  <data name="HexBytesListName" xml:space="preserve">
+    <value>Filbyte</value>
+  </data>
+  <data name="HostActionUnsupported" xml:space="preserve">
+    <value>Den här platsen stöder inte den åtgärden.</value>
+  </data>
+  <data name="HostCanceled" xml:space="preserve">
+    <value>Filåtgärden avbröts.</value>
+  </data>
+  <data name="HostConnectionClosed" xml:space="preserve">
+    <value>Anslutningen till de här filerna stängdes.</value>
+  </data>
+  <data name="HostFailed" xml:space="preserve">
+    <value>Asura kunde inte slutföra arbetet med filerna.</value>
+  </data>
+  <data name="HostFilesChanged" xml:space="preserve">
+    <value>Filerna ändrades medan Asura arbetade med dem.</value>
+  </data>
+  <data name="HostInvalidLocation" xml:space="preserve">
+    <value>Asura kan inte öppna den platsen på den här anslutningen.</value>
+  </data>
+  <data name="HostKeyChangedTitle" xml:space="preserve">
+    <value>SSH-värdnyckeln har ändrats</value>
+  </data>
+  <data name="HostKeyCheckFailed" xml:space="preserve">
+    <value>{detail} Asura kunde inte kontrollera serverns värdnyckel. {reason}</value>
+  </data>
+  <data name="HostKeyReviewCanceled" xml:space="preserve">
+    <value>Värdnyckeln markerades inte som betrodd eftersom granskningen avbröts.</value>
+  </data>
+  <data name="HostKeyReviewTitle" xml:space="preserve">
+    <value>Granskning av SSH-värdnyckel</value>
+  </data>
+  <data name="HostKeyTrustRefused" xml:space="preserve">
+    <value>Asura kan inte lita på värdnyckeln förrän leverantörens inställningar är fullständiga. Kontrollera varje värde och försök igen.</value>
+  </data>
+  <data name="HostKeyTrusted" xml:space="preserve">
+    <value>Värdnyckeln är betrodd</value>
+  </data>
+  <data name="HostKeyTrustedDetail" xml:space="preserve">
+    <value>Serverns värdnyckel är betrodd. Testar filplatsen igen…</value>
+  </data>
+  <data name="HostKeyUnknownTitle" xml:space="preserve">
+    <value>Okänd SSH-värdnyckel</value>
+  </data>
+  <data name="HostNotAllowed" xml:space="preserve">
+    <value>Asura får inte ändra de här filerna just nu.</value>
+  </data>
+  <data name="HostTimedOut" xml:space="preserve">
+    <value>Filåtgärden slutfördes inte i tid.</value>
+  </data>
+  <data name="ImageOpenFailed" xml:space="preserve">
+    <value>Asura kunde inte öppna bilden. Försök igen.</value>
+  </data>
+  <data name="ImagePreviewUnavailable" xml:space="preserve">
+    <value>Förhandsvisning av bilder är inte tillgänglig för den här platsen.</value>
+  </data>
+  <data name="ImageUnreadable" xml:space="preserve">
+    <value>Asura kunde inte visa den här bilden. Den kan vara skadad eller ha ett format som Asura inte stöder.</value>
+  </data>
+  <data name="IssueAlreadyExists" xml:space="preserve">
+    <value>Destinationen finns redan</value>
+  </data>
+  <data name="IssueAlreadyExistsAction" xml:space="preserve">
+    <value>Välj Hoppa över, Ersätt eller Behåll båda och försök igen.</value>
+  </data>
+  <data name="IssueAuthenticationFailed" xml:space="preserve">
+    <value>Autentiseringen misslyckades</value>
+  </data>
+  <data name="IssueAuthenticationFailedAction" xml:space="preserve">
+    <value>Kontrollera hur den här anslutningen loggar in och försök igen.</value>
+  </data>
+  <data name="IssueCanceledAction" xml:space="preserve">
+    <value>Försök igen när du är redo.</value>
+  </data>
+  <data name="IssueChanged" xml:space="preserve">
+    <value>Objektet har ändrats</value>
+  </data>
+  <data name="IssueChangedAction" xml:space="preserve">
+    <value>Uppdatera och försök igen.</value>
+  </data>
+  <data name="IssueConfiguration" xml:space="preserve">
+    <value>Filplatsen är inte tillgänglig</value>
+  </data>
+  <data name="IssueConfigurationAction" xml:space="preserve">
+    <value>Välj en filplats eller konfigurera en i Inställningar.</value>
+  </data>
+  <data name="IssueConflict" xml:space="preserve">
+    <value>Filkonflikt</value>
+  </data>
+  <data name="IssueConflictAction" xml:space="preserve">
+    <value>Uppdatera och välj sedan om du vill ersätta, byta namn eller hoppa över.</value>
+  </data>
+  <data name="IssueFolderNotEmpty" xml:space="preserve">
+    <value>Mappen är inte tom</value>
+  </data>
+  <data name="IssueFolderNotEmptyAction" xml:space="preserve">
+    <value>Ta bort innehållet i mappen först, eller välj rekursiv borttagning som även tar bort innehållet.</value>
+  </data>
+  <data name="IssueInUse" xml:space="preserve">
+    <value>Filen används</value>
+  </data>
+  <data name="IssueInUseAction" xml:space="preserve">
+    <value>Avsluta appen eller stoppa processen som använder objektet och försök igen.</value>
+  </data>
+  <data name="IssueInvalidLocation" xml:space="preserve">
+    <value>Platsen är inte tillgänglig</value>
+  </data>
+  <data name="IssueInvalidLocationAction" xml:space="preserve">
+    <value>Kontrollera sökvägen, eller gå upp till den överordnade mappen och välj objektet där.</value>
+  </data>
+  <data name="IssueInvalidName" xml:space="preserve">
+    <value>Namnet är inte tillåtet</value>
+  </data>
+  <data name="IssueInvalidNameAction" xml:space="preserve">
+    <value>Välj ett kortare namn utan snedstreck eller tecken som den här platsen inte godtar.</value>
+  </data>
+  <data name="IssueNotFound" xml:space="preserve">
+    <value>Objektet hittades inte</value>
+  </data>
+  <data name="IssueNotFoundAction" xml:space="preserve">
+    <value>Det kan ha flyttats eller tagits bort. Uppdatera för att se vad som finns i mappen nu.</value>
+  </data>
+  <data name="IssueOffline" xml:space="preserve">
+    <value>Anslutningen är frånkopplad</value>
+  </data>
+  <data name="IssueOfflineAction" xml:space="preserve">
+    <value>Kontrollera anslutningen och försök igen.</value>
+  </data>
+  <data name="IssueOutsideRoot" xml:space="preserve">
+    <value>Utanför den här anslutningen</value>
+  </data>
+  <data name="IssueOutsideRootAction" xml:space="preserve">
+    <value>Välj en plats inuti anslutningens rotmapp, eller redigera anslutningens rot.</value>
+  </data>
+  <data name="IssuePartial" xml:space="preserve">
+    <value>Inte slutförd</value>
+  </data>
+  <data name="IssuePartialAction" xml:space="preserve">
+    <value>Försök igen och kontrollera sedan destinationen innan du fortsätter.</value>
+  </data>
+  <data name="IssuePermissionDenied" xml:space="preserve">
+    <value>Åtkomst nekad</value>
+  </data>
+  <data name="IssuePermissionDeniedAction" xml:space="preserve">
+    <value>Kontrollera objektets behörigheter eller välj en annan plats.</value>
+  </data>
+  <data name="IssueQuotaExceeded" xml:space="preserve">
+    <value>Lagringsgränsen har nåtts</value>
+  </data>
+  <data name="IssueQuotaExceededAction" xml:space="preserve">
+    <value>Frigör utrymme eller välj en annan destination.</value>
+  </data>
+  <data name="IssueTooLarge" xml:space="preserve">
+    <value>För stor</value>
+  </data>
+  <data name="IssueTooLargeAction" xml:space="preserve">
+    <value>Välj färre eller mindre objekt och försök igen.</value>
+  </data>
+  <data name="IssueTrustRequired" xml:space="preserve">
+    <value>Förtroende krävs</value>
+  </data>
+  <data name="IssueTrustRequiredAction" xml:space="preserve">
+    <value>Granska anslutningens certifikat eller värdnyckel och försök igen.</value>
+  </data>
+  <data name="IssueUnexpectedAction" xml:space="preserve">
+    <value>Kontrollera anslutningen i Inställningar och försök igen.</value>
+  </data>
+  <data name="IssueUnexpectedRetryAction" xml:space="preserve">
+    <value>Försök igen. Om felet kvarstår kontrollerar du anslutningen i Inställningar.</value>
+  </data>
+  <data name="IssueUnknownProfile" xml:space="preserve">
+    <value>Filplatsen hittades inte</value>
+  </data>
+  <data name="IssueUnknownProfileAction" xml:space="preserve">
+    <value>Välj en annan filplats eller konfigurera en i Inställningar.</value>
+  </data>
+  <data name="IssueUnsupported" xml:space="preserve">
+    <value>Stöds inte här</value>
+  </data>
+  <data name="IssueUnsupportedAction" xml:space="preserve">
+    <value>Prova en annan åtgärd eller plats.</value>
+  </data>
+  <data name="IssueValidation" xml:space="preserve">
+    <value>Kontrollera filinformationen</value>
+  </data>
+  <data name="IssueValidationAction" xml:space="preserve">
+    <value>Korrigera det markerade värdet och försök igen.</value>
+  </data>
+  <data name="ItemAlreadyInDestination" xml:space="preserve">
+    <value>Objektet finns redan på den här destinationen.</value>
+  </data>
+  <data name="ItemCountAtLeast" xml:space="preserve">
+    <value>{count, plural, other {#+ objekt}}</value>
+  </data>
+  <data name="ItemCountName" xml:space="preserve">
+    <value>Antal objekt i Filer</value>
+  </data>
+  <data name="ItemsLoaded" xml:space="preserve">
+    <value>{count, plural, one {# objekt inläst…} other {# objekt inlästa…}}</value>
+  </data>
+  <data name="ItemsLoadedSoFar" xml:space="preserve">
+    <value>{count, plural, one {# objekt inläst} other {# objekt inlästa}}</value>
+  </data>
+  <data name="KindAlias" xml:space="preserve">
+    <value>Alias</value>
+  </data>
+  <data name="LayoutLabel" xml:space="preserve">
+    <value>Layout</value>
+  </data>
+  <data name="ListingFailed" xml:space="preserve">
+    <value>Filleverantören misslyckades oväntat när den här platsen skulle listas.</value>
+  </data>
+  <data name="LoadingFilesBody" xml:space="preserve">
+    <value>Läser den här platsen från den valda leverantören.</value>
+  </data>
+  <data name="LoadingFilesHeading" xml:space="preserve">
+    <value>Läser in filer</value>
+  </data>
+  <data name="LoadingFolder" xml:space="preserve">
+    <value>Läser in mapp…</value>
+  </data>
+  <data name="LoadingFolderName" xml:space="preserve">
+    <value>Läser in mapp i Filer</value>
+  </data>
+  <data name="LoadingName" xml:space="preserve">
+    <value>Läser in Filer</value>
+  </data>
+  <data name="LocalProviderAccessDenied" xml:space="preserve">
+    <value>Du har inte behörighet att göra det med det här objektet.</value>
+  </data>
+  <data name="LocalProviderAtomicFolderReplace" xml:space="preserve">
+    <value>Atomär ersättning av mappar stöds inte.</value>
+  </data>
+  <data name="LocalProviderBufferTooLarge" xml:space="preserve">
+    <value>Den begärda bufferten överskrider leverantörens gräns.</value>
+  </data>
+  <data name="LocalProviderCanceled" xml:space="preserve">
+    <value>Filåtgärden avbröts.</value>
+  </data>
+  <data name="LocalProviderChangePermissionsFailed" xml:space="preserve">
+    <value>Kunde inte ändra behörigheterna.</value>
+  </data>
+  <data name="LocalProviderContinuationInvalid" xml:space="preserve">
+    <value>Fortsättningstoken för listan är ogiltig.</value>
+  </data>
+  <data name="LocalProviderCreateFolderFailed" xml:space="preserve">
+    <value>Kunde inte skapa mappen.</value>
+  </data>
+  <data name="LocalProviderDeleteFailed" xml:space="preserve">
+    <value>Kunde inte ta bort objektet.</value>
+  </data>
+  <data name="LocalProviderDestinationExists" xml:space="preserve">
+    <value>Destinationen finns redan.</value>
+  </data>
+  <data name="LocalProviderDestinationMissing" xml:space="preserve">
+    <value>Destinationen finns inte.</value>
+  </data>
+  <data name="LocalProviderDestinationVersionMissing" xml:space="preserve">
+    <value>Destinationsversionen kan inte matcha eftersom destinationen inte finns.</value>
+  </data>
+  <data name="LocalProviderDestinationVersionStale" xml:space="preserve">
+    <value>Destinationsversionen är inaktuell.</value>
+  </data>
+  <data name="LocalProviderDiskFull" xml:space="preserve">
+    <value>Det finns inte tillräckligt med ledigt utrymme.</value>
+  </data>
+  <data name="LocalProviderFolderGone" xml:space="preserve">
+    <value>Mappen finns inte längre. Den kan ha flyttats eller tagits bort.</value>
+  </data>
+  <data name="LocalProviderFolderNotEmpty" xml:space="preserve">
+    <value>Mappen är inte tom.</value>
+  </data>
+  <data name="LocalProviderFolderOverLink" xml:space="preserve">
+    <value>En mapp kan inte ersätta en länk eller ompekning.</value>
+  </data>
+  <data name="LocalProviderFolderReplaceFile" xml:space="preserve">
+    <value>En mapp kan inte ersättas med en fil.</value>
+  </data>
+  <data name="LocalProviderIoFailed" xml:space="preserve">
+    <value>Asura kunde inte slutföra arbetet med objektet.</value>
+  </data>
+  <data name="LocalProviderItemGone" xml:space="preserve">
+    <value>Objektet finns inte längre. Det kan ha flyttats eller tagits bort.</value>
+  </data>
+  <data name="LocalProviderLinksNotFollowed" xml:space="preserve">
+    <value>Den här leverantören tillåter inte att symboliska länkar eller ompekningar följs.</value>
+  </data>
+  <data name="LocalProviderListFoldersOnly" xml:space="preserve">
+    <value>Endast mappar kan listas.</value>
+  </data>
+  <data name="LocalProviderMoveDeleteCanceled" xml:space="preserve">
+    <value>Objekten kopierades till destinationen, men borttagningen av originalen avbröts. Ta bort originalen själv om du inte längre behöver dem.</value>
+  </data>
+  <data name="LocalProviderMoveDeleteDenied" xml:space="preserve">
+    <value>Objekten kopierades till destinationen, men du har inte behörighet att ta bort originalen.</value>
+  </data>
+  <data name="LocalProviderMoveDeleteFailed" xml:space="preserve">
+    <value>Objekten kopierades till destinationen, men Asura kunde inte ta bort originalen. Kontrollera att de inte är öppna i en annan app och ta sedan bort dem.</value>
+  </data>
+  <data name="LocalProviderNameExists" xml:space="preserve">
+    <value>Det finns redan ett objekt med det namnet.</value>
+  </data>
+  <data name="LocalProviderNonFolderExists" xml:space="preserve">
+    <value>Ett objekt som inte är en mapp finns redan på destinationen.</value>
+  </data>
+  <data name="LocalProviderOpenParentFailed" xml:space="preserve">
+    <value>Kunde inte öppna den överordnade mappen.</value>
+  </data>
+  <data name="LocalProviderOpenRootFailed" xml:space="preserve">
+    <value>Kunde inte öppna platsens rotmapp.</value>
+  </data>
+  <data name="LocalProviderOtherProfile" xml:space="preserve">
+    <value>Platsen tillhör en annan filleverantörsprofil eller auktoritet.</value>
+  </data>
+  <data name="LocalProviderOutsideRoot" xml:space="preserve">
+    <value>Den härledda platsen ligger utanför den konfigurerade leverantörsroten.</value>
+  </data>
+  <data name="LocalProviderPageTooLarge" xml:space="preserve">
+    <value>Den begärda sidstorleken överskrider leverantörens gräns.</value>
+  </data>
+  <data name="LocalProviderParentNotFolder" xml:space="preserve">
+    <value>Destinationens överordnade objekt är inte en mapp.</value>
+  </data>
+  <data name="LocalProviderPathRequired" xml:space="preserve">
+    <value>Den lokala filleverantören kräver en hierarkisk sökväg.</value>
+  </data>
+  <data name="LocalProviderPathTooLong" xml:space="preserve">
+    <value>Sökvägen är för lång. Använd ett kortare namn eller en mapp närmare roten.</value>
+  </data>
+  <data name="LocalProviderPermissionBitsOnly" xml:space="preserve">
+    <value>Ett lokalt filsystem beskrivs av sina behörighetsbitar, inte av en lista med tilldelningar.</value>
+  </data>
+  <data name="LocalProviderPermissionsDenied" xml:space="preserve">
+    <value>Det här kontot får inte ändra det här objektets behörigheter.</value>
+  </data>
+  <data name="LocalProviderPermissionsFailed" xml:space="preserve">
+    <value>Filsystemet nekade att läsa eller ändra det här objektets behörigheter.</value>
+  </data>
+  <data name="LocalProviderPermissionsItemGone" xml:space="preserve">
+    <value>Det här objektet finns inte längre där.</value>
+  </data>
+  <data name="LocalProviderPermissionsUnsupported" xml:space="preserve">
+    <value>Det här filsystemet lagrar inte behörigheter.</value>
+  </data>
+  <data name="LocalProviderReadFolder" xml:space="preserve">
+    <value>En mapp kan inte läsas som en fil.</value>
+  </data>
+  <data name="LocalProviderReadOffset" xml:space="preserve">
+    <value>Den begärda läsförskjutningen ligger bortom filens slut.</value>
+  </data>
+  <data name="LocalProviderReadSpecial" xml:space="preserve">
+    <value>Den här leverantören kan inte öppna länkar eller specialfiler.</value>
+  </data>
+  <data name="LocalProviderReadTooLarge" xml:space="preserve">
+    <value>Den begärda läsningen överskrider leverantörens läs- eller buffertgräns.</value>
+  </data>
+  <data name="LocalProviderRenameIntoDescendant" xml:space="preserve">
+    <value>En mapp kan inte byta namn till en av sina undermappar.</value>
+  </data>
+  <data name="LocalProviderRenameOverLink" xml:space="preserve">
+    <value>Ett namnbyte kan inte ersätta en länk eller ompekning.</value>
+  </data>
+  <data name="LocalProviderRenameSame" xml:space="preserve">
+    <value>Källan och destinationen för namnbytet är samma plats.</value>
+  </data>
+  <data name="LocalProviderRootCreate" xml:space="preserve">
+    <value>Leverantörsroten kan inte skapas eller ersättas.</value>
+  </data>
+  <data name="LocalProviderRootDelete" xml:space="preserve">
+    <value>Den konfigurerade leverantörsroten kan inte tas bort.</value>
+  </data>
+  <data name="LocalProviderRootRename" xml:space="preserve">
+    <value>Leverantörsroten kan inte byta namn eller ersättas.</value>
+  </data>
+  <data name="LocalProviderRootReplaceFile" xml:space="preserve">
+    <value>Leverantörsroten kan inte ersättas med en fil.</value>
+  </data>
+  <data name="LocalProviderRootUnchangeable" xml:space="preserve">
+    <value>Rotmappen för den här platsen kan inte ändras.</value>
+  </data>
+  <data name="LocalProviderSharingViolation" xml:space="preserve">
+    <value>En annan app använder objektet.</value>
+  </data>
+  <data name="LocalProviderSourceChanged" xml:space="preserve">
+    <value>Källan ändrades medan den lästes.</value>
+  </data>
+  <data name="LocalProviderSourceEnded" xml:space="preserve">
+    <value>Källan avslutades före den angivna innehållslängden.</value>
+  </data>
+  <data name="LocalProviderTransferFolderWithLink" xml:space="preserve">
+    <value>En mapp som innehåller en länk eller ompekning kan inte överföras.</value>
+  </data>
+  <data name="LocalProviderTransferIntoDescendant" xml:space="preserve">
+    <value>En mapp kan inte överföras till en av sina undermappar.</value>
+  </data>
+  <data name="LocalProviderTransferOverFolder" xml:space="preserve">
+    <value>En filöverföring kan inte ersätta en mapp.</value>
+  </data>
+  <data name="LocalProviderTransferOverLink" xml:space="preserve">
+    <value>En överföring kan inte ersätta en länk eller ompekning.</value>
+  </data>
+  <data name="LocalProviderTransferRoot" xml:space="preserve">
+    <value>En överföring kan inte flytta eller ersätta den konfigurerade leverantörsroten.</value>
+  </data>
+  <data name="LocalProviderTransferSame" xml:space="preserve">
+    <value>Överföringens källa och destination är samma plats.</value>
+  </data>
+  <data name="LocalProviderTransferSizeChanged" xml:space="preserve">
+    <value>Källans storlek ändrades under överföringen.</value>
+  </data>
+  <data name="LocalProviderTransferSourceChanged" xml:space="preserve">
+    <value>Överföringskällan ändrades innan destinationen kunde slutföras.</value>
+  </data>
+  <data name="LocalProviderTransferSpecial" xml:space="preserve">
+    <value>Länkar, ompekningar och specialfiler kan inte överföras.</value>
+  </data>
+  <data name="LocalProviderVersionStale" xml:space="preserve">
+    <value>Den begärda platsversionen är inaktuell.</value>
+  </data>
+  <data name="LocalProviderVersionedDestination" xml:space="preserve">
+    <value>En versionshanterad destination kräver samma förhandsvillkor för versionsmatchning.</value>
+  </data>
+  <data name="LocalProviderWindowsInvalidName" xml:space="preserve">
+    <value>Platsen innehåller ett namn som är ogiltigt i Windows.</value>
+  </data>
+  <data name="LocalProviderWriteOverLink" xml:space="preserve">
+    <value>En länk eller ompekning kan inte ersättas via en skrivåtgärd.</value>
+  </data>
+  <data name="LocalProviderWriteOverSpecial" xml:space="preserve">
+    <value>Destinationen är en specialfil som den här leverantören inte kan ersätta.</value>
+  </data>
+  <data name="LocalRootRequired" xml:space="preserve">
+    <value>Lokal rot krävs.</value>
+  </data>
+  <data name="LocationConnected" xml:space="preserve">
+    <value>Filplats ansluten</value>
+  </data>
+  <data name="LocationEmpty" xml:space="preserve">
+    <value>Den här platsen är tom</value>
+  </data>
+  <data name="LocationNotTypeable" xml:space="preserve">
+    <value>Platser för den här leverantören kan inte skrivas in. Välj en mapp i listan istället.</value>
+  </data>
+  <data name="LocationRefused" xml:space="preserve">
+    <value>Asura kan inte öppna den platsen. En mapp i den får inte heta ”.” eller ”..” eller innehålla ett null-tecken. Kontrollera platsen och försök igen.</value>
+  </data>
+  <data name="LocationUnavailableBody" xml:space="preserve">
+    <value>Använd Försök igen för att läsa den här platsen på nytt.</value>
+  </data>
+  <data name="LocationUnavailableHeading" xml:space="preserve">
+    <value>Platsen är inte tillgänglig</value>
+  </data>
+  <data name="LocationUnavailableStatus" xml:space="preserve">
+    <value>Platsen är inte tillgänglig</value>
+  </data>
+  <data name="MarkdownCopyAll" xml:space="preserve">
+    <value>Kopiera all Markdown</value>
+  </data>
+  <data name="MarkdownDocumentName" xml:space="preserve">
+    <value>Markdown-dokument, skrolla för att läsa alla block</value>
+  </data>
+  <data name="MarkdownLargeBlock" xml:space="preserve">
+    <value>Stort block visas som skrollbar källkod. All text behålls.</value>
+  </data>
+  <data name="MarkdownNextColumns" xml:space="preserve">
+    <value>Nästa kolumner</value>
+  </data>
+  <data name="MarkdownNextRows" xml:space="preserve">
+    <value>Nästa rader</value>
+  </data>
+  <data name="MarkdownPlainTextName" xml:space="preserve">
+    <value>Meddelandet visas som oformaterad text</value>
+  </data>
+  <data name="MarkdownPreviousColumns" xml:space="preserve">
+    <value>Föregående kolumner</value>
+  </data>
+  <data name="MarkdownPreviousRows" xml:space="preserve">
+    <value>Föregående rader</value>
+  </data>
+  <data name="MarkdownRendering" xml:space="preserve">
+    <value>Renderar meddelande…</value>
+  </data>
+  <data name="MarkdownRenderingName" xml:space="preserve">
+    <value>Renderar Markdown-meddelande</value>
+  </data>
+  <data name="MarkdownTableHelp" xml:space="preserve">
+    <value>Skrolla horisontellt för att läsa alla tabellkolumner.</value>
+  </data>
+  <data name="MarkdownTableName" xml:space="preserve">
+    <value>Skrollbar Markdown-tabell</value>
+  </data>
+  <data name="MarkdownTableRange" xml:space="preserve">
+    <value>Tabellrader {firstRow, number}–{lastRow, number} av {rowCount, number}; kolumner {firstColumn, number}–{lastColumn, number} av {columnCount, number}.</value>
+  </data>
+  <data name="MermaidDiagramName" xml:space="preserve">
+    <value>Renderat Mermaid-diagram</value>
+  </data>
+  <data name="MetadataFailed" xml:space="preserve">
+    <value>Leverantören misslyckades oväntat när objektets metadata skulle läsas.</value>
+  </data>
+  <data name="MissingCredential" xml:space="preserve">
+    <value>Inloggningsuppgift saknas</value>
+  </data>
+  <data name="MissingReference" xml:space="preserve">
+    <value>Saknas · {reference}</value>
+  </data>
+  <data name="MoreActionsTooltip" xml:space="preserve">
+    <value>Fler filåtgärder</value>
+  </data>
+  <data name="MoveToTrashDenied" xml:space="preserve">
+    <value>”{name}” kunde inte flyttas till papperskorgen eftersom du inte har behörighet att ändra det.</value>
+  </data>
+  <data name="MoveToTrashFailed" xml:space="preserve">
+    <value>”{name}” kunde inte flyttas till papperskorgen. Kontrollera att det inte är öppet i en annan app och försök igen.</value>
+  </data>
+  <data name="MoveToTrashFailedAction" xml:space="preserve">
+    <value>Kontrollera att du kan ändra den här mappen och försök igen.</value>
+  </data>
+  <data name="MoveToTrashFailedTitle" xml:space="preserve">
+    <value>Kunde inte flytta till papperskorgen</value>
+  </data>
+  <data name="MustBindStartupLocation" xml:space="preserve">
+    <value>Den här panelen Filer måste binda sin exakta sparade startplats innan du navigerar vidare.</value>
+  </data>
+  <data name="NameRefused" xml:space="preserve">
+    <value>Det namnet kan inte användas. Ett namn får inte vara ”.” eller ”..” eller innehålla ”/” eller ett null-tecken. Välj ett annat namn.</value>
+  </data>
+  <data name="NewConnectionTitle" xml:space="preserve">
+    <value>Ny filanslutning</value>
+  </data>
+  <data name="NewFolderButton" xml:space="preserve">
+    <value>Skapa</value>
+  </data>
+  <data name="NewFolderTitle" xml:space="preserve">
+    <value>Ny mapp</value>
+  </data>
+  <data name="NextArchivePageName" xml:space="preserve">
+    <value>Nästa arkivsida</value>
+  </data>
+  <data name="NextPage" xml:space="preserve">
+    <value>Nästa sida</value>
+  </data>
+  <data name="NextPageTooltip" xml:space="preserve">
+    <value>Nästa sida</value>
+  </data>
+  <data name="NextPdfPageName" xml:space="preserve">
+    <value>Nästa PDF-sida</value>
+  </data>
+  <data name="NoHostedSession" xml:space="preserve">
+    <value>Ingen värdbaserad filleverantörssession är tillgänglig för den här panelen.</value>
+  </data>
+  <data name="NoItems" xml:space="preserve">
+    <value>Inga objekt</value>
+  </data>
+  <data name="NoLocalProviderForDownload" xml:space="preserve">
+    <value>Den här sessionen har ingen lokal leverantör att ladda ner till.</value>
+  </data>
+  <data name="NoLongerInTrash" xml:space="preserve">
+    <value>”{name}” finns inte längre i papperskorgen.</value>
+  </data>
+  <data name="NoMatchesForFilter" xml:space="preserve">
+    <value>Inga filer eller mappar matchar ”{filter}”.</value>
+  </data>
+  <data name="NoMatchingItems" xml:space="preserve">
+    <value>Inga matchande objekt</value>
+  </data>
+  <data name="NoProvidersConfigured" xml:space="preserve">
+    <value>Inga filleverantörer konfigurerade</value>
+  </data>
+  <data name="NoSearchResultsName" xml:space="preserve">
+    <value>Filsökningen gav inga resultat</value>
+  </data>
+  <data name="NoStoredCredential" xml:space="preserve">
+    <value>Ingen lagrad inloggningsuppgift</value>
+  </data>
+  <data name="OnlyRegularItemsTransfer" xml:space="preserve">
+    <value>Endast vanliga filer och mappar kan överföras.</value>
+  </data>
+  <data name="OpenExternallyFailed" xml:space="preserve">
+    <value>Kunde inte öppna filen med dess förvalda app.</value>
+  </data>
+  <data name="OpenMoreActionsName" xml:space="preserve">
+    <value>Öppna fler filåtgärder</value>
+  </data>
+  <data name="OpenSortAndViewOptionsName" xml:space="preserve">
+    <value>Öppna sorterings- och visningsalternativ för filer</value>
+  </data>
+  <data name="OpenSshConnectionToReview" xml:space="preserve">
+    <value>{detail} Öppna den refererade SSH-anslutningen för att granska dess värdnyckel.</value>
+  </data>
+  <data name="OpeningSavedConnection" xml:space="preserve">
+    <value>Öppnar den sparade anslutningen…</value>
+  </data>
+  <data name="PanelAccessRequiredName" xml:space="preserve">
+    <value>Åtkomst till panelen Filer krävs</value>
+  </data>
+  <data name="PanelClientContainerRoot" xml:space="preserve">
+    <value>Containerrot</value>
+  </data>
+  <data name="PanelClientFileTooLargeToOpen" xml:space="preserve">
+    <value>Den här filen är {size} byte; att öppna den här är begränsat till {limit} byte.</value>
+  </data>
+  <data name="PanelClientItem" xml:space="preserve">
+    <value>Objekt</value>
+  </data>
+  <data name="PanelClientLocationGone" xml:space="preserve">
+    <value>Den filplatsen finns inte längre.</value>
+  </data>
+  <data name="PanelClientLocationUnavailable" xml:space="preserve">
+    <value>Asura kan inte öppna den platsen på den här anslutningen.</value>
+  </data>
+  <data name="PanelClientLostPlace" xml:space="preserve">
+    <value>Asura tappade sin position i mappens objektlista.</value>
+  </data>
+  <data name="PanelClientOpenLimit" xml:space="preserve">
+    <value>Att öppna den här filen här är begränsat till {limit} byte.</value>
+  </data>
+  <data name="PanelClientPageTooLarge" xml:space="preserve">
+    <value>Den begärda sidstorleken överskrider den här leverantörens gräns.</value>
+  </data>
+  <data name="PanelClientPreviewCacheFailed" xml:space="preserve">
+    <value>Kunde inte behålla filen i förhandsvisningscachen.</value>
+  </data>
+  <data name="PanelClientPreviewTooLarge" xml:space="preserve">
+    <value>Förhandsvisningen är större än vad den här platsen tillåter.</value>
+  </data>
+  <data name="PanelClientPreviewUnconfirmed" xml:space="preserve">
+    <value>Platsen returnerade en förhandsvisning som Asura inte kunde bekräfta.</value>
+  </data>
+  <data name="PanelClientRenameSameLocation" xml:space="preserve">
+    <value>Ett objekt kan endast byta namn inom sin egen plats.</value>
+  </data>
+  <data name="PanelClientVersionUnknown" xml:space="preserve">
+    <value>Asura kunde inte avgöra vilken version av objektet som skulle ändras.</value>
+  </data>
+  <data name="PanelContentsName" xml:space="preserve">
+    <value>Innehåll i panelen Filer</value>
+  </data>
+  <data name="PanelEmptyLocationName" xml:space="preserve">
+    <value>Tom plats i panelen Filer</value>
+  </data>
+  <data name="PanelLoadingName" xml:space="preserve">
+    <value>Läser in panelen Filer</value>
+  </data>
+  <data name="PanelNoSearchResultsName" xml:space="preserve">
+    <value>Sökningen i panelen Filer gav inga resultat</value>
+  </data>
+  <data name="PanelRecoverableErrorName" xml:space="preserve">
+    <value>Återställningsbart fel i panelen Filer</value>
+  </data>
+  <data name="PanelSessionClosed" xml:space="preserve">
+    <value>Filpanelens session är stängd.</value>
+  </data>
+  <data name="PanelSessionTransferNotOwned" xml:space="preserve">
+    <value>Överföringen tillhör inte den här filpanelens session.</value>
+  </data>
+  <data name="PanelUnavailableName" xml:space="preserve">
+    <value>Panelen Filer är inte tillgänglig</value>
+  </data>
+  <data name="PanelUnsupportedName" xml:space="preserve">
+    <value>Platsen i panelen Filer stöds inte</value>
+  </data>
+  <data name="ParentFolder" xml:space="preserve">
+    <value>Överordnad mapp</value>
+  </data>
+  <data name="PartiesOn" xml:space="preserve">
+    <value>{parties} på {connection}</value>
+  </data>
+  <data name="PartyAuthenticatedUsers" xml:space="preserve">
+    <value>Autentiserade användare</value>
+  </data>
+  <data name="PartyEveryone" xml:space="preserve">
+    <value>Alla</value>
+  </data>
+  <data name="PartyGroup" xml:space="preserve">
+    <value>Grupp</value>
+  </data>
+  <data name="PartyLogDelivery" xml:space="preserve">
+    <value>Loggleverans</value>
+  </data>
+  <data name="PartyOwner" xml:space="preserve">
+    <value>Ägare</value>
+  </data>
+  <data name="PasteNothing" xml:space="preserve">
+    <value>Kopiera eller klipp ut en fil eller mapp först.</value>
+  </data>
+  <data name="PdfOpenFailed" xml:space="preserve">
+    <value>Asura kunde inte öppna PDF-filen. Försök igen.</value>
+  </data>
+  <data name="PdfPageFailed" xml:space="preserve">
+    <value>Asura kunde inte visa den sidan. Prova en annan sida.</value>
+  </data>
+  <data name="PdfPageStatus" xml:space="preserve">
+    <value>Sida {page, number} av {count, number}</value>
+  </data>
+  <data name="PdfPreviewUnavailable" xml:space="preserve">
+    <value>Förhandsvisning av PDF är inte tillgänglig i den här versionen av Asura.</value>
+  </data>
+  <data name="PdfUnreadable" xml:space="preserve">
+    <value>Asura kunde inte öppna den här PDF-filen. Den kan vara skadad eller lösenordsskyddad.</value>
+  </data>
+  <data name="PermissionBitsName" xml:space="preserve">
+    <value>Behörighetsbitar</value>
+  </data>
+  <data name="PermissionBitsOn" xml:space="preserve">
+    <value>Behörighetsbitar på {connection}</value>
+  </data>
+  <data name="PermissionsTitle" xml:space="preserve">
+    <value>Behörigheter för ”{name}”</value>
+  </data>
+  <data name="PreparingPreviewName" xml:space="preserve">
+    <value>Förbereder förhandsvisning</value>
+  </data>
+  <data name="PreparingProvider" xml:space="preserve">
+    <value>Förbereder filleverantör</value>
+  </data>
+  <data name="PressSpaceToPreview" xml:space="preserve">
+    <value>Tryck på mellanslag för att förhandsvisa</value>
+  </data>
+  <data name="PreviewCacheOnDisk" xml:space="preserve">
+    <value>{size} på disk just nu.</value>
+  </data>
+  <data name="PreviewDownloadFile" xml:space="preserve">
+    <value>Förhandsvisning hämtar den här filen till en tillfällig plats.</value>
+  </data>
+  <data name="PreviewDownloadSize" xml:space="preserve">
+    <value>Förhandsvisning hämtar {size} till en tillfällig plats.</value>
+  </data>
+  <data name="PreviewFailed" xml:space="preserve">
+    <value>Förhandsvisningen misslyckades oväntat.</value>
+  </data>
+  <data name="PreviewHidden" xml:space="preserve">
+    <value>Förhandsvisning dold</value>
+  </data>
+  <data name="PreviewOrHexName" xml:space="preserve">
+    <value>Visa förhandsvisning eller hex</value>
+  </data>
+  <data name="PreviewOrOtherName" xml:space="preserve">
+    <value>Visa förhandsvisning eller {label}</value>
+  </data>
+  <data name="PreviewOrSourceName" xml:space="preserve">
+    <value>Visa förhandsvisning eller källa</value>
+  </data>
+  <data name="PreviewSegment" xml:space="preserve">
+    <value>Förhandsvisning</value>
+  </data>
+  <data name="PreviewSegmentHex" xml:space="preserve">
+    <value>Hex</value>
+  </data>
+  <data name="PreviewSegmentSource" xml:space="preserve">
+    <value>Källa</value>
+  </data>
+  <data name="PreviewTableColumn" xml:space="preserve">
+    <value>Kolumn {number, number}</value>
+  </data>
+  <data name="PreviewTableRowsName" xml:space="preserve">
+    <value>Rader</value>
+  </data>
+  <data name="PreviewTitle" xml:space="preserve">
+    <value>Förhandsvisning</value>
+  </data>
+  <data name="PreviewVisible" xml:space="preserve">
+    <value>Förhandsvisning synlig</value>
+  </data>
+  <data name="PreviewsNotCached" xml:space="preserve">
+    <value>Förhandsvisningar cachelagras inte.</value>
+  </data>
+  <data name="PreviousArchivePageName" xml:space="preserve">
+    <value>Föregående arkivsida</value>
+  </data>
+  <data name="PreviousPage" xml:space="preserve">
+    <value>Föregående sida</value>
+  </data>
+  <data name="PreviousPageTooltip" xml:space="preserve">
+    <value>Föregående sida</value>
+  </data>
+  <data name="PreviousPdfPageName" xml:space="preserve">
+    <value>Föregående PDF-sida</value>
+  </data>
+  <data name="PrivilegeFullControl" xml:space="preserve">
+    <value>Fullständig behörighet</value>
+  </data>
+  <data name="PrivilegeNone" xml:space="preserve">
+    <value>Ingen åtkomst</value>
+  </data>
+  <data name="PrivilegeOfParty" xml:space="preserve">
+    <value>Vad {name} har behörighet till</value>
+  </data>
+  <data name="PrivilegeReadOnly" xml:space="preserve">
+    <value>Endast läsning</value>
+  </data>
+  <data name="PrivilegeReadWrite" xml:space="preserve">
+    <value>Läs och skriv</value>
+  </data>
+  <data name="PrivilegeWriteOnly" xml:space="preserve">
+    <value>Endast skrivning</value>
+  </data>
+  <data name="ProviderAccessControlUnsupported" xml:space="preserve">
+    <value>Den här anslutningen beskriver inte vem som kan läsa eller ändra dess filer.</value>
+  </data>
+  <data name="ProviderConfigCredentialEncoding" xml:space="preserve">
+    <value>Leverantörens inloggningsuppgift måste innehålla giltig UTF-8-text.</value>
+  </data>
+  <data name="ProviderConfigCredentialReadFailed" xml:space="preserve">
+    <value>Asura kunde inte läsa leverantörens inloggningsuppgift från {store}. Kontrollera att den är upplåst och försök igen.</value>
+  </data>
+  <data name="ProviderConfigFtpDataMode" xml:space="preserve">
+    <value>FTP-läget för dataanslutning är ogiltigt.</value>
+  </data>
+  <data name="ProviderConfigFtpSecurity" xml:space="preserve">
+    <value>FTP-läget för transportsäkerhet är ogiltigt.</value>
+  </data>
+  <data name="ProviderConfigKindUnsupported" xml:space="preserve">
+    <value>Den här typen av filleverantör stöds inte.</value>
+  </data>
+  <data name="ProviderConfigLocalRootAbsolute" xml:space="preserve">
+    <value>Den lokala leverantörens rot måste vara en absolut sökväg.</value>
+  </data>
+  <data name="ProviderConfigS3CredentialMissing" xml:space="preserve">
+    <value>S3-inloggningsuppgiften saknar ''{property}''.</value>
+  </data>
+  <data name="ProviderConfigS3CredentialShape" xml:space="preserve">
+    <value>S3-inloggningsuppgiften måste vara ett JSON-objekt som innehåller accessKeyId och secretAccessKey.</value>
+  </data>
+  <data name="ProviderConfigS3PrefixEmptySegment" xml:space="preserve">
+    <value>Ett inledande S3-prefix kan inte innehålla tomma hierarkiska segment.</value>
+  </data>
+  <data name="ProviderConfigS3PrefixSlash" xml:space="preserve">
+    <value>Ett inledande S3-prefix kan inte börja med '/'; exakta nycklar med inledande snedstreck är inte hierarkiska rötter för filbläddring.</value>
+  </data>
+  <data name="ProviderConfigSftpConnection" xml:space="preserve">
+    <value>SFTP-leverantören refererar till en otillgänglig anslutningsprofil eller en profil som inte använder SSH.</value>
+  </data>
+  <data name="ProviderConfigSmbAuthentication" xml:space="preserve">
+    <value>SMB-autentiseringsläget är ogiltigt.</value>
+  </data>
+  <data name="ProviderDeferredCanceled" xml:space="preserve">
+    <value>Leverantörsåtgärden avbröts.</value>
+  </data>
+  <data name="ProviderDeferredInitFailed" xml:space="preserve">
+    <value>Det gick inte att initiera leverantören. Kontrollera dess slutpunkt och inloggningsuppgifter.</value>
+  </data>
+  <data name="ProviderDeferredUnreachable" xml:space="preserve">
+    <value>Det gick inte att initiera eller nå leverantören.</value>
+  </data>
+  <data name="ProviderNameRequired" xml:space="preserve">
+    <value>Leverantörsnamn krävs.</value>
+  </data>
+  <data name="ProviderProfileMissing" xml:space="preserve">
+    <value>Den valda profilen för filleverantören finns inte längre.</value>
+  </data>
+  <data name="ProviderRepeatedToken" xml:space="preserve">
+    <value>Filleverantören upprepade en fortsättningstoken.</value>
+  </data>
+  <data name="ProviderRuntimeFtpPlaintext" xml:space="preserve">
+    <value>FTP-inloggningsuppgifter och filinnehåll överförs utan TLS.</value>
+  </data>
+  <data name="ProviderRuntimeIdReserved" xml:space="preserve">
+    <value>Profil-ID:t 'builtin.files.home' är reserverat för den inbyggda Hem-leverantören.</value>
+  </data>
+  <data name="ProviderRuntimeOpenFailed" xml:space="preserve">
+    <value>Asura kunde inte öppna den här filplatsen. Kontrollera dess inställningar och försök igen.</value>
+  </data>
+  <data name="ProviderRuntimeReloadFailed" xml:space="preserve">
+    <value>Asura kunde inte läsa in de sparade filplatserna på nytt och använder därför fortfarande de som lästes in tidigare.</value>
+  </data>
+  <data name="ProviderRuntimeRootDenied" xml:space="preserve">
+    <value>Asura har inte behörighet att öppna platsens rotmapp. Kontrollera behörigheterna eller välj en annan mapp.</value>
+  </data>
+  <data name="ProviderRuntimeRootMissing" xml:space="preserve">
+    <value>Platsens rotmapp finns inte. Välj en annan mapp i Inställningar.</value>
+  </data>
+  <data name="ProviderRuntimeS3Prefix" xml:space="preserve">
+    <value>S3-rotprefixet väljer den inledande bläddringsplatsen; åtkomst på bucket-nivå styrs av inloggningsuppgiftens policy.</value>
+  </data>
+  <data name="ProviderRuntimeSettingsInvalid" xml:space="preserve">
+    <value>Vissa av inställningarna för den här filplatsen är ofullständiga eller ogiltiga. Kontrollera dem och försök igen.</value>
+  </data>
+  <data name="ProviderRuntimeTestCanceled" xml:space="preserve">
+    <value>Testet avbröts.</value>
+  </data>
+  <data name="ProviderRuntimeTestSucceeded" xml:space="preserve">
+    <value>Ansluten till {location} och listade dess konfigurerade rot.</value>
+  </data>
+  <data name="ProviderRuntimeUnreachable" xml:space="preserve">
+    <value>Asura kunde inte nå den här filplatsen. Kontrollera adressen och inloggningsuppgifterna och testa igen.</value>
+  </data>
+  <data name="ProviderTestCanceled" xml:space="preserve">
+    <value>Testet av leverantören avbröts.</value>
+  </data>
+  <data name="ProviderTestFailed" xml:space="preserve">
+    <value>Asura kunde inte slutföra testet av filleverantören. Försök igen.</value>
+  </data>
+  <data name="ProviderTestHint" xml:space="preserve">
+    <value>Du kan spara utan att testa.</value>
+  </data>
+  <data name="ProviderTestRefused" xml:space="preserve">
+    <value>Asura kan inte testa filleverantören med de här inställningarna. Kontrollera varje värde och testa igen.</value>
+  </data>
+  <data name="PutBackByHandAction" xml:space="preserve">
+    <value>Använd Lägg tillbaka i Papperskorgen, eller flytta tillbaka objektet manuellt.</value>
+  </data>
+  <data name="PutBackDenied" xml:space="preserve">
+    <value>”{name}” kunde inte läggas tillbaka eftersom du inte har behörighet att ändra mappen det kom från. Kontrollera mappens behörigheter och välj Ångra igen.</value>
+  </data>
+  <data name="PutBackFailed" xml:space="preserve">
+    <value>”{name}” kunde inte läggas tillbaka från Papperskorgen. Välj Ångra igen, eller öppna Papperskorgen och lägg tillbaka objektet därifrån.</value>
+  </data>
+  <data name="PutBackFailedTitle" xml:space="preserve">
+    <value>Det gick inte att lägga tillbaka från Papperskorgen</value>
+  </data>
+  <data name="PutBackNameTaken" xml:space="preserve">
+    <value>”{name}” kunde inte läggas tillbaka eftersom ett objekt med det namnet redan finns i mappen det kom från. Byt namn på eller flytta det objektet och välj Ångra igen.</value>
+  </data>
+  <data name="PutBackNotInTrash" xml:space="preserve">
+    <value>”{name}” kunde inte läggas tillbaka eftersom det inte längre finns i Papperskorgen. Uppdatera mappen för att se om det redan är tillbaka.</value>
+  </data>
+  <data name="PutBackRestAction" xml:space="preserve">
+    <value>Välj Ångra igen för att lägga tillbaka resten, eller använd Lägg tillbaka i Papperskorgen.</value>
+  </data>
+  <data name="QueueTransfer" xml:space="preserve">
+    <value>Köa överföring</value>
+  </data>
+  <data name="ReadingPreviewHeading" xml:space="preserve">
+    <value>Läser förhandsvisning…</value>
+  </data>
+  <data name="RefreshFilesName" xml:space="preserve">
+    <value>Uppdatera filer</value>
+  </data>
+  <data name="RefreshLocationTooltip" xml:space="preserve">
+    <value>Uppdatera plats</value>
+  </data>
+  <data name="RemoteDatabasePreviewUnavailable" xml:space="preserve">
+    <value>Förhandsvisning av databasfiler på andra datorer är inte tillgänglig i den här versionen av Asura.</value>
+  </data>
+  <data name="RemoteProviderBufferLimit" xml:space="preserve">
+    <value>Den begärda bufferten överskrider leverantörens gräns på {limit} byte.</value>
+  </data>
+  <data name="RemoteProviderCanceled" xml:space="preserve">
+    <value>{protocol}-åtgärden avbröts.</value>
+  </data>
+  <data name="RemoteProviderCommittedFileMissing" xml:space="preserve">
+    <value>Fjärrservern exponerade inte den slutförda filen.</value>
+  </data>
+  <data name="RemoteProviderComponentLink" xml:space="preserve">
+    <value>En del av fjärrsökvägen är en symbolisk länk.</value>
+  </data>
+  <data name="RemoteProviderComponentMissing" xml:space="preserve">
+    <value>En del av fjärrsökvägen hittades inte.</value>
+  </data>
+  <data name="RemoteProviderComponentNotFolder" xml:space="preserve">
+    <value>En del av fjärrsökvägen är inte en mapp.</value>
+  </data>
+  <data name="RemoteProviderContinuationInvalid" xml:space="preserve">
+    <value>Fortsättningstoken för {protocol} är ogiltig för den här mappen.</value>
+  </data>
+  <data name="RemoteProviderCopyLink" xml:space="preserve">
+    <value>Symboliska länkar kan inte kopieras över filleverantörsgränsen.</value>
+  </data>
+  <data name="RemoteProviderCopySpecial" xml:space="preserve">
+    <value>Särskilda fjärrobjekt kan inte kopieras över filleverantörsgränsen.</value>
+  </data>
+  <data name="RemoteProviderCreatedFolderMissing" xml:space="preserve">
+    <value>Fjärrservern exponerade inte den skapade mappen.</value>
+  </data>
+  <data name="RemoteProviderDeleteLink" xml:space="preserve">
+    <value>Den här leverantören stöder inte borttagning av symboliska länkar.</value>
+  </data>
+  <data name="RemoteProviderDeleteSpecial" xml:space="preserve">
+    <value>Den här leverantören stöder inte borttagning av särskilda fjärrobjekt.</value>
+  </data>
+  <data name="RemoteProviderDestinationExists" xml:space="preserve">
+    <value>Fjärrmålet finns redan.</value>
+  </data>
+  <data name="RemoteProviderDestinationFolder" xml:space="preserve">
+    <value>Målet är en mapp.</value>
+  </data>
+  <data name="RemoteProviderDestinationMissing" xml:space="preserve">
+    <value>Fjärrmålet finns inte.</value>
+  </data>
+  <data name="RemoteProviderDestinationNotWritable" xml:space="preserve">
+    <value>Målströmmen är inte skrivbar.</value>
+  </data>
+  <data name="RemoteProviderDestinationVersionStale" xml:space="preserve">
+    <value>Fjärrmålets version är inaktuell.</value>
+  </data>
+  <data name="RemoteProviderEntryNotFound" xml:space="preserve">
+    <value>Fjärrobjektet hittades inte.</value>
+  </data>
+  <data name="RemoteProviderFileChanged" xml:space="preserve">
+    <value>Fjärrfilen ändrades eller avslutades under den begränsade läsningen.</value>
+  </data>
+  <data name="RemoteProviderFileNotFound" xml:space="preserve">
+    <value>Fjärrfilen hittades inte.</value>
+  </data>
+  <data name="RemoteProviderFilesystemRootLink" xml:space="preserve">
+    <value>Fjärrfilsystemets rot är en symbolisk länk.</value>
+  </data>
+  <data name="RemoteProviderFilesystemRootMissing" xml:space="preserve">
+    <value>Fjärrfilsystemets rot hittades inte.</value>
+  </data>
+  <data name="RemoteProviderFilesystemRootNotFolder" xml:space="preserve">
+    <value>Fjärrfilsystemets rot är inte en mapp.</value>
+  </data>
+  <data name="RemoteProviderFolderNotEmpty" xml:space="preserve">
+    <value>Fjärrmappen är inte tom.</value>
+  </data>
+  <data name="RemoteProviderFolderNotFound" xml:space="preserve">
+    <value>Fjärrmappen hittades inte.</value>
+  </data>
+  <data name="RemoteProviderFolderTransfer" xml:space="preserve">
+    <value>Den här leverantören stöder inte mappöverföringar.</value>
+  </data>
+  <data name="RemoteProviderInvalidRevision" xml:space="preserve">
+    <value>{protocol}-servern returnerade en ogiltig metadatarevision.</value>
+  </data>
+  <data name="RemoteProviderLocationIsFolder" xml:space="preserve">
+    <value>Fjärrplatsen är en mapp.</value>
+  </data>
+  <data name="RemoteProviderMoveDeleteCanceled" xml:space="preserve">
+    <value>Målet slutfördes, men borttagningen av fjärrkällan avbröts.</value>
+  </data>
+  <data name="RemoteProviderMoveDeleteFailed" xml:space="preserve">
+    <value>Målet slutfördes, men fjärrkällan kunde inte tas bort.</value>
+  </data>
+  <data name="RemoteProviderNoFileSize" xml:space="preserve">
+    <value>{protocol}-servern rapporterade inte någon begränsad filstorlek.</value>
+  </data>
+  <data name="RemoteProviderNoPermissions" xml:space="preserve">
+    <value>{protocol}-servern rapporterade inga behörigheter för det här objektet.</value>
+  </data>
+  <data name="RemoteProviderNoSourceSize" xml:space="preserve">
+    <value>{protocol}-servern rapporterade inte någon begränsad källstorlek.</value>
+  </data>
+  <data name="RemoteProviderNonFolderExists" xml:space="preserve">
+    <value>Ett objekt som inte är en mapp finns redan på målet.</value>
+  </data>
+  <data name="RemoteProviderNotFolder" xml:space="preserve">
+    <value>Fjärrplatsen är inte en mapp.</value>
+  </data>
+  <data name="RemoteProviderOffsetBeyondEnd" xml:space="preserve">
+    <value>Den begärda positionen ligger utanför fjärrfilen.</value>
+  </data>
+  <data name="RemoteProviderOtherLocation" xml:space="preserve">
+    <value>Platsen tillhör inte den här {protocol}-leverantören.</value>
+  </data>
+  <data name="RemoteProviderPageTooLarge" xml:space="preserve">
+    <value>Den begärda listsidan för {protocol} är för stor.</value>
+  </data>
+  <data name="RemoteProviderPermissionBitsOnly" xml:space="preserve">
+    <value>Ett {protocol}-filsystem beskrivs av sina behörighetsbitar, inte av en lista med tilldelningar.</value>
+  </data>
+  <data name="RemoteProviderReadLink" xml:space="preserve">
+    <value>Symboliska länkar kan inte läsas över filleverantörsgränsen.</value>
+  </data>
+  <data name="RemoteProviderReadSpecial" xml:space="preserve">
+    <value>Särskilda fjärrobjekt kan inte läsas över filleverantörsgränsen.</value>
+  </data>
+  <data name="RemoteProviderReadTooLarge" xml:space="preserve">
+    <value>Den begärda läsningen överskrider leverantörens gräns för begränsad läsning.</value>
+  </data>
+  <data name="RemoteProviderRecursiveLink" xml:space="preserve">
+    <value>Rekursiv borttagning stoppades vid en symbolisk länk.</value>
+  </data>
+  <data name="RemoteProviderRecursiveSpecial" xml:space="preserve">
+    <value>Rekursiv borttagning stoppades vid ett särskilt fjärrobjekt.</value>
+  </data>
+  <data name="RemoteProviderRecursiveUnsafeName" xml:space="preserve">
+    <value>Fjärrservern returnerade ett osäkert namn för rekursiv borttagning.</value>
+  </data>
+  <data name="RemoteProviderRenameIntoDescendant" xml:space="preserve">
+    <value>Ett fjärrobjekt kan inte byta namn till en egen underordnad mapp.</value>
+  </data>
+  <data name="RemoteProviderRenameLink" xml:space="preserve">
+    <value>En symbolisk länk kan inte byta namn via den här leverantören.</value>
+  </data>
+  <data name="RemoteProviderRenameOverFolder" xml:space="preserve">
+    <value>En fjärrmapp kan inte ersättas genom ett namnbyte.</value>
+  </data>
+  <data name="RemoteProviderRenameOverLink" xml:space="preserve">
+    <value>En symbolisk länk kan inte ersättas genom ett namnbyte.</value>
+  </data>
+  <data name="RemoteProviderRenameOverSpecial" xml:space="preserve">
+    <value>Ett särskilt fjärrobjekt kan inte ersättas genom ett namnbyte.</value>
+  </data>
+  <data name="RemoteProviderRenameSame" xml:space="preserve">
+    <value>Källa och mål för namnbytet på fjärrplatsen kan peka på samma objekt.</value>
+  </data>
+  <data name="RemoteProviderRenameSpecial" xml:space="preserve">
+    <value>Ett särskilt fjärrobjekt kan inte byta namn via den här leverantören.</value>
+  </data>
+  <data name="RemoteProviderRenamedEntryMissing" xml:space="preserve">
+    <value>Fjärrservern exponerade inte objektet som bytt namn.</value>
+  </data>
+  <data name="RemoteProviderRootCreate" xml:space="preserve">
+    <value>Den konfigurerade fjärrroten kan inte skapas eller ersättas.</value>
+  </data>
+  <data name="RemoteProviderRootDelete" xml:space="preserve">
+    <value>Den konfigurerade fjärrroten kan inte tas bort.</value>
+  </data>
+  <data name="RemoteProviderRootMissing" xml:space="preserve">
+    <value>Den konfigurerade fjärrroten hittades inte.</value>
+  </data>
+  <data name="RemoteProviderRootRename" xml:space="preserve">
+    <value>Den konfigurerade fjärrroten kan inte byta namn eller ersättas.</value>
+  </data>
+  <data name="RemoteProviderRootReplaceFile" xml:space="preserve">
+    <value>Den konfigurerade fjärrroten kan inte ersättas med en fil.</value>
+  </data>
+  <data name="RemoteProviderSnapshotLimit" xml:space="preserve">
+    <value>Fjärrmappen överskrider den begränsade ögonblicksbildsgränsen på {entries} objekt eller {bytes} UTF-8-namnbyte.</value>
+  </data>
+  <data name="RemoteProviderSourceChanged" xml:space="preserve">
+    <value>Fjärrkällan ändrades innan målet kunde slutföras.</value>
+  </data>
+  <data name="RemoteProviderSourceNotFound" xml:space="preserve">
+    <value>Fjärrkällan hittades inte.</value>
+  </data>
+  <data name="RemoteProviderSourceNotReadable" xml:space="preserve">
+    <value>Källströmmen är inte läsbar.</value>
+  </data>
+  <data name="RemoteProviderStreamEnded" xml:space="preserve">
+    <value>{protocol}-strömmen avslutades före det angivna antalet byte.</value>
+  </data>
+  <data name="RemoteProviderTransferOverLink" xml:space="preserve">
+    <value>En symbolisk länk kan inte ersättas av en överföring.</value>
+  </data>
+  <data name="RemoteProviderTransferOverLinkStream" xml:space="preserve">
+    <value>En symbolisk länk kan inte ersättas av en överföring.</value>
+  </data>
+  <data name="RemoteProviderTransferOverSpecial" xml:space="preserve">
+    <value>Ett särskilt fjärrobjekt kan inte ersättas av en överföring.</value>
+  </data>
+  <data name="RemoteProviderTransferOverSpecialStream" xml:space="preserve">
+    <value>Ett särskilt fjärrobjekt kan inte ersättas av en överföring.</value>
+  </data>
+  <data name="RemoteProviderTransferRoot" xml:space="preserve">
+    <value>Den konfigurerade fjärrroten kan inte överföras eller ersättas.</value>
+  </data>
+  <data name="RemoteProviderTransferSame" xml:space="preserve">
+    <value>Fjärröverföringens källa och mål måste vara olika sökvägar.</value>
+  </data>
+  <data name="RemoteProviderTransportFailed" xml:space="preserve">
+    <value>{protocol}-transporten misslyckades.</value>
+  </data>
+  <data name="RemoteProviderUnrepresentableName" xml:space="preserve">
+    <value>{protocol}-servern returnerade ett filnamn som inte kan representeras.</value>
+  </data>
+  <data name="RemoteProviderUnsafeName" xml:space="preserve">
+    <value>{protocol}-servern returnerade ett osäkert filnamn.</value>
+  </data>
+  <data name="RemoteProviderUnsupportedName" xml:space="preserve">
+    <value>Sökvägen innehåller ett namn som inte stöds av den här {protocol}-leverantören.</value>
+  </data>
+  <data name="RemoteProviderVersionStale" xml:space="preserve">
+    <value>Fjärrplatsens version är inaktuell.</value>
+  </data>
+  <data name="RemoteProviderVersionedDestination" xml:space="preserve">
+    <value>Ett versionshanterat mål kräver samma förhandsvillkor för versionsmatchning.</value>
+  </data>
+  <data name="RemoteProviderWriteOverLink" xml:space="preserve">
+    <value>En symbolisk länk kan inte ersättas genom en skrivning.</value>
+  </data>
+  <data name="RemoteProviderWriteOverSpecial" xml:space="preserve">
+    <value>Ett särskilt fjärrobjekt kan inte ersättas genom en skrivning.</value>
+  </data>
+  <data name="RemoteRootRequired" xml:space="preserve">
+    <value>Fjärrrot krävs.</value>
+  </data>
+  <data name="RemoteServiceBadRequest" xml:space="preserve">
+    <value>{service, select, s3 {S3-tjänsten godkände inte den här platsen eller begäran.} other {WebDAV-servern godkände inte den här platsen eller begäran.}}</value>
+  </data>
+  <data name="RemoteServiceBusy" xml:space="preserve">
+    <value>{service, select, s3 {S3-tjänsten är upptagen och bad Asura att vänta.} other {WebDAV-servern är upptagen och bad Asura att vänta.}}</value>
+  </data>
+  <data name="RemoteServiceClosedEarly" xml:space="preserve">
+    <value>{service, select, s3 {Anslutningen till S3-tjänsten stängdes innan överföringen slutfördes.} other {Anslutningen till WebDAV-servern stängdes innan överföringen slutfördes.}}</value>
+  </data>
+  <data name="RemoteServiceConflict" xml:space="preserve">
+    <value>{service, select, s3 {S3-tjänsten kunde inte göra ändringen eftersom något annat ändrades samtidigt, eller så saknas en överordnad mapp.} other {WebDAV-servern kunde inte göra ändringen eftersom något annat ändrades samtidigt, eller så saknas en överordnad mapp.}}</value>
+  </data>
+  <data name="RemoteServiceFailed" xml:space="preserve">
+    <value>{service, select, s3 {S3-tjänsten kunde inte slutföra begäran.} other {WebDAV-servern kunde inte slutföra begäran.}}</value>
+  </data>
+  <data name="RemoteServiceForbidden" xml:space="preserve">
+    <value>{service, select, s3 {S3-tjänsten tillåter inte den här åtgärden för det här kontot.} other {WebDAV-servern tillåter inte den här åtgärden för det här kontot.}}</value>
+  </data>
+  <data name="RemoteServiceInterrupted" xml:space="preserve">
+    <value>{service, select, s3 {Anslutningen till S3-tjänsten avbröts.} other {Anslutningen till WebDAV-servern avbröts.}}</value>
+  </data>
+  <data name="RemoteServiceItemChanged" xml:space="preserve">
+    <value>{service, select, s3 {Objektet ändrades på S3-tjänsten efter att Asura läste det senast.} other {Objektet ändrades på WebDAV-servern efter att Asura läste det senast.}}</value>
+  </data>
+  <data name="RemoteServiceItemGone" xml:space="preserve">
+    <value>{service, select, s3 {Objektet finns inte kvar på S3-tjänsten.} other {Objektet finns inte kvar på WebDAV-servern.}}</value>
+  </data>
+  <data name="RemoteServiceItemLocked" xml:space="preserve">
+    <value>{service, select, s3 {Objektet är låst på S3-tjänsten.} other {Objektet är låst på WebDAV-servern.}}</value>
+  </data>
+  <data name="RemoteServiceNameExists" xml:space="preserve">
+    <value>{service, select, s3 {Ett objekt med det namnet finns redan på S3-tjänsten.} other {Ett objekt med det namnet finns redan på WebDAV-servern.}}</value>
+  </data>
+  <data name="RemoteServicePartial" xml:space="preserve">
+    <value>{service, select, s3 {S3-tjänsten slutförde bara en del av ändringen.} other {WebDAV-servern slutförde bara en del av ändringen.}}</value>
+  </data>
+  <data name="RemoteServiceRangeUnavailable" xml:space="preserve">
+    <value>{service, select, s3 {S3-tjänsten kunde inte returnera den delen av filen.} other {WebDAV-servern kunde inte returnera den delen av filen.}}</value>
+  </data>
+  <data name="RemoteServiceServerError" xml:space="preserve">
+    <value>{service, select, s3 {S3-tjänsten fick ett problem och kunde inte slutföra begäran.} other {WebDAV-servern fick ett problem och kunde inte slutföra begäran.}}</value>
+  </data>
+  <data name="RemoteServiceSignInRejected" xml:space="preserve">
+    <value>{service, select, s3 {S3-tjänsten godkände inte inloggningsuppgifterna.} other {WebDAV-servern godkände inte inloggningsuppgifterna.}}</value>
+  </data>
+  <data name="RemoteServiceStorageFull" xml:space="preserve">
+    <value>{service, select, s3 {Lagringsutrymmet på S3-tjänsten är slut.} other {Lagringsutrymmet på WebDAV-servern är slut.}}</value>
+  </data>
+  <data name="RemoteServiceTimedOut" xml:space="preserve">
+    <value>{service, select, s3 {S3-tjänsten svarade inte i tid.} other {WebDAV-servern svarade inte i tid.}}</value>
+  </data>
+  <data name="RemoteServiceUnreachable" xml:space="preserve">
+    <value>{service, select, s3 {Asura kunde inte nå S3-tjänsten.} other {Asura kunde inte nå WebDAV-servern.}}</value>
+  </data>
+  <data name="RemoteServiceUnreadableReply" xml:space="preserve">
+    <value>{service, select, s3 {S3-tjänsten skickade ett svar som Asura inte kunde läsa.} other {WebDAV-servern skickade ett svar som Asura inte kunde läsa.}}</value>
+  </data>
+  <data name="RemoteServiceUnsupported" xml:space="preserve">
+    <value>{service, select, s3 {S3-tjänsten stöder inte den här åtgärden.} other {WebDAV-servern stöder inte den här åtgärden.}}</value>
+  </data>
+  <data name="RenameTitle" xml:space="preserve">
+    <value>Byt namn på objekt</value>
+  </data>
+  <data name="ReplaceTrustedKey" xml:space="preserve">
+    <value>Ersätt betrodd nyckel…</value>
+  </data>
+  <data name="ReplacingHostKey" xml:space="preserve">
+    <value>Ersätter den exakta granskade värdnyckeln…</value>
+  </data>
+  <data name="ResizeNameSizeColumnsName" xml:space="preserve">
+    <value>Ändra storlek på kolumnerna för filnamn och storlek</value>
+  </data>
+  <data name="ResizePreviewName" xml:space="preserve">
+    <value>Ändra storlek på filförhandsvisning</value>
+  </data>
+  <data name="ResizeSizeModifiedColumnsName" xml:space="preserve">
+    <value>Ändra storlek på kolumnerna för filstorlek och ändringsdatum</value>
+  </data>
+  <data name="RestoreNameTaken" xml:space="preserve">
+    <value>Ett objekt med namnet ”{name}” finns redan i den mappen.</value>
+  </data>
+  <data name="ResultCount" xml:space="preserve">
+    <value>{count, plural, one {# resultat} other {# resultat}}</value>
+  </data>
+  <data name="ResultCountAtLeast" xml:space="preserve">
+    <value>{count, plural, other {#+ resultat}}</value>
+  </data>
+  <data name="RetryLocationName" xml:space="preserve">
+    <value>Försök läsa den här platsen igen</value>
+  </data>
+  <data name="S3ProviderBucketRoot" xml:space="preserve">
+    <value>S3-bucketens rot är inte ett objekt.</value>
+  </data>
+  <data name="S3ProviderCanceled" xml:space="preserve">
+    <value>S3-åtgärden avbröts.</value>
+  </data>
+  <data name="S3ProviderContinuationInvalid" xml:space="preserve">
+    <value>S3-fortsättningstoken är ogiltig för det här prefixet.</value>
+  </data>
+  <data name="S3ProviderCopySame" xml:space="preserve">
+    <value>Källa och mål för S3-kopieringen har samma objektnyckel.</value>
+  </data>
+  <data name="S3ProviderDeleteExists" xml:space="preserve">
+    <value>S3-objektet finns, men borttagningen krävde att det inte skulle finnas.</value>
+  </data>
+  <data name="S3ProviderGrantsOnly" xml:space="preserve">
+    <value>Ett objektlager beskrivs av vem som har beviljats vad, inte av behörighetsbitar.</value>
+  </data>
+  <data name="S3ProviderInvalidETag" xml:space="preserve">
+    <value>S3-tjänsten returnerade en ogiltig eller saknad ETag.</value>
+  </data>
+  <data name="S3ProviderKeyEncoding" xml:space="preserve">
+    <value>En S3-objektnyckel måste vara giltig Unicode-text med en exakt UTF-8-representation.</value>
+  </data>
+  <data name="S3ProviderKeyLength" xml:space="preserve">
+    <value>En S3-objektnyckel måste innehålla mellan 1 och 1 024 UTF-8-byte.</value>
+  </data>
+  <data name="S3ProviderKeyNotPrefix" xml:space="preserve">
+    <value>En exakt S3-objektnyckel är inte ett navigeringsbart prefix.</value>
+  </data>
+  <data name="S3ProviderNoFolders" xml:space="preserve">
+    <value>S3-buckets stöder inte att skapa mappar.</value>
+  </data>
+  <data name="S3ProviderNoMove" xml:space="preserve">
+    <value>S3 stöder inte direkta flyttningar eftersom kopiera-sedan-ta-bort kan slutföra bara ena sidan.</value>
+  </data>
+  <data name="S3ProviderNoPrefixCopy" xml:space="preserve">
+    <value>Kopiering av S3-prefix stöds inte.</value>
+  </data>
+  <data name="S3ProviderNoPrefixDelete" xml:space="preserve">
+    <value>Att ta bort ett S3-prefix skulle kräva en obegränsad åtgärd över flera objekt.</value>
+  </data>
+  <data name="S3ProviderNoRename" xml:space="preserve">
+    <value>Portabla S3-namnbyten är inte tillgängliga mellan S3-kompatibla tjänster.</value>
+  </data>
+  <data name="S3ProviderObjectChanged" xml:space="preserve">
+    <value>S3-objektet ändrades innan det begärda intervallet hann läsas.</value>
+  </data>
+  <data name="S3ProviderOtherLocation" xml:space="preserve">
+    <value>Platsen tillhör en annan S3-profil eller bucket-auktoritet.</value>
+  </data>
+  <data name="S3ProviderPageTooLarge" xml:space="preserve">
+    <value>Den begärda S3-listsidan är för stor.</value>
+  </data>
+  <data name="S3ProviderPrefixEmpty" xml:space="preserve">
+    <value>S3-prefixet innehåller inga objekt.</value>
+  </data>
+  <data name="S3ProviderPrefixVersionInvalid" xml:space="preserve">
+    <value>S3-prefixplatsens version är ogiltig.</value>
+  </data>
+  <data name="S3ProviderRangeEnded" xml:space="preserve">
+    <value>S3-intervallsvaret avslutades innan alla angivna byte togs emot.</value>
+  </data>
+  <data name="S3ProviderReadOffset" xml:space="preserve">
+    <value>Den begärda läspositionen ligger efter slutet av S3-objektet.</value>
+  </data>
+  <data name="S3ProviderReadPrefix" xml:space="preserve">
+    <value>Ett S3-prefix kan inte läsas som ett objekt.</value>
+  </data>
+  <data name="S3ProviderReadTooLarge" xml:space="preserve">
+    <value>Den begärda läsningen överskrider leverantörens gräns för begränsad läsning.</value>
+  </data>
+  <data name="S3ProviderRepeatedToken" xml:space="preserve">
+    <value>S3-tjänsten upprepade en fortsättningstoken vid listning av det här prefixet.</value>
+  </data>
+  <data name="S3ProviderTooLarge" xml:space="preserve">
+    <value>S3-tjänsten godkände inte begäran eftersom objektet är för stort eller begäran överskrider en tjänstegräns.</value>
+  </data>
+  <data name="S3ProviderTooManyEntries" xml:space="preserve">
+    <value>S3-tjänsten returnerade fler objekt än begärt.</value>
+  </data>
+  <data name="S3ProviderTruncatedList" xml:space="preserve">
+    <value>S3-tjänsten kortade av ett listsvar utan fortsättningstoken.</value>
+  </data>
+  <data name="S3ProviderUploadIncomplete" xml:space="preserve">
+    <value>S3-transporten läste inte in hela det angivna objektinnehållet.</value>
+  </data>
+  <data name="S3ProviderVersionStale" xml:space="preserve">
+    <value>Den begärda S3-objektversionen är inaktuell.</value>
+  </data>
+  <data name="SavedProviderNotAvailableNow" xml:space="preserve">
+    <value>Den här panelens filleverantör är inte tillgänglig just nu.</value>
+  </data>
+  <data name="SavedProviderUnavailable" xml:space="preserve">
+    <value>Sparad filleverantör är inte tillgänglig</value>
+  </data>
+  <data name="SavedProviderUnavailableDetail" xml:space="preserve">
+    <value>Den här panelens filleverantör är inte tillgänglig. Välj en annan filleverantör för den sparade vyn i Inställningar, eller kontrollera filleverantörens inställningar.</value>
+  </data>
+  <data name="SavedStartupLocationInvalid" xml:space="preserve">
+    <value>Sparad startplats är ogiltig</value>
+  </data>
+  <data name="SavedStartupLocationInvalidDetail" xml:space="preserve">
+    <value>Den här panelens startmapp finns inte hos dess filleverantör. Välj en annan startmapp för den sparade vyn i Inställningar och öppna den sedan igen.</value>
+  </data>
+  <data name="SearchFailed" xml:space="preserve">
+    <value>Filleverantören misslyckades oväntat under sökningen på den här platsen.</value>
+  </data>
+  <data name="SearchLocationName" xml:space="preserve">
+    <value>Sök på den här platsen</value>
+  </data>
+  <data name="SearchResultCount" xml:space="preserve">
+    <value>{count, plural, one {# sökresultat} other {# sökresultat}}</value>
+  </data>
+  <data name="SearchResultsFound" xml:space="preserve">
+    <value>{count, plural, one {# sökresultat hittat…} other {# sökresultat hittade…}}</value>
+  </data>
+  <data name="SearchWatermark" xml:space="preserve">
+    <value>Sök</value>
+  </data>
+  <data name="SelectFileToPreview" xml:space="preserve">
+    <value>Välj en fil för att förhandsvisa den.</value>
+  </data>
+  <data name="SelectItemToDownload" xml:space="preserve">
+    <value>Välj en fil eller mapp att hämta.</value>
+  </data>
+  <data name="SelectedFileGone" xml:space="preserve">
+    <value>Den valda filen finns inte längre. Välj den igen.</value>
+  </data>
+  <data name="SelectionOutsideComputer" xml:space="preserve">
+    <value>Markeringen innehåller ett objekt utanför den här datorns filer.</value>
+  </data>
+  <data name="ServiceUriAbsolute" xml:space="preserve">
+    <value>Tjänst-URI måste vara en absolut URI.</value>
+  </data>
+  <data name="ServiceUriRequired" xml:space="preserve">
+    <value>Tjänst-URI krävs.</value>
+  </data>
+  <data name="SftpEndpoint" xml:space="preserve">
+    <value>SSH-anslutning {connection} · {root}</value>
+  </data>
+  <data name="SftpSessionAdapterFailed" xml:space="preserve">
+    <value>SFTP-adaptern misslyckades.</value>
+  </data>
+  <data name="SftpSessionAuthenticationFailed" xml:space="preserve">
+    <value>SFTP-autentisering misslyckades.</value>
+  </data>
+  <data name="SftpSessionConnectionFailed" xml:space="preserve">
+    <value>SFTP-anslutningen misslyckades.</value>
+  </data>
+  <data name="SftpSessionCredentialUnresolved" xml:space="preserve">
+    <value>Det gick inte att slå upp SFTP-inloggningsuppgiften.</value>
+  </data>
+  <data name="SftpSessionDenied" xml:space="preserve">
+    <value>SFTP-servern nekade åtgärden.</value>
+  </data>
+  <data name="SftpSessionHostKeyChanged" xml:space="preserve">
+    <value>SFTP-serverns värdnyckel har ändrats. Granska SFTP-leverantören innan du återansluter.</value>
+  </data>
+  <data name="SftpSessionHostKeyStoreInvalid" xml:space="preserve">
+    <value>Lagringsplatsen för betrodda SSH-värdnycklar är otillgänglig eller felaktigt utformad.</value>
+  </data>
+  <data name="SftpSessionHostKeyUntrusted" xml:space="preserve">
+    <value>SFTP-serverns värdnyckel är inte betrodd. Granska SFTP-leverantören innan du återansluter.</value>
+  </data>
+  <data name="SftpSessionIsFolder" xml:space="preserve">
+    <value>Det objektet är en mapp.</value>
+  </data>
+  <data name="SftpSessionNetworkFailed" xml:space="preserve">
+    <value>SFTP-nätverksanslutningen misslyckades.</value>
+  </data>
+  <data name="SftpSessionNoIdentity" xml:space="preserve">
+    <value>Ingen SSH-identitet är tillgänglig för den delade anslutningstransporten.</value>
+  </data>
+  <data name="SftpSessionNotFolder" xml:space="preserve">
+    <value>Det objektet är inte en mapp.</value>
+  </data>
+  <data name="SftpSessionPathNotFound" xml:space="preserve">
+    <value>SFTP-sökvägen hittades inte.</value>
+  </data>
+  <data name="SftpSessionRejected" xml:space="preserve">
+    <value>SFTP-servern avvisade åtgärden.</value>
+  </data>
+  <data name="SftpSessionStreamFailed" xml:space="preserve">
+    <value>SFTP-strömmen misslyckades.</value>
+  </data>
+  <data name="SftpSessionTimedOut" xml:space="preserve">
+    <value>Tidsgränsen för SFTP-åtgärden överskreds.</value>
+  </data>
+  <data name="SftpSessionTooManyItems" xml:space="preserve">
+    <value>Mappen har för många objekt för att Asura ska kunna kontrollera dem.</value>
+  </data>
+  <data name="SftpSessionUnsupported" xml:space="preserve">
+    <value>SFTP-servern stöder inte åtgärden.</value>
+  </data>
+  <data name="SftpSessionUsernameRequired" xml:space="preserve">
+    <value>SSH-profilen kräver ett uttryckligt användarnamn för SFTP.</value>
+  </data>
+  <data name="ShowHiddenFiles" xml:space="preserve">
+    <value>Visa dolda filer</value>
+  </data>
+  <data name="ShownOfTotal" xml:space="preserve">
+    <value>{shown, number} av {total}</value>
+  </data>
+  <data name="SmbServerRequired" xml:space="preserve">
+    <value>SMB-server krävs.</value>
+  </data>
+  <data name="SmbSessionAdapterFailed" xml:space="preserve">
+    <value>SMB-adaptern misslyckades.</value>
+  </data>
+  <data name="SmbSessionAuthenticationRejected" xml:space="preserve">
+    <value>SMB-servern avvisade autentiseringen.</value>
+  </data>
+  <data name="SmbSessionCredentialUnavailable" xml:space="preserve">
+    <value>Asura kunde inte hämta inloggningsuppgifterna för den här SMB-anslutningen.</value>
+  </data>
+  <data name="SmbSessionExtraBytes" xml:space="preserve">
+    <value>SMB-servern returnerade fler byte än begärt.</value>
+  </data>
+  <data name="SmbSessionInvalidTransferSize" xml:space="preserve">
+    <value>SMB-servern förhandlade fram en ogiltig överföringsstorlek.</value>
+  </data>
+  <data name="SmbSessionInvalidWriteLength" xml:space="preserve">
+    <value>SMB-servern rapporterade en ogiltig skrivlängd.</value>
+  </data>
+  <data name="SmbSessionNetworkFailed" xml:space="preserve">
+    <value>SMB-nätverksanslutningen misslyckades.</value>
+  </data>
+  <data name="SmbSessionOpenFailed" xml:space="preserve">
+    <value>SMB-adaptern kunde inte öppna en session.</value>
+  </data>
+  <data name="SmbSessionPasswordEncoding" xml:space="preserve">
+    <value>SMB-lösenordet måste lagras som giltig UTF-8-text.</value>
+  </data>
+  <data name="SmbSessionPathInvalid" xml:space="preserve">
+    <value>SMB-sökvägen är ogiltig.</value>
+  </data>
+  <data name="SmbSessionPathTooLong" xml:space="preserve">
+    <value>SMB-sökvägen överskrider den längd som stöds.</value>
+  </data>
+  <data name="SmbSessionTransportFailed" xml:space="preserve">
+    <value>SMB-transporten misslyckades.</value>
+  </data>
+  <data name="SmbSessionUnavailable" xml:space="preserve">
+    <value>SMB-anslutningen är inte längre tillgänglig.</value>
+  </data>
+  <data name="SmbSessionUnreachable" xml:space="preserve">
+    <value>Asura kunde inte nå SMB-servern.</value>
+  </data>
+  <data name="SmbSessionUnsupportedIdentity" xml:space="preserve">
+    <value>SMB-servern returnerade en objektidentitet som inte stöds.</value>
+  </data>
+  <data name="SmbSessionUnsupportedMetadata" xml:space="preserve">
+    <value>SMB-servern returnerade metadata som inte stöds.</value>
+  </data>
+  <data name="SmbSessionUnsupportedName" xml:space="preserve">
+    <value>SMB-sökvägen innehåller ett namn som inte stöds.</value>
+  </data>
+  <data name="SmbShareRequired" xml:space="preserve">
+    <value>SMB-resurs krävs.</value>
+  </data>
+  <data name="SmbUsernameRequired" xml:space="preserve">
+    <value>SMB-användarnamn krävs.</value>
+  </data>
+  <data name="SortAndViewOptionsTooltip" xml:space="preserve">
+    <value>Sorterings- och visningsalternativ</value>
+  </data>
+  <data name="SortByLabel" xml:space="preserve">
+    <value>Sortera efter</value>
+  </data>
+  <data name="SortByModifiedName" xml:space="preserve">
+    <value>Sortera filer efter ändringsdatum</value>
+  </data>
+  <data name="SortByNameName" xml:space="preserve">
+    <value>Sortera filer efter namn</value>
+  </data>
+  <data name="SortBySizeName" xml:space="preserve">
+    <value>Sortera filer efter storlek</value>
+  </data>
+  <data name="SortDirectionName" xml:space="preserve">
+    <value>Sorteringsriktning för filer</value>
+  </data>
+  <data name="SortFieldName" xml:space="preserve">
+    <value>Sorteringsfält för filer</value>
+  </data>
+  <data name="SortOrderLabel" xml:space="preserve">
+    <value>Ordning</value>
+  </data>
+  <data name="SortedAscending" xml:space="preserve">
+    <value>Sorterad stigande</value>
+  </data>
+  <data name="SortedDescending" xml:space="preserve">
+    <value>Sorterad fallande</value>
+  </data>
+  <data name="SshAgentUnavailable" xml:space="preserve">
+    <value>Systemets SSH-agent är otillgänglig.</value>
+  </data>
+  <data name="SshBridgeAuthenticationFailed" xml:space="preserve">
+    <value>Den delade anslutningstransporten kunde inte autentisera den här SSH-anslutningen.</value>
+  </data>
+  <data name="SshBridgeHostKeyChanged" xml:space="preserve">
+    <value>SSH-serverns värdnyckel har ändrats.</value>
+  </data>
+  <data name="SshBridgeHostKeyUntrusted" xml:space="preserve">
+    <value>SSH-serverns värdnyckel är inte betrodd.</value>
+  </data>
+  <data name="SshBridgeUnavailable" xml:space="preserve">
+    <value>Den delade SSH-anslutningstransporten är otillgänglig.</value>
+  </data>
+  <data name="SshBridgeUnreachable" xml:space="preserve">
+    <value>Den delade anslutningstransporten kunde inte nå SSH-servern.</value>
+  </data>
+  <data name="TestingLocation" xml:space="preserve">
+    <value>Testar filplats</value>
+  </data>
+  <data name="TestingLocationDetail" xml:space="preserve">
+    <value>Ansluter och listar startmappen…</value>
+  </data>
+  <data name="TogglePreviewName" xml:space="preserve">
+    <value>Visa eller dölj filförhandsvisning</value>
+  </data>
+  <data name="TogglePreviewTooltip" xml:space="preserve">
+    <value>Visa eller dölj förhandsvisning</value>
+  </data>
+  <data name="TrackedFileCountOrNone" xml:space="preserve">
+    <value>{count, plural, =0 {Inga spårade filer} one {# spårad fil} other {# spårade filer}}</value>
+  </data>
+  <data name="TransferCompletedNotification" xml:space="preserve">
+    <value>Filöverföring slutförd</value>
+  </data>
+  <data name="TransferConflictLabel" xml:space="preserve">
+    <value>När målet redan finns</value>
+  </data>
+  <data name="TransferCount" xml:space="preserve">
+    <value>{count, plural, one {# överföring} other {# överföringar}}</value>
+  </data>
+  <data name="TransferDestinationLocationHint" xml:space="preserve">
+    <value>Asura läser det här som en plats på målet, aldrig som en del av ett kommando.</value>
+  </data>
+  <data name="TransferDestinationLocationLabel" xml:space="preserve">
+    <value>Målplats</value>
+  </data>
+  <data name="TransferDestinationProviderLabel" xml:space="preserve">
+    <value>Målleverantör</value>
+  </data>
+  <data name="TransferDialogSubtitle" xml:space="preserve">
+    <value>Granska och hantera filöverföringar.</value>
+  </data>
+  <data name="TransferDialogTitle" xml:space="preserve">
+    <value>Köa filöverföring</value>
+  </data>
+  <data name="TransferDropTargetName" xml:space="preserve">
+    <value>Släppmål för filöverföring</value>
+  </data>
+  <data name="TransferFailedNotification" xml:space="preserve">
+    <value>Filöverföring misslyckades</value>
+  </data>
+  <data name="TransferInProgress" xml:space="preserve">
+    <value>Överföring pågår</value>
+  </data>
+  <data name="TransferOperationCopy" xml:space="preserve">
+    <value>Kopiera</value>
+  </data>
+  <data name="TransferOperationLabel" xml:space="preserve">
+    <value>Åtgärd</value>
+  </data>
+  <data name="TransferOperationMove" xml:space="preserve">
+    <value>Flytta</value>
+  </data>
+  <data name="TransferProgress" xml:space="preserve">
+    <value>Överföring · {percent}</value>
+  </data>
+  <data name="TransferQueueAlreadyFinished" xml:space="preserve">
+    <value>Den här överföringen är redan slutförd.</value>
+  </data>
+  <data name="TransferQueueCanceled" xml:space="preserve">
+    <value>Överföringen avbröts.</value>
+  </data>
+  <data name="TransferQueueDestinationFailed" xml:space="preserve">
+    <value>Målströmmen misslyckades innan överföringen slutfördes.</value>
+  </data>
+  <data name="TransferQueueFolderTooLarge" xml:space="preserve">
+    <value>Mappen innehåller för många objekt för en köad överföring.</value>
+  </data>
+  <data name="TransferQueueFolderUnsupported" xml:space="preserve">
+    <value>Mappöverföring kräver listning och läsning vid källan samt mappskapande och strömmande skrivning vid målet.</value>
+  </data>
+  <data name="TransferQueueIncompatible" xml:space="preserve">
+    <value>Asura kan inte överföra filer mellan de här två platserna.</value>
+  </data>
+  <data name="TransferQueueIntoDescendant" xml:space="preserve">
+    <value>En mapp kan inte överföras till en av sina egna undermappar.</value>
+  </data>
+  <data name="TransferQueueKeepBothExhausted" xml:space="preserve">
+    <value>Det gick inte att hitta ett ledigt namn för att behålla båda objekten.</value>
+  </data>
+  <data name="TransferQueueKeepBothUnavailable" xml:space="preserve">
+    <value>Det här målet kan inte generera ett säkert namn för att behålla båda objekten.</value>
+  </data>
+  <data name="TransferQueueNameless" xml:space="preserve">
+    <value>Ett objekt i den här mappen har inget överföringsbart namn.</value>
+  </data>
+  <data name="TransferQueueNoLongerActive" xml:space="preserve">
+    <value>Den begärda överföringen är inte längre aktiv.</value>
+  </data>
+  <data name="TransferQueueNotInQueue" xml:space="preserve">
+    <value>Den begärda överföringen finns inte längre i kön.</value>
+  </data>
+  <data name="TransferQueueNotRetryable" xml:space="preserve">
+    <value>Endast misslyckade eller avbrutna överföringar kan försökas igen.</value>
+  </data>
+  <data name="TransferQueueOperationCanceled" xml:space="preserve">
+    <value>Filåtgärden avbröts.</value>
+  </data>
+  <data name="TransferQueueSizeMissing" xml:space="preserve">
+    <value>Källplatsen rapporterade inte filens storlek, så Asura kan inte överföra den.</value>
+  </data>
+  <data name="TransferQueueSizeRequired" xml:space="preserve">
+    <value>Mellan de här platserna kan Asura bara överföra filer vars storlek är känd.</value>
+  </data>
+  <data name="TransferQueueSourceEnded" xml:space="preserve">
+    <value>Källströmmen avslutades före den rapporterade filstorleken.</value>
+  </data>
+  <data name="TransferQueueSourceFailed" xml:space="preserve">
+    <value>Källströmmen misslyckades innan överföringen slutfördes.</value>
+  </data>
+  <data name="TransferQueueSourceFolderNotDeleted" xml:space="preserve">
+    <value>Målet skrevs, men källmappen kunde inte tas bort på ett säkert sätt.</value>
+  </data>
+  <data name="TransferQueueSourceNotDeleted" xml:space="preserve">
+    <value>Målet skrevs, men källan kunde inte tas bort på ett säkert sätt.</value>
+  </data>
+  <data name="TransferQueueSpecialEntries" xml:space="preserve">
+    <value>Mappöverföring stöder endast vanliga filer och mappar.</value>
+  </data>
+  <data name="TransferQueueUnavailable" xml:space="preserve">
+    <value>Överföringskön är otillgänglig.</value>
+  </data>
+  <data name="TransferQueueUnexpected" xml:space="preserve">
+    <value>Överföringen stoppades på grund av ett oväntat problem.</value>
+  </data>
+  <data name="TransferQueueUnsupported" xml:space="preserve">
+    <value>Den här platsen stöder inte den överföringen.</value>
+  </data>
+  <data name="TransferQueued" xml:space="preserve">
+    <value>Överföring köad</value>
+  </data>
+  <data name="TransferSkippedExists" xml:space="preserve">
+    <value>Överföringen hoppades över eftersom målet redan finns</value>
+  </data>
+  <data name="TransferSourceHeading" xml:space="preserve">
+    <value>Källa</value>
+  </data>
+  <data name="TransferStageCanceled" xml:space="preserve">
+    <value>Avbruten</value>
+  </data>
+  <data name="TransferStageCanceling" xml:space="preserve">
+    <value>Avbryter</value>
+  </data>
+  <data name="TransferStageCompleted" xml:space="preserve">
+    <value>Slutförd</value>
+  </data>
+  <data name="TransferStageCreatingFolders" xml:space="preserve">
+    <value>Skapar mappar</value>
+  </data>
+  <data name="TransferStageDeletingSource" xml:space="preserve">
+    <value>Tar bort källa</value>
+  </data>
+  <data name="TransferStageFailed" xml:space="preserve">
+    <value>Misslyckades</value>
+  </data>
+  <data name="TransferStageFinishing" xml:space="preserve">
+    <value>Slutför</value>
+  </data>
+  <data name="TransferStagePreparing" xml:space="preserve">
+    <value>Förbereder överföring</value>
+  </data>
+  <data name="TransferStageQueued" xml:space="preserve">
+    <value>Köad</value>
+  </data>
+  <data name="TransferStageReading" xml:space="preserve">
+    <value>Läser källa</value>
+  </data>
+  <data name="TransferStageSkipped" xml:space="preserve">
+    <value>Hoppade över befintligt mål</value>
+  </data>
+  <data name="TransferStageWriting" xml:space="preserve">
+    <value>Skriver mål</value>
+  </data>
+  <data name="TransferStateDone" xml:space="preserve">
+    <value>Klar</value>
+  </data>
+  <data name="TransferStateFailed" xml:space="preserve">
+    <value>Misslyckades</value>
+  </data>
+  <data name="TransferStateQueued" xml:space="preserve">
+    <value>Köad</value>
+  </data>
+  <data name="TransferStateRunning" xml:space="preserve">
+    <value>Pågår</value>
+  </data>
+  <data name="TransferStateSkipped" xml:space="preserve">
+    <value>Överhoppad</value>
+  </data>
+  <data name="TransferredBytes" xml:space="preserve">
+    <value>{transferred, plural, other {# byte}}</value>
+  </data>
+  <data name="TransferredOfTotal" xml:space="preserve">
+    <value>{transferred, number} / {total, plural, other {# byte}}</value>
+  </data>
+  <data name="TransfersActive" xml:space="preserve">
+    <value>{count, plural, one {# filöverföring är aktiv.} other {# filöverföringar är aktiva.}}</value>
+  </data>
+  <data name="TransfersComplete" xml:space="preserve">
+    <value>Överföringar slutförda</value>
+  </data>
+  <data name="TransfersFailed" xml:space="preserve">
+    <value>{count, plural, one {# överföring misslyckades} other {# överföringar misslyckades}}</value>
+  </data>
+  <data name="TrashFolderAction" xml:space="preserve">
+    <value>Se till att mappen för Papperskorgen tillhör dig och är privat för dig och försök igen. Den finns vanligtvis i .local/share i din hemmapp.</value>
+  </data>
+  <data name="TrashLostItem" xml:space="preserve">
+    <value>Papperskorgen angav inte vart ”{name}” tog vägen.</value>
+  </data>
+  <data name="TrashMoveFailed" xml:space="preserve">
+    <value>”{name}” kunde inte flyttas till Papperskorgen. Försök igen.</value>
+  </data>
+  <data name="TrashNoFreeName" xml:space="preserve">
+    <value>Papperskorgen har inget ledigt namn för ”{name}”.</value>
+  </data>
+  <data name="TrashOtherDisk" xml:space="preserve">
+    <value>”{name}” ligger på en annan disk än Papperskorgen och flyttades därför inte. Ta bort det i stället.</value>
+  </data>
+  <data name="TrashOwnedByOther" xml:space="preserve">
+    <value>Papperskorgen tillhör en annan användare, så inget flyttades dit.</value>
+  </data>
+  <data name="TrashPermissionDenied" xml:space="preserve">
+    <value>”{name}” kunde inte flyttas till Papperskorgen. Kontrollera behörigheterna och försök igen.</value>
+  </data>
+  <data name="TrashRefused" xml:space="preserve">
+    <value>Papperskorgen nekade ”{name}”.</value>
+  </data>
+  <data name="TrashWritableByOthers" xml:space="preserve">
+    <value>Andra personer på den här datorn kan ändra Papperskorgen, så inget flyttades dit.</value>
+  </data>
+  <data name="TrustThisKey" xml:space="preserve">
+    <value>Lita på den här nyckeln…</value>
+  </data>
+  <data name="TrustingHostKey" xml:space="preserve">
+    <value>Markerar den exakta granskade värdnyckeln som betrodd…</value>
+  </data>
+  <data name="UnsupportedProvider" xml:space="preserve">
+    <value>Leverantören stöds inte</value>
+  </data>
+  <data name="UploadPickerTitle" xml:space="preserve">
+    <value>Ladda upp fil</value>
+  </data>
+  <data name="VersionHeader" xml:space="preserve">
+    <value>Version</value>
+  </data>
+  <data name="ViewModeName" xml:space="preserve">
+    <value>Visningsläge för filer</value>
+  </data>
+  <data name="ViewOptionsHeading" xml:space="preserve">
+    <value>Visningsalternativ</value>
+  </data>
+  <data name="WaitForDestinationLoad" xml:space="preserve">
+    <value>Vänta tills målmappen har laddats klart.</value>
+  </data>
+  <data name="WaitingForSavedProvider" xml:space="preserve">
+    <value>Väntar på sparad filleverantör</value>
+  </data>
+  <data name="WaitingForSavedProviderDetail" xml:space="preserve">
+    <value>Den här Filer-panelen väntar fortfarande på sin sparade filleverantör. Den byter inte till en annan filleverantör medan den väntar.</value>
+  </data>
+  <data name="WatchStopped" xml:space="preserve">
+    <value>Automatiska filuppdateringar stoppades oväntat. Uppdatera platsen för att försöka igen.</value>
+  </data>
+  <data name="WebDavProviderCanceled" xml:space="preserve">
+    <value>WebDAV-åtgärden avbröts.</value>
+  </data>
+  <data name="WebDavProviderCollectionMissing" xml:space="preserve">
+    <value>WebDAV-samlingen som krävs av förhandsvillkoret finns inte.</value>
+  </data>
+  <data name="WebDavProviderCollectionVersionMismatch" xml:space="preserve">
+    <value>Den befintliga WebDAV-samlingen matchar inte den begärda versionen.</value>
+  </data>
+  <data name="WebDavProviderCollectionVersionMissing" xml:space="preserve">
+    <value>WebDAV-samlingens version kan inte matcha eftersom den inte finns.</value>
+  </data>
+  <data name="WebDavProviderCollectionVersionStale" xml:space="preserve">
+    <value>Den begärda versionen av WebDAV-samlingen är inaktuell.</value>
+  </data>
+  <data name="WebDavProviderContinuationInvalid" xml:space="preserve">
+    <value>WebDAV-fortsättningstoken är ogiltig för den här samlingen.</value>
+  </data>
+  <data name="WebDavProviderDeleteExists" xml:space="preserve">
+    <value>WebDAV-resursen finns, men borttagningen krävde att den inte skulle finnas.</value>
+  </data>
+  <data name="WebDavProviderHrefBasePath" xml:space="preserve">
+    <value>En href i ett WebDAV-svar gick utanför den konfigurerade bassökvägen.</value>
+  </data>
+  <data name="WebDavProviderHrefOrigin" xml:space="preserve">
+    <value>En href i ett WebDAV-svar gick utanför det konfigurerade ursprunget.</value>
+  </data>
+  <data name="WebDavProviderInvalidLength" xml:space="preserve">
+    <value>En WebDAV-fil returnerade en ogiltig innehållslängd.</value>
+  </data>
+  <data name="WebDavProviderNoHref" xml:space="preserve">
+    <value>Ett WebDAV-egenskapssvar utelämnade sin href.</value>
+  </data>
+  <data name="WebDavProviderNoRecursiveTransfer" xml:space="preserve">
+    <value>WebDAV-överföringar stöder inte rekursiv COPY eller MOVE av samlingar.</value>
+  </data>
+  <data name="WebDavProviderNoSelfDescription" xml:space="preserve">
+    <value>WebDAV-samlingen beskrev inte sig själv.</value>
+  </data>
+  <data name="WebDavProviderNoShallowDelete" xml:space="preserve">
+    <value>RFC 4918 DELETE är rekursiv för samlingar; en ytlig borttagning utan kapplöpningstillstånd är inte tillgänglig.</value>
+  </data>
+  <data name="WebDavProviderNoStrongETag" xml:space="preserve">
+    <value>WebDAV-resursen tillhandahöll inte en stark ETag som krävs för säkra ändringar.</value>
+  </data>
+  <data name="WebDavProviderNonCollectionExists" xml:space="preserve">
+    <value>En resurs som inte är en samling finns redan på WebDAV-målet.</value>
+  </data>
+  <data name="WebDavProviderNotCollection" xml:space="preserve">
+    <value>WebDAV-platsen är inte en samling.</value>
+  </data>
+  <data name="WebDavProviderOtherLocation" xml:space="preserve">
+    <value>Platsen tillhör en annan WebDAV-profil eller auktoritet.</value>
+  </data>
+  <data name="WebDavProviderPageTooLarge" xml:space="preserve">
+    <value>Den begärda WebDAV-listsidan är för stor.</value>
+  </data>
+  <data name="WebDavProviderPathRequired" xml:space="preserve">
+    <value>WebDAV kräver en hierarkisk platsadress.</value>
+  </data>
+  <data name="WebDavProviderRangeIgnored" xml:space="preserve">
+    <value>WebDAV-servern ignorerade ett byteintervall skilt från noll; att läsa in hela prefixet skulle överskrida läsgränsen.</value>
+  </data>
+  <data name="WebDavProviderRangeMismatch" xml:space="preserve">
+    <value>WebDAV-servern returnerade ett partiellt svar för ett annat byteintervall.</value>
+  </data>
+  <data name="WebDavProviderReadCollection" xml:space="preserve">
+    <value>En WebDAV-samling kan inte läsas som en fil.</value>
+  </data>
+  <data name="WebDavProviderReadOffset" xml:space="preserve">
+    <value>Den begärda positionen ligger efter slutet av WebDAV-resursen.</value>
+  </data>
+  <data name="WebDavProviderReadTooLarge" xml:space="preserve">
+    <value>Den begärda läsningen överskrider leverantörens gräns för begränsad läsning.</value>
+  </data>
+  <data name="WebDavProviderRedirectBasePath" xml:space="preserve">
+    <value>WebDAV-begäran omdirigerades utanför sin konfigurerade bassökväg.</value>
+  </data>
+  <data name="WebDavProviderRedirectOrigin" xml:space="preserve">
+    <value>WebDAV-begäran omdirigerades utanför sitt konfigurerade ursprung.</value>
+  </data>
+  <data name="WebDavProviderRenameSame" xml:space="preserve">
+    <value>Källa och mål för WebDAV-namnbytet är identiska.</value>
+  </data>
+  <data name="WebDavProviderResourceChanged" xml:space="preserve">
+    <value>WebDAV-resursen ändrades innan det begärda intervallet hann läsas.</value>
+  </data>
+  <data name="WebDavProviderResourceMissing" xml:space="preserve">
+    <value>WebDAV-resursen hittades inte i sitt egenskapssvar.</value>
+  </data>
+  <data name="WebDavProviderResourceVersionStale" xml:space="preserve">
+    <value>Den begärda versionen av WebDAV-resursen är inaktuell.</value>
+  </data>
+  <data name="WebDavProviderResponseEnded" xml:space="preserve">
+    <value>WebDAV-svaret avslutades innan alla begärda byte togs emot.</value>
+  </data>
+  <data name="WebDavProviderResponseTooLarge" xml:space="preserve">
+    <value>WebDAV-egenskapssvaret överskrider den konfigurerade gränsen.</value>
+  </data>
+  <data name="WebDavProviderResponseTooManyEntries" xml:space="preserve">
+    <value>WebDAV-egenskapssvaret innehåller för många poster.</value>
+  </data>
+  <data name="WebDavProviderRootCreate" xml:space="preserve">
+    <value>WebDAV-leverantörens rot kan inte skapas eller ersättas.</value>
+  </data>
+  <data name="WebDavProviderRootDelete" xml:space="preserve">
+    <value>WebDAV-leverantörens rot kan inte tas bort.</value>
+  </data>
+  <data name="WebDavProviderRootRename" xml:space="preserve">
+    <value>WebDAV-leverantörens rot kan inte byta namn eller ersättas.</value>
+  </data>
+  <data name="WebDavProviderRootReplaceFile" xml:space="preserve">
+    <value>WebDAV-leverantörens rot kan inte ersättas med en fil.</value>
+  </data>
+  <data name="WebDavProviderRootTransfer" xml:space="preserve">
+    <value>WebDAV-leverantörens rot kan inte överföras eller ersättas.</value>
+  </data>
+  <data name="WebDavProviderTooManyEntries" xml:space="preserve">
+    <value>WebDAV-samlingen innehåller fler än {count} begränsade poster.</value>
+  </data>
+  <data name="WebDavProviderTransferSame" xml:space="preserve">
+    <value>Källa och mål för WebDAV-överföringen är identiska.</value>
+  </data>
+  <data name="WebDavProviderUnencodablePath" xml:space="preserve">
+    <value>WebDAV-sökvägen innehåller text som inte kan kodas som ett URI-segment.</value>
+  </data>
+  <data name="WebDavProviderUnreadableVersion" xml:space="preserve">
+    <value>WebDAV-servern skickade en versionstagg som Asura inte kunde läsa. Uppdatera och försök igen.</value>
+  </data>
+  <data name="WebDavProviderUnsafeName" xml:space="preserve">
+    <value>En WebDAV-href innehåller ett namn som inte kan representeras på ett säkert sätt.</value>
+  </data>
+  <data name="WebDavProviderUploadIncomplete" xml:space="preserve">
+    <value>WebDAV-transporten läste inte in hela det angivna uppladdningsinnehållet.</value>
+  </data>
+  <data name="WebDavUriAbsolute" xml:space="preserve">
+    <value>WebDAV-bas-URI måste vara en absolut URI.</value>
+  </data>
+  <data name="WebDavUriRequired" xml:space="preserve">
+    <value>WebDAV-bas-URI krävs.</value>
+  </data>
+  <data name="WebPageOpenFailed" xml:space="preserve">
+    <value>Asura kunde inte öppna webbsidan. Försök igen.</value>
+  </data>
+  <data name="WebPagePreviewUnavailable" xml:space="preserve">
+    <value>Förhandsvisning av webbsidor är inte tillgänglig för den här platsen.</value>
+  </data>
+  <data name="WebPreviewUnavailable" xml:space="preserve">
+    <value>Webbsidor kan inte förhandsvisas på den här datorn.</value>
+  </data>
+  <data name="WholeFileUnsupported" xml:space="preserve">
+    <value>Hela filer kan inte öppnas från den här platsen.</value>
+  </data>
+</root>

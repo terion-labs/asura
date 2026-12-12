@@ -15,7 +15,7 @@ public sealed class NetworkCredentialSelectorTests
     [Fact]
     public void A_stored_credentials_update_date_reads_as_every_other_date()
     {
-        using var culture = new CultureScope("de-DE");
+        using var culture = new CultureScope("de-DE", "en-US");
         var moment = new DateTimeOffset(2026, 9, 17, 14, 5, 9, TimeSpan.Zero);
 
         var option = new NetworkCredentialOption(

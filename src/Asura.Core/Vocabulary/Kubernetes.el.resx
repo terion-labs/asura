@@ -1,0 +1,1608 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="ActionsTab" xml:space="preserve">
+    <value>Ενέργειες</value>
+  </data>
+  <data name="AddConnection" xml:space="preserve">
+    <value>Προσθήκη σύνδεσης Kubernetes…</value>
+  </data>
+  <data name="AgeColumn" xml:space="preserve">
+    <value>Ηλικία</value>
+  </data>
+  <data name="AgeJustNow" xml:space="preserve">
+    <value>μόλις τώρα</value>
+  </data>
+  <data name="AllNamespaces" xml:space="preserve">
+    <value>Όλα τα namespaces</value>
+  </data>
+  <data name="AllowEmptyDirDeletion" xml:space="preserve">
+    <value>Να επιτρέπεται η διαγραφή δεδομένων emptyDir</value>
+  </data>
+  <data name="AllowUnmanagedPods" xml:space="preserve">
+    <value>Να επιτρέπονται μη διαχειριζόμενα pods</value>
+  </data>
+  <data name="AnnotationsToggle" xml:space="preserve">
+    <value>Annotations</value>
+  </data>
+  <data name="ApplyOrDiscardBeforeNamespace" xml:space="preserve">
+    <value>Εφαρμόστε ή απορρίψτε τις αλλαγές στο manifest πριν αλλάξετε namespace.</value>
+  </data>
+  <data name="ApplyOrDiscardBeforeNavigating" xml:space="preserve">
+    <value>Εφαρμόστε ή απορρίψτε τις αλλαγές στο manifest πριν από την πλοήγηση.</value>
+  </data>
+  <data name="BackToResources" xml:space="preserve">
+    <value>Επιστροφή στους πόρους</value>
+  </data>
+  <data name="BrowseContainerFiles" xml:space="preserve">
+    <value>Περιήγηση στα αρχεία κοντέινερ</value>
+  </data>
+  <data name="CatalogPanelConnectionMissing" xml:space="preserve">
+    <value>Ένα πλαίσιο χρησιμοποιεί μια σύνδεση Kubernetes που δεν υπάρχει πλέον. Επιλέξτε μια άλλη σύνδεση για αυτό.</value>
+  </data>
+  <data name="CatalogTunnelInvalid" xml:space="preserve">
+    <value>Το SSH tunnel για το Kubernetes πρέπει να είναι μια σύνδεση SSH που δεν διέρχεται από άλλο host.</value>
+  </data>
+  <data name="ChangeReleaseTab" xml:space="preserve">
+    <value>Αλλαγή έκδοσης</value>
+  </data>
+  <data name="ChartReferenceHint" xml:space="preserve">
+    <value>Μια αναφορά OCI καρφιτσωμένη με @sha256:…</value>
+  </data>
+  <data name="ChartReferenceLabel" xml:space="preserve">
+    <value>Αναφορά chart</value>
+  </data>
+  <data name="ChartReferenceName" xml:space="preserve">
+    <value>Καρφιτσωμένο OCI chart του Helm</value>
+  </data>
+  <data name="ChartVersionHint" xml:space="preserve">
+    <value>Η ακριβής έκδοση προς εγκατάσταση.</value>
+  </data>
+  <data name="ChartVersionLabel" xml:space="preserve">
+    <value>Έκδοση chart</value>
+  </data>
+  <data name="ChartVersionName" xml:space="preserve">
+    <value>Έκδοση chart του Helm</value>
+  </data>
+  <data name="ChooseContainerWatermark" xml:space="preserve">
+    <value>Επιλογή κοντέινερ</value>
+  </data>
+  <data name="ChooseNamespaceTooltip" xml:space="preserve">
+    <value>Επιλογή namespace</value>
+  </data>
+  <data name="CloseDetailsName" xml:space="preserve">
+    <value>Κλείσιμο λεπτομερειών πόρου</value>
+  </data>
+  <data name="CloseDetailsTooltip" xml:space="preserve">
+    <value>Κλείσιμο λεπτομερειών</value>
+  </data>
+  <data name="ClosePanel" xml:space="preserve">
+    <value>Κλείσιμο πλαισίου Kubernetes</value>
+  </data>
+  <data name="ConditionsHeading" xml:space="preserve">
+    <value>Συνθήκες</value>
+  </data>
+  <data name="ConfirmHelmChange" xml:space="preserve">
+    <value>Επιβεβαίωση αλλαγής Helm</value>
+  </data>
+  <data name="ConfirmNodeButton" xml:space="preserve">
+    <value>Επιβεβαίωση</value>
+  </data>
+  <data name="ConfirmOperationButton" xml:space="preserve">
+    <value>Επιβεβαίωση</value>
+  </data>
+  <data name="ConflictError" xml:space="preserve">
+    <value>Ο πόρος άλλαξε στο σύμπλεγμα αφού τον φορτώσατε. Ανανεώστε, ελέγξτε τον και προσπαθήστε ξανά.</value>
+  </data>
+  <data name="ConnectBody" xml:space="preserve">
+    <value>Επιλέξτε μια αποθηκευμένη σύνδεση από το μενού συνδέσεων ή προσθέστε ένα ρητό kubeconfig context. Το τρέχον kubectl context σας παραμένει αμετάβλητο.</value>
+  </data>
+  <data name="ConnectHeading" xml:space="preserve">
+    <value>Σύνδεση συμπλέγματος Kubernetes</value>
+  </data>
+  <data name="ConnectSettingsError" xml:space="preserve">
+    <value>Το Asura δεν μπορεί να συνδεθεί με τις ρυθμίσεις Kubernetes αυτής της σύνδεσης. Επεξεργαστείτε τη σύνδεση για να ελέγξετε το context, τα διαπιστευτήρια και τον διακομιστή της και, στη συνέχεια, ανανεώστε.</value>
+  </data>
+  <data name="ConnectionFailedError" xml:space="preserve">
+    <value>Το Asura δεν μπόρεσε να επικοινωνήσει με το σύμπλεγμα. Ελέγξτε τη σύνδεση δικτύου του χώρου εργασίας και τη διεύθυνση του συμπλέγματος και, στη συνέχεια, ανανεώστε.</value>
+  </data>
+  <data name="ConnectionFieldsInvalid" xml:space="preserve">
+    <value>Εισαγάγετε όνομα, διαδρομή kubeconfig, ρητό context και έγκυρο namespace.</value>
+  </data>
+  <data name="ConnectionGone" xml:space="preserve">
+    <value>Αυτή η σύνδεση Kubernetes δεν υπάρχει πλέον.</value>
+  </data>
+  <data name="ContainerLabel" xml:space="preserve">
+    <value>Κοντέινερ</value>
+  </data>
+  <data name="ContainerNotReady" xml:space="preserve">
+    <value>Μη έτοιμο</value>
+  </data>
+  <data name="ContainerReady" xml:space="preserve">
+    <value>Έτοιμο</value>
+  </data>
+  <data name="ContainerRestarts" xml:space="preserve">
+    <value>Επανεκκινήσεις: {count}</value>
+  </data>
+  <data name="ContainerStateExit" xml:space="preserve">
+    <value>{state} · Έξοδος {code}</value>
+  </data>
+  <data name="ContainersHeading" xml:space="preserve">
+    <value>Κοντέινερ</value>
+  </data>
+  <data name="ContextDescriptionInsecure" xml:space="preserve">
+    <value>{server} · {authentication} · Η επαλήθευση TLS είναι απενεργοποιημένη στη διαμόρφωση</value>
+  </data>
+  <data name="ContextName" xml:space="preserve">
+    <value>Kubernetes context</value>
+  </data>
+  <data name="ControlledByColumn" xml:space="preserve">
+    <value>Ελέγχεται από</value>
+  </data>
+  <data name="CordonNodeButton" xml:space="preserve">
+    <value>Cordon κόμβου</value>
+  </data>
+  <data name="CordonReviewed" xml:space="preserve">
+    <value>Cordon στο {node}. Το server dry run ολοκληρώθηκε με επιτυχία.</value>
+  </data>
+  <data name="CpuHistoryName" xml:space="preserve">
+    <value>Ιστορικό CPU του κοντέινερ {container} την τελευταία ώρα</value>
+  </data>
+  <data name="CredentialCommandDetails" xml:space="preserve">
+    <value>{command}
+Ονόματα μεταβλητών περιβάλλοντος: {names}
+Αποτύπωμα: {fingerprint}</value>
+  </data>
+  <data name="CredentialFilesList" xml:space="preserve">
+    <value>Αρχεία διαπιστευτηρίων που διαβάζονται κατά τη σύνδεση:
+{paths}</value>
+  </data>
+  <data name="CurrentResourceHeading" xml:space="preserve">
+    <value>Τρέχων πόρος</value>
+  </data>
+  <data name="CurrentResourceName" xml:space="preserve">
+    <value>Τρέχων πόρος Kubernetes</value>
+  </data>
+  <data name="CurrentUsageUnavailable" xml:space="preserve">
+    <value>Η τρέχουσα χρήση δεν είναι διαθέσιμη. {reason}</value>
+  </data>
+  <data name="DeclaredPorts" xml:space="preserve">
+    <value>Δηλωμένες θύρες: {ports}</value>
+  </data>
+  <data name="DefaultContainer" xml:space="preserve">
+    <value>προεπιλεγμένο κοντέινερ</value>
+  </data>
+  <data name="DeleteDescription" xml:space="preserve">
+    <value>Διαγραφή</value>
+  </data>
+  <data name="DetailsSecretHidden" xml:space="preserve">
+    <value>Οι τιμές των secrets είναι κρυφές.</value>
+  </data>
+  <data name="DetailsSelectPrompt" xml:space="preserve">
+    <value>Επιλέξτε έναν πόρο για να επιθεωρήσετε τις ιδιότητές του.</value>
+  </data>
+  <data name="DetailsTooLarge" xml:space="preserve">
+    <value>Ο πόρος είναι πολύ μεγάλος για την προβολή ιδιοτήτων.</value>
+  </data>
+  <data name="DetailsUnavailable" xml:space="preserve">
+    <value>Οι δομημένες ιδιότητες δεν είναι διαθέσιμες για αυτόν τον πόρο.</value>
+  </data>
+  <data name="Discard" xml:space="preserve">
+    <value>Απόρριψη</value>
+  </data>
+  <data name="DiscardBeforeNamespaceChange" xml:space="preserve">
+    <value>Απορρίψτε ή εφαρμόστε τις αλλαγές στο manifest πριν αλλάξετε namespace.</value>
+  </data>
+  <data name="DiscardBeforeResourceChange" xml:space="preserve">
+    <value>Απορρίψτε ή εφαρμόστε τις αλλαγές στο manifest πριν αλλάξετε πόρο.</value>
+  </data>
+  <data name="DiscardBeforeTypeChange" xml:space="preserve">
+    <value>Απορρίψτε ή εφαρμόστε τις αλλαγές στο manifest πριν αλλάξετε τύπο πόρου.</value>
+  </data>
+  <data name="DiskColumn" xml:space="preserve">
+    <value>Δίσκος</value>
+  </data>
+  <data name="DiskRootFilesystem" xml:space="preserve">
+    <value>Δίσκος · ριζικό σύστημα αρχείων (/)</value>
+  </data>
+  <data name="DiskUsageDetail" xml:space="preserve">
+    <value>{used} / {capacity} σε χρήση · Ριζικό σύστημα αρχείων (/)</value>
+  </data>
+  <data name="DiskUsageUnavailable" xml:space="preserve">
+    <value>Η χρήση του ριζικού συστήματος αρχείων (/) δεν είναι διαθέσιμη</value>
+  </data>
+  <data name="DrainBlockEmptyDir" xml:space="preserve">
+    <value>Αποκλείστηκε: χρησιμοποιεί δεδομένα emptyDir</value>
+  </data>
+  <data name="DrainBlockUnmanaged" xml:space="preserve">
+    <value>Αποκλείστηκε: δεν διαχειρίζεται από controller</value>
+  </data>
+  <data name="DrainBlocked" xml:space="preserve">
+    <value>Το drain δεν ξεκίνησε: ορισμένα pods το εμποδίζουν.</value>
+  </data>
+  <data name="DrainCompleted" xml:space="preserve">
+    <value>Το drain ολοκληρώθηκε. Όλα τα pods απομακρύνθηκαν ή παραλείφθηκαν.</value>
+  </data>
+  <data name="DrainHeading" xml:space="preserve">
+    <value>Drain</value>
+  </data>
+  <data name="DrainNodeButton" xml:space="preserve">
+    <value>Drain κόμβου</value>
+  </data>
+  <data name="DrainNotDispatched" xml:space="preserve">
+    <value>Το drain δεν ξεκίνησε: δεν ήταν δυνατό το cordon του κόμβου.</value>
+  </data>
+  <data name="DrainOutcomeUnknown" xml:space="preserve">
+    <value>Άγνωστο αποτέλεσμα drain. Ελέγξτε τον κόμβο πριν προσπαθήσετε ξανά.</value>
+  </data>
+  <data name="DrainPartial" xml:space="preserve">
+    <value>Το drain σταμάτησε εν μέρει. Ελέγξτε κάθε pod παρακάτω πριν ξεκινήσετε άλλη ενέργεια.</value>
+  </data>
+  <data name="DrainPodBlocked" xml:space="preserve">
+    <value>Αποκλείστηκε</value>
+  </data>
+  <data name="DrainPodEvicted" xml:space="preserve">
+    <value>Απομακρύνθηκε</value>
+  </data>
+  <data name="DrainPodEvictionAccepted" xml:space="preserve">
+    <value>Η απομάκρυνση έγινε δεκτή</value>
+  </data>
+  <data name="DrainPodNotEvicted" xml:space="preserve">
+    <value>Δεν απομακρύνθηκε</value>
+  </data>
+  <data name="DrainPodOutcomeUnknown" xml:space="preserve">
+    <value>Άγνωστο αποτέλεσμα</value>
+  </data>
+  <data name="DrainPodOutcomeWithReason" xml:space="preserve">
+    <value>{outcome}: {reason}</value>
+  </data>
+  <data name="DrainPodSkipped" xml:space="preserve">
+    <value>Παραλείφθηκε</value>
+  </data>
+  <data name="DrainReasonBlockers" xml:space="preserve">
+    <value>η προεπισκόπηση περιέχει pods που εμποδίζουν το drain</value>
+  </data>
+  <data name="DrainReasonBudget" xml:space="preserve">
+    <value>ένα disruption budget ή όριο ρυθμού απέρριψε την απομάκρυνση</value>
+  </data>
+  <data name="DrainReasonCanceled" xml:space="preserve">
+    <value>το drain ακυρώθηκε ή έληξε το χρονικό όριο</value>
+  </data>
+  <data name="DrainReasonConflict" xml:space="preserve">
+    <value>τροποποιήθηκε στον διακομιστή</value>
+  </data>
+  <data name="DrainReasonFinalCheck" xml:space="preserve">
+    <value>δεν ήταν δυνατή η εκτέλεση του τελικού ελέγχου του κόμβου</value>
+  </data>
+  <data name="DrainReasonForbidden" xml:space="preserve">
+    <value>δεν επιτρέπεται η πρόσβαση</value>
+  </data>
+  <data name="DrainReasonNoAnswer" xml:space="preserve">
+    <value>η σύνδεση τερματίστηκε πριν απαντήσει το σύμπλεγμα</value>
+  </data>
+  <data name="DrainReasonNotFound" xml:space="preserve">
+    <value>δεν υπάρχει πλέον</value>
+  </data>
+  <data name="DrainReasonOther" xml:space="preserve">
+    <value>το σύμπλεγμα ανέφερε σφάλμα</value>
+  </data>
+  <data name="DrainReasonRateLimited" xml:space="preserve">
+    <value>το σύμπλεγμα περιορίζει τον ρυθμό αιτημάτων</value>
+  </data>
+  <data name="DrainReasonStillOnNode" xml:space="preserve">
+    <value>εκτελείται ακόμη στον κόμβο</value>
+  </data>
+  <data name="DrainReasonUncordoned" xml:space="preserve">
+    <value>έγινε uncordon στον κόμβο κατά τη διάρκεια του drain</value>
+  </data>
+  <data name="DrainReasonUnreachable" xml:space="preserve">
+    <value>δεν ήταν δυνατή η επικοινωνία με το σύμπλεγμα</value>
+  </data>
+  <data name="DrainResultWithReason" xml:space="preserve">
+    <value>{result} Αιτία: {reason}.</value>
+  </data>
+  <data name="DrainReviewed" xml:space="preserve">
+    <value>Drain στο {node}. Η προεπισκόπηση λήγει στις {time}. Το drain κάνει cordon στον κόμβο και απομακρύνει pods· μπορεί να ολοκληρωθεί εν μέρει και σέβεται τα disruption budgets.</value>
+  </data>
+  <data name="DrainSkipCompleted" xml:space="preserve">
+    <value>Παραλείφθηκε (ήδη ολοκληρωμένο)</value>
+  </data>
+  <data name="DrainSkipDaemonSet" xml:space="preserve">
+    <value>Παραλείφθηκε (daemon set)</value>
+  </data>
+  <data name="DrainSkipStaticPod" xml:space="preserve">
+    <value>Παραλείφθηκε (static pod)</value>
+  </data>
+  <data name="DrainSummaryWithCordon" xml:space="preserve">
+    <value>{summary} {cordon}</value>
+  </data>
+  <data name="DrainWillEvict" xml:space="preserve">
+    <value>Θα απομακρυνθεί</value>
+  </data>
+  <data name="DryRun" xml:space="preserve">
+    <value>Dry run</value>
+  </data>
+  <data name="DryRunResultHeading" xml:space="preserve">
+    <value>Αποτέλεσμα server dry run</value>
+  </data>
+  <data name="EmptyScopeBody" xml:space="preserve">
+    <value>Επιλέξτε άλλο namespace ή διαγράψτε το φίλτρο.</value>
+  </data>
+  <data name="EmptyScopeHeading" xml:space="preserve">
+    <value>Κανένας πόρος σε αυτό το πεδίο</value>
+  </data>
+  <data name="EphemeralContainerName" xml:space="preserve">
+    <value>Εφήμερο · {name}</value>
+  </data>
+  <data name="ErrorNoticeTitle" xml:space="preserve">
+    <value>Σφάλμα Kubernetes</value>
+  </data>
+  <data name="ErrorStatusBusy" xml:space="preserve">
+    <value>Το σύμπλεγμα είναι απασχολημένο</value>
+  </data>
+  <data name="ErrorStatusConfiguration" xml:space="preserve">
+    <value>Οι ρυθμίσεις σύνδεσης χρειάζονται προσοχή</value>
+  </data>
+  <data name="ErrorStatusConflict" xml:space="preserve">
+    <value>Τροποποιήθηκε στον διακομιστή</value>
+  </data>
+  <data name="ErrorStatusConnectionFailed" xml:space="preserve">
+    <value>Αδυναμία σύνδεσης με το σύμπλεγμα</value>
+  </data>
+  <data name="ErrorStatusExpired" xml:space="preserve">
+    <value>Μη ενημερωμένο</value>
+  </data>
+  <data name="ErrorStatusFailed" xml:space="preserve">
+    <value>Το αίτημα απέτυχε</value>
+  </data>
+  <data name="ErrorStatusForbidden" xml:space="preserve">
+    <value>Απαγορεύεται η πρόσβαση</value>
+  </data>
+  <data name="ErrorStatusInvalidResponse" xml:space="preserve">
+    <value>Μη αναμενόμενη απάντηση από το σύμπλεγμα</value>
+  </data>
+  <data name="ErrorStatusNotFound" xml:space="preserve">
+    <value>Δεν βρέθηκε</value>
+  </data>
+  <data name="ErrorStatusTargetChanged" xml:space="preserve">
+    <value>Το σύμπλεγμα άλλαξε</value>
+  </data>
+  <data name="ErrorStatusTooLarge" xml:space="preserve">
+    <value>Η απάντηση είναι πολύ μεγάλη</value>
+  </data>
+  <data name="ErrorStatusUnauthorized" xml:space="preserve">
+    <value>Απαιτείται ταυτοποίηση</value>
+  </data>
+  <data name="ErrorStatusUnavailable" xml:space="preserve">
+    <value>Το σύμπλεγμα δεν είναι διαθέσιμο</value>
+  </data>
+  <data name="ErrorStatusUnsupported" xml:space="preserve">
+    <value>Δεν υποστηρίζεται από αυτό το σύμπλεγμα</value>
+  </data>
+  <data name="EventsFirstHundred" xml:space="preserve">
+    <value>Εμφάνιση των πρώτων 100 σχετικών συμβάντων.</value>
+  </data>
+  <data name="EventsForbidden" xml:space="preserve">
+    <value>Δεν έχετε άδεια ανάγνωσης συμβάντων σε αυτό το namespace.</value>
+  </data>
+  <data name="EventsHeading" xml:space="preserve">
+    <value>Συμβάντα</value>
+  </data>
+  <data name="EventsLoading" xml:space="preserve">
+    <value>Φόρτωση σχετικών συμβάντων…</value>
+  </data>
+  <data name="EventsNeedIdentity" xml:space="preserve">
+    <value>Τα συμβάντα απαιτούν έγκυρη ταυτότητα πόρου.</value>
+  </data>
+  <data name="EventsNotDiscovered" xml:space="preserve">
+    <value>Τα συμβάντα δεν είναι διαθέσιμα στην ανακάλυψη API.</value>
+  </data>
+  <data name="EventsSelectPrompt" xml:space="preserve">
+    <value>Επιλέξτε έναν πόρο για να επιθεωρήσετε τα συμβάντα του.</value>
+  </data>
+  <data name="EventsUnavailable" xml:space="preserve">
+    <value>Τα σχετικά συμβάντα δεν είναι διαθέσιμα. Ανανεώστε τον πόρο για να προσπαθήσετε ξανά.</value>
+  </data>
+  <data name="FilesAccessDenied" xml:space="preserve">
+    <value>Ο χρήστης του κοντέινερ δεν μπορεί να διαβάσει αυτήν τη θέση.</value>
+  </data>
+  <data name="FilesCommandFailed" xml:space="preserve">
+    <value>Η εντολή αρχείων κοντέινερ απέτυχε. Ελέγξτε τη διαδρομή και τα απαιτούμενα εργαλεία κοντέινερ.</value>
+  </data>
+  <data name="FilesExecUnavailable" xml:space="preserve">
+    <value>Το Asura δεν μπορεί να διαβάσει αυτό το κοντέινερ. Βεβαιωθείτε ότι το pod υπάρχει ακόμη, ότι επιτρέπεται να εκτελείτε εντολές σε αυτό και ότι ο χώρος εργασίας είναι συνδεδεμένος.</value>
+  </data>
+  <data name="FilesFolderTooLarge" xml:space="preserve">
+    <value>Αυτός ο φάκελος υπερβαίνει το όριο περιήγησης των 10.000 καταχωρίσεων.</value>
+  </data>
+  <data name="FilesLocationOutside" xml:space="preserve">
+    <value>Η θέση αρχείου ή η απάντηση δεν ανήκει σε αυτό το κοντέινερ.</value>
+  </data>
+  <data name="FilesPathMissing" xml:space="preserve">
+    <value>Η διαδρομή λείπει ή δεν είναι κανονικό αρχείο ή φάκελος.</value>
+  </data>
+  <data name="FilesReadOnly" xml:space="preserve">
+    <value>Η περιήγηση στα κοντέινερ Kubernetes είναι μόνο για ανάγνωση.</value>
+  </data>
+  <data name="FilesReadTimedOut" xml:space="preserve">
+    <value>Έληξε το χρονικό όριο ανάγνωσης αρχείου κοντέινερ. Ελέγξτε το κοντέινερ και προσπαθήστε ξανά.</value>
+  </data>
+  <data name="FilesStreamFailed" xml:space="preserve">
+    <value>Η ροή αρχείου κοντέινερ απέτυχε ή υπερέβη το όριο μεγέθους.</value>
+  </data>
+  <data name="FilesToolsMissing" xml:space="preserve">
+    <value>Τα αρχεία κοντέινερ απαιτούν τα /bin/sh και head στο επιλεγμένο κοντέινερ.</value>
+  </data>
+  <data name="FindBackingPods" xml:space="preserve">
+    <value>Εύρεση έτοιμων backing pods</value>
+  </data>
+  <data name="FollowLogs" xml:space="preserve">
+    <value>Παρακολούθηση</value>
+  </data>
+  <data name="FollowLogsName" xml:space="preserve">
+    <value>Παρακολούθηση καταγραφών pod</value>
+  </data>
+  <data name="FollowLogsTooltip" xml:space="preserve">
+    <value>Συνεχής εμφάνιση νέων γραμμών καταγραφής καθώς φτάνουν</value>
+  </data>
+  <data name="ForbiddenError" xml:space="preserve">
+    <value>Απαγορεύεται η πρόσβαση σε αυτό το πεδίο. Εισαγάγετε ένα επιτρεπόμενο namespace και ανανεώστε ή ελέγξτε τα δικαιώματά σας στο Kubernetes.</value>
+  </data>
+  <data name="ForceOwnership" xml:space="preserve">
+    <value>Επιβολή κυριότητας πεδίων</value>
+  </data>
+  <data name="ForceOwnershipTooltip" xml:space="preserve">
+    <value>Ρητή αντικατάσταση αντικρουόμενης κυριότητας πεδίων. Απαιτείται νέο dry run.</value>
+  </data>
+  <data name="ForwardAddressName" xml:space="preserve">
+    <value>Τοπική διεύθυνση προώθησης</value>
+  </data>
+  <data name="ForwardConnectionLostError" xml:space="preserve">
+    <value>Η προώθηση σταμάτησε επειδή χάθηκε η σύνδεση με το σύμπλεγμα. Ξεκινήστε την ξανά.</value>
+  </data>
+  <data name="ForwardDatabaseCredentialsInvalid" xml:space="preserve">
+    <value>Ελέγξτε το όνομα βάσης δεδομένων και το όνομα χρήστη για αυτό το πρόγραμμα οδήγησης.</value>
+  </data>
+  <data name="ForwardDatabaseDriverName" xml:space="preserve">
+    <value>Πρόγραμμα οδήγησης προωθημένης βάσης δεδομένων</value>
+  </data>
+  <data name="ForwardDatabaseName" xml:space="preserve">
+    <value>Όνομα προωθημένης βάσης δεδομένων</value>
+  </data>
+  <data name="ForwardDatabaseNote" xml:space="preserve">
+    <value>Προσωρινή σύνδεση. Ανοίξτε ξανά την προώθηση μετά την επανεκκίνηση του Asura. Τα διαπιστευτήρια δεν αποθηκεύονται.</value>
+  </data>
+  <data name="ForwardDatabaseWatermark" xml:space="preserve">
+    <value>Βάση δεδομένων</value>
+  </data>
+  <data name="ForwardDestinationInvalid" xml:space="preserve">
+    <value>Επιλέξτε έναν συγκεκριμένο προορισμό Service ή εισαγάγετε μια θύρα pod μεταξύ 1 και 65535.</value>
+  </data>
+  <data name="ForwardForbiddenError" xml:space="preserve">
+    <value>Η προώθηση σταμάτησε επειδή το σύμπλεγμα απέρριψε την πρόσβαση στο pod. Ελέγξτε τα δικαιώματά σας και ξεκινήστε την ξανά.</value>
+  </data>
+  <data name="ForwardHint" xml:space="preserve">
+    <value>Το Asura επιλέγει μια ελεύθερη τοπική θύρα. Οι προωθήσεις παραμένουν ενεργές έως ότου τις διακόψετε ή κλείσετε τον χώρο εργασίας.</value>
+  </data>
+  <data name="ForwardOpenFailed" xml:space="preserve">
+    <value>Το δίκτυο του χώρου εργασίας δεν μπόρεσε να ανοίξει αυτήν την προώθηση. Ελέγξτε τη σύνδεση δικτύου του χώρου εργασίας και προσπαθήστε ξανά.</value>
+  </data>
+  <data name="ForwardPasswordName" xml:space="preserve">
+    <value>Κωδικός πρόσβασης περιόδου λειτουργίας προωθημένης βάσης δεδομένων</value>
+  </data>
+  <data name="ForwardPasswordWatermark" xml:space="preserve">
+    <value>Κωδικός περιόδου λειτουργίας</value>
+  </data>
+  <data name="ForwardStatusActive" xml:space="preserve">
+    <value>Ενεργή</value>
+  </data>
+  <data name="ForwardStatusConnectionClosed" xml:space="preserve">
+    <value>Η σύνδεση έκλεισε</value>
+  </data>
+  <data name="ForwardStatusEnded" xml:space="preserve">
+    <value>Η σύνδεση προώθησης τερματίστηκε</value>
+  </data>
+  <data name="ForwardStatusStopped" xml:space="preserve">
+    <value>Διακόπηκε</value>
+  </data>
+  <data name="ForwardStoppedError" xml:space="preserve">
+    <value>Η προώθηση σταμάτησε. Ξεκινήστε την ξανά.</value>
+  </data>
+  <data name="ForwardTargetGoneError" xml:space="preserve">
+    <value>Η προώθηση σταμάτησε επειδή το pod της αντικαταστάθηκε ή αφαιρέθηκε. Ξεκινήστε μια νέα προώθηση.</value>
+  </data>
+  <data name="ForwardUsernameName" xml:space="preserve">
+    <value>Όνομα χρήστη προωθημένης βάσης δεδομένων</value>
+  </data>
+  <data name="ForwardedDatabaseTitle" xml:space="preserve">
+    <value>Προωθημένη βάση δεδομένων</value>
+  </data>
+  <data name="GroupAccessControl" xml:space="preserve">
+    <value>Έλεγχος πρόσβασης</value>
+  </data>
+  <data name="GroupCluster" xml:space="preserve">
+    <value>Σύμπλεγμα</value>
+  </data>
+  <data name="GroupConfig" xml:space="preserve">
+    <value>Διαμόρφωση</value>
+  </data>
+  <data name="GroupCustomResources" xml:space="preserve">
+    <value>Προσαρμοσμένοι πόροι</value>
+  </data>
+  <data name="GroupNetwork" xml:space="preserve">
+    <value>Δίκτυο</value>
+  </data>
+  <data name="GroupStorage" xml:space="preserve">
+    <value>Αποθήκευση</value>
+  </data>
+  <data name="GroupWorkloads" xml:space="preserve">
+    <value>Φόρτοι εργασίας</value>
+  </data>
+  <data name="HelmApplied" xml:space="preserve">
+    <value>Η αλλαγή Helm εφαρμόστηκε. Φορτώστε ξανά τις εκδόσεις για να επιθεωρήσετε το αποτέλεσμα.</value>
+  </data>
+  <data name="HelmChangeInputError" xml:space="preserve">
+    <value>Το Asura δεν μπορεί να προετοιμάσει αυτήν την αλλαγή Helm. Για αναβάθμιση, εισαγάγετε μια αναφορά OCI chart καρφιτσωμένη με @sha256 και την πλήρη σύνοψη, μια ακριβή έκδοση chart και τιμές ως μία αντιστοίχιση YAML ή JSON. Στη συνέχεια, ελέγξτε ξανά την αλλαγή.</value>
+  </data>
+  <data name="HelmChangeLabel" xml:space="preserve">
+    <value>Αλλαγή</value>
+  </data>
+  <data name="HelmChangeName" xml:space="preserve">
+    <value>Αλλαγή Helm</value>
+  </data>
+  <data name="HelmChangeOther" xml:space="preserve">
+    <value>Αλλαγή Helm</value>
+  </data>
+  <data name="HelmChangeRollBack" xml:space="preserve">
+    <value>Επαναφορά</value>
+  </data>
+  <data name="HelmChangeStatusInitial" xml:space="preserve">
+    <value>Ελέγξτε την ακριβή αλλαγή έκδοσης πριν από την επιβεβαίωση.</value>
+  </data>
+  <data name="HelmChangeUninstall" xml:space="preserve">
+    <value>Απεγκατάσταση</value>
+  </data>
+  <data name="HelmChangeUpgrade" xml:space="preserve">
+    <value>Αναβάθμιση</value>
+  </data>
+  <data name="HelmCheckedNotApplied" xml:space="preserve">
+    <value>Η αλλαγή Helm ελέγχθηκε αλλά δεν εφαρμόστηκε. Ελέγξτε την ξανά για να την εφαρμόσετε.</value>
+  </data>
+  <data name="HelmForbiddenError" xml:space="preserve">
+    <value>Δεν έχετε άδεια ανάγνωσης εκδόσεων Helm σε αυτό το namespace. Επιλέξτε άλλο namespace ή ελέγξτε τα δικαιώματά σας στο Kubernetes.</value>
+  </data>
+  <data name="HelmHooksRun" xml:space="preserve">
+    <value>Τα hooks εκτελούνται</value>
+  </data>
+  <data name="HelmHooksSkipped" xml:space="preserve">
+    <value>Τα hooks παραλείπονται</value>
+  </data>
+  <data name="HelmInputError" xml:space="preserve">
+    <value>Το Asura δεν μπορεί να διαβάσει αυτήν την έκδοση Helm. Ελέγξτε το namespace που εισαγάγατε και ανανεώστε.</value>
+  </data>
+  <data name="HelmNoValues" xml:space="preserve">
+    <value>καμία</value>
+  </data>
+  <data name="HelmNotDispatched" xml:space="preserve">
+    <value>Η αλλαγή Helm δεν στάλθηκε στο σύμπλεγμα. Ελέγξτε την ξανά για να προσπαθήσετε πάλι.</value>
+  </data>
+  <data name="HelmOutcomeUnknown" xml:space="preserve">
+    <value>Άγνωστο αποτέλεσμα Helm. Φορτώστε ξανά το ιστορικό εκδόσεων πριν προσπαθήσετε ξανά.</value>
+  </data>
+  <data name="HelmReleaseCount" xml:space="preserve">
+    <value>{count, plural, =0 {Καμία έκδοση Helm} one {# έκδοση Helm} other {# εκδόσεις Helm}}</value>
+  </data>
+  <data name="HelmReleasesTitle" xml:space="preserve">
+    <value>Εκδόσεις Helm</value>
+  </data>
+  <data name="HelmReviewChart" xml:space="preserve">
+    <value>Chart: {chart} · έκδοση {version}</value>
+  </data>
+  <data name="HelmReviewChartRollback" xml:space="preserve">
+    <value>Chart: {chart} · έκδοση {version} · Επαναφορά στην αναθεώρηση {revision}</value>
+  </data>
+  <data name="HelmReviewFooter" xml:space="preserve">
+    <value>{hooks} · {values} · Λήγει στις {time}. Το Helm ελέγχει την αναθεώρηση πριν από την αποστολή· ταυτόχρονες αλλαγές στην έκδοση ενδέχεται να συγκρουστούν.</value>
+  </data>
+  <data name="HelmReviewHeader" xml:space="preserve">
+    <value>{change}: {release} · αναθεώρηση {revision}.</value>
+  </data>
+  <data name="HelmRevisionNumber" xml:space="preserve">
+    <value>Αναθεώρηση {number}</value>
+  </data>
+  <data name="HelmRollbackRevisionInvalid" xml:space="preserve">
+    <value>Εισαγάγετε έναν θετικό αριθμό αναθεώρησης επαναφοράς από αυτό το ιστορικό εκδόσεων.</value>
+  </data>
+  <data name="HelmUnavailableError" xml:space="preserve">
+    <value>Το Helm δεν είναι διαθέσιμο στο περιβάλλον όπου αυτός ο χώρος εργασίας εκτελεί εντολές. Εγκαταστήστε το Helm εκεί και, στη συνέχεια, ανανεώστε.</value>
+  </data>
+  <data name="HelmUnchanged" xml:space="preserve">
+    <value>αμετάβλητο</value>
+  </data>
+  <data name="HelmValuesHash" xml:space="preserve">
+    <value>SHA256 τιμών: {hash}</value>
+  </data>
+  <data name="HelmValuesKept" xml:space="preserve">
+    <value>Διατηρούνται οι τρέχουσες τιμές</value>
+  </data>
+  <data name="HelmValuesReplaced" xml:space="preserve">
+    <value>Αντικαθίστανται οι τρέχουσες τιμές</value>
+  </data>
+  <data name="HelmViewName" xml:space="preserve">
+    <value>Προβολή έκδοσης Helm</value>
+  </data>
+  <data name="HistoryCanceled" xml:space="preserve">
+    <value>Το αίτημα ιστορικού ακυρώθηκε ή έληξε το χρονικό όριο.</value>
+  </data>
+  <data name="HistoryExpiredFinishEdits" xml:space="preserve">
+    <value>Το ιστορικό πόρου έληξε. Ολοκληρώστε τις επεξεργασίες του manifest και, στη συνέχεια, ανανεώστε.</value>
+  </data>
+  <data name="HistoryExpiredReloading" xml:space="preserve">
+    <value>Το ιστορικό πόρου έληξε. Επαναφόρτωση…</value>
+  </data>
+  <data name="HistoryForbidden" xml:space="preserve">
+    <value>Απαγορεύεται η πρόσβαση στο ιστορικό για αυτήν την υπηρεσία.</value>
+  </data>
+  <data name="HistoryLoading" xml:space="preserve">
+    <value>Φόρτωση της τελευταίας ώρας…</value>
+  </data>
+  <data name="HistoryNone" xml:space="preserve">
+    <value>Δεν υπάρχει διαθέσιμο ιστορικό από αυτήν την υπηρεσία για αυτό το pod.</value>
+  </data>
+  <data name="HistoryRange" xml:space="preserve">
+    <value>{start}–{end} · Δείγματα 1 λεπτού · Ενδέχεται να περιλαμβάνει παλαιότερα pods με αυτό το όνομα.</value>
+  </data>
+  <data name="HistoryStatusInitial" xml:space="preserve">
+    <value>Επιλέξτε μια υπηρεσία Prometheus εντός του συμπλέγματος. Το ιστορικό καλύπτει αυτό το όνομα pod, συμπεριλαμβανομένων των αντικαταστάσεων.</value>
+  </data>
+  <data name="InitContainerName" xml:space="preserve">
+    <value>Init · {name}</value>
+  </data>
+  <data name="InspectorViewName" xml:space="preserve">
+    <value>Προβολή λεπτομερειών πόρου</value>
+  </data>
+  <data name="InvalidResponseError" xml:space="preserve">
+    <value>Το σύμπλεγμα έστειλε μια απάντηση που το Asura δεν μπόρεσε να διαβάσει. Ανανεώστε για να προσπαθήσετε ξανά.</value>
+  </data>
+  <data name="KubeconfigReviewFailedError" xml:space="preserve">
+    <value>Το Asura δεν μπόρεσε να ελέγξει αυτό το αρχείο kubeconfig. Προσπαθήστε ξανά.</value>
+  </data>
+  <data name="KubeconfigReviewUnsupportedError" xml:space="preserve">
+    <value>Ο έλεγχος αρχείου kubeconfig δεν είναι διαθέσιμος στο περιβάλλον όπου αυτός ο χώρος εργασίας εκτελεί εντολές.</value>
+  </data>
+  <data name="KubeconfigUnreadableError" xml:space="preserve">
+    <value>Το Asura δεν μπόρεσε να διαβάσει αυτό το αρχείο kubeconfig. Βεβαιωθείτε ότι η διαδρομή οδηγεί σε ένα αναγνώσιμο αρχείο kubeconfig και ελέγξτε το ξανά.</value>
+  </data>
+  <data name="KubernetesProfileValidationConfigurationTrust" xml:space="preserve">
+    <value>Η εμπιστοσύνη διαμόρφωσης Kubernetes πρέπει να είναι ένα αποτύπωμα SHA-256.</value>
+  </data>
+  <data name="KubernetesProfileValidationCredentialTrust" xml:space="preserve">
+    <value>Η εμπιστοσύνη εκτελέσιμου διαπιστευτηρίων πρέπει να είναι ένα αποτύπωμα SHA-256.</value>
+  </data>
+  <data name="KubernetesProfileValidationIdentity" xml:space="preserve">
+    <value>Ένα προφίλ Kubernetes απαιτεί ταυτότητα, όνομα και ρητό context.</value>
+  </data>
+  <data name="KubernetesProfileValidationKubeconfigPath" xml:space="preserve">
+    <value>Η συνδεδεμένη διαδρομή kubeconfig δεν είναι έγκυρη.</value>
+  </data>
+  <data name="KubernetesProfileValidationManagedReference" xml:space="preserve">
+    <value>Η αναφορά διαχειριζόμενης διαμόρφωσης δεν είναι έγκυρη.</value>
+  </data>
+  <data name="KubernetesProfileValidationNamespace" xml:space="preserve">
+    <value>Το προεπιλεγμένο namespace Kubernetes δεν είναι έγκυρο.</value>
+  </data>
+  <data name="KubernetesProfileValidationSchema" xml:space="preserve">
+    <value>Το σχήμα προφίλ Kubernetes δεν υποστηρίζεται.</value>
+  </data>
+  <data name="KubernetesProfileValidationSource" xml:space="preserve">
+    <value>Ένα ενεργοποιημένο προφίλ Kubernetes απαιτεί ακριβώς μία συνδεδεμένη ή διαχειριζόμενη πηγή διαμόρφωσης.</value>
+  </data>
+  <data name="KubernetesProfileValidationSshHop" xml:space="preserve">
+    <value>Η αναφορά SSH hop του Kubernetes δεν είναι έγκυρη.</value>
+  </data>
+  <data name="KubernetesReviewAuthenticationAnonymous" xml:space="preserve">
+    <value>Ανώνυμη</value>
+  </data>
+  <data name="KubernetesReviewAuthenticationCertificate" xml:space="preserve">
+    <value>Πιστοποιητικό πελάτη</value>
+  </data>
+  <data name="KubernetesReviewAuthenticationExec" xml:space="preserve">
+    <value>Εκτελέσιμο διαπιστευτηρίων</value>
+  </data>
+  <data name="KubernetesReviewAuthenticationToken" xml:space="preserve">
+    <value>Bearer token</value>
+  </data>
+  <data name="LabelsToggle" xml:space="preserve">
+    <value>Ετικέτες</value>
+  </data>
+  <data name="LiveUpdatesStopped" xml:space="preserve">
+    <value>Οι ζωντανές ενημερώσεις σταμάτησαν. Ανανεώστε για επανασύνδεση.</value>
+  </data>
+  <data name="LoadMore" xml:space="preserve">
+    <value>Φόρτωση περισσότερων</value>
+  </data>
+  <data name="LoadMoreResources" xml:space="preserve">
+    <value>Φόρτωση περισσότερων πόρων</value>
+  </data>
+  <data name="LoadRecentLogs" xml:space="preserve">
+    <value>Φόρτωση πρόσφατων</value>
+  </data>
+  <data name="LoadReleases" xml:space="preserve">
+    <value>Φόρτωση εκδόσεων</value>
+  </data>
+  <data name="LoadingMetricHistoryName" xml:space="preserve">
+    <value>Φόρτωση ιστορικού μετρήσεων</value>
+  </data>
+  <data name="LoadingMetricsName" xml:space="preserve">
+    <value>Φόρτωση μετρήσεων πόρων</value>
+  </data>
+  <data name="LoadingResourcesName" xml:space="preserve">
+    <value>Φόρτωση πόρων Kubernetes</value>
+  </data>
+  <data name="LogContainerHint" xml:space="preserve">
+    <value>Προαιρετικό για pods με ένα κοντέινερ</value>
+  </data>
+  <data name="LogContainerName" xml:space="preserve">
+    <value>Κοντέινερ καταγραφών pod</value>
+  </data>
+  <data name="LogsName" xml:space="preserve">
+    <value>Καταγραφές pod</value>
+  </data>
+  <data name="LogsRecent" xml:space="preserve">
+    <value>Εμφάνιση των πιο πρόσφατων γραμμών καταγραφής</value>
+  </data>
+  <data name="LogsRecentTruncated" xml:space="preserve">
+    <value>Εμφάνιση των πιο πρόσφατων γραμμών καταγραφής · Παλαιότερες γραμμές παραλείφθηκαν</value>
+  </data>
+  <data name="LogsTab" xml:space="preserve">
+    <value>Καταγραφές</value>
+  </data>
+  <data name="ManifestEditMode" xml:space="preserve">
+    <value>Επεξεργασία</value>
+  </data>
+  <data name="ManifestEditingUnsupported" xml:space="preserve">
+    <value>Η επεξεργασία manifests δεν είναι διαθέσιμη για αυτήν τη σύνδεση.</value>
+  </data>
+  <data name="ManifestEditorName" xml:space="preserve">
+    <value>Manifest πόρου Kubernetes, YAML ή JSON</value>
+  </data>
+  <data name="ManifestInputError" xml:space="preserve">
+    <value>Το Asura δεν μπορεί να εφαρμόσει αυτό το manifest. Ελέγξτε ότι αποτελεί ένα έγγραφο YAML ή JSON για τον επιλεγμένο πόρο, με το ίδιο kind, name και έκδοση API. Βάλτε σε εισαγωγικά τιμές όπως 0123 ή yes που η YAML θα μπορούσε να ερμηνεύσει ως αριθμό ή true/false και, στη συνέχεια, ελέγξτε το ξανά.</value>
+  </data>
+  <data name="ManifestReviewMode" xml:space="preserve">
+    <value>Έλεγχος</value>
+  </data>
+  <data name="ManifestReviewTooltip" xml:space="preserve">
+    <value>Το server dry run δίπλα στον τρέχοντα πόρο</value>
+  </data>
+  <data name="ManifestTab" xml:space="preserve">
+    <value>Manifest</value>
+  </data>
+  <data name="ManifestTabTooltip" xml:space="preserve">
+    <value>Ο πόρος ως YAML ή JSON</value>
+  </data>
+  <data name="ManifestViewName" xml:space="preserve">
+    <value>Προβολή manifest</value>
+  </data>
+  <data name="MemoryHistoryName" xml:space="preserve">
+    <value>Ιστορικό μνήμης του κοντέινερ {container} την τελευταία ώρα</value>
+  </data>
+  <data name="MetricHistoryName" xml:space="preserve">
+    <value>Σειρά ιστορικού μετρήσεων</value>
+  </data>
+  <data name="MetricsCanceled" xml:space="preserve">
+    <value>Το αίτημα μετρήσεων ακυρώθηκε ή έληξε το χρονικό όριο.</value>
+  </data>
+  <data name="MetricsForbidden" xml:space="preserve">
+    <value>Απαγορεύεται η πρόσβαση στις μετρήσεις. Η περιήγηση πόρων εξακολουθεί να λειτουργεί.</value>
+  </data>
+  <data name="MetricsForbiddenError" xml:space="preserve">
+    <value>Δεν έχετε άδεια ανάγνωσης της χρήσης πόρων. Η περιήγηση πόρων εξακολουθεί να λειτουργεί.</value>
+  </data>
+  <data name="MetricsHeading" xml:space="preserve">
+    <value>Μετρήσεις</value>
+  </data>
+  <data name="MetricsInputError" xml:space="preserve">
+    <value>Το Asura δεν μπορεί να διαβάσει τη χρήση από την επιλεγμένη υπηρεσία μετρήσεων. Επιλέξτε μια άλλη υπηρεσία μετρήσεων και, στη συνέχεια, ανανεώστε.</value>
+  </data>
+  <data name="MetricsLoading" xml:space="preserve">
+    <value>Φόρτωση τρέχουσας χρήσης…</value>
+  </data>
+  <data name="MetricsProviderName" xml:space="preserve">
+    <value>Πάροχος μετρήσεων Kubernetes</value>
+  </data>
+  <data name="MetricsProviderWatermark" xml:space="preserve">
+    <value>Επιλογή παρόχου μετρήσεων</value>
+  </data>
+  <data name="MetricsStatusInitial" xml:space="preserve">
+    <value>Φορτώστε την τρέχουσα χρήση από το API μετρήσεων του συμπλέγματος.</value>
+  </data>
+  <data name="MetricsTimeUnknown" xml:space="preserve">
+    <value>Άγνωστη ώρα</value>
+  </data>
+  <data name="MetricsTimedOut" xml:space="preserve">
+    <value>Το σύμπλεγμα δεν ανέφερε τη χρήση εγκαίρως. Ανανεώστε για να προσπαθήσετε ξανά.</value>
+  </data>
+  <data name="MetricsUnavailableError" xml:space="preserve">
+    <value>Αυτό το σύμπλεγμα δεν παρέχει χρήση πόρων. Εγκαταστήστε έναν metrics server στο σύμπλεγμα ή επιλέξτε μια υπηρεσία μετρήσεων και, στη συνέχεια, ανανεώστε.</value>
+  </data>
+  <data name="MutationApplied" xml:space="preserve">
+    <value>Οι αλλαγές εφαρμόστηκαν.</value>
+  </data>
+  <data name="MutationDryRunSucceeded" xml:space="preserve">
+    <value>Το server dry run ολοκληρώθηκε με επιτυχία. Η εφαρμογή στέλνει αυτές τις ακριβείς επεξεργασίες σε αυτό το context.</value>
+  </data>
+  <data name="MutationNotDispatched" xml:space="preserve">
+    <value>Η αλλαγή δεν στάλθηκε. Ελέγξτε το σφάλμα και προσπαθήστε ξανά.</value>
+  </data>
+  <data name="MutationOutcomeUnknown" xml:space="preserve">
+    <value>Η σύνδεση τερματίστηκε μετά την αποστολή της αλλαγής. Ελέγξτε τον πόρο πριν κάνετε άλλη αλλαγή.</value>
+  </data>
+  <data name="MutationStatusInitial" xml:space="preserve">
+    <value>Επεξεργαστείτε YAML ή JSON. Ελέγξτε το server dry run πριν από την εφαρμογή.</value>
+  </data>
+  <data name="NamespaceButtonName" xml:space="preserve">
+    <value>Kubernetes namespace</value>
+  </data>
+  <data name="NamespaceFilterName" xml:space="preserve">
+    <value>Φιλτράρισμα Kubernetes namespaces</value>
+  </data>
+  <data name="NamespaceFilterWatermark" xml:space="preserve">
+    <value>Φιλτράρισμα namespaces</value>
+  </data>
+  <data name="NamespaceListName" xml:space="preserve">
+    <value>Kubernetes namespaces</value>
+  </data>
+  <data name="NewForwardHeading" xml:space="preserve">
+    <value>Νέα προώθηση</value>
+  </data>
+  <data name="NoContextSelected" xml:space="preserve">
+    <value>Δεν επιλέχθηκε context</value>
+  </data>
+  <data name="NoCredentialFiles" xml:space="preserve">
+    <value>Δεν υπάρχουν εξωτερικά αρχεία διαπιστευτηρίων.</value>
+  </data>
+  <data name="NoListableTypes" xml:space="preserve">
+    <value>Δεν εντοπίστηκαν τύποι πόρων με δυνατότητα καταχώρισης.</value>
+  </data>
+  <data name="NoResourceTypesMatch" xml:space="preserve">
+    <value>Κανένας τύπος πόρου δεν ταιριάζει.</value>
+  </data>
+  <data name="NodeAllocatable" xml:space="preserve">
+    <value>Εκχωρήσιμο · {resource}</value>
+  </data>
+  <data name="NodeCapacity" xml:space="preserve">
+    <value>Χωρητικότητα · {resource}</value>
+  </data>
+  <data name="NodeChangeInputError" xml:space="preserve">
+    <value>Το Asura δεν μπορεί να προετοιμάσει αυτήν την αλλαγή κόμβου. Ανανεώστε, επιλέξτε τον κόμβο και ελέγξτε ξανά την αλλαγή.</value>
+  </data>
+  <data name="NodeChangeNotSent" xml:space="preserve">
+    <value>Η αλλαγή δεν στάλθηκε. Ελέγξτε την ξανά για να προσπαθήσετε πάλι.</value>
+  </data>
+  <data name="NodeColumn" xml:space="preserve">
+    <value>Κόμβος</value>
+  </data>
+  <data name="NodeCordoned" xml:space="preserve">
+    <value>Αποκλεισμένος (Cordoned)</value>
+  </data>
+  <data name="NodeCordonedNote" xml:space="preserve">
+    <value>Ο κόμβος είναι σε κατάσταση cordon.</value>
+  </data>
+  <data name="NodeCordonedResult" xml:space="preserve">
+    <value>Έγινε cordon στον κόμβο. Δεν θα χρονοπρογραμματίζονται νέα pods σε αυτόν.</value>
+  </data>
+  <data name="NodeHintAllowEmptyDir" xml:space="preserve">
+    <value>Επιτρέψτε τη διαγραφή δεδομένων emptyDir για να συνεχίσετε.</value>
+  </data>
+  <data name="NodeHintAllowUnmanaged" xml:space="preserve">
+    <value>Επιτρέψτε τα μη διαχειριζόμενα pods για να συνεχίσετε.</value>
+  </data>
+  <data name="NodeHintCordonOrDrain" xml:space="preserve">
+    <value>Ελέγξτε το Cordon ή την Προεπισκόπηση Drain για να συνεχίσετε.</value>
+  </data>
+  <data name="NodeHintPreviewExpired" xml:space="preserve">
+    <value>Η προεπισκόπηση έληξε. Κάντε ξανά προεπισκόπηση του drain για να συνεχίσετε.</value>
+  </data>
+  <data name="NodeHintUncordonOrDrain" xml:space="preserve">
+    <value>Ελέγξτε το Uncordon ή την Προεπισκόπηση Drain για να συνεχίσετε.</value>
+  </data>
+  <data name="NodeNotCordonedNote" xml:space="preserve">
+    <value>Ο κόμβος δεν είναι σε κατάσταση cordon.</value>
+  </data>
+  <data name="NodeReady" xml:space="preserve">
+    <value>Έτοιμος</value>
+  </data>
+  <data name="NodeReadyCordoned" xml:space="preserve">
+    <value>Έτοιμος / Cordoned</value>
+  </data>
+  <data name="NodeSchedulable" xml:space="preserve">
+    <value>Διαθέσιμος για χρονοπρογραμματισμό</value>
+  </data>
+  <data name="NodeStatusInitial" xml:space="preserve">
+    <value>Κάντε προεπισκόπηση της ακριβούς ενέργειας κόμβου πριν από την επιβεβαίωση.</value>
+  </data>
+  <data name="NodeUncordonedResult" xml:space="preserve">
+    <value>Έγινε uncordon στον κόμβο. Μπορούν πλέον να χρονοπρογραμματίζονται νέα pods σε αυτόν.</value>
+  </data>
+  <data name="NodeUsageUnavailable" xml:space="preserve">
+    <value>Η χρήση κόμβων δεν είναι διαθέσιμη. Η υπηρεσία μετρήσεων χρειάζεται δείγματα του node-exporter συνδεδεμένα με τους κόμβους Kubernetes.</value>
+  </data>
+  <data name="NotAvailable" xml:space="preserve">
+    <value>Μ/Δ</value>
+  </data>
+  <data name="NotFoundError" xml:space="preserve">
+    <value>Ο πόρος δεν υπάρχει πλέον στο σύμπλεγμα. Ανανεώστε για να δείτε τι υπάρχει τώρα.</value>
+  </data>
+  <data name="NotReadyStatus" xml:space="preserve">
+    <value>Μη έτοιμος</value>
+  </data>
+  <data name="NotReported" xml:space="preserve">
+    <value>Δεν αναφέρθηκε</value>
+  </data>
+  <data name="OpenDatabase" xml:space="preserve">
+    <value>Άνοιγμα βάσης δεδομένων</value>
+  </data>
+  <data name="OpenDatabaseThroughForward" xml:space="preserve">
+    <value>Άνοιγμα βάσης δεδομένων μέσω αυτής της προώθησης</value>
+  </data>
+  <data name="OpenInBrowser" xml:space="preserve">
+    <value>Άνοιγμα στο πρόγραμμα περιήγησης</value>
+  </data>
+  <data name="OpenPodTerminal" xml:space="preserve">
+    <value>Άνοιγμα τερματικού pod</value>
+  </data>
+  <data name="OpenTabFirst" xml:space="preserve">
+    <value>Ανοίξτε μια καρτέλα χώρου εργασίας πριν προσθέσετε ένα πλαίσιο Kubernetes.</value>
+  </data>
+  <data name="OperationCompleted" xml:space="preserve">
+    <value>Η ενέργεια ολοκληρώθηκε. Ανανεώστε για να επιθεωρήσετε τον τρέχοντα πόρο.</value>
+  </data>
+  <data name="OperationNotDispatched" xml:space="preserve">
+    <value>Η ενέργεια δεν στάλθηκε.</value>
+  </data>
+  <data name="OperationOutcomeUnknown" xml:space="preserve">
+    <value>Η σύνδεση τερματίστηκε μετά την αποστολή της ενέργειας. Επιθεωρήστε τον πόρο πριν δοκιμάσετε άλλη ενέργεια.</value>
+  </data>
+  <data name="OperationReviewFailed" xml:space="preserve">
+    <value>Το Asura δεν μπόρεσε να προετοιμάσει μια ανασκόπηση αυτής της αλλαγής, επομένως δεν μπορεί να επιβεβαιωθεί. Προσπαθήστε ξανά.</value>
+  </data>
+  <data name="OperationReviewed" xml:space="preserve">
+    <value>{operation}: {resource}. Το server dry run ολοκληρώθηκε με επιτυχία.</value>
+  </data>
+  <data name="OperationsHeading" xml:space="preserve">
+    <value>Ενέργειες</value>
+  </data>
+  <data name="OperationsHint" xml:space="preserve">
+    <value>Κάθε ενέργεια εκτελεί ένα server dry run πριν από την επιβεβαίωση.</value>
+  </data>
+  <data name="OptionalHint" xml:space="preserve">
+    <value>Προαιρετικό.</value>
+  </data>
+  <data name="OverviewTab" xml:space="preserve">
+    <value>Επισκόπηση</value>
+  </data>
+  <data name="PanelName" xml:space="preserve">
+    <value>Πλαίσιο Kubernetes</value>
+  </data>
+  <data name="PanelOrConnectionGone" xml:space="preserve">
+    <value>Το πλαίσιο ή η σύνδεση Kubernetes δεν είναι πλέον διαθέσιμα.</value>
+  </data>
+  <data name="PodFilesTitle" xml:space="preserve">
+    <value>Αρχεία {name}</value>
+  </data>
+  <data name="PodForwardTitle" xml:space="preserve">
+    <value>Προώθηση pod</value>
+  </data>
+  <data name="PodRunningNotReady" xml:space="preserve">
+    <value>Εκτελείται / Μη έτοιμο</value>
+  </data>
+  <data name="PortsTab" xml:space="preserve">
+    <value>Θύρες</value>
+  </data>
+  <data name="PreviewDrain" xml:space="preserve">
+    <value>Προεπισκόπηση Drain</value>
+  </data>
+  <data name="PreviousContainerLogs" xml:space="preserve">
+    <value>Προηγούμενο κοντέινερ</value>
+  </data>
+  <data name="PrometheusUsageWindow" xml:space="preserve">
+    <value>Ρυθμός CPU σε 5 λεπτά· τρέχουσα μνήμη</value>
+  </data>
+  <data name="PropertiesHeading" xml:space="preserve">
+    <value>Ιδιότητες</value>
+  </data>
+  <data name="PropertyArchitecture" xml:space="preserve">
+    <value>Αρχιτεκτονική</value>
+  </data>
+  <data name="PropertyAvailableReplicas" xml:space="preserve">
+    <value>Διαθέσιμα replicas</value>
+  </data>
+  <data name="PropertyClusterIP" xml:space="preserve">
+    <value>Cluster IP</value>
+  </data>
+  <data name="PropertyContainerRuntime" xml:space="preserve">
+    <value>Container runtime</value>
+  </data>
+  <data name="PropertyControlledBy" xml:space="preserve">
+    <value>Ελέγχεται από</value>
+  </data>
+  <data name="PropertyCreated" xml:space="preserve">
+    <value>Δημιουργήθηκε</value>
+  </data>
+  <data name="PropertyDesiredReplicas" xml:space="preserve">
+    <value>Επιθυμητά replicas</value>
+  </data>
+  <data name="PropertyDesiredScheduled" xml:space="preserve">
+    <value>Επιθυμητός χρονοπρογραμματισμός</value>
+  </data>
+  <data name="PropertyExternalIPs" xml:space="preserve">
+    <value>Εξωτερικές IP</value>
+  </data>
+  <data name="PropertyExternalName" xml:space="preserve">
+    <value>Εξωτερικό όνομα</value>
+  </data>
+  <data name="PropertyExternalTrafficPolicy" xml:space="preserve">
+    <value>Πολιτική εξωτερικής κυκλοφορίας</value>
+  </data>
+  <data name="PropertyHostIP" xml:space="preserve">
+    <value>Host IP</value>
+  </data>
+  <data name="PropertyKernel" xml:space="preserve">
+    <value>Πυρήνας</value>
+  </data>
+  <data name="PropertyLoadBalancer" xml:space="preserve">
+    <value>Load balancer</value>
+  </data>
+  <data name="PropertyNode" xml:space="preserve">
+    <value>Κόμβος</value>
+  </data>
+  <data name="PropertyNodeSelector" xml:space="preserve">
+    <value>Επιλογέας κόμβου</value>
+  </data>
+  <data name="PropertyOperatingSystem" xml:space="preserve">
+    <value>Λειτουργικό σύστημα</value>
+  </data>
+  <data name="PropertyOwner" xml:space="preserve">
+    <value>Κάτοχος</value>
+  </data>
+  <data name="PropertyPodCIDR" xml:space="preserve">
+    <value>Pod CIDR</value>
+  </data>
+  <data name="PropertyPodIP" xml:space="preserve">
+    <value>Pod IP</value>
+  </data>
+  <data name="PropertyPodIPs" xml:space="preserve">
+    <value>Pod IPs</value>
+  </data>
+  <data name="PropertyPorts" xml:space="preserve">
+    <value>Θύρες</value>
+  </data>
+  <data name="PropertyPriority" xml:space="preserve">
+    <value>Προτεραιότητα</value>
+  </data>
+  <data name="PropertyQoSClass" xml:space="preserve">
+    <value>Κλάση QoS</value>
+  </data>
+  <data name="PropertyReady" xml:space="preserve">
+    <value>Έτοιμο</value>
+  </data>
+  <data name="PropertyReadyReplicas" xml:space="preserve">
+    <value>Έτοιμα replicas</value>
+  </data>
+  <data name="PropertyResourceVersion" xml:space="preserve">
+    <value>Έκδοση πόρου</value>
+  </data>
+  <data name="PropertyRestartPolicy" xml:space="preserve">
+    <value>Πολιτική επανεκκίνησης</value>
+  </data>
+  <data name="PropertyScheduling" xml:space="preserve">
+    <value>Χρονοπρογραμματισμός</value>
+  </data>
+  <data name="PropertySelector" xml:space="preserve">
+    <value>Επιλογέας</value>
+  </data>
+  <data name="PropertyServiceAccount" xml:space="preserve">
+    <value>Service account</value>
+  </data>
+  <data name="PropertySessionAffinity" xml:space="preserve">
+    <value>Συγγένεια περιόδου λειτουργίας</value>
+  </data>
+  <data name="PropertyStatus" xml:space="preserve">
+    <value>Κατάσταση</value>
+  </data>
+  <data name="PropertyStrategy" xml:space="preserve">
+    <value>Στρατηγική</value>
+  </data>
+  <data name="PropertyTaints" xml:space="preserve">
+    <value>Taints</value>
+  </data>
+  <data name="PropertyTolerations" xml:space="preserve">
+    <value>Tolerations</value>
+  </data>
+  <data name="PropertyUpdatedReplicas" xml:space="preserve">
+    <value>Ενημερωμένα replicas</value>
+  </data>
+  <data name="ProviderChoose" xml:space="preserve">
+    <value>Επιλέξτε μια υπηρεσία μετρήσεων για να επιτρέψετε ερωτήματα χρήσης και ιστορικού.</value>
+  </data>
+  <data name="ProviderDiscoveryCanceled" xml:space="preserve">
+    <value>Η ανακάλυψη παρόχου μετρήσεων ακυρώθηκε ή έληξε το χρονικό όριο.</value>
+  </data>
+  <data name="ProviderDiscoveryForbidden" xml:space="preserve">
+    <value>Η ανακάλυψη μετρήσεων απαιτεί λίστα υπηρεσιών και πρόσβαση proxy.</value>
+  </data>
+  <data name="ProviderDiscoveryUnavailable" xml:space="preserve">
+    <value>Η ανακάλυψη υπηρεσίας μετρήσεων δεν είναι διαθέσιμη. Ανανεώστε για να προσπαθήσετε ξανά.</value>
+  </data>
+  <data name="ProviderLooking" xml:space="preserve">
+    <value>Αναζήτηση υπηρεσίας μετρήσεων εντός του συμπλέγματος.</value>
+  </data>
+  <data name="ProviderNoneFound" xml:space="preserve">
+    <value>Δεν βρέθηκε υπηρεσία ερωτημάτων Prometheus ή VictoriaMetrics.</value>
+  </data>
+  <data name="ProviderWithTenant" xml:space="preserve">
+    <value>{service} · tenant {tenant}</value>
+  </data>
+  <data name="QosColumn" xml:space="preserve">
+    <value>QoS</value>
+  </data>
+  <data name="ReadyColumn" xml:space="preserve">
+    <value>Έτοιμα</value>
+  </data>
+  <data name="RedactedValue" xml:space="preserve">
+    <value>[αποκρύφθηκε]</value>
+  </data>
+  <data name="RefreshResourcesName" xml:space="preserve">
+    <value>Ανανέωση πόρων Kubernetes</value>
+  </data>
+  <data name="RefreshResourcesTooltip" xml:space="preserve">
+    <value>Ανανέωση πόρων</value>
+  </data>
+  <data name="RelatedEventCount" xml:space="preserve">
+    <value>{count, plural, =0 {Δεν αναφέρθηκαν συμβάντα για αυτόν τον πόρο.} one {# σχετικό συμβάν} other {# σχετικά συμβάντα}}</value>
+  </data>
+  <data name="RelatedResourceReplaced" xml:space="preserve">
+    <value>Ο σχετικός πόρος αντικαταστάθηκε. Ανανεώστε πριν τον ανοίξετε.</value>
+  </data>
+  <data name="RemotePortName" xml:space="preserve">
+    <value>Απομακρυσμένη θύρα pod</value>
+  </data>
+  <data name="RemotePortWatermark" xml:space="preserve">
+    <value>Απομακρυσμένη θύρα pod, 1–65535</value>
+  </data>
+  <data name="ReplicaCountInvalid" xml:space="preserve">
+    <value>Εισαγάγετε έναν μη αρνητικό αριθμό replicas.</value>
+  </data>
+  <data name="ReplicasLabel" xml:space="preserve">
+    <value>Replicas</value>
+  </data>
+  <data name="ReplicasName" xml:space="preserve">
+    <value>Επιθυμητός αριθμός replicas</value>
+  </data>
+  <data name="RequestFailedError" xml:space="preserve">
+    <value>Το αίτημα προς το σύμπλεγμα δεν ολοκληρώθηκε. Ανανεώστε για να προσπαθήσετε ξανά.</value>
+  </data>
+  <data name="RequestInputError" xml:space="preserve">
+    <value>Το Asura δεν μπορεί να στείλει αυτό το αίτημα. Ελέγξτε το namespace και τον επιλογέα ετικετών που εισαγάγατε και, στη συνέχεια, ανανεώστε.</value>
+  </data>
+  <data name="ResizeNavigatorName" xml:space="preserve">
+    <value>Αλλαγή μεγέθους πλοηγού Kubernetes</value>
+  </data>
+  <data name="ResourceApiUnavailable" xml:space="preserve">
+    <value>Αυτό το API πόρων δεν είναι διαθέσιμο στο τρέχον σύμπλεγμα.</value>
+  </data>
+  <data name="ResourceChangeInputError" xml:space="preserve">
+    <value>Το Asura δεν μπορεί να προετοιμάσει αυτήν την αλλαγή για τον επιλεγμένο πόρο. Ανανεώστε, επιλέξτε τον πόρο και προσπαθήστε ξανά.</value>
+  </data>
+  <data name="ResourceChangedDraftKept" xml:space="preserve">
+    <value>Ο πόρος άλλαξε στον διακομιστή. Το πρόχειρό σας διατηρεί ακόμη την αρχική του έκδοση· αντιγράψτε το αν χρειάζεται και, στη συνέχεια, απορρίψτε τις επεξεργασίες σας για να φορτώσετε τον τρέχοντα πόρο.</value>
+  </data>
+  <data name="ResourceCount" xml:space="preserve">
+    <value>{count, plural, =0 {Κανένας πόρος} one {# πόρος} other {# πόροι}}</value>
+  </data>
+  <data name="ResourceCountMore" xml:space="preserve">
+    <value>{count, plural, other {#+ πόροι}}</value>
+  </data>
+  <data name="ResourceCountOf" xml:space="preserve">
+    <value>{shown, number} από {total, plural, one {# πόρο} other {# πόρους}}</value>
+  </data>
+  <data name="ResourceDetailsTitle" xml:space="preserve">
+    <value>Λεπτομέρειες πόρου</value>
+  </data>
+  <data name="ResourceExpiredError" xml:space="preserve">
+    <value>Η λίστα δεν είναι ενημερωμένη. Ανανεώστε για να τη φορτώσετε ξανά.</value>
+  </data>
+  <data name="ResourceFilterName" xml:space="preserve">
+    <value>Φιλτράρισμα πόρων Kubernetes</value>
+  </data>
+  <data name="ResourceFilterWatermark" xml:space="preserve">
+    <value>Φιλτράρισμα πόρων</value>
+  </data>
+  <data name="ResourceGridName" xml:space="preserve">
+    <value>Πόροι Kubernetes</value>
+  </data>
+  <data name="ResourceLimitReached" xml:space="preserve">
+    <value>Περιορίστε το namespace ή τον τύπο πόρου για να δείτε περισσότερα</value>
+  </data>
+  <data name="ResourceTypeCSIDrivers" xml:space="preserve">
+    <value>CSI Drivers</value>
+  </data>
+  <data name="ResourceTypeCSINodes" xml:space="preserve">
+    <value>CSI Nodes</value>
+  </data>
+  <data name="ResourceTypeClusterRoleBindings" xml:space="preserve">
+    <value>Cluster Role Bindings</value>
+  </data>
+  <data name="ResourceTypeClusterRoles" xml:space="preserve">
+    <value>Cluster Roles</value>
+  </data>
+  <data name="ResourceTypeConfigMaps" xml:space="preserve">
+    <value>Config Maps</value>
+  </data>
+  <data name="ResourceTypeCronJobs" xml:space="preserve">
+    <value>Cron Jobs</value>
+  </data>
+  <data name="ResourceTypeDaemonSets" xml:space="preserve">
+    <value>Daemon Sets</value>
+  </data>
+  <data name="ResourceTypeDeployments" xml:space="preserve">
+    <value>Deployments</value>
+  </data>
+  <data name="ResourceTypeEndpointSlices" xml:space="preserve">
+    <value>Endpoint Slices</value>
+  </data>
+  <data name="ResourceTypeEndpoints" xml:space="preserve">
+    <value>Endpoints</value>
+  </data>
+  <data name="ResourceTypeEvents" xml:space="preserve">
+    <value>Συμβάντα</value>
+  </data>
+  <data name="ResourceTypeFilterName" xml:space="preserve">
+    <value>Φιλτράρισμα τύπων πόρων Kubernetes</value>
+  </data>
+  <data name="ResourceTypeFilterWatermark" xml:space="preserve">
+    <value>Φιλτράρισμα τύπων πόρων</value>
+  </data>
+  <data name="ResourceTypeHorizontalPodAutoscalers" xml:space="preserve">
+    <value>Horizontal Pod Autoscalers</value>
+  </data>
+  <data name="ResourceTypeIngressClasses" xml:space="preserve">
+    <value>Ingress Classes</value>
+  </data>
+  <data name="ResourceTypeIngresses" xml:space="preserve">
+    <value>Ingresses</value>
+  </data>
+  <data name="ResourceTypeJobs" xml:space="preserve">
+    <value>Jobs</value>
+  </data>
+  <data name="ResourceTypeLimitRanges" xml:space="preserve">
+    <value>Limit Ranges</value>
+  </data>
+  <data name="ResourceTypeNamespaces" xml:space="preserve">
+    <value>Namespaces</value>
+  </data>
+  <data name="ResourceTypeNetworkPolicies" xml:space="preserve">
+    <value>Network Policies</value>
+  </data>
+  <data name="ResourceTypeNodes" xml:space="preserve">
+    <value>Κόμβοι</value>
+  </data>
+  <data name="ResourceTypePersistentVolumeClaims" xml:space="preserve">
+    <value>Persistent Volume Claims</value>
+  </data>
+  <data name="ResourceTypePersistentVolumes" xml:space="preserve">
+    <value>Persistent Volumes</value>
+  </data>
+  <data name="ResourceTypePodDisruptionBudgets" xml:space="preserve">
+    <value>Pod Disruption Budgets</value>
+  </data>
+  <data name="ResourceTypePods" xml:space="preserve">
+    <value>Pods</value>
+  </data>
+  <data name="ResourceTypeReplicaSets" xml:space="preserve">
+    <value>Replica Sets</value>
+  </data>
+  <data name="ResourceTypeReplicationControllers" xml:space="preserve">
+    <value>Replication Controllers</value>
+  </data>
+  <data name="ResourceTypeResourceQuotas" xml:space="preserve">
+    <value>Resource Quotas</value>
+  </data>
+  <data name="ResourceTypeRoleBindings" xml:space="preserve">
+    <value>Role Bindings</value>
+  </data>
+  <data name="ResourceTypeRoles" xml:space="preserve">
+    <value>Roles</value>
+  </data>
+  <data name="ResourceTypeSecrets" xml:space="preserve">
+    <value>Secrets</value>
+  </data>
+  <data name="ResourceTypeServiceAccounts" xml:space="preserve">
+    <value>Service Accounts</value>
+  </data>
+  <data name="ResourceTypeServices" xml:space="preserve">
+    <value>Services</value>
+  </data>
+  <data name="ResourceTypeStatefulSets" xml:space="preserve">
+    <value>Stateful Sets</value>
+  </data>
+  <data name="ResourceTypeStorageClasses" xml:space="preserve">
+    <value>Storage Classes</value>
+  </data>
+  <data name="ResourceTypeVolumeAttachments" xml:space="preserve">
+    <value>Volume Attachments</value>
+  </data>
+  <data name="ResourcesTitle" xml:space="preserve">
+    <value>Πόροι</value>
+  </data>
+  <data name="ResponseTooLargeError" xml:space="preserve">
+    <value>Η απάντηση του συμπλέγματος είναι πολύ μεγάλη για εμφάνιση. Περιορίστε την με ένα namespace ή επιλογέα ετικετών και, στη συνέχεια, ανανεώστε.</value>
+  </data>
+  <data name="RestartRolloutButton" xml:space="preserve">
+    <value>Επανεκκίνηση rollout</value>
+  </data>
+  <data name="RestartRolloutDescription" xml:space="preserve">
+    <value>Επανεκκίνηση rollout</value>
+  </data>
+  <data name="RestartsColumn" xml:space="preserve">
+    <value>Επανεκκινήσεις</value>
+  </data>
+  <data name="ResultsLimited" xml:space="preserve">
+    <value>Περιορισμένα αποτελέσματα</value>
+  </data>
+  <data name="ReuseValues" xml:space="preserve">
+    <value>Επαναχρησιμοποίηση τιμών έκδοσης</value>
+  </data>
+  <data name="ReviewCordon" xml:space="preserve">
+    <value>Έλεγχος cordon</value>
+  </data>
+  <data name="ReviewDelete" xml:space="preserve">
+    <value>Έλεγχος διαγραφής</value>
+  </data>
+  <data name="ReviewHelmChange" xml:space="preserve">
+    <value>Έλεγχος αλλαγής Helm</value>
+  </data>
+  <data name="ReviewRolloutRestart" xml:space="preserve">
+    <value>Έλεγχος επανεκκίνησης rollout</value>
+  </data>
+  <data name="ReviewScale" xml:space="preserve">
+    <value>Έλεγχος κλιμάκωσης</value>
+  </data>
+  <data name="ReviewStatusChanged" xml:space="preserve">
+    <value>Η διαμόρφωση άλλαξε. Ελέγξτε το τελικό σημείο, τις ρυθμίσεις TLS και τις πηγές διαπιστευτηρίων πριν από τη σύνδεση.</value>
+  </data>
+  <data name="ReviewStatusContextsFound" xml:space="preserve">
+    <value>{count, plural, =0 {Δεν βρέθηκαν contexts} one {Βρέθηκε # context} other {Βρέθηκαν # contexts}}. Ο έλεγχος δεν εκτελεί εντολές διαπιστευτηρίων ούτε συνδέεται.</value>
+  </data>
+  <data name="ReviewStatusInitial" xml:space="preserve">
+    <value>Ελέγξτε το αρχείο για να επιλέξετε ένα context και να εξετάσετε τον έλεγχο ταυτότητάς του.</value>
+  </data>
+  <data name="ReviewUnavailable" xml:space="preserve">
+    <value>Ο έλεγχος διαμόρφωσης δεν είναι διαθέσιμος σε αυτό το περιβάλλον εκτέλεσης.</value>
+  </data>
+  <data name="ReviewUncordon" xml:space="preserve">
+    <value>Έλεγχος uncordon</value>
+  </data>
+  <data name="RolesColumn" xml:space="preserve">
+    <value>Ρόλοι</value>
+  </data>
+  <data name="RollbackRevisionLabel" xml:space="preserve">
+    <value>Αναθεώρηση επαναφοράς</value>
+  </data>
+  <data name="RollbackRevisionName" xml:space="preserve">
+    <value>Αναθεώρηση επαναφοράς Helm</value>
+  </data>
+  <data name="RunChartHooks" xml:space="preserve">
+    <value>Εκτέλεση hooks του chart</value>
+  </data>
+  <data name="SampleLine" xml:space="preserve">
+    <value>{time} · Παράθυρο {window}</value>
+  </data>
+  <data name="SavedConnectionUnavailable" xml:space="preserve">
+    <value>Η αποθηκευμένη σύνδεση Kubernetes δεν είναι πλέον διαθέσιμη.</value>
+  </data>
+  <data name="ScaleToReplicas" xml:space="preserve">
+    <value>{count, plural, one {Κλιμάκωση σε # replica} other {Κλιμάκωση σε # replicas}}</value>
+  </data>
+  <data name="ScaleToReplicasTitle" xml:space="preserve">
+    <value>{count, plural, one {Κλιμάκωση σε # replica} other {Κλιμάκωση σε # replicas}}</value>
+  </data>
+  <data name="SchedulingHeading" xml:space="preserve">
+    <value>Προγραμματισμός</value>
+  </data>
+  <data name="SchedulingOutcomeUnknown" xml:space="preserve">
+    <value>Το αποτέλεσμα του προγραμματισμού είναι άγνωστο. Εξετάστε τον κόμβο πριν προσπαθήσετε ξανά.</value>
+  </data>
+  <data name="ScreenConnectionMissing" xml:space="preserve">
+    <value>Λείπει ή είναι απενεργοποιημένη · {name}</value>
+  </data>
+  <data name="SelectConnectionLabel" xml:space="preserve">
+    <value>Επιλογή σύνδεσης</value>
+  </data>
+  <data name="SelectResourcePrompt" xml:space="preserve">
+    <value>Επιλέξτε έναν πόρο για να τον εξετάσετε.</value>
+  </data>
+  <data name="SelectedResourceDeleted" xml:space="preserve">
+    <value>Ο επιλεγμένος πόρος διαγράφηκε. Το πρόχειρο του manifest σας διατηρήθηκε ώστε να μπορείτε να το αντιγράψετε.</value>
+  </data>
+  <data name="ServerUnavailableError" xml:space="preserve">
+    <value>Ο διακομιστής API του cluster δεν αποκρίθηκε. Ελέγξτε ότι το cluster εκτελείται και έπειτα ανανεώστε.</value>
+  </data>
+  <data name="ServiceForwardChoiceLabel" xml:space="preserve">
+    <value>{pod} · Service {servicePort} → Pod {targetPort}</value>
+  </data>
+  <data name="ServiceForwardChoices" xml:space="preserve">
+    <value>{count, plural, one {# έτοιμη επιλογή pod/θύρας} other {# έτοιμες επιλογές pod/θύρας}}. Επιλέξτε τον ακριβή προορισμό.</value>
+  </data>
+  <data name="ServiceForwardChoicesFirstPage" xml:space="preserve">
+    <value>{count, plural, one {# έτοιμη επιλογή pod/θύρας} other {# έτοιμες επιλογές pod/θύρας}} · Μόνο η πρώτη σελίδα. Επιλέξτε τον ακριβή προορισμό.</value>
+  </data>
+  <data name="ServiceForwardName" xml:space="preserve">
+    <value>Προορισμός προώθησης Service</value>
+  </data>
+  <data name="ServiceForwardWatermark" xml:space="preserve">
+    <value>Επιλέξτε pod και θύρα προορισμού</value>
+  </data>
+  <data name="ServiceNoPorts" xml:space="preserve">
+    <value>Αυτό το Service δεν δηλώνει θύρες.</value>
+  </data>
+  <data name="ServiceNoReadyPods" xml:space="preserve">
+    <value>Κανένα έτοιμο pod δεν εκθέτει αντίστοιχη θύρα προορισμού TCP για αυτό το Service.</value>
+  </data>
+  <data name="ServiceNoSelector" xml:space="preserve">
+    <value>Αυτό το Service δεν έχει επιλογέα pod. Επιλέξτε ρητά το υποκείμενο pod του για να προωθήσετε μια θύρα.</value>
+  </data>
+  <data name="ServicePortWithNodePort" xml:space="preserve">
+    <value>{port} → {target}/{protocol} · Κόμβος {nodePort}</value>
+  </data>
+  <data name="ShellLabel" xml:space="preserve">
+    <value>Shell</value>
+  </data>
+  <data name="ShellName" xml:space="preserve">
+    <value>Εκτελέσιμο shell του pod</value>
+  </data>
+  <data name="ShowDryRunResult" xml:space="preserve">
+    <value>Εμφάνιση αποτελέσματος dry run</value>
+  </data>
+  <data name="ShowForwardsName" xml:space="preserve">
+    <value>Εμφάνιση ενεργών προωθήσεων θυρών Kubernetes</value>
+  </data>
+  <data name="ShowForwardsTooltip" xml:space="preserve">
+    <value>Εμφάνιση ενεργών προωθήσεων θυρών</value>
+  </data>
+  <data name="ShowNamespaceTooltip" xml:space="preserve">
+    <value>Εμφάνιση του namespace {name}</value>
+  </data>
+  <data name="ShowNodeTooltip" xml:space="preserve">
+    <value>Εμφάνιση του κόμβου {name}</value>
+  </data>
+  <data name="ShowOwnerTooltip" xml:space="preserve">
+    <value>Εμφάνιση του {owner}</value>
+  </data>
+  <data name="SomeKindsUnlisted" xml:space="preserve">
+    <value>Το Asura δεν μπόρεσε να παραθέσει ορισμένα είδη πόρων. Εμφανίζονται τα διαθέσιμα.</value>
+  </data>
+  <data name="StartForward" xml:space="preserve">
+    <value>Έναρξη προώθησης</value>
+  </data>
+  <data name="StateName" xml:space="preserve">
+    <value>Κατάσταση Kubernetes</value>
+  </data>
+  <data name="StatusColumn" xml:space="preserve">
+    <value>Κατάσταση</value>
+  </data>
+  <data name="StatusConnected" xml:space="preserve">
+    <value>Συνδεδεμένο με {context}</value>
+  </data>
+  <data name="StatusConnectedWithProblem" xml:space="preserve">
+    <value>Συνδεδεμένο με {context} με πρόβλημα</value>
+  </data>
+  <data name="StatusConnecting" xml:space="preserve">
+    <value>Σύνδεση…</value>
+  </data>
+  <data name="StatusConnectingTo" xml:space="preserve">
+    <value>Σύνδεση με {context}…</value>
+  </data>
+  <data name="StatusLoadingKind" xml:space="preserve">
+    <value>Φόρτωση {kind}…</value>
+  </data>
+  <data name="StatusNoConnection" xml:space="preserve">
+    <value>Καμία σύνδεση Kubernetes</value>
+  </data>
+  <data name="StatusNotConnected" xml:space="preserve">
+    <value>Μη συνδεδεμένο με {context}</value>
+  </data>
+  <data name="StatusRequestNotSent" xml:space="preserve">
+    <value>Το αίτημα δεν στάλθηκε</value>
+  </data>
+  <data name="StatusSelectConnection" xml:space="preserve">
+    <value>Επιλέξτε μια αποθηκευμένη σύνδεση Kubernetes.</value>
+  </data>
+  <data name="StatusUnreachable" xml:space="preserve">
+    <value>Αδυναμία πρόσβασης στο «{context}»</value>
+  </data>
+  <data name="StopForward" xml:space="preserve">
+    <value>Διακοπή προώθησης</value>
+  </data>
+  <data name="TableStatusAllNamespaces" xml:space="preserve">
+    <value>{resources} σε όλα τα namespaces</value>
+  </data>
+  <data name="TableStatusCluster" xml:space="preserve">
+    <value>{resources} σε ολόκληρο το cluster</value>
+  </data>
+  <data name="TableStatusInNamespace" xml:space="preserve">
+    <value>{resources} στο {namespaceName}</value>
+  </data>
+  <data name="TableStatusLive" xml:space="preserve">
+    <value>Ζωντανά</value>
+  </data>
+  <data name="TaintsColumn" xml:space="preserve">
+    <value>Taints</value>
+  </data>
+  <data name="TargetChangedError" xml:space="preserve">
+    <value>Ο πόρος αντικαταστάθηκε στο cluster. Επιλέξτε τον ξανά πριν συνεχίσετε.</value>
+  </data>
+  <data name="TerminalContainerName" xml:space="preserve">
+    <value>Container τερματικού pod</value>
+  </data>
+  <data name="TerminalHeading" xml:space="preserve">
+    <value>Τερματικό</value>
+  </data>
+  <data name="TerminalHint" xml:space="preserve">
+    <value>Ανοίγει ένα τερματικό σε αυτό το pod. Οι εντολές εκτελούνται στο επιλεγμένο container.</value>
+  </data>
+  <data name="TimestampUnavailable" xml:space="preserve">
+    <value>Μη διαθέσιμη χρονοσήμανση</value>
+  </data>
+  <data name="ToggleNavigatorName" xml:space="preserve">
+    <value>Εμφάνιση ή απόκρυψη πλοηγού Kubernetes</value>
+  </data>
+  <data name="ToggleNavigatorTooltip" xml:space="preserve">
+    <value>Εμφάνιση ή απόκρυψη πλοηγού</value>
+  </data>
+  <data name="TooManyRequestsError" xml:space="preserve">
+    <value>Το cluster είναι απασχολημένο και ζήτησε από το Asura να επιβραδύνει. Περιμένετε λίγο και έπειτα ανανεώστε.</value>
+  </data>
+  <data name="UnauthorizedError" xml:space="preserve">
+    <value>Το cluster δεν αποδέχτηκε τα διαπιστευτήρια της σύνδεσης. Συνδεθείτε ξανά με το εργαλείο γραμμής εντολών του cluster εκεί όπου αυτός ο χώρος εργασίας εκτελεί εντολές και έπειτα ανανεώστε.</value>
+  </data>
+  <data name="UnavailableInEnvironment" xml:space="preserve">
+    <value>Το Kubernetes δεν είναι διαθέσιμο σε αυτό το περιβάλλον εκτέλεσης του χώρου εργασίας.</value>
+  </data>
+  <data name="UncordonNodeButton" xml:space="preserve">
+    <value>Uncordon κόμβου</value>
+  </data>
+  <data name="UncordonReviewed" xml:space="preserve">
+    <value>Uncordon του {node}. Η δοκιμαστική εκτέλεση (dry run) στον διακομιστή πέτυχε.</value>
+  </data>
+  <data name="UnsupportedError" xml:space="preserve">
+    <value>Αυτό το cluster ή η σύνδεση δεν υποστηρίζει αυτήν την ενέργεια.</value>
+  </data>
+  <data name="UsageLine" xml:space="preserve">
+    <value>CPU {cpu} · Μνήμη {memory}</value>
+  </data>
+  <data name="UsageValueUnavailable" xml:space="preserve">
+    <value>μη διαθέσιμη</value>
+  </data>
+  <data name="ValuesYamlLabel" xml:space="preserve">
+    <value>Τιμές YAML</value>
+  </data>
+  <data name="ValuesYamlName" xml:space="preserve">
+    <value>Τιμές YAML του Helm</value>
+  </data>
+  <data name="VersionColumn" xml:space="preserve">
+    <value>Έκδοση</value>
+  </data>
+</root>

@@ -1,0 +1,948 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="AgentAnnouncementsName" xml:space="preserve">
+    <value>Thông báo của AI agent</value>
+  </data>
+  <data name="AgentChooseTerminals" xml:space="preserve">
+    <value>{max, plural, other {Chọn từ 1 đến # terminal trong không gian làm việc này.}}</value>
+  </data>
+  <data name="AgentScopeActivePanel" xml:space="preserve">
+    <value>Khung đang hoạt động</value>
+  </data>
+  <data name="AgentScopeCurrentTab" xml:space="preserve">
+    <value>Tab hiện tại</value>
+  </data>
+  <data name="AgentScopeSelectedTerminals" xml:space="preserve">
+    <value>Các terminal đã chọn</value>
+  </data>
+  <data name="AgentScopeUnavailable" xml:space="preserve">
+    <value>Phạm vi agent đã chọn không khả dụng.</value>
+  </data>
+  <data name="AgentScopeWorkspace" xml:space="preserve">
+    <value>Không gian làm việc</value>
+  </data>
+  <data name="AgentSelectAtLeastOne" xml:space="preserve">
+    <value>Chọn ít nhất một terminal đã kết nối trước khi gửi.</value>
+  </data>
+  <data name="AgentSelectNoMore" xml:space="preserve">
+    <value>{max, plural, other {Chọn tối đa # terminal.}}</value>
+  </data>
+  <data name="AgentSelectedCount" xml:space="preserve">
+    <value>{count, plural, other {Đã chọn #}}</value>
+  </data>
+  <data name="AgentSelectionStale" xml:space="preserve">
+    <value>Một terminal đã chọn không còn kết nối nữa. Hãy kiểm tra lại lựa chọn trước khi gửi.</value>
+  </data>
+  <data name="AgentTerminalsSelected" xml:space="preserve">
+    <value>{count, plural, other {Đã chọn # terminal. Lựa chọn sẽ bị khóa khi lượt chạy bắt đầu.}}</value>
+  </data>
+  <data name="AgentWorkingInPanel" xml:space="preserve">
+    <value>AI agent đang hoạt động trong khung này</value>
+  </data>
+  <data name="AnsiBlack" xml:space="preserve">
+    <value>Đen</value>
+  </data>
+  <data name="AnsiBlue" xml:space="preserve">
+    <value>Xanh dương</value>
+  </data>
+  <data name="AnsiCyan" xml:space="preserve">
+    <value>Xanh lơ</value>
+  </data>
+  <data name="AnsiGreen" xml:space="preserve">
+    <value>Xanh lá</value>
+  </data>
+  <data name="AnsiMagenta" xml:space="preserve">
+    <value>Tím hồng</value>
+  </data>
+  <data name="AnsiRed" xml:space="preserve">
+    <value>Đỏ</value>
+  </data>
+  <data name="AnsiWhite" xml:space="preserve">
+    <value>Trắng</value>
+  </data>
+  <data name="AnsiYellow" xml:space="preserve">
+    <value>Vàng</value>
+  </data>
+  <data name="BackgroundColorInvalid" xml:space="preserve">
+    <value>Nhập màu nền bằng sáu chữ số thập lục phân, chẳng hạn như #1E1E2E.</value>
+  </data>
+  <data name="BlankLine" xml:space="preserve">
+    <value>Dòng trống</value>
+  </data>
+  <data name="CancelConnection" xml:space="preserve">
+    <value>Hủy kết nối</value>
+  </data>
+  <data name="CancelReconnect" xml:space="preserve">
+    <value>Hủy kết nối lại</value>
+  </data>
+  <data name="CanceledDetail" xml:space="preserve">
+    <value>Terminal vẫn đang ngắt kết nối. Hãy thử lại khi bạn sẵn sàng.</value>
+  </data>
+  <data name="CannotClearScrollback" xml:space="preserve">
+    <value>Terminal này không thể xóa bộ đệm cuộn.</value>
+  </data>
+  <data name="CatalogKeymapMissing" xml:space="preserve">
+    <value>Bảng phím tắt terminal đã chọn không còn tồn tại. Hãy chọn bảng phím tắt khác.</value>
+  </data>
+  <data name="ChooseConnectionToStart" xml:space="preserve">
+    <value>Chọn một kết nối để khởi chạy terminal.</value>
+  </data>
+  <data name="ChooseFont" xml:space="preserve">
+    <value>Chọn một phông chữ.</value>
+  </data>
+  <data name="ChooseSavedConnection" xml:space="preserve">
+    <value>Chọn một kết nối đã lưu từ bộ chọn để bắt đầu tab này.</value>
+  </data>
+  <data name="ClipboardAllow" xml:space="preserve">
+    <value>Cho phép</value>
+  </data>
+  <data name="ClipboardDeny" xml:space="preserve">
+    <value>Từ chối</value>
+  </data>
+  <data name="ClipboardEmptyOrOff" xml:space="preserve">
+    <value>Bảng nhớ tạm trống, hoặc quyền đọc bảng nhớ tạm đã bị tắt cho terminal này trong Cài đặt.</value>
+  </data>
+  <data name="ClipboardWriteDetail" xml:space="preserve">
+    <value>Chương trình đang chạy trong terminal muốn thay thế văn bản trong bảng nhớ tạm của bạn.</value>
+  </data>
+  <data name="ClipboardWriteHeading" xml:space="preserve">
+    <value>Cho phép ghi vào bảng nhớ tạm?</value>
+  </data>
+  <data name="CloseFindTip" xml:space="preserve">
+    <value>Đóng thanh tìm kiếm ({key})</value>
+  </data>
+  <data name="CommandNotAvailable" xml:space="preserve">
+    <value>Lệnh đó không khả dụng trong phiên bản Asura này.</value>
+  </data>
+  <data name="CommandNotInTerminal" xml:space="preserve">
+    <value>{command} chưa khả dụng trong terminal.</value>
+  </data>
+  <data name="CommandStatusName" xml:space="preserve">
+    <value>Trạng thái lệnh terminal</value>
+  </data>
+  <data name="ConfigureAgentModels" xml:space="preserve">
+    <value>Cấu hình mô hình chính, mô hình nén ngữ cảnh và mô hình đặt tiêu đề trong cài đặt AI.</value>
+  </data>
+  <data name="ConnectedDetail" xml:space="preserve">
+    <value>Phiên terminal đang hoạt động.</value>
+  </data>
+  <data name="ConnectedStatus" xml:space="preserve">
+    <value>Đã kết nối</value>
+  </data>
+  <data name="ConnectionCanceledStatus" xml:space="preserve">
+    <value>Đã hủy kết nối</value>
+  </data>
+  <data name="ConnectionFailedStatus" xml:space="preserve">
+    <value>Kết nối thất bại</value>
+  </data>
+  <data name="ConnectionFailedTitle" xml:space="preserve">
+    <value>Kết nối terminal thất bại</value>
+  </data>
+  <data name="ConnectionUnavailableStatus" xml:space="preserve">
+    <value>Kết nối không khả dụng</value>
+  </data>
+  <data name="ContainerShellName" xml:space="preserve">
+    <value>Shell của container</value>
+  </data>
+  <data name="ContinuityCleanupPending" xml:space="preserve">
+    <value>Đang chờ dọn dẹp</value>
+  </data>
+  <data name="ContinuityConnectionUnavailable" xml:space="preserve">
+    <value>Kết nối cho phiên từ xa được quản lý này không khả dụng.</value>
+  </data>
+  <data name="ContinuityDetachedOrActive" xml:space="preserve">
+    <value>Đã tách hoặc đang hoạt động</value>
+  </data>
+  <data name="ContinuityEnabled" xml:space="preserve">
+    <value>Đã bật duy trì phiên</value>
+  </data>
+  <data name="ContinuityLoadFailed" xml:space="preserve">
+    <value>Asura không thể tải cài đặt duy trì phiên terminal. Hãy đóng Cài đặt rồi mở lại.</value>
+  </data>
+  <data name="ContinuitySaveFailed" xml:space="preserve">
+    <value>Asura không thể lưu cài đặt duy trì phiên terminal. Hãy thử lại.</value>
+  </data>
+  <data name="ContinuityUnavailable" xml:space="preserve">
+    <value>Tính năng duy trì phiên terminal không khả dụng</value>
+  </data>
+  <data name="ContrastAnsi" xml:space="preserve">
+    <value>{count, plural, other {# màu ANSI có độ tương phản dưới 4,5:1 so với nền}}</value>
+  </data>
+  <data name="ContrastCursor" xml:space="preserve">
+    <value>con trỏ là {ratio}:1; khuyến nghị 3:1</value>
+  </data>
+  <data name="ContrastSelectedText" xml:space="preserve">
+    <value>văn bản được chọn là {ratio}:1; khuyến nghị 4,5:1</value>
+  </data>
+  <data name="ContrastSelectionEdge" xml:space="preserve">
+    <value>viền vùng chọn là {ratio}:1; khuyến nghị 3:1</value>
+  </data>
+  <data name="ContrastText" xml:space="preserve">
+    <value>văn bản là {ratio}:1; khuyến nghị 4,5:1</value>
+  </data>
+  <data name="ContrastWarning" xml:space="preserve">
+    <value>Cảnh báo độ tương phản: {warnings}.</value>
+  </data>
+  <data name="Copied" xml:space="preserve">
+    <value>Đã sao chép</value>
+  </data>
+  <data name="CopyModeHint" xml:space="preserve">
+    <value>Chế độ sao chép: {up} {down} di chuyển  ·  {selectUp} {selectDown} chọn dòng  ·  {copyKey} sao chép  ·  {exitKey} thoát</value>
+  </data>
+  <data name="CopyModeOff" xml:space="preserve">
+    <value>Đã tắt chế độ sao chép</value>
+  </data>
+  <data name="CopyModeOn" xml:space="preserve">
+    <value>Chế độ sao chép. {line}</value>
+  </data>
+  <data name="CopyTurnedOff" xml:space="preserve">
+    <value>Tính năng sao chép vào bảng nhớ tạm đã bị tắt cho terminal này trong Cài đặt.</value>
+  </data>
+  <data name="CredentialDeliveryUnavailable" xml:space="preserve">
+    <value>Không thể truyền thông tin xác thực</value>
+  </data>
+  <data name="CredentialDeliveryUnavailableDetail" xml:space="preserve">
+    <value>Mật khẩu đã lưu đã sẵn sàng, nhưng phiên bản Asura này không thể truyền mật khẩu đó tới terminal SSH mà không làm lộ nó. Kiểm tra kết nối trong Cài đặt vẫn có thể đăng nhập bằng mật khẩu này.</value>
+  </data>
+  <data name="CursorColorInvalid" xml:space="preserve">
+    <value>Nhập màu con trỏ bằng sáu chữ số thập lục phân, chẳng hạn như #1E1E2E.</value>
+  </data>
+  <data name="DismissWithEscape" xml:space="preserve">
+    <value>Ẩn khung bằng phím tắt toàn cục, {closeKey} hoặc Escape.</value>
+  </data>
+  <data name="DismissWithoutEscape" xml:space="preserve">
+    <value>Ẩn khung bằng phím tắt toàn cục hoặc {closeKey}. Phím Escape sẽ được gửi tới terminal.</value>
+  </data>
+  <data name="DisplayActiveWindow" xml:space="preserve">
+    <value>Cửa sổ đang hoạt động</value>
+  </data>
+  <data name="DisplayAsuraWindow" xml:space="preserve">
+    <value>Cửa sổ Asura</value>
+  </data>
+  <data name="DisplayPrimary" xml:space="preserve">
+    <value>Màn hình chính</value>
+  </data>
+  <data name="FindInTerminalName" xml:space="preserve">
+    <value>Tìm trong terminal</value>
+  </data>
+  <data name="FindMatchOrdinal" xml:space="preserve">
+    <value>Kết quả {ordinal, number}/{count, number}</value>
+  </data>
+  <data name="FindMatchOrdinalTruncated" xml:space="preserve">
+    <value>Kết quả {ordinal, number}/{count, number} (tìm kiếm bị cắt bớt)</value>
+  </data>
+  <data name="FindNextTip" xml:space="preserve">
+    <value>Kết quả tiếp theo ({key} hoặc {returnKey})</value>
+  </data>
+  <data name="FindNoMatches" xml:space="preserve">
+    <value>Không có kết quả</value>
+  </data>
+  <data name="FindNoMatchesInPart" xml:space="preserve">
+    <value>Không có kết quả trong phần đã tìm kiếm</value>
+  </data>
+  <data name="FindNotAvailable" xml:space="preserve">
+    <value>Tính năng tìm kiếm không khả dụng cho terminal này.</value>
+  </data>
+  <data name="FindPreviousTip" xml:space="preserve">
+    <value>Kết quả trước ({key} hoặc {returnKey})</value>
+  </data>
+  <data name="FindQueryTooLong" xml:space="preserve">
+    <value>Tìm kiếm giới hạn tối đa {count, plural, other {# ký tự}}.</value>
+  </data>
+  <data name="FindResultName" xml:space="preserve">
+    <value>Kết quả tìm kiếm</value>
+  </data>
+  <data name="FindSearching" xml:space="preserve">
+    <value>Đang tìm kiếm…</value>
+  </data>
+  <data name="FindUnavailable" xml:space="preserve">
+    <value>Tính năng tìm kiếm không khả dụng cho terminal này.</value>
+  </data>
+  <data name="FindWatermark" xml:space="preserve">
+    <value>Tìm kiếm</value>
+  </data>
+  <data name="FontNameOneLine" xml:space="preserve">
+    <value>Tên phông chữ chỉ được nằm trên một dòng. Hãy chọn lại phông chữ.</value>
+  </data>
+  <data name="FontSizeRange" xml:space="preserve">
+    <value>Chọn cỡ chữ từ 6 đến 96 điểm.</value>
+  </data>
+  <data name="HideQuickTerminal" xml:space="preserve">
+    <value>Ẩn Quick Terminal</value>
+  </data>
+  <data name="InteractiveTerminalHelp" xml:space="preserve">
+    <value>Đầu vào và đầu ra terminal cho khung đang hoạt động. Các thay đổi trạng thái terminal sẽ được thông báo nhẹ nhàng.</value>
+  </data>
+  <data name="InteractiveTerminalName" xml:space="preserve">
+    <value>Terminal tương tác</value>
+  </data>
+  <data name="KeySequenceUnassigned" xml:space="preserve">
+    <value>Tổ hợp phím đó chưa được gán cho lệnh nào.</value>
+  </data>
+  <data name="KeymapMissing" xml:space="preserve">
+    <value>{name} (bị thiếu)</value>
+  </data>
+  <data name="LeaveCopyModeToType" xml:space="preserve">
+    <value>Thoát chế độ sao chép để nhập hoặc dán vào terminal.</value>
+  </data>
+  <data name="LineHeightRange" xml:space="preserve">
+    <value>Chọn chiều cao dòng từ 0,8 đến 3.</value>
+  </data>
+  <data name="LinkAddressName" xml:space="preserve">
+    <value>Địa chỉ liên kết</value>
+  </data>
+  <data name="MenuClearScrollback" xml:space="preserve">
+    <value>Xóa bộ đệm cuộn</value>
+  </data>
+  <data name="MenuFind" xml:space="preserve">
+    <value>Tìm kiếm…</value>
+  </data>
+  <data name="MenuSplitDown" xml:space="preserve">
+    <value>Chia xuống dưới</value>
+  </data>
+  <data name="MenuSplitRight" xml:space="preserve">
+    <value>Chia sang phải</value>
+  </data>
+  <data name="MillisecondsUnit" xml:space="preserve">
+    <value>ms</value>
+  </data>
+  <data name="MultiplexerAlreadyEnded" xml:space="preserve">
+    <value>Phiên multiplexer từ xa đã kết thúc trước đó.</value>
+  </data>
+  <data name="MultiplexerSshOnly" xml:space="preserve">
+    <value>Chỉ terminal SSH mới có thể lưu trữ các phiên multiplexer được quản lý.</value>
+  </data>
+  <data name="MultiplexerTerminated" xml:space="preserve">
+    <value>Phiên multiplexer từ xa đã bị chấm dứt.</value>
+  </data>
+  <data name="MultiplexerUnreachable" xml:space="preserve">
+    <value>Không thể kết nối tới phiên từ xa. Asura sẽ thử dọn dẹp lại từ mục Các phiên từ xa được quản lý.</value>
+  </data>
+  <data name="NewLinesEndingWith" xml:space="preserve">
+    <value>{count, plural, other {# dòng mới, kết thúc bằng: {text}}}</value>
+  </data>
+  <data name="NextMatch" xml:space="preserve">
+    <value>Kết quả tiếp theo</value>
+  </data>
+  <data name="NoConnectedTerminals" xml:space="preserve">
+    <value>Không có phiên terminal đã kết nối nào khả dụng trong Quick Terminal.</value>
+  </data>
+  <data name="NoConnection" xml:space="preserve">
+    <value>Không có kết nối</value>
+  </data>
+  <data name="NoProfileToEdit" xml:space="preserve">
+    <value>Không có hồ sơ terminal nào khả dụng để chỉnh sửa.</value>
+  </data>
+  <data name="NoSelection" xml:space="preserve">
+    <value>Chưa chọn văn bản nào trong terminal.</value>
+  </data>
+  <data name="NoSelectionMouse" xml:space="preserve">
+    <value>Chưa chọn văn bản nào trong terminal. Hãy giữ Shift khi kéo chuột nếu ứng dụng đang chạy tự xử lý chuột.</value>
+  </data>
+  <data name="NotReadyToSelect" xml:space="preserve">
+    <value>Terminal chưa sẵn sàng để chọn văn bản.</value>
+  </data>
+  <data name="NothingToCopy" xml:space="preserve">
+    <value>Không có gì để sao chép</value>
+  </data>
+  <data name="OpenLinkName" xml:space="preserve">
+    <value>Mở liên kết</value>
+  </data>
+  <data name="OpenLinkPrompt" xml:space="preserve">
+    <value>Mở liên kết này?</value>
+  </data>
+  <data name="OpenTerminalBeforeAgent" xml:space="preserve">
+    <value>Mở một terminal trước khi gửi yêu cầu cho agent.</value>
+  </data>
+  <data name="OutputName" xml:space="preserve">
+    <value>Đầu ra terminal</value>
+  </data>
+  <data name="OutputReadOnly" xml:space="preserve">
+    <value>Đầu ra terminal chỉ ở chế độ đọc. Hãy gõ để gửi đầu vào cho phiên.</value>
+  </data>
+  <data name="PaletteInvalid" xml:space="preserve">
+    <value>Nhập các giá trị RGB sáu chữ số hợp lệ trước khi lưu bảng màu này.</value>
+  </data>
+  <data name="PanelStatusDescription" xml:space="preserve">
+    <value>Phiên terminal: {status}</value>
+  </data>
+  <data name="PinAgentPanel" xml:space="preserve">
+    <value>Ghim vào bố cục Quick Terminal</value>
+  </data>
+  <data name="PlanReadyDetail" xml:space="preserve">
+    <value>Kế hoạch kết nối đã sẵn sàng.</value>
+  </data>
+  <data name="PlatformDefaults" xml:space="preserve">
+    <value>Mặc định nền tảng</value>
+  </data>
+  <data name="PrepareFailedDetail" xml:space="preserve">
+    <value>Asura không thể chuẩn bị kết nối. Hãy thử lại.</value>
+  </data>
+  <data name="PreparingConnection" xml:space="preserve">
+    <value>Đang chuẩn bị kết nối…</value>
+  </data>
+  <data name="PreparingConnectionStatus" xml:space="preserve">
+    <value>Đang chuẩn bị kết nối</value>
+  </data>
+  <data name="PreparingQuickTerminal" xml:space="preserve">
+    <value>Đang chuẩn bị Quick Terminal</value>
+  </data>
+  <data name="PreviousMatch" xml:space="preserve">
+    <value>Kết quả trước</value>
+  </data>
+  <data name="ProceedWithoutContinuity" xml:space="preserve">
+    <value>Tiếp tục không duy trì phiên</value>
+  </data>
+  <data name="ProfileSaveRefused" xml:space="preserve">
+    <value>Asura không thể lưu hồ sơ terminal với các thiết lập này. Hãy kiểm tra phông chữ, kích thước và màu sắc, rồi thử lại.</value>
+  </data>
+  <data name="ProgressBuildingLaunchPlan" xml:space="preserve">
+    <value>Đang chuẩn bị terminal</value>
+  </data>
+  <data name="ProgressCompleted" xml:space="preserve">
+    <value>Đã chuẩn bị xong kết nối</value>
+  </data>
+  <data name="ProgressProbingEndpoint" xml:space="preserve">
+    <value>Đang kiểm tra điểm cuối</value>
+  </data>
+  <data name="ProgressValidatingProfile" xml:space="preserve">
+    <value>Đang xác thực kết nối</value>
+  </data>
+  <data name="QuickTerminal" xml:space="preserve">
+    <value>Quick Terminal</value>
+  </data>
+  <data name="QuickTerminalActivationDescription" xml:space="preserve">
+    <value>Phím tắt dùng để hiện hoặc ẩn Quick Terminal từ bất kỳ ứng dụng nào.</value>
+  </data>
+  <data name="QuickTerminalActivationHeading" xml:space="preserve">
+    <value>Kích hoạt</value>
+  </data>
+  <data name="QuickTerminalAnimateDescription" xml:space="preserve">
+    <value>Trượt khung vào và ra thay vì hiển thị ngay lập tức.</value>
+  </data>
+  <data name="QuickTerminalAnimateLabel" xml:space="preserve">
+    <value>Tạo hiệu ứng trượt thả xuống</value>
+  </data>
+  <data name="QuickTerminalAnimateName" xml:space="preserve">
+    <value>Tạo hiệu ứng cho Quick Terminal</value>
+  </data>
+  <data name="QuickTerminalAnimationDurationDescription" xml:space="preserve">
+    <value>Thời lượng trượt tính bằng mili-giây khi bật chuyển động.</value>
+  </data>
+  <data name="QuickTerminalAnimationDurationLabel" xml:space="preserve">
+    <value>Thời lượng hiệu ứng</value>
+  </data>
+  <data name="QuickTerminalAnimationDurationName" xml:space="preserve">
+    <value>Thời lượng hiệu ứng Quick Terminal</value>
+  </data>
+  <data name="QuickTerminalBackgroundDescription" xml:space="preserve">
+    <value>Mức độ hiển thị màn hình nền phía sau Quick Terminal.</value>
+  </data>
+  <data name="QuickTerminalBackgroundHeading" xml:space="preserve">
+    <value>Nền</value>
+  </data>
+  <data name="QuickTerminalBlurNote" xml:space="preserve">
+    <value>Một số nền tảng chỉ hỗ trợ bật/tắt làm mờ, vì vậy Asura sẽ áp dụng bán kính đã lưu ở mức được hỗ trợ gần nhất.</value>
+  </data>
+  <data name="QuickTerminalConnectFailed" xml:space="preserve">
+    <value>Asura không thể kết nối Quick Terminal. Hãy kiểm tra kết nối của nó trong Cài đặt, rồi thử lại.</value>
+  </data>
+  <data name="QuickTerminalDisplayDescription" xml:space="preserve">
+    <value>Chọn màn hình hiển thị khung và tỷ lệ vùng làm việc mà khung chiếm.</value>
+  </data>
+  <data name="QuickTerminalDisplayHeading" xml:space="preserve">
+    <value>Màn hình &amp; kích thước</value>
+  </data>
+  <data name="QuickTerminalDisplayName" xml:space="preserve">
+    <value>Màn hình Quick Terminal</value>
+  </data>
+  <data name="QuickTerminalEscapeHides" xml:space="preserve">
+    <value>Phím Escape ẩn Quick Terminal</value>
+  </data>
+  <data name="QuickTerminalEscapeHidesDescription" xml:space="preserve">
+    <value>Đóng khung bằng phím Escape. Khi tắt, phím Escape sẽ được truyền tới chương trình trong terminal, chẳng hạn như vim hoặc less.</value>
+  </data>
+  <data name="QuickTerminalGlobalShortcutLabel" xml:space="preserve">
+    <value>Phím tắt toàn cục</value>
+  </data>
+  <data name="QuickTerminalGlobalShortcutName" xml:space="preserve">
+    <value>Phím tắt toàn cục của Quick Terminal</value>
+  </data>
+  <data name="QuickTerminalHeightDescription" xml:space="preserve">
+    <value>Phần trăm vùng làm việc của màn hình đã chọn.</value>
+  </data>
+  <data name="QuickTerminalHeightLabel" xml:space="preserve">
+    <value>Chiều cao khung</value>
+  </data>
+  <data name="QuickTerminalHeightName" xml:space="preserve">
+    <value>Chiều cao khung Quick Terminal</value>
+  </data>
+  <data name="QuickTerminalHideOnFocusLossDescription" xml:space="preserve">
+    <value>Ẩn khung khi chuyển tiêu điểm sang ứng dụng khác.</value>
+  </data>
+  <data name="QuickTerminalHideOnFocusLossLabel" xml:space="preserve">
+    <value>Ẩn khi mất tiêu điểm</value>
+  </data>
+  <data name="QuickTerminalHideOnFocusLossName" xml:space="preserve">
+    <value>Ẩn Quick Terminal khi mất tiêu điểm</value>
+  </data>
+  <data name="QuickTerminalKeepSessionDescription" xml:space="preserve">
+    <value>Giữ lại terminal và bộ đệm cuộn giữa các lần mở. Tắt tùy chọn này sẽ khởi tạo shell mới vào lần tiếp theo.</value>
+  </data>
+  <data name="QuickTerminalKeepSessionLabel" xml:space="preserve">
+    <value>Giữ phiên terminal</value>
+  </data>
+  <data name="QuickTerminalKeepSessionName" xml:space="preserve">
+    <value>Giữ phiên Quick Terminal</value>
+  </data>
+  <data name="QuickTerminalMotionDescription" xml:space="preserve">
+    <value>Kiểm soát cách khung xuất hiện, ẩn đi và giữ lại phiên terminal.</value>
+  </data>
+  <data name="QuickTerminalMotionHeading" xml:space="preserve">
+    <value>Chuyển động &amp; hành vi</value>
+  </data>
+  <data name="QuickTerminalOpacityDescription" xml:space="preserve">
+    <value>Độ mờ đục của nền terminal; văn bản, con trỏ và các nút điều khiển vẫn sắc nét.</value>
+  </data>
+  <data name="QuickTerminalOpacityLabel" xml:space="preserve">
+    <value>Độ mờ đục nền</value>
+  </data>
+  <data name="QuickTerminalOpacityName" xml:space="preserve">
+    <value>Độ mờ đục nền Quick Terminal</value>
+  </data>
+  <data name="QuickTerminalPageDescription" xml:space="preserve">
+    <value>Terminal thả xuống toàn cục luôn sẵn sàng chỉ với một tổ hợp phím. Cấu hình nơi hiển thị và cách hoạt động của nó.</value>
+  </data>
+  <data name="QuickTerminalReduceMotionDescription" xml:space="preserve">
+    <value>Tắt hiệu ứng trượt ngay cả khi hiệu ứng đang được bật.</value>
+  </data>
+  <data name="QuickTerminalReduceMotionLabel" xml:space="preserve">
+    <value>Giảm chuyển động</value>
+  </data>
+  <data name="QuickTerminalReduceMotionName" xml:space="preserve">
+    <value>Giảm chuyển động của Quick Terminal</value>
+  </data>
+  <data name="QuickTerminalRestoreOnStartDescription" xml:space="preserve">
+    <value>Mở lại các tab Quick Terminal và kết nối của chúng khi Asura khởi động, tương tự như khôi phục phiên ở cửa sổ chính.</value>
+  </data>
+  <data name="QuickTerminalRestoreOnStartLabel" xml:space="preserve">
+    <value>Khôi phục khi khởi động</value>
+  </data>
+  <data name="QuickTerminalRestoreOnStartName" xml:space="preserve">
+    <value>Khôi phục Quick Terminal khi khởi động</value>
+  </data>
+  <data name="QuickTerminalSaveRefused" xml:space="preserve">
+    <value>Asura không thể lưu cài đặt Quick Terminal. Hãy kiểm tra phím tắt, chiều cao và độ mờ đục, rồi thử lại.</value>
+  </data>
+  <data name="QuickTerminalSettingsUnavailable" xml:space="preserve">
+    <value>Cài đặt Quick Terminal không khả dụng.</value>
+  </data>
+  <data name="QuickTerminalShowOnDisplayDescription" xml:space="preserve">
+    <value>Cửa sổ đang hoạt động đi theo ứng dụng ở phía trước, hoặc theo Asura khi không thể xác định. Cửa sổ Asura luôn theo Asura. Màn hình chính luôn dùng màn hình gốc.</value>
+  </data>
+  <data name="QuickTerminalShowOnDisplayLabel" xml:space="preserve">
+    <value>Hiển thị trên màn hình</value>
+  </data>
+  <data name="QuickTerminalStartFailed" xml:space="preserve">
+    <value>Quick Terminal không thể khởi động. Hãy ẩn đi rồi mở lại.</value>
+  </data>
+  <data name="QuickTerminalTabsName" xml:space="preserve">
+    <value>Các tab Quick Terminal</value>
+  </data>
+  <data name="QuickTerminalTranslucencyDescription" xml:space="preserve">
+    <value>Dùng chất liệu trong mờ của hệ thống để hiển thị màn hình nền xuyên qua terminal. Nền tảng sẽ kiểm soát mức độ làm mờ.</value>
+  </data>
+  <data name="QuickTerminalTranslucencyLabel" xml:space="preserve">
+    <value>Độ trong mờ</value>
+  </data>
+  <data name="QuickTerminalTranslucencyName" xml:space="preserve">
+    <value>Độ trong mờ của Quick Terminal</value>
+  </data>
+  <data name="QuickTerminalUnavailable" xml:space="preserve">
+    <value>Quick Terminal không khả dụng</value>
+  </data>
+  <data name="ReconnectAttempting" xml:space="preserve">
+    <value>Đang thử kết nối lại ({attempt}/{maximum})</value>
+  </data>
+  <data name="ReconnectCanceled" xml:space="preserve">
+    <value>Đã hủy tự động kết nối lại</value>
+  </data>
+  <data name="ReconnectCanceledStatus" xml:space="preserve">
+    <value>Đã hủy kết nối lại</value>
+  </data>
+  <data name="ReconnectConnected" xml:space="preserve">
+    <value>Đã khôi phục kết nối</value>
+  </data>
+  <data name="ReconnectExhausted" xml:space="preserve">
+    <value>Đã hết số lần tự động kết nối lại</value>
+  </data>
+  <data name="ReconnectExhaustedDetail" xml:space="preserve">
+    <value>Tất cả các lần thử tự động kết nối lại đều thất bại.</value>
+  </data>
+  <data name="ReconnectWaiting" xml:space="preserve">
+    <value>Thử kết nối lại {attempt}/{maximum} sau {seconds} giây</value>
+  </data>
+  <data name="ReconnectWaitingForSession" xml:space="preserve">
+    <value>Đang chờ terminal kết nối lại</value>
+  </data>
+  <data name="RecordQuickTerminalShortcutName" xml:space="preserve">
+    <value>Ghi phím tắt toàn cục cho Quick Terminal</value>
+  </data>
+  <data name="RecordShortcut" xml:space="preserve">
+    <value>Ghi phím tắt…</value>
+  </data>
+  <data name="RecoveryInstallRuntime" xml:space="preserve">
+    <value>Cài đặt chương trình mà kết nối này cần, rồi thử lại.</value>
+  </data>
+  <data name="RecoveryMultiplexerMissing" xml:space="preserve">
+    <value>Chọn Tiếp tục không duy trì phiên để mở terminal thông thường và cài đặt tmux hoặc GNU Screen trên máy chủ từ xa. Sau đó mở terminal mới để sử dụng tính năng duy trì phiên. Tiếp tục không duy trì phiên chỉ áp dụng cho tab này. Thiết lập không gian làm việc của bạn vẫn giữ nguyên.</value>
+  </data>
+  <data name="RecoveryProvideAuthentication" xml:space="preserve">
+    <value>Kiểm tra cài đặt đăng nhập cho kết nối này, rồi thử lại.</value>
+  </data>
+  <data name="RecoverySelectContainer" xml:space="preserve">
+    <value>Chỉnh sửa kết nối để chọn một container đang chạy.</value>
+  </data>
+  <data name="RecoverySelectDistribution" xml:space="preserve">
+    <value>Chỉnh sửa kết nối để chọn một bản phân phối WSL đã cài đặt.</value>
+  </data>
+  <data name="RecoverySessionMissing" xml:space="preserve">
+    <value>Để bắt đầu phiên mới, hãy đóng tab bị lỗi này và mở lại kết nối. Tiếp tục không duy trì phiên chỉ áp dụng cho tab này. Thiết lập không gian làm việc của bạn vẫn giữ nguyên.</value>
+  </data>
+  <data name="ResizeQuickTerminalName" xml:space="preserve">
+    <value>Thay đổi kích thước Quick Terminal</value>
+  </data>
+  <data name="ResizeQuickTerminalTooltip" xml:space="preserve">
+    <value>Kéo để thay đổi kích thước Quick Terminal</value>
+  </data>
+  <data name="RestoredConnectionGone" xml:space="preserve">
+    <value>Kết nối đã khôi phục không còn khả dụng. Hãy chọn kết nối khác.</value>
+  </data>
+  <data name="RetryConnection" xml:space="preserve">
+    <value>Thử kết nối lại</value>
+  </data>
+  <data name="SavedSessionUnavailable" xml:space="preserve">
+    <value>Phiên terminal đã lưu không khả dụng</value>
+  </data>
+  <data name="ScrollbackRange" xml:space="preserve">
+    <value>Chọn độ dài bộ đệm cuộn từ 0 đến 10.000.000 dòng.</value>
+  </data>
+  <data name="SecretBrokerRequired" xml:space="preserve">
+    <value>Kết nối này yêu cầu truyền thông tin bí mật, tính năng này chỉ khả dụng sau khi cài đặt trình quản lý thông tin xác thực bảo mật.</value>
+  </data>
+  <data name="SelectionColorInvalid" xml:space="preserve">
+    <value>Nhập màu vùng chọn bằng sáu chữ số thập lục phân, chẳng hạn như #1E1E2E.</value>
+  </data>
+  <data name="SessionClosedStatus" xml:space="preserve">
+    <value>Phiên terminal đã đóng.</value>
+  </data>
+  <data name="SessionEndedStatus" xml:space="preserve">
+    <value>Phiên đã kết thúc</value>
+  </data>
+  <data name="SessionInputFailed" xml:space="preserve">
+    <value>Asura không thể gửi đầu vào tới terminal này. Nếu nó không tự kết nối lại, hãy đóng tab và mở một terminal mới.</value>
+  </data>
+  <data name="SessionIsClosed" xml:space="preserve">
+    <value>Phiên terminal đã đóng.</value>
+  </data>
+  <data name="SessionOutputFailed" xml:space="preserve">
+    <value>Asura đã ngừng nhận đầu ra từ terminal này. Nếu nó không tự kết nối lại, hãy đóng tab và mở một terminal mới.</value>
+  </data>
+  <data name="SessionSshEnded" xml:space="preserve">
+    <value>Phiên SSH đã kết thúc.</value>
+  </data>
+  <data name="SessionSshEndedNormally" xml:space="preserve">
+    <value>Phiên SSH đã kết thúc bình thường.</value>
+  </data>
+  <data name="SessionSshExited" xml:space="preserve">
+    <value>Tiến trình OpenSSH đã thoát.</value>
+  </data>
+  <data name="SessionSshExitedWithCode" xml:space="preserve">
+    <value>Tiến trình OpenSSH đã thoát với mã {code}.</value>
+  </data>
+  <data name="SessionTerminalExited" xml:space="preserve">
+    <value>Tiến trình terminal đã thoát.</value>
+  </data>
+  <data name="SessionTerminalExitedWithCode" xml:space="preserve">
+    <value>Tiến trình terminal đã thoát với mã {code}.</value>
+  </data>
+  <data name="ShortcutBackendUnsupported" xml:space="preserve">
+    <value>Phím tắt toàn cục cho Quick Terminal không khả dụng trên backend máy tính để bàn này.</value>
+  </data>
+  <data name="ShortcutEmpty" xml:space="preserve">
+    <value>Nhập phím tắt cho Quick Terminal, ví dụ {example}.</value>
+  </data>
+  <data name="ShortcutInUse" xml:space="preserve">
+    <value>Một ứng dụng khác đã sử dụng phím tắt này.</value>
+  </data>
+  <data name="ShortcutNeedsModifier" xml:space="preserve">
+    <value>Sử dụng ít nhất một phím bổ trợ cùng phím chính, ví dụ {example}.</value>
+  </data>
+  <data name="ShortcutNotChecked" xml:space="preserve">
+    <value>Việc đăng ký phím tắt chưa được kiểm tra.</value>
+  </data>
+  <data name="ShortcutNotPassed" xml:space="preserve">
+    <value>Không thể truyền phím tắt tới terminal một cách an toàn.</value>
+  </data>
+  <data name="ShortcutPending" xml:space="preserve">
+    <value>Đang chờ phần còn lại của phím tắt terminal.</value>
+  </data>
+  <data name="ShortcutRegistered" xml:space="preserve">
+    <value>{shortcut} đã được đăng ký trên toàn hệ thống.</value>
+  </data>
+  <data name="ShortcutRegistrationFailed" xml:space="preserve">
+    <value>Asura không thể đặt {shortcut} làm phím tắt toàn cục. {reason} Quick Terminal sẽ chưa có phím tắt toàn cục cho đến khi bạn chọn phím tắt khác. Trong lúc đó, hãy mở từ menu Xem.</value>
+  </data>
+  <data name="ShortcutReservedByMenu" xml:space="preserve">
+    <value>{shortcut} là phím tắt menu của Asura cho {owner}. Phím tắt toàn cục sẽ chiếm quyền phím tắt khỏi menu, vì vậy hãy chọn phím tắt khác.</value>
+  </data>
+  <data name="ShortcutReservedBySystem" xml:space="preserve">
+    <value>{shortcut} được macOS dành riêng cho {owner}. Phím tắt toàn cục sẽ chiếm quyền phím tắt khỏi mọi ứng dụng, vì vậy hãy chọn phím tắt khác.</value>
+  </data>
+  <data name="ShortcutTimedOut" xml:space="preserve">
+    <value>Phím tắt đã hết thời gian chờ và không thể truyền tới terminal một cách an toàn.</value>
+  </data>
+  <data name="ShortcutUnreadable" xml:space="preserve">
+    <value>Nhập một phím kèm ít nhất một phím bổ trợ, ví dụ {example}.</value>
+  </data>
+  <data name="ShortcutWaylandUnsupported" xml:space="preserve">
+    <value>Phím tắt toàn cục cho Quick Terminal yêu cầu phiên X11; trình tổng hợp Wayland này không cung cấp giao thức phím tắt toàn cục an toàn cho Asura.</value>
+  </data>
+  <data name="ShortcutWindowsNotGlobal" xml:space="preserve">
+    <value>Windows không thể dùng phím tắt này làm phím tắt toàn cục. Hãy chọn phím tắt khác.</value>
+  </data>
+  <data name="ShortcutWindowsRejected" xml:space="preserve">
+    <value>Windows không chấp nhận phím tắt này. Hãy chọn phím tắt khác.</value>
+  </data>
+  <data name="ShortcutWindowsRejectedRetry" xml:space="preserve">
+    <value>Windows không chấp nhận phím tắt này. Hãy thử lại, hoặc chọn phím tắt khác.</value>
+  </data>
+  <data name="ShortcutX11DisplayUnavailable" xml:space="preserve">
+    <value>Phím tắt toàn cục cho Quick Terminal yêu cầu một X11 DISPLAY có thể truy cập được.</value>
+  </data>
+  <data name="ShortcutX11NotGlobal" xml:space="preserve">
+    <value>Hệ thống cửa sổ không thể dùng phím tắt này làm phím tắt toàn cục. Hãy chọn phím tắt khác.</value>
+  </data>
+  <data name="ShortcutX11Rejected" xml:space="preserve">
+    <value>Hệ thống cửa sổ không chấp nhận phím tắt này. Hãy chọn phím tắt khác.</value>
+  </data>
+  <data name="ShortcutX11RejectedRetry" xml:space="preserve">
+    <value>Hệ thống cửa sổ không chấp nhận phím tắt này. Hãy thử lại, hoặc chọn phím tắt khác.</value>
+  </data>
+  <data name="Starting" xml:space="preserve">
+    <value>Đang khởi động terminal</value>
+  </data>
+  <data name="StartingReconnected" xml:space="preserve">
+    <value>Đang khởi động terminal đã kết nối lại</value>
+  </data>
+  <data name="StartingTerminal" xml:space="preserve">
+    <value>Đang khởi động terminal</value>
+  </data>
+  <data name="StartupCommandsAuditUnavailable" xml:space="preserve">
+    <value>Các lệnh khởi động chưa được gửi vì nhật ký kiểm tra không khả dụng.</value>
+  </data>
+  <data name="StartupCommandsCanceled" xml:space="preserve">
+    <value>Đã hủy gửi các lệnh khởi động đã lưu.</value>
+  </data>
+  <data name="StartupCommandsNotAcknowledged" xml:space="preserve">
+    <value>Terminal không xác nhận đã nhận các lệnh khởi động đã lưu. Asura sẽ thử gửi lại cùng lô lệnh này.</value>
+  </data>
+  <data name="StartupCommandsRejected" xml:space="preserve">
+    <value>Terminal đang chạy đã từ chối các lệnh khởi động đã lưu.</value>
+  </data>
+  <data name="StartupCommandsSentAuditFailed" xml:space="preserve">
+    <value>Các lệnh khởi động đã được gửi, nhưng không thể lưu bản ghi kiểm tra của chúng. Chúng sẽ không được gửi lại.</value>
+  </data>
+  <data name="StatusAlternateScreen" xml:space="preserve">
+    <value>màn hình thay thế</value>
+  </data>
+  <data name="StatusCopyMode" xml:space="preserve">
+    <value>chế độ sao chép</value>
+  </data>
+  <data name="StatusExited" xml:space="preserve">
+    <value>Đã thoát</value>
+  </data>
+  <data name="StatusFind" xml:space="preserve">
+    <value>từ khóa tìm kiếm ''{query}'', {status}</value>
+  </data>
+  <data name="StatusInputReady" xml:space="preserve">
+    <value>sẵn sàng nhập liệu</value>
+  </data>
+  <data name="StatusInputUnavailable" xml:space="preserve">
+    <value>không thể nhập liệu</value>
+  </data>
+  <data name="StatusLive" xml:space="preserve">
+    <value>Đang chạy</value>
+  </data>
+  <data name="StatusNormalScreen" xml:space="preserve">
+    <value>màn hình thường</value>
+  </data>
+  <data name="StatusSize" xml:space="preserve">
+    <value>{rows, plural, other {# hàng}} × {columns, plural, other {# cột}}</value>
+  </data>
+  <data name="StatusStarting" xml:space="preserve">
+    <value>Đang khởi động</value>
+  </data>
+  <data name="StatusStopped" xml:space="preserve">
+    <value>Đã dừng</value>
+  </data>
+  <data name="StatusWaiting" xml:space="preserve">
+    <value>Đang chờ</value>
+  </data>
+  <data name="SurfaceHelp" xml:space="preserve">
+    <value>Văn bản của terminal chính là giá trị của nó. Đầu ra mới sẽ được đọc thông báo ngay khi xuất hiện. Vào chế độ sao chép để xem lại từng dòng đầu ra bằng các phím mũi tên.</value>
+  </data>
+  <data name="TabOpenFailed" xml:space="preserve">
+    <value>Quick Terminal không thể mở tab này. Hãy đóng tab và thử lại.</value>
+  </data>
+  <data name="TerminalAccessibleName" xml:space="preserve">
+    <value>Terminal</value>
+  </data>
+  <data name="TerminalBellModeDisabled" xml:space="preserve">
+    <value>Tắt</value>
+  </data>
+  <data name="TerminalBellModeSystem" xml:space="preserve">
+    <value>Hệ thống</value>
+  </data>
+  <data name="TerminalBellModeSystemAndVisual" xml:space="preserve">
+    <value>Hệ thống và trực quan</value>
+  </data>
+  <data name="TerminalBellModeVisual" xml:space="preserve">
+    <value>Trực quan</value>
+  </data>
+  <data name="TerminalClipboardAccessAllow" xml:space="preserve">
+    <value>Cho phép</value>
+  </data>
+  <data name="TerminalClipboardAccessAsk" xml:space="preserve">
+    <value>Hỏi</value>
+  </data>
+  <data name="TerminalClipboardAccessDeny" xml:space="preserve">
+    <value>Từ chối</value>
+  </data>
+  <data name="TerminalCompatibilityProfileGhostty" xml:space="preserve">
+    <value>Ghostty</value>
+  </data>
+  <data name="TerminalCompatibilityProfileLegacy" xml:space="preserve">
+    <value>Tương thích cũ</value>
+  </data>
+  <data name="TerminalCompatibilityProfileXterm256Color" xml:space="preserve">
+    <value>xterm-256color</value>
+  </data>
+  <data name="TerminalCouldNotStart" xml:space="preserve">
+    <value>Terminal không thể khởi động.</value>
+  </data>
+  <data name="TerminalCursorStyleBar" xml:space="preserve">
+    <value>Thanh dọc</value>
+  </data>
+  <data name="TerminalCursorStyleBlock" xml:space="preserve">
+    <value>Khối</value>
+  </data>
+  <data name="TerminalCursorStyleUnderline" xml:space="preserve">
+    <value>Gạch dưới</value>
+  </data>
+  <data name="TerminalDrawFailed" xml:space="preserve">
+    <value>Terminal không thể bắt đầu hiển thị văn bản.</value>
+  </data>
+  <data name="TerminalLinkPolicyConfirmBeforeOpen" xml:space="preserve">
+    <value>Xác nhận trước khi mở</value>
+  </data>
+  <data name="TerminalLinkPolicyDisabled" xml:space="preserve">
+    <value>Tắt</value>
+  </data>
+  <data name="TerminalLinkPolicyOpen" xml:space="preserve">
+    <value>Mở</value>
+  </data>
+  <data name="TerminalNotAvailable" xml:space="preserve">
+    <value>Terminal không khả dụng.</value>
+  </data>
+  <data name="TerminalNotResponding" xml:space="preserve">
+    <value>Terminal đã ngừng phản hồi. Hãy đóng khung này và mở terminal mới.</value>
+  </data>
+  <data name="TerminalPanelTitle" xml:space="preserve">
+    <value>Terminal</value>
+  </data>
+  <data name="TerminalSessionEnded" xml:space="preserve">
+    <value>Phiên terminal đã kết thúc.</value>
+  </data>
+  <data name="TerminalShellIntegrationModeBash" xml:space="preserve">
+    <value>Bash</value>
+  </data>
+  <data name="TerminalShellIntegrationModeDetect" xml:space="preserve">
+    <value>Tự phát hiện</value>
+  </data>
+  <data name="TerminalShellIntegrationModeDisabled" xml:space="preserve">
+    <value>Tắt</value>
+  </data>
+  <data name="TerminalShellIntegrationModeElvish" xml:space="preserve">
+    <value>Elvish</value>
+  </data>
+  <data name="TerminalShellIntegrationModeFish" xml:space="preserve">
+    <value>Fish</value>
+  </data>
+  <data name="TerminalShellIntegrationModeNushell" xml:space="preserve">
+    <value>Nushell</value>
+  </data>
+  <data name="TerminalShellIntegrationModeZsh" xml:space="preserve">
+    <value>Zsh</value>
+  </data>
+  <data name="TerminalStartFailedClose" xml:space="preserve">
+    <value>Terminal không thể khởi động. Hãy đóng khung này và mở terminal mới.</value>
+  </data>
+  <data name="TextColorInvalid" xml:space="preserve">
+    <value>Nhập màu văn bản bằng sáu chữ số thập lục phân, chẳng hạn như #1E1E2E.</value>
+  </data>
+  <data name="TextSizeNotReady" xml:space="preserve">
+    <value>Chưa thể thay đổi cỡ chữ cho đến khi terminal sẵn sàng.</value>
+  </data>
+  <data name="ToggleAgentPanel" xml:space="preserve">
+    <value>Hiện hoặc ẩn khung agent</value>
+  </data>
+  <data name="UnpinAgentPanel" xml:space="preserve">
+    <value>Bỏ ghim — thả nổi phía trên Quick Terminal</value>
+  </data>
+  <data name="UseDefaultQuickTerminalShortcutName" xml:space="preserve">
+    <value>Sử dụng phím tắt toàn cục mặc định của Quick Terminal</value>
+  </data>
+  <data name="UseDefaultShortcut" xml:space="preserve">
+    <value>Dùng mặc định</value>
+  </data>
+  <data name="ValidatingProfileDetail" xml:space="preserve">
+    <value>Đang xác thực hồ sơ kết nối đã lưu…</value>
+  </data>
+  <data name="WaitForActiveTerminal" xml:space="preserve">
+    <value>Chờ terminal đang hoạt động kết nối, hoặc chọn phạm vi rộng hơn.</value>
+  </data>
+  <data name="WaitingToReconnect" xml:space="preserve">
+    <value>Đang chờ kết nối lại</value>
+  </data>
+  <data name="WarningHostKeyVerificationDisabled" xml:space="preserve">
+    <value>Tính năng xác minh khóa máy chủ SSH đã bị tắt.</value>
+  </data>
+  <data name="WarningRemoteEnvironment" xml:space="preserve">
+    <value>Tính năng chuyển tiếp biến môi trường SSH yêu cầu các quy tắc AcceptEnv tương ứng trên máy chủ từ xa.</value>
+  </data>
+  <data name="WarningSecretBrokerRequired" xml:space="preserve">
+    <value>Kết nối này yêu cầu trình quản lý thông tin xác thực bảo mật.</value>
+  </data>
+  <data name="WarningStartupDirectory" xml:space="preserve">
+    <value>Khởi động trong thư mục làm việc qua SSH yêu cầu máy chủ có /bin/sh. Các máy chủ chạy Windows OpenSSH không hỗ trợ tùy chọn này.</value>
+  </data>
+  <data name="WorkspaceContextUnavailable" xml:space="preserve">
+    <value>Ngữ cảnh không gian làm việc của Quick Terminal tạm thời không khả dụng.</value>
+  </data>
+  <data name="WorkspaceReopenFailed" xml:space="preserve">
+    <value>Quick Terminal không thể mở lại không gian làm việc của mình. Hãy mở lại Quick Terminal.</value>
+  </data>
+</root>

@@ -1,0 +1,1608 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="ActionsTab" xml:space="preserve">
+    <value>Toiminnot</value>
+  </data>
+  <data name="AddConnection" xml:space="preserve">
+    <value>Lisää Kubernetes-yhteys…</value>
+  </data>
+  <data name="AgeColumn" xml:space="preserve">
+    <value>Ikä</value>
+  </data>
+  <data name="AgeJustNow" xml:space="preserve">
+    <value>juuri nyt</value>
+  </data>
+  <data name="AllNamespaces" xml:space="preserve">
+    <value>Kaikki nimiavaruudet</value>
+  </data>
+  <data name="AllowEmptyDirDeletion" xml:space="preserve">
+    <value>Salli emptyDir-tietojen poisto</value>
+  </data>
+  <data name="AllowUnmanagedPods" xml:space="preserve">
+    <value>Salli hallitsemattomat podit</value>
+  </data>
+  <data name="AnnotationsToggle" xml:space="preserve">
+    <value>Annotaatiot</value>
+  </data>
+  <data name="ApplyOrDiscardBeforeNamespace" xml:space="preserve">
+    <value>Ota manifestin muokkaukset käyttöön tai hylkää ne ennen nimiavaruuden vaihtamista.</value>
+  </data>
+  <data name="ApplyOrDiscardBeforeNavigating" xml:space="preserve">
+    <value>Ota manifestin muokkaukset käyttöön tai hylkää ne ennen siirtymistä.</value>
+  </data>
+  <data name="BackToResources" xml:space="preserve">
+    <value>Takaisin resursseihin</value>
+  </data>
+  <data name="BrowseContainerFiles" xml:space="preserve">
+    <value>Selaa kontin tiedostoja</value>
+  </data>
+  <data name="CatalogPanelConnectionMissing" xml:space="preserve">
+    <value>Paneeli käyttää Kubernetes-yhteyttä, jota ei enää ole. Valitse sille toinen yhteys.</value>
+  </data>
+  <data name="CatalogTunnelInvalid" xml:space="preserve">
+    <value>Kuberneteksen SSH-tunnelin on oltava SSH-yhteys, joka ei kulje toisen palvelimen kautta.</value>
+  </data>
+  <data name="ChangeReleaseTab" xml:space="preserve">
+    <value>Muuta julkaisua</value>
+  </data>
+  <data name="ChartReferenceHint" xml:space="preserve">
+    <value>OCI-viittaus kiinnitettynä @sha256:…-tiivisteellä</value>
+  </data>
+  <data name="ChartReferenceLabel" xml:space="preserve">
+    <value>Chart-viittaus</value>
+  </data>
+  <data name="ChartReferenceName" xml:space="preserve">
+    <value>Kiinnitetty Helm OCI -chart</value>
+  </data>
+  <data name="ChartVersionHint" xml:space="preserve">
+    <value>Tarkka asennettava versio.</value>
+  </data>
+  <data name="ChartVersionLabel" xml:space="preserve">
+    <value>Chart-versio</value>
+  </data>
+  <data name="ChartVersionName" xml:space="preserve">
+    <value>Helm-chartin versio</value>
+  </data>
+  <data name="ChooseContainerWatermark" xml:space="preserve">
+    <value>Valitse kontti</value>
+  </data>
+  <data name="ChooseNamespaceTooltip" xml:space="preserve">
+    <value>Valitse nimiavaruus</value>
+  </data>
+  <data name="CloseDetailsName" xml:space="preserve">
+    <value>Sulje resurssin tiedot</value>
+  </data>
+  <data name="CloseDetailsTooltip" xml:space="preserve">
+    <value>Sulje tiedot</value>
+  </data>
+  <data name="ClosePanel" xml:space="preserve">
+    <value>Sulje Kubernetes-paneeli</value>
+  </data>
+  <data name="ConditionsHeading" xml:space="preserve">
+    <value>Ehdot</value>
+  </data>
+  <data name="ConfirmHelmChange" xml:space="preserve">
+    <value>Vahvista Helm-muutos</value>
+  </data>
+  <data name="ConfirmNodeButton" xml:space="preserve">
+    <value>Vahvista</value>
+  </data>
+  <data name="ConfirmOperationButton" xml:space="preserve">
+    <value>Vahvista</value>
+  </data>
+  <data name="ConflictError" xml:space="preserve">
+    <value>Resurssi muuttui klusterissa lataamisen jälkeen. Päivitä, tarkista se ja yritä uudelleen.</value>
+  </data>
+  <data name="ConnectBody" xml:space="preserve">
+    <value>Valitse tallennettu yhteys yhteysvalikosta tai lisää eksplisiittinen kubeconfig-konteksti. Nykyinen kubectl-kontekstisi pysyy muuttumattomana.</value>
+  </data>
+  <data name="ConnectHeading" xml:space="preserve">
+    <value>Yhdistä Kubernetes-klusteriin</value>
+  </data>
+  <data name="ConnectSettingsError" xml:space="preserve">
+    <value>Asura ei voi yhdistää tämän yhteyden Kubernetes-asetuksilla. Muokkaa yhteyttä tarkistaaksesi sen kontekstin, tunnistetiedot ja palvelimen, ja päivitä sitten.</value>
+  </data>
+  <data name="ConnectionFailedError" xml:space="preserve">
+    <value>Asura ei saanut yhteyttä klusteriin. Tarkista työtilan verkkoyhteys ja klusterin osoite ja päivitä sitten.</value>
+  </data>
+  <data name="ConnectionFieldsInvalid" xml:space="preserve">
+    <value>Anna nimi, kubeconfig-polku, eksplisiittinen konteksti ja kelvollinen nimiavaruus.</value>
+  </data>
+  <data name="ConnectionGone" xml:space="preserve">
+    <value>Kyseistä Kubernetes-yhteyttä ei enää ole.</value>
+  </data>
+  <data name="ContainerLabel" xml:space="preserve">
+    <value>Kontti</value>
+  </data>
+  <data name="ContainerNotReady" xml:space="preserve">
+    <value>Ei valmis</value>
+  </data>
+  <data name="ContainerReady" xml:space="preserve">
+    <value>Valmis</value>
+  </data>
+  <data name="ContainerRestarts" xml:space="preserve">
+    <value>Uudelleenkäynnistykset: {count}</value>
+  </data>
+  <data name="ContainerStateExit" xml:space="preserve">
+    <value>{state} · Paluukoodi {code}</value>
+  </data>
+  <data name="ContainersHeading" xml:space="preserve">
+    <value>Kontit</value>
+  </data>
+  <data name="ContextDescriptionInsecure" xml:space="preserve">
+    <value>{server} · {authentication} · TLS-vahvistus poistettu käytöstä määrityksissä</value>
+  </data>
+  <data name="ContextName" xml:space="preserve">
+    <value>Kubernetes-konteksti</value>
+  </data>
+  <data name="ControlledByColumn" xml:space="preserve">
+    <value>Ohjaaja</value>
+  </data>
+  <data name="CordonNodeButton" xml:space="preserve">
+    <value>Aseta solmu cordon-tilaan</value>
+  </data>
+  <data name="CordonReviewed" xml:space="preserve">
+    <value>Aseta solmu {node} cordon-tilaan. Palvelimen testiajo onnistui.</value>
+  </data>
+  <data name="CpuHistoryName" xml:space="preserve">
+    <value>Kontin {container} CPU-historia viimeisen tunnin ajalta</value>
+  </data>
+  <data name="CredentialCommandDetails" xml:space="preserve">
+    <value>{command}
+Ympäristömuuttujien nimet: {names}
+Sormenjälki: {fingerprint}</value>
+  </data>
+  <data name="CredentialFilesList" xml:space="preserve">
+    <value>Yhdistettäessä luettavat tunnistetiedostot:
+{paths}</value>
+  </data>
+  <data name="CurrentResourceHeading" xml:space="preserve">
+    <value>Nykyinen resurssi</value>
+  </data>
+  <data name="CurrentResourceName" xml:space="preserve">
+    <value>Nykyinen Kubernetes-resurssi</value>
+  </data>
+  <data name="CurrentUsageUnavailable" xml:space="preserve">
+    <value>Nykyinen käyttö ei ole saatavilla. {reason}</value>
+  </data>
+  <data name="DeclaredPorts" xml:space="preserve">
+    <value>Määritellyt portit: {ports}</value>
+  </data>
+  <data name="DefaultContainer" xml:space="preserve">
+    <value>oletuskontti</value>
+  </data>
+  <data name="DeleteDescription" xml:space="preserve">
+    <value>Poista</value>
+  </data>
+  <data name="DetailsSecretHidden" xml:space="preserve">
+    <value>Salaisuuksien arvot on piilotettu.</value>
+  </data>
+  <data name="DetailsSelectPrompt" xml:space="preserve">
+    <value>Valitse resurssi tarkastellaksesi sen ominaisuuksia.</value>
+  </data>
+  <data name="DetailsTooLarge" xml:space="preserve">
+    <value>Resurssi on liian suuri ominaisuusnäkymään.</value>
+  </data>
+  <data name="DetailsUnavailable" xml:space="preserve">
+    <value>Jäsennellyt ominaisuudet eivät ole saatavilla tälle resurssille.</value>
+  </data>
+  <data name="Discard" xml:space="preserve">
+    <value>Hylkää</value>
+  </data>
+  <data name="DiscardBeforeNamespaceChange" xml:space="preserve">
+    <value>Hylkää tai ota manifestin muokkaukset käyttöön ennen nimiavaruuden vaihtamista.</value>
+  </data>
+  <data name="DiscardBeforeResourceChange" xml:space="preserve">
+    <value>Hylkää tai ota manifestin muokkaukset käyttöön ennen resurssin vaihtamista.</value>
+  </data>
+  <data name="DiscardBeforeTypeChange" xml:space="preserve">
+    <value>Hylkää tai ota manifestin muokkaukset käyttöön ennen resurssityypin vaihtamista.</value>
+  </data>
+  <data name="DiskColumn" xml:space="preserve">
+    <value>Levy</value>
+  </data>
+  <data name="DiskRootFilesystem" xml:space="preserve">
+    <value>Levy · juuritiedostojärjestelmä (/)</value>
+  </data>
+  <data name="DiskUsageDetail" xml:space="preserve">
+    <value>{used} / {capacity} käytetty · Juuritiedostojärjestelmä (/)</value>
+  </data>
+  <data name="DiskUsageUnavailable" xml:space="preserve">
+    <value>Juuritiedostojärjestelmän (/) käyttö ei ole saatavilla</value>
+  </data>
+  <data name="DrainBlockEmptyDir" xml:space="preserve">
+    <value>Estetty: käyttää emptyDir-tietoja</value>
+  </data>
+  <data name="DrainBlockUnmanaged" xml:space="preserve">
+    <value>Estetty: ei ohjaimen hallinnassa</value>
+  </data>
+  <data name="DrainBlocked" xml:space="preserve">
+    <value>Tyhjennys ei alkanut: jotkin podit estävät sen.</value>
+  </data>
+  <data name="DrainCompleted" xml:space="preserve">
+    <value>Tyhjennys valmis. Jokainen podi häädettiin tai ohitettiin.</value>
+  </data>
+  <data name="DrainHeading" xml:space="preserve">
+    <value>Tyhjennys (drain)</value>
+  </data>
+  <data name="DrainNodeButton" xml:space="preserve">
+    <value>Tyhjennä solmu</value>
+  </data>
+  <data name="DrainNotDispatched" xml:space="preserve">
+    <value>Tyhjennys ei alkanut: solmua ei voitu asettaa cordon-tilaan.</value>
+  </data>
+  <data name="DrainOutcomeUnknown" xml:space="preserve">
+    <value>Tyhjennyksen tulos on tuntematon. Tarkista solmu ennen uutta yritystä.</value>
+  </data>
+  <data name="DrainPartial" xml:space="preserve">
+    <value>Tyhjennys keskeytyi. Tarkista jokainen podi alla ennen uuden toimenpiteen aloittamista.</value>
+  </data>
+  <data name="DrainPodBlocked" xml:space="preserve">
+    <value>Estetty</value>
+  </data>
+  <data name="DrainPodEvicted" xml:space="preserve">
+    <value>Häädetty</value>
+  </data>
+  <data name="DrainPodEvictionAccepted" xml:space="preserve">
+    <value>Häätö hyväksytty</value>
+  </data>
+  <data name="DrainPodNotEvicted" xml:space="preserve">
+    <value>Ei häädetty</value>
+  </data>
+  <data name="DrainPodOutcomeUnknown" xml:space="preserve">
+    <value>Tulos tuntematon</value>
+  </data>
+  <data name="DrainPodOutcomeWithReason" xml:space="preserve">
+    <value>{outcome}: {reason}</value>
+  </data>
+  <data name="DrainPodSkipped" xml:space="preserve">
+    <value>Ohitettu</value>
+  </data>
+  <data name="DrainReasonBlockers" xml:space="preserve">
+    <value>esikatselussa on podeja, jotka estävät tyhjennyksen</value>
+  </data>
+  <data name="DrainReasonBudget" xml:space="preserve">
+    <value>häiriöbudjetti tai pyyntörajoitus esti häädön</value>
+  </data>
+  <data name="DrainReasonCanceled" xml:space="preserve">
+    <value>tyhjennys peruttiin tai aikakatkaistiin</value>
+  </data>
+  <data name="DrainReasonConflict" xml:space="preserve">
+    <value>muuttui palvelimella</value>
+  </data>
+  <data name="DrainReasonFinalCheck" xml:space="preserve">
+    <value>solmun lopputarkistusta ei voitu suorittaa</value>
+  </data>
+  <data name="DrainReasonForbidden" xml:space="preserve">
+    <value>käyttö estetty</value>
+  </data>
+  <data name="DrainReasonNoAnswer" xml:space="preserve">
+    <value>yhteys katkesi ennen klusterin vastausta</value>
+  </data>
+  <data name="DrainReasonNotFound" xml:space="preserve">
+    <value>ei ole enää olemassa</value>
+  </data>
+  <data name="DrainReasonOther" xml:space="preserve">
+    <value>klusteri ilmoitti virheestä</value>
+  </data>
+  <data name="DrainReasonRateLimited" xml:space="preserve">
+    <value>klusteri rajoittaa pyyntöjen määrää</value>
+  </data>
+  <data name="DrainReasonStillOnNode" xml:space="preserve">
+    <value>on yhä käynnissä solmulla</value>
+  </data>
+  <data name="DrainReasonUncordoned" xml:space="preserve">
+    <value>solmun cordon-tila poistettiin tyhjennyksen aikana</value>
+  </data>
+  <data name="DrainReasonUnreachable" xml:space="preserve">
+    <value>klusteriin ei saatu yhteyttä</value>
+  </data>
+  <data name="DrainResultWithReason" xml:space="preserve">
+    <value>{result} Syy: {reason}.</value>
+  </data>
+  <data name="DrainReviewed" xml:space="preserve">
+    <value>Tyhjennä solmu {node} (drain). Esikatselu vanhenee klo {time}. Tyhjennys asettaa solmun cordon-tilaan ja häätää podit; se voi valmistua osittain ja noudattaa häiriöbudjetteja.</value>
+  </data>
+  <data name="DrainSkipCompleted" xml:space="preserve">
+    <value>Ohitettu (jo valmis)</value>
+  </data>
+  <data name="DrainSkipDaemonSet" xml:space="preserve">
+    <value>Ohitettu (DaemonSet)</value>
+  </data>
+  <data name="DrainSkipStaticPod" xml:space="preserve">
+    <value>Ohitettu (staattinen podi)</value>
+  </data>
+  <data name="DrainSummaryWithCordon" xml:space="preserve">
+    <value>{summary} {cordon}</value>
+  </data>
+  <data name="DrainWillEvict" xml:space="preserve">
+    <value>Häädetään</value>
+  </data>
+  <data name="DryRun" xml:space="preserve">
+    <value>Testiajo</value>
+  </data>
+  <data name="DryRunResultHeading" xml:space="preserve">
+    <value>Palvelimen testiajon tulos</value>
+  </data>
+  <data name="EmptyScopeBody" xml:space="preserve">
+    <value>Valitse toinen nimiavaruus tai tyhjennä suodatin.</value>
+  </data>
+  <data name="EmptyScopeHeading" xml:space="preserve">
+    <value>Tässä laajuudessa ei ole resursseja</value>
+  </data>
+  <data name="EphemeralContainerName" xml:space="preserve">
+    <value>Tilapäinen · {name}</value>
+  </data>
+  <data name="ErrorNoticeTitle" xml:space="preserve">
+    <value>Kubernetes-virhe</value>
+  </data>
+  <data name="ErrorStatusBusy" xml:space="preserve">
+    <value>Klusteri on varattu</value>
+  </data>
+  <data name="ErrorStatusConfiguration" xml:space="preserve">
+    <value>Yhteysasetukset vaativat huomiota</value>
+  </data>
+  <data name="ErrorStatusConflict" xml:space="preserve">
+    <value>Muuttunut palvelimella</value>
+  </data>
+  <data name="ErrorStatusConnectionFailed" xml:space="preserve">
+    <value>Klusteriin ei voi yhdistää</value>
+  </data>
+  <data name="ErrorStatusExpired" xml:space="preserve">
+    <value>Vanhentunut</value>
+  </data>
+  <data name="ErrorStatusFailed" xml:space="preserve">
+    <value>Pyyntö epäonnistui</value>
+  </data>
+  <data name="ErrorStatusForbidden" xml:space="preserve">
+    <value>Pääsy estetty</value>
+  </data>
+  <data name="ErrorStatusInvalidResponse" xml:space="preserve">
+    <value>Odottamaton vastaus klusterilta</value>
+  </data>
+  <data name="ErrorStatusNotFound" xml:space="preserve">
+    <value>Ei löytynyt</value>
+  </data>
+  <data name="ErrorStatusTargetChanged" xml:space="preserve">
+    <value>Klusteri muuttui</value>
+  </data>
+  <data name="ErrorStatusTooLarge" xml:space="preserve">
+    <value>Vastaus on liian suuri</value>
+  </data>
+  <data name="ErrorStatusUnauthorized" xml:space="preserve">
+    <value>Kirjautuminen vaaditaan</value>
+  </data>
+  <data name="ErrorStatusUnavailable" xml:space="preserve">
+    <value>Klusteri ei ole käytettävissä</value>
+  </data>
+  <data name="ErrorStatusUnsupported" xml:space="preserve">
+    <value>Tämä klusteri ei tue toimintoa</value>
+  </data>
+  <data name="EventsFirstHundred" xml:space="preserve">
+    <value>Näytetään ensimmäiset 100 liittyvää tapahtumaa.</value>
+  </data>
+  <data name="EventsForbidden" xml:space="preserve">
+    <value>Sinulla ei ole oikeutta lukea tapahtumia tässä nimiavaruudessa.</value>
+  </data>
+  <data name="EventsHeading" xml:space="preserve">
+    <value>Tapahtumat</value>
+  </data>
+  <data name="EventsLoading" xml:space="preserve">
+    <value>Ladataan liittyviä tapahtumia…</value>
+  </data>
+  <data name="EventsNeedIdentity" xml:space="preserve">
+    <value>Tapahtumat vaativat kelvollisen resurssitunnisteen.</value>
+  </data>
+  <data name="EventsNotDiscovered" xml:space="preserve">
+    <value>Tapahtumat eivät ole saatavilla API-tunnistuksessa.</value>
+  </data>
+  <data name="EventsSelectPrompt" xml:space="preserve">
+    <value>Valitse resurssi tarkastellaksesi sen tapahtumia.</value>
+  </data>
+  <data name="EventsUnavailable" xml:space="preserve">
+    <value>Liittyvät tapahtumat eivät ole saatavilla. Päivitä resurssi yrittääksesi uudelleen.</value>
+  </data>
+  <data name="FilesAccessDenied" xml:space="preserve">
+    <value>Kontin käyttäjä ei voi lukea tätä sijaintia.</value>
+  </data>
+  <data name="FilesCommandFailed" xml:space="preserve">
+    <value>Kontin tiedostokomento epäonnistui. Tarkista polku ja vaaditut kontin työkalut.</value>
+  </data>
+  <data name="FilesExecUnavailable" xml:space="preserve">
+    <value>Asura ei voi lukea tätä konttia. Tarkista, että podi on yhä olemassa, että sinulla on lupa suorittaa siinä komentoja ja että työtila on yhdistetty.</value>
+  </data>
+  <data name="FilesFolderTooLarge" xml:space="preserve">
+    <value>Tämä kansio ylittää 10 000 kohteen selausrajan.</value>
+  </data>
+  <data name="FilesLocationOutside" xml:space="preserve">
+    <value>Tiedostosijainti tai vastaus ei kuulu tähän konttiin.</value>
+  </data>
+  <data name="FilesPathMissing" xml:space="preserve">
+    <value>Polku puuttuu tai ei ole tavallinen tiedosto tai kansio.</value>
+  </data>
+  <data name="FilesReadOnly" xml:space="preserve">
+    <value>Kubernetes-kontin selaus on vain luku -tilassa.</value>
+  </data>
+  <data name="FilesReadTimedOut" xml:space="preserve">
+    <value>Kontin tiedoston luku aikakatkaistiin. Tarkista kontti ja yritä uudelleen.</value>
+  </data>
+  <data name="FilesStreamFailed" xml:space="preserve">
+    <value>Kontin tiedostovirta epäonnistui tai ylitti kokorajansa.</value>
+  </data>
+  <data name="FilesToolsMissing" xml:space="preserve">
+    <value>Kontin tiedostot vaativat ohjelmat /bin/sh ja head valitussa kontissa.</value>
+  </data>
+  <data name="FindBackingPods" xml:space="preserve">
+    <value>Etsi valmiit taustapodit</value>
+  </data>
+  <data name="FollowLogs" xml:space="preserve">
+    <value>Seuraa</value>
+  </data>
+  <data name="FollowLogsName" xml:space="preserve">
+    <value>Seuraa podin lokeja</value>
+  </data>
+  <data name="FollowLogsTooltip" xml:space="preserve">
+    <value>Näytä uudet lokirivit niiden saapuessa</value>
+  </data>
+  <data name="ForbiddenError" xml:space="preserve">
+    <value>Pääsy estetty tähän laajuuteen. Anna sallittu nimiavaruus ja päivitä tai tarkista Kubernetes-käyttöoikeutesi.</value>
+  </data>
+  <data name="ForceOwnership" xml:space="preserve">
+    <value>Pakota kenttien omistajuus</value>
+  </data>
+  <data name="ForceOwnershipTooltip" xml:space="preserve">
+    <value>Korvaa ristiriitainen kenttien omistajuus eksplisiittisesti. Uusi testiajo vaaditaan.</value>
+  </data>
+  <data name="ForwardAddressName" xml:space="preserve">
+    <value>Portinohjauksen paikallinen osoite</value>
+  </data>
+  <data name="ForwardConnectionLostError" xml:space="preserve">
+    <value>Portinohjaus pysähtyi, koska yhteys klusteriin katkesi. Käynnistä se uudelleen.</value>
+  </data>
+  <data name="ForwardDatabaseCredentialsInvalid" xml:space="preserve">
+    <value>Tarkista tämän ajurin tietokannan nimi ja käyttäjätunnus.</value>
+  </data>
+  <data name="ForwardDatabaseDriverName" xml:space="preserve">
+    <value>Portinohjauksen tietokanta-ajuri</value>
+  </data>
+  <data name="ForwardDatabaseName" xml:space="preserve">
+    <value>Portinohjauksen tietokannan nimi</value>
+  </data>
+  <data name="ForwardDatabaseNote" xml:space="preserve">
+    <value>Väliaikainen yhteys. Avaa portinohjaus uudelleen Asuran uudelleenkäynnistyksen jälkeen. Tunnistetietoja ei tallenneta.</value>
+  </data>
+  <data name="ForwardDatabaseWatermark" xml:space="preserve">
+    <value>Tietokanta</value>
+  </data>
+  <data name="ForwardDestinationInvalid" xml:space="preserve">
+    <value>Valitse tietty Service-kohde tai anna podin portti väliltä 1–65535.</value>
+  </data>
+  <data name="ForwardForbiddenError" xml:space="preserve">
+    <value>Portinohjaus pysähtyi, koska klusteri esti pääsyn podiin. Tarkista käyttöoikeutesi ja käynnistä se uudelleen.</value>
+  </data>
+  <data name="ForwardHint" xml:space="preserve">
+    <value>Asura valitsee vapaan paikallisen portin. Portinohjaukset pysyvät aktiivisina, kunnes pysäytät ne tai suljet työtilan.</value>
+  </data>
+  <data name="ForwardOpenFailed" xml:space="preserve">
+    <value>Työtilan verkko ei voinut avata tätä portinohjausta. Tarkista työtilan verkkoyhteys ja yritä uudelleen.</value>
+  </data>
+  <data name="ForwardPasswordName" xml:space="preserve">
+    <value>Portinohjauksen tietokannan istuntosalasana</value>
+  </data>
+  <data name="ForwardPasswordWatermark" xml:space="preserve">
+    <value>Istuntosalasana</value>
+  </data>
+  <data name="ForwardStatusActive" xml:space="preserve">
+    <value>Aktiivinen</value>
+  </data>
+  <data name="ForwardStatusConnectionClosed" xml:space="preserve">
+    <value>Yhteys suljettu</value>
+  </data>
+  <data name="ForwardStatusEnded" xml:space="preserve">
+    <value>Portinohjausyhteys päättyi</value>
+  </data>
+  <data name="ForwardStatusStopped" xml:space="preserve">
+    <value>Pysäytetty</value>
+  </data>
+  <data name="ForwardStoppedError" xml:space="preserve">
+    <value>Portinohjaus pysähtyi. Käynnistä se uudelleen.</value>
+  </data>
+  <data name="ForwardTargetGoneError" xml:space="preserve">
+    <value>Portinohjaus pysähtyi, koska sen podi korvattiin tai poistettiin. Aloita uusi portinohjaus.</value>
+  </data>
+  <data name="ForwardUsernameName" xml:space="preserve">
+    <value>Portinohjauksen tietokannan käyttäjätunnus</value>
+  </data>
+  <data name="ForwardedDatabaseTitle" xml:space="preserve">
+    <value>Portinohjattu tietokanta</value>
+  </data>
+  <data name="GroupAccessControl" xml:space="preserve">
+    <value>Pääsynhallinta</value>
+  </data>
+  <data name="GroupCluster" xml:space="preserve">
+    <value>Klusteri</value>
+  </data>
+  <data name="GroupConfig" xml:space="preserve">
+    <value>Määritykset</value>
+  </data>
+  <data name="GroupCustomResources" xml:space="preserve">
+    <value>Mukautetut resurssit</value>
+  </data>
+  <data name="GroupNetwork" xml:space="preserve">
+    <value>Verkko</value>
+  </data>
+  <data name="GroupStorage" xml:space="preserve">
+    <value>Tallennustila</value>
+  </data>
+  <data name="GroupWorkloads" xml:space="preserve">
+    <value>Työkuormat</value>
+  </data>
+  <data name="HelmApplied" xml:space="preserve">
+    <value>Helm-muutos otettiin käyttöön. Lataa julkaisut uudelleen nähdäksesi tuloksen.</value>
+  </data>
+  <data name="HelmChangeInputError" xml:space="preserve">
+    <value>Asura ei voi valmistella tätä Helm-muutosta. Anna päivitystä varten OCI-chart-viittaus kiinnitettynä @sha256-tunnisteella ja sen koko tiivisteellä, tarkka chart-versio sekä arvot yhtenä YAML- tai JSON-objektina. Tarkista sitten muutos uudelleen.</value>
+  </data>
+  <data name="HelmChangeLabel" xml:space="preserve">
+    <value>Muutos</value>
+  </data>
+  <data name="HelmChangeName" xml:space="preserve">
+    <value>Helm-muutos</value>
+  </data>
+  <data name="HelmChangeOther" xml:space="preserve">
+    <value>Helm-muutos</value>
+  </data>
+  <data name="HelmChangeRollBack" xml:space="preserve">
+    <value>Palauta</value>
+  </data>
+  <data name="HelmChangeStatusInitial" xml:space="preserve">
+    <value>Tarkista tarkka julkaisumuutos ennen vahvistamista.</value>
+  </data>
+  <data name="HelmChangeUninstall" xml:space="preserve">
+    <value>Poista asennus</value>
+  </data>
+  <data name="HelmChangeUpgrade" xml:space="preserve">
+    <value>Päivitä</value>
+  </data>
+  <data name="HelmCheckedNotApplied" xml:space="preserve">
+    <value>Helm-muutos tarkistettiin, mutta sitä ei otettu käyttöön. Tarkista se uudelleen ottaaksesi sen käyttöön.</value>
+  </data>
+  <data name="HelmForbiddenError" xml:space="preserve">
+    <value>Sinulla ei ole oikeutta lukea Helm-julkaisuja tässä nimiavaruudessa. Valitse toinen nimiavaruus tai tarkista Kubernetes-käyttöoikeutesi.</value>
+  </data>
+  <data name="HelmHooksRun" xml:space="preserve">
+    <value>Hookit ajetaan</value>
+  </data>
+  <data name="HelmHooksSkipped" xml:space="preserve">
+    <value>Hookit ohitetaan</value>
+  </data>
+  <data name="HelmInputError" xml:space="preserve">
+    <value>Asura ei voi lukea tätä Helm-julkaisua. Tarkista antamasi nimiavaruus ja päivitä.</value>
+  </data>
+  <data name="HelmNoValues" xml:space="preserve">
+    <value>ei mitään</value>
+  </data>
+  <data name="HelmNotDispatched" xml:space="preserve">
+    <value>Helm-muutosta ei lähetetty klusteriin. Tarkista se uudelleen yrittääksesi.</value>
+  </data>
+  <data name="HelmOutcomeUnknown" xml:space="preserve">
+    <value>Helmin tulos on tuntematon. Lataa julkaisuhistoria uudelleen ennen uutta yritystä.</value>
+  </data>
+  <data name="HelmReleaseCount" xml:space="preserve">
+    <value>{count, plural, =0 {Ei Helm-julkaisuja} one {# Helm-julkaisu} other {# Helm-julkaisua}}</value>
+  </data>
+  <data name="HelmReleasesTitle" xml:space="preserve">
+    <value>Helm-julkaisut</value>
+  </data>
+  <data name="HelmReviewChart" xml:space="preserve">
+    <value>Chart: {chart} · versio {version}</value>
+  </data>
+  <data name="HelmReviewChartRollback" xml:space="preserve">
+    <value>Chart: {chart} · versio {version} · Palauta revisioon {revision}</value>
+  </data>
+  <data name="HelmReviewFooter" xml:space="preserve">
+    <value>{hooks} · {values} · Vanhenee klo {time}. Helm tarkistaa revision ennen lähettämistä; samanaikaiset julkaisumuutokset voivat silti aiheuttaa kilpailutilanteen.</value>
+  </data>
+  <data name="HelmReviewHeader" xml:space="preserve">
+    <value>{change}: {release} · revisio {revision}.</value>
+  </data>
+  <data name="HelmRevisionNumber" xml:space="preserve">
+    <value>Revisio {number}</value>
+  </data>
+  <data name="HelmRollbackRevisionInvalid" xml:space="preserve">
+    <value>Anna positiivinen palautusrevisio tästä julkaisuhistoriasta.</value>
+  </data>
+  <data name="HelmUnavailableError" xml:space="preserve">
+    <value>Helm ei ole käytettävissä siellä, missä tämä työtila suorittaa komentoja. Asenna Helm sinne ja päivitä.</value>
+  </data>
+  <data name="HelmUnchanged" xml:space="preserve">
+    <value>muuttumaton</value>
+  </data>
+  <data name="HelmValuesHash" xml:space="preserve">
+    <value>Arvojen SHA256: {hash}</value>
+  </data>
+  <data name="HelmValuesKept" xml:space="preserve">
+    <value>Nykyiset arvot säilytetään</value>
+  </data>
+  <data name="HelmValuesReplaced" xml:space="preserve">
+    <value>Nykyiset arvot korvataan</value>
+  </data>
+  <data name="HelmViewName" xml:space="preserve">
+    <value>Helm-julkaisunäkymä</value>
+  </data>
+  <data name="HistoryCanceled" xml:space="preserve">
+    <value>Historiapyyntö peruttiin tai aikakatkaistiin.</value>
+  </data>
+  <data name="HistoryExpiredFinishEdits" xml:space="preserve">
+    <value>Resurssihistoria vanhentui. Viimeistele manifestin muokkaukset ja päivitä sitten.</value>
+  </data>
+  <data name="HistoryExpiredReloading" xml:space="preserve">
+    <value>Resurssihistoria vanhentui. Ladataan uudelleen…</value>
+  </data>
+  <data name="HistoryForbidden" xml:space="preserve">
+    <value>Historian käyttö estetty tälle palvelulle.</value>
+  </data>
+  <data name="HistoryLoading" xml:space="preserve">
+    <value>Ladataan viimeistä tuntia…</value>
+  </data>
+  <data name="HistoryNone" xml:space="preserve">
+    <value>Tältä palvelulta ei ole saatavilla historiaa tälle podille.</value>
+  </data>
+  <data name="HistoryRange" xml:space="preserve">
+    <value>{start}–{end} · 1 minuutin näytteet · Voi sisältää aiempia samannimisiä podeja.</value>
+  </data>
+  <data name="HistoryStatusInitial" xml:space="preserve">
+    <value>Valitse klusterin sisäinen Prometheus-palvelu. Historia kattaa tämän podin nimen, mukaan lukien korvatut podit.</value>
+  </data>
+  <data name="InitContainerName" xml:space="preserve">
+    <value>Init · {name}</value>
+  </data>
+  <data name="InspectorViewName" xml:space="preserve">
+    <value>Resurssin tietojen näkymä</value>
+  </data>
+  <data name="InvalidResponseError" xml:space="preserve">
+    <value>Klusteri lähetti vastauksen, jota Asura ei voinut lukea. Päivitä yrittääksesi uudelleen.</value>
+  </data>
+  <data name="KubeconfigReviewFailedError" xml:space="preserve">
+    <value>Asura ei voinut tarkistaa kyseistä kubeconfig-tiedostoa. Yritä uudelleen.</value>
+  </data>
+  <data name="KubeconfigReviewUnsupportedError" xml:space="preserve">
+    <value>Kubeconfig-tiedoston tarkistaminen ei ole käytettävissä siellä, missä tämä työtila suorittaa komentoja.</value>
+  </data>
+  <data name="KubeconfigUnreadableError" xml:space="preserve">
+    <value>Asura ei voinut lukea kyseistä kubeconfig-tiedostoa. Tarkista, että polku osoittaa luettavaan kubeconfig-tiedostoon, ja tarkista se uudelleen.</value>
+  </data>
+  <data name="KubernetesProfileValidationConfigurationTrust" xml:space="preserve">
+    <value>Kubernetes-määrityksen luottamuksen on oltava SHA-256-sormenjälki.</value>
+  </data>
+  <data name="KubernetesProfileValidationCredentialTrust" xml:space="preserve">
+    <value>Tunnistetieto-ohjelman luottamuksen on oltava SHA-256-sormenjälki.</value>
+  </data>
+  <data name="KubernetesProfileValidationIdentity" xml:space="preserve">
+    <value>Kubernetes-profiili vaatii tunnisteen, nimen ja eksplisiittisen kontekstin.</value>
+  </data>
+  <data name="KubernetesProfileValidationKubeconfigPath" xml:space="preserve">
+    <value>Linkitetty kubeconfig-polku on virheellinen.</value>
+  </data>
+  <data name="KubernetesProfileValidationManagedReference" xml:space="preserve">
+    <value>Hallitun määrityksen viittaus on virheellinen.</value>
+  </data>
+  <data name="KubernetesProfileValidationNamespace" xml:space="preserve">
+    <value>Kuberneteksen oletusnimiavaruus on virheellinen.</value>
+  </data>
+  <data name="KubernetesProfileValidationSchema" xml:space="preserve">
+    <value>Kubernetes-profiilin skeema ei ole tuettu.</value>
+  </data>
+  <data name="KubernetesProfileValidationSource" xml:space="preserve">
+    <value>Käytössä oleva Kubernetes-profiili vaatii täsmälleen yhden linkitetyn tai hallitun määrityslähteen.</value>
+  </data>
+  <data name="KubernetesProfileValidationSshHop" xml:space="preserve">
+    <value>Kuberneteksen SSH-hyppyviittaus on virheellinen.</value>
+  </data>
+  <data name="KubernetesReviewAuthenticationAnonymous" xml:space="preserve">
+    <value>Anonyymi</value>
+  </data>
+  <data name="KubernetesReviewAuthenticationCertificate" xml:space="preserve">
+    <value>Asiakasvarmenne</value>
+  </data>
+  <data name="KubernetesReviewAuthenticationExec" xml:space="preserve">
+    <value>Tunnistetieto-ohjelma</value>
+  </data>
+  <data name="KubernetesReviewAuthenticationToken" xml:space="preserve">
+    <value>Bearer-token</value>
+  </data>
+  <data name="LabelsToggle" xml:space="preserve">
+    <value>Tunnisteet</value>
+  </data>
+  <data name="LiveUpdatesStopped" xml:space="preserve">
+    <value>Reaaliaikaiset päivitykset pysähtyivät. Päivitä yhdistääksesi uudelleen.</value>
+  </data>
+  <data name="LoadMore" xml:space="preserve">
+    <value>Lataa lisää</value>
+  </data>
+  <data name="LoadMoreResources" xml:space="preserve">
+    <value>Lataa lisää resursseja</value>
+  </data>
+  <data name="LoadRecentLogs" xml:space="preserve">
+    <value>Lataa viimeisimmät</value>
+  </data>
+  <data name="LoadReleases" xml:space="preserve">
+    <value>Lataa julkaisut</value>
+  </data>
+  <data name="LoadingMetricHistoryName" xml:space="preserve">
+    <value>Ladataan metriikkahistoriaa</value>
+  </data>
+  <data name="LoadingMetricsName" xml:space="preserve">
+    <value>Ladataan resurssimetriikoita</value>
+  </data>
+  <data name="LoadingResourcesName" xml:space="preserve">
+    <value>Ladataan Kubernetes-resursseja</value>
+  </data>
+  <data name="LogContainerHint" xml:space="preserve">
+    <value>Valinnainen yhden kontin podeille</value>
+  </data>
+  <data name="LogContainerName" xml:space="preserve">
+    <value>Podin lokikontti</value>
+  </data>
+  <data name="LogsName" xml:space="preserve">
+    <value>Podin lokit</value>
+  </data>
+  <data name="LogsRecent" xml:space="preserve">
+    <value>Näytetään viimeisimmät lokirivit</value>
+  </data>
+  <data name="LogsRecentTruncated" xml:space="preserve">
+    <value>Näytetään viimeisimmät lokirivit · Vanhemmat rivit jätetty pois</value>
+  </data>
+  <data name="LogsTab" xml:space="preserve">
+    <value>Lokit</value>
+  </data>
+  <data name="ManifestEditMode" xml:space="preserve">
+    <value>Muokkaus</value>
+  </data>
+  <data name="ManifestEditingUnsupported" xml:space="preserve">
+    <value>Manifestien muokkaus ei ole käytettävissä tälle yhteydelle.</value>
+  </data>
+  <data name="ManifestEditorName" xml:space="preserve">
+    <value>Kubernetes-resurssin manifesti, YAML tai JSON</value>
+  </data>
+  <data name="ManifestInputError" xml:space="preserve">
+    <value>Asura ei voi ottaa tätä manifestia käyttöön. Tarkista, että se on yksi YAML- tai JSON-dokumentti valitulle resurssille ja että sillä on sama kind, nimi ja API-versio. Laita lainausmerkkeihin arvot, kuten 0123 tai yes, jotka YAML voi tulkita numeroksi tai true/false-arvoksi, ja tarkista se uudelleen.</value>
+  </data>
+  <data name="ManifestReviewMode" xml:space="preserve">
+    <value>Tarkistus</value>
+  </data>
+  <data name="ManifestReviewTooltip" xml:space="preserve">
+    <value>Palvelimen testiajo nykyisen resurssin rinnalla</value>
+  </data>
+  <data name="ManifestTab" xml:space="preserve">
+    <value>Manifesti</value>
+  </data>
+  <data name="ManifestTabTooltip" xml:space="preserve">
+    <value>Resurssi YAML- tai JSON-muodossa</value>
+  </data>
+  <data name="ManifestViewName" xml:space="preserve">
+    <value>Manifestinäkymä</value>
+  </data>
+  <data name="MemoryHistoryName" xml:space="preserve">
+    <value>Kontin {container} muistihistoria viimeisen tunnin ajalta</value>
+  </data>
+  <data name="MetricHistoryName" xml:space="preserve">
+    <value>Metriikkahistoriasarja</value>
+  </data>
+  <data name="MetricsCanceled" xml:space="preserve">
+    <value>Metriikkapyyntö peruttiin tai aikakatkaistiin.</value>
+  </data>
+  <data name="MetricsForbidden" xml:space="preserve">
+    <value>Metriikoiden käyttö estetty. Resurssien selaus toimii yhä.</value>
+  </data>
+  <data name="MetricsForbiddenError" xml:space="preserve">
+    <value>Sinulla ei ole oikeutta lukea resurssien käyttöä. Resurssien selaus toimii yhä.</value>
+  </data>
+  <data name="MetricsHeading" xml:space="preserve">
+    <value>Metriikat</value>
+  </data>
+  <data name="MetricsInputError" xml:space="preserve">
+    <value>Asura ei voi lukea käyttöä valitusta metriikkapalvelusta. Valitse toinen metriikkapalvelu ja päivitä.</value>
+  </data>
+  <data name="MetricsLoading" xml:space="preserve">
+    <value>Ladataan nykyistä käyttöä…</value>
+  </data>
+  <data name="MetricsProviderName" xml:space="preserve">
+    <value>Kuberneteksen metriikkapalveluntarjoaja</value>
+  </data>
+  <data name="MetricsProviderWatermark" xml:space="preserve">
+    <value>Valitse metriikkapalveluntarjoaja</value>
+  </data>
+  <data name="MetricsStatusInitial" xml:space="preserve">
+    <value>Lataa nykyinen käyttö klusterin metriikka-API:sta.</value>
+  </data>
+  <data name="MetricsTimeUnknown" xml:space="preserve">
+    <value>Aika tuntematon</value>
+  </data>
+  <data name="MetricsTimedOut" xml:space="preserve">
+    <value>Klusteri ei ilmoittanut käyttöä ajoissa. Päivitä yrittääksesi uudelleen.</value>
+  </data>
+  <data name="MetricsUnavailableError" xml:space="preserve">
+    <value>Tämä klusteri ei tarjoa resurssien käyttöä. Asenna klusteriin metrics-server tai valitse metriikkapalvelu ja päivitä sitten.</value>
+  </data>
+  <data name="MutationApplied" xml:space="preserve">
+    <value>Muutokset otettu käyttöön.</value>
+  </data>
+  <data name="MutationDryRunSucceeded" xml:space="preserve">
+    <value>Palvelimen testiajo onnistui. Käyttöönotto lähettää nämä täsmälliset muokkaukset tähän kontekstiin.</value>
+  </data>
+  <data name="MutationNotDispatched" xml:space="preserve">
+    <value>Muutosta ei lähetetty. Tarkista virhe ja yritä uudelleen.</value>
+  </data>
+  <data name="MutationOutcomeUnknown" xml:space="preserve">
+    <value>Yhteys katkesi muutoksen lähettämisen jälkeen. Tarkista resurssi ennen uuden muutoksen tekemistä.</value>
+  </data>
+  <data name="MutationStatusInitial" xml:space="preserve">
+    <value>Muokkaa YAMLia tai JSONia. Tarkista palvelimen testiajo ennen käyttöönottoa.</value>
+  </data>
+  <data name="NamespaceButtonName" xml:space="preserve">
+    <value>Kubernetes-nimiavaruus</value>
+  </data>
+  <data name="NamespaceFilterName" xml:space="preserve">
+    <value>Suodata Kubernetes-nimiavaruuksia</value>
+  </data>
+  <data name="NamespaceFilterWatermark" xml:space="preserve">
+    <value>Suodata nimiavaruuksia</value>
+  </data>
+  <data name="NamespaceListName" xml:space="preserve">
+    <value>Kubernetes-nimiavaruudet</value>
+  </data>
+  <data name="NewForwardHeading" xml:space="preserve">
+    <value>Uusi portinohjaus</value>
+  </data>
+  <data name="NoContextSelected" xml:space="preserve">
+    <value>Kontekstia ei ole valittu</value>
+  </data>
+  <data name="NoCredentialFiles" xml:space="preserve">
+    <value>Ei ulkoisia tunnistetiedostoja.</value>
+  </data>
+  <data name="NoListableTypes" xml:space="preserve">
+    <value>Listattavia resurssityyppejä ei löytynyt.</value>
+  </data>
+  <data name="NoResourceTypesMatch" xml:space="preserve">
+    <value>Mikään resurssityyppi ei vastaa hakua.</value>
+  </data>
+  <data name="NodeAllocatable" xml:space="preserve">
+    <value>Varattavissa · {resource}</value>
+  </data>
+  <data name="NodeCapacity" xml:space="preserve">
+    <value>Kapasiteetti · {resource}</value>
+  </data>
+  <data name="NodeChangeInputError" xml:space="preserve">
+    <value>Asura ei voi valmistella tätä solmumuutosta. Päivitä, valitse solmu ja tarkista muutos uudelleen.</value>
+  </data>
+  <data name="NodeChangeNotSent" xml:space="preserve">
+    <value>Muutosta ei lähetetty. Tarkista se uudelleen yrittääksesi.</value>
+  </data>
+  <data name="NodeColumn" xml:space="preserve">
+    <value>Solmu</value>
+  </data>
+  <data name="NodeCordoned" xml:space="preserve">
+    <value>Cordon-tilassa</value>
+  </data>
+  <data name="NodeCordonedNote" xml:space="preserve">
+    <value>Solmu on cordon-tilassa.</value>
+  </data>
+  <data name="NodeCordonedResult" xml:space="preserve">
+    <value>Solmu asetettu cordon-tilaan. Uusia podeja ei ajasteta sille.</value>
+  </data>
+  <data name="NodeHintAllowEmptyDir" xml:space="preserve">
+    <value>Jatka sallimalla emptyDir-tietojen poisto.</value>
+  </data>
+  <data name="NodeHintAllowUnmanaged" xml:space="preserve">
+    <value>Jatka sallimalla hallitsemattomat podit.</value>
+  </data>
+  <data name="NodeHintCordonOrDrain" xml:space="preserve">
+    <value>Jatka tarkistamalla Cordon tai esikatselemalla tyhjennys.</value>
+  </data>
+  <data name="NodeHintPreviewExpired" xml:space="preserve">
+    <value>Esikatselu vanhentui. Jatka esikatselemalla tyhjennys uudelleen.</value>
+  </data>
+  <data name="NodeHintUncordonOrDrain" xml:space="preserve">
+    <value>Jatka tarkistamalla Uncordon tai esikatselemalla tyhjennys.</value>
+  </data>
+  <data name="NodeNotCordonedNote" xml:space="preserve">
+    <value>Solmu ei ole cordon-tilassa.</value>
+  </data>
+  <data name="NodeReady" xml:space="preserve">
+    <value>Valmis</value>
+  </data>
+  <data name="NodeReadyCordoned" xml:space="preserve">
+    <value>Valmis / Cordon-tilassa</value>
+  </data>
+  <data name="NodeSchedulable" xml:space="preserve">
+    <value>Ajastettavissa</value>
+  </data>
+  <data name="NodeStatusInitial" xml:space="preserve">
+    <value>Esikatsele tarkka solmutoimenpide ennen vahvistamista.</value>
+  </data>
+  <data name="NodeUncordonedResult" xml:space="preserve">
+    <value>Solmun cordon-tila poistettu. Uusia podeja voidaan ajastaa sille.</value>
+  </data>
+  <data name="NodeUsageUnavailable" xml:space="preserve">
+    <value>Solmun käyttö ei ole saatavilla. Metriikkapalvelu tarvitsee node-exporter-näytteet yhdistettyinä Kubernetes-solmuihin.</value>
+  </data>
+  <data name="NotAvailable" xml:space="preserve">
+    <value>–</value>
+  </data>
+  <data name="NotFoundError" xml:space="preserve">
+    <value>Resurssia ei enää ole klusterissa. Päivitä nähdäksesi nykyisen tilanteen.</value>
+  </data>
+  <data name="NotReadyStatus" xml:space="preserve">
+    <value>Ei valmis</value>
+  </data>
+  <data name="NotReported" xml:space="preserve">
+    <value>Ei ilmoitettu</value>
+  </data>
+  <data name="OpenDatabase" xml:space="preserve">
+    <value>Avaa tietokanta</value>
+  </data>
+  <data name="OpenDatabaseThroughForward" xml:space="preserve">
+    <value>Avaa tietokanta tämän portinohjauksen kautta</value>
+  </data>
+  <data name="OpenInBrowser" xml:space="preserve">
+    <value>Avaa selaimessa</value>
+  </data>
+  <data name="OpenPodTerminal" xml:space="preserve">
+    <value>Avaa podin pääte</value>
+  </data>
+  <data name="OpenTabFirst" xml:space="preserve">
+    <value>Avaa työtilavälilehti ennen Kubernetes-paneelin lisäämistä.</value>
+  </data>
+  <data name="OperationCompleted" xml:space="preserve">
+    <value>Toimenpide valmis. Päivitä tarkastellaksesi nykyistä resurssia.</value>
+  </data>
+  <data name="OperationNotDispatched" xml:space="preserve">
+    <value>Toimenpidettä ei lähetetty.</value>
+  </data>
+  <data name="OperationOutcomeUnknown" xml:space="preserve">
+    <value>Yhteys katkesi toimenpiteen lähettämisen jälkeen. Tarkista resurssi ennen uuden toimenpiteen yrittämistä.</value>
+  </data>
+  <data name="OperationReviewFailed" xml:space="preserve">
+    <value>Asura ei voinut valmistella tämän muutoksen tarkistusta, joten sitä ei voi vahvistaa. Yritä uudelleen.</value>
+  </data>
+  <data name="OperationReviewed" xml:space="preserve">
+    <value>{operation}: {resource}. Palvelimen testiajo onnistui.</value>
+  </data>
+  <data name="OperationsHeading" xml:space="preserve">
+    <value>Toimenpiteet</value>
+  </data>
+  <data name="OperationsHint" xml:space="preserve">
+    <value>Jokainen toimenpide suorittaa palvelimen testiajon ennen vahvistamista.</value>
+  </data>
+  <data name="OptionalHint" xml:space="preserve">
+    <value>Valinnainen.</value>
+  </data>
+  <data name="OverviewTab" xml:space="preserve">
+    <value>Yleiskatsaus</value>
+  </data>
+  <data name="PanelName" xml:space="preserve">
+    <value>Kubernetes-paneeli</value>
+  </data>
+  <data name="PanelOrConnectionGone" xml:space="preserve">
+    <value>Kubernetes-paneeli tai -yhteys ei ole enää käytettävissä.</value>
+  </data>
+  <data name="PodFilesTitle" xml:space="preserve">
+    <value>Podin {name} tiedostot</value>
+  </data>
+  <data name="PodForwardTitle" xml:space="preserve">
+    <value>Podin portinohjaus</value>
+  </data>
+  <data name="PodRunningNotReady" xml:space="preserve">
+    <value>Käynnissä / Ei valmis</value>
+  </data>
+  <data name="PortsTab" xml:space="preserve">
+    <value>Portit</value>
+  </data>
+  <data name="PreviewDrain" xml:space="preserve">
+    <value>Esikatsele tyhjennys</value>
+  </data>
+  <data name="PreviousContainerLogs" xml:space="preserve">
+    <value>Edellinen kontti</value>
+  </data>
+  <data name="PrometheusUsageWindow" xml:space="preserve">
+    <value>CPU-kulutus 5 min ajalta; nykyinen muisti</value>
+  </data>
+  <data name="PropertiesHeading" xml:space="preserve">
+    <value>Ominaisuudet</value>
+  </data>
+  <data name="PropertyArchitecture" xml:space="preserve">
+    <value>Arkkitehtuuri</value>
+  </data>
+  <data name="PropertyAvailableReplicas" xml:space="preserve">
+    <value>Saatavilla olevat replikat</value>
+  </data>
+  <data name="PropertyClusterIP" xml:space="preserve">
+    <value>Klusteri-IP</value>
+  </data>
+  <data name="PropertyContainerRuntime" xml:space="preserve">
+    <value>Konttiajoympäristö</value>
+  </data>
+  <data name="PropertyControlledBy" xml:space="preserve">
+    <value>Ohjaaja</value>
+  </data>
+  <data name="PropertyCreated" xml:space="preserve">
+    <value>Luotu</value>
+  </data>
+  <data name="PropertyDesiredReplicas" xml:space="preserve">
+    <value>Halutut replikat</value>
+  </data>
+  <data name="PropertyDesiredScheduled" xml:space="preserve">
+    <value>Haluttu ajastettujen määrä</value>
+  </data>
+  <data name="PropertyExternalIPs" xml:space="preserve">
+    <value>Ulkoiset IP-osoitteet</value>
+  </data>
+  <data name="PropertyExternalName" xml:space="preserve">
+    <value>Ulkoinen nimi</value>
+  </data>
+  <data name="PropertyExternalTrafficPolicy" xml:space="preserve">
+    <value>Ulkoinen liikennekäytäntö</value>
+  </data>
+  <data name="PropertyHostIP" xml:space="preserve">
+    <value>Isäntäkoneen IP</value>
+  </data>
+  <data name="PropertyKernel" xml:space="preserve">
+    <value>Kernel</value>
+  </data>
+  <data name="PropertyLoadBalancer" xml:space="preserve">
+    <value>Kuormantasaaja</value>
+  </data>
+  <data name="PropertyNode" xml:space="preserve">
+    <value>Solmu</value>
+  </data>
+  <data name="PropertyNodeSelector" xml:space="preserve">
+    <value>Solmuvalitsin</value>
+  </data>
+  <data name="PropertyOperatingSystem" xml:space="preserve">
+    <value>Käyttöjärjestelmä</value>
+  </data>
+  <data name="PropertyOwner" xml:space="preserve">
+    <value>Omistaja</value>
+  </data>
+  <data name="PropertyPodCIDR" xml:space="preserve">
+    <value>Pod-CIDR</value>
+  </data>
+  <data name="PropertyPodIP" xml:space="preserve">
+    <value>Podin IP</value>
+  </data>
+  <data name="PropertyPodIPs" xml:space="preserve">
+    <value>Podin IP-osoitteet</value>
+  </data>
+  <data name="PropertyPorts" xml:space="preserve">
+    <value>Portit</value>
+  </data>
+  <data name="PropertyPriority" xml:space="preserve">
+    <value>Prioriteetti</value>
+  </data>
+  <data name="PropertyQoSClass" xml:space="preserve">
+    <value>QoS-luokka</value>
+  </data>
+  <data name="PropertyReady" xml:space="preserve">
+    <value>Valmis</value>
+  </data>
+  <data name="PropertyReadyReplicas" xml:space="preserve">
+    <value>Valmiit replikat</value>
+  </data>
+  <data name="PropertyResourceVersion" xml:space="preserve">
+    <value>Resurssiversio</value>
+  </data>
+  <data name="PropertyRestartPolicy" xml:space="preserve">
+    <value>Uudelleenkäynnistyskäytäntö</value>
+  </data>
+  <data name="PropertyScheduling" xml:space="preserve">
+    <value>Ajastus</value>
+  </data>
+  <data name="PropertySelector" xml:space="preserve">
+    <value>Valitsin</value>
+  </data>
+  <data name="PropertyServiceAccount" xml:space="preserve">
+    <value>Palvelutili</value>
+  </data>
+  <data name="PropertySessionAffinity" xml:space="preserve">
+    <value>Istuntopysyvyys</value>
+  </data>
+  <data name="PropertyStatus" xml:space="preserve">
+    <value>Tila</value>
+  </data>
+  <data name="PropertyStrategy" xml:space="preserve">
+    <value>Strategia</value>
+  </data>
+  <data name="PropertyTaints" xml:space="preserve">
+    <value>Taintit</value>
+  </data>
+  <data name="PropertyTolerations" xml:space="preserve">
+    <value>Toleraatiot</value>
+  </data>
+  <data name="PropertyUpdatedReplicas" xml:space="preserve">
+    <value>Päivitetyt replikat</value>
+  </data>
+  <data name="ProviderChoose" xml:space="preserve">
+    <value>Valitse metriikkapalvelu salliaksesi käyttö- ja historiakyselyt.</value>
+  </data>
+  <data name="ProviderDiscoveryCanceled" xml:space="preserve">
+    <value>Metriikkapalveluntarjoajan haku peruttiin tai aikakatkaistiin.</value>
+  </data>
+  <data name="ProviderDiscoveryForbidden" xml:space="preserve">
+    <value>Metriikoiden haku vaatii palveluluettelon luku- ja välityspalvelinoikeuden.</value>
+  </data>
+  <data name="ProviderDiscoveryUnavailable" xml:space="preserve">
+    <value>Metriikkapalvelujen haku ei ole käytettävissä. Päivitä yrittääksesi uudelleen.</value>
+  </data>
+  <data name="ProviderLooking" xml:space="preserve">
+    <value>Etsitään klusterin sisäistä metriikkapalvelua.</value>
+  </data>
+  <data name="ProviderNoneFound" xml:space="preserve">
+    <value>Prometheus- tai VictoriaMetrics-kyselypalvelua ei löytynyt.</value>
+  </data>
+  <data name="ProviderWithTenant" xml:space="preserve">
+    <value>{service} · tenant {tenant}</value>
+  </data>
+  <data name="QosColumn" xml:space="preserve">
+    <value>QoS</value>
+  </data>
+  <data name="ReadyColumn" xml:space="preserve">
+    <value>Valmiina</value>
+  </data>
+  <data name="RedactedValue" xml:space="preserve">
+    <value>[piilotettu]</value>
+  </data>
+  <data name="RefreshResourcesName" xml:space="preserve">
+    <value>Päivitä Kubernetes-resurssit</value>
+  </data>
+  <data name="RefreshResourcesTooltip" xml:space="preserve">
+    <value>Päivitä resurssit</value>
+  </data>
+  <data name="RelatedEventCount" xml:space="preserve">
+    <value>{count, plural, =0 {Tälle resurssille ei ole raportoitu tapahtumia.} one {# liittyvä tapahtuma} other {# liittyvää tapahtumaa}}</value>
+  </data>
+  <data name="RelatedResourceReplaced" xml:space="preserve">
+    <value>Liittyvä resurssi korvattiin. Päivitä ennen sen avaamista.</value>
+  </data>
+  <data name="RemotePortName" xml:space="preserve">
+    <value>Etäpodin portti</value>
+  </data>
+  <data name="RemotePortWatermark" xml:space="preserve">
+    <value>Etäpodin portti, 1–65535</value>
+  </data>
+  <data name="ReplicaCountInvalid" xml:space="preserve">
+    <value>Anna ei-negatiivinen replikamäärä.</value>
+  </data>
+  <data name="ReplicasLabel" xml:space="preserve">
+    <value>Replikat</value>
+  </data>
+  <data name="ReplicasName" xml:space="preserve">
+    <value>Haluttu replikamäärä</value>
+  </data>
+  <data name="RequestFailedError" xml:space="preserve">
+    <value>Klusteripyyntö ei valmistunut. Päivitä yrittääksesi uudelleen.</value>
+  </data>
+  <data name="RequestInputError" xml:space="preserve">
+    <value>Asura ei voi lähettää tätä pyyntöä. Tarkista antamasi nimiavaruus ja tunnistevalitsin ja päivitä sitten.</value>
+  </data>
+  <data name="ResizeNavigatorName" xml:space="preserve">
+    <value>Muuta Kubernetes-navigaattorin kokoa</value>
+  </data>
+  <data name="ResourceApiUnavailable" xml:space="preserve">
+    <value>Tämä resurssi-API ei ole käytettävissä nykyisessä klusterissa.</value>
+  </data>
+  <data name="ResourceChangeInputError" xml:space="preserve">
+    <value>Asura ei voi valmistella tätä muutosta valitulle resurssille. Päivitä, valitse resurssi ja yritä uudelleen.</value>
+  </data>
+  <data name="ResourceChangedDraftKept" xml:space="preserve">
+    <value>Resurssi muuttui palvelimella. Luonnoksessasi on yhä sen alkuperäinen versio; kopioi se tarvittaessa ja hylkää sitten muokkauksesi ladataksesi nykyisen resurssin.</value>
+  </data>
+  <data name="ResourceCount" xml:space="preserve">
+    <value>{count, plural, =0 {Ei resursseja} one {# resurssi} other {# resurssia}}</value>
+  </data>
+  <data name="ResourceCountMore" xml:space="preserve">
+    <value>{count, plural, other {#+ resurssia}}</value>
+  </data>
+  <data name="ResourceCountOf" xml:space="preserve">
+    <value>{shown, number} / {total, plural, one {# resurssi} other {# resurssia}}</value>
+  </data>
+  <data name="ResourceDetailsTitle" xml:space="preserve">
+    <value>Resurssin tiedot</value>
+  </data>
+  <data name="ResourceExpiredError" xml:space="preserve">
+    <value>Luettelo on vanhentunut. Päivitä ladataksesi sen uudelleen.</value>
+  </data>
+  <data name="ResourceFilterName" xml:space="preserve">
+    <value>Suodata Kubernetes-resursseja</value>
+  </data>
+  <data name="ResourceFilterWatermark" xml:space="preserve">
+    <value>Suodata resursseja</value>
+  </data>
+  <data name="ResourceGridName" xml:space="preserve">
+    <value>Kubernetes-resurssit</value>
+  </data>
+  <data name="ResourceLimitReached" xml:space="preserve">
+    <value>Rajaa nimiavaruutta tai resurssityyppiä nähdäksesi lisää</value>
+  </data>
+  <data name="ResourceTypeCSIDrivers" xml:space="preserve">
+    <value>CSI-ajurit</value>
+  </data>
+  <data name="ResourceTypeCSINodes" xml:space="preserve">
+    <value>CSI-solmut</value>
+  </data>
+  <data name="ResourceTypeClusterRoleBindings" xml:space="preserve">
+    <value>Klusteriroolisidokset</value>
+  </data>
+  <data name="ResourceTypeClusterRoles" xml:space="preserve">
+    <value>Klusteriroolit</value>
+  </data>
+  <data name="ResourceTypeConfigMaps" xml:space="preserve">
+    <value>ConfigMapit</value>
+  </data>
+  <data name="ResourceTypeCronJobs" xml:space="preserve">
+    <value>CronJobit</value>
+  </data>
+  <data name="ResourceTypeDaemonSets" xml:space="preserve">
+    <value>DaemonSetit</value>
+  </data>
+  <data name="ResourceTypeDeployments" xml:space="preserve">
+    <value>Deploymentit</value>
+  </data>
+  <data name="ResourceTypeEndpointSlices" xml:space="preserve">
+    <value>EndpointSlicet</value>
+  </data>
+  <data name="ResourceTypeEndpoints" xml:space="preserve">
+    <value>Päätepisteet</value>
+  </data>
+  <data name="ResourceTypeEvents" xml:space="preserve">
+    <value>Tapahtumat</value>
+  </data>
+  <data name="ResourceTypeFilterName" xml:space="preserve">
+    <value>Suodata Kubernetes-resurssityyppejä</value>
+  </data>
+  <data name="ResourceTypeFilterWatermark" xml:space="preserve">
+    <value>Suodata resurssityyppejä</value>
+  </data>
+  <data name="ResourceTypeHorizontalPodAutoscalers" xml:space="preserve">
+    <value>Podien automaattiskaalaimet</value>
+  </data>
+  <data name="ResourceTypeIngressClasses" xml:space="preserve">
+    <value>Ingress-luokat</value>
+  </data>
+  <data name="ResourceTypeIngresses" xml:space="preserve">
+    <value>Ingressit</value>
+  </data>
+  <data name="ResourceTypeJobs" xml:space="preserve">
+    <value>Jobit</value>
+  </data>
+  <data name="ResourceTypeLimitRanges" xml:space="preserve">
+    <value>Rajoitusalueet</value>
+  </data>
+  <data name="ResourceTypeNamespaces" xml:space="preserve">
+    <value>Nimiavaruudet</value>
+  </data>
+  <data name="ResourceTypeNetworkPolicies" xml:space="preserve">
+    <value>Verkkokäytännöt</value>
+  </data>
+  <data name="ResourceTypeNodes" xml:space="preserve">
+    <value>Solmut</value>
+  </data>
+  <data name="ResourceTypePersistentVolumeClaims" xml:space="preserve">
+    <value>Pysyvien taltioiden vaatimukset</value>
+  </data>
+  <data name="ResourceTypePersistentVolumes" xml:space="preserve">
+    <value>Pysyvät taltiot</value>
+  </data>
+  <data name="ResourceTypePodDisruptionBudgets" xml:space="preserve">
+    <value>Podien häiriöbudjetit</value>
+  </data>
+  <data name="ResourceTypePods" xml:space="preserve">
+    <value>Podit</value>
+  </data>
+  <data name="ResourceTypeReplicaSets" xml:space="preserve">
+    <value>ReplicaSetit</value>
+  </data>
+  <data name="ResourceTypeReplicationControllers" xml:space="preserve">
+    <value>Replikointiohjaimet</value>
+  </data>
+  <data name="ResourceTypeResourceQuotas" xml:space="preserve">
+    <value>Resurssikiintiöt</value>
+  </data>
+  <data name="ResourceTypeRoleBindings" xml:space="preserve">
+    <value>Roolisidokset</value>
+  </data>
+  <data name="ResourceTypeRoles" xml:space="preserve">
+    <value>Roolit</value>
+  </data>
+  <data name="ResourceTypeSecrets" xml:space="preserve">
+    <value>Salaisuudet</value>
+  </data>
+  <data name="ResourceTypeServiceAccounts" xml:space="preserve">
+    <value>Palvelutilit</value>
+  </data>
+  <data name="ResourceTypeServices" xml:space="preserve">
+    <value>Palvelut</value>
+  </data>
+  <data name="ResourceTypeStatefulSets" xml:space="preserve">
+    <value>StatefulSetit</value>
+  </data>
+  <data name="ResourceTypeStorageClasses" xml:space="preserve">
+    <value>Tallennusluokat</value>
+  </data>
+  <data name="ResourceTypeVolumeAttachments" xml:space="preserve">
+    <value>Taltioliitokset</value>
+  </data>
+  <data name="ResourcesTitle" xml:space="preserve">
+    <value>Resurssit</value>
+  </data>
+  <data name="ResponseTooLargeError" xml:space="preserve">
+    <value>Klusterin vastaus on liian suuri näytettäväksi. Rajaa sitä nimiavaruudella tai tunnistevalitsimella ja päivitä sitten.</value>
+  </data>
+  <data name="RestartRolloutButton" xml:space="preserve">
+    <value>Käynnistä rollout uudelleen</value>
+  </data>
+  <data name="RestartRolloutDescription" xml:space="preserve">
+    <value>Käynnistä rollout uudelleen</value>
+  </data>
+  <data name="RestartsColumn" xml:space="preserve">
+    <value>Uudelleenkäynnistykset</value>
+  </data>
+  <data name="ResultsLimited" xml:space="preserve">
+    <value>Tuloksia rajoitettu</value>
+  </data>
+  <data name="ReuseValues" xml:space="preserve">
+    <value>Käytä julkaisun arvoja uudelleen</value>
+  </data>
+  <data name="ReviewCordon" xml:space="preserve">
+    <value>Tarkista cordon</value>
+  </data>
+  <data name="ReviewDelete" xml:space="preserve">
+    <value>Tarkista poisto</value>
+  </data>
+  <data name="ReviewHelmChange" xml:space="preserve">
+    <value>Tarkista Helm-muutos</value>
+  </data>
+  <data name="ReviewRolloutRestart" xml:space="preserve">
+    <value>Tarkista käyttöönoton uudelleenkäynnistys</value>
+  </data>
+  <data name="ReviewScale" xml:space="preserve">
+    <value>Tarkista skaalaus</value>
+  </data>
+  <data name="ReviewStatusChanged" xml:space="preserve">
+    <value>Määritys muuttui. Tarkista sen päätepiste, TLS-asetukset ja tunnistetietojen lähteet ennen yhdistämistä.</value>
+  </data>
+  <data name="ReviewStatusContextsFound" xml:space="preserve">
+    <value>{count, plural, =0 {Konteksteja ei löytynyt} one {# konteksti löytyi} other {# kontekstia löytyi}}. Tarkistaminen ei suorita tunnistetietokomentoja eikä yhdistä.</value>
+  </data>
+  <data name="ReviewStatusInitial" xml:space="preserve">
+    <value>Tarkista tiedosto, jotta voit valita kontekstin ja tutkia sen todennuksen.</value>
+  </data>
+  <data name="ReviewUnavailable" xml:space="preserve">
+    <value>Määritysten tarkistus ei ole käytettävissä tässä suoritusympäristössä.</value>
+  </data>
+  <data name="ReviewUncordon" xml:space="preserve">
+    <value>Tarkista uncordon</value>
+  </data>
+  <data name="RolesColumn" xml:space="preserve">
+    <value>Roolit</value>
+  </data>
+  <data name="RollbackRevisionLabel" xml:space="preserve">
+    <value>Palautettava revisio</value>
+  </data>
+  <data name="RollbackRevisionName" xml:space="preserve">
+    <value>Helmin palautettava revisio</value>
+  </data>
+  <data name="RunChartHooks" xml:space="preserve">
+    <value>Suorita chartin hookit</value>
+  </data>
+  <data name="SampleLine" xml:space="preserve">
+    <value>{time} · Ikkuna {window}</value>
+  </data>
+  <data name="SavedConnectionUnavailable" xml:space="preserve">
+    <value>Tallennettu Kubernetes-yhteys ei ole enää käytettävissä.</value>
+  </data>
+  <data name="ScaleToReplicas" xml:space="preserve">
+    <value>{count, plural, one {Skaalaa # replikaan} other {Skaalaa # replikaan}}</value>
+  </data>
+  <data name="ScaleToReplicasTitle" xml:space="preserve">
+    <value>{count, plural, one {Skaalaa # replikaan} other {Skaalaa # replikaan}}</value>
+  </data>
+  <data name="SchedulingHeading" xml:space="preserve">
+    <value>Ajoitus</value>
+  </data>
+  <data name="SchedulingOutcomeUnknown" xml:space="preserve">
+    <value>Ajoituksen tulos on tuntematon. Tarkista solmu ennen uutta yritystä.</value>
+  </data>
+  <data name="ScreenConnectionMissing" xml:space="preserve">
+    <value>Puuttuu tai poistettu käytöstä · {name}</value>
+  </data>
+  <data name="SelectConnectionLabel" xml:space="preserve">
+    <value>Valitse yhteys</value>
+  </data>
+  <data name="SelectResourcePrompt" xml:space="preserve">
+    <value>Valitse tarkasteltava resurssi.</value>
+  </data>
+  <data name="SelectedResourceDeleted" xml:space="preserve">
+    <value>Valittu resurssi poistettiin. Manifestiluonnoksesi on säilytetty, jotta voit kopioida sen.</value>
+  </data>
+  <data name="ServerUnavailableError" xml:space="preserve">
+    <value>Klusterin API-palvelin ei vastannut. Tarkista, että klusteri on käynnissä, ja päivitä sitten.</value>
+  </data>
+  <data name="ServiceForwardChoiceLabel" xml:space="preserve">
+    <value>{pod} · Service {servicePort} → Pod {targetPort}</value>
+  </data>
+  <data name="ServiceForwardChoices" xml:space="preserve">
+    <value>{count, plural, one {# valmis podi-/porttivaihtoehto} other {# valmista podi-/porttivaihtoehtoa}}. Valitse tarkka kohde.</value>
+  </data>
+  <data name="ServiceForwardChoicesFirstPage" xml:space="preserve">
+    <value>{count, plural, one {# valmis podi-/porttivaihtoehto} other {# valmista podi-/porttivaihtoehtoa}} · Vain ensimmäinen sivu. Valitse tarkka kohde.</value>
+  </data>
+  <data name="ServiceForwardName" xml:space="preserve">
+    <value>Service-portinohjauksen kohde</value>
+  </data>
+  <data name="ServiceForwardWatermark" xml:space="preserve">
+    <value>Valitse podi ja kohdeportti</value>
+  </data>
+  <data name="ServiceNoPorts" xml:space="preserve">
+    <value>Tämä Service ei määritä portteja.</value>
+  </data>
+  <data name="ServiceNoReadyPods" xml:space="preserve">
+    <value>Mikään valmis podi ei paljasta vastaavaa TCP-kohdeporttia tälle Service-resurssille.</value>
+  </data>
+  <data name="ServiceNoSelector" xml:space="preserve">
+    <value>Tällä Service-resurssilla ei ole podivalitsinta. Valitse sen taustapodi erikseen portinohjausta varten.</value>
+  </data>
+  <data name="ServicePortWithNodePort" xml:space="preserve">
+    <value>{port} → {target}/{protocol} · Solmu {nodePort}</value>
+  </data>
+  <data name="ShellLabel" xml:space="preserve">
+    <value>Komentotulkki</value>
+  </data>
+  <data name="ShellName" xml:space="preserve">
+    <value>Podin komentotulkkiohjelma</value>
+  </data>
+  <data name="ShowDryRunResult" xml:space="preserve">
+    <value>Näytä kuiva-ajon tulos</value>
+  </data>
+  <data name="ShowForwardsName" xml:space="preserve">
+    <value>Näytä aktiiviset Kubernetes-portinohjaukset</value>
+  </data>
+  <data name="ShowForwardsTooltip" xml:space="preserve">
+    <value>Näytä aktiiviset portinohjaukset</value>
+  </data>
+  <data name="ShowNamespaceTooltip" xml:space="preserve">
+    <value>Näytä nimiavaruus {name}</value>
+  </data>
+  <data name="ShowNodeTooltip" xml:space="preserve">
+    <value>Näytä solmu {name}</value>
+  </data>
+  <data name="ShowOwnerTooltip" xml:space="preserve">
+    <value>Näytä {owner}</value>
+  </data>
+  <data name="SomeKindsUnlisted" xml:space="preserve">
+    <value>Asura ei voinut luetella kaikkia resurssityyppejä. Näytetään saatavilla olevat.</value>
+  </data>
+  <data name="StartForward" xml:space="preserve">
+    <value>Käynnistä portinohjaus</value>
+  </data>
+  <data name="StateName" xml:space="preserve">
+    <value>Kubernetesin tila</value>
+  </data>
+  <data name="StatusColumn" xml:space="preserve">
+    <value>Tila</value>
+  </data>
+  <data name="StatusConnected" xml:space="preserve">
+    <value>Yhdistetty kontekstiin {context}</value>
+  </data>
+  <data name="StatusConnectedWithProblem" xml:space="preserve">
+    <value>Yhdistetty kontekstiin {context} (ongelma)</value>
+  </data>
+  <data name="StatusConnecting" xml:space="preserve">
+    <value>Yhdistetään…</value>
+  </data>
+  <data name="StatusConnectingTo" xml:space="preserve">
+    <value>Yhdistetään kontekstiin {context}…</value>
+  </data>
+  <data name="StatusLoadingKind" xml:space="preserve">
+    <value>Ladataan resurssia {kind}…</value>
+  </data>
+  <data name="StatusNoConnection" xml:space="preserve">
+    <value>Ei Kubernetes-yhteyttä</value>
+  </data>
+  <data name="StatusNotConnected" xml:space="preserve">
+    <value>Ei yhteyttä kontekstiin {context}</value>
+  </data>
+  <data name="StatusRequestNotSent" xml:space="preserve">
+    <value>Pyyntöä ei lähetetty</value>
+  </data>
+  <data name="StatusSelectConnection" xml:space="preserve">
+    <value>Valitse tallennettu Kubernetes-yhteys.</value>
+  </data>
+  <data name="StatusUnreachable" xml:space="preserve">
+    <value>Kontekstiin ”{context}” ei saada yhteyttä</value>
+  </data>
+  <data name="StopForward" xml:space="preserve">
+    <value>Pysäytä portinohjaus</value>
+  </data>
+  <data name="TableStatusAllNamespaces" xml:space="preserve">
+    <value>{resources} kaikissa nimiavaruuksissa</value>
+  </data>
+  <data name="TableStatusCluster" xml:space="preserve">
+    <value>{resources} koko klusterissa</value>
+  </data>
+  <data name="TableStatusInNamespace" xml:space="preserve">
+    <value>{resources} nimiavaruudessa {namespaceName}</value>
+  </data>
+  <data name="TableStatusLive" xml:space="preserve">
+    <value>Reaaliaikainen</value>
+  </data>
+  <data name="TaintsColumn" xml:space="preserve">
+    <value>Taints</value>
+  </data>
+  <data name="TargetChangedError" xml:space="preserve">
+    <value>Resurssi korvattiin klusterissa. Valitse se uudelleen ennen jatkamista.</value>
+  </data>
+  <data name="TerminalContainerName" xml:space="preserve">
+    <value>Podin päätekontti</value>
+  </data>
+  <data name="TerminalHeading" xml:space="preserve">
+    <value>Pääte</value>
+  </data>
+  <data name="TerminalHint" xml:space="preserve">
+    <value>Avaa päätteen tässä podissa. Komennot suoritetaan valitussa kontissa.</value>
+  </data>
+  <data name="TimestampUnavailable" xml:space="preserve">
+    <value>Aikaleima ei ole saatavilla</value>
+  </data>
+  <data name="ToggleNavigatorName" xml:space="preserve">
+    <value>Näytä tai piilota Kubernetes-navigaattori</value>
+  </data>
+  <data name="ToggleNavigatorTooltip" xml:space="preserve">
+    <value>Näytä tai piilota navigaattori</value>
+  </data>
+  <data name="TooManyRequestsError" xml:space="preserve">
+    <value>Klusteri on kuormittunut ja pyysi Asuraa hidastamaan. Odota hetki ja päivitä sitten.</value>
+  </data>
+  <data name="UnauthorizedError" xml:space="preserve">
+    <value>Klusteri ei hyväksynyt yhteyden tunnistetietoja. Kirjaudu uudelleen sisään klusterin komentorivityökalulla ympäristössä, jossa tämä työtila suorittaa komentoja, ja päivitä sitten.</value>
+  </data>
+  <data name="UnavailableInEnvironment" xml:space="preserve">
+    <value>Kubernetes ei ole käytettävissä tässä työtilan suoritusympäristössä.</value>
+  </data>
+  <data name="UncordonNodeButton" xml:space="preserve">
+    <value>Poista cordon solmulta</value>
+  </data>
+  <data name="UncordonReviewed" xml:space="preserve">
+    <value>Poista cordon solmulta {node}. Palvelimen kuiva-ajo onnistui.</value>
+  </data>
+  <data name="UnsupportedError" xml:space="preserve">
+    <value>Tämä klusteri tai yhteys ei tue kyseistä toimintoa.</value>
+  </data>
+  <data name="UsageLine" xml:space="preserve">
+    <value>CPU {cpu} · Muisti {memory}</value>
+  </data>
+  <data name="UsageValueUnavailable" xml:space="preserve">
+    <value>ei saatavilla</value>
+  </data>
+  <data name="ValuesYamlLabel" xml:space="preserve">
+    <value>Arvot (YAML)</value>
+  </data>
+  <data name="ValuesYamlName" xml:space="preserve">
+    <value>Helmin arvot (YAML)</value>
+  </data>
+  <data name="VersionColumn" xml:space="preserve">
+    <value>Versio</value>
+  </data>
+</root>

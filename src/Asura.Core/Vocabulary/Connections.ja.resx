@@ -1,0 +1,2286 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="AddAnyConnectPasswordTitle" xml:space="preserve">
+    <value>AnyConnectパスワードを追加</value>
+  </data>
+  <data name="AddClientCertificateTitle" xml:space="preserve">
+    <value>クライアント証明書を追加</value>
+  </data>
+  <data name="AddCredentialTitle" xml:space="preserve">
+    <value>資格情報を追加</value>
+  </data>
+  <data name="AddCredentialToRouteButton" xml:space="preserve">
+    <value>ルートに追加</value>
+  </data>
+  <data name="AddCredentialToRouteButtonName" xml:space="preserve">
+    <value>資格情報をルートに追加</value>
+  </data>
+  <data name="AddEllipsis" xml:space="preserve">
+    <value>追加…</value>
+  </data>
+  <data name="AddNewCredentialName" xml:space="preserve">
+    <value>新しい{label}を追加</value>
+  </data>
+  <data name="AddOpenVpnPasswordTitle" xml:space="preserve">
+    <value>OpenVPNパスワードを追加</value>
+  </data>
+  <data name="AddOpenVpnProfileTitle" xml:space="preserve">
+    <value>OpenVPNプロファイルを追加</value>
+  </data>
+  <data name="AddPrivateKeyTitle" xml:space="preserve">
+    <value>秘密鍵を追加</value>
+  </data>
+  <data name="AddProxyPasswordTitle" xml:space="preserve">
+    <value>プロキシパスワードを追加</value>
+  </data>
+  <data name="AddTailscaleAuthKeyTitle" xml:space="preserve">
+    <value>Tailscale認証キーを追加</value>
+  </data>
+  <data name="AddWireGuardConfigurationTitle" xml:space="preserve">
+    <value>WireGuard構成を追加</value>
+  </data>
+  <data name="AiProviderUnauthenticated" xml:space="preserve">
+    <value>このプロバイダーは認証なしのローカルアクセス用に構成されています。</value>
+  </data>
+  <data name="AllowUnencryptedHttpCheckBox" xml:space="preserve">
+    <value>暗号化されていないHTTPを許可</value>
+  </data>
+  <data name="AnyConnectAuthenticationGroupFieldName" xml:space="preserve">
+    <value>AnyConnect認証グループ</value>
+  </data>
+  <data name="AnyConnectAuthenticationGroupHint" xml:space="preserve">
+    <value>任意のゲートウェイグループです。</value>
+  </data>
+  <data name="AnyConnectAuthenticationGroupLabel" xml:space="preserve">
+    <value>認証グループ</value>
+  </data>
+  <data name="AnyConnectClientCertificateLabel" xml:space="preserve">
+    <value>クライアント証明書</value>
+  </data>
+  <data name="AnyConnectGatewayFieldName" xml:space="preserve">
+    <value>AnyConnectゲートウェイ</value>
+  </data>
+  <data name="AnyConnectGatewayHint" xml:space="preserve">
+    <value>絶対HTTPS URLを指定してください。</value>
+  </data>
+  <data name="AnyConnectGatewayLabel" xml:space="preserve">
+    <value>ゲートウェイ</value>
+  </data>
+  <data name="AnyConnectUsernameFieldName" xml:space="preserve">
+    <value>AnyConnectユーザー名</value>
+  </data>
+  <data name="AuthenticationLabel" xml:space="preserve">
+    <value>認証</value>
+  </data>
+  <data name="CancelCredentialDraftButtonName" xml:space="preserve">
+    <value>資格情報の追加をキャンセル</value>
+  </data>
+  <data name="CancelTestBeforeAddingRoute" xml:space="preserve">
+    <value>別のルートを追加する前にテストをキャンセルしてください。</value>
+  </data>
+  <data name="CancelTestBeforeChangingCredentials" xml:space="preserve">
+    <value>資格情報を変更する前にテストをキャンセルしてください。</value>
+  </data>
+  <data name="CancelTestBeforeDeletingRoute" xml:space="preserve">
+    <value>ルートを削除する前にテストをキャンセルしてください。</value>
+  </data>
+  <data name="CancelTestBeforeEditingRoute" xml:space="preserve">
+    <value>別のルートを編集する前にテストをキャンセルしてください。</value>
+  </data>
+  <data name="CancelTestBeforeSavingRoute" xml:space="preserve">
+    <value>ルートを保存する前にテストをキャンセルしてください。</value>
+  </data>
+  <data name="CancelTestButton" xml:space="preserve">
+    <value>テストをキャンセル</value>
+  </data>
+  <data name="CatalogConnectsThroughOwned" xml:space="preserve">
+    <value>これは「{connection}」経由で接続しますが、「{workspace}」ワークスペースのみが使用できます。先に「{connection}」を移動するか、別の接続を選択してください。</value>
+  </data>
+  <data name="CatalogNetworkRouteMissing" xml:space="preserve">
+    <value>ネットワーク設定で使用されているルートは存在しなくなりました。別のルートを選択してください。</value>
+  </data>
+  <data name="CatalogNetworkSettingsDamaged" xml:space="preserve">
+    <value>Asuraのネットワーク設定が破損しているため読み取れません。</value>
+  </data>
+  <data name="CatalogNetworkSettingsUndeletable" xml:space="preserve">
+    <value>Asuraのネットワーク設定は常に存在するため削除できません。</value>
+  </data>
+  <data name="CatalogOnlyConnectionsAndRoutes" xml:space="preserve">
+    <value>ワークスペースに所属できるのは接続とルートのみです。</value>
+  </data>
+  <data name="CatalogRouteInUse" xml:space="preserve">
+    <value>このルートはデフォルトルートまたはワークスペースのネットワーク設定で使用されているため、削除できません。</value>
+  </data>
+  <data name="CatalogRouteOfferedElsewhere" xml:space="preserve">
+    <value>「{workspace}」ワークスペースが「{route}」を提供しています。先にそのワークスペースのネットワーク設定で選択を解除してください。</value>
+  </data>
+  <data name="CatalogRouteOwnedElsewhere" xml:space="preserve">
+    <value>ルート「{route}」を使用できるのは「{workspace}」ワークスペースのみです。別のルートを選択するか、「{route}」をすべてのワークスペースと共有してください。</value>
+  </data>
+  <data name="CatalogTunnelMissing" xml:space="preserve">
+    <value>トンネル接続は存在しなくなりました。別の接続を選択してください。</value>
+  </data>
+  <data name="CheckingSecretStore" xml:space="preserve">
+    <value>{store}を確認中…</value>
+  </data>
+  <data name="CheckingStoredCredentialOption" xml:space="preserve">
+    <value>保存済みの資格情報を確認中…</value>
+  </data>
+  <data name="ChooseCredentialOption" xml:space="preserve">
+    <value>資格情報を選択</value>
+  </data>
+  <data name="ChooseDatabaseFileButtonName" xml:space="preserve">
+    <value>データベースファイルを選択</value>
+  </data>
+  <data name="ChooseDatabaseFilePickerTitle" xml:space="preserve">
+    <value>{driver}データベースを選択</value>
+  </data>
+  <data name="ChooseExistingAiProviderForCredential" xml:space="preserve">
+    <value>この資格情報に使用する既存のAIプロバイダープロファイルを選択してください。</value>
+  </data>
+  <data name="ChooseExistingConnectionForCredential" xml:space="preserve">
+    <value>この資格情報に使用する既存の接続を選択してください。</value>
+  </data>
+  <data name="ChooseExistingFileProviderForCredential" xml:space="preserve">
+    <value>この資格情報に使用する既存のファイルプロバイダープロファイルを選択してください。</value>
+  </data>
+  <data name="ChooseKubeconfigFilePickerTitle" xml:space="preserve">
+    <value>Kubeconfigファイルを選択</value>
+  </data>
+  <data name="ChooseRepositoryPickerTitle" xml:space="preserve">
+    <value>リポジトリを選択</value>
+  </data>
+  <data name="ChooseRouteOrDirect" xml:space="preserve">
+    <value>ルートを選択するか、「直接接続」を選択してください。</value>
+  </data>
+  <data name="ChooseShellPickerTitle" xml:space="preserve">
+    <value>シェルを選択</value>
+  </data>
+  <data name="ChooseWorkingDirectoryPickerTitle" xml:space="preserve">
+    <value>作業ディレクトリを選択</value>
+  </data>
+  <data name="CloseFolderBrowserButtonName" xml:space="preserve">
+    <value>フォルダーブラウザーを閉じる</value>
+  </data>
+  <data name="ConfigurationValidatedStatus" xml:space="preserve">
+    <value>構成を検証済み</value>
+  </data>
+  <data name="ConnectInWorkspaceFirstDetail" xml:space="preserve">
+    <value>この設定のルート経由で接続しているワークスペースがありません。ルートを保存してワークスペースから接続してサインインした後、ここでテストしてください。テストによって新しいTailscaleデバイスが作成されることはありません。</value>
+  </data>
+  <data name="ConnectInWorkspaceFirstStatus" xml:space="preserve">
+    <value>先にワークスペースで接続してください</value>
+  </data>
+  <data name="ConnectWorkspaceRouteName" xml:space="preserve">
+    <value>ワークスペースルートに接続</value>
+  </data>
+  <data name="ConnectionActionsName" xml:space="preserve">
+    <value>{name}の操作</value>
+  </data>
+  <data name="ConnectionActionsTooltip" xml:space="preserve">
+    <value>接続の操作</value>
+  </data>
+  <data name="ConnectionAuthenticationChoicePassword" xml:space="preserve">
+    <value>パスワード</value>
+  </data>
+  <data name="ConnectionAuthenticationChoicePrivateKey" xml:space="preserve">
+    <value>秘密鍵</value>
+  </data>
+  <data name="ConnectionAuthenticationChoiceSshAgent" xml:space="preserve">
+    <value>SSHエージェント</value>
+  </data>
+  <data name="ConnectionAuthenticationChoiceSystemConfiguration" xml:space="preserve">
+    <value>システム構成</value>
+  </data>
+  <data name="ConnectionCredentialPickerName" xml:space="preserve">
+    <value>接続の資格情報</value>
+  </data>
+  <data name="ConnectionCredentialStorageHint" xml:space="preserve">
+    <value>接続をキャンセルしても、保存した資格情報は{store}に残ります。「設定 › セキュリティとシークレット」、または接続がワークスペースに属している場合はそのワークスペースの設定で管理できます。</value>
+  </data>
+  <data name="ConnectionEditorSubtitle" xml:space="preserve">
+    <value>接続とその資格情報を構成します。</value>
+  </data>
+  <data name="ConnectionErrorAdapterUnavailable" xml:space="preserve">
+    <value>Asuraはこの種類の接続を開けません。別の接続の種類を選択してください。</value>
+  </data>
+  <data name="ConnectionErrorAuthenticationFailed" xml:space="preserve">
+    <value>サーバーがユーザー名、パスワード、または鍵を受け付けませんでした。</value>
+  </data>
+  <data name="ConnectionErrorAuthenticationRequired" xml:space="preserve">
+    <value>この接続にはサインインが必要です。</value>
+  </data>
+  <data name="ConnectionErrorCancelled" xml:space="preserve">
+    <value>接続がキャンセルされました。</value>
+  </data>
+  <data name="ConnectionErrorContainerNotFound" xml:space="preserve">
+    <value>選択したコンテナが存在しないか、実行されていません。</value>
+  </data>
+  <data name="ConnectionErrorDistributionNotFound" xml:space="preserve">
+    <value>選択したWSLディストリビューションがインストールされていません。</value>
+  </data>
+  <data name="ConnectionErrorHostKeyChanged" xml:space="preserve">
+    <value>前回の接続以降にサーバーのホストキーが変更されました。</value>
+  </data>
+  <data name="ConnectionErrorHostKeyReviewExpired" xml:space="preserve">
+    <value>ホストキーの確認がタイムアウトしました。</value>
+  </data>
+  <data name="ConnectionErrorInvalidProfile" xml:space="preserve">
+    <value>この接続の設定の一部が不完全または無効です。</value>
+  </data>
+  <data name="ConnectionErrorMultiplexerMissing" xml:space="preserve">
+    <value>SSHには接続しましたが、ターミナルの継続利用にはリモートホストにtmuxまたはGNU Screenが必要です。</value>
+  </data>
+  <data name="ConnectionErrorMultiplexerSessionMissing" xml:space="preserve">
+    <value>SSHには接続しましたが、保存済みのtmuxまたはGNU Screenセッションが見つかりませんでした。終了したか、サーバーが再起動された可能性があります。</value>
+  </data>
+  <data name="ConnectionErrorOffline" xml:space="preserve">
+    <value>サーバーに到達できませんでした。オフラインであるか、アドレスが間違っている可能性があります。</value>
+  </data>
+  <data name="ConnectionErrorPermissionDenied" xml:space="preserve">
+    <value>Asuraにこの接続を開く権限がありません。</value>
+  </data>
+  <data name="ConnectionErrorProcessFailed" xml:space="preserve">
+    <value>接続が予期せず停止しました。</value>
+  </data>
+  <data name="ConnectionErrorRuntimeMissing" xml:space="preserve">
+    <value>この接続に必要なプログラムがインストールされていないか、実行できません。</value>
+  </data>
+  <data name="ConnectionErrorSecretAccessDenied" xml:space="preserve">
+    <value>{store}によって、この接続に必要なパスワードまたは鍵の読み取りが許可されませんでした。</value>
+  </data>
+  <data name="ConnectionErrorSecretInvalid" xml:space="preserve">
+    <value>この接続に必要なパスワードまたは鍵が破損しているか、形式が正しくありません。</value>
+  </data>
+  <data name="ConnectionErrorSecretNotFound" xml:space="preserve">
+    <value>この接続に必要なパスワードまたは鍵が見つかりません。</value>
+  </data>
+  <data name="ConnectionErrorSecretStoreFailure" xml:space="preserve">
+    <value>{store}が要求を完了できませんでした。</value>
+  </data>
+  <data name="ConnectionErrorSecretStoreUnavailable" xml:space="preserve">
+    <value>Asuraは{store}にアクセスできませんでした。</value>
+  </data>
+  <data name="ConnectionErrorTimeout" xml:space="preserve">
+    <value>サーバーからの応答がタイムアウトしました。</value>
+  </data>
+  <data name="ConnectionErrorUnknownHostKey" xml:space="preserve">
+    <value>Asuraはこのサーバーのホストキーをまだ認識していません。</value>
+  </data>
+  <data name="ConnectionErrorUnsupportedPlatform" xml:space="preserve">
+    <value>この種類の接続はこのコンピューターでは利用できません。別の接続の種類を選択してください。</value>
+  </data>
+  <data name="ConnectionFamilyDatabase" xml:space="preserve">
+    <value>データベース</value>
+  </data>
+  <data name="ConnectionFamilyFiles" xml:space="preserve">
+    <value>ファイル</value>
+  </data>
+  <data name="ConnectionFamilyTerminal" xml:space="preserve">
+    <value>ターミナル</value>
+  </data>
+  <data name="ConnectionNameFieldName" xml:space="preserve">
+    <value>接続名</value>
+  </data>
+  <data name="ConnectionNameRequired" xml:space="preserve">
+    <value>接続名は必須です。</value>
+  </data>
+  <data name="ConnectionNoLongerExists" xml:space="preserve">
+    <value>その接続は存在しなくなりました。</value>
+  </data>
+  <data name="ConnectionProgressAuthenticating" xml:space="preserve">
+    <value>エンドポイントと認証しています。</value>
+  </data>
+  <data name="ConnectionProgressBuildingPlan" xml:space="preserve">
+    <value>接続を準備しています。</value>
+  </data>
+  <data name="ConnectionProgressCompleted" xml:space="preserve">
+    <value>接続しました。</value>
+  </data>
+  <data name="ConnectionProgressDetectingRuntime" xml:space="preserve">
+    <value>接続ランタイムを検出しています。</value>
+  </data>
+  <data name="ConnectionProgressInspectingHostKey" xml:space="preserve">
+    <value>リモートSSHホストキーを確認しています。</value>
+  </data>
+  <data name="ConnectionProgressProbing" xml:space="preserve">
+    <value>接続エンドポイントをテストしています。</value>
+  </data>
+  <data name="ConnectionProgressReconnecting" xml:space="preserve">
+    <value>エンドポイントに再接続しています。</value>
+  </data>
+  <data name="ConnectionProgressResolvingCredentials" xml:space="preserve">
+    <value>資格情報を解決しています。</value>
+  </data>
+  <data name="ConnectionProgressValidating" xml:space="preserve">
+    <value>接続プロファイルを検証しています。</value>
+  </data>
+  <data name="ConnectionSaveRefusedFallback" xml:space="preserve">
+    <value>この設定では接続を保存できません。各値を確認してから、もう一度お試しください。</value>
+  </data>
+  <data name="ConnectionSucceededStatus" xml:space="preserve">
+    <value>接続に成功しました</value>
+  </data>
+  <data name="ConnectionTestCanceledDetail" xml:space="preserve">
+    <value>接続テストがキャンセルされました。</value>
+  </data>
+  <data name="ConnectionTestCouldNotFinish" xml:space="preserve">
+    <value>接続テストを完了できませんでした。もう一度お試しください。</value>
+  </data>
+  <data name="ConnectionTestCredentialsAvailable" xml:space="preserve">
+    <value>この接続に必要な資格情報はすべて利用可能です。</value>
+  </data>
+  <data name="ConnectionTestHostKeyCheckOff" xml:space="preserve">
+    <value>このプロファイルではホストキーの検証が明示的に無効化されています。</value>
+  </data>
+  <data name="ConnectionTestHostKeyTrusted" xml:space="preserve">
+    <value>信頼されたSSHホストキーがこの接続に固定され、適用されています。</value>
+  </data>
+  <data name="ConnectionTestNoCredentialNeeded" xml:space="preserve">
+    <value>このプロファイルには保存済みの資格情報は不要です。</value>
+  </data>
+  <data name="ConnectionTestNotTestedDetail" xml:space="preserve">
+    <value>テストせずに保存できます。</value>
+  </data>
+  <data name="ConnectionTestProfileValid" xml:space="preserve">
+    <value>接続プロファイルは有効です。</value>
+  </data>
+  <data name="ConnectionTestRefusedFallback" xml:space="preserve">
+    <value>この設定では接続をテストできません。各値を確認してから、もう一度テストしてください。</value>
+  </data>
+  <data name="ConnectionTestRuntimeAvailable" xml:space="preserve">
+    <value>必要な接続ランタイムが利用可能です。</value>
+  </data>
+  <data name="ConnectionTestVerifiedConfiguration" xml:space="preserve">
+    <value>接続構成は有効です。</value>
+  </data>
+  <data name="ConnectionTestVerifiedDocker" xml:space="preserve">
+    <value>Dockerコンテナに到達可能です。</value>
+  </data>
+  <data name="ConnectionTestVerifiedRuntime" xml:space="preserve">
+    <value>必要なランタイムが利用可能です。</value>
+  </data>
+  <data name="ConnectionTestVerifiedSsh" xml:space="preserve">
+    <value>SSHエンドポイントが認証を受け付けました。</value>
+  </data>
+  <data name="ConnectionTestVerifiedWsl" xml:space="preserve">
+    <value>WSLディストリビューションに到達可能です。</value>
+  </data>
+  <data name="ConnectionTypeKubeconfigContext" xml:space="preserve">
+    <value>Kubeconfigコンテキスト</value>
+  </data>
+  <data name="ConnectionTypeLocal" xml:space="preserve">
+    <value>ローカル</value>
+  </data>
+  <data name="ConnectionTypeLocalFolder" xml:space="preserve">
+    <value>ローカルフォルダー</value>
+  </data>
+  <data name="ConnectionTypeLocalRepository" xml:space="preserve">
+    <value>ローカルリポジトリ</value>
+  </data>
+  <data name="ControlServerInvalid" xml:space="preserve">
+    <value>コントロールサーバーには https://login.example.com のような完全なHTTPSアドレスを入力するか、空のままにしてください。</value>
+  </data>
+  <data name="CredentialAvailableDetail" xml:space="preserve">
+    <value>{kind} · {storage} · 更新: {updated}</value>
+  </data>
+  <data name="CredentialDependentAiProvider" xml:space="preserve">
+    <value>AIプロバイダー「{name}」</value>
+  </data>
+  <data name="CredentialDependentBrowserProfile" xml:space="preserve">
+    <value>ブラウザープロファイル「{name}」</value>
+  </data>
+  <data name="CredentialDependentConnection" xml:space="preserve">
+    <value>接続「{name}」</value>
+  </data>
+  <data name="CredentialDependentDatabase" xml:space="preserve">
+    <value>データベース「{name}」</value>
+  </data>
+  <data name="CredentialDependentFileProvider" xml:space="preserve">
+    <value>ファイルプロバイダー「{name}」</value>
+  </data>
+  <data name="CredentialDependentKubernetesConnection" xml:space="preserve">
+    <value>Kubernetes接続「{name}」</value>
+  </data>
+  <data name="CredentialDependentMcpServer" xml:space="preserve">
+    <value>MCPサーバー「{name}」</value>
+  </data>
+  <data name="CredentialDependentRoute" xml:space="preserve">
+    <value>ルート「{name}」</value>
+  </data>
+  <data name="CredentialDetailsUnavailableDetail" xml:space="preserve">
+    <value>詳細を利用できません</value>
+  </data>
+  <data name="CredentialDetailsUnavailableProblem" xml:space="preserve">
+    <value>{store}はこの資格情報の詳細を提供できませんでした。</value>
+  </data>
+  <data name="CredentialDraftCancelButtonName" xml:space="preserve">
+    <value>新しい資格情報をキャンセル</value>
+  </data>
+  <data name="CredentialDraftDescription" xml:space="preserve">
+    <value>この値は接続を保存するまでメモリ内に保持され、保存時に{store}へ移動してこのフォームから消去されます。</value>
+  </data>
+  <data name="CredentialDraftDocumentFieldName" xml:space="preserve">
+    <value>資格情報ドキュメント</value>
+  </data>
+  <data name="CredentialDraftDocumentPlaceholder" xml:space="preserve">
+    <value>ファイルの内容を貼り付け</value>
+  </data>
+  <data name="CredentialDraftIncomplete" xml:space="preserve">
+    <value>資格情報の種類を選択し、ラベルを付けて値を入力してください。</value>
+  </data>
+  <data name="CredentialDraftLabelFieldName" xml:space="preserve">
+    <value>資格情報ラベル</value>
+  </data>
+  <data name="CredentialDraftLabelHint" xml:space="preserve">
+    <value>この画面および「設定 › セキュリティとシークレット」での表示名です。</value>
+  </data>
+  <data name="CredentialDraftLabelPlaceholder" xml:space="preserve">
+    <value>オフィスVPNパスワード</value>
+  </data>
+  <data name="CredentialDraftNewValueFieldName" xml:space="preserve">
+    <value>新しい資格情報の値</value>
+  </data>
+  <data name="CredentialDraftSecretValueLabel" xml:space="preserve">
+    <value>シークレット値</value>
+  </data>
+  <data name="CredentialDraftValueFieldName" xml:space="preserve">
+    <value>資格情報の値</value>
+  </data>
+  <data name="CredentialHint" xml:space="preserve">
+    <value>この接続に保存済みの資格情報を選択するか、新しい資格情報を追加してください。</value>
+  </data>
+  <data name="CredentialKindApiKey" xml:space="preserve">
+    <value>APIキー</value>
+  </data>
+  <data name="CredentialKindCertificate" xml:space="preserve">
+    <value>証明書</value>
+  </data>
+  <data name="CredentialKindConfiguration" xml:space="preserve">
+    <value>構成</value>
+  </data>
+  <data name="CredentialKindCredential" xml:space="preserve">
+    <value>資格情報</value>
+  </data>
+  <data name="CredentialKindOther" xml:space="preserve">
+    <value>その他</value>
+  </data>
+  <data name="CredentialKindPassphrase" xml:space="preserve">
+    <value>パスフレーズ</value>
+  </data>
+  <data name="CredentialKindPrivateKey" xml:space="preserve">
+    <value>秘密鍵</value>
+  </data>
+  <data name="CredentialKindToken" xml:space="preserve">
+    <value>トークン</value>
+  </data>
+  <data name="CredentialLabel" xml:space="preserve">
+    <value>資格情報</value>
+  </data>
+  <data name="CredentialLabelAndValueRequired" xml:space="preserve">
+    <value>ラベルと資格情報の値を入力してください。</value>
+  </data>
+  <data name="CredentialLabelAndValueRequiredShort" xml:space="preserve">
+    <value>資格情報のラベルと値は必須です。</value>
+  </data>
+  <data name="CredentialLabelRequired" xml:space="preserve">
+    <value>資格情報のラベルを入力してください。</value>
+  </data>
+  <data name="CredentialLabelRequiredTryAgain" xml:space="preserve">
+    <value>資格情報のラベルを入力してから、もう一度お試しください。</value>
+  </data>
+  <data name="CredentialLabelTooLong" xml:space="preserve">
+    <value>ラベルが長すぎます。256文字以下にしてから、もう一度お試しください。</value>
+  </data>
+  <data name="CredentialMetadataUnavailableOption" xml:space="preserve">
+    <value>資格情報のメタデータを利用できません</value>
+  </data>
+  <data name="CredentialMissingDetail" xml:space="preserve">
+    <value>見つかりません</value>
+  </data>
+  <data name="CredentialNeverUsed" xml:space="preserve">
+    <value>未使用</value>
+  </data>
+  <data name="CredentialNoLongerInStore" xml:space="preserve">
+    <value>この資格情報は{store}に存在しなくなりました。別のものを選択するか、新しく追加してください。</value>
+  </data>
+  <data name="CredentialNotAddedDetail" xml:space="preserve">
+    <value>テストする前に入力した資格情報をルートの下書きに追加してください。</value>
+  </data>
+  <data name="CredentialNotAddedStatus" xml:space="preserve">
+    <value>資格情報が未追加です</value>
+  </data>
+  <data name="CredentialNotUsedBySavedItem" xml:space="preserve">
+    <value>保存済みの項目では使用されていません</value>
+  </data>
+  <data name="CredentialOptionPending" xml:space="preserve">
+    <value>{label} · 保存準備完了</value>
+  </data>
+  <data name="CredentialPendingDetail" xml:space="preserve">
+    <value>{kind} · ルートの保存時に格納</value>
+  </data>
+  <data name="CredentialSaveFailed" xml:space="preserve">
+    <value>資格情報を保存できませんでした。{store}のロックが解除されていることを確認してから、もう一度お試しください。</value>
+  </data>
+  <data name="CredentialScopeAiProvider" xml:space="preserve">
+    <value>AIプロバイダー用</value>
+  </data>
+  <data name="CredentialScopeBrowserProfile" xml:space="preserve">
+    <value>ブラウザープロファイル用</value>
+  </data>
+  <data name="CredentialScopeConnection" xml:space="preserve">
+    <value>接続用</value>
+  </data>
+  <data name="CredentialScopeDatabaseConnection" xml:space="preserve">
+    <value>データベース接続用</value>
+  </data>
+  <data name="CredentialScopeDatabaseRecovery" xml:space="preserve">
+    <value>データベース復旧用</value>
+  </data>
+  <data name="CredentialScopeFileProvider" xml:space="preserve">
+    <value>ファイル接続用</value>
+  </data>
+  <data name="CredentialScopeGlobal" xml:space="preserve">
+    <value>グローバル</value>
+  </data>
+  <data name="CredentialScopeKubernetesConnection" xml:space="preserve">
+    <value>Kubernetes接続用</value>
+  </data>
+  <data name="CredentialScopeMcpServer" xml:space="preserve">
+    <value>MCPサーバー用</value>
+  </data>
+  <data name="CredentialScopeNetworkConnection" xml:space="preserve">
+    <value>ルート用</value>
+  </data>
+  <data name="CredentialScopeOther" xml:space="preserve">
+    <value>その他の項目用</value>
+  </data>
+  <data name="CredentialScopeWorkspaceChat" xml:space="preserve">
+    <value>ワークスペースチャット用</value>
+  </data>
+  <data name="CredentialStillReferenced" xml:space="preserve">
+    <value>この資格情報は次の項目でまだ使用されています: {items}。削除する前に置き換えてください。</value>
+  </data>
+  <data name="CredentialStoragePassphraseVault" xml:space="preserve">
+    <value>パスフレーズで保護された保管庫</value>
+  </data>
+  <data name="CredentialStorageThisSession" xml:space="preserve">
+    <value>このセッションのみ</value>
+  </data>
+  <data name="CredentialStorageUnavailable" xml:space="preserve">
+    <value>ストレージを利用できません</value>
+  </data>
+  <data name="CredentialStoreUnavailableFallback" xml:space="preserve">
+    <value>現在、この接続の資格情報を保存できません。もう一度お試しください。</value>
+  </data>
+  <data name="CredentialTargetAnyConnectPassword" xml:space="preserve">
+    <value>AnyConnectパスワード</value>
+  </data>
+  <data name="CredentialTargetOpenVpnPassword" xml:space="preserve">
+    <value>OpenVPNパスワード</value>
+  </data>
+  <data name="CredentialTargetOpenVpnProfile" xml:space="preserve">
+    <value>OpenVPNプロファイル</value>
+  </data>
+  <data name="CredentialTargetProxyPassword" xml:space="preserve">
+    <value>プロキシパスワード</value>
+  </data>
+  <data name="CredentialTargetTailscaleAuthKey" xml:space="preserve">
+    <value>Tailscale認証キー</value>
+  </data>
+  <data name="CredentialTargetWireGuardConfiguration" xml:space="preserve">
+    <value>WireGuard構成</value>
+  </data>
+  <data name="CredentialUnavailableOption" xml:space="preserve">
+    <value>資格情報を利用できません</value>
+  </data>
+  <data name="CredentialUnavailableStatus" xml:space="preserve">
+    <value>資格情報を利用できません</value>
+  </data>
+  <data name="CredentialUpdateRefusedFallback" xml:space="preserve">
+    <value>資格情報を更新できませんでした。ラベルと値を確認してから、もう一度お試しください。</value>
+  </data>
+  <data name="CredentialUpdatedUnknown" xml:space="preserve">
+    <value>不明</value>
+  </data>
+  <data name="CredentialUsedBy" xml:space="preserve">
+    <value>使用元: {items}</value>
+  </data>
+  <data name="CurrentLocalUserPlaceholder" xml:space="preserve">
+    <value>現在のローカルユーザー</value>
+  </data>
+  <data name="DatabaseConnectionStringFieldName" xml:space="preserve">
+    <value>データベース接続文字列またはURL</value>
+  </data>
+  <data name="DatabaseConnectionStringHint" xml:space="preserve">
+    <value>URL（postgresql://…、mysql://…）またはキーワード文字列。保存時、文字列内のパスワードは{store}に格納され、接続設定には保存されません。</value>
+  </data>
+  <data name="DatabaseFilePathFieldName" xml:space="preserve">
+    <value>データベースファイルパス</value>
+  </data>
+  <data name="DatabaseFileType" xml:space="preserve">
+    <value>{driver}データベース</value>
+  </data>
+  <data name="DatabaseHostFieldName" xml:space="preserve">
+    <value>データベースホスト</value>
+  </data>
+  <data name="DatabaseInputModeConnectionString" xml:space="preserve">
+    <value>接続文字列</value>
+  </data>
+  <data name="DatabaseInputModeConnectionStringName" xml:space="preserve">
+    <value>1つの文字列で接続を指定</value>
+  </data>
+  <data name="DatabaseInputModeParameters" xml:space="preserve">
+    <value>パラメーター</value>
+  </data>
+  <data name="DatabaseInputModeParametersName" xml:space="preserve">
+    <value>フィールドで接続を指定</value>
+  </data>
+  <data name="DatabaseNameFieldName" xml:space="preserve">
+    <value>データベース名</value>
+  </data>
+  <data name="DatabaseNamePlaceholder" xml:space="preserve">
+    <value>データベース名</value>
+  </data>
+  <data name="DatabaseOptionsFieldName" xml:space="preserve">
+    <value>追加の接続オプション</value>
+  </data>
+  <data name="DatabaseOptionsLabel" xml:space="preserve">
+    <value>オプション</value>
+  </data>
+  <data name="DatabasePasswordFieldName" xml:space="preserve">
+    <value>データベースパスワード</value>
+  </data>
+  <data name="DatabasePasswordNote" xml:space="preserve">
+    <value>保存された接続にパスワードが含まれることはありません。資格情報として保存されていない場合、接続のたびにパスワードを求められます。</value>
+  </data>
+  <data name="DatabasePortFieldName" xml:space="preserve">
+    <value>データベースポート</value>
+  </data>
+  <data name="DatabaseUsernameFieldName" xml:space="preserve">
+    <value>データベースユーザー名</value>
+  </data>
+  <data name="DefaultRouteDeleted" xml:space="preserve">
+    <value>デフォルトルートが削除されました。別のルートを選択するか、「直接接続」を選択してください。</value>
+  </data>
+  <data name="DefaultRouteSaved" xml:space="preserve">
+    <value>デフォルトルートを保存しました。</value>
+  </data>
+  <data name="DeleteConnectionMenuItem" xml:space="preserve">
+    <value>接続を削除</value>
+  </data>
+  <data name="DeleteEllipsis" xml:space="preserve">
+    <value>削除…</value>
+  </data>
+  <data name="DockerContainerLabel" xml:space="preserve">
+    <value>コンテナ</value>
+  </data>
+  <data name="DockerContainerRequired" xml:space="preserve">
+    <value>Dockerコンテナは必須です。</value>
+  </data>
+  <data name="DockerContextOptionalLabel" xml:space="preserve">
+    <value>Dockerコンテキスト（任意）</value>
+  </data>
+  <data name="EditConnectionMenuItem" xml:space="preserve">
+    <value>接続を編集…</value>
+  </data>
+  <data name="EditConnectionTitle" xml:space="preserve">
+    <value>接続を編集</value>
+  </data>
+  <data name="EditConnectionTooltip" xml:space="preserve">
+    <value>接続を編集…</value>
+  </data>
+  <data name="EditNamedItemName" xml:space="preserve">
+    <value>{name}を編集</value>
+  </data>
+  <data name="EditRouteTitle" xml:space="preserve">
+    <value>ルートを編集</value>
+  </data>
+  <data name="EditorEndpointSummary" xml:space="preserve">
+    <value>{endpoint} · ポート {port}</value>
+  </data>
+  <data name="ExitNodeRequired" xml:space="preserve">
+    <value>出口ノードの名前またはアドレスを入力してください。</value>
+  </data>
+  <data name="FailureAuthenticationFailed" xml:space="preserve">
+    <value>認証に失敗しました</value>
+  </data>
+  <data name="FailureAuthenticationRequired" xml:space="preserve">
+    <value>認証が必要です</value>
+  </data>
+  <data name="FailureHostKeyChanged" xml:space="preserve">
+    <value>ホストキーが変更されました</value>
+  </data>
+  <data name="FailureOffline" xml:space="preserve">
+    <value>接続を利用できません</value>
+  </data>
+  <data name="FailureOther" xml:space="preserve">
+    <value>テストで問題が見つかりました</value>
+  </data>
+  <data name="FailurePermissionDenied" xml:space="preserve">
+    <value>アクセスが拒否されました</value>
+  </data>
+  <data name="FailureTimeout" xml:space="preserve">
+    <value>接続がタイムアウトしました</value>
+  </data>
+  <data name="FailureUnknownHostKey" xml:space="preserve">
+    <value>不明なホストキー</value>
+  </data>
+  <data name="FileCredentialDescription" xml:space="preserve">
+    <value>この接続用に保存された資格情報を選択してください。S3の資格情報は、accessKeyId、secretAccessKey、および任意のsessionTokenを含むJSON形式です。</value>
+  </data>
+  <data name="FileTransferFailedTitle" xml:space="preserve">
+    <value>ファイル転送に失敗しました</value>
+  </data>
+  <data name="FinishRouteBeforeAdding" xml:space="preserve">
+    <value>別のルートを追加する前に、開いているルートを保存またはキャンセルしてください。</value>
+  </data>
+  <data name="FinishRouteBeforeEditing" xml:space="preserve">
+    <value>別のルートを編集する前に、開いているルートを保存またはキャンセルしてください。</value>
+  </data>
+  <data name="FromSavedConnectionLabel" xml:space="preserve">
+    <value>保存済みの接続から</value>
+  </data>
+  <data name="FtpAllowPlaintextCheckBox" xml:space="preserve">
+    <value>平文FTPでは資格情報やファイルが露出することを理解しています</value>
+  </data>
+  <data name="FtpConnectionModeActive" xml:space="preserve">
+    <value>アクティブ</value>
+  </data>
+  <data name="FtpConnectionModeAutoPassive" xml:space="preserve">
+    <value>自動パッシブ</value>
+  </data>
+  <data name="FtpConnectionModePassive" xml:space="preserve">
+    <value>パッシブ</value>
+  </data>
+  <data name="FtpDataConnectionLabel" xml:space="preserve">
+    <value>データ接続</value>
+  </data>
+  <data name="FtpSecurityModeExplicitTls" xml:space="preserve">
+    <value>明示的TLS</value>
+  </data>
+  <data name="FtpSecurityModeImplicitTls" xml:space="preserve">
+    <value>暗黙的TLS</value>
+  </data>
+  <data name="FtpSecurityModePlaintext" xml:space="preserve">
+    <value>平文</value>
+  </data>
+  <data name="FtpTlsModeLabel" xml:space="preserve">
+    <value>TLSモード</value>
+  </data>
+  <data name="FtpUsernamePlaceholder" xml:space="preserve">
+    <value>匿名の場合は空欄</value>
+  </data>
+  <data name="GatewayInvalid" xml:space="preserve">
+    <value>ゲートウェイには https://vpn.example.com のような完全なHTTPSアドレスを入力してください。</value>
+  </data>
+  <data name="GitUnavailableForBrowsing" xml:space="preserve">
+    <value>このバージョンのAsuraではGitが利用できないため、リポジトリを参照できません。</value>
+  </data>
+  <data name="HostKeyAlgorithmHeading" xml:space="preserve">
+    <value>アルゴリズム</value>
+  </data>
+  <data name="HostKeyChangedDialogTitle" xml:space="preserve">
+    <value>SSHホストキーが変更されました</value>
+  </data>
+  <data name="HostKeyChangedExplanation" xml:space="preserve">
+    <value>サーバーから、以前に信頼したものとは異なるIDが提示されました。これはサーバーの再構築、エンドポイントの変更、または通信の傍受の試みを示している可能性があります。</value>
+  </data>
+  <data name="HostKeyCurrentlyTrustedHeading" xml:space="preserve">
+    <value>現在信頼済み</value>
+  </data>
+  <data name="HostKeyFirstSeenExplanation" xml:space="preserve">
+    <value>これはAsuraがこの保存済み接続で初めて確認したホストキーです。</value>
+  </data>
+  <data name="HostKeyNotTrustedStatus" xml:space="preserve">
+    <value>ホストキーが信頼されていません</value>
+  </data>
+  <data name="HostKeyPolicyLabel" xml:space="preserve">
+    <value>ホストキーポリシー</value>
+  </data>
+  <data name="HostKeyPresentedHeading" xml:space="preserve">
+    <value>提示されたキー</value>
+  </data>
+  <data name="HostKeyPreviousHeading" xml:space="preserve">
+    <value>以前のキー</value>
+  </data>
+  <data name="HostKeyReviewCanceledDetail" xml:space="preserve">
+    <value>信頼されたホストキーは変更されませんでした。</value>
+  </data>
+  <data name="HostKeyReviewCanceledStatus" xml:space="preserve">
+    <value>ホストキーの確認がキャンセルされました</value>
+  </data>
+  <data name="HostKeyReviewChangedTitle" xml:space="preserve">
+    <value>SSHホストキーが変更されました</value>
+  </data>
+  <data name="HostKeyReviewEndpointLabel" xml:space="preserve">
+    <value>エンドポイント</value>
+  </data>
+  <data name="HostKeyReviewPresentedLabel" xml:space="preserve">
+    <value>提示されたホストキー</value>
+  </data>
+  <data name="HostKeyReviewPreviouslyTrustedLabel" xml:space="preserve">
+    <value>以前に信頼されたキー</value>
+  </data>
+  <data name="HostKeyReviewTrustedTitle" xml:space="preserve">
+    <value>SSHホストキーが信頼されました</value>
+  </data>
+  <data name="HostKeyReviewUnknownTitle" xml:space="preserve">
+    <value>不明なSSHホストキー</value>
+  </data>
+  <data name="HostKeyReviewVerificationDisabledTitle" xml:space="preserve">
+    <value>SSHホストキーの検証が無効です</value>
+  </data>
+  <data name="HostKeyReviewVerifyNotice" xml:space="preserve">
+    <value>続行する前に、別の信頼できる経路でこのフィンガープリントを確認してください。Asuraが変更されたキーを自動的に置き換えることはありません。</value>
+  </data>
+  <data name="HostKeyTrustCouldNotSave" xml:space="preserve">
+    <value>このホストキーを信頼する選択を保存できませんでした。もう一度お試しください。</value>
+  </data>
+  <data name="HostKeyTrustedDetail" xml:space="preserve">
+    <value>ホストキーは信頼されています。接続を確認するには再度テストしてください。</value>
+  </data>
+  <data name="HostKeyTrustedStatus" xml:space="preserve">
+    <value>ホストキーが信頼されました</value>
+  </data>
+  <data name="HostProviderReadyStatus" xml:space="preserve">
+    <value>ホストプロバイダーの準備が整いました</value>
+  </data>
+  <data name="HostVpnReadyDetail" xml:space="preserve">
+    <value>ホストVPNセッションの準備が整いました。分離ワークスペースへの接続は、ワークスペースでルートが選択されたときに検証されます。</value>
+  </data>
+  <data name="IsolatedConnectionKindUnsupported" xml:space="preserve">
+    <value>{kind}接続はこの分離ワークスペース内では実行できません。分離なしのワークスペースから開いてください。</value>
+  </data>
+  <data name="IsolatedConnectionTestUnavailable" xml:space="preserve">
+    <value>接続テストは、分離ワークスペース内で実行できるようになるまで利用できません。</value>
+  </data>
+  <data name="IsolationBindingMissing" xml:space="preserve">
+    <value>ワークスペースの分離バインディングを利用できません。別のターミナルを起動する前に、ワークスペースを一度閉じてから再度開いてください。</value>
+  </data>
+  <data name="IsolationScopeChanged" xml:space="preserve">
+    <value>このワークスペースを開いている間にワークスペースの分離設定が変更されました。別のターミナルを起動する前に、一度閉じてから再度開いてください。</value>
+  </data>
+  <data name="KeepAliveCheckBox" xml:space="preserve">
+    <value>接続を維持する</value>
+  </data>
+  <data name="KeepAliveDescription" xml:space="preserve">
+    <value>Asuraはこの間隔で接続を確認し、応答がない確認がこの回数に達すると切断します。</value>
+  </data>
+  <data name="KeepAliveIntervalLabel" xml:space="preserve">
+    <value>間隔（秒）</value>
+  </data>
+  <data name="KeepAliveMaxFailuresLabel" xml:space="preserve">
+    <value>最大失敗回数</value>
+  </data>
+  <data name="KillSwitchBlockingTraffic" xml:space="preserve">
+    <value>ワークスペースネットワークのキルスイッチがトラフィックをブロックしています。</value>
+  </data>
+  <data name="KillSwitchOnMenuItem" xml:space="preserve">
+    <value>キルスイッチオン</value>
+  </data>
+  <data name="KillSwitchOnTooltip" xml:space="preserve">
+    <value>ルートに障害が発生した場合、トラフィックはブロックされたままになります。</value>
+  </data>
+  <data name="KubeconfigFileLabel" xml:space="preserve">
+    <value>Kubeconfigファイル</value>
+  </data>
+  <data name="KubernetesContextFieldName" xml:space="preserve">
+    <value>Kubernetesコンテキスト</value>
+  </data>
+  <data name="KubernetesContextLabel" xml:space="preserve">
+    <value>コンテキスト</value>
+  </data>
+  <data name="KubernetesContextPlaceholder" xml:space="preserve">
+    <value>正確なkubeconfigコンテキスト名</value>
+  </data>
+  <data name="KubernetesContextsPickerName" xml:space="preserve">
+    <value>検出されたKubernetesコンテキスト</value>
+  </data>
+  <data name="KubernetesDefaultNamespaceFieldName" xml:space="preserve">
+    <value>デフォルトのKubernetes名前空間</value>
+  </data>
+  <data name="KubernetesDefaultNamespaceLabel" xml:space="preserve">
+    <value>デフォルトの名前空間</value>
+  </data>
+  <data name="KubernetesReviewConfigurationButton" xml:space="preserve">
+    <value>構成を確認</value>
+  </data>
+  <data name="KubernetesSavingDescription" xml:space="preserve">
+    <value>保存しても接続や資格情報プラグインの実行は行われません。選択したコンテキストはこの接続にバインドされ、kubectl current-context は変更されません。</value>
+  </data>
+  <data name="KubernetesTrustConfigurationCheckBox" xml:space="preserve">
+    <value>このエンドポイント、TLS構成、および資格情報ソースを信頼する</value>
+  </data>
+  <data name="KubernetesTrustConfigurationDescription" xml:space="preserve">
+    <value>ワークスペースの分離がない場合、資格情報ファイルとコマンドはこのコンピューター上で使用されます。分離ワークスペースでは、資格情報はワークスペース内で解決されます。</value>
+  </data>
+  <data name="KubernetesTrustCredentialCommandCheckBox" xml:space="preserve">
+    <value>接続時にこの厳密な資格情報コマンドを信頼する</value>
+  </data>
+  <data name="KubernetesTrustCredentialCommandDescription" xml:space="preserve">
+    <value>ワークスペースの分離がない場合、認証はこのコンピューターにインストールされたツール、ログインファイル、およびネットワークを使用して実行されます。Kubernetesトラフィックはワークスペースネットワーク接続を使用します。分離ワークスペースでは、認証はワークスペース内で実行されます。</value>
+  </data>
+  <data name="LocalFolderHint" xml:space="preserve">
+    <value>Asuraはこのフォルダー内に留まり、フォルダー外へのリンクはたどりません。</value>
+  </data>
+  <data name="McpCredentialBindingChanged" xml:space="preserve">
+    <value>そのMCP資格情報のバインディングが変更されました。サーバー設定を再度開いてください。</value>
+  </data>
+  <data name="NamePlaceholderDevelopmentContainer" xml:space="preserve">
+    <value>開発コンテナ</value>
+  </data>
+  <data name="NamePlaceholderLocalShell" xml:space="preserve">
+    <value>ローカルシェル</value>
+  </data>
+  <data name="NamePlaceholderProductionCluster" xml:space="preserve">
+    <value>本番クラスター</value>
+  </data>
+  <data name="NamePlaceholderProductionDatabase" xml:space="preserve">
+    <value>本番データベース</value>
+  </data>
+  <data name="NamePlaceholderProductionServer" xml:space="preserve">
+    <value>本番サーバー</value>
+  </data>
+  <data name="NamePlaceholderProjectFiles" xml:space="preserve">
+    <value>プロジェクトファイル</value>
+  </data>
+  <data name="NamePlaceholderProjectRepository" xml:space="preserve">
+    <value>プロジェクトリポジトリ</value>
+  </data>
+  <data name="NamePlaceholderSharedFiles" xml:space="preserve">
+    <value>共有ファイル</value>
+  </data>
+  <data name="NetworkAnyConnectConnectingProgress" xml:space="preserve">
+    <value>アプリスコープのSOCKS5プロキシ経由でCisco AnyConnectに接続中…</value>
+  </data>
+  <data name="NetworkAnyConnectEngineMissing" xml:space="preserve">
+    <value>同梱のCisco AnyConnect接続エンジンが見つからないか無効です。復元するにはAsuraを再インストールまたは更新してください。</value>
+  </data>
+  <data name="NetworkAnyConnectIsolatedRuntimeMissing" xml:space="preserve">
+    <value>分離されたCisco AnyConnectルートには、ホスト上にOpenConnectと同梱のワークスペースネットワークヘルパーが必要です。</value>
+  </data>
+  <data name="NetworkAnyConnectWindowsUnavailable" xml:space="preserve">
+    <value>アプリスコープのCisco AnyConnectにはOpenConnectのscript-tunと同梱のパケットヘルパーが必要ですが、そのユーザー空間ソケットトランスポートはWindowsでは利用できません。</value>
+  </data>
+  <data name="NetworkGatewayAlreadyActive" xml:space="preserve">
+    <value>このワークスペース環境には、すでにアクティブなホストパケットゲートウェイがあります。</value>
+  </data>
+  <data name="NetworkGatewayAnyConnectAdapterMissing" xml:space="preserve">
+    <value>現在、Cisco AnyConnectはホストSOCKSルートのみを公開しています。分離ワークスペースにはOpenConnectのraw-packetアダプターが必要ですが、このビルドには含まれていません。</value>
+  </data>
+  <data name="NetworkGatewayConnectingProgress" xml:space="preserve">
+    <value>ホストパケットゲートウェイに接続中…</value>
+  </data>
+  <data name="NetworkGatewayHelperFailed" xml:space="preserve">
+    <value>ワークスペースネットワークルートを開始できませんでした。ワークスペースを再起動してから、もう一度お試しください。</value>
+  </data>
+  <data name="NetworkGatewayHelperFailedWithGuest" xml:space="preserve">
+    <value>ワークスペースネットワークルートを開始できませんでした。ワークスペースを再起動してから、もう一度お試しください。ゲストルーター: {detail}</value>
+  </data>
+  <data name="NetworkGatewayHelperMissing" xml:space="preserve">
+    <value>このAsuraインストールにワークスペースネットワークヘルパーが見つかりません。</value>
+  </data>
+  <data name="NetworkGatewayHostDnsMissing" xml:space="preserve">
+    <value>分離ワークスペース用のホストDNS設定を読み取れませんでした。</value>
+  </data>
+  <data name="NetworkGatewayHostOnlyMissing" xml:space="preserve">
+    <value>ワークスペース環境に、パケットゲートウェイ用のホストオンリーネットワークがありません。</value>
+  </data>
+  <data name="NetworkGatewayProcessStopped" xml:space="preserve">
+    <value>{component, select, router {ワークスペースパケットルーターが予期せず停止しました。} anyconnect {Cisco AnyConnectが予期せず停止しました。} other {ホストパケットゲートウェイが予期せず停止しました。}}</value>
+  </data>
+  <data name="NetworkGatewayProcessStoppedExitCode" xml:space="preserve">
+    <value>{component, select, router {ワークスペースパケットルーターが予期せず停止しました。終了コード: {exitCode}。} anyconnect {Cisco AnyConnectが予期せず停止しました。終了コード: {exitCode}。} other {ホストパケットゲートウェイが予期せず停止しました。終了コード: {exitCode}。}}</value>
+  </data>
+  <data name="NetworkGatewayProviderDnsMissing" xml:space="preserve">
+    <value>選択した接続から分離ワークスペース用のDNS設定が提供されませんでした。</value>
+  </data>
+  <data name="NetworkGatewayProviderRouteUnsupported" xml:space="preserve">
+    <value>選択した接続は、ワークスペースゲートウェイが使用できるホストルートを公開していません。</value>
+  </data>
+  <data name="NetworkGatewayProviderStopped" xml:space="preserve">
+    <value>選択したワークスペースネットワーク接続が予期せず停止しました。</value>
+  </data>
+  <data name="NetworkGatewayProviderUnavailable" xml:space="preserve">
+    <value>{kind}ネットワークプロバイダーは利用できません。</value>
+  </data>
+  <data name="NetworkGatewayReasonChannelAuthentication" xml:space="preserve">
+    <value>パケットチャネルの認証に失敗しました。</value>
+  </data>
+  <data name="NetworkGatewayReasonChannelMalformed" xml:space="preserve">
+    <value>パケットチャネルが不正な形式のパケットを受信しました。</value>
+  </data>
+  <data name="NetworkGatewayReasonChannelSequence" xml:space="preserve">
+    <value>パケットチャネルでパケットの順序が失われました。</value>
+  </data>
+  <data name="NetworkGatewayReasonGatewayCrashed" xml:space="preserve">
+    <value>ホストイーサネットゲートウェイがクラッシュしました。</value>
+  </data>
+  <data name="NetworkGatewayReasonGuestNicUnresponsive" xml:space="preserve">
+    <value>ゲストネットワークインターフェイスが応答を停止しました。</value>
+  </data>
+  <data name="NetworkGatewayReasonGuestRejectedPacket" xml:space="preserve">
+    <value>ゲストが着信ネットワークパケットを拒否しました。</value>
+  </data>
+  <data name="NetworkGatewayReasonHostChannelClosed" xml:space="preserve">
+    <value>ホストからワークスペースへのパケットチャネルが閉じられました。</value>
+  </data>
+  <data name="NetworkGatewayReasonNicCongestion" xml:space="preserve">
+    <value>ホストのワークスペースネットワークインターフェイスのバッファー領域が不足しました。</value>
+  </data>
+  <data name="NetworkGatewayReasonNicFailed" xml:space="preserve">
+    <value>ホストのワークスペースネットワークインターフェイスで障害が発生しました。</value>
+  </data>
+  <data name="NetworkGatewayReasonShortBuffer" xml:space="preserve">
+    <value>ネットワークパケットがルートのバッファーサイズを超えました。</value>
+  </data>
+  <data name="NetworkGatewayReasonVpnChannelClosed" xml:space="preserve">
+    <value>VPNからワークスペースへのパケットチャネルが閉じられました。</value>
+  </data>
+  <data name="NetworkGatewayReasonVpnChannelFailed" xml:space="preserve">
+    <value>VPNからワークスペースへのパケットチャネルで障害が発生しました。</value>
+  </data>
+  <data name="NetworkGatewayReasonVpnHandshakeFailed" xml:space="preserve">
+    <value>VPNパケットチャネルを確立できませんでした。</value>
+  </data>
+  <data name="NetworkGatewayReasonVpnSocketCongestion" xml:space="preserve">
+    <value>VPNパケットソケットのバッファー領域が不足しました。</value>
+  </data>
+  <data name="NetworkGatewayReasonVpnSocketUnresponsive" xml:space="preserve">
+    <value>VPNパケットソケットが応答を停止しました。</value>
+  </data>
+  <data name="NetworkGatewayRouteIncomplete" xml:space="preserve">
+    <value>ホスト ルートは、ネゴシエートされたすべてのワークスペース アドレス ファミリの TCP トラフィックを中継できる必要があります。</value>
+  </data>
+  <data name="NetworkGatewayRouteStartCanceled" xml:space="preserve">
+    <value>ワークスペース パケット ルートの開始がキャンセルされました。</value>
+  </data>
+  <data name="NetworkGatewaySocketMissing" xml:space="preserve">
+    <value>ワークスペース環境がパケット ゲートウェイ ソケットを公開していません。</value>
+  </data>
+  <data name="NetworkGatewayStartCanceled" xml:space="preserve">
+    <value>ホスト パケット ゲートウェイの起動がキャンセルされました。</value>
+  </data>
+  <data name="NetworkGatewayStartFailed" xml:space="preserve">
+    <value>ホスト パケット ゲートウェイを起動できませんでした。パケット ルートは開かれませんでした。</value>
+  </data>
+  <data name="NetworkGatewayStartRace" xml:space="preserve">
+    <value>ワークスペース パケット ルートは起動中に停止しました。</value>
+  </data>
+  <data name="NetworkGatewayStartingProgress" xml:space="preserve">
+    <value>ホスト パケット ゲートウェイを起動しています…</value>
+  </data>
+  <data name="NetworkGuardHttpsProxyHostInvalid" xml:space="preserve">
+    <value>分離ワークスペースで使用する HTTPS プロキシには、DNS 名または IPv4 アドレスを指定する必要があります。</value>
+  </data>
+  <data name="NetworkGuardHttpsProxyToolsMissing" xml:space="preserve">
+    <value>この HTTPS プロキシを強制適用するには、ワークスペース イメージに iproute2、nftables、procps、redsocks、socat、および ca-certificates が必要です。</value>
+  </data>
+  <data name="NetworkGuardProxyCanceled" xml:space="preserve">
+    <value>分離ワークスペース プロキシの有効化が起動後にキャンセルされました。ガード状態を確認できなかったため、直接の外部送信はブロック済みとして扱われます。</value>
+  </data>
+  <data name="NetworkGuardProxyDnsBlocked" xml:space="preserve">
+    <value>DNS がプロキシを通過できませんでした。プロキシはポート 53 の DNS リゾルバーへの TCP 接続を許可する必要があります。直接の外部送信はブロックされたままです。</value>
+  </data>
+  <data name="NetworkGuardProxyDnsConfigFailed" xml:space="preserve">
+    <value>分離ワークスペースでプロキシ経由の DNS を構成できませんでした。直接の外部送信はブロックされたままです。</value>
+  </data>
+  <data name="NetworkGuardProxyPasswordControlCharacters" xml:space="preserve">
+    <value>プロキシ パスワードに制御文字を含めることはできません。</value>
+  </data>
+  <data name="NetworkGuardProxyPasswordNotUtf8" xml:space="preserve">
+    <value>プロキシ パスワードは有効な UTF-8 テキストである必要があります。</value>
+  </data>
+  <data name="NetworkGuardProxyPrivilegesMissing" xml:space="preserve">
+    <value>ワークスペース ユーザーには、プロキシ ルートに必要な分離ネットワーク境界を管理する権限がありません。</value>
+  </data>
+  <data name="NetworkGuardProxyResolveFailed" xml:space="preserve">
+    <value>分離ワークスペースでプロキシ サーバーを IPv4 アドレスに解決できませんでした。直接の外部送信はブロックされたままです。</value>
+  </data>
+  <data name="NetworkGuardProxyRouteFailed" xml:space="preserve">
+    <value>分離ワークスペースでプロキシ ルートを強制適用できませんでした。直接の外部送信はブロックされたままです。</value>
+  </data>
+  <data name="NetworkGuardProxyServiceFailed" xml:space="preserve">
+    <value>分離ワークスペースで透過プロキシ サービスを開始できませんでした。直接の外部送信はブロックされたままです。</value>
+  </data>
+  <data name="NetworkGuardProxyStartUnconfirmed" xml:space="preserve">
+    <value>分離ワークスペース プロキシの起動が完了しませんでした。ガード状態を確認できなかったため、直接の外部送信はブロック済みとして扱われます。</value>
+  </data>
+  <data name="NetworkGuardProxyToolsMissing" xml:space="preserve">
+    <value>このプロキシを強制適用するには、ワークスペース イメージに iproute2、nftables、procps、および redsocks が必要です。</value>
+  </data>
+  <data name="NetworkGuardStateUnconfirmed" xml:space="preserve">
+    <value>{reason} ガード状態を確認できなかったため、直接の外部送信はブロック済みとして扱われます。</value>
+  </data>
+  <data name="NetworkKillSwitchArmFailed" xml:space="preserve">
+    <value>分離環境内でワークスペースのネットワーク キルスイッチを有効にできませんでした。</value>
+  </data>
+  <data name="NetworkKillSwitchCanceled" xml:space="preserve">
+    <value>ワークスペースのネットワーク キルスイッチの変更がキャンセルされました。</value>
+  </data>
+  <data name="NetworkKillSwitchCanceledAfterLaunch" xml:space="preserve">
+    <value>ワークスペースのネットワーク キルスイッチの変更が起動後にキャンセルされました。ガード状態を確認できなかったため、直接の外部送信はブロック済みとして扱われます。</value>
+  </data>
+  <data name="NetworkKillSwitchDisarmFailed" xml:space="preserve">
+    <value>ワークスペースのネットワーク キルスイッチは、分離環境の直接の外部送信を復元できませんでした。</value>
+  </data>
+  <data name="NetworkKillSwitchNeedsIsolation" xml:space="preserve">
+    <value>VPN キルスイッチにはワークスペースの分離が必要です。ホスト全体のルーティングが変更されることはありません。</value>
+  </data>
+  <data name="NetworkKillSwitchPrivilegesMissing" xml:space="preserve">
+    <value>ワークスペース ユーザーには、キルスイッチに必要な分離ネットワーク名前空間を管理する権限がありません。</value>
+  </data>
+  <data name="NetworkKillSwitchToolsMissing" xml:space="preserve">
+    <value>ネットワーク キルスイッチを強制適用するには、分離ワークスペースに iproute2、nftables、および procps が必要です。</value>
+  </data>
+  <data name="NetworkKillSwitchUnsupported" xml:space="preserve">
+    <value>このワークスペース分離ランタイムでは、VPN キルスイッチを強制適用できません。</value>
+  </data>
+  <data name="NetworkPasswordNeeded" xml:space="preserve">
+    <value>{name} への接続にはパスワードが必要です。</value>
+  </data>
+  <data name="NetworkProxyAdapterStartFailed" xml:space="preserve">
+    <value>ローカル プロキシ アダプターを起動できませんでした。</value>
+  </data>
+  <data name="NetworkProxyConfigurationInvalid" xml:space="preserve">
+    <value>選択したネットワーク接続はプロキシ構成ではありません。</value>
+  </data>
+  <data name="NetworkProxyCredentialAuthenticationRequired" xml:space="preserve">
+    <value>プロキシの資格情報にアクセスするには認証が必要です。</value>
+  </data>
+  <data name="NetworkProxyCredentialCanceled" xml:space="preserve">
+    <value>プロキシの資格情報へのアクセスがキャンセルされました。</value>
+  </data>
+  <data name="NetworkProxyCredentialUnavailable" xml:space="preserve">
+    <value>プロキシの資格情報は利用できません。</value>
+  </data>
+  <data name="NetworkProxyEnabledStatus" xml:space="preserve">
+    <value>プロキシ有効</value>
+  </data>
+  <data name="NetworkProxyEnforcedInWorkspace" xml:space="preserve">
+    <value>プロキシはワークスペース環境内で強制適用されています。</value>
+  </data>
+  <data name="NetworkProxyIsolatedUnavailable" xml:space="preserve">
+    <value>プロキシ ルーティングは、分離ワークスペースからのすべてのトラフィックをまだカバーできません。</value>
+  </data>
+  <data name="NetworkProxyPasswordRejected" xml:space="preserve">
+    <value>指定されたパスワードがプロキシに拒否されました。</value>
+  </data>
+  <data name="NetworkProxyPreparingProgress" xml:space="preserve">
+    <value>プロキシ アダプターを準備しています…</value>
+  </data>
+  <data name="NetworkProxyProbeDestinationRejected" xml:space="preserve">
+    <value>プロキシがパブリック ヘルスチェック ピアへの接続を拒否しました。許可された宛先とアクセス ポリシーを確認してください。</value>
+  </data>
+  <data name="NetworkProxyProbeFailed" xml:space="preserve">
+    <value>プロキシがパブリック ヘルスチェックを中継できませんでした。アドレス、資格情報、許可された宛先、およびファイアウォールを確認してください。</value>
+  </data>
+  <data name="NetworkProxyProbeHandshakeRejected" xml:space="preserve">
+    <value>プロキシが Asura の SOCKS5 ヘルスチェックを拒否しました。</value>
+  </data>
+  <data name="NetworkProxyProbeInvalidResponse" xml:space="preserve">
+    <value>トラフィックはプロキシを通過しましたが、パブリック ヘルスチェック ピアから無効な応答が返されました。</value>
+  </data>
+  <data name="NetworkProxyProbeListenerUnavailable" xml:space="preserve">
+    <value>Asura がテストする前にローカル プロキシ アダプターが停止しました。</value>
+  </data>
+  <data name="NetworkProxyProbeTimedOut" xml:space="preserve">
+    <value>パブリック ヘルスチェック ピアへの到達中にプロキシがタイムアウトしました。アドレス、ファイアウォール、およびアクセス ポリシーを確認してください。</value>
+  </data>
+  <data name="NetworkProxyProbeTlsRejected" xml:space="preserve">
+    <value>トラフィックはプロキシを通過しましたが、TLS 検証に失敗しました。ルート上で TLS インターセプトが行われていないか確認してください。</value>
+  </data>
+  <data name="NetworkProxyTestCanceled" xml:space="preserve">
+    <value>プロキシ ルートのテストがキャンセルされました。</value>
+  </data>
+  <data name="NetworkProxyVerifyingProgress" xml:space="preserve">
+    <value>プロキシ ルートの到達可能性を確認しています…</value>
+  </data>
+  <data name="NetworkReconnectingAutomatically" xml:space="preserve">
+    <value>{reason} 自動で再接続しています。</value>
+  </data>
+  <data name="NetworkRouteCleanupFailed" xml:space="preserve">
+    <value>前のルートを安全に閉じることができませんでした。</value>
+  </data>
+  <data name="NetworkRouteConnectCanceled" xml:space="preserve">
+    <value>ルートの接続がキャンセルされました。</value>
+  </data>
+  <data name="NetworkRouteConnectionLost" xml:space="preserve">
+    <value>ルートの接続が失われました。</value>
+  </data>
+  <data name="NetworkRouteGatewayNotReady" xml:space="preserve">
+    <value>分離ワークスペースのネットワーク ゲートウェイが準備完了になりませんでした。</value>
+  </data>
+  <data name="NetworkRouteGatewayUnavailable" xml:space="preserve">
+    <value>このインストール環境では、分離ワークスペースのネットワーク ゲートウェイを起動できません。</value>
+  </data>
+  <data name="NetworkRoutePasswordRejectedWaiting" xml:space="preserve">
+    <value>保存されたパスワードが拒否されました。新しいパスワードの入力を待機しています…</value>
+  </data>
+  <data name="NetworkRouteProviderNotAvailable" xml:space="preserve">
+    <value>{kind} ネットワーク プロバイダーは利用できません。</value>
+  </data>
+  <data name="NetworkRouteProviderUnusable" xml:space="preserve">
+    <value>ネットワーク プロバイダーから使用可能なワークスペース ルートが返されませんでした。</value>
+  </data>
+  <data name="NetworkRouteReconnectStopped" xml:space="preserve">
+    <value>自動ネットワーク再接続が予期せず停止しました。再試行するにはルートをもう一度選択してください。</value>
+  </data>
+  <data name="NetworkRouteWaitingForPassword" xml:space="preserve">
+    <value>パスワードを待機しています…</value>
+  </data>
+  <data name="NetworkRouterHelperMissing" xml:space="preserve">
+    <value>必要なヘルパーが見つからないため、ワークスペース パケット ルーターを起動できませんでした。</value>
+  </data>
+  <data name="NetworkRouterStartingProgress" xml:space="preserve">
+    <value>ワークスペース パケット ルーターを起動しています…</value>
+  </data>
+  <data name="NetworkSecretAccessCanceled" xml:space="preserve">
+    <value>{secret} へのアクセスがキャンセルされました。</value>
+  </data>
+  <data name="NetworkSecretAnyConnectCertificate" xml:space="preserve">
+    <value>Cisco AnyConnect クライアント証明書</value>
+  </data>
+  <data name="NetworkSecretAnyConnectPassword" xml:space="preserve">
+    <value>Cisco AnyConnect パスワード</value>
+  </data>
+  <data name="NetworkSecretAuthenticationRequired" xml:space="preserve">
+    <value>{secret} にアクセスするには認証が必要です。</value>
+  </data>
+  <data name="NetworkSecretOpenVpnPassword" xml:space="preserve">
+    <value>OpenVPN パスワード</value>
+  </data>
+  <data name="NetworkSecretTailscaleAuthKey" xml:space="preserve">
+    <value>Tailscale 認証キー</value>
+  </data>
+  <data name="NetworkSecretUnavailable" xml:space="preserve">
+    <value>{secret} が利用できないか無効です。</value>
+  </data>
+  <data name="NetworkSecretVpnConfiguration" xml:space="preserve">
+    <value>{name} 構成</value>
+  </data>
+  <data name="NetworkSelectRouteToReconnect" xml:space="preserve">
+    <value>{reason} 再接続するにはルートをもう一度選択してください。</value>
+  </data>
+  <data name="NetworkSettingsMenuItem" xml:space="preserve">
+    <value>ネットワーク設定…</value>
+  </data>
+  <data name="NetworkSettingsSaveFailed" xml:space="preserve">
+    <value>Asura はネットワーク設定を保存できませんでした。もう一度お試しください。</value>
+  </data>
+  <data name="NetworkSettingsSaveRefusedFallback" xml:space="preserve">
+    <value>Asura はまだネットワーク設定を保存できません。利用可能なルートを選択してから、もう一度お試しください。</value>
+  </data>
+  <data name="NetworkTailscaleApprovalTimedOut" xml:space="preserve">
+    <value>Tailscale は 5 分以内にこのデバイスを承認しませんでした。サインイン ページでこの tailnet 用のアカウントを使用したこと、および tailnet のプランが有効であることを確認してから、もう一度接続してください。接続設定で認証キーを指定すると、ブラウザーを使わずにサインインできます。</value>
+  </data>
+  <data name="NetworkTailscaleAuthenticatingProgress" xml:space="preserve">
+    <value>プライベート Tailscale ネットワークを認証しています…</value>
+  </data>
+  <data name="NetworkTailscaleAwaitingApproval" xml:space="preserve">
+    <value>Tailscale 管理コンソールでこのデバイスを承認してください。デバイスの承認を待機しています…</value>
+  </data>
+  <data name="NetworkTailscaleAwaitingSignIn" xml:space="preserve">
+    <value>ブラウザーで Tailscale のサインインを完了してください。認証を待機しています…</value>
+  </data>
+  <data name="NetworkTailscaleBrowserUnavailable" xml:space="preserve">
+    <value>Asura は Tailscale のサインイン ページを開けませんでした。既定のブラウザーを確認して再試行するか、接続設定に認証キーを追加してください。</value>
+  </data>
+  <data name="NetworkTailscaleControlSocketMissing" xml:space="preserve">
+    <value>プライベート Tailscale デーモンがローカル制御ソケットを作成しませんでした。</value>
+  </data>
+  <data name="NetworkTailscaleEngineMissing" xml:space="preserve">
+    <value>同梱されている Tailscale 接続エンジンが見つからないか無効です。復元するには Asura を再インストールまたは更新してください。</value>
+  </data>
+  <data name="NetworkTailscaleExitNodeAmbiguous" xml:space="preserve">
+    <value>このエグジットノード名に一致する表示可能なデバイスが複数あります。Tailscale IP または完全な MagicDNS 名を使用してください。</value>
+  </data>
+  <data name="NetworkTailscaleExitNodeCheckName" xml:space="preserve">
+    <value>名前が、このクライアントの tailnet 内で表示可能かつ承認済みのエグジットノードと一致しているか確認してください。</value>
+  </data>
+  <data name="NetworkTailscaleExitNodeFailed" xml:space="preserve">
+    <value>Tailscale にサインインしましたが、エグジットノードを選択できませんでした（終了コード {exitCode}）。{reason}</value>
+  </data>
+  <data name="NetworkTailscaleExitNodeIsSelf" xml:space="preserve">
+    <value>選択されたアドレスは Asura のプライベート Tailscale クライアント自身のものです。エグジットノードには別の Tailscale デバイスを選択してください。</value>
+  </data>
+  <data name="NetworkTailscaleExitNodeNotAdvertised" xml:space="preserve">
+    <value>Tailscale はデバイスを検出しましたが、このクライアントに対してエグジットノードが提供されていません。エグジットノードのアドバタイズとルート承認を確認してください。</value>
+  </data>
+  <data name="NetworkTailscaleExitNodeNotVisible" xml:space="preserve">
+    <value>選択された名前または IP はこのクライアントのピア マップにありません。tailnet ポリシーでデバイスの可視性とエグジットノードへのアクセスを確認するか、ノードの Tailscale IP をお試しください。</value>
+  </data>
+  <data name="NetworkTailscaleExitNodeTimedOut" xml:space="preserve">
+    <value>Tailscale エグジットノードの選択で、現在の接続ステップが時間内に完了しませんでした。</value>
+  </data>
+  <data name="NetworkTailscaleLoginFailed" xml:space="preserve">
+    <value>プライベート Tailscale クライアントがサインインできませんでした（終了コード {exitCode}）。認証キー、制御サーバー、およびデバイスの承認を確認してください。</value>
+  </data>
+  <data name="NetworkTailscaleNotRunning" xml:space="preserve">
+    <value>Tailscale から実行中のセッションが報告されていません。tailnet 管理コンソールでデバイスの承認を確認してから、再試行してください。</value>
+  </data>
+  <data name="NetworkTailscaleSelectingExitNodeProgress" xml:space="preserve">
+    <value>Tailscale エグジットノードを選択しています…</value>
+  </data>
+  <data name="NetworkTailscaleSignInLinkInvalid" xml:space="preserve">
+    <value>Tailscale から無効なサインイン リンクが返されました。ルート設定の制御サーバーを確認してください。</value>
+  </data>
+  <data name="NetworkTailscaleSignInProcessFailed" xml:space="preserve">
+    <value>Tailscale のサインイン プロセスを実行できませんでした。もう一度接続をお試しください。</value>
+  </data>
+  <data name="NetworkTailscaleSignedIn" xml:space="preserve">
+    <value>tailnet「{tailnet}」にサインインしました。</value>
+  </data>
+  <data name="NetworkTailscaleSignedInDifferent" xml:space="preserve">
+    <value>このルートで以前使用していた「{previous}」ではなく、tailnet「{tailnet}」にサインインしました。</value>
+  </data>
+  <data name="NetworkTailscaleSocksUnavailable" xml:space="preserve">
+    <value>Tailscale は実行中のセッションを報告していますが、ローカル SOCKS リスナーが利用できません。</value>
+  </data>
+  <data name="NetworkTailscaleStartingProgress" xml:space="preserve">
+    <value>プライベート Tailscale ユーザー空間ネットワークを起動しています…</value>
+  </data>
+  <data name="NetworkTailscaleStatusUnreadable" xml:space="preserve">
+    <value>Tailscale のセットアップは完了しましたが、ローカル ステータスを読み取れませんでした。</value>
+  </data>
+  <data name="NetworkTailscaleStillAwaitingSignIn" xml:space="preserve">
+    <value>Tailscale によるこのデバイスの承認を引き続き待機しています。サインイン ページで別の Tailscale アカウント、またはプランが終了した tailnet を使用した場合、Tailscale は承認しません。ページでアカウントを切り替えてから、もう一度サインインしてください。</value>
+  </data>
+  <data name="NetworkTailscaleWindowsUnavailable" xml:space="preserve">
+    <value>アプリ単位のプライベート tailscaled 制御ソケットは、このビルドの Windows ではまだ利用できません。Asura はシステム全体の Tailscale サービスを再利用しません。</value>
+  </data>
+  <data name="NetworkVpnAuthenticationRejected" xml:space="preserve">
+    <value>{name} は指定された認証を拒否しました。</value>
+  </data>
+  <data name="NetworkVpnConfigurationMissing" xml:space="preserve">
+    <value>選択した接続には {name} 構成が含まれていません。</value>
+  </data>
+  <data name="NetworkVpnConnectCanceled" xml:space="preserve">
+    <value>{name} への接続がキャンセルされました。</value>
+  </data>
+  <data name="NetworkVpnConnectingPacketRouteProgress" xml:space="preserve">
+    <value>{name} をワークスペース パケット ルートに接続しています…</value>
+  </data>
+  <data name="NetworkVpnConnectingUserspaceProgress" xml:space="preserve">
+    <value>アプリ単位のユーザー空間ネットワーク経由で {name} に接続しています…</value>
+  </data>
+  <data name="NetworkVpnEngineMissing" xml:space="preserve">
+    <value>同梱されている {name} エンジンが見つかりません。Asura を再インストールまたは更新してください。</value>
+  </data>
+  <data name="NetworkVpnEngineMissingOrInvalid" xml:space="preserve">
+    <value>同梱されている {name} エンジンが見つからないか無効です。Asura を再インストールまたは更新してください。</value>
+  </data>
+  <data name="NetworkVpnIsolatedNeedsGateway" xml:space="preserve">
+    <value>分離ワークスペースの接続ではホスト パケット ゲートウェイを使用する必要があります。ワークスペース イメージ内に VPN ソフトウェアは不要です。</value>
+  </data>
+  <data name="NetworkVpnKillSwitchDisarmFailed" xml:space="preserve">
+    <value>ワークスペースの VPN キルスイッチは、分離環境の直接の外部送信を復元できませんでした。</value>
+  </data>
+  <data name="NetworkVpnPacketRouteFailed" xml:space="preserve">
+    <value>{name} はワークスペース パケット ルートを確立できませんでした。</value>
+  </data>
+  <data name="NetworkVpnProcessStartFailed" xml:space="preserve">
+    <value>{name} ユーザー空間プロセスを起動できませんでした。</value>
+  </data>
+  <data name="NetworkVpnProcessStopped" xml:space="preserve">
+    <value>アプリ単位の VPN プロセスが予期せず停止しました。終了コード: {exitCode}。</value>
+  </data>
+  <data name="NetworkVpnProcessStoppedRejected" xml:space="preserve">
+    <value>アプリ単位の VPN プロセスが予期せず停止しました。終了コード: {exitCode}。VPN サーバーが認証を拒否しました。</value>
+  </data>
+  <data name="NetworkVpnProcessUnmonitored" xml:space="preserve">
+    <value>アプリ単位の VPN プロセスを監視できなくなりました。</value>
+  </data>
+  <data name="NetworkVpnSessionEstablished" xml:space="preserve">
+    <value>{name} がアプリ単位の VPN セッションを確立しました。</value>
+  </data>
+  <data name="NetworkVpnSocksRouteNotReady" xml:space="preserve">
+    <value>{name} が使用可能なアプリ単位の SOCKS5 ルートを公開しませんでした。</value>
+  </data>
+  <data name="NetworkVpnStepTimedOut" xml:space="preserve">
+    <value>{name} で現在の接続ステップが時間内に完了しませんでした。</value>
+  </data>
+  <data name="NetworkingAddRouteButtonName" xml:space="preserve">
+    <value>ルートを追加</value>
+  </data>
+  <data name="NetworkingDefaultGroupDescription" xml:space="preserve">
+    <value>ワークスペース固有の設定で置き換えられない限り、すべてのワークスペースでこれが使用されます。</value>
+  </data>
+  <data name="NetworkingDefaultGroupHeading" xml:space="preserve">
+    <value>ワークスペースの既定</value>
+  </data>
+  <data name="NetworkingDefaultRouteDescription" xml:space="preserve">
+    <value>直接接続では、このコンピューター自身のネットワークを使用します。</value>
+  </data>
+  <data name="NetworkingDefaultRouteLabel" xml:space="preserve">
+    <value>ルート</value>
+  </data>
+  <data name="NetworkingDefaultRouteName" xml:space="preserve">
+    <value>既定のルート</value>
+  </data>
+  <data name="NetworkingDefaultRouteProblemName" xml:space="preserve">
+    <value>既定のルートの問題</value>
+  </data>
+  <data name="NetworkingDeleteRouteButtonName" xml:space="preserve">
+    <value>選択したルートを削除</value>
+  </data>
+  <data name="NetworkingDeleteRouteTooltip" xml:space="preserve">
+    <value>ルートを削除…</value>
+  </data>
+  <data name="NetworkingDescription" xml:space="preserve">
+    <value>保存されたプロキシまたは VPN 経由でワークスペースのトラフィックを送信します。各ワークスペースは下の既定に従うか、独自のルートを選択します。</value>
+  </data>
+  <data name="NetworkingHeading" xml:space="preserve">
+    <value>ネットワーク</value>
+  </data>
+  <data name="NetworkingKillSwitchDescription" xml:space="preserve">
+    <value>ルートが失敗したときに直接接続する代わりに、ルーティングされたトラフィックをブロックします。プロキシ設定を無視するプログラムは制限されません。すべてのプロセスを制限する必要がある場合は、ワークスペースを分離してください。</value>
+  </data>
+  <data name="NetworkingKillSwitchLabel" xml:space="preserve">
+    <value>キルスイッチ</value>
+  </data>
+  <data name="NetworkingKillSwitchName" xml:space="preserve">
+    <value>既定のキルスイッチ</value>
+  </data>
+  <data name="NetworkingMoveRouteToWorkspace" xml:space="preserve">
+    <value>ワークスペースに移動</value>
+  </data>
+  <data name="NetworkingNewRouteTooltip" xml:space="preserve">
+    <value>新しいルート…</value>
+  </data>
+  <data name="NetworkingNoRoutesText" xml:space="preserve">
+    <value>プロキシまたは VPN を追加し、既定として選択するか、ワークスペースに提供します。</value>
+  </data>
+  <data name="NetworkingNoRoutesTitle" xml:space="preserve">
+    <value>ルートはまだありません</value>
+  </data>
+  <data name="NetworkingOwnRoutesWorkspacesDescription" xml:space="preserve">
+    <value>これらはワークスペース自身のみが使用できるルートを保持しています。確認するにはワークスペースのネットワーク設定を開いてください。</value>
+  </data>
+  <data name="NetworkingOwnRoutesWorkspacesLabel" xml:space="preserve">
+    <value>独自のルートを持つワークスペース</value>
+  </data>
+  <data name="NetworkingOwnSettingsWorkspacesDescription" xml:space="preserve">
+    <value>これらは独自のネットワーク設定を保持しているため、ここでの変更は反映されません。</value>
+  </data>
+  <data name="NetworkingOwnSettingsWorkspacesLabel" xml:space="preserve">
+    <value>独自の設定を持つワークスペース</value>
+  </data>
+  <data name="NetworkingRoutesDescription" xml:space="preserve">
+    <value>すべてのワークスペースに提供できる、保存済みのプロキシと VPN です。資格情報は {store} に保存されます。</value>
+  </data>
+  <data name="NetworkingRoutesHeading" xml:space="preserve">
+    <value>ルート</value>
+  </data>
+  <data name="NewConnectionCredentialButtonName" xml:space="preserve">
+    <value>新しい接続資格情報</value>
+  </data>
+  <data name="NewConnectionEllipsis" xml:space="preserve">
+    <value>新しい接続…</value>
+  </data>
+  <data name="NewConnectionTitle" xml:space="preserve">
+    <value>新しい接続</value>
+  </data>
+  <data name="NewCredentialButton" xml:space="preserve">
+    <value>新しい資格情報…</value>
+  </data>
+  <data name="NewFileCredentialButtonName" xml:space="preserve">
+    <value>新しいファイル接続資格情報</value>
+  </data>
+  <data name="NewPassphraseButton" xml:space="preserve">
+    <value>新しいパスフレーズ…</value>
+  </data>
+  <data name="NewPassphraseButtonName" xml:space="preserve">
+    <value>新しい秘密鍵パスフレーズ</value>
+  </data>
+  <data name="NewRouteDefaultName" xml:space="preserve">
+    <value>新しいルート</value>
+  </data>
+  <data name="NewRouteTitle" xml:space="preserve">
+    <value>新しいルート</value>
+  </data>
+  <data name="NoCredentialDetail" xml:space="preserve">
+    <value>このフィールドには資格情報を使用しません。</value>
+  </data>
+  <data name="NoPassphraseOption" xml:space="preserve">
+    <value>パスフレーズなし</value>
+  </data>
+  <data name="NoPreviouslyTrustedKey" xml:space="preserve">
+    <value>以前に信頼された鍵はありません</value>
+  </data>
+  <data name="NoRoutesOfferedMenuItem" xml:space="preserve">
+    <value>提供されているルートはありません</value>
+  </data>
+  <data name="NoStoredCredentialOption" xml:space="preserve">
+    <value>保存済みの資格情報なし</value>
+  </data>
+  <data name="OpenNetworkingSettingsName" xml:space="preserve">
+    <value>ネットワーク設定を開く</value>
+  </data>
+  <data name="OpenRouteBeforeSaving" xml:space="preserve">
+    <value>保存する前にルートを開いてください。</value>
+  </data>
+  <data name="OpenRouteBeforeTesting" xml:space="preserve">
+    <value>テストする前にルートを開いてください。</value>
+  </data>
+  <data name="OpenVpnConfigurationHint" xml:space="preserve">
+    <value>{store} に保存されるクライアント構成ファイルです。</value>
+  </data>
+  <data name="OpenVpnPasswordHint" xml:space="preserve">
+    <value>任意です。パスワードを保存しない場合は、ルートの接続時に入力を求められます。</value>
+  </data>
+  <data name="OpenVpnProfileCredentialLabel" xml:space="preserve">
+    <value>OpenVPN プロファイル資格情報</value>
+  </data>
+  <data name="OpenVpnProfileReferenceRequired" xml:space="preserve">
+    <value>OpenVPN プロファイル資格情報の参照を入力してください。</value>
+  </data>
+  <data name="OpenVpnUsernameFieldName" xml:space="preserve">
+    <value>OpenVPN ユーザー名</value>
+  </data>
+  <data name="OpenVpnUsernameHint" xml:space="preserve">
+    <value>Proton VPN などのパスワード認証用です。証明書のみのプロファイルの場合は空欄にしてください。</value>
+  </data>
+  <data name="OpeningRepositoryStatus" xml:space="preserve">
+    <value>リポジトリを開いています</value>
+  </data>
+  <data name="OptionalHint" xml:space="preserve">
+    <value>任意です。</value>
+  </data>
+  <data name="OptionalPlaceholder" xml:space="preserve">
+    <value>任意</value>
+  </data>
+  <data name="PanelConnectionFilterName" xml:space="preserve">
+    <value>保存された接続をフィルター</value>
+  </data>
+  <data name="PanelConnectionFilterPlaceholder" xml:space="preserve">
+    <value>接続をフィルター</value>
+  </data>
+  <data name="PanelConnectionNewButtonName" xml:space="preserve">
+    <value>新しい接続を作成して接続</value>
+  </data>
+  <data name="PanelConnectionNoMatches" xml:space="preserve">
+    <value>一致する保存済み接続はありません。</value>
+  </data>
+  <data name="PanelConnectionSelectorName" xml:space="preserve">
+    <value>接続: {name}</value>
+  </data>
+  <data name="PassphraseOptionalLabel" xml:space="preserve">
+    <value>パスフレーズ（任意）</value>
+  </data>
+  <data name="PassphraseValueHint" xml:space="preserve">
+    <value>秘密鍵のロックを解除するパスフレーズを入力してください。</value>
+  </data>
+  <data name="PasswordNeedsUsername" xml:space="preserve">
+    <value>パスワードにはユーザー名が必要です。ユーザー名を入力するか、パスワードを削除してください。</value>
+  </data>
+  <data name="PasswordPromptCanceled" xml:space="preserve">
+    <value>パスワードの入力がキャンセルされました。</value>
+  </data>
+  <data name="PasswordPromptFailed" xml:space="preserve">
+    <value>Asura はパスワード プロンプトを表示できませんでした。もう一度接続をお試しください。</value>
+  </data>
+  <data name="PasswordPromptNoWindow" xml:space="preserve">
+    <value>「{name}」にはパスワードが必要ですが、入力を求めるための Asura ウィンドウが開いていません。ウィンドウを開いてから、もう一度接続してください。</value>
+  </data>
+  <data name="PasswordRequiredToConnect" xml:space="preserve">
+    <value>「{name}」に接続するにはパスワードを入力してください。</value>
+  </data>
+  <data name="PasswordSecretReferenceRequired" xml:space="preserve">
+    <value>パスワード シークレット参照は必須です。</value>
+  </data>
+  <data name="PasswordValueHint" xml:space="preserve">
+    <value>この接続のパスワードを入力してください。</value>
+  </data>
+  <data name="PreparingCredentialsDetail" xml:space="preserve">
+    <value>資格情報を準備しています…</value>
+  </data>
+  <data name="PreviousCredentialNotReplaced" xml:space="preserve">
+    <value>{store} が以前の資格情報を削除しなかったため、置き換えることができませんでした。もう一度お試しください。</value>
+  </data>
+  <data name="PrivateKeyPassphrasePickerName" xml:space="preserve">
+    <value>秘密鍵パスフレーズ</value>
+  </data>
+  <data name="PrivateKeySecretReferenceRequired" xml:space="preserve">
+    <value>秘密鍵シークレット参照は必須です。</value>
+  </data>
+  <data name="PrivateKeyValueHint" xml:space="preserve">
+    <value>BEGIN 行と END 行を含め、秘密鍵全体を貼り付けてください。</value>
+  </data>
+  <data name="ProgressAuthenticating" xml:space="preserve">
+    <value>認証中</value>
+  </data>
+  <data name="ProgressBuildingLaunchPlan" xml:space="preserve">
+    <value>起動プランを作成中</value>
+  </data>
+  <data name="ProgressCheckingCredentials" xml:space="preserve">
+    <value>資格情報を確認中</value>
+  </data>
+  <data name="ProgressDetectingRuntime" xml:space="preserve">
+    <value>ランタイムを検出中</value>
+  </data>
+  <data name="ProgressInspectingHostKey" xml:space="preserve">
+    <value>ホスト鍵を検査中</value>
+  </data>
+  <data name="ProgressProbingEndpoint" xml:space="preserve">
+    <value>エンドポイントを調査中</value>
+  </data>
+  <data name="ProgressReconnecting" xml:space="preserve">
+    <value>再接続中</value>
+  </data>
+  <data name="ProgressTestComplete" xml:space="preserve">
+    <value>テスト完了</value>
+  </data>
+  <data name="ProgressValidatingProfile" xml:space="preserve">
+    <value>プロファイルを検証中</value>
+  </data>
+  <data name="PromptCredentialDetail" xml:space="preserve">
+    <value>パスワードはその接続にのみ使用され、保存されません。</value>
+  </data>
+  <data name="PromptOnEachConnectionOption" xml:space="preserve">
+    <value>接続ごとに確認する</value>
+  </data>
+  <data name="ProxyHostFieldName" xml:space="preserve">
+    <value>プロキシ ホスト</value>
+  </data>
+  <data name="ProxyHostInvalid" xml:space="preserve">
+    <value>スペース、スラッシュ、または http:// などのスキームを含めずに、プロキシのホスト名または IP アドレスを入力してください。</value>
+  </data>
+  <data name="ProxyPortFieldName" xml:space="preserve">
+    <value>プロキシ ポート</value>
+  </data>
+  <data name="ProxyPortInvalid" xml:space="preserve">
+    <value>1 から 65535 の間のプロキシ ポートを入力してください。</value>
+  </data>
+  <data name="ProxyProtocolLabel" xml:space="preserve">
+    <value>プロトコル</value>
+  </data>
+  <data name="ProxyProtocolPickerName" xml:space="preserve">
+    <value>プロキシ プロトコル</value>
+  </data>
+  <data name="ProxyReadyDetail" xml:space="preserve">
+    <value>プロキシはこのコンピューターでのチェックに合格しました。分離ワークスペースへのアタッチは、ワークスペースでルートが選択されたときに検証されます。</value>
+  </data>
+  <data name="ProxyUsernameFieldName" xml:space="preserve">
+    <value>プロキシ ユーザー名</value>
+  </data>
+  <data name="ProxyUsernameHint" xml:space="preserve">
+    <value>パスワードを使用する場合は必須です。</value>
+  </data>
+  <data name="ReadingRouteCredentialsDetail" xml:space="preserve">
+    <value>{store} からこのルートの資格情報を読み取っています…</value>
+  </data>
+  <data name="RecoveryEditProfile" xml:space="preserve">
+    <value>接続を編集してから、もう一度お試しください。</value>
+  </data>
+  <data name="RecoveryGrantPermission" xml:space="preserve">
+    <value>システム設定でアクセスを許可してから、もう一度お試しください。</value>
+  </data>
+  <data name="RecoveryInstallRuntime" xml:space="preserve">
+    <value>インストールしてから、もう一度お試しください。</value>
+  </data>
+  <data name="RecoveryProvideAuthentication" xml:space="preserve">
+    <value>サインイン設定を確認してから、もう一度お試しください。</value>
+  </data>
+  <data name="RecoveryReviewHostKey" xml:space="preserve">
+    <value>ホスト鍵を確認してから、もう一度接続してください。</value>
+  </data>
+  <data name="RecoverySelectContainer" xml:space="preserve">
+    <value>実行中のコンテナーを選択してから、もう一度お試しください。</value>
+  </data>
+  <data name="RecoverySelectDistribution" xml:space="preserve">
+    <value>インストール済みの WSL ディストリビューションを選択してから、もう一度お試しください。</value>
+  </data>
+  <data name="RecoveryUnlockSecretStore" xml:space="preserve">
+    <value>{store} のロックを解除してから、もう一度お試しください。</value>
+  </data>
+  <data name="ReferencedConnectionMissingDetail" xml:space="preserve">
+    <value>このプロファイルが参照していた保存済みの SSH 接続は存在しません。エンドポイントを手動で入力するか、別の保存済み接続を選択してください。</value>
+  </data>
+  <data name="ReferencedConnectionMissingStatus" xml:space="preserve">
+    <value>参照先の接続が見つかりません</value>
+  </data>
+  <data name="ReferencedConnectionNoLongerExists" xml:space="preserve">
+    <value>参照された接続は存在しません。</value>
+  </data>
+  <data name="RemoteRootLabel" xml:space="preserve">
+    <value>リモート ルート</value>
+  </data>
+  <data name="ReopenSignInMenuItem" xml:space="preserve">
+    <value>サインイン ページを再度開く</value>
+  </data>
+  <data name="ReopenSignInName" xml:space="preserve">
+    <value>ネットワーク サインイン ページを再度開く</value>
+  </data>
+  <data name="ReplaceTrustedKeyButton" xml:space="preserve">
+    <value>信頼された鍵を置換…</value>
+  </data>
+  <data name="ReplaceTrustedKeyConfirm" xml:space="preserve">
+    <value>信頼された鍵を置換</value>
+  </data>
+  <data name="ReplacementValueRequired" xml:space="preserve">
+    <value>資格情報をローテーションする前に、置換値を入力してください。</value>
+  </data>
+  <data name="RepositoryBrowseRefusedFallback" xml:space="preserve">
+    <value>Asura はこの設定でリポジトリを参照できません。ホストとサインインの値を確認してから、もう一度お試しください。</value>
+  </data>
+  <data name="RepositoryNotOpenedStatus" xml:space="preserve">
+    <value>リポジトリが開かれていません</value>
+  </data>
+  <data name="RepositoryOpenedDetail" xml:space="preserve">
+    <value>{path} の Git リポジトリです。</value>
+  </data>
+  <data name="RepositoryOpenedStatus" xml:space="preserve">
+    <value>リポジトリを開きました</value>
+  </data>
+  <data name="RepositoryPathFieldName" xml:space="preserve">
+    <value>Git リポジトリ パス</value>
+  </data>
+  <data name="RepositoryPathHint" xml:space="preserve">
+    <value>接続はこのリポジトリで開きます。</value>
+  </data>
+  <data name="RepositoryPathLabel" xml:space="preserve">
+    <value>リポジトリ パス</value>
+  </data>
+  <data name="RepositoryPathRequired" xml:space="preserve">
+    <value>リポジトリ パスは必須です。</value>
+  </data>
+  <data name="ResolvingRepositoryDetail" xml:space="preserve">
+    <value>ターゲット上の {path} を解決しています…</value>
+  </data>
+  <data name="ReviewHostKeyButton" xml:space="preserve">
+    <value>ホスト鍵を確認…</value>
+  </data>
+  <data name="RouteAlreadyConnectedDetail" xml:space="preserve">
+    <value>ワークスペースはこれらの Tailscale 設定で接続されています。認証済みセッションがアクティブなため、追加のサインインは不要です。</value>
+  </data>
+  <data name="RouteAlreadyConnectedStatus" xml:space="preserve">
+    <value>ルートは接続済みです</value>
+  </data>
+  <data name="RouteConnectFailed" xml:space="preserve">
+    <value>Asura は接続できませんでした。ルートの設定を確認してから、もう一度お試しください。</value>
+  </data>
+  <data name="RouteConnectionTestUnavailable" xml:space="preserve">
+    <value>アクティブなワークスペース ネットワーク ルートを使用できるようになるまで、接続テストは利用できません。</value>
+  </data>
+  <data name="RouteCredentialDetailsUnavailable" xml:space="preserve">
+    <value>{store} はこのルートの資格情報の詳細を提供できませんでした。</value>
+  </data>
+  <data name="RouteDeleteFailed" xml:space="preserve">
+    <value>Asura はルートを削除できませんでした。もう一度お試しください。</value>
+  </data>
+  <data name="RouteDeleted" xml:space="preserve">
+    <value>{name} を削除しました。</value>
+  </data>
+  <data name="RouteDeletedCredentialNotRemoved" xml:space="preserve">
+    <value>「{name}」を削除しましたが、資格情報を {store} から削除できませんでした。「設定」›「セキュリティとシークレット」で削除してください。</value>
+  </data>
+  <data name="RouteDraftDiscardedCredentialNotRemoved" xml:space="preserve">
+    <value>ルートの下書きは破棄されましたが、未使用の資格情報を {store} から削除できませんでした。「設定」›「セキュリティとシークレット」で削除してください。</value>
+  </data>
+  <data name="RouteEditorSubtitle" xml:space="preserve">
+    <value>接続には資格情報への参照のみが保存され、値自体は {store} に保持されます。</value>
+  </data>
+  <data name="RouteKindAnyConnectDescription" xml:space="preserve">
+    <value>OpenConnect を経由する Cisco AnyConnect 互換ゲートウェイです。</value>
+  </data>
+  <data name="RouteKindOpenVpnDescription" xml:space="preserve">
+    <value>{store} に保存される OpenVPN クライアント プロファイルです。</value>
+  </data>
+  <data name="RouteKindProxy" xml:space="preserve">
+    <value>プロキシ</value>
+  </data>
+  <data name="RouteKindProxyDescription" xml:space="preserve">
+    <value>SOCKS5、HTTP、または HTTPS プロキシです。</value>
+  </data>
+  <data name="RouteKindTailscaleDescription" xml:space="preserve">
+    <value>ワークスペース トラフィック用の Tailscale エグジットノードです。</value>
+  </data>
+  <data name="RouteKindWireGuardDescription" xml:space="preserve">
+    <value>{store} に保存される WireGuard クライアント構成です。</value>
+  </data>
+  <data name="RouteNameFieldName" xml:space="preserve">
+    <value>ルート名</value>
+  </data>
+  <data name="RouteNamePlaceholder" xml:space="preserve">
+    <value>オフィス VPN</value>
+  </data>
+  <data name="RouteNameRequired" xml:space="preserve">
+    <value>このルートの名前を入力してください。</value>
+  </data>
+  <data name="RouteNoLongerExists" xml:space="preserve">
+    <value>そのルートは存在しません。</value>
+  </data>
+  <data name="RoutePasswordHint" xml:space="preserve">
+    <value>保存済みのパスワード、またはルート接続時の都度入力を選択できます。</value>
+  </data>
+  <data name="RouteSaveFailed" xml:space="preserve">
+    <value>Asura はルートを保存できませんでした。もう一度お試しください。</value>
+  </data>
+  <data name="RouteSaveFailedCredentialNotRemoved" xml:space="preserve">
+    <value>{message} 未使用の資格情報を {store} から削除できませんでした。</value>
+  </data>
+  <data name="RouteSaveRefusedFallback" xml:space="preserve">
+    <value>Asura はこの設定でルートを保存できません。各値を確認してから、もう一度保存してください。</value>
+  </data>
+  <data name="RouteSaved" xml:space="preserve">
+    <value>{name} を保存しました。</value>
+  </data>
+  <data name="RouteSavedCredentialNotRemoved" xml:space="preserve">
+    <value>「{name}」を保存しましたが、古い資格情報を {store} から削除できませんでした。「設定」›「セキュリティとシークレット」で削除してください。</value>
+  </data>
+  <data name="RouteSettingsControlCharacters" xml:space="preserve">
+    <value>ルートの設定から改行やその他の制御文字を削除してください。</value>
+  </data>
+  <data name="RouteSettingsNeedAttentionStatus" xml:space="preserve">
+    <value>設定の確認が必要です</value>
+  </data>
+  <data name="RouteSettingsUnusable" xml:space="preserve">
+    <value>Asura はこのルート設定を使用できません。各フィールドを確認してから、もう一度お試しください。</value>
+  </data>
+  <data name="RouteSettingsValid" xml:space="preserve">
+    <value>ルートの設定は有効です。</value>
+  </data>
+  <data name="RouteStatusValid" xml:space="preserve">
+    <value>有効</value>
+  </data>
+  <data name="RouteTestCanceledDetail" xml:space="preserve">
+    <value>テストがキャンセルされ、一時的な接続が閉じられました。</value>
+  </data>
+  <data name="RouteTestCleanupFailedDetail" xml:space="preserve">
+    <value>Asura はテスト接続を完全に閉じることができませんでした。このルートを使用する前に Asura を再起動してください。</value>
+  </data>
+  <data name="RouteTestCleanupFailedStatus" xml:space="preserve">
+    <value>クリーンアップに失敗しました</value>
+  </data>
+  <data name="RouteTestCouldNotFinish" xml:space="preserve">
+    <value>Asura はルートのテストを完了できませんでした。もう一度お試しください。</value>
+  </data>
+  <data name="RouteTestCredentialCleanupFailedDetail" xml:space="preserve">
+    <value>テスト用の一時的な資格情報を {store} から削除できませんでした。再試行するには下書きをキャンセルしてください。</value>
+  </data>
+  <data name="RouteTestCredentialCleanupFailedStatus" xml:space="preserve">
+    <value>資格情報のクリーンアップに失敗しました</value>
+  </data>
+  <data name="RouteTestNotTestedDetail" xml:space="preserve">
+    <value>現在の下書きを保存せずにテストします。</value>
+  </data>
+  <data name="RouteTestRefusedFallback" xml:space="preserve">
+    <value>Asura はこの設定でルートをテストできません。各値を確認してから、もう一度テストしてください。</value>
+  </data>
+  <data name="RouteTestResultName" xml:space="preserve">
+    <value>ルート テスト結果</value>
+  </data>
+  <data name="RouteTestUnavailableDetail" xml:space="preserve">
+    <value>このバージョンの Asura ではルートのテストは利用できません。</value>
+  </data>
+  <data name="RouteTestUnavailableStatus" xml:space="preserve">
+    <value>テストは利用できません</value>
+  </data>
+  <data name="RouteTypePickerName" xml:space="preserve">
+    <value>ルートの種類</value>
+  </data>
+  <data name="RouteUsageDefaultRoute" xml:space="preserve">
+    <value>既定のルート</value>
+  </data>
+  <data name="RouteUsageUsedBy" xml:space="preserve">
+    <value>{names} が使用中</value>
+  </data>
+  <data name="S3BucketLabel" xml:space="preserve">
+    <value>バケット</value>
+  </data>
+  <data name="S3CredentialValueHint" xml:space="preserve">
+    <value>S3 の場合は、accessKeyId、secretAccessKey、および任意の sessionToken を含む JSON を入力してください。</value>
+  </data>
+  <data name="S3ForcePathStyleCheckBox" xml:space="preserve">
+    <value>パススタイルのリクエストを強制</value>
+  </data>
+  <data name="S3Heading" xml:space="preserve">
+    <value>S3 / S3 互換</value>
+  </data>
+  <data name="S3InitialPrefixLabel" xml:space="preserve">
+    <value>初期プレフィックス</value>
+  </data>
+  <data name="S3InitialPrefixPlaceholder" xml:space="preserve">
+    <value>任意/パス/プレフィックス</value>
+  </data>
+  <data name="S3RegionLabel" xml:space="preserve">
+    <value>リージョン</value>
+  </data>
+  <data name="S3ServiceUriLabel" xml:space="preserve">
+    <value>サービス URI</value>
+  </data>
+  <data name="S3ServiceUriPlaceholder" xml:space="preserve">
+    <value>互換サービス用の HTTPS エンドポイント（任意）</value>
+  </data>
+  <data name="SaveConnectionCheckBox" xml:space="preserve">
+    <value>接続を保存</value>
+  </data>
+  <data name="SaveConnectionCheckBoxName" xml:space="preserve">
+    <value>後で使用するためにこの接続を保存</value>
+  </data>
+  <data name="SaveRouteButton" xml:space="preserve">
+    <value>ルートを保存</value>
+  </data>
+  <data name="SavedCredentialHeading" xml:space="preserve">
+    <value>保存済みの資格情報</value>
+  </data>
+  <data name="SavedCredentialUnavailableOption" xml:space="preserve">
+    <value>保存済みの資格情報は利用できません</value>
+  </data>
+  <data name="SavedSshConnectionPickerName" xml:space="preserve">
+    <value>保存済みの SSH 接続を使用</value>
+  </data>
+  <data name="SavedSshSourceManual" xml:space="preserve">
+    <value>手動で入力</value>
+  </data>
+  <data name="SavedSshSourceManualHint" xml:space="preserve">
+    <value>下にホストと資格情報を入力してください。</value>
+  </data>
+  <data name="SavedSshSourceReferenceHint" xml:space="preserve">
+    <value>この接続のホストと資格情報を使用します。接続への変更はここにも適用されます。</value>
+  </data>
+  <data name="SecretEditorCredentialIdLabel" xml:space="preserve">
+    <value>資格情報 ID</value>
+  </data>
+  <data name="SecretEditorLabelHint" xml:space="preserve">
+    <value>ラベルを変更しても、この資格情報の使用箇所は変わりません。</value>
+  </data>
+  <data name="SecretEditorReplacementValueHint" xml:space="preserve">
+    <value>ローテーションでは保存された値がその場で置き換えられるため、依存関係を編集する必要はありません。</value>
+  </data>
+  <data name="SecretEditorReplacementValueLabel" xml:space="preserve">
+    <value>置換値</value>
+  </data>
+  <data name="SecretEditorReplacementValuePlaceholder" xml:space="preserve">
+    <value>ローテーションする新しい値を入力</value>
+  </data>
+  <data name="SecretEditorRotateValueButton" xml:space="preserve">
+    <value>値をローテーション</value>
+  </data>
+  <data name="SecretEditorSaveLabelButton" xml:space="preserve">
+    <value>ラベルを保存</value>
+  </data>
+  <data name="SecretEditorSubtitle" xml:space="preserve">
+    <value>値は {store} に保持され、表示されることはありません。</value>
+  </data>
+  <data name="SecretEditorTitle" xml:space="preserve">
+    <value>資格情報の管理</value>
+  </data>
+  <data name="SecretStoreLocalVault" xml:space="preserve">
+    <value>ローカルボールト</value>
+  </data>
+  <data name="SecretStoreReadFailed" xml:space="preserve">
+    <value>Asura は {store} を読み取れませんでした。ロックが解除されていることを確認してから、もう一度お試しください。</value>
+  </data>
+  <data name="SecretStoreSaveIn" xml:space="preserve">
+    <value>{store} に保存</value>
+  </data>
+  <data name="SecretStoreStoredIn" xml:space="preserve">
+    <value>{store} に保存済み</value>
+  </data>
+  <data name="SecretStoreUnreachable" xml:space="preserve">
+    <value>Asura は {store} にアクセスできないため、資格情報を保存できません。後でもう一度お試しください。</value>
+  </data>
+  <data name="SftpDescription" xml:space="preserve">
+    <value>SFTP はターミナルと同じ SSH 接続と資格情報を使用します。</value>
+  </data>
+  <data name="ShellExecutableHint" xml:space="preserve">
+    <value>ホストの既定シェルを使用する場合は空欄にしてください。</value>
+  </data>
+  <data name="ShellExecutableLabel" xml:space="preserve">
+    <value>シェル実行ファイル</value>
+  </data>
+  <data name="SmbCredentialModeGuest" xml:space="preserve">
+    <value>ゲスト</value>
+  </data>
+  <data name="SmbCredentialModeUsernamePassword" xml:space="preserve">
+    <value>ユーザー名とパスワード</value>
+  </data>
+  <data name="SmbDomainLabel" xml:space="preserve">
+    <value>ドメイン</value>
+  </data>
+  <data name="SmbServerLabel" xml:space="preserve">
+    <value>サーバー</value>
+  </data>
+  <data name="SmbShareLabel" xml:space="preserve">
+    <value>共有</value>
+  </data>
+  <data name="SshConnectionLabel" xml:space="preserve">
+    <value>SSH 接続</value>
+  </data>
+  <data name="SshHostKeyPolicyAcceptNew" xml:space="preserve">
+    <value>新規を受け入れる</value>
+  </data>
+  <data name="SshHostKeyPolicyInsecureIgnore" xml:space="preserve">
+    <value>無視（安全ではありません）</value>
+  </data>
+  <data name="SshHostKeyPolicyNotApplicable" xml:space="preserve">
+    <value>該当なし</value>
+  </data>
+  <data name="SshHostKeyPolicyStrict" xml:space="preserve">
+    <value>厳格</value>
+  </data>
+  <data name="SshHostRequired" xml:space="preserve">
+    <value>SSH ホストは必須です。</value>
+  </data>
+  <data name="SshServerIdentityNeedsReview" xml:space="preserve">
+    <value>SSH サーバーの ID の確認が必要です</value>
+  </data>
+  <data name="SshTunnelBrowserHostKeyChanged" xml:space="preserve">
+    <value>SSH サーバーのホスト鍵が変更されました。ブラウザーをルーティングする前に接続を確認してください。</value>
+  </data>
+  <data name="SshTunnelBrowserHostKeyUntrusted" xml:space="preserve">
+    <value>SSH サーバーのホスト鍵が信頼されていません。ブラウザーをルーティングする前に接続を確認してください。</value>
+  </data>
+  <data name="SshTunnelBrowserIdentityUnverified" xml:space="preserve">
+    <value>SSH サーバーの ID が検証されませんでした。</value>
+  </data>
+  <data name="SshTunnelBrowserNoIdentity" xml:space="preserve">
+    <value>ブラウザーをルーティングするための SSH ID がありません。</value>
+  </data>
+  <data name="SshTunnelBrowserNotSsh" xml:space="preserve">
+    <value>「{connection}」は SSH 接続ではないため、ブラウザーは経由できません。</value>
+  </data>
+  <data name="SshTunnelBrowserUsernameRequired" xml:space="preserve">
+    <value>ブラウザーをルーティングするには、SSH プロファイルに明示的なユーザー名が必要です。</value>
+  </data>
+  <data name="SshTunnelCredentialReadFailed" xml:space="preserve">
+    <value>Asura は {store} から SSH 資格情報を読み取れませんでした。ロックが解除されていることを確認してから、もう一度お試しください。</value>
+  </data>
+  <data name="SshTunnelCredentialsRejected" xml:space="preserve">
+    <value>サーバーが資格情報を受け入れませんでした。接続内のユーザー名とパスワードまたは鍵を確認してから、もう一度お試しください。</value>
+  </data>
+  <data name="SshTunnelDatabaseHostKeyChanged" xml:space="preserve">
+    <value>SSH サーバーのホスト鍵が変更されました。トンネリングする前に接続を確認してください。</value>
+  </data>
+  <data name="SshTunnelDatabaseHostKeyUntrusted" xml:space="preserve">
+    <value>SSH サーバーのホスト鍵が信頼されていません。トンネリングする前に接続を確認してください。</value>
+  </data>
+  <data name="SshTunnelDatabaseNoIdentity" xml:space="preserve">
+    <value>この接続をトンネリングするための SSH ID がありません。</value>
+  </data>
+  <data name="SshTunnelDatabaseUsernameRequired" xml:space="preserve">
+    <value>データベースをトンネリングするには、SSH プロファイルに明示的なユーザー名が必要です。</value>
+  </data>
+  <data name="SshTunnelHostKeyStoreInvalid" xml:space="preserve">
+    <value>信頼された SSH ホスト鍵ストアが利用できないか、形式が不正です。</value>
+  </data>
+  <data name="SshTunnelLabel" xml:space="preserve">
+    <value>SSH トンネル</value>
+  </data>
+  <data name="SshTunnelNoResponse" xml:space="preserve">
+    <value>サーバーから応答がありませんでした。ホストに到達可能か確認してから、もう一度お試しください。</value>
+  </data>
+  <data name="SshTunnelOpenFailed" xml:space="preserve">
+    <value>{target, select, browser {Asura は「{connection}」経由のブラウザー ルートを開けませんでした。} other {Asura は「{connection}」経由の SSH トンネルを開けませんでした。}}</value>
+  </data>
+  <data name="SshTunnelPickerName" xml:space="preserve">
+    <value>SSH トンネル接続</value>
+  </data>
+  <data name="SshTunnelRetry" xml:space="preserve">
+    <value>もう一度お試しください。失敗が続く場合は、設定で接続をテストしてください。</value>
+  </data>
+  <data name="StartupCommandLabel" xml:space="preserve">
+    <value>スタートアップ コマンド</value>
+  </data>
+  <data name="StartupCommandPlaceholder" xml:space="preserve">
+    <value>シェルで実行する任意のコマンド</value>
+  </data>
+  <data name="StartupCommandSingleLine" xml:space="preserve">
+    <value>スタートアップ コマンドは 1 行である必要があります。改行とタブを削除してください。</value>
+  </data>
+  <data name="StorePasswordInSecretStore" xml:space="preserve">
+    <value>パスワードを {store} に保存</value>
+  </data>
+  <data name="StoredPasswordNotUpdatedDetail" xml:space="preserve">
+    <value>Asura は「{name}」のパスワードを更新できませんでした。このウィンドウを開いている間にルートが変更されたか、{store} がロックされている可能性があります。</value>
+  </data>
+  <data name="StoredPasswordNotUpdatedHeading" xml:space="preserve">
+    <value>保存されたパスワードが更新されませんでした</value>
+  </data>
+  <data name="StoredPasswordNotUpdatedNotice" xml:space="preserve">
+    <value>ルートは接続されたままです。保存済みのパスワードは「設定 › ネットワーク」で置き換えられます。</value>
+  </data>
+  <data name="StoredPasswordNote" xml:space="preserve">
+    <value>この接続にはパスワードが保存されています。空欄のままにすると維持され、新しいパスワードを保存すると置き換えられます。</value>
+  </data>
+  <data name="StoredPasswordRejected" xml:space="preserve">
+    <value>保存済みのパスワードが拒否されました。再試行するには新しいパスワードを入力してください。接続に成功した後、保存済みのパスワードを更新するかどうかを選択できます。</value>
+  </data>
+  <data name="StoredTunnelPasswordNote" xml:space="preserve">
+    <value>この接続にはトンネルパスワードが保存されています。空欄のままにすると維持され、新しいパスワードを保存すると置き換えられます。</value>
+  </data>
+  <data name="TailscaleAuthKeyHint" xml:space="preserve">
+    <value>任意です。キーが保存されていない場合は、接続時にデフォルトのブラウザを使用してサインインします。</value>
+  </data>
+  <data name="TailscaleAuthKeyLabel" xml:space="preserve">
+    <value>認証キー</value>
+  </data>
+  <data name="TailscaleControlServerFieldName" xml:space="preserve">
+    <value>Tailscale コントロールサーバー</value>
+  </data>
+  <data name="TailscaleControlServerHint" xml:space="preserve">
+    <value>Headscale などのコントロールサーバー用の任意の HTTPS URL です。</value>
+  </data>
+  <data name="TailscaleControlServerLabel" xml:space="preserve">
+    <value>コントロールサーバー</value>
+  </data>
+  <data name="TailscaleExitNodeFieldName" xml:space="preserve">
+    <value>Tailscale Exit ノード</value>
+  </data>
+  <data name="TailscaleExitNodeLabel" xml:space="preserve">
+    <value>Exit ノード</value>
+  </data>
+  <data name="TailscaleExitNodePlaceholder" xml:space="preserve">
+    <value>exit-node-name</value>
+  </data>
+  <data name="TestButton" xml:space="preserve">
+    <value>テスト</value>
+  </data>
+  <data name="TestFailureDetailsName" xml:space="preserve">
+    <value>テスト失敗の詳細</value>
+  </data>
+  <data name="TestPassedStatus" xml:space="preserve">
+    <value>テスト成功</value>
+  </data>
+  <data name="TestRouteButton" xml:space="preserve">
+    <value>ルートをテスト</value>
+  </data>
+  <data name="TestRouteButtonName" xml:space="preserve">
+    <value>ルートをテスト</value>
+  </data>
+  <data name="TestingConnectionStatus" xml:space="preserve">
+    <value>接続をテスト中</value>
+  </data>
+  <data name="TestingEllipsis" xml:space="preserve">
+    <value>テスト中…</value>
+  </data>
+  <data name="TestingRouteStatus" xml:space="preserve">
+    <value>ルートをテスト中</value>
+  </data>
+  <data name="TrustHostKeyButton" xml:space="preserve">
+    <value>ホストキーを信頼…</value>
+  </data>
+  <data name="TrustHostKeyConfirm" xml:space="preserve">
+    <value>ホストキーを信頼</value>
+  </data>
+  <data name="TrustHostKeyDialogTitle" xml:space="preserve">
+    <value>この SSH ホストキーを信頼しますか？</value>
+  </data>
+  <data name="TunnelAuthenticationChoicePassword" xml:space="preserve">
+    <value>パスワード</value>
+  </data>
+  <data name="TunnelAuthenticationChoiceSshAgent" xml:space="preserve">
+    <value>SSH エージェント</value>
+  </data>
+  <data name="TunnelAuthenticationPickerName" xml:space="preserve">
+    <value>トンネル認証</value>
+  </data>
+  <data name="TunnelHostFieldName" xml:space="preserve">
+    <value>トンネルホスト</value>
+  </data>
+  <data name="TunnelPasswordFieldName" xml:space="preserve">
+    <value>トンネルパスワード</value>
+  </data>
+  <data name="TunnelPortFieldName" xml:space="preserve">
+    <value>トンネルポート</value>
+  </data>
+  <data name="TunnelUsernameFieldName" xml:space="preserve">
+    <value>トンネルユーザー名</value>
+  </data>
+  <data name="TurnOffWorkspaceRouteName" xml:space="preserve">
+    <value>ワークスペースルートをオフにする</value>
+  </data>
+  <data name="UnsupportedUrlParameterUnnamed" xml:space="preserve">
+    <value>このビルドの {engine} ドライバーは URL 内のパラメーターを使用できません。代わりに keyword=value の形式で接続を記述してください。</value>
+  </data>
+  <data name="UnsupportedUrlParameters" xml:space="preserve">
+    <value>このビルドの {engine} ドライバーは {names} を認識できません。{count, plural, other {該当するパラメーター}}を URL から削除するか、代わりに keyword=value の形式で接続を記述してください。</value>
+  </data>
+  <data name="UpdatePasswordButton" xml:space="preserve">
+    <value>パスワードを更新</value>
+  </data>
+  <data name="UpdateStoredPasswordDetail" xml:space="preserve">
+    <value>新しいパスワードで接続できました。</value>
+  </data>
+  <data name="UpdateStoredPasswordHeading" xml:space="preserve">
+    <value>「{name}」の保存済みパスワードを更新しますか？</value>
+  </data>
+  <data name="UpdateStoredPasswordNotice" xml:space="preserve">
+    <value>更新しない場合、保存済みのパスワードはそのまま維持され、このルートは切断されるまで新しいパスワードを使用します。</value>
+  </data>
+  <data name="UseConnectionName" xml:space="preserve">
+    <value>接続 {name} を使用</value>
+  </data>
+  <data name="UseFolderButton" xml:space="preserve">
+    <value>フォルダを使用</value>
+  </data>
+  <data name="UseRouteName" xml:space="preserve">
+    <value>ルート {name} を使用</value>
+  </data>
+  <data name="UsernameOptionalLabel" xml:space="preserve">
+    <value>ユーザー名（任意）</value>
+  </data>
+  <data name="ValidatingProfileDetail" xml:space="preserve">
+    <value>プロファイルを検証中…</value>
+  </data>
+  <data name="VerificationAllChecksPassed" xml:space="preserve">
+    <value>完了したすべてのチェックに合格しました。</value>
+  </data>
+  <data name="VerificationConfigurationValid" xml:space="preserve">
+    <value>接続設定は有効です。</value>
+  </data>
+  <data name="VerificationConfigurationValidatedTerminal" xml:space="preserve">
+    <value>ランタイムおよび認証情報の参照は有効です。保存済みの認証情報は、ターミナルの起動時にのみ取得されます。</value>
+  </data>
+  <data name="VerificationContainerReachable" xml:space="preserve">
+    <value>Docker コンテナに到達できます。</value>
+  </data>
+  <data name="VerificationDistributionReachable" xml:space="preserve">
+    <value>WSL ディストリビューションに到達できます。</value>
+  </data>
+  <data name="VerificationEndpointAuthenticated" xml:space="preserve">
+    <value>SSH エンドポイントで認証が承認されました。</value>
+  </data>
+  <data name="VerificationRuntimeAvailable" xml:space="preserve">
+    <value>必要なローカルランタイムが利用可能です。</value>
+  </data>
+  <data name="WebDavBaseUriLabel" xml:space="preserve">
+    <value>ベース URI</value>
+  </data>
+  <data name="WebDavUsernamePlaceholder" xml:space="preserve">
+    <value>認証が不要な場合は空欄</value>
+  </data>
+  <data name="WireGuardConfigurationCredentialLabel" xml:space="preserve">
+    <value>WireGuard 構成の認証情報</value>
+  </data>
+  <data name="WireGuardConfigurationReferenceRequired" xml:space="preserve">
+    <value>WireGuard 構成の認証情報参照を入力してください。</value>
+  </data>
+  <data name="WorkingDirectoryLabel" xml:space="preserve">
+    <value>作業ディレクトリ</value>
+  </data>
+  <data name="WorkspaceNetworkStatusName" xml:space="preserve">
+    <value>ワークスペースネットワークの状態: {status}</value>
+  </data>
+  <data name="WslDistributionLabel" xml:space="preserve">
+    <value>ディストリビューション</value>
+  </data>
+  <data name="WslDistributionRequired" xml:space="preserve">
+    <value>WSL ディストリビューションは必須です。</value>
+  </data>
+</root>

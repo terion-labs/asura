@@ -1,0 +1,684 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="AddFields" xml:space="preserve">
+    <value>フィールドを追加</value>
+  </data>
+  <data name="AddHeadingEntry" xml:space="preserve">
+    <value>新しいエントリ</value>
+  </data>
+  <data name="AddHeadingFields" xml:space="preserve">
+    <value>新しいフィールド</value>
+  </data>
+  <data name="AddHeadingJson" xml:space="preserve">
+    <value>新しい JSON</value>
+  </data>
+  <data name="AddHeadingMembers" xml:space="preserve">
+    <value>新しいメンバー</value>
+  </data>
+  <data name="AddHeadingSample" xml:space="preserve">
+    <value>新しいサンプル</value>
+  </data>
+  <data name="AddHeadingValue" xml:space="preserve">
+    <value>新しい値</value>
+  </data>
+  <data name="AddHeadingValues" xml:space="preserve">
+    <value>新しい値</value>
+  </data>
+  <data name="AddMembers" xml:space="preserve">
+    <value>メンバーを追加</value>
+  </data>
+  <data name="AddRow" xml:space="preserve">
+    <value>行を追加</value>
+  </data>
+  <data name="AddRowName" xml:space="preserve">
+    <value>別のエントリを追加</value>
+  </data>
+  <data name="AddSample" xml:space="preserve">
+    <value>サンプルを追加</value>
+  </data>
+  <data name="AddValueName" xml:space="preserve">
+    <value>追加する Redis の値</value>
+  </data>
+  <data name="Append" xml:space="preserve">
+    <value>末尾に追加</value>
+  </data>
+  <data name="AppendEntry" xml:space="preserve">
+    <value>エントリを末尾に追加</value>
+  </data>
+  <data name="ApplyTtlName" xml:space="preserve">
+    <value>Redis の TTL を適用</value>
+  </data>
+  <data name="ClosePanel" xml:space="preserve">
+    <value>Redis パネルを閉じる</value>
+  </data>
+  <data name="ClusterDatabaseZeroOnly" xml:space="preserve">
+    <value>Redis Cluster にはデータベース 0 のみが存在します。続行するにはデータベース 0 を選択してください。</value>
+  </data>
+  <data name="CommandFailed" xml:space="preserve">
+    <value>Asura はその Redis コマンドを完了できませんでした。もう一度お試しください。失敗が続く場合は再接続してください。</value>
+  </data>
+  <data name="CommandOutOfMemory" xml:space="preserve">
+    <value>Redis サーバーのメモリが不足しているため、書き込みが拒否されました。サーバーのメモリを解放してから、もう一度お試しください。</value>
+  </data>
+  <data name="CommandPermission" xml:space="preserve">
+    <value>この Redis ユーザーにはそのコマンドを実行する権限がありません。サーバー管理者にアクセス権を依頼するか、別のユーザーとして接続してください。</value>
+  </data>
+  <data name="CommandReadOnly" xml:space="preserve">
+    <value>この Redis サーバーは読み取り専用です。変更を加えるにはプライマリに接続してください。</value>
+  </data>
+  <data name="CommandRefused" xml:space="preserve">
+    <value>Redis がコマンドを拒否しました。入力した値を確認してから、もう一度お試しください。</value>
+  </data>
+  <data name="CommandTimedOut" xml:space="preserve">
+    <value>Redis サーバーが時間内に応答しませんでした。もう一度お試しいただくか、リクエストの範囲を絞ってください。</value>
+  </data>
+  <data name="CommandTls" xml:space="preserve">
+    <value>Redis サーバーへの安全な接続に失敗しました。再接続してから、もう一度お試しください。</value>
+  </data>
+  <data name="CommandUnreachable" xml:space="preserve">
+    <value>Redis サーバーへの接続が失われました。再接続してから、もう一度お試しください。</value>
+  </data>
+  <data name="CommandWrongType" xml:space="preserve">
+    <value>そのキーには現在異なる型の値が保持されています。キーを更新してから、もう一度お試しください。</value>
+  </data>
+  <data name="ConfirmDelete" xml:space="preserve">
+    <value>削除を確定</value>
+  </data>
+  <data name="ConnectDescription" xml:space="preserve">
+    <value>Redis に接続</value>
+  </data>
+  <data name="ConnectFailed" xml:space="preserve">
+    <value>Asura は Redis サーバーに接続できませんでした。接続設定を確認してから、もう一度お試しください。</value>
+  </data>
+  <data name="ConnectPermission" xml:space="preserve">
+    <value>この Redis ユーザーには接続が許可されていません。ユーザー名を確認するか、サーバー管理者にアクセス権を依頼してください。</value>
+  </data>
+  <data name="ConnectRefused" xml:space="preserve">
+    <value>Redis サーバーが接続を拒否しました。接続設定を確認してから、もう一度お試しください。</value>
+  </data>
+  <data name="ConnectTimedOut" xml:space="preserve">
+    <value>Redis サーバーが時間内に応答しませんでした。接続を確認してもう一度お試しください。</value>
+  </data>
+  <data name="ConnectTls" xml:space="preserve">
+    <value>Asura は Redis サーバーへの安全な接続を確立できませんでした。接続の TLS 設定を確認してから、もう一度お試しください。</value>
+  </data>
+  <data name="ConnectUnreachable" xml:space="preserve">
+    <value>Asura は Redis サーバーに到達できませんでした。サーバーが起動していること、およびホストとポートが正しいことを確認してから、もう一度お試しください。</value>
+  </data>
+  <data name="ConnectionStatusConnected" xml:space="preserve">
+    <value>{name} に接続済み</value>
+  </data>
+  <data name="ConnectionStatusConnecting" xml:space="preserve">
+    <value>{name} に接続中</value>
+  </data>
+  <data name="ConnectionStatusFailed" xml:space="preserve">
+    <value>{name} に接続できませんでした</value>
+  </data>
+  <data name="ConnectionStatusNone" xml:space="preserve">
+    <value>接続なし</value>
+  </data>
+  <data name="ConnectionStatusNotConnected" xml:space="preserve">
+    <value>未接続</value>
+  </data>
+  <data name="ConnectionStatusPasswordRequired" xml:space="preserve">
+    <value>{name} にはパスワードが必要です</value>
+  </data>
+  <data name="CreateKey" xml:space="preserve">
+    <value>キーを作成</value>
+  </data>
+  <data name="CreateKeySubmitName" xml:space="preserve">
+    <value>Redis キーを作成</value>
+  </data>
+  <data name="DatabaseOutOfRange" xml:space="preserve">
+    <value>この Redis サーバーにはデータベース 0〜{last} があります。続行するにはそのいずれかを選択してください。</value>
+  </data>
+  <data name="DeleteKey" xml:space="preserve">
+    <value>キーを削除</value>
+  </data>
+  <data name="DeleteKeyName" xml:space="preserve">
+    <value>選択した Redis キーを削除</value>
+  </data>
+  <data name="Disconnect" xml:space="preserve">
+    <value>切断</value>
+  </data>
+  <data name="DisconnectDescription" xml:space="preserve">
+    <value>Redis から切断</value>
+  </data>
+  <data name="DriverDatabaseLabel" xml:space="preserve">
+    <value>論理データベース</value>
+  </data>
+  <data name="EditConnectionName" xml:space="preserve">
+    <value>Redis 接続を編集</value>
+  </data>
+  <data name="EditConnectionTooltip" xml:space="preserve">
+    <value>接続を編集…</value>
+  </data>
+  <data name="EditJsonName" xml:space="preserve">
+    <value>書き戻す Redis JSON ドキュメント</value>
+  </data>
+  <data name="EditValueName" xml:space="preserve">
+    <value>書き戻す Redis の値</value>
+  </data>
+  <data name="EnterAtLeastOneEntry" xml:space="preserve">
+    <value>エントリを少なくとも 1 つ入力してください。</value>
+  </data>
+  <data name="EnterConnectionString" xml:space="preserve">
+    <value>Redis の接続文字列または URL を入力してから、再度接続してください。</value>
+  </data>
+  <data name="EnterDatabaseNumber" xml:space="preserve">
+    <value>0 以上のデータベース番号を入力してから、再度接続してください。</value>
+  </data>
+  <data name="EnterFieldName" xml:space="preserve">
+    <value>フィールド名を入力してください。</value>
+  </data>
+  <data name="EnterFieldNameEveryRow" xml:space="preserve">
+    <value>すべての行にフィールド名を入力してください。</value>
+  </data>
+  <data name="EnterHost" xml:space="preserve">
+    <value>Redis サーバーのホスト名またはアドレスを入力してから、再度接続してください。</value>
+  </data>
+  <data name="EnterKeyName" xml:space="preserve">
+    <value>キー名を入力してください。</value>
+  </data>
+  <data name="EnterNewKeyFieldName" xml:space="preserve">
+    <value>新しいキーのフィールド名を入力してください。</value>
+  </data>
+  <data name="EnterSampleValue" xml:space="preserve">
+    <value>有効な時系列サンプル値を入力してください。</value>
+  </data>
+  <data name="EnterScoreEveryRow" xml:space="preserve">
+    <value>すべての行に有効なソート済みセットのスコアを入力してください。</value>
+  </data>
+  <data name="EnterSortedSetScore" xml:space="preserve">
+    <value>有効なソート済みセットのスコアを入力してください。</value>
+  </data>
+  <data name="EntriesFields" xml:space="preserve">
+    <value>フィールド</value>
+  </data>
+  <data name="EntriesMembers" xml:space="preserve">
+    <value>メンバー</value>
+  </data>
+  <data name="EntriesNotRemovable" xml:space="preserve">
+    <value>この型のエントリは 1 つずつ削除できません。代わりにキー全体を削除してください。</value>
+  </data>
+  <data name="EntriesValues" xml:space="preserve">
+    <value>値</value>
+  </data>
+  <data name="EntryChanged" xml:space="preserve">
+    <value>表示後に Redis エントリが変更されました。Asura は削除する代わりに値を更新しました。</value>
+  </data>
+  <data name="EntryHeadingDocument" xml:space="preserve">
+    <value>ドキュメント</value>
+  </data>
+  <data name="EntryHeadingSelected" xml:space="preserve">
+    <value>選択したエントリ</value>
+  </data>
+  <data name="EntryHeadingValue" xml:space="preserve">
+    <value>値</value>
+  </data>
+  <data name="EntryNotEditable" xml:space="preserve">
+    <value>このエントリは直接変更できません。削除してから追加し直してください。</value>
+  </data>
+  <data name="ErrorNoticeTitle" xml:space="preserve">
+    <value>Redis エラー</value>
+  </data>
+  <data name="ExpiryNotPositive" xml:space="preserve">
+    <value>有効期限は正の秒数で指定してください。</value>
+  </data>
+  <data name="FieldHeader" xml:space="preserve">
+    <value>フィールド</value>
+  </data>
+  <data name="FormFieldLabel" xml:space="preserve">
+    <value>フィールド</value>
+  </data>
+  <data name="FormMemberLabel" xml:space="preserve">
+    <value>メンバー</value>
+  </data>
+  <data name="FormSampleLabel" xml:space="preserve">
+    <value>サンプル</value>
+  </data>
+  <data name="FormScoreLabel" xml:space="preserve">
+    <value>スコア</value>
+  </data>
+  <data name="FormValueLabel" xml:space="preserve">
+    <value>値</value>
+  </data>
+  <data name="IdentityEntry" xml:space="preserve">
+    <value>エントリ</value>
+  </data>
+  <data name="IdentityField" xml:space="preserve">
+    <value>フィールド</value>
+  </data>
+  <data name="IdentityHeader" xml:space="preserve">
+    <value>識別子</value>
+  </data>
+  <data name="IdentityMember" xml:space="preserve">
+    <value>メンバー</value>
+  </data>
+  <data name="IdentityPosition" xml:space="preserve">
+    <value>位置</value>
+  </data>
+  <data name="KeyCount" xml:space="preserve">
+    <value>{count, plural, other {# 件のキー}}</value>
+  </data>
+  <data name="KeyFilterName" xml:space="preserve">
+    <value>Redis キーをフィルタ</value>
+  </data>
+  <data name="KeyFilterTooltip" xml:space="preserve">
+    <value>Glob パターン。Return キーを押すとキー一覧をフィルタします</value>
+  </data>
+  <data name="KeyFilterWatermark" xml:space="preserve">
+    <value>キーをフィルタ (例: user:*)</value>
+  </data>
+  <data name="KeyListSplitterName" xml:space="preserve">
+    <value>Redis キー一覧のサイズを変更</value>
+  </data>
+  <data name="KeyPersistent" xml:space="preserve">
+    <value>永続</value>
+  </data>
+  <data name="KeyRowName" xml:space="preserve">
+    <value>Redis キー {name}</value>
+  </data>
+  <data name="KeySizeUnknown" xml:space="preserve">
+    <value>サイズ不明</value>
+  </data>
+  <data name="KeySnapshotGone" xml:space="preserve">
+    <value>キーは存在しなくなりました。</value>
+  </data>
+  <data name="KeySnapshotJsonLimit" xml:space="preserve">
+    <value>JSON プレビューは {limit} 文字までに制限されています。</value>
+  </data>
+  <data name="KeyTimeToLive" xml:space="preserve">
+    <value>TTL {remaining}</value>
+  </data>
+  <data name="KeyValueName" xml:space="preserve">
+    <value>Redis キーの値</value>
+  </data>
+  <data name="KeysListName" xml:space="preserve">
+    <value>Redis キー</value>
+  </data>
+  <data name="KeysView" xml:space="preserve">
+    <value>キー</value>
+  </data>
+  <data name="KeysViewName" xml:space="preserve">
+    <value>Redis キーを参照</value>
+  </data>
+  <data name="ListElementByPosition" xml:space="preserve">
+    <value>リスト要素は位置で指定されます。</value>
+  </data>
+  <data name="LoadMoreKeys" xml:space="preserve">
+    <value>さらにキーを読み込む</value>
+  </data>
+  <data name="LoadMoreKeysName" xml:space="preserve">
+    <value>さらに Redis キーを読み込む</value>
+  </data>
+  <data name="LogicalDatabaseName" xml:space="preserve">
+    <value>Redis 論理データベース</value>
+  </data>
+  <data name="LogicalDatabaseOption" xml:space="preserve">
+    <value>DB {index}</value>
+  </data>
+  <data name="MessageChannelHeader" xml:space="preserve">
+    <value>チャンネル</value>
+  </data>
+  <data name="MessagePayloadHeader" xml:space="preserve">
+    <value>ペイロード</value>
+  </data>
+  <data name="MessageTimeHeader" xml:space="preserve">
+    <value>時刻</value>
+  </data>
+  <data name="MessagesListName" xml:space="preserve">
+    <value>Redis メッセージ</value>
+  </data>
+  <data name="NewKeyAddRowName" xml:space="preserve">
+    <value>新しいキーのエントリを追加</value>
+  </data>
+  <data name="NewKeyJsonName" xml:space="preserve">
+    <value>新しい Redis JSON ドキュメント</value>
+  </data>
+  <data name="NewKeyName" xml:space="preserve">
+    <value>Redis キーを作成</value>
+  </data>
+  <data name="NewKeyNameLabel" xml:space="preserve">
+    <value>キー</value>
+  </data>
+  <data name="NewKeyNameName" xml:space="preserve">
+    <value>新しい Redis キー名</value>
+  </data>
+  <data name="NewKeyRemoveRowName" xml:space="preserve">
+    <value>この新しいキーのエントリを削除</value>
+  </data>
+  <data name="NewKeyTitle" xml:space="preserve">
+    <value>新しいキー</value>
+  </data>
+  <data name="NewKeyTooltip" xml:space="preserve">
+    <value>新しいキー…</value>
+  </data>
+  <data name="NewKeyTtlHint" xml:space="preserve">
+    <value>有効期限を設定しない場合は空のままにしてください。</value>
+  </data>
+  <data name="NewKeyTtlName" xml:space="preserve">
+    <value>新しい Redis キーの TTL (秒)</value>
+  </data>
+  <data name="NewKeyTypeName" xml:space="preserve">
+    <value>新しい Redis キーの型</value>
+  </data>
+  <data name="NewKeyValueName" xml:space="preserve">
+    <value>新しい Redis キーの値</value>
+  </data>
+  <data name="NoConnectionHint" xml:space="preserve">
+    <value>接続がありません — 接続メニューから選択してください。</value>
+  </data>
+  <data name="NoEntriesBody" xml:space="preserve">
+    <value>このページに表示できるエントリがこのキーにはありません。</value>
+  </data>
+  <data name="NoEntriesHeading" xml:space="preserve">
+    <value>エントリがありません</value>
+  </data>
+  <data name="NoKeySelectedBody" xml:space="preserve">
+    <value>値は 1 ページずつ読み込まれ、各キーの型に合わせた編集ができます。</value>
+  </data>
+  <data name="NoKeySelectedHeading" xml:space="preserve">
+    <value>Redis キーを選択してください</value>
+  </data>
+  <data name="NoKeysBody" xml:space="preserve">
+    <value>接続してからスキャンしてください。上のパターンに一致するキーのみが読み込まれます。</value>
+  </data>
+  <data name="NoKeysHeading" xml:space="preserve">
+    <value>キーがまだありません</value>
+  </data>
+  <data name="NoMessagesBody" xml:space="preserve">
+    <value>新しい順に表示されます。パネルには受信した最新の 500 件のメッセージが保持されます。</value>
+  </data>
+  <data name="NoMessagesHeading" xml:space="preserve">
+    <value>メッセージがありません</value>
+  </data>
+  <data name="NoResultsBody" xml:space="preserve">
+    <value>インデックスを選択してクエリを実行してください。</value>
+  </data>
+  <data name="NoResultsHeading" xml:space="preserve">
+    <value>結果がありません</value>
+  </data>
+  <data name="NoSshTunnels" xml:space="preserve">
+    <value>このビルドの Asura では SSH トンネルを開けません。代わりに Redis サーバーへの直接接続を選択してください。</value>
+  </data>
+  <data name="PanelName" xml:space="preserve">
+    <value>Redis パネル</value>
+  </data>
+  <data name="PubSubDeliveryNote" xml:space="preserve">
+    <value>最大 1 回配信: サブスクライブ解除中に送信されたメッセージは失われます。</value>
+  </data>
+  <data name="PubSubView" xml:space="preserve">
+    <value>Pub/Sub</value>
+  </data>
+  <data name="PubSubViewName" xml:space="preserve">
+    <value>Redis の Pub/Sub を表示</value>
+  </data>
+  <data name="Publish" xml:space="preserve">
+    <value>パブリッシュ</value>
+  </data>
+  <data name="PublishChannelName" xml:space="preserve">
+    <value>パブリッシュ先の Redis チャンネル</value>
+  </data>
+  <data name="PublishChannelWatermark" xml:space="preserve">
+    <value>チャンネル</value>
+  </data>
+  <data name="PublishHeading" xml:space="preserve">
+    <value>パブリッシュ</value>
+  </data>
+  <data name="PublishName" xml:space="preserve">
+    <value>Redis メッセージをパブリッシュ</value>
+  </data>
+  <data name="PublishPayloadName" xml:space="preserve">
+    <value>Redis メッセージのペイロード</value>
+  </data>
+  <data name="PublishPayloadWatermark" xml:space="preserve">
+    <value>ペイロード</value>
+  </data>
+  <data name="PublishSharded" xml:space="preserve">
+    <value>シャード</value>
+  </data>
+  <data name="PublishShardedName" xml:space="preserve">
+    <value>シャードチャンネルにパブリッシュ</value>
+  </data>
+  <data name="RedisSubscriptionKindChannel" xml:space="preserve">
+    <value>チャンネル</value>
+  </data>
+  <data name="RedisSubscriptionKindPattern" xml:space="preserve">
+    <value>パターン</value>
+  </data>
+  <data name="RedisSubscriptionKindShard" xml:space="preserve">
+    <value>シャード</value>
+  </data>
+  <data name="RefreshIndexes" xml:space="preserve">
+    <value>インデックスを更新</value>
+  </data>
+  <data name="RefreshIndexesName" xml:space="preserve">
+    <value>Redis 検索インデックスを更新</value>
+  </data>
+  <data name="RemoveEntry" xml:space="preserve">
+    <value>エントリを削除</value>
+  </data>
+  <data name="RemoveEntryName" xml:space="preserve">
+    <value>選択した Redis エントリを削除</value>
+  </data>
+  <data name="RemoveField" xml:space="preserve">
+    <value>フィールドを削除</value>
+  </data>
+  <data name="RemoveMember" xml:space="preserve">
+    <value>メンバーを削除</value>
+  </data>
+  <data name="RemoveRowName" xml:space="preserve">
+    <value>このエントリを削除</value>
+  </data>
+  <data name="RemoveRowTooltip" xml:space="preserve">
+    <value>この行を削除</value>
+  </data>
+  <data name="RemoveValue" xml:space="preserve">
+    <value>値を削除</value>
+  </data>
+  <data name="ReplaceDocument" xml:space="preserve">
+    <value>ドキュメントを置換</value>
+  </data>
+  <data name="ReplaceMember" xml:space="preserve">
+    <value>メンバーを置換</value>
+  </data>
+  <data name="RestartScanName" xml:space="preserve">
+    <value>Redis キースキャンを再開</value>
+  </data>
+  <data name="RestartScanTooltip" xml:space="preserve">
+    <value>スキャンを再開</value>
+  </data>
+  <data name="RunSearchName" xml:space="preserve">
+    <value>Redis 検索を実行</value>
+  </data>
+  <data name="SaveConnectionFailed" xml:space="preserve">
+    <value>Asura は {store} に接続を保存できませんでした。以前に保存された接続は変更されていません。</value>
+  </data>
+  <data name="SaveConnectionFailedCleanup" xml:space="preserve">
+    <value>Asura は {store} に接続を保存できませんでした。以前に保存された接続は変更されていません。「セキュリティとシークレット」で未使用の復旧用認証情報を削除する必要がある場合があります。</value>
+  </data>
+  <data name="SaveField" xml:space="preserve">
+    <value>フィールドを保存</value>
+  </data>
+  <data name="SaveMember" xml:space="preserve">
+    <value>メンバーを保存</value>
+  </data>
+  <data name="SaveValue" xml:space="preserve">
+    <value>値を保存</value>
+  </data>
+  <data name="ScanComplete" xml:space="preserve">
+    <value>{count, plural, other {スキャン完了 · # 件のキーを読み込み済み}}</value>
+  </data>
+  <data name="ScanLive" xml:space="preserve">
+    <value>{count, plural, other {# 件のキーを読み込み済み · ライブ SCAN}}</value>
+  </data>
+  <data name="ScanProgressName" xml:space="preserve">
+    <value>Redis キースキャンの進行状況</value>
+  </data>
+  <data name="ScoreHeader" xml:space="preserve">
+    <value>スコア</value>
+  </data>
+  <data name="SearchDocumentHeader" xml:space="preserve">
+    <value>ドキュメント</value>
+  </data>
+  <data name="SearchIndexLabel" xml:space="preserve">
+    <value>インデックス</value>
+  </data>
+  <data name="SearchIndexName" xml:space="preserve">
+    <value>Redis 検索インデックス</value>
+  </data>
+  <data name="SearchMatched" xml:space="preserve">
+    <value>検索で {total, number} 件一致しました</value>
+  </data>
+  <data name="SearchMatchedTruncated" xml:space="preserve">
+    <value>検索で {total, number} 件一致しました (最初の 200 件を表示)</value>
+  </data>
+  <data name="SearchQueryLabel" xml:space="preserve">
+    <value>クエリ</value>
+  </data>
+  <data name="SearchQueryName" xml:space="preserve">
+    <value>Redis 検索クエリ</value>
+  </data>
+  <data name="SearchResultHeader" xml:space="preserve">
+    <value>結果</value>
+  </data>
+  <data name="SearchResultsName" xml:space="preserve">
+    <value>Redis 検索結果</value>
+  </data>
+  <data name="SearchUnavailableBody" xml:space="preserve">
+    <value>このサーバーは FT.SEARCH に対応していないか、ご使用の Redis ユーザーでは対応コマンドを確認できません。</value>
+  </data>
+  <data name="SearchUnavailableHeading" xml:space="preserve">
+    <value>Redis Search を利用できません</value>
+  </data>
+  <data name="SearchView" xml:space="preserve">
+    <value>検索</value>
+  </data>
+  <data name="SearchViewName" xml:space="preserve">
+    <value>Redis 検索インデックスにクエリを実行</value>
+  </data>
+  <data name="SelectConnection" xml:space="preserve">
+    <value>接続を選択</value>
+  </data>
+  <data name="SelectKeyHint" xml:space="preserve">
+    <value>値を確認するにはキーを選択してください。</value>
+  </data>
+  <data name="SelectRowHint" xml:space="preserve">
+    <value>編集するには上の行を選択してください。</value>
+  </data>
+  <data name="SelectedEntryName" xml:space="preserve">
+    <value>選択中の Redis エントリ</value>
+  </data>
+  <data name="SelectedKeyName" xml:space="preserve">
+    <value>選択中の Redis キー</value>
+  </data>
+  <data name="ServerFacts" xml:space="preserve">
+    <value>Redis {version} · {topology} · DB {database}</value>
+  </data>
+  <data name="ServerSummaryName" xml:space="preserve">
+    <value>Redis サーバーの概要</value>
+  </data>
+  <data name="SetValue" xml:space="preserve">
+    <value>値を設定</value>
+  </data>
+  <data name="StateName" xml:space="preserve">
+    <value>Redis の状態</value>
+  </data>
+  <data name="StatusConnected" xml:space="preserve">
+    <value>接続済み</value>
+  </data>
+  <data name="StatusConnecting" xml:space="preserve">
+    <value>接続中</value>
+  </data>
+  <data name="StatusConnectionFailed" xml:space="preserve">
+    <value>接続に失敗しました</value>
+  </data>
+  <data name="StatusDisconnected" xml:space="preserve">
+    <value>切断済み</value>
+  </data>
+  <data name="StatusPasswordRequired" xml:space="preserve">
+    <value>パスワードが必要です</value>
+  </data>
+  <data name="Subscribe" xml:space="preserve">
+    <value>サブスクライブ</value>
+  </data>
+  <data name="SubscribeHeading" xml:space="preserve">
+    <value>サブスクライブ</value>
+  </data>
+  <data name="SubscribeName" xml:space="preserve">
+    <value>Redis チャンネルをサブスクライブ</value>
+  </data>
+  <data name="SubscribeTargetName" xml:space="preserve">
+    <value>Redis チャンネルまたはパターン</value>
+  </data>
+  <data name="SubscribeTargetWatermark" xml:space="preserve">
+    <value>チャンネルまたはパターン</value>
+  </data>
+  <data name="SubscriptionKindName" xml:space="preserve">
+    <value>Redis サブスクリプションの種類</value>
+  </data>
+  <data name="SubscriptionsListName" xml:space="preserve">
+    <value>Redis サブスクリプション</value>
+  </data>
+  <data name="TcpOnly" xml:space="preserve">
+    <value>Asura は TCP 経由でのみ Redis に接続します。サーバーのホストとポートを入力してください。</value>
+  </data>
+  <data name="TopologyCluster" xml:space="preserve">
+    <value>クラスター</value>
+  </data>
+  <data name="TopologySentinel" xml:space="preserve">
+    <value>Sentinel</value>
+  </data>
+  <data name="TopologyStandalone" xml:space="preserve">
+    <value>スタンドアロン</value>
+  </data>
+  <data name="TopologyUnknown" xml:space="preserve">
+    <value>不明</value>
+  </data>
+  <data name="TtlName" xml:space="preserve">
+    <value>Redis の TTL (秒)</value>
+  </data>
+  <data name="TtlSecondsLabel" xml:space="preserve">
+    <value>TTL (秒)</value>
+  </data>
+  <data name="TtlTooltip" xml:space="preserve">
+    <value>キーが期限切れになるまでの秒数。有効期限を削除するには空のままにしてください。</value>
+  </data>
+  <data name="UnknownVersion" xml:space="preserve">
+    <value>不明</value>
+  </data>
+  <data name="Unsubscribe" xml:space="preserve">
+    <value>サブスクライブ解除</value>
+  </data>
+  <data name="UnsubscribeName" xml:space="preserve">
+    <value>選択した Redis サブスクリプションを解除</value>
+  </data>
+  <data name="UnsupportedNewKeyType" xml:space="preserve">
+    <value>Asura はその型のキーを作成できません。別の型を選択してください。</value>
+  </data>
+  <data name="ViewPickerName" xml:space="preserve">
+    <value>Redis ビュー</value>
+  </data>
+  <data name="WithServerReply" xml:space="preserve">
+    <value>{message} Redis からの応答: {reply}</value>
+  </data>
+  <data name="WriteBackName" xml:space="preserve">
+    <value>編集した Redis の値を書き戻す</value>
+  </data>
+  <data name="WriteValueName" xml:space="preserve">
+    <value>Redis の値を書き込む</value>
+  </data>
+</root>

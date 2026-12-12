@@ -339,7 +339,7 @@ public sealed class WorkspaceIsolationEgressGuardTests
 
         Assert.True(result.IsEnforced);
         Assert.Equal("workspace_proxy_route_setup_failed", result.Error?.StableCode);
-        Assert.Contains("could not be confirmed", result.Error?.Message, StringComparison.Ordinal);
+        Assert.Contains("couldn't be confirmed", result.Error?.Message, StringComparison.Ordinal);
     }
 
     [Fact]

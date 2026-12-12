@@ -1,0 +1,684 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="AddFields" xml:space="preserve">
+    <value>Mezők hozzáadása</value>
+  </data>
+  <data name="AddHeadingEntry" xml:space="preserve">
+    <value>Új bejegyzés</value>
+  </data>
+  <data name="AddHeadingFields" xml:space="preserve">
+    <value>Új mezők</value>
+  </data>
+  <data name="AddHeadingJson" xml:space="preserve">
+    <value>Új json</value>
+  </data>
+  <data name="AddHeadingMembers" xml:space="preserve">
+    <value>Új tagok</value>
+  </data>
+  <data name="AddHeadingSample" xml:space="preserve">
+    <value>Új minta</value>
+  </data>
+  <data name="AddHeadingValue" xml:space="preserve">
+    <value>Új érték</value>
+  </data>
+  <data name="AddHeadingValues" xml:space="preserve">
+    <value>Új értékek</value>
+  </data>
+  <data name="AddMembers" xml:space="preserve">
+    <value>Tagok hozzáadása</value>
+  </data>
+  <data name="AddRow" xml:space="preserve">
+    <value>Sor hozzáadása</value>
+  </data>
+  <data name="AddRowName" xml:space="preserve">
+    <value>További bejegyzés hozzáadása</value>
+  </data>
+  <data name="AddSample" xml:space="preserve">
+    <value>Minta hozzáadása</value>
+  </data>
+  <data name="AddValueName" xml:space="preserve">
+    <value>Hozzáadandó Redis-érték</value>
+  </data>
+  <data name="Append" xml:space="preserve">
+    <value>Hozzáfűzés</value>
+  </data>
+  <data name="AppendEntry" xml:space="preserve">
+    <value>Bejegyzés hozzáfűzése</value>
+  </data>
+  <data name="ApplyTtlName" xml:space="preserve">
+    <value>Redis-élettartam (TTL) alkalmazása</value>
+  </data>
+  <data name="ClosePanel" xml:space="preserve">
+    <value>Redis-panel bezárása</value>
+  </data>
+  <data name="ClusterDatabaseZeroOnly" xml:space="preserve">
+    <value>A Redis Clusterben csak a 0-s adatbázis létezik. A folytatáshoz válassza a 0-s adatbázist.</value>
+  </data>
+  <data name="CommandFailed" xml:space="preserve">
+    <value>Az Asura nem tudta végrehajtani ezt a Redis-parancsot. Próbálja újra; ha továbbra is sikertelen, csatlakozzon újra.</value>
+  </data>
+  <data name="CommandOutOfMemory" xml:space="preserve">
+    <value>A Redis-kiszolgáló memóriája elfogyott, ezért elutasította az írást. Szabadítson fel memóriát a kiszolgálón, majd próbálja újra.</value>
+  </data>
+  <data name="CommandPermission" xml:space="preserve">
+    <value>Ez a Redis-felhasználó nem jogosult a parancs futtatására. Kérjen hozzáférést a kiszolgáló rendszergazdájától, vagy csatlakozzon másik felhasználóként.</value>
+  </data>
+  <data name="CommandReadOnly" xml:space="preserve">
+    <value>Ez a Redis-kiszolgáló csak olvasható. Módosításokhoz csatlakozzon az elsődleges példányhoz.</value>
+  </data>
+  <data name="CommandRefused" xml:space="preserve">
+    <value>A Redis elutasította a parancsot. Ellenőrizze a megadott értékeket, majd próbálja újra.</value>
+  </data>
+  <data name="CommandTimedOut" xml:space="preserve">
+    <value>A Redis-kiszolgáló nem válaszolt időben. Próbálja újra, vagy szűkítse a kérést.</value>
+  </data>
+  <data name="CommandTls" xml:space="preserve">
+    <value>A Redis-kiszolgálóval létesített biztonságos kapcsolat meghiúsult. Csatlakozzon újra, majd próbálja meg ismét.</value>
+  </data>
+  <data name="CommandUnreachable" xml:space="preserve">
+    <value>Megszakadt a kapcsolat a Redis-kiszolgálóval. Csatlakozzon újra, majd próbálja meg ismét.</value>
+  </data>
+  <data name="CommandWrongType" xml:space="preserve">
+    <value>Ez a kulcs már más típusú értéket tárol. Frissítse a kulcsot, majd próbálja újra.</value>
+  </data>
+  <data name="ConfirmDelete" xml:space="preserve">
+    <value>Törlés megerősítése</value>
+  </data>
+  <data name="ConnectDescription" xml:space="preserve">
+    <value>Csatlakozás a Redishez</value>
+  </data>
+  <data name="ConnectFailed" xml:space="preserve">
+    <value>Az Asura nem tudott csatlakozni a Redis-kiszolgálóhoz. Ellenőrizze a kapcsolat beállításait, majd próbálja újra.</value>
+  </data>
+  <data name="ConnectPermission" xml:space="preserve">
+    <value>Ez a Redis-felhasználó nem jogosult a csatlakozásra. Ellenőrizze a felhasználónevet, vagy kérjen hozzáférést a kiszolgáló rendszergazdájától.</value>
+  </data>
+  <data name="ConnectRefused" xml:space="preserve">
+    <value>A Redis-kiszolgáló elutasította a kapcsolatot. Ellenőrizze a kapcsolat beállításait, majd próbálja újra.</value>
+  </data>
+  <data name="ConnectTimedOut" xml:space="preserve">
+    <value>A Redis-kiszolgáló nem válaszolt időben. Ellenőrizze a kapcsolatot, majd próbálja újra.</value>
+  </data>
+  <data name="ConnectTls" xml:space="preserve">
+    <value>Az Asura nem tudott biztonságos kapcsolatot létesíteni a Redis-kiszolgálóval. Ellenőrizze a kapcsolat TLS-beállításait, majd próbálja újra.</value>
+  </data>
+  <data name="ConnectUnreachable" xml:space="preserve">
+    <value>Az Asura nem érte el a Redis-kiszolgálót. Ellenőrizze, hogy fut-e, valamint helyes-e a kiszolgálónév és a port, majd próbálja újra.</value>
+  </data>
+  <data name="ConnectionStatusConnected" xml:space="preserve">
+    <value>Csatlakozva ehhez: {name}</value>
+  </data>
+  <data name="ConnectionStatusConnecting" xml:space="preserve">
+    <value>Csatlakozás ehhez: {name}</value>
+  </data>
+  <data name="ConnectionStatusFailed" xml:space="preserve">
+    <value>Nem sikerült csatlakozni ehhez: {name}</value>
+  </data>
+  <data name="ConnectionStatusNone" xml:space="preserve">
+    <value>Nincs kapcsolat</value>
+  </data>
+  <data name="ConnectionStatusNotConnected" xml:space="preserve">
+    <value>Nincs csatlakoztatva</value>
+  </data>
+  <data name="ConnectionStatusPasswordRequired" xml:space="preserve">
+    <value>{name}: jelszó szükséges</value>
+  </data>
+  <data name="CreateKey" xml:space="preserve">
+    <value>Kulcs létrehozása</value>
+  </data>
+  <data name="CreateKeySubmitName" xml:space="preserve">
+    <value>Redis-kulcs létrehozása</value>
+  </data>
+  <data name="DatabaseOutOfRange" xml:space="preserve">
+    <value>Ezen a Redis-kiszolgálón 0 és {last} közötti adatbázisok érhetők el. A folytatáshoz válasszon ezek közül.</value>
+  </data>
+  <data name="DeleteKey" xml:space="preserve">
+    <value>Kulcs törlése</value>
+  </data>
+  <data name="DeleteKeyName" xml:space="preserve">
+    <value>A kijelölt Redis-kulcs törlése</value>
+  </data>
+  <data name="Disconnect" xml:space="preserve">
+    <value>Kapcsolat bontása</value>
+  </data>
+  <data name="DisconnectDescription" xml:space="preserve">
+    <value>Kapcsolat bontása a Redisszel</value>
+  </data>
+  <data name="DriverDatabaseLabel" xml:space="preserve">
+    <value>Logikai adatbázis</value>
+  </data>
+  <data name="EditConnectionName" xml:space="preserve">
+    <value>Redis-kapcsolat szerkesztése</value>
+  </data>
+  <data name="EditConnectionTooltip" xml:space="preserve">
+    <value>Kapcsolat szerkesztése…</value>
+  </data>
+  <data name="EditJsonName" xml:space="preserve">
+    <value>A visszaírandó Redis JSON-dokumentum</value>
+  </data>
+  <data name="EditValueName" xml:space="preserve">
+    <value>A visszaírandó Redis-érték</value>
+  </data>
+  <data name="EnterAtLeastOneEntry" xml:space="preserve">
+    <value>Adjon meg legalább egy bejegyzést.</value>
+  </data>
+  <data name="EnterConnectionString" xml:space="preserve">
+    <value>Adjon meg egy Redis kapcsolati karakterláncot vagy URL-t, majd csatlakozzon újra.</value>
+  </data>
+  <data name="EnterDatabaseNumber" xml:space="preserve">
+    <value>Adjon meg egy legalább 0 értékű adatbázisszámot, majd csatlakozzon újra.</value>
+  </data>
+  <data name="EnterFieldName" xml:space="preserve">
+    <value>Adjon meg egy mezőnevet.</value>
+  </data>
+  <data name="EnterFieldNameEveryRow" xml:space="preserve">
+    <value>Minden sorhoz adjon meg egy mezőnevet.</value>
+  </data>
+  <data name="EnterHost" xml:space="preserve">
+    <value>Adja meg a Redis-kiszolgáló gépnevét vagy címét, majd csatlakozzon újra.</value>
+  </data>
+  <data name="EnterKeyName" xml:space="preserve">
+    <value>Adjon meg egy kulcsnevet.</value>
+  </data>
+  <data name="EnterNewKeyFieldName" xml:space="preserve">
+    <value>Adjon meg egy mezőnevet az új kulcshoz.</value>
+  </data>
+  <data name="EnterSampleValue" xml:space="preserve">
+    <value>Adjon meg egy érvényes idősor-mintaértéket.</value>
+  </data>
+  <data name="EnterScoreEveryRow" xml:space="preserve">
+    <value>Minden sorhoz adjon meg egy érvényes pontszámot a rendezett halmazhoz.</value>
+  </data>
+  <data name="EnterSortedSetScore" xml:space="preserve">
+    <value>Adjon meg egy érvényes pontszámot a rendezett halmazhoz.</value>
+  </data>
+  <data name="EntriesFields" xml:space="preserve">
+    <value>Mezők</value>
+  </data>
+  <data name="EntriesMembers" xml:space="preserve">
+    <value>Tagok</value>
+  </data>
+  <data name="EntriesNotRemovable" xml:space="preserve">
+    <value>Az ilyen típusú bejegyzések nem távolíthatók el egyesével. Törölje inkább a teljes kulcsot.</value>
+  </data>
+  <data name="EntriesValues" xml:space="preserve">
+    <value>Értékek</value>
+  </data>
+  <data name="EntryChanged" xml:space="preserve">
+    <value>A Redis-bejegyzés megváltozott a megjelenítése óta. Az Asura törlés helyett frissítette az értéket.</value>
+  </data>
+  <data name="EntryHeadingDocument" xml:space="preserve">
+    <value>Dokumentum</value>
+  </data>
+  <data name="EntryHeadingSelected" xml:space="preserve">
+    <value>Kijelölt bejegyzés</value>
+  </data>
+  <data name="EntryHeadingValue" xml:space="preserve">
+    <value>Érték</value>
+  </data>
+  <data name="EntryNotEditable" xml:space="preserve">
+    <value>Ez a bejegyzés nem módosítható helyben. Törölje, majd adja hozzá újra.</value>
+  </data>
+  <data name="ErrorNoticeTitle" xml:space="preserve">
+    <value>Redis-hiba</value>
+  </data>
+  <data name="ExpiryNotPositive" xml:space="preserve">
+    <value>A lejáratnak pozitív másodpercértéknek kell lennie.</value>
+  </data>
+  <data name="FieldHeader" xml:space="preserve">
+    <value>Mező</value>
+  </data>
+  <data name="FormFieldLabel" xml:space="preserve">
+    <value>Mező</value>
+  </data>
+  <data name="FormMemberLabel" xml:space="preserve">
+    <value>Tag</value>
+  </data>
+  <data name="FormSampleLabel" xml:space="preserve">
+    <value>Minta</value>
+  </data>
+  <data name="FormScoreLabel" xml:space="preserve">
+    <value>Pontszám</value>
+  </data>
+  <data name="FormValueLabel" xml:space="preserve">
+    <value>Érték</value>
+  </data>
+  <data name="IdentityEntry" xml:space="preserve">
+    <value>Bejegyzés</value>
+  </data>
+  <data name="IdentityField" xml:space="preserve">
+    <value>Mező</value>
+  </data>
+  <data name="IdentityHeader" xml:space="preserve">
+    <value>Azonosító</value>
+  </data>
+  <data name="IdentityMember" xml:space="preserve">
+    <value>Tag</value>
+  </data>
+  <data name="IdentityPosition" xml:space="preserve">
+    <value>Pozíció</value>
+  </data>
+  <data name="KeyCount" xml:space="preserve">
+    <value>{count, plural, one {# kulcs} other {# kulcs}}</value>
+  </data>
+  <data name="KeyFilterName" xml:space="preserve">
+    <value>Redis-kulcsok szűrése</value>
+  </data>
+  <data name="KeyFilterTooltip" xml:space="preserve">
+    <value>Glob minta; nyomja meg az Enter billentyűt a kulcslista szűréséhez</value>
+  </data>
+  <data name="KeyFilterWatermark" xml:space="preserve">
+    <value>Kulcsok szűrése, pl. user:*</value>
+  </data>
+  <data name="KeyListSplitterName" xml:space="preserve">
+    <value>A Redis-kulcsok listájának átméretezése</value>
+  </data>
+  <data name="KeyPersistent" xml:space="preserve">
+    <value>állandó</value>
+  </data>
+  <data name="KeyRowName" xml:space="preserve">
+    <value>Redis-kulcs: {name}</value>
+  </data>
+  <data name="KeySizeUnknown" xml:space="preserve">
+    <value>méret ismeretlen</value>
+  </data>
+  <data name="KeySnapshotGone" xml:space="preserve">
+    <value>A kulcs már nem létezik.</value>
+  </data>
+  <data name="KeySnapshotJsonLimit" xml:space="preserve">
+    <value>A JSON-előnézet legfeljebb {limit} karaktert jelenít meg.</value>
+  </data>
+  <data name="KeyTimeToLive" xml:space="preserve">
+    <value>TTL {remaining}</value>
+  </data>
+  <data name="KeyValueName" xml:space="preserve">
+    <value>Redis-kulcs értéke</value>
+  </data>
+  <data name="KeysListName" xml:space="preserve">
+    <value>Redis-kulcsok</value>
+  </data>
+  <data name="KeysView" xml:space="preserve">
+    <value>Kulcsok</value>
+  </data>
+  <data name="KeysViewName" xml:space="preserve">
+    <value>Redis-kulcsok tallózása</value>
+  </data>
+  <data name="ListElementByPosition" xml:space="preserve">
+    <value>A listaelemeket a pozíciójuk azonosítja.</value>
+  </data>
+  <data name="LoadMoreKeys" xml:space="preserve">
+    <value>További kulcsok betöltése</value>
+  </data>
+  <data name="LoadMoreKeysName" xml:space="preserve">
+    <value>További Redis-kulcsok betöltése</value>
+  </data>
+  <data name="LogicalDatabaseName" xml:space="preserve">
+    <value>Redis logikai adatbázis</value>
+  </data>
+  <data name="LogicalDatabaseOption" xml:space="preserve">
+    <value>DB {index}</value>
+  </data>
+  <data name="MessageChannelHeader" xml:space="preserve">
+    <value>Csatorna</value>
+  </data>
+  <data name="MessagePayloadHeader" xml:space="preserve">
+    <value>Tartalom</value>
+  </data>
+  <data name="MessageTimeHeader" xml:space="preserve">
+    <value>Időpont</value>
+  </data>
+  <data name="MessagesListName" xml:space="preserve">
+    <value>Redis-üzenetek</value>
+  </data>
+  <data name="NewKeyAddRowName" xml:space="preserve">
+    <value>További bejegyzés hozzáadása az új kulcshoz</value>
+  </data>
+  <data name="NewKeyJsonName" xml:space="preserve">
+    <value>Új Redis JSON-dokumentum</value>
+  </data>
+  <data name="NewKeyName" xml:space="preserve">
+    <value>Redis-kulcs létrehozása</value>
+  </data>
+  <data name="NewKeyNameLabel" xml:space="preserve">
+    <value>Kulcs</value>
+  </data>
+  <data name="NewKeyNameName" xml:space="preserve">
+    <value>Az új Redis-kulcs neve</value>
+  </data>
+  <data name="NewKeyRemoveRowName" xml:space="preserve">
+    <value>Bejegyzés eltávolítása az új kulcsból</value>
+  </data>
+  <data name="NewKeyTitle" xml:space="preserve">
+    <value>Új kulcs</value>
+  </data>
+  <data name="NewKeyTooltip" xml:space="preserve">
+    <value>Új kulcs…</value>
+  </data>
+  <data name="NewKeyTtlHint" xml:space="preserve">
+    <value>Hagyja üresen, ha nem szeretne lejáratot.</value>
+  </data>
+  <data name="NewKeyTtlName" xml:space="preserve">
+    <value>Az új Redis-kulcs élettartama másodpercben</value>
+  </data>
+  <data name="NewKeyTypeName" xml:space="preserve">
+    <value>Az új Redis-kulcs típusa</value>
+  </data>
+  <data name="NewKeyValueName" xml:space="preserve">
+    <value>Az új Redis-kulcs értéke</value>
+  </data>
+  <data name="NoConnectionHint" xml:space="preserve">
+    <value>Nincs kapcsolat — válasszon egyet a kapcsolat menüből.</value>
+  </data>
+  <data name="NoEntriesBody" xml:space="preserve">
+    <value>Ennek a kulcsnak nincsenek megjeleníthető bejegyzései ezen az oldalon.</value>
+  </data>
+  <data name="NoEntriesHeading" xml:space="preserve">
+    <value>Nincsenek bejegyzések</value>
+  </data>
+  <data name="NoKeySelectedBody" xml:space="preserve">
+    <value>Az értékek oldalanként töltődnek be, a szerkesztés pedig minden kulcstípushoz igazodik.</value>
+  </data>
+  <data name="NoKeySelectedHeading" xml:space="preserve">
+    <value>Válasszon egy Redis-kulcsot</value>
+  </data>
+  <data name="NoKeysBody" xml:space="preserve">
+    <value>Csatlakozzon, majd indítson pásztázást. Csak a fenti mintára illeszkedő kulcsok töltődnek be.</value>
+  </data>
+  <data name="NoKeysHeading" xml:space="preserve">
+    <value>Még nincsenek kulcsok</value>
+  </data>
+  <data name="NoMessagesBody" xml:space="preserve">
+    <value>Legújabb elöl. A panel a legutóbbi 500 beérkezett üzenetet őrzi meg.</value>
+  </data>
+  <data name="NoMessagesHeading" xml:space="preserve">
+    <value>Nincsenek üzenetek</value>
+  </data>
+  <data name="NoResultsBody" xml:space="preserve">
+    <value>Válasszon egy indexet, és futtasson lekérdezést.</value>
+  </data>
+  <data name="NoResultsHeading" xml:space="preserve">
+    <value>Nincs találat</value>
+  </data>
+  <data name="NoSshTunnels" xml:space="preserve">
+    <value>Az Asura jelenlegi buildje nem tud SSH-alagutakat nyitni. Válasszon inkább közvetlen kapcsolatot a Redis-kiszolgálóhoz.</value>
+  </data>
+  <data name="PanelName" xml:space="preserve">
+    <value>Redis-panel</value>
+  </data>
+  <data name="PubSubDeliveryNote" xml:space="preserve">
+    <value>Legfeljebb egyszeri kézbesítés: a leiratkozott állapotban küldött üzenetek elvesznek.</value>
+  </data>
+  <data name="PubSubView" xml:space="preserve">
+    <value>Pub/Sub</value>
+  </data>
+  <data name="PubSubViewName" xml:space="preserve">
+    <value>Redis közzététel és feliratkozás megjelenítése</value>
+  </data>
+  <data name="Publish" xml:space="preserve">
+    <value>Közzététel</value>
+  </data>
+  <data name="PublishChannelName" xml:space="preserve">
+    <value>Redis-csatorna a közzétételhez</value>
+  </data>
+  <data name="PublishChannelWatermark" xml:space="preserve">
+    <value>Csatorna</value>
+  </data>
+  <data name="PublishHeading" xml:space="preserve">
+    <value>Közzététel</value>
+  </data>
+  <data name="PublishName" xml:space="preserve">
+    <value>Redis-üzenet közzététele</value>
+  </data>
+  <data name="PublishPayloadName" xml:space="preserve">
+    <value>Redis-üzenet tartalma</value>
+  </data>
+  <data name="PublishPayloadWatermark" xml:space="preserve">
+    <value>Tartalom</value>
+  </data>
+  <data name="PublishSharded" xml:space="preserve">
+    <value>Shardolt</value>
+  </data>
+  <data name="PublishShardedName" xml:space="preserve">
+    <value>Közzététel a shard-csatornán</value>
+  </data>
+  <data name="RedisSubscriptionKindChannel" xml:space="preserve">
+    <value>Csatorna</value>
+  </data>
+  <data name="RedisSubscriptionKindPattern" xml:space="preserve">
+    <value>Minta</value>
+  </data>
+  <data name="RedisSubscriptionKindShard" xml:space="preserve">
+    <value>Shard</value>
+  </data>
+  <data name="RefreshIndexes" xml:space="preserve">
+    <value>Indexek frissítése</value>
+  </data>
+  <data name="RefreshIndexesName" xml:space="preserve">
+    <value>A Redis keresési indexeinek frissítése</value>
+  </data>
+  <data name="RemoveEntry" xml:space="preserve">
+    <value>Bejegyzés eltávolítása</value>
+  </data>
+  <data name="RemoveEntryName" xml:space="preserve">
+    <value>A kijelölt Redis-bejegyzés eltávolítása</value>
+  </data>
+  <data name="RemoveField" xml:space="preserve">
+    <value>Mező eltávolítása</value>
+  </data>
+  <data name="RemoveMember" xml:space="preserve">
+    <value>Tag eltávolítása</value>
+  </data>
+  <data name="RemoveRowName" xml:space="preserve">
+    <value>Bejegyzés eltávolítása</value>
+  </data>
+  <data name="RemoveRowTooltip" xml:space="preserve">
+    <value>Sor eltávolítása</value>
+  </data>
+  <data name="RemoveValue" xml:space="preserve">
+    <value>Érték eltávolítása</value>
+  </data>
+  <data name="ReplaceDocument" xml:space="preserve">
+    <value>Dokumentum cseréje</value>
+  </data>
+  <data name="ReplaceMember" xml:space="preserve">
+    <value>Tag cseréje</value>
+  </data>
+  <data name="RestartScanName" xml:space="preserve">
+    <value>Redis-kulcsok pásztázásának újraindítása</value>
+  </data>
+  <data name="RestartScanTooltip" xml:space="preserve">
+    <value>Pásztázás újraindítása</value>
+  </data>
+  <data name="RunSearchName" xml:space="preserve">
+    <value>Redis-keresés futtatása</value>
+  </data>
+  <data name="SaveConnectionFailed" xml:space="preserve">
+    <value>Az Asura nem tudta elmenteni a kapcsolatot a(z) {store} tárolóban. A korábban mentett kapcsolat változatlan maradt.</value>
+  </data>
+  <data name="SaveConnectionFailedCleanup" xml:space="preserve">
+    <value>Az Asura nem tudta elmenteni a kapcsolatot a(z) {store} tárolóban. A korábban mentett kapcsolat változatlan maradt. Előfordulhat, hogy el kell távolítania egy nem használt helyreállítási hitelesítő adatot a Biztonság és titkok részben.</value>
+  </data>
+  <data name="SaveField" xml:space="preserve">
+    <value>Mező mentése</value>
+  </data>
+  <data name="SaveMember" xml:space="preserve">
+    <value>Tag mentése</value>
+  </data>
+  <data name="SaveValue" xml:space="preserve">
+    <value>Érték mentése</value>
+  </data>
+  <data name="ScanComplete" xml:space="preserve">
+    <value>{count, plural, one {Pásztázás kész · # kulcs betöltve} other {Pásztázás kész · # kulcs betöltve}}</value>
+  </data>
+  <data name="ScanLive" xml:space="preserve">
+    <value>{count, plural, one {# kulcs betöltve · élő SCAN} other {# kulcs betöltve · élő SCAN}}</value>
+  </data>
+  <data name="ScanProgressName" xml:space="preserve">
+    <value>Redis-kulcsok pásztázásának állapota</value>
+  </data>
+  <data name="ScoreHeader" xml:space="preserve">
+    <value>Pontszám</value>
+  </data>
+  <data name="SearchDocumentHeader" xml:space="preserve">
+    <value>Dokumentum</value>
+  </data>
+  <data name="SearchIndexLabel" xml:space="preserve">
+    <value>Index</value>
+  </data>
+  <data name="SearchIndexName" xml:space="preserve">
+    <value>Redis keresési index</value>
+  </data>
+  <data name="SearchMatched" xml:space="preserve">
+    <value>A keresés {total, number} találatot adott</value>
+  </data>
+  <data name="SearchMatchedTruncated" xml:space="preserve">
+    <value>A keresés {total, number} találatot adott; az első 200 megjelenítve</value>
+  </data>
+  <data name="SearchQueryLabel" xml:space="preserve">
+    <value>Lekérdezés</value>
+  </data>
+  <data name="SearchQueryName" xml:space="preserve">
+    <value>Redis keresési lekérdezés</value>
+  </data>
+  <data name="SearchResultHeader" xml:space="preserve">
+    <value>Eredmény</value>
+  </data>
+  <data name="SearchResultsName" xml:space="preserve">
+    <value>Redis keresési eredmények</value>
+  </data>
+  <data name="SearchUnavailableBody" xml:space="preserve">
+    <value>Ez a kiszolgáló nem támogatja az FT.SEARCH parancsot, vagy a Redis-felhasználója nem ellenőrizheti a támogatott parancsokat.</value>
+  </data>
+  <data name="SearchUnavailableHeading" xml:space="preserve">
+    <value>A Redis Search nem érhető el</value>
+  </data>
+  <data name="SearchView" xml:space="preserve">
+    <value>Keresés</value>
+  </data>
+  <data name="SearchViewName" xml:space="preserve">
+    <value>Redis keresési index lekérdezése</value>
+  </data>
+  <data name="SelectConnection" xml:space="preserve">
+    <value>Kapcsolat kiválasztása</value>
+  </data>
+  <data name="SelectKeyHint" xml:space="preserve">
+    <value>Válasszon egy kulcsot az értéke megtekintéséhez.</value>
+  </data>
+  <data name="SelectRowHint" xml:space="preserve">
+    <value>Válasszon egy fenti sort a szerkesztéshez.</value>
+  </data>
+  <data name="SelectedEntryName" xml:space="preserve">
+    <value>A kijelölt Redis-bejegyzés</value>
+  </data>
+  <data name="SelectedKeyName" xml:space="preserve">
+    <value>Kijelölt Redis-kulcs</value>
+  </data>
+  <data name="ServerFacts" xml:space="preserve">
+    <value>Redis {version} · {topology} · DB {database}</value>
+  </data>
+  <data name="ServerSummaryName" xml:space="preserve">
+    <value>Redis-kiszolgáló összegzése</value>
+  </data>
+  <data name="SetValue" xml:space="preserve">
+    <value>Érték beállítása</value>
+  </data>
+  <data name="StateName" xml:space="preserve">
+    <value>Redis állapota</value>
+  </data>
+  <data name="StatusConnected" xml:space="preserve">
+    <value>Csatlakozva</value>
+  </data>
+  <data name="StatusConnecting" xml:space="preserve">
+    <value>Csatlakozás</value>
+  </data>
+  <data name="StatusConnectionFailed" xml:space="preserve">
+    <value>Sikertelen csatlakozás</value>
+  </data>
+  <data name="StatusDisconnected" xml:space="preserve">
+    <value>Nincs csatlakoztatva</value>
+  </data>
+  <data name="StatusPasswordRequired" xml:space="preserve">
+    <value>Jelszó szükséges</value>
+  </data>
+  <data name="Subscribe" xml:space="preserve">
+    <value>Feliratkozás</value>
+  </data>
+  <data name="SubscribeHeading" xml:space="preserve">
+    <value>Feliratkozás</value>
+  </data>
+  <data name="SubscribeName" xml:space="preserve">
+    <value>Feliratkozás egy Redis-csatornára</value>
+  </data>
+  <data name="SubscribeTargetName" xml:space="preserve">
+    <value>Redis-csatorna vagy minta</value>
+  </data>
+  <data name="SubscribeTargetWatermark" xml:space="preserve">
+    <value>Csatorna vagy minta</value>
+  </data>
+  <data name="SubscriptionKindName" xml:space="preserve">
+    <value>Redis-feliratkozás típusa</value>
+  </data>
+  <data name="SubscriptionsListName" xml:space="preserve">
+    <value>Redis-feliratkozások</value>
+  </data>
+  <data name="TcpOnly" xml:space="preserve">
+    <value>Az Asura kizárólag TCP-n keresztül csatlakozik a Redishez. Adja meg a kiszolgáló gépnevét és portját.</value>
+  </data>
+  <data name="TopologyCluster" xml:space="preserve">
+    <value>Cluster</value>
+  </data>
+  <data name="TopologySentinel" xml:space="preserve">
+    <value>Sentinel</value>
+  </data>
+  <data name="TopologyStandalone" xml:space="preserve">
+    <value>Önálló</value>
+  </data>
+  <data name="TopologyUnknown" xml:space="preserve">
+    <value>Ismeretlen</value>
+  </data>
+  <data name="TtlName" xml:space="preserve">
+    <value>Redis-élettartam másodpercben</value>
+  </data>
+  <data name="TtlSecondsLabel" xml:space="preserve">
+    <value>TTL (másodperc)</value>
+  </data>
+  <data name="TtlTooltip" xml:space="preserve">
+    <value>A kulcs lejáratáig hátralévő másodpercek. Hagyja üresen a lejárat eltávolításához.</value>
+  </data>
+  <data name="UnknownVersion" xml:space="preserve">
+    <value>ismeretlen</value>
+  </data>
+  <data name="Unsubscribe" xml:space="preserve">
+    <value>Leiratkozás</value>
+  </data>
+  <data name="UnsubscribeName" xml:space="preserve">
+    <value>Leiratkozás a kijelölt Redis-feliratkozásról</value>
+  </data>
+  <data name="UnsupportedNewKeyType" xml:space="preserve">
+    <value>Az Asura nem tud ilyen típusú kulcsot létrehozni. Válasszon másik típust.</value>
+  </data>
+  <data name="ViewPickerName" xml:space="preserve">
+    <value>Redis-nézet</value>
+  </data>
+  <data name="WithServerReply" xml:space="preserve">
+    <value>{message} A Redis válasza: {reply}</value>
+  </data>
+  <data name="WriteBackName" xml:space="preserve">
+    <value>A szerkesztett Redis-érték visszaírása</value>
+  </data>
+  <data name="WriteValueName" xml:space="preserve">
+    <value>A Redis-érték írása</value>
+  </data>
+</root>

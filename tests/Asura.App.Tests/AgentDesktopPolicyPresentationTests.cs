@@ -19,7 +19,7 @@ public sealed class AgentDesktopPolicyPresentationTests
     [InlineData(
         AgentCapability.DesktopControl,
         "Desktop app control",
-        "Press keys in, focus, open, and quit other apps.")]
+        "Open, focus, quit, and press keys in other apps.")]
     public void Desktop_capabilities_have_stable_user_facing_copy(
         AgentCapability capability,
         string expectedName,

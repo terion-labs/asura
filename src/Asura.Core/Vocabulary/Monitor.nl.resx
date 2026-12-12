@@ -1,0 +1,249 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="CapturedAt" xml:space="preserve">
+    <value>Vastgelegd om {time}</value>
+  </data>
+  <data name="ChartLastTwoMinutes" xml:space="preserve">
+    <value>Laatste 2 min</value>
+  </data>
+  <data name="ChartNow" xml:space="preserve">
+    <value>Nu</value>
+  </data>
+  <data name="CloseProcessesPanel" xml:space="preserve">
+    <value>Paneel Processen sluiten</value>
+  </data>
+  <data name="CloseStatisticsPanel" xml:space="preserve">
+    <value>Paneel Statistieken sluiten</value>
+  </data>
+  <data name="CollectingStatistics" xml:space="preserve">
+    <value>Resourcestatistieken verzamelen…</value>
+  </data>
+  <data name="CopyProcessId" xml:space="preserve">
+    <value>Proces-ID kopiëren</value>
+  </data>
+  <data name="CpuHistoryName" xml:space="preserve">
+    <value>Geschiedenis van CPU-gebruik in de afgelopen twee minuten</value>
+  </data>
+  <data name="CpuUsageDescription" xml:space="preserve">
+    <value>Genormaliseerd over logische processors</value>
+  </data>
+  <data name="CpuUsageHeading" xml:space="preserve">
+    <value>CPU-gebruik</value>
+  </data>
+  <data name="HostUptimeLabel" xml:space="preserve">
+    <value>Uptime van host</value>
+  </data>
+  <data name="LiveStatus" xml:space="preserve">
+    <value>Live · {connection}</value>
+  </data>
+  <data name="LogicalProcessorCount" xml:space="preserve">
+    <value>{count} logische processors</value>
+  </data>
+  <data name="MonitorErrorAccessDenied" xml:space="preserve">
+    <value>Het besturingssysteem heeft de toegang voor monitoring geweigerd.</value>
+  </data>
+  <data name="MonitorErrorCancelled" xml:space="preserve">
+    <value>Monitoring is geannuleerd.</value>
+  </data>
+  <data name="MonitorErrorCaptureFailed" xml:space="preserve">
+    <value>De systeemmomentopname kon niet worden vastgelegd.</value>
+  </data>
+  <data name="MonitorErrorInvalidQuery" xml:space="preserve">
+    <value>De monitoringquery is ongeldig.</value>
+  </data>
+  <data name="MonitorErrorSessionClosed" xml:space="preserve">
+    <value>De monitoringsessie is gesloten.</value>
+  </data>
+  <data name="MonitorErrorUnavailable" xml:space="preserve">
+    <value>Systeemmonitoring is niet beschikbaar.</value>
+  </data>
+  <data name="MonitoringStopped" xml:space="preserve">
+    <value>Monitoring gestopt</value>
+  </data>
+  <data name="NetworkAcrossInterfaces" xml:space="preserve">
+    <value>Over niet-loopback-interfaces</value>
+  </data>
+  <data name="NetworkReceiveHeading" xml:space="preserve">
+    <value>Netwerk ontvangen</value>
+  </data>
+  <data name="NetworkReceiveHistoryName" xml:space="preserve">
+    <value>Geschiedenis van ontvangen netwerkverkeer in de afgelopen twee minuten</value>
+  </data>
+  <data name="NetworkSendHeading" xml:space="preserve">
+    <value>Netwerk verzenden</value>
+  </data>
+  <data name="NetworkSendHistoryName" xml:space="preserve">
+    <value>Geschiedenis van verzonden netwerkverkeer in de afgelopen twee minuten</value>
+  </data>
+  <data name="NoProcesses" xml:space="preserve">
+    <value>Geen processen</value>
+  </data>
+  <data name="NoProcessesMatch" xml:space="preserve">
+    <value>Geen overeenkomende processen</value>
+  </data>
+  <data name="NoProcessesMatchBody" xml:space="preserve">
+    <value>Controleer de spelling of zoek op een andere naam of proces-ID.</value>
+  </data>
+  <data name="NoReadableProcesses" xml:space="preserve">
+    <value>De host heeft geen processen gerapporteerd die Asura kan lezen.</value>
+  </data>
+  <data name="NoSampleCaptured" xml:space="preserve">
+    <value>Geen meting vastgelegd</value>
+  </data>
+  <data name="PidColumn" xml:space="preserve">
+    <value>PID</value>
+  </data>
+  <data name="ProcessAccessibleSummary" xml:space="preserve">
+    <value>PID {pid}, {name}, CPU {cpu}, geheugen {memory}, gestart {started}.</value>
+  </data>
+  <data name="ProcessColumnSortedAscending" xml:space="preserve">
+    <value>{column}, oplopend gesorteerd</value>
+  </data>
+  <data name="ProcessColumnSortedDescending" xml:space="preserve">
+    <value>{column}, aflopend gesorteerd</value>
+  </data>
+  <data name="ProcessCount" xml:space="preserve">
+    <value>{count, plural, one {# proces} other {# processen}}</value>
+  </data>
+  <data name="ProcessDetailsUnavailable" xml:space="preserve">
+    <value>Procesgegevens niet beschikbaar</value>
+  </data>
+  <data name="ProcessFilterName" xml:space="preserve">
+    <value>Processen filteren</value>
+  </data>
+  <data name="ProcessFilterWatermark" xml:space="preserve">
+    <value>Filteren op naam of PID</value>
+  </data>
+  <data name="ProcessListName" xml:space="preserve">
+    <value>Proceslijst</value>
+  </data>
+  <data name="ProcessMemoryDescription" xml:space="preserve">
+    <value>Geheugen in gebruik door de processen die Asura kan lezen</value>
+  </data>
+  <data name="ProcessMemoryHeading" xml:space="preserve">
+    <value>Procesgeheugen</value>
+  </data>
+  <data name="ProcessMemoryHistoryName" xml:space="preserve">
+    <value>Geschiedenis van procesgeheugen in de afgelopen twee minuten</value>
+  </data>
+  <data name="ProcessRefreshFailed" xml:space="preserve">
+    <value>Vernieuwen van processen mislukt</value>
+  </data>
+  <data name="ProcessRefreshStatusName" xml:space="preserve">
+    <value>Vernieuwingsstatus van processen</value>
+  </data>
+  <data name="ProcessesLoadFailed" xml:space="preserve">
+    <value>Asura kon de processen op “{connection}” niet laden. Controleer de verbinding en probeer het opnieuw.</value>
+  </data>
+  <data name="ProcessesLoadingName" xml:space="preserve">
+    <value>Processen worden geladen</value>
+  </data>
+  <data name="ProcessesPanelName" xml:space="preserve">
+    <value>Paneel Processen</value>
+  </data>
+  <data name="ProcessesPrivacyNote" xml:space="preserve">
+    <value>Opdrachtregels, gebruikers, omgevingen en geopende bestanden worden niet weergegeven.</value>
+  </data>
+  <data name="ProcessesStartFailed" xml:space="preserve">
+    <value>Asura kon Processen niet starten voor “{connection}”. Controleer de verbinding en probeer het opnieuw.</value>
+  </data>
+  <data name="ProcessesStateName" xml:space="preserve">
+    <value>Status van Processen</value>
+  </data>
+  <data name="ProcessesStopped" xml:space="preserve">
+    <value>Processen gestopt</value>
+  </data>
+  <data name="ProcessesStoppedBody" xml:space="preserve">
+    <value>Dit paneel is gestopt vóór de eerste meting. Open een nieuw paneel Processen om opnieuw te starten.</value>
+  </data>
+  <data name="ProcessesUnavailableName" xml:space="preserve">
+    <value>Processen niet beschikbaar</value>
+  </data>
+  <data name="ProcessesUnavailableTitle" xml:space="preserve">
+    <value>Processen niet beschikbaar</value>
+  </data>
+  <data name="RefreshProcesses" xml:space="preserve">
+    <value>Processen vernieuwen</value>
+  </data>
+  <data name="RefreshStatistics" xml:space="preserve">
+    <value>Statistieken vernieuwen</value>
+  </data>
+  <data name="ResourceDetailsForAll" xml:space="preserve">
+    <value>Resourcegegevens beschikbaar voor alle processen</value>
+  </data>
+  <data name="ResourceDetailsForSome" xml:space="preserve">
+    <value>Resourcegegevens beschikbaar voor {observed, number} van de {total, number}</value>
+  </data>
+  <data name="RetryProcessListName" xml:space="preserve">
+    <value>Proceslijst opnieuw proberen</value>
+  </data>
+  <data name="RetryStatisticsName" xml:space="preserve">
+    <value>Statistieken opnieuw proberen</value>
+  </data>
+  <data name="RunningProcessesLabel" xml:space="preserve">
+    <value>Actieve processen</value>
+  </data>
+  <data name="SpokenUnavailable" xml:space="preserve">
+    <value>niet beschikbaar</value>
+  </data>
+  <data name="StaleStatus" xml:space="preserve">
+    <value>Verouderd · opnieuw proberen beschikbaar</value>
+  </data>
+  <data name="StartedColumn" xml:space="preserve">
+    <value>Gestart</value>
+  </data>
+  <data name="StartingProcesses" xml:space="preserve">
+    <value>Processen starten · {connection}…</value>
+  </data>
+  <data name="StartingStatistics" xml:space="preserve">
+    <value>Statistieken starten · {connection}…</value>
+  </data>
+  <data name="StatisticsLoadingName" xml:space="preserve">
+    <value>Statistieken worden geladen</value>
+  </data>
+  <data name="StatisticsPanelName" xml:space="preserve">
+    <value>Paneel Statistieken</value>
+  </data>
+  <data name="StatisticsReadFailed" xml:space="preserve">
+    <value>Asura kon de statistieken van “{connection}” niet lezen. Controleer de verbinding en probeer het opnieuw.</value>
+  </data>
+  <data name="StatisticsRefreshFailed" xml:space="preserve">
+    <value>Vernieuwen van statistieken mislukt</value>
+  </data>
+  <data name="StatisticsRefreshStatusName" xml:space="preserve">
+    <value>Vernieuwingsstatus van statistieken</value>
+  </data>
+  <data name="StatisticsStartFailed" xml:space="preserve">
+    <value>Asura kon Statistieken niet starten voor “{connection}”. Controleer de verbinding en probeer het opnieuw.</value>
+  </data>
+  <data name="StatisticsStateName" xml:space="preserve">
+    <value>Status van Statistieken</value>
+  </data>
+  <data name="StatisticsStopped" xml:space="preserve">
+    <value>Statistieken gestopt</value>
+  </data>
+  <data name="StatisticsStoppedBody" xml:space="preserve">
+    <value>Dit paneel is gestopt vóór de eerste meting. Open een nieuw paneel Statistieken om opnieuw te starten.</value>
+  </data>
+  <data name="StatisticsUnavailableName" xml:space="preserve">
+    <value>Statistieken niet beschikbaar</value>
+  </data>
+  <data name="StatisticsUnavailableTitle" xml:space="preserve">
+    <value>Statistieken niet beschikbaar</value>
+  </data>
+  <data name="WaitingForFirstSample" xml:space="preserve">
+    <value>Wachten op eerste meting…</value>
+  </data>
+</root>

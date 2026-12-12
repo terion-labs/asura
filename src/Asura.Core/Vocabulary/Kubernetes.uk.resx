@@ -1,0 +1,1608 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="ActionsTab" xml:space="preserve">
+    <value>Дії</value>
+  </data>
+  <data name="AddConnection" xml:space="preserve">
+    <value>Додати підключення Kubernetes…</value>
+  </data>
+  <data name="AgeColumn" xml:space="preserve">
+    <value>Вік</value>
+  </data>
+  <data name="AgeJustNow" xml:space="preserve">
+    <value>щойно</value>
+  </data>
+  <data name="AllNamespaces" xml:space="preserve">
+    <value>Усі простори імен</value>
+  </data>
+  <data name="AllowEmptyDirDeletion" xml:space="preserve">
+    <value>Дозволити видалення даних emptyDir</value>
+  </data>
+  <data name="AllowUnmanagedPods" xml:space="preserve">
+    <value>Дозволити некеровані поди</value>
+  </data>
+  <data name="AnnotationsToggle" xml:space="preserve">
+    <value>Анотації</value>
+  </data>
+  <data name="ApplyOrDiscardBeforeNamespace" xml:space="preserve">
+    <value>Застосуйте або відкиньте зміни маніфесту перед зміною простору імен.</value>
+  </data>
+  <data name="ApplyOrDiscardBeforeNavigating" xml:space="preserve">
+    <value>Застосуйте або відкиньте зміни маніфесту перед переходом.</value>
+  </data>
+  <data name="BackToResources" xml:space="preserve">
+    <value>Назад до ресурсів</value>
+  </data>
+  <data name="BrowseContainerFiles" xml:space="preserve">
+    <value>Переглянути файли контейнера</value>
+  </data>
+  <data name="CatalogPanelConnectionMissing" xml:space="preserve">
+    <value>Панель використовує підключення Kubernetes, якого більше не існує. Виберіть для неї інше підключення.</value>
+  </data>
+  <data name="CatalogTunnelInvalid" xml:space="preserve">
+    <value>SSH-тунель для Kubernetes має бути прямим підключенням SSH, яке не проходить через інший хост.</value>
+  </data>
+  <data name="ChangeReleaseTab" xml:space="preserve">
+    <value>Змінити реліз</value>
+  </data>
+  <data name="ChartReferenceHint" xml:space="preserve">
+    <value>Посилання OCI, зафіксоване за допомогою @sha256:…</value>
+  </data>
+  <data name="ChartReferenceLabel" xml:space="preserve">
+    <value>Посилання на чарт</value>
+  </data>
+  <data name="ChartReferenceName" xml:space="preserve">
+    <value>Зафіксований OCI-чарт Helm</value>
+  </data>
+  <data name="ChartVersionHint" xml:space="preserve">
+    <value>Точна версія для встановлення.</value>
+  </data>
+  <data name="ChartVersionLabel" xml:space="preserve">
+    <value>Версія чарту</value>
+  </data>
+  <data name="ChartVersionName" xml:space="preserve">
+    <value>Версія чарту Helm</value>
+  </data>
+  <data name="ChooseContainerWatermark" xml:space="preserve">
+    <value>Виберіть контейнер</value>
+  </data>
+  <data name="ChooseNamespaceTooltip" xml:space="preserve">
+    <value>Вибрати простір імен</value>
+  </data>
+  <data name="CloseDetailsName" xml:space="preserve">
+    <value>Закрити деталі ресурсу</value>
+  </data>
+  <data name="CloseDetailsTooltip" xml:space="preserve">
+    <value>Закрити деталі</value>
+  </data>
+  <data name="ClosePanel" xml:space="preserve">
+    <value>Закрити панель Kubernetes</value>
+  </data>
+  <data name="ConditionsHeading" xml:space="preserve">
+    <value>Умови</value>
+  </data>
+  <data name="ConfirmHelmChange" xml:space="preserve">
+    <value>Підтвердити зміну Helm</value>
+  </data>
+  <data name="ConfirmNodeButton" xml:space="preserve">
+    <value>Підтвердити</value>
+  </data>
+  <data name="ConfirmOperationButton" xml:space="preserve">
+    <value>Підтвердити</value>
+  </data>
+  <data name="ConflictError" xml:space="preserve">
+    <value>Ресурс змінився в кластері після завантаження. Оновіть його, перевірте та спробуйте ще раз.</value>
+  </data>
+  <data name="ConnectBody" xml:space="preserve">
+    <value>Виберіть збережене підключення в меню підключень або додайте явний контекст kubeconfig. Ваш поточний контекст kubectl залишиться без змін.</value>
+  </data>
+  <data name="ConnectHeading" xml:space="preserve">
+    <value>Підключити кластер Kubernetes</value>
+  </data>
+  <data name="ConnectSettingsError" xml:space="preserve">
+    <value>Asura не може підключитися з цими налаштуваннями Kubernetes. Відредагуйте підключення, щоб перевірити контекст, облікові дані та сервер, а потім оновіть.</value>
+  </data>
+  <data name="ConnectionFailedError" xml:space="preserve">
+    <value>Asura не вдалося зв'язатися з кластером. Перевірте мережеве з'єднання робочого простору й адресу кластера, а потім оновіть.</value>
+  </data>
+  <data name="ConnectionFieldsInvalid" xml:space="preserve">
+    <value>Введіть назву, шлях до kubeconfig, явний контекст і коректний простір імен.</value>
+  </data>
+  <data name="ConnectionGone" xml:space="preserve">
+    <value>Це підключення Kubernetes більше не існує.</value>
+  </data>
+  <data name="ContainerLabel" xml:space="preserve">
+    <value>Контейнер</value>
+  </data>
+  <data name="ContainerNotReady" xml:space="preserve">
+    <value>Не готовий</value>
+  </data>
+  <data name="ContainerReady" xml:space="preserve">
+    <value>Готовий</value>
+  </data>
+  <data name="ContainerRestarts" xml:space="preserve">
+    <value>Перезапуски: {count}</value>
+  </data>
+  <data name="ContainerStateExit" xml:space="preserve">
+    <value>{state} · Код виходу {code}</value>
+  </data>
+  <data name="ContainersHeading" xml:space="preserve">
+    <value>Контейнери</value>
+  </data>
+  <data name="ContextDescriptionInsecure" xml:space="preserve">
+    <value>{server} · {authentication} · Перевірку TLS вимкнено в конфігурації</value>
+  </data>
+  <data name="ContextName" xml:space="preserve">
+    <value>Контекст Kubernetes</value>
+  </data>
+  <data name="ControlledByColumn" xml:space="preserve">
+    <value>Керується</value>
+  </data>
+  <data name="CordonNodeButton" xml:space="preserve">
+    <value>Ізолювати вузол</value>
+  </data>
+  <data name="CordonReviewed" xml:space="preserve">
+    <value>Ізолювати {node}. Пробний запуск на сервері виконано успішно.</value>
+  </data>
+  <data name="CpuHistoryName" xml:space="preserve">
+    <value>Історія CPU контейнера {container} за останню годину</value>
+  </data>
+  <data name="CredentialCommandDetails" xml:space="preserve">
+    <value>{command}
+Імена змінних середовища: {names}
+Відбиток: {fingerprint}</value>
+  </data>
+  <data name="CredentialFilesList" xml:space="preserve">
+    <value>Файли облікових даних, що зчитуються під час підключення:
+{paths}</value>
+  </data>
+  <data name="CurrentResourceHeading" xml:space="preserve">
+    <value>Поточний ресурс</value>
+  </data>
+  <data name="CurrentResourceName" xml:space="preserve">
+    <value>Поточний ресурс Kubernetes</value>
+  </data>
+  <data name="CurrentUsageUnavailable" xml:space="preserve">
+    <value>Поточне споживання недоступне. {reason}</value>
+  </data>
+  <data name="DeclaredPorts" xml:space="preserve">
+    <value>Оголошені порти: {ports}</value>
+  </data>
+  <data name="DefaultContainer" xml:space="preserve">
+    <value>контейнер за замовчуванням</value>
+  </data>
+  <data name="DeleteDescription" xml:space="preserve">
+    <value>Видалити</value>
+  </data>
+  <data name="DetailsSecretHidden" xml:space="preserve">
+    <value>Значення секрету приховано.</value>
+  </data>
+  <data name="DetailsSelectPrompt" xml:space="preserve">
+    <value>Виберіть ресурс, щоб переглянути його властивості.</value>
+  </data>
+  <data name="DetailsTooLarge" xml:space="preserve">
+    <value>Ресурс завеликий для перегляду властивостей.</value>
+  </data>
+  <data name="DetailsUnavailable" xml:space="preserve">
+    <value>Структуровані властивості для цього ресурсу недоступні.</value>
+  </data>
+  <data name="Discard" xml:space="preserve">
+    <value>Відкинути</value>
+  </data>
+  <data name="DiscardBeforeNamespaceChange" xml:space="preserve">
+    <value>Відкиньте або застосуйте зміни маніфесту перед зміною простору імен.</value>
+  </data>
+  <data name="DiscardBeforeResourceChange" xml:space="preserve">
+    <value>Відкиньте або застосуйте зміни маніфесту перед зміною ресурсу.</value>
+  </data>
+  <data name="DiscardBeforeTypeChange" xml:space="preserve">
+    <value>Відкиньте або застосуйте зміни маніфесту перед зміною типу ресурсу.</value>
+  </data>
+  <data name="DiskColumn" xml:space="preserve">
+    <value>Диск</value>
+  </data>
+  <data name="DiskRootFilesystem" xml:space="preserve">
+    <value>Диск · коренева файлова система (/)</value>
+  </data>
+  <data name="DiskUsageDetail" xml:space="preserve">
+    <value>Використано {used} із {capacity} · Коренева файлова система (/)</value>
+  </data>
+  <data name="DiskUsageUnavailable" xml:space="preserve">
+    <value>Дані про використання кореневої файлової системи (/) недоступні</value>
+  </data>
+  <data name="DrainBlockEmptyDir" xml:space="preserve">
+    <value>Заблоковано: використовує дані emptyDir</value>
+  </data>
+  <data name="DrainBlockUnmanaged" xml:space="preserve">
+    <value>Заблоковано: не керується контролером</value>
+  </data>
+  <data name="DrainBlocked" xml:space="preserve">
+    <value>Дренування не розпочалося: деякі поди блокують його.</value>
+  </data>
+  <data name="DrainCompleted" xml:space="preserve">
+    <value>Дренування завершено. Усі поди витіснено або пропущено.</value>
+  </data>
+  <data name="DrainHeading" xml:space="preserve">
+    <value>Дренування</value>
+  </data>
+  <data name="DrainNodeButton" xml:space="preserve">
+    <value>Дренувати вузол</value>
+  </data>
+  <data name="DrainNotDispatched" xml:space="preserve">
+    <value>Дренування не розпочалося: не вдалося ізолювати вузол.</value>
+  </data>
+  <data name="DrainOutcomeUnknown" xml:space="preserve">
+    <value>Результат дренування невідомий. Перевірте вузол перед повторною спробою.</value>
+  </data>
+  <data name="DrainPartial" xml:space="preserve">
+    <value>Дренування зупинилося на півдорозі. Перевірте кожен под нижче, перш ніж починати іншу операцію.</value>
+  </data>
+  <data name="DrainPodBlocked" xml:space="preserve">
+    <value>Заблоковано</value>
+  </data>
+  <data name="DrainPodEvicted" xml:space="preserve">
+    <value>Витіснено</value>
+  </data>
+  <data name="DrainPodEvictionAccepted" xml:space="preserve">
+    <value>Витіснення прийнято</value>
+  </data>
+  <data name="DrainPodNotEvicted" xml:space="preserve">
+    <value>Не витіснено</value>
+  </data>
+  <data name="DrainPodOutcomeUnknown" xml:space="preserve">
+    <value>Результат невідомий</value>
+  </data>
+  <data name="DrainPodOutcomeWithReason" xml:space="preserve">
+    <value>{outcome}: {reason}</value>
+  </data>
+  <data name="DrainPodSkipped" xml:space="preserve">
+    <value>Пропущено</value>
+  </data>
+  <data name="DrainReasonBlockers" xml:space="preserve">
+    <value>у попередньому перегляді є поди, що блокують дренування</value>
+  </data>
+  <data name="DrainReasonBudget" xml:space="preserve">
+    <value>бюджет переривань або обмеження частоти відхилили витіснення</value>
+  </data>
+  <data name="DrainReasonCanceled" xml:space="preserve">
+    <value>дренування було скасовано або минув час очікування</value>
+  </data>
+  <data name="DrainReasonConflict" xml:space="preserve">
+    <value>змінено на сервері</value>
+  </data>
+  <data name="DrainReasonFinalCheck" xml:space="preserve">
+    <value>не вдалося виконати фінальну перевірку вузла</value>
+  </data>
+  <data name="DrainReasonForbidden" xml:space="preserve">
+    <value>доступ заборонено</value>
+  </data>
+  <data name="DrainReasonNoAnswer" xml:space="preserve">
+    <value>з'єднання перервалося до відповіді кластера</value>
+  </data>
+  <data name="DrainReasonNotFound" xml:space="preserve">
+    <value>більше не існує</value>
+  </data>
+  <data name="DrainReasonOther" xml:space="preserve">
+    <value>кластер повідомив про помилку</value>
+  </data>
+  <data name="DrainReasonRateLimited" xml:space="preserve">
+    <value>кластер обмежує частоту запитів</value>
+  </data>
+  <data name="DrainReasonStillOnNode" xml:space="preserve">
+    <value>досі працює на вузлі</value>
+  </data>
+  <data name="DrainReasonUncordoned" xml:space="preserve">
+    <value>ізоляцію вузла було знято під час дренування</value>
+  </data>
+  <data name="DrainReasonUnreachable" xml:space="preserve">
+    <value>не вдалося зв'язатися з кластером</value>
+  </data>
+  <data name="DrainResultWithReason" xml:space="preserve">
+    <value>{result} Причина: {reason}.</value>
+  </data>
+  <data name="DrainReviewed" xml:space="preserve">
+    <value>Дренувати {node}. Термін дії попереднього перегляду спливає о {time}. Дренування ізолює вузол і витісняє поди; воно може завершитися частково й враховує бюджети переривань.</value>
+  </data>
+  <data name="DrainSkipCompleted" xml:space="preserve">
+    <value>Пропущено (вже завершено)</value>
+  </data>
+  <data name="DrainSkipDaemonSet" xml:space="preserve">
+    <value>Пропущено (DaemonSet)</value>
+  </data>
+  <data name="DrainSkipStaticPod" xml:space="preserve">
+    <value>Пропущено (статичний под)</value>
+  </data>
+  <data name="DrainSummaryWithCordon" xml:space="preserve">
+    <value>{summary} {cordon}</value>
+  </data>
+  <data name="DrainWillEvict" xml:space="preserve">
+    <value>Буде витіснено</value>
+  </data>
+  <data name="DryRun" xml:space="preserve">
+    <value>Пробний запуск</value>
+  </data>
+  <data name="DryRunResultHeading" xml:space="preserve">
+    <value>Результат пробного запуску на сервері</value>
+  </data>
+  <data name="EmptyScopeBody" xml:space="preserve">
+    <value>Виберіть інший простір імен або очистьте фільтр.</value>
+  </data>
+  <data name="EmptyScopeHeading" xml:space="preserve">
+    <value>У цій області немає ресурсів</value>
+  </data>
+  <data name="EphemeralContainerName" xml:space="preserve">
+    <value>Ефемерний · {name}</value>
+  </data>
+  <data name="ErrorNoticeTitle" xml:space="preserve">
+    <value>Помилка Kubernetes</value>
+  </data>
+  <data name="ErrorStatusBusy" xml:space="preserve">
+    <value>Кластер зайнятий</value>
+  </data>
+  <data name="ErrorStatusConfiguration" xml:space="preserve">
+    <value>Потрібно перевірити налаштування підключення</value>
+  </data>
+  <data name="ErrorStatusConflict" xml:space="preserve">
+    <value>Змінено на сервері</value>
+  </data>
+  <data name="ErrorStatusConnectionFailed" xml:space="preserve">
+    <value>Не вдається підключитися до кластера</value>
+  </data>
+  <data name="ErrorStatusExpired" xml:space="preserve">
+    <value>Застаріло</value>
+  </data>
+  <data name="ErrorStatusFailed" xml:space="preserve">
+    <value>Помилка запиту</value>
+  </data>
+  <data name="ErrorStatusForbidden" xml:space="preserve">
+    <value>Доступ заборонено</value>
+  </data>
+  <data name="ErrorStatusInvalidResponse" xml:space="preserve">
+    <value>Неочікувана відповідь від кластера</value>
+  </data>
+  <data name="ErrorStatusNotFound" xml:space="preserve">
+    <value>Не знайдено</value>
+  </data>
+  <data name="ErrorStatusTargetChanged" xml:space="preserve">
+    <value>Кластер змінився</value>
+  </data>
+  <data name="ErrorStatusTooLarge" xml:space="preserve">
+    <value>Відповідь завелика</value>
+  </data>
+  <data name="ErrorStatusUnauthorized" xml:space="preserve">
+    <value>Потрібен вхід</value>
+  </data>
+  <data name="ErrorStatusUnavailable" xml:space="preserve">
+    <value>Кластер недоступний</value>
+  </data>
+  <data name="ErrorStatusUnsupported" xml:space="preserve">
+    <value>Не підтримується цим кластером</value>
+  </data>
+  <data name="EventsFirstHundred" xml:space="preserve">
+    <value>Показано перші 100 пов'язаних подій.</value>
+  </data>
+  <data name="EventsForbidden" xml:space="preserve">
+    <value>У вас немає дозволу на читання подій у цьому просторі імен.</value>
+  </data>
+  <data name="EventsHeading" xml:space="preserve">
+    <value>Події</value>
+  </data>
+  <data name="EventsLoading" xml:space="preserve">
+    <value>Завантаження пов'язаних подій…</value>
+  </data>
+  <data name="EventsNeedIdentity" xml:space="preserve">
+    <value>Для перегляду подій потрібен коректний ідентифікатор ресурсу.</value>
+  </data>
+  <data name="EventsNotDiscovered" xml:space="preserve">
+    <value>Події недоступні у виявленні API.</value>
+  </data>
+  <data name="EventsSelectPrompt" xml:space="preserve">
+    <value>Виберіть ресурс, щоб переглянути його події.</value>
+  </data>
+  <data name="EventsUnavailable" xml:space="preserve">
+    <value>Пов'язані події недоступні. Оновіть ресурс, щоб спробувати ще раз.</value>
+  </data>
+  <data name="FilesAccessDenied" xml:space="preserve">
+    <value>Користувач контейнера не може прочитати це розташування.</value>
+  </data>
+  <data name="FilesCommandFailed" xml:space="preserve">
+    <value>Команда роботи з файлами контейнера завершилася помилкою. Перевірте шлях і необхідні інструменти в контейнері.</value>
+  </data>
+  <data name="FilesExecUnavailable" xml:space="preserve">
+    <value>Asura не може прочитати цей контейнер. Перевірте, що под усе ще існує, вам дозволено виконувати в ньому команди та робочий простір підключено.</value>
+  </data>
+  <data name="FilesFolderTooLarge" xml:space="preserve">
+    <value>Ця папка перевищує обмеження перегляду в 10 000 елементів.</value>
+  </data>
+  <data name="FilesLocationOutside" xml:space="preserve">
+    <value>Розташування файлу або відповідь не належить цьому контейнеру.</value>
+  </data>
+  <data name="FilesPathMissing" xml:space="preserve">
+    <value>Шлях відсутній або не є звичайним файлом чи папкою.</value>
+  </data>
+  <data name="FilesReadOnly" xml:space="preserve">
+    <value>Перегляд файлів контейнера Kubernetes доступний лише для читання.</value>
+  </data>
+  <data name="FilesReadTimedOut" xml:space="preserve">
+    <value>Минув час очікування читання файлу контейнера. Перевірте контейнер і повторіть спробу.</value>
+  </data>
+  <data name="FilesStreamFailed" xml:space="preserve">
+    <value>Потік файлу контейнера завершився помилкою або перевищив обмеження розміру.</value>
+  </data>
+  <data name="FilesToolsMissing" xml:space="preserve">
+    <value>Для перегляду файлів контейнера у вибраному контейнері потрібні /bin/sh та head.</value>
+  </data>
+  <data name="FindBackingPods" xml:space="preserve">
+    <value>Знайти готові базові поди</value>
+  </data>
+  <data name="FollowLogs" xml:space="preserve">
+    <value>Стежити</value>
+  </data>
+  <data name="FollowLogsName" xml:space="preserve">
+    <value>Стежити за журналами пода</value>
+  </data>
+  <data name="FollowLogsTooltip" xml:space="preserve">
+    <value>Продовжувати показувати нові рядки журналу в міру їх надходження</value>
+  </data>
+  <data name="ForbiddenError" xml:space="preserve">
+    <value>Доступ до цієї області заборонено. Введіть дозволений простір імен та оновіть або перевірте свої дозволи Kubernetes.</value>
+  </data>
+  <data name="ForceOwnership" xml:space="preserve">
+    <value>Примусово перебрати право власності на поля</value>
+  </data>
+  <data name="ForceOwnershipTooltip" xml:space="preserve">
+    <value>Явно замінити конфліктне право власності на поля. Потрібен новий пробний запуск.</value>
+  </data>
+  <data name="ForwardAddressName" xml:space="preserve">
+    <value>Локальна адреса переадресації</value>
+  </data>
+  <data name="ForwardConnectionLostError" xml:space="preserve">
+    <value>Переадресація зупинилася, оскільки з'єднання з кластером було втрачено. Запустіть її знову.</value>
+  </data>
+  <data name="ForwardDatabaseCredentialsInvalid" xml:space="preserve">
+    <value>Перевірте назву бази даних і ім'я користувача для цього драйвера.</value>
+  </data>
+  <data name="ForwardDatabaseDriverName" xml:space="preserve">
+    <value>Драйвер переадресованої бази даних</value>
+  </data>
+  <data name="ForwardDatabaseName" xml:space="preserve">
+    <value>Назва переадресованої бази даних</value>
+  </data>
+  <data name="ForwardDatabaseNote" xml:space="preserve">
+    <value>Тимчасове підключення. Після перезапуску Asura відкрийте переадресацію заново. Облікові дані не зберігаються.</value>
+  </data>
+  <data name="ForwardDatabaseWatermark" xml:space="preserve">
+    <value>База даних</value>
+  </data>
+  <data name="ForwardDestinationInvalid" xml:space="preserve">
+    <value>Виберіть конкретне призначення Service або введіть порт пода від 1 до 65535.</value>
+  </data>
+  <data name="ForwardForbiddenError" xml:space="preserve">
+    <value>Переадресація зупинилася, оскільки кластер заборонив доступ до пода. Перевірте дозволи, а потім запустіть її знову.</value>
+  </data>
+  <data name="ForwardHint" xml:space="preserve">
+    <value>Asura вибирає вільний локальний порт. Переадресації залишаються активними, доки ви їх не зупините або не закриєте робочий простір.</value>
+  </data>
+  <data name="ForwardOpenFailed" xml:space="preserve">
+    <value>Мережі робочого простору не вдалося відкрити цю переадресацію. Перевірте мережеве з'єднання робочого простору та спробуйте ще раз.</value>
+  </data>
+  <data name="ForwardPasswordName" xml:space="preserve">
+    <value>Сесійний пароль переадресованої бази даних</value>
+  </data>
+  <data name="ForwardPasswordWatermark" xml:space="preserve">
+    <value>Сесійний пароль</value>
+  </data>
+  <data name="ForwardStatusActive" xml:space="preserve">
+    <value>Активно</value>
+  </data>
+  <data name="ForwardStatusConnectionClosed" xml:space="preserve">
+    <value>З'єднання закрито</value>
+  </data>
+  <data name="ForwardStatusEnded" xml:space="preserve">
+    <value>З'єднання переадресації завершено</value>
+  </data>
+  <data name="ForwardStatusStopped" xml:space="preserve">
+    <value>Зупинено</value>
+  </data>
+  <data name="ForwardStoppedError" xml:space="preserve">
+    <value>Переадресація зупинилася. Запустіть її знову.</value>
+  </data>
+  <data name="ForwardTargetGoneError" xml:space="preserve">
+    <value>Переадресація зупинилася, оскільки її под було замінено або видалено. Запустіть нову переадресацію.</value>
+  </data>
+  <data name="ForwardUsernameName" xml:space="preserve">
+    <value>Ім'я користувача переадресованої бази даних</value>
+  </data>
+  <data name="ForwardedDatabaseTitle" xml:space="preserve">
+    <value>Переадресована база даних</value>
+  </data>
+  <data name="GroupAccessControl" xml:space="preserve">
+    <value>Контроль доступу</value>
+  </data>
+  <data name="GroupCluster" xml:space="preserve">
+    <value>Кластер</value>
+  </data>
+  <data name="GroupConfig" xml:space="preserve">
+    <value>Конфігурація</value>
+  </data>
+  <data name="GroupCustomResources" xml:space="preserve">
+    <value>Власні ресурси</value>
+  </data>
+  <data name="GroupNetwork" xml:space="preserve">
+    <value>Мережа</value>
+  </data>
+  <data name="GroupStorage" xml:space="preserve">
+    <value>Сховище</value>
+  </data>
+  <data name="GroupWorkloads" xml:space="preserve">
+    <value>Робочі навантаження</value>
+  </data>
+  <data name="HelmApplied" xml:space="preserve">
+    <value>Зміну Helm застосовано. Перезавантажте релізи, щоб переглянути результат.</value>
+  </data>
+  <data name="HelmChangeInputError" xml:space="preserve">
+    <value>Asura не може підготувати цю зміну Helm. Для оновлення введіть посилання на OCI-чарт, зафіксоване за допомогою @sha256 із повним дайджестом, точну версію чарту та значення у вигляді одного зіставлення YAML або JSON. Потім перевірте зміну знову.</value>
+  </data>
+  <data name="HelmChangeLabel" xml:space="preserve">
+    <value>Зміна</value>
+  </data>
+  <data name="HelmChangeName" xml:space="preserve">
+    <value>Зміна Helm</value>
+  </data>
+  <data name="HelmChangeOther" xml:space="preserve">
+    <value>Зміна Helm</value>
+  </data>
+  <data name="HelmChangeRollBack" xml:space="preserve">
+    <value>Відкотити</value>
+  </data>
+  <data name="HelmChangeStatusInitial" xml:space="preserve">
+    <value>Перевірте точну зміну релізу перед підтвердженням.</value>
+  </data>
+  <data name="HelmChangeUninstall" xml:space="preserve">
+    <value>Видалити</value>
+  </data>
+  <data name="HelmChangeUpgrade" xml:space="preserve">
+    <value>Оновити</value>
+  </data>
+  <data name="HelmCheckedNotApplied" xml:space="preserve">
+    <value>Зміну Helm перевірено, але не застосовано. Перевірте її знову, щоб застосувати.</value>
+  </data>
+  <data name="HelmForbiddenError" xml:space="preserve">
+    <value>У вас немає дозволу на читання релізів Helm у цьому просторі імен. Виберіть інший простір імен або перевірте свої дозволи Kubernetes.</value>
+  </data>
+  <data name="HelmHooksRun" xml:space="preserve">
+    <value>Хуки виконуються</value>
+  </data>
+  <data name="HelmHooksSkipped" xml:space="preserve">
+    <value>Хуки пропущено</value>
+  </data>
+  <data name="HelmInputError" xml:space="preserve">
+    <value>Asura не може прочитати цей реліз Helm. Перевірте введений простір імен, а потім оновіть.</value>
+  </data>
+  <data name="HelmNoValues" xml:space="preserve">
+    <value>немає</value>
+  </data>
+  <data name="HelmNotDispatched" xml:space="preserve">
+    <value>Зміну Helm не було надіслано до кластера. Перевірте її знову, щоб повторити спробу.</value>
+  </data>
+  <data name="HelmOutcomeUnknown" xml:space="preserve">
+    <value>Результат Helm невідомий. Перезавантажте історію релізу перед повторною спробою.</value>
+  </data>
+  <data name="HelmReleaseCount" xml:space="preserve">
+    <value>{count, plural, =0 {Немає релізів Helm} one {# реліз Helm} few {# релізи Helm} many {# релізів Helm} other {# релізів Helm}}</value>
+  </data>
+  <data name="HelmReleasesTitle" xml:space="preserve">
+    <value>Релізи Helm</value>
+  </data>
+  <data name="HelmReviewChart" xml:space="preserve">
+    <value>Чарт: {chart} · версія {version}</value>
+  </data>
+  <data name="HelmReviewChartRollback" xml:space="preserve">
+    <value>Чарт: {chart} · версія {version} · Відкіт до ревізії {revision}</value>
+  </data>
+  <data name="HelmReviewFooter" xml:space="preserve">
+    <value>{hooks} · {values} · Дійсно до {time}. Helm перевіряє ревізію перед надсиланням; одночасні зміни релізу все одно можуть спричинити гонку станів.</value>
+  </data>
+  <data name="HelmReviewHeader" xml:space="preserve">
+    <value>{change}: {release} · ревізія {revision}.</value>
+  </data>
+  <data name="HelmRevisionNumber" xml:space="preserve">
+    <value>Ревізія {number}</value>
+  </data>
+  <data name="HelmRollbackRevisionInvalid" xml:space="preserve">
+    <value>Введіть додатний номер ревізії для відкоту з історії цього релізу.</value>
+  </data>
+  <data name="HelmUnavailableError" xml:space="preserve">
+    <value>Helm недоступний там, де цей робочий простір виконує команди. Установіть Helm там, а потім оновіть.</value>
+  </data>
+  <data name="HelmUnchanged" xml:space="preserve">
+    <value>без змін</value>
+  </data>
+  <data name="HelmValuesHash" xml:space="preserve">
+    <value>SHA256 значень: {hash}</value>
+  </data>
+  <data name="HelmValuesKept" xml:space="preserve">
+    <value>Поточні значення збережено</value>
+  </data>
+  <data name="HelmValuesReplaced" xml:space="preserve">
+    <value>Поточні значення замінено</value>
+  </data>
+  <data name="HelmViewName" xml:space="preserve">
+    <value>Подання релізу Helm</value>
+  </data>
+  <data name="HistoryCanceled" xml:space="preserve">
+    <value>Запит історії скасовано або минув час очікування.</value>
+  </data>
+  <data name="HistoryExpiredFinishEdits" xml:space="preserve">
+    <value>Історія ресурсу застаріла. Завершіть редагування маніфесту, а потім оновіть.</value>
+  </data>
+  <data name="HistoryExpiredReloading" xml:space="preserve">
+    <value>Історія ресурсу застаріла. Перезавантаження…</value>
+  </data>
+  <data name="HistoryForbidden" xml:space="preserve">
+    <value>Доступ до історії для цього сервісу заборонено.</value>
+  </data>
+  <data name="HistoryLoading" xml:space="preserve">
+    <value>Завантаження даних за останню годину…</value>
+  </data>
+  <data name="HistoryNone" xml:space="preserve">
+    <value>У цьому сервісі немає історії для цього пода.</value>
+  </data>
+  <data name="HistoryRange" xml:space="preserve">
+    <value>{start}–{end} · інтервал 1 хв · Може містити попередні поди з цим іменем.</value>
+  </data>
+  <data name="HistoryStatusInitial" xml:space="preserve">
+    <value>Виберіть сервіс Prometheus у кластері. Історія охоплює це ім'я пода, включно із замінами.</value>
+  </data>
+  <data name="InitContainerName" xml:space="preserve">
+    <value>Init · {name}</value>
+  </data>
+  <data name="InspectorViewName" xml:space="preserve">
+    <value>Подання деталей ресурсу</value>
+  </data>
+  <data name="InvalidResponseError" xml:space="preserve">
+    <value>Кластер надіслав відповідь, яку Asura не змогла прочитати. Оновіть, щоб спробувати ще раз.</value>
+  </data>
+  <data name="KubeconfigReviewFailedError" xml:space="preserve">
+    <value>Asura не вдалося перевірити цей файл kubeconfig. Спробуйте ще раз.</value>
+  </data>
+  <data name="KubeconfigReviewUnsupportedError" xml:space="preserve">
+    <value>Перевірка файлу kubeconfig недоступна там, де цей робочий простір виконує команди.</value>
+  </data>
+  <data name="KubeconfigUnreadableError" xml:space="preserve">
+    <value>Asura не вдалося прочитати цей файл kubeconfig. Перевірте, чи вказує шлях на доступний для читання файл kubeconfig, а потім перевірте його знову.</value>
+  </data>
+  <data name="KubernetesProfileValidationConfigurationTrust" xml:space="preserve">
+    <value>Довіра до конфігурації Kubernetes має бути відбитком SHA-256.</value>
+  </data>
+  <data name="KubernetesProfileValidationCredentialTrust" xml:space="preserve">
+    <value>Довіра до виконуваного файлу облікових даних має бути відбитком SHA-256.</value>
+  </data>
+  <data name="KubernetesProfileValidationIdentity" xml:space="preserve">
+    <value>Профіль Kubernetes потребує ідентифікатора, назви та явного контексту.</value>
+  </data>
+  <data name="KubernetesProfileValidationKubeconfigPath" xml:space="preserve">
+    <value>Пов'язаний шлях до kubeconfig некоректний.</value>
+  </data>
+  <data name="KubernetesProfileValidationManagedReference" xml:space="preserve">
+    <value>Посилання на керовану конфігурацію некоректне.</value>
+  </data>
+  <data name="KubernetesProfileValidationNamespace" xml:space="preserve">
+    <value>Простір імен Kubernetes за замовчуванням некоректний.</value>
+  </data>
+  <data name="KubernetesProfileValidationSchema" xml:space="preserve">
+    <value>Схема профілю Kubernetes не підтримується.</value>
+  </data>
+  <data name="KubernetesProfileValidationSource" xml:space="preserve">
+    <value>Увімкнений профіль Kubernetes потребує рівно одного пов'язаного або керованого джерела конфігурації.</value>
+  </data>
+  <data name="KubernetesProfileValidationSshHop" xml:space="preserve">
+    <value>Посилання на проміжний SSH-хост Kubernetes некоректне.</value>
+  </data>
+  <data name="KubernetesReviewAuthenticationAnonymous" xml:space="preserve">
+    <value>Анонімно</value>
+  </data>
+  <data name="KubernetesReviewAuthenticationCertificate" xml:space="preserve">
+    <value>Клієнтський сертифікат</value>
+  </data>
+  <data name="KubernetesReviewAuthenticationExec" xml:space="preserve">
+    <value>Виконуваний файл облікових даних</value>
+  </data>
+  <data name="KubernetesReviewAuthenticationToken" xml:space="preserve">
+    <value>Bearer-токен</value>
+  </data>
+  <data name="LabelsToggle" xml:space="preserve">
+    <value>Мітки</value>
+  </data>
+  <data name="LiveUpdatesStopped" xml:space="preserve">
+    <value>Оновлення в реальному часі зупинилися. Оновіть, щоб перепідключитися.</value>
+  </data>
+  <data name="LoadMore" xml:space="preserve">
+    <value>Завантажити ще</value>
+  </data>
+  <data name="LoadMoreResources" xml:space="preserve">
+    <value>Завантажити ще ресурси</value>
+  </data>
+  <data name="LoadRecentLogs" xml:space="preserve">
+    <value>Завантажити останні</value>
+  </data>
+  <data name="LoadReleases" xml:space="preserve">
+    <value>Завантажити релізи</value>
+  </data>
+  <data name="LoadingMetricHistoryName" xml:space="preserve">
+    <value>Завантаження історії метрик</value>
+  </data>
+  <data name="LoadingMetricsName" xml:space="preserve">
+    <value>Завантаження метрик ресурсу</value>
+  </data>
+  <data name="LoadingResourcesName" xml:space="preserve">
+    <value>Завантаження ресурсів Kubernetes</value>
+  </data>
+  <data name="LogContainerHint" xml:space="preserve">
+    <value>Необов'язково для подів з одним контейнером</value>
+  </data>
+  <data name="LogContainerName" xml:space="preserve">
+    <value>Контейнер журналу пода</value>
+  </data>
+  <data name="LogsName" xml:space="preserve">
+    <value>Журнали пода</value>
+  </data>
+  <data name="LogsRecent" xml:space="preserve">
+    <value>Показано останні рядки журналу</value>
+  </data>
+  <data name="LogsRecentTruncated" xml:space="preserve">
+    <value>Показано останні рядки журналу · Старіші рядки пропущено</value>
+  </data>
+  <data name="LogsTab" xml:space="preserve">
+    <value>Журнали</value>
+  </data>
+  <data name="ManifestEditMode" xml:space="preserve">
+    <value>Редагування</value>
+  </data>
+  <data name="ManifestEditingUnsupported" xml:space="preserve">
+    <value>Редагування маніфестів недоступне для цього підключення.</value>
+  </data>
+  <data name="ManifestEditorName" xml:space="preserve">
+    <value>Маніфест ресурсу Kubernetes, YAML або JSON</value>
+  </data>
+  <data name="ManifestInputError" xml:space="preserve">
+    <value>Asura не може застосувати цей маніфест. Перевірте, що це один документ YAML або JSON для вибраного ресурсу з тими самими kind, name та версією API. Візьміть у лапки значення на кшталт 0123 або yes, які YAML може розпізнати як число чи true/false, а потім перевірте ще раз.</value>
+  </data>
+  <data name="ManifestReviewMode" xml:space="preserve">
+    <value>Перевірка</value>
+  </data>
+  <data name="ManifestReviewTooltip" xml:space="preserve">
+    <value>Пробний запуск на сервері поруч із поточним ресурсом</value>
+  </data>
+  <data name="ManifestTab" xml:space="preserve">
+    <value>Маніфест</value>
+  </data>
+  <data name="ManifestTabTooltip" xml:space="preserve">
+    <value>Ресурс у форматі YAML або JSON</value>
+  </data>
+  <data name="ManifestViewName" xml:space="preserve">
+    <value>Подання маніфесту</value>
+  </data>
+  <data name="MemoryHistoryName" xml:space="preserve">
+    <value>Історія пам'яті контейнера {container} за останню годину</value>
+  </data>
+  <data name="MetricHistoryName" xml:space="preserve">
+    <value>Ряд історії метрик</value>
+  </data>
+  <data name="MetricsCanceled" xml:space="preserve">
+    <value>Запит метрик скасовано або минув час очікування.</value>
+  </data>
+  <data name="MetricsForbidden" xml:space="preserve">
+    <value>Доступ до метрик заборонено. Перегляд ресурсів усе одно працює.</value>
+  </data>
+  <data name="MetricsForbiddenError" xml:space="preserve">
+    <value>У вас немає дозволу на перегляд споживання ресурсів. Перегляд ресурсів усе одно працює.</value>
+  </data>
+  <data name="MetricsHeading" xml:space="preserve">
+    <value>Метрики</value>
+  </data>
+  <data name="MetricsInputError" xml:space="preserve">
+    <value>Asura не може прочитати споживання з вибраного сервісу метрик. Виберіть інший сервіс метрик, а потім оновіть.</value>
+  </data>
+  <data name="MetricsLoading" xml:space="preserve">
+    <value>Завантаження поточного споживання…</value>
+  </data>
+  <data name="MetricsProviderName" xml:space="preserve">
+    <value>Постачальник метрик Kubernetes</value>
+  </data>
+  <data name="MetricsProviderWatermark" xml:space="preserve">
+    <value>Виберіть постачальника метрик</value>
+  </data>
+  <data name="MetricsStatusInitial" xml:space="preserve">
+    <value>Завантажте поточне споживання з API метрик кластера.</value>
+  </data>
+  <data name="MetricsTimeUnknown" xml:space="preserve">
+    <value>Час невідомий</value>
+  </data>
+  <data name="MetricsTimedOut" xml:space="preserve">
+    <value>Кластер не передав дані про споживання вчасно. Оновіть, щоб спробувати ще раз.</value>
+  </data>
+  <data name="MetricsUnavailableError" xml:space="preserve">
+    <value>Цей кластер не надає даних про споживання ресурсів. Установіть сервер метрик у кластері або виберіть сервіс метрик, а потім оновіть.</value>
+  </data>
+  <data name="MutationApplied" xml:space="preserve">
+    <value>Зміни застосовано.</value>
+  </data>
+  <data name="MutationDryRunSucceeded" xml:space="preserve">
+    <value>Пробний запуск на сервері виконано успішно. «Застосувати» надішле саме ці зміни до цього контексту.</value>
+  </data>
+  <data name="MutationNotDispatched" xml:space="preserve">
+    <value>Зміну не було надіслано. Перегляньте помилку та спробуйте ще раз.</value>
+  </data>
+  <data name="MutationOutcomeUnknown" xml:space="preserve">
+    <value>З'єднання перервалося після надсилання зміни. Перевірте ресурс, перш ніж вносити іншу зміну.</value>
+  </data>
+  <data name="MutationStatusInitial" xml:space="preserve">
+    <value>Відредагуйте YAML або JSON. Перевірте пробний запуск на сервері перед застосуванням.</value>
+  </data>
+  <data name="NamespaceButtonName" xml:space="preserve">
+    <value>Простір імен Kubernetes</value>
+  </data>
+  <data name="NamespaceFilterName" xml:space="preserve">
+    <value>Фільтрувати простори імен Kubernetes</value>
+  </data>
+  <data name="NamespaceFilterWatermark" xml:space="preserve">
+    <value>Фільтрувати простори імен</value>
+  </data>
+  <data name="NamespaceListName" xml:space="preserve">
+    <value>Простори імен Kubernetes</value>
+  </data>
+  <data name="NewForwardHeading" xml:space="preserve">
+    <value>Нова переадресація</value>
+  </data>
+  <data name="NoContextSelected" xml:space="preserve">
+    <value>Контекст не вибрано</value>
+  </data>
+  <data name="NoCredentialFiles" xml:space="preserve">
+    <value>Немає зовнішніх файлів облікових даних.</value>
+  </data>
+  <data name="NoListableTypes" xml:space="preserve">
+    <value>Не виявлено типів ресурсів, доступних для перегляду списком.</value>
+  </data>
+  <data name="NoResourceTypesMatch" xml:space="preserve">
+    <value>Немає відповідних типів ресурсів.</value>
+  </data>
+  <data name="NodeAllocatable" xml:space="preserve">
+    <value>Доступно для розподілу · {resource}</value>
+  </data>
+  <data name="NodeCapacity" xml:space="preserve">
+    <value>Ємність · {resource}</value>
+  </data>
+  <data name="NodeChangeInputError" xml:space="preserve">
+    <value>Asura не може підготувати цю зміну вузла. Оновіть, виберіть вузол і перевірте зміну знову.</value>
+  </data>
+  <data name="NodeChangeNotSent" xml:space="preserve">
+    <value>Зміну не було надіслано. Перевірте її знову, щоб повторити спробу.</value>
+  </data>
+  <data name="NodeColumn" xml:space="preserve">
+    <value>Вузол</value>
+  </data>
+  <data name="NodeCordoned" xml:space="preserve">
+    <value>Ізольовано</value>
+  </data>
+  <data name="NodeCordonedNote" xml:space="preserve">
+    <value>Вузол ізольовано.</value>
+  </data>
+  <data name="NodeCordonedResult" xml:space="preserve">
+    <value>Вузол ізольовано. Нові поди на ньому не плануватимуться.</value>
+  </data>
+  <data name="NodeHintAllowEmptyDir" xml:space="preserve">
+    <value>Дозвольте видалення даних emptyDir, щоб продовжити.</value>
+  </data>
+  <data name="NodeHintAllowUnmanaged" xml:space="preserve">
+    <value>Дозвольте некеровані поди, щоб продовжити.</value>
+  </data>
+  <data name="NodeHintCordonOrDrain" xml:space="preserve">
+    <value>Перевірте ізоляцію або попередній перегляд дренування, щоб продовжити.</value>
+  </data>
+  <data name="NodeHintPreviewExpired" xml:space="preserve">
+    <value>Термін дії попереднього перегляду сплив. Повторіть попередній перегляд дренування, щоб продовжити.</value>
+  </data>
+  <data name="NodeHintUncordonOrDrain" xml:space="preserve">
+    <value>Перевірте зняття ізоляції або попередній перегляд дренування, щоб продовжити.</value>
+  </data>
+  <data name="NodeNotCordonedNote" xml:space="preserve">
+    <value>Вузол не ізольовано.</value>
+  </data>
+  <data name="NodeReady" xml:space="preserve">
+    <value>Готовий</value>
+  </data>
+  <data name="NodeReadyCordoned" xml:space="preserve">
+    <value>Готовий / Ізольований</value>
+  </data>
+  <data name="NodeSchedulable" xml:space="preserve">
+    <value>Доступний для планування</value>
+  </data>
+  <data name="NodeStatusInitial" xml:space="preserve">
+    <value>Перегляньте точну операцію з вузлом перед підтвердженням.</value>
+  </data>
+  <data name="NodeUncordonedResult" xml:space="preserve">
+    <value>Ізоляцію вузла знято. Нові поди можуть на ньому плануватися.</value>
+  </data>
+  <data name="NodeUsageUnavailable" xml:space="preserve">
+    <value>Споживання вузла недоступне. Сервісу метрик потрібні вибірки node-exporter, пов'язані з вузлами Kubernetes.</value>
+  </data>
+  <data name="NotAvailable" xml:space="preserve">
+    <value>Н/Д</value>
+  </data>
+  <data name="NotFoundError" xml:space="preserve">
+    <value>Ресурс більше не існує в кластері. Оновіть, щоб побачити поточний стан.</value>
+  </data>
+  <data name="NotReadyStatus" xml:space="preserve">
+    <value>Не готовий</value>
+  </data>
+  <data name="NotReported" xml:space="preserve">
+    <value>Не вказано</value>
+  </data>
+  <data name="OpenDatabase" xml:space="preserve">
+    <value>Відкрити базу даних</value>
+  </data>
+  <data name="OpenDatabaseThroughForward" xml:space="preserve">
+    <value>Відкрити базу даних через цю переадресацію</value>
+  </data>
+  <data name="OpenInBrowser" xml:space="preserve">
+    <value>Відкрити в браузері</value>
+  </data>
+  <data name="OpenPodTerminal" xml:space="preserve">
+    <value>Відкрити термінал пода</value>
+  </data>
+  <data name="OpenTabFirst" xml:space="preserve">
+    <value>Відкрийте вкладку робочого простору перед додаванням панелі Kubernetes.</value>
+  </data>
+  <data name="OperationCompleted" xml:space="preserve">
+    <value>Операцію завершено. Оновіть, щоб переглянути поточний ресурс.</value>
+  </data>
+  <data name="OperationNotDispatched" xml:space="preserve">
+    <value>Операцію не було надіслано.</value>
+  </data>
+  <data name="OperationOutcomeUnknown" xml:space="preserve">
+    <value>З'єднання перервалося після надсилання операції. Перевірте ресурс, перш ніж пробувати іншу операцію.</value>
+  </data>
+  <data name="OperationReviewFailed" xml:space="preserve">
+    <value>Asura не вдалося підготувати перевірку цієї зміни, тому її не можна підтвердити. Спробуйте ще раз.</value>
+  </data>
+  <data name="OperationReviewed" xml:space="preserve">
+    <value>{operation}: {resource}. Пробний запуск на сервері виконано успішно.</value>
+  </data>
+  <data name="OperationsHeading" xml:space="preserve">
+    <value>Операції</value>
+  </data>
+  <data name="OperationsHint" xml:space="preserve">
+    <value>Перед підтвердженням кожна операція виконує пробний запуск на сервері.</value>
+  </data>
+  <data name="OptionalHint" xml:space="preserve">
+    <value>Необов'язково.</value>
+  </data>
+  <data name="OverviewTab" xml:space="preserve">
+    <value>Огляд</value>
+  </data>
+  <data name="PanelName" xml:space="preserve">
+    <value>Панель Kubernetes</value>
+  </data>
+  <data name="PanelOrConnectionGone" xml:space="preserve">
+    <value>Панель або підключення Kubernetes більше не доступні.</value>
+  </data>
+  <data name="PodFilesTitle" xml:space="preserve">
+    <value>Файли {name}</value>
+  </data>
+  <data name="PodForwardTitle" xml:space="preserve">
+    <value>Переадресація пода</value>
+  </data>
+  <data name="PodRunningNotReady" xml:space="preserve">
+    <value>Працює / Не готовий</value>
+  </data>
+  <data name="PortsTab" xml:space="preserve">
+    <value>Порти</value>
+  </data>
+  <data name="PreviewDrain" xml:space="preserve">
+    <value>Попередній перегляд дренування</value>
+  </data>
+  <data name="PreviousContainerLogs" xml:space="preserve">
+    <value>Попередній контейнер</value>
+  </data>
+  <data name="PrometheusUsageWindow" xml:space="preserve">
+    <value>Швидкість CPU за 5 хв; поточна пам'ять</value>
+  </data>
+  <data name="PropertiesHeading" xml:space="preserve">
+    <value>Властивості</value>
+  </data>
+  <data name="PropertyArchitecture" xml:space="preserve">
+    <value>Архітектура</value>
+  </data>
+  <data name="PropertyAvailableReplicas" xml:space="preserve">
+    <value>Доступні репліки</value>
+  </data>
+  <data name="PropertyClusterIP" xml:space="preserve">
+    <value>IP кластера</value>
+  </data>
+  <data name="PropertyContainerRuntime" xml:space="preserve">
+    <value>Середовище виконання контейнерів</value>
+  </data>
+  <data name="PropertyControlledBy" xml:space="preserve">
+    <value>Керується</value>
+  </data>
+  <data name="PropertyCreated" xml:space="preserve">
+    <value>Створено</value>
+  </data>
+  <data name="PropertyDesiredReplicas" xml:space="preserve">
+    <value>Бажана кількість реплік</value>
+  </data>
+  <data name="PropertyDesiredScheduled" xml:space="preserve">
+    <value>Бажана кількість запланованих</value>
+  </data>
+  <data name="PropertyExternalIPs" xml:space="preserve">
+    <value>Зовнішні IP</value>
+  </data>
+  <data name="PropertyExternalName" xml:space="preserve">
+    <value>Зовнішнє ім'я</value>
+  </data>
+  <data name="PropertyExternalTrafficPolicy" xml:space="preserve">
+    <value>Політика зовнішнього трафіку</value>
+  </data>
+  <data name="PropertyHostIP" xml:space="preserve">
+    <value>IP хоста</value>
+  </data>
+  <data name="PropertyKernel" xml:space="preserve">
+    <value>Ядро</value>
+  </data>
+  <data name="PropertyLoadBalancer" xml:space="preserve">
+    <value>Балансувальник навантаження</value>
+  </data>
+  <data name="PropertyNode" xml:space="preserve">
+    <value>Вузол</value>
+  </data>
+  <data name="PropertyNodeSelector" xml:space="preserve">
+    <value>Селектор вузла</value>
+  </data>
+  <data name="PropertyOperatingSystem" xml:space="preserve">
+    <value>Операційна система</value>
+  </data>
+  <data name="PropertyOwner" xml:space="preserve">
+    <value>Власник</value>
+  </data>
+  <data name="PropertyPodCIDR" xml:space="preserve">
+    <value>CIDR подів</value>
+  </data>
+  <data name="PropertyPodIP" xml:space="preserve">
+    <value>IP пода</value>
+  </data>
+  <data name="PropertyPodIPs" xml:space="preserve">
+    <value>IP подів</value>
+  </data>
+  <data name="PropertyPorts" xml:space="preserve">
+    <value>Порти</value>
+  </data>
+  <data name="PropertyPriority" xml:space="preserve">
+    <value>Пріоритет</value>
+  </data>
+  <data name="PropertyQoSClass" xml:space="preserve">
+    <value>Клас QoS</value>
+  </data>
+  <data name="PropertyReady" xml:space="preserve">
+    <value>Готовий</value>
+  </data>
+  <data name="PropertyReadyReplicas" xml:space="preserve">
+    <value>Готові репліки</value>
+  </data>
+  <data name="PropertyResourceVersion" xml:space="preserve">
+    <value>Версія ресурсу</value>
+  </data>
+  <data name="PropertyRestartPolicy" xml:space="preserve">
+    <value>Політика перезапуску</value>
+  </data>
+  <data name="PropertyScheduling" xml:space="preserve">
+    <value>Планування</value>
+  </data>
+  <data name="PropertySelector" xml:space="preserve">
+    <value>Селектор</value>
+  </data>
+  <data name="PropertyServiceAccount" xml:space="preserve">
+    <value>Сервісний акаунт</value>
+  </data>
+  <data name="PropertySessionAffinity" xml:space="preserve">
+    <value>Прив'язка сесії</value>
+  </data>
+  <data name="PropertyStatus" xml:space="preserve">
+    <value>Стан</value>
+  </data>
+  <data name="PropertyStrategy" xml:space="preserve">
+    <value>Стратегія</value>
+  </data>
+  <data name="PropertyTaints" xml:space="preserve">
+    <value>Taints</value>
+  </data>
+  <data name="PropertyTolerations" xml:space="preserve">
+    <value>Tolerations</value>
+  </data>
+  <data name="PropertyUpdatedReplicas" xml:space="preserve">
+    <value>Оновлені репліки</value>
+  </data>
+  <data name="ProviderChoose" xml:space="preserve">
+    <value>Виберіть сервіс метрик, щоб дозволити запити споживання та історії.</value>
+  </data>
+  <data name="ProviderDiscoveryCanceled" xml:space="preserve">
+    <value>Пошук постачальника метрик скасовано або минув час очікування.</value>
+  </data>
+  <data name="ProviderDiscoveryForbidden" xml:space="preserve">
+    <value>Для пошуку метрик потрібен доступ до списку сервісів і проксі.</value>
+  </data>
+  <data name="ProviderDiscoveryUnavailable" xml:space="preserve">
+    <value>Пошук сервісів метрик недоступний. Оновіть, щоб повторити спробу.</value>
+  </data>
+  <data name="ProviderLooking" xml:space="preserve">
+    <value>Пошук сервісу метрик у кластері.</value>
+  </data>
+  <data name="ProviderNoneFound" xml:space="preserve">
+    <value>Не знайдено жодного сервісу запитів Prometheus або VictoriaMetrics.</value>
+  </data>
+  <data name="ProviderWithTenant" xml:space="preserve">
+    <value>{service} · тенант {tenant}</value>
+  </data>
+  <data name="QosColumn" xml:space="preserve">
+    <value>QoS</value>
+  </data>
+  <data name="ReadyColumn" xml:space="preserve">
+    <value>Готові</value>
+  </data>
+  <data name="RedactedValue" xml:space="preserve">
+    <value>[приховано]</value>
+  </data>
+  <data name="RefreshResourcesName" xml:space="preserve">
+    <value>Оновити ресурси Kubernetes</value>
+  </data>
+  <data name="RefreshResourcesTooltip" xml:space="preserve">
+    <value>Оновити ресурси</value>
+  </data>
+  <data name="RelatedEventCount" xml:space="preserve">
+    <value>{count, plural, =0 {Для цього ресурсу подій не зафіксовано.} one {# пов'язана подія} few {# пов'язані події} many {# пов'язаних подій} other {# пов'язаних подій}}</value>
+  </data>
+  <data name="RelatedResourceReplaced" xml:space="preserve">
+    <value>Пов'язаний ресурс було замінено. Оновіть перед відкриттям.</value>
+  </data>
+  <data name="RemotePortName" xml:space="preserve">
+    <value>Віддалений порт пода</value>
+  </data>
+  <data name="RemotePortWatermark" xml:space="preserve">
+    <value>Віддалений порт пода, 1–65535</value>
+  </data>
+  <data name="ReplicaCountInvalid" xml:space="preserve">
+    <value>Введіть невід'ємну кількість реплік.</value>
+  </data>
+  <data name="ReplicasLabel" xml:space="preserve">
+    <value>Репліки</value>
+  </data>
+  <data name="ReplicasName" xml:space="preserve">
+    <value>Бажана кількість реплік</value>
+  </data>
+  <data name="RequestFailedError" xml:space="preserve">
+    <value>Запит до кластера не завершився. Оновіть, щоб спробувати ще раз.</value>
+  </data>
+  <data name="RequestInputError" xml:space="preserve">
+    <value>Asura не може надіслати цей запит. Перевірте введені простір імен і селектор міток, а потім оновіть.</value>
+  </data>
+  <data name="ResizeNavigatorName" xml:space="preserve">
+    <value>Змінити розмір навігатора Kubernetes</value>
+  </data>
+  <data name="ResourceApiUnavailable" xml:space="preserve">
+    <value>Цей API ресурсу недоступний у поточному кластері.</value>
+  </data>
+  <data name="ResourceChangeInputError" xml:space="preserve">
+    <value>Asura не може підготувати цю зміну для вибраного ресурсу. Оновіть, виберіть ресурс і спробуйте ще раз.</value>
+  </data>
+  <data name="ResourceChangedDraftKept" xml:space="preserve">
+    <value>Ресурс змінився на сервері. Ваша чернетка досі містить його початкову версію; за потреби скопіюйте її, а потім відкиньте зміни, щоб завантажити поточний ресурс.</value>
+  </data>
+  <data name="ResourceCount" xml:space="preserve">
+    <value>{count, plural, =0 {Немає ресурсів} one {# ресурс} few {# ресурси} many {# ресурсів} other {# ресурсів}}</value>
+  </data>
+  <data name="ResourceCountMore" xml:space="preserve">
+    <value>{count, plural, one {#+ ресурс} few {#+ ресурси} many {#+ ресурсів} other {#+ ресурсів}}</value>
+  </data>
+  <data name="ResourceCountOf" xml:space="preserve">
+    <value>{shown, number} з {total, plural, one {# ресурсу} few {# ресурсів} many {# ресурсів} other {# ресурсів}}</value>
+  </data>
+  <data name="ResourceDetailsTitle" xml:space="preserve">
+    <value>Деталі ресурсу</value>
+  </data>
+  <data name="ResourceExpiredError" xml:space="preserve">
+    <value>Список застарів. Оновіть, щоб завантажити його знову.</value>
+  </data>
+  <data name="ResourceFilterName" xml:space="preserve">
+    <value>Фільтрувати ресурси Kubernetes</value>
+  </data>
+  <data name="ResourceFilterWatermark" xml:space="preserve">
+    <value>Фільтрувати ресурси</value>
+  </data>
+  <data name="ResourceGridName" xml:space="preserve">
+    <value>Ресурси Kubernetes</value>
+  </data>
+  <data name="ResourceLimitReached" xml:space="preserve">
+    <value>Звузьте простір імен або тип ресурсу, щоб побачити більше</value>
+  </data>
+  <data name="ResourceTypeCSIDrivers" xml:space="preserve">
+    <value>Драйвери CSI</value>
+  </data>
+  <data name="ResourceTypeCSINodes" xml:space="preserve">
+    <value>Вузли CSI</value>
+  </data>
+  <data name="ResourceTypeClusterRoleBindings" xml:space="preserve">
+    <value>Прив'язки ролей кластера</value>
+  </data>
+  <data name="ResourceTypeClusterRoles" xml:space="preserve">
+    <value>Ролі кластера</value>
+  </data>
+  <data name="ResourceTypeConfigMaps" xml:space="preserve">
+    <value>ConfigMaps</value>
+  </data>
+  <data name="ResourceTypeCronJobs" xml:space="preserve">
+    <value>CronJobs</value>
+  </data>
+  <data name="ResourceTypeDaemonSets" xml:space="preserve">
+    <value>DaemonSets</value>
+  </data>
+  <data name="ResourceTypeDeployments" xml:space="preserve">
+    <value>Розгортання</value>
+  </data>
+  <data name="ResourceTypeEndpointSlices" xml:space="preserve">
+    <value>EndpointSlices</value>
+  </data>
+  <data name="ResourceTypeEndpoints" xml:space="preserve">
+    <value>Endpoints</value>
+  </data>
+  <data name="ResourceTypeEvents" xml:space="preserve">
+    <value>Події</value>
+  </data>
+  <data name="ResourceTypeFilterName" xml:space="preserve">
+    <value>Фільтрувати типи ресурсів Kubernetes</value>
+  </data>
+  <data name="ResourceTypeFilterWatermark" xml:space="preserve">
+    <value>Фільтрувати типи ресурсів</value>
+  </data>
+  <data name="ResourceTypeHorizontalPodAutoscalers" xml:space="preserve">
+    <value>Горизонтальні автомасштабувальники подів</value>
+  </data>
+  <data name="ResourceTypeIngressClasses" xml:space="preserve">
+    <value>Класи Ingress</value>
+  </data>
+  <data name="ResourceTypeIngresses" xml:space="preserve">
+    <value>Ingresses</value>
+  </data>
+  <data name="ResourceTypeJobs" xml:space="preserve">
+    <value>Jobs</value>
+  </data>
+  <data name="ResourceTypeLimitRanges" xml:space="preserve">
+    <value>Діапазони обмежень</value>
+  </data>
+  <data name="ResourceTypeNamespaces" xml:space="preserve">
+    <value>Простори імен</value>
+  </data>
+  <data name="ResourceTypeNetworkPolicies" xml:space="preserve">
+    <value>Мережеві політики</value>
+  </data>
+  <data name="ResourceTypeNodes" xml:space="preserve">
+    <value>Вузли</value>
+  </data>
+  <data name="ResourceTypePersistentVolumeClaims" xml:space="preserve">
+    <value>Запити на постійні томи</value>
+  </data>
+  <data name="ResourceTypePersistentVolumes" xml:space="preserve">
+    <value>Постійні томи</value>
+  </data>
+  <data name="ResourceTypePodDisruptionBudgets" xml:space="preserve">
+    <value>Бюджети переривань подів</value>
+  </data>
+  <data name="ResourceTypePods" xml:space="preserve">
+    <value>Поди</value>
+  </data>
+  <data name="ResourceTypeReplicaSets" xml:space="preserve">
+    <value>ReplicaSets</value>
+  </data>
+  <data name="ResourceTypeReplicationControllers" xml:space="preserve">
+    <value>Контролери реплікації</value>
+  </data>
+  <data name="ResourceTypeResourceQuotas" xml:space="preserve">
+    <value>Квоти ресурсів</value>
+  </data>
+  <data name="ResourceTypeRoleBindings" xml:space="preserve">
+    <value>Прив'язки ролей</value>
+  </data>
+  <data name="ResourceTypeRoles" xml:space="preserve">
+    <value>Ролі</value>
+  </data>
+  <data name="ResourceTypeSecrets" xml:space="preserve">
+    <value>Секрети</value>
+  </data>
+  <data name="ResourceTypeServiceAccounts" xml:space="preserve">
+    <value>Сервісні акаунти</value>
+  </data>
+  <data name="ResourceTypeServices" xml:space="preserve">
+    <value>Сервіси</value>
+  </data>
+  <data name="ResourceTypeStatefulSets" xml:space="preserve">
+    <value>StatefulSets</value>
+  </data>
+  <data name="ResourceTypeStorageClasses" xml:space="preserve">
+    <value>Класи сховища</value>
+  </data>
+  <data name="ResourceTypeVolumeAttachments" xml:space="preserve">
+    <value>Підключення томів</value>
+  </data>
+  <data name="ResourcesTitle" xml:space="preserve">
+    <value>Ресурси</value>
+  </data>
+  <data name="ResponseTooLargeError" xml:space="preserve">
+    <value>Відповідь кластера завелика для відображення. Звузьте її простором імен або селектором міток, а потім оновіть.</value>
+  </data>
+  <data name="RestartRolloutButton" xml:space="preserve">
+    <value>Перезапустити розгортання</value>
+  </data>
+  <data name="RestartRolloutDescription" xml:space="preserve">
+    <value>Перезапустити розгортання</value>
+  </data>
+  <data name="RestartsColumn" xml:space="preserve">
+    <value>Перезапуски</value>
+  </data>
+  <data name="ResultsLimited" xml:space="preserve">
+    <value>Результати обмежено</value>
+  </data>
+  <data name="ReuseValues" xml:space="preserve">
+    <value>Повторно використати значення релізу</value>
+  </data>
+  <data name="ReviewCordon" xml:space="preserve">
+    <value>Перевірити cordon</value>
+  </data>
+  <data name="ReviewDelete" xml:space="preserve">
+    <value>Перевірити видалення</value>
+  </data>
+  <data name="ReviewHelmChange" xml:space="preserve">
+    <value>Перевірити зміну Helm</value>
+  </data>
+  <data name="ReviewRolloutRestart" xml:space="preserve">
+    <value>Перевірити перезапуск rollout</value>
+  </data>
+  <data name="ReviewScale" xml:space="preserve">
+    <value>Перевірити масштабування</value>
+  </data>
+  <data name="ReviewStatusChanged" xml:space="preserve">
+    <value>Конфігурацію змінено. Перевірте її кінцеву точку, налаштування TLS і джерела облікових даних перед підключенням.</value>
+  </data>
+  <data name="ReviewStatusContextsFound" xml:space="preserve">
+    <value>{count, plural, =0 {Контекстів не знайдено} one {Знайдено # контекст} few {Знайдено # контексти} many {Знайдено # контекстів} other {Знайдено # контекстів}}. Перевірка не запускає команди облікових даних і не виконує підключення.</value>
+  </data>
+  <data name="ReviewStatusInitial" xml:space="preserve">
+    <value>Перевірте файл, щоб вибрати контекст і переглянути його автентифікацію.</value>
+  </data>
+  <data name="ReviewUnavailable" xml:space="preserve">
+    <value>Перевірка конфігурації недоступна в цьому середовищі виконання.</value>
+  </data>
+  <data name="ReviewUncordon" xml:space="preserve">
+    <value>Перевірити uncordon</value>
+  </data>
+  <data name="RolesColumn" xml:space="preserve">
+    <value>Ролі</value>
+  </data>
+  <data name="RollbackRevisionLabel" xml:space="preserve">
+    <value>Ревізія відкату</value>
+  </data>
+  <data name="RollbackRevisionName" xml:space="preserve">
+    <value>Ревізія відкату Helm</value>
+  </data>
+  <data name="RunChartHooks" xml:space="preserve">
+    <value>Виконувати хуки чарту</value>
+  </data>
+  <data name="SampleLine" xml:space="preserve">
+    <value>{time} · Вікно {window}</value>
+  </data>
+  <data name="SavedConnectionUnavailable" xml:space="preserve">
+    <value>Збережене підключення Kubernetes більше недоступне.</value>
+  </data>
+  <data name="ScaleToReplicas" xml:space="preserve">
+    <value>{count, plural, one {Масштабувати до # репліки} few {Масштабувати до # реплік} many {Масштабувати до # реплік} other {Масштабувати до # реплік}}</value>
+  </data>
+  <data name="ScaleToReplicasTitle" xml:space="preserve">
+    <value>{count, plural, one {Масштабувати до # репліки} few {Масштабувати до # реплік} many {Масштабувати до # реплік} other {Масштабувати до # реплік}}</value>
+  </data>
+  <data name="SchedulingHeading" xml:space="preserve">
+    <value>Планування</value>
+  </data>
+  <data name="SchedulingOutcomeUnknown" xml:space="preserve">
+    <value>Результат планування невідомий. Перевірте вузол перед повторною спробою.</value>
+  </data>
+  <data name="ScreenConnectionMissing" xml:space="preserve">
+    <value>Відсутнє або вимкнене · {name}</value>
+  </data>
+  <data name="SelectConnectionLabel" xml:space="preserve">
+    <value>Виберіть підключення</value>
+  </data>
+  <data name="SelectResourcePrompt" xml:space="preserve">
+    <value>Виберіть ресурс, щоб переглянути його.</value>
+  </data>
+  <data name="SelectedResourceDeleted" xml:space="preserve">
+    <value>Вибраний ресурс видалено. Чернетку вашого маніфесту збережено, щоб ви могли її скопіювати.</value>
+  </data>
+  <data name="ServerUnavailableError" xml:space="preserve">
+    <value>API-сервер кластера не відповів. Переконайтеся, що кластер працює, і оновіть.</value>
+  </data>
+  <data name="ServiceForwardChoiceLabel" xml:space="preserve">
+    <value>{pod} · Service {servicePort} → Pod {targetPort}</value>
+  </data>
+  <data name="ServiceForwardChoices" xml:space="preserve">
+    <value>{count, plural, one {# готовий варіант пода/порту} few {# готові варіанти пода/порту} many {# готових варіантів пода/порту} other {# готових варіантів пода/порту}}. Виберіть точне призначення.</value>
+  </data>
+  <data name="ServiceForwardChoicesFirstPage" xml:space="preserve">
+    <value>{count, plural, one {# готовий варіант пода/порту} few {# готові варіанти пода/порту} many {# готових варіантів пода/порту} other {# готових варіантів пода/порту}} · Лише перша сторінка. Виберіть точне призначення.</value>
+  </data>
+  <data name="ServiceForwardName" xml:space="preserve">
+    <value>Призначення переадресації Service</value>
+  </data>
+  <data name="ServiceForwardWatermark" xml:space="preserve">
+    <value>Виберіть под і цільовий порт</value>
+  </data>
+  <data name="ServiceNoPorts" xml:space="preserve">
+    <value>У цьому Service не оголошено портів.</value>
+  </data>
+  <data name="ServiceNoReadyPods" xml:space="preserve">
+    <value>Жоден готовий под не відкриває відповідний цільовий TCP-порт для цього Service.</value>
+  </data>
+  <data name="ServiceNoSelector" xml:space="preserve">
+    <value>У цього Service немає селектора подів. Виберіть його базовий под явно, щоб переадресувати порт.</value>
+  </data>
+  <data name="ServicePortWithNodePort" xml:space="preserve">
+    <value>{port} → {target}/{protocol} · Вузол {nodePort}</value>
+  </data>
+  <data name="ShellLabel" xml:space="preserve">
+    <value>Оболонка</value>
+  </data>
+  <data name="ShellName" xml:space="preserve">
+    <value>Виконуваний файл оболонки пода</value>
+  </data>
+  <data name="ShowDryRunResult" xml:space="preserve">
+    <value>Показати результат пробного запуску</value>
+  </data>
+  <data name="ShowForwardsName" xml:space="preserve">
+    <value>Показати активні переадресації портів Kubernetes</value>
+  </data>
+  <data name="ShowForwardsTooltip" xml:space="preserve">
+    <value>Показати активні переадресації портів</value>
+  </data>
+  <data name="ShowNamespaceTooltip" xml:space="preserve">
+    <value>Показати простір імен {name}</value>
+  </data>
+  <data name="ShowNodeTooltip" xml:space="preserve">
+    <value>Показати вузол {name}</value>
+  </data>
+  <data name="ShowOwnerTooltip" xml:space="preserve">
+    <value>Показати {owner}</value>
+  </data>
+  <data name="SomeKindsUnlisted" xml:space="preserve">
+    <value>Asura не вдалося отримати список деяких типів ресурсів. Показано доступні.</value>
+  </data>
+  <data name="StartForward" xml:space="preserve">
+    <value>Запустити переадресацію</value>
+  </data>
+  <data name="StateName" xml:space="preserve">
+    <value>Стан Kubernetes</value>
+  </data>
+  <data name="StatusColumn" xml:space="preserve">
+    <value>Статус</value>
+  </data>
+  <data name="StatusConnected" xml:space="preserve">
+    <value>Підключено до {context}</value>
+  </data>
+  <data name="StatusConnectedWithProblem" xml:space="preserve">
+    <value>Підключено до {context} із проблемою</value>
+  </data>
+  <data name="StatusConnecting" xml:space="preserve">
+    <value>Підключення…</value>
+  </data>
+  <data name="StatusConnectingTo" xml:space="preserve">
+    <value>Підключення до {context}…</value>
+  </data>
+  <data name="StatusLoadingKind" xml:space="preserve">
+    <value>Завантаження {kind}…</value>
+  </data>
+  <data name="StatusNoConnection" xml:space="preserve">
+    <value>Немає підключення до Kubernetes</value>
+  </data>
+  <data name="StatusNotConnected" xml:space="preserve">
+    <value>Не підключено до {context}</value>
+  </data>
+  <data name="StatusRequestNotSent" xml:space="preserve">
+    <value>Запит не надіслано</value>
+  </data>
+  <data name="StatusSelectConnection" xml:space="preserve">
+    <value>Виберіть збережене підключення Kubernetes.</value>
+  </data>
+  <data name="StatusUnreachable" xml:space="preserve">
+    <value>Не вдається зв’язатися з «{context}»</value>
+  </data>
+  <data name="StopForward" xml:space="preserve">
+    <value>Зупинити переадресацію</value>
+  </data>
+  <data name="TableStatusAllNamespaces" xml:space="preserve">
+    <value>{resources} у всіх просторах імен</value>
+  </data>
+  <data name="TableStatusCluster" xml:space="preserve">
+    <value>{resources} у всьому кластері</value>
+  </data>
+  <data name="TableStatusInNamespace" xml:space="preserve">
+    <value>{resources} у {namespaceName}</value>
+  </data>
+  <data name="TableStatusLive" xml:space="preserve">
+    <value>Наживо</value>
+  </data>
+  <data name="TaintsColumn" xml:space="preserve">
+    <value>Taints</value>
+  </data>
+  <data name="TargetChangedError" xml:space="preserve">
+    <value>Ресурс було замінено в кластері. Виберіть його знову, перш ніж продовжити.</value>
+  </data>
+  <data name="TerminalContainerName" xml:space="preserve">
+    <value>Контейнер термінала пода</value>
+  </data>
+  <data name="TerminalHeading" xml:space="preserve">
+    <value>Термінал</value>
+  </data>
+  <data name="TerminalHint" xml:space="preserve">
+    <value>Відкриває термінал у цьому поді. Команди виконуються у вибраному контейнері.</value>
+  </data>
+  <data name="TimestampUnavailable" xml:space="preserve">
+    <value>Часова мітка недоступна</value>
+  </data>
+  <data name="ToggleNavigatorName" xml:space="preserve">
+    <value>Показати або приховати навігатор Kubernetes</value>
+  </data>
+  <data name="ToggleNavigatorTooltip" xml:space="preserve">
+    <value>Показати або приховати навігатор</value>
+  </data>
+  <data name="TooManyRequestsError" xml:space="preserve">
+    <value>Кластер зайнятий і попросив Asura сповільнити запити. Зачекайте мить і оновіть.</value>
+  </data>
+  <data name="UnauthorizedError" xml:space="preserve">
+    <value>Кластер не прийняв облікові дані підключення. Увійдіть повторно за допомогою інструмента командного рядка кластера там, де цей робочий простір виконує команди, а потім оновіть.</value>
+  </data>
+  <data name="UnavailableInEnvironment" xml:space="preserve">
+    <value>Kubernetes недоступний у цьому середовищі виконання робочого простору.</value>
+  </data>
+  <data name="UncordonNodeButton" xml:space="preserve">
+    <value>Зняти ізоляцію з вузла</value>
+  </data>
+  <data name="UncordonReviewed" xml:space="preserve">
+    <value>Зняти ізоляцію з {node}. Пробний запуск на сервері виконано успішно.</value>
+  </data>
+  <data name="UnsupportedError" xml:space="preserve">
+    <value>Цей кластер або це підключення не підтримує таку дію.</value>
+  </data>
+  <data name="UsageLine" xml:space="preserve">
+    <value>CPU {cpu} · Пам’ять {memory}</value>
+  </data>
+  <data name="UsageValueUnavailable" xml:space="preserve">
+    <value>недоступно</value>
+  </data>
+  <data name="ValuesYamlLabel" xml:space="preserve">
+    <value>Значення YAML</value>
+  </data>
+  <data name="ValuesYamlName" xml:space="preserve">
+    <value>Значення YAML для Helm</value>
+  </data>
+  <data name="VersionColumn" xml:space="preserve">
+    <value>Версія</value>
+  </data>
+</root>

@@ -1,0 +1,651 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="ActionCanceled" xml:space="preserve">
+    <value>瀏覽器動作已取消。</value>
+  </data>
+  <data name="ActionFailed" xml:space="preserve">
+    <value>瀏覽器無法完成該動作。</value>
+  </data>
+  <data name="ActionFailedTryAgain" xml:space="preserve">
+    <value>瀏覽器無法完成該動作。請再試一次。</value>
+  </data>
+  <data name="ActionTimedOut" xml:space="preserve">
+    <value>瀏覽器未能在時限內完成該動作。請再試一次。</value>
+  </data>
+  <data name="ActionsMenu" xml:space="preserve">
+    <value>瀏覽器動作</value>
+  </data>
+  <data name="AddressName" xml:space="preserve">
+    <value>瀏覽器網址</value>
+  </data>
+  <data name="AddressSuggestionsName" xml:space="preserve">
+    <value>瀏覽器網址建議</value>
+  </data>
+  <data name="AuthenticationAdded" xml:space="preserve">
+    <value>已新增 HTTP 驗證。密碼僅儲存在 {store} 中。</value>
+  </data>
+  <data name="AuthenticationDetached" xml:space="preserve">
+    <value>已將 HTTP 驗證與此設定檔解除關聯。</value>
+  </data>
+  <data name="AuthenticationPasswordRequired" xml:space="preserve">
+    <value>附加 HTTP 驗證前，請先輸入密碼。</value>
+  </data>
+  <data name="AuthenticationPasswordTooLong" xml:space="preserve">
+    <value>{max, plural, other {HTTP 驗證密碼長度不可超過 # 個 UTF-8 位元組。}}</value>
+  </data>
+  <data name="AuthenticationPortInvalid" xml:space="preserve">
+    <value>HTTP 驗證連接埠必須留空，或為 1 到 65535 之間的數字。</value>
+  </data>
+  <data name="AuthenticationRefused" xml:space="preserve">
+    <value>Asura 無法使用這些值儲存登入資訊。請檢查主機、連接埠、領域（Realm）和使用者名稱，然後再儲存一次。</value>
+  </data>
+  <data name="AuthenticationRemovedSecretKept" xml:space="preserve">
+    <value>已移除 HTTP 驗證，但無法從 {store} 移除其密碼。請前往「設定 › 安全性與密鑰」刪除。</value>
+  </data>
+  <data name="AuthenticationRouteRequired" xml:space="preserve">
+    <value>請選取授權使用此密碼的網路路由。</value>
+  </data>
+  <data name="AuthenticationUpdated" xml:space="preserve">
+    <value>已更新 HTTP 驗證。已開啟的瀏覽器面板會保留其釘選的設定檔修訂版。</value>
+  </data>
+  <data name="AuthenticationUpdatedSecretKept" xml:space="preserve">
+    <value>已更新 HTTP 驗證，但無法從 {store} 移除先前的密碼。請前往「設定 › 安全性與密鑰」刪除。</value>
+  </data>
+  <data name="AutomationPausedNewTab" xml:space="preserve">
+    <value>發生不確定或不允許的動作後，瀏覽器自動化已暫停。頁面已保留；請開啟新分頁以繼續自動化作業。</value>
+  </data>
+  <data name="BrowserAuthenticationSchemeBasic" xml:space="preserve">
+    <value>Basic</value>
+  </data>
+  <data name="BrowserAuthenticationSchemeDigest" xml:space="preserve">
+    <value>Digest</value>
+  </data>
+  <data name="BrowserCouldNotStart" xml:space="preserve">
+    <value>無法啟動瀏覽器。</value>
+  </data>
+  <data name="BrowserStateUnavailable" xml:space="preserve">
+    <value>無法取得瀏覽器狀態。</value>
+  </data>
+  <data name="BrowserStopped" xml:space="preserve">
+    <value>瀏覽器已停止。</value>
+  </data>
+  <data name="BuiltInProfilePerWorkspace" xml:space="preserve">
+    <value>內建設定檔在每個工作區皆有一個獨立的加密瀏覽器工作階段。變更設定不會清除其他工作區的資料。</value>
+  </data>
+  <data name="CatalogDefaultProfileRules" xml:space="preserve">
+    <value>預設瀏覽器設定檔必須保持啟用，且無法使用已儲存的憑證。</value>
+  </data>
+  <data name="CatalogDefaultProfileUndeletable" xml:space="preserve">
+    <value>無法刪除預設瀏覽器設定檔。</value>
+  </data>
+  <data name="CertificateRejectedBody" xml:space="preserve">
+    <value>Asura 不信任 {address} 的憑證。</value>
+  </data>
+  <data name="CertificateRejectedTitle" xml:space="preserve">
+    <value>憑證遭到拒絕</value>
+  </data>
+  <data name="ChooseDownloadLocationBody" xml:space="preserve">
+    <value>請選擇 {fileName} 的儲存位置。儲存的檔案位於加密瀏覽器設定檔之外。</value>
+  </data>
+  <data name="ChooseDownloadLocationTitle" xml:space="preserve">
+    <value>選擇下載位置</value>
+  </data>
+  <data name="ClearCategoriesDone" xml:space="preserve">
+    <value>已從此確切設定檔修訂版中清除所選的瀏覽器資料類別。</value>
+  </data>
+  <data name="ClearCloseTabsFirst" xml:space="preserve">
+    <value>請先關閉使用此確切設定檔的瀏覽器分頁，再重設其已儲存的網頁內容。</value>
+  </data>
+  <data name="ClearCookiesDone" xml:space="preserve">
+    <value>已從此確切瀏覽器設定檔修訂版中清除 Cookie。</value>
+  </data>
+  <data name="ClearDataCanceled" xml:space="preserve">
+    <value>已取消清除瀏覽器資料。</value>
+  </data>
+  <data name="ClearDataKeptWhileRecoveryPending" xml:space="preserve">
+    <value>復原尚未完成時，系統會保留已儲存的瀏覽器資料。請先重試復原，再清除資料。</value>
+  </data>
+  <data name="ClearDataUnavailable" xml:space="preserve">
+    <value>此版本的 Asura 無法清除瀏覽器資料。</value>
+  </data>
+  <data name="ClearEncryptedStateDeleted" xml:space="preserve">
+    <value>已刪除所選設定檔的加密瀏覽器狀態。</value>
+  </data>
+  <data name="ClearHistory" xml:space="preserve">
+    <value>清除瀏覽紀錄</value>
+  </data>
+  <data name="ClearHistoryCanceled" xml:space="preserve">
+    <value>已清除瀏覽器資料；已取消清除瀏覽紀錄。</value>
+  </data>
+  <data name="ClearHistoryFailed" xml:space="preserve">
+    <value>已清除瀏覽器資料，但 Asura 無法清除瀏覽紀錄。請再試一次。</value>
+  </data>
+  <data name="ClearHttpAuthenticationDone" xml:space="preserve">
+    <value>已從此確切瀏覽器設定檔修訂版中清除 HTTP 驗證。</value>
+  </data>
+  <data name="ClearNoData" xml:space="preserve">
+    <value>此確切設定檔修訂版沒有瀏覽器資料。</value>
+  </data>
+  <data name="ClearNotConfirmed" xml:space="preserve">
+    <value>內嵌瀏覽器未確認已清除設定檔資料。</value>
+  </data>
+  <data name="ClearOtherRevisionOpen" xml:space="preserve">
+    <value>仍有開啟中的瀏覽器正在使用此設定檔的其他修訂版。請先關閉再清除資料。</value>
+  </data>
+  <data name="ClearProfileCanceled" xml:space="preserve">
+    <value>已取消清除瀏覽器設定檔。</value>
+  </data>
+  <data name="ClearProfileNotOpened" xml:space="preserve">
+    <value>無法開啟加密瀏覽器設定檔以進行清除。</value>
+  </data>
+  <data name="ClearRevisionFailed" xml:space="preserve">
+    <value>內嵌瀏覽器無法清除此確切設定檔修訂版。</value>
+  </data>
+  <data name="CloseFindName" xml:space="preserve">
+    <value>關閉頁面內尋找</value>
+  </data>
+  <data name="CloseFindTooltip" xml:space="preserve">
+    <value>關閉尋找</value>
+  </data>
+  <data name="ClosePanel" xml:space="preserve">
+    <value>關閉瀏覽器面板</value>
+  </data>
+  <data name="ConnectionFailedTitle" xml:space="preserve">
+    <value>瀏覽器連線失敗</value>
+  </data>
+  <data name="ContextCopyImageAddress" xml:space="preserve">
+    <value>複製圖片位址</value>
+  </data>
+  <data name="ContextCopyLinkAddress" xml:space="preserve">
+    <value>複製連結位址</value>
+  </data>
+  <data name="ContextDeveloperTools" xml:space="preserve">
+    <value>開發人員工具</value>
+  </data>
+  <data name="ContextOpenImageInNewTab" xml:space="preserve">
+    <value>在新分頁開啟圖片</value>
+  </data>
+  <data name="ContextOpenLinkInNewPanel" xml:space="preserve">
+    <value>在新面板開啟連結</value>
+  </data>
+  <data name="DataKeptWhileUnavailable" xml:space="preserve">
+    <value>瀏覽器無法使用期間，系統會保留已儲存的瀏覽器資料。請使用「重試瀏覽器」來復原資料。</value>
+  </data>
+  <data name="DevToolsTooltip" xml:space="preserve">
+    <value>開發人員工具</value>
+  </data>
+  <data name="DevToolsUnavailable" xml:space="preserve">
+    <value>瀏覽器準備就緒後才能使用開發人員工具。</value>
+  </data>
+  <data name="DialogBlockedBody" xml:space="preserve">
+    <value>此頁面嘗試以對話方塊中斷瀏覽器運作。</value>
+  </data>
+  <data name="DialogBlockedTitle" xml:space="preserve">
+    <value>已封鎖頁面對話方塊</value>
+  </data>
+  <data name="DismissEventNoticeName" xml:space="preserve">
+    <value>關閉瀏覽器事件通知</value>
+  </data>
+  <data name="DocumentChangedAfterNavigation" xml:space="preserve">
+    <value>在授權瀏覽導覽後，瀏覽器文件已變更。</value>
+  </data>
+  <data name="DownloadCanceledBody" xml:space="preserve">
+    <value>未儲存任何檔案。</value>
+  </data>
+  <data name="DownloadCanceledTitle" xml:space="preserve">
+    <value>已取消下載</value>
+  </data>
+  <data name="DownloadCompleteBody" xml:space="preserve">
+    <value>檔案已儲存至您選擇的位置。</value>
+  </data>
+  <data name="DownloadCompleteNamedBody" xml:space="preserve">
+    <value>已將 {fileName} 儲存至您選擇的位置。</value>
+  </data>
+  <data name="DownloadCompleteTitle" xml:space="preserve">
+    <value>下載完成</value>
+  </data>
+  <data name="DownloadProgressName" xml:space="preserve">
+    <value>下載進度</value>
+  </data>
+  <data name="DownloadReceived" xml:space="preserve">
+    <value>已接收 {received}。</value>
+  </data>
+  <data name="DownloadReceivedOfTotal" xml:space="preserve">
+    <value>已接收 {received}，共 {total}。</value>
+  </data>
+  <data name="DownloadingTitle" xml:space="preserve">
+    <value>正在下載 {fileName}</value>
+  </data>
+  <data name="DurableDataEncrypted" xml:space="preserve">
+    <value>持久瀏覽器工作階段資料在應用程式各次執行之間均會加密。</value>
+  </data>
+  <data name="EngineFailed" xml:space="preserve">
+    <value>內嵌瀏覽器引擎發生錯誤。</value>
+  </data>
+  <data name="EnterCompleteAddress" xml:space="preserve">
+    <value>請輸入完整的 HTTP 或 HTTPS 網址，例如 https://example.com。</value>
+  </data>
+  <data name="EventNoticeName" xml:space="preserve">
+    <value>瀏覽器事件通知</value>
+  </data>
+  <data name="FileTypeAudio" xml:space="preserve">
+    <value>音訊</value>
+  </data>
+  <data name="FileTypeVideos" xml:space="preserve">
+    <value>影片</value>
+  </data>
+  <data name="FindInPage" xml:space="preserve">
+    <value>在頁面中尋找</value>
+  </data>
+  <data name="FindInPageWatermark" xml:space="preserve">
+    <value>在頁面中尋找</value>
+  </data>
+  <data name="FindMatchOrdinal" xml:space="preserve">
+    <value>第 {ordinal, number} 項，共 {count, number} 項</value>
+  </data>
+  <data name="FindNoMatches" xml:space="preserve">
+    <value>找不到相符項目</value>
+  </data>
+  <data name="FindResultCountName" xml:space="preserve">
+    <value>尋找結果數量</value>
+  </data>
+  <data name="FindSearching" xml:space="preserve">
+    <value>搜尋中…</value>
+  </data>
+  <data name="FindTextInPageName" xml:space="preserve">
+    <value>在頁面中尋找文字</value>
+  </data>
+  <data name="ForwardTooltip" xml:space="preserve">
+    <value>下一頁</value>
+  </data>
+  <data name="GoBackName" xml:space="preserve">
+    <value>上一頁</value>
+  </data>
+  <data name="GoForwardName" xml:space="preserve">
+    <value>下一頁</value>
+  </data>
+  <data name="HistoryClearFailed" xml:space="preserve">
+    <value>Asura 無法清除瀏覽紀錄。請再試一次。</value>
+  </data>
+  <data name="HistoryNoNext" xml:space="preserve">
+    <value>瀏覽紀錄中沒有下一筆項目。</value>
+  </data>
+  <data name="HistoryNoPrevious" xml:space="preserve">
+    <value>瀏覽紀錄中沒有上一筆項目。</value>
+  </data>
+  <data name="HistoryUnavailableNotSaving" xml:space="preserve">
+    <value>目前無法使用瀏覽紀錄。您造訪的頁面目前不會儲存至紀錄中。</value>
+  </data>
+  <data name="HistoryUnavailableRetry" xml:space="preserve">
+    <value>目前無法使用瀏覽紀錄。請再試一次。</value>
+  </data>
+  <data name="NavigateNotReady" xml:space="preserve">
+    <value>在原生轉譯器準備就緒前，瀏覽器無法瀏覽至其他頁面。</value>
+  </data>
+  <data name="NavigationAddressMissing" xml:space="preserve">
+    <value>瀏覽器未回報已完成的最上層網址。</value>
+  </data>
+  <data name="NavigationAlreadyInProgress" xml:space="preserve">
+    <value>瀏覽器已有正在進行中的最上層頁面導覽。</value>
+  </data>
+  <data name="NavigationCertificateRejected" xml:space="preserve">
+    <value>此頁面因憑證不受信任而遭到封鎖。</value>
+  </data>
+  <data name="NavigationLoadFailed" xml:space="preserve">
+    <value>瀏覽器無法載入要求的頁面。</value>
+  </data>
+  <data name="NavigationNetworkUnavailable" xml:space="preserve">
+    <value>因無法連線至網路，目前無法顯示此頁面。</value>
+  </data>
+  <data name="NavigationPolicyBlocked" xml:space="preserve">
+    <value>瀏覽器已封鎖不符合核准目的地原則的最上層頁面導覽。</value>
+  </data>
+  <data name="NavigationTimedOut" xml:space="preserve">
+    <value>頁面回應逾時。</value>
+  </data>
+  <data name="NavigationUnsupportedAddress" xml:space="preserve">
+    <value>瀏覽器已封鎖不支援的最上層網址。</value>
+  </data>
+  <data name="NextFindMatchName" xml:space="preserve">
+    <value>下一個相符項目</value>
+  </data>
+  <data name="NextMatchTooltip" xml:space="preserve">
+    <value>下一個相符項目</value>
+  </data>
+  <data name="NoWebData" xml:space="preserve">
+    <value>此設定檔沒有已儲存或使用中的網頁資料。</value>
+  </data>
+  <data name="OpenDevToolsName" xml:space="preserve">
+    <value>開啟瀏覽器開發人員工具</value>
+  </data>
+  <data name="OpenInSystemBrowserName" xml:space="preserve">
+    <value>在系統瀏覽器中開啟目前頁面</value>
+  </data>
+  <data name="OpenInSystemBrowserTooltip" xml:space="preserve">
+    <value>在系統瀏覽器中開啟以登入</value>
+  </data>
+  <data name="OperationCanceled" xml:space="preserve">
+    <value>瀏覽器作業已取消。</value>
+  </data>
+  <data name="OverflowFindInPage" xml:space="preserve">
+    <value>在頁面中尋找…</value>
+  </data>
+  <data name="OverflowOpenInSystemBrowser" xml:space="preserve">
+    <value>在系統瀏覽器中開啟</value>
+  </data>
+  <data name="PageRestartedBody" xml:space="preserve">
+    <value>頁面意外停止並已重新啟動。Cookie 與已儲存的網站資料仍保留，但未儲存的表單輸入與其他頁面狀態已遺失。</value>
+  </data>
+  <data name="PageRestartedTitle" xml:space="preserve">
+    <value>頁面已重新啟動</value>
+  </data>
+  <data name="PageStoppedBody" xml:space="preserve">
+    <value>瀏覽器無法重新啟動頁面。未儲存的頁面狀態已遺失。</value>
+  </data>
+  <data name="PageStoppedTitle" xml:space="preserve">
+    <value>頁面已停止</value>
+  </data>
+  <data name="PanelClosed" xml:space="preserve">
+    <value>此瀏覽器面板已關閉。請開啟新的瀏覽器面板，然後再試一次。</value>
+  </data>
+  <data name="PanelStatusDescription" xml:space="preserve">
+    <value>瀏覽器：{status}</value>
+  </data>
+  <data name="PermissionAny" xml:space="preserve">
+    <value>瀏覽器權限</value>
+  </data>
+  <data name="PermissionCamera" xml:space="preserve">
+    <value>相機</value>
+  </data>
+  <data name="PermissionClipboard" xml:space="preserve">
+    <value>剪貼簿</value>
+  </data>
+  <data name="PermissionDeniedBody" xml:space="preserve">
+    <value>{origin} 要求使用{permissions}。Asura 未允許此要求。</value>
+  </data>
+  <data name="PermissionDeniedTitle" xml:space="preserve">
+    <value>權限遭拒</value>
+  </data>
+  <data name="PermissionDevice" xml:space="preserve">
+    <value>已連線的裝置</value>
+  </data>
+  <data name="PermissionFileSystem" xml:space="preserve">
+    <value>此電腦上的檔案</value>
+  </data>
+  <data name="PermissionLocation" xml:space="preserve">
+    <value>您的位置</value>
+  </data>
+  <data name="PermissionMicrophone" xml:space="preserve">
+    <value>麥克風</value>
+  </data>
+  <data name="PermissionNotifications" xml:space="preserve">
+    <value>通知</value>
+  </data>
+  <data name="PermissionOther" xml:space="preserve">
+    <value>其他瀏覽器功能</value>
+  </data>
+  <data name="PermissionScreenCapture" xml:space="preserve">
+    <value>螢幕錄製</value>
+  </data>
+  <data name="PermissionStorage" xml:space="preserve">
+    <value>網站儲存空間</value>
+  </data>
+  <data name="PersistenceDurable" xml:space="preserve">
+    <value>加密工作階段，於各次執行之間還原</value>
+  </data>
+  <data name="PersistencePrivate" xml:space="preserve">
+    <value>私密工作階段，面板關閉時捨棄</value>
+  </data>
+  <data name="PersistenceUnsupported" xml:space="preserve">
+    <value>不支援的原則</value>
+  </data>
+  <data name="PinnedProfileLabel" xml:space="preserve">
+    <value>設定檔：{profile}</value>
+  </data>
+  <data name="PinnedProfileName" xml:space="preserve">
+    <value>已釘選的瀏覽器設定檔</value>
+  </data>
+  <data name="PopupClose" xml:space="preserve">
+    <value>關閉彈出視窗</value>
+  </data>
+  <data name="PopupOrigin" xml:space="preserve">
+    <value>彈出視窗 · {origin}</value>
+  </data>
+  <data name="PreviousFindMatchName" xml:space="preserve">
+    <value>上一個相符項目</value>
+  </data>
+  <data name="PreviousMatchTooltip" xml:space="preserve">
+    <value>上一個相符項目</value>
+  </data>
+  <data name="PrivatePanelsOwnContext" xml:space="preserve">
+    <value>每個私密面板皆使用各自的記憶體內工作階段。關閉面板即可清除其 Cookie、快取與網站資料。</value>
+  </data>
+  <data name="PrivateProfileCreated" xml:space="preserve">
+    <value>已建立私密瀏覽器設定檔。其工作階段會在面板關閉時捨棄。</value>
+  </data>
+  <data name="ProcessStoppedUnexpectedly" xml:space="preserve">
+    <value>內嵌瀏覽器處理程序意外停止。</value>
+  </data>
+  <data name="ProfileChoiceDurable" xml:space="preserve">
+    <value>於各次執行之間還原的加密工作階段</value>
+  </data>
+  <data name="ProfileChoicePrivate" xml:space="preserve">
+    <value>僅限此新瀏覽器面板的私密工作階段</value>
+  </data>
+  <data name="ProfileChoiceUnsupported" xml:space="preserve">
+    <value>不支援的瀏覽器原則</value>
+  </data>
+  <data name="ProfileCreated" xml:space="preserve">
+    <value>已建立瀏覽器設定檔。其工作階段將從加密儲存區還原。</value>
+  </data>
+  <data name="ProfileDataState" xml:space="preserve">
+    <value>{sessions, plural, other {# 個開啟的瀏覽器工作階段}}、{panels, plural, other {# 個使用中的面板}}，在各次執行之間已儲存 {bytes, plural, other {# 個加密位元組}}。</value>
+  </data>
+  <data name="ProfileDeleted" xml:space="preserve">
+    <value>已刪除瀏覽器設定檔中繼資料。已開啟的面板會保留其釘選的修訂版，直到面板關閉。</value>
+  </data>
+  <data name="ProfileDeletedSecretKept" xml:space="preserve">
+    <value>已刪除瀏覽器設定檔，但無法從 {store} 移除其舊密碼。請前往「設定 › 安全性與密鑰」刪除。</value>
+  </data>
+  <data name="ProfileDisabled" xml:space="preserve">
+    <value>已停用瀏覽器設定檔。已開啟的面板會保留其釘選的修訂版。</value>
+  </data>
+  <data name="ProfileEnabled" xml:space="preserve">
+    <value>已為新面板啟用瀏覽器設定檔。</value>
+  </data>
+  <data name="ProfileGone" xml:space="preserve">
+    <value>該瀏覽器設定檔已不存在。</value>
+  </data>
+  <data name="ProfileIsolatedWorkspace" xml:space="preserve">
+    <value>{profile} · 隔離的工作區</value>
+  </data>
+  <data name="ProfileNameInvalid" xml:space="preserve">
+    <value>{max, plural, other {請輸入不超過 # 個字元且不含換行的設定檔名稱，然後再重新建立。}}</value>
+  </data>
+  <data name="ProfilePinDisabled" xml:space="preserve">
+    <value>瀏覽器設定檔「{name}」已關閉。請開啟該設定檔或選擇其他設定檔，然後重新開啟此面板。</value>
+  </data>
+  <data name="ProfilePinMissing" xml:space="preserve">
+    <value>所選的瀏覽器設定檔已不存在。請在「瀏覽器設定」中選擇其他設定檔，然後重新開啟此面板。</value>
+  </data>
+  <data name="RecoveringFromSnapshot" xml:space="preserve">
+    <value>內嵌瀏覽器轉譯器正在從逾時的文件快照復原。</value>
+  </data>
+  <data name="ReloadNotReady" xml:space="preserve">
+    <value>在原生轉譯器準備就緒前，瀏覽器無法重新載入。</value>
+  </data>
+  <data name="ReloadPage" xml:space="preserve">
+    <value>重新載入頁面</value>
+  </data>
+  <data name="ReloadPageName" xml:space="preserve">
+    <value>重新載入頁面</value>
+  </data>
+  <data name="ReloadTooltip" xml:space="preserve">
+    <value>重新載入</value>
+  </data>
+  <data name="RendererDetached" xml:space="preserve">
+    <value>瀏覽器轉譯器已中斷連結。</value>
+  </data>
+  <data name="RendererFailed" xml:space="preserve">
+    <value>瀏覽器轉譯器發生錯誤。</value>
+  </data>
+  <data name="RestartAsura" xml:space="preserve">
+    <value>重新啟動 Asura</value>
+  </data>
+  <data name="Retrying" xml:space="preserve">
+    <value>正在重試…</value>
+  </data>
+  <data name="RouteDirect" xml:space="preserve">
+    <value>直接連線</value>
+  </data>
+  <data name="RouteSsh" xml:space="preserve">
+    <value>SSH · {connection}</value>
+  </data>
+  <data name="RouteWorkspaceNetwork" xml:space="preserve">
+    <value>工作區網路 · {route}</value>
+  </data>
+  <data name="RunRecoveryActionName" xml:space="preserve">
+    <value>執行瀏覽器復原動作</value>
+  </data>
+  <data name="SandboxHelperNotSetUp" xml:space="preserve">
+    <value>瀏覽器的沙箱輔助程式尚未設定，且此系統不允許非特權使用者命名空間。請將 {path} 的擁有者設為 root 且權限模式設為 4755，或為 Asura 允許使用者命名空間；README 的 Linux 章節包含這兩種方法的說明。</value>
+  </data>
+  <data name="SandboxNoUserNamespaces" xml:space="preserve">
+    <value>瀏覽器需要非特權使用者命名空間，但此系統不允許。請改為安裝 .deb 或 .rpm 套件，或為 Asura 允許使用者命名空間；README 的 Linux 章節包含這兩種方法的說明。</value>
+  </data>
+  <data name="SandboxRunningAsRoot" xml:space="preserve">
+    <value>當 Asura 以 root 身分執行時，無法執行瀏覽器。請以一般使用者身分啟動 Asura。</value>
+  </data>
+  <data name="SessionClosed" xml:space="preserve">
+    <value>瀏覽器工作階段已關閉。</value>
+  </data>
+  <data name="SessionStatusName" xml:space="preserve">
+    <value>瀏覽器工作階段狀態</value>
+  </data>
+  <data name="SharingPerWorkspace" xml:space="preserve">
+    <value>依工作區分開</value>
+  </data>
+  <data name="SharingPerWorkspaceDescription" xml:space="preserve">
+    <value>舊版預設面板會為每個工作區保留獨立的加密瀏覽器工作階段。</value>
+  </data>
+  <data name="SharingShared" xml:space="preserve">
+    <value>跨工作區共用</value>
+  </data>
+  <data name="SharingSharedDescription" xml:space="preserve">
+    <value>舊版預設面板會共用同一個加密瀏覽器工作階段。</value>
+  </data>
+  <data name="SocksProxyUnsupported" xml:space="preserve">
+    <value>此瀏覽器無法使用 SOCKS Proxy。請選擇其他路由。</value>
+  </data>
+  <data name="StartFailed" xml:space="preserve">
+    <value>Asura 無法在此連線上啟動瀏覽器。請再試一次，或從連線選單選擇其他連線。</value>
+  </data>
+  <data name="StartTimedOut" xml:space="preserve">
+    <value>瀏覽器未能在時限內啟動。請再試一次，或從連線選單選擇其他連線。</value>
+  </data>
+  <data name="StartingBrowser" xml:space="preserve">
+    <value>正在啟動瀏覽器…</value>
+  </data>
+  <data name="StartupClosing" xml:space="preserve">
+    <value>瀏覽器正在關閉。</value>
+  </data>
+  <data name="StartupCouldNotStart" xml:space="preserve">
+    <value>無法啟動瀏覽器。</value>
+  </data>
+  <data name="StartupCouldNotStartRestart" xml:space="preserve">
+    <value>無法啟動瀏覽器。您可以先使用其他工具，並重新啟動 Asura 以再次嘗試使用瀏覽器。</value>
+  </data>
+  <data name="StartupFailedTitle" xml:space="preserve">
+    <value>瀏覽器啟動失敗</value>
+  </data>
+  <data name="StartupProfileRecoveryUnfinished" xml:space="preserve">
+    <value>瀏覽器設定檔復原尚未完成。</value>
+  </data>
+  <data name="StartupSavedDataUnavailable" xml:space="preserve">
+    <value>無法使用已儲存的瀏覽器資料。</value>
+  </data>
+  <data name="StartupSessionsNeedRecovery" xml:space="preserve">
+    <value>已儲存的瀏覽器工作階段需要復原。待此工作區完成開啟後，請重試瀏覽器。</value>
+  </data>
+  <data name="StartupStarting" xml:space="preserve">
+    <value>瀏覽器正在啟動。請再嘗試開啟此面板。</value>
+  </data>
+  <data name="StartupStillUnavailable" xml:space="preserve">
+    <value>瀏覽器仍無法使用。您可以先使用其他工具，然後再試一次。</value>
+  </data>
+  <data name="StartupUnavailableRetry" xml:space="preserve">
+    <value>瀏覽器無法使用。您可以先使用其他工具，並在檢查可用磁碟空間後重試。</value>
+  </data>
+  <data name="StartupWebsiteDataNotRestored" xml:space="preserve">
+    <value>無法還原已儲存的網站資料。您可能需要重新登入。</value>
+  </data>
+  <data name="StatusBlocked" xml:space="preserve">
+    <value>已封鎖</value>
+  </data>
+  <data name="StatusFailed" xml:space="preserve">
+    <value>失敗</value>
+  </data>
+  <data name="StatusOffline" xml:space="preserve">
+    <value>離線</value>
+  </data>
+  <data name="StatusProcessStopped" xml:space="preserve">
+    <value>處理程序已停止</value>
+  </data>
+  <data name="StatusStarting" xml:space="preserve">
+    <value>正在啟動</value>
+  </data>
+  <data name="StatusStopped" xml:space="preserve">
+    <value>已停止</value>
+  </data>
+  <data name="StatusTimedOut" xml:space="preserve">
+    <value>已逾時</value>
+  </data>
+  <data name="StatusWaiting" xml:space="preserve">
+    <value>等待中</value>
+  </data>
+  <data name="StopLoadingPageName" xml:space="preserve">
+    <value>停止載入頁面</value>
+  </data>
+  <data name="StopLoadingTooltip" xml:space="preserve">
+    <value>停止載入</value>
+  </data>
+  <data name="StopNotReady" xml:space="preserve">
+    <value>在原生轉譯器準備就緒前，瀏覽器無法停止載入。</value>
+  </data>
+  <data name="SurfaceDisposedBeforeNavigation" xml:space="preserve">
+    <value>內嵌瀏覽器介面在導覽完成前已釋放。</value>
+  </data>
+  <data name="SurfaceHelpText" xml:space="preserve">
+    <value>作用中瀏覽器面板的內嵌 Chromium 內容。</value>
+  </data>
+  <data name="SystemBrowserFailed" xml:space="preserve">
+    <value>無法開啟系統瀏覽器。</value>
+  </data>
+  <data name="SystemBrowserNeedsWebPage" xml:space="preserve">
+    <value>在系統瀏覽器中開啟前，請先將此面板導覽至 HTTP 或 HTTPS 頁面。</value>
+  </data>
+  <data name="UnavailableHeading" xml:space="preserve">
+    <value>無法使用瀏覽器</value>
+  </data>
+  <data name="WaitingForBrowserStart" xml:space="preserve">
+    <value>正在等待瀏覽器啟動…</value>
+  </data>
+  <data name="WebBrowserHelp" xml:space="preserve">
+    <value>此瀏覽器面板的網頁內容。</value>
+  </data>
+  <data name="WebBrowserName" xml:space="preserve">
+    <value>網頁瀏覽器</value>
+  </data>
+</root>

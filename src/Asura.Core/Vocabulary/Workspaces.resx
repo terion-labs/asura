@@ -401,7 +401,7 @@
     <comment>Title of the area that holds a workspace’s panels</comment>
   </data>
   <data name="DockerGuideOpenFailed" xml:space="preserve">
-    <value>The Docker installation guide couldn’t be opened.</value>
+    <value>Couldn't open the Docker installation guide.</value>
   </data>
   <data name="DuplicateName" xml:space="preserve">
     <value>{name} copy</value>
@@ -415,7 +415,7 @@
     <value>Add Browser</value>
   </data>
   <data name="EditorAddConnectionAccessibleName" xml:space="preserve">
-    <value>Add Connection to This Workspace…</value>
+    <value>Add a connection to this workspace</value>
   </data>
   <data name="EditorAddConnectionTooltip" xml:space="preserve">
     <value>Add connection…</value>
@@ -938,7 +938,7 @@
     <value>Terminal continuity</value>
   </data>
   <data name="EditorTerminalsBrowserDescription" xml:space="preserve">
-    <value>Use App Default follows the setting in Settings for every workspace.</value>
+    <value>Use App Default follows the app-wide setting in Settings.</value>
   </data>
   <data name="EditorTerminalsBrowserHeading" xml:space="preserve">
     <value>Terminals and browser</value>
@@ -961,7 +961,7 @@
     <comment>Segment: follow the app-wide setting</comment>
   </data>
   <data name="EntryAddFailed" xml:space="preserve">
-    <value>The item couldn’t be added to the workspace.</value>
+    <value>Couldn't add the item to the workspace.</value>
   </data>
   <data name="EntryAlreadyFirst" xml:space="preserve">
     <value>The entry is already first or is no longer available.</value>
@@ -998,7 +998,7 @@
     <value>Missing saved screen</value>
   </data>
   <data name="EntryRemoveFailed" xml:space="preserve">
-    <value>The item couldn’t be removed from the workspace.</value>
+    <value>Couldn't remove the item from the workspace.</value>
   </data>
   <data name="EntrySelectConnection" xml:space="preserve">
     <value>Select a connection</value>
@@ -1025,7 +1025,7 @@
     <comment>Operation name inserted after "the" in workspace error sentences, for example: Asura couldn't finish the agent panel creation. Try again.</comment>
   </data>
   <data name="GraphOperationAgentPanelReadiness" xml:space="preserve">
-    <value>agent panel readiness</value>
+    <value>agent panel setup</value>
     <comment>Operation name inserted after "the" in workspace error sentences, for example: Asura couldn't finish the agent panel readiness. Try again.</comment>
   </data>
   <data name="GraphOperationAgentPanelSplit" xml:space="preserve">
@@ -1125,15 +1125,15 @@
     <comment>Operation name inserted after "the" in workspace error sentences, for example: Asura couldn't finish the Kubernetes connection tab creation. Try again.</comment>
   </data>
   <data name="GraphOperationKubernetesContainerFiles" xml:space="preserve">
-    <value>Kubernetes container files</value>
+    <value>Kubernetes container files creation</value>
     <comment>Operation name inserted after "the" in workspace error sentences, for example: Asura couldn't finish the Kubernetes container files. Try again.</comment>
   </data>
   <data name="GraphOperationKubernetesForwardBrowser" xml:space="preserve">
-    <value>Kubernetes forward browser</value>
+    <value>Kubernetes forwarded browser creation</value>
     <comment>Operation name inserted after "the" in workspace error sentences, for example: Asura couldn't finish the Kubernetes forward browser. Try again.</comment>
   </data>
   <data name="GraphOperationKubernetesForwardDatabase" xml:space="preserve">
-    <value>Kubernetes forward database</value>
+    <value>Kubernetes forwarded database creation</value>
     <comment>Operation name inserted after "the" in workspace error sentences, for example: Asura couldn't finish the Kubernetes forward database. Try again.</comment>
   </data>
   <data name="GraphOperationKubernetesPanelCreation" xml:space="preserve">
@@ -1141,7 +1141,7 @@
     <comment>Operation name inserted after "the" in workspace error sentences, for example: Asura couldn't finish the Kubernetes panel creation. Try again.</comment>
   </data>
   <data name="GraphOperationKubernetesPodTerminal" xml:space="preserve">
-    <value>Kubernetes pod terminal</value>
+    <value>Kubernetes pod terminal creation</value>
     <comment>Operation name inserted after "the" in workspace error sentences, for example: Asura couldn't finish the Kubernetes pod terminal. Try again.</comment>
   </data>
   <data name="GraphOperationLastTabRemoval" xml:space="preserve">
@@ -1532,7 +1532,7 @@
     <comment>Status shown while a workspace environment starts. {image} is a container image reference such as docker.io/library/ubuntu:24.04.</comment>
   </data>
   <data name="IsolationProgressCopySavedFilesFailed" xml:space="preserve">
-    <value>Could not copy saved workspace files: {detail}</value>
+    <value>Couldn't copy saved workspace files: {detail}</value>
     <comment>Status shown while a workspace environment changes. {detail} is the error output of the container tool, shown as it arrives.</comment>
   </data>
   <data name="IsolationProgressCopyingSavedFiles" xml:space="preserve">
@@ -1612,7 +1612,7 @@
     <comment>Status shown while a workspace environment starts or changes.</comment>
   </data>
   <data name="IsolationProgressSaveFilesFailed" xml:space="preserve">
-    <value>Could not save workspace files: {detail}</value>
+    <value>Couldn't save workspace files: {detail}</value>
     <comment>Status shown while a workspace environment changes. {detail} is the error output of the container tool, shown as it arrives.</comment>
   </data>
   <data name="IsolationProgressSavingFiles" xml:space="preserve">
@@ -1624,7 +1624,7 @@
     <comment>Status shown while a workspace environment starts or changes.</comment>
   </data>
   <data name="IsolationProgressStartingAppleServicesKernel" xml:space="preserve">
-    <value>Starting Apple container services and checking its Linux kernel…</value>
+    <value>Starting Apple container services and checking the Linux kernel…</value>
     <comment>Status shown while a workspace environment starts or changes.</comment>
   </data>
   <data name="IsolationProgressStartingIsolate" xml:space="preserve">
@@ -1672,11 +1672,11 @@
     <comment>Name of the container-based runtime that carries routed connections, shown where the active workspace runtime is named.</comment>
   </data>
   <data name="IsolationRefusalBaseToolsInstallFailed" xml:space="preserve">
-    <value>Asura couldn't install the workspace's base tools. Check your internet connection, then try again. Asura continues from the disk it already prepared.</value>
+    <value>Asura couldn't install the workspace's base tools. Check your internet connection, then try again. Asura will continue from the disk it already prepared.</value>
     <comment>Shown when a workspace environment can't start.</comment>
   </data>
   <data name="IsolationRefusalBaseToolsNetworkStopped" xml:space="preserve">
-    <value>The network connection Asura uses to install the workspace's base tools stopped. Try again. Asura continues from the disk it already prepared.</value>
+    <value>The network connection Asura uses to install the workspace's base tools stopped. Try again. Asura will continue from the disk it already prepared.</value>
     <comment>Shown when a workspace environment can't start.</comment>
   </data>
   <data name="IsolationRefusalBootIdentityInvalid" xml:space="preserve">
@@ -1752,7 +1752,7 @@
     <comment>Name of the runtime a person installs to use workspace isolation, shown in "Starting {runtime}" and on the install button.</comment>
   </data>
   <data name="IsolationRuntimeDownloadPageFailed" xml:space="preserve">
-    <value>Asura could not open the application download page.</value>
+    <value>Asura couldn't open the application download page.</value>
     <comment>Shown when the browser could not open the page to download the workspace isolation runtime.</comment>
   </data>
   <data name="IsolationRuntimeMissing" xml:space="preserve">
@@ -1945,7 +1945,7 @@
     <value>Layout slot IDs must be present and unique.</value>
   </data>
   <data name="LayoutValidationSlotMinimumSize" xml:space="preserve">
-    <value>A layout slot minimum size must be finite and positive.</value>
+    <value>A layout slot's minimum size must be finite and positive.</value>
   </data>
   <data name="LayoutValidationSlotOutsideGrid" xml:space="preserve">
     <value>A layout slot extends beyond the logical grid.</value>
@@ -2692,7 +2692,7 @@
     <comment>A choice whose connection, provider, or layout no longer exists; name is its saved name</comment>
   </data>
   <data name="MissingRoutes" xml:space="preserve">
-    <value>Remove the missing routes, then choose one that is available.</value>
+    <value>Remove the missing routes, then choose an available one.</value>
   </data>
   <data name="MissingSetup" xml:space="preserve">
     <value>{count, plural, one {Choose {choices} for the panel that's missing one, then save again.} other {Choose {choices} for each of the # panels that are missing one, then save again.}}</value>
@@ -3202,17 +3202,17 @@
     <value>No saved-screen deletion is available to undo.</value>
   </data>
   <data name="ScreenValidationAgentPolicy" xml:space="preserve">
-    <value>A saved screen agent policy must be structurally valid. YOLO is run-local and cannot be persisted.</value>
+    <value>A saved screen agent policy must be valid. YOLO only applies to the current run and can't be saved.</value>
     <comment>YOLO is the agent mode that runs without asking; keep the name.</comment>
   </data>
   <data name="ScreenValidationConnectionEmpty" xml:space="preserve">
-    <value>A panel connection reference cannot be empty.</value>
+    <value>A panel connection reference can't be empty.</value>
   </data>
   <data name="ScreenValidationDeliveryPolicyKind" xml:space="preserve">
     <value>Only terminal panels support a non-default startup-command delivery failure policy.</value>
   </data>
   <data name="ScreenValidationFileProviderEmpty" xml:space="preserve">
-    <value>A panel file-provider profile reference cannot be empty.</value>
+    <value>A panel file-provider profile reference can't be empty.</value>
   </data>
   <data name="ScreenValidationFileProviderKind" xml:space="preserve">
     <value>Only Files panels can bind a file-provider profile.</value>
@@ -3224,7 +3224,7 @@
     <value>Only Kubernetes panels can bind a Kubernetes target, and they require a valid target without a shell connection.</value>
   </data>
   <data name="ScreenValidationLayoutMismatch" xml:space="preserve">
-    <value>The supplied layout does not match the screen's layout ID.</value>
+    <value>The supplied layout doesn't match the screen's layout ID.</value>
   </data>
   <data name="ScreenValidationLayoutRequired" xml:space="preserve">
     <value>A screen requires a layout reference.</value>
@@ -3239,7 +3239,7 @@
     <value>Screen panel IDs must be present and unique.</value>
   </data>
   <data name="ScreenValidationPanelKindUnknown" xml:space="preserve">
-    <value>A screen panel kind is not recognized.</value>
+    <value>A screen panel kind isn't recognized.</value>
   </data>
   <data name="ScreenValidationSchemaVersion" xml:space="preserve">
     <value>A screen schema version must be at least one.</value>
@@ -3254,13 +3254,13 @@
     <value>Every layout slot must have a screen panel mapping.</value>
   </data>
   <data name="ScreenValidationStartupCommandsEmpty" xml:space="preserve">
-    <value>Panel startup commands cannot be empty.</value>
+    <value>Panel startup commands can't be empty.</value>
   </data>
   <data name="ScreenValidationStartupCommandsKind" xml:space="preserve">
     <value>Only terminal panels support startup commands.</value>
   </data>
   <data name="ScreenValidationStartupLocationKind" xml:space="preserve">
-    <value>This panel kind does not support a startup location.</value>
+    <value>This panel kind doesn't support a startup location.</value>
   </data>
   <data name="ScreenValidationStartupRequired" xml:space="preserve">
     <value>A screen panel requires startup behavior.</value>
@@ -3276,7 +3276,7 @@
     <comment>name is a workspace name; section is a tab of its settings, such as Network</comment>
   </data>
   <data name="SharedConnectionsSummary" xml:space="preserve">
-    <value>{count, plural, =0 {No connection is shared yet.} one {# connection is shared by all workspaces, this one included.} other {# connections are shared by all workspaces, this one included.}}</value>
+    <value>{count, plural, =0 {No connections are shared yet.} one {# connection is shared by all workspaces, this one included.} other {# connections are shared by all workspaces, this one included.}}</value>
     <comment>count is how many connections all workspaces share</comment>
   </data>
   <data name="ShowProblemIn" xml:space="preserve">
@@ -3309,7 +3309,7 @@
     <value>The workspaces changed while the tab was moving, so it stayed where it was. Try moving it again.</value>
   </data>
   <data name="TabTransferWorkspacesChanged" xml:space="preserve">
-    <value>The runtime workspaces changed before the tab transfer could start.</value>
+    <value>The workspaces changed before the tab transfer could start.</value>
   </data>
   <data name="TabWindowWorkspaceChanged" xml:space="preserve">
     <value>The workspace changed before the tab could move to the new window.</value>
@@ -3335,7 +3335,7 @@
     <comment>Terminal continuity choice</comment>
   </data>
   <data name="TerminalNeedsConnection" xml:space="preserve">
-    <value>Create an available connection before opening a terminal.</value>
+    <value>Create a connection before opening a terminal.</value>
   </data>
   <data name="TooManyPanels" xml:space="preserve">
     <value>{count, plural, one {A workspace can contain at most # panel.} other {A workspace can contain at most # panels.}}</value>
@@ -3364,7 +3364,7 @@
     <value>AI agent announcements</value>
   </data>
   <data name="ViewCancelTransferAccessibleName" xml:space="preserve">
-    <value>Cancel Transfer</value>
+    <value>Cancel transfer</value>
   </data>
   <data name="ViewCancelTransferTooltip" xml:space="preserve">
     <value>Cancel transfer</value>
@@ -3391,7 +3391,7 @@
     <value>Open transfer manager</value>
   </data>
   <data name="ViewRetryTransferAccessibleName" xml:space="preserve">
-    <value>Retry Transfer</value>
+    <value>Retry transfer</value>
   </data>
   <data name="ViewRetryTransferTooltip" xml:space="preserve">
     <value>Retry transfer</value>
@@ -3433,7 +3433,7 @@
     <value>The AI agent can use workspace isolation only when the workspace is isolated.</value>
   </data>
   <data name="WorkspaceValidationAgentPolicy" xml:space="preserve">
-    <value>A saved workspace agent policy must be structurally valid. YOLO is run-local and cannot be persisted.</value>
+    <value>A saved workspace agent policy must be valid. YOLO only applies to the current run and can't be saved.</value>
     <comment>YOLO is the agent mode that runs without asking; keep the name.</comment>
   </data>
   <data name="WorkspaceValidationConnectionEntry" xml:space="preserve">

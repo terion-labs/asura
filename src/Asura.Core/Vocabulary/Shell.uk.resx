@@ -1,0 +1,3134 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="AboutComponentChromium" xml:space="preserve">
+    <value>Вбудоване середовище виконання Chromium</value>
+  </data>
+  <data name="AboutComponentChromiumBinding" xml:space="preserve">
+    <value>Позаекранна прив’язка Chromium для Avalonia</value>
+  </data>
+  <data name="AboutComponentDesktopUi" xml:space="preserve">
+    <value>Кросплатформний настільний інтерфейс користувача</value>
+  </data>
+  <data name="AboutComponentIcons" xml:space="preserve">
+    <value>Піктограми інтерфейсу</value>
+  </data>
+  <data name="AboutComponentRuntime" xml:space="preserve">
+    <value>Кероване середовище виконання</value>
+  </data>
+  <data name="AboutComponentSsh" xml:space="preserve">
+    <value>Підключення SSH і SFTP</value>
+  </data>
+  <data name="AboutComponentStorage" xml:space="preserve">
+    <value>Шифроване локальне надійне сховище</value>
+  </data>
+  <data name="AboutComponentTerminal" xml:space="preserve">
+    <value>Нативний рендеринг термінала та інтеграція з оболонкою</value>
+  </data>
+  <data name="ActivePanelNotTerminal" xml:space="preserve">
+    <value>Активна панель не приймає введення термінала.</value>
+  </data>
+  <data name="ActivePanelNotTerminalShort" xml:space="preserve">
+    <value>Активна панель не є терміналом.</value>
+  </data>
+  <data name="AddPanelNoTab" xml:space="preserve">
+    <value>Відкрийте вкладку робочого простору, перш ніж додавати панель.</value>
+  </data>
+  <data name="AppMenuQuit" xml:space="preserve">
+    <value>Завершити {app}</value>
+  </data>
+  <data name="AppearanceMaterialWithTerminal" xml:space="preserve">
+    <value>{status}, термінал напівпрозорий</value>
+  </data>
+  <data name="BrowserRecoveryName" xml:space="preserve">
+    <value>Відновлення браузера</value>
+  </data>
+  <data name="BundleExportLocalOnly" xml:space="preserve">
+    <value>Виберіть розташування на цьому комп’ютері для збереження експорту.</value>
+  </data>
+  <data name="BundleExportPickerTitle" xml:space="preserve">
+    <value>Експорт конфігурації Asura</value>
+  </data>
+  <data name="BundleImportLocalOnly" xml:space="preserve">
+    <value>Виберіть файл на цьому комп’ютері для імпорту.</value>
+  </data>
+  <data name="BundleImportPickerTitle" xml:space="preserve">
+    <value>Імпорт конфігурації Asura</value>
+  </data>
+  <data name="BundlePickerFileType" xml:space="preserve">
+    <value>Конфігурація Asura</value>
+  </data>
+  <data name="CatalogDeleteConflict" xml:space="preserve">
+    <value>Елемент було змінено деінде до того, як його вдалося видалити. Відкрийте його повторно та спробуйте ще раз.</value>
+  </data>
+  <data name="CatalogItemGone" xml:space="preserve">
+    <value>Цього елемента більше не існує.</value>
+  </data>
+  <data name="CatalogItemUndeletable" xml:space="preserve">
+    <value>Цей елемент не можна видалити.</value>
+  </data>
+  <data name="CatalogNameTaken" xml:space="preserve">
+    <value>Щось із такою назвою вже існує. Виберіть іншу назву.</value>
+  </data>
+  <data name="CatalogSaveConflict" xml:space="preserve">
+    <value>Елемент було змінено деінде до того, як його вдалося зберегти. Відкрийте його повторно та спробуйте ще раз.</value>
+  </data>
+  <data name="CensusNothingRunning" xml:space="preserve">
+    <value>Нічого не запущено.</value>
+  </data>
+  <data name="CensusQuitEnds" xml:space="preserve">
+    <value>{coverage, select, partial {Решту не вдалося перевірити. } other {}}Вихід завершить {target, select, it {його} other {їх}}.</value>
+  </data>
+  <data name="CensusUnconfirmed" xml:space="preserve">
+    <value>Asura не змогла підтвердити, що всі сеанси неактивні. Вихід завершить усі сеанси, які ще працюють.</value>
+  </data>
+  <data name="ChartLatest" xml:space="preserve">
+    <value>Останнє: {value}</value>
+  </data>
+  <data name="ChartNoSample" xml:space="preserve">
+    <value>Немає даних</value>
+  </data>
+  <data name="ChartNoSamples" xml:space="preserve">
+    <value>Даних ще немає</value>
+  </data>
+  <data name="ChartReadoutAgo" xml:space="preserve">
+    <value>{value} · {age}</value>
+  </data>
+  <data name="ChartReadoutNow" xml:space="preserve">
+    <value>{value} · зараз</value>
+  </data>
+  <data name="ChartScaleHelp" xml:space="preserve">
+    <value>Шкала від 0 до {ceiling}</value>
+  </data>
+  <data name="ChartSummary" xml:space="preserve">
+    <value>Останнє: {latest}, найнижче: {lowest}, найвище: {highest}, {trend, select, rising {зростає} falling {спадає} other {стабільно}}</value>
+  </data>
+  <data name="CliInstallFailedReason" xml:space="preserve">
+    <value>Не вдалося встановити інструмент командного рядка: {reason}</value>
+  </data>
+  <data name="CliInstallFailedTitle" xml:space="preserve">
+    <value>Не вдалося встановити інструмент командного рядка</value>
+  </data>
+  <data name="CliInstallMacOnly" xml:space="preserve">
+    <value>Інструмент командного рядка можна встановити лише з програми Asura на Mac.</value>
+  </data>
+  <data name="CliInstallNeedsAdministrator" xml:space="preserve">
+    <value>Інструмент командного рядка не встановлено. Для запису в /usr/local/bin потрібні права адміністратора.</value>
+  </data>
+  <data name="CliInstalledDetail" xml:space="preserve">
+    <value>Виконайте «{command}» у терміналі, щоб відкрити папку в Asura як термінал у ній, або додайте «{filesOption}» чи «{gitOption}».</value>
+  </data>
+  <data name="CliInstalledTitle" xml:space="preserve">
+    <value>Інструмент командного рядка встановлено</value>
+  </data>
+  <data name="CloseConfirmationSaveFailed" xml:space="preserve">
+    <value>Asura не змогла зберегти це налаштування, тому вона й надалі запитуватиме перед закриттям.</value>
+  </data>
+  <data name="CloseFailedDeadline" xml:space="preserve">
+    <value>Один із сеансів не закрився вчасно, тому він досі відкритий. Спробуйте закрити його ще раз.</value>
+  </data>
+  <data name="CloseFailedSessions" xml:space="preserve">
+    <value>Asura не змогла закрити сеанси, тому вони досі відкриті. Спробуйте закрити їх ще раз.</value>
+  </data>
+  <data name="CloseFailedUnconfirmed" xml:space="preserve">
+    <value>Asura не змогла підтвердити, що всі сеанси закрилися. Спробуйте закрити ще раз.</value>
+  </data>
+  <data name="CloseNeedsConfirmation" xml:space="preserve">
+    <value>Один із сеансів усе ще потребує вашого підтвердження перед закриттям.</value>
+  </data>
+  <data name="ClosedTabNone" xml:space="preserve">
+    <value>У цьому робочому просторі немає закритої вкладки для повторного відкриття.</value>
+  </data>
+  <data name="CodeEditorSqlDiagnosticsName" xml:space="preserve">
+    <value>Діагностика SQL</value>
+  </data>
+  <data name="CommandCannotRunHere" xml:space="preserve">
+    <value>Команду «{command}» не можна виконати звідси.</value>
+  </data>
+  <data name="CommandCategoryAgent" xml:space="preserve">
+    <value>Агент</value>
+  </data>
+  <data name="CommandCategoryApplication" xml:space="preserve">
+    <value>Програма</value>
+  </data>
+  <data name="CommandCategoryBrowser" xml:space="preserve">
+    <value>Браузер</value>
+  </data>
+  <data name="CommandCategoryDatabase" xml:space="preserve">
+    <value>База даних</value>
+  </data>
+  <data name="CommandCategoryDocker" xml:space="preserve">
+    <value>Docker</value>
+  </data>
+  <data name="CommandCategoryEdit" xml:space="preserve">
+    <value>Редагування</value>
+  </data>
+  <data name="CommandCategoryFiles" xml:space="preserve">
+    <value>Файли</value>
+  </data>
+  <data name="CommandCategoryGit" xml:space="preserve">
+    <value>Git</value>
+  </data>
+  <data name="CommandCategoryHelp" xml:space="preserve">
+    <value>Довідка</value>
+  </data>
+  <data name="CommandCategoryKubernetes" xml:space="preserve">
+    <value>Kubernetes</value>
+  </data>
+  <data name="CommandCategoryPanels" xml:space="preserve">
+    <value>Панелі</value>
+  </data>
+  <data name="CommandCategoryProcesses" xml:space="preserve">
+    <value>Процеси</value>
+  </data>
+  <data name="CommandCategoryRedis" xml:space="preserve">
+    <value>Redis</value>
+  </data>
+  <data name="CommandCategoryTabs" xml:space="preserve">
+    <value>Вкладки</value>
+  </data>
+  <data name="CommandCategoryTerminal" xml:space="preserve">
+    <value>Термінал</value>
+  </data>
+  <data name="CommandCategoryView" xml:space="preserve">
+    <value>Вигляд</value>
+  </data>
+  <data name="CommandCategoryWindow" xml:space="preserve">
+    <value>Вікно</value>
+  </data>
+  <data name="CommandCategoryWorkspaces" xml:space="preserve">
+    <value>Робочі простори</value>
+  </data>
+  <data name="CommandFocusDirectionUnsupported" xml:space="preserve">
+    <value>Цей напрямок переведення фокуса панелі не підтримується.</value>
+  </data>
+  <data name="CommandOpenWorkspacePositionOutOfRange" xml:space="preserve">
+    <value>Позиція відкритого робочого простору має бути від 0 до 8.</value>
+  </data>
+  <data name="CommandResourceUnavailable" xml:space="preserve">
+    <value>Asura не змогла завершити цю команду, оскільки потрібний файл або сеанс був недоступний. Спробуйте ще раз.</value>
+  </data>
+  <data name="CommandSplitOrientationUnsupported" xml:space="preserve">
+    <value>Ця орієнтація розділення не підтримується.</value>
+  </data>
+  <data name="CommandTabNotOpen" xml:space="preserve">
+    <value>Вкладку на позиції {position} не відкрито.</value>
+  </data>
+  <data name="CommandTabPositionOutOfRange" xml:space="preserve">
+    <value>Позиція вкладки має бути від 0 до 9.</value>
+  </data>
+  <data name="CommandUnavailable" xml:space="preserve">
+    <value>Ця команда недоступна.</value>
+  </data>
+  <data name="CommandUnavailableHere" xml:space="preserve">
+    <value>Команда «{command}» тут недоступна.</value>
+  </data>
+  <data name="CommandUnknown" xml:space="preserve">
+    <value>Asura не має такої команди.</value>
+  </data>
+  <data name="CommandWorkspacePositionOutOfRange" xml:space="preserve">
+    <value>Позиція робочого простору має бути від 0 до 8.</value>
+  </data>
+  <data name="ConfirmAgentConversationDeleteAccessibleName" xml:space="preserve">
+    <value>Підтвердити видалення розмови агента</value>
+  </data>
+  <data name="ConfirmAgentConversationDeleteButton" xml:space="preserve">
+    <value>Видалити розмову</value>
+  </data>
+  <data name="ConfirmAgentConversationDeleteDetail" xml:space="preserve">
+    <value>«{title}» та її журнал активності буде видалено.</value>
+  </data>
+  <data name="ConfirmAgentConversationDeleteHeading" xml:space="preserve">
+    <value>Видалити цю розмову?</value>
+  </data>
+  <data name="ConfirmAgentConversationDeleteNotice" xml:space="preserve">
+    <value>Розмову не можна видалити, поки вона виконується. Asura не може скасувати це видалення.</value>
+  </data>
+  <data name="ConfirmAgentRetentionAccessibleName" xml:space="preserve">
+    <value>Підтвердити зміну терміну зберігання історії агента</value>
+  </data>
+  <data name="ConfirmAgentRetentionHeading" xml:space="preserve">
+    <value>Застосувати й очистити історію агента?</value>
+  </data>
+  <data name="ConfirmAgentRetentionNotice" xml:space="preserve">
+    <value>Збережені розмови та їхні журнали активності поза новим обмеженням буде негайно видалено. Поточний запуск збережеться. Експорт ніколи не містить промптів чи вмісту інструментів.</value>
+  </data>
+  <data name="ConfirmAgentTabAccessibleName" xml:space="preserve">
+    <value>Дозволити агенту використовувати цю відкриту вкладку</value>
+  </data>
+  <data name="ConfirmAgentTabButton" xml:space="preserve">
+    <value>Дозволити цю вкладку</value>
+  </data>
+  <data name="ConfirmAgentTabDetail" xml:space="preserve">
+    <value>Ця відкрита вкладка містить {panels} у робочому просторі «{workspace}». Її відкрито зі збереженого екрана «{screen}» (версія {version}).</value>
+  </data>
+  <data name="ConfirmAgentTabHeading" xml:space="preserve">
+    <value>Дозволити агенту використовувати вкладку «{tab}»?</value>
+  </data>
+  <data name="ConfirmAgentTabNotice" xml:space="preserve">
+    <value>Дозволено лише цю відкриту вкладку. Збережений екран сам по собі не надає дозволу, і подальші його зміни не зможуть переспрямувати цей дозвіл на іншу вкладку.</value>
+  </data>
+  <data name="ConfirmApplyAndPruneButton" xml:space="preserve">
+    <value>Застосувати й очистити</value>
+  </data>
+  <data name="ConfirmCancelAgentConversationDeleteAccessibleName" xml:space="preserve">
+    <value>Скасувати видалення розмови агента</value>
+  </data>
+  <data name="ConfirmCancelAgentRetentionAccessibleName" xml:space="preserve">
+    <value>Скасувати зміну терміну зберігання історії агента</value>
+  </data>
+  <data name="ConfirmCancelAgentTabAccessibleName" xml:space="preserve">
+    <value>Поки не дозволяти агенту використовувати цю вкладку</value>
+  </data>
+  <data name="ConfirmCancelClearArtifactAccessibleName" xml:space="preserve">
+    <value>Скасувати очищення керованого програмою сховища</value>
+  </data>
+  <data name="ConfirmCancelCloseAccessibleName" xml:space="preserve">
+    <value>Скасувати закриття</value>
+  </data>
+  <data name="ConfirmCancelDeleteAccessibleName" xml:space="preserve">
+    <value>Скасувати видалення</value>
+  </data>
+  <data name="ConfirmCancelGitDeleteBranchAccessibleName" xml:space="preserve">
+    <value>Скасувати видалення гілки</value>
+  </data>
+  <data name="ConfirmCancelGitDiscardAccessibleName" xml:space="preserve">
+    <value>Скасувати відхилення зміни</value>
+  </data>
+  <data name="ConfirmCancelGitDropStashAccessibleName" xml:space="preserve">
+    <value>Скасувати видалення stash</value>
+  </data>
+  <data name="ConfirmCancelGitMergeAccessibleName" xml:space="preserve">
+    <value>Скасувати злиття гілки</value>
+  </data>
+  <data name="ConfirmCancelGitPushAccessibleName" xml:space="preserve">
+    <value>Скасувати надсилання гілки</value>
+  </data>
+  <data name="ConfirmCancelGitRebaseAccessibleName" xml:space="preserve">
+    <value>Скасувати перебазування гілки</value>
+  </data>
+  <data name="ConfirmCancelGitRemoveRemoteAccessibleName" xml:space="preserve">
+    <value>Скасувати видалення віддаленого репозиторію</value>
+  </data>
+  <data name="ConfirmCancelGitTrustAccessibleName" xml:space="preserve">
+    <value>Скасувати надання довіри репозиторію</value>
+  </data>
+  <data name="ConfirmCancelHistoryClearAccessibleName" xml:space="preserve">
+    <value>Скасувати очищення історії</value>
+  </data>
+  <data name="ConfirmCancelHistoryResetAccessibleName" xml:space="preserve">
+    <value>Скасувати скидання історії</value>
+  </data>
+  <data name="ConfirmCancelHistoryRetentionAccessibleName" xml:space="preserve">
+    <value>Скасувати зміну терміну зберігання історії</value>
+  </data>
+  <data name="ConfirmCancelQuitAccessibleName" xml:space="preserve">
+    <value>Скасувати вихід</value>
+  </data>
+  <data name="ConfirmCancelRecoveryClearAccessibleName" xml:space="preserve">
+    <value>Скасувати очищення даних відновлення після збою</value>
+  </data>
+  <data name="ConfirmCancelRecreateEnvironmentAccessibleName" xml:space="preserve">
+    <value>Скасувати повторне створення середовища робочого простору</value>
+  </data>
+  <data name="ConfirmCancelTerminateWorkspaceAccessibleName" xml:space="preserve">
+    <value>Скасувати завершення робочого простору</value>
+  </data>
+  <data name="ConfirmCancelWorkspaceRestartAccessibleName" xml:space="preserve">
+    <value>Скасувати перезапуск робочого простору</value>
+  </data>
+  <data name="ConfirmClearArtifactDetail" xml:space="preserve">
+    <value>Зараз: {files}, {size}. Усі файли цієї категорії на момент початку очищення буде назавжди видалено з власної папки сховища Asura.</value>
+  </data>
+  <data name="ConfirmClearArtifactNotice" xml:space="preserve">
+    <value>Збережені робочі простори, екрани, підключення, секрети, історія, знімки відновлення, вміст терміналів, системні дані та активні сеанси не зачіпаються.</value>
+  </data>
+  <data name="ConfirmClearCacheAccessibleName" xml:space="preserve">
+    <value>Підтвердити очищення керованого програмою кешу Asura</value>
+  </data>
+  <data name="ConfirmClearCacheHeading" xml:space="preserve">
+    <value>Очистити керований програмою кеш?</value>
+  </data>
+  <data name="ConfirmClearFilesButton" xml:space="preserve">
+    <value>Очистити файли</value>
+  </data>
+  <data name="ConfirmClearFilesHeading" xml:space="preserve">
+    <value>Очистити ці файли?</value>
+  </data>
+  <data name="ConfirmClearLogsAccessibleName" xml:space="preserve">
+    <value>Підтвердити очищення неактивних журналів Asura</value>
+  </data>
+  <data name="ConfirmClearLogsHeading" xml:space="preserve">
+    <value>Очистити неактивні журнали програми?</value>
+  </data>
+  <data name="ConfirmClearSelectedAccessibleName" xml:space="preserve">
+    <value>Підтвердити очищення вибраних керованих програмою файлів</value>
+  </data>
+  <data name="ConfirmClearSelectedDetail" xml:space="preserve">
+    <value>Вибрані файли буде назавжди видалено.</value>
+  </data>
+  <data name="ConfirmClearSelectedHeading" xml:space="preserve">
+    <value>Очистити вибрані керовані програмою файли?</value>
+  </data>
+  <data name="ConfirmCloseAnywayButton" xml:space="preserve">
+    <value>Закрити все одно</value>
+  </data>
+  <data name="ConfirmCloseDetail" xml:space="preserve">
+    <value>{sessions, plural, =0 {Закриття завершить активні сеанси. Незбережені дані може бути втрачено.} one {Asura не змогла підтвердити, що # сеанс неактивний. Закриття завершить його.} few {Asura не змогла підтвердити, що # сеанси неактивні. Закриття завершить їх.} many {Asura не змогла підтвердити, що # сеансів неактивні. Закриття завершить їх.} other {Asura не змогла підтвердити, що # сеансів неактивні. Закриття завершить їх.}}</value>
+  </data>
+  <data name="ConfirmCloseErrorHeading" xml:space="preserve">
+    <value>Не вдалося завершити закриття</value>
+  </data>
+  <data name="ConfirmClosePanelHeading" xml:space="preserve">
+    <value>Закрити цю панель?</value>
+  </data>
+  <data name="ConfirmCloseSessionHeading" xml:space="preserve">
+    <value>Закрити цей сеанс?</value>
+  </data>
+  <data name="ConfirmCloseSessionsHeading" xml:space="preserve">
+    <value>Закрити активні сеанси?</value>
+  </data>
+  <data name="ConfirmCloseTabHeading" xml:space="preserve">
+    <value>Закрити цю вкладку?</value>
+  </data>
+  <data name="ConfirmCloseWindowButton" xml:space="preserve">
+    <value>Закрити вікно</value>
+  </data>
+  <data name="ConfirmCloseWindowHeading" xml:space="preserve">
+    <value>Закрити це вікно?</value>
+  </data>
+  <data name="ConfirmDefinitionDeleteDetail" xml:space="preserve">
+    <value>«{name}» буде видалено назавжди. Asura не може скасувати цю дію.</value>
+  </data>
+  <data name="ConfirmDefinitionDeleteNotice" xml:space="preserve">
+    <value>Усе, що досі використовується деінде, буде збережено.</value>
+  </data>
+  <data name="ConfirmDeleteAccessibleName" xml:space="preserve">
+    <value>Підтвердити видалення</value>
+  </data>
+  <data name="ConfirmDeleteAiProviderHeading" xml:space="preserve">
+    <value>Видалити AI-провайдера?</value>
+  </data>
+  <data name="ConfirmDeleteBrowserProfileHeading" xml:space="preserve">
+    <value>Видалити профіль браузера?</value>
+  </data>
+  <data name="ConfirmDeleteCredentialHeading" xml:space="preserve">
+    <value>Видалити облікові дані?</value>
+  </data>
+  <data name="ConfirmDeleteFileHeading" xml:space="preserve">
+    <value>Видалити файл?</value>
+  </data>
+  <data name="ConfirmDeleteFolderHeading" xml:space="preserve">
+    <value>Видалити папку?</value>
+  </data>
+  <data name="ConfirmDeleteMcpServerHeading" xml:space="preserve">
+    <value>Видалити MCP-сервер?</value>
+  </data>
+  <data name="ConfirmDeleteRouteHeading" xml:space="preserve">
+    <value>Видалити маршрут?</value>
+  </data>
+  <data name="ConfirmDiscardAccessibleName" xml:space="preserve">
+    <value>Відхилити незбережені зміни</value>
+  </data>
+  <data name="ConfirmDiscardLayoutDetail" xml:space="preserve">
+    <value>Незбережені зміни сітки, розмірів панелей, порядку та мінімальних розмірів буде втрачено.</value>
+  </data>
+  <data name="ConfirmDiscardLayoutHeading" xml:space="preserve">
+    <value>Відхилити зміни макета?</value>
+  </data>
+  <data name="ConfirmDismissErrorAccessibleName" xml:space="preserve">
+    <value>Закрити повідомлення про помилку</value>
+  </data>
+  <data name="ConfirmDontAskAgain" xml:space="preserve">
+    <value>Більше не питати</value>
+  </data>
+  <data name="ConfirmDontSave" xml:space="preserve">
+    <value>Не зберігати</value>
+  </data>
+  <data name="ConfirmFileDeleteButton" xml:space="preserve">
+    <value>Видалити назавжди</value>
+  </data>
+  <data name="ConfirmFileDeleteDetail" xml:space="preserve">
+    <value>«{name}» буде видалено з {provider}.</value>
+  </data>
+  <data name="ConfirmFileDeleteNoticePermanent" xml:space="preserve">
+    <value>У цьому розташуванні немає кошика чи історії версій, тому видалення є остаточним. Asura не може скасувати цю дію.</value>
+  </data>
+  <data name="ConfirmFileDeleteNoticeVersioned" xml:space="preserve">
+    <value>Asura не може скасувати цю дію. Це розташування зберігає історію версій, тому адміністратор може відновити старішу версію.</value>
+  </data>
+  <data name="ConfirmForceCloseAccessibleName" xml:space="preserve">
+    <value>Підтвердити примусове закриття</value>
+  </data>
+  <data name="ConfirmGitDeleteBranchAccessibleName" xml:space="preserve">
+    <value>Підтвердити видалення гілки</value>
+  </data>
+  <data name="ConfirmGitDeleteBranchButton" xml:space="preserve">
+    <value>Видалити гілку</value>
+  </data>
+  <data name="ConfirmGitDeleteBranchDetail" xml:space="preserve">
+    <value>Гілка буде видалена, навіть якщо вона незлита, тому коміти, досяжні лише з неї, залишаться без гілки.</value>
+  </data>
+  <data name="ConfirmGitDeleteBranchHeading" xml:space="preserve">
+    <value>Видалити гілку «{name}»?</value>
+  </data>
+  <data name="ConfirmGitDeleteBranchNotice" xml:space="preserve">
+    <value>Asura не може скасувати це видалення; незлита вершина зберігається лише в reflog, доки Git не очистить її.</value>
+  </data>
+  <data name="ConfirmGitDiscardAccessibleName" xml:space="preserve">
+    <value>Підтвердити відхилення зміни</value>
+  </data>
+  <data name="ConfirmGitDiscardNotice" xml:space="preserve">
+    <value>Asura не може скасувати відхилення зміни в робочому дереві.</value>
+  </data>
+  <data name="ConfirmGitDropStashAccessibleName" xml:space="preserve">
+    <value>Підтвердити видалення stash</value>
+  </data>
+  <data name="ConfirmGitDropStashButton" xml:space="preserve">
+    <value>Видалити stash</value>
+  </data>
+  <data name="ConfirmGitDropStashDetail" xml:space="preserve">
+    <value>«{subject}» видаляється зі списку stash без застосування.</value>
+  </data>
+  <data name="ConfirmGitDropStashHeading" xml:space="preserve">
+    <value>Видалити цей stash?</value>
+  </data>
+  <data name="ConfirmGitDropStashNotice" xml:space="preserve">
+    <value>Asura не може скасувати видалення stash; його запис зберігається лише доки Git не очистить його.</value>
+  </data>
+  <data name="ConfirmGitMergeAccessibleName" xml:space="preserve">
+    <value>Підтвердити злиття гілки</value>
+  </data>
+  <data name="ConfirmGitMergeButton" xml:space="preserve">
+    <value>Злити</value>
+  </data>
+  <data name="ConfirmGitMergeDetail" xml:space="preserve">
+    <value>Злиття створить коміт у поточній гілці та оновить робоче дерево.</value>
+  </data>
+  <data name="ConfirmGitMergeHeading" xml:space="preserve">
+    <value>Злити «{source}» у «{target}»?</value>
+  </data>
+  <data name="ConfirmGitMergeNotice" xml:space="preserve">
+    <value>Конфліктні файли залишаться в робочому наборі з позначкою конфлікту, доки їх не буде вирішено й закомічено.</value>
+  </data>
+  <data name="ConfirmGitPushAccessibleName" xml:space="preserve">
+    <value>Підтвердити надсилання гілки</value>
+  </data>
+  <data name="ConfirmGitPushButton" xml:space="preserve">
+    <value>Надіслати</value>
+  </data>
+  <data name="ConfirmGitPushDetail" xml:space="preserve">
+    <value>Локальні коміти гілки завантажуються у віддалений репозиторій, а її посилання відстеження переміщується разом із ними.</value>
+  </data>
+  <data name="ConfirmGitPushHeading" xml:space="preserve">
+    <value>Надіслати «{branch}» до «{remote}»?</value>
+  </data>
+  <data name="ConfirmGitRebaseAccessibleName" xml:space="preserve">
+    <value>Підтвердити перебазування гілки</value>
+  </data>
+  <data name="ConfirmGitRebaseButton" xml:space="preserve">
+    <value>Перебазувати</value>
+  </data>
+  <data name="ConfirmGitRebaseDetail" xml:space="preserve">
+    <value>Коміти, унікальні для «{current}», будуть застосовані поверх «{onto}» з перезаписом їхніх ідентифікаторів.</value>
+  </data>
+  <data name="ConfirmGitRebaseHeading" xml:space="preserve">
+    <value>Перебазувати «{current}» на «{onto}»?</value>
+  </data>
+  <data name="ConfirmGitRebaseNotice" xml:space="preserve">
+    <value>У разі виникнення конфліктів перебазування автоматично переривається, залишаючи гілку такою, як була.</value>
+  </data>
+  <data name="ConfirmGitRemoveRemoteAccessibleName" xml:space="preserve">
+    <value>Підтвердити видалення віддаленого репозиторію</value>
+  </data>
+  <data name="ConfirmGitRemoveRemoteButton" xml:space="preserve">
+    <value>Видалити віддалений репозиторій</value>
+  </data>
+  <data name="ConfirmGitRemoveRemoteDetail" xml:space="preserve">
+    <value>Віддалений репозиторій та його гілки відстеження буде видалено з цього репозиторію.</value>
+  </data>
+  <data name="ConfirmGitRemoveRemoteHeading" xml:space="preserve">
+    <value>Видалити віддалений репозиторій «{name}»?</value>
+  </data>
+  <data name="ConfirmGitRemoveRemoteNotice" xml:space="preserve">
+    <value>На самому віддаленому сервері нічого не змінюється; повторне додавання віддаленого репозиторію відновить його.</value>
+  </data>
+  <data name="ConfirmGitTrustAccessibleName" xml:space="preserve">
+    <value>Підтвердити надання довіри репозиторію</value>
+  </data>
+  <data name="ConfirmGitTrustButton" xml:space="preserve">
+    <value>Довіряти репозиторію</value>
+  </data>
+  <data name="ConfirmGitTrustDetail" xml:space="preserve">
+    <value>«{path}» належить іншому користувачеві, ніж той, під яким виконується вхід у цьому підключенні, тому Git відмовляється його відкривати. Asura виконає git config --global --add safe.directory {path} для користувача, що ввійшов на цій машині.</value>
+  </data>
+  <data name="ConfirmGitTrustHeading" xml:space="preserve">
+    <value>Довіряти цьому репозиторію?</value>
+  </data>
+  <data name="ConfirmGitTrustNotice" xml:space="preserve">
+    <value>Після цього Git довірятиме локальній конфігурації репозиторію. Довіряйте лише тим репозиторіям, які контролюєте.</value>
+  </data>
+  <data name="ConfirmHistoryClearAccessibleName" xml:space="preserve">
+    <value>Підтвердити очищення історії</value>
+  </data>
+  <data name="ConfirmHistoryClearDetail" xml:space="preserve">
+    <value>Список нещодавно відкритих робочих просторів, екранів і підключень буде очищено.</value>
+  </data>
+  <data name="ConfirmHistoryClearHeading" xml:space="preserve">
+    <value>Очистити нещодавні сеанси?</value>
+  </data>
+  <data name="ConfirmHistoryClearNotice" xml:space="preserve">
+    <value>Це не закриває активні сеанси та не видаляє збережені підключення, екрани чи робочі простори. Вміст терміналів і команди тут ніколи не зберігалися.</value>
+  </data>
+  <data name="ConfirmHistoryResetAccessibleName" xml:space="preserve">
+    <value>Підтвердити скидання нечитабельної історії</value>
+  </data>
+  <data name="ConfirmHistoryResetButton" xml:space="preserve">
+    <value>Скинути історію</value>
+  </data>
+  <data name="ConfirmHistoryResetDetail" xml:space="preserve">
+    <value>Asura не змогла прочитати збережену історію сеансів. Скидання видалить її повністю, включно з пошкодженими записами, щоб історію можна було почати з нуля.</value>
+  </data>
+  <data name="ConfirmHistoryResetHeading" xml:space="preserve">
+    <value>Скинути нечитабельну історію?</value>
+  </data>
+  <data name="ConfirmHistoryResetNotice" xml:space="preserve">
+    <value>Це не закриває активні сеанси та не видаляє збережені підключення, екрани чи робочі простори. Скидання не можна обмежити лише показаними записами, оскільки пошкоджені записи неможливо відобразити.</value>
+  </data>
+  <data name="ConfirmHistoryRetentionAccessibleName" xml:space="preserve">
+    <value>Підтвердити зміну терміну зберігання історії</value>
+  </data>
+  <data name="ConfirmHistoryRetentionHeading" xml:space="preserve">
+    <value>Застосувати суворіше зберігання історії?</value>
+  </data>
+  <data name="ConfirmHistoryRetentionNotice" xml:space="preserve">
+    <value>Історія поза новим обмеженням буде негайно видалена без можливості відновлення. Активні сеанси залишаться відкритими, а збережені підключення, екрани та робочі простори не зміняться.</value>
+  </data>
+  <data name="ConfirmKeepEditingAccessibleName" xml:space="preserve">
+    <value>Продовжити редагування</value>
+  </data>
+  <data name="ConfirmQuitAccessibleName" xml:space="preserve">
+    <value>Вийти з Asura та завершити запущені сеанси</value>
+  </data>
+  <data name="ConfirmQuitButton" xml:space="preserve">
+    <value>Вийти</value>
+  </data>
+  <data name="ConfirmQuitHeading" xml:space="preserve">
+    <value>Вийти з Asura?</value>
+  </data>
+  <data name="ConfirmRecoveryClearAccessibleName" xml:space="preserve">
+    <value>Підтвердити очищення даних відновлення після збою</value>
+  </data>
+  <data name="ConfirmRecoveryClearButton" xml:space="preserve">
+    <value>Очистити дані відновлення</value>
+  </data>
+  <data name="ConfirmRecoveryClearDetail" xml:space="preserve">
+    <value>Знімки відновлення з попередніх запусків буде назавжди видалено.</value>
+  </data>
+  <data name="ConfirmRecoveryClearHeading" xml:space="preserve">
+    <value>Очистити збережені дані відновлення після збою?</value>
+  </data>
+  <data name="ConfirmRecoveryClearNotice" xml:space="preserve">
+    <value>Збережені підключення, екрани, робочі простори, секрети, історія сеансів, активні сеанси та власний знімок відновлення поточного запуску не зачіпаються.</value>
+  </data>
+  <data name="ConfirmRecreateEnvironmentAccessibleName" xml:space="preserve">
+    <value>Підтвердити повторне створення середовища робочого простору</value>
+  </data>
+  <data name="ConfirmRecreateEnvironmentButton" xml:space="preserve">
+    <value>Перестворити середовище</value>
+  </data>
+  <data name="ConfirmRecreateEnvironmentDetail" xml:space="preserve">
+    <value>Робочий простір закриється й запуститься знову в новому середовищі.</value>
+  </data>
+  <data name="ConfirmRecreateEnvironmentHeading" xml:space="preserve">
+    <value>Перестворити середовище «{workspace}»?</value>
+  </data>
+  <data name="ConfirmRecreateEnvironmentNotice" xml:space="preserve">
+    <value>Установлені пакети та лише гостьові файли буде назавжди видалено. Файли, змонтовані з хоста, не видаляються.</value>
+  </data>
+  <data name="ConfirmSaveChangesAccessibleName" xml:space="preserve">
+    <value>Зберегти зміни</value>
+  </data>
+  <data name="ConfirmSaveLayoutHeading" xml:space="preserve">
+    <value>Зберегти зміни макета «{name}»?</value>
+  </data>
+  <data name="ConfirmSaveNewLayoutHeading" xml:space="preserve">
+    <value>Зберегти зміни нового макета?</value>
+  </data>
+  <data name="ConfirmSaveNewWorkspaceHeading" xml:space="preserve">
+    <value>Зберегти зміни нового робочого простору?</value>
+  </data>
+  <data name="ConfirmSaveWorkspaceHeading" xml:space="preserve">
+    <value>Зберегти зміни робочого простору «{name}»?</value>
+  </data>
+  <data name="ConfirmTerminateButton" xml:space="preserve">
+    <value>Завершити роботу</value>
+  </data>
+  <data name="ConfirmTerminateThisWorkspaceHeading" xml:space="preserve">
+    <value>Завершити роботу цього робочого простору?</value>
+  </data>
+  <data name="ConfirmTerminateWorkspaceAccessibleName" xml:space="preserve">
+    <value>Підтвердити завершення роботи робочого простору</value>
+  </data>
+  <data name="ConfirmTerminateWorkspaceDetail" xml:space="preserve">
+    <value>{tabs, plural, =0 {Робочий простір зупиниться.} one {Його # вкладка закриється, і всі сеанси, що в ній працюють, завершаться.} few {Його # вкладки закриються, і всі сеанси, що в них працюють, завершаться.} many {Його # вкладок закриються, і всі сеанси, що в них працюють, завершаться.} other {Його # вкладок закриються, і всі сеанси, що в них працюють, завершаться.}} Робочий простір залишиться на бічній панелі, і його можна буде відкрити знову.</value>
+  </data>
+  <data name="ConfirmTerminateWorkspaceHeading" xml:space="preserve">
+    <value>Завершити роботу «{workspace}»?</value>
+  </data>
+  <data name="ConfirmWorkspaceRestartAccessibleName" xml:space="preserve">
+    <value>Підтвердити перезапуск робочого простору</value>
+  </data>
+  <data name="ConfirmWorkspaceRestartButton" xml:space="preserve">
+    <value>Перезапустити робочий простір</value>
+  </data>
+  <data name="ConfirmWorkspaceRestartDetail" xml:space="preserve">
+    <value>Робочий простір перезапуститься, щоб застосувати нові параметри ізоляції.</value>
+  </data>
+  <data name="ConfirmWorkspaceRestartHeading" xml:space="preserve">
+    <value>Перезапустити «{workspace}»?</value>
+  </data>
+  <data name="ConfirmWorkspaceRestartNotice" xml:space="preserve">
+    <value>Усі підключення та локальні термінали, що працюють у цьому робочому просторі, зупиняться. Робочий простір відкриється знову зі збереженими налаштуваннями.</value>
+  </data>
+  <data name="ConfirmWorkspaceRestartNoticeRebuild" xml:space="preserve">
+    <value>Усі підключення робочого простору зупиняться. Зміна образу середовища виконання видалить установлені пакети та лише гостьові файли перед повторним відкриттям робочого простору. Файли, змонтовані з хоста, не видаляються.</value>
+  </data>
+  <data name="ConfirmationDefaultDetail" xml:space="preserve">
+    <value>Цю дію варто перевірити ще раз перед виконанням.</value>
+  </data>
+  <data name="ConfirmationDefaultHeading" xml:space="preserve">
+    <value>Ви впевнені?</value>
+  </data>
+  <data name="DatabaseDiscardManyMessage" xml:space="preserve">
+    <value>{count, plural, one {Незбережені зміни рядків у # панелі бази даних буде втрачено.} few {Незбережені зміни рядків у # панелях бази даних буде втрачено.} many {Незбережені зміни рядків у # панелях бази даних буде втрачено.} other {Незбережені зміни рядків у # панелях бази даних буде втрачено.}}</value>
+  </data>
+  <data name="DatabaseDiscardOneMessage" xml:space="preserve">
+    <value>Незбережені зміни рядків у {name} буде втрачено.</value>
+  </data>
+  <data name="DatabaseDiscardTitle" xml:space="preserve">
+    <value>Відхилити зміни бази даних?</value>
+  </data>
+  <data name="DefinitionBundleAiProviderDetached" xml:space="preserve">
+    <value>Імпортованого AI-провайдера вимкнено, а прив’язку його API-ключа або OAuth від’єднано. Перш ніж вмикати його, перевірте в налаштуваннях кінцеву точку, модель, можливості та автентифікацію.</value>
+  </data>
+  <data name="DefinitionBundleAppNetworkingDisabled" xml:space="preserve">
+    <value>Імпортовану мережу програми вимкнено. Перш ніж вмикати її, перевірте вибране підключення та облікові дані в налаштуваннях.</value>
+  </data>
+  <data name="DefinitionBundleApprovalRequired" xml:space="preserve">
+    <value>Перш ніж застосувати цей імпорт, перегляньте й явно схваліть його виконуваний вміст і повноваження підключень.</value>
+  </data>
+  <data name="DefinitionBundleBrowserProfileDetached" xml:space="preserve">
+    <value>Імпортований профіль браузера вимкнено, а прив’язку його локальних облікових даних на цьому комп’ютері від’єднано. Вебвміст ніколи не включається до експорту конфігурації.</value>
+  </data>
+  <data name="DefinitionBundleCheckFailed" xml:space="preserve">
+    <value>Asura не змогла перевірити цей імпорт. Спробуйте ще раз.</value>
+  </data>
+  <data name="DefinitionBundleDatabaseSessionsLocal" xml:space="preserve">
+    <value>Цей робочий простір містить локальні для пристрою сеанси баз даних. Їхні конфіденційні цілі та облікові дані не імпортуються; виберіть ці підключення баз даних знову після відкриття.</value>
+  </data>
+  <data name="DefinitionBundleDuplicateItem" xml:space="preserve">
+    <value>Файл містить той самий елемент більше одного разу.</value>
+  </data>
+  <data name="DefinitionBundleEmptyItem" xml:space="preserve">
+    <value>Файл містить порожній елемент.</value>
+  </data>
+  <data name="DefinitionBundleFileChanged" xml:space="preserve">
+    <value>Файл змінився, поки Asura його читала. Спробуйте ще раз.</value>
+  </data>
+  <data name="DefinitionBundleImportFailed" xml:space="preserve">
+    <value>Asura не змогла завершити імпорт, тому нічого не змінено. Спробуйте ще раз.</value>
+  </data>
+  <data name="DefinitionBundleItemCount" xml:space="preserve">
+    <value>Файл не містить елементів або містить більше елементів, ніж Asura може імпортувати за один раз.</value>
+  </data>
+  <data name="DefinitionBundleItemsExist" xml:space="preserve">
+    <value>Деякі елементи вже існують, тому нічого не імпортовано.</value>
+  </data>
+  <data name="DefinitionBundleKubernetesDetached" xml:space="preserve">
+    <value>Імпортований профіль Kubernetes вимкнено; керовані облікові дані та довіру до виконуваних файлів від’єднано. Перед підключенням перевірте пов’язаний файл, явний контекст і помічник облікових даних.</value>
+  </data>
+  <data name="DefinitionBundleLegacyDatabaseTarget" xml:space="preserve">
+    <value>Застарілу ціль бази даних неможливо перевірити для безпечного експорту. Відкрийте цю панель і перепідключіть її перед експортом; файл експорту не створено.</value>
+  </data>
+  <data name="DefinitionBundleLinkedScreenCaptured" xml:space="preserve">
+    <value>Пов’язаний локальний екран збережено як окремий знімок. Його сеанси баз даних потребують повторного підключення, і він більше не отримує оновлень від початкового збереженого екрана.</value>
+  </data>
+  <data name="DefinitionBundleMcpServerDisabled" xml:space="preserve">
+    <value>Імпортований MCP-сервер вимкнено. Перш ніж вмикати його, перевірте в налаштуваннях його програму, аргументи, секрети та дозволені інструменти.</value>
+  </data>
+  <data name="DefinitionBundleModeRefused" xml:space="preserve">
+    <value>Asura не може імпортувати файл у такий спосіб.</value>
+  </data>
+  <data name="DefinitionBundleRouteDetached" xml:space="preserve">
+    <value>Прив’язки локальних облікових даних імпортованого маршруту від’єднано. Додайте його облікові дані в налаштуваннях перед використанням.</value>
+  </data>
+  <data name="DefinitionBundleSetupChanged" xml:space="preserve">
+    <value>Ваша конфігурація змінилася після перегляду імпорту. Імпортуйте файл знову, щоб переглянути зміни.</value>
+  </data>
+  <data name="DefinitionBundleTooManyScreens" xml:space="preserve">
+    <value>Імпорт створить більше екранів, ніж може вмістити Asura. Імпортуйте менше робочих просторів за один раз.</value>
+  </data>
+  <data name="DefinitionBundleUnknownFormat" xml:space="preserve">
+    <value>Файл використовує формат, який ця версія Asura не може прочитати.</value>
+  </data>
+  <data name="DefinitionBundleUnreadable" xml:space="preserve">
+    <value>Asura не змогла прочитати файл. Можливо, його пошкоджено.</value>
+  </data>
+  <data name="DefinitionBundleWorkspaceNetworkingDisabled" xml:space="preserve">
+    <value>Імпортовану мережу робочого простору вимкнено. Перш ніж вмикати її, перевірте вибране підключення та облікові дані в налаштуваннях.</value>
+  </data>
+  <data name="DefinitionBundlesUnavailable" xml:space="preserve">
+    <value>Експорт та імпорт недоступні в цій версії Asura.</value>
+  </data>
+  <data name="DefinitionDeleteDismissName" xml:space="preserve">
+    <value>Закрити сповіщення про видалення</value>
+  </data>
+  <data name="DefinitionDeleteUndoHelp" xml:space="preserve">
+    <value>Відновити точно те, що щойно було видалено.</value>
+  </data>
+  <data name="DefinitionDeleteUndoName" xml:space="preserve">
+    <value>Скасувати видалення</value>
+  </data>
+  <data name="DefinitionDeleteUndoNoticeHelp" xml:space="preserve">
+    <value>Скасування відновлює точно те, що було видалено.</value>
+  </data>
+  <data name="DefinitionExportBadLocation" xml:space="preserve">
+    <value>Asura не може зберегти в це розташування. Виберіть іншу назву файлу або папку.</value>
+  </data>
+  <data name="DefinitionExportCanceled" xml:space="preserve">
+    <value>Експорт скасовано.</value>
+  </data>
+  <data name="DefinitionExportDone" xml:space="preserve">
+    <value>Експортовано {count, plural, =0 {0 елементів} one {# елемент} few {# елементи} many {# елементів} other {# елементів}} у «{file}».</value>
+  </data>
+  <data name="DefinitionExportPrepareFailed" xml:space="preserve">
+    <value>Asura не змогла підготувати експорт. Спробуйте ще раз.</value>
+  </data>
+  <data name="DefinitionExportReconnectWarning" xml:space="preserve">
+    <value>{count, plural, one {# застаріла панель бази даних у цьому експорті потребує повторного вибору підключення} few {# застарілі панелі бази даних у цьому експорті потребують повторного вибору підключення} many {# застарілих панелей бази даних у цьому експорті потребують повторного вибору підключення} other {# застарілих панелей бази даних у цьому експорті потребують повторного вибору підключення}}, оскільки збережені підключення містять облікові дані. Ваші збережені підключення на цьому комп’ютері не змінено.</value>
+  </data>
+  <data name="DefinitionExportUnwritableValue" xml:space="preserve">
+    <value>Ваша конфігурація містить значення, яке Asura не може записати у файл експорту.</value>
+  </data>
+  <data name="DefinitionExportWriteFailed" xml:space="preserve">
+    <value>Asura не змогла записати файл експорту. Перевірте, чи можна зберігати в цю папку, і спробуйте ще раз.</value>
+  </data>
+  <data name="DefinitionGraphAgentProviderMissing" xml:space="preserve">
+    <value>Налаштування агента ({item}) використовують AI-провайдера, якого більше не існує. Виберіть іншого AI-провайдера й збережіть знову.</value>
+  </data>
+  <data name="DefinitionGraphAgentProviderOff" xml:space="preserve">
+    <value>Налаштування агента ({item}) використовують AI-провайдера «{provider}», якого вимкнено. Увімкніть його або виберіть іншого AI-провайдера.</value>
+  </data>
+  <data name="DefinitionGraphAiProviderDamaged" xml:space="preserve">
+    <value>Збережений AI-провайдер пошкоджено, і його неможливо прочитати. Видаліть його в Налаштування › AI-провайдери, а потім додайте знову.</value>
+  </data>
+  <data name="DefinitionGraphAiProviderOrder" xml:space="preserve">
+    <value>AI-провайдери «{first}» і «{second}» мають однакову позицію в списку. Перемістіть один із них і збережіть знову.</value>
+  </data>
+  <data name="DefinitionGraphFileProviderNeedsSsh" xml:space="preserve">
+    <value>{item} потребує підключення SSH, але натомість використовується {connection}. Виберіть підключення SSH і збережіть знову.</value>
+  </data>
+  <data name="DefinitionGraphHopNested" xml:space="preserve">
+    <value>{item}, що саме проходить через інший хост</value>
+  </data>
+  <data name="DefinitionGraphHopNotSsh" xml:space="preserve">
+    <value>{item}, що не є підключенням SSH</value>
+  </data>
+  <data name="DefinitionGraphHostHop" xml:space="preserve">
+    <value>{item} проходить через {hop}. Виберіть підключення SSH, яке підключається безпосередньо як хост.</value>
+  </data>
+  <data name="DefinitionGraphKeymapBaseKind" xml:space="preserve">
+    <value>{item} може базуватися лише на схемі клавіш того самого типу, а «{keymap}» такою не є. Виберіть іншу базову схему клавіш.</value>
+  </data>
+  <data name="DefinitionGraphKeymapBaseMissing" xml:space="preserve">
+    <value>{item} базується на схемі клавіш, якої більше не існує. Виберіть іншу базову схему клавіш.</value>
+  </data>
+  <data name="DefinitionGraphKeymapCycle" xml:space="preserve">
+    <value>{item} не може базуватися на собі, безпосередньо або через іншу схему клавіш. Виберіть іншу базову схему клавіш.</value>
+  </data>
+  <data name="DefinitionGraphMissingConnection" xml:space="preserve">
+    <value>підключення, якого більше не існує</value>
+  </data>
+  <data name="DefinitionGraphMissingReference" xml:space="preserve">
+    <value>{item} використовує відсутній об’єкт ({target}). Виберіть інший варіант ({noun}) і збережіть знову.</value>
+  </data>
+  <data name="DefinitionGraphOwnerMissing" xml:space="preserve">
+    <value>Asura не змогла знайти об’єкт ({item}), який використовує цей елемент. Спробуйте ще раз. Якщо це повторюватиметься, перезапустіть Asura.</value>
+  </data>
+  <data name="DefinitionGraphScreenLayoutMissing" xml:space="preserve">
+    <value>{item} використовує макет, якого більше не існує. Виберіть інший макет.</value>
+  </data>
+  <data name="DefinitionGraphTabLayoutMissing" xml:space="preserve">
+    <value>Вкладка «{tab}» ({workspace}) використовує макет, якого більше не існує. Виберіть інший макет.</value>
+  </data>
+  <data name="DefinitionGraphTerminalNeedsKeymap" xml:space="preserve">
+    <value>{item} потребує схеми клавіш термінала. Виберіть її й збережіть знову.</value>
+  </data>
+  <data name="DefinitionGraphTunnelHop" xml:space="preserve">
+    <value>{item} тунелюється через {hop}. Виберіть підключення SSH, яке підключається безпосередньо як тунель.</value>
+  </data>
+  <data name="DefinitionGraphUsesItself" xml:space="preserve">
+    <value>{item} не може використовувати себе.</value>
+  </data>
+  <data name="DefinitionGraphWouldBreak" xml:space="preserve">
+    <value>Ця зміна порушить роботу елемента ({item}), який це використовує. {reason}</value>
+  </data>
+  <data name="DefinitionImportBadLayout" xml:space="preserve">
+    <value>Вибраний файл містить занадто великий або пошкоджений макет.</value>
+  </data>
+  <data name="DefinitionImportBadLocation" xml:space="preserve">
+    <value>Asura не може відкрити це розташування. Виберіть інший файл.</value>
+  </data>
+  <data name="DefinitionImportBlockedHint" xml:space="preserve">
+    <value>Виправте блокувальні проблеми або виберіть інший файл. Цей файл не можна імпортувати.</value>
+  </data>
+  <data name="DefinitionImportCanceled" xml:space="preserve">
+    <value>Імпорт скасовано.</value>
+  </data>
+  <data name="DefinitionImportCanceledUnchanged" xml:space="preserve">
+    <value>Імпорт скасовано. Нічого не змінено.</value>
+  </data>
+  <data name="DefinitionImportChooseFile" xml:space="preserve">
+    <value>Вибрати файл…</value>
+  </data>
+  <data name="DefinitionImportCloseWorkspaces" xml:space="preserve">
+    <value>Закрийте робочі простори, які змінює цей імпорт, а потім імпортуйте знову.</value>
+  </data>
+  <data name="DefinitionImportCommandsHeading" xml:space="preserve">
+    <value>Команди та підключення</value>
+  </data>
+  <data name="DefinitionImportDefaultFileName" xml:space="preserve">
+    <value>Конфігурація Asura</value>
+  </data>
+  <data name="DefinitionImportModeSubtitle" xml:space="preserve">
+    <value>Виберіть, що має статися з елементами, які у вас уже є. Asura перевіряє файл до внесення будь-яких змін.</value>
+  </data>
+  <data name="DefinitionImportModeTitle" xml:space="preserve">
+    <value>Імпорт конфігурації</value>
+  </data>
+  <data name="DefinitionImportNeedsReview" xml:space="preserve">
+    <value>Перегляньте й схваліть команди та підключення в цьому імпорті перед імпортуванням.</value>
+  </data>
+  <data name="DefinitionImportNoIssues" xml:space="preserve">
+    <value>Конфліктів або проблем сумісності не знайдено.</value>
+  </data>
+  <data name="DefinitionImportNotAnExport" xml:space="preserve">
+    <value>Вибраний файл не є файлом експорту конфігурації Asura.</value>
+  </data>
+  <data name="DefinitionImportReadFailed" xml:space="preserve">
+    <value>Asura не змогла прочитати вибраний файл. Перевірте, чи він досі існує, і спробуйте ще раз.</value>
+  </data>
+  <data name="DefinitionImportRefreshFailed" xml:space="preserve">
+    <value>Вашу конфігурацію імпортовано, але Asura не змогла оновити свої списки.</value>
+  </data>
+  <data name="DefinitionImportReplaceHint" xml:space="preserve">
+    <value>Збіжні елементи замінюються всі разом. Імпорт ніколи не містить секретних значень: облікові дані AI залишаються непризначеними, а AI-провайдери та MCP-сервери залишаються вимкненими, доки ви їх не перевірите.</value>
+  </data>
+  <data name="DefinitionImportReplaceMatching" xml:space="preserve">
+    <value>Замінити збіжні елементи</value>
+  </data>
+  <data name="DefinitionImportReplaceMatchingDescription" xml:space="preserve">
+    <value>Елементи, які у вас уже є, буде замінено імпортованими після того, як ви переглянете імпорт.</value>
+  </data>
+  <data name="DefinitionImportResult" xml:space="preserve">
+    <value>{inserted, plural, =0 {{replaced, plural, =0 {Нічого не імпортовано} one {Замінено # елемент} few {Замінено # елементи} many {Замінено # елементів} other {Замінено # елементів}}} one {Імпортовано # новий елемент{replaced, plural, =0 {} one { і замінено # елемент} few { і замінено # елементи} many { і замінено # елементів} other { і замінено # елементів}}} few {Імпортовано # нові елементи{replaced, plural, =0 {} one { і замінено # елемент} few { і замінено # елементи} many { і замінено # елементів} other { і замінено # елементів}}} many {Імпортовано # нових елементів{replaced, plural, =0 {} one { і замінено # елемент} few { і замінено # елементи} many { і замінено # елементів} other { і замінено # елементів}}} other {Імпортовано # нових елементів{replaced, plural, =0 {} one { і замінено # елемент} few { і замінено # елементи} many { і замінено # елементів} other { і замінено # елементів}}}}{outcome, select, reloaded {.} unavailable {, але Asura не змогла перезавантажити свої налаштування. Імпортовані робочі простори залишаться недоступними, доки Asura не перезавантажить їх або не перезапуститься.} failed {, але Asura не змогла перезавантажити свої налаштування.} other {}}</value>
+  </data>
+  <data name="DefinitionImportReviewSubtitle" xml:space="preserve">
+    <value>Asura перевірила файл. Поки нічого не імпортовано.</value>
+  </data>
+  <data name="DefinitionImportReviewTitle" xml:space="preserve">
+    <value>Перегляд імпорту</value>
+  </data>
+  <data name="DefinitionImportStopHint" xml:space="preserve">
+    <value>Усе імпортується за один раз, а наявні елементи залишаються без змін. Облікові дані AI залишаються непризначеними, а AI-провайдери та MCP-сервери залишаються вимкненими, доки ви їх не перевірите.</value>
+  </data>
+  <data name="DefinitionImportStopOnConflicts" xml:space="preserve">
+    <value>Зупинитися в разі конфліктів</value>
+  </data>
+  <data name="DefinitionImportStopOnConflictsDescription" xml:space="preserve">
+    <value>Найбезпечніший варіант. Елементи, які у вас уже є, ніколи не замінюються.</value>
+  </data>
+  <data name="DefinitionImportTrustConfirmation" xml:space="preserve">
+    <value>Я переглянув ці команди, образи, монтування з хоста та адреси підключення й довіряю їм. Відкриття імпортованого робочого простору або панелі може запускати цей код чи підключатися з цими налаштуваннями.</value>
+  </data>
+  <data name="DefinitionImportUnknownFormat" xml:space="preserve">
+    <value>Вибраний файл використовує формат, який ця версія Asura не може прочитати.</value>
+  </data>
+  <data name="DefinitionImportWorkspacesAfterRestart" xml:space="preserve">
+    <value>{reason} Імпортовані робочі простори відкриються після перезапуску Asura.</value>
+  </data>
+  <data name="DefinitionIssueAiProviderDisabled" xml:space="preserve">
+    <value>AI-провайдера вимкнено для перевірки</value>
+  </data>
+  <data name="DefinitionIssueBlocking" xml:space="preserve">
+    <value>Блокувальна</value>
+  </data>
+  <data name="DefinitionIssueDamagedFile" xml:space="preserve">
+    <value>Пошкоджений файл</value>
+  </data>
+  <data name="DefinitionIssueDuplicateIdentity" xml:space="preserve">
+    <value>Дублікат елемента</value>
+  </data>
+  <data name="DefinitionIssueExistingIdentity" xml:space="preserve">
+    <value>Уже існує</value>
+  </data>
+  <data name="DefinitionIssueInvalidPayload" xml:space="preserve">
+    <value>Пошкоджений елемент</value>
+  </data>
+  <data name="DefinitionIssueMcpDisabled" xml:space="preserve">
+    <value>MCP-сервер вимкнено для перевірки</value>
+  </data>
+  <data name="DefinitionIssueMissingDependency" xml:space="preserve">
+    <value>Відсутня залежність</value>
+  </data>
+  <data name="DefinitionIssueNotice" xml:space="preserve">
+    <value>Примітка</value>
+  </data>
+  <data name="DefinitionIssueUnsafePayload" xml:space="preserve">
+    <value>Небезпечний вміст відхилено</value>
+  </data>
+  <data name="DefinitionIssueUnsupportedKind" xml:space="preserve">
+    <value>Непідтримуваний тип елемента</value>
+  </data>
+  <data name="DefinitionIssueUnsupportedSchema" xml:space="preserve">
+    <value>Непідтримувана версія файлу</value>
+  </data>
+  <data name="DefinitionItemAgentPermissionsUnknown" xml:space="preserve">
+    <value>Налаштування агента використовують дозволи, які ця версія Asura не розпізнає.</value>
+  </data>
+  <data name="DefinitionItemBrowserDefaultUnusable" xml:space="preserve">
+    <value>Типовий профіль браузера містить налаштування, які ця версія Asura не може використовувати.</value>
+  </data>
+  <data name="DefinitionItemDamaged" xml:space="preserve">
+    <value>Один з елементів пошкоджено, і його неможливо прочитати.</value>
+  </data>
+  <data name="DefinitionItemEnterName" xml:space="preserve">
+    <value>Введіть назву.</value>
+  </data>
+  <data name="DefinitionItemHasSecret" xml:space="preserve">
+    <value>Один з елементів містить секретні дані, які Asura ніколи не імпортує та не експортує.</value>
+  </data>
+  <data name="DefinitionItemKeymapUnusable" xml:space="preserve">
+    <value>Схема клавіш містить комбінацію клавіш або базову схему, які ця версія Asura не може використовувати.</value>
+  </data>
+  <data name="DefinitionItemNamed" xml:space="preserve">
+    <value>{kind, select, connection {підключення «{name}»} layout {макет «{name}»} screen {екран «{name}»} workspace {робочий простір «{name}»} theme {тема «{name}»} terminalProfile {профіль термінала «{name}»} keymap {схема клавіш «{name}»} fileProvider {файловий провайдер «{name}»} aiProvider {AI-провайдер «{name}»} mcpServer {MCP-сервер «{name}»} browserProfile {профіль браузера «{name}»} kubernetesConnection {підключення Kubernetes «{name}»} databaseConnection {підключення бази даних «{name}»} quickTerminal {налаштування швидкого термінала «{name}»} route {маршрут «{name}»} networkSettings {налаштування мережі «{name}»} other {елемент «{name}»}}</value>
+  </data>
+  <data name="DefinitionItemNamedAtStart" xml:space="preserve">
+    <value>{kind, select, connection {Підключення «{name}»} layout {Макет «{name}»} screen {Екран «{name}»} workspace {Робочий простір «{name}»} theme {Тема «{name}»} terminalProfile {Профіль термінала «{name}»} keymap {Схема клавіш «{name}»} fileProvider {Файловий провайдер «{name}»} aiProvider {AI-провайдер «{name}»} mcpServer {MCP-сервер «{name}»} browserProfile {Профіль браузера «{name}»} kubernetesConnection {Підключення Kubernetes «{name}»} databaseConnection {Підключення бази даних «{name}»} quickTerminal {Налаштування швидкого термінала «{name}»} route {Маршрут «{name}»} networkSettings {Налаштування мережі «{name}»} other {Елемент «{name}»}}</value>
+  </data>
+  <data name="DefinitionItemNeedsUpdate" xml:space="preserve">
+    <value>Ця версія Asura не може прочитати один з елементів. Оновіть Asura та спробуйте ще раз.</value>
+  </data>
+  <data name="DefinitionItemNoun" xml:space="preserve">
+    <value>{kind, select, connection {підключення} layout {макет} screen {екран} workspace {робочий простір} theme {тема} terminalProfile {профіль термінала} keymap {схема клавіш} fileProvider {файловий провайдер} aiProvider {AI-провайдер} mcpServer {MCP-сервер} browserProfile {профіль браузера} kubernetesConnection {підключення Kubernetes} databaseConnection {підключення бази даних} quickTerminal {налаштування швидкого термінала} route {маршрут} networkSettings {налаштування мережі} other {елемент}}</value>
+  </data>
+  <data name="DefinitionItemScreenIncomplete" xml:space="preserve">
+    <value>Екран використовує макет, панель або підключення, яке недоступне.</value>
+  </data>
+  <data name="DefinitionItemSettingsConflict" xml:space="preserve">
+    <value>Деякі з його налаштувань не узгоджуються між собою. Перевірте їх і збережіть знову.</value>
+  </data>
+  <data name="DefinitionItemTerminalNeedsKeymap" xml:space="preserve">
+    <value>Профіль термінала потребує схеми клавіш. Виберіть її й збережіть знову.</value>
+  </data>
+  <data name="DefinitionItemThis" xml:space="preserve">
+    <value>{kind, select, connection {Це підключення} layout {Цей макет} screen {Цей екран} workspace {Цей робочий простір} theme {Ця тема} terminalProfile {Цей профіль термінала} keymap {Ця схема клавіш} fileProvider {Цей файловий провайдер} aiProvider {Цей AI-провайдер} mcpServer {Цей MCP-сервер} browserProfile {Цей профіль браузера} kubernetesConnection {Це підключення Kubernetes} databaseConnection {Це підключення бази даних} quickTerminal {Це налаштування швидкого термінала} route {Цей маршрут} networkSettings {Це налаштування мережі} other {Цей елемент}}</value>
+  </data>
+  <data name="DefinitionItemTooLarge" xml:space="preserve">
+    <value>Один з елементів завеликий для імпорту або експорту.</value>
+  </data>
+  <data name="DefinitionItemUnknownSetting" xml:space="preserve">
+    <value>У ньому використано налаштування, яке ця версія Asura не розпізнає.</value>
+  </data>
+  <data name="DefinitionItemWithArticle" xml:space="preserve">
+    <value>{kind, select, connection {підключення} layout {макет} screen {екран} workspace {робочий простір} theme {тема} terminalProfile {профіль термінала} keymap {схема клавіш} fileProvider {файловий провайдер} aiProvider {AI-провайдер} mcpServer {MCP-сервер} browserProfile {профіль браузера} kubernetesConnection {підключення Kubernetes} databaseConnection {підключення бази даних} quickTerminal {налаштування швидкого термінала} route {маршрут} networkSettings {налаштування мережі} other {елемент}}</value>
+  </data>
+  <data name="DefinitionItemWithArticleAtStart" xml:space="preserve">
+    <value>{kind, select, connection {Підключення} layout {Макет} screen {Екран} workspace {Робочий простір} theme {Тема} terminalProfile {Профіль термінала} keymap {Схема клавіш} fileProvider {Файловий провайдер} aiProvider {AI-провайдер} mcpServer {MCP-сервер} browserProfile {Профіль браузера} kubernetesConnection {Підключення Kubernetes} databaseConnection {Підключення бази даних} quickTerminal {Налаштування швидкого термінала} route {Маршрут} networkSettings {Налаштування мережі} other {Елемент}}</value>
+  </data>
+  <data name="DefinitionItemYoloNotSaved" xml:space="preserve">
+    <value>Режим YOLO діє лише для одного запуску й не може бути збережений у політиці агента.</value>
+  </data>
+  <data name="DefinitionReviewAuthenticationAgent" xml:space="preserve">
+    <value>SSH-агент хоста (може автентифікуватися завантаженими ключами)</value>
+  </data>
+  <data name="DefinitionReviewAuthenticationKey" xml:space="preserve">
+    <value>посилання на збережений приватний ключ {reference}</value>
+  </data>
+  <data name="DefinitionReviewAuthenticationNone" xml:space="preserve">
+    <value>немає збережених облікових даних</value>
+  </data>
+  <data name="DefinitionReviewAuthenticationPassword" xml:space="preserve">
+    <value>посилання на збережений пароль {reference}</value>
+  </data>
+  <data name="DefinitionReviewAuthenticationUnknown" xml:space="preserve">
+    <value>невідома автентифікація</value>
+  </data>
+  <data name="DefinitionReviewBootsImage" xml:space="preserve">
+    <value>Відкриття цього робочого простору запускає код із цього образу.</value>
+  </data>
+  <data name="DefinitionReviewBrowserStartupDetails" xml:space="preserve">
+    <value>Панель: {panelId}; підключення: {connection}\nПризначення: {address}\nВідкриття цього робочого простору або екрана автоматично завантажує цю адресу, зокрема у фонових вкладках ще до їх вибору.</value>
+  </data>
+  <data name="DefinitionReviewBrowserStartupHeading" xml:space="preserve">
+    <value>Запуск браузера — {owner} / {panel}</value>
+  </data>
+  <data name="DefinitionReviewConnectionHeading" xml:space="preserve">
+    <value>Повноваження та запуск підключення — {name}</value>
+  </data>
+  <data name="DefinitionReviewConnectionLine" xml:space="preserve">
+    <value>Підключення: {id}</value>
+  </data>
+  <data name="DefinitionReviewCredentialLine" xml:space="preserve">
+    <value>Посилання на збережені облікові дані: {reference}</value>
+  </data>
+  <data name="DefinitionReviewDatabaseAutoConnectDetails" xml:space="preserve">
+    <value>Ціль/параметри: {target}\nВідкриття цієї панелі підключається автоматично; інтегрована автентифікація може використовувати повноваження облікового запису цього комп’ютера.</value>
+  </data>
+  <data name="DefinitionReviewDatabaseAutoConnectHeading" xml:space="preserve">
+    <value>Автопідключення до бази даних — {owner} / {panel}</value>
+  </data>
+  <data name="DefinitionReviewDatabaseConnects" xml:space="preserve">
+    <value>Відкриття панелі бази даних може виконувати підключення автоматично. Інтегрована автентифікація за відповідного налаштування використовує повноваження облікового запису цього комп’ютера.</value>
+  </data>
+  <data name="DefinitionReviewDatabaseHeading" xml:space="preserve">
+    <value>Підключення бази даних — {name}</value>
+  </data>
+  <data name="DefinitionReviewDatabaseReconnectDetails" xml:space="preserve">
+    <value>Локальна для пристрою конфіденційна ціль не імпортується. Виберіть це підключення бази даних знову після відкриття робочого простору. Ця імпортована панель не має доступу до жодних збережених облікових даних бази даних або SSH.</value>
+  </data>
+  <data name="DefinitionReviewDatabaseReconnectHeading" xml:space="preserve">
+    <value>Потрібне перепідключення бази даних — {owner} / {panel}</value>
+  </data>
+  <data name="DefinitionReviewDriverLine" xml:space="preserve">
+    <value>Драйвер: {driver}</value>
+  </data>
+  <data name="DefinitionReviewEndpointLine" xml:space="preserve">
+    <value>Кінцева точка: {endpoint}; автентифікація: {authentication}</value>
+  </data>
+  <data name="DefinitionReviewEndpointLocal" xml:space="preserve">
+    <value>Локальна оболонка {shell}</value>
+  </data>
+  <data name="DefinitionReviewEnvironmentLine" xml:space="preserve">
+    <value>Змінна середовища: {name}={value}</value>
+  </data>
+  <data name="DefinitionReviewGuestImageLine" xml:space="preserve">
+    <value>Гостьовий образ: {image}</value>
+  </data>
+  <data name="DefinitionReviewInlineSshEndpointLine" xml:space="preserve">
+    <value>Вбудована кінцева точка SSH: {endpoint}; автентифікація: {authentication}</value>
+  </data>
+  <data name="DefinitionReviewIsolatedHeading" xml:space="preserve">
+    <value>Ізольований робочий простір — {name}</value>
+  </data>
+  <data name="DefinitionReviewKubernetesDetails" xml:space="preserve">
+    <value>Контекст: {context}\nКонфігурація: {configuration}\nІмпортовані профілі залишаються вимкненими. Перед підключенням перевірте виконувані файли облікових даних і доступ до локальних файлів.</value>
+  </data>
+  <data name="DefinitionReviewKubernetesHeading" xml:space="preserve">
+    <value>Підключення Kubernetes — {name}</value>
+  </data>
+  <data name="DefinitionReviewKubernetesManagedConfiguration" xml:space="preserve">
+    <value>потрібно надати керовану конфігурацію</value>
+  </data>
+  <data name="DefinitionReviewLocalConnection" xml:space="preserve">
+    <value>локальне</value>
+  </data>
+  <data name="DefinitionReviewMountReadOnly" xml:space="preserve">
+    <value>Монтування з хоста лише для читання: {hostPath} → {guestPath}</value>
+  </data>
+  <data name="DefinitionReviewMountWritable" xml:space="preserve">
+    <value>ДОСТУПНЕ ДЛЯ ЗАПИСУ монтування з хоста: {hostPath} → {guestPath}</value>
+  </data>
+  <data name="DefinitionReviewPanelStartupDetails" xml:space="preserve">
+    <value>Панель: {panelId}; підключення: {connection}\nАвтоматично запускає:\n{commands}</value>
+  </data>
+  <data name="DefinitionReviewPanelStartupHeading" xml:space="preserve">
+    <value>Запуск панелі — {owner} / {panel}</value>
+  </data>
+  <data name="DefinitionReviewRunsLine" xml:space="preserve">
+    <value>Автоматично запускає: {command}</value>
+  </data>
+  <data name="DefinitionReviewScreenCopyDetails" xml:space="preserve">
+    <value>Цей імпортований запис використовує окрему копію збереженого екрана, від’єднану від майбутніх оновлень початкового екрана. Копія зберігає власну політику агента й макет екрана, але її локальні для пристрою сеанси баз даних потребують повторного підключення; початковий збережений екран не змінено.</value>
+  </data>
+  <data name="DefinitionReviewScreenSnapshotDetails" xml:space="preserve">
+    <value>Цей імпортований запис стає локальним для робочого простору знімком, від’єднаним від майбутніх оновлень пов’язаного збереженого екрана. Його локальні для пристрою сеанси баз даних потребують повторного підключення; початковий збережений екран не змінено.</value>
+  </data>
+  <data name="DefinitionReviewScreenSnapshotHeading" xml:space="preserve">
+    <value>Локальний знімок екрана — {workspace} / {screen}</value>
+  </data>
+  <data name="DefinitionReviewSshEndpointLine" xml:space="preserve">
+    <value>Кінцева точка SSH: {endpoint}; автентифікація: {authentication}</value>
+  </data>
+  <data name="DefinitionReviewSshRouteLine" xml:space="preserve">
+    <value>Використовує збережений маршрут SSH: {route}</value>
+  </data>
+  <data name="DefinitionReviewSystemDefaultShell" xml:space="preserve">
+    <value>(типова системна)</value>
+  </data>
+  <data name="DefinitionReviewTargetLine" xml:space="preserve">
+    <value>Ціль/параметри: {target}</value>
+  </data>
+  <data name="DefinitionStillUsedFrom" xml:space="preserve">
+    <value>«{target}» досі використовується ({owner}). Спочатку приберіть цей зв’язок із «{ownerName}», а потім видаліть.</value>
+  </data>
+  <data name="DefinitionStillUsedThere" xml:space="preserve">
+    <value>«{target}» досі використовується ({owner}). Спочатку приберіть цей зв’язок там, а потім видаліть.</value>
+  </data>
+  <data name="DefinitionStoreAlreadyExists" xml:space="preserve">
+    <value>Такий елемент уже існує. Відкрийте його повторно та спробуйте ще раз.</value>
+  </data>
+  <data name="DefinitionStoreDeleteCanceled" xml:space="preserve">
+    <value>Видалення скасовано.</value>
+  </data>
+  <data name="DefinitionStoreDeleteFailed" xml:space="preserve">
+    <value>Asura не змогла видалити елемент. Спробуйте ще раз.</value>
+  </data>
+  <data name="DefinitionStoreDeleteFailedReopen" xml:space="preserve">
+    <value>Asura не змогла видалити елемент. Відкрийте його повторно та спробуйте ще раз.</value>
+  </data>
+  <data name="DefinitionStoreDependenciesCorrupt" xml:space="preserve">
+    <value>Збережені метадані залежностей пошкоджено.</value>
+  </data>
+  <data name="DefinitionStoreGraphSaveCanceled" xml:space="preserve">
+    <value>Збереження макета та пов’язаних із ним елементів було скасовано й відкочено.</value>
+  </data>
+  <data name="DefinitionStoreItemDamaged" xml:space="preserve">
+    <value>Збережений елемент пошкоджено, і його неможливо прочитати.</value>
+  </data>
+  <data name="DefinitionStoreLayoutSaveCanceled" xml:space="preserve">
+    <value>Збереження макета було скасовано й відкочено.</value>
+  </data>
+  <data name="DefinitionStoreLayoutSaveFailed" xml:space="preserve">
+    <value>Asura не змогла зберегти макет. Спробуйте ще раз.</value>
+  </data>
+  <data name="DefinitionStoreLayoutUnwritable" xml:space="preserve">
+    <value>Ця версія Asura не може зберегти цей макет.</value>
+  </data>
+  <data name="DefinitionStoreLoadCanceled" xml:space="preserve">
+    <value>Завантаження скасовано.</value>
+  </data>
+  <data name="DefinitionStoreReadFailed" xml:space="preserve">
+    <value>Asura не змогла прочитати свої збережені налаштування. Спробуйте ще раз.</value>
+  </data>
+  <data name="DefinitionStoreSaveCanceled" xml:space="preserve">
+    <value>Збереження скасовано.</value>
+  </data>
+  <data name="DefinitionStoreSaveFailed" xml:space="preserve">
+    <value>Asura не змогла зберегти зміну. Спробуйте ще раз.</value>
+  </data>
+  <data name="DefinitionStoreSaveFailedReopen" xml:space="preserve">
+    <value>Asura не змогла зберегти зміну. Відкрийте елемент повторно та спробуйте ще раз.</value>
+  </data>
+  <data name="DefinitionStoreScreenUnwritable" xml:space="preserve">
+    <value>Ця версія Asura не може зберегти один з екранів, що використовують цей макет.</value>
+  </data>
+  <data name="DefinitionStoreUnsupportedKind" xml:space="preserve">
+    <value>Asura не може зберігати такий тип елемента.</value>
+  </data>
+  <data name="DefinitionStoreVersionCantSave" xml:space="preserve">
+    <value>Ця версія Asura не може зберегти цей елемент.</value>
+  </data>
+  <data name="DefinitionThisStillUsedFrom" xml:space="preserve">
+    <value>{item} досі використовується ({owner}). Спочатку приберіть цей зв’язок із «{ownerName}», а потім видаліть.</value>
+  </data>
+  <data name="DefinitionThisStillUsedThere" xml:space="preserve">
+    <value>{item} досі використовується ({owner}). Спочатку приберіть цей зв’язок там, а потім видаліть.</value>
+  </data>
+  <data name="DeleteChangedMeanwhile" xml:space="preserve">
+    <value>«{name}» змінився до того, як його вдалося видалити.</value>
+  </data>
+  <data name="DeleteUndoAlreadyRestoring" xml:space="preserve">
+    <value>Видалений елемент уже відновлюється.</value>
+  </data>
+  <data name="DeleteUndoConnectionGone" xml:space="preserve">
+    <value>Цього підключення більше не існує.</value>
+  </data>
+  <data name="DeleteUndoDeleted" xml:space="preserve">
+    <value>Видалено «{name}».</value>
+  </data>
+  <data name="DeleteUndoIsolateKept" xml:space="preserve">
+    <value>Його ізольоване середовище та встановлені пакети збережено; видаліть їх за допомогою середовища виконання платформи.</value>
+  </data>
+  <data name="DeleteUndoNothing" xml:space="preserve">
+    <value>Немає видалення для скасування.</value>
+  </data>
+  <data name="DeleteUndoRestoreCanceled" xml:space="preserve">
+    <value>Відновлення «{name}» скасовано. Спробуйте ще раз або закрийте це сповіщення про скасування.</value>
+  </data>
+  <data name="DeleteUndoRestoreFailed" xml:space="preserve">
+    <value>Asura не змогла відновити «{name}». Спробуйте ще раз або закрийте це сповіщення про скасування.</value>
+  </data>
+  <data name="DeleteUndoRestored" xml:space="preserve">
+    <value>Відновлено «{name}».</value>
+  </data>
+  <data name="DeleteUndoRestoring" xml:space="preserve">
+    <value>Відновлення «{name}»…</value>
+  </data>
+  <data name="DeleteUndoTabsKeepRunning" xml:space="preserve">
+    <value>Його відкриті вкладки продовжують працювати, доки не закриються.</value>
+  </data>
+  <data name="DeleteUndoWorkspaceGone" xml:space="preserve">
+    <value>Цього робочого простору більше не існує.</value>
+  </data>
+  <data name="DeleteWaitForRestore" xml:space="preserve">
+    <value>Зачекайте завершення відновлення попереднього елемента, перш ніж видаляти інший.</value>
+  </data>
+  <data name="DraggedItemName" xml:space="preserve">
+    <value>Перетягуваний елемент</value>
+  </data>
+  <data name="EditSessionNotEditable" xml:space="preserve">
+    <value>Цей елемент не можна редагувати тут.</value>
+  </data>
+  <data name="EditSessionNothingChosen" xml:space="preserve">
+    <value>Виберіть робочий простір або збережений екран для редагування.</value>
+  </data>
+  <data name="EditSessionScreenGone" xml:space="preserve">
+    <value>Цього збереженого екрана більше не існує.</value>
+  </data>
+  <data name="EditorTitleEditSavedScreen" xml:space="preserve">
+    <value>Редагування збереженого екрана</value>
+  </data>
+  <data name="EditorTitleLayout" xml:space="preserve">
+    <value>Макет</value>
+  </data>
+  <data name="EditorTitleLayoutDesigner" xml:space="preserve">
+    <value>Конструктор макетів</value>
+  </data>
+  <data name="EditorTitleNewLayout" xml:space="preserve">
+    <value>Новий макет</value>
+  </data>
+  <data name="EditorTitleNewWorkspace" xml:space="preserve">
+    <value>Новий робочий простір</value>
+  </data>
+  <data name="EditorTitleWorkspace" xml:space="preserve">
+    <value>Робочий простір</value>
+  </data>
+  <data name="EditorTitleWorkspaceSettings" xml:space="preserve">
+    <value>Налаштування робочого простору</value>
+  </data>
+  <data name="EncryptionChangeFailed" xml:space="preserve">
+    <value>Asura не змогла змінити шифрування програми. Ваші дані залишилися без змін. Спробуйте ще раз.</value>
+  </data>
+  <data name="EncryptionDecrypting" xml:space="preserve">
+    <value>Розшифрування бази даних конфігурації…</value>
+  </data>
+  <data name="EncryptionEncrypting" xml:space="preserve">
+    <value>Шифрування бази даних конфігурації…</value>
+  </data>
+  <data name="EncryptionKeysKeptIn" xml:space="preserve">
+    <value>Ключі шифрування зберігаються у сховищі ({store}), а не поруч із даними.</value>
+  </data>
+  <data name="EncryptionNeedsPin" xml:space="preserve">
+    <value>Спочатку введіть поточний PIN у розділі «Захист запуску»: нові ключі шифруються під ним.</value>
+  </data>
+  <data name="EncryptionUnavailable" xml:space="preserve">
+    <value>Шифрування програми недоступне в цій версії Asura.</value>
+  </data>
+  <data name="EncryptionVaultKeys" xml:space="preserve">
+    <value>Парольна фраза сховища захищає ключі шифрування. Для цього робочого простору потрібні захист запуску та шифрування.</value>
+  </data>
+  <data name="ErrorNoticeDismiss" xml:space="preserve">
+    <value>Закрити повідомлення про помилку</value>
+  </data>
+  <data name="FailureAiProviderEditor" xml:space="preserve">
+    <value>Asura не змогла відкрити або зберегти AI-провайдера. Спробуйте ще раз.</value>
+  </data>
+  <data name="FailureBrowserNavigation" xml:space="preserve">
+    <value>Браузер зараз не зміг цього зробити. Дочекайтеся завершення завантаження сторінки та спробуйте ще раз.</value>
+  </data>
+  <data name="FailureCommand" xml:space="preserve">
+    <value>Asura не змогла виконати цю команду. Спробуйте ще раз.</value>
+  </data>
+  <data name="FailureConnectionEditor" xml:space="preserve">
+    <value>Asura не змогла завершити редагування підключення. Перевірте його налаштування та спробуйте ще раз.</value>
+  </data>
+  <data name="FailureFileGone" xml:space="preserve">
+    <value>Файл або папка більше не існує. Виберіть її знову.</value>
+  </data>
+  <data name="FailureFileIo" xml:space="preserve">
+    <value>Не вдалося прочитати або записати файл. Перевірте доступність диска та спробуйте ще раз.</value>
+  </data>
+  <data name="FailureFileTransfer" xml:space="preserve">
+    <value>Asura не вдалося поставити передавання в чергу. Перевірте призначення та спробуйте ще раз.</value>
+  </data>
+  <data name="FailureMcpServerEditor" xml:space="preserve">
+    <value>Asura не вдалося відкрити або зберегти MCP-сервер. Спробуйте ще раз.</value>
+  </data>
+  <data name="FailureNoPermission" xml:space="preserve">
+    <value>Asura не має дозволу на використання цього файлу. Виберіть інше розташування або перевірте права доступу до файлу.</value>
+  </data>
+  <data name="FailureNotUtf8" xml:space="preserve">
+    <value>Файл не є текстом у кодуванні UTF-8.</value>
+  </data>
+  <data name="FailurePanelConnection" xml:space="preserve">
+    <value>Asura не вдалося перемкнути панель на це підключення. Виберіть підключення знову в меню підключень панелі.</value>
+  </data>
+  <data name="FailurePathTooLong" xml:space="preserve">
+    <value>Шлях до файлу задовгий. Виберіть розташування з коротшим шляхом.</value>
+  </data>
+  <data name="FailureSavedScreenEditor" xml:space="preserve">
+    <value>Asura не вдалося відкрити екран. Спробуйте ще раз.</value>
+  </data>
+  <data name="FailureUnexpected" xml:space="preserve">
+    <value>Сталася неочікувана помилка. Спробуйте ще раз.</value>
+  </data>
+  <data name="FailureWorkspaceSave" xml:space="preserve">
+    <value>Asura не вдалося зберегти робочий простір. Перевірте його налаштування та збережіть ще раз.</value>
+  </data>
+  <data name="HistoryChangeAlreadyRunning" xml:space="preserve">
+    <value>Інша зміна історії сеансів уже виконується.</value>
+  </data>
+  <data name="HistoryExportCanceled" xml:space="preserve">
+    <value>Експорт історії сеансів скасовано.</value>
+  </data>
+  <data name="HistoryExportCleanupFailed" xml:space="preserve">
+    <value>Історію сеансів не експортовано, а у вибраній папці залишився тимчасовий файл. Видаліть його та спробуйте ще раз.</value>
+  </data>
+  <data name="HistoryExportDamaged" xml:space="preserve">
+    <value>Не вдалося експортувати історію сеансів, оскільки один із записів пошкоджено.</value>
+  </data>
+  <data name="HistoryExportDone" xml:space="preserve">
+    <value>Експортовано {count, plural, =0 {жодного запису історії сеансів} one {# запис історії сеансів} few {# записи історії сеансів} many {# записів історії сеансів} other {# записів історії сеансів}} до «{file}».</value>
+  </data>
+  <data name="HistoryExportFailed" xml:space="preserve">
+    <value>Не вдалося експортувати історію сеансів. Виберіть інше місце збереження та спробуйте ще раз.</value>
+  </data>
+  <data name="HistoryExportLocalOnly" xml:space="preserve">
+    <value>Історію сеансів потрібно експортувати за локальним шляхом файлової системи.</value>
+  </data>
+  <data name="HistoryExportNothing" xml:space="preserve">
+    <value>Немає історії сеансів для експорту.</value>
+  </data>
+  <data name="HistoryExportPreparing" xml:space="preserve">
+    <value>Підготовка експорту історії лише з метаданими…</value>
+  </data>
+  <data name="HistoryExportPrivacyNote" xml:space="preserve">
+    <value>Експорт історії містить лише назви, час та подібні деталі. Команди й вивід термінала не включаються.</value>
+  </data>
+  <data name="HistoryExportTooMany" xml:space="preserve">
+    <value>Історія сеансів перевищує обсяг, який може вмістити один експорт.</value>
+  </data>
+  <data name="HistoryExportUnavailable" xml:space="preserve">
+    <value>Експорт історії сеансів недоступний.</value>
+  </data>
+  <data name="HistoryFileCleanupFailed" xml:space="preserve">
+    <value>Експорт не завершився, і Asura не вдалося видалити тимчасовий файл «{file}». Видаліть його з вибраної папки та спробуйте ще раз.</value>
+  </data>
+  <data name="HistoryFileExportCanceled" xml:space="preserve">
+    <value>Експорт історії сеансів скасовано.</value>
+  </data>
+  <data name="HistoryFileSaveFailed" xml:space="preserve">
+    <value>Asura не вдалося зберегти файл історії. Виберіть інше розташування та спробуйте ще раз.</value>
+  </data>
+  <data name="HistoryInProgress" xml:space="preserve">
+    <value>Триває</value>
+  </data>
+  <data name="HistoryOutcomeActive" xml:space="preserve">
+    <value>Активний</value>
+  </data>
+  <data name="HistoryOutcomeCanceled" xml:space="preserve">
+    <value>Скасовано</value>
+  </data>
+  <data name="HistoryOutcomeClosed" xml:space="preserve">
+    <value>Закрито</value>
+  </data>
+  <data name="HistoryOutcomeFailed" xml:space="preserve">
+    <value>Помилка</value>
+  </data>
+  <data name="HistoryOutcomeForceTerminated" xml:space="preserve">
+    <value>Примусово завершено</value>
+  </data>
+  <data name="HistoryOutcomeInterrupted" xml:space="preserve">
+    <value>Перервано</value>
+  </data>
+  <data name="HistoryPersistenceFailed" xml:space="preserve">
+    <value>Asura не вдалося завершити збереження нещодавньої історії. Спробуйте ще раз.</value>
+  </data>
+  <data name="HistoryPersistenceWaitCanceled" xml:space="preserve">
+    <value>Очікування збереження нещодавніх сеансів скасовано.</value>
+  </data>
+  <data name="HistoryPickerFileType" xml:space="preserve">
+    <value>Історія сеансів Asura</value>
+  </data>
+  <data name="HistoryReconcileCanceled" xml:space="preserve">
+    <value>Узгодження перерваних нещодавніх сеансів скасовано.</value>
+  </data>
+  <data name="HistoryReopenAvailable" xml:space="preserve">
+    <value>Повторне відкриття відкриває робочий простір або екран у поточному збереженому вигляді. Історія зберігає назви та час, а не те, що було на екрані.</value>
+  </data>
+  <data name="HistoryReopenUnavailable" xml:space="preserve">
+    <value>Робочий простір або екран, із якого було відкрито цей сеанс, більше не існує або недоступний на цьому комп'ютері. Його деталі залишаються тут для перегляду.</value>
+  </data>
+  <data name="HistoryResultCountMatched" xml:space="preserve">
+    <value>Збігів: {count, number}</value>
+  </data>
+  <data name="HistoryResultCountRetained" xml:space="preserve">
+    <value>Збережено: {count, number}</value>
+  </data>
+  <data name="HistoryRetentionChangedElsewhere" xml:space="preserve">
+    <value>Налаштування приватності історії було змінено в іншому місці; поточну політику перезавантажено.</value>
+  </data>
+  <data name="HistoryRetentionCustom" xml:space="preserve">
+    <value>Власна · {entries, number} / {days} дн.</value>
+  </data>
+  <data name="HistoryRetentionCustomDescription" xml:space="preserve">
+    <value>Зберігати щонайбільше {entries, number} записів терміном до {days} дн.</value>
+  </data>
+  <data name="HistoryRetentionDisabledSummary" xml:space="preserve">
+    <value>Історію сеансів вимкнено; нові відкриті сеанси не зберігатимуться.</value>
+  </data>
+  <data name="HistoryRetentionExtended" xml:space="preserve">
+    <value>Розширена · 500 / 90 дн.</value>
+  </data>
+  <data name="HistoryRetentionExtendedDescription" xml:space="preserve">
+    <value>Зберігати щонайбільше 500 записів до 90 днів.</value>
+  </data>
+  <data name="HistoryRetentionLoading" xml:space="preserve">
+    <value>Завантаження локальних налаштувань приватності історії…</value>
+  </data>
+  <data name="HistoryRetentionMaximum" xml:space="preserve">
+    <value>Максимальна · 1 000 / 365 дн.</value>
+  </data>
+  <data name="HistoryRetentionMaximumDescription" xml:space="preserve">
+    <value>Зберігати щонайбільше 1 000 записів до 365 днів.</value>
+  </data>
+  <data name="HistoryRetentionOffDescription" xml:space="preserve">
+    <value>Не зберігати метадані сеансів. Наявну історію буде видалено.</value>
+  </data>
+  <data name="HistoryRetentionPrivate" xml:space="preserve">
+    <value>Приватна · 20 / 7 дн.</value>
+  </data>
+  <data name="HistoryRetentionPrivateDescription" xml:space="preserve">
+    <value>Зберігати щонайбільше 20 записів до 7 днів.</value>
+  </data>
+  <data name="HistoryRetentionSaveCanceled" xml:space="preserve">
+    <value>Збереження параметрів зберігання нещодавніх сеансів скасовано.</value>
+  </data>
+  <data name="HistoryRetentionSaveFailed" xml:space="preserve">
+    <value>Asura не вдалося зберегти налаштування приватності історії. Спробуйте ще раз.</value>
+  </data>
+  <data name="HistoryRetentionSaved" xml:space="preserve">
+    <value>Налаштування приватності історії збережено.</value>
+  </data>
+  <data name="HistoryRetentionSavedPruned" xml:space="preserve">
+    <value>Налаштування приватності історії збережено; видалено {count, plural, one {# збережений запис} few {# збережені записи} many {# збережених записів} other {# збережених записів}}.</value>
+  </data>
+  <data name="HistoryRetentionSettingsUnavailable" xml:space="preserve">
+    <value>Налаштування зберігання нещодавніх сеансів недоступні.</value>
+  </data>
+  <data name="HistoryRetentionStandard" xml:space="preserve">
+    <value>Стандартна · 100 / 30 дн.</value>
+  </data>
+  <data name="HistoryRetentionStandardDescription" xml:space="preserve">
+    <value>Зберігати щонайбільше 100 записів до 30 днів.</value>
+  </data>
+  <data name="HistoryRetentionSummary" xml:space="preserve">
+    <value>Локальне зберігання метаданих: до {entries, number} записів протягом {days} дн.</value>
+  </data>
+  <data name="HistoryRetentionUnavailable" xml:space="preserve">
+    <value>Налаштування приватності історії недоступні ({code}).</value>
+  </data>
+  <data name="HistorySaveListFailed" xml:space="preserve">
+    <value>Asura не вдалося зберегти список нещодавніх сеансів. {reason}</value>
+  </data>
+  <data name="HistorySearchNoMatch" xml:space="preserve">
+    <value>Жоден збережений сеанс не відповідає запиту «{query}».</value>
+  </data>
+  <data name="HistorySourceConnection" xml:space="preserve">
+    <value>Підключення</value>
+  </data>
+  <data name="HistorySourceScreen" xml:space="preserve">
+    <value>Екран</value>
+  </data>
+  <data name="HistorySourceWorkspace" xml:space="preserve">
+    <value>Робочий простір</value>
+  </data>
+  <data name="HistoryStatusDisabled" xml:space="preserve">
+    <value>Історію сеансів вимкнено в локальних налаштуваннях приватності.</value>
+  </data>
+  <data name="HistoryStatusEmpty" xml:space="preserve">
+    <value>Відкриті вами сеанси з'являтимуться тут без збереження вмісту термінала чи команд.</value>
+  </data>
+  <data name="HistoryStatusListed" xml:space="preserve">
+    <value>Нещодавні сеанси зберігають лише назви, час та подібні деталі. Команди й вивід термінала не зберігаються.</value>
+  </data>
+  <data name="HistoryTemporarilyUnavailable" xml:space="preserve">
+    <value>Метадані нещодавніх сеансів тимчасово недоступні ({code}).</value>
+  </data>
+  <data name="HistoryUnavailable" xml:space="preserve">
+    <value>Метадані нещодавніх сеансів недоступні ({code}).</value>
+  </data>
+  <data name="HostRefusedCanceled" xml:space="preserve">
+    <value>Дію скасовано.</value>
+  </data>
+  <data name="HostRefusedChangedMeanwhile" xml:space="preserve">
+    <value>Робочий простір змінився, поки Asura працювала з ним. Спробуйте ще раз.</value>
+  </data>
+  <data name="HostRefusedDeadline" xml:space="preserve">
+    <value>Операція не встигла завершитися вчасно. Спробуйте ще раз.</value>
+  </data>
+  <data name="HostRefusedInUse" xml:space="preserve">
+    <value>Інший процес зараз використовує цю частину робочого простору. Спробуйте ще раз за мить.</value>
+  </data>
+  <data name="HostRefusedNoLongerOpen" xml:space="preserve">
+    <value>Частину робочого простору вже закрито. Перевірте, що відкрито, і спробуйте ще раз.</value>
+  </data>
+  <data name="HostRefusedUnsupported" xml:space="preserve">
+    <value>Робочий простір не може виконати цю зміну.</value>
+  </data>
+  <data name="ImageFitName" xml:space="preserve">
+    <value>Вмістити зображення в область попереднього перегляду</value>
+  </data>
+  <data name="ImageFitTooltip" xml:space="preserve">
+    <value>Вмістити в область перегляду</value>
+  </data>
+  <data name="ImageRotateLeft" xml:space="preserve">
+    <value>Повернути ліворуч</value>
+  </data>
+  <data name="ImageRotateRight" xml:space="preserve">
+    <value>Повернути праворуч</value>
+  </data>
+  <data name="ImageZoomIn" xml:space="preserve">
+    <value>Збільшити</value>
+  </data>
+  <data name="ImageZoomOut" xml:space="preserve">
+    <value>Зменшити</value>
+  </data>
+  <data name="KeySequenceSendFailed" xml:space="preserve">
+    <value>Asura не вдалося надіслати це поєднання клавіш на панель. Спробуйте ще раз.</value>
+  </data>
+  <data name="KeySequenceStatusName" xml:space="preserve">
+    <value>Стан послідовності клавіш програми</value>
+  </data>
+  <data name="KeySequenceUnbound" xml:space="preserve">
+    <value>Цю клавішу не призначено після префікса програми.</value>
+  </data>
+  <data name="KeySequenceWaiting" xml:space="preserve">
+    <value>{prefix} — очікування команди · {profile}</value>
+  </data>
+  <data name="KindBadgeLocal" xml:space="preserve">
+    <value>Локально</value>
+  </data>
+  <data name="KindBadgeNewPanel" xml:space="preserve">
+    <value>Нова панель</value>
+  </data>
+  <data name="KubernetesDiscardMessage" xml:space="preserve">
+    <value>{count, plural, one {Незбережені зміни маніфестів у # панелі Kubernetes буде втрачено.} few {Незбережені зміни маніфестів у # панелях Kubernetes буде втрачено.} many {Незбережені зміни маніфестів у # панелях Kubernetes буде втрачено.} other {Незбережені зміни маніфестів у # панелях Kubernetes буде втрачено.}}</value>
+  </data>
+  <data name="KubernetesDiscardTitle" xml:space="preserve">
+    <value>Скасувати зміни маніфестів Kubernetes?</value>
+  </data>
+  <data name="LauncherAddConnection" xml:space="preserve">
+    <value>Додати підключення…</value>
+  </data>
+  <data name="LauncherCloseName" xml:space="preserve">
+    <value>Закрити панель запуску нової вкладки або сеансу</value>
+  </data>
+  <data name="LauncherCloseTooltip" xml:space="preserve">
+    <value>Закрити панель запуску</value>
+  </data>
+  <data name="LauncherDefaultTerminal" xml:space="preserve">
+    <value>Типовий термінал</value>
+  </data>
+  <data name="LauncherGettingStartedName" xml:space="preserve">
+    <value>Початок роботи</value>
+  </data>
+  <data name="LauncherGettingStartedStatusName" xml:space="preserve">
+    <value>Стан початку роботи</value>
+  </data>
+  <data name="LauncherHistoryFilterHelp" xml:space="preserve">
+    <value>Шукає за назвою, джерелом, типом, результатом або ідентифікатором сеансу.</value>
+  </data>
+  <data name="LauncherHistoryFilterName" xml:space="preserve">
+    <value>Фільтрувати історію сеансів</value>
+  </data>
+  <data name="LauncherHistoryFilterTooltip" xml:space="preserve">
+    <value>Фільтрувати за назвою, джерелом, типом, результатом або ідентифікатором сеансу</value>
+  </data>
+  <data name="LauncherHistoryFilterWatermark" xml:space="preserve">
+    <value>Фільтр історії</value>
+  </data>
+  <data name="LauncherLayoutDesigner" xml:space="preserve">
+    <value>Дизайнер макетів…</value>
+  </data>
+  <data name="LauncherManageConnections" xml:space="preserve">
+    <value>Керувати підключеннями…</value>
+  </data>
+  <data name="LauncherNoHistoryResults" xml:space="preserve">
+    <value>В історії нічого не знайдено</value>
+  </data>
+  <data name="LauncherNoSavedWorkspaces" xml:space="preserve">
+    <value>Збережених робочих просторів ще немає.</value>
+  </data>
+  <data name="LauncherOpenSavedScreenName" xml:space="preserve">
+    <value>Відкрити збережений екран «{name}» у вкладці</value>
+  </data>
+  <data name="LauncherReopenSessionName" xml:space="preserve">
+    <value>Повторно відкрити сеанс «{title}»</value>
+  </data>
+  <data name="LauncherSavedConnectionsHeading" xml:space="preserve">
+    <value>Збережені підключення</value>
+  </data>
+  <data name="LauncherSavedScreensHeading" xml:space="preserve">
+    <value>Збережені екрани</value>
+  </data>
+  <data name="LauncherSavedWorkspacesName" xml:space="preserve">
+    <value>Збережені робочі простори</value>
+  </data>
+  <data name="LauncherSearchName" xml:space="preserve">
+    <value>Пошук команд, підключень, екранів, робочих просторів та історії сеансів</value>
+  </data>
+  <data name="LauncherSearchPrompt" xml:space="preserve">
+    <value>Пошук…</value>
+  </data>
+  <data name="LauncherSecurePasswordStorage" xml:space="preserve">
+    <value>Безпечне зберігання паролів</value>
+  </data>
+  <data name="LauncherSetupCheckFailed" xml:space="preserve">
+    <value>Помилка перевірки налаштування</value>
+  </data>
+  <data name="LauncherStartSomethingNew" xml:space="preserve">
+    <value>Почати щось нове</value>
+  </data>
+  <data name="LauncherWorkspacesHeading" xml:space="preserve">
+    <value>Робочі простори</value>
+  </data>
+  <data name="LockBiometricReason" xml:space="preserve">
+    <value>розблокувати Asura</value>
+  </data>
+  <data name="LockEnrollAction" xml:space="preserve">
+    <value>Створити зашифроване сховище</value>
+  </data>
+  <data name="LockEnrollHeading" xml:space="preserve">
+    <value>Захистіть локальне сховище</value>
+  </data>
+  <data name="LockEnrollPrompt" xml:space="preserve">
+    <value>Asura не вдалося отримати доступ до {store}. Задайте парольну фразу щонайменше з {length, number} символів для шифрування облікових даних цього робочого простору. Якщо ви її втратите, відновити дані буде неможливо.</value>
+  </data>
+  <data name="LockHeading" xml:space="preserve">
+    <value>Asura заблоковано</value>
+  </data>
+  <data name="LockPassphraseLabel" xml:space="preserve">
+    <value>Парольна фраза сховища</value>
+  </data>
+  <data name="LockPassphraseMismatch" xml:space="preserve">
+    <value>Парольні фрази не збігаються.</value>
+  </data>
+  <data name="LockPassphrasePrompt" xml:space="preserve">
+    <value>Введіть парольну фразу, щоб розблокувати локальне сховище.</value>
+  </data>
+  <data name="LockPinLabel" xml:space="preserve">
+    <value>PIN-код розблокування</value>
+  </data>
+  <data name="LockPinMismatch" xml:space="preserve">
+    <value>Введені PIN-коди не збігаються.</value>
+  </data>
+  <data name="LockPinPrompt" xml:space="preserve">
+    <value>Введіть PIN-код, щоб продовжити.</value>
+  </data>
+  <data name="LockPinRefused" xml:space="preserve">
+    <value>Цей PIN-код не прийнято.</value>
+  </data>
+  <data name="LockRepeatPassphraseName" xml:space="preserve">
+    <value>Повторіть парольну фразу сховища</value>
+  </data>
+  <data name="LockRepeatPassphraseWatermark" xml:space="preserve">
+    <value>Повторіть парольну фразу</value>
+  </data>
+  <data name="LockRetryWait" xml:space="preserve">
+    <value>Зачекайте {seconds, number} с перед наступною спробою.</value>
+  </data>
+  <data name="LockTimeoutFifteenMinutes" xml:space="preserve">
+    <value>Через 15 хвилин</value>
+  </data>
+  <data name="LockTimeoutFiveMinutes" xml:space="preserve">
+    <value>Через 5 хвилин</value>
+  </data>
+  <data name="LockTimeoutNever" xml:space="preserve">
+    <value>Ніколи</value>
+  </data>
+  <data name="LockTimeoutOneHour" xml:space="preserve">
+    <value>Через 1 годину</value>
+  </data>
+  <data name="LockTimeoutOneMinute" xml:space="preserve">
+    <value>Через 1 хвилину</value>
+  </data>
+  <data name="LockUnlockAction" xml:space="preserve">
+    <value>Розблокувати</value>
+  </data>
+  <data name="LockUnlockBiometricsName" xml:space="preserve">
+    <value>Розблокувати біометрією</value>
+  </data>
+  <data name="LockUnlockName" xml:space="preserve">
+    <value>Розблокувати Asura</value>
+  </data>
+  <data name="LockUnlockWith" xml:space="preserve">
+    <value>Розблокувати за допомогою {method}</value>
+  </data>
+  <data name="LockVaultFileFailed" xml:space="preserve">
+    <value>Asura не вдалося відкрити або зберегти сховище. Перевірте файли профілю та спробуйте ще раз.</value>
+  </data>
+  <data name="LockedDiscardMessage" xml:space="preserve">
+    <value>Незбережені зміни буде втрачено.</value>
+  </data>
+  <data name="LockedDiscardTitle" xml:space="preserve">
+    <value>Скасувати незбережені зміни?</value>
+  </data>
+  <data name="LockedErrorHidden" xml:space="preserve">
+    <value>Розблокуйте Asura, щоб дізнатися причину.</value>
+  </data>
+  <data name="MainAgentChooseModels" xml:space="preserve">
+    <value>Виберіть моделі, які використовує агент, у Налаштуваннях ШІ та надішліть запит повторно.</value>
+  </data>
+  <data name="MainAgentFinishedBody" xml:space="preserve">
+    <value>Агент у робочому просторі «{workspace}» завершив роботу та очікує на перевірку.</value>
+  </data>
+  <data name="MainAgentFinishedTitle" xml:space="preserve">
+    <value>Агент завершив роботу</value>
+  </data>
+  <data name="MainAgentMixedPolicies" xml:space="preserve">
+    <value>Деякі вкладки тут дотримуються власної політики агента збереженого екрана, а інші — Налаштувань ШІ, тому агент не може працювати з ними одночасно. Закрийте непотрібні вкладки або задайте їхнім збереженим екранам однакову політику агента.</value>
+  </data>
+  <data name="MainAgentNoTabs" xml:space="preserve">
+    <value>Немає відкритих вкладок, у яких міг би працювати агент. Відкрийте вкладку та надішліть запит повторно.</value>
+  </data>
+  <data name="MainAgentPanelPinTip" xml:space="preserve">
+    <value>Закріпити в макеті робочого простору</value>
+  </data>
+  <data name="MainAgentPanelUnpinTip" xml:space="preserve">
+    <value>Відкріпити — зробити плаваючою поверх робочого простору</value>
+  </data>
+  <data name="MainAgentPanelsClosed" xml:space="preserve">
+    <value>Деякі панелі, в яких мав працювати агент, було закрито. Виберіть, де йому працювати, і надішліть запит повторно.</value>
+  </data>
+  <data name="MainAgentPoliciesConflict" xml:space="preserve">
+    <value>Політики агента відкритих тут збережених екранів неможливо поєднати. Закрийте вкладки, для яких агент не потрібен, або змініть політику агента для відповідних збережених екранів.</value>
+  </data>
+  <data name="MainAgentPolicyModelsDiffer" xml:space="preserve">
+    <value>Вкладки тут походять зі збережених екранів, політики агента яких використовують різних ШІ-постачальників або моделі. Закрийте вкладки, для яких агент не потрібен, або виберіть однакового постачальника й модель для цих збережених екранів.</value>
+  </data>
+  <data name="MainAgentRunFailedBody" xml:space="preserve">
+    <value>Агент у робочому просторі «{workspace}» зупинився через помилку. Відкрийте панель агента, щоб переглянути деталі.</value>
+  </data>
+  <data name="MainAgentRunFailedTitle" xml:space="preserve">
+    <value>Помилка виконання агента</value>
+  </data>
+  <data name="MainAgentRunning" xml:space="preserve">
+    <value>Виконується</value>
+  </data>
+  <data name="MainAgentScreenAllowBeforeSending" xml:space="preserve">
+    <value>Відкрийте збережений екран у вкладці, перегляньте його та надайте агенту дозвіл на використання перед надсиланням.</value>
+  </data>
+  <data name="MainAgentScreenAllowed" xml:space="preserve">
+    <value>Агент може використовувати вкладку «{tab}» та її {panels}. Подальші зміни збереженого екрана не вплинуть на те, яку вкладку використовує агент.</value>
+  </data>
+  <data name="MainAgentScreenChanged" xml:space="preserve">
+    <value>Збережений екран змінився або був видалений. Виберіть його знову та перегляньте.</value>
+  </data>
+  <data name="MainAgentScreenChangedBeforeOpening" xml:space="preserve">
+    <value>Збережений екран змінився або був видалений. Виберіть його знову, перш ніж відкривати у вкладці.</value>
+  </data>
+  <data name="MainAgentScreenMismatch" xml:space="preserve">
+    <value>Нова вкладка більше не відповідає збереженому екрану, тому агент не має доступу. Виберіть збережений екран ще раз.</value>
+  </data>
+  <data name="MainAgentScreenNoAccess" xml:space="preserve">
+    <value>Вибір збереженого екрана не надає агенту доступ. Відкрийте його у вкладці, перегляньте вкладку, а потім дозвольте агенту використовувати її.</value>
+  </data>
+  <data name="MainAgentScreenOpenCanceled" xml:space="preserve">
+    <value>Відкриття збереженого екрана скасовано. Агент не має доступу.</value>
+  </data>
+  <data name="MainAgentScreenOpenFailed" xml:space="preserve">
+    <value>Asura не вдалося відкрити збережений екран у вкладці, тому агент не має доступу. Спробуйте ще раз.</value>
+  </data>
+  <data name="MainAgentScreenOpenFailedWithReason" xml:space="preserve">
+    <value>Asura не вдалося відкрити збережений екран у вкладці, тому агент не має доступу. {reason}</value>
+  </data>
+  <data name="MainAgentScreenOpenFirst" xml:space="preserve">
+    <value>Відкрийте збережений екран у вкладці, перш ніж дозволити агенту використовувати його.</value>
+  </data>
+  <data name="MainAgentScreenOpened" xml:space="preserve">
+    <value>Відкрито «{tab}» ({panels}). Перегляньте вкладку та надайте агенту дозвіл на її використання.</value>
+  </data>
+  <data name="MainAgentScreenOpening" xml:space="preserve">
+    <value>Відкриття «{screen}» у новій вкладці. Агент ще не має доступу.</value>
+  </data>
+  <data name="MainAgentScreenSelected" xml:space="preserve">
+    <value>Вибрано «{screen}». Агент ще не має доступу. Відкрийте його у вкладці, перегляньте вкладку, а потім дозвольте агенту використовувати її.</value>
+  </data>
+  <data name="MainAgentScreenTabClosed" xml:space="preserve">
+    <value>Вкладку, яку було дозволено використовувати агенту, уже закрито. Відкрийте збережений екран ще раз і перегляньте його.</value>
+  </data>
+  <data name="MainAgentScreenTabNotVisible" xml:space="preserve">
+    <value>Переглянута вкладка більше не є активною. Поверніться до неї або відкрийте збережений екран ще раз.</value>
+  </data>
+  <data name="MainAgentScreenUnavailable" xml:space="preserve">
+    <value>Цей збережений екран більше не доступний. Виберіть інший.</value>
+  </data>
+  <data name="MainAgentTabClosed" xml:space="preserve">
+    <value>Вкладку, в якій мав працювати агент, закрито. Виберіть, де йому працювати, і надішліть запит повторно.</value>
+  </data>
+  <data name="MainAgentWaitingForAnswer" xml:space="preserve">
+    <value>Очікує на вашу відповідь</value>
+  </data>
+  <data name="MainAgentWaitingForApproval" xml:space="preserve">
+    <value>Очікує на схвалення</value>
+  </data>
+  <data name="MainAgentWaitingForPermission" xml:space="preserve">
+    <value>Очікує на системний дозвіл</value>
+  </data>
+  <data name="MainAgentWorkingInPanel" xml:space="preserve">
+    <value>ШІ-агент працює в цій панелі</value>
+  </data>
+  <data name="MainAppearanceAppPreviewActive" xml:space="preserve">
+    <value>Увімкнено попередній перегляд оформлення програми.</value>
+  </data>
+  <data name="MainAppearanceAppRestored" xml:space="preserve">
+    <value>Збережене оформлення програми відновлено.</value>
+  </data>
+  <data name="MainAppearanceAppSaved" xml:space="preserve">
+    <value>Оформлення програми збережено.</value>
+  </data>
+  <data name="MainAppearanceAppSavedAutomatically" xml:space="preserve">
+    <value>Оформлення програми збережено автоматично.</value>
+  </data>
+  <data name="MainAppearancePreviewIntro" xml:space="preserve">
+    <value>Переглядайте зміни заздалегідь, а потім застосовуйте або скасовуйте кожен розділ окремо.</value>
+  </data>
+  <data name="MainAppearanceSavesAutomatically" xml:space="preserve">
+    <value>Оформлення зберігається автоматично.</value>
+  </data>
+  <data name="MainAppearanceTerminalPreviewActive" xml:space="preserve">
+    <value>Увімкнено попередній перегляд оформлення термінала.</value>
+  </data>
+  <data name="MainAppearanceTerminalRestored" xml:space="preserve">
+    <value>Збережене оформлення термінала відновлено.</value>
+  </data>
+  <data name="MainBrowserConnectionNotInCatalog" xml:space="preserve">
+    <value>Підключення браузера більше не міститься в каталозі. Виправте збережений екран, вказавши локальне або SSH-підключення.</value>
+  </data>
+  <data name="MainBrowserEngineMissing" xml:space="preserve">
+    <value>Ця збірка Asura не містить рушія браузера. Установіть повну збірку, щоб додавати панелі браузера.</value>
+  </data>
+  <data name="MainBrowserLinkFailed" xml:space="preserve">
+    <value>Браузеру не вдалося відкрити посилання. Спробуйте відкрити його ще раз.</value>
+  </data>
+  <data name="MainBrowserNeedsLocalOrSsh" xml:space="preserve">
+    <value>Браузер може використовувати лише локальне або SSH-підключення.</value>
+  </data>
+  <data name="MainBrowserNeedsTab" xml:space="preserve">
+    <value>Спочатку відкрийте вкладку, а потім додайте до неї панель браузера.</value>
+  </data>
+  <data name="MainBrowserRouteGone" xml:space="preserve">
+    <value>Маршрут браузера, який використовує ця сторінка, більше не доступний.</value>
+  </data>
+  <data name="MainBrowserRouteNotLocalOrSsh" xml:space="preserve">
+    <value>Цей маршрут браузера не є локальним або SSH-підключенням.</value>
+  </data>
+  <data name="MainBrowserStartFailedReopen" xml:space="preserve">
+    <value>Не вдалося запустити браузер. Закрийте панель і відкрийте її знову.</value>
+  </data>
+  <data name="MainBrowserStartFailedRestart" xml:space="preserve">
+    <value>Не вдалося запустити браузер. Перезапустіть Asura та спробуйте ще раз.</value>
+  </data>
+  <data name="MainBrowserTitle" xml:space="preserve">
+    <value>Браузер</value>
+  </data>
+  <data name="MainBrowserUnavailable" xml:space="preserve">
+    <value>Вбудований браузер недоступний у цій збірці.</value>
+  </data>
+  <data name="MainBuildLacksDatabase" xml:space="preserve">
+    <value>Ця збірка Asura не містить драйверів баз даних.</value>
+  </data>
+  <data name="MainBuildLacksDocker" xml:space="preserve">
+    <value>Ця збірка Asura не містить підтримки Docker.</value>
+  </data>
+  <data name="MainBuildLacksGit" xml:space="preserve">
+    <value>Ця збірка Asura не містить підтримки Git.</value>
+  </data>
+  <data name="MainChooseDatabaseConnection" xml:space="preserve">
+    <value>Виберіть підключення до бази даних у перемикачі панелі.</value>
+  </data>
+  <data name="MainChooseIsolatedWorkspace" xml:space="preserve">
+    <value>Виберіть збережений ізольований робочий простір, щоб відтворити його середовище.</value>
+  </data>
+  <data name="MainCloseEditorBeforeSavedTab" xml:space="preserve">
+    <value>Закрийте поточний редактор, перш ніж додавати збережену вкладку.</value>
+  </data>
+  <data name="MainCloseOverlayBeforeChangingTabs" xml:space="preserve">
+    <value>Закрийте поточне накладене вікно перед перемиканням вкладок.</value>
+  </data>
+  <data name="MainCloseOverlayBeforeCreatingTab" xml:space="preserve">
+    <value>Закрийте поточне накладене вікно перед створенням вкладки.</value>
+  </data>
+  <data name="MainCloseOverlayBeforeTerminalTab" xml:space="preserve">
+    <value>Закрийте поточне накладене вікно перед створенням вкладки термінала.</value>
+  </data>
+  <data name="MainCommandNotAvailableHere" xml:space="preserve">
+    <value>Тут недоступно</value>
+  </data>
+  <data name="MainCommandPaletteAction" xml:space="preserve">
+    <value>{shortcut}  Пошук</value>
+  </data>
+  <data name="MainCommandPaletteSettingsAction" xml:space="preserve">
+    <value>{shortcut}  Пошук і команди</value>
+  </data>
+  <data name="MainConfiguredRoot" xml:space="preserve">
+    <value>Налаштований корінь</value>
+  </data>
+  <data name="MainConnectionCannotOpenPanel" xml:space="preserve">
+    <value>«{connection}» не може відкрити панель «{panel}». Виберіть інше підключення.</value>
+  </data>
+  <data name="MainConnectionCantOpenFiles" xml:space="preserve">
+    <value>Це підключення не може відкрити панель «Файли». Виберіть файлове підключення в перемикачі панелі.</value>
+  </data>
+  <data name="MainConnectionMissing" xml:space="preserve">
+    <value>Це підключення більше не існує.</value>
+  </data>
+  <data name="MainConnectionStillStarting" xml:space="preserve">
+    <value>Підключення ще запускається.</value>
+  </data>
+  <data name="MainConnectionUnavailableOnPlatform" xml:space="preserve">
+    <value>Це підключення недоступне на цій платформі.</value>
+  </data>
+  <data name="MainDatabaseConnectionMissing" xml:space="preserve">
+    <value>Це підключення до бази даних більше не існує.</value>
+  </data>
+  <data name="MainDatabaseDriversUnavailable" xml:space="preserve">
+    <value>Драйвери баз даних недоступні в цій збірці.</value>
+  </data>
+  <data name="MainDatabaseDriversUnavailableStatus" xml:space="preserve">
+    <value>Драйвери баз даних недоступні в цій збірці</value>
+  </data>
+  <data name="MainDatabasePanelChangedBeforeSwitch" xml:space="preserve">
+    <value>Панель бази даних змінилася до того, як вдалося перемкнути її підключення.</value>
+  </data>
+  <data name="MainDatabasePanelClosed" xml:space="preserve">
+    <value>Цю панель бази даних уже закрито.</value>
+  </data>
+  <data name="MainDatabaseTitle" xml:space="preserve">
+    <value>База даних</value>
+  </data>
+  <data name="MainDefaultLocalShell" xml:space="preserve">
+    <value>Типова локальна оболонка</value>
+  </data>
+  <data name="MainDefinitionBundleIntro" xml:space="preserve">
+    <value>Експорт містить збережені налаштування, але не облікові дані чи вміст термінала.</value>
+  </data>
+  <data name="MainDockerContainerDetail" xml:space="preserve">
+    <value>Контейнер {container}</value>
+  </data>
+  <data name="MainDockerNeedsLocalOrSsh" xml:space="preserve">
+    <value>Панель Docker може використовувати лише локальне або SSH-підключення.</value>
+  </data>
+  <data name="MainDockerPanelClosed" xml:space="preserve">
+    <value>Цю панель Docker уже закрито.</value>
+  </data>
+  <data name="MainDockerPanelConnectionUnavailable" xml:space="preserve">
+    <value>Підключення панелі Docker більше не доступне.</value>
+  </data>
+  <data name="MainDockerPanelsNeedLocalOrSsh" xml:space="preserve">
+    <value>Панелі Docker можуть використовувати лише локальне або SSH-підключення.</value>
+  </data>
+  <data name="MainDockerUnavailable" xml:space="preserve">
+    <value>Підтримка Docker недоступна в цій збірці.</value>
+  </data>
+  <data name="MainEnvironmentRecreateCanceled" xml:space="preserve">
+    <value>Відтворення середовища робочого простору скасовано.</value>
+  </data>
+  <data name="MainEnvironmentRecreateFailed" xml:space="preserve">
+    <value>Asura не вдалося повторно налаштувати робочий простір. Закрийте робочий простір і відкрийте його знову.</value>
+  </data>
+  <data name="MainFileConnectionMissing" xml:space="preserve">
+    <value>Це файлове підключення більше не існує.</value>
+  </data>
+  <data name="MainFileConnectionNotReady" xml:space="preserve">
+    <value>Це файлове підключення ще не готове.</value>
+  </data>
+  <data name="MainFileConnectionsUnavailable" xml:space="preserve">
+    <value>Файлові підключення недоступні в цій збірці</value>
+  </data>
+  <data name="MainFilesNeedWorkspaceOrConnection" xml:space="preserve">
+    <value>Спочатку відкрийте робочий простір або збережіть підключення.</value>
+  </data>
+  <data name="MainFilesPanelChangedBeforeSwitch" xml:space="preserve">
+    <value>Панель «Файли» змінилася до того, як вдалося перемкнути її підключення.</value>
+  </data>
+  <data name="MainFilesPanelClosed" xml:space="preserve">
+    <value>Цю панель «Файли» уже закрито.</value>
+  </data>
+  <data name="MainFilesPanelNoSession" xml:space="preserve">
+    <value>Ця панель «Файли» не має розміщеного сеансу для закриття.</value>
+  </data>
+  <data name="MainGitHostConnectionMissing" xml:space="preserve">
+    <value>Збережене підключення, яке використовує це Git-підключення, більше не існує. Відредагуйте Git-підключення та виберіть його SSH-підключення знову.</value>
+  </data>
+  <data name="MainGitNeedsLocalOrSsh" xml:space="preserve">
+    <value>Панель Git може використовувати лише локальне або SSH-підключення.</value>
+  </data>
+  <data name="MainGitPanelConnectionUnavailable" xml:space="preserve">
+    <value>Підключення панелі Git більше не доступне.</value>
+  </data>
+  <data name="MainGitPanelsNeedLocalOrSsh" xml:space="preserve">
+    <value>Панелі Git можуть використовувати лише локальне або SSH-підключення.</value>
+  </data>
+  <data name="MainGitUnavailable" xml:space="preserve">
+    <value>Підтримка Git недоступна в цій збірці.</value>
+  </data>
+  <data name="MainInvalidStartupLocation" xml:space="preserve">
+    <value>Ця панель має недійсне початкове розташування. Виправте збережений екран, вказавши розташування, яке підтримує його постачальник файлів.</value>
+  </data>
+  <data name="MainInvalidStartupUrl" xml:space="preserve">
+    <value>Ця панель має недійсну початкову URL-адресу. Виправте збережений екран, вказавши повну адресу HTTP або HTTPS.</value>
+  </data>
+  <data name="MainIsolationChangedWhileOpen" xml:space="preserve">
+    <value>Параметри ізоляції робочого простору змінилися, поки він був відкритий. Закрийте та відкрийте його знову, щоб застосувати нові налаштування ізоляції.</value>
+  </data>
+  <data name="MainIsolationChangedWhileOpening" xml:space="preserve">
+    <value>Параметри ізоляції робочого простору або монтування хоста змінилися під час відкриття. Відкрийте його знову, щоб використати збережену конфігурацію.</value>
+  </data>
+  <data name="MainIsolationChangedWhileRecovering" xml:space="preserve">
+    <value>Параметри ізоляції робочого простору або монтування хоста змінилися під час підготовки до відновлення. Відхиліть знімок відновлення або відновіть його ще раз зі збереженою конфігурацією.</value>
+  </data>
+  <data name="MainIsolationChangedWhileRestoring" xml:space="preserve">
+    <value>Параметри ізоляції робочого простору або монтування хоста змінилися під час відновлення. Відновіть робочий простір ще раз, щоб використати збережену конфігурацію.</value>
+  </data>
+  <data name="MainIsolationRestartFailed" xml:space="preserve">
+    <value>Asura не вдалося перезапустити робочий простір, щоб застосувати нові налаштування ізоляції. Закрийте робочий простір і відкрийте його знову.</value>
+  </data>
+  <data name="MainIsolationServicesUnavailable" xml:space="preserve">
+    <value>Служби ізоляції робочих просторів недоступні в цій збірці програми. На хості не запущено жодного процесу.</value>
+  </data>
+  <data name="MainIsolationUnavailableOnHost" xml:space="preserve">
+    <value>Ізоляція робочого простору недоступна на цьому хості.</value>
+  </data>
+  <data name="MainLauncherShortcutSummary" xml:space="preserve">
+    <value>{workspaces} робочі простори   {settings} налаштування   {search} пошук</value>
+  </data>
+  <data name="MainLayoutSaveFailed" xml:space="preserve">
+    <value>Asura не вдалося зберегти макет робочого простору. Спробуйте ще раз.</value>
+  </data>
+  <data name="MainLocalConnectionMissing" xml:space="preserve">
+    <value>Локальне підключення більше не існує.</value>
+  </data>
+  <data name="MainLocalSystemWorkspaceName" xml:space="preserve">
+    <value>Локальна система</value>
+  </data>
+  <data name="MainMcpAddMissingCredentials" xml:space="preserve">
+    <value>{count, plural, one {Додайте # відсутній запис облікових даних.} few {Додайте # відсутні записи облікових даних.} many {Додайте # відсутніх записів облікових даних.} other {Додайте # відсутніх записів облікових даних.}}</value>
+  </data>
+  <data name="MainMcpChangedBeforeTest" xml:space="preserve">
+    <value>MCP-сервер змінився до початку перевірки.</value>
+  </data>
+  <data name="MainMcpChooseTool" xml:space="preserve">
+    <value>Виберіть щонайменше один інструмент, перш ніж увімкнути цей сервер.</value>
+  </data>
+  <data name="MainMcpCleanupUncertain" xml:space="preserve">
+    <value>Очищення не підтверджено</value>
+  </data>
+  <data name="MainMcpCleanupUncertainDetail" xml:space="preserve">
+    <value>Попередній процес MCP, можливо, досі працює. Перезапустіть Asura перед повторною спробою.</value>
+  </data>
+  <data name="MainMcpCredentialMissing" xml:space="preserve">
+    <value>Бракує облікових даних</value>
+  </data>
+  <data name="MainMcpDegraded" xml:space="preserve">
+    <value>Погіршений стан</value>
+  </data>
+  <data name="MainMcpEnabledForRuns" xml:space="preserve">
+    <value>Увімкнено для нових запусків</value>
+  </data>
+  <data name="MainMcpFailed" xml:space="preserve">
+    <value>Помилка</value>
+  </data>
+  <data name="MainMcpHealthy" xml:space="preserve">
+    <value>Справний</value>
+  </data>
+  <data name="MainMcpLastTestPassed" xml:space="preserve">
+    <value>Останню перевірку пройдено</value>
+  </data>
+  <data name="MainMcpNoTools" xml:space="preserve">
+    <value>Жодного інструмента не ввімкнено</value>
+  </data>
+  <data name="MainMcpReady" xml:space="preserve">
+    <value>Готовий.</value>
+  </data>
+  <data name="MainMcpReviewSettings" xml:space="preserve">
+    <value>Перевірте налаштування цього сервера перед тестуванням або ввімкненням.</value>
+  </data>
+  <data name="MainMcpStarting" xml:space="preserve">
+    <value>Запускається</value>
+  </data>
+  <data name="MainMcpStopped" xml:space="preserve">
+    <value>Зупинено</value>
+  </data>
+  <data name="MainMcpTestCanceled" xml:space="preserve">
+    <value>Перевірку MCP-сервера скасовано.</value>
+  </data>
+  <data name="MainMcpTestFailed" xml:space="preserve">
+    <value>Asura не вдалося завершити перевірку MCP-сервера. Спробуйте ще раз.</value>
+  </data>
+  <data name="MainMcpTestMismatch" xml:space="preserve">
+    <value>Результат перевірки не відповідає збереженим налаштуванням сервера.</value>
+  </data>
+  <data name="MainMcpTestOnly" xml:space="preserve">
+    <value>Ви можете перевірити цей сервер, але агент не може його використовувати.</value>
+  </data>
+  <data name="MainMcpTestPassedDetail" xml:space="preserve">
+    <value>Перевірено {completed}. Знайдено: {discovered}; {enabled}</value>
+  </data>
+  <data name="MainMcpTestPassedDetailNoTools" xml:space="preserve">
+    <value>Перевірено {completed}. Знайдено: {discovered}; {enabled} Жодного інструмента не ввімкнено для запусків агента.</value>
+  </data>
+  <data name="MainMcpTestUnavailable" xml:space="preserve">
+    <value>Перевірка недоступна</value>
+  </data>
+  <data name="MainMcpTesting" xml:space="preserve">
+    <value>Перевірка</value>
+  </data>
+  <data name="MainMcpTestingDetail" xml:space="preserve">
+    <value>Перевірка підключення та завантаження інструментів…</value>
+  </data>
+  <data name="MainMcpTrustedDisabled" xml:space="preserve">
+    <value>Довірений · вимкнено для запусків</value>
+  </data>
+  <data name="MainMcpUntrusted" xml:space="preserve">
+    <value>Недовірений</value>
+  </data>
+  <data name="MainMonitoredConnectionNotInCatalog" xml:space="preserve">
+    <value>Підключення, за яким стежить ця панель, більше не міститься в каталозі. Виправте збережений екран, вказавши наявне підключення, або видаліть його з панелі, щоб відстежувати локальний хост.</value>
+  </data>
+  <data name="MainNewWorkspace" xml:space="preserve">
+    <value>Новий робочий простір</value>
+  </data>
+  <data name="MainOpenDocker" xml:space="preserve">
+    <value>Відкрити Docker</value>
+  </data>
+  <data name="MainOpenFiles" xml:space="preserve">
+    <value>Відкрити Файли</value>
+  </data>
+  <data name="MainOpenGit" xml:space="preserve">
+    <value>Відкрити Git</value>
+  </data>
+  <data name="MainOpenKubernetes" xml:space="preserve">
+    <value>Відкрити Kubernetes</value>
+  </data>
+  <data name="MainOpenLocalWorkspaceBeforeCreatingTab" xml:space="preserve">
+    <value>Відкрийте робочий простір із локальним підключенням перед створенням вкладки.</value>
+  </data>
+  <data name="MainOpenProcesses" xml:space="preserve">
+    <value>Відкрити Процеси</value>
+  </data>
+  <data name="MainOpenStatistics" xml:space="preserve">
+    <value>Відкрити Статистику</value>
+  </data>
+  <data name="MainOpenTabBeforeAddingBrowser" xml:space="preserve">
+    <value>Відкрийте вкладку робочого простору, перш ніж додавати панель браузера.</value>
+  </data>
+  <data name="MainOpenTabBeforeAddingDatabase" xml:space="preserve">
+    <value>Відкрийте вкладку робочого простору, перш ніж додавати панель бази даних.</value>
+  </data>
+  <data name="MainOpenTabBeforeAddingDocker" xml:space="preserve">
+    <value>Відкрийте вкладку робочого простору, перш ніж додавати панель Docker.</value>
+  </data>
+  <data name="MainOpenTabBeforeAddingFiles" xml:space="preserve">
+    <value>Відкрийте вкладку робочого простору, перш ніж додавати панель «Файли».</value>
+  </data>
+  <data name="MainOpenTabBeforeAddingGit" xml:space="preserve">
+    <value>Відкрийте вкладку робочого простору, перш ніж додавати панель Git.</value>
+  </data>
+  <data name="MainOpenTabBeforeAddingPanel" xml:space="preserve">
+    <value>Відкрийте вкладку робочого простору, перш ніж додавати панель.</value>
+  </data>
+  <data name="MainOpenTabBeforeAddingProcesses" xml:space="preserve">
+    <value>Відкрийте вкладку робочого простору, перш ніж додавати панель «Процеси».</value>
+  </data>
+  <data name="MainOpenTabBeforeAddingStatistics" xml:space="preserve">
+    <value>Відкрийте вкладку робочого простору, перш ніж додавати панель «Статистика».</value>
+  </data>
+  <data name="MainOpenTabBeforeSplittingPanel" xml:space="preserve">
+    <value>Відкрийте вкладку робочого простору, перш ніж розділяти панель.</value>
+  </data>
+  <data name="MainOpenTerminal" xml:space="preserve">
+    <value>Відкрити Термінал</value>
+  </data>
+  <data name="MainOpenWorkspaceBeforeAddingPanel" xml:space="preserve">
+    <value>Відкрийте робочий простір, перш ніж додавати панель.</value>
+  </data>
+  <data name="MainOpenWorkspaceBeforeConnectionTab" xml:space="preserve">
+    <value>Відкрийте робочий простір, перш ніж додавати збережене підключення як вкладку.</value>
+  </data>
+  <data name="MainOpenWorkspaceBeforeCreatingTab" xml:space="preserve">
+    <value>Відкрийте робочий простір перед створенням вкладки.</value>
+  </data>
+  <data name="MainOpenWorkspaceBeforeDatabaseTab" xml:space="preserve">
+    <value>Відкрийте робочий простір перед відкриттям вкладки бази даних.</value>
+  </data>
+  <data name="MainOpenWorkspaceBeforeObjectPanel" xml:space="preserve">
+    <value>Відкрийте робочий простір, перш ніж відкривати об'єкт у панелі.</value>
+  </data>
+  <data name="MainOpenWorkspaceBeforeObjectTab" xml:space="preserve">
+    <value>Відкрийте робочий простір, перш ніж відкривати об'єкт у вкладці.</value>
+  </data>
+  <data name="MainOpenWorkspaceBeforeScreenTab" xml:space="preserve">
+    <value>Відкрийте робочий простір, перш ніж додавати збережений екран як вкладку.</value>
+  </data>
+  <data name="MainPanelCantSwitchConnection" xml:space="preserve">
+    <value>Цей тип панелі не підтримує перемикання підключень.</value>
+  </data>
+  <data name="MainPanelChangedBeforeSwitch" xml:space="preserve">
+    <value>Панель змінилася до того, як вдалося перемкнути її підключення.</value>
+  </data>
+  <data name="MainPanelClosed" xml:space="preserve">
+    <value>Цю панель уже закрито.</value>
+  </data>
+  <data name="MainPanelConnectionUnavailable" xml:space="preserve">
+    <value>Ця панель посилається на недоступне підключення. Виправте збережений екран у Налаштуваннях.</value>
+  </data>
+  <data name="MainPanelFallbackTitle" xml:space="preserve">
+    <value>Панель</value>
+  </data>
+  <data name="MainPanelTypeUnavailableInBuild" xml:space="preserve">
+    <value>Панелі типу «{panel}» недоступні в цій версії Asura.</value>
+  </data>
+  <data name="MainRecentKindUnsupported" xml:space="preserve">
+    <value>Цей тип нещодавнього сеансу не можна повторно відкрити тут.</value>
+  </data>
+  <data name="MainRecentSourceUnavailable" xml:space="preserve">
+    <value>Робочий простір або екран, із якого було відкрито цей сеанс, більше не існує або недоступний на цьому комп'ютері.</value>
+  </data>
+  <data name="MainRecoveredBrowserAddressInvalid" xml:space="preserve">
+    <value>Відновлена адреса браузера недійсна.</value>
+  </data>
+  <data name="MainRecoveredBrowserConnectionUnavailable" xml:space="preserve">
+    <value>Відновлене підключення браузера більше не доступне.</value>
+  </data>
+  <data name="MainRecoveredBrowserProfileUnavailable" xml:space="preserve">
+    <value>Відновлений профіль браузера недоступний. {reason}</value>
+  </data>
+  <data name="MainRecoveredDockerUnavailable" xml:space="preserve">
+    <value>Відновлене підключення Docker більше не доступне.</value>
+  </data>
+  <data name="MainRecoveredGitUnavailable" xml:space="preserve">
+    <value>Відновлене підключення Git більше не доступне.</value>
+  </data>
+  <data name="MainRecoveredLayoutName" xml:space="preserve">
+    <value>Відновлений макет виконання</value>
+  </data>
+  <data name="MainRecoveredMonitorUnavailable" xml:space="preserve">
+    <value>Відновлене підключення моніторингу більше не доступне.</value>
+  </data>
+  <data name="MainRecoveredPanelTypeUnavailable" xml:space="preserve">
+    <value>Цей тип відновленої панелі недоступний у поточній збірці.</value>
+  </data>
+  <data name="MainRecoveredTerminalUnavailable" xml:space="preserve">
+    <value>Відновлене підключення термінала більше не доступне. Виправте або створіть підключення заново, а потім повторно відкрийте панель.</value>
+  </data>
+  <data name="MainRecoveryInvalidTarget" xml:space="preserve">
+    <value>Стан відновлення містить недійсну ціль.</value>
+  </data>
+  <data name="MainRecoveryReopenFailed" xml:space="preserve">
+    <value>Asura не вдалося повторно відкрити попередні вікна. Відкрийте робочі простори знову з бічної панелі.</value>
+  </data>
+  <data name="MainRedisUnavailable" xml:space="preserve">
+    <value>Підтримка Redis недоступна в цій збірці.</value>
+  </data>
+  <data name="MainRestorePreferenceLoadFailed" xml:space="preserve">
+    <value>Asura не вдалося завантажити параметр відновлення вікон. Перевірте його в Налаштуваннях.</value>
+  </data>
+  <data name="MainRestorePreferenceSaveFailed" xml:space="preserve">
+    <value>Asura не вдалося зберегти параметр відновлення вікон. Спробуйте ще раз.</value>
+  </data>
+  <data name="MainRestoreReadFailed" xml:space="preserve">
+    <value>Asura не вдалося прочитати дані про раніше відкриті вікна. Відкрийте робочі простори знову з бічної панелі.</value>
+  </data>
+  <data name="MainRestoreWindowsFailed" xml:space="preserve">
+    <value>Asura не вдалося відновити попередні вікна. Відкрийте робочі простори знову з бічної панелі.</value>
+  </data>
+  <data name="MainRestoringWorkspace" xml:space="preserve">
+    <value>Відновлення панелей і підключень робочого простору…</value>
+  </data>
+  <data name="MainRouteMissing" xml:space="preserve">
+    <value>Цей маршрут більше не існує.</value>
+  </data>
+  <data name="MainSavedDatabaseConnectionMissing" xml:space="preserve">
+    <value>Збережене підключення до бази даних більше не існує.</value>
+  </data>
+  <data name="MainScreenDefaultDescription" xml:space="preserve">
+    <value>Багаторазовий екран</value>
+  </data>
+  <data name="MainScreenMissing" xml:space="preserve">
+    <value>Цей збережений екран більше не існує.</value>
+  </data>
+  <data name="MainScreenMissingLayout" xml:space="preserve">
+    <value>Відсутній макет</value>
+  </data>
+  <data name="MainSearchConnectionCategory" xml:space="preserve">
+    <value>Підключення · {kind}</value>
+  </data>
+  <data name="MainSearchRecentCategory" xml:space="preserve">
+    <value>Нещодавній сеанс · {kind}</value>
+  </data>
+  <data name="MainSearchScreenCategory" xml:space="preserve">
+    <value>Збережений екран · {layout}</value>
+  </data>
+  <data name="MainSelectRunningContainer" xml:space="preserve">
+    <value>Виберіть запущений контейнер перед відкриттям оболонки.</value>
+  </data>
+  <data name="MainSftpDetail" xml:space="preserve">
+    <value>SSH-підключення {connection} · {root}</value>
+  </data>
+  <data name="MainSshTunnelMissing" xml:space="preserve">
+    <value>Це підключення SSH-тунелю більше не існує.</value>
+  </data>
+  <data name="MainTabMoved" xml:space="preserve">
+    <value>Вкладку «{tab}» переміщено на позицію {position, number} з {count, number}.</value>
+  </data>
+  <data name="MainTerminalAddNeedsLocal" xml:space="preserve">
+    <value>Відкрийте робочий простір із локальним підключенням, перш ніж додавати панель термінала.</value>
+  </data>
+  <data name="MainTerminalChangedBeforeSwitch" xml:space="preserve">
+    <value>Термінал змінився до того, як вдалося перемкнути його підключення.</value>
+  </data>
+  <data name="MainTerminalPanelClosed" xml:space="preserve">
+    <value>Цю панель термінала вже закрито.</value>
+  </data>
+  <data name="MainTerminalSplitNeedsLocal" xml:space="preserve">
+    <value>Відкрийте робочий простір із локальним підключенням, перш ніж розділяти панель термінала.</value>
+  </data>
+  <data name="MainTerminalTitle" xml:space="preserve">
+    <value>Термінал</value>
+  </data>
+  <data name="MainTunnelPasswordNeedsSave" xml:space="preserve">
+    <value>Паролі тунелів зберігаються в {store}. Збережіть підключення, щоб використовувати тунель із паролем.</value>
+  </data>
+  <data name="MainTurnedOffInSettings" xml:space="preserve">
+    <value>Вимкнено в Налаштуваннях</value>
+  </data>
+  <data name="MainUnavailableOnPlatform" xml:space="preserve">
+    <value>Недоступно на цій платформі</value>
+  </data>
+  <data name="MainUnknownPlatform" xml:space="preserve">
+    <value>Невідома платформа</value>
+  </data>
+  <data name="MainUnsupportedEndpoint" xml:space="preserve">
+    <value>Непідтримувана кінцева точка</value>
+  </data>
+  <data name="MainUnsupportedProvider" xml:space="preserve">
+    <value>Непідтримуваний постачальник</value>
+  </data>
+  <data name="MainValidatedOnConnect" xml:space="preserve">
+    <value>Перевіряється під час підключення</value>
+  </data>
+  <data name="MainValidatedOnOpen" xml:space="preserve">
+    <value>Перевіряється під час відкриття</value>
+  </data>
+  <data name="MainVersion" xml:space="preserve">
+    <value>Версія {version}</value>
+  </data>
+  <data name="MainVersionWithBuild" xml:space="preserve">
+    <value>Версія {version} ({build})</value>
+  </data>
+  <data name="MainWorkspaceBusyRestoreAgain" xml:space="preserve">
+    <value>Цей робочий простір уже відкривається в цьому вікні, або зберігаються його налаштування ізоляції. Дочекайтеся завершення цієї операції та відновіть ще раз.</value>
+  </data>
+  <data name="MainWorkspaceBusyTryAgain" xml:space="preserve">
+    <value>Цей робочий простір уже відкривається в цьому вікні, або зберігаються його налаштування ізоляції. Дочекайтеся завершення цієї операції та спробуйте ще раз.</value>
+  </data>
+  <data name="MainWorkspaceConnectionName" xml:space="preserve">
+    <value>Робочий простір</value>
+  </data>
+  <data name="MainWorkspaceEnvironmentName" xml:space="preserve">
+    <value>Середовище робочого простору</value>
+  </data>
+  <data name="MainWorkspaceMissing" xml:space="preserve">
+    <value>Цей робочий простір більше не існує.</value>
+  </data>
+  <data name="MainWorkspaceNoDescription" xml:space="preserve">
+    <value>Без опису</value>
+  </data>
+  <data name="MainWorkspacePanelLimit" xml:space="preserve">
+    <value>{count, plural, one {Робочий простір може містити щонайбільше # панель.} few {Робочий простір може містити щонайбільше # панелі.} many {Робочий простір може містити щонайбільше # панелей.} other {Робочий простір може містити щонайбільше # панелей.}}</value>
+  </data>
+  <data name="MainWorkspacePositionUnavailable" xml:space="preserve">
+    <value>Позиція робочого простору {position, number} недоступна.</value>
+  </data>
+  <data name="MainWorkspaceSettingsChangedWhileOpening" xml:space="preserve">
+    <value>Налаштування робочого простору змінилися під час його відкриття. Спробуйте відкрити його ще раз.</value>
+  </data>
+  <data name="MainWorkspacesMenuName" xml:space="preserve">
+    <value>Робочі простори</value>
+  </data>
+  <data name="MainWslDistributionDetail" xml:space="preserve">
+    <value>Дистрибутив {distribution}</value>
+  </data>
+  <data name="MarkdownCopyLink" xml:space="preserve">
+    <value>Копіювати посилання</value>
+  </data>
+  <data name="MarkdownOpenLink" xml:space="preserve">
+    <value>Відкрити посилання</value>
+  </data>
+  <data name="McpBindingEnvironment" xml:space="preserve">
+    <value>Змінна середовища</value>
+  </data>
+  <data name="McpBindingHttpHeader" xml:space="preserve">
+    <value>HTTP-заголовок</value>
+  </data>
+  <data name="McpTestButton" xml:space="preserve">
+    <value>Перевірити</value>
+  </data>
+  <data name="McpTestingButton" xml:space="preserve">
+    <value>Перевірка…</value>
+  </data>
+  <data name="McpTransportStdio" xml:space="preserve">
+    <value>Локальний stdio</value>
+  </data>
+  <data name="McpTransportStreamableHttp" xml:space="preserve">
+    <value>Streamable HTTP</value>
+  </data>
+  <data name="NeedsAttentionCount" xml:space="preserve">
+    <value>{count, plural, one {{name}, # потребує уваги} few {{name}, # потребують уваги} many {{name}, # потребують уваги} other {{name}, # потребують уваги}}</value>
+  </data>
+  <data name="OpenFolderAsFilesDescription" xml:space="preserve">
+    <value>Переглянути цю папку</value>
+  </data>
+  <data name="OpenFolderAsListName" xml:space="preserve">
+    <value>Відкрити папку як</value>
+  </data>
+  <data name="OpenFolderAsNamedTitle" xml:space="preserve">
+    <value>Відкрити «{name}» як</value>
+  </data>
+  <data name="OpenFolderAsNotRepository" xml:space="preserve">
+    <value>Не в репозиторії Git</value>
+  </data>
+  <data name="OpenFolderAsRepositoryAt" xml:space="preserve">
+    <value>Репозиторій у {path}</value>
+  </data>
+  <data name="OpenFolderAsTerminalDescription" xml:space="preserve">
+    <value>Оболонка в цій папці</value>
+  </data>
+  <data name="OpenFolderAsTitle" xml:space="preserve">
+    <value>Відкрити папку як</value>
+  </data>
+  <data name="OpenFolderCreateWorkspace" xml:space="preserve">
+    <value>Створіть робочий простір, перш ніж відкривати папку.</value>
+  </data>
+  <data name="OpenFolderMissing" xml:space="preserve">
+    <value>За шляхом {path} немає папки.</value>
+  </data>
+  <data name="OpenFolderNoWorkspace" xml:space="preserve">
+    <value>Відкрийте робочий простір, перш ніж відкривати папку.</value>
+  </data>
+  <data name="OpenFolderNotRepository" xml:space="preserve">
+    <value>{path} не міститься в репозиторії Git.</value>
+  </data>
+  <data name="PaletteCloseName" xml:space="preserve">
+    <value>Закрити палітру команд</value>
+  </data>
+  <data name="PaletteDimmedResultsHint" xml:space="preserve">
+    <value>Приглушені результати зараз недоступні для використання.</value>
+  </data>
+  <data name="PaletteKeyHint" xml:space="preserve">
+    <value>{choose} — вибрати · {open} — відкрити · {close} — закрити</value>
+  </data>
+  <data name="PaletteListName" xml:space="preserve">
+    <value>Команди та цілі запуску</value>
+  </data>
+  <data name="PaletteNoMatch" xml:space="preserve">
+    <value>Жодна команда чи ціль запуску не відповідає запиту «{query}».</value>
+  </data>
+  <data name="PaletteNoResults" xml:space="preserve">
+    <value>Немає результатів</value>
+  </data>
+  <data name="PaletteNoResultsName" xml:space="preserve">
+    <value>Пошук у панелі запуску не дав результатів</value>
+  </data>
+  <data name="PaletteNoTargets" xml:space="preserve">
+    <value>Немає доступних команд або збережених цілей запуску.</value>
+  </data>
+  <data name="PaletteSearchName" xml:space="preserve">
+    <value>Пошук команд і цілей запуску</value>
+  </data>
+  <data name="PaletteSearchWatermark" xml:space="preserve">
+    <value>Пошук команд, підключень, екранів, робочих просторів і сеансів</value>
+  </data>
+  <data name="PanelCloseName" xml:space="preserve">
+    <value>Закрити панель</value>
+  </data>
+  <data name="PanelCollapseMenuItem" xml:space="preserve">
+    <value>Згорнути панель</value>
+  </data>
+  <data name="PanelCollapseName" xml:space="preserve">
+    <value>Згорнути цю панель</value>
+  </data>
+  <data name="PanelCollapseTooltip" xml:space="preserve">
+    <value>Згорнути панель</value>
+  </data>
+  <data name="PanelDockBackMenuItem" xml:space="preserve">
+    <value>Повернути в робочий простір</value>
+  </data>
+  <data name="PanelDockBackName" xml:space="preserve">
+    <value>Повернути цю панель у робочий простір</value>
+  </data>
+  <data name="PanelDockBackTooltip" xml:space="preserve">
+    <value>Повернути в робочий простір</value>
+  </data>
+  <data name="PanelDockHandleName" xml:space="preserve">
+    <value>Перемістити панель</value>
+  </data>
+  <data name="PanelDockHandleTooltip" xml:space="preserve">
+    <value>Перетягніть, щоб змінити порядок</value>
+  </data>
+  <data name="PanelExpandMenuItem" xml:space="preserve">
+    <value>Розгорнути панель</value>
+  </data>
+  <data name="PanelExpandName" xml:space="preserve">
+    <value>Розгорнути цю панель</value>
+  </data>
+  <data name="PanelMoreActions" xml:space="preserve">
+    <value>Інші дії з панеллю</value>
+  </data>
+  <data name="PanelMoveChangedMeanwhile" xml:space="preserve">
+    <value>Робочий простір змінився до того, як панель вдалося перемістити. Спробуйте перетягнути її ще раз.</value>
+  </data>
+  <data name="PanelMoveToTabFailed" xml:space="preserve">
+    <value>Не вдалося перемістити панель на цю вкладку. Спробуйте ще раз.</value>
+  </data>
+  <data name="PanelPopOutMenuItem" xml:space="preserve">
+    <value>Перемістити в окреме вікно</value>
+  </data>
+  <data name="PanelPopOutName" xml:space="preserve">
+    <value>Перемістити цю панель в окреме вікно</value>
+  </data>
+  <data name="PanelPopOutTooltip" xml:space="preserve">
+    <value>Перемістити в окреме вікно</value>
+  </data>
+  <data name="PanelResizeName" xml:space="preserve">
+    <value>Змінити розмір цієї панелі</value>
+  </data>
+  <data name="PanelRestoreAllMenuItem" xml:space="preserve">
+    <value>Відновити всі панелі</value>
+  </data>
+  <data name="PanelRestoreAllName" xml:space="preserve">
+    <value>Відновити всі панелі</value>
+  </data>
+  <data name="PanelSplitHorizontalMenuItem" xml:space="preserve">
+    <value>Розділити ліворуч і праворуч</value>
+  </data>
+  <data name="PanelSplitHorizontalName" xml:space="preserve">
+    <value>Розділити цю панель ліворуч і праворуч</value>
+  </data>
+  <data name="PanelSplitHorizontalTooltip" xml:space="preserve">
+    <value>Розділити ліворуч/праворуч</value>
+  </data>
+  <data name="PanelSplitVerticalMenuItem" xml:space="preserve">
+    <value>Розділити згори та знизу</value>
+  </data>
+  <data name="PanelSplitVerticalName" xml:space="preserve">
+    <value>Розділити цю панель згори та знизу</value>
+  </data>
+  <data name="PanelSplitVerticalTooltip" xml:space="preserve">
+    <value>Розділити згори/знизу</value>
+  </data>
+  <data name="PanelTypeBrowser" xml:space="preserve">
+    <value>Браузер</value>
+  </data>
+  <data name="PanelTypeBrowserDescription" xml:space="preserve">
+    <value>Вебсторінки на панелі поруч із вашою роботою</value>
+  </data>
+  <data name="PanelTypeDatabase" xml:space="preserve">
+    <value>База даних</value>
+  </data>
+  <data name="PanelTypeDatabaseDescription" xml:space="preserve">
+    <value>Запити до SQLite, PostgreSQL або MySQL</value>
+  </data>
+  <data name="PanelTypeDockerDescription" xml:space="preserve">
+    <value>Контейнери, образи, томи та мережі</value>
+  </data>
+  <data name="PanelTypeFiles" xml:space="preserve">
+    <value>Файли</value>
+  </data>
+  <data name="PanelTypeFilesDescription" xml:space="preserve">
+    <value>Перегляд файлів тут або на збереженому підключенні</value>
+  </data>
+  <data name="PanelTypeGitDescription" xml:space="preserve">
+    <value>Індексація, коміти та перегляд історії</value>
+  </data>
+  <data name="PanelTypeKubernetesDescription" xml:space="preserve">
+    <value>Ресурси кластера, маніфести та журнали подів</value>
+  </data>
+  <data name="PanelTypeProcesses" xml:space="preserve">
+    <value>Процеси</value>
+  </data>
+  <data name="PanelTypeProcessesDescription" xml:space="preserve">
+    <value>Спостереження за процесами, що працюють на цьому комп'ютері</value>
+  </data>
+  <data name="PanelTypeStatistics" xml:space="preserve">
+    <value>Статистика</value>
+  </data>
+  <data name="PanelTypeStatisticsDescription" xml:space="preserve">
+    <value>Використання CPU, пам'яті, диска та мережі в реальному часі</value>
+  </data>
+  <data name="PanelTypeTerminal" xml:space="preserve">
+    <value>Термінал</value>
+  </data>
+  <data name="PanelTypeTerminalDescription" xml:space="preserve">
+    <value>Ваша типова оболонка на цьому комп'ютері</value>
+  </data>
+  <data name="PanelUnreadNotificationTooltip" xml:space="preserve">
+    <value>У цій панелі є непрочитане сповіщення</value>
+  </data>
+  <data name="PathFieldChooseFileName" xml:space="preserve">
+    <value>Виберіть файл</value>
+  </data>
+  <data name="PathFieldChooseFolderName" xml:space="preserve">
+    <value>Виберіть папку</value>
+  </data>
+  <data name="PathFieldChooseNamed" xml:space="preserve">
+    <value>Вибрати {name}</value>
+  </data>
+  <data name="PathFieldFilePickerTitle" xml:space="preserve">
+    <value>Вибір файлу</value>
+  </data>
+  <data name="PathFieldFolderPickerTitle" xml:space="preserve">
+    <value>Вибір папки</value>
+  </data>
+  <data name="PlaceholderPanelCloseName" xml:space="preserve">
+    <value>Закрити нову панель</value>
+  </data>
+  <data name="PlaceholderPanelName" xml:space="preserve">
+    <value>Нова панель</value>
+  </data>
+  <data name="PortRequirement" xml:space="preserve">
+    <value>Порт має бути числом від 1 до 65535.</value>
+  </data>
+  <data name="RecentSessionGone" xml:space="preserve">
+    <value>Ця нещодавня сесія більше недоступна.</value>
+  </data>
+  <data name="RecoveryAlreadyRemoved" xml:space="preserve">
+    <value>{subject, select, run {Збережене відновлення} other {Збережені дані відновлення}} вже видалено.</value>
+  </data>
+  <data name="RecoveryClearAllButton" xml:space="preserve">
+    <value>Очистити все…</value>
+  </data>
+  <data name="RecoveryClearAllName" xml:space="preserve">
+    <value>Очистити всі попередні дані відновлення після збою</value>
+  </data>
+  <data name="RecoveryClearFailed" xml:space="preserve">
+    <value>Asura не вдалося очистити {subject, select, run {збережене відновлення} other {збережені дані відновлення}}. Спробуйте ще раз.</value>
+  </data>
+  <data name="RecoveryClearSnapshotButton" xml:space="preserve">
+    <value>Очистити…</value>
+  </data>
+  <data name="RecoveryClearSnapshotButton2" xml:space="preserve">
+    <value>Очистити знімок</value>
+  </data>
+  <data name="RecoveryClearSnapshotDetail" xml:space="preserve">
+    <value>{count, plural, one {# знімок з одного попереднього запуску буде видалено назавжди.} few {# знімки з одного попереднього запуску буде видалено назавжди.} many {# знімків з одного попереднього запуску буде видалено назавжди.} other {# знімків з одного попереднього запуску буде видалено назавжди.}}</value>
+  </data>
+  <data name="RecoveryClearSnapshotTitle" xml:space="preserve">
+    <value>Очистити цей знімок відновлення?</value>
+  </data>
+  <data name="RecoveryClearedReloadFailed" xml:space="preserve">
+    <value>{status} Asura не вдалося завантажити відомості про решту даних відновлення. Оновіть, щоб спробувати ще раз.</value>
+  </data>
+  <data name="RecoveryClearedReloading" xml:space="preserve">
+    <value>{status} Завантаження решти метаданих відновлення…</value>
+  </data>
+  <data name="RecoveryClearing" xml:space="preserve">
+    <value>Очищення {subject, select, run {збереженого відновлення} other {збережених даних відновлення}}…</value>
+  </data>
+  <data name="RecoveryDescription" xml:space="preserve">
+    <value>Переглядайте знімки відновлення з попередніх запусків.</value>
+  </data>
+  <data name="RecoveryEmptyBody" xml:space="preserve">
+    <value>Власний знімок цього запуску захищено, тому його немає у списку.</value>
+  </data>
+  <data name="RecoveryEmptyHeading" xml:space="preserve">
+    <value>Немає знімків із попередніх запусків</value>
+  </data>
+  <data name="RecoveryFootnote" xml:space="preserve">
+    <value>Asura зберігає їх, щоб повторно відкрити вашу роботу після збою. Власний знімок цього запуску не показано у списку.</value>
+  </data>
+  <data name="RecoveryHeading" xml:space="preserve">
+    <value>Дані відновлення після збою</value>
+  </data>
+  <data name="RecoveryInventory" xml:space="preserve">
+    <value>{snapshots, plural, one {# знімок} few {# знімки} many {# знімків} other {# знімків}} з {runs, plural, one {# попереднього запуску} few {# попередніх запусків} many {# попередніх запусків} other {# попередніх запусків}}.</value>
+  </data>
+  <data name="RecoveryInventoryPartial" xml:space="preserve">
+    <value>Показано {snapshots, plural, one {# знімок} few {# знімки} many {# знімків} other {# знімків}} з {runs, plural, one {# найновішого попереднього запуску} few {# найновіших попередніх запусків} many {# найновіших попередніх запусків} other {# найновіших попередніх запусків}}. Старіші запуски відновлення також збережено.</value>
+  </data>
+  <data name="RecoveryLoadFailed" xml:space="preserve">
+    <value>Asura не вдалося завантажити відомості про дані відновлення після збою. Спробуйте ще раз.</value>
+  </data>
+  <data name="RecoveryLoadFailedBody" xml:space="preserve">
+    <value>Нічого не було видалено. Натисніть «Оновити», щоб спробувати ще раз.</value>
+  </data>
+  <data name="RecoveryLoadFailedHeading" xml:space="preserve">
+    <value>Не вдалося завантажити знімки відновлення</value>
+  </data>
+  <data name="RecoveryLoadingBody" xml:space="preserve">
+    <value>Власний знімок цього запуску залишається захищеним, доки завантажуються попередні.</value>
+  </data>
+  <data name="RecoveryLoadingHeading" xml:space="preserve">
+    <value>Завантаження знімків відновлення…</value>
+  </data>
+  <data name="RecoveryLoadingMetadata" xml:space="preserve">
+    <value>Завантаження збережених метаданих відновлення…</value>
+  </data>
+  <data name="RecoveryMetadataUnavailable" xml:space="preserve">
+    <value>Метадані відновлення після збою недоступні. Дані відновлення не змінено.</value>
+  </data>
+  <data name="RecoveryNoData" xml:space="preserve">
+    <value>Немає збережених даних відновлення після збою з попередніх запусків.</value>
+  </data>
+  <data name="RecoveryOperationCanceled" xml:space="preserve">
+    <value>Операцію з даними відновлення скасовано.</value>
+  </data>
+  <data name="RecoveryRefreshName" xml:space="preserve">
+    <value>Оновити дані відновлення після збою</value>
+  </data>
+  <data name="RecoveryRunClearName" xml:space="preserve">
+    <value>Очистити збережене відновлення {number}</value>
+  </data>
+  <data name="RecoveryRunLastSaved" xml:space="preserve">
+    <value>Востаннє збережено {date}</value>
+  </data>
+  <data name="RecoveryRunTitle" xml:space="preserve">
+    <value>Збережене відновлення {number}</value>
+  </data>
+  <data name="RecoveryStatusName" xml:space="preserve">
+    <value>Стан даних відновлення після збою: {status}</value>
+  </data>
+  <data name="RouteDirect" xml:space="preserve">
+    <value>Прямий</value>
+  </data>
+  <data name="RouteKindMissing" xml:space="preserve">
+    <value>Відсутній</value>
+  </data>
+  <data name="RouteKindProxy" xml:space="preserve">
+    <value>Проксі</value>
+  </data>
+  <data name="RouteMissingDetail" xml:space="preserve">
+    <value>Видаліть цей недоступний маршрут перед збереженням.</value>
+  </data>
+  <data name="RouteMissingName" xml:space="preserve">
+    <value>Відсутній маршрут ({id})</value>
+  </data>
+  <data name="RouteOpenVpnSummary" xml:space="preserve">
+    <value>Профіль OpenVPN із {store}</value>
+  </data>
+  <data name="RouteRemoveMissingFirst" xml:space="preserve">
+    <value>Видаліть відсутні маршрути, а потім виберіть доступний маршрут перед збереженням.</value>
+  </data>
+  <data name="RouteSummaryDirect" xml:space="preserve">
+    <value>Трафік підключається напряму.</value>
+  </data>
+  <data name="RouteSummaryUses" xml:space="preserve">
+    <value>Трафік використовує {name}.</value>
+  </data>
+  <data name="RouteTailscaleSummary" xml:space="preserve">
+    <value>Вихідний вузол {node}</value>
+  </data>
+  <data name="RouteWireGuardSummary" xml:space="preserve">
+    <value>Конфігурація WireGuard із {store}</value>
+  </data>
+  <data name="RunningInQuickTerminal" xml:space="preserve">
+    <value> у Швидкому терміналі</value>
+  </data>
+  <data name="RunningInWindows" xml:space="preserve">
+    <value>{count, plural, one { у # вікні} few { у # вікнах} many { у # вікнах} other { у # вікнах}}</value>
+  </data>
+  <data name="RunningInWindowsAndQuickTerminal" xml:space="preserve">
+    <value>{count, plural, one { у # вікні та Швидкому терміналі} few { у # вікнах та Швидкому терміналі} many { у # вікнах та Швидкому терміналі} other { у # вікнах та Швидкому терміналі}}</value>
+  </data>
+  <data name="SaveChangesInvalidDetail" xml:space="preserve">
+    <value>Ці зміни ще не можна зберегти: {problems}</value>
+  </data>
+  <data name="SaveChangesLostDetail" xml:space="preserve">
+    <value>Ваші зміни буде втрачено, якщо ви їх не збережете.</value>
+  </data>
+  <data name="SaveFailureNoPermission" xml:space="preserve">
+    <value>Asura не має дозволу на збереження в цьому місці. Виберіть іншу папку.</value>
+  </data>
+  <data name="SaveFailureUnsupportedLocation" xml:space="preserve">
+    <value>Asura не може зберегти файл у це розташування. Виберіть папку на цьому комп’ютері.</value>
+  </data>
+  <data name="SaveFailureWriteFailed" xml:space="preserve">
+    <value>Не вдалося записати файл. Перевірте наявність вільного місця на диску та спробуйте ще раз.</value>
+  </data>
+  <data name="SearchFieldClearName" xml:space="preserve">
+    <value>Очистити пошук</value>
+  </data>
+  <data name="SessionCloseFailed" xml:space="preserve">
+    <value>Не вдалося закрити сесію, тому вона досі відкрита. Спробуйте закрити її ще раз.</value>
+  </data>
+  <data name="SessionCloseNeedsConfirmation" xml:space="preserve">
+    <value>У сесії досі триває робота, тому її не було закрито. Закрийте її ще раз, щоб підтвердити.</value>
+  </data>
+  <data name="SessionsStillRunning" xml:space="preserve">
+    <value>{count, plural, one {# сесія{place} все ще працює.} few {# сесії{place} все ще працюють.} many {# сесій{place} все ще працюють.} other {# сесій{place} все ще працюють.}}</value>
+  </data>
+  <data name="ShortcutsDiscardOnClose" xml:space="preserve">
+    <value>Незбережені комбінації клавіш, префікс і вирішення конфліктів буде втрачено, коли {closing, select, quit {Asura завершить роботу} other {це вікно закриється}}.</value>
+  </data>
+  <data name="ShortcutsDiscardTitle" xml:space="preserve">
+    <value>Скасувати зміни комбінацій клавіш?</value>
+  </data>
+  <data name="SingleInstanceActivationCanceled" xml:space="preserve">
+    <value>Активацію програми скасовано.</value>
+  </data>
+  <data name="SingleInstanceActivationUnavailable" xml:space="preserve">
+    <value>Інший процес Asura досі тримає ваш профіль відкритим і не відповідає. Завершіть його в Моніторі активності, а потім спробуйте ще раз.</value>
+  </data>
+  <data name="SingleInstanceProfileUnavailable" xml:space="preserve">
+    <value>Asura не вдалося відкрити папку, де зберігається ваш профіль. Перевірте, чи доступний її диск, і спробуйте ще раз.</value>
+  </data>
+  <data name="SliderRangeHelp" xml:space="preserve">
+    <value>Від {start} до {end}</value>
+  </data>
+  <data name="StartupAuditTrailUnavailable" xml:space="preserve">
+    <value>Локальний журнал аудиту агента недоступний або недійсний.</value>
+  </data>
+  <data name="StartupCatalogUnavailable" xml:space="preserve">
+    <value>Збережені підключення та робочі простори недоступні ({code}).</value>
+  </data>
+  <data name="StartupChooseRecoveryTitle" xml:space="preserve">
+    <value>Виберіть робочий простір для відновлення</value>
+  </data>
+  <data name="StartupLocalDataUnavailable" xml:space="preserve">
+    <value>Локальні дані програми недоступні ({code}).</value>
+  </data>
+  <data name="StartupLocalVaultUnreadable" xml:space="preserve">
+    <value>Asura не вдалося прочитати це локальне сховище. Перевірте файли профілю або відновіть їх із резервної копії, а потім знову відкрийте Asura.</value>
+  </data>
+  <data name="StartupOpenFolderFailed" xml:space="preserve">
+    <value>Не вдалося запустити Asura для відкриття папки.</value>
+  </data>
+  <data name="StartupOpenRecoveryAutomationName" xml:space="preserve">
+    <value>Відкрити окремий робочий простір відновлення</value>
+  </data>
+  <data name="StartupOpenRecoveryButton" xml:space="preserve">
+    <value>Відкрити робочий простір відновлення</value>
+  </data>
+  <data name="StartupProfileFailedTitle" xml:space="preserve">
+    <value>Asura не вдалося відкрити цей профіль</value>
+  </data>
+  <data name="StartupProfileKeptDetail" xml:space="preserve">
+    <value>Ваш збережений профіль не втрачено. Ви можете спробувати ще раз або скористатися окремим робочим простором відновлення. Виконана там робота зберігається окремо.</value>
+  </data>
+  <data name="StartupQuitAutomationName" xml:space="preserve">
+    <value>Вийти з Asura</value>
+  </data>
+  <data name="StartupRecoverTitle" xml:space="preserve">
+    <value>Asura потребує відновлення</value>
+  </data>
+  <data name="StartupRecoveryLaunchFailed" xml:space="preserve">
+    <value>Asura не вдалося відкрити ще одне вікно. Перевірте наявність вільного місця на диску та доступ до програми, а потім спробуйте ще раз.</value>
+  </data>
+  <data name="StartupRecoveryWindowQualifier" xml:space="preserve">
+    <value>Робочий простір відновлення</value>
+  </data>
+  <data name="StartupSavedDataFailed" xml:space="preserve">
+    <value>Не вдалося відкрити збережені дані. Ваш профіль збережено. Спробуйте ще раз або скористайтеся окремим робочим простором відновлення.</value>
+  </data>
+  <data name="StartupSelectedWorkspaceFailedDetail" xml:space="preserve">
+    <value>Не вдалося відкрити вибраний робочий простір. Ваші збережені дані не втрачено.</value>
+  </data>
+  <data name="StartupTryAgainAutomationName" xml:space="preserve">
+    <value>Спробувати відкрити збережений профіль ще раз</value>
+  </data>
+  <data name="StartupWorkspaceFailed" xml:space="preserve">
+    <value>Не вдалося відкрити робочий простір. Спробуйте ще раз або скористайтеся окремим робочим простором відновлення.</value>
+  </data>
+  <data name="StartupWorkspaceHasSavedData" xml:space="preserve">
+    <value>Цей робочий простір уже містить збережені дані. Відновіть його початкове сховище секретів або заголовок локального сховища, а потім знову відкрийте Asura.</value>
+  </data>
+  <data name="StartupWorkspaceStoppedDetail" xml:space="preserve">
+    <value>Робочий простір несподівано зупинився. Ваш збережений профіль не втрачено.</value>
+  </data>
+  <data name="StateConflict" xml:space="preserve">
+    <value>Конфлікт</value>
+  </data>
+  <data name="StateDestructive" xml:space="preserve">
+    <value>Небезпечна дія</value>
+  </data>
+  <data name="StateEmpty" xml:space="preserve">
+    <value>Порожньо</value>
+  </data>
+  <data name="StateFailed" xml:space="preserve">
+    <value>Помилка</value>
+  </data>
+  <data name="StateNoResults" xml:space="preserve">
+    <value>Немає результатів</value>
+  </data>
+  <data name="StateOffline" xml:space="preserve">
+    <value>Офлайн</value>
+  </data>
+  <data name="StatePartial" xml:space="preserve">
+    <value>Виконано частково</value>
+  </data>
+  <data name="StatePermissionRequired" xml:space="preserve">
+    <value>Потрібен дозвіл</value>
+  </data>
+  <data name="StateRetry" xml:space="preserve">
+    <value>Можна повторити</value>
+  </data>
+  <data name="StateStale" xml:space="preserve">
+    <value>Застарілі дані</value>
+  </data>
+  <data name="StateUnsupported" xml:space="preserve">
+    <value>Не підтримується</value>
+  </data>
+  <data name="SwatchPickerOtherColorGenericName" xml:space="preserve">
+    <value>Будь-який інший колір</value>
+  </data>
+  <data name="SwatchPickerOtherColorTooltip" xml:space="preserve">
+    <value>Будь-який інший колір</value>
+  </data>
+  <data name="SwatchPickerOtherWorkspaceColorName" xml:space="preserve">
+    <value>Будь-який інший колір робочого простору</value>
+  </data>
+  <data name="SwatchPickerSampleColorGenericName" xml:space="preserve">
+    <value>Вибрати колір з екрана</value>
+  </data>
+  <data name="SwatchPickerSampleColorTooltip" xml:space="preserve">
+    <value>Вибрати колір з екрана</value>
+  </data>
+  <data name="SwatchPickerSampleWorkspaceColorName" xml:space="preserve">
+    <value>Вибрати колір робочого простору з екрана</value>
+  </data>
+  <data name="TabButtonHelp" xml:space="preserve">
+    <value>Перетягніть, щоб змінити порядок, або натисніть середньою кнопкою миші, щоб закрити. Відкрийте контекстне меню, щоб перейменувати, змінити значок, перемістити або закрити вкладку.</value>
+  </data>
+  <data name="TabCloseButtonHelp" xml:space="preserve">
+    <value>Закриває цю вкладку. Якщо у вкладці є активні сесії, з’явиться запит на підтвердження.</value>
+  </data>
+  <data name="TabCloseName" xml:space="preserve">
+    <value>Закрити {title}</value>
+  </data>
+  <data name="TabDragGhostAction" xml:space="preserve">
+    <value>Перемістити вкладку</value>
+  </data>
+  <data name="TabIconNeedsTabBar" xml:space="preserve">
+    <value>Покажіть панель вкладок, щоб змінити значок вкладки.</value>
+  </data>
+  <data name="TabIconTooltip" xml:space="preserve">
+    <value>Двічі клацніть, щоб змінити значок</value>
+  </data>
+  <data name="TabMenuChangeIcon" xml:space="preserve">
+    <value>Змінити значок…</value>
+  </data>
+  <data name="TabMenuClose" xml:space="preserve">
+    <value>Закрити вкладку</value>
+  </data>
+  <data name="TabMenuCloseOthers" xml:space="preserve">
+    <value>Закрити інші вкладки</value>
+  </data>
+  <data name="TabMenuLastTabHint" xml:space="preserve">
+    <value>Робочий простір зберігає останню вкладку</value>
+  </data>
+  <data name="TabMenuLastTabTooltip" xml:space="preserve">
+    <value>Робочий простір зберігає останню вкладку</value>
+  </data>
+  <data name="TabMenuMoveToNewWindow" xml:space="preserve">
+    <value>Перемістити в нове вікно</value>
+  </data>
+  <data name="TabMenuMoveToWorkspace" xml:space="preserve">
+    <value>Перемістити в робочий простір</value>
+  </data>
+  <data name="TabMenuNoOtherWorkspaces" xml:space="preserve">
+    <value>Немає інших відкритих робочих просторів</value>
+  </data>
+  <data name="TabMenuRename" xml:space="preserve">
+    <value>Перейменувати вкладку…</value>
+  </data>
+  <data name="TabMoveFailed" xml:space="preserve">
+    <value>Не вдалося перемістити туди вкладку. Спробуйте ще раз.</value>
+  </data>
+  <data name="TabMoveToNewWindowFailed" xml:space="preserve">
+    <value>Asura не вдалося перемістити вкладку в нове вікно. Спробуйте ще раз.</value>
+  </data>
+  <data name="TabNameEditorName" xml:space="preserve">
+    <value>Назва вкладки</value>
+  </data>
+  <data name="TabStripOpenTabsName" xml:space="preserve">
+    <value>Відкриті вкладки</value>
+  </data>
+  <data name="TabStripShowAllTabs" xml:space="preserve">
+    <value>Показати всі вкладки</value>
+  </data>
+  <data name="TabStripTabsName" xml:space="preserve">
+    <value>Вкладки</value>
+  </data>
+  <data name="TerminalTranslucencyEnabled" xml:space="preserve">
+    <value>Дозволити матеріалу вікна просвічувати крізь термінали відповідно до непрозорості фону.</value>
+  </data>
+  <data name="TerminalTranslucencyHighContrast" xml:space="preserve">
+    <value>Недоступно, доки ввімкнено параметр «Збільшити контрастність».</value>
+  </data>
+  <data name="TerminalTranslucencyNotRequested" xml:space="preserve">
+    <value>Недоступно, доки напівпрозорість вікна вимкнено.</value>
+  </data>
+  <data name="TerminalTranslucencyReducedTransparency" xml:space="preserve">
+    <value>Недоступно, доки ввімкнено параметр «Зменшити прозорість».</value>
+  </data>
+  <data name="TerminalTranslucencyUnsupported" xml:space="preserve">
+    <value>Недоступно, оскільки ця система не підтримує напівпрозорість вікна.</value>
+  </data>
+  <data name="WorkspaceCardAgentActive" xml:space="preserve">
+    <value>У цьому робочому просторі активний ШІ-агент</value>
+  </data>
+  <data name="WorkspaceCardIsolationEnabled" xml:space="preserve">
+    <value>Ізоляцію робочого простору ввімкнено</value>
+  </data>
+  <data name="WorkspaceCardOpenName" xml:space="preserve">
+    <value>Відкрити цей робочий простір</value>
+  </data>
+  <data name="WorkspaceCardSaveLayout" xml:space="preserve">
+    <value>Зберегти макет робочого простору</value>
+  </data>
+  <data name="WorkspaceCardTerminateName" xml:space="preserve">
+    <value>Завершити цей робочий простір</value>
+  </data>
+  <data name="WorkspaceCardTerminateTooltip" xml:space="preserve">
+    <value>Завершити цей робочий простір і все, що в ньому виконується</value>
+  </data>
+  <data name="WorkspaceDiscardChangesMessage" xml:space="preserve">
+    <value>Незбережені порядок робочих просторів, вкладки, панелі та налаштування запуску буде втрачено.</value>
+  </data>
+  <data name="WorkspaceDiscardChangesTitle" xml:space="preserve">
+    <value>Скасувати зміни робочого простору?</value>
+  </data>
+  <data name="WorkspaceDiscardInvalidChanges" xml:space="preserve">
+    <value>Ці зміни ще не можна зберегти, і перемикання робочих просторів призведе до їх втрати.
+
+{problems}</value>
+  </data>
+  <data name="WorkspaceDiscardOnClose" xml:space="preserve">
+    <value>Незбережені порядок робочих просторів, вкладки, панелі та налаштування запуску буде втрачено, коли {closing, select, quit {Asura завершить роботу} other {це вікно закриється}}.</value>
+  </data>
+  <data name="WorkspaceIsolationChangeCanceled" xml:space="preserve">
+    <value>Зміну ізоляції робочого простору скасовано.</value>
+  </data>
+  <data name="WorkspaceSaveBeforeRecreate" xml:space="preserve">
+    <value>Збережіть зміни робочого простору перед повторним створенням його середовища.</value>
+  </data>
+  <data name="WorkspaceStartCancelName" xml:space="preserve">
+    <value>Скасувати запуск робочого простору</value>
+  </data>
+</root>

@@ -1,0 +1,2286 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="AddAnyConnectPasswordTitle" xml:space="preserve">
+    <value>Tambah Kata Sandi AnyConnect</value>
+  </data>
+  <data name="AddClientCertificateTitle" xml:space="preserve">
+    <value>Tambah Sertifikat Klien</value>
+  </data>
+  <data name="AddCredentialTitle" xml:space="preserve">
+    <value>Tambah Kredensial</value>
+  </data>
+  <data name="AddCredentialToRouteButton" xml:space="preserve">
+    <value>Tambahkan ke Rute</value>
+  </data>
+  <data name="AddCredentialToRouteButtonName" xml:space="preserve">
+    <value>Tambahkan kredensial ke rute</value>
+  </data>
+  <data name="AddEllipsis" xml:space="preserve">
+    <value>Tambah…</value>
+  </data>
+  <data name="AddNewCredentialName" xml:space="preserve">
+    <value>Tambah {label} baru</value>
+  </data>
+  <data name="AddOpenVpnPasswordTitle" xml:space="preserve">
+    <value>Tambah Kata Sandi OpenVPN</value>
+  </data>
+  <data name="AddOpenVpnProfileTitle" xml:space="preserve">
+    <value>Tambah Profil OpenVPN</value>
+  </data>
+  <data name="AddPrivateKeyTitle" xml:space="preserve">
+    <value>Tambah Kunci Privat</value>
+  </data>
+  <data name="AddProxyPasswordTitle" xml:space="preserve">
+    <value>Tambah Kata Sandi Proksi</value>
+  </data>
+  <data name="AddTailscaleAuthKeyTitle" xml:space="preserve">
+    <value>Tambah Auth Key Tailscale</value>
+  </data>
+  <data name="AddWireGuardConfigurationTitle" xml:space="preserve">
+    <value>Tambah Konfigurasi WireGuard</value>
+  </data>
+  <data name="AiProviderUnauthenticated" xml:space="preserve">
+    <value>Penyedia ini dikonfigurasi untuk akses lokal tanpa autentikasi.</value>
+  </data>
+  <data name="AllowUnencryptedHttpCheckBox" xml:space="preserve">
+    <value>Izinkan HTTP tidak terenkripsi</value>
+  </data>
+  <data name="AnyConnectAuthenticationGroupFieldName" xml:space="preserve">
+    <value>Grup autentikasi AnyConnect</value>
+  </data>
+  <data name="AnyConnectAuthenticationGroupHint" xml:space="preserve">
+    <value>Grup gateway opsional.</value>
+  </data>
+  <data name="AnyConnectAuthenticationGroupLabel" xml:space="preserve">
+    <value>Grup autentikasi</value>
+  </data>
+  <data name="AnyConnectClientCertificateLabel" xml:space="preserve">
+    <value>Sertifikat klien</value>
+  </data>
+  <data name="AnyConnectGatewayFieldName" xml:space="preserve">
+    <value>Gateway AnyConnect</value>
+  </data>
+  <data name="AnyConnectGatewayHint" xml:space="preserve">
+    <value>URL HTTPS absolut.</value>
+  </data>
+  <data name="AnyConnectGatewayLabel" xml:space="preserve">
+    <value>Gateway</value>
+  </data>
+  <data name="AnyConnectUsernameFieldName" xml:space="preserve">
+    <value>Nama pengguna AnyConnect</value>
+  </data>
+  <data name="AuthenticationLabel" xml:space="preserve">
+    <value>Autentikasi</value>
+  </data>
+  <data name="CancelCredentialDraftButtonName" xml:space="preserve">
+    <value>Batalkan penambahan kredensial</value>
+  </data>
+  <data name="CancelTestBeforeAddingRoute" xml:space="preserve">
+    <value>Batalkan pengujian sebelum menambahkan rute lain.</value>
+  </data>
+  <data name="CancelTestBeforeChangingCredentials" xml:space="preserve">
+    <value>Batalkan pengujian sebelum mengubah kredensial.</value>
+  </data>
+  <data name="CancelTestBeforeDeletingRoute" xml:space="preserve">
+    <value>Batalkan pengujian sebelum menghapus rute.</value>
+  </data>
+  <data name="CancelTestBeforeEditingRoute" xml:space="preserve">
+    <value>Batalkan pengujian sebelum mengedit rute lain.</value>
+  </data>
+  <data name="CancelTestBeforeSavingRoute" xml:space="preserve">
+    <value>Batalkan pengujian sebelum menyimpan rute.</value>
+  </data>
+  <data name="CancelTestButton" xml:space="preserve">
+    <value>Batalkan Pengujian</value>
+  </data>
+  <data name="CatalogConnectsThroughOwned" xml:space="preserve">
+    <value>Koneksi ini terhubung melalui “{connection}”, yang hanya dapat digunakan oleh ruang kerja “{workspace}”. Pindahkan “{connection}” terlebih dahulu, atau pilih koneksi lain.</value>
+  </data>
+  <data name="CatalogNetworkRouteMissing" xml:space="preserve">
+    <value>Pengaturan jaringan menggunakan rute yang sudah tidak ada. Pilih rute lain.</value>
+  </data>
+  <data name="CatalogNetworkSettingsDamaged" xml:space="preserve">
+    <value>Pengaturan jaringan Asura rusak dan tidak dapat dibaca.</value>
+  </data>
+  <data name="CatalogNetworkSettingsUndeletable" xml:space="preserve">
+    <value>Pengaturan jaringan Asura selalu ada dan tidak dapat dihapus.</value>
+  </data>
+  <data name="CatalogOnlyConnectionsAndRoutes" xml:space="preserve">
+    <value>Hanya koneksi dan rute yang dapat dimiliki oleh ruang kerja.</value>
+  </data>
+  <data name="CatalogRouteInUse" xml:space="preserve">
+    <value>Rute default atau pengaturan jaringan suatu ruang kerja menggunakan rute ini, sehingga tidak dapat dihapus.</value>
+  </data>
+  <data name="CatalogRouteOfferedElsewhere" xml:space="preserve">
+    <value>Ruang kerja “{workspace}” menawarkan “{route}”. Batalkan pilihannya di pengaturan Jaringan ruang kerja tersebut terlebih dahulu.</value>
+  </data>
+  <data name="CatalogRouteOwnedElsewhere" xml:space="preserve">
+    <value>Hanya ruang kerja “{workspace}” yang dapat menggunakan rute “{route}”. Pilih rute lain, atau bagikan “{route}” ke semua ruang kerja.</value>
+  </data>
+  <data name="CatalogTunnelMissing" xml:space="preserve">
+    <value>Koneksi tunnel sudah tidak ada. Pilih koneksi lain.</value>
+  </data>
+  <data name="CheckingSecretStore" xml:space="preserve">
+    <value>Memeriksa {store}…</value>
+  </data>
+  <data name="CheckingStoredCredentialOption" xml:space="preserve">
+    <value>Memeriksa kredensial tersimpan…</value>
+  </data>
+  <data name="ChooseCredentialOption" xml:space="preserve">
+    <value>Pilih kredensial</value>
+  </data>
+  <data name="ChooseDatabaseFileButtonName" xml:space="preserve">
+    <value>Pilih file database</value>
+  </data>
+  <data name="ChooseDatabaseFilePickerTitle" xml:space="preserve">
+    <value>Pilih Database {driver}</value>
+  </data>
+  <data name="ChooseExistingAiProviderForCredential" xml:space="preserve">
+    <value>Pilih profil penyedia AI yang ada untuk kredensial ini.</value>
+  </data>
+  <data name="ChooseExistingConnectionForCredential" xml:space="preserve">
+    <value>Pilih koneksi yang ada untuk kredensial ini.</value>
+  </data>
+  <data name="ChooseExistingFileProviderForCredential" xml:space="preserve">
+    <value>Pilih profil penyedia file yang ada untuk kredensial ini.</value>
+  </data>
+  <data name="ChooseKubeconfigFilePickerTitle" xml:space="preserve">
+    <value>Pilih File Kubeconfig</value>
+  </data>
+  <data name="ChooseRepositoryPickerTitle" xml:space="preserve">
+    <value>Pilih Repositori</value>
+  </data>
+  <data name="ChooseRouteOrDirect" xml:space="preserve">
+    <value>Pilih rute, atau pilih Langsung.</value>
+  </data>
+  <data name="ChooseShellPickerTitle" xml:space="preserve">
+    <value>Pilih Shell</value>
+  </data>
+  <data name="ChooseWorkingDirectoryPickerTitle" xml:space="preserve">
+    <value>Pilih Direktori Kerja</value>
+  </data>
+  <data name="CloseFolderBrowserButtonName" xml:space="preserve">
+    <value>Tutup penjelajah folder</value>
+  </data>
+  <data name="ConfigurationValidatedStatus" xml:space="preserve">
+    <value>Konfigurasi tervalidasi</value>
+  </data>
+  <data name="ConnectInWorkspaceFirstDetail" xml:space="preserve">
+    <value>Belum ada ruang kerja yang terhubung melalui rute dengan pengaturan ini. Simpan rute dan hubungkan dari ruang kerja untuk masuk, lalu uji di sini. Pengujian tidak akan membuat perangkat Tailscale baru.</value>
+  </data>
+  <data name="ConnectInWorkspaceFirstStatus" xml:space="preserve">
+    <value>Hubungkan di ruang kerja terlebih dahulu</value>
+  </data>
+  <data name="ConnectWorkspaceRouteName" xml:space="preserve">
+    <value>Hubungkan rute ruang kerja</value>
+  </data>
+  <data name="ConnectionActionsName" xml:space="preserve">
+    <value>Tindakan untuk {name}</value>
+  </data>
+  <data name="ConnectionActionsTooltip" xml:space="preserve">
+    <value>Tindakan koneksi</value>
+  </data>
+  <data name="ConnectionAuthenticationChoicePassword" xml:space="preserve">
+    <value>Kata Sandi</value>
+  </data>
+  <data name="ConnectionAuthenticationChoicePrivateKey" xml:space="preserve">
+    <value>Kunci Privat</value>
+  </data>
+  <data name="ConnectionAuthenticationChoiceSshAgent" xml:space="preserve">
+    <value>Agen SSH</value>
+  </data>
+  <data name="ConnectionAuthenticationChoiceSystemConfiguration" xml:space="preserve">
+    <value>Konfigurasi Sistem</value>
+  </data>
+  <data name="ConnectionCredentialPickerName" xml:space="preserve">
+    <value>Kredensial koneksi</value>
+  </data>
+  <data name="ConnectionCredentialStorageHint" xml:space="preserve">
+    <value>Kredensial yang disimpan tetap berada di {store} jika Anda membatalkan koneksi. Kelola di Pengaturan › Keamanan &amp; Rahasia, atau di pengaturan ruang kerja jika koneksi tersebut dimilikinya.</value>
+  </data>
+  <data name="ConnectionEditorSubtitle" xml:space="preserve">
+    <value>Konfigurasikan koneksi dan kredensialnya.</value>
+  </data>
+  <data name="ConnectionErrorAdapterUnavailable" xml:space="preserve">
+    <value>Asura tidak dapat membuka jenis koneksi ini. Pilih jenis koneksi lain.</value>
+  </data>
+  <data name="ConnectionErrorAuthenticationFailed" xml:space="preserve">
+    <value>Server tidak menerima nama pengguna, kata sandi, atau kunci tersebut.</value>
+  </data>
+  <data name="ConnectionErrorAuthenticationRequired" xml:space="preserve">
+    <value>Koneksi ini mengharuskan Anda masuk.</value>
+  </data>
+  <data name="ConnectionErrorCancelled" xml:space="preserve">
+    <value>Koneksi dibatalkan.</value>
+  </data>
+  <data name="ConnectionErrorContainerNotFound" xml:space="preserve">
+    <value>Kontainer yang dipilih tidak ada atau tidak sedang berjalan.</value>
+  </data>
+  <data name="ConnectionErrorDistributionNotFound" xml:space="preserve">
+    <value>Distribusi WSL yang dipilih belum terpasang.</value>
+  </data>
+  <data name="ConnectionErrorHostKeyChanged" xml:space="preserve">
+    <value>Kunci host server berubah sejak koneksi terakhir.</value>
+  </data>
+  <data name="ConnectionErrorHostKeyReviewExpired" xml:space="preserve">
+    <value>Waktu peninjauan kunci host habis.</value>
+  </data>
+  <data name="ConnectionErrorInvalidProfile" xml:space="preserve">
+    <value>Sebagian pengaturan koneksi ini tidak lengkap atau tidak valid.</value>
+  </data>
+  <data name="ConnectionErrorMultiplexerMissing" xml:space="preserve">
+    <value>SSH terhubung, tetapi kontinuitas terminal memerlukan tmux atau GNU Screen di host jarak jauh.</value>
+  </data>
+  <data name="ConnectionErrorMultiplexerSessionMissing" xml:space="preserve">
+    <value>SSH terhubung, tetapi Asura tidak dapat menemukan sesi tmux atau GNU Screen yang disimpan. Sesi mungkin telah berakhir, atau server mungkin telah dimulai ulang.</value>
+  </data>
+  <data name="ConnectionErrorOffline" xml:space="preserve">
+    <value>Asura tidak dapat menjangkau server. Server mungkin sedang offline, atau alamatnya mungkin salah.</value>
+  </data>
+  <data name="ConnectionErrorPermissionDenied" xml:space="preserve">
+    <value>Asura tidak memiliki izin untuk membuka koneksi ini.</value>
+  </data>
+  <data name="ConnectionErrorProcessFailed" xml:space="preserve">
+    <value>Koneksi berhenti secara tak terduga.</value>
+  </data>
+  <data name="ConnectionErrorRuntimeMissing" xml:space="preserve">
+    <value>Program yang dibutuhkan koneksi ini belum terpasang atau tidak dapat dijalankan.</value>
+  </data>
+  <data name="ConnectionErrorSecretAccessDenied" xml:space="preserve">
+    <value>{store} tidak mengizinkan Asura membaca kata sandi atau kunci yang dibutuhkan koneksi ini.</value>
+  </data>
+  <data name="ConnectionErrorSecretInvalid" xml:space="preserve">
+    <value>Kata sandi atau kunci yang dibutuhkan koneksi ini rusak atau formatnya salah.</value>
+  </data>
+  <data name="ConnectionErrorSecretNotFound" xml:space="preserve">
+    <value>Kata sandi atau kunci yang dibutuhkan koneksi ini tidak ditemukan.</value>
+  </data>
+  <data name="ConnectionErrorSecretStoreFailure" xml:space="preserve">
+    <value>{store} tidak dapat menyelesaikan permintaan.</value>
+  </data>
+  <data name="ConnectionErrorSecretStoreUnavailable" xml:space="preserve">
+    <value>Asura tidak dapat menjangkau {store}.</value>
+  </data>
+  <data name="ConnectionErrorTimeout" xml:space="preserve">
+    <value>Server tidak merespons tepat waktu.</value>
+  </data>
+  <data name="ConnectionErrorUnknownHostKey" xml:space="preserve">
+    <value>Asura belum mengenali kunci host server.</value>
+  </data>
+  <data name="ConnectionErrorUnsupportedPlatform" xml:space="preserve">
+    <value>Jenis koneksi ini tidak tersedia di komputer ini. Pilih jenis koneksi lain.</value>
+  </data>
+  <data name="ConnectionFamilyDatabase" xml:space="preserve">
+    <value>Database</value>
+  </data>
+  <data name="ConnectionFamilyFiles" xml:space="preserve">
+    <value>File</value>
+  </data>
+  <data name="ConnectionFamilyTerminal" xml:space="preserve">
+    <value>Terminal</value>
+  </data>
+  <data name="ConnectionNameFieldName" xml:space="preserve">
+    <value>Nama koneksi</value>
+  </data>
+  <data name="ConnectionNameRequired" xml:space="preserve">
+    <value>Nama koneksi wajib diisi.</value>
+  </data>
+  <data name="ConnectionNoLongerExists" xml:space="preserve">
+    <value>Koneksi tersebut sudah tidak ada.</value>
+  </data>
+  <data name="ConnectionProgressAuthenticating" xml:space="preserve">
+    <value>Mengautentikasi dengan endpoint.</value>
+  </data>
+  <data name="ConnectionProgressBuildingPlan" xml:space="preserve">
+    <value>Menyiapkan koneksi.</value>
+  </data>
+  <data name="ConnectionProgressCompleted" xml:space="preserve">
+    <value>Terhubung.</value>
+  </data>
+  <data name="ConnectionProgressDetectingRuntime" xml:space="preserve">
+    <value>Mendeteksi runtime koneksi.</value>
+  </data>
+  <data name="ConnectionProgressInspectingHostKey" xml:space="preserve">
+    <value>Memeriksa kunci host SSH jarak jauh.</value>
+  </data>
+  <data name="ConnectionProgressProbing" xml:space="preserve">
+    <value>Menguji endpoint koneksi.</value>
+  </data>
+  <data name="ConnectionProgressReconnecting" xml:space="preserve">
+    <value>Menyambungkan ulang ke endpoint.</value>
+  </data>
+  <data name="ConnectionProgressResolvingCredentials" xml:space="preserve">
+    <value>Memuat kredensial.</value>
+  </data>
+  <data name="ConnectionProgressValidating" xml:space="preserve">
+    <value>Memvalidasi profil koneksi.</value>
+  </data>
+  <data name="ConnectionSaveRefusedFallback" xml:space="preserve">
+    <value>Asura tidak dapat menyimpan koneksi dengan pengaturan ini. Periksa setiap nilai, lalu coba lagi.</value>
+  </data>
+  <data name="ConnectionSucceededStatus" xml:space="preserve">
+    <value>Koneksi berhasil</value>
+  </data>
+  <data name="ConnectionTestCanceledDetail" xml:space="preserve">
+    <value>Pengujian koneksi dibatalkan.</value>
+  </data>
+  <data name="ConnectionTestCouldNotFinish" xml:space="preserve">
+    <value>Asura tidak dapat menyelesaikan pengujian koneksi. Coba lagi.</value>
+  </data>
+  <data name="ConnectionTestCredentialsAvailable" xml:space="preserve">
+    <value>Semua kredensial yang diperlukan tersedia untuk koneksi ini.</value>
+  </data>
+  <data name="ConnectionTestHostKeyCheckOff" xml:space="preserve">
+    <value>Verifikasi kunci host dinonaktifkan secara eksplisit untuk profil ini.</value>
+  </data>
+  <data name="ConnectionTestHostKeyTrusted" xml:space="preserve">
+    <value>Kunci host SSH tepercaya disematkan dan diberlakukan untuk koneksi ini.</value>
+  </data>
+  <data name="ConnectionTestNoCredentialNeeded" xml:space="preserve">
+    <value>Profil ini tidak memerlukan kredensial tersimpan.</value>
+  </data>
+  <data name="ConnectionTestNotTestedDetail" xml:space="preserve">
+    <value>Anda dapat menyimpan tanpa menguji.</value>
+  </data>
+  <data name="ConnectionTestProfileValid" xml:space="preserve">
+    <value>Profil koneksi valid.</value>
+  </data>
+  <data name="ConnectionTestRefusedFallback" xml:space="preserve">
+    <value>Asura tidak dapat menguji koneksi dengan pengaturan ini. Periksa setiap nilai, lalu uji lagi.</value>
+  </data>
+  <data name="ConnectionTestRuntimeAvailable" xml:space="preserve">
+    <value>Runtime koneksi yang diperlukan tersedia.</value>
+  </data>
+  <data name="ConnectionTestVerifiedConfiguration" xml:space="preserve">
+    <value>Konfigurasi koneksi valid.</value>
+  </data>
+  <data name="ConnectionTestVerifiedDocker" xml:space="preserve">
+    <value>Kontainer Docker dapat dijangkau.</value>
+  </data>
+  <data name="ConnectionTestVerifiedRuntime" xml:space="preserve">
+    <value>Runtime yang diperlukan tersedia.</value>
+  </data>
+  <data name="ConnectionTestVerifiedSsh" xml:space="preserve">
+    <value>Endpoint SSH menerima autentikasi.</value>
+  </data>
+  <data name="ConnectionTestVerifiedWsl" xml:space="preserve">
+    <value>Distribusi WSL dapat dijangkau.</value>
+  </data>
+  <data name="ConnectionTypeKubeconfigContext" xml:space="preserve">
+    <value>Konteks kubeconfig</value>
+  </data>
+  <data name="ConnectionTypeLocal" xml:space="preserve">
+    <value>Lokal</value>
+  </data>
+  <data name="ConnectionTypeLocalFolder" xml:space="preserve">
+    <value>Folder lokal</value>
+  </data>
+  <data name="ConnectionTypeLocalRepository" xml:space="preserve">
+    <value>Repositori lokal</value>
+  </data>
+  <data name="ControlServerInvalid" xml:space="preserve">
+    <value>Masukkan server kontrol sebagai alamat HTTPS lengkap, seperti https://login.example.com, atau biarkan kosong.</value>
+  </data>
+  <data name="CredentialAvailableDetail" xml:space="preserve">
+    <value>{kind} · {storage} · Diperbarui {updated}</value>
+  </data>
+  <data name="CredentialDependentAiProvider" xml:space="preserve">
+    <value>penyedia AI {name}</value>
+  </data>
+  <data name="CredentialDependentBrowserProfile" xml:space="preserve">
+    <value>profil browser {name}</value>
+  </data>
+  <data name="CredentialDependentConnection" xml:space="preserve">
+    <value>koneksi {name}</value>
+  </data>
+  <data name="CredentialDependentDatabase" xml:space="preserve">
+    <value>database {name}</value>
+  </data>
+  <data name="CredentialDependentFileProvider" xml:space="preserve">
+    <value>penyedia file {name}</value>
+  </data>
+  <data name="CredentialDependentKubernetesConnection" xml:space="preserve">
+    <value>koneksi Kubernetes {name}</value>
+  </data>
+  <data name="CredentialDependentMcpServer" xml:space="preserve">
+    <value>server MCP {name}</value>
+  </data>
+  <data name="CredentialDependentRoute" xml:space="preserve">
+    <value>rute {name}</value>
+  </data>
+  <data name="CredentialDetailsUnavailableDetail" xml:space="preserve">
+    <value>Detail tidak tersedia</value>
+  </data>
+  <data name="CredentialDetailsUnavailableProblem" xml:space="preserve">
+    <value>{store} tidak dapat menyediakan detail untuk kredensial ini.</value>
+  </data>
+  <data name="CredentialDraftCancelButtonName" xml:space="preserve">
+    <value>Batalkan kredensial baru</value>
+  </data>
+  <data name="CredentialDraftDescription" xml:space="preserve">
+    <value>Nilai tetap berada di memori hingga Anda menyimpan koneksi, lalu dipindahkan ke {store} dan dihapus dari formulir ini.</value>
+  </data>
+  <data name="CredentialDraftDocumentFieldName" xml:space="preserve">
+    <value>Dokumen kredensial</value>
+  </data>
+  <data name="CredentialDraftDocumentPlaceholder" xml:space="preserve">
+    <value>Tempel isi file</value>
+  </data>
+  <data name="CredentialDraftIncomplete" xml:space="preserve">
+    <value>Pilih jenis kredensial, beri label, dan masukkan nilainya.</value>
+  </data>
+  <data name="CredentialDraftLabelFieldName" xml:space="preserve">
+    <value>Label kredensial</value>
+  </data>
+  <data name="CredentialDraftLabelHint" xml:space="preserve">
+    <value>Cara kredensial ini ditampilkan di sini dan di Pengaturan › Keamanan &amp; Rahasia.</value>
+  </data>
+  <data name="CredentialDraftLabelPlaceholder" xml:space="preserve">
+    <value>Kata sandi VPN kantor</value>
+  </data>
+  <data name="CredentialDraftNewValueFieldName" xml:space="preserve">
+    <value>Nilai kredensial baru</value>
+  </data>
+  <data name="CredentialDraftSecretValueLabel" xml:space="preserve">
+    <value>Nilai rahasia</value>
+  </data>
+  <data name="CredentialDraftValueFieldName" xml:space="preserve">
+    <value>Nilai kredensial</value>
+  </data>
+  <data name="CredentialHint" xml:space="preserve">
+    <value>Pilih kredensial tersimpan untuk koneksi ini atau tambahkan yang baru.</value>
+  </data>
+  <data name="CredentialKindApiKey" xml:space="preserve">
+    <value>Kunci API</value>
+  </data>
+  <data name="CredentialKindCertificate" xml:space="preserve">
+    <value>Sertifikat</value>
+  </data>
+  <data name="CredentialKindConfiguration" xml:space="preserve">
+    <value>Konfigurasi</value>
+  </data>
+  <data name="CredentialKindCredential" xml:space="preserve">
+    <value>Kredensial</value>
+  </data>
+  <data name="CredentialKindOther" xml:space="preserve">
+    <value>Lainnya</value>
+  </data>
+  <data name="CredentialKindPassphrase" xml:space="preserve">
+    <value>Frasa sandi</value>
+  </data>
+  <data name="CredentialKindPrivateKey" xml:space="preserve">
+    <value>Kunci privat</value>
+  </data>
+  <data name="CredentialKindToken" xml:space="preserve">
+    <value>Token</value>
+  </data>
+  <data name="CredentialLabel" xml:space="preserve">
+    <value>Kredensial</value>
+  </data>
+  <data name="CredentialLabelAndValueRequired" xml:space="preserve">
+    <value>Masukkan label dan nilai kredensial.</value>
+  </data>
+  <data name="CredentialLabelAndValueRequiredShort" xml:space="preserve">
+    <value>Label dan nilai kredensial wajib diisi.</value>
+  </data>
+  <data name="CredentialLabelRequired" xml:space="preserve">
+    <value>Masukkan label untuk kredensial.</value>
+  </data>
+  <data name="CredentialLabelRequiredTryAgain" xml:space="preserve">
+    <value>Masukkan label untuk kredensial, lalu coba lagi.</value>
+  </data>
+  <data name="CredentialLabelTooLong" xml:space="preserve">
+    <value>Label tersebut terlalu panjang. Gunakan 256 karakter atau kurang, lalu coba lagi.</value>
+  </data>
+  <data name="CredentialMetadataUnavailableOption" xml:space="preserve">
+    <value>Metadata kredensial tidak tersedia</value>
+  </data>
+  <data name="CredentialMissingDetail" xml:space="preserve">
+    <value>Hilang</value>
+  </data>
+  <data name="CredentialNeverUsed" xml:space="preserve">
+    <value>Belum pernah</value>
+  </data>
+  <data name="CredentialNoLongerInStore" xml:space="preserve">
+    <value>Kredensial ini tidak lagi ada di {store}. Pilih yang lain atau tambahkan yang baru.</value>
+  </data>
+  <data name="CredentialNotAddedDetail" xml:space="preserve">
+    <value>Tambahkan kredensial yang dimasukkan ke draf rute sebelum menguji.</value>
+  </data>
+  <data name="CredentialNotAddedStatus" xml:space="preserve">
+    <value>Kredensial belum ditambahkan</value>
+  </data>
+  <data name="CredentialNotUsedBySavedItem" xml:space="preserve">
+    <value>Tidak digunakan oleh item tersimpan mana pun</value>
+  </data>
+  <data name="CredentialOptionPending" xml:space="preserve">
+    <value>{label} · Siap disimpan</value>
+  </data>
+  <data name="CredentialPendingDetail" xml:space="preserve">
+    <value>{kind} · Disimpan saat rute disimpan</value>
+  </data>
+  <data name="CredentialSaveFailed" xml:space="preserve">
+    <value>Asura tidak dapat menyimpan kredensial. Pastikan {store} tidak terkunci, lalu coba lagi.</value>
+  </data>
+  <data name="CredentialScopeAiProvider" xml:space="preserve">
+    <value>Untuk penyedia AI</value>
+  </data>
+  <data name="CredentialScopeBrowserProfile" xml:space="preserve">
+    <value>Untuk profil browser</value>
+  </data>
+  <data name="CredentialScopeConnection" xml:space="preserve">
+    <value>Untuk koneksi</value>
+  </data>
+  <data name="CredentialScopeDatabaseConnection" xml:space="preserve">
+    <value>Untuk koneksi database</value>
+  </data>
+  <data name="CredentialScopeDatabaseRecovery" xml:space="preserve">
+    <value>Untuk pemulihan database</value>
+  </data>
+  <data name="CredentialScopeFileProvider" xml:space="preserve">
+    <value>Untuk koneksi file</value>
+  </data>
+  <data name="CredentialScopeGlobal" xml:space="preserve">
+    <value>Global</value>
+  </data>
+  <data name="CredentialScopeKubernetesConnection" xml:space="preserve">
+    <value>Untuk koneksi Kubernetes</value>
+  </data>
+  <data name="CredentialScopeMcpServer" xml:space="preserve">
+    <value>Untuk server MCP</value>
+  </data>
+  <data name="CredentialScopeNetworkConnection" xml:space="preserve">
+    <value>Untuk rute</value>
+  </data>
+  <data name="CredentialScopeOther" xml:space="preserve">
+    <value>Untuk item lain</value>
+  </data>
+  <data name="CredentialScopeWorkspaceChat" xml:space="preserve">
+    <value>Untuk obrolan ruang kerja</value>
+  </data>
+  <data name="CredentialStillReferenced" xml:space="preserve">
+    <value>Kredensial ini masih digunakan oleh: {items}. Ganti terlebih dahulu sebelum menghapus.</value>
+  </data>
+  <data name="CredentialStoragePassphraseVault" xml:space="preserve">
+    <value>Brankas yang dilindungi frasa sandi</value>
+  </data>
+  <data name="CredentialStorageThisSession" xml:space="preserve">
+    <value>Sesi ini</value>
+  </data>
+  <data name="CredentialStorageUnavailable" xml:space="preserve">
+    <value>Penyimpanan tidak tersedia</value>
+  </data>
+  <data name="CredentialStoreUnavailableFallback" xml:space="preserve">
+    <value>Asura tidak dapat menyimpan kredensial untuk koneksi ini saat ini. Coba lagi.</value>
+  </data>
+  <data name="CredentialTargetAnyConnectPassword" xml:space="preserve">
+    <value>Kata sandi AnyConnect</value>
+  </data>
+  <data name="CredentialTargetOpenVpnPassword" xml:space="preserve">
+    <value>Kata sandi OpenVPN</value>
+  </data>
+  <data name="CredentialTargetOpenVpnProfile" xml:space="preserve">
+    <value>Profil OpenVPN</value>
+  </data>
+  <data name="CredentialTargetProxyPassword" xml:space="preserve">
+    <value>Kata sandi proksi</value>
+  </data>
+  <data name="CredentialTargetTailscaleAuthKey" xml:space="preserve">
+    <value>Auth key Tailscale</value>
+  </data>
+  <data name="CredentialTargetWireGuardConfiguration" xml:space="preserve">
+    <value>Konfigurasi WireGuard</value>
+  </data>
+  <data name="CredentialUnavailableOption" xml:space="preserve">
+    <value>Kredensial tidak tersedia</value>
+  </data>
+  <data name="CredentialUnavailableStatus" xml:space="preserve">
+    <value>Kredensial tidak tersedia</value>
+  </data>
+  <data name="CredentialUpdateRefusedFallback" xml:space="preserve">
+    <value>Asura tidak dapat memperbarui kredensial. Periksa label dan nilainya, lalu coba lagi.</value>
+  </data>
+  <data name="CredentialUpdatedUnknown" xml:space="preserve">
+    <value>tidak diketahui</value>
+  </data>
+  <data name="CredentialUsedBy" xml:space="preserve">
+    <value>Digunakan oleh: {items}</value>
+  </data>
+  <data name="CurrentLocalUserPlaceholder" xml:space="preserve">
+    <value>Pengguna lokal saat ini</value>
+  </data>
+  <data name="DatabaseConnectionStringFieldName" xml:space="preserve">
+    <value>String koneksi atau URL database</value>
+  </data>
+  <data name="DatabaseConnectionStringHint" xml:space="preserve">
+    <value>URL (postgresql://…, mysql://…) atau string kata kunci. Saat Anda menyimpannya, kata sandi dalam string tersebut masuk ke {store}, tidak pernah ke koneksi tersimpan.</value>
+  </data>
+  <data name="DatabaseFilePathFieldName" xml:space="preserve">
+    <value>Jalur file database</value>
+  </data>
+  <data name="DatabaseFileType" xml:space="preserve">
+    <value>Database {driver}</value>
+  </data>
+  <data name="DatabaseHostFieldName" xml:space="preserve">
+    <value>Host database</value>
+  </data>
+  <data name="DatabaseInputModeConnectionString" xml:space="preserve">
+    <value>String koneksi</value>
+  </data>
+  <data name="DatabaseInputModeConnectionStringName" xml:space="preserve">
+    <value>Jelaskan koneksi dengan satu string</value>
+  </data>
+  <data name="DatabaseInputModeParameters" xml:space="preserve">
+    <value>Parameter</value>
+  </data>
+  <data name="DatabaseInputModeParametersName" xml:space="preserve">
+    <value>Jelaskan koneksi dengan kolom</value>
+  </data>
+  <data name="DatabaseNameFieldName" xml:space="preserve">
+    <value>Nama database</value>
+  </data>
+  <data name="DatabaseNamePlaceholder" xml:space="preserve">
+    <value>Nama database</value>
+  </data>
+  <data name="DatabaseOptionsFieldName" xml:space="preserve">
+    <value>Opsi koneksi tambahan</value>
+  </data>
+  <data name="DatabaseOptionsLabel" xml:space="preserve">
+    <value>Opsi</value>
+  </data>
+  <data name="DatabasePasswordFieldName" xml:space="preserve">
+    <value>Kata sandi database</value>
+  </data>
+  <data name="DatabasePasswordNote" xml:space="preserve">
+    <value>Koneksi tersimpan tidak pernah memuat kata sandi. Jika tidak disimpan, Asura akan menanyakannya setiap kali Anda terhubung.</value>
+  </data>
+  <data name="DatabasePortFieldName" xml:space="preserve">
+    <value>Port database</value>
+  </data>
+  <data name="DatabaseUsernameFieldName" xml:space="preserve">
+    <value>Nama pengguna database</value>
+  </data>
+  <data name="DefaultRouteDeleted" xml:space="preserve">
+    <value>Rute default telah dihapus. Pilih rute lain, atau pilih Langsung.</value>
+  </data>
+  <data name="DefaultRouteSaved" xml:space="preserve">
+    <value>Rute default disimpan.</value>
+  </data>
+  <data name="DeleteConnectionMenuItem" xml:space="preserve">
+    <value>Hapus Koneksi</value>
+  </data>
+  <data name="DeleteEllipsis" xml:space="preserve">
+    <value>Hapus…</value>
+  </data>
+  <data name="DockerContainerLabel" xml:space="preserve">
+    <value>Kontainer</value>
+  </data>
+  <data name="DockerContainerRequired" xml:space="preserve">
+    <value>Kontainer Docker wajib diisi.</value>
+  </data>
+  <data name="DockerContextOptionalLabel" xml:space="preserve">
+    <value>Konteks Docker (opsional)</value>
+  </data>
+  <data name="EditConnectionMenuItem" xml:space="preserve">
+    <value>Edit Koneksi…</value>
+  </data>
+  <data name="EditConnectionTitle" xml:space="preserve">
+    <value>Edit Koneksi</value>
+  </data>
+  <data name="EditConnectionTooltip" xml:space="preserve">
+    <value>Edit koneksi…</value>
+  </data>
+  <data name="EditNamedItemName" xml:space="preserve">
+    <value>Edit {name}</value>
+  </data>
+  <data name="EditRouteTitle" xml:space="preserve">
+    <value>Edit Rute</value>
+  </data>
+  <data name="EditorEndpointSummary" xml:space="preserve">
+    <value>{endpoint} · port {port}</value>
+  </data>
+  <data name="ExitNodeRequired" xml:space="preserve">
+    <value>Masukkan nama atau alamat exit node.</value>
+  </data>
+  <data name="FailureAuthenticationFailed" xml:space="preserve">
+    <value>Autentikasi gagal</value>
+  </data>
+  <data name="FailureAuthenticationRequired" xml:space="preserve">
+    <value>Autentikasi diperlukan</value>
+  </data>
+  <data name="FailureHostKeyChanged" xml:space="preserve">
+    <value>Kunci host berubah</value>
+  </data>
+  <data name="FailureOffline" xml:space="preserve">
+    <value>Koneksi tidak tersedia</value>
+  </data>
+  <data name="FailureOther" xml:space="preserve">
+    <value>Pengujian menemukan masalah</value>
+  </data>
+  <data name="FailurePermissionDenied" xml:space="preserve">
+    <value>Izin ditolak</value>
+  </data>
+  <data name="FailureTimeout" xml:space="preserve">
+    <value>Waktu koneksi habis</value>
+  </data>
+  <data name="FailureUnknownHostKey" xml:space="preserve">
+    <value>Kunci host tidak dikenal</value>
+  </data>
+  <data name="FileCredentialDescription" xml:space="preserve">
+    <value>Pilih kredensial yang disimpan untuk koneksi ini. Kredensial S3 berupa JSON dengan accessKeyId, secretAccessKey, dan sessionToken opsional.</value>
+  </data>
+  <data name="FileTransferFailedTitle" xml:space="preserve">
+    <value>Transfer file gagal</value>
+  </data>
+  <data name="FinishRouteBeforeAdding" xml:space="preserve">
+    <value>Simpan atau batalkan rute yang terbuka sebelum menambahkan yang lain.</value>
+  </data>
+  <data name="FinishRouteBeforeEditing" xml:space="preserve">
+    <value>Simpan atau batalkan rute yang terbuka sebelum mengedit yang lain.</value>
+  </data>
+  <data name="FromSavedConnectionLabel" xml:space="preserve">
+    <value>Dari koneksi tersimpan</value>
+  </data>
+  <data name="FtpAllowPlaintextCheckBox" xml:space="preserve">
+    <value>Saya memahami bahwa FTP plaintext mengekspos kredensial dan file</value>
+  </data>
+  <data name="FtpConnectionModeActive" xml:space="preserve">
+    <value>Aktif</value>
+  </data>
+  <data name="FtpConnectionModeAutoPassive" xml:space="preserve">
+    <value>Pasif Otomatis</value>
+  </data>
+  <data name="FtpConnectionModePassive" xml:space="preserve">
+    <value>Pasif</value>
+  </data>
+  <data name="FtpDataConnectionLabel" xml:space="preserve">
+    <value>Koneksi data</value>
+  </data>
+  <data name="FtpSecurityModeExplicitTls" xml:space="preserve">
+    <value>TLS Eksplisit</value>
+  </data>
+  <data name="FtpSecurityModeImplicitTls" xml:space="preserve">
+    <value>TLS Implisit</value>
+  </data>
+  <data name="FtpSecurityModePlaintext" xml:space="preserve">
+    <value>Plaintext</value>
+  </data>
+  <data name="FtpTlsModeLabel" xml:space="preserve">
+    <value>Mode TLS</value>
+  </data>
+  <data name="FtpUsernamePlaceholder" xml:space="preserve">
+    <value>Kosongkan untuk anonim</value>
+  </data>
+  <data name="GatewayInvalid" xml:space="preserve">
+    <value>Masukkan gateway sebagai alamat HTTPS lengkap, seperti https://vpn.example.com.</value>
+  </data>
+  <data name="GitUnavailableForBrowsing" xml:space="preserve">
+    <value>Git tidak tersedia di versi Asura ini, sehingga repositori tidak dapat dijelajahi.</value>
+  </data>
+  <data name="HostKeyAlgorithmHeading" xml:space="preserve">
+    <value>Algoritma</value>
+  </data>
+  <data name="HostKeyChangedDialogTitle" xml:space="preserve">
+    <value>Kunci Host SSH Berubah</value>
+  </data>
+  <data name="HostKeyChangedExplanation" xml:space="preserve">
+    <value>Server menyajikan identitas yang berbeda dari yang sebelumnya Anda percayai. Hal ini dapat mengindikasikan server yang dibangun ulang, perubahan endpoint, atau upaya intersepsi.</value>
+  </data>
+  <data name="HostKeyCurrentlyTrustedHeading" xml:space="preserve">
+    <value>Dipercayai saat ini</value>
+  </data>
+  <data name="HostKeyFirstSeenExplanation" xml:space="preserve">
+    <value>Ini adalah kunci host pertama yang dilihat Asura untuk koneksi tersimpan ini.</value>
+  </data>
+  <data name="HostKeyNotTrustedStatus" xml:space="preserve">
+    <value>Kunci host tidak dipercayai</value>
+  </data>
+  <data name="HostKeyPolicyLabel" xml:space="preserve">
+    <value>Kebijakan kunci host</value>
+  </data>
+  <data name="HostKeyPresentedHeading" xml:space="preserve">
+    <value>Disajikan</value>
+  </data>
+  <data name="HostKeyPreviousHeading" xml:space="preserve">
+    <value>Sebelumnya</value>
+  </data>
+  <data name="HostKeyReviewCanceledDetail" xml:space="preserve">
+    <value>Kunci host tepercaya tidak diubah.</value>
+  </data>
+  <data name="HostKeyReviewCanceledStatus" xml:space="preserve">
+    <value>Peninjauan kunci host dibatalkan</value>
+  </data>
+  <data name="HostKeyReviewChangedTitle" xml:space="preserve">
+    <value>Kunci host SSH berubah</value>
+  </data>
+  <data name="HostKeyReviewEndpointLabel" xml:space="preserve">
+    <value>Endpoint</value>
+  </data>
+  <data name="HostKeyReviewPresentedLabel" xml:space="preserve">
+    <value>Kunci host yang disajikan</value>
+  </data>
+  <data name="HostKeyReviewPreviouslyTrustedLabel" xml:space="preserve">
+    <value>Dipercayai sebelumnya</value>
+  </data>
+  <data name="HostKeyReviewTrustedTitle" xml:space="preserve">
+    <value>Kunci host SSH dipercayai</value>
+  </data>
+  <data name="HostKeyReviewUnknownTitle" xml:space="preserve">
+    <value>Kunci host SSH tidak dikenal</value>
+  </data>
+  <data name="HostKeyReviewVerificationDisabledTitle" xml:space="preserve">
+    <value>Verifikasi kunci host SSH dinonaktifkan</value>
+  </data>
+  <data name="HostKeyReviewVerifyNotice" xml:space="preserve">
+    <value>Verifikasi sidik jari ini melalui saluran tepercaya terpisah sebelum melanjutkan. Asura tidak akan pernah mengganti kunci yang berubah secara otomatis.</value>
+  </data>
+  <data name="HostKeyTrustCouldNotSave" xml:space="preserve">
+    <value>Asura tidak dapat menyimpan pilihan Anda untuk mempercayai kunci host ini. Coba lagi.</value>
+  </data>
+  <data name="HostKeyTrustedDetail" xml:space="preserve">
+    <value>Kunci host dipercayai. Uji lagi untuk memeriksa koneksi.</value>
+  </data>
+  <data name="HostKeyTrustedStatus" xml:space="preserve">
+    <value>Kunci host dipercayai</value>
+  </data>
+  <data name="HostProviderReadyStatus" xml:space="preserve">
+    <value>Penyedia host siap</value>
+  </data>
+  <data name="HostVpnReadyDetail" xml:space="preserve">
+    <value>Sesi VPN host siap. Pemasangan ke ruang kerja terisolasi diverifikasi saat rute dipilih di ruang kerja.</value>
+  </data>
+  <data name="IsolatedConnectionKindUnsupported" xml:space="preserve">
+    <value>Koneksi {kind} tidak dapat berjalan di dalam ruang kerja terisolasi ini. Buka dari ruang kerja tanpa isolasi.</value>
+  </data>
+  <data name="IsolatedConnectionTestUnavailable" xml:space="preserve">
+    <value>Pengujian koneksi tidak tersedia hingga dapat dijalankan di dalam ruang kerja terisolasi.</value>
+  </data>
+  <data name="IsolationBindingMissing" xml:space="preserve">
+    <value>Ikatan isolasi ruang kerja tidak tersedia. Tutup dan buka kembali ruang kerja sebelum memulai terminal lain.</value>
+  </data>
+  <data name="IsolationScopeChanged" xml:space="preserve">
+    <value>Isolasi ruang kerja berubah saat ruang kerja ini terbuka. Tutup dan buka kembali sebelum memulai terminal lain.</value>
+  </data>
+  <data name="KeepAliveCheckBox" xml:space="preserve">
+    <value>Pertahankan koneksi tetap aktif</value>
+  </data>
+  <data name="KeepAliveDescription" xml:space="preserve">
+    <value>Asura memeriksa koneksi pada interval ini dan memutuskan koneksi setelah sejumlah pemeriksaan tanpa respons ini.</value>
+  </data>
+  <data name="KeepAliveIntervalLabel" xml:space="preserve">
+    <value>Interval (detik)</value>
+  </data>
+  <data name="KeepAliveMaxFailuresLabel" xml:space="preserve">
+    <value>Maks. kegagalan</value>
+  </data>
+  <data name="KillSwitchBlockingTraffic" xml:space="preserve">
+    <value>Kill switch jaringan ruang kerja sedang memblokir lalu lintas.</value>
+  </data>
+  <data name="KillSwitchOnMenuItem" xml:space="preserve">
+    <value>Kill Switch Aktif</value>
+  </data>
+  <data name="KillSwitchOnTooltip" xml:space="preserve">
+    <value>Lalu lintas tetap diblokir jika rute gagal.</value>
+  </data>
+  <data name="KubeconfigFileLabel" xml:space="preserve">
+    <value>File kubeconfig</value>
+  </data>
+  <data name="KubernetesContextFieldName" xml:space="preserve">
+    <value>Konteks Kubernetes</value>
+  </data>
+  <data name="KubernetesContextLabel" xml:space="preserve">
+    <value>Konteks</value>
+  </data>
+  <data name="KubernetesContextPlaceholder" xml:space="preserve">
+    <value>Nama konteks kubeconfig persis</value>
+  </data>
+  <data name="KubernetesContextsPickerName" xml:space="preserve">
+    <value>Konteks Kubernetes yang ditemukan</value>
+  </data>
+  <data name="KubernetesDefaultNamespaceFieldName" xml:space="preserve">
+    <value>Namespace Kubernetes default</value>
+  </data>
+  <data name="KubernetesDefaultNamespaceLabel" xml:space="preserve">
+    <value>Namespace default</value>
+  </data>
+  <data name="KubernetesReviewConfigurationButton" xml:space="preserve">
+    <value>Tinjau Konfigurasi</value>
+  </data>
+  <data name="KubernetesSavingDescription" xml:space="preserve">
+    <value>Menyimpan tidak akan menghubungkan atau menjalankan plugin kredensial. Konteks yang dipilih terikat ke koneksi ini; kubectl current-context tetap tidak berubah.</value>
+  </data>
+  <data name="KubernetesTrustConfigurationCheckBox" xml:space="preserve">
+    <value>Percayai endpoint, konfigurasi TLS, dan sumber kredensial ini</value>
+  </data>
+  <data name="KubernetesTrustConfigurationDescription" xml:space="preserve">
+    <value>Tanpa isolasi ruang kerja, file dan perintah kredensial menggunakan komputer ini. Ruang kerja terisolasi memproses kredensial di dalam ruang kerja.</value>
+  </data>
+  <data name="KubernetesTrustCredentialCommandCheckBox" xml:space="preserve">
+    <value>Percayai perintah kredensial persis ini saat menghubungkan</value>
+  </data>
+  <data name="KubernetesTrustCredentialCommandDescription" xml:space="preserve">
+    <value>Tanpa isolasi ruang kerja, autentikasi berjalan di komputer ini menggunakan alat yang terpasang, file masuk, dan jaringannya. Lalu lintas Kubernetes menggunakan koneksi jaringan ruang kerja. Di ruang kerja terisolasi, autentikasi berjalan di dalam ruang kerja.</value>
+  </data>
+  <data name="LocalFolderHint" xml:space="preserve">
+    <value>Asura tetap berada di dalam folder ini dan tidak mengikuti tautan yang mengarah ke luar.</value>
+  </data>
+  <data name="McpCredentialBindingChanged" xml:space="preserve">
+    <value>Ikatan kredensial MCP tersebut berubah. Buka kembali pengaturan server.</value>
+  </data>
+  <data name="NamePlaceholderDevelopmentContainer" xml:space="preserve">
+    <value>Kontainer pengembangan</value>
+  </data>
+  <data name="NamePlaceholderLocalShell" xml:space="preserve">
+    <value>Shell lokal</value>
+  </data>
+  <data name="NamePlaceholderProductionCluster" xml:space="preserve">
+    <value>Kluster produksi</value>
+  </data>
+  <data name="NamePlaceholderProductionDatabase" xml:space="preserve">
+    <value>Database produksi</value>
+  </data>
+  <data name="NamePlaceholderProductionServer" xml:space="preserve">
+    <value>Server produksi</value>
+  </data>
+  <data name="NamePlaceholderProjectFiles" xml:space="preserve">
+    <value>File proyek</value>
+  </data>
+  <data name="NamePlaceholderProjectRepository" xml:space="preserve">
+    <value>Repositori proyek</value>
+  </data>
+  <data name="NamePlaceholderSharedFiles" xml:space="preserve">
+    <value>File bersama</value>
+  </data>
+  <data name="NetworkAnyConnectConnectingProgress" xml:space="preserve">
+    <value>Menghubungkan Cisco AnyConnect melalui proksi SOCKS5 lingkup aplikasi…</value>
+  </data>
+  <data name="NetworkAnyConnectEngineMissing" xml:space="preserve">
+    <value>Mesin koneksi Cisco AnyConnect bawaan hilang atau tidak valid. Pasang ulang atau perbarui Asura untuk memulihkannya.</value>
+  </data>
+  <data name="NetworkAnyConnectIsolatedRuntimeMissing" xml:space="preserve">
+    <value>Rute Cisco AnyConnect terisolasi memerlukan OpenConnect dan helper jaringan ruang kerja bawaan di host.</value>
+  </data>
+  <data name="NetworkAnyConnectWindowsUnavailable" xml:space="preserve">
+    <value>Cisco AnyConnect lingkup aplikasi memerlukan script-tun OpenConnect dan helper paket bawaan, yang transpor soket userspace-nya tidak tersedia di Windows.</value>
+  </data>
+  <data name="NetworkGatewayAlreadyActive" xml:space="preserve">
+    <value>Lingkungan ruang kerja ini sudah memiliki gateway paket host yang aktif.</value>
+  </data>
+  <data name="NetworkGatewayAnyConnectAdapterMissing" xml:space="preserve">
+    <value>Cisco AnyConnect saat ini hanya mengekspos rute SOCKS host. Ruang kerja terisolasi memerlukan adaptor raw-packet OpenConnect, yang tidak disertakan dalam build ini.</value>
+  </data>
+  <data name="NetworkGatewayConnectingProgress" xml:space="preserve">
+    <value>Menghubungkan gateway paket host…</value>
+  </data>
+  <data name="NetworkGatewayHelperFailed" xml:space="preserve">
+    <value>Rute jaringan ruang kerja tidak dapat dimulai. Mulai ulang ruang kerja, lalu coba lagi.</value>
+  </data>
+  <data name="NetworkGatewayHelperFailedWithGuest" xml:space="preserve">
+    <value>Rute jaringan ruang kerja tidak dapat dimulai. Mulai ulang ruang kerja, lalu coba lagi. Router tamu: {detail}</value>
+  </data>
+  <data name="NetworkGatewayHelperMissing" xml:space="preserve">
+    <value>Helper jaringan ruang kerja tidak ditemukan dalam instalasi Asura ini.</value>
+  </data>
+  <data name="NetworkGatewayHostDnsMissing" xml:space="preserve">
+    <value>Asura tidak dapat membaca pengaturan DNS host untuk ruang kerja terisolasi.</value>
+  </data>
+  <data name="NetworkGatewayHostOnlyMissing" xml:space="preserve">
+    <value>Lingkungan ruang kerja tidak memiliki jaringan host-only untuk gateway paketnya.</value>
+  </data>
+  <data name="NetworkGatewayProcessStopped" xml:space="preserve">
+    <value>{component, select, router {Router paket ruang kerja berhenti secara tak terduga.} anyconnect {Cisco AnyConnect berhenti secara tak terduga.} other {Gateway paket host berhenti secara tak terduga.}}</value>
+  </data>
+  <data name="NetworkGatewayProcessStoppedExitCode" xml:space="preserve">
+    <value>{component, select, router {Router paket ruang kerja berhenti secara tak terduga. Kode keluar: {exitCode}.} anyconnect {Cisco AnyConnect berhenti secara tak terduga. Kode keluar: {exitCode}.} other {Gateway paket host berhenti secara tak terduga. Kode keluar: {exitCode}.}}</value>
+  </data>
+  <data name="NetworkGatewayProviderDnsMissing" xml:space="preserve">
+    <value>Koneksi yang dipilih tidak menyediakan pengaturan DNS untuk ruang kerja terisolasi.</value>
+  </data>
+  <data name="NetworkGatewayProviderRouteUnsupported" xml:space="preserve">
+    <value>Koneksi yang dipilih tidak mengekspos rute host yang dapat digunakan gateway ruang kerja.</value>
+  </data>
+  <data name="NetworkGatewayProviderStopped" xml:space="preserve">
+    <value>Koneksi jaringan ruang kerja yang dipilih berhenti secara tak terduga.</value>
+  </data>
+  <data name="NetworkGatewayProviderUnavailable" xml:space="preserve">
+    <value>Penyedia jaringan {kind} tidak tersedia.</value>
+  </data>
+  <data name="NetworkGatewayReasonChannelAuthentication" xml:space="preserve">
+    <value>Saluran paket gagal diautentikasi.</value>
+  </data>
+  <data name="NetworkGatewayReasonChannelMalformed" xml:space="preserve">
+    <value>Saluran paket menerima paket yang cacat.</value>
+  </data>
+  <data name="NetworkGatewayReasonChannelSequence" xml:space="preserve">
+    <value>Saluran paket kehilangan urutan paket.</value>
+  </data>
+  <data name="NetworkGatewayReasonGatewayCrashed" xml:space="preserve">
+    <value>Gateway Ethernet host mengalami crash.</value>
+  </data>
+  <data name="NetworkGatewayReasonGuestNicUnresponsive" xml:space="preserve">
+    <value>Antarmuka jaringan tamu berhenti merespons.</value>
+  </data>
+  <data name="NetworkGatewayReasonGuestRejectedPacket" xml:space="preserve">
+    <value>Tamu menolak paket jaringan masuk.</value>
+  </data>
+  <data name="NetworkGatewayReasonHostChannelClosed" xml:space="preserve">
+    <value>Saluran paket host-ke-ruang kerja tertutup.</value>
+  </data>
+  <data name="NetworkGatewayReasonNicCongestion" xml:space="preserve">
+    <value>Antarmuka jaringan ruang kerja host kehabisan ruang buffer.</value>
+  </data>
+  <data name="NetworkGatewayReasonNicFailed" xml:space="preserve">
+    <value>Antarmuka jaringan ruang kerja host gagal.</value>
+  </data>
+  <data name="NetworkGatewayReasonShortBuffer" xml:space="preserve">
+    <value>Paket jaringan melebihi ukuran buffer rute.</value>
+  </data>
+  <data name="NetworkGatewayReasonVpnChannelClosed" xml:space="preserve">
+    <value>Saluran paket VPN-ke-ruang kerja tertutup.</value>
+  </data>
+  <data name="NetworkGatewayReasonVpnChannelFailed" xml:space="preserve">
+    <value>Saluran paket VPN-ke-ruang kerja gagal.</value>
+  </data>
+  <data name="NetworkGatewayReasonVpnHandshakeFailed" xml:space="preserve">
+    <value>Tidak dapat membuat saluran paket VPN.</value>
+  </data>
+  <data name="NetworkGatewayReasonVpnSocketCongestion" xml:space="preserve">
+    <value>Soket paket VPN kehabisan ruang buffer.</value>
+  </data>
+  <data name="NetworkGatewayReasonVpnSocketUnresponsive" xml:space="preserve">
+    <value>Soket paket VPN berhenti merespons.</value>
+  </data>
+  <data name="NetworkGatewayRouteIncomplete" xml:space="preserve">
+    <value>Rute host harus membawa lalu lintas TCP untuk setiap keluarga alamat ruang kerja yang dinegosiasikan.</value>
+  </data>
+  <data name="NetworkGatewayRouteStartCanceled" xml:space="preserve">
+    <value>Memulai rute paket ruang kerja dibatalkan.</value>
+  </data>
+  <data name="NetworkGatewaySocketMissing" xml:space="preserve">
+    <value>Lingkungan ruang kerja tidak mengekspos soket gateway paketnya.</value>
+  </data>
+  <data name="NetworkGatewayStartCanceled" xml:space="preserve">
+    <value>Memulai gateway paket host dibatalkan.</value>
+  </data>
+  <data name="NetworkGatewayStartFailed" xml:space="preserve">
+    <value>Tidak dapat memulai gateway paket host. Tidak ada rute paket yang dibuka.</value>
+  </data>
+  <data name="NetworkGatewayStartRace" xml:space="preserve">
+    <value>Rute paket ruang kerja berhenti saat sedang dimulai.</value>
+  </data>
+  <data name="NetworkGatewayStartingProgress" xml:space="preserve">
+    <value>Memulai gateway paket host…</value>
+  </data>
+  <data name="NetworkGuardHttpsProxyHostInvalid" xml:space="preserve">
+    <value>Proksi HTTPS yang digunakan oleh ruang kerja terisolasi harus memiliki nama DNS atau alamat IPv4.</value>
+  </data>
+  <data name="NetworkGuardHttpsProxyToolsMissing" xml:space="preserve">
+    <value>Image ruang kerja memerlukan iproute2, nftables, procps, redsocks, socat, dan ca-certificates untuk memberlakukan proksi HTTPS ini.</value>
+  </data>
+  <data name="NetworkGuardProxyCanceled" xml:space="preserve">
+    <value>Pengaktifan proksi ruang kerja terisolasi dibatalkan setelah peluncuran. Egress langsung dianggap diblokir karena status penjaga tidak dapat dikonfirmasi.</value>
+  </data>
+  <data name="NetworkGuardProxyDnsBlocked" xml:space="preserve">
+    <value>DNS tidak dapat melewati proksi. Proksi harus mengizinkan koneksi TCP ke resolver DNS di port 53. Egress langsung tetap diblokir.</value>
+  </data>
+  <data name="NetworkGuardProxyDnsConfigFailed" xml:space="preserve">
+    <value>Ruang kerja terisolasi tidak dapat mengonfigurasi DNS melalui proksi. Egress langsung tetap diblokir.</value>
+  </data>
+  <data name="NetworkGuardProxyPasswordControlCharacters" xml:space="preserve">
+    <value>Kata sandi proksi tidak boleh berisi karakter kontrol.</value>
+  </data>
+  <data name="NetworkGuardProxyPasswordNotUtf8" xml:space="preserve">
+    <value>Kata sandi proksi harus berupa teks UTF-8 yang valid.</value>
+  </data>
+  <data name="NetworkGuardProxyPrivilegesMissing" xml:space="preserve">
+    <value>Pengguna ruang kerja tidak dapat mengelola batas jaringan terisolasi yang diperlukan oleh rute proksi.</value>
+  </data>
+  <data name="NetworkGuardProxyResolveFailed" xml:space="preserve">
+    <value>Ruang kerja terisolasi tidak dapat me-resolve server proksi ke alamat IPv4. Egress langsung tetap diblokir.</value>
+  </data>
+  <data name="NetworkGuardProxyRouteFailed" xml:space="preserve">
+    <value>Ruang kerja terisolasi tidak dapat memberlakukan rute proksi. Egress langsung tetap diblokir.</value>
+  </data>
+  <data name="NetworkGuardProxyServiceFailed" xml:space="preserve">
+    <value>Ruang kerja terisolasi tidak dapat memulai layanan proksi transparannya. Egress langsung tetap diblokir.</value>
+  </data>
+  <data name="NetworkGuardProxyStartUnconfirmed" xml:space="preserve">
+    <value>Proksi ruang kerja terisolasi tidak selesai dimulai. Egress langsung dianggap diblokir karena status penjaga tidak dapat dikonfirmasi.</value>
+  </data>
+  <data name="NetworkGuardProxyToolsMissing" xml:space="preserve">
+    <value>Image ruang kerja memerlukan iproute2, nftables, procps, dan redsocks untuk memberlakukan proksi ini.</value>
+  </data>
+  <data name="NetworkGuardStateUnconfirmed" xml:space="preserve">
+    <value>{reason} Egress langsung dianggap diblokir karena status penjaga tidak dapat dikonfirmasi.</value>
+  </data>
+  <data name="NetworkKillSwitchArmFailed" xml:space="preserve">
+    <value>Tidak dapat mengaktifkan kill switch jaringan ruang kerja di dalam lingkungan terisolasi.</value>
+  </data>
+  <data name="NetworkKillSwitchCanceled" xml:space="preserve">
+    <value>Pengubahan kill switch jaringan ruang kerja dibatalkan.</value>
+  </data>
+  <data name="NetworkKillSwitchCanceledAfterLaunch" xml:space="preserve">
+    <value>Pengubahan kill switch jaringan ruang kerja dibatalkan setelah peluncuran. Egress langsung dianggap diblokir karena status penjaga tidak dapat dikonfirmasi.</value>
+  </data>
+  <data name="NetworkKillSwitchDisarmFailed" xml:space="preserve">
+    <value>Kill switch jaringan ruang kerja tidak dapat memulihkan egress langsung lingkungan terisolasi.</value>
+  </data>
+  <data name="NetworkKillSwitchNeedsIsolation" xml:space="preserve">
+    <value>Kill switch VPN memerlukan isolasi ruang kerja; perutean seluruh host tidak pernah diubah.</value>
+  </data>
+  <data name="NetworkKillSwitchPrivilegesMissing" xml:space="preserve">
+    <value>Pengguna ruang kerja tidak dapat mengelola namespace jaringan terisolasi yang diperlukan oleh kill switch.</value>
+  </data>
+  <data name="NetworkKillSwitchToolsMissing" xml:space="preserve">
+    <value>Ruang kerja terisolasi memerlukan iproute2, nftables, dan procps untuk memberlakukan kill switch jaringannya.</value>
+  </data>
+  <data name="NetworkKillSwitchUnsupported" xml:space="preserve">
+    <value>Runtime isolasi ruang kerja ini tidak dapat memberlakukan kill switch VPN.</value>
+  </data>
+  <data name="NetworkPasswordNeeded" xml:space="preserve">
+    <value>{name} memerlukan kata sandi untuk terhubung.</value>
+  </data>
+  <data name="NetworkProxyAdapterStartFailed" xml:space="preserve">
+    <value>Tidak dapat memulai adaptor proksi lokal.</value>
+  </data>
+  <data name="NetworkProxyConfigurationInvalid" xml:space="preserve">
+    <value>Koneksi jaringan yang dipilih bukan konfigurasi proksi.</value>
+  </data>
+  <data name="NetworkProxyCredentialAuthenticationRequired" xml:space="preserve">
+    <value>Autentikasi diperlukan untuk mengakses kredensial proksi.</value>
+  </data>
+  <data name="NetworkProxyCredentialCanceled" xml:space="preserve">
+    <value>Akses kredensial proksi dibatalkan.</value>
+  </data>
+  <data name="NetworkProxyCredentialUnavailable" xml:space="preserve">
+    <value>Kredensial proksi tidak tersedia.</value>
+  </data>
+  <data name="NetworkProxyEnabledStatus" xml:space="preserve">
+    <value>Proksi diaktifkan</value>
+  </data>
+  <data name="NetworkProxyEnforcedInWorkspace" xml:space="preserve">
+    <value>Proksi diberlakukan di dalam lingkungan ruang kerja.</value>
+  </data>
+  <data name="NetworkProxyIsolatedUnavailable" xml:space="preserve">
+    <value>Perutean proksi belum dapat mencakup semua lalu lintas dari ruang kerja terisolasi.</value>
+  </data>
+  <data name="NetworkProxyPasswordRejected" xml:space="preserve">
+    <value>Proksi menolak kata sandi yang diberikan.</value>
+  </data>
+  <data name="NetworkProxyPreparingProgress" xml:space="preserve">
+    <value>Menyiapkan adaptor proksi…</value>
+  </data>
+  <data name="NetworkProxyProbeDestinationRejected" xml:space="preserve">
+    <value>Proksi menolak koneksi ke peer pemeriksaan kesehatan publik. Periksa tujuan yang diizinkan dan kebijakan aksesnya.</value>
+  </data>
+  <data name="NetworkProxyProbeFailed" xml:space="preserve">
+    <value>Proksi tidak dapat meneruskan pemeriksaan kesehatan publik. Periksa alamat, kredensial, tujuan yang diizinkan, dan firewall-nya.</value>
+  </data>
+  <data name="NetworkProxyProbeHandshakeRejected" xml:space="preserve">
+    <value>Proksi menolak pemeriksaan kesehatan SOCKS5 Asura.</value>
+  </data>
+  <data name="NetworkProxyProbeInvalidResponse" xml:space="preserve">
+    <value>Lalu lintas melewati proksi, tetapi peer pemeriksaan kesehatan publik mengembalikan respons yang tidak valid.</value>
+  </data>
+  <data name="NetworkProxyProbeListenerUnavailable" xml:space="preserve">
+    <value>Adaptor proksi lokal berhenti sebelum Asura dapat mengujinya.</value>
+  </data>
+  <data name="NetworkProxyProbeTimedOut" xml:space="preserve">
+    <value>Waktu proksi habis saat menjangkau peer pemeriksaan kesehatan publik. Periksa alamat, firewall, dan kebijakan aksesnya.</value>
+  </data>
+  <data name="NetworkProxyProbeTlsRejected" xml:space="preserve">
+    <value>Lalu lintas melewati proksi, tetapi validasi TLS gagal. Periksa apakah ada intersepsi TLS pada rute.</value>
+  </data>
+  <data name="NetworkProxyTestCanceled" xml:space="preserve">
+    <value>Pengujian rute proksi dibatalkan.</value>
+  </data>
+  <data name="NetworkProxyVerifyingProgress" xml:space="preserve">
+    <value>Memverifikasi keterjangkauan rute proksi…</value>
+  </data>
+  <data name="NetworkReconnectingAutomatically" xml:space="preserve">
+    <value>{reason} Menyambungkan ulang secara otomatis.</value>
+  </data>
+  <data name="NetworkRouteCleanupFailed" xml:space="preserve">
+    <value>Tidak dapat menutup rute sebelumnya dengan aman.</value>
+  </data>
+  <data name="NetworkRouteConnectCanceled" xml:space="preserve">
+    <value>Penghubungan rute dibatalkan.</value>
+  </data>
+  <data name="NetworkRouteConnectionLost" xml:space="preserve">
+    <value>Rute kehilangan koneksinya.</value>
+  </data>
+  <data name="NetworkRouteGatewayNotReady" xml:space="preserve">
+    <value>Gateway jaringan ruang kerja terisolasi belum siap.</value>
+  </data>
+  <data name="NetworkRouteGatewayUnavailable" xml:space="preserve">
+    <value>Instalasi ini tidak dapat memulai gateway jaringan ruang kerja terisolasi.</value>
+  </data>
+  <data name="NetworkRoutePasswordRejectedWaiting" xml:space="preserve">
+    <value>Kata sandi tersimpan ditolak. Menunggu penggantinya…</value>
+  </data>
+  <data name="NetworkRouteProviderNotAvailable" xml:space="preserve">
+    <value>Penyedia jaringan {kind} tidak tersedia.</value>
+  </data>
+  <data name="NetworkRouteProviderUnusable" xml:space="preserve">
+    <value>Penyedia jaringan tidak mengembalikan rute ruang kerja yang dapat digunakan.</value>
+  </data>
+  <data name="NetworkRouteReconnectStopped" xml:space="preserve">
+    <value>Penyambungan ulang jaringan otomatis berhenti secara tak terduga. Pilih rute lagi untuk mencoba lagi.</value>
+  </data>
+  <data name="NetworkRouteWaitingForPassword" xml:space="preserve">
+    <value>Menunggu kata sandi…</value>
+  </data>
+  <data name="NetworkRouterHelperMissing" xml:space="preserve">
+    <value>Tidak dapat memulai router paket ruang kerja karena helper yang diperlukan tidak ada.</value>
+  </data>
+  <data name="NetworkRouterStartingProgress" xml:space="preserve">
+    <value>Memulai router paket ruang kerja…</value>
+  </data>
+  <data name="NetworkSecretAccessCanceled" xml:space="preserve">
+    <value>Akses ke {secret} dibatalkan.</value>
+  </data>
+  <data name="NetworkSecretAnyConnectCertificate" xml:space="preserve">
+    <value>sertifikat klien Cisco AnyConnect</value>
+  </data>
+  <data name="NetworkSecretAnyConnectPassword" xml:space="preserve">
+    <value>kata sandi Cisco AnyConnect</value>
+  </data>
+  <data name="NetworkSecretAuthenticationRequired" xml:space="preserve">
+    <value>Autentikasi diperlukan untuk mengakses {secret}.</value>
+  </data>
+  <data name="NetworkSecretOpenVpnPassword" xml:space="preserve">
+    <value>kata sandi OpenVPN</value>
+  </data>
+  <data name="NetworkSecretTailscaleAuthKey" xml:space="preserve">
+    <value>auth key Tailscale</value>
+  </data>
+  <data name="NetworkSecretUnavailable" xml:space="preserve">
+    <value>{secret} tidak tersedia atau tidak valid.</value>
+  </data>
+  <data name="NetworkSecretVpnConfiguration" xml:space="preserve">
+    <value>konfigurasi {name}</value>
+  </data>
+  <data name="NetworkSelectRouteToReconnect" xml:space="preserve">
+    <value>{reason} Pilih rute lagi untuk menyambungkan ulang.</value>
+  </data>
+  <data name="NetworkSettingsMenuItem" xml:space="preserve">
+    <value>Pengaturan Jaringan…</value>
+  </data>
+  <data name="NetworkSettingsSaveFailed" xml:space="preserve">
+    <value>Asura tidak dapat menyimpan pengaturan jaringan. Coba lagi.</value>
+  </data>
+  <data name="NetworkSettingsSaveRefusedFallback" xml:space="preserve">
+    <value>Asura belum dapat menyimpan pengaturan jaringan. Pilih rute yang tersedia, lalu coba lagi.</value>
+  </data>
+  <data name="NetworkTailscaleApprovalTimedOut" xml:space="preserve">
+    <value>Tailscale tidak menyetujui perangkat ini dalam lima menit. Pastikan halaman masuk menggunakan akun untuk tailnet ini dan paket tailnet aktif, lalu hubungkan kembali. Auth key di pengaturan koneksi memungkinkan masuk tanpa browser.</value>
+  </data>
+  <data name="NetworkTailscaleAuthenticatingProgress" xml:space="preserve">
+    <value>Mengautentikasi jaringan Tailscale privat…</value>
+  </data>
+  <data name="NetworkTailscaleAwaitingApproval" xml:space="preserve">
+    <value>Setujui perangkat ini di konsol admin Tailscale. Menunggu persetujuan perangkat…</value>
+  </data>
+  <data name="NetworkTailscaleAwaitingSignIn" xml:space="preserve">
+    <value>Selesaikan proses masuk Tailscale di browser Anda. Menunggu autentikasi…</value>
+  </data>
+  <data name="NetworkTailscaleBrowserUnavailable" xml:space="preserve">
+    <value>Asura tidak dapat membuka halaman masuk Tailscale. Periksa browser default Anda dan coba lagi, atau tambahkan auth key di pengaturan koneksi.</value>
+  </data>
+  <data name="NetworkTailscaleControlSocketMissing" xml:space="preserve">
+    <value>Daemon Tailscale privat tidak membuat soket kontrol lokalnya.</value>
+  </data>
+  <data name="NetworkTailscaleEngineMissing" xml:space="preserve">
+    <value>Mesin koneksi Tailscale bawaan hilang atau tidak valid. Pasang ulang atau perbarui Asura untuk memulihkannya.</value>
+  </data>
+  <data name="NetworkTailscaleExitNodeAmbiguous" xml:space="preserve">
+    <value>Lebih dari satu perangkat yang terlihat cocok dengan nama exit node ini. Gunakan IP Tailscale atau nama MagicDNS lengkapnya.</value>
+  </data>
+  <data name="NetworkTailscaleExitNodeCheckName" xml:space="preserve">
+    <value>Pastikan namanya cocok dengan exit node yang terlihat dan disetujui di tailnet klien ini.</value>
+  </data>
+  <data name="NetworkTailscaleExitNodeFailed" xml:space="preserve">
+    <value>Tailscale berhasil masuk, tetapi tidak dapat memilih exit node (kode keluar {exitCode}). {reason}</value>
+  </data>
+  <data name="NetworkTailscaleExitNodeIsSelf" xml:space="preserve">
+    <value>Alamat yang dipilih adalah milik klien Tailscale privat Asura sendiri. Pilih perangkat Tailscale lain sebagai exit node.</value>
+  </data>
+  <data name="NetworkTailscaleExitNodeNotAdvertised" xml:space="preserve">
+    <value>Tailscale menemukan perangkat tersebut, tetapi perangkat itu tidak menawarkan exit node ke klien ini. Periksa publikasi exit node dan persetujuan rute.</value>
+  </data>
+  <data name="NetworkTailscaleExitNodeNotVisible" xml:space="preserve">
+    <value>Nama atau IP yang dipilih tidak ada dalam peta peer klien ini. Periksa visibilitas perangkat dan akses exit node dalam kebijakan tailnet, atau coba IP Tailscale node tersebut.</value>
+  </data>
+  <data name="NetworkTailscaleExitNodeTimedOut" xml:space="preserve">
+    <value>Pemilihan exit node Tailscale tidak menyelesaikan langkah koneksi saat ini tepat waktu.</value>
+  </data>
+  <data name="NetworkTailscaleLoginFailed" xml:space="preserve">
+    <value>Klien Tailscale privat tidak dapat masuk (kode keluar {exitCode}). Periksa auth key, server kontrol, dan persetujuan perangkat.</value>
+  </data>
+  <data name="NetworkTailscaleNotRunning" xml:space="preserve">
+    <value>Tailscale belum melaporkan sesi yang berjalan. Periksa persetujuan perangkat di konsol admin tailnet, lalu coba lagi.</value>
+  </data>
+  <data name="NetworkTailscaleSelectingExitNodeProgress" xml:space="preserve">
+    <value>Memilih exit node Tailscale…</value>
+  </data>
+  <data name="NetworkTailscaleSignInLinkInvalid" xml:space="preserve">
+    <value>Tailscale mengembalikan tautan masuk yang tidak valid. Periksa server kontrol di pengaturan rute.</value>
+  </data>
+  <data name="NetworkTailscaleSignInProcessFailed" xml:space="preserve">
+    <value>Proses masuk Tailscale tidak dapat dijalankan. Coba hubungkan lagi.</value>
+  </data>
+  <data name="NetworkTailscaleSignedIn" xml:space="preserve">
+    <value>Masuk ke tailnet “{tailnet}”.</value>
+  </data>
+  <data name="NetworkTailscaleSignedInDifferent" xml:space="preserve">
+    <value>Masuk ke tailnet “{tailnet}”, bukan “{previous}”, yang sebelumnya digunakan rute ini.</value>
+  </data>
+  <data name="NetworkTailscaleSocksUnavailable" xml:space="preserve">
+    <value>Tailscale melaporkan sesi sedang berjalan, tetapi listener SOCKS lokalnya tidak tersedia.</value>
+  </data>
+  <data name="NetworkTailscaleStartingProgress" xml:space="preserve">
+    <value>Memulai jaringan userspace Tailscale privat…</value>
+  </data>
+  <data name="NetworkTailscaleStatusUnreadable" xml:space="preserve">
+    <value>Penyiapan Tailscale selesai, tetapi status lokalnya tidak dapat dibaca.</value>
+  </data>
+  <data name="NetworkTailscaleStillAwaitingSignIn" xml:space="preserve">
+    <value>Masih menunggu Tailscale menyetujui perangkat ini. Jika halaman masuk menggunakan akun Tailscale lain, atau tailnet yang paketnya telah berakhir, Tailscale tidak akan menyetujuinya. Ganti akun di halaman tersebut, lalu masuk lagi.</value>
+  </data>
+  <data name="NetworkTailscaleWindowsUnavailable" xml:space="preserve">
+    <value>Soket kontrol tailscaled privat lingkup aplikasi belum tersedia di Windows pada build ini. Asura tidak akan menggunakan kembali layanan Tailscale seluruh sistem.</value>
+  </data>
+  <data name="NetworkVpnAuthenticationRejected" xml:space="preserve">
+    <value>{name} menolak autentikasi yang diberikan.</value>
+  </data>
+  <data name="NetworkVpnConfigurationMissing" xml:space="preserve">
+    <value>Koneksi yang dipilih tidak berisi konfigurasi {name}.</value>
+  </data>
+  <data name="NetworkVpnConnectCanceled" xml:space="preserve">
+    <value>Penyambungan {name} dibatalkan.</value>
+  </data>
+  <data name="NetworkVpnConnectingPacketRouteProgress" xml:space="preserve">
+    <value>Menyambungkan {name} ke rute paket ruang kerja…</value>
+  </data>
+  <data name="NetworkVpnConnectingUserspaceProgress" xml:space="preserve">
+    <value>Menyambungkan {name} melalui jaringan userspace lingkup aplikasi…</value>
+  </data>
+  <data name="NetworkVpnEngineMissing" xml:space="preserve">
+    <value>Mesin {name} bawaan tidak ditemukan. Pasang ulang atau perbarui Asura.</value>
+  </data>
+  <data name="NetworkVpnEngineMissingOrInvalid" xml:space="preserve">
+    <value>Mesin {name} bawaan tidak ditemukan atau tidak valid. Pasang ulang atau perbarui Asura.</value>
+  </data>
+  <data name="NetworkVpnIsolatedNeedsGateway" xml:space="preserve">
+    <value>Koneksi ruang kerja terisolasi harus menggunakan gateway paket host. Tidak diperlukan perangkat lunak VPN di dalam image ruang kerja.</value>
+  </data>
+  <data name="NetworkVpnKillSwitchDisarmFailed" xml:space="preserve">
+    <value>Kill switch VPN ruang kerja tidak dapat memulihkan egress isolasi langsung.</value>
+  </data>
+  <data name="NetworkVpnPacketRouteFailed" xml:space="preserve">
+    <value>{name} tidak dapat membuat rute paket ruang kerja.</value>
+  </data>
+  <data name="NetworkVpnProcessStartFailed" xml:space="preserve">
+    <value>Tidak dapat memulai proses userspace {name}.</value>
+  </data>
+  <data name="NetworkVpnProcessStopped" xml:space="preserve">
+    <value>Proses VPN lingkup aplikasi berhenti secara tak terduga. Kode keluar: {exitCode}.</value>
+  </data>
+  <data name="NetworkVpnProcessStoppedRejected" xml:space="preserve">
+    <value>Proses VPN lingkup aplikasi berhenti secara tak terduga. Kode keluar: {exitCode}. Server VPN menolak autentikasi.</value>
+  </data>
+  <data name="NetworkVpnProcessUnmonitored" xml:space="preserve">
+    <value>Proses VPN lingkup aplikasi tidak lagi dapat dipantau.</value>
+  </data>
+  <data name="NetworkVpnSessionEstablished" xml:space="preserve">
+    <value>{name} telah membuat sesi VPN lingkup aplikasi.</value>
+  </data>
+  <data name="NetworkVpnSocksRouteNotReady" xml:space="preserve">
+    <value>{name} tidak mengekspos rute SOCKS5 lingkup aplikasi yang siap.</value>
+  </data>
+  <data name="NetworkVpnStepTimedOut" xml:space="preserve">
+    <value>{name} tidak menyelesaikan langkah koneksi saat ini tepat waktu.</value>
+  </data>
+  <data name="NetworkingAddRouteButtonName" xml:space="preserve">
+    <value>Tambah rute</value>
+  </data>
+  <data name="NetworkingDefaultGroupDescription" xml:space="preserve">
+    <value>Setiap ruang kerja menggunakan ini kecuali pengaturannya sendiri menggantikannya.</value>
+  </data>
+  <data name="NetworkingDefaultGroupHeading" xml:space="preserve">
+    <value>Default untuk ruang kerja</value>
+  </data>
+  <data name="NetworkingDefaultRouteDescription" xml:space="preserve">
+    <value>Langsung menggunakan jaringan komputer ini sendiri.</value>
+  </data>
+  <data name="NetworkingDefaultRouteLabel" xml:space="preserve">
+    <value>Rute</value>
+  </data>
+  <data name="NetworkingDefaultRouteName" xml:space="preserve">
+    <value>Rute default</value>
+  </data>
+  <data name="NetworkingDefaultRouteProblemName" xml:space="preserve">
+    <value>Masalah rute default</value>
+  </data>
+  <data name="NetworkingDeleteRouteButtonName" xml:space="preserve">
+    <value>Hapus rute yang dipilih</value>
+  </data>
+  <data name="NetworkingDeleteRouteTooltip" xml:space="preserve">
+    <value>Hapus rute…</value>
+  </data>
+  <data name="NetworkingDescription" xml:space="preserve">
+    <value>Kirim lalu lintas ruang kerja melalui proksi atau VPN tersimpan. Setiap ruang kerja mengikuti default di bawah atau memilih rutenya sendiri.</value>
+  </data>
+  <data name="NetworkingHeading" xml:space="preserve">
+    <value>Jaringan</value>
+  </data>
+  <data name="NetworkingKillSwitchDescription" xml:space="preserve">
+    <value>Blokir lalu lintas yang dirutekan saat rute gagal alih-alih menyambung secara langsung. Program yang mengabaikan pengaturan proksi tidak ditahan; isolasi ruang kerja jika semua proses harus ditahan.</value>
+  </data>
+  <data name="NetworkingKillSwitchLabel" xml:space="preserve">
+    <value>Kill switch</value>
+  </data>
+  <data name="NetworkingKillSwitchName" xml:space="preserve">
+    <value>Kill switch default</value>
+  </data>
+  <data name="NetworkingMoveRouteToWorkspace" xml:space="preserve">
+    <value>Pindahkan ke Ruang Kerja</value>
+  </data>
+  <data name="NetworkingNewRouteTooltip" xml:space="preserve">
+    <value>Rute baru…</value>
+  </data>
+  <data name="NetworkingNoRoutesText" xml:space="preserve">
+    <value>Tambahkan proksi atau VPN, lalu pilih sebagai default atau tawarkan ke ruang kerja.</value>
+  </data>
+  <data name="NetworkingNoRoutesTitle" xml:space="preserve">
+    <value>Belum ada rute</value>
+  </data>
+  <data name="NetworkingOwnRoutesWorkspacesDescription" xml:space="preserve">
+    <value>Ruang kerja ini menyimpan rute yang hanya dapat digunakannya sendiri. Buka pengaturan Jaringan ruang kerja untuk melihatnya.</value>
+  </data>
+  <data name="NetworkingOwnRoutesWorkspacesLabel" xml:space="preserve">
+    <value>Ruang kerja dengan rute sendiri</value>
+  </data>
+  <data name="NetworkingOwnSettingsWorkspacesDescription" xml:space="preserve">
+    <value>Ruang kerja ini menyimpan pengaturan jaringannya sendiri, sehingga perubahan di sini tidak memengaruhinya.</value>
+  </data>
+  <data name="NetworkingOwnSettingsWorkspacesLabel" xml:space="preserve">
+    <value>Ruang kerja dengan pengaturan sendiri</value>
+  </data>
+  <data name="NetworkingRoutesDescription" xml:space="preserve">
+    <value>Proksi dan VPN tersimpan yang dapat ditawarkan ke setiap ruang kerja. Kredensial tetap berada di {store}.</value>
+  </data>
+  <data name="NetworkingRoutesHeading" xml:space="preserve">
+    <value>Rute</value>
+  </data>
+  <data name="NewConnectionCredentialButtonName" xml:space="preserve">
+    <value>Kredensial koneksi baru</value>
+  </data>
+  <data name="NewConnectionEllipsis" xml:space="preserve">
+    <value>Koneksi Baru…</value>
+  </data>
+  <data name="NewConnectionTitle" xml:space="preserve">
+    <value>Koneksi Baru</value>
+  </data>
+  <data name="NewCredentialButton" xml:space="preserve">
+    <value>Kredensial Baru…</value>
+  </data>
+  <data name="NewFileCredentialButtonName" xml:space="preserve">
+    <value>Kredensial koneksi file baru</value>
+  </data>
+  <data name="NewPassphraseButton" xml:space="preserve">
+    <value>Frasa Sandi Baru…</value>
+  </data>
+  <data name="NewPassphraseButtonName" xml:space="preserve">
+    <value>Frasa sandi kunci privat baru</value>
+  </data>
+  <data name="NewRouteDefaultName" xml:space="preserve">
+    <value>Rute baru</value>
+  </data>
+  <data name="NewRouteTitle" xml:space="preserve">
+    <value>Rute Baru</value>
+  </data>
+  <data name="NoCredentialDetail" xml:space="preserve">
+    <value>Jangan gunakan kredensial untuk kolom ini.</value>
+  </data>
+  <data name="NoPassphraseOption" xml:space="preserve">
+    <value>Tanpa frasa sandi</value>
+  </data>
+  <data name="NoPreviouslyTrustedKey" xml:space="preserve">
+    <value>Tidak ada kunci tepercaya sebelumnya</value>
+  </data>
+  <data name="NoRoutesOfferedMenuItem" xml:space="preserve">
+    <value>Tidak Ada Rute yang Ditawarkan</value>
+  </data>
+  <data name="NoStoredCredentialOption" xml:space="preserve">
+    <value>Tidak ada kredensial tersimpan</value>
+  </data>
+  <data name="OpenNetworkingSettingsName" xml:space="preserve">
+    <value>Buka pengaturan jaringan</value>
+  </data>
+  <data name="OpenRouteBeforeSaving" xml:space="preserve">
+    <value>Buka rute sebelum menyimpannya.</value>
+  </data>
+  <data name="OpenRouteBeforeTesting" xml:space="preserve">
+    <value>Buka rute sebelum mengujinya.</value>
+  </data>
+  <data name="OpenVpnConfigurationHint" xml:space="preserve">
+    <value>File konfigurasi klien, disimpan di {store}.</value>
+  </data>
+  <data name="OpenVpnPasswordHint" xml:space="preserve">
+    <value>Opsional. Tanpa kata sandi tersimpan, Anda akan diminta setiap kali rute tersambung.</value>
+  </data>
+  <data name="OpenVpnProfileCredentialLabel" xml:space="preserve">
+    <value>Kredensial profil OpenVPN</value>
+  </data>
+  <data name="OpenVpnProfileReferenceRequired" xml:space="preserve">
+    <value>Masukkan referensi kredensial profil OpenVPN.</value>
+  </data>
+  <data name="OpenVpnUsernameFieldName" xml:space="preserve">
+    <value>Nama pengguna OpenVPN</value>
+  </data>
+  <data name="OpenVpnUsernameHint" xml:space="preserve">
+    <value>Untuk autentikasi kata sandi, seperti Proton VPN. Kosongkan untuk profil khusus sertifikat.</value>
+  </data>
+  <data name="OpeningRepositoryStatus" xml:space="preserve">
+    <value>Membuka repositori</value>
+  </data>
+  <data name="OptionalHint" xml:space="preserve">
+    <value>Opsional.</value>
+  </data>
+  <data name="OptionalPlaceholder" xml:space="preserve">
+    <value>Opsional</value>
+  </data>
+  <data name="PanelConnectionFilterName" xml:space="preserve">
+    <value>Filter koneksi tersimpan</value>
+  </data>
+  <data name="PanelConnectionFilterPlaceholder" xml:space="preserve">
+    <value>Filter koneksi</value>
+  </data>
+  <data name="PanelConnectionNewButtonName" xml:space="preserve">
+    <value>Buat dan sambungkan koneksi baru</value>
+  </data>
+  <data name="PanelConnectionNoMatches" xml:space="preserve">
+    <value>Tidak ada koneksi tersimpan yang cocok.</value>
+  </data>
+  <data name="PanelConnectionSelectorName" xml:space="preserve">
+    <value>Koneksi: {name}</value>
+  </data>
+  <data name="PassphraseOptionalLabel" xml:space="preserve">
+    <value>Frasa sandi (opsional)</value>
+  </data>
+  <data name="PassphraseValueHint" xml:space="preserve">
+    <value>Masukkan frasa sandi yang membuka kunci privat.</value>
+  </data>
+  <data name="PasswordNeedsUsername" xml:space="preserve">
+    <value>Kata sandi memerlukan nama pengguna. Masukkan nama pengguna, atau hapus kata sandi.</value>
+  </data>
+  <data name="PasswordPromptCanceled" xml:space="preserve">
+    <value>Permintaan kata sandi dibatalkan.</value>
+  </data>
+  <data name="PasswordPromptFailed" xml:space="preserve">
+    <value>Asura tidak dapat menampilkan permintaan kata sandi. Coba sambungkan lagi.</value>
+  </data>
+  <data name="PasswordPromptNoWindow" xml:space="preserve">
+    <value>“{name}” memerlukan kata sandi, tetapi tidak ada jendela Asura yang terbuka untuk memintanya. Buka jendela, lalu sambungkan lagi.</value>
+  </data>
+  <data name="PasswordRequiredToConnect" xml:space="preserve">
+    <value>Masukkan kata sandi untuk menyambung ke “{name}”.</value>
+  </data>
+  <data name="PasswordSecretReferenceRequired" xml:space="preserve">
+    <value>Referensi rahasia kata sandi wajib diisi.</value>
+  </data>
+  <data name="PasswordValueHint" xml:space="preserve">
+    <value>Masukkan kata sandi untuk koneksi ini.</value>
+  </data>
+  <data name="PreparingCredentialsDetail" xml:space="preserve">
+    <value>Menyiapkan kredensial…</value>
+  </data>
+  <data name="PreviousCredentialNotReplaced" xml:space="preserve">
+    <value>Kredensial sebelumnya tidak dapat diganti karena {store} tidak menghapusnya. Coba lagi.</value>
+  </data>
+  <data name="PrivateKeyPassphrasePickerName" xml:space="preserve">
+    <value>Frasa sandi kunci privat</value>
+  </data>
+  <data name="PrivateKeySecretReferenceRequired" xml:space="preserve">
+    <value>Referensi rahasia kunci privat wajib diisi.</value>
+  </data>
+  <data name="PrivateKeyValueHint" xml:space="preserve">
+    <value>Tempel kunci privat lengkap, termasuk baris BEGIN dan END.</value>
+  </data>
+  <data name="ProgressAuthenticating" xml:space="preserve">
+    <value>Mengautentikasi</value>
+  </data>
+  <data name="ProgressBuildingLaunchPlan" xml:space="preserve">
+    <value>Membuat rencana peluncuran</value>
+  </data>
+  <data name="ProgressCheckingCredentials" xml:space="preserve">
+    <value>Memeriksa kredensial</value>
+  </data>
+  <data name="ProgressDetectingRuntime" xml:space="preserve">
+    <value>Mendeteksi runtime</value>
+  </data>
+  <data name="ProgressInspectingHostKey" xml:space="preserve">
+    <value>Memeriksa kunci host</value>
+  </data>
+  <data name="ProgressProbingEndpoint" xml:space="preserve">
+    <value>Memeriksa endpoint</value>
+  </data>
+  <data name="ProgressReconnecting" xml:space="preserve">
+    <value>Menyambungkan ulang</value>
+  </data>
+  <data name="ProgressTestComplete" xml:space="preserve">
+    <value>Pengujian selesai</value>
+  </data>
+  <data name="ProgressValidatingProfile" xml:space="preserve">
+    <value>Memvalidasi profil</value>
+  </data>
+  <data name="PromptCredentialDetail" xml:space="preserve">
+    <value>Kata sandi hanya digunakan untuk koneksi tersebut dan tidak disimpan.</value>
+  </data>
+  <data name="PromptOnEachConnectionOption" xml:space="preserve">
+    <value>Minta setiap kali tersambung</value>
+  </data>
+  <data name="ProxyHostFieldName" xml:space="preserve">
+    <value>Host proksi</value>
+  </data>
+  <data name="ProxyHostInvalid" xml:space="preserve">
+    <value>Masukkan nama host atau alamat IP proksi, tanpa spasi, garis miring, atau skema seperti http://.</value>
+  </data>
+  <data name="ProxyPortFieldName" xml:space="preserve">
+    <value>Port proksi</value>
+  </data>
+  <data name="ProxyPortInvalid" xml:space="preserve">
+    <value>Masukkan port proksi antara 1 dan 65535.</value>
+  </data>
+  <data name="ProxyProtocolLabel" xml:space="preserve">
+    <value>Protokol</value>
+  </data>
+  <data name="ProxyProtocolPickerName" xml:space="preserve">
+    <value>Protokol proksi</value>
+  </data>
+  <data name="ProxyReadyDetail" xml:space="preserve">
+    <value>Proksi lulus pemeriksaan di komputer ini. Lampiran ruang kerja terisolasi diverifikasi saat rute dipilih di ruang kerja.</value>
+  </data>
+  <data name="ProxyUsernameFieldName" xml:space="preserve">
+    <value>Nama pengguna proksi</value>
+  </data>
+  <data name="ProxyUsernameHint" xml:space="preserve">
+    <value>Wajib diisi jika Anda menggunakan kata sandi.</value>
+  </data>
+  <data name="ReadingRouteCredentialsDetail" xml:space="preserve">
+    <value>Membaca kredensial rute ini dari {store}…</value>
+  </data>
+  <data name="RecoveryEditProfile" xml:space="preserve">
+    <value>Edit koneksi, lalu coba lagi.</value>
+  </data>
+  <data name="RecoveryGrantPermission" xml:space="preserve">
+    <value>Izinkan akses di pengaturan sistem, lalu coba lagi.</value>
+  </data>
+  <data name="RecoveryInstallRuntime" xml:space="preserve">
+    <value>Pasang terlebih dahulu, lalu coba lagi.</value>
+  </data>
+  <data name="RecoveryProvideAuthentication" xml:space="preserve">
+    <value>Periksa pengaturan masuk, lalu coba lagi.</value>
+  </data>
+  <data name="RecoveryReviewHostKey" xml:space="preserve">
+    <value>Tinjau kunci host, lalu sambungkan lagi.</value>
+  </data>
+  <data name="RecoverySelectContainer" xml:space="preserve">
+    <value>Pilih kontainer yang sedang berjalan, lalu coba lagi.</value>
+  </data>
+  <data name="RecoverySelectDistribution" xml:space="preserve">
+    <value>Pilih distribusi WSL yang terpasang, lalu coba lagi.</value>
+  </data>
+  <data name="RecoveryUnlockSecretStore" xml:space="preserve">
+    <value>Buka kunci {store}, lalu coba lagi.</value>
+  </data>
+  <data name="ReferencedConnectionMissingDetail" xml:space="preserve">
+    <value>Koneksi SSH tersimpan yang dirujuk profil ini sudah tidak ada. Masukkan endpoint secara manual atau pilih koneksi tersimpan lainnya.</value>
+  </data>
+  <data name="ReferencedConnectionMissingStatus" xml:space="preserve">
+    <value>Koneksi yang dirujuk tidak ditemukan</value>
+  </data>
+  <data name="ReferencedConnectionNoLongerExists" xml:space="preserve">
+    <value>Koneksi yang dirujuk sudah tidak ada.</value>
+  </data>
+  <data name="RemoteRootLabel" xml:space="preserve">
+    <value>Root jarak jauh</value>
+  </data>
+  <data name="ReopenSignInMenuItem" xml:space="preserve">
+    <value>Buka Halaman Masuk Lagi</value>
+  </data>
+  <data name="ReopenSignInName" xml:space="preserve">
+    <value>Buka halaman masuk jaringan lagi</value>
+  </data>
+  <data name="ReplaceTrustedKeyButton" xml:space="preserve">
+    <value>Ganti Kunci Tepercaya…</value>
+  </data>
+  <data name="ReplaceTrustedKeyConfirm" xml:space="preserve">
+    <value>Ganti Kunci Tepercaya</value>
+  </data>
+  <data name="ReplacementValueRequired" xml:space="preserve">
+    <value>Masukkan nilai pengganti sebelum Anda merotasi kredensial.</value>
+  </data>
+  <data name="RepositoryBrowseRefusedFallback" xml:space="preserve">
+    <value>Asura tidak dapat menelusuri repositori dengan pengaturan ini. Periksa nilai host dan masuk, lalu coba lagi.</value>
+  </data>
+  <data name="RepositoryNotOpenedStatus" xml:space="preserve">
+    <value>Repositori tidak dibuka</value>
+  </data>
+  <data name="RepositoryOpenedDetail" xml:space="preserve">
+    <value>Repositori Git di {path}.</value>
+  </data>
+  <data name="RepositoryOpenedStatus" xml:space="preserve">
+    <value>Repositori dibuka</value>
+  </data>
+  <data name="RepositoryPathFieldName" xml:space="preserve">
+    <value>Jalur repositori Git</value>
+  </data>
+  <data name="RepositoryPathHint" xml:space="preserve">
+    <value>Koneksi dibuka di repositori ini.</value>
+  </data>
+  <data name="RepositoryPathLabel" xml:space="preserve">
+    <value>Jalur repositori</value>
+  </data>
+  <data name="RepositoryPathRequired" xml:space="preserve">
+    <value>Jalur repositori wajib diisi.</value>
+  </data>
+  <data name="ResolvingRepositoryDetail" xml:space="preserve">
+    <value>Menemukan {path} di target…</value>
+  </data>
+  <data name="ReviewHostKeyButton" xml:space="preserve">
+    <value>Tinjau Kunci Host…</value>
+  </data>
+  <data name="RouteAlreadyConnectedDetail" xml:space="preserve">
+    <value>Sebuah ruang kerja tersambung dengan pengaturan Tailscale ini. Sesi terautentikasinya aktif; tidak perlu masuk lagi.</value>
+  </data>
+  <data name="RouteAlreadyConnectedStatus" xml:space="preserve">
+    <value>Rute sudah tersambung</value>
+  </data>
+  <data name="RouteConnectFailed" xml:space="preserve">
+    <value>Asura tidak dapat menyambung. Periksa pengaturan rute, lalu coba lagi.</value>
+  </data>
+  <data name="RouteConnectionTestUnavailable" xml:space="preserve">
+    <value>Uji koneksi tidak tersedia hingga dapat menggunakan rute jaringan ruang kerja yang aktif.</value>
+  </data>
+  <data name="RouteCredentialDetailsUnavailable" xml:space="preserve">
+    <value>{store} tidak dapat menyediakan detail kredensial untuk rute ini.</value>
+  </data>
+  <data name="RouteDeleteFailed" xml:space="preserve">
+    <value>Asura tidak dapat menghapus rute. Coba lagi.</value>
+  </data>
+  <data name="RouteDeleted" xml:space="preserve">
+    <value>{name} dihapus.</value>
+  </data>
+  <data name="RouteDeletedCredentialNotRemoved" xml:space="preserve">
+    <value>“{name}” dihapus, tetapi kredensial tidak dapat dihapus dari {store}. Hapus di Pengaturan › Keamanan &amp; Rahasia.</value>
+  </data>
+  <data name="RouteDraftDiscardedCredentialNotRemoved" xml:space="preserve">
+    <value>Draf rute dibuang, tetapi kredensial yang tidak digunakan tidak dapat dihapus dari {store}. Hapus di Pengaturan › Keamanan &amp; Rahasia.</value>
+  </data>
+  <data name="RouteEditorSubtitle" xml:space="preserve">
+    <value>Koneksi menyimpan referensi ke kredensial; nilainya tetap berada di {store}.</value>
+  </data>
+  <data name="RouteKindAnyConnectDescription" xml:space="preserve">
+    <value>Gateway yang kompatibel dengan Cisco AnyConnect melalui OpenConnect.</value>
+  </data>
+  <data name="RouteKindOpenVpnDescription" xml:space="preserve">
+    <value>Profil klien OpenVPN yang disimpan di {store}.</value>
+  </data>
+  <data name="RouteKindProxy" xml:space="preserve">
+    <value>Proksi</value>
+  </data>
+  <data name="RouteKindProxyDescription" xml:space="preserve">
+    <value>Proksi SOCKS5, HTTP, atau HTTPS.</value>
+  </data>
+  <data name="RouteKindTailscaleDescription" xml:space="preserve">
+    <value>Exit node Tailscale untuk lalu lintas ruang kerja.</value>
+  </data>
+  <data name="RouteKindWireGuardDescription" xml:space="preserve">
+    <value>Konfigurasi klien WireGuard yang disimpan di {store}.</value>
+  </data>
+  <data name="RouteNameFieldName" xml:space="preserve">
+    <value>Nama rute</value>
+  </data>
+  <data name="RouteNamePlaceholder" xml:space="preserve">
+    <value>VPN Kantor</value>
+  </data>
+  <data name="RouteNameRequired" xml:space="preserve">
+    <value>Masukkan nama untuk rute ini.</value>
+  </data>
+  <data name="RouteNoLongerExists" xml:space="preserve">
+    <value>Rute tersebut sudah tidak ada.</value>
+  </data>
+  <data name="RoutePasswordHint" xml:space="preserve">
+    <value>Kata sandi tersimpan, atau diminta setiap kali rute tersambung.</value>
+  </data>
+  <data name="RouteSaveFailed" xml:space="preserve">
+    <value>Asura tidak dapat menyimpan rute. Coba lagi.</value>
+  </data>
+  <data name="RouteSaveFailedCredentialNotRemoved" xml:space="preserve">
+    <value>{message} Kredensial yang tidak digunakan tidak dapat dihapus dari {store}.</value>
+  </data>
+  <data name="RouteSaveRefusedFallback" xml:space="preserve">
+    <value>Asura tidak dapat menyimpan rute dengan pengaturan ini. Periksa setiap nilai, lalu simpan lagi.</value>
+  </data>
+  <data name="RouteSaved" xml:space="preserve">
+    <value>{name} disimpan.</value>
+  </data>
+  <data name="RouteSavedCredentialNotRemoved" xml:space="preserve">
+    <value>“{name}” disimpan, tetapi kredensial lama tidak dapat dihapus dari {store}. Hapus di Pengaturan › Keamanan &amp; Rahasia.</value>
+  </data>
+  <data name="RouteSettingsControlCharacters" xml:space="preserve">
+    <value>Hapus pemisah baris dan karakter kontrol lainnya dari pengaturan rute.</value>
+  </data>
+  <data name="RouteSettingsNeedAttentionStatus" xml:space="preserve">
+    <value>Pengaturan perlu perhatian</value>
+  </data>
+  <data name="RouteSettingsUnusable" xml:space="preserve">
+    <value>Asura tidak dapat menggunakan pengaturan rute ini. Periksa setiap kolom, lalu coba lagi.</value>
+  </data>
+  <data name="RouteSettingsValid" xml:space="preserve">
+    <value>Pengaturan rute valid.</value>
+  </data>
+  <data name="RouteStatusValid" xml:space="preserve">
+    <value>Valid</value>
+  </data>
+  <data name="RouteTestCanceledDetail" xml:space="preserve">
+    <value>Pengujian dibatalkan dan koneksi sementaranya ditutup.</value>
+  </data>
+  <data name="RouteTestCleanupFailedDetail" xml:space="preserve">
+    <value>Asura tidak dapat menutup koneksi pengujian sepenuhnya. Mulai ulang Asura sebelum menggunakan rute ini.</value>
+  </data>
+  <data name="RouteTestCleanupFailedStatus" xml:space="preserve">
+    <value>Pembersihan gagal</value>
+  </data>
+  <data name="RouteTestCouldNotFinish" xml:space="preserve">
+    <value>Asura tidak dapat menyelesaikan pengujian rute. Coba lagi.</value>
+  </data>
+  <data name="RouteTestCredentialCleanupFailedDetail" xml:space="preserve">
+    <value>Kredensial pengujian sementara tidak dapat dihapus dari {store}. Batalkan draf untuk mencoba lagi.</value>
+  </data>
+  <data name="RouteTestCredentialCleanupFailedStatus" xml:space="preserve">
+    <value>Pembersihan kredensial gagal</value>
+  </data>
+  <data name="RouteTestNotTestedDetail" xml:space="preserve">
+    <value>Menguji draf saat ini tanpa menyimpannya.</value>
+  </data>
+  <data name="RouteTestRefusedFallback" xml:space="preserve">
+    <value>Asura tidak dapat menguji rute dengan pengaturan ini. Periksa setiap nilai, lalu uji lagi.</value>
+  </data>
+  <data name="RouteTestResultName" xml:space="preserve">
+    <value>Hasil uji rute</value>
+  </data>
+  <data name="RouteTestUnavailableDetail" xml:space="preserve">
+    <value>Pengujian rute tidak tersedia di versi Asura ini.</value>
+  </data>
+  <data name="RouteTestUnavailableStatus" xml:space="preserve">
+    <value>Pengujian tidak tersedia</value>
+  </data>
+  <data name="RouteTypePickerName" xml:space="preserve">
+    <value>Jenis rute</value>
+  </data>
+  <data name="RouteUsageDefaultRoute" xml:space="preserve">
+    <value>Rute default</value>
+  </data>
+  <data name="RouteUsageUsedBy" xml:space="preserve">
+    <value>Digunakan oleh {names}</value>
+  </data>
+  <data name="S3BucketLabel" xml:space="preserve">
+    <value>Bucket</value>
+  </data>
+  <data name="S3CredentialValueHint" xml:space="preserve">
+    <value>Untuk S3, masukkan JSON dengan accessKeyId, secretAccessKey, dan sessionToken opsional.</value>
+  </data>
+  <data name="S3ForcePathStyleCheckBox" xml:space="preserve">
+    <value>Paksa permintaan bergaya path</value>
+  </data>
+  <data name="S3Heading" xml:space="preserve">
+    <value>S3 / kompatibel dengan S3</value>
+  </data>
+  <data name="S3InitialPrefixLabel" xml:space="preserve">
+    <value>Prefiks awal</value>
+  </data>
+  <data name="S3InitialPrefixPlaceholder" xml:space="preserve">
+    <value>Opsional/jalur/prefiks</value>
+  </data>
+  <data name="S3RegionLabel" xml:space="preserve">
+    <value>Region</value>
+  </data>
+  <data name="S3ServiceUriLabel" xml:space="preserve">
+    <value>URI layanan</value>
+  </data>
+  <data name="S3ServiceUriPlaceholder" xml:space="preserve">
+    <value>Endpoint HTTPS opsional untuk layanan yang kompatibel</value>
+  </data>
+  <data name="SaveConnectionCheckBox" xml:space="preserve">
+    <value>Simpan koneksi</value>
+  </data>
+  <data name="SaveConnectionCheckBoxName" xml:space="preserve">
+    <value>Simpan koneksi ini untuk nanti</value>
+  </data>
+  <data name="SaveRouteButton" xml:space="preserve">
+    <value>Simpan Rute</value>
+  </data>
+  <data name="SavedCredentialHeading" xml:space="preserve">
+    <value>Kredensial tersimpan</value>
+  </data>
+  <data name="SavedCredentialUnavailableOption" xml:space="preserve">
+    <value>Kredensial tersimpan tidak tersedia</value>
+  </data>
+  <data name="SavedSshConnectionPickerName" xml:space="preserve">
+    <value>Gunakan koneksi SSH tersimpan</value>
+  </data>
+  <data name="SavedSshSourceManual" xml:space="preserve">
+    <value>Masukkan secara manual</value>
+  </data>
+  <data name="SavedSshSourceManualHint" xml:space="preserve">
+    <value>Masukkan host dan kredensial di bawah.</value>
+  </data>
+  <data name="SavedSshSourceReferenceHint" xml:space="preserve">
+    <value>Menggunakan host dan kredensial koneksi ini. Perubahan pada koneksi tersebut juga berlaku di sini.</value>
+  </data>
+  <data name="SecretEditorCredentialIdLabel" xml:space="preserve">
+    <value>ID kredensial</value>
+  </data>
+  <data name="SecretEditorLabelHint" xml:space="preserve">
+    <value>Mengubah label tidak mengubah tempat kredensial ini digunakan.</value>
+  </data>
+  <data name="SecretEditorReplacementValueHint" xml:space="preserve">
+    <value>Rotasi mengganti nilai tersimpan secara langsung, sehingga dependensi tidak perlu diedit.</value>
+  </data>
+  <data name="SecretEditorReplacementValueLabel" xml:space="preserve">
+    <value>Nilai pengganti</value>
+  </data>
+  <data name="SecretEditorReplacementValuePlaceholder" xml:space="preserve">
+    <value>Masukkan nilai baru untuk dirotasi</value>
+  </data>
+  <data name="SecretEditorRotateValueButton" xml:space="preserve">
+    <value>Rotasi Nilai</value>
+  </data>
+  <data name="SecretEditorSaveLabelButton" xml:space="preserve">
+    <value>Simpan Label</value>
+  </data>
+  <data name="SecretEditorSubtitle" xml:space="preserve">
+    <value>Nilai tetap berada di {store} dan tidak pernah ditampilkan.</value>
+  </data>
+  <data name="SecretEditorTitle" xml:space="preserve">
+    <value>Kelola Kredensial</value>
+  </data>
+  <data name="SecretStoreLocalVault" xml:space="preserve">
+    <value>brankas lokal</value>
+  </data>
+  <data name="SecretStoreReadFailed" xml:space="preserve">
+    <value>Asura tidak dapat membaca {store}. Pastikan sudah tidak terkunci, lalu coba lagi.</value>
+  </data>
+  <data name="SecretStoreSaveIn" xml:space="preserve">
+    <value>Simpan di {store}</value>
+  </data>
+  <data name="SecretStoreStoredIn" xml:space="preserve">
+    <value>Disimpan di {store}</value>
+  </data>
+  <data name="SecretStoreUnreachable" xml:space="preserve">
+    <value>Asura tidak dapat menjangkau {store}, sehingga tidak dapat menyimpan kredensial. Coba lagi nanti.</value>
+  </data>
+  <data name="SftpDescription" xml:space="preserve">
+    <value>SFTP menggunakan koneksi SSH dan kredensial yang sama dengan terminal.</value>
+  </data>
+  <data name="ShellExecutableHint" xml:space="preserve">
+    <value>Kosongkan untuk menggunakan shell default host.</value>
+  </data>
+  <data name="ShellExecutableLabel" xml:space="preserve">
+    <value>Executable shell</value>
+  </data>
+  <data name="SmbCredentialModeGuest" xml:space="preserve">
+    <value>Tamu</value>
+  </data>
+  <data name="SmbCredentialModeUsernamePassword" xml:space="preserve">
+    <value>Nama Pengguna dan Kata Sandi</value>
+  </data>
+  <data name="SmbDomainLabel" xml:space="preserve">
+    <value>Domain</value>
+  </data>
+  <data name="SmbServerLabel" xml:space="preserve">
+    <value>Server</value>
+  </data>
+  <data name="SmbShareLabel" xml:space="preserve">
+    <value>Share</value>
+  </data>
+  <data name="SshConnectionLabel" xml:space="preserve">
+    <value>Koneksi SSH</value>
+  </data>
+  <data name="SshHostKeyPolicyAcceptNew" xml:space="preserve">
+    <value>Terima yang Baru</value>
+  </data>
+  <data name="SshHostKeyPolicyInsecureIgnore" xml:space="preserve">
+    <value>Abaikan (Tidak Aman)</value>
+  </data>
+  <data name="SshHostKeyPolicyNotApplicable" xml:space="preserve">
+    <value>Tidak Berlaku</value>
+  </data>
+  <data name="SshHostKeyPolicyStrict" xml:space="preserve">
+    <value>Ketat</value>
+  </data>
+  <data name="SshHostRequired" xml:space="preserve">
+    <value>Host SSH wajib diisi.</value>
+  </data>
+  <data name="SshServerIdentityNeedsReview" xml:space="preserve">
+    <value>Identitas server SSH perlu ditinjau</value>
+  </data>
+  <data name="SshTunnelBrowserHostKeyChanged" xml:space="preserve">
+    <value>Kunci host server SSH berubah. Tinjau koneksi sebelum merutekan browser.</value>
+  </data>
+  <data name="SshTunnelBrowserHostKeyUntrusted" xml:space="preserve">
+    <value>Kunci host server SSH tidak tepercaya. Tinjau koneksi sebelum merutekan browser.</value>
+  </data>
+  <data name="SshTunnelBrowserIdentityUnverified" xml:space="preserve">
+    <value>Identitas server SSH tidak terverifikasi.</value>
+  </data>
+  <data name="SshTunnelBrowserNoIdentity" xml:space="preserve">
+    <value>Tidak ada identitas SSH yang tersedia untuk merutekan browser.</value>
+  </data>
+  <data name="SshTunnelBrowserNotSsh" xml:space="preserve">
+    <value>“{connection}” bukan koneksi SSH, sehingga browser tidak dapat melaluinya.</value>
+  </data>
+  <data name="SshTunnelBrowserUsernameRequired" xml:space="preserve">
+    <value>Profil SSH memerlukan nama pengguna eksplisit untuk merutekan browser.</value>
+  </data>
+  <data name="SshTunnelCredentialReadFailed" xml:space="preserve">
+    <value>Asura tidak dapat membaca kredensial SSH dari {store}. Pastikan sudah tidak terkunci, lalu coba lagi.</value>
+  </data>
+  <data name="SshTunnelCredentialsRejected" xml:space="preserve">
+    <value>Server tidak menerima kredensial. Periksa nama pengguna dan kata sandi atau kunci di koneksi, lalu coba lagi.</value>
+  </data>
+  <data name="SshTunnelDatabaseHostKeyChanged" xml:space="preserve">
+    <value>Kunci host server SSH berubah. Tinjau koneksi sebelum melakukan tunneling.</value>
+  </data>
+  <data name="SshTunnelDatabaseHostKeyUntrusted" xml:space="preserve">
+    <value>Kunci host server SSH tidak tepercaya. Tinjau koneksi sebelum melakukan tunneling.</value>
+  </data>
+  <data name="SshTunnelDatabaseNoIdentity" xml:space="preserve">
+    <value>Tidak ada identitas SSH yang tersedia untuk melakukan tunneling koneksi ini.</value>
+  </data>
+  <data name="SshTunnelDatabaseUsernameRequired" xml:space="preserve">
+    <value>Profil SSH memerlukan nama pengguna eksplisit untuk melakukan tunneling database.</value>
+  </data>
+  <data name="SshTunnelHostKeyStoreInvalid" xml:space="preserve">
+    <value>Penyimpanan kunci host SSH tepercaya tidak tersedia atau formatnya salah.</value>
+  </data>
+  <data name="SshTunnelLabel" xml:space="preserve">
+    <value>Tunnel SSH</value>
+  </data>
+  <data name="SshTunnelNoResponse" xml:space="preserve">
+    <value>Server tidak merespons. Pastikan host dapat dijangkau, lalu coba lagi.</value>
+  </data>
+  <data name="SshTunnelOpenFailed" xml:space="preserve">
+    <value>{target, select, browser {Asura tidak dapat membuka rute browser melalui “{connection}”.} other {Asura tidak dapat membuka tunnel SSH melalui “{connection}”.}}</value>
+  </data>
+  <data name="SshTunnelPickerName" xml:space="preserve">
+    <value>Koneksi tunnel SSH</value>
+  </data>
+  <data name="SshTunnelRetry" xml:space="preserve">
+    <value>Coba lagi. Jika terus gagal, uji koneksi di Pengaturan.</value>
+  </data>
+  <data name="StartupCommandLabel" xml:space="preserve">
+    <value>Perintah startup</value>
+  </data>
+  <data name="StartupCommandPlaceholder" xml:space="preserve">
+    <value>Perintah opsional yang dijalankan di shell</value>
+  </data>
+  <data name="StartupCommandSingleLine" xml:space="preserve">
+    <value>Perintah startup harus satu baris. Hapus pemisah baris dan tab darinya.</value>
+  </data>
+  <data name="StorePasswordInSecretStore" xml:space="preserve">
+    <value>Simpan kata sandi di {store}</value>
+  </data>
+  <data name="StoredPasswordNotUpdatedDetail" xml:space="preserve">
+    <value>Asura tidak dapat memperbarui kata sandi untuk “{name}”. Rute mungkin berubah saat jendela ini terbuka, atau {store} mungkin terkunci.</value>
+  </data>
+  <data name="StoredPasswordNotUpdatedHeading" xml:space="preserve">
+    <value>Kata sandi tersimpan tidak diperbarui</value>
+  </data>
+  <data name="StoredPasswordNotUpdatedNotice" xml:space="preserve">
+    <value>Rute tetap tersambung. Anda dapat mengganti kata sandi tersimpan di Pengaturan › Jaringan.</value>
+  </data>
+  <data name="StoredPasswordNote" xml:space="preserve">
+    <value>Kata sandi disimpan untuk koneksi ini. Membiarkan kolom kosong akan mempertahankannya; menyimpan yang baru akan menggantikannya.</value>
+  </data>
+  <data name="StoredPasswordRejected" xml:space="preserve">
+    <value>Kata sandi tersimpan ditolak. Masukkan pengganti untuk mencoba lagi. Setelah berhasil, Anda dapat memilih apakah akan memperbarui kata sandi tersimpan.</value>
+  </data>
+  <data name="StoredTunnelPasswordNote" xml:space="preserve">
+    <value>Kata sandi tunnel disimpan untuk koneksi ini. Membiarkan kolom kosong akan mempertahankannya; menyimpan yang baru akan menggantikannya.</value>
+  </data>
+  <data name="TailscaleAuthKeyHint" xml:space="preserve">
+    <value>Opsional. Tanpa kunci tersimpan, masuk menggunakan browser default Anda saat menyambungkan.</value>
+  </data>
+  <data name="TailscaleAuthKeyLabel" xml:space="preserve">
+    <value>Kunci auth</value>
+  </data>
+  <data name="TailscaleControlServerFieldName" xml:space="preserve">
+    <value>Server kontrol Tailscale</value>
+  </data>
+  <data name="TailscaleControlServerHint" xml:space="preserve">
+    <value>URL HTTPS opsional untuk Headscale atau server kontrol lainnya.</value>
+  </data>
+  <data name="TailscaleControlServerLabel" xml:space="preserve">
+    <value>Server kontrol</value>
+  </data>
+  <data name="TailscaleExitNodeFieldName" xml:space="preserve">
+    <value>Exit node Tailscale</value>
+  </data>
+  <data name="TailscaleExitNodeLabel" xml:space="preserve">
+    <value>Exit node</value>
+  </data>
+  <data name="TailscaleExitNodePlaceholder" xml:space="preserve">
+    <value>nama-exit-node</value>
+  </data>
+  <data name="TestButton" xml:space="preserve">
+    <value>Uji</value>
+  </data>
+  <data name="TestFailureDetailsName" xml:space="preserve">
+    <value>Detail kegagalan pengujian</value>
+  </data>
+  <data name="TestPassedStatus" xml:space="preserve">
+    <value>Pengujian berhasil</value>
+  </data>
+  <data name="TestRouteButton" xml:space="preserve">
+    <value>Uji Rute</value>
+  </data>
+  <data name="TestRouteButtonName" xml:space="preserve">
+    <value>Uji rute</value>
+  </data>
+  <data name="TestingConnectionStatus" xml:space="preserve">
+    <value>Menguji koneksi</value>
+  </data>
+  <data name="TestingEllipsis" xml:space="preserve">
+    <value>Menguji…</value>
+  </data>
+  <data name="TestingRouteStatus" xml:space="preserve">
+    <value>Menguji rute</value>
+  </data>
+  <data name="TrustHostKeyButton" xml:space="preserve">
+    <value>Percayai Kunci Host…</value>
+  </data>
+  <data name="TrustHostKeyConfirm" xml:space="preserve">
+    <value>Percayai Kunci Host</value>
+  </data>
+  <data name="TrustHostKeyDialogTitle" xml:space="preserve">
+    <value>Percayai Kunci Host SSH Ini?</value>
+  </data>
+  <data name="TunnelAuthenticationChoicePassword" xml:space="preserve">
+    <value>Kata Sandi</value>
+  </data>
+  <data name="TunnelAuthenticationChoiceSshAgent" xml:space="preserve">
+    <value>Agen SSH</value>
+  </data>
+  <data name="TunnelAuthenticationPickerName" xml:space="preserve">
+    <value>Autentikasi tunnel</value>
+  </data>
+  <data name="TunnelHostFieldName" xml:space="preserve">
+    <value>Host tunnel</value>
+  </data>
+  <data name="TunnelPasswordFieldName" xml:space="preserve">
+    <value>Kata sandi tunnel</value>
+  </data>
+  <data name="TunnelPortFieldName" xml:space="preserve">
+    <value>Port tunnel</value>
+  </data>
+  <data name="TunnelUsernameFieldName" xml:space="preserve">
+    <value>Nama pengguna tunnel</value>
+  </data>
+  <data name="TurnOffWorkspaceRouteName" xml:space="preserve">
+    <value>Matikan rute ruang kerja</value>
+  </data>
+  <data name="UnsupportedUrlParameterUnnamed" xml:space="preserve">
+    <value>Driver {engine} pada build ini tidak dapat menggunakan parameter di URL. Sebagai gantinya, tulis koneksi dalam format pasangan keyword=value.</value>
+  </data>
+  <data name="UnsupportedUrlParameters" xml:space="preserve">
+    <value>Driver {engine} pada build ini tidak memahami {names}. Hapus {count, plural, other {parameter tersebut}} dari URL, atau tulis koneksi dalam format pasangan keyword=value.</value>
+  </data>
+  <data name="UpdatePasswordButton" xml:space="preserve">
+    <value>Perbarui Kata Sandi</value>
+  </data>
+  <data name="UpdateStoredPasswordDetail" xml:space="preserve">
+    <value>Kata sandi pengganti berhasil.</value>
+  </data>
+  <data name="UpdateStoredPasswordHeading" xml:space="preserve">
+    <value>Perbarui kata sandi tersimpan untuk “{name}”?</value>
+  </data>
+  <data name="UpdateStoredPasswordNotice" xml:space="preserve">
+    <value>Jika tidak, kata sandi tersimpan tetap sama, dan rute ini menggunakan penggantinya hingga terputus.</value>
+  </data>
+  <data name="UseConnectionName" xml:space="preserve">
+    <value>Gunakan koneksi {name}</value>
+  </data>
+  <data name="UseFolderButton" xml:space="preserve">
+    <value>Gunakan Folder</value>
+  </data>
+  <data name="UseRouteName" xml:space="preserve">
+    <value>Gunakan rute {name}</value>
+  </data>
+  <data name="UsernameOptionalLabel" xml:space="preserve">
+    <value>Nama pengguna (opsional)</value>
+  </data>
+  <data name="ValidatingProfileDetail" xml:space="preserve">
+    <value>Memvalidasi profil…</value>
+  </data>
+  <data name="VerificationAllChecksPassed" xml:space="preserve">
+    <value>Semua pemeriksaan yang selesai berhasil.</value>
+  </data>
+  <data name="VerificationConfigurationValid" xml:space="preserve">
+    <value>Konfigurasi koneksi valid.</value>
+  </data>
+  <data name="VerificationConfigurationValidatedTerminal" xml:space="preserve">
+    <value>Referensi runtime dan kredensial valid. Kredensial tersimpan hanya diambil saat terminal dimulai.</value>
+  </data>
+  <data name="VerificationContainerReachable" xml:space="preserve">
+    <value>Kontainer Docker dapat dijangkau.</value>
+  </data>
+  <data name="VerificationDistributionReachable" xml:space="preserve">
+    <value>Distribusi WSL dapat dijangkau.</value>
+  </data>
+  <data name="VerificationEndpointAuthenticated" xml:space="preserve">
+    <value>Endpoint SSH menerima autentikasi.</value>
+  </data>
+  <data name="VerificationRuntimeAvailable" xml:space="preserve">
+    <value>Runtime lokal yang diperlukan tersedia.</value>
+  </data>
+  <data name="WebDavBaseUriLabel" xml:space="preserve">
+    <value>URI dasar</value>
+  </data>
+  <data name="WebDavUsernamePlaceholder" xml:space="preserve">
+    <value>Kosongkan jika autentikasi tidak diperlukan</value>
+  </data>
+  <data name="WireGuardConfigurationCredentialLabel" xml:space="preserve">
+    <value>Kredensial konfigurasi WireGuard</value>
+  </data>
+  <data name="WireGuardConfigurationReferenceRequired" xml:space="preserve">
+    <value>Masukkan referensi kredensial konfigurasi WireGuard.</value>
+  </data>
+  <data name="WorkingDirectoryLabel" xml:space="preserve">
+    <value>Direktori kerja</value>
+  </data>
+  <data name="WorkspaceNetworkStatusName" xml:space="preserve">
+    <value>Status jaringan ruang kerja: {status}</value>
+  </data>
+  <data name="WslDistributionLabel" xml:space="preserve">
+    <value>Distribusi</value>
+  </data>
+  <data name="WslDistributionRequired" xml:space="preserve">
+    <value>Distribusi WSL wajib diisi.</value>
+  </data>
+</root>

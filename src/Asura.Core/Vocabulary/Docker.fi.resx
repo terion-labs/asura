@@ -1,0 +1,435 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="BlockIo" xml:space="preserve">
+    <value>Lohko-I/O</value>
+  </data>
+  <data name="ChooseViewTooltip" xml:space="preserve">
+    <value>Valitse näkymä</value>
+  </data>
+  <data name="ClosePanel" xml:space="preserve">
+    <value>Sulje Docker-paneeli</value>
+  </data>
+  <data name="CollapseStack" xml:space="preserve">
+    <value>Supista {name}</value>
+  </data>
+  <data name="ConnectionLabel" xml:space="preserve">
+    <value>Yhteys · {name}</value>
+  </data>
+  <data name="ConnectionLocal" xml:space="preserve">
+    <value>Paikallinen</value>
+  </data>
+  <data name="ContainerActionDone" xml:space="preserve">
+    <value>{action, select, start {Säiliö käynnistetty} stop {Säiliö pysäytetty} restart {Säiliö käynnistetty uudelleen} pause {Säiliö keskeytetty} resume {Säiliö jatkettu} other {Säiliö päivitetty}}</value>
+  </data>
+  <data name="ContainerActionFailed" xml:space="preserve">
+    <value>{action, select, start {Säiliötä ei voitu käynnistää} stop {Säiliötä ei voitu pysäyttää} restart {Säiliötä ei voitu käynnistää uudelleen} pause {Säiliötä ei voitu keskeyttää} resume {Säiliötä ei voitu jatkaa} other {Säiliötä ei voitu päivittää}}</value>
+  </data>
+  <data name="ContainersNavName" xml:space="preserve">
+    <value>Säiliöt, {count, number}</value>
+  </data>
+  <data name="ContainersSection" xml:space="preserve">
+    <value>Säiliöt</value>
+  </data>
+  <data name="DownloadLogs" xml:space="preserve">
+    <value>Lataa kaikki säiliön lokit</value>
+  </data>
+  <data name="DownloadLogsNoSelection" xml:space="preserve">
+    <value>Valitse säiliö ennen lokien lataamista.</value>
+  </data>
+  <data name="EmptySectionBody" xml:space="preserve">
+    <value>Valitse toinen resurssityyppi tai päivitä moottori.</value>
+  </data>
+  <data name="EmptySectionHeading" xml:space="preserve">
+    <value>Tässä osiossa ei ole resursseja</value>
+  </data>
+  <data name="EngineCanceled" xml:space="preserve">
+    <value>Docker-toiminto peruutettiin.</value>
+  </data>
+  <data name="EngineCommandFailed" xml:space="preserve">
+    <value>Docker ei voinut suorittaa tätä toimintoa loppuun.</value>
+  </data>
+  <data name="EngineConnectFailed" xml:space="preserve">
+    <value>Asura ei saanut yhteyttä tähän kohteeseen.</value>
+  </data>
+  <data name="EngineConnectedStatus" xml:space="preserve">
+    <value>Docker-moottori yhdistetty · {name}</value>
+  </data>
+  <data name="EngineConnectingStatus" xml:space="preserve">
+    <value>Yhdistetään Docker-moottoriin · {name}</value>
+  </data>
+  <data name="EngineConnectionUnsupported" xml:space="preserve">
+    <value>Docker-paneelit tukevat paikallisia ja SSH-yhteyksiä.</value>
+  </data>
+  <data name="EngineFileProbeInvalid" xml:space="preserve">
+    <value>Säiliön tiedostojärjestelmäkysely palautti virheellisen vastauksen.</value>
+  </data>
+  <data name="EngineHeading" xml:space="preserve">
+    <value>Moottori</value>
+  </data>
+  <data name="EngineLogSliceTooLarge" xml:space="preserve">
+    <value>Valittu lokiosa ylittää 16 Mt:n näyttörajan. Tarkenna hakua tai lataa täydellinen loki.</value>
+  </data>
+  <data name="EngineNetworkNoFilesystem" xml:space="preserve">
+    <value>Docker-verkoilla ei ole tiedostojärjestelmää.</value>
+  </data>
+  <data name="EngineNoBrowseShell" xml:space="preserve">
+    <value>Tällä Docker-resurssilla ei ole tuettua POSIX-komentotulkkia kevyeen tiedostojärjestelmän selaukseen.</value>
+  </data>
+  <data name="EngineNoShell" xml:space="preserve">
+    <value>Säiliössä ei ole yhtään tuetuista interaktiivisista komentotulkeista: {shells}.</value>
+  </data>
+  <data name="EngineNotConnectedStatus" xml:space="preserve">
+    <value>Docker-moottoria ei ole yhdistetty · {name}</value>
+  </data>
+  <data name="EngineOutputTooLarge" xml:space="preserve">
+    <value>Docker palautti yli {megabytes} Mt tietoa.</value>
+  </data>
+  <data name="EnginePlatformUnknown" xml:space="preserve">
+    <value>Docker-moottori</value>
+  </data>
+  <data name="EngineResponseUnreadable" xml:space="preserve">
+    <value>Docker palautti vastauksen, jota Asura ei voinut lukea.</value>
+  </data>
+  <data name="EngineRunningStatus" xml:space="preserve">
+    <value>{count, number} käynnissä · Docker {version}</value>
+  </data>
+  <data name="EngineRuntimeUnavailable" xml:space="preserve">
+    <value>Dockeria ei ole asennettu tähän ympäristöön, tai sen taustapalvelu ei ole käynnissä. Asenna tai käynnistä Docker ja yritä sitten uudelleen.</value>
+  </data>
+  <data name="EngineTimedOut" xml:space="preserve">
+    <value>Docker ei vastannut ennen toiminnon aikakatkaisua.</value>
+  </data>
+  <data name="EngineUnavailableStatus" xml:space="preserve">
+    <value>Docker-moottori ei ole käytettävissä · {name}</value>
+  </data>
+  <data name="EngineVersionLabel" xml:space="preserve">
+    <value>Docker {version}</value>
+  </data>
+  <data name="EngineVolumeNeedsImage" xml:space="preserve">
+    <value>Taltion selaaminen edellyttää paikallista Docker-näköistiedostoa sen liittämistä varten. Nouda tai koosta näköistiedosto ja yritä sitten uudelleen.</value>
+  </data>
+  <data name="EngineVolumeNeedsShellImage" xml:space="preserve">
+    <value>Taltion selaaminen edellyttää paikallista näköistiedostoa, jossa on tuettu POSIX-komentotulkki.</value>
+  </data>
+  <data name="ExpandStack" xml:space="preserve">
+    <value>Laajenna {name}</value>
+  </data>
+  <data name="FilesBrowserTitle" xml:space="preserve">
+    <value>Kohteen {name} tiedostot</value>
+  </data>
+  <data name="FilesContinuationInvalid" xml:space="preserve">
+    <value>Docker-tiedostojen jatkotunnus on virheellinen.</value>
+  </data>
+  <data name="FilesLocationOutside" xml:space="preserve">
+    <value>Tämä sijainti ei kuulu valittuun Docker-resurssiin.</value>
+  </data>
+  <data name="FilesNeedResume" xml:space="preserve">
+    <value>Jatka säiliötä selataksesi sen tiedostoja</value>
+  </data>
+  <data name="FilesNeedStart" xml:space="preserve">
+    <value>Käynnistä säiliö selataksesi sen tiedostoja</value>
+  </data>
+  <data name="FilesReadOnly" xml:space="preserve">
+    <value>Docker-resurssien selaus on vain luku -tilassa.</value>
+  </data>
+  <data name="FilesView" xml:space="preserve">
+    <value>Tiedostot</value>
+  </data>
+  <data name="FollowLogs" xml:space="preserve">
+    <value>Seuraa</value>
+  </data>
+  <data name="FollowLogsName" xml:space="preserve">
+    <value>Seuraa säiliön lokeja</value>
+  </data>
+  <data name="FollowLogsTooltip" xml:space="preserve">
+    <value>Näytä uudet lokirivit automaattisesti niiden saapuessa</value>
+  </data>
+  <data name="ImagesNavName" xml:space="preserve">
+    <value>Näköistiedostot, {count, number}</value>
+  </data>
+  <data name="ImagesSection" xml:space="preserve">
+    <value>Näköistiedostot</value>
+  </data>
+  <data name="InfoView" xml:space="preserve">
+    <value>Tiedot</value>
+  </data>
+  <data name="InlineShellMessage" xml:space="preserve">
+    <value>Tämä komentotulkki pysyy Docker-paneelissa. Jos haluat pitää sen muun työn rinnalla, käytä työkalupalkin toimintoa ”Avaa komentotulkki uudessa välilehdessä”.</value>
+  </data>
+  <data name="InspectCommand" xml:space="preserve">
+    <value>Komento</value>
+  </data>
+  <data name="InspectCreated" xml:space="preserve">
+    <value>Luotu</value>
+  </data>
+  <data name="InspectDriver" xml:space="preserve">
+    <value>Ajuri</value>
+  </data>
+  <data name="InspectEntrypoint" xml:space="preserve">
+    <value>Sisääntulopiste</value>
+  </data>
+  <data name="InspectFailedTitle" xml:space="preserve">
+    <value>Resurssia ei voitu tutkia</value>
+  </data>
+  <data name="InspectHostName" xml:space="preserve">
+    <value>Isäntänimi</value>
+  </data>
+  <data name="InspectId" xml:space="preserve">
+    <value>ID</value>
+  </data>
+  <data name="InspectImage" xml:space="preserve">
+    <value>Näköistiedosto</value>
+  </data>
+  <data name="InspectInternal" xml:space="preserve">
+    <value>Sisäinen</value>
+  </data>
+  <data name="InspectIpAddress" xml:space="preserve">
+    <value>IP-osoite</value>
+  </data>
+  <data name="InspectLabels" xml:space="preserve">
+    <value>Tunnisteet</value>
+  </data>
+  <data name="InspectMountPoint" xml:space="preserve">
+    <value>Liitospiste</value>
+  </data>
+  <data name="InspectName" xml:space="preserve">
+    <value>Nimi</value>
+  </data>
+  <data name="InspectNetworkMode" xml:space="preserve">
+    <value>Verkkotila</value>
+  </data>
+  <data name="InspectOs" xml:space="preserve">
+    <value>Käyttöjärjestelmä</value>
+  </data>
+  <data name="InspectRunning" xml:space="preserve">
+    <value>Käynnissä</value>
+  </data>
+  <data name="InspectScope" xml:space="preserve">
+    <value>Laajuus</value>
+  </data>
+  <data name="InspectStarted" xml:space="preserve">
+    <value>Käynnistetty</value>
+  </data>
+  <data name="InspectState" xml:space="preserve">
+    <value>Tila</value>
+  </data>
+  <data name="InspectSubnets" xml:space="preserve">
+    <value>Aliverkot</value>
+  </data>
+  <data name="InspectTimeNeverSet" xml:space="preserve">
+    <value>Ei koskaan</value>
+  </data>
+  <data name="InspectWorkingDirectory" xml:space="preserve">
+    <value>Työhakemisto</value>
+  </data>
+  <data name="InstallDocker" xml:space="preserve">
+    <value>Asenna Docker</value>
+  </data>
+  <data name="InstallGuideName" xml:space="preserve">
+    <value>Avaa Dockerin asennusopas</value>
+  </data>
+  <data name="LoadedRowCount" xml:space="preserve">
+    <value>{count, plural, =0 {Ei ladattuja rivejä} one {# ladattu rivi} other {# ladattua riviä}}</value>
+  </data>
+  <data name="LoadingResourcesName" xml:space="preserve">
+    <value>Ladataan Docker-resursseja</value>
+  </data>
+  <data name="LogFileTypeName" xml:space="preserve">
+    <value>Säiliön lokit</value>
+  </data>
+  <data name="LogSearchContextLabel" xml:space="preserve">
+    <value>Konteksti</value>
+  </data>
+  <data name="LogSearchContextName" xml:space="preserve">
+    <value>Haun kontekstirivit</value>
+  </data>
+  <data name="LogSearchTooltip" xml:space="preserve">
+    <value>Hae tämän säiliön lokeista Docker-isännässä. Hae painamalla Return-näppäintä.</value>
+  </data>
+  <data name="LogSearchWatermark" xml:space="preserve">
+    <value>Hae tämän säiliön lokeista</value>
+  </data>
+  <data name="LogsErrorTitle" xml:space="preserve">
+    <value>Docker-lokit</value>
+  </data>
+  <data name="LogsView" xml:space="preserve">
+    <value>Lokit</value>
+  </data>
+  <data name="MatchingRowCount" xml:space="preserve">
+    <value>{count, plural, =0 {Ei vastaavia rivejä} one {# vastaava rivi} other {# vastaavaa riviä}}</value>
+  </data>
+  <data name="NetworkIo" xml:space="preserve">
+    <value>Verkko-I/O</value>
+  </data>
+  <data name="NetworksNavName" xml:space="preserve">
+    <value>Verkot, {count, number}</value>
+  </data>
+  <data name="NetworksSection" xml:space="preserve">
+    <value>Verkot</value>
+  </data>
+  <data name="NoLogRowsBody" xml:space="preserve">
+    <value>Tällä säiliöllä ei ole lokeja nykyisessä näkymässä.</value>
+  </data>
+  <data name="NoLogRowsHeading" xml:space="preserve">
+    <value>Ei lokirivejä</value>
+  </data>
+  <data name="OpenShellInNewTab" xml:space="preserve">
+    <value>Avaa komentotulkki uudessa välilehdessä</value>
+  </data>
+  <data name="PanelName" xml:space="preserve">
+    <value>Docker-paneeli</value>
+  </data>
+  <data name="PauseContainer" xml:space="preserve">
+    <value>Keskeytä säiliö</value>
+  </data>
+  <data name="PauseStackName" xml:space="preserve">
+    <value>Keskeytä {stack}</value>
+  </data>
+  <data name="PauseStackTooltip" xml:space="preserve">
+    <value>Keskeytä kohteen {stack} käynnissä olevat säiliöt</value>
+  </data>
+  <data name="ReadingResourcesBody" xml:space="preserve">
+    <value>Docker toimii samalla tavalla tällä tietokoneella ja tallennetun SSH-yhteyden yli.</value>
+  </data>
+  <data name="ReadingResourcesHeading" xml:space="preserve">
+    <value>Luetaan Docker-resursseja…</value>
+  </data>
+  <data name="RefreshResources" xml:space="preserve">
+    <value>Päivitä Docker-resurssit</value>
+  </data>
+  <data name="ResourceCount" xml:space="preserve">
+    <value>{count, plural, =0 {Ei resursseja} one {# resurssi} other {# resurssia}}</value>
+  </data>
+  <data name="ResourceSummaryLoadingSizes" xml:space="preserve">
+    <value>{count, plural, =0 {Ei resursseja} one {# resurssi} other {# resurssia}} · Ladataan kokoja…</value>
+  </data>
+  <data name="ResourceTypesName" xml:space="preserve">
+    <value>Docker-resurssityypit</value>
+  </data>
+  <data name="ResourceViewName" xml:space="preserve">
+    <value>Resurssinäkymä</value>
+  </data>
+  <data name="RestartContainer" xml:space="preserve">
+    <value>Käynnistä säiliö uudelleen</value>
+  </data>
+  <data name="RestartStackName" xml:space="preserve">
+    <value>Käynnistä {stack} uudelleen</value>
+  </data>
+  <data name="RestartStackTooltip" xml:space="preserve">
+    <value>Käynnistä kohteen {stack} käynnissä olevat säiliöt uudelleen</value>
+  </data>
+  <data name="ResumeContainer" xml:space="preserve">
+    <value>Jatka säiliötä</value>
+  </data>
+  <data name="ResumeStackName" xml:space="preserve">
+    <value>Jatka kohdetta {stack}</value>
+  </data>
+  <data name="ResumeStackTooltip" xml:space="preserve">
+    <value>Jatka kohteen {stack} keskeytettyjä säiliöitä</value>
+  </data>
+  <data name="RunningContainerCount" xml:space="preserve">
+    <value>{count, number} käynnissä</value>
+  </data>
+  <data name="SaveLogsDialogTitle" xml:space="preserve">
+    <value>Tallenna säiliön lokit</value>
+  </data>
+  <data name="SectionListName" xml:space="preserve">
+    <value>{section, select, Containers {Docker-säiliöt} Images {Docker-näköistiedostot} Volumes {Docker-taltiot} Networks {Docker-verkot} other {Docker}}</value>
+  </data>
+  <data name="ShellFindingMessage" xml:space="preserve">
+    <value>Tarkistetaan yleisiä interaktiivisen komentotulkin polkuja tämän säiliön sisältä.</value>
+  </data>
+  <data name="ShellFindingTitle" xml:space="preserve">
+    <value>Etsitään säiliön komentotulkkia…</value>
+  </data>
+  <data name="ShellNeedsResume" xml:space="preserve">
+    <value>Jatka säiliötä avataksesi komentotulkin</value>
+  </data>
+  <data name="ShellNeedsStart" xml:space="preserve">
+    <value>Käynnistä säiliö avataksesi komentotulkin</value>
+  </data>
+  <data name="ShellNotFoundTitle" xml:space="preserve">
+    <value>Interaktiivista komentotulkkia ei löytynyt</value>
+  </data>
+  <data name="ShellNotRunningMessage" xml:space="preserve">
+    <value>Käynnistä tämä säiliö avataksesi komentotulkin siinä.</value>
+  </data>
+  <data name="ShellNotRunningTitle" xml:space="preserve">
+    <value>Säiliö ei ole käynnissä</value>
+  </data>
+  <data name="ShellOpeningTitle" xml:space="preserve">
+    <value>Avataan säiliön komentotulkkia…</value>
+  </data>
+  <data name="ShellUnavailableTitle" xml:space="preserve">
+    <value>Säiliön komentotulkki ei ole käytettävissä</value>
+  </data>
+  <data name="ShellView" xml:space="preserve">
+    <value>Komentotulkki</value>
+  </data>
+  <data name="StackActionDone" xml:space="preserve">
+    <value>{action, select, start {{stack} käynnistetty · {count, plural, one {# säiliö} other {# säiliötä}}} stop {{stack} pysäytetty · {count, plural, one {# säiliö} other {# säiliötä}}} restart {{stack} käynnistetty uudelleen · {count, plural, one {# säiliö} other {# säiliötä}}} pause {{stack} keskeytetty · {count, plural, one {# säiliö} other {# säiliötä}}} resume {{stack} jatkettu · {count, plural, one {# säiliö} other {# säiliötä}}} other {{stack} päivitetty · {count, plural, one {# säiliö} other {# säiliötä}}}}</value>
+  </data>
+  <data name="StackActionFailed" xml:space="preserve">
+    <value>{action, select, start {Kaikkia kohteen {stack} säiliöitä ei voitu käynnistää} stop {Kaikkia kohteen {stack} säiliöitä ei voitu pysäyttää} restart {Kaikkia kohteen {stack} säiliöitä ei voitu käynnistää uudelleen} pause {Kaikkia kohteen {stack} säiliöitä ei voitu keskeyttää} resume {Kaikkia kohteen {stack} säiliöitä ei voitu jatkaa} other {Kaikkia kohteen {stack} säiliöitä ei voitu päivittää}}</value>
+  </data>
+  <data name="StackRunningSummary" xml:space="preserve">
+    <value>{running, number}/{count, number} käynnissä</value>
+  </data>
+  <data name="StackStandaloneContainers" xml:space="preserve">
+    <value>Erilliset säiliöt</value>
+  </data>
+  <data name="StackStoppedSummary" xml:space="preserve">
+    <value>{count, number} pysäytetty</value>
+  </data>
+  <data name="StartContainer" xml:space="preserve">
+    <value>Käynnistä säiliö</value>
+  </data>
+  <data name="StartStackName" xml:space="preserve">
+    <value>Käynnistä {stack}</value>
+  </data>
+  <data name="StartStackTooltip" xml:space="preserve">
+    <value>Käynnistä kaikki kohteen {stack} säiliöt</value>
+  </data>
+  <data name="StatusConnecting" xml:space="preserve">
+    <value>Yhdistetään Dockeriin…</value>
+  </data>
+  <data name="StatusRetryAvailable" xml:space="preserve">
+    <value>Uudelleenyritys käytettävissä</value>
+  </data>
+  <data name="StopContainer" xml:space="preserve">
+    <value>Pysäytä säiliö</value>
+  </data>
+  <data name="StopStackName" xml:space="preserve">
+    <value>Pysäytä {stack}</value>
+  </data>
+  <data name="StopStackTooltip" xml:space="preserve">
+    <value>Pysäytä kaikki kohteen {stack} säiliöt</value>
+  </data>
+  <data name="UnavailableBody" xml:space="preserve">
+    <value>Tarkista uudelleen valitsemalla Yritä uudelleen.</value>
+  </data>
+  <data name="UnavailableHeading" xml:space="preserve">
+    <value>Docker-resurssit eivät ole käytettävissä</value>
+  </data>
+  <data name="UnavailableTitle" xml:space="preserve">
+    <value>Docker ei ole käytettävissä</value>
+  </data>
+  <data name="VolumesNavName" xml:space="preserve">
+    <value>Taltiot, {count, number}</value>
+  </data>
+  <data name="VolumesSection" xml:space="preserve">
+    <value>Taltiot</value>
+  </data>
+</root>

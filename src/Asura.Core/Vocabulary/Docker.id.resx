@@ -1,0 +1,435 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="BlockIo" xml:space="preserve">
+    <value>I/O Blok</value>
+  </data>
+  <data name="ChooseViewTooltip" xml:space="preserve">
+    <value>Pilih tampilan</value>
+  </data>
+  <data name="ClosePanel" xml:space="preserve">
+    <value>Tutup panel Docker</value>
+  </data>
+  <data name="CollapseStack" xml:space="preserve">
+    <value>Ciutkan {name}</value>
+  </data>
+  <data name="ConnectionLabel" xml:space="preserve">
+    <value>Koneksi · {name}</value>
+  </data>
+  <data name="ConnectionLocal" xml:space="preserve">
+    <value>Lokal</value>
+  </data>
+  <data name="ContainerActionDone" xml:space="preserve">
+    <value>{action, select, start {Kontainer dimulai} stop {Kontainer dihentikan} restart {Kontainer dimulai ulang} pause {Kontainer dijeda} resume {Kontainer dilanjutkan} other {Kontainer diperbarui}}</value>
+  </data>
+  <data name="ContainerActionFailed" xml:space="preserve">
+    <value>{action, select, start {Tidak dapat memulai kontainer} stop {Tidak dapat menghentikan kontainer} restart {Tidak dapat memulai ulang kontainer} pause {Tidak dapat menjeda kontainer} resume {Tidak dapat melanjutkan kontainer} other {Tidak dapat memperbarui kontainer}}</value>
+  </data>
+  <data name="ContainersNavName" xml:space="preserve">
+    <value>Kontainer, {count, number}</value>
+  </data>
+  <data name="ContainersSection" xml:space="preserve">
+    <value>Kontainer</value>
+  </data>
+  <data name="DownloadLogs" xml:space="preserve">
+    <value>Unduh semua log kontainer</value>
+  </data>
+  <data name="DownloadLogsNoSelection" xml:space="preserve">
+    <value>Pilih kontainer sebelum mengunduh log.</value>
+  </data>
+  <data name="EmptySectionBody" xml:space="preserve">
+    <value>Pilih jenis sumber daya lain atau segarkan engine.</value>
+  </data>
+  <data name="EmptySectionHeading" xml:space="preserve">
+    <value>Tidak ada sumber daya di bagian ini</value>
+  </data>
+  <data name="EngineCanceled" xml:space="preserve">
+    <value>Operasi Docker dibatalkan.</value>
+  </data>
+  <data name="EngineCommandFailed" xml:space="preserve">
+    <value>Docker tidak dapat menyelesaikan operasi ini.</value>
+  </data>
+  <data name="EngineConnectFailed" xml:space="preserve">
+    <value>Asura tidak dapat terhubung ke target ini.</value>
+  </data>
+  <data name="EngineConnectedStatus" xml:space="preserve">
+    <value>Engine Docker terhubung · {name}</value>
+  </data>
+  <data name="EngineConnectingStatus" xml:space="preserve">
+    <value>Menghubungkan ke engine Docker · {name}</value>
+  </data>
+  <data name="EngineConnectionUnsupported" xml:space="preserve">
+    <value>Panel Docker mendukung koneksi lokal dan SSH.</value>
+  </data>
+  <data name="EngineFileProbeInvalid" xml:space="preserve">
+    <value>Pemeriksaan sistem file kontainer mengembalikan respons yang tidak valid.</value>
+  </data>
+  <data name="EngineHeading" xml:space="preserve">
+    <value>Engine</value>
+  </data>
+  <data name="EngineLogSliceTooLarge" xml:space="preserve">
+    <value>Potongan log yang dipilih melebihi batas tampilan 16 MB. Persempit pencarian atau unduh log lengkapnya.</value>
+  </data>
+  <data name="EngineNetworkNoFilesystem" xml:space="preserve">
+    <value>Jaringan Docker tidak memiliki sistem file.</value>
+  </data>
+  <data name="EngineNoBrowseShell" xml:space="preserve">
+    <value>Sumber daya Docker ini tidak memiliki shell POSIX yang didukung untuk penjelajahan sistem file dangkal.</value>
+  </data>
+  <data name="EngineNoShell" xml:space="preserve">
+    <value>Kontainer tidak memiliki shell interaktif yang didukung: {shells}.</value>
+  </data>
+  <data name="EngineNotConnectedStatus" xml:space="preserve">
+    <value>Engine Docker tidak terhubung · {name}</value>
+  </data>
+  <data name="EngineOutputTooLarge" xml:space="preserve">
+    <value>Docker mengembalikan lebih dari {megabytes} MB data.</value>
+  </data>
+  <data name="EnginePlatformUnknown" xml:space="preserve">
+    <value>Engine Docker</value>
+  </data>
+  <data name="EngineResponseUnreadable" xml:space="preserve">
+    <value>Docker mengembalikan respons yang tidak dapat dibaca Asura.</value>
+  </data>
+  <data name="EngineRunningStatus" xml:space="preserve">
+    <value>{count, number} berjalan · Docker {version}</value>
+  </data>
+  <data name="EngineRuntimeUnavailable" xml:space="preserve">
+    <value>Docker belum terpasang di lingkungan ini, atau daemon-nya tidak berjalan. Pasang atau jalankan Docker, lalu coba lagi.</value>
+  </data>
+  <data name="EngineTimedOut" xml:space="preserve">
+    <value>Docker tidak merespons sebelum batas waktu operasi habis.</value>
+  </data>
+  <data name="EngineUnavailableStatus" xml:space="preserve">
+    <value>Engine Docker tidak tersedia · {name}</value>
+  </data>
+  <data name="EngineVersionLabel" xml:space="preserve">
+    <value>Docker {version}</value>
+  </data>
+  <data name="EngineVolumeNeedsImage" xml:space="preserve">
+    <value>Menjelajahi volume memerlukan image Docker lokal untuk memasangnya. Tarik atau build image, lalu coba lagi.</value>
+  </data>
+  <data name="EngineVolumeNeedsShellImage" xml:space="preserve">
+    <value>Menjelajahi volume memerlukan image lokal dengan shell POSIX yang didukung.</value>
+  </data>
+  <data name="ExpandStack" xml:space="preserve">
+    <value>Bentangkan {name}</value>
+  </data>
+  <data name="FilesBrowserTitle" xml:space="preserve">
+    <value>File {name}</value>
+  </data>
+  <data name="FilesContinuationInvalid" xml:space="preserve">
+    <value>Token lanjutan file Docker tidak valid.</value>
+  </data>
+  <data name="FilesLocationOutside" xml:space="preserve">
+    <value>Lokasi ini bukan milik sumber daya Docker yang dipilih.</value>
+  </data>
+  <data name="FilesNeedResume" xml:space="preserve">
+    <value>Lanjutkan kontainer untuk menjelajahi filenya</value>
+  </data>
+  <data name="FilesNeedStart" xml:space="preserve">
+    <value>Mulai kontainer untuk menjelajahi filenya</value>
+  </data>
+  <data name="FilesReadOnly" xml:space="preserve">
+    <value>Penjelajahan sumber daya Docker bersifat hanya-baca.</value>
+  </data>
+  <data name="FilesView" xml:space="preserve">
+    <value>File</value>
+  </data>
+  <data name="FollowLogs" xml:space="preserve">
+    <value>Ikuti</value>
+  </data>
+  <data name="FollowLogsName" xml:space="preserve">
+    <value>Ikuti log kontainer</value>
+  </data>
+  <data name="FollowLogsTooltip" xml:space="preserve">
+    <value>Terus tampilkan baris log baru saat masuk</value>
+  </data>
+  <data name="ImagesNavName" xml:space="preserve">
+    <value>Image, {count, number}</value>
+  </data>
+  <data name="ImagesSection" xml:space="preserve">
+    <value>Image</value>
+  </data>
+  <data name="InfoView" xml:space="preserve">
+    <value>Info</value>
+  </data>
+  <data name="InlineShellMessage" xml:space="preserve">
+    <value>Shell ini tetap berada di panel Docker. Untuk menyimpannya di samping pekerjaan lain, gunakan “Buka shell di tab baru” pada bilah alat.</value>
+  </data>
+  <data name="InspectCommand" xml:space="preserve">
+    <value>Perintah</value>
+  </data>
+  <data name="InspectCreated" xml:space="preserve">
+    <value>Dibuat</value>
+  </data>
+  <data name="InspectDriver" xml:space="preserve">
+    <value>Driver</value>
+  </data>
+  <data name="InspectEntrypoint" xml:space="preserve">
+    <value>Entrypoint</value>
+  </data>
+  <data name="InspectFailedTitle" xml:space="preserve">
+    <value>Tidak dapat memeriksa sumber daya</value>
+  </data>
+  <data name="InspectHostName" xml:space="preserve">
+    <value>Nama host</value>
+  </data>
+  <data name="InspectId" xml:space="preserve">
+    <value>ID</value>
+  </data>
+  <data name="InspectImage" xml:space="preserve">
+    <value>Image</value>
+  </data>
+  <data name="InspectInternal" xml:space="preserve">
+    <value>Internal</value>
+  </data>
+  <data name="InspectIpAddress" xml:space="preserve">
+    <value>Alamat IP</value>
+  </data>
+  <data name="InspectLabels" xml:space="preserve">
+    <value>Label</value>
+  </data>
+  <data name="InspectMountPoint" xml:space="preserve">
+    <value>Mount point</value>
+  </data>
+  <data name="InspectName" xml:space="preserve">
+    <value>Nama</value>
+  </data>
+  <data name="InspectNetworkMode" xml:space="preserve">
+    <value>Mode jaringan</value>
+  </data>
+  <data name="InspectOs" xml:space="preserve">
+    <value>OS</value>
+  </data>
+  <data name="InspectRunning" xml:space="preserve">
+    <value>Berjalan</value>
+  </data>
+  <data name="InspectScope" xml:space="preserve">
+    <value>Cakupan</value>
+  </data>
+  <data name="InspectStarted" xml:space="preserve">
+    <value>Dimulai</value>
+  </data>
+  <data name="InspectState" xml:space="preserve">
+    <value>Status</value>
+  </data>
+  <data name="InspectSubnets" xml:space="preserve">
+    <value>Subnet</value>
+  </data>
+  <data name="InspectTimeNeverSet" xml:space="preserve">
+    <value>Tidak pernah</value>
+  </data>
+  <data name="InspectWorkingDirectory" xml:space="preserve">
+    <value>Direktori kerja</value>
+  </data>
+  <data name="InstallDocker" xml:space="preserve">
+    <value>Pasang Docker</value>
+  </data>
+  <data name="InstallGuideName" xml:space="preserve">
+    <value>Buka panduan pemasangan Docker</value>
+  </data>
+  <data name="LoadedRowCount" xml:space="preserve">
+    <value>{count, plural, =0 {Tidak ada baris yang dimuat} other {# baris dimuat}}</value>
+  </data>
+  <data name="LoadingResourcesName" xml:space="preserve">
+    <value>Memuat sumber daya Docker</value>
+  </data>
+  <data name="LogFileTypeName" xml:space="preserve">
+    <value>Log kontainer</value>
+  </data>
+  <data name="LogSearchContextLabel" xml:space="preserve">
+    <value>Konteks</value>
+  </data>
+  <data name="LogSearchContextName" xml:space="preserve">
+    <value>Baris konteks pencarian</value>
+  </data>
+  <data name="LogSearchTooltip" xml:space="preserve">
+    <value>Cari log kontainer ini di host Docker. Tekan Return untuk mencari.</value>
+  </data>
+  <data name="LogSearchWatermark" xml:space="preserve">
+    <value>Cari log kontainer ini</value>
+  </data>
+  <data name="LogsErrorTitle" xml:space="preserve">
+    <value>Log Docker</value>
+  </data>
+  <data name="LogsView" xml:space="preserve">
+    <value>Log</value>
+  </data>
+  <data name="MatchingRowCount" xml:space="preserve">
+    <value>{count, plural, =0 {Tidak ada baris yang cocok} other {# baris cocok}}</value>
+  </data>
+  <data name="NetworkIo" xml:space="preserve">
+    <value>I/O Jaringan</value>
+  </data>
+  <data name="NetworksNavName" xml:space="preserve">
+    <value>Jaringan, {count, number}</value>
+  </data>
+  <data name="NetworksSection" xml:space="preserve">
+    <value>Jaringan</value>
+  </data>
+  <data name="NoLogRowsBody" xml:space="preserve">
+    <value>Kontainer ini tidak memiliki log untuk tampilan saat ini.</value>
+  </data>
+  <data name="NoLogRowsHeading" xml:space="preserve">
+    <value>Tidak ada baris log</value>
+  </data>
+  <data name="OpenShellInNewTab" xml:space="preserve">
+    <value>Buka shell di tab baru</value>
+  </data>
+  <data name="PanelName" xml:space="preserve">
+    <value>Panel Docker</value>
+  </data>
+  <data name="PauseContainer" xml:space="preserve">
+    <value>Jeda kontainer</value>
+  </data>
+  <data name="PauseStackName" xml:space="preserve">
+    <value>Jeda {stack}</value>
+  </data>
+  <data name="PauseStackTooltip" xml:space="preserve">
+    <value>Jeda kontainer yang berjalan di {stack}</value>
+  </data>
+  <data name="ReadingResourcesBody" xml:space="preserve">
+    <value>Docker bekerja dengan cara yang sama di komputer ini maupun melalui koneksi SSH yang tersimpan.</value>
+  </data>
+  <data name="ReadingResourcesHeading" xml:space="preserve">
+    <value>Membaca sumber daya Docker…</value>
+  </data>
+  <data name="RefreshResources" xml:space="preserve">
+    <value>Segarkan sumber daya Docker</value>
+  </data>
+  <data name="ResourceCount" xml:space="preserve">
+    <value>{count, plural, =0 {Tidak ada sumber daya} other {# sumber daya}}</value>
+  </data>
+  <data name="ResourceSummaryLoadingSizes" xml:space="preserve">
+    <value>{count, plural, =0 {Tidak ada sumber daya} other {# sumber daya}} · Memuat ukuran…</value>
+  </data>
+  <data name="ResourceTypesName" xml:space="preserve">
+    <value>Jenis sumber daya Docker</value>
+  </data>
+  <data name="ResourceViewName" xml:space="preserve">
+    <value>Tampilan sumber daya</value>
+  </data>
+  <data name="RestartContainer" xml:space="preserve">
+    <value>Mulai ulang kontainer</value>
+  </data>
+  <data name="RestartStackName" xml:space="preserve">
+    <value>Mulai ulang {stack}</value>
+  </data>
+  <data name="RestartStackTooltip" xml:space="preserve">
+    <value>Mulai ulang kontainer yang berjalan di {stack}</value>
+  </data>
+  <data name="ResumeContainer" xml:space="preserve">
+    <value>Lanjutkan kontainer</value>
+  </data>
+  <data name="ResumeStackName" xml:space="preserve">
+    <value>Lanjutkan {stack}</value>
+  </data>
+  <data name="ResumeStackTooltip" xml:space="preserve">
+    <value>Lanjutkan kontainer yang dijeda di {stack}</value>
+  </data>
+  <data name="RunningContainerCount" xml:space="preserve">
+    <value>{count, number} berjalan</value>
+  </data>
+  <data name="SaveLogsDialogTitle" xml:space="preserve">
+    <value>Simpan Log Kontainer</value>
+  </data>
+  <data name="SectionListName" xml:space="preserve">
+    <value>{section, select, Containers {Kontainer Docker} Images {Image Docker} Volumes {Volume Docker} Networks {Jaringan Docker} other {Docker}}</value>
+  </data>
+  <data name="ShellFindingMessage" xml:space="preserve">
+    <value>Memeriksa jalur shell interaktif umum di dalam kontainer ini.</value>
+  </data>
+  <data name="ShellFindingTitle" xml:space="preserve">
+    <value>Mencari shell kontainer…</value>
+  </data>
+  <data name="ShellNeedsResume" xml:space="preserve">
+    <value>Lanjutkan kontainer untuk membuka shell</value>
+  </data>
+  <data name="ShellNeedsStart" xml:space="preserve">
+    <value>Mulai kontainer untuk membuka shell</value>
+  </data>
+  <data name="ShellNotFoundTitle" xml:space="preserve">
+    <value>Shell interaktif tidak ditemukan</value>
+  </data>
+  <data name="ShellNotRunningMessage" xml:space="preserve">
+    <value>Mulai kontainer ini untuk membuka shell di dalamnya.</value>
+  </data>
+  <data name="ShellNotRunningTitle" xml:space="preserve">
+    <value>Kontainer tidak berjalan</value>
+  </data>
+  <data name="ShellOpeningTitle" xml:space="preserve">
+    <value>Membuka shell kontainer…</value>
+  </data>
+  <data name="ShellUnavailableTitle" xml:space="preserve">
+    <value>Shell kontainer tidak tersedia</value>
+  </data>
+  <data name="ShellView" xml:space="preserve">
+    <value>Shell</value>
+  </data>
+  <data name="StackActionDone" xml:space="preserve">
+    <value>{action, select, start {{stack} dimulai · {count, plural, other {# kontainer}}} stop {{stack} dihentikan · {count, plural, other {# kontainer}}} restart {{stack} dimulai ulang · {count, plural, other {# kontainer}}} pause {{stack} dijeda · {count, plural, other {# kontainer}}} resume {{stack} dilanjutkan · {count, plural, other {# kontainer}}} other {{stack} diperbarui · {count, plural, other {# kontainer}}}}</value>
+  </data>
+  <data name="StackActionFailed" xml:space="preserve">
+    <value>{action, select, start {Tidak dapat memulai semua kontainer di {stack}} stop {Tidak dapat menghentikan semua kontainer di {stack}} restart {Tidak dapat memulai ulang semua kontainer di {stack}} pause {Tidak dapat menjeda semua kontainer di {stack}} resume {Tidak dapat melanjutkan semua kontainer di {stack}} other {Tidak dapat memperbarui semua kontainer di {stack}}}</value>
+  </data>
+  <data name="StackRunningSummary" xml:space="preserve">
+    <value>{running, number}/{count, number} berjalan</value>
+  </data>
+  <data name="StackStandaloneContainers" xml:space="preserve">
+    <value>Kontainer mandiri</value>
+  </data>
+  <data name="StackStoppedSummary" xml:space="preserve">
+    <value>{count, number} dihentikan</value>
+  </data>
+  <data name="StartContainer" xml:space="preserve">
+    <value>Mulai kontainer</value>
+  </data>
+  <data name="StartStackName" xml:space="preserve">
+    <value>Mulai {stack}</value>
+  </data>
+  <data name="StartStackTooltip" xml:space="preserve">
+    <value>Mulai semua kontainer di {stack}</value>
+  </data>
+  <data name="StatusConnecting" xml:space="preserve">
+    <value>Menghubungkan ke Docker…</value>
+  </data>
+  <data name="StatusRetryAvailable" xml:space="preserve">
+    <value>Coba lagi tersedia</value>
+  </data>
+  <data name="StopContainer" xml:space="preserve">
+    <value>Hentikan kontainer</value>
+  </data>
+  <data name="StopStackName" xml:space="preserve">
+    <value>Hentikan {stack}</value>
+  </data>
+  <data name="StopStackTooltip" xml:space="preserve">
+    <value>Hentikan semua kontainer di {stack}</value>
+  </data>
+  <data name="UnavailableBody" xml:space="preserve">
+    <value>Gunakan Coba Lagi untuk memeriksa ulang.</value>
+  </data>
+  <data name="UnavailableHeading" xml:space="preserve">
+    <value>Sumber daya Docker tidak tersedia</value>
+  </data>
+  <data name="UnavailableTitle" xml:space="preserve">
+    <value>Docker tidak tersedia</value>
+  </data>
+  <data name="VolumesNavName" xml:space="preserve">
+    <value>Volume, {count, number}</value>
+  </data>
+  <data name="VolumesSection" xml:space="preserve">
+    <value>Volume</value>
+  </data>
+</root>

@@ -1,0 +1,3531 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="ActiveToolName" xml:space="preserve">
+    <value>Eszköz: {tool}</value>
+  </data>
+  <data name="ActiveToolRunningIn" xml:space="preserve">
+    <value>Futtatás helye: {target}</value>
+  </data>
+  <data name="ActiveToolTarget" xml:space="preserve">
+    <value>Cél: {target}</value>
+  </data>
+  <data name="AgentActivityName" xml:space="preserve">
+    <value>AI-ügynök tevékenysége</value>
+  </data>
+  <data name="AgentHistoryLoading" xml:space="preserve">
+    <value>Ügynökelőzmény-vezérlők betöltése…</value>
+  </data>
+  <data name="AgentPanelTitle" xml:space="preserve">
+    <value>AI-ügynök</value>
+  </data>
+  <data name="AgentProgressHeading" xml:space="preserve">
+    <value>Ügynök előrehaladása</value>
+  </data>
+  <data name="AgentProgressHelp" xml:space="preserve">
+    <value>Élő állapot az AI-modelltől</value>
+  </data>
+  <data name="AgentProgressName" xml:space="preserve">
+    <value>AI-ügynök előrehaladása</value>
+  </data>
+  <data name="AgentStateChipName" xml:space="preserve">
+    <value>AI-ügynök állapota</value>
+  </data>
+  <data name="AgentStatusName" xml:space="preserve">
+    <value>AI-ügynök státusza</value>
+  </data>
+  <data name="AgentWorkingName" xml:space="preserve">
+    <value>Az AI-ügynök dolgozik</value>
+  </data>
+  <data name="AgentWorkingStatusName" xml:space="preserve">
+    <value>AI-ügynök munkavégzési állapota</value>
+  </data>
+  <data name="AiProviderKindAnthropic" xml:space="preserve">
+    <value>Anthropic</value>
+  </data>
+  <data name="AiProviderKindBedrock" xml:space="preserve">
+    <value>Bedrock</value>
+  </data>
+  <data name="AiProviderKindDeepSeek" xml:space="preserve">
+    <value>DeepSeek</value>
+  </data>
+  <data name="AiProviderKindGitHubCopilot" xml:space="preserve">
+    <value>GitHub Copilot</value>
+  </data>
+  <data name="AiProviderKindGoogle" xml:space="preserve">
+    <value>Google</value>
+  </data>
+  <data name="AiProviderKindMoonshotAi" xml:space="preserve">
+    <value>Moonshot AI</value>
+  </data>
+  <data name="AiProviderKindOllama" xml:space="preserve">
+    <value>Ollama</value>
+  </data>
+  <data name="AiProviderKindOpenAi" xml:space="preserve">
+    <value>OpenAI</value>
+  </data>
+  <data name="AiProviderKindOpenAiCompatible" xml:space="preserve">
+    <value>OpenAI-kompatibilis</value>
+  </data>
+  <data name="AiProviderKindOpenRouter" xml:space="preserve">
+    <value>OpenRouter</value>
+  </data>
+  <data name="AiProviderKindXAi" xml:space="preserve">
+    <value>xAI</value>
+  </data>
+  <data name="AiProviderProtocolAmazonBedrockConverse" xml:space="preserve">
+    <value>Amazon Bedrock Converse</value>
+  </data>
+  <data name="AiProviderProtocolAnthropicMessages" xml:space="preserve">
+    <value>Anthropic Messages</value>
+  </data>
+  <data name="AiProviderProtocolGitHubCopilot" xml:space="preserve">
+    <value>GitHub Copilot</value>
+  </data>
+  <data name="AiProviderProtocolGoogleGenerativeAi" xml:space="preserve">
+    <value>Google Generative AI</value>
+  </data>
+  <data name="AiProviderProtocolOpenAiChatCompletions" xml:space="preserve">
+    <value>OpenAI Chat Completions</value>
+  </data>
+  <data name="AiProviderProtocolOpenAiResponses" xml:space="preserve">
+    <value>OpenAI Responses API</value>
+  </data>
+  <data name="AiSettingsButton" xml:space="preserve">
+    <value>AI-beállítások…</value>
+  </data>
+  <data name="AnnounceApproval" xml:space="preserve">
+    <value>Jóváhagyás szükséges: {tool}, hely: {target}</value>
+  </data>
+  <data name="AnnouncePermission" xml:space="preserve">
+    <value>Engedélykérés: {title}</value>
+  </data>
+  <data name="AnnounceQuestion" xml:space="preserve">
+    <value>Az ügynök kérdezi: {question}</value>
+  </data>
+  <data name="AnnounceResponseComplete" xml:space="preserve">
+    <value>Válasz kész</value>
+  </data>
+  <data name="AnnounceRunStarted" xml:space="preserve">
+    <value>Ügynökfuttatás elindult</value>
+  </data>
+  <data name="AnnounceRunStopped" xml:space="preserve">
+    <value>Futtatás leállítva</value>
+  </data>
+  <data name="ApprovalApproveOnceButton" xml:space="preserve">
+    <value>Jóváhagyás egyszer</value>
+  </data>
+  <data name="ApprovalApproveOnceName" xml:space="preserve">
+    <value>AI-ügynök műveletének egyszeri jóváhagyása</value>
+  </data>
+  <data name="ApprovalArgumentChange" xml:space="preserve">
+    <value>Módosítás</value>
+  </data>
+  <data name="ApprovalArgumentDestination" xml:space="preserve">
+    <value>Cél</value>
+  </data>
+  <data name="ApprovalArgumentPanel" xml:space="preserve">
+    <value>Panel</value>
+  </data>
+  <data name="ApprovalArgumentPreview" xml:space="preserve">
+    <value>Előnézet</value>
+  </data>
+  <data name="ApprovalArgumentResource" xml:space="preserve">
+    <value>Erőforrás</value>
+  </data>
+  <data name="ApprovalArgumentReviewedJson" xml:space="preserve">
+    <value>Ellenőrzött módosítás (JSON)</value>
+  </data>
+  <data name="ApprovalArgumentSession" xml:space="preserve">
+    <value>Munkamenet</value>
+  </data>
+  <data name="ApprovalArgumentSplit" xml:space="preserve">
+    <value>Felosztás</value>
+  </data>
+  <data name="ApprovalArgumentStartingAt" xml:space="preserve">
+    <value>Kezdőpont</value>
+  </data>
+  <data name="ApprovalArgumentTab" xml:space="preserve">
+    <value>Lap</value>
+  </data>
+  <data name="ApprovalArgumentUrlPattern" xml:space="preserve">
+    <value>URL-minta</value>
+  </data>
+  <data name="ApprovalArgumentWindow" xml:space="preserve">
+    <value>Ablak</value>
+  </data>
+  <data name="ApprovalCardHeading" xml:space="preserve">
+    <value>Jóváhagyás szükséges</value>
+  </data>
+  <data name="ApprovalCardHelp" xml:space="preserve">
+    <value>Választás előtt tekintse át a műveletet, a futtatás helyét és az argumentumokat. A pontos azonosítók a Technikai részletek alatt találhatók. A jóváhagyás egyszeri, és kizárólag erre a műveletre vonatkozik.</value>
+  </data>
+  <data name="ApprovalCardName" xml:space="preserve">
+    <value>Jóváhagyás szükséges · {tool} · hely: {target} · {risk}</value>
+  </data>
+  <data name="ApprovalDenyButton" xml:space="preserve">
+    <value>Elutasítás</value>
+  </data>
+  <data name="ApprovalDenyName" xml:space="preserve">
+    <value>AI-ügynök műveletének elutasítása</value>
+  </data>
+  <data name="ApprovalExactTargetLabel" xml:space="preserve">
+    <value>Pontos cél</value>
+  </data>
+  <data name="ApprovalExpiresLabel" xml:space="preserve">
+    <value>Lejár</value>
+  </data>
+  <data name="ApprovalModeAskMenu" xml:space="preserve">
+    <value>Jóváhagyás kérése</value>
+  </data>
+  <data name="ApprovalModeAskTooltip" xml:space="preserve">
+    <value>Rákérdezés az ügynök minden módosító művelete előtt</value>
+  </data>
+  <data name="ApprovalModeButtonName" xml:space="preserve">
+    <value>Az AI-műveletek jóváhagyási módjának kiválasztása</value>
+  </data>
+  <data name="ApprovalModeFullAccessMenu" xml:space="preserve">
+    <value>Teljes hozzáférés</value>
+  </data>
+  <data name="ApprovalModeFullAccessTooltip" xml:space="preserve">
+    <value>Az ügynök rákérdezés nélkül végezhet műveleteket a futtatás hátralévő részében</value>
+  </data>
+  <data name="ApprovalPermissionLabel" xml:space="preserve">
+    <value>Engedély</value>
+  </data>
+  <data name="ApprovalRiskLabel" xml:space="preserve">
+    <value>Kockázat</value>
+  </data>
+  <data name="ApprovalRuntimeTargetLabel" xml:space="preserve">
+    <value>Futtatási cél</value>
+  </data>
+  <data name="ApprovalScopeNote" xml:space="preserve">
+    <value>A jóváhagyás csak erre a műveletre vonatkozik.</value>
+  </data>
+  <data name="ApprovalTargetFact" xml:space="preserve">
+    <value>Cél</value>
+  </data>
+  <data name="ApprovalTargetIn" xml:space="preserve">
+    <value>Hely: {target}</value>
+  </data>
+  <data name="ApprovalTechnicalDetails" xml:space="preserve">
+    <value>Technikai részletek</value>
+  </data>
+  <data name="ApprovalToolIdLabel" xml:space="preserve">
+    <value>Eszközazonosító</value>
+  </data>
+  <data name="ArgumentCount" xml:space="preserve">
+    <value>{count, plural, one {# argumentum} other {# argumentum}}</value>
+  </data>
+  <data name="AttachFileName" xml:space="preserve">
+    <value>Fájl csatolása az AI-ügynök promptjához</value>
+  </data>
+  <data name="AttachFileTooltip" xml:space="preserve">
+    <value>Fájl csatolása</value>
+  </data>
+  <data name="AttachFilesTitle" xml:space="preserve">
+    <value>Fájlok csatolása</value>
+  </data>
+  <data name="AttachedFilesName" xml:space="preserve">
+    <value>A következő üzenethez csatolt fájlok</value>
+  </data>
+  <data name="AttachedImagesName" xml:space="preserve">
+    <value>A következő üzenethez csatolt képek</value>
+  </data>
+  <data name="AttachmentBadName" xml:space="preserve">
+    <value>Az egyik fájl a neve miatt nem csatolható. Nevezze át egy egyszerű, legfeljebb 255 karakteres névre, majd csatolja újra.</value>
+  </data>
+  <data name="AttachmentClipboardTimeout" xml:space="preserve">
+    <value>A vágólap nem válaszolt időben. Másolja ki újra az elemeket, majd illessze be őket.</value>
+  </data>
+  <data name="AttachmentComposerChanged" xml:space="preserve">
+    <value>A szerkesztőmező állapota megváltozott a fájlok importálása közben. Csatolja őket újra.</value>
+  </data>
+  <data name="AttachmentFailed" xml:space="preserve">
+    <value>Az Asura nem tudta csatolni a fájlokat. Próbálja újra.</value>
+  </data>
+  <data name="AttachmentFileGone" xml:space="preserve">
+    <value>Az egyik fájl már nem található. Válassza ki újra.</value>
+  </data>
+  <data name="AttachmentFilesNotFolders" xml:space="preserve">
+    <value>Fájlokat válasszon, ne mappákat.</value>
+  </data>
+  <data name="AttachmentImageLimit" xml:space="preserve">
+    <value>Egy prompthoz legfeljebb négy, összesen 8 MiB méretű képet csatolhat.</value>
+  </data>
+  <data name="AttachmentIoFailed" xml:space="preserve">
+    <value>Az egyik fájlt nem sikerült beolvasni vagy menteni. Ellenőrizze, hogy létezik-e még, és van-e szabad hely a lemezen, majd csatolja újra.</value>
+  </data>
+  <data name="AttachmentLimit" xml:space="preserve">
+    <value>Egy prompthoz legfeljebb nyolc mellékletet adhat hozzá.</value>
+  </data>
+  <data name="AttachmentNoPermission" xml:space="preserve">
+    <value>Az Asura nem rendelkezik olvasási jogosultsággal az egyik fájlhoz. Ellenőrizze a jogosultságokat, majd csatolja újra.</value>
+  </data>
+  <data name="AttachmentProviderNoImages" xml:space="preserve">
+    <value>A kiválasztott szolgáltató nem támogatja a képeket. Válasszon olyan szolgáltatót, amely támogatja a képeket.</value>
+  </data>
+  <data name="AttachmentStorageFull" xml:space="preserve">
+    <value>Ennek a munkaterületnek az ügynökbeszélgetései felhasználták a teljes, 1 GiB-os melléklettárhelyet. Töröljön régebbi beszélgetéseket az előzményekből, majd csatolja újra a fájlokat.</value>
+  </data>
+  <data name="AttachmentTooLarge" xml:space="preserve">
+    <value>Egy melléklet nem lehet nagyobb 50 MiB-nál.</value>
+  </data>
+  <data name="AttachmentTotalTooLarge" xml:space="preserve">
+    <value>A mellékletek együttes mérete nem haladhatja meg a 200 MiB-ot. Távolítson el néhányat, majd próbálja újra.</value>
+  </data>
+  <data name="AttachmentWaitForRun" xml:space="preserve">
+    <value>Fájlok csatolása előtt várja meg a jelenlegi futtatás végét.</value>
+  </data>
+  <data name="AttachmentWaitForRunImages" xml:space="preserve">
+    <value>Képek csatolása előtt várja meg a jelenlegi futtatás végét, vagy állítsa le.</value>
+  </data>
+  <data name="AuditAccessEnds" xml:space="preserve">
+    <value>A hozzáférés lejár: {time}</value>
+  </data>
+  <data name="AuditChanged" xml:space="preserve">
+    <value>A naplózott műveletek megváltoztak. Frissítsen a legújabb adatok megtekintéséhez.</value>
+  </data>
+  <data name="AuditEmpty" xml:space="preserve">
+    <value>Ebben a beszélgetésben még nincsenek naplózott műveletek.</value>
+  </data>
+  <data name="AuditEntryCount" xml:space="preserve">
+    <value>{count, plural, =0 {Nincsenek műveletek} one {# bejegyzés} other {# bejegyzés}}</value>
+  </data>
+  <data name="AuditEntryDetailsName" xml:space="preserve">
+    <value>Részletek ehhez: {entry}</value>
+  </data>
+  <data name="AuditErrorCode" xml:space="preserve">
+    <value>Hibakód</value>
+  </data>
+  <data name="AuditExpandToLoad" xml:space="preserve">
+    <value>Bontsa ki a beszélgetés naplózott műveleteinek betöltéséhez.</value>
+  </data>
+  <data name="AuditExpanderHelp" xml:space="preserve">
+    <value>A beszélgetés naplózott műveleteinek megjelenítése</value>
+  </data>
+  <data name="AuditExpanderName" xml:space="preserve">
+    <value>AI-ügynök tevékenységének áttekintése</value>
+  </data>
+  <data name="AuditHeading" xml:space="preserve">
+    <value>Naplózott műveletek</value>
+  </data>
+  <data name="AuditKindAction" xml:space="preserve">
+    <value>Művelet</value>
+  </data>
+  <data name="AuditKindPermissions" xml:space="preserve">
+    <value>Engedélyek</value>
+  </data>
+  <data name="AuditLoadCanceled" xml:space="preserve">
+    <value>A naplózott műveletek betöltése megszakadt.</value>
+  </data>
+  <data name="AuditLoadOlderButton" xml:space="preserve">
+    <value>Régebbiek betöltése</value>
+  </data>
+  <data name="AuditLoadOlderName" xml:space="preserve">
+    <value>Régebbi naplózott ügynökműveletek betöltése</value>
+  </data>
+  <data name="AuditLoading" xml:space="preserve">
+    <value>Naplózott műveletek betöltése…</value>
+  </data>
+  <data name="AuditLoadingName" xml:space="preserve">
+    <value>Ügynöktevékenység betöltése</value>
+  </data>
+  <data name="AuditLoadingOlder" xml:space="preserve">
+    <value>Régebbi műveletek betöltése…</value>
+  </data>
+  <data name="AuditNotRun" xml:space="preserve">
+    <value>Nem futott · {reason}</value>
+  </data>
+  <data name="AuditOutcomeApproved" xml:space="preserve">
+    <value>Jóváhagyva</value>
+  </data>
+  <data name="AuditOutcomeDenied" xml:space="preserve">
+    <value>Elutasítva</value>
+  </data>
+  <data name="AuditOutcomeFailed" xml:space="preserve">
+    <value>Sikertelen</value>
+  </data>
+  <data name="AuditOutcomeRequested" xml:space="preserve">
+    <value>Kérve</value>
+  </data>
+  <data name="AuditOutcomeStarted" xml:space="preserve">
+    <value>Elindítva</value>
+  </data>
+  <data name="AuditOutcomeSucceeded" xml:space="preserve">
+    <value>Sikeres</value>
+  </data>
+  <data name="AuditPolicyGeneration" xml:space="preserve">
+    <value>Szabályzatgeneráció</value>
+  </data>
+  <data name="AuditPrivacyNote" xml:space="preserve">
+    <value>Csak a műveletek kerülnek naplózásra. Az érzékeny tartalmak nem jelennek meg.</value>
+  </data>
+  <data name="AuditReadFailed" xml:space="preserve">
+    <value>Az Asura nem tudta beolvasni a futtatás naplózott műveleteit, ezért elrejtette őket.</value>
+  </data>
+  <data name="AuditRefreshName" xml:space="preserve">
+    <value>Naplózott ügynökműveletek frissítése</value>
+  </data>
+  <data name="AuditResultCode" xml:space="preserve">
+    <value>Eredménykód</value>
+  </data>
+  <data name="AuditResultUnknown" xml:space="preserve">
+    <value>Ismeretlen eredmény · Az Asura kilépett a művelet befejezése előtt</value>
+  </data>
+  <data name="AuditSendToRecord" xml:space="preserve">
+    <value>Küldjön üzenetet az ügynökműveletek naplózásához.</value>
+  </data>
+  <data name="AuditShowingAll" xml:space="preserve">
+    <value>Az összes naplózott művelet látható.</value>
+  </data>
+  <data name="AuditShowingNewest" xml:space="preserve">
+    <value>A legújabb műveletek láthatók. Régebbi bejegyzések is elérhetők.</value>
+  </data>
+  <data name="AuditStatusName" xml:space="preserve">
+    <value>Naplózott ügynökműveletek állapota</value>
+  </data>
+  <data name="AuditTook" xml:space="preserve">
+    <value>Időtartam: {duration}</value>
+  </data>
+  <data name="AuditUnavailable" xml:space="preserve">
+    <value>A naplózott műveletek átmenetileg nem érhetők el.</value>
+  </data>
+  <data name="AuditVerifiedTarget" xml:space="preserve">
+    <value>Ellenőrzött cél</value>
+  </data>
+  <data name="AuthorYou" xml:space="preserve">
+    <value>Ön</value>
+  </data>
+  <data name="AuthorizationErrorAlreadyCompleted" xml:space="preserve">
+    <value>Egy már befejezett műveletet ismételt meg</value>
+  </data>
+  <data name="AuthorizationErrorApprovalActorMismatch" xml:space="preserve">
+    <value>A válasz ezen a beszélgetésen kívülről érkezett</value>
+  </data>
+  <data name="AuthorizationErrorApprovalDenied" xml:space="preserve">
+    <value>Ön elutasította</value>
+  </data>
+  <data name="AuthorizationErrorApprovalExpired" xml:space="preserve">
+    <value>A jóváhagyás lejárt</value>
+  </data>
+  <data name="AuthorizationErrorApprovalNotFound" xml:space="preserve">
+    <value>A jóváhagyás már nem várt válaszra</value>
+  </data>
+  <data name="AuthorizationErrorAuditUnavailable" xml:space="preserve">
+    <value>Az Asura nem tudta naplózni</value>
+  </data>
+  <data name="AuthorizationErrorAuthorizationExpired" xml:space="preserve">
+    <value>Az engedélye lejárt</value>
+  </data>
+  <data name="AuthorizationErrorAuthorizationMismatch" xml:space="preserve">
+    <value>A művelet az engedélyezés után megváltozott</value>
+  </data>
+  <data name="AuthorizationErrorAuthorizationNotFound" xml:space="preserve">
+    <value>Az engedélye már nem volt elérhető</value>
+  </data>
+  <data name="AuthorizationErrorCancelled" xml:space="preserve">
+    <value>Meg lett szakítva</value>
+  </data>
+  <data name="AuthorizationErrorCapacityExceeded" xml:space="preserve">
+    <value>Túl sok művelet várakozott</value>
+  </data>
+  <data name="AuthorizationErrorDuplicateAction" xml:space="preserve">
+    <value>Ugyanezt a műveletet már kérték</value>
+  </data>
+  <data name="AuthorizationErrorInvalidRequest" xml:space="preserve">
+    <value>A kérés nem volt olvasható</value>
+  </data>
+  <data name="AuthorizationErrorPolicyChanged" xml:space="preserve">
+    <value>Az ügynök engedélyei a futtatás előtt megváltoztak</value>
+  </data>
+  <data name="AuthorizationErrorPolicyDenied" xml:space="preserve">
+    <value>Az ügynök engedélyei ezt nem teszik lehetővé</value>
+  </data>
+  <data name="AuthorizationErrorRunActorMismatch" xml:space="preserve">
+    <value>A kérés egy másik beszélgetésből érkezett</value>
+  </data>
+  <data name="AuthorizationErrorRunAlreadyRegistered" xml:space="preserve">
+    <value>A beszélgetést kétszer indították el</value>
+  </data>
+  <data name="AuthorizationErrorRunCancelled" xml:space="preserve">
+    <value>A beszélgetést leállították</value>
+  </data>
+  <data name="AuthorizationErrorRunNotFound" xml:space="preserve">
+    <value>A beszélgetés véget ért</value>
+  </data>
+  <data name="AuthorizationErrorRunSuspended" xml:space="preserve">
+    <value>A beszélgetés szüneteltetve lett</value>
+  </data>
+  <data name="AuthorizationErrorTargetOutsideRunScope" xml:space="preserve">
+    <value>Kívül esett azon, amit az ügynök használhat</value>
+  </data>
+  <data name="AuthorizationErrorUnknownTool" xml:space="preserve">
+    <value>Az ügynök olyan eszközt kért, amellyel az Asura nem rendelkezik</value>
+  </data>
+  <data name="AuthorizationErrorYoloConfirmationRequired" xml:space="preserve">
+    <value>A teljes hozzáférés nem lett megerősítve</value>
+  </data>
+  <data name="AuthorizedByAutoPolicy" xml:space="preserve">
+    <value>Automatikusan engedélyezve</value>
+  </data>
+  <data name="AuthorizedByHumanApproval" xml:space="preserve">
+    <value>Ön hagyta jóvá</value>
+  </data>
+  <data name="AuthorizedByYoloPolicy" xml:space="preserve">
+    <value>Teljes hozzáféréssel engedélyezve</value>
+  </data>
+  <data name="BrowserToolsAvailableNotice" xml:space="preserve">
+    <value>A böngészőeszközök elérhetők.</value>
+  </data>
+  <data name="CancelAction" xml:space="preserve">
+    <value>Művelet megszakítása</value>
+  </data>
+  <data name="CancelActionName" xml:space="preserve">
+    <value>AI-ügynök · {action}</value>
+  </data>
+  <data name="CancelTerminalActionHelp" xml:space="preserve">
+    <value>A jelenlegi terminálművelet megszakítása</value>
+  </data>
+  <data name="CancelingAction" xml:space="preserve">
+    <value>Művelet megszakítása…</value>
+  </data>
+  <data name="CapabilityArtifactTransfer" xml:space="preserve">
+    <value>Artifact-átvitel</value>
+  </data>
+  <data name="CapabilityBrowserData" xml:space="preserve">
+    <value>Böngészőadatok</value>
+  </data>
+  <data name="CapabilityBrowserDiagnostics" xml:space="preserve">
+    <value>Böngésződiagnosztika</value>
+  </data>
+  <data name="CapabilityBrowserInteraction" xml:space="preserve">
+    <value>Böngésző-interakció</value>
+  </data>
+  <data name="CapabilityBrowserNavigation" xml:space="preserve">
+    <value>Böngészőnavigáció</value>
+  </data>
+  <data name="CapabilityBrowserScripting" xml:space="preserve">
+    <value>Böngészőszkriptelés</value>
+  </data>
+  <data name="CapabilityCheck" xml:space="preserve">
+    <value>Képességellenőrzés</value>
+  </data>
+  <data name="CapabilityDatabaseRead" xml:space="preserve">
+    <value>Adatbázis-olvasás</value>
+  </data>
+  <data name="CapabilityDatabaseWrite" xml:space="preserve">
+    <value>Adatbázis-írás</value>
+  </data>
+  <data name="CapabilityDescriptionArtifactTransfer" xml:space="preserve">
+    <value>Jóváhagyott böngésző- és panelközi artifactok átvitele.</value>
+  </data>
+  <data name="CapabilityDescriptionBrowserData" xml:space="preserve">
+    <value>A böngészőoldal állapotának olvasása.</value>
+  </data>
+  <data name="CapabilityDescriptionBrowserDiagnostics" xml:space="preserve">
+    <value>A böngészőkonzol, a hálózati napló és a jóváhagyott DevTools-diagnosztika használata.</value>
+  </data>
+  <data name="CapabilityDescriptionBrowserInteraction" xml:space="preserve">
+    <value>Műveletek végzése az oldal vezérlőelemein.</value>
+  </data>
+  <data name="CapabilityDescriptionBrowserNavigation" xml:space="preserve">
+    <value>Navigálás a böngészőpaneleken.</value>
+  </data>
+  <data name="CapabilityDescriptionBrowserScripting" xml:space="preserve">
+    <value>JavaScript futtatása egy meghatározott böngésződokumentumban.</value>
+  </data>
+  <data name="CapabilityDescriptionDatabaseRead" xml:space="preserve">
+    <value>Korlátozott relációs adatbázis- és Redis-adatok olvasása.</value>
+  </data>
+  <data name="CapabilityDescriptionDatabaseWrite" xml:space="preserve">
+    <value>Relációs adatbázis- és Redis-adatok módosítása.</value>
+  </data>
+  <data name="CapabilityDescriptionDesktopControl" xml:space="preserve">
+    <value>Más alkalmazások megnyitása, fókuszba helyezése, bezárása és billentyűleütések küldése.</value>
+  </data>
+  <data name="CapabilityDescriptionDesktopData" xml:space="preserve">
+    <value>Más alkalmazások vezérlőelemeinek olvasása ezen a számítógépen a kisegítő lehetőségeken keresztül.</value>
+  </data>
+  <data name="CapabilityDescriptionDesktopInteraction" xml:space="preserve">
+    <value>Kattintás, gépelés és görgetés más alkalmazások vezérlőelemein az egérmutató mozgatása nélkül.</value>
+  </data>
+  <data name="CapabilityDescriptionDestructiveTerminalActions" xml:space="preserve">
+    <value>Destruktívként besorolt terminálműveletek futtatása.</value>
+  </data>
+  <data name="CapabilityDescriptionDocker" xml:space="preserve">
+    <value>Docker-munkaterhelések életciklusának kezelése.</value>
+  </data>
+  <data name="CapabilityDescriptionDockerData" xml:space="preserve">
+    <value>Docker-munkaterhelések vizsgálata életciklus-kezelés nélkül.</value>
+  </data>
+  <data name="CapabilityDescriptionEditFiles" xml:space="preserve">
+    <value>Fájlok létrehozása, módosítása és törlése.</value>
+  </data>
+  <data name="CapabilityDescriptionGit" xml:space="preserve">
+    <value>Git-tárolók módosítása.</value>
+  </data>
+  <data name="CapabilityDescriptionGitData" xml:space="preserve">
+    <value>Git-tárolók vizsgálata módosítás nélkül.</value>
+  </data>
+  <data name="CapabilityDescriptionKubernetesControl" xml:space="preserve">
+    <value>Ellenőrzött erőforrás-módosítások próbafuttatása és véglegesítése.</value>
+  </data>
+  <data name="CapabilityDescriptionKubernetesData" xml:space="preserve">
+    <value>Kubernetes-erőforrások és korlátozott naplók olvasása a fürt módosítása nélkül.</value>
+  </data>
+  <data name="CapabilityDescriptionKubernetesExec" xml:space="preserve">
+    <value>Bemenet küldése kifejezetten megnyitott pod-terminálokba.</value>
+  </data>
+  <data name="CapabilityDescriptionMcpTools" xml:space="preserve">
+    <value>A beállított MCP-szerverek által közzétett eszközök használata.</value>
+  </data>
+  <data name="CapabilityDescriptionProcessControl" xml:space="preserve">
+    <value>Helyi folyamatok vezérlése, amikor módosító eszközök érhetők el.</value>
+  </data>
+  <data name="CapabilityDescriptionProcessData" xml:space="preserve">
+    <value>Korlátozott helyi folyamatinformációk olvasása.</value>
+  </data>
+  <data name="CapabilityDescriptionReadFiles" xml:space="preserve">
+    <value>Fájlok olvasása és mappák listázása.</value>
+  </data>
+  <data name="CapabilityDescriptionRunCommands" xml:space="preserve">
+    <value>Parancsok küldése terminál-munkamenetekbe.</value>
+  </data>
+  <data name="CapabilityDescriptionSearch" xml:space="preserve">
+    <value>Keresés a fájltartalmakban és elérési utakban.</value>
+  </data>
+  <data name="CapabilityDescriptionSecretUse" xml:space="preserve">
+    <value>Jóváhagyott titokhivatkozások feloldása az eszközök számára.</value>
+  </data>
+  <data name="CapabilityDescriptionSystemData" xml:space="preserve">
+    <value>Összesített helyi rendszerstatisztikák olvasása.</value>
+  </data>
+  <data name="CapabilityDescriptionTerminalRead" xml:space="preserve">
+    <value>A látható terminálkimenet olvasása.</value>
+  </data>
+  <data name="CapabilityDescriptionWebFetch" xml:space="preserve">
+    <value>Keresés az interneten és webes erőforrások lekérése.</value>
+  </data>
+  <data name="CapabilityDescriptionWorkspaceLayout" xml:space="preserve">
+    <value>Lapok és panelek létrehozása, felosztása és bezárása ebben a munkaterületen.</value>
+  </data>
+  <data name="CapabilityDesktopControl" xml:space="preserve">
+    <value>Asztali alkalmazások vezérlése</value>
+  </data>
+  <data name="CapabilityDesktopData" xml:space="preserve">
+    <value>Asztali alkalmazások adatai</value>
+  </data>
+  <data name="CapabilityDesktopInteraction" xml:space="preserve">
+    <value>Asztali alkalmazások kezelése</value>
+  </data>
+  <data name="CapabilityDestructiveTerminalActions" xml:space="preserve">
+    <value>Destruktív terminálműveletek</value>
+  </data>
+  <data name="CapabilityDockerData" xml:space="preserve">
+    <value>Docker-adatok</value>
+  </data>
+  <data name="CapabilityEditFiles" xml:space="preserve">
+    <value>Fájlok szerkesztése</value>
+  </data>
+  <data name="CapabilityEnableAskButton" xml:space="preserve">
+    <value>Kérdezés engedélyezése ehhez a futtatáshoz</value>
+  </data>
+  <data name="CapabilityEnableAskHelp" xml:space="preserve">
+    <value>Kikapcsoltról Kérdezés módba állítja ezt a képességet az aktuális futtatáshoz, műveletek jóváhagyása nélkül</value>
+  </data>
+  <data name="CapabilityEnableAskName" xml:space="preserve">
+    <value>Kérdezés engedélyezése ehhez a képességhez a jelenlegi futtatáshoz</value>
+  </data>
+  <data name="CapabilityGitData" xml:space="preserve">
+    <value>Git-adatok</value>
+  </data>
+  <data name="CapabilityGrantWarning" xml:space="preserve">
+    <value>A Kérdezés mód engedélyezése nem hagy jóvá egyetlen műveletet sem. Minden terminál-, fájl-, böngésző- vagy folyamatművelethez továbbra is külön jóváhagyás szükséges.</value>
+  </data>
+  <data name="CapabilityKeepOffButton" xml:space="preserve">
+    <value>Maradjon kikapcsolva</value>
+  </data>
+  <data name="CapabilityKeepOffHelp" xml:space="preserve">
+    <value>Kérés elutasítása</value>
+  </data>
+  <data name="CapabilityKeepOffName" xml:space="preserve">
+    <value>Az AI-ügynök ezen képességének kikapcsolva tartása</value>
+  </data>
+  <data name="CapabilityKubernetesControl" xml:space="preserve">
+    <value>Kubernetes-módosítások</value>
+  </data>
+  <data name="CapabilityKubernetesData" xml:space="preserve">
+    <value>Kubernetes-adatok</value>
+  </data>
+  <data name="CapabilityKubernetesExec" xml:space="preserve">
+    <value>Kubernetes pod-parancsok</value>
+  </data>
+  <data name="CapabilityMcpTools" xml:space="preserve">
+    <value>MCP-eszközök</value>
+  </data>
+  <data name="CapabilityProcessControl" xml:space="preserve">
+    <value>Folyamatvezérlés</value>
+  </data>
+  <data name="CapabilityProcessData" xml:space="preserve">
+    <value>Folyamatadatok</value>
+  </data>
+  <data name="CapabilityReadFiles" xml:space="preserve">
+    <value>Fájlok olvasása</value>
+  </data>
+  <data name="CapabilityRequestAllowsLabel" xml:space="preserve">
+    <value>Kérdezés engedélyezése a következőkhöz:</value>
+  </data>
+  <data name="CapabilityRequestChange" xml:space="preserve">
+    <value>Kikapcsolva → Kérdezés</value>
+  </data>
+  <data name="CapabilityRequestDetailsName" xml:space="preserve">
+    <value>Kérés részletei</value>
+  </data>
+  <data name="CapabilityRequestExpires" xml:space="preserve">
+    <value>Lejár: {time}</value>
+  </data>
+  <data name="CapabilityRequestHeading" xml:space="preserve">
+    <value>Engedélykérés</value>
+  </data>
+  <data name="CapabilityRequestName" xml:space="preserve">
+    <value>AI-ügynök képességkérése · {title} · Kikapcsoltról Kérdezésre ehhez a futtatáshoz · cél: {target} · lejár: {time}</value>
+  </data>
+  <data name="CapabilityRunCommands" xml:space="preserve">
+    <value>Parancsok futtatása</value>
+  </data>
+  <data name="CapabilitySearch" xml:space="preserve">
+    <value>Keresés</value>
+  </data>
+  <data name="CapabilitySecretUse" xml:space="preserve">
+    <value>Titkok használata</value>
+  </data>
+  <data name="CapabilitySystemData" xml:space="preserve">
+    <value>Rendszeradatok</value>
+  </data>
+  <data name="CapabilityTerminalAccess" xml:space="preserve">
+    <value>Terminál-hozzáférés</value>
+  </data>
+  <data name="CapabilityTerminalRead" xml:space="preserve">
+    <value>Terminál olvasása</value>
+  </data>
+  <data name="CapabilityWebFetch" xml:space="preserve">
+    <value>Webes keresés és lekérés</value>
+  </data>
+  <data name="CapabilityWorkspaceLayout" xml:space="preserve">
+    <value>Munkaterület elrendezése</value>
+  </data>
+  <data name="CatalogPolicyProviderMissing" xml:space="preserve">
+    <value>Az ügynökbeállításokhoz egy létező és bekapcsolt AI-szolgáltató szükséges.</value>
+  </data>
+  <data name="CatalogProviderInUseDelete" xml:space="preserve">
+    <value>Egy mentett képernyő vagy munkaterület ezt az AI-szolgáltatót használja az ügynökéhez, ezért nem törölhető.</value>
+  </data>
+  <data name="CatalogProviderInUseDisable" xml:space="preserve">
+    <value>Egy mentett képernyő vagy munkaterület ezt az AI-szolgáltatót használja az ügynökéhez, ezért nem kapcsolható ki.</value>
+  </data>
+  <data name="CatalogProviderOrderTaken" xml:space="preserve">
+    <value>Minden AI-szolgáltatónak saját helyre van szüksége a listában.</value>
+  </data>
+  <data name="ChatSecretPlaceholder" xml:space="preserve">
+    <value>&lt;titok&gt;</value>
+  </data>
+  <data name="ChooseProviderStatus" xml:space="preserve">
+    <value>Válasszon szolgáltatót</value>
+  </data>
+  <data name="ClearAgentSessionButton" xml:space="preserve">
+    <value>Ügynök-munkamenet törlése</value>
+  </data>
+  <data name="ClearAgentSessionName" xml:space="preserve">
+    <value>Ügynök-munkamenet törlése</value>
+  </data>
+  <data name="ClearFailedRunButton" xml:space="preserve">
+    <value>Sikertelen futtatás törlése</value>
+  </data>
+  <data name="ClearFailedRunHelp" xml:space="preserve">
+    <value>Elveti ezt a futtatást, így újra elküldheti az üzenetet.</value>
+  </data>
+  <data name="ClearFailedRunName" xml:space="preserve">
+    <value>A sikertelen AI-ügynökfuttatás törlése</value>
+  </data>
+  <data name="ClearWhileWorking" xml:space="preserve">
+    <value>Nem törölheti a futtatást, amíg az ügynök dolgozik. Előbb állítsa le.</value>
+  </data>
+  <data name="CloseImagePreview" xml:space="preserve">
+    <value>Kép-előnézet bezárása</value>
+  </data>
+  <data name="CompactContextName" xml:space="preserve">
+    <value>Beszélgetés kontextusának tömörítése most</value>
+  </data>
+  <data name="CompactContextTooltip" xml:space="preserve">
+    <value>A régebbi kontextus összefoglalása a legutóbbi kör és a csevegési előzmények megőrzésével</value>
+  </data>
+  <data name="CompactNowLabel" xml:space="preserve">
+    <value>Tömörítés most</value>
+  </data>
+  <data name="CompactUnavailableBusy" xml:space="preserve">
+    <value>Akkor tömöríthet, ha az ügynök befejezte ezt a futtatást.</value>
+  </data>
+  <data name="CompactUnavailableTooShort" xml:space="preserve">
+    <value>Még nincs elég beszélgetés a tömörítéshez.</value>
+  </data>
+  <data name="CompactingLabel" xml:space="preserve">
+    <value>Tömörítés…</value>
+  </data>
+  <data name="CompactionCanceled" xml:space="preserve">
+    <value>Tömörítés megszakítva.</value>
+  </data>
+  <data name="CompactionFailed" xml:space="preserve">
+    <value>Az Asura nem tudta lerövidíteni a beszélgetést. Próbálja újra.</value>
+  </data>
+  <data name="CompactionSummarizing" xml:space="preserve">
+    <value>A régebbi kontextus összefoglalása folyamatban. A csevegési előzményei továbbra is elérhetők maradnak.</value>
+  </data>
+  <data name="ConnectProviderBody" xml:space="preserve">
+    <value>Adjon hozzá egy modellszolgáltatót az AI-ügynök használatának megkezdéséhez.</value>
+  </data>
+  <data name="ConnectProviderHeading" xml:space="preserve">
+    <value>AI-szolgáltató csatlakoztatása</value>
+  </data>
+  <data name="ContextActiveWork" xml:space="preserve">
+    <value>aktív munka</value>
+  </data>
+  <data name="ContextBrowserAvailable" xml:space="preserve">
+    <value>A böngészőeszközök elérhetők</value>
+  </data>
+  <data name="ContextFilesRoot" xml:space="preserve">
+    <value>{profile} · megbízható gyökérkönyvtár: {root}</value>
+  </data>
+  <data name="ContextInspectorName" xml:space="preserve">
+    <value>Ügynökkontextus vizsgálata · {summary}</value>
+  </data>
+  <data name="ContextItemName" xml:space="preserve">
+    <value>{title}; lap: {tab}; {state}; pontos azonosító: {identity}; kontextus: {context}; műveletek: {operations}</value>
+  </data>
+  <data name="ContextNoFiles" xml:space="preserve">
+    <value>Nem érhető el Fájlok panel</value>
+  </data>
+  <data name="ContextNoOperations" xml:space="preserve">
+    <value>Nincsenek {kind} panelműveletek</value>
+  </data>
+  <data name="ContextNotReported" xml:space="preserve">
+    <value>A kapcsolat és a munkakönyvtár nincs jelentve</value>
+  </data>
+  <data name="ContextOverBudget" xml:space="preserve">
+    <value>{used} token felhasználva. A munkakeret {budget}.</value>
+  </data>
+  <data name="ContextProcessesAvailable" xml:space="preserve">
+    <value>A helyi folyamatok elérhetők</value>
+  </data>
+  <data name="ContextStatisticsAvailable" xml:space="preserve">
+    <value>A helyi erőforrás-statisztikák elérhetők</value>
+  </data>
+  <data name="ContextUsage" xml:space="preserve">
+    <value>{used} / {budget} token felhasználva. A régebbi kontextus automatikusan tömörödik.</value>
+  </data>
+  <data name="ContextUsageLocalBudget" xml:space="preserve">
+    <value>{used} / {budget} token felhasználva · Helyi munkakeret; a modellkorlát nem érhető el. A régebbi kontextus automatikusan tömörödik.</value>
+  </data>
+  <data name="ContextWindowLabel" xml:space="preserve">
+    <value>Kontextusablak</value>
+  </data>
+  <data name="ContextWindowName" xml:space="preserve">
+    <value>Kontextus: {percent} felhasználva</value>
+  </data>
+  <data name="ConversationDamaged" xml:space="preserve">
+    <value>Sérült — nem nyitható meg és nem exportálható · {updated}</value>
+  </data>
+  <data name="ConversationDeleteHelp" xml:space="preserve">
+    <value>Nyomja meg a Delete billentyűt a beszélgetés törléséhez.</value>
+  </data>
+  <data name="ConversationDeleted" xml:space="preserve">
+    <value>A beszélgetés és a naplózási előzményei törölve.</value>
+  </data>
+  <data name="ConversationFilterName" xml:space="preserve">
+    <value>Mentett AI-beszélgetések szűrése</value>
+  </data>
+  <data name="ConversationFilterWatermark" xml:space="preserve">
+    <value>Beszélgetések szűrése</value>
+  </data>
+  <data name="ConversationPartial" xml:space="preserve">
+    <value>Részleges metaadatok · {updated}</value>
+  </data>
+  <data name="ConversationProviderDisabled" xml:space="preserve">
+    <value>A beszélgetés szolgáltatója már nincs engedélyezve. A folytatáshoz válasszon másik szolgáltatót.</value>
+  </data>
+  <data name="ConversationTemporarilyUnavailable" xml:space="preserve">
+    <value>Átmenetileg nem érhető el · {updated}</value>
+  </data>
+  <data name="ConversationUnavailable" xml:space="preserve">
+    <value>Nem érhető el · {updated}</value>
+  </data>
+  <data name="ConversationsButtonName" xml:space="preserve">
+    <value>Mentett AI-beszélgetések megnyitása</value>
+  </data>
+  <data name="ConversationsEmpty" xml:space="preserve">
+    <value>Még nincsenek mentett beszélgetések</value>
+  </data>
+  <data name="ConversationsNoMatches" xml:space="preserve">
+    <value>Nincs egyező beszélgetés</value>
+  </data>
+  <data name="ConversationsTooltip" xml:space="preserve">
+    <value>Beszélgetések</value>
+  </data>
+  <data name="CopyConversationFailed" xml:space="preserve">
+    <value>Az Asura nem tudta másolni a beszélgetést. Próbálja újra.</value>
+  </data>
+  <data name="CopyMessageName" xml:space="preserve">
+    <value>Üzenet másolása</value>
+  </data>
+  <data name="CopyMessageTooltip" xml:space="preserve">
+    <value>Üzenet másolása</value>
+  </data>
+  <data name="CopyQuestionName" xml:space="preserve">
+    <value>Kérdés másolása</value>
+  </data>
+  <data name="CopyRevealedContent" xml:space="preserve">
+    <value>Felfedett tartalom másolása</value>
+  </data>
+  <data name="CopyYourAnswerName" xml:space="preserve">
+    <value>Válasz másolása</value>
+  </data>
+  <data name="CurrentModelStatus" xml:space="preserve">
+    <value>Jelenlegi modell</value>
+  </data>
+  <data name="DefaultPolicyCannotTurnOff" xml:space="preserve">
+    <value>Az alapértelmezett AI-beállítások nem kapcsolhatók ki. Előbb válasszon másik alapértelmezettet.</value>
+  </data>
+  <data name="DefaultPolicyLoadBusy" xml:space="preserve">
+    <value>Az Asura nem tudta beolvasni az alapértelmezett AI-beállításokat, mert a beállítástároló foglalt, ezért az ügynökképességek ki vannak kapcsolva. Indítsa újra az Asurát, vagy tekintse át és mentse a beállításokat a képességek visszakapcsolásához.</value>
+  </data>
+  <data name="DefaultPolicyLoadFailed" xml:space="preserve">
+    <value>Az Asura nem tudta beolvasni a mentett alapértelmezett AI-beállításokat, ezért az ügynökképességek ki vannak kapcsolva. Tekintse át és mentse a beállításokat a képességek visszakapcsolásához.</value>
+  </data>
+  <data name="DefaultPolicySaveBusy" xml:space="preserve">
+    <value>Az Asura nem tudta menteni az alapértelmezett AI-beállításokat, mert a beállítástároló foglalt. Próbálja újra egy pillanat múlva.</value>
+  </data>
+  <data name="DefaultPolicySaveCanceled" xml:space="preserve">
+    <value>Az alapértelmezett AI-beállítások mentése megszakadt. A módosításai megmaradtak; a megőrzéshez mentse őket újra.</value>
+  </data>
+  <data name="DefaultPolicySaveFailed" xml:space="preserve">
+    <value>Az Asura nem tudta menteni az alapértelmezett AI-beállításokat. Próbálja újra.</value>
+  </data>
+  <data name="DefaultPolicySaveRefused" xml:space="preserve">
+    <value>Válasszon egy elérhető AI-szolgáltatót és adjon meg egy modellt, majd mentse újra.</value>
+  </data>
+  <data name="DefaultPolicyStorageUnavailable" xml:space="preserve">
+    <value>Az alapértelmezett AI-konfiguráció tárhelye nem érhető el.</value>
+  </data>
+  <data name="DeleteConversationButton" xml:space="preserve">
+    <value>Beszélgetés törlése…</value>
+  </data>
+  <data name="DeleteConversationFailed" xml:space="preserve">
+    <value>Az Asura nem tudta törölni a mentett beszélgetést. Próbálja újra.</value>
+  </data>
+  <data name="DeleteConversationHelp" xml:space="preserve">
+    <value>Megerősítés után törli a mentett beszélgetést a sikertelen futtatással együtt.</value>
+  </data>
+  <data name="DeleteConversationWithFailedRunName" xml:space="preserve">
+    <value>A(z) „{title}” beszélgetés törlése a sikertelen futtatással együtt</value>
+  </data>
+  <data name="DesktopAccessAccessNotGranted" xml:space="preserve">
+    <value>Hozzáférés nincs megadva</value>
+  </data>
+  <data name="DesktopAccessChecking" xml:space="preserve">
+    <value>Ellenőrzés…</value>
+  </data>
+  <data name="DesktopAccessCheckingDetail" xml:space="preserve">
+    <value>Az Asura ellenőrzi a rendszer kisegítő lehetőségek beállítását.</value>
+  </data>
+  <data name="DesktopAccessGrantedDetail" xml:space="preserve">
+    <value>A rendszer engedélyezi az Asura számára más alkalmazások vezérlését. Az ügynöknek az Eszközengedélyek alatti asztali alkalmazási engedélyekre is szüksége van.</value>
+  </data>
+  <data name="DesktopAccessHeading" xml:space="preserve">
+    <value>Rendszerengedély</value>
+  </data>
+  <data name="DesktopAccessInstructionsMac" xml:space="preserve">
+    <value>Az ügynöknek egy másik alkalmazást kell használnia. Kapcsolja be az Asurát itt: Rendszerbeállítások › Adatvédelem és biztonság › {list}. Az ügynök folytatja a munkát, amint bekapcsolta.</value>
+  </data>
+  <data name="DesktopAccessInstructionsOther" xml:space="preserve">
+    <value>Az ügynöknek egy másik alkalmazást kell használnia, de a rendszer még nem engedi, hogy az Asura más alkalmazásokat vezéreljen. Kapcsolja be az asztali környezet kisegítő lehetőségeinek támogatását, és az ügynök folytatja, amint elérhetővé válik.</value>
+  </data>
+  <data name="DesktopAccessNotGrantedDetail" xml:space="preserve">
+    <value>A rendszer még nem adott hozzáférést az Asurának a kisegítő lehetőségekhez. Az ügynök akkor kéri ezt Öntől, amikor egy másik alkalmazásra van szüksége.</value>
+  </data>
+  <data name="DesktopAccessNotNowButton" xml:space="preserve">
+    <value>Most nem</value>
+  </data>
+  <data name="DesktopAccessNotNowHelp" xml:space="preserve">
+    <value>Leállítja a várakozást; az ügynök értesül róla, hogy a hozzáférés nem lett megadva</value>
+  </data>
+  <data name="DesktopAccessNotNowName" xml:space="preserve">
+    <value>Ne engedélyezze most az Asurának más alkalmazások vezérlését</value>
+  </data>
+  <data name="DesktopAccessOpenListName" xml:space="preserve">
+    <value>A(z) {list} megnyitása a Rendszerbeállításokban</value>
+  </data>
+  <data name="DesktopAccessOpenSettingsButton" xml:space="preserve">
+    <value>Rendszerbeállítások megnyitása</value>
+  </data>
+  <data name="DesktopAccessOpenSettingsHelp" xml:space="preserve">
+    <value>Megnyitja a Rendszerbeállítások azon listáját, ahol az Asura bekapcsolható</value>
+  </data>
+  <data name="DesktopAccessReassurance" xml:space="preserve">
+    <value>Ez lehetővé teszi az Asura számára más alkalmazások megtekintését és használatát. Az ügynök továbbra is rákérdez minden módosító művelet előtt.</value>
+  </data>
+  <data name="DesktopAccessSettingsDidNotOpen" xml:space="preserve">
+    <value>A Rendszerbeállítások nem nyílt meg. Nyissa meg saját kezűleg, és lépjen az Adatvédelem és biztonság menüpontra.</value>
+  </data>
+  <data name="DesktopAccessSettingsFailedDetail" xml:space="preserve">
+    <value>Az Asura nem tudta megnyitni a Rendszerbeállításokat. Nyissa meg, lépjen az Adatvédelem és biztonság › {list} menüpontra, és kapcsolja be az Asurát.</value>
+  </data>
+  <data name="DesktopAccessTitle" xml:space="preserve">
+    <value>Más alkalmazások vezérlésének engedélyezése az Asurának</value>
+  </data>
+  <data name="DesktopAccessTurnOnDetail" xml:space="preserve">
+    <value>Kapcsolja be az Asurát a Rendszerbeállítások Adatvédelem és biztonság › {list} menüpontjában. Addig az ügynök akkor kéri ezt Öntől, amikor egy másik alkalmazásra van szüksége.</value>
+  </data>
+  <data name="DesktopAccessUnavailableDetail" xml:space="preserve">
+    <value>Az Asura ezen példánya nem tud más alkalmazásokat vezérelni ezen a számítógépen, ezért az ügynök nem kap asztali alkalmazás-eszközöket.</value>
+  </data>
+  <data name="DesktopAccessWaitingChip" xml:space="preserve">
+    <value>Várakozás</value>
+  </data>
+  <data name="EnabledToolCount" xml:space="preserve">
+    <value>{count, plural, =0 {Nincs engedélyezett eszköz} one {# engedélyezett eszköz} other {# engedélyezett eszköz}}</value>
+  </data>
+  <data name="ExportHistoryTitle" xml:space="preserve">
+    <value>Ügynökelőzmények exportálása</value>
+  </data>
+  <data name="FailureHeadingGeneric" xml:space="preserve">
+    <value>A válaszadás sikertelen volt</value>
+  </data>
+  <data name="FailureHeadingModel" xml:space="preserve">
+    <value>A(z) {model} nem tudott válaszolni</value>
+  </data>
+  <data name="FavoriteAddName" xml:space="preserve">
+    <value>A(z) {model} hozzáadása a kedvenc modellekhez</value>
+  </data>
+  <data name="FavoriteRemoveName" xml:space="preserve">
+    <value>A(z) {model} eltávolítása a kedvenc modellekből</value>
+  </data>
+  <data name="FavoriteSaveFailed" xml:space="preserve">
+    <value>Az Asura nem tudta menteni a kedvenc modellt. Próbálja újra.</value>
+  </data>
+  <data name="FileAttachmentsUnavailable" xml:space="preserve">
+    <value>A fájlmellékletek nem érhetők el ebben a munkaterületen.</value>
+  </data>
+  <data name="FileToolsScopeNotice" xml:space="preserve">
+    <value>A fájleszközök csak a kiválasztott Fájlok panelen megnyitott mappát érik el.</value>
+  </data>
+  <data name="ForkConversationName" xml:space="preserve">
+    <value>Beszélgetés elágaztatása ettől az üzenettől</value>
+  </data>
+  <data name="ForkConversationTooltip" xml:space="preserve">
+    <value>Beszélgetés elágaztatása itt</value>
+  </data>
+  <data name="HideRevealedContentName" xml:space="preserve">
+    <value>Felfedett tartalom elrejtése</value>
+  </data>
+  <data name="HistoryControlsCorrupt" xml:space="preserve">
+    <value>Az ügynökelőzmény-vezérlők nem érhetők el, mert a megőrzött metaadatok sérültek.</value>
+  </data>
+  <data name="HistoryControlsUnavailable" xml:space="preserve">
+    <value>Az ügynökelőzmény-vezérlők átmenetileg nem érhetők el.</value>
+  </data>
+  <data name="HistoryExportCanceled" xml:space="preserve">
+    <value>Az ügynökelőzmények exportálása megszakadt.</value>
+  </data>
+  <data name="HistoryExportChooseFolder" xml:space="preserve">
+    <value>Válasszon mappát az exportáláshoz.</value>
+  </data>
+  <data name="HistoryExportCleanupFailed" xml:space="preserve">
+    <value>Az Asura nem tudta exportálni az ügynökelőzményeket, és az ideiglenes fájlt sem tudta eltávolítani. Próbálja újra.</value>
+  </data>
+  <data name="HistoryExportFailedNoFile" xml:space="preserve">
+    <value>Az ügynökelőzmények exportálása sikertelen. Nem jött létre fájl.</value>
+  </data>
+  <data name="HistoryExportFailedPreserved" xml:space="preserve">
+    <value>Az ügynökelőzmények exportálása sikertelen. A meglévő fájl nem változott.</value>
+  </data>
+  <data name="HistoryExportSaveFailed" xml:space="preserve">
+    <value>Az Asura nem tudta menteni az ügynökelőzmény-fájlt. Válasszon másik helyet, majd próbálja újra.</value>
+  </data>
+  <data name="HistoryExportStoppedCorrupt" xml:space="preserve">
+    <value>Az exportálás leállt: egy megőrzött naplózási nyomvonal hiányos vagy sérült.</value>
+  </data>
+  <data name="HistoryExported" xml:space="preserve">
+    <value>{count, plural, other {# csak metaadatot tartalmazó ügynökfuttatás exportálva.}}</value>
+  </data>
+  <data name="HistoryFileType" xml:space="preserve">
+    <value>Asura-ügynökelőzmény</value>
+  </data>
+  <data name="HistoryOperationActive" xml:space="preserve">
+    <value>Egy másik ügynökelőzmény-művelet van folyamatban.</value>
+  </data>
+  <data name="HistoryRetentionApplied" xml:space="preserve">
+    <value>A megőrzési szabály alkalmazva, a régebbi futtatások eltávolítva.</value>
+  </data>
+  <data name="HistoryRetentionBalanced" xml:space="preserve">
+    <value>Kiegyensúlyozott</value>
+  </data>
+  <data name="HistoryRetentionCompact" xml:space="preserve">
+    <value>Tömör</value>
+  </data>
+  <data name="HistoryRetentionConflict" xml:space="preserve">
+    <value>Az ügynökelőzmények megőrzése máshol módosult. Töltse be újra, és próbálja meg ismét.</value>
+  </data>
+  <data name="HistoryRetentionCorrupt" xml:space="preserve">
+    <value>Az ügynökelőzmények megőrzési beállítása sérült, ezért nem változott.</value>
+  </data>
+  <data name="HistoryRetentionDescription" xml:space="preserve">
+    <value>{runs, plural, other {# futtatás}} · {days, plural, other {# nap}}</value>
+  </data>
+  <data name="HistoryRetentionEffect" xml:space="preserve">
+    <value>A beállítás alkalmazása azonnal eltávolítja a(z) {runs, plural, other {# futtatás}} vagy {days, plural, other {# nap}} keretén kívül eső régebbi mentett beszélgetéseket. Az aktuális aktív futtatás védett.</value>
+  </data>
+  <data name="HistoryRetentionExtended" xml:space="preserve">
+    <value>Bővített</value>
+  </data>
+  <data name="HistoryRetentionFailed" xml:space="preserve">
+    <value>Az Asura nem tudta módosítani az ügynökelőzmények megőrzési idejét. Próbálja újra.</value>
+  </data>
+  <data name="HistoryRetentionKeeping" xml:space="preserve">
+    <value>Legfeljebb {runs, plural, other {# futtatás}} megőrzése {days, plural, other {# napig}}.</value>
+  </data>
+  <data name="ImageDefaultName" xml:space="preserve">
+    <value>Kép</value>
+  </data>
+  <data name="ImageFallback" xml:space="preserve">
+    <value>Kép · {name}</value>
+  </data>
+  <data name="ImageLimit" xml:space="preserve">
+    <value>Egy prompthoz legfeljebb négy képet csatolhat.</value>
+  </data>
+  <data name="ImageLoading" xml:space="preserve">
+    <value>Kép betöltése…</value>
+  </data>
+  <data name="ImagePreviewUnavailable" xml:space="preserve">
+    <value>A kép előnézete nem érhető el</value>
+  </data>
+  <data name="ImagePreviewUnavailableNamed" xml:space="preserve">
+    <value>A kép előnézete nem érhető el · {name}</value>
+  </data>
+  <data name="ImageSizeLimit" xml:space="preserve">
+    <value>Egy prompthoz csatolt képek mérete meghaladja a 8 MiB-os korlátot.</value>
+  </data>
+  <data name="InputYieldWarning" xml:space="preserve">
+    <value>A jóváhagyás erre az egy műveletre átmenetileg átadja a terminálbemenetet az ügynöknek. A következő fizikai bevitele megszakítja ezt.</value>
+  </data>
+  <data name="LocalMcpAccepting" xml:space="preserve">
+    <value>Kapcsolatok fogadása ezen a számítógépen futó ügynököktől.</value>
+  </data>
+  <data name="LocalMcpActionFailed" xml:space="preserve">
+    <value>Az Asura nem tudta befejezni a műveletet. Próbálja újra.</value>
+  </data>
+  <data name="LocalMcpApplyPortName" xml:space="preserve">
+    <value>Asura MCP-szerver portjának alkalmazása vagy újrapróbálkozás</value>
+  </data>
+  <data name="LocalMcpApplying" xml:space="preserve">
+    <value>MCP-beállítások alkalmazása…</value>
+  </data>
+  <data name="LocalMcpApplyingDetail" xml:space="preserve">
+    <value>Beállítások alkalmazása…</value>
+  </data>
+  <data name="LocalMcpCopyTokenButton" xml:space="preserve">
+    <value>Token másolása</value>
+  </data>
+  <data name="LocalMcpCopyTokenName" xml:space="preserve">
+    <value>Asura MCP-hitelesítési token másolása</value>
+  </data>
+  <data name="LocalMcpCopyUrlName" xml:space="preserve">
+    <value>Asura MCP-szerver URL-jének másolása</value>
+  </data>
+  <data name="LocalMcpCopyUrlTooltip" xml:space="preserve">
+    <value>Szerver-URL másolása</value>
+  </data>
+  <data name="LocalMcpDescription" xml:space="preserve">
+    <value>Engedélyezi az ezen a számítógépen futó ügynököknek, hogy MCP-n keresztül hívják meg az Asura eszközeit. A munkaterületi engedélyek és jóváhagyási kérések továbbra is érvényesek.</value>
+  </data>
+  <data name="LocalMcpErrorTitle" xml:space="preserve">
+    <value>MCP-szerverhiba</value>
+  </data>
+  <data name="LocalMcpHeading" xml:space="preserve">
+    <value>Az Asura használata másik ügynökből</value>
+  </data>
+  <data name="LocalMcpListenFailed" xml:space="preserve">
+    <value>Nem sikerült elindítani az MCP-szervert. A port használatban lehet, vagy a tokenje olvashatatlan. Válasszon másik portot vagy cserélje le a tokent, majd próbálja újra.</value>
+  </data>
+  <data name="LocalMcpMessageName" xml:space="preserve">
+    <value>Asura MCP-szerver üzenete</value>
+  </data>
+  <data name="LocalMcpNotListening" xml:space="preserve">
+    <value>Nem figyel. Kapcsolja be, hogy az ezen a számítógépen futó ügynökök meghívhassák az Asura eszközeit.</value>
+  </data>
+  <data name="LocalMcpPortDescription" xml:space="preserve">
+    <value>Csak ezen a számítógépen figyel. A port módosítása újraindítja a szervert.</value>
+  </data>
+  <data name="LocalMcpPortInvalid" xml:space="preserve">
+    <value>Adjon meg egy portot 1024 és 65535 között.</value>
+  </data>
+  <data name="LocalMcpPortName" xml:space="preserve">
+    <value>Asura MCP-szerver portja</value>
+  </data>
+  <data name="LocalMcpReplaceTokenButton" xml:space="preserve">
+    <value>Token cseréje</value>
+  </data>
+  <data name="LocalMcpReplaceTokenName" xml:space="preserve">
+    <value>Asura MCP-hitelesítési token cseréje</value>
+  </data>
+  <data name="LocalMcpRunningStatus" xml:space="preserve">
+    <value>Fut · kapcsolatokat fogad ezen a számítógépen</value>
+  </data>
+  <data name="LocalMcpServerLabel" xml:space="preserve">
+    <value>MCP-szerver</value>
+  </data>
+  <data name="LocalMcpSettingsNotApplied" xml:space="preserve">
+    <value>Nem sikerült alkalmazni az MCP-beállításokat. Ellenőrizze a portot, és próbálja újra.</value>
+  </data>
+  <data name="LocalMcpStartFailed" xml:space="preserve">
+    <value>Nem sikerült elindítani az MCP-szervert. Ellenőrizze a beállításait, és próbálja újra.</value>
+  </data>
+  <data name="LocalMcpStateApplying" xml:space="preserve">
+    <value>Alkalmazás</value>
+  </data>
+  <data name="LocalMcpStateRunning" xml:space="preserve">
+    <value>Fut</value>
+  </data>
+  <data name="LocalMcpStatusName" xml:space="preserve">
+    <value>Asura MCP-szerver állapota</value>
+  </data>
+  <data name="LocalMcpToggleName" xml:space="preserve">
+    <value>Asura MCP-szerver engedélyezése</value>
+  </data>
+  <data name="LocalMcpTokenCopied" xml:space="preserve">
+    <value>Token másolva. Illessze be az ügynöke MCP-hitelesítési beállításaiba.</value>
+  </data>
+  <data name="LocalMcpTokenDescription" xml:space="preserve">
+    <value>Minden kéréssel bearer tokenként kerül elküldésre. A cseréje minden csatlakozott ügynök kapcsolatát megszakítja, amíg nem az új tokent használják.</value>
+  </data>
+  <data name="LocalMcpTokenLabel" xml:space="preserve">
+    <value>Hozzáférési token</value>
+  </data>
+  <data name="LocalMcpTokenNotReplaced" xml:space="preserve">
+    <value>Nem sikerült lecserélni az MCP-tokent. Próbálja újra.</value>
+  </data>
+  <data name="LocalMcpTokenReplaced" xml:space="preserve">
+    <value>Token lecserélve. Másolja át az új tokent az ügynökök újracsatlakoztatásához.</value>
+  </data>
+  <data name="LocalMcpUnavailable" xml:space="preserve">
+    <value>Az MCP-szerver nem érhető el.</value>
+  </data>
+  <data name="LocalMcpUrlCopied" xml:space="preserve">
+    <value>Szerver-URL másolva.</value>
+  </data>
+  <data name="LocalMcpUrlDescription" xml:space="preserve">
+    <value>Az ügynök MCP-beállításaiban válassza a Streamable HTTP lehetőséget, és illessze be ezt a címet.</value>
+  </data>
+  <data name="LocalMcpUrlLabel" xml:space="preserve">
+    <value>Szerver-URL</value>
+  </data>
+  <data name="LocalMcpUrlName" xml:space="preserve">
+    <value>Asura MCP-szerver URL-je</value>
+  </data>
+  <data name="MacAccessibilityListName" xml:space="preserve">
+    <value>Kisegítő lehetőségek</value>
+  </data>
+  <data name="MacDeviceControlListName" xml:space="preserve">
+    <value>Eszközvezérlés és adathozzáférés</value>
+  </data>
+  <data name="McpAddArgumentButton" xml:space="preserve">
+    <value>Argumentum hozzáadása</value>
+  </data>
+  <data name="McpAddArgumentName" xml:space="preserve">
+    <value>MCP-szerver argumentum hozzáadása</value>
+  </data>
+  <data name="McpAddBindingButton" xml:space="preserve">
+    <value>Kötés hozzáadása</value>
+  </data>
+  <data name="McpAddBindingName" xml:space="preserve">
+    <value>MCP környezeti kötés hozzáadása</value>
+  </data>
+  <data name="McpAddHeaderButton" xml:space="preserve">
+    <value>Fejléc hozzáadása</value>
+  </data>
+  <data name="McpAddHeaderName" xml:space="preserve">
+    <value>MCP HTTP-fejléckötés hozzáadása</value>
+  </data>
+  <data name="McpAddToolButton" xml:space="preserve">
+    <value>Eszköz hozzáadása</value>
+  </data>
+  <data name="McpAddToolName" xml:space="preserve">
+    <value>Engedélyezett MCP-eszköz hozzáadása</value>
+  </data>
+  <data name="McpArgumentLimit" xml:space="preserve">
+    <value>{maximum, plural, other {Egy MCP-szervernek nem lehet több mint # argumentuma. Új hozzáadása előtt távolítson el egyet.}}</value>
+  </data>
+  <data name="McpArgumentName" xml:space="preserve">
+    <value>{position, number}. argumentum</value>
+  </data>
+  <data name="McpArgumentWatermark" xml:space="preserve">
+    <value>Egy argumentum</value>
+  </data>
+  <data name="McpArgumentsHeading" xml:space="preserve">
+    <value>Rendezett argumentumok</value>
+  </data>
+  <data name="McpArgumentsInvalid" xml:space="preserve">
+    <value>A szerver elutasította az egyik eszköz argumentumait.</value>
+  </data>
+  <data name="McpArgumentsNote" xml:space="preserve">
+    <value>Minden sor egyetlen argumentumként kerül átadásra a szervernek, pontosan úgy, ahogy le van írva. A sorok soha nem lesznek shell-parancssá összefűzve.</value>
+  </data>
+  <data name="McpChangeAddLocal" xml:space="preserve">
+    <value>Új helyi MCP-szerverfolyamat hozzáadása</value>
+  </data>
+  <data name="McpChangeAddRemote" xml:space="preserve">
+    <value>Új távoli Streamable HTTP MCP-szerver hozzáadása</value>
+  </data>
+  <data name="McpChangeArguments" xml:space="preserve">
+    <value>A rendezett argumentumlista módosítása</value>
+  </data>
+  <data name="McpChangeEnable" xml:space="preserve">
+    <value>A szerver engedélyezése</value>
+  </data>
+  <data name="McpChangeEnableTool" xml:space="preserve">
+    <value>A(z) „{tool}” MCP-eszköz engedélyezése</value>
+  </data>
+  <data name="McpChangeEnableTools" xml:space="preserve">
+    <value>{count, plural, other {# további MCP-eszköz engedélyezése}}</value>
+  </data>
+  <data name="McpChangeEndpoint" xml:space="preserve">
+    <value>A távoli végpont módosítása</value>
+  </data>
+  <data name="McpChangeEnvironment" xml:space="preserve">
+    <value>Tárolt hitelesítő adatokat használó környezeti változók módosítása</value>
+  </data>
+  <data name="McpChangeExecutable" xml:space="preserve">
+    <value>A futtatható fájl módosítása</value>
+  </data>
+  <data name="McpChangeHeaders" xml:space="preserve">
+    <value>Tárolt hitelesítő adatokat használó HTTP-fejlécek módosítása</value>
+  </data>
+  <data name="McpChangeRefused" xml:space="preserve">
+    <value>Az Asura nem tudta végrehajtani ezt a módosítást az MCP-szerveren. Próbálja újra.</value>
+  </data>
+  <data name="McpChangeTransport" xml:space="preserve">
+    <value>Az MCP-szerver átviteli módjának módosítása</value>
+  </data>
+  <data name="McpChangeTrustImported" xml:space="preserve">
+    <value>Megbízás ebben az importált szerverben</value>
+  </data>
+  <data name="McpChangeWorkingDirectory" xml:space="preserve">
+    <value>A munkakönyvtár módosítása</value>
+  </data>
+  <data name="McpCleanupUncertain" xml:space="preserve">
+    <value>Az Asura nem tudta megerősíteni, hogy a szerver folyamata leállt. Újrapróbálkozás előtt indítsa újra az Asurát.</value>
+  </data>
+  <data name="McpConfirmTrustBeforeSaving" xml:space="preserve">
+    <value>A profil mentése előtt erősítse meg a megbízható MCP-átviteli adatokat.</value>
+  </data>
+  <data name="McpConnectedLoadedTools" xml:space="preserve">
+    <value>Csatlakozva, és az eszközei betöltve.</value>
+  </data>
+  <data name="McpCredentialAutomationName" xml:space="preserve">
+    <value>{binding} tárolt hitelesítő adat: {metadata}; {state}</value>
+  </data>
+  <data name="McpCredentialAvailable" xml:space="preserve">
+    <value>Elérhető ehhez az MCP-szerverprofilhoz</value>
+  </data>
+  <data name="McpCredentialIdWatermark" xml:space="preserve">
+    <value>Mentett hitelesítőadat-azonosító</value>
+  </data>
+  <data name="McpCredentialMetadataNotFound" xml:space="preserve">
+    <value>A hitelesítő adat metaadatai nem találhatók</value>
+  </data>
+  <data name="McpCredentialMissing" xml:space="preserve">
+    <value>Hiányzó hitelesítő adat</value>
+  </data>
+  <data name="McpCredentialNotFound" xml:space="preserve">
+    <value>Nem található</value>
+  </data>
+  <data name="McpCredentialWrongScope" xml:space="preserve">
+    <value>Helytelen hatókör · nem érhető el ehhez az MCP-szerverprofilhoz</value>
+  </data>
+  <data name="McpDegraded" xml:space="preserve">
+    <value>Egy eszközhívás sikertelen volt. A kiszolgáló még fut.</value>
+  </data>
+  <data name="McpDiscoveryFailed" xml:space="preserve">
+    <value>A kiszolgáló indítása vagy eszközeinek betöltése sikertelen volt.</value>
+  </data>
+  <data name="McpEditTitle" xml:space="preserve">
+    <value>MCP-kiszolgáló szerkesztése</value>
+  </data>
+  <data name="McpEditorCancelName" xml:space="preserve">
+    <value>MCP-kiszolgáló módosításainak elvetése</value>
+  </data>
+  <data name="McpEditorErrorsName" xml:space="preserve">
+    <value>MCP-kiszolgáló érvényesítési hibái</value>
+  </data>
+  <data name="McpEditorFooterHint" xml:space="preserve">
+    <value>A kiszolgálóbeállítások és a mentett hitelesítő adatok kezelése külön történik.</value>
+  </data>
+  <data name="McpEditorReviewAndSaveButton" xml:space="preserve">
+    <value>Áttekintés és mentés…</value>
+  </data>
+  <data name="McpEditorReviewAndSaveName" xml:space="preserve">
+    <value>MCP-kiszolgáló áttekintése és mentése</value>
+  </data>
+  <data name="McpEmptyArgument" xml:space="preserve">
+    <value>(üres argumentum)</value>
+  </data>
+  <data name="McpEnableCheckBox" xml:space="preserve">
+    <value>Kiszolgáló engedélyezése</value>
+  </data>
+  <data name="McpEnabledToolsHeading" xml:space="preserve">
+    <value>Engedélyezett eszközök</value>
+  </data>
+  <data name="McpEnabledToolsMatched" xml:space="preserve">
+    <value>{count, plural, =0 {Egyetlen engedélyezett eszköz sem egyezett.} one {# engedélyezett eszköz egyezett.} other {# engedélyezett eszköz egyezett.}}</value>
+  </data>
+  <data name="McpEnabledToolsNote" xml:space="preserve">
+    <value>Az ügynök számára csak az itt felsorolt eszközök érhetők el, pontos névírással és kis- és nagybetű-egyezéssel.</value>
+  </data>
+  <data name="McpEndpointFieldName" xml:space="preserve">
+    <value>MCP Streamable HTTP-végpont</value>
+  </data>
+  <data name="McpEndpointHint" xml:space="preserve">
+    <value>Használj HTTPS-t. A titkosítatlan HTTP csak localhost vagy pontos loopback IP-cím esetén elfogadott.</value>
+  </data>
+  <data name="McpEndpointLabel" xml:space="preserve">
+    <value>Streamable HTTP-végpont</value>
+  </data>
+  <data name="McpEndpointNotAbsolute" xml:space="preserve">
+    <value>A Streamable HTTP-végpontnak abszolút HTTPS URI-nak kell lennie.</value>
+  </data>
+  <data name="McpEndpointNotHttps" xml:space="preserve">
+    <value>A Streamable HTTP-végpontnak HTTPS-t kell használnia; a titkosítatlan HTTP csak pontos loopback állomás esetén engedélyezett.</value>
+  </data>
+  <data name="McpEndpointRequired" xml:space="preserve">
+    <value>A Streamable HTTP-végpont megadása kötelező.</value>
+  </data>
+  <data name="McpEnvironmentCredentialHelp" xml:space="preserve">
+    <value>Válassz egy mentett hitelesítő adatot. Ne add meg magát a titkos értéket.</value>
+  </data>
+  <data name="McpEnvironmentHeading" xml:space="preserve">
+    <value>Környezeti kötések</value>
+  </data>
+  <data name="McpEnvironmentLimit" xml:space="preserve">
+    <value>{maximum, plural, other {Egy MCP-kiszolgálónak legfeljebb # környezeti kötése lehet. Távolíts el egyet, mielőtt újat adsz hozzá.}}</value>
+  </data>
+  <data name="McpEnvironmentNameField" xml:space="preserve">
+    <value>{position, number}. környezeti kötés változóneve</value>
+  </data>
+  <data name="McpEnvironmentNameRequired" xml:space="preserve">
+    <value>A környezeti változó nevének megadása kötelező.</value>
+  </data>
+  <data name="McpEnvironmentNote" xml:space="preserve">
+    <value>Válassz egy környezetiváltozó-nevet és a hozzá használandó mentett hitelesítő adatot.</value>
+  </data>
+  <data name="McpEnvironmentReferenceField" xml:space="preserve">
+    <value>{position, number}. környezeti kötés titokhivatkozása</value>
+  </data>
+  <data name="McpEnvironmentReferenceRequired" xml:space="preserve">
+    <value>A környezeti titokhivatkozás megadása kötelező.</value>
+  </data>
+  <data name="McpEnvironmentRemove" xml:space="preserve">
+    <value>{position, number}. környezeti kötés eltávolítása</value>
+  </data>
+  <data name="McpEnvironmentVariableNamePlaceholder" xml:space="preserve">
+    <value>VALTOZO_NEVE</value>
+  </data>
+  <data name="McpExecutableFieldName" xml:space="preserve">
+    <value>MCP-kiszolgáló futtatható fájljának elérési útja</value>
+  </data>
+  <data name="McpExecutableHint" xml:space="preserve">
+    <value>Adj meg egy teljes elérési utat a futtatható fájlhoz. Az Asura közvetlenül indítja el; ez a mező nem rendszerhéjparancs.</value>
+  </data>
+  <data name="McpExecutableLabel" xml:space="preserve">
+    <value>Futtatható fájl</value>
+  </data>
+  <data name="McpExecutableNotFullPath" xml:space="preserve">
+    <value>A futtatható fájlnak teljes helyi elérési útnak kell lennie.</value>
+  </data>
+  <data name="McpExecutableRequired" xml:space="preserve">
+    <value>A futtatható fájl megadása kötelező.</value>
+  </data>
+  <data name="McpExecutableWatermark" xml:space="preserve">
+    <value>/teljes/eleresi/ut/kiszolgalo</value>
+  </data>
+  <data name="McpHeaderCredentialHelp" xml:space="preserve">
+    <value>Válassz egy mentett hitelesítő adatot. Ne add meg a HTTP-fejléc értékét.</value>
+  </data>
+  <data name="McpHeaderLimit" xml:space="preserve">
+    <value>{maximum, plural, other {Egy MCP-kiszolgálónak legfeljebb # HTTP-fejléckötése lehet. Távolíts el egyet, mielőtt újat adsz hozzá.}}</value>
+  </data>
+  <data name="McpHeaderNameField" xml:space="preserve">
+    <value>{position, number}. HTTP-fejléckötés neve</value>
+  </data>
+  <data name="McpHeaderNameRequired" xml:space="preserve">
+    <value>A HTTP-fejléc nevének megadása kötelező.</value>
+  </data>
+  <data name="McpHeaderReferenceField" xml:space="preserve">
+    <value>{position, number}. HTTP-fejléckötés titokhivatkozása</value>
+  </data>
+  <data name="McpHeaderReferenceRequired" xml:space="preserve">
+    <value>A HTTP-fejléc titokhivatkozásának megadása kötelező.</value>
+  </data>
+  <data name="McpHeaderRemove" xml:space="preserve">
+    <value>{position, number}. HTTP-fejléckötés eltávolítása</value>
+  </data>
+  <data name="McpHeadersHeading" xml:space="preserve">
+    <value>Titkos HTTP-fejlécek</value>
+  </data>
+  <data name="McpHeadersNote" xml:space="preserve">
+    <value>Válassz egy HTTP-fejlécnevet és a hozzá használandó mentett hitelesítő adatot.</value>
+  </data>
+  <data name="McpLaunchFailed" xml:space="preserve">
+    <value>A kiszolgáló nem tudott elindulni. Ellenőrizd a parancsát és az argumentumait.</value>
+  </data>
+  <data name="McpLaunchPathInvalid" xml:space="preserve">
+    <value>A kiszolgáló parancsának és munkamappájának teljes elérési útnak kell lennie.</value>
+  </data>
+  <data name="McpLimitExceeded" xml:space="preserve">
+    <value>A kiszolgáló túllépte az Asura által a válaszaira beállított korlátot.</value>
+  </data>
+  <data name="McpMessageInvalid" xml:space="preserve">
+    <value>A kiszolgáló olyan választ küldött, amelyet az Asura nem tudott olvasni.</value>
+  </data>
+  <data name="McpMessageTooLarge" xml:space="preserve">
+    <value>A kiszolgáló az Asura által elfogadottnál nagyobb választ küldött.</value>
+  </data>
+  <data name="McpMoveArgumentDownTooltip" xml:space="preserve">
+    <value>Argumentum mozgatása lefelé</value>
+  </data>
+  <data name="McpMoveArgumentUpTooltip" xml:space="preserve">
+    <value>Argumentum mozgatása felfelé</value>
+  </data>
+  <data name="McpMoveRowDownName" xml:space="preserve">
+    <value>{row} mozgatása lefelé</value>
+  </data>
+  <data name="McpMoveRowUpName" xml:space="preserve">
+    <value>{row} mozgatása felfelé</value>
+  </data>
+  <data name="McpNameFieldName" xml:space="preserve">
+    <value>MCP-kiszolgáló neve</value>
+  </data>
+  <data name="McpNameRequired" xml:space="preserve">
+    <value>A kiszolgáló nevének megadása kötelező.</value>
+  </data>
+  <data name="McpNameWatermark" xml:space="preserve">
+    <value>Helyi eszközök</value>
+  </data>
+  <data name="McpNetworkKillSwitch" xml:space="preserve">
+    <value>A munkaterület hálózati vészkapcsolója blokkolja a kiszolgálót.</value>
+  </data>
+  <data name="McpNewTitle" xml:space="preserve">
+    <value>Új MCP-kiszolgáló</value>
+  </data>
+  <data name="McpProfileNotFound" xml:space="preserve">
+    <value>Ezt a kiszolgálót eltávolították.</value>
+  </data>
+  <data name="McpProfileRevisionMismatch" xml:space="preserve">
+    <value>A kiszolgáló beállításai megváltoztak a teszt közben. Teszteld újra.</value>
+  </data>
+  <data name="McpProgramFolder" xml:space="preserve">
+    <value>A program mappája</value>
+  </data>
+  <data name="McpProtocolUnsupported" xml:space="preserve">
+    <value>A kiszolgáló az MCP olyan verzióját használja, amelyet az Asura nem támogat.</value>
+  </data>
+  <data name="McpRemoteError" xml:space="preserve">
+    <value>A kiszolgáló hibát jelentett.</value>
+  </data>
+  <data name="McpRemoveArgumentTooltip" xml:space="preserve">
+    <value>Argumentum eltávolítása</value>
+  </data>
+  <data name="McpRemoveBindingTooltip" xml:space="preserve">
+    <value>Környezeti kötés eltávolítása</value>
+  </data>
+  <data name="McpRemoveHeaderTooltip" xml:space="preserve">
+    <value>HTTP-fejléckötés eltávolítása</value>
+  </data>
+  <data name="McpRemoveRowName" xml:space="preserve">
+    <value>{row} eltávolítása</value>
+  </data>
+  <data name="McpRemoveToolTooltip" xml:space="preserve">
+    <value>Engedélyezett eszköz eltávolítása</value>
+  </data>
+  <data name="McpRequestCanceled" xml:space="preserve">
+    <value>A kérés meg lett szakítva.</value>
+  </data>
+  <data name="McpRunningForAgentRun" xml:space="preserve">
+    <value>Egy ügynökfuttatáshoz fut.</value>
+  </data>
+  <data name="McpSaveRefused" xml:space="preserve">
+    <value>Az Asura nem tudja menteni az MCP-kiszolgálót ezekkel a beállításokkal. Ellenőrizz minden értéket, majd próbáld újra.</value>
+  </data>
+  <data name="McpSecretInvalid" xml:space="preserve">
+    <value>A kiszolgáló által használt egyik hitelesítő adat nincs küldhető formátumban.</value>
+  </data>
+  <data name="McpSecretLimitExceeded" xml:space="preserve">
+    <value>A kiszolgáló hitelesítő adatai túl nagyok a küldéshez.</value>
+  </data>
+  <data name="McpSecretUnavailable" xml:space="preserve">
+    <value>A kiszolgáló által használt egyik hitelesítő adat nem érhető el.</value>
+  </data>
+  <data name="McpServerDisabled" xml:space="preserve">
+    <value>Ez a kiszolgáló ki van kapcsolva az ügynökfuttatásokhoz.</value>
+  </data>
+  <data name="McpServerExited" xml:space="preserve">
+    <value>A kiszolgáló váratlanul kilépett.</value>
+  </data>
+  <data name="McpServerFailed" xml:space="preserve">
+    <value>A kiszolgáló működése leállt. Teszteld újra.</value>
+  </data>
+  <data name="McpServerNoLongerExists" xml:space="preserve">
+    <value>Ez az MCP-kiszolgáló már nem létezik.</value>
+  </data>
+  <data name="McpServerPickerTitle" xml:space="preserve">
+    <value>MCP-kiszolgáló kiválasztása</value>
+  </data>
+  <data name="McpServerStillRunning" xml:space="preserve">
+    <value>A kiszolgáló még fut.</value>
+  </data>
+  <data name="McpServerStopped" xml:space="preserve">
+    <value>A kiszolgáló leállt.</value>
+  </data>
+  <data name="McpServerStoppedWithErrors" xml:space="preserve">
+    <value>A kiszolgáló a hibakimenetére való írás után leállt.</value>
+  </data>
+  <data name="McpStartingForAgentRun" xml:space="preserve">
+    <value>Kiszolgáló indítása ügynökfuttatáshoz…</value>
+  </data>
+  <data name="McpStartingServer" xml:space="preserve">
+    <value>Kiszolgáló indítása…</value>
+  </data>
+  <data name="McpTestCanceled" xml:space="preserve">
+    <value>A teszt meg lett szakítva.</value>
+  </data>
+  <data name="McpTestTimedOut" xml:space="preserve">
+    <value>A kiszolgáló nem fejezte be időben az eszközei betöltését.</value>
+  </data>
+  <data name="McpTestUnfinished" xml:space="preserve">
+    <value>A teszt nem fejeződött be. Próbáld újra.</value>
+  </data>
+  <data name="McpTestingConnection" xml:space="preserve">
+    <value>Kapcsolat tesztelése és eszközök betöltése…</value>
+  </data>
+  <data name="McpToolCallFailed" xml:space="preserve">
+    <value>Egy eszközhívás sikertelen volt.</value>
+  </data>
+  <data name="McpToolCapacityExceeded" xml:space="preserve">
+    <value>Túl sok eszköz van engedélyezve egy futtatáshoz. Kapcsolj ki néhányat.</value>
+  </data>
+  <data name="McpToolCount" xml:space="preserve">
+    <value>{count, plural, =0 {Nincs eszköz} one {# eszköz} other {# eszköz}}</value>
+  </data>
+  <data name="McpToolLimit" xml:space="preserve">
+    <value>{maximum, plural, other {Egy MCP-kiszolgálónak legfeljebb # engedélyezett eszköze lehet. Távolíts el egyet, mielőtt újat adsz hozzá.}}</value>
+  </data>
+  <data name="McpToolNameField" xml:space="preserve">
+    <value>{position, number}. engedélyezett MCP-eszköz neve</value>
+  </data>
+  <data name="McpToolNamePlaceholder" xml:space="preserve">
+    <value>pontos.eszkoz.nev</value>
+  </data>
+  <data name="McpToolNameRequired" xml:space="preserve">
+    <value>Az engedélyezett eszköz nevének megadása kötelező.</value>
+  </data>
+  <data name="McpToolOutcomeUnknown" xml:space="preserve">
+    <value>Az Asura nem tudta megerősíteni, hogy az utolsó eszközhívás befejeződött-e.</value>
+  </data>
+  <data name="McpToolRemove" xml:space="preserve">
+    <value>{position, number}. engedélyezett MCP-eszköz eltávolítása</value>
+  </data>
+  <data name="McpToolsChanged" xml:space="preserve">
+    <value>A kiszolgáló eszközei megváltoztak. Teszteld újra a kiszolgálót az áttekintésükhöz.</value>
+  </data>
+  <data name="McpToolsUnsupported" xml:space="preserve">
+    <value>A kiszolgáló nem kínál egyetlen eszközt sem.</value>
+  </data>
+  <data name="McpTransportClosed" xml:space="preserve">
+    <value>A kapcsolat a kiszolgálóval megszakadt.</value>
+  </data>
+  <data name="McpTransportComboName" xml:space="preserve">
+    <value>MCP-kiszolgáló átviteli módja</value>
+  </data>
+  <data name="McpTransportHint" xml:space="preserve">
+    <value>Válassz egy közvetlenül indított helyi folyamatot vagy egy távoli Streamable HTTP-végpontot.</value>
+  </data>
+  <data name="McpTransportHttp" xml:space="preserve">
+    <value>Távoli kiszolgáló (Streamable HTTP)</value>
+  </data>
+  <data name="McpTransportHttpDetail" xml:space="preserve">
+    <value>Csatlakozás egy HTTPS-végponthoz; a titkosítatlan kapcsolat csak loopback címre korlátozódik.</value>
+  </data>
+  <data name="McpTransportLabel" xml:space="preserve">
+    <value>Átvitel</value>
+  </data>
+  <data name="McpTransportSecurityLocal" xml:space="preserve">
+    <value>Helyi folyamat</value>
+  </data>
+  <data name="McpTransportSecurityPlaintext" xml:space="preserve">
+    <value>Titkosítatlan loopback · kifejezetten tudomásul véve</value>
+  </data>
+  <data name="McpTransportSecurityTls" xml:space="preserve">
+    <value>HTTPS · TLS szükséges</value>
+  </data>
+  <data name="McpTransportStdio" xml:space="preserve">
+    <value>Helyi folyamat (stdio)</value>
+  </data>
+  <data name="McpTransportStdioDetail" xml:space="preserve">
+    <value>Egy teljes elérési úttal megadott futtatható fájl közvetlen indítása.</value>
+  </data>
+  <data name="McpTransportUnsupported" xml:space="preserve">
+    <value>Az Asura nem tud csatlakozni ehhez a kiszolgálótípushoz.</value>
+  </data>
+  <data name="McpTrustAcknowledgeHelp" xml:space="preserve">
+    <value>Szükséges az MCP-kiszolgáló módosításainak mentése előtt</value>
+  </data>
+  <data name="McpTrustAcknowledgeName" xml:space="preserve">
+    <value>Átnéztem ezt az MCP-kiszolgálót, a hitelesítő adatait és az engedélyezett eszközeit</value>
+  </data>
+  <data name="McpTrustAcknowledgeText" xml:space="preserve">
+    <value>Átnéztem ezt az MCP-kiszolgálót, a hitelesítő adatait és az engedélyezett eszközeit.</value>
+  </data>
+  <data name="McpTrustBeforeTesting" xml:space="preserve">
+    <value>Tesztelés előtt bízz meg ebben a kiszolgálóban.</value>
+  </data>
+  <data name="McpTrustBeforeUsing" xml:space="preserve">
+    <value>Használat előtt bízz meg ebben a kiszolgálóban.</value>
+  </data>
+  <data name="McpTrustCancelName" xml:space="preserve">
+    <value>MCP-megbízhatósági megerősítés megszakítása</value>
+  </data>
+  <data name="McpTrustChangesHeading" xml:space="preserve">
+    <value>Módosítások</value>
+  </data>
+  <data name="McpTrustCredentialReference" xml:space="preserve">
+    <value>Hitelesítő adat · {reference}</value>
+  </data>
+  <data name="McpTrustCredentialValuesHidden" xml:space="preserve">
+    <value>A hitelesítő adatok értékei soha nem jelennek meg.</value>
+  </data>
+  <data name="McpTrustDirectLaunch" xml:space="preserve">
+    <value>Közvetlen indítás</value>
+  </data>
+  <data name="McpTrustEndpointLabel" xml:space="preserve">
+    <value>Végpont</value>
+  </data>
+  <data name="McpTrustEndpointName" xml:space="preserve">
+    <value>Megbízható MCP Streamable HTTP-végpont</value>
+  </data>
+  <data name="McpTrustEnvironmentCredentials" xml:space="preserve">
+    <value>Környezeti hitelesítő adatok</value>
+  </data>
+  <data name="McpTrustExecutableName" xml:space="preserve">
+    <value>Megbízható MCP futtatható fájl</value>
+  </data>
+  <data name="McpTrustHeaderCredentials" xml:space="preserve">
+    <value>HTTP-fejléc hitelesítő adatai</value>
+  </data>
+  <data name="McpTrustHeaderValuesHidden" xml:space="preserve">
+    <value>A fejlécértékek soha nem jelennek meg.</value>
+  </data>
+  <data name="McpTrustLocalFootnote" xml:space="preserve">
+    <value>Engedélyezés előtt nézd át a futtatható fájlt, az argumentumokat és a változóneveket.</value>
+  </data>
+  <data name="McpTrustLocalText" xml:space="preserve">
+    <value>Az Asura futtatni fogja ezt a futtatható fájlt, és átadja a kiválasztott környezeti változókat.</value>
+  </data>
+  <data name="McpTrustLocalTitle" xml:space="preserve">
+    <value>Helyi kiszolgáló futtatása</value>
+  </data>
+  <data name="McpTrustNoArguments" xml:space="preserve">
+    <value>Nincsenek argumentumok</value>
+  </data>
+  <data name="McpTrustNoEnvironmentBindings" xml:space="preserve">
+    <value>Nincsenek környezeti kötések</value>
+  </data>
+  <data name="McpTrustNoHeaders" xml:space="preserve">
+    <value>Nincsenek titkos HTTP-fejlécek</value>
+  </data>
+  <data name="McpTrustNoToolsEnabled" xml:space="preserve">
+    <value>Nincs engedélyezett eszköz</value>
+  </data>
+  <data name="McpTrustRemoteEndpoint" xml:space="preserve">
+    <value>Távoli végpont</value>
+  </data>
+  <data name="McpTrustRemoteFootnote" xml:space="preserve">
+    <value>Engedélyezés előtt nézd át a címet és a fejlécneveket.</value>
+  </data>
+  <data name="McpTrustRemoteText" xml:space="preserve">
+    <value>Az Asura csatlakozni fog ehhez a címhez, és elküldi a kiválasztott HTTP-fejléceket.</value>
+  </data>
+  <data name="McpTrustRemoteTitle" xml:space="preserve">
+    <value>Csatlakozás távoli kiszolgálóhoz</value>
+  </data>
+  <data name="McpTrustSaveButton" xml:space="preserve">
+    <value>Megbízás és mentés</value>
+  </data>
+  <data name="McpTrustSaveName" xml:space="preserve">
+    <value>Megbízás az MCP-kiszolgálóban és a módosítások mentése</value>
+  </data>
+  <data name="McpTrustSubtitle" xml:space="preserve">
+    <value>Mentés előtt tekintsd át a(z) „{server}” módosításait.</value>
+  </data>
+  <data name="McpTrustTitle" xml:space="preserve">
+    <value>Megbízol az MCP-kiszolgáló módosításaiban?</value>
+  </data>
+  <data name="McpTrustTransportSecurityLabel" xml:space="preserve">
+    <value>Átviteli biztonság</value>
+  </data>
+  <data name="McpTrustTransportSecurityName" xml:space="preserve">
+    <value>Megbízható MCP átviteli biztonság</value>
+  </data>
+  <data name="McpTrustWorkingDirectoryName" xml:space="preserve">
+    <value>Megbízható MCP-munkakönyvtár</value>
+  </data>
+  <data name="McpWorkingDirectoryFieldName" xml:space="preserve">
+    <value>MCP-kiszolgáló munkakönyvtára</value>
+  </data>
+  <data name="McpWorkingDirectoryLabel" xml:space="preserve">
+    <value>Munkakönyvtár</value>
+  </data>
+  <data name="McpWorkingDirectoryNotFullPath" xml:space="preserve">
+    <value>Add meg a munkakönyvtárat teljes elérési útként ezen a számítógépen.</value>
+  </data>
+  <data name="McpWorkingDirectoryPickerTitle" xml:space="preserve">
+    <value>Munkakönyvtár kiválasztása</value>
+  </data>
+  <data name="McpWorkingDirectoryRequired" xml:space="preserve">
+    <value>A munkakönyvtár megadása kötelező.</value>
+  </data>
+  <data name="McpWorkingDirectoryWatermark" xml:space="preserve">
+    <value>Nem kötelező abszolút elérési út</value>
+  </data>
+  <data name="McpWorkspaceRouteUnavailable" xml:space="preserve">
+    <value>A kiszolgáló nem tudta elérni a munkaterületi környezetet.</value>
+  </data>
+  <data name="MessageFiles" xml:space="preserve">
+    <value>Fájlok · {files}</value>
+  </data>
+  <data name="ModelFilterName" xml:space="preserve">
+    <value>Elérhető AI-modellek szűrése</value>
+  </data>
+  <data name="ModelFilterWatermark" xml:space="preserve">
+    <value>Modellek szűrése</value>
+  </data>
+  <data name="ModelListName" xml:space="preserve">
+    <value>Modellek</value>
+  </data>
+  <data name="ModelPickerButtonName" xml:space="preserve">
+    <value>AI-szolgáltató és modell kiválasztása</value>
+  </data>
+  <data name="ModelRowCurrentName" xml:space="preserve">
+    <value>{model}, {provider}, jelenlegi modell</value>
+  </data>
+  <data name="ModelUnavailable" xml:space="preserve">
+    <value>A modell nem érhető el</value>
+  </data>
+  <data name="ModelsAvailable" xml:space="preserve">
+    <value>{count, plural, one {# modell érhető el.} other {# modell érhető el.}}</value>
+  </data>
+  <data name="ModelsNoMatches" xml:space="preserve">
+    <value>Nincs egyező modell</value>
+  </data>
+  <data name="NewConversationButton" xml:space="preserve">
+    <value>Új beszélgetés</value>
+  </data>
+  <data name="NewConversationButtonName" xml:space="preserve">
+    <value>Új AI-beszélgetés indítása</value>
+  </data>
+  <data name="NewConversationWhileWorking" xml:space="preserve">
+    <value>Nem indítható új beszélgetés, amíg az ügynök dolgozik. Előbb állítsd le.</value>
+  </data>
+  <data name="NoModel" xml:space="preserve">
+    <value>Nincs modell</value>
+  </data>
+  <data name="NoPanelSelected" xml:space="preserve">
+    <value>Nincs panel kijelölve</value>
+  </data>
+  <data name="NotReported" xml:space="preserve">
+    <value>Nincs jelentve</value>
+  </data>
+  <data name="OpenConversationFailed" xml:space="preserve">
+    <value>Az Asura nem tudta megnyitni a mentett beszélgetést. Próbáld újra.</value>
+  </data>
+  <data name="OpenConversationName" xml:space="preserve">
+    <value>{title} beszélgetés megnyitása</value>
+  </data>
+  <data name="OpenImagePreviewName" xml:space="preserve">
+    <value>{name} kép előnézetének megnyitása</value>
+  </data>
+  <data name="PastedImageTooBig" xml:space="preserve">
+    <value>A beillesztett kép meghaladja a 4 MiB méretet. Méretezd át, vagy csatold fájlként.</value>
+  </data>
+  <data name="PastedImageTooLarge" xml:space="preserve">
+    <value>A beillesztett kép túl nagy. Méretezd át, mielőtt újra beilleszted.</value>
+  </data>
+  <data name="PendingCapabilityNotice" xml:space="preserve">
+    <value>A jogosultságok küldéskor kerülnek ellenőrzésre a kijelölt panel hatókörével szemben.</value>
+  </data>
+  <data name="PendingImagesCount" xml:space="preserve">
+    <value>{count, plural, other {# kép csatolva}}</value>
+  </data>
+  <data name="PermissionAsk" xml:space="preserve">
+    <value>Kérdezés</value>
+  </data>
+  <data name="PermissionAuto" xml:space="preserve">
+    <value>Automatikus</value>
+  </data>
+  <data name="PermissionOff" xml:space="preserve">
+    <value>Ki</value>
+  </data>
+  <data name="PersistenceConversationNotSaved" xml:space="preserve">
+    <value>A beszélgetés nincs mentve</value>
+  </data>
+  <data name="PersistenceHiddenNotSaved" xml:space="preserve">
+    <value>A rejtett tartalom nincs mentve</value>
+  </data>
+  <data name="PinAgentPanelName" xml:space="preserve">
+    <value>Az AI-ügynök paneljének rögzítése vagy feloldása</value>
+  </data>
+  <data name="PlaceAnotherWindow" xml:space="preserve">
+    <value>Másik ablak</value>
+  </data>
+  <data name="PlacePanel" xml:space="preserve">
+    <value>Panel</value>
+  </data>
+  <data name="PlacePanels" xml:space="preserve">
+    <value>Panelek</value>
+  </data>
+  <data name="PlaceTab" xml:space="preserve">
+    <value>Lap</value>
+  </data>
+  <data name="PlaceThisWindow" xml:space="preserve">
+    <value>Ez az ablak</value>
+  </data>
+  <data name="PlaceUntitledPanel" xml:space="preserve">
+    <value>Névtelen panel</value>
+  </data>
+  <data name="PlaceWindow" xml:space="preserve">
+    <value>Ablak</value>
+  </data>
+  <data name="PolicyAppDefault" xml:space="preserve">
+    <value>Alkalmazás alapértelmezése: {permission}</value>
+  </data>
+  <data name="PolicyComparisonName" xml:space="preserve">
+    <value>{capability} · kiindulási {baseline} · futtatási {run} · tényleges {effective}</value>
+  </data>
+  <data name="PolicyComparisonSummary" xml:space="preserve">
+    <value>Kiindulási → futtatási → tényleges · {generation}. generáció</value>
+  </data>
+  <data name="PolicyModeFullAccess" xml:space="preserve">
+    <value>Teljes hozzáférés</value>
+  </data>
+  <data name="PolicyPermissionsDiffer" xml:space="preserve">
+    <value>{count, plural, =0 {Minden engedély megegyezik az alkalmazás alapértelmezésével.} one {# engedély eltér az alkalmazás alapértelmezésétől, ponttal jelölve.} other {# engedély eltér az alkalmazás alapértelmezésétől, ponttal jelölve.}}</value>
+  </data>
+  <data name="PolicyProviderDisabled" xml:space="preserve">
+    <value>Letiltva · {name}</value>
+  </data>
+  <data name="PolicyProviderUnavailable" xml:space="preserve">
+    <value>Nem érhető el · {id}</value>
+  </data>
+  <data name="PolicyTransitionUpdated" xml:space="preserve">
+    <value>Az engedélyek megváltoztak</value>
+  </data>
+  <data name="PolicyTransitionYoloDisabled" xml:space="preserve">
+    <value>Teljes hozzáférés kikapcsolva</value>
+  </data>
+  <data name="PolicyTransitionYoloEnabled" xml:space="preserve">
+    <value>Teljes hozzáférés bekapcsolva</value>
+  </data>
+  <data name="PolicyTransitionYoloExpired" xml:space="preserve">
+    <value>A teljes hozzáférés lejárt</value>
+  </data>
+  <data name="PresenceBackground" xml:space="preserve">
+    <value>Háttérben</value>
+  </data>
+  <data name="PresenceFocused" xml:space="preserve">
+    <value>Fókuszban</value>
+  </data>
+  <data name="PresenceVisible" xml:space="preserve">
+    <value>Látható</value>
+  </data>
+  <data name="ProcessAvailableNotice" xml:space="preserve">
+    <value>A helyi folyamatinformációk elérhetők.</value>
+  </data>
+  <data name="ProcessDisabledNotice" xml:space="preserve">
+    <value>A folyamateszközök le vannak tiltva ezen a munkaterületen.</value>
+  </data>
+  <data name="ProgressNameInProgress" xml:space="preserve">
+    <value>AI-ügynök állapota · {message} · folyamatban</value>
+  </data>
+  <data name="ProgressNamePercent" xml:space="preserve">
+    <value>AI-ügynök állapota · {message} · {percent}</value>
+  </data>
+  <data name="PromptBoxName" xml:space="preserve">
+    <value>AI-ügynök utasításmező</value>
+  </data>
+  <data name="PromptPlaceholder" xml:space="preserve">
+    <value>Kérdezd az Asurát…</value>
+  </data>
+  <data name="PromptPlaceholderFailed" xml:space="preserve">
+    <value>Új üzenet írásához töröld a sikertelen futtatást</value>
+  </data>
+  <data name="ProviderAccessDenied" xml:space="preserve">
+    <value>Az AI-szolgáltató megtagadta a hozzáférést ehhez a művelethez.</value>
+  </data>
+  <data name="ProviderAddApiKeyBelow" xml:space="preserve">
+    <value>Adj meg egy API-kulcsot alább</value>
+  </data>
+  <data name="ProviderAddNewApiKeyBelow" xml:space="preserve">
+    <value>Adj meg egy új API-kulcsot alább</value>
+  </data>
+  <data name="ProviderApiKeyWatermark" xml:space="preserve">
+    <value>Illessz be egy API-kulcsot</value>
+  </data>
+  <data name="ProviderAuthApiKey" xml:space="preserve">
+    <value>API-kulcs</value>
+  </data>
+  <data name="ProviderAuthApiKeyDetail" xml:space="preserve">
+    <value>A(z) {store} tárolóban mentett API-kulcs használata.</value>
+  </data>
+  <data name="ProviderAuthAws" xml:space="preserve">
+    <value>AWS hitelesítési lánc</value>
+  </data>
+  <data name="ProviderAuthAwsDetail" xml:space="preserve">
+    <value>Csak típusos konfiguráció; a Bedrock-kérések biztonságosan meghiúsulnak, amíg a SigV4 nem érhető el.</value>
+  </data>
+  <data name="ProviderAuthBrowser" xml:space="preserve">
+    <value>Böngészős OAuth</value>
+  </data>
+  <data name="ProviderAuthBrowserDetail" xml:space="preserve">
+    <value>Jelentkezz be a böngésződben. Az Asura a(z) {store} tárolóban őrzi a munkamenetet.</value>
+  </data>
+  <data name="ProviderAuthDevice" xml:space="preserve">
+    <value>Eszközalapú hitelesítés</value>
+  </data>
+  <data name="ProviderAuthDeviceDetail" xml:space="preserve">
+    <value>Adj meg egy rövid kódot a szolgáltató böngészős folyamatában.</value>
+  </data>
+  <data name="ProviderAuthNone" xml:space="preserve">
+    <value>Nincs hitelesítés</value>
+  </data>
+  <data name="ProviderAuthNoneDetail" xml:space="preserve">
+    <value>Csak pontos loopback végpontok esetén engedélyezett.</value>
+  </data>
+  <data name="ProviderAuthenticationCanceled" xml:space="preserve">
+    <value>A hitelesítés meg lett szakítva.</value>
+  </data>
+  <data name="ProviderAuthenticationDenied" xml:space="preserve">
+    <value>A hitelesítés meg lett tagadva.</value>
+  </data>
+  <data name="ProviderAuthenticationFailed" xml:space="preserve">
+    <value>A hitelesítés sikertelen volt.</value>
+  </data>
+  <data name="ProviderAuthenticationFlowUnsupported" xml:space="preserve">
+    <value>Ez a szolgáltató nem támogatja a kiválasztott hitelesítési folyamatot.</value>
+  </data>
+  <data name="ProviderAuthenticationLabel" xml:space="preserve">
+    <value>Hitelesítés</value>
+  </data>
+  <data name="ProviderAuthenticationPrompt" xml:space="preserve">
+    <value>Válaszd ki, hogyan hitelesíti az Asura ezt a szolgáltatót.</value>
+  </data>
+  <data name="ProviderAvailable" xml:space="preserve">
+    <value>Ez a szolgáltató elérhető.</value>
+  </data>
+  <data name="ProviderCategoryDirect" xml:space="preserve">
+    <value>Közvetlen</value>
+  </data>
+  <data name="ProviderCategoryGateway" xml:space="preserve">
+    <value>Átjáró</value>
+  </data>
+  <data name="ProviderCategoryLocal" xml:space="preserve">
+    <value>Helyi</value>
+  </data>
+  <data name="ProviderChatAlreadyRunning" xml:space="preserve">
+    <value>A natív ügynök már feldolgoz egy választ.</value>
+  </data>
+  <data name="ProviderChatBusy" xml:space="preserve">
+    <value>Várd meg a jelenlegi választ, vagy szakítsd meg.</value>
+  </data>
+  <data name="ProviderChatCanceledStatus" xml:space="preserve">
+    <value>Válasz megszakítva.</value>
+  </data>
+  <data name="ProviderChatCancelingStatus" xml:space="preserve">
+    <value>Válasz megszakítása…</value>
+  </data>
+  <data name="ProviderChatChooseProvider" xml:space="preserve">
+    <value>Válassz egy szolgáltatót a csak csevegéses munkamenet indításához.</value>
+  </data>
+  <data name="ProviderChatClearBeforeSwitching" xml:space="preserve">
+    <value>Szolgáltatóváltás előtt töröld a jelenlegi csevegést.</value>
+  </data>
+  <data name="ProviderChatInvalidStream" xml:space="preserve">
+    <value>A szolgáltató érvénytelen streamelt választ adott vissza.</value>
+  </data>
+  <data name="ProviderChatLimitExceeded" xml:space="preserve">
+    <value>A válasz túllépte a natív ügynök biztonsági korlátait.</value>
+  </data>
+  <data name="ProviderChatNotCompleted" xml:space="preserve">
+    <value>Nem sikerült befejezni a natív csevegési választ.</value>
+  </data>
+  <data name="ProviderChatPromptTooLarge" xml:space="preserve">
+    <value>Az utasítás meghaladja a csevegési bemeneti korlátot.</value>
+  </data>
+  <data name="ProviderChatReady" xml:space="preserve">
+    <value>Kész · {name}</value>
+  </data>
+  <data name="ProviderChatRequestFailed" xml:space="preserve">
+    <value>A szolgáltatói kérés sikertelen volt. Ellenőrizd a végpontját és a hitelesítő adatát.</value>
+  </data>
+  <data name="ProviderChatResponseCanceled" xml:space="preserve">
+    <value>A csevegési válasz meg lett szakítva.</value>
+  </data>
+  <data name="ProviderChatResponseCompleted" xml:space="preserve">
+    <value>A válasz befejeződött.</value>
+  </data>
+  <data name="ProviderChatWaiting" xml:space="preserve">
+    <value>Várakozás erre: {name}…</value>
+  </data>
+  <data name="ProviderChooseAuthentication" xml:space="preserve">
+    <value>Válassz egy hitelesítési módot.</value>
+  </data>
+  <data name="ProviderCodexVersionUnavailable" xml:space="preserve">
+    <value>Nem sikerült kiolvasni a telepített Codex verzióját. Telepítsd a Codexet, add hozzá a PATH-hoz, majd próbáld újra.</value>
+  </data>
+  <data name="ProviderComboName" xml:space="preserve">
+    <value>AI-szolgáltató</value>
+  </data>
+  <data name="ProviderComingSoon" xml:space="preserve">
+    <value>{category} · Hamarosan</value>
+  </data>
+  <data name="ProviderCompleteInBrowser" xml:space="preserve">
+    <value>Fejezd be a hitelesítést a böngészőben.</value>
+  </data>
+  <data name="ProviderConfigurationInvalid" xml:space="preserve">
+    <value>Az AI-szolgáltató konfigurációja érvénytelen.</value>
+  </data>
+  <data name="ProviderConfigurationValid" xml:space="preserve">
+    <value>A konfiguráció érvényes</value>
+  </data>
+  <data name="ProviderConnectBeforeSaving" xml:space="preserve">
+    <value>Csatlakoztasd ezt a szolgáltatót az OAuth-hitelesítési mód mentése előtt.</value>
+  </data>
+  <data name="ProviderConnectInBrowser" xml:space="preserve">
+    <value>Csatlakozás böngészőben</value>
+  </data>
+  <data name="ProviderConnectWithDeviceCode" xml:space="preserve">
+    <value>Csatlakozás eszközkóddal</value>
+  </data>
+  <data name="ProviderConnected" xml:space="preserve">
+    <value>Szolgáltató csatlakoztatva</value>
+  </data>
+  <data name="ProviderConnectedModels" xml:space="preserve">
+    <value>Csatlakozva ehhez: {name}. {count, plural, one {# modell érhető el.} other {# modell érhető el.}}</value>
+  </data>
+  <data name="ProviderConnectionDropped" xml:space="preserve">
+    <value>Az AI-szolgáltatóval való kapcsolat megszakadt a válasz befejezése előtt. Küldd el újra az üzenetet.</value>
+  </data>
+  <data name="ProviderCredentialLabel" xml:space="preserve">
+    <value>Hitelesítő adat</value>
+  </data>
+  <data name="ProviderCredentialMissing" xml:space="preserve">
+    <value>Hiányzik · {reference}</value>
+  </data>
+  <data name="ProviderCredentialMissingStatus" xml:space="preserve">
+    <value>Hitelesítő adat hiányzik</value>
+  </data>
+  <data name="ProviderCredentialRejected" xml:space="preserve">
+    <value>Az AI-szolgáltató elutasította a hitelesítő adatát.</value>
+  </data>
+  <data name="ProviderCredentialUnavailable" xml:space="preserve">
+    <value>Az AI-szolgáltató hitelesítő adata nem érhető el.</value>
+  </data>
+  <data name="ProviderDefaultModelLabel" xml:space="preserve">
+    <value>Alapértelmezett modell</value>
+  </data>
+  <data name="ProviderDefaultModelNotReturned" xml:space="preserve">
+    <value>A végpont elérhető, de nem adta vissza a beállított alapértelmezett modellt.</value>
+  </data>
+  <data name="ProviderDefaultModelRequired" xml:space="preserve">
+    <value>Az alapértelmezett modell megadása kötelező.</value>
+  </data>
+  <data name="ProviderDefaultModelWatermark" xml:space="preserve">
+    <value>Futtasd a Tesztelést a modellek felderítéséhez, vagy adj meg egy modellazonosítót</value>
+  </data>
+  <data name="ProviderDeviceCodeExpired" xml:space="preserve">
+    <value>Az eszközkód lejárt.</value>
+  </data>
+  <data name="ProviderDeviceCodeLabel" xml:space="preserve">
+    <value>Eszközkód</value>
+  </data>
+  <data name="ProviderDisabledDetail" xml:space="preserve">
+    <value>Ez a szolgáltató le van tiltva.</value>
+  </data>
+  <data name="ProviderDisplayOrderLabel" xml:space="preserve">
+    <value>Megjelenítési sorrend</value>
+  </data>
+  <data name="ProviderEditTitle" xml:space="preserve">
+    <value>AI-szolgáltató szerkesztése</value>
+  </data>
+  <data name="ProviderEditorFooterHint" xml:space="preserve">
+    <value>A tesztek betöltik a szolgáltató modelllistáját.</value>
+  </data>
+  <data name="ProviderEnableCheckBox" xml:space="preserve">
+    <value>Szolgáltató engedélyezése későbbi ügynökválasztáshoz</value>
+  </data>
+  <data name="ProviderEndedWithoutReason" xml:space="preserve">
+    <value>Az AI-szolgáltató hibával zárta le a választ, és nem adott meg okot. Küldd el újra az üzenetet.</value>
+  </data>
+  <data name="ProviderEndpointInvalid" xml:space="preserve">
+    <value>A végpontnak abszolút HTTP(S) URI-nak kell lennie.</value>
+  </data>
+  <data name="ProviderEndpointLabel" xml:space="preserve">
+    <value>API alapvégpont</value>
+  </data>
+  <data name="ProviderEndpointPolicy" xml:space="preserve">
+    <value>HTTPS szükséges, kivéve a pontos loopback végpontot. Az átirányítások, beágyazott hitelesítő adatok, lekérdezések és töredékek elutasításra kerülnek.</value>
+  </data>
+  <data name="ProviderEndpointPolicyOAuth" xml:space="preserve">
+    <value>Az OAuth-kérések célállomásai a szolgáltató hivatalos végpontjához vannak rögzítve.</value>
+  </data>
+  <data name="ProviderEndpointRequired" xml:space="preserve">
+    <value>A végpont megadása kötelező.</value>
+  </data>
+  <data name="ProviderEnterApiKeyFirst" xml:space="preserve">
+    <value>Előbb adj meg egy API-kulcsot a tároláshoz.</value>
+  </data>
+  <data name="ProviderEnterDeviceCode" xml:space="preserve">
+    <value>Add meg az eszközkódot a böngészőben, majd térj vissza ide.</value>
+  </data>
+  <data name="ProviderFieldLabel" xml:space="preserve">
+    <value>Szolgáltató</value>
+  </data>
+  <data name="ProviderInteractiveUnavailableBuild" xml:space="preserve">
+    <value>Az interaktív hitelesítés nem érhető el ebben a buildben.</value>
+  </data>
+  <data name="ProviderInvalidResponse" xml:space="preserve">
+    <value>Az AI-szolgáltató nem támogatott vagy érvénytelen választ adott vissza.</value>
+  </data>
+  <data name="ProviderKeyStored" xml:space="preserve">
+    <value>Az API-kulcs el lett tárolva a(z) {store} tárolóban, és ki lett választva ehhez a szolgáltatóhoz.</value>
+  </data>
+  <data name="ProviderLastModelsLabel" xml:space="preserve">
+    <value>Utoljára felderített modellek</value>
+  </data>
+  <data name="ProviderLimitReached" xml:space="preserve">
+    <value>Az Asura nem tud több AI-szolgáltatót hozzáadni. Törölj egy nem használtat, majd add hozzá az újat.</value>
+  </data>
+  <data name="ProviderLoadingModels" xml:space="preserve">
+    <value>A szolgáltató modelllistájának betöltése…</value>
+  </data>
+  <data name="ProviderMalformedResponse" xml:space="preserve">
+    <value>Az AI-szolgáltató olyan választ adott vissza, amelyet az Asura nem tudott olvasni ({site}).</value>
+  </data>
+  <data name="ProviderMissingCredential" xml:space="preserve">
+    <value>Hiányzó hitelesítő adat</value>
+  </data>
+  <data name="ProviderModelUnavailable" xml:space="preserve">
+    <value>A beállított AI-modell nem érhető el.</value>
+  </data>
+  <data name="ProviderModelsNotLoaded" xml:space="preserve">
+    <value>Nem sikerült betölteni a modelleket ettől a szolgáltatótól.</value>
+  </data>
+  <data name="ProviderNameRequired" xml:space="preserve">
+    <value>A szolgáltató nevének megadása kötelező.</value>
+  </data>
+  <data name="ProviderNameWatermark" xml:space="preserve">
+    <value>Éles OpenAI</value>
+  </data>
+  <data name="ProviderNewApiKeyLabel" xml:space="preserve">
+    <value>Új API-kulcs</value>
+  </data>
+  <data name="ProviderNewApiKeyName" xml:space="preserve">
+    <value>Új szolgáltatói API-kulcs</value>
+  </data>
+  <data name="ProviderNewTitle" xml:space="preserve">
+    <value>Új AI-szolgáltató</value>
+  </data>
+  <data name="ProviderNoAuthenticationNotAllowed" xml:space="preserve">
+    <value>Csak az ezen a számítógépen futó, OpenAI-kompatibilis szolgáltató működhet hitelesítés nélkül. Válassz egy hitelesítési módot.</value>
+  </data>
+  <data name="ProviderNoImageInput" xml:space="preserve">
+    <value>A kiválasztott AI-szolgáltató nem támogatja a képbemenetet.</value>
+  </data>
+  <data name="ProviderNoLongerExists" xml:space="preserve">
+    <value>Ez az AI-szolgáltató már nem létezik.</value>
+  </data>
+  <data name="ProviderNotSupported" xml:space="preserve">
+    <value>Az Asura még nem támogatja ezt az AI-szolgáltatót, ezért nem mentheted és nem tesztelheted.</value>
+  </data>
+  <data name="ProviderOAuthExchangeRejected" xml:space="preserve">
+    <value>Az OpenAI elutasította az OAuth-tokencserét. Indítsd újra a hitelesítést.</value>
+  </data>
+  <data name="ProviderOAuthExchangeUnavailable" xml:space="preserve">
+    <value>Az OpenAI OAuth-tokencseréje átmenetileg nem érhető el.</value>
+  </data>
+  <data name="ProviderOAuthInvalidExpiry" xml:space="preserve">
+    <value>Az OpenAI OAuth-válasza érvénytelen tokenlejáratot tartalmazott.</value>
+  </data>
+  <data name="ProviderOAuthInvalidResponse" xml:space="preserve">
+    <value>Az OpenAI érvénytelen OAuth-tokenválaszt adott vissza.</value>
+  </data>
+  <data name="ProviderOAuthMissingAccessToken" xml:space="preserve">
+    <value>Az OpenAI OAuth-válasza nem tartalmazott érvényes hozzáférési tokent.</value>
+  </data>
+  <data name="ProviderOAuthMissingRefreshToken" xml:space="preserve">
+    <value>Az OpenAI OAuth-válasza nem tartalmazott frissítési tokent.</value>
+  </data>
+  <data name="ProviderOAuthPageComplete" xml:space="preserve">
+    <value>A hitelesítés kész. Térj vissza az Asurához.</value>
+  </data>
+  <data name="ProviderOAuthPageFailed" xml:space="preserve">
+    <value>{reason} Térj vissza az Asurához.</value>
+  </data>
+  <data name="ProviderOAuthResponseMissingAccessToken" xml:space="preserve">
+    <value>Az OpenAI OAuth-válasza nem tartalmazott érvényes hozzáférési tokent.</value>
+  </data>
+  <data name="ProviderOAuthResponseMissingRefreshToken" xml:space="preserve">
+    <value>Az OpenAI OAuth-válasza nem tartalmazott frissítési tokent.</value>
+  </data>
+  <data name="ProviderOAuthSessionStored" xml:space="preserve">
+    <value>Az OAuth-munkamenet a(z) {store} tárolóban van mentve.</value>
+  </data>
+  <data name="ProviderOAuthStoreFailed" xml:space="preserve">
+    <value>Az Asura nem tudta tárolni az OAuth-munkamenetet a(z) {store} tárolóban. Ellenőrizd, hogy fel van-e oldva, majd próbáld újra.</value>
+  </data>
+  <data name="ProviderProfileDisabledNotSelected" xml:space="preserve">
+    <value>Ez az AI-szolgáltatói profil le van tiltva, és nem lesz kiválasztva.</value>
+  </data>
+  <data name="ProviderProtocolNotImplemented" xml:space="preserve">
+    <value>Ez az AI-szolgáltatói protokoll nincs megvalósítva, és nem lesz kiválasztva.</value>
+  </data>
+  <data name="ProviderQuotaExceeded" xml:space="preserve">
+    <value>Az AI-szolgáltatói fióknak nincs elérhető kvótája.</value>
+  </data>
+  <data name="ProviderRateLimited" xml:space="preserve">
+    <value>Az AI-szolgáltató átmenetileg korlátozta a kérések számát.</value>
+  </data>
+  <data name="ProviderReadyDetail" xml:space="preserve">
+    <value>Kész.</value>
+  </data>
+  <data name="ProviderReadyToAuthenticate" xml:space="preserve">
+    <value>Kész az interaktív hitelesítés indítására.</value>
+  </data>
+  <data name="ProviderRejectedWithCode" xml:space="preserve">
+    <value>Az AI-szolgáltató elutasította a kérést ({code}).</value>
+  </data>
+  <data name="ProviderRequestCanceled" xml:space="preserve">
+    <value>Az AI-szolgáltatói kérés meg lett szakítva.</value>
+  </data>
+  <data name="ProviderRequestRejected" xml:space="preserve">
+    <value>Az AI-szolgáltató elutasította a kérést.</value>
+  </data>
+  <data name="ProviderRequestTimedOut" xml:space="preserve">
+    <value>Az AI-szolgáltatói kérés túllépte az időkorlátot.</value>
+  </data>
+  <data name="ProviderRequestTooLarge" xml:space="preserve">
+    <value>A beszélgetés és a mellékletek túl nagyok a küldéshez. Indíts új csevegést, vagy használj kisebb mellékleteket.</value>
+  </data>
+  <data name="ProviderResponseTooLarge" xml:space="preserve">
+    <value>Az AI-szolgáltató válasza túllépte a biztonsági korlátját.</value>
+  </data>
+  <data name="ProviderSaveButton" xml:space="preserve">
+    <value>Szolgáltató mentése</value>
+  </data>
+  <data name="ProviderSaveRefused" xml:space="preserve">
+    <value>Az Asura nem tudja menteni a szolgáltatót ezekkel a beállításokkal. Ellenőrizz minden értéket, majd próbáld újra.</value>
+  </data>
+  <data name="ProviderSecretKindApiKey" xml:space="preserve">
+    <value>API-kulcs</value>
+  </data>
+  <data name="ProviderSelectedProfileUnavailable" xml:space="preserve">
+    <value>A kiválasztott AI-szolgáltatói profil nem érhető el.</value>
+  </data>
+  <data name="ProviderSignInPageFailed" xml:space="preserve">
+    <value>Nem sikerült megnyitni a bejelentkezési oldalt. Próbáld újra.</value>
+  </data>
+  <data name="ProviderSignInSessionStored" xml:space="preserve">
+    <value>Csatlakozva. A bejelentkezési munkamenet a(z) {store} tárolóban van mentve.</value>
+  </data>
+  <data name="ProviderSignInStartFailed" xml:space="preserve">
+    <value>Az Asura nem tudta elindítani a bejelentkezést. Próbáld újra.</value>
+  </data>
+  <data name="ProviderStartingAuthentication" xml:space="preserve">
+    <value>Hitelesítés indítása…</value>
+  </data>
+  <data name="ProviderStoreApiKeyButton" xml:space="preserve">
+    <value>API-kulcs tárolása</value>
+  </data>
+  <data name="ProviderStoreApiKeyName" xml:space="preserve">
+    <value>API-kulcs tárolása a(z) {store} tárolóban</value>
+  </data>
+  <data name="ProviderStoreApiKeyNote" xml:space="preserve">
+    <value>A Tárolás, Tesztelés vagy Mentés gomb a(z) {store} tárolóba írja a megadott kulcsot, és kiválasztja itt. A tárolt kulcs a(z) {store} tárolóban marad megszakítás esetén is; a meglévő kulcsok nem íródnak felül.</value>
+  </data>
+  <data name="ProviderStoreKeyBeforeSaving" xml:space="preserve">
+    <value>A szolgáltató mentése előtt tárold a megadott API-kulcsot.</value>
+  </data>
+  <data name="ProviderStoreKeyBeforeTesting" xml:space="preserve">
+    <value>Tesztelés előtt tárold az API-kulcsot a(z) {store} tárolóban.</value>
+  </data>
+  <data name="ProviderStoreKeyCanceled" xml:space="preserve">
+    <value>Az API-kulcs tárolása meg lett szakítva.</value>
+  </data>
+  <data name="ProviderStoreKeyFailed" xml:space="preserve">
+    <value>Az Asura nem tudta tárolni az API-kulcsot. Adj meg egy szolgáltatónevet és kulcsot, majd próbáld újra.</value>
+  </data>
+  <data name="ProviderStoreKeyFailedLocked" xml:space="preserve">
+    <value>Az Asura nem tudta tárolni az API-kulcsot. Ellenőrizd, hogy a(z) {store} fel van-e oldva, majd próbáld újra.</value>
+  </data>
+  <data name="ProviderTestButton" xml:space="preserve">
+    <value>Tesztelés</value>
+  </data>
+  <data name="ProviderTestCanceledDetail" xml:space="preserve">
+    <value>A szolgáltató tesztelése meg lett szakítva.</value>
+  </data>
+  <data name="ProviderTestCanceledStatus" xml:space="preserve">
+    <value>Teszt megszakítva</value>
+  </data>
+  <data name="ProviderTestCannotStart" xml:space="preserve">
+    <value>Az Asura nem tudja tesztelni a szolgáltatót ezekkel a beállításokkal. Ellenőrizd a végpontot és a hitelesítést, majd teszteld újra.</value>
+  </data>
+  <data name="ProviderTestDetailInitial" xml:space="preserve">
+    <value>A tesztek a mentett hitelesítő adatot használják a szolgáltató modelllistájának betöltéséhez.</value>
+  </data>
+  <data name="ProviderTestFailed" xml:space="preserve">
+    <value>A teszt sikertelen</value>
+  </data>
+  <data name="ProviderTestUnfinished" xml:space="preserve">
+    <value>Az Asura nem tudta befejezni az AI-szolgáltató tesztelését. Próbáld újra.</value>
+  </data>
+  <data name="ProviderTesting" xml:space="preserve">
+    <value>Szolgáltató tesztelése</value>
+  </data>
+  <data name="ProviderUnavailable" xml:space="preserve">
+    <value>Az AI-szolgáltató nem érhető el.</value>
+  </data>
+  <data name="ProviderUnavailableName" xml:space="preserve">
+    <value>A szolgáltató nem érhető el</value>
+  </data>
+  <data name="ProviderUnavailableSend" xml:space="preserve">
+    <value>Az AI-szolgáltató nem érhető el. Válassz egy engedélyezett szolgáltatót a modellválasztóban, majd küldd el újra.</value>
+  </data>
+  <data name="ProviderUnavailableStatus" xml:space="preserve">
+    <value>A szolgáltató nem érhető el</value>
+  </data>
+  <data name="ProviderUnavailableWithCode" xml:space="preserve">
+    <value>Az AI-szolgáltató nem érhető el ({code}). Küldd el újra az üzenetet.</value>
+  </data>
+  <data name="ProviderUnreachable" xml:space="preserve">
+    <value>Az Asura nem érte el az AI-szolgáltatót. Ellenőrizd a hálózati kapcsolatot, majd küldd el újra.</value>
+  </data>
+  <data name="ProviderUnsupportedResponsePart" xml:space="preserve">
+    <value>{kind, select, output {Az AI-szolgáltató olyan típusú kimenetet küldött, amelyet az Asura még nem tud olvasni („{identifier}”). Frissítsd az Asurát, vagy válassz másik modellt.} stop {Az AI-szolgáltató a korai leállás olyan okát küldte, amelyet az Asura még nem tud olvasni („{identifier}”). Frissítsd az Asurát, vagy válassz másik modellt.} other {Az AI-szolgáltató olyan választ küldött, amelyet az Asura még nem tud olvasni („{identifier}”). Frissítsd az Asurát, vagy válassz másik modellt.}}</value>
+  </data>
+  <data name="ProviderUsesProtocol" xml:space="preserve">
+    <value>A következőt használja: {protocol}.</value>
+  </data>
+  <data name="ProvidersUnavailable" xml:space="preserve">
+    <value>Az AI-szolgáltatók nem érhetők el az Asura ebben a verziójában.</value>
+  </data>
+  <data name="ProvisionalThought" xml:space="preserve">
+    <value>Gondolkodott</value>
+  </data>
+  <data name="QuestionAnswerBoxName" xml:space="preserve">
+    <value>Válasz az AI-ügynök kérdésére</value>
+  </data>
+  <data name="QuestionAnswerInvalid" xml:space="preserve">
+    <value>Adj meg egy nyomtatható, egysoros választ jelszavak, tokenek, privát kulcsok és egyéb hitelesítő adatok nélkül.</value>
+  </data>
+  <data name="QuestionAnswerLabel" xml:space="preserve">
+    <value>A válaszod</value>
+  </data>
+  <data name="QuestionCardHeading" xml:space="preserve">
+    <value>Bemenet szükséges</value>
+  </data>
+  <data name="QuestionCardName" xml:space="preserve">
+    <value>AI-ügynök kérdése · {question} · lejár: {time}</value>
+  </data>
+  <data name="QuestionExpires" xml:space="preserve">
+    <value>Lejár · {time}</value>
+  </data>
+  <data name="QuestionLabel" xml:space="preserve">
+    <value>Kérdés</value>
+  </data>
+  <data name="QuestionSendButton" xml:space="preserve">
+    <value>Válasz küldése</value>
+  </data>
+  <data name="QuestionSendName" xml:space="preserve">
+    <value>Válasz küldése az AI-ügynöknek</value>
+  </data>
+  <data name="QuestionSkipButton" xml:space="preserve">
+    <value>Kihagyás</value>
+  </data>
+  <data name="QuestionSkipHelp" xml:space="preserve">
+    <value>Folytatás válaszadás nélkül</value>
+  </data>
+  <data name="QuestionSkipName" xml:space="preserve">
+    <value>AI-ügynök kérdésének kihagyása</value>
+  </data>
+  <data name="QueueBlockedBySecrets" xml:space="preserve">
+    <value>A sorba állításhoz zárold az üzenet titkos adatait és kapcsold ki a Nyers titkok küldése beállítást, vagy várd meg, amíg az ügynök befejezi a küldés előtt.</value>
+  </data>
+  <data name="QueueMessageButton" xml:space="preserve">
+    <value>Üzenet sorba állítása</value>
+  </data>
+  <data name="QueueMessageName" xml:space="preserve">
+    <value>Üzenet sorba állítása az AI-ügynöknek</value>
+  </data>
+  <data name="QueuedFollowUps" xml:space="preserve">
+    <value>{count, plural, one {# további üzenet sorba állítva} other {# további üzenet sorba állítva}}</value>
+  </data>
+  <data name="QueuedMessageDeleteName" xml:space="preserve">
+    <value>Sorba állított ügynöküzenet törlése</value>
+  </data>
+  <data name="QueuedMessageDeleteTooltip" xml:space="preserve">
+    <value>Sorba állított üzenet törlése</value>
+  </data>
+  <data name="QueuedMessageDragName" xml:space="preserve">
+    <value>Sorba állított ügynöküzenet húzása az átrendezéshez</value>
+  </data>
+  <data name="QueuedMessageDragTooltip" xml:space="preserve">
+    <value>Húzd az átrendezéshez</value>
+  </data>
+  <data name="QueuedMessageEditMenu" xml:space="preserve">
+    <value>Üzenet szerkesztése</value>
+  </data>
+  <data name="QueuedMessageEditName" xml:space="preserve">
+    <value>Sorba állított ügynöküzenet szerkesztése</value>
+  </data>
+  <data name="QueuedMessageOptionsName" xml:space="preserve">
+    <value>Sorba állított ügynöküzenet beállításai</value>
+  </data>
+  <data name="QueuedMessageOptionsTooltip" xml:space="preserve">
+    <value>Sorba állított üzenet beállításai</value>
+  </data>
+  <data name="QueuedMessageSendNextName" xml:space="preserve">
+    <value>Sorba állított üzenet küldése a következő biztonságos határon</value>
+  </data>
+  <data name="QueuedNextLabel" xml:space="preserve">
+    <value>Következő</value>
+  </data>
+  <data name="QueuedSteerLabel" xml:space="preserve">
+    <value>Irányítás</value>
+  </data>
+  <data name="ReasonedEffort" xml:space="preserve">
+    <value>Érvelt · {effort}</value>
+  </data>
+  <data name="ReasonedTokens" xml:space="preserve">
+    <value>Érvelt · {tokens} token</value>
+  </data>
+  <data name="ReasoningEffortAutomatic" xml:space="preserve">
+    <value>Automatikus</value>
+  </data>
+  <data name="ReasoningEffortExtraHigh" xml:space="preserve">
+    <value>Extra magas</value>
+  </data>
+  <data name="ReasoningEffortHigh" xml:space="preserve">
+    <value>Magas</value>
+  </data>
+  <data name="ReasoningEffortLow" xml:space="preserve">
+    <value>Alacsony</value>
+  </data>
+  <data name="ReasoningEffortMax" xml:space="preserve">
+    <value>Max</value>
+  </data>
+  <data name="ReasoningEffortMedium" xml:space="preserve">
+    <value>Közepes</value>
+  </data>
+  <data name="ReasoningEffortMinimal" xml:space="preserve">
+    <value>Minimális</value>
+  </data>
+  <data name="ReasoningEffortName" xml:space="preserve">
+    <value>AI érvelési erőfeszítése</value>
+  </data>
+  <data name="ReasoningEffortOptionExtraHigh" xml:space="preserve">
+    <value>Extra magas</value>
+  </data>
+  <data name="ReasoningEffortTooltip" xml:space="preserve">
+    <value>Érvelési erőfeszítés</value>
+  </data>
+  <data name="ReasoningInProgressName" xml:space="preserve">
+    <value>Érvelés folyamatban</value>
+  </data>
+  <data name="ReasoningInProgressSummaryName" xml:space="preserve">
+    <value>AI érvelési összegzése folyamatban</value>
+  </data>
+  <data name="ReasoningInProgressToggleName" xml:space="preserve">
+    <value>Folyamatban lévő érvelés megjelenítése vagy elrejtése</value>
+  </data>
+  <data name="ReasoningOff" xml:space="preserve">
+    <value>Érvelés kikapcsolva</value>
+  </data>
+  <data name="ReasoningRequested" xml:space="preserve">
+    <value>{effort, select, automatic {Automatikus érvelés kérve} minimal {Minimális érvelés kérve} low {Alacsony érvelés kérve} medium {Közepes érvelés kérve} high {Magas érvelés kérve} extraHigh {Extra magas érvelés kérve} max {Maximális érvelés kérve} other {Érvelés kérve}}</value>
+  </data>
+  <data name="ReasoningRequestedReported" xml:space="preserve">
+    <value>{effort, select, automatic {Automatikus érvelés kérve} minimal {Minimális érvelés kérve} low {Alacsony érvelés kérve} medium {Közepes érvelés kérve} high {Magas érvelés kérve} extraHigh {Extra magas érvelés kérve} max {Maximális érvelés kérve} other {Érvelés kérve}} · a szolgáltató {tokens} érvelési tokent jelentett</value>
+  </data>
+  <data name="ReasoningStatusName" xml:space="preserve">
+    <value>Érvelés állapota</value>
+  </data>
+  <data name="ReasoningSummaryName" xml:space="preserve">
+    <value>AI érvelési összegzése</value>
+  </data>
+  <data name="ReasoningSummaryToggleName" xml:space="preserve">
+    <value>AI érvelési összegzésének megjelenítése vagy elrejtése</value>
+  </data>
+  <data name="ReasoningTitle" xml:space="preserve">
+    <value>Érvelés</value>
+  </data>
+  <data name="RefreshModelsTooltip" xml:space="preserve">
+    <value>Modellek frissítése a szolgáltatótól</value>
+  </data>
+  <data name="RemoveAttachedFileName" xml:space="preserve">
+    <value>{file} csatolt fájl eltávolítása</value>
+  </data>
+  <data name="RemoveAttachedImageName" xml:space="preserve">
+    <value>{file} csatolt kép eltávolítása</value>
+  </data>
+  <data name="RemoveFileTooltip" xml:space="preserve">
+    <value>Fájl eltávolítása</value>
+  </data>
+  <data name="RemoveImageTooltip" xml:space="preserve">
+    <value>Kép eltávolítása</value>
+  </data>
+  <data name="ResizeFloatingPanelHeightName" xml:space="preserve">
+    <value>A lebegő ügynökpanel magasságának átméretezése</value>
+  </data>
+  <data name="ResizePanelHeightTooltip" xml:space="preserve">
+    <value>Magasság átméretezése</value>
+  </data>
+  <data name="ResizePanelName" xml:space="preserve">
+    <value>Az ügynökpanel átméretezése</value>
+  </data>
+  <data name="ResizePanelTooltip" xml:space="preserve">
+    <value>Átméretezés</value>
+  </data>
+  <data name="ResponseInProgressName" xml:space="preserve">
+    <value>AI-válasz folyamatban</value>
+  </data>
+  <data name="ResultCount" xml:space="preserve">
+    <value>{count, plural, one {# találat} other {# találat}}</value>
+  </data>
+  <data name="RevealHiddenContentName" xml:space="preserve">
+    <value>{reference} rejtett tartalom felfedése</value>
+  </data>
+  <data name="RiskDestructive" xml:space="preserve">
+    <value>Adatokat törölhet</value>
+  </data>
+  <data name="RiskMutation" xml:space="preserve">
+    <value>Módosításokat végez</value>
+  </data>
+  <data name="RiskObservation" xml:space="preserve">
+    <value>Csak olvasható</value>
+  </data>
+  <data name="RiskPrivileged" xml:space="preserve">
+    <value>Emelt szintű hozzáférést igényel</value>
+  </data>
+  <data name="RiskRoutine" xml:space="preserve">
+    <value>Rutin</value>
+  </data>
+  <data name="RuntimeActionApprovedOnce" xml:space="preserve">
+    <value>Ez a pontos művelet egyszeri jóváhagyást kapott.</value>
+  </data>
+  <data name="RuntimeActionDenied" xml:space="preserve">
+    <value>Ez a pontos művelet el lett utasítva.</value>
+  </data>
+  <data name="RuntimeActionDeniedReturning" xml:space="preserve">
+    <value>Művelet elutasítva; az eredmény visszaküldése a szolgáltatónak…</value>
+  </data>
+  <data name="RuntimeActionStillNeedsApproval" xml:space="preserve">
+    <value>A művelet továbbra is jóváhagyást igényel.</value>
+  </data>
+  <data name="RuntimeAlreadyClearing" xml:space="preserve">
+    <value>Az ügynökfuttatás törlése már folyamatban van.</value>
+  </data>
+  <data name="RuntimeAnswerAccepted" xml:space="preserve">
+    <value>A válasz elfogadva; az ügynök folytatja.</value>
+  </data>
+  <data name="RuntimeAnswerAcceptedChecking" xml:space="preserve">
+    <value>Válasz elfogadva; futtatási cél ellenőrzése…</value>
+  </data>
+  <data name="RuntimeAnswerAcceptedReturning" xml:space="preserve">
+    <value>Válasz elfogadva; visszaküldés a szolgáltatónak…</value>
+  </data>
+  <data name="RuntimeApplyingQueuedSteering" xml:space="preserve">
+    <value>Sorba állított irányítás alkalmazása…</value>
+  </data>
+  <data name="RuntimeApplyingSteering" xml:space="preserve">
+    <value>Irányítás alkalmazása…</value>
+  </data>
+  <data name="RuntimeApprovalAcceptedPreparing" xml:space="preserve">
+    <value>Jóváhagyás elfogadva; a pontos művelet előkészítése…</value>
+  </data>
+  <data name="RuntimeApprovalCanceled" xml:space="preserve">
+    <value>A jóváhagyási döntés meg lett szakítva.</value>
+  </data>
+  <data name="RuntimeApprovalCouldNotApply" xml:space="preserve">
+    <value>Nem sikerült alkalmazni a jóváhagyást.</value>
+  </data>
+  <data name="RuntimeApprovalExpiredPreparing" xml:space="preserve">
+    <value>A jóváhagyás lejárt; új kérés előkészítése…</value>
+  </data>
+  <data name="RuntimeApprovalInProgress" xml:space="preserve">
+    <value>Egy jóváhagyási döntés alkalmazása már folyamatban van.</value>
+  </data>
+  <data name="RuntimeApprovalModeRetry" xml:space="preserve">
+    <value>Nem sikerült megerősíteni a jóváhagyási mód módosítását. Próbáld újra.</value>
+  </data>
+  <data name="RuntimeApprovalNotApplied" xml:space="preserve">
+    <value>Nem sikerült alkalmazni a jóváhagyást.</value>
+  </data>
+  <data name="RuntimeApprovalNotPending" xml:space="preserve">
+    <value>Ez a jóváhagyás már nincs függőben.</value>
+  </data>
+  <data name="RuntimeApprovalServiceUnavailable" xml:space="preserve">
+    <value>A jóváhagyási szolgáltatás átmenetileg nem érhető el.</value>
+  </data>
+  <data name="RuntimeAuditOutcomeUnresolved" xml:space="preserve">
+    <value>A művelet lehet, hogy befejeződött, de a naplózási eredménye rendezetlen maradt. A futtatás karanténba került, és az újbóli használat előtt törölni kell.</value>
+  </data>
+  <data name="RuntimeCancelAlreadyRequested" xml:space="preserve">
+    <value>Ennek az ügynökműveletnek a megszakítását már kérték.</value>
+  </data>
+  <data name="RuntimeCancelRequested" xml:space="preserve">
+    <value>Kérték ennek az ügynökműveletnek a megszakítását.</value>
+  </data>
+  <data name="RuntimeCancelingAction" xml:space="preserve">
+    <value>Művelet megszakítása…</value>
+  </data>
+  <data name="RuntimeCapabilityAllowedContinuing" xml:space="preserve">
+    <value>Engedélyezve ehhez a futtatáshoz. Minden művelet előtt továbbra is rákérdez. Folytatás…</value>
+  </data>
+  <data name="RuntimeCapabilityArtifactTransfer" xml:space="preserve">
+    <value>Artifact-átvitelek</value>
+  </data>
+  <data name="RuntimeCapabilityAskGranted" xml:space="preserve">
+    <value>A képesség ennél a futtatásnál mostantól a szokásos, műveletenkénti jóváhagyást használja.</value>
+  </data>
+  <data name="RuntimeCapabilityAuditNotPersisted" xml:space="preserve">
+    <value>Nem sikerült menteni a képességkérelem auditját.</value>
+  </data>
+  <data name="RuntimeCapabilityAuditUnconfirmed" xml:space="preserve">
+    <value>Nem sikerült megerősíteni a képességdöntés auditját.</value>
+  </data>
+  <data name="RuntimeCapabilityDatabaseRead" xml:space="preserve">
+    <value>Adatbázis-olvasás</value>
+  </data>
+  <data name="RuntimeCapabilityDatabaseWrite" xml:space="preserve">
+    <value>Adatbázis-módosítások</value>
+  </data>
+  <data name="RuntimeCapabilityDecisionChecking" xml:space="preserve">
+    <value>Képességdöntés elfogadva; a futtatási cél és a szabályzat ellenőrzése…</value>
+  </data>
+  <data name="RuntimeCapabilityDecisionDiscarded" xml:space="preserve">
+    <value>A futtatási cél megváltozott; a képességdöntés elvetve.</value>
+  </data>
+  <data name="RuntimeCapabilityDecisionInProgress" xml:space="preserve">
+    <value>Ennek a képességkérelemnek a döntése már alkalmazás alatt áll.</value>
+  </data>
+  <data name="RuntimeCapabilityDocker" xml:space="preserve">
+    <value>Docker-vezérlés</value>
+  </data>
+  <data name="RuntimeCapabilityDockerData" xml:space="preserve">
+    <value>Docker-vizsgálat</value>
+  </data>
+  <data name="RuntimeCapabilityEditFiles" xml:space="preserve">
+    <value>Fájlmódosítások</value>
+  </data>
+  <data name="RuntimeCapabilityExpiredBeforeDecision" xml:space="preserve">
+    <value>Ez a képességkérelem lejárt a döntés elfogadása előtt.</value>
+  </data>
+  <data name="RuntimeCapabilityExpiredReturning" xml:space="preserve">
+    <value>A képességkérelem lejárt; az eredmény visszaküldése a szolgáltatónak…</value>
+  </data>
+  <data name="RuntimeCapabilityGit" xml:space="preserve">
+    <value>Git-módosítások</value>
+  </data>
+  <data name="RuntimeCapabilityKeptOffContinuing" xml:space="preserve">
+    <value>A képesség kikapcsolva maradt; a szolgáltatói forduló folytatása…</value>
+  </data>
+  <data name="RuntimeCapabilityKeptOffReturning" xml:space="preserve">
+    <value>A képesség kikapcsolva maradt; az eredmény visszaküldése a szolgáltatónak…</value>
+  </data>
+  <data name="RuntimeCapabilityNoLongerAvailable" xml:space="preserve">
+    <value>Ez a képesség már nem érhető el ehhez a futtatáshoz.</value>
+  </data>
+  <data name="RuntimeCapabilityPolicyChanged" xml:space="preserve">
+    <value>A futtatási szabályzat megváltozott, mielőtt a döntés alkalmazható lett volna.</value>
+  </data>
+  <data name="RuntimeCapabilityPolicyChangedDiscarded" xml:space="preserve">
+    <value>A futtatási szabályzat megváltozott; a képességdöntés elvetve.</value>
+  </data>
+  <data name="RuntimeCapabilityProcessData" xml:space="preserve">
+    <value>Folyamatvizsgálat</value>
+  </data>
+  <data name="RuntimeCapabilityQuarantined" xml:space="preserve">
+    <value>A képességszabályzat frissítése zárt hibamódban meghiúsult. A futtatás karanténba került, és visszavontuk a felhatalmazását.</value>
+  </data>
+  <data name="RuntimeCapabilityQuarantinedClear" xml:space="preserve">
+    <value>A képességszabályzat frissítése zárt hibamódban meghiúsult. Folytatás előtt töröld a karanténba helyezett futtatást.</value>
+  </data>
+  <data name="RuntimeCapabilityReadFiles" xml:space="preserve">
+    <value>Fájlolvasás</value>
+  </data>
+  <data name="RuntimeCapabilityRemainsOff" xml:space="preserve">
+    <value>A képesség kikapcsolva marad.</value>
+  </data>
+  <data name="RuntimeCapabilityRequestCanceled" xml:space="preserve">
+    <value>A képességkérelem megszakítva.</value>
+  </data>
+  <data name="RuntimeCapabilityRequestExpired" xml:space="preserve">
+    <value>Ez a képességkérelem lejárt.</value>
+  </data>
+  <data name="RuntimeCapabilityRequestNotPending" xml:space="preserve">
+    <value>Ez a képességkérelem már nincs függőben.</value>
+  </data>
+  <data name="RuntimeCapabilityRunCommands" xml:space="preserve">
+    <value>Terminálparancsok</value>
+  </data>
+  <data name="RuntimeCapabilitySearch" xml:space="preserve">
+    <value>Munkaterület-keresés</value>
+  </data>
+  <data name="RuntimeCapabilitySetToAsk" xml:space="preserve">
+    <value>A képesség Rákérdezés módra állítva ehhez a futtatáshoz; a későbbi műveletekhez továbbra is jóváhagyás szükséges.</value>
+  </data>
+  <data name="RuntimeCapabilitySystemData" xml:space="preserve">
+    <value>Rendszerstatisztikák</value>
+  </data>
+  <data name="RuntimeCapabilityTargetChanged" xml:space="preserve">
+    <value>A futtatási cél megváltozott, mielőtt a döntés alkalmazható lett volna.</value>
+  </data>
+  <data name="RuntimeCapabilityTerminalRead" xml:space="preserve">
+    <value>Terminálolvasás</value>
+  </data>
+  <data name="RuntimeCapabilityUnavailableDiscarded" xml:space="preserve">
+    <value>A képesség már nem érhető el; a döntés elvetve.</value>
+  </data>
+  <data name="RuntimeCapabilityUpdateFailedClosed" xml:space="preserve">
+    <value>A képességfrissítés zárt hibamódban meghiúsult; a futtatás leállítva.</value>
+  </data>
+  <data name="RuntimeCapabilityUpdateUnconfirmed" xml:space="preserve">
+    <value>Nem sikerült megerősíteni a képességszabályzat frissítését.</value>
+  </data>
+  <data name="RuntimeCapabilityWebFetch" xml:space="preserve">
+    <value>Webhozzáférés</value>
+  </data>
+  <data name="RuntimeChooseProvider" xml:space="preserve">
+    <value>Válassz egy engedélyezett AI-szolgáltatói profilt.</value>
+  </data>
+  <data name="RuntimeChooseProviderAndTerminal" xml:space="preserve">
+    <value>Válassz egy AI-szolgáltatót és egy aktív terminált.</value>
+  </data>
+  <data name="RuntimeClearBeforePolicyChange" xml:space="preserve">
+    <value>Töröld a jelenlegi futtatást, mielőtt megváltoztatnád a megbízható szabályzatát.</value>
+  </data>
+  <data name="RuntimeClearBeforeScopeChange" xml:space="preserve">
+    <value>Töröld a jelenlegi futtatást, mielőtt megváltoztatnád a panelhatókörét.</value>
+  </data>
+  <data name="RuntimeClearExternalRunFirst" xml:space="preserve">
+    <value>Töröld a külső MCP-futtatást, mielőtt elindítanád a belső ügynököt.</value>
+  </data>
+  <data name="RuntimeClearFailedRunFirst" xml:space="preserve">
+    <value>Töröld a sikertelen futtatást, mielőtt újat indítanál.</value>
+  </data>
+  <data name="RuntimeCompactingStatus" xml:space="preserve">
+    <value>Beszélgetés tömörítése…</value>
+  </data>
+  <data name="RuntimeCompactionBeforeRequestReasonRetry" xml:space="preserve">
+    <value>Nem sikerült tömöríteni a beszélgetést a következő szolgáltatói kérés előtt. {reason} Próbáld újra.</value>
+  </data>
+  <data name="RuntimeCompactionBeforeRequestRetry" xml:space="preserve">
+    <value>Nem sikerült tömöríteni a beszélgetést a következő szolgáltatói kérés előtt. Próbáld újra.</value>
+  </data>
+  <data name="RuntimeCompactionCanceledUnchanged" xml:space="preserve">
+    <value>Tömörítés megszakítva. A beszélgetésed változatlan maradt.</value>
+  </data>
+  <data name="RuntimeCompactionCompleted" xml:space="preserve">
+    <value>Kontextus tömörítve. A csevegési előzményeid megmaradtak.</value>
+  </data>
+  <data name="RuntimeCompactionFailedReasonUnchanged" xml:space="preserve">
+    <value>Nem sikerült tömöríteni a beszélgetést. {reason} A beszélgetésed változatlan maradt.</value>
+  </data>
+  <data name="RuntimeCompactionFailedTryAgain" xml:space="preserve">
+    <value>Nem sikerült tömöríteni a beszélgetést. Próbáld újra.</value>
+  </data>
+  <data name="RuntimeCompactionFailedUnchanged" xml:space="preserve">
+    <value>Nem sikerült tömöríteni a beszélgetést. A beszélgetésed változatlan maradt.</value>
+  </data>
+  <data name="RuntimeCompactionNeedsIdle" xml:space="preserve">
+    <value>A tömörítéshez tétlen, összefoglalható előzményekkel rendelkező beszélgetés szükséges.</value>
+  </data>
+  <data name="RuntimeCompactionSaveFailed" xml:space="preserve">
+    <value>A kontextus tömörítve lett, de a frissített beszélgetést nem sikerült menteni.</value>
+  </data>
+  <data name="RuntimeCompactionToFitReasonStartNew" xml:space="preserve">
+    <value>Nem sikerült úgy tömöríteni a beszélgetést, hogy beleférjen a modell keretébe. {reason} Indíts új csevegést.</value>
+  </data>
+  <data name="RuntimeCompactionToFitStartNew" xml:space="preserve">
+    <value>Nem sikerült úgy tömöríteni a beszélgetést, hogy beleférjen a modell keretébe. Indíts új csevegést.</value>
+  </data>
+  <data name="RuntimeContextOverflowCompacting" xml:space="preserve">
+    <value>A beszélgetés kinőtte a modell kontextusát. Régebbi üzenetek tömörítése…</value>
+  </data>
+  <data name="RuntimeContextTerminalConnections" xml:space="preserve">
+    <value>{count, plural, one {# terminálkapcsolat} other {# terminálkapcsolat}}</value>
+  </data>
+  <data name="RuntimeContextUnavailableRetry" xml:space="preserve">
+    <value>A kiválasztott munkaterület-kontextus átmenetileg nem érhető el. Próbáld újra.</value>
+  </data>
+  <data name="RuntimeContextWorkingDirectories" xml:space="preserve">
+    <value>{count, plural, one {# munkakönyvtár} other {# munkakönyvtár}}</value>
+  </data>
+  <data name="RuntimeConversationOtherWorkspace" xml:space="preserve">
+    <value>Az ügynökbeszélgetés egy másik munkaterülethez tartozik.</value>
+  </data>
+  <data name="RuntimeConversationTitleCorrupt" xml:space="preserve">
+    <value>Sérült beszélgetés</value>
+  </data>
+  <data name="RuntimeConversationTitleCorruptMetadata" xml:space="preserve">
+    <value>Sérült beszélgetési metaadatok</value>
+  </data>
+  <data name="RuntimeConversationTitleImage" xml:space="preserve">
+    <value>Képes beszélgetés</value>
+  </data>
+  <data name="RuntimeConversationTitleUnavailable" xml:space="preserve">
+    <value>Nem elérhető beszélgetés</value>
+  </data>
+  <data name="RuntimeConversationTitleUntitled" xml:space="preserve">
+    <value>Névtelen beszélgetés</value>
+  </data>
+  <data name="RuntimeDesktopFaultedRevocationUnconfirmed" xml:space="preserve">
+    <value>Az asztali automatizálás belső hibával leállt. A futtatás megállt, de az ügynök felhatalmazásának visszavonását nem sikerült megerősíteni.</value>
+  </data>
+  <data name="RuntimeDesktopFaultedRevoked" xml:space="preserve">
+    <value>Az asztali automatizálás belső hibával leállt. A futtatás megállt, és a felhatalmazását visszavontuk; folytatás előtt ellenőrizd a másik alkalmazást.</value>
+  </data>
+  <data name="RuntimeDisposed" xml:space="preserve">
+    <value>Az ügynök futásideje felszabadítva.</value>
+  </data>
+  <data name="RuntimeDisposedAuthorityDiscarded" xml:space="preserve">
+    <value>Az ügynök futásideje felszabadítva; a futtatásra szóló felhatalmazás elvetve.</value>
+  </data>
+  <data name="RuntimeExternalActionFinished" xml:space="preserve">
+    <value>A külső MCP-művelet befejeződött.</value>
+  </data>
+  <data name="RuntimeExternalOutcomeUncertain" xml:space="preserve">
+    <value>Egy külső művelet kimenetele bizonytalan. Vizsgáld át a munkaterületet, és folytatás előtt töröld a futtatást.</value>
+  </data>
+  <data name="RuntimeExternalPolicyRetry" xml:space="preserve">
+    <value>Nem sikerült frissíteni a külső műveleti szabályzatot. Próbáld újra a műveletet.</value>
+  </data>
+  <data name="RuntimeFailureRevocationUnconfirmed" xml:space="preserve">
+    <value>{message} Az ügynök felhatalmazásának visszavonását nem sikerült megerősíteni.</value>
+  </data>
+  <data name="RuntimeFollowUpEditTooLarge" xml:space="preserve">
+    <value>A szerkesztett üzenet meghaladja a korlátozott várólista méretét.</value>
+  </data>
+  <data name="RuntimeFollowUpMoved" xml:space="preserve">
+    <value>A várólistán lévő üzenet áthelyezve.</value>
+  </data>
+  <data name="RuntimeFollowUpNotFound" xml:space="preserve">
+    <value>A várólistán lévő üzenet már nem érhető el.</value>
+  </data>
+  <data name="RuntimeFollowUpPositionUnavailable" xml:space="preserve">
+    <value>A kért várólista-pozíció már nem érhető el.</value>
+  </data>
+  <data name="RuntimeFollowUpQueueFull" xml:space="preserve">
+    <value>A korlátozott folytatóüzenet-várólista megtelt.</value>
+  </data>
+  <data name="RuntimeFollowUpQueued" xml:space="preserve">
+    <value>A folytató üzenet akkor fut le, amikor az ügynök egyébként leállna.</value>
+  </data>
+  <data name="RuntimeFollowUpRemoved" xml:space="preserve">
+    <value>A várólistán lévő üzenet eltávolítva.</value>
+  </data>
+  <data name="RuntimeFollowUpSteeringAhead" xml:space="preserve">
+    <value>Az irányító üzenetek megelőzik a szokásos folytató üzeneteket.</value>
+  </data>
+  <data name="RuntimeFollowUpSteeringQueued" xml:space="preserve">
+    <value>Az üzenetet a következő biztonságos ügynökponton küldjük el.</value>
+  </data>
+  <data name="RuntimeFollowUpTargetRefreshFailed" xml:space="preserve">
+    <value>Nem sikerült frissíteni a várólistán lévő folytató üzenet célját, és az ügynök felhatalmazásának visszavonását sem sikerült megerősíteni.</value>
+  </data>
+  <data name="RuntimeFollowUpUnavailable" xml:space="preserve">
+    <value>Üzenetek csak aktív felügyelt forduló közben helyezhetők várólistára.</value>
+  </data>
+  <data name="RuntimeFollowUpUpdated" xml:space="preserve">
+    <value>A várólistán lévő üzenet frissítve.</value>
+  </data>
+  <data name="RuntimeFullAccessAlreadyOn" xml:space="preserve">
+    <value>A teljes hozzáférés már engedélyezve van ehhez a futtatáshoz.</value>
+  </data>
+  <data name="RuntimeFullAccessEnabled" xml:space="preserve">
+    <value>A teljes hozzáférés engedélyezve van az ügynökműveletekhez ebben a futtatásban.</value>
+  </data>
+  <data name="RuntimeFullAccessEnabledStatus" xml:space="preserve">
+    <value>A teljes hozzáférés engedélyezve van az ügynökműveletekhez ebben a futtatásban. Bármikor kikapcsolhatod, vagy leállíthatod a futtatást.</value>
+  </data>
+  <data name="RuntimeFullAccessExpiredRetry" xml:space="preserve">
+    <value>A teljes hozzáférés lejárt, de a szabályzatváltozást nem sikerült megerősíteni. Próbáld újra.</value>
+  </data>
+  <data name="RuntimeFullAccessRetry" xml:space="preserve">
+    <value>Nem sikerült megerősíteni a teljes hozzáférést. Próbáld újra megváltoztatni a módot.</value>
+  </data>
+  <data name="RuntimeHiddenContentOtherConversation" xml:space="preserve">
+    <value>Küldés előtt válassz rejtett tartalmat ebből a munkaterület-beszélgetésből.</value>
+  </data>
+  <data name="RuntimeHiddenContentUnlock" xml:space="preserve">
+    <value>A kiválasztott rejtett tartalom nem érhető el. Oldd fel a(z) {secretStore} zárolását, vagy küldd el az eredetiek nélkül.</value>
+  </data>
+  <data name="RuntimeHiddenOriginalsNotStored" xml:space="preserve">
+    <value>A beszélgetést rejtett tartalommal mentettük, de néhány eredetit nem sikerült tárolni a(z) {secretStore} tárolóban. Az Asura újraindítása után ezek nem lesznek elérhetők.</value>
+  </data>
+  <data name="RuntimeManifestNotFrozen" xml:space="preserve">
+    <value>Nem sikerült biztonságosan rögzíteni a konfigurált MCP-eszközjegyzéket.</value>
+  </data>
+  <data name="RuntimeMcpManifestChangedQuarantined" xml:space="preserve">
+    <value>Az MCP-jegyzék megváltozott a futtatás közben. Az MCP-munkamenet bezárult, a futtatás pedig karanténba került a törléséig.</value>
+  </data>
+  <data name="RuntimeMcpManifestChangedRevocationUnconfirmed" xml:space="preserve">
+    <value>Az MCP-jegyzék megváltozott a futtatás közben. Az MCP-munkamenet bezárult, de az ügynök felhatalmazásának visszavonását nem sikerült megerősíteni.</value>
+  </data>
+  <data name="RuntimeNamingConversation" xml:space="preserve">
+    <value>Beszélgetés elnevezése…</value>
+  </data>
+  <data name="RuntimeNoActionToCancel" xml:space="preserve">
+    <value>Nincs megszakítható ügynökművelet.</value>
+  </data>
+  <data name="RuntimeNoLiveRun" xml:space="preserve">
+    <value>Nincs frissíthető élő futtatás; a szerkesztő a kiválasztott módot a következő promptra alkalmazza.</value>
+  </data>
+  <data name="RuntimeNoRunToStop" xml:space="preserve">
+    <value>Nincs leállítható ügynökfuttatás.</value>
+  </data>
+  <data name="RuntimePanelMembershipChanged" xml:space="preserve">
+    <value>Ennek a futtatásnak a pontos paneltagsága megváltozott. Folytatás előtt töröld.</value>
+  </data>
+  <data name="RuntimePolicyAlreadyChanging" xml:space="preserve">
+    <value>Egy másik ügynökszabályzat-módosítás már folyamatban van.</value>
+  </data>
+  <data name="RuntimePolicyChangeInProgress" xml:space="preserve">
+    <value>Egy másik ügynöki életciklus- vagy szabályzatmódosítás már folyamatban van.</value>
+  </data>
+  <data name="RuntimePolicyProviderMismatch" xml:space="preserve">
+    <value>A megbízható ügynökszabályzat nem egyezik egyetlen elérhető szolgáltatói profillal és modellel sem.</value>
+  </data>
+  <data name="RuntimePreparingFollowUp" xml:space="preserve">
+    <value>Várólistán lévő folytató üzenet előkészítése…</value>
+  </data>
+  <data name="RuntimeProviderChangedSendAgain" xml:space="preserve">
+    <value>Az AI-szolgáltatói profil megváltozott a kérés előkészítése közben. Küldd el újra.</value>
+  </data>
+  <data name="RuntimeProviderMismatch" xml:space="preserve">
+    <value>A feloldott AI-szolgáltatói profil nem egyezik a kiválasztott profillal.</value>
+  </data>
+  <data name="RuntimeProviderNotPrepared" xml:space="preserve">
+    <value>Nem sikerült előkészíteni a kiválasztott AI-szolgáltatót vagy modellt. Ellenőrizd a kijelölést, és küldd el újra.</value>
+  </data>
+  <data name="RuntimeProviderRequestFailed" xml:space="preserve">
+    <value>A szolgáltatói kérés meghiúsult, mielőtt a válasz elkészült volna.</value>
+  </data>
+  <data name="RuntimeQuestionCanceled" xml:space="preserve">
+    <value>Az ügynök kérdése megszakítva.</value>
+  </data>
+  <data name="RuntimeQuestionExpired" xml:space="preserve">
+    <value>Ez az ügynökkérdés lejárt.</value>
+  </data>
+  <data name="RuntimeQuestionExpiredBeforeResponse" xml:space="preserve">
+    <value>Ez a kérdés lejárt a válasz elfogadása előtt.</value>
+  </data>
+  <data name="RuntimeQuestionExpiredReturning" xml:space="preserve">
+    <value>A kérdés lejárt; az eredmény visszaküldése a szolgáltatónak…</value>
+  </data>
+  <data name="RuntimeQuestionNotPending" xml:space="preserve">
+    <value>Ez az ügynökkérdés már nincs függőben.</value>
+  </data>
+  <data name="RuntimeQuestionResponseDiscarded" xml:space="preserve">
+    <value>A futtatási cél megváltozott; a válasz elvetve.</value>
+  </data>
+  <data name="RuntimeQuestionResponseInProgress" xml:space="preserve">
+    <value>Erre az ügynökkérdésre adott válasz alkalmazása már folyamatban van.</value>
+  </data>
+  <data name="RuntimeQuestionSkipped" xml:space="preserve">
+    <value>A kérdés kihagyva.</value>
+  </data>
+  <data name="RuntimeQuestionSkippedContinuing" xml:space="preserve">
+    <value>Kérdés kihagyva; a szolgáltatói forduló folytatása…</value>
+  </data>
+  <data name="RuntimeQuestionSkippedReturning" xml:space="preserve">
+    <value>Kérdés kihagyva; az eredmény visszaküldése a szolgáltatónak…</value>
+  </data>
+  <data name="RuntimeQuestionTargetChanged" xml:space="preserve">
+    <value>A futtatási cél megváltozott, mielőtt a válasz alkalmazható lett volna.</value>
+  </data>
+  <data name="RuntimeRecentMessagesNotSaved" xml:space="preserve">
+    <value>Nem sikerült menteni a legutóbbi üzeneteket.</value>
+  </data>
+  <data name="RuntimeResolvingScope" xml:space="preserve">
+    <value>A kiválasztott panelhatókör feloldása…</value>
+  </data>
+  <data name="RuntimeResumingConversation" xml:space="preserve">
+    <value>Beszélgetés folytatása…</value>
+  </data>
+  <data name="RuntimeReturningToolResult" xml:space="preserve">
+    <value>A felügyelt eszközeredmény visszaküldése a szolgáltatónak…</value>
+  </data>
+  <data name="RuntimeReturningToolResults" xml:space="preserve">
+    <value>A felügyelt eszközeredmények visszaküldése a szolgáltatónak…</value>
+  </data>
+  <data name="RuntimeRouteNotUpdated" xml:space="preserve">
+    <value>Nem sikerült biztonságosan frissíteni a beszélgetés útvonalát.</value>
+  </data>
+  <data name="RuntimeRunNotRegistered" xml:space="preserve">
+    <value>Nem sikerült regisztrálni a felügyelt ügynökfuttatást.</value>
+  </data>
+  <data name="RuntimeRunningTool" xml:space="preserve">
+    <value>{tool} futtatása…</value>
+  </data>
+  <data name="RuntimeSaveBlockedByCredentialFilter" xml:space="preserve">
+    <value>A hitelesítőadat-szűrő letiltotta a beszélgetés egy részének mentését.</value>
+  </data>
+  <data name="RuntimeSaveDataInvalid" xml:space="preserve">
+    <value>Nem sikerült érvényesíteni a helyi beszélgetési adatokat.</value>
+  </data>
+  <data name="RuntimeSaveDatabaseFailed" xml:space="preserve">
+    <value>A helyi adatbázis nem tudta menteni ezt a beszélgetést.</value>
+  </data>
+  <data name="RuntimeSaveFailedKeepOpen" xml:space="preserve">
+    <value>{reason} Tartsd nyitva ezt a munkaterületet, és újraindítás előtt másold ki a szükséges üzeneteket.</value>
+  </data>
+  <data name="RuntimeSaveFailedStatus" xml:space="preserve">
+    <value>Nem sikerült helyben menteni ezt a beszélgetést.</value>
+  </data>
+  <data name="RuntimeSaveInterrupted" xml:space="preserve">
+    <value>A beszélgetés mentése megszakadt.</value>
+  </data>
+  <data name="RuntimeSaveNotReady" xml:space="preserve">
+    <value>A beszélgetés még nem állt készen a mentésre.</value>
+  </data>
+  <data name="RuntimeSaveOverLimits" xml:space="preserve">
+    <value>Nem sikerült előkészíteni a beszélgetést a helyi mentési korlátokon belül.</value>
+  </data>
+  <data name="RuntimeSaveRevisionConflict" xml:space="preserve">
+    <value>Egy ütköző mentett verzió megakadályozta a beszélgetés frissítését.</value>
+  </data>
+  <data name="RuntimeSavedContextNotRefreshed" xml:space="preserve">
+    <value>Nem sikerült biztonságosan frissíteni a mentett beszélgetés rendszerkontextusát.</value>
+  </data>
+  <data name="RuntimeSavedNotResumable" xml:space="preserve">
+    <value>Nem sikerült biztonságosan folytatni a mentett beszélgetést.</value>
+  </data>
+  <data name="RuntimeSetupConversationRetry" xml:space="preserve">
+    <value>Nem sikerült előkészíteni a beszélgetést ehhez a fordulóhoz. Próbáld újra.</value>
+  </data>
+  <data name="RuntimeSetupManifestRetry" xml:space="preserve">
+    <value>Az ügynök nem tudta inicializálni az eszközjegyzékét. Próbáld újra.</value>
+  </data>
+  <data name="RuntimeSetupProviderRetry" xml:space="preserve">
+    <value>Nem sikerült inicializálni a kiválasztott AI-szolgáltatót. Próbáld újra.</value>
+  </data>
+  <data name="RuntimeSetupRegisterRetry" xml:space="preserve">
+    <value>Az ügynök nem tudta regisztrálni ezt a futtatást. Próbáld újra.</value>
+  </data>
+  <data name="RuntimeSetupTurnRetry" xml:space="preserve">
+    <value>Az ügynök nem tudta elindítani ezt a fordulót. Próbáld újra.</value>
+  </data>
+  <data name="RuntimeSteeringAlreadyChecking" xml:space="preserve">
+    <value>Egy másik irányítási módosítás ellenőrzése már folyamatban van.</value>
+  </data>
+  <data name="RuntimeSteeringApplied" xml:space="preserve">
+    <value>Az irányítási módosítást alkalmaztuk erre a szolgáltatói válaszra.</value>
+  </data>
+  <data name="RuntimeSteeringAppliedWaiting" xml:space="preserve">
+    <value>Irányítás alkalmazva · várakozás a módosított szolgáltatói válaszra…</value>
+  </data>
+  <data name="RuntimeSteeringCanceled" xml:space="preserve">
+    <value>Az irányítási módosítás megszakítva.</value>
+  </data>
+  <data name="RuntimeSteeringCannotRestart" xml:space="preserve">
+    <value>A szolgáltató nem tudja elindítani a módosított választ.</value>
+  </data>
+  <data name="RuntimeSteeringChecking" xml:space="preserve">
+    <value>Az irányítási módosítás ellenőrzése a jelenlegi futtatással szemben…</value>
+  </data>
+  <data name="RuntimeSteeringEarlierResponse" xml:space="preserve">
+    <value>Ez az irányítási módosítás egy korábbi szolgáltatói válaszhoz tartozik.</value>
+  </data>
+  <data name="RuntimeSteeringInputTooLarge" xml:space="preserve">
+    <value>Az együttes felhasználói bevitel meghaladja a szolgáltatói forduló korlátját.</value>
+  </data>
+  <data name="RuntimeSteeringLifecycleChanged" xml:space="preserve">
+    <value>A futtatás életciklusa megváltozott, mielőtt az irányítás alkalmazható lett volna.</value>
+  </data>
+  <data name="RuntimeSteeringOnlyWhileStreaming" xml:space="preserve">
+    <value>Az irányítás csak a kezdeti szolgáltatói válasz streamelése közben érhető el.</value>
+  </data>
+  <data name="RuntimeSteeringPolicyChanged" xml:space="preserve">
+    <value>A felügyelt futtatási szabályzat megváltozott, mielőtt az irányítás alkalmazható lett volna.</value>
+  </data>
+  <data name="RuntimeSteeringProviderChanged" xml:space="preserve">
+    <value>A rögzített AI-szolgáltatói profil megváltozott, mielőtt az irányítás alkalmazható lett volna.</value>
+  </data>
+  <data name="RuntimeSteeringResponseFinished" xml:space="preserve">
+    <value>A kezdeti szolgáltatói válasz befejeződött, mielőtt az irányítás alkalmazható lett volna.</value>
+  </data>
+  <data name="RuntimeSteeringRunInactive" xml:space="preserve">
+    <value>Ez az ügynökfuttatás már nem aktív.</value>
+  </data>
+  <data name="RuntimeSteeringTargetChanged" xml:space="preserve">
+    <value>Az ügynök célja megváltozott, mielőtt az irányítás alkalmazható lett volna.</value>
+  </data>
+  <data name="RuntimeSteeringTargetNotRechecked" xml:space="preserve">
+    <value>Nem sikerült újraellenőrizni a pontos ügynökcélt.</value>
+  </data>
+  <data name="RuntimeSteeringTargetUnavailable" xml:space="preserve">
+    <value>A pontos ügynökcél már nem érhető el.</value>
+  </data>
+  <data name="RuntimeSteeringTranscriptChanged" xml:space="preserve">
+    <value>A futtatás átirata megváltozott, mielőtt az irányítás alkalmazható lett volna.</value>
+  </data>
+  <data name="RuntimeStopped" xml:space="preserve">
+    <value>Az ügynök leállítva.</value>
+  </data>
+  <data name="RuntimeStoppedBeforeYolo" xml:space="preserve">
+    <value>A futtatás leállt, mielőtt a YOLO aktívvá válhatott volna.</value>
+  </data>
+  <data name="RuntimeStoppedNotResumable" xml:space="preserve">
+    <value>Nem sikerült biztonságosan folytatni a leállított beszélgetést.</value>
+  </data>
+  <data name="RuntimeStoppedRevocationUnconfirmed" xml:space="preserve">
+    <value>Az ügynök helyben leállt; a felhatalmazás visszavonását nem sikerült megerősíteni.</value>
+  </data>
+  <data name="RuntimeStoppedRevocationUnconfirmedResult" xml:space="preserve">
+    <value>Az ügynök leállt, de a felhatalmazás visszavonását nem sikerült megerősíteni.</value>
+  </data>
+  <data name="RuntimeStoppedRevoked" xml:space="preserve">
+    <value>Az ügynök leállt. A panelfelhatalmazását visszavontuk.</value>
+  </data>
+  <data name="RuntimeStopping" xml:space="preserve">
+    <value>Az ügynök leállítása és felhatalmazásának visszavonása…</value>
+  </data>
+  <data name="RuntimeTerminalsPartlyWritable" xml:space="preserve">
+    <value>A felügyelt bevitel {total, number} terminálból {available, number} esetén érhető el; a többi csak olvasásra/várakozásra használható.</value>
+  </data>
+  <data name="RuntimeTerminalsReadOnly" xml:space="preserve">
+    <value>{count, plural, =1 {Ez a terminálmegjelenítő jelenleg csak felügyelt olvasást és várakozást támogat. Az ügynöki bevitel letiltva marad, amíg a fizikai emberi bevitel nem tudja biztonságosan megszakítani.} other {Mind a(z) # terminál jelenleg csak felügyelt olvasást és várakozást támogat. Az ügynöki bevitel letiltva marad, amíg a fizikai emberi bevitel nem tudja biztonságosan megszakítani.}}</value>
+  </data>
+  <data name="RuntimeTopologyRefreshFailed" xml:space="preserve">
+    <value>Nem sikerült frissíteni a munkaterület topológiáját, és az ügynök felhatalmazásának visszavonását sem sikerült megerősíteni.</value>
+  </data>
+  <data name="RuntimeTurnCanceled" xml:space="preserve">
+    <value>A felügyelt ügynökforduló megszakítva.</value>
+  </data>
+  <data name="RuntimeTurnCompleted" xml:space="preserve">
+    <value>A felügyelt ügynökforduló befejeződött.</value>
+  </data>
+  <data name="RuntimeTurnStoppedInternally" xml:space="preserve">
+    <value>Valami az Asurán belül leállította az ügynök fordulóját. Próbáld újra elküldeni az üzenetet.</value>
+  </data>
+  <data name="RuntimeWaitForCurrentWork" xml:space="preserve">
+    <value>Várd meg a jelenlegi szolgáltatói művelet, panelművelet vagy szabályzatmódosítás befejezését.</value>
+  </data>
+  <data name="RuntimeWaitingForApproval" xml:space="preserve">
+    <value>Várakozás az egyszeri műveleti jóváhagyásodra…</value>
+  </data>
+  <data name="RuntimeWaitingForCapability" xml:space="preserve">
+    <value>Várakozás arra, hogy engedélyezd vagy kikapcsolva tartsd a következőt: {title}…</value>
+  </data>
+  <data name="RuntimeWaitingForClarification" xml:space="preserve">
+    <value>Várakozás a nem bizalmas pontosításodra…</value>
+  </data>
+  <data name="RuntimeWaitingForDesktopAccess" xml:space="preserve">
+    <value>Várakozás arra, hogy engedélyezd az Asurának más alkalmazások vezérlését…</value>
+  </data>
+  <data name="RuntimeWorkspaceIdentityChanged" xml:space="preserve">
+    <value>Ennek a futtatásnak a munkaterület-azonossága megváltozott. Folytatás előtt töröld.</value>
+  </data>
+  <data name="RuntimeYoloDisabled" xml:space="preserve">
+    <value>A YOLO kikapcsolva.</value>
+  </data>
+  <data name="RuntimeYoloDisabledStatus" xml:space="preserve">
+    <value>YOLO kikapcsolva. Újra a műveletenkénti terminálszabályzat aktív.</value>
+  </data>
+  <data name="RuntimeYoloExpired" xml:space="preserve">
+    <value>A YOLO időablak lejárt.</value>
+  </data>
+  <data name="RuntimeYoloExpiredStatus" xml:space="preserve">
+    <value>A YOLO lejárt. Újra a műveletenkénti terminálszabályzat aktív.</value>
+  </data>
+  <data name="RuntimeYoloNotEnabled" xml:space="preserve">
+    <value>A YOLO nincs engedélyezve ehhez a futtatáshoz.</value>
+  </data>
+  <data name="RuntimeYoloNotExpired" xml:space="preserve">
+    <value>A YOLO időablak még nem járt le.</value>
+  </data>
+  <data name="ScopeActingIn" xml:space="preserve">
+    <value>működési hely · {target}</value>
+  </data>
+  <data name="ScopeActivePanel" xml:space="preserve">
+    <value>Aktív panel</value>
+  </data>
+  <data name="ScopeChooseTerminals" xml:space="preserve">
+    <value>{maximum, plural, other {Válassz 1 és # közötti számú élő terminált ebből a munkaterületből.}}</value>
+  </data>
+  <data name="ScopeCurrentTab" xml:space="preserve">
+    <value>Jelenlegi lap</value>
+  </data>
+  <data name="ScopeNoLiveTerminals" xml:space="preserve">
+    <value>Nincsenek elérhető élő terminál-munkamenetek ebben a munkaterületben.</value>
+  </data>
+  <data name="ScopeNoPanelOpen" xml:space="preserve">
+    <value>Nyiss meg egy Terminál, Böngésző, Fájlok, Statisztika vagy Folyamatok panelt, mielőtt kérést küldenél az ügynöknek.</value>
+  </data>
+  <data name="ScopeSelectAtLeastOne" xml:space="preserve">
+    <value>Küldés előtt válassz ki legalább egy élő terminált.</value>
+  </data>
+  <data name="ScopeSelectCapablePanel" xml:space="preserve">
+    <value>Válassz ki egy Terminál, Böngésző, Fájlok, Statisztika vagy Folyamatok panelt, vagy válassz tágabb ügynökhatókört.</value>
+  </data>
+  <data name="ScopeSelectNoMore" xml:space="preserve">
+    <value>{maximum, plural, other {Legfeljebb # terminált válassz ki.}}</value>
+  </data>
+  <data name="ScopeSelectPanel" xml:space="preserve">
+    <value>Válassz egy aktív panelt</value>
+  </data>
+  <data name="ScopeSelectedCount" xml:space="preserve">
+    <value>{count, plural, other {# kiválasztva}}</value>
+  </data>
+  <data name="ScopeSelectedTerminals" xml:space="preserve">
+    <value>Kiválasztott terminálok</value>
+  </data>
+  <data name="ScopeTerminalNotLive" xml:space="preserve">
+    <value>Egy kiválasztott terminál már nem él. Küldés előtt ellenőrizd a kiválasztott terminálokat.</value>
+  </data>
+  <data name="ScopeTerminalsSelected" xml:space="preserve">
+    <value>{count, plural, one {# terminál kiválasztva. A kijelölés zárolódik a futtatás indulásakor.} other {# terminál kiválasztva. A kijelölés zárolódik a futtatás indulásakor.}}</value>
+  </data>
+  <data name="SecretsPreviouslySent" xml:space="preserve">
+    <value>Korábban nyers titkokat küldtél ide: {destination}.</value>
+  </data>
+  <data name="SecretsWillBeSent" xml:space="preserve">
+    <value>Ennek az üzenetnek a titkai a következő kérésnél el lesznek küldve ide: {destination}. Kattints, hogy rejtve maradjanak.</value>
+  </data>
+  <data name="SecretsWillStayHidden" xml:space="preserve">
+    <value>Ennek az üzenetnek a titkai rejtve maradnak a következő kérésnél. Kattints az egyszeri elküldésükhöz.</value>
+  </data>
+  <data name="SelectedProviderFallback" xml:space="preserve">
+    <value>a kiválasztott szolgáltató</value>
+  </data>
+  <data name="SendButton" xml:space="preserve">
+    <value>Küldés</value>
+  </data>
+  <data name="SendFailed" xml:space="preserve">
+    <value>Az Asura nem tudta elküldeni ezt az üzenetet. Próbáld újra.</value>
+  </data>
+  <data name="SendPromptName" xml:space="preserve">
+    <value>AI-ügynök promptjának küldése</value>
+  </data>
+  <data name="SendRawSecretsCheckBox" xml:space="preserve">
+    <value>Nyers titkok küldése</value>
+  </data>
+  <data name="SendRawSecretsExplanation" xml:space="preserve">
+    <value>Elküldi az ebben az új üzenetben lévő titkokat a(z) {provider} / {model} számára. Küldés után kikapcsol. Használd egy üzenet lakatgombját, hogy a titkait a következő kérésben elküldd. A titok felfedése csak helyben jeleníti meg azt.</value>
+  </data>
+  <data name="SendRawSecretsHelpOff" xml:space="preserve">
+    <value>Az ebben az üzenetben lévő titkok rejtve maradnak a modell elől.</value>
+  </data>
+  <data name="SendRawSecretsHelpOn" xml:space="preserve">
+    <value>Az ebben az üzenetben lévő titkokat elküldjük a(z) {provider} / {model} számára. Küldés után kikapcsol.</value>
+  </data>
+  <data name="ServiceTierComboName" xml:space="preserve">
+    <value>AI szolgáltatási szint</value>
+  </data>
+  <data name="ServiceTierFlex" xml:space="preserve">
+    <value>Rugalmas</value>
+  </data>
+  <data name="ServiceTierLabel" xml:space="preserve">
+    <value>Sebesség</value>
+  </data>
+  <data name="ServiceTierPriority" xml:space="preserve">
+    <value>Elsőbbségi</value>
+  </data>
+  <data name="ServiceTierStandard" xml:space="preserve">
+    <value>Normál</value>
+  </data>
+  <data name="SessionClosed" xml:space="preserve">
+    <value>Lezárva</value>
+  </data>
+  <data name="SessionClosing" xml:space="preserve">
+    <value>Lezárás</value>
+  </data>
+  <data name="SessionConnecting" xml:space="preserve">
+    <value>Csatlakozás</value>
+  </data>
+  <data name="SessionDegraded" xml:space="preserve">
+    <value>Csökkentett működésű</value>
+  </data>
+  <data name="SessionEnded" xml:space="preserve">
+    <value>Befejeződött</value>
+  </data>
+  <data name="SessionFailed" xml:space="preserve">
+    <value>Sikertelen</value>
+  </data>
+  <data name="SessionHealthy" xml:space="preserve">
+    <value>Egészséges</value>
+  </data>
+  <data name="SessionNotResponding" xml:space="preserve">
+    <value>Nem válaszol</value>
+  </data>
+  <data name="SessionRunning" xml:space="preserve">
+    <value>Fut</value>
+  </data>
+  <data name="SessionStarting" xml:space="preserve">
+    <value>Indítás</value>
+  </data>
+  <data name="SetupCredentialsHelp" xml:space="preserve">
+    <value>Válaszd ki az ügynök alapértelmezéseit, és csatlakoztass AI-szolgáltatókat. A hitelesítő adatok a(z) {store} tárolóban maradnak.</value>
+  </data>
+  <data name="SetupRequiredBody" xml:space="preserve">
+    <value>Válaszd ki az AI-beállításokban, hogy mely modelleket használja az ügynök.</value>
+  </data>
+  <data name="SetupRequiredHeading" xml:space="preserve">
+    <value>AI-beállítás szükséges</value>
+  </data>
+  <data name="StateApproval" xml:space="preserve">
+    <value>Jóváhagyás</value>
+  </data>
+  <data name="StateCapabilityRequest" xml:space="preserve">
+    <value>Képességkérelem</value>
+  </data>
+  <data name="StateFailed" xml:space="preserve">
+    <value>Sikertelen</value>
+  </data>
+  <data name="StateInputNeeded" xml:space="preserve">
+    <value>Bevitel szükséges</value>
+  </data>
+  <data name="StateStopped" xml:space="preserve">
+    <value>Leállítva</value>
+  </data>
+  <data name="StateStopping" xml:space="preserve">
+    <value>Leállítás</value>
+  </data>
+  <data name="StateThinking" xml:space="preserve">
+    <value>Gondolkodik</value>
+  </data>
+  <data name="StateToolActive" xml:space="preserve">
+    <value>Eszköz aktív</value>
+  </data>
+  <data name="StatisticsAvailableNotice" xml:space="preserve">
+    <value>A helyi erőforrás-statisztikák elérhetők.</value>
+  </data>
+  <data name="StatisticsDisabledNotice" xml:space="preserve">
+    <value>A helyi erőforrás-statisztikák le vannak tiltva ebben a munkaterületben.</value>
+  </data>
+  <data name="StopRunName" xml:space="preserve">
+    <value>AI-ügynök futtatásának leállítása</value>
+  </data>
+  <data name="StopRunTooltip" xml:space="preserve">
+    <value>Állítsd le ezt a futtatást a modell módosításához vagy új üzenet küldéséhez</value>
+  </data>
+  <data name="StoredCredentialCount" xml:space="preserve">
+    <value>{count, plural, one {# tárolt hitelesítő adat} other {# tárolt hitelesítő adat}}</value>
+  </data>
+  <data name="TargetNounDatabase" xml:space="preserve">
+    <value>Adatbázis</value>
+  </data>
+  <data name="TargetNounGitRepository" xml:space="preserve">
+    <value>Git-tároló</value>
+  </data>
+  <data name="TargetNounWeb" xml:space="preserve">
+    <value>Web</value>
+  </data>
+  <data name="TargetSelectedPanels" xml:space="preserve">
+    <value>kiválasztott panelek</value>
+  </data>
+  <data name="TargetSelectedPanelsIn" xml:space="preserve">
+    <value>kiválasztott panelek itt: {workspace}</value>
+  </data>
+  <data name="TargetThisConnection" xml:space="preserve">
+    <value>ez a kapcsolat</value>
+  </data>
+  <data name="TargetThisPanel" xml:space="preserve">
+    <value>ez a panel</value>
+  </data>
+  <data name="TargetThisTab" xml:space="preserve">
+    <value>ez a lap</value>
+  </data>
+  <data name="TargetThisWorkspace" xml:space="preserve">
+    <value>ez a munkaterület</value>
+  </data>
+  <data name="TerminalSelectionHelp" xml:space="preserve">
+    <value>A terminál- és lapfeliratok nem megbízhatók. Pontos azonosság: {identity}.</value>
+  </data>
+  <data name="TerminalSelectionName" xml:space="preserve">
+    <value>A(z) {tab} lap {panel} termináljának felvétele az AI-ügynök hatókörébe</value>
+  </data>
+  <data name="TerminalToolsAvailableNotice" xml:space="preserve">
+    <value>A termináleszközök elérhetők.</value>
+  </data>
+  <data name="ThinkingEllipsis" xml:space="preserve">
+    <value>Gondolkodik…</value>
+  </data>
+  <data name="TokenCount" xml:space="preserve">
+    <value>{count, plural, one {# token} other {# token}}</value>
+  </data>
+  <data name="TokenUsageName" xml:space="preserve">
+    <value>AI tokenhasználat · {usage}</value>
+  </data>
+  <data name="ToolActivityName" xml:space="preserve">
+    <value>AI-ügynök eszköztevékenysége</value>
+  </data>
+  <data name="ToolDetailsExpanderName" xml:space="preserve">
+    <value>AI-ügynök eszközrészleteinek megjelenítése</value>
+  </data>
+  <data name="UntitledPanel" xml:space="preserve">
+    <value>Névtelen {kind} panel</value>
+  </data>
+  <data name="UntitledTab" xml:space="preserve">
+    <value>Névtelen lap</value>
+  </data>
+  <data name="UsageCached" xml:space="preserve">
+    <value>{tokens} gyorsítótárazott</value>
+  </data>
+  <data name="UsageReasoning" xml:space="preserve">
+    <value>{tokens} következtetési</value>
+  </data>
+  <data name="UsageTotals" xml:space="preserve">
+    <value>{total} · {inputTokens} be / {outputTokens} ki</value>
+  </data>
+  <data name="YoloMinutesWindow" xml:space="preserve">
+    <value>{minutes} perces időablak</value>
+  </data>
+  <data name="YoloUntilChanged" xml:space="preserve">
+    <value>Módosításig vagy a futtatás végéig</value>
+  </data>
+  <data name="YoloWarning" xml:space="preserve">
+    <value>Az ügynökműveletek műveletenkénti jóváhagyás nélkül is futhatnak. A kiválasztott futtatási hatókör, a típusos gazdagép-védelmek, az emberi elsőbbség, a leállítás és az audit aktív marad.</value>
+  </data>
+  <data name="YourAnswerLabel" xml:space="preserve">
+    <value>A válaszod</value>
+  </data>
+</root>

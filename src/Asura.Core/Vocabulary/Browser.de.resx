@@ -1,0 +1,651 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="ActionCanceled" xml:space="preserve">
+    <value>Die Browser-Aktion wurde abgebrochen.</value>
+  </data>
+  <data name="ActionFailed" xml:space="preserve">
+    <value>Der Browser konnte diese Aktion nicht abschließen.</value>
+  </data>
+  <data name="ActionFailedTryAgain" xml:space="preserve">
+    <value>Der Browser konnte diese Aktion nicht abschließen. Versuchen Sie es erneut.</value>
+  </data>
+  <data name="ActionTimedOut" xml:space="preserve">
+    <value>Der Browser hat diese Aktion nicht rechtzeitig abgeschlossen. Versuchen Sie es erneut.</value>
+  </data>
+  <data name="ActionsMenu" xml:space="preserve">
+    <value>Browser-Aktionen</value>
+  </data>
+  <data name="AddressName" xml:space="preserve">
+    <value>Browser-Adresse</value>
+  </data>
+  <data name="AddressSuggestionsName" xml:space="preserve">
+    <value>Browser-Adressvorschläge</value>
+  </data>
+  <data name="AuthenticationAdded" xml:space="preserve">
+    <value>HTTP-Authentifizierung hinzugefügt. Das Passwort wird nur in {store} gespeichert.</value>
+  </data>
+  <data name="AuthenticationDetached" xml:space="preserve">
+    <value>HTTP-Authentifizierung von diesem Profil getrennt.</value>
+  </data>
+  <data name="AuthenticationPasswordRequired" xml:space="preserve">
+    <value>Geben Sie ein Passwort ein, bevor Sie die HTTP-Authentifizierung verknüpfen.</value>
+  </data>
+  <data name="AuthenticationPasswordTooLong" xml:space="preserve">
+    <value>{max, plural, one {Passwörter für die HTTP-Authentifizierung dürfen nicht länger als # UTF-8-Byte sein.} other {Passwörter für die HTTP-Authentifizierung dürfen nicht länger als # UTF-8-Bytes sein.}}</value>
+  </data>
+  <data name="AuthenticationPortInvalid" xml:space="preserve">
+    <value>Der Port für die HTTP-Authentifizierung muss leer oder eine Zahl von 1 bis 65535 sein.</value>
+  </data>
+  <data name="AuthenticationRefused" xml:space="preserve">
+    <value>Asura kann die Anmeldung mit diesen Werten nicht speichern. Prüfen Sie Host, Port, Realm und Benutzernamen und speichern Sie erneut.</value>
+  </data>
+  <data name="AuthenticationRemovedSecretKept" xml:space="preserve">
+    <value>Die HTTP-Authentifizierung wurde entfernt, aber das Passwort konnte nicht aus {store} entfernt werden. Löschen Sie es unter Einstellungen › Sicherheit &amp; Geheimnisse.</value>
+  </data>
+  <data name="AuthenticationRouteRequired" xml:space="preserve">
+    <value>Wählen Sie die Netzwerkroute aus, die zur Verwendung dieses Passworts berechtigt ist.</value>
+  </data>
+  <data name="AuthenticationUpdated" xml:space="preserve">
+    <value>HTTP-Authentifizierung aktualisiert. Geöffnete Browser-Panels behalten ihre angeheftete Profilrevision.</value>
+  </data>
+  <data name="AuthenticationUpdatedSecretKept" xml:space="preserve">
+    <value>Die HTTP-Authentifizierung wurde aktualisiert, aber das vorherige Passwort konnte nicht aus {store} entfernt werden. Löschen Sie es unter Einstellungen › Sicherheit &amp; Geheimnisse.</value>
+  </data>
+  <data name="AutomationPausedNewTab" xml:space="preserve">
+    <value>Die Browser-Automatisierung wurde nach einer unsicheren oder unzulässigen Aktion pausiert. Die Seite wurde beibehalten; öffnen Sie einen neuen Tab, um die Automatisierung fortzusetzen.</value>
+  </data>
+  <data name="BrowserAuthenticationSchemeBasic" xml:space="preserve">
+    <value>Basic</value>
+  </data>
+  <data name="BrowserAuthenticationSchemeDigest" xml:space="preserve">
+    <value>Digest</value>
+  </data>
+  <data name="BrowserCouldNotStart" xml:space="preserve">
+    <value>Der Browser konnte nicht gestartet werden.</value>
+  </data>
+  <data name="BrowserStateUnavailable" xml:space="preserve">
+    <value>Der Browser-Status ist nicht verfügbar.</value>
+  </data>
+  <data name="BrowserStopped" xml:space="preserve">
+    <value>Der Browser wurde gestoppt.</value>
+  </data>
+  <data name="BuiltInProfilePerWorkspace" xml:space="preserve">
+    <value>Das integrierte Profil hat eine verschlüsselte Browsersitzung pro Arbeitsbereich. Die Einstellungen löschen keine Daten über Arbeitsbereiche hinweg.</value>
+  </data>
+  <data name="CatalogDefaultProfileRules" xml:space="preserve">
+    <value>Das Standard-Browserprofil muss aktiviert bleiben und kann keine gespeicherten Zugangsdaten verwenden.</value>
+  </data>
+  <data name="CatalogDefaultProfileUndeletable" xml:space="preserve">
+    <value>Das Standard-Browserprofil kann nicht gelöscht werden.</value>
+  </data>
+  <data name="CertificateRejectedBody" xml:space="preserve">
+    <value>Asura vertraut dem Zertifikat für {address} nicht.</value>
+  </data>
+  <data name="CertificateRejectedTitle" xml:space="preserve">
+    <value>Zertifikat abgelehnt</value>
+  </data>
+  <data name="ChooseDownloadLocationBody" xml:space="preserve">
+    <value>Wählen Sie aus, wo {fileName} gespeichert werden soll. Die gespeicherte Datei liegt außerhalb des verschlüsselten Browserprofils.</value>
+  </data>
+  <data name="ChooseDownloadLocationTitle" xml:space="preserve">
+    <value>Download-Speicherort wählen</value>
+  </data>
+  <data name="ClearCategoriesDone" xml:space="preserve">
+    <value>Die ausgewählten Browserdaten-Kategorien wurden aus genau dieser Profilrevision gelöscht.</value>
+  </data>
+  <data name="ClearCloseTabsFirst" xml:space="preserve">
+    <value>Schließen Sie die Browser-Tabs, die genau dieses Profil verwenden, und setzen Sie dann die gespeicherten Webinhalte zurück.</value>
+  </data>
+  <data name="ClearCookiesDone" xml:space="preserve">
+    <value>Cookies wurden aus genau dieser Browserprofil-Revision gelöscht.</value>
+  </data>
+  <data name="ClearDataCanceled" xml:space="preserve">
+    <value>Das Löschen der Browserdaten wurde abgebrochen.</value>
+  </data>
+  <data name="ClearDataKeptWhileRecoveryPending" xml:space="preserve">
+    <value>Gespeicherte Browserdaten bleiben erhalten, solange die Wiederherstellung aussteht. Versuchen Sie die Wiederherstellung erneut, bevor Sie die Daten löschen.</value>
+  </data>
+  <data name="ClearDataUnavailable" xml:space="preserve">
+    <value>Das Löschen von Browserdaten ist in dieser Version von Asura nicht verfügbar.</value>
+  </data>
+  <data name="ClearEncryptedStateDeleted" xml:space="preserve">
+    <value>Der verschlüsselte Browser-Status des ausgewählten Profils wurde gelöscht.</value>
+  </data>
+  <data name="ClearHistory" xml:space="preserve">
+    <value>Browserverlauf löschen</value>
+  </data>
+  <data name="ClearHistoryCanceled" xml:space="preserve">
+    <value>Browserdaten wurden gelöscht; das Löschen des Browserverlaufs wurde abgebrochen.</value>
+  </data>
+  <data name="ClearHistoryFailed" xml:space="preserve">
+    <value>Browserdaten wurden gelöscht, aber Asura konnte den Browserverlauf nicht löschen. Versuchen Sie erneut, ihn zu löschen.</value>
+  </data>
+  <data name="ClearHttpAuthenticationDone" xml:space="preserve">
+    <value>Die HTTP-Authentifizierung wurde aus genau dieser Browserprofil-Revision gelöscht.</value>
+  </data>
+  <data name="ClearNoData" xml:space="preserve">
+    <value>Genau diese Profilrevision enthält keine Browserdaten.</value>
+  </data>
+  <data name="ClearNotConfirmed" xml:space="preserve">
+    <value>Der eingebettete Browser hat nicht bestätigt, dass die Profildaten gelöscht wurden.</value>
+  </data>
+  <data name="ClearOtherRevisionOpen" xml:space="preserve">
+    <value>Ein geöffneter Browser verwendet noch eine andere Revision dieses Profils. Schließen Sie ihn, bevor Sie Daten löschen.</value>
+  </data>
+  <data name="ClearProfileCanceled" xml:space="preserve">
+    <value>Das Bereinigen des Browserprofils wurde abgebrochen.</value>
+  </data>
+  <data name="ClearProfileNotOpened" xml:space="preserve">
+    <value>Das verschlüsselte Browserprofil konnte zum Bereinigen nicht geöffnet werden.</value>
+  </data>
+  <data name="ClearRevisionFailed" xml:space="preserve">
+    <value>Der eingebettete Browser konnte genau diese Profilrevision nicht bereinigen.</value>
+  </data>
+  <data name="CloseFindName" xml:space="preserve">
+    <value>Suche auf Seite schließen</value>
+  </data>
+  <data name="CloseFindTooltip" xml:space="preserve">
+    <value>Suche schließen</value>
+  </data>
+  <data name="ClosePanel" xml:space="preserve">
+    <value>Browser-Panel schließen</value>
+  </data>
+  <data name="ConnectionFailedTitle" xml:space="preserve">
+    <value>Browser-Verbindung fehlgeschlagen</value>
+  </data>
+  <data name="ContextCopyImageAddress" xml:space="preserve">
+    <value>Bildadresse kopieren</value>
+  </data>
+  <data name="ContextCopyLinkAddress" xml:space="preserve">
+    <value>Link-Adresse kopieren</value>
+  </data>
+  <data name="ContextDeveloperTools" xml:space="preserve">
+    <value>Entwicklertools</value>
+  </data>
+  <data name="ContextOpenImageInNewTab" xml:space="preserve">
+    <value>Bild in neuem Tab öffnen</value>
+  </data>
+  <data name="ContextOpenLinkInNewPanel" xml:space="preserve">
+    <value>Link in neuem Panel öffnen</value>
+  </data>
+  <data name="DataKeptWhileUnavailable" xml:space="preserve">
+    <value>Gespeicherte Browserdaten bleiben erhalten, solange der Browser nicht verfügbar ist. Verwenden Sie „Browser erneut versuchen“, um sie wiederherzustellen.</value>
+  </data>
+  <data name="DevToolsTooltip" xml:space="preserve">
+    <value>Entwicklertools</value>
+  </data>
+  <data name="DevToolsUnavailable" xml:space="preserve">
+    <value>Entwicklertools sind erst verfügbar, wenn der Browser bereit ist.</value>
+  </data>
+  <data name="DialogBlockedBody" xml:space="preserve">
+    <value>Diese Seite hat versucht, den Browser mit einem Dialog zu unterbrechen.</value>
+  </data>
+  <data name="DialogBlockedTitle" xml:space="preserve">
+    <value>Seitendialog blockiert</value>
+  </data>
+  <data name="DismissEventNoticeName" xml:space="preserve">
+    <value>Browser-Ereignishinweis schließen</value>
+  </data>
+  <data name="DocumentChangedAfterNavigation" xml:space="preserve">
+    <value>Das Browser-Dokument hat sich nach der Autorisierung der Navigation geändert.</value>
+  </data>
+  <data name="DownloadCanceledBody" xml:space="preserve">
+    <value>Es wurde keine Datei gespeichert.</value>
+  </data>
+  <data name="DownloadCanceledTitle" xml:space="preserve">
+    <value>Download abgebrochen</value>
+  </data>
+  <data name="DownloadCompleteBody" xml:space="preserve">
+    <value>Die Datei wurde am ausgewählten Speicherort gespeichert.</value>
+  </data>
+  <data name="DownloadCompleteNamedBody" xml:space="preserve">
+    <value>{fileName} wurde am ausgewählten Speicherort gespeichert.</value>
+  </data>
+  <data name="DownloadCompleteTitle" xml:space="preserve">
+    <value>Download abgeschlossen</value>
+  </data>
+  <data name="DownloadProgressName" xml:space="preserve">
+    <value>Download-Fortschritt</value>
+  </data>
+  <data name="DownloadReceived" xml:space="preserve">
+    <value>{received} empfangen.</value>
+  </data>
+  <data name="DownloadReceivedOfTotal" xml:space="preserve">
+    <value>{received} von {total} empfangen.</value>
+  </data>
+  <data name="DownloadingTitle" xml:space="preserve">
+    <value>{fileName} wird heruntergeladen</value>
+  </data>
+  <data name="DurableDataEncrypted" xml:space="preserve">
+    <value>Dauerhafte Browsersitzungsdaten werden zwischen App-Starts verschlüsselt.</value>
+  </data>
+  <data name="EngineFailed" xml:space="preserve">
+    <value>Die eingebettete Browser-Engine ist fehlgeschlagen.</value>
+  </data>
+  <data name="EnterCompleteAddress" xml:space="preserve">
+    <value>Geben Sie eine vollständige HTTP- oder HTTPS-Adresse ein, z. B. https://example.com.</value>
+  </data>
+  <data name="EventNoticeName" xml:space="preserve">
+    <value>Browser-Ereignishinweis</value>
+  </data>
+  <data name="FileTypeAudio" xml:space="preserve">
+    <value>Audio</value>
+  </data>
+  <data name="FileTypeVideos" xml:space="preserve">
+    <value>Videos</value>
+  </data>
+  <data name="FindInPage" xml:space="preserve">
+    <value>Auf Seite suchen</value>
+  </data>
+  <data name="FindInPageWatermark" xml:space="preserve">
+    <value>Auf Seite suchen</value>
+  </data>
+  <data name="FindMatchOrdinal" xml:space="preserve">
+    <value>{ordinal, number} von {count, number}</value>
+  </data>
+  <data name="FindNoMatches" xml:space="preserve">
+    <value>Keine Treffer</value>
+  </data>
+  <data name="FindResultCountName" xml:space="preserve">
+    <value>Anzahl der Suchtreffer</value>
+  </data>
+  <data name="FindSearching" xml:space="preserve">
+    <value>Suche läuft…</value>
+  </data>
+  <data name="FindTextInPageName" xml:space="preserve">
+    <value>Text auf Seite suchen</value>
+  </data>
+  <data name="ForwardTooltip" xml:space="preserve">
+    <value>Vorwärts</value>
+  </data>
+  <data name="GoBackName" xml:space="preserve">
+    <value>Zurück</value>
+  </data>
+  <data name="GoForwardName" xml:space="preserve">
+    <value>Vorwärts</value>
+  </data>
+  <data name="HistoryClearFailed" xml:space="preserve">
+    <value>Asura konnte den Browserverlauf nicht löschen. Versuchen Sie es erneut.</value>
+  </data>
+  <data name="HistoryNoNext" xml:space="preserve">
+    <value>Es gibt keinen nächsten Eintrag im Browserverlauf.</value>
+  </data>
+  <data name="HistoryNoPrevious" xml:space="preserve">
+    <value>Es gibt keinen vorherigen Eintrag im Browserverlauf.</value>
+  </data>
+  <data name="HistoryUnavailableNotSaving" xml:space="preserve">
+    <value>Der Browserverlauf ist derzeit nicht verfügbar. Besuchte Seiten werden nicht darin gespeichert.</value>
+  </data>
+  <data name="HistoryUnavailableRetry" xml:space="preserve">
+    <value>Der Browserverlauf ist derzeit nicht verfügbar. Versuchen Sie es erneut.</value>
+  </data>
+  <data name="NavigateNotReady" xml:space="preserve">
+    <value>Der Browser kann erst navigieren, wenn sein nativer Renderer bereit ist.</value>
+  </data>
+  <data name="NavigationAddressMissing" xml:space="preserve">
+    <value>Der Browser hat die abgeschlossene Top-Level-Adresse nicht gemeldet.</value>
+  </data>
+  <data name="NavigationAlreadyInProgress" xml:space="preserve">
+    <value>Im Browser läuft bereits eine Top-Level-Navigation.</value>
+  </data>
+  <data name="NavigationCertificateRejected" xml:space="preserve">
+    <value>Die Seite wurde blockiert, weil ihrem Zertifikat nicht vertraut werden konnte.</value>
+  </data>
+  <data name="NavigationLoadFailed" xml:space="preserve">
+    <value>Der Browser konnte die angeforderte Seite nicht laden.</value>
+  </data>
+  <data name="NavigationNetworkUnavailable" xml:space="preserve">
+    <value>Die Seite ist nicht verfügbar, da das Netzwerk nicht erreicht werden konnte.</value>
+  </data>
+  <data name="NavigationPolicyBlocked" xml:space="preserve">
+    <value>Der Browser hat eine Top-Level-Navigation außerhalb der freigegebenen Zielrichtlinie blockiert.</value>
+  </data>
+  <data name="NavigationTimedOut" xml:space="preserve">
+    <value>Die Seite hat zu lange für eine Antwort benötigt.</value>
+  </data>
+  <data name="NavigationUnsupportedAddress" xml:space="preserve">
+    <value>Der Browser hat eine nicht unterstützte Top-Level-Adresse blockiert.</value>
+  </data>
+  <data name="NextFindMatchName" xml:space="preserve">
+    <value>Nächster Suchtreffer</value>
+  </data>
+  <data name="NextMatchTooltip" xml:space="preserve">
+    <value>Nächster Treffer</value>
+  </data>
+  <data name="NoWebData" xml:space="preserve">
+    <value>Keine gespeicherten oder aktiven Webdaten für dieses Profil.</value>
+  </data>
+  <data name="OpenDevToolsName" xml:space="preserve">
+    <value>Browser-Entwicklertools öffnen</value>
+  </data>
+  <data name="OpenInSystemBrowserName" xml:space="preserve">
+    <value>Aktuelle Seite im Systembrowser öffnen</value>
+  </data>
+  <data name="OpenInSystemBrowserTooltip" xml:space="preserve">
+    <value>Zur Anmeldung im Systembrowser öffnen</value>
+  </data>
+  <data name="OperationCanceled" xml:space="preserve">
+    <value>Der Browser-Vorgang wurde abgebrochen.</value>
+  </data>
+  <data name="OverflowFindInPage" xml:space="preserve">
+    <value>Auf Seite suchen…</value>
+  </data>
+  <data name="OverflowOpenInSystemBrowser" xml:space="preserve">
+    <value>Im Systembrowser öffnen</value>
+  </data>
+  <data name="PageRestartedBody" xml:space="preserve">
+    <value>Die Seite wurde unerwartet beendet und neu gestartet. Cookies und gespeicherte Websitedaten bleiben erhalten, aber nicht gespeicherte Formulareingaben und andere Seitenzustände gingen verloren.</value>
+  </data>
+  <data name="PageRestartedTitle" xml:space="preserve">
+    <value>Seite neu gestartet</value>
+  </data>
+  <data name="PageStoppedBody" xml:space="preserve">
+    <value>Der Browser konnte die Seite nicht neu starten. Nicht gespeicherte Seitenzustände gingen verloren.</value>
+  </data>
+  <data name="PageStoppedTitle" xml:space="preserve">
+    <value>Seite beendet</value>
+  </data>
+  <data name="PanelClosed" xml:space="preserve">
+    <value>Dieses Browser-Panel wurde geschlossen. Öffnen Sie ein neues Browser-Panel und versuchen Sie es erneut.</value>
+  </data>
+  <data name="PanelStatusDescription" xml:space="preserve">
+    <value>Browser: {status}</value>
+  </data>
+  <data name="PermissionAny" xml:space="preserve">
+    <value>eine Browser-Berechtigung</value>
+  </data>
+  <data name="PermissionCamera" xml:space="preserve">
+    <value>die Kamera</value>
+  </data>
+  <data name="PermissionClipboard" xml:space="preserve">
+    <value>die Zwischenablage</value>
+  </data>
+  <data name="PermissionDeniedBody" xml:space="preserve">
+    <value>{origin} wollte {permissions} verwenden. Asura hat dies nicht erlaubt.</value>
+  </data>
+  <data name="PermissionDeniedTitle" xml:space="preserve">
+    <value>Berechtigung verweigert</value>
+  </data>
+  <data name="PermissionDevice" xml:space="preserve">
+    <value>ein verbundenes Gerät</value>
+  </data>
+  <data name="PermissionFileSystem" xml:space="preserve">
+    <value>Dateien auf diesem Computer</value>
+  </data>
+  <data name="PermissionLocation" xml:space="preserve">
+    <value>Ihren Standort</value>
+  </data>
+  <data name="PermissionMicrophone" xml:space="preserve">
+    <value>das Mikrofon</value>
+  </data>
+  <data name="PermissionNotifications" xml:space="preserve">
+    <value>Benachrichtigungen</value>
+  </data>
+  <data name="PermissionOther" xml:space="preserve">
+    <value>eine andere Browser-Funktion</value>
+  </data>
+  <data name="PermissionScreenCapture" xml:space="preserve">
+    <value>die Bildschirmaufnahme</value>
+  </data>
+  <data name="PermissionStorage" xml:space="preserve">
+    <value>den Website-Speicher</value>
+  </data>
+  <data name="PersistenceDurable" xml:space="preserve">
+    <value>Verschlüsselte Sitzung, wird zwischen Starts wiederhergestellt</value>
+  </data>
+  <data name="PersistencePrivate" xml:space="preserve">
+    <value>Private Sitzung, wird beim Schließen des Panels verworfen</value>
+  </data>
+  <data name="PersistenceUnsupported" xml:space="preserve">
+    <value>Nicht unterstützte Richtlinie</value>
+  </data>
+  <data name="PinnedProfileLabel" xml:space="preserve">
+    <value>Profil: {profile}</value>
+  </data>
+  <data name="PinnedProfileName" xml:space="preserve">
+    <value>Angeheftetes Browserprofil</value>
+  </data>
+  <data name="PopupClose" xml:space="preserve">
+    <value>Pop-up schließen</value>
+  </data>
+  <data name="PopupOrigin" xml:space="preserve">
+    <value>Pop-up · {origin}</value>
+  </data>
+  <data name="PreviousFindMatchName" xml:space="preserve">
+    <value>Vorheriger Suchtreffer</value>
+  </data>
+  <data name="PreviousMatchTooltip" xml:space="preserve">
+    <value>Vorheriger Treffer</value>
+  </data>
+  <data name="PrivatePanelsOwnContext" xml:space="preserve">
+    <value>Jedes private Panel verwendet eine eigene Sitzung im Arbeitsspeicher. Schließen Sie das Panel, um dessen Cookies, Cache und Websitedaten zu löschen.</value>
+  </data>
+  <data name="PrivateProfileCreated" xml:space="preserve">
+    <value>Privates Browserprofil erstellt. Seine Sitzung wird beim Schließen des Panels verworfen.</value>
+  </data>
+  <data name="ProcessStoppedUnexpectedly" xml:space="preserve">
+    <value>Der eingebettete Browser-Prozess wurde unerwartet beendet.</value>
+  </data>
+  <data name="ProfileChoiceDurable" xml:space="preserve">
+    <value>Verschlüsselte Sitzung, zwischen Starts wiederhergestellt</value>
+  </data>
+  <data name="ProfileChoicePrivate" xml:space="preserve">
+    <value>Privat für dieses neue Browser-Panel</value>
+  </data>
+  <data name="ProfileChoiceUnsupported" xml:space="preserve">
+    <value>Nicht unterstützte Browser-Richtlinie</value>
+  </data>
+  <data name="ProfileCreated" xml:space="preserve">
+    <value>Browserprofil erstellt. Seine Sitzung wird aus dem verschlüsselten Speicher wiederhergestellt.</value>
+  </data>
+  <data name="ProfileDataState" xml:space="preserve">
+    <value>{sessions, plural, one {# geöffnete Browsersitzung} other {# geöffnete Browsersitzungen}}, {panels, plural, one {# Panel verwendet es} other {# Panels verwenden es}}, {bytes, plural, one {# verschlüsseltes Byte} other {# verschlüsselte Bytes}} zwischen Starts gespeichert.</value>
+  </data>
+  <data name="ProfileDeleted" xml:space="preserve">
+    <value>Metadaten des Browserprofils gelöscht. Geöffnete Panels behalten ihre angeheftete Revision, bis sie geschlossen werden.</value>
+  </data>
+  <data name="ProfileDeletedSecretKept" xml:space="preserve">
+    <value>Das Browserprofil wurde gelöscht, aber sein altes Passwort konnte nicht aus {store} entfernt werden. Löschen Sie es unter Einstellungen › Sicherheit &amp; Geheimnisse.</value>
+  </data>
+  <data name="ProfileDisabled" xml:space="preserve">
+    <value>Browserprofil deaktiviert. Geöffnete Panels behalten ihre angeheftete Revision.</value>
+  </data>
+  <data name="ProfileEnabled" xml:space="preserve">
+    <value>Browserprofil für neue Panels aktiviert.</value>
+  </data>
+  <data name="ProfileGone" xml:space="preserve">
+    <value>Dieses Browserprofil existiert nicht mehr.</value>
+  </data>
+  <data name="ProfileIsolatedWorkspace" xml:space="preserve">
+    <value>{profile} · Isolierter Arbeitsbereich</value>
+  </data>
+  <data name="ProfileNameInvalid" xml:space="preserve">
+    <value>{max, plural, one {Geben Sie einen Profilnamen mit bis zu # Zeichen ohne Zeilenumbrüche ein und erstellen Sie es erneut.} other {Geben Sie einen Profilnamen mit bis zu # Zeichen ohne Zeilenumbrüche ein und erstellen Sie es erneut.}}</value>
+  </data>
+  <data name="ProfilePinDisabled" xml:space="preserve">
+    <value>Das Browserprofil „{name}“ ist deaktiviert. Aktivieren Sie es oder wählen Sie ein anderes Profil und öffnen Sie dieses Panel erneut.</value>
+  </data>
+  <data name="ProfilePinMissing" xml:space="preserve">
+    <value>Das ausgewählte Browserprofil existiert nicht mehr. Wählen Sie in den Browser-Einstellungen ein anderes Profil und öffnen Sie dieses Panel erneut.</value>
+  </data>
+  <data name="RecoveringFromSnapshot" xml:space="preserve">
+    <value>Der eingebettete Browser-Renderer wird nach einer Zeitüberschreitung beim Dokument-Snapshot wiederhergestellt.</value>
+  </data>
+  <data name="ReloadNotReady" xml:space="preserve">
+    <value>Der Browser kann erst neu laden, wenn sein nativer Renderer bereit ist.</value>
+  </data>
+  <data name="ReloadPage" xml:space="preserve">
+    <value>Seite neu laden</value>
+  </data>
+  <data name="ReloadPageName" xml:space="preserve">
+    <value>Seite neu laden</value>
+  </data>
+  <data name="ReloadTooltip" xml:space="preserve">
+    <value>Neu laden</value>
+  </data>
+  <data name="RendererDetached" xml:space="preserve">
+    <value>Der Browser-Renderer ist getrennt.</value>
+  </data>
+  <data name="RendererFailed" xml:space="preserve">
+    <value>Der Browser-Renderer ist fehlgeschlagen.</value>
+  </data>
+  <data name="RestartAsura" xml:space="preserve">
+    <value>Asura neu starten</value>
+  </data>
+  <data name="Retrying" xml:space="preserve">
+    <value>Wird erneut versucht…</value>
+  </data>
+  <data name="RouteDirect" xml:space="preserve">
+    <value>Direkt</value>
+  </data>
+  <data name="RouteSsh" xml:space="preserve">
+    <value>SSH · {connection}</value>
+  </data>
+  <data name="RouteWorkspaceNetwork" xml:space="preserve">
+    <value>Arbeitsbereichsnetzwerk · {route}</value>
+  </data>
+  <data name="RunRecoveryActionName" xml:space="preserve">
+    <value>Browser-Wiederherstellungsaktion ausführen</value>
+  </data>
+  <data name="SandboxHelperNotSetUp" xml:space="preserve">
+    <value>Der Sandbox-Helper des Browsers ist nicht eingerichtet und dieses System erlaubt keine unprivilegierten User-Namespaces. Setzen Sie den Eigentümer von {path} auf root mit Modus 4755 oder erlauben Sie User-Namespaces für Asura; beide Anleitungen finden Sie im Linux-Abschnitt der README.</value>
+  </data>
+  <data name="SandboxNoUserNamespaces" xml:space="preserve">
+    <value>Der Browser benötigt unprivilegierte User-Namespaces, die dieses System nicht erlaubt. Installieren Sie stattdessen das .deb- oder .rpm-Paket oder erlauben Sie User-Namespaces für Asura; beide Anleitungen finden Sie im Linux-Abschnitt der README.</value>
+  </data>
+  <data name="SandboxRunningAsRoot" xml:space="preserve">
+    <value>Der Browser kann nicht ausgeführt werden, während Asura als root läuft. Starten Sie Asura als regulärer Benutzer.</value>
+  </data>
+  <data name="SessionClosed" xml:space="preserve">
+    <value>Die Browsersitzung ist geschlossen.</value>
+  </data>
+  <data name="SessionStatusName" xml:space="preserve">
+    <value>Status der Browsersitzung</value>
+  </data>
+  <data name="SharingPerWorkspace" xml:space="preserve">
+    <value>Nach Arbeitsbereich trennen</value>
+  </data>
+  <data name="SharingPerWorkspaceDescription" xml:space="preserve">
+    <value>Legacy-Standardpanels behalten für jeden Arbeitsbereich eine eigene verschlüsselte Browsersitzung.</value>
+  </data>
+  <data name="SharingShared" xml:space="preserve">
+    <value>Über Arbeitsbereiche hinweg teilen</value>
+  </data>
+  <data name="SharingSharedDescription" xml:space="preserve">
+    <value>Legacy-Standardpanels teilen sich eine verschlüsselte Browsersitzung.</value>
+  </data>
+  <data name="SocksProxyUnsupported" xml:space="preserve">
+    <value>Dieser Browser kann keinen SOCKS-Proxy verwenden. Wählen Sie eine andere Route.</value>
+  </data>
+  <data name="StartFailed" xml:space="preserve">
+    <value>Asura konnte den Browser über diese Verbindung nicht starten. Versuchen Sie es erneut oder wählen Sie eine andere Verbindung im Verbindungsmenü.</value>
+  </data>
+  <data name="StartTimedOut" xml:space="preserve">
+    <value>Der Browser konnte nicht rechtzeitig gestartet werden. Versuchen Sie es erneut oder wählen Sie eine andere Verbindung im Verbindungsmenü.</value>
+  </data>
+  <data name="StartingBrowser" xml:space="preserve">
+    <value>Browser wird gestartet …</value>
+  </data>
+  <data name="StartupClosing" xml:space="preserve">
+    <value>Der Browser wird geschlossen.</value>
+  </data>
+  <data name="StartupCouldNotStart" xml:space="preserve">
+    <value>Der Browser konnte nicht gestartet werden.</value>
+  </data>
+  <data name="StartupCouldNotStartRestart" xml:space="preserve">
+    <value>Der Browser konnte nicht gestartet werden. Sie können die anderen Tools verwenden und Asura neu starten, um es mit dem Browser erneut zu versuchen.</value>
+  </data>
+  <data name="StartupFailedTitle" xml:space="preserve">
+    <value>Browserstart fehlgeschlagen</value>
+  </data>
+  <data name="StartupProfileRecoveryUnfinished" xml:space="preserve">
+    <value>Die Wiederherstellung des Browserprofils ist noch nicht abgeschlossen.</value>
+  </data>
+  <data name="StartupSavedDataUnavailable" xml:space="preserve">
+    <value>Gespeicherte Browserdaten sind nicht verfügbar.</value>
+  </data>
+  <data name="StartupSessionsNeedRecovery" xml:space="preserve">
+    <value>Gespeicherte Browsersitzungen müssen wiederhergestellt werden. Versuchen Sie es mit dem Browser erneut, sobald dieser Arbeitsbereich vollständig geöffnet wurde.</value>
+  </data>
+  <data name="StartupStarting" xml:space="preserve">
+    <value>Der Browser wird gestartet. Versuchen Sie erneut, dieses Panel zu öffnen.</value>
+  </data>
+  <data name="StartupStillUnavailable" xml:space="preserve">
+    <value>Der Browser ist weiterhin nicht verfügbar. Sie können die anderen Tools verwenden und es erneut versuchen.</value>
+  </data>
+  <data name="StartupUnavailableRetry" xml:space="preserve">
+    <value>Der Browser ist nicht verfügbar. Sie können die anderen Tools verwenden und es erneut versuchen, nachdem Sie den verfügbaren Speicherplatz überprüft haben.</value>
+  </data>
+  <data name="StartupWebsiteDataNotRestored" xml:space="preserve">
+    <value>Gespeicherte Websitedaten konnten nicht wiederhergestellt werden. Möglicherweise müssen Sie sich erneut anmelden.</value>
+  </data>
+  <data name="StatusBlocked" xml:space="preserve">
+    <value>Blockiert</value>
+  </data>
+  <data name="StatusFailed" xml:space="preserve">
+    <value>Fehlgeschlagen</value>
+  </data>
+  <data name="StatusOffline" xml:space="preserve">
+    <value>Offline</value>
+  </data>
+  <data name="StatusProcessStopped" xml:space="preserve">
+    <value>Prozess gestoppt</value>
+  </data>
+  <data name="StatusStarting" xml:space="preserve">
+    <value>Wird gestartet</value>
+  </data>
+  <data name="StatusStopped" xml:space="preserve">
+    <value>Gestoppt</value>
+  </data>
+  <data name="StatusTimedOut" xml:space="preserve">
+    <value>Zeitüberschreitung</value>
+  </data>
+  <data name="StatusWaiting" xml:space="preserve">
+    <value>Wartet</value>
+  </data>
+  <data name="StopLoadingPageName" xml:space="preserve">
+    <value>Laden der Seite stoppen</value>
+  </data>
+  <data name="StopLoadingTooltip" xml:space="preserve">
+    <value>Laden stoppen</value>
+  </data>
+  <data name="StopNotReady" xml:space="preserve">
+    <value>Der Browser kann nicht gestoppt werden, bevor sein nativer Renderer bereit ist.</value>
+  </data>
+  <data name="SurfaceDisposedBeforeNavigation" xml:space="preserve">
+    <value>Die eingebettete Browser-Oberfläche wurde freigegeben, bevor die Navigation abgeschlossen war.</value>
+  </data>
+  <data name="SurfaceHelpText" xml:space="preserve">
+    <value>Eingebetteter Chromium-Inhalt für das aktive Browser-Panel.</value>
+  </data>
+  <data name="SystemBrowserFailed" xml:space="preserve">
+    <value>Der Systembrowser konnte nicht geöffnet werden.</value>
+  </data>
+  <data name="SystemBrowserNeedsWebPage" xml:space="preserve">
+    <value>Navigieren Sie in diesem Panel zu einer HTTP- oder HTTPS-Seite, bevor Sie sie im Systembrowser öffnen.</value>
+  </data>
+  <data name="UnavailableHeading" xml:space="preserve">
+    <value>Browser nicht verfügbar</value>
+  </data>
+  <data name="WaitingForBrowserStart" xml:space="preserve">
+    <value>Warten auf den Browserstart …</value>
+  </data>
+  <data name="WebBrowserHelp" xml:space="preserve">
+    <value>Webinhalt für dieses Browser-Panel.</value>
+  </data>
+  <data name="WebBrowserName" xml:space="preserve">
+    <value>Webbrowser</value>
+  </data>
+</root>

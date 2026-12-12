@@ -1,0 +1,2691 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="AccessControlExecuteColumn" xml:space="preserve">
+    <value>執行</value>
+  </data>
+  <data name="AccessControlPrivilegeColumn" xml:space="preserve">
+    <value>權限</value>
+  </data>
+  <data name="AccessListOn" xml:space="preserve">
+    <value>{connection} 的存取控制清單</value>
+  </data>
+  <data name="AccessReadOnlyReason" xml:space="preserve">
+    <value>此連線會回報誰擁有存取權，但無法在此處變更。</value>
+  </data>
+  <data name="AccountCanRunName" xml:space="preserve">
+    <value>{name} 可執行此項目</value>
+  </data>
+  <data name="ActionCopyDescription" xml:space="preserve">
+    <value>複製選取的項目以貼到其他資料夾</value>
+  </data>
+  <data name="ActionCopyNameDescription" xml:space="preserve">
+    <value>複製選取項目的名稱</value>
+  </data>
+  <data name="ActionCopyPath" xml:space="preserve">
+    <value>複製路徑</value>
+  </data>
+  <data name="ActionCopyPathDescription" xml:space="preserve">
+    <value>複製選取項目的路徑</value>
+  </data>
+  <data name="ActionCutDescription" xml:space="preserve">
+    <value>剪下選取的項目以移至其他資料夾</value>
+  </data>
+  <data name="ActionDelete" xml:space="preserve">
+    <value>刪除…</value>
+  </data>
+  <data name="ActionDeleteDescription" xml:space="preserve">
+    <value>永久刪除選取的項目</value>
+  </data>
+  <data name="ActionDownload" xml:space="preserve">
+    <value>下載…</value>
+  </data>
+  <data name="ActionDownloadDescription" xml:space="preserve">
+    <value>將選取的項目下載至資料夾</value>
+  </data>
+  <data name="ActionMoveToTrash" xml:space="preserve">
+    <value>移至垃圾桶</value>
+  </data>
+  <data name="ActionMoveToTrashDescription" xml:space="preserve">
+    <value>將選取的項目移至垃圾桶</value>
+  </data>
+  <data name="ActionNewFolder" xml:space="preserve">
+    <value>新增資料夾…</value>
+  </data>
+  <data name="ActionNewFolderDescription" xml:space="preserve">
+    <value>在此建立資料夾</value>
+  </data>
+  <data name="ActionOpenDescription" xml:space="preserve">
+    <value>開啟選取的項目</value>
+  </data>
+  <data name="ActionOpenExternally" xml:space="preserve">
+    <value>使用預設應用程式開啟</value>
+  </data>
+  <data name="ActionOpenExternallyDescription" xml:space="preserve">
+    <value>在預設應用程式中開啟選取的檔案</value>
+  </data>
+  <data name="ActionPasteDescription" xml:space="preserve">
+    <value>將複製或剪下的項目貼到此資料夾</value>
+  </data>
+  <data name="ActionPermissions" xml:space="preserve">
+    <value>權限…</value>
+  </data>
+  <data name="ActionPermissionsDescription" xml:space="preserve">
+    <value>顯示誰可以讀取或變更選取的項目</value>
+  </data>
+  <data name="ActionRefreshDescription" xml:space="preserve">
+    <value>重新讀取此資料夾</value>
+  </data>
+  <data name="ActionRename" xml:space="preserve">
+    <value>重新命名…</value>
+  </data>
+  <data name="ActionRenameDescription" xml:space="preserve">
+    <value>重新命名選取的項目</value>
+  </data>
+  <data name="ActionTransfer" xml:space="preserve">
+    <value>傳輸…</value>
+  </data>
+  <data name="ActionTransferDescription" xml:space="preserve">
+    <value>傳輸選取的項目</value>
+  </data>
+  <data name="ActionUpload" xml:space="preserve">
+    <value>上傳…</value>
+  </data>
+  <data name="ActionUploadDescription" xml:space="preserve">
+    <value>從此電腦上傳檔案</value>
+  </data>
+  <data name="AdapterLoaded" xml:space="preserve">
+    <value>配接器已載入；認證資訊只會在使用該提供者時解析。</value>
+  </data>
+  <data name="AddProviderFirst" xml:space="preserve">
+    <value>開啟「檔案」面板前，請先新增檔案提供者設定檔。</value>
+  </data>
+  <data name="ApplyPermissionChangesName" xml:space="preserve">
+    <value>套用權限變更</value>
+  </data>
+  <data name="ArchiveFileCount" xml:space="preserve">
+    <value>{count, plural, other {# 個檔案}}</value>
+  </data>
+  <data name="ArchivePageSummary" xml:space="preserve">
+    <value>第 {page, number} 頁 · {summary}</value>
+  </data>
+  <data name="ArchivePermissionDenied" xml:space="preserve">
+    <value>您沒有讀取此封存檔的權限。</value>
+  </data>
+  <data name="ArchivePreviewUnavailable" xml:space="preserve">
+    <value>此電腦無法使用封存檔預覽。</value>
+  </data>
+  <data name="ArchiveReadFailed" xml:space="preserve">
+    <value>Asura 無法讀取此封存檔。它可能已損毀或已變更，請再試一次。</value>
+  </data>
+  <data name="ArchiveSummaryUnpacked" xml:space="preserve">
+    <value>{files}，解壓縮後 {size}</value>
+  </data>
+  <data name="ArchiveUnreadable" xml:space="preserve">
+    <value>Asura 無法將此檔案作為封存檔讀取。它可能已損毀，或採用 Asura 不支援的格式。</value>
+  </data>
+  <data name="AutoPreviewName" xml:space="preserve">
+    <value>自動預覽低於大小閾值的檔案</value>
+  </data>
+  <data name="AutoPreviewThreshold" xml:space="preserve">
+    <value>自動預覽 &lt; {size} 的檔案</value>
+  </data>
+  <data name="BrowserPreviewFailed" xml:space="preserve">
+    <value>無法啟動瀏覽器預覽。</value>
+  </data>
+  <data name="BucketNameRequired" xml:space="preserve">
+    <value>必須填寫儲存貯體名稱。</value>
+  </data>
+  <data name="CannotCreateFolderHere" xml:space="preserve">
+    <value>您無法在此建立資料夾，請選擇其他位置。</value>
+  </data>
+  <data name="CannotUploadHere" xml:space="preserve">
+    <value>您無法在此上傳檔案，請選擇其他位置。</value>
+  </data>
+  <data name="CatalogPanelProviderMissing" xml:space="preserve">
+    <value>有面板使用了已不存在的檔案提供者，請為其選擇其他檔案提供者。</value>
+  </data>
+  <data name="CatalogSftpNeedsSsh" xml:space="preserve">
+    <value>SFTP 檔案提供者需要 SSH 連線。請先選擇一個連線，然後再儲存。</value>
+  </data>
+  <data name="ChooseAnotherLocation" xml:space="preserve">
+    <value>請選擇其他位置。</value>
+  </data>
+  <data name="ChooseDeletableItem" xml:space="preserve">
+    <value>請選擇此提供者可刪除的項目。</value>
+  </data>
+  <data name="ChooseProviderFirst" xml:space="preserve">
+    <value>請先選擇檔案提供者設定檔。</value>
+  </data>
+  <data name="ChooseRegularFileForDownload" xml:space="preserve">
+    <value>建立下載項目之前，請先選擇一般檔案。</value>
+  </data>
+  <data name="ChooseRenamableItem" xml:space="preserve">
+    <value>請選擇此提供者可重新命名的項目。</value>
+  </data>
+  <data name="ChooseSftpConnection" xml:space="preserve">
+    <value>選擇 SFTP 要使用的 SSH 連線。</value>
+  </data>
+  <data name="ChooseSmbCredential" xml:space="preserve">
+    <value>選擇包含 SMB 密碼的已儲存認證資訊。</value>
+  </data>
+  <data name="ChooseTransferSource" xml:space="preserve">
+    <value>建立傳輸之前，請先選擇檔案或資料夾。</value>
+  </data>
+  <data name="ChooseTrashableItem" xml:space="preserve">
+    <value>請選擇可移至垃圾桶的項目。</value>
+  </data>
+  <data name="ClearFilterAction" xml:space="preserve">
+    <value>清除或變更篩選條件以檢視此位置的項目。</value>
+  </data>
+  <data name="ClosePanel" xml:space="preserve">
+    <value>關閉「檔案」面板</value>
+  </data>
+  <data name="CompareFingerprints" xml:space="preserve">
+    <value>明確取代信任的金鑰之前，請先比對兩組指紋。</value>
+  </data>
+  <data name="ConfirmFingerprint" xml:space="preserve">
+    <value>接受此指紋之前，請透過其他受信任的管道加以確認。</value>
+  </data>
+  <data name="ConflictKeepBoth" xml:space="preserve">
+    <value>保留兩者</value>
+  </data>
+  <data name="ConflictReplace" xml:space="preserve">
+    <value>取代</value>
+  </data>
+  <data name="ConflictSkip" xml:space="preserve">
+    <value>略過此項目</value>
+  </data>
+  <data name="ConflictStop" xml:space="preserve">
+    <value>停止傳輸</value>
+  </data>
+  <data name="ConnectedTo" xml:space="preserve">
+    <value>已連線至 {connection}</value>
+  </data>
+  <data name="ConnectingToStatus" xml:space="preserve">
+    <value>正在連線至 {connection}</value>
+  </data>
+  <data name="ConnectionGone" xml:space="preserve">
+    <value>該檔案連線已不存在。</value>
+  </data>
+  <data name="ConnectionTrustChanged" xml:space="preserve">
+    <value>{detail} 連線信任狀態已變更；請重新執行測試。</value>
+  </data>
+  <data name="ConnectionUnavailable" xml:space="preserve">
+    <value>{connection} 無法使用</value>
+  </data>
+  <data name="ConnectionsUnavailable" xml:space="preserve">
+    <value>此版本的 Asura 無法使用檔案連線。</value>
+  </data>
+  <data name="DatabaseOpenFailed" xml:space="preserve">
+    <value>Asura 無法開啟資料庫。它可能已損毀或正在使用中。</value>
+  </data>
+  <data name="DatabasePreviewReadOnly" xml:space="preserve">
+    <value>資料庫檔案預覽為唯讀。</value>
+  </data>
+  <data name="DatabasePreviewUnavailable" xml:space="preserve">
+    <value>此版本的 Asura 無法使用資料庫預覽。</value>
+  </data>
+  <data name="DestinationCannotHold" xml:space="preserve">
+    <value>此目的地無法容納檔案或資料夾，請選擇其他目的地。</value>
+  </data>
+  <data name="DestinationCannotHoldItem" xml:space="preserve">
+    <value>該目的地無法容納此類項目，請選擇其他目的地。</value>
+  </data>
+  <data name="DestinationIsItself" xml:space="preserve">
+    <value>目的地就是該項目本身，請選擇其他目的地。</value>
+  </data>
+  <data name="DownloadAndPreviewName" xml:space="preserve">
+    <value>下載此檔案並預覽</value>
+  </data>
+  <data name="DownloadAndPreviewTooltip" xml:space="preserve">
+    <value>下載並預覽（空白鍵）</value>
+  </data>
+  <data name="DownloadItemsToFolder" xml:space="preserve">
+    <value>{count, plural, other {將 # 個項目下載至資料夾}}</value>
+  </data>
+  <data name="DownloadNamedToFolder" xml:space="preserve">
+    <value>將「{name}」下載至資料夾</value>
+  </data>
+  <data name="DownloadPickerTitle" xml:space="preserve">
+    <value>下載至資料夾</value>
+  </data>
+  <data name="DownloadSelectedItems" xml:space="preserve">
+    <value>下載選取的項目</value>
+  </data>
+  <data name="DragFrom" xml:space="preserve">
+    <value>來自 {source}</value>
+  </data>
+  <data name="DropFolderOutsideDestination" xml:space="preserve">
+    <value>拖放的資料夾不屬於選取的目的地。</value>
+  </data>
+  <data name="EditConnectionTitle" xml:space="preserve">
+    <value>編輯檔案連線</value>
+  </data>
+  <data name="EditableLocationName" xml:space="preserve">
+    <value>可編輯的檔案位置</value>
+  </data>
+  <data name="EmptyLocationBody" xml:space="preserve">
+    <value>此處未儲存任何檔案或資料夾。</value>
+  </data>
+  <data name="EmptyLocationCreateAction" xml:space="preserve">
+    <value>在此建立資料夾，或選擇其他位置。</value>
+  </data>
+  <data name="EmptyLocationName" xml:space="preserve">
+    <value>「檔案」空白位置</value>
+  </data>
+  <data name="EnterName" xml:space="preserve">
+    <value>請輸入名稱。</value>
+  </data>
+  <data name="EntriesCompactListName" xml:space="preserve">
+    <value>檔案與資料夾，精簡清單</value>
+  </data>
+  <data name="EntriesGridName" xml:space="preserve">
+    <value>檔案與資料夾，格線</value>
+  </data>
+  <data name="EntriesListName" xml:space="preserve">
+    <value>檔案與資料夾</value>
+  </data>
+  <data name="EnvironmentCommandFailed" xml:space="preserve">
+    <value>工作區環境無法完成檔案作業。</value>
+  </data>
+  <data name="EnvironmentInvalidMetadata" xml:space="preserve">
+    <value>環境傳回無效的檔案中繼資料。</value>
+  </data>
+  <data name="EnvironmentOutsideLocation" xml:space="preserve">
+    <value>此位置不屬於工作區環境。</value>
+  </data>
+  <data name="EnvironmentPreviewFailed" xml:space="preserve">
+    <value>無法從工作區環境讀取檔案。</value>
+  </data>
+  <data name="EnvironmentRootFixed" xml:space="preserve">
+    <value>無法變更工作區環境的根目錄。</value>
+  </data>
+  <data name="FallbackThisProvider" xml:space="preserve">
+    <value>此提供者</value>
+  </data>
+  <data name="FileAccessControlUnsupported" xml:space="preserve">
+    <value>此連線未說明誰可以讀取或變更其檔案。</value>
+  </data>
+  <data name="FileBackendListingExpired" xml:space="preserve">
+    <value>連線關閉時檔案清單已過期。請重新整理資料夾以繼續。</value>
+  </data>
+  <data name="FileBackendListingStale" xml:space="preserve">
+    <value>此檔案清單屬於較早的連線。請重新整理資料夾以繼續。</value>
+  </data>
+  <data name="FileBackendMutationUnconfirmed" xml:space="preserve">
+    <value>檔案後端在確認變更前已停止。變更可能已經完成，請先重新整理並確認後再試一次。</value>
+  </data>
+  <data name="FileBackendReadFailed" xml:space="preserve">
+    <value>檔案後端無法完成讀取作業。</value>
+  </data>
+  <data name="FileBrowserViewModeDetails" xml:space="preserve">
+    <value>詳細資料</value>
+  </data>
+  <data name="FileBrowserViewModeGrid" xml:space="preserve">
+    <value>格線</value>
+  </data>
+  <data name="FileBrowserViewModeList" xml:space="preserve">
+    <value>清單</value>
+  </data>
+  <data name="FileCountOrNone" xml:space="preserve">
+    <value>{count, plural, =0 {沒有檔案} other {# 個檔案}}</value>
+  </data>
+  <data name="FileEntrySortDirectionAscending" xml:space="preserve">
+    <value>遞增</value>
+  </data>
+  <data name="FileEntrySortDirectionDescending" xml:space="preserve">
+    <value>遞減</value>
+  </data>
+  <data name="FileEntrySortFieldKind" xml:space="preserve">
+    <value>種類</value>
+  </data>
+  <data name="FileEntrySortFieldModified" xml:space="preserve">
+    <value>修改時間</value>
+  </data>
+  <data name="FileEntrySortFieldName" xml:space="preserve">
+    <value>名稱</value>
+  </data>
+  <data name="FileEntrySortFieldSize" xml:space="preserve">
+    <value>大小</value>
+  </data>
+  <data name="FileKindAacAudio" xml:space="preserve">
+    <value>AAC 音訊</value>
+  </data>
+  <data name="FileKindAiffAudio" xml:space="preserve">
+    <value>AIFF 音訊</value>
+  </data>
+  <data name="FileKindAviVideo" xml:space="preserve">
+    <value>AVI 視訊</value>
+  </data>
+  <data name="FileKindBinaryData" xml:space="preserve">
+    <value>二進位資料</value>
+  </data>
+  <data name="FileKindBmpImage" xml:space="preserve">
+    <value>BMP 影像</value>
+  </data>
+  <data name="FileKindByExtension" xml:space="preserve">
+    <value>{extension} 檔案</value>
+  </data>
+  <data name="FileKindBzip2Archive" xml:space="preserve">
+    <value>Bzip2 封存檔</value>
+  </data>
+  <data name="FileKindCSharpSource" xml:space="preserve">
+    <value>C# 原始碼</value>
+  </data>
+  <data name="FileKindCSource" xml:space="preserve">
+    <value>C 原始碼</value>
+  </data>
+  <data name="FileKindCppSource" xml:space="preserve">
+    <value>C++ 原始碼</value>
+  </data>
+  <data name="FileKindCssStyleSheet" xml:space="preserve">
+    <value>CSS 樣式表</value>
+  </data>
+  <data name="FileKindCsvDocument" xml:space="preserve">
+    <value>CSV 文件</value>
+  </data>
+  <data name="FileKindDiskImage" xml:space="preserve">
+    <value>磁碟映像檔</value>
+  </data>
+  <data name="FileKindDocument" xml:space="preserve">
+    <value>文件</value>
+  </data>
+  <data name="FileKindDynamicLibrary" xml:space="preserve">
+    <value>動態程式庫</value>
+  </data>
+  <data name="FileKindExcelSpreadsheet" xml:space="preserve">
+    <value>Excel 試算表</value>
+  </data>
+  <data name="FileKindExecutable" xml:space="preserve">
+    <value>執行檔</value>
+  </data>
+  <data name="FileKindFigmaDocument" xml:space="preserve">
+    <value>Figma 文件</value>
+  </data>
+  <data name="FileKindFlacAudio" xml:space="preserve">
+    <value>FLAC 音訊</value>
+  </data>
+  <data name="FileKindGifImage" xml:space="preserve">
+    <value>GIF 影像</value>
+  </data>
+  <data name="FileKindGimpImage" xml:space="preserve">
+    <value>GIMP 影像</value>
+  </data>
+  <data name="FileKindGitPack" xml:space="preserve">
+    <value>Git 封包檔</value>
+  </data>
+  <data name="FileKindGoSource" xml:space="preserve">
+    <value>Go 原始碼</value>
+  </data>
+  <data name="FileKindGzipArchive" xml:space="preserve">
+    <value>Gzip 封存檔</value>
+  </data>
+  <data name="FileKindGzippedTarArchive" xml:space="preserve">
+    <value>Gzip 壓縮的 Tar 封存檔</value>
+  </data>
+  <data name="FileKindHeicImage" xml:space="preserve">
+    <value>HEIC 影像</value>
+  </data>
+  <data name="FileKindHtmlDocument" xml:space="preserve">
+    <value>HTML 文件</value>
+  </data>
+  <data name="FileKindIcon" xml:space="preserve">
+    <value>圖示</value>
+  </data>
+  <data name="FileKindIllustratorDocument" xml:space="preserve">
+    <value>Illustrator 文件</value>
+  </data>
+  <data name="FileKindJavaArchive" xml:space="preserve">
+    <value>Java 封存檔</value>
+  </data>
+  <data name="FileKindJavaScript" xml:space="preserve">
+    <value>JavaScript</value>
+  </data>
+  <data name="FileKindJavaSource" xml:space="preserve">
+    <value>Java 原始碼</value>
+  </data>
+  <data name="FileKindJpegImage" xml:space="preserve">
+    <value>JPEG 影像</value>
+  </data>
+  <data name="FileKindJsonDocument" xml:space="preserve">
+    <value>JSON 文件</value>
+  </data>
+  <data name="FileKindMSBuildProject" xml:space="preserve">
+    <value>MSBuild 專案</value>
+  </data>
+  <data name="FileKindMarkdownDocument" xml:space="preserve">
+    <value>Markdown 文件</value>
+  </data>
+  <data name="FileKindMatroskaVideo" xml:space="preserve">
+    <value>Matroska 視訊</value>
+  </data>
+  <data name="FileKindMp3Audio" xml:space="preserve">
+    <value>MP3 音訊</value>
+  </data>
+  <data name="FileKindMpeg4Movie" xml:space="preserve">
+    <value>MPEG-4 影片</value>
+  </data>
+  <data name="FileKindObjectFile" xml:space="preserve">
+    <value>目的檔</value>
+  </data>
+  <data name="FileKindObjectiveCSource" xml:space="preserve">
+    <value>Objective-C 原始碼</value>
+  </data>
+  <data name="FileKindOggAudio" xml:space="preserve">
+    <value>Ogg 音訊</value>
+  </data>
+  <data name="FileKindOpenDocumentSpreadsheet" xml:space="preserve">
+    <value>OpenDocument 試算表</value>
+  </data>
+  <data name="FileKindOpenDocumentText" xml:space="preserve">
+    <value>OpenDocument 文字文件</value>
+  </data>
+  <data name="FileKindOpenTypeFont" xml:space="preserve">
+    <value>OpenType 字型</value>
+  </data>
+  <data name="FileKindPdfDocument" xml:space="preserve">
+    <value>PDF 文件</value>
+  </data>
+  <data name="FileKindPhotoshopDocument" xml:space="preserve">
+    <value>Photoshop 文件</value>
+  </data>
+  <data name="FileKindPlainTextDocument" xml:space="preserve">
+    <value>純文字文件</value>
+  </data>
+  <data name="FileKindPngImage" xml:space="preserve">
+    <value>PNG 影像</value>
+  </data>
+  <data name="FileKindPowerPointPresentation" xml:space="preserve">
+    <value>PowerPoint 簡報</value>
+  </data>
+  <data name="FileKindPythonScript" xml:space="preserve">
+    <value>Python 指令碼</value>
+  </data>
+  <data name="FileKindQuickTimeMovie" xml:space="preserve">
+    <value>QuickTime 影片</value>
+  </data>
+  <data name="FileKindRarArchive" xml:space="preserve">
+    <value>RAR 封存檔</value>
+  </data>
+  <data name="FileKindRichTextDocument" xml:space="preserve">
+    <value>RTF 文件</value>
+  </data>
+  <data name="FileKindRustSource" xml:space="preserve">
+    <value>Rust 原始碼</value>
+  </data>
+  <data name="FileKindSQLiteDatabase" xml:space="preserve">
+    <value>SQLite 資料庫</value>
+  </data>
+  <data name="FileKindSevenZipArchive" xml:space="preserve">
+    <value>7-Zip 封存檔</value>
+  </data>
+  <data name="FileKindShellScript" xml:space="preserve">
+    <value>Shell 指令碼</value>
+  </data>
+  <data name="FileKindSketchDocument" xml:space="preserve">
+    <value>Sketch 文件</value>
+  </data>
+  <data name="FileKindSqlFile" xml:space="preserve">
+    <value>SQL 檔案</value>
+  </data>
+  <data name="FileKindStaticLibrary" xml:space="preserve">
+    <value>靜態程式庫</value>
+  </data>
+  <data name="FileKindSvgImage" xml:space="preserve">
+    <value>SVG 影像</value>
+  </data>
+  <data name="FileKindSwiftSource" xml:space="preserve">
+    <value>Swift 原始碼</value>
+  </data>
+  <data name="FileKindTarArchive" xml:space="preserve">
+    <value>Tar 封存檔</value>
+  </data>
+  <data name="FileKindTiffImage" xml:space="preserve">
+    <value>TIFF 影像</value>
+  </data>
+  <data name="FileKindTomlDocument" xml:space="preserve">
+    <value>TOML 文件</value>
+  </data>
+  <data name="FileKindTrueTypeFont" xml:space="preserve">
+    <value>TrueType 字型</value>
+  </data>
+  <data name="FileKindTsvDocument" xml:space="preserve">
+    <value>TSV 文件</value>
+  </data>
+  <data name="FileKindTypeScript" xml:space="preserve">
+    <value>TypeScript</value>
+  </data>
+  <data name="FileKindWavAudio" xml:space="preserve">
+    <value>WAV 音訊</value>
+  </data>
+  <data name="FileKindWebAssemblyModule" xml:space="preserve">
+    <value>WebAssembly 模組</value>
+  </data>
+  <data name="FileKindWebFont" xml:space="preserve">
+    <value>網頁字型</value>
+  </data>
+  <data name="FileKindWebMVideo" xml:space="preserve">
+    <value>WebM 視訊</value>
+  </data>
+  <data name="FileKindWebPImage" xml:space="preserve">
+    <value>WebP 影像</value>
+  </data>
+  <data name="FileKindWindowsMediaVideo" xml:space="preserve">
+    <value>Windows Media 視訊</value>
+  </data>
+  <data name="FileKindWordDocument" xml:space="preserve">
+    <value>Word 文件</value>
+  </data>
+  <data name="FileKindXmlDocument" xml:space="preserve">
+    <value>XML 文件</value>
+  </data>
+  <data name="FileKindXzArchive" xml:space="preserve">
+    <value>XZ 封存檔</value>
+  </data>
+  <data name="FileKindYamlDocument" xml:space="preserve">
+    <value>YAML 文件</value>
+  </data>
+  <data name="FileKindZipArchive" xml:space="preserve">
+    <value>ZIP 封存檔</value>
+  </data>
+  <data name="FileListContinuationRepeated" xml:space="preserve">
+    <value>檔案提供者在走訪該位置時重複了接續權杖。</value>
+  </data>
+  <data name="FileMutationUnsupported" xml:space="preserve">
+    <value>此連線不支援這項檔案作業。</value>
+  </data>
+  <data name="FileNameDialogSubtitle" xml:space="preserve">
+    <value>進行任何變更之前，該位置會先檢查名稱。</value>
+  </data>
+  <data name="FileOperationFailedTitle" xml:space="preserve">
+    <value>檔案作業失敗</value>
+  </data>
+  <data name="FilePreviewBinaryFile" xml:space="preserve">
+    <value>二進位檔案</value>
+  </data>
+  <data name="FilePreviewHexFirstPart" xml:space="preserve">
+    <value>檔案前 {size}</value>
+  </data>
+  <data name="FilePreviewNoPreview" xml:space="preserve">
+    <value>此類檔案無預覽</value>
+  </data>
+  <data name="FilterFolderName" xml:space="preserve">
+    <value>篩選此資料夾</value>
+  </data>
+  <data name="FilterWatermark" xml:space="preserve">
+    <value>篩選</value>
+  </data>
+  <data name="FolderIntoItself" xml:space="preserve">
+    <value>資料夾無法複製或移動到自身內部，請選擇其他目的地。</value>
+  </data>
+  <data name="FtpHostRequired" xml:space="preserve">
+    <value>必須填寫 FTP 主機。</value>
+  </data>
+  <data name="FtpSessionAdapterFailed" xml:space="preserve">
+    <value>FTP 配接器失敗。</value>
+  </data>
+  <data name="FtpSessionAmbiguousRejection" xml:space="preserve">
+    <value>FTP 伺服器模糊地拒絕了此檔案作業。</value>
+  </data>
+  <data name="FtpSessionAuthenticationFailed" xml:space="preserve">
+    <value>FTP 驗證失敗。</value>
+  </data>
+  <data name="FtpSessionAuthenticationRejected" xml:space="preserve">
+    <value>FTP 伺服器拒絕驗證。</value>
+  </data>
+  <data name="FtpSessionCertificateRejected" xml:space="preserve">
+    <value>FTPS 憑證遭到拒絕。</value>
+  </data>
+  <data name="FtpSessionCreateFolderFailed" xml:space="preserve">
+    <value>無法建立 FTP 資料夾。</value>
+  </data>
+  <data name="FtpSessionCredentialEncoding" xml:space="preserve">
+    <value>FTP 認證資訊與設定的控制通道編碼不相容。</value>
+  </data>
+  <data name="FtpSessionCredentialUnresolved" xml:space="preserve">
+    <value>無法解析 FTP 認證資訊。</value>
+  </data>
+  <data name="FtpSessionHandshakeFailed" xml:space="preserve">
+    <value>FTPS 交握失敗。</value>
+  </data>
+  <data name="FtpSessionNetworkFailed" xml:space="preserve">
+    <value>FTP 網路連線失敗。</value>
+  </data>
+  <data name="FtpSessionNoTls" xml:space="preserve">
+    <value>FTP 伺服器未建立所需的 TLS 傳輸。</value>
+  </data>
+  <data name="FtpSessionPathNotFound" xml:space="preserve">
+    <value>找不到 FTP 路徑。</value>
+  </data>
+  <data name="FtpSessionRangeOffset" xml:space="preserve">
+    <value>FTP 伺服器無法有效處理要求的範圍位移。</value>
+  </data>
+  <data name="FtpSessionRejected" xml:space="preserve">
+    <value>FTP 伺服器拒絕了此作業。</value>
+  </data>
+  <data name="FtpSessionRemoveFolderRefused" xml:space="preserve">
+    <value>FTP 伺服器拒絕移除空資料夾。</value>
+  </data>
+  <data name="FtpSessionScanLimit" xml:space="preserve">
+    <value>此 FTP 資料夾超過有限的中繼資料掃描上限。</value>
+  </data>
+  <data name="FtpSessionStreamFailed" xml:space="preserve">
+    <value>FTP 串流失敗。</value>
+  </data>
+  <data name="FtpSessionTemporaryRejection" xml:space="preserve">
+    <value>FTP 伺服器暫時拒絕了此作業。</value>
+  </data>
+  <data name="FtpSessionTimedOut" xml:space="preserve">
+    <value>FTP 作業逾時。</value>
+  </data>
+  <data name="FtpSessionTlsModeUnsupported" xml:space="preserve">
+    <value>FTP 伺服器不支援所需的 TLS 模式。</value>
+  </data>
+  <data name="FtpSessionUnsupported" xml:space="preserve">
+    <value>FTP 伺服器不支援此作業。</value>
+  </data>
+  <data name="HexBytesListName" xml:space="preserve">
+    <value>檔案位元組</value>
+  </data>
+  <data name="HostActionUnsupported" xml:space="preserve">
+    <value>此位置不支援該動作。</value>
+  </data>
+  <data name="HostCanceled" xml:space="preserve">
+    <value>檔案作業已取消。</value>
+  </data>
+  <data name="HostConnectionClosed" xml:space="preserve">
+    <value>與這些檔案的連線已關閉。</value>
+  </data>
+  <data name="HostFailed" xml:space="preserve">
+    <value>Asura 無法完成對這些檔案的處理。</value>
+  </data>
+  <data name="HostFilesChanged" xml:space="preserve">
+    <value>Asura 處理檔案期間，檔案內容發生了變更。</value>
+  </data>
+  <data name="HostInvalidLocation" xml:space="preserve">
+    <value>Asura 無法在此連線上開啟該位置。</value>
+  </data>
+  <data name="HostKeyChangedTitle" xml:space="preserve">
+    <value>SSH 主機金鑰已變更</value>
+  </data>
+  <data name="HostKeyCheckFailed" xml:space="preserve">
+    <value>{detail} Asura 無法檢查伺服器的主機金鑰。{reason}</value>
+  </data>
+  <data name="HostKeyReviewCanceled" xml:space="preserve">
+    <value>由於檢閱已取消，該主機金鑰尚未獲得信任。</value>
+  </data>
+  <data name="HostKeyReviewTitle" xml:space="preserve">
+    <value>SSH 主機金鑰檢閱</value>
+  </data>
+  <data name="HostKeyTrustRefused" xml:space="preserve">
+    <value>在提供者的設定完成之前，Asura 無法信任主機金鑰。請檢查每個值，然後再試一次。</value>
+  </data>
+  <data name="HostKeyTrusted" xml:space="preserve">
+    <value>已信任主機金鑰</value>
+  </data>
+  <data name="HostKeyTrustedDetail" xml:space="preserve">
+    <value>伺服器的主機金鑰已受信任。正在重新測試檔案位置…</value>
+  </data>
+  <data name="HostKeyUnknownTitle" xml:space="preserve">
+    <value>未知的 SSH 主機金鑰</value>
+  </data>
+  <data name="HostNotAllowed" xml:space="preserve">
+    <value>Asura 目前無權變更這些檔案。</value>
+  </data>
+  <data name="HostTimedOut" xml:space="preserve">
+    <value>檔案作業未在時限內完成。</value>
+  </data>
+  <data name="ImageOpenFailed" xml:space="preserve">
+    <value>Asura 無法開啟影像，請再試一次。</value>
+  </data>
+  <data name="ImagePreviewUnavailable" xml:space="preserve">
+    <value>此位置無法使用影像預覽。</value>
+  </data>
+  <data name="ImageUnreadable" xml:space="preserve">
+    <value>Asura 無法顯示此影像。它可能已損毀，或採用 Asura 不支援的格式。</value>
+  </data>
+  <data name="IssueAlreadyExists" xml:space="preserve">
+    <value>目的地已存在</value>
+  </data>
+  <data name="IssueAlreadyExistsAction" xml:space="preserve">
+    <value>請選擇「略過」、「取代」或「保留兩者」，然後再試一次。</value>
+  </data>
+  <data name="IssueAuthenticationFailed" xml:space="preserve">
+    <value>驗證失敗</value>
+  </data>
+  <data name="IssueAuthenticationFailedAction" xml:space="preserve">
+    <value>請檢查此連線的登入方式，然後再試一次。</value>
+  </data>
+  <data name="IssueCanceledAction" xml:space="preserve">
+    <value>準備就緒後請再試一次。</value>
+  </data>
+  <data name="IssueChanged" xml:space="preserve">
+    <value>項目已變更</value>
+  </data>
+  <data name="IssueChangedAction" xml:space="preserve">
+    <value>請重新整理，然後再試一次。</value>
+  </data>
+  <data name="IssueConfiguration" xml:space="preserve">
+    <value>檔案位置無法使用</value>
+  </data>
+  <data name="IssueConfigurationAction" xml:space="preserve">
+    <value>請選擇檔案位置，或在「設定」中新增。</value>
+  </data>
+  <data name="IssueConflict" xml:space="preserve">
+    <value>檔案衝突</value>
+  </data>
+  <data name="IssueConflictAction" xml:space="preserve">
+    <value>請重新整理，然後選擇要取代、重新命名或略過。</value>
+  </data>
+  <data name="IssueFolderNotEmpty" xml:space="preserve">
+    <value>資料夾不是空的</value>
+  </data>
+  <data name="IssueFolderNotEmptyAction" xml:space="preserve">
+    <value>請先移除資料夾內的項目，或選擇連同內容一併移除的遞迴刪除。</value>
+  </data>
+  <data name="IssueInUse" xml:space="preserve">
+    <value>檔案正在使用中</value>
+  </data>
+  <data name="IssueInUseAction" xml:space="preserve">
+    <value>請結束正在使用該項目的應用程式或停止相關處理程序，然後再試一次。</value>
+  </data>
+  <data name="IssueInvalidLocation" xml:space="preserve">
+    <value>位置無法使用</value>
+  </data>
+  <data name="IssueInvalidLocationAction" xml:space="preserve">
+    <value>請檢查路徑，或回到上層資料夾再選擇該項目。</value>
+  </data>
+  <data name="IssueInvalidName" xml:space="preserve">
+    <value>不允許使用此名稱</value>
+  </data>
+  <data name="IssueInvalidNameAction" xml:space="preserve">
+    <value>請選擇較短的名稱，並避免包含斜線或此位置不接受的字元。</value>
+  </data>
+  <data name="IssueNotFound" xml:space="preserve">
+    <value>找不到項目</value>
+  </data>
+  <data name="IssueNotFoundAction" xml:space="preserve">
+    <value>該項目可能已被移動或刪除。請重新整理以查看資料夾目前的內容。</value>
+  </data>
+  <data name="IssueOffline" xml:space="preserve">
+    <value>連線已離線</value>
+  </data>
+  <data name="IssueOfflineAction" xml:space="preserve">
+    <value>請檢查連線，然後再試一次。</value>
+  </data>
+  <data name="IssueOutsideRoot" xml:space="preserve">
+    <value>超出此連線範圍</value>
+  </data>
+  <data name="IssueOutsideRootAction" xml:space="preserve">
+    <value>請選擇連線根資料夾內的位置，或編輯連線的根目錄。</value>
+  </data>
+  <data name="IssuePartial" xml:space="preserve">
+    <value>未完成</value>
+  </data>
+  <data name="IssuePartialAction" xml:space="preserve">
+    <value>請再試一次，並在繼續之前檢查目的地。</value>
+  </data>
+  <data name="IssuePermissionDenied" xml:space="preserve">
+    <value>權限遭拒</value>
+  </data>
+  <data name="IssuePermissionDeniedAction" xml:space="preserve">
+    <value>請檢查項目的權限，或選擇其他位置。</value>
+  </data>
+  <data name="IssueQuotaExceeded" xml:space="preserve">
+    <value>已達儲存空間上限</value>
+  </data>
+  <data name="IssueQuotaExceededAction" xml:space="preserve">
+    <value>請釋出空間，或選擇其他目的地。</value>
+  </data>
+  <data name="IssueTooLarge" xml:space="preserve">
+    <value>項目過大</value>
+  </data>
+  <data name="IssueTooLargeAction" xml:space="preserve">
+    <value>請選擇較少或較小的項目，然後再試一次。</value>
+  </data>
+  <data name="IssueTrustRequired" xml:space="preserve">
+    <value>需要信任</value>
+  </data>
+  <data name="IssueTrustRequiredAction" xml:space="preserve">
+    <value>請檢閱連線的憑證或主機金鑰，然後再試一次。</value>
+  </data>
+  <data name="IssueUnexpectedAction" xml:space="preserve">
+    <value>請在「設定」中檢查連線，然後再試一次。</value>
+  </data>
+  <data name="IssueUnexpectedRetryAction" xml:space="preserve">
+    <value>請再試一次。如果持續失敗，請在「設定」中檢查連線。</value>
+  </data>
+  <data name="IssueUnknownProfile" xml:space="preserve">
+    <value>找不到檔案位置</value>
+  </data>
+  <data name="IssueUnknownProfileAction" xml:space="preserve">
+    <value>請選擇其他檔案位置，或在「設定」中新增。</value>
+  </data>
+  <data name="IssueUnsupported" xml:space="preserve">
+    <value>此處不支援</value>
+  </data>
+  <data name="IssueUnsupportedAction" xml:space="preserve">
+    <value>請嘗試其他動作或位置。</value>
+  </data>
+  <data name="IssueValidation" xml:space="preserve">
+    <value>請檢查檔案詳細資料</value>
+  </data>
+  <data name="IssueValidationAction" xml:space="preserve">
+    <value>請更正反白顯示的值，然後再試一次。</value>
+  </data>
+  <data name="ItemAlreadyInDestination" xml:space="preserve">
+    <value>項目已位於此目的地中。</value>
+  </data>
+  <data name="ItemCountAtLeast" xml:space="preserve">
+    <value>{count, plural, other {#+ 個項目}}</value>
+  </data>
+  <data name="ItemCountName" xml:space="preserve">
+    <value>檔案項目計數</value>
+  </data>
+  <data name="ItemsLoaded" xml:space="preserve">
+    <value>{count, plural, other {已載入 # 個項目…}}</value>
+  </data>
+  <data name="ItemsLoadedSoFar" xml:space="preserve">
+    <value>{count, plural, other {已載入 # 個項目}}</value>
+  </data>
+  <data name="KindAlias" xml:space="preserve">
+    <value>替身</value>
+  </data>
+  <data name="LayoutLabel" xml:space="preserve">
+    <value>版面配置</value>
+  </data>
+  <data name="ListingFailed" xml:space="preserve">
+    <value>檔案提供者在列出此位置時發生未預期的失敗。</value>
+  </data>
+  <data name="LoadingFilesBody" xml:space="preserve">
+    <value>正在從選取的提供者讀取此位置。</value>
+  </data>
+  <data name="LoadingFilesHeading" xml:space="preserve">
+    <value>正在載入檔案</value>
+  </data>
+  <data name="LoadingFolder" xml:space="preserve">
+    <value>正在載入資料夾…</value>
+  </data>
+  <data name="LoadingFolderName" xml:space="preserve">
+    <value>「檔案」正在載入資料夾</value>
+  </data>
+  <data name="LoadingName" xml:space="preserve">
+    <value>「檔案」正在載入</value>
+  </data>
+  <data name="LocalProviderAccessDenied" xml:space="preserve">
+    <value>您沒有權限對此項目執行該作業。</value>
+  </data>
+  <data name="LocalProviderAtomicFolderReplace" xml:space="preserve">
+    <value>不支援不可分割的資料夾取代作業。</value>
+  </data>
+  <data name="LocalProviderBufferTooLarge" xml:space="preserve">
+    <value>要求的緩衝區超過提供者上限。</value>
+  </data>
+  <data name="LocalProviderCanceled" xml:space="preserve">
+    <value>檔案作業已取消。</value>
+  </data>
+  <data name="LocalProviderChangePermissionsFailed" xml:space="preserve">
+    <value>無法變更權限。</value>
+  </data>
+  <data name="LocalProviderContinuationInvalid" xml:space="preserve">
+    <value>清單接續權杖無效。</value>
+  </data>
+  <data name="LocalProviderCreateFolderFailed" xml:space="preserve">
+    <value>無法建立資料夾。</value>
+  </data>
+  <data name="LocalProviderDeleteFailed" xml:space="preserve">
+    <value>無法刪除項目。</value>
+  </data>
+  <data name="LocalProviderDestinationExists" xml:space="preserve">
+    <value>目的地已存在。</value>
+  </data>
+  <data name="LocalProviderDestinationMissing" xml:space="preserve">
+    <value>目的地不存在。</value>
+  </data>
+  <data name="LocalProviderDestinationVersionMissing" xml:space="preserve">
+    <value>由於目的地不存在，無法比對目的地版本。</value>
+  </data>
+  <data name="LocalProviderDestinationVersionStale" xml:space="preserve">
+    <value>目的地版本已過時。</value>
+  </data>
+  <data name="LocalProviderDiskFull" xml:space="preserve">
+    <value>可用空間不足。</value>
+  </data>
+  <data name="LocalProviderFolderGone" xml:space="preserve">
+    <value>資料夾已不存在，可能已被移動或刪除。</value>
+  </data>
+  <data name="LocalProviderFolderNotEmpty" xml:space="preserve">
+    <value>資料夾不是空的。</value>
+  </data>
+  <data name="LocalProviderFolderOverLink" xml:space="preserve">
+    <value>資料夾無法取代連結或重解析點。</value>
+  </data>
+  <data name="LocalProviderFolderReplaceFile" xml:space="preserve">
+    <value>無法以檔案取代資料夾。</value>
+  </data>
+  <data name="LocalProviderIoFailed" xml:space="preserve">
+    <value>Asura 無法完成對該項目的處理。</value>
+  </data>
+  <data name="LocalProviderItemGone" xml:space="preserve">
+    <value>項目已不存在，可能已被移動或刪除。</value>
+  </data>
+  <data name="LocalProviderLinksNotFollowed" xml:space="preserve">
+    <value>此提供者不允許追蹤符號連結或重解析點。</value>
+  </data>
+  <data name="LocalProviderListFoldersOnly" xml:space="preserve">
+    <value>僅能列出資料夾。</value>
+  </data>
+  <data name="LocalProviderMoveDeleteCanceled" xml:space="preserve">
+    <value>項目已複製到目的地，但移除原始項目的作業已取消。如果您不再需要原始項目，請自行刪除。</value>
+  </data>
+  <data name="LocalProviderMoveDeleteDenied" xml:space="preserve">
+    <value>項目已複製到目的地，但您沒有權限移除原始項目。</value>
+  </data>
+  <data name="LocalProviderMoveDeleteFailed" xml:space="preserve">
+    <value>項目已複製到目的地，但 Asura 無法移除原始項目。請確認它們未在其他應用程式中開啟，然後再將其刪除。</value>
+  </data>
+  <data name="LocalProviderNameExists" xml:space="preserve">
+    <value>已存在相同名稱的項目。</value>
+  </data>
+  <data name="LocalProviderNonFolderExists" xml:space="preserve">
+    <value>目的地已存在一個非資料夾的項目。</value>
+  </data>
+  <data name="LocalProviderOpenParentFailed" xml:space="preserve">
+    <value>無法開啟上層資料夾。</value>
+  </data>
+  <data name="LocalProviderOpenRootFailed" xml:space="preserve">
+    <value>無法開啟該位置的根資料夾。</value>
+  </data>
+  <data name="LocalProviderOtherProfile" xml:space="preserve">
+    <value>此位置屬於不同的檔案提供者設定檔或授權單位。</value>
+  </data>
+  <data name="LocalProviderOutsideRoot" xml:space="preserve">
+    <value>解析後的位置位於設定的提供者根目錄之外。</value>
+  </data>
+  <data name="LocalProviderPageTooLarge" xml:space="preserve">
+    <value>要求的頁面大小超過提供者上限。</value>
+  </data>
+  <data name="LocalProviderParentNotFolder" xml:space="preserve">
+    <value>目的地的上層項目不是資料夾。</value>
+  </data>
+  <data name="LocalProviderPathRequired" xml:space="preserve">
+    <value>本機檔案提供者需要階層式路徑位置。</value>
+  </data>
+  <data name="LocalProviderPathTooLong" xml:space="preserve">
+    <value>路徑過長。請使用較短的名稱或較上層的資料夾。</value>
+  </data>
+  <data name="LocalProviderPermissionBitsOnly" xml:space="preserve">
+    <value>本機檔案系統是透過權限位元來描述，而非授與清單。</value>
+  </data>
+  <data name="LocalProviderPermissionsDenied" xml:space="preserve">
+    <value>此帳戶不允許變更該項目的權限。</value>
+  </data>
+  <data name="LocalProviderPermissionsFailed" xml:space="preserve">
+    <value>檔案系統拒絕讀取或變更此項目的權限。</value>
+  </data>
+  <data name="LocalProviderPermissionsItemGone" xml:space="preserve">
+    <value>此項目已不在該處。</value>
+  </data>
+  <data name="LocalProviderPermissionsUnsupported" xml:space="preserve">
+    <value>此檔案系統不保留權限資訊。</value>
+  </data>
+  <data name="LocalProviderReadFolder" xml:space="preserve">
+    <value>無法將資料夾作為檔案讀取。</value>
+  </data>
+  <data name="LocalProviderReadOffset" xml:space="preserve">
+    <value>要求的讀取位移超出檔案結尾。</value>
+  </data>
+  <data name="LocalProviderReadSpecial" xml:space="preserve">
+    <value>此提供者無法開啟連結或特殊檔案。</value>
+  </data>
+  <data name="LocalProviderReadTooLarge" xml:space="preserve">
+    <value>要求的讀取大小超過提供者的讀取或緩衝區上限。</value>
+  </data>
+  <data name="LocalProviderRenameIntoDescendant" xml:space="preserve">
+    <value>無法將資料夾重新命名至其子層位置。</value>
+  </data>
+  <data name="LocalProviderRenameOverLink" xml:space="preserve">
+    <value>重新命名無法取代連結或重解析點。</value>
+  </data>
+  <data name="LocalProviderRenameSame" xml:space="preserve">
+    <value>重新命名的來源與目的地為相同位置。</value>
+  </data>
+  <data name="LocalProviderRootCreate" xml:space="preserve">
+    <value>無法建立或取代提供者根目錄。</value>
+  </data>
+  <data name="LocalProviderRootDelete" xml:space="preserve">
+    <value>無法刪除設定的提供者根目錄。</value>
+  </data>
+  <data name="LocalProviderRootRename" xml:space="preserve">
+    <value>無法重新命名或取代提供者根目錄。</value>
+  </data>
+  <data name="LocalProviderRootReplaceFile" xml:space="preserve">
+    <value>無法以檔案取代提供者根目錄。</value>
+  </data>
+  <data name="LocalProviderRootUnchangeable" xml:space="preserve">
+    <value>無法變更此位置的根資料夾。</value>
+  </data>
+  <data name="LocalProviderSharingViolation" xml:space="preserve">
+    <value>另一個應用程式正在使用此項目。</value>
+  </data>
+  <data name="LocalProviderSourceChanged" xml:space="preserve">
+    <value>讀取期間來源已變更。</value>
+  </data>
+  <data name="LocalProviderSourceEnded" xml:space="preserve">
+    <value>來源在達到宣告的內容長度前就已結束。</value>
+  </data>
+  <data name="LocalProviderTransferFolderWithLink" xml:space="preserve">
+    <value>無法傳輸包含連結或重解析點的資料夾。</value>
+  </data>
+  <data name="LocalProviderTransferIntoDescendant" xml:space="preserve">
+    <value>無法將資料夾傳輸至其子層位置。</value>
+  </data>
+  <data name="LocalProviderTransferOverFolder" xml:space="preserve">
+    <value>檔案傳輸無法取代資料夾。</value>
+  </data>
+  <data name="LocalProviderTransferOverLink" xml:space="preserve">
+    <value>傳輸無法取代連結或重解析點。</value>
+  </data>
+  <data name="LocalProviderTransferRoot" xml:space="preserve">
+    <value>傳輸無法移動或取代設定的提供者根目錄。</value>
+  </data>
+  <data name="LocalProviderTransferSame" xml:space="preserve">
+    <value>傳輸的來源與目的地為相同位置。</value>
+  </data>
+  <data name="LocalProviderTransferSizeChanged" xml:space="preserve">
+    <value>傳輸期間來源的大小發生變更。</value>
+  </data>
+  <data name="LocalProviderTransferSourceChanged" xml:space="preserve">
+    <value>在目的地寫入確認前，傳輸來源已變更。</value>
+  </data>
+  <data name="LocalProviderTransferSpecial" xml:space="preserve">
+    <value>無法傳輸連結、重解析點與特殊檔案。</value>
+  </data>
+  <data name="LocalProviderVersionStale" xml:space="preserve">
+    <value>要求的位置版本已過時。</value>
+  </data>
+  <data name="LocalProviderVersionedDestination" xml:space="preserve">
+    <value>具有版本控制的目的地需要相同的版本相符前置條件。</value>
+  </data>
+  <data name="LocalProviderWindowsInvalidName" xml:space="preserve">
+    <value>此位置包含在 Windows 上無效的名稱。</value>
+  </data>
+  <data name="LocalProviderWriteOverLink" xml:space="preserve">
+    <value>無法透過寫入作業取代連結或重解析點。</value>
+  </data>
+  <data name="LocalProviderWriteOverSpecial" xml:space="preserve">
+    <value>目的地是此提供者無法取代的特殊檔案。</value>
+  </data>
+  <data name="LocalRootRequired" xml:space="preserve">
+    <value>必須填寫本機根目錄。</value>
+  </data>
+  <data name="LocationConnected" xml:space="preserve">
+    <value>檔案位置已連線</value>
+  </data>
+  <data name="LocationEmpty" xml:space="preserve">
+    <value>此位置是空的</value>
+  </data>
+  <data name="LocationNotTypeable" xml:space="preserve">
+    <value>此提供者的位置無法直接輸入，請改為從清單中選擇資料夾。</value>
+  </data>
+  <data name="LocationRefused" xml:space="preserve">
+    <value>Asura 無法開啟該位置。其中的資料夾名稱不可為「.」或「..」，也不可包含空字元（null）。請檢查位置後再試一次。</value>
+  </data>
+  <data name="LocationUnavailableBody" xml:space="preserve">
+    <value>使用「重試」再次讀取此位置。</value>
+  </data>
+  <data name="LocationUnavailableHeading" xml:space="preserve">
+    <value>位置無法使用</value>
+  </data>
+  <data name="LocationUnavailableStatus" xml:space="preserve">
+    <value>位置無法使用</value>
+  </data>
+  <data name="MarkdownCopyAll" xml:space="preserve">
+    <value>複製所有 Markdown</value>
+  </data>
+  <data name="MarkdownDocumentName" xml:space="preserve">
+    <value>Markdown 文件，捲動以閱讀所有區塊</value>
+  </data>
+  <data name="MarkdownLargeBlock" xml:space="preserve">
+    <value>大型區塊以可捲動的原始碼顯示，所有文字皆已保留。</value>
+  </data>
+  <data name="MarkdownNextColumns" xml:space="preserve">
+    <value>下一組欄</value>
+  </data>
+  <data name="MarkdownNextRows" xml:space="preserve">
+    <value>下一組列</value>
+  </data>
+  <data name="MarkdownPlainTextName" xml:space="preserve">
+    <value>以純文字顯示的訊息</value>
+  </data>
+  <data name="MarkdownPreviousColumns" xml:space="preserve">
+    <value>上一組欄位</value>
+  </data>
+  <data name="MarkdownPreviousRows" xml:space="preserve">
+    <value>上一組列</value>
+  </data>
+  <data name="MarkdownRendering" xml:space="preserve">
+    <value>正在算繪訊息…</value>
+  </data>
+  <data name="MarkdownRenderingName" xml:space="preserve">
+    <value>正在算繪 Markdown 訊息</value>
+  </data>
+  <data name="MarkdownTableHelp" xml:space="preserve">
+    <value>水平捲動以閱讀表格的每一欄。</value>
+  </data>
+  <data name="MarkdownTableName" xml:space="preserve">
+    <value>可捲動的 Markdown 表格</value>
+  </data>
+  <data name="MarkdownTableRange" xml:space="preserve">
+    <value>表格第 {firstRow, number}–{lastRow, number} 列（共 {rowCount, number} 列）；第 {firstColumn, number}–{lastColumn, number} 欄（共 {columnCount, number} 欄）。</value>
+  </data>
+  <data name="MermaidDiagramName" xml:space="preserve">
+    <value>已算繪的 Mermaid 圖表</value>
+  </data>
+  <data name="MetadataFailed" xml:space="preserve">
+    <value>提供者在讀取項目中繼資料時發生未預期的失敗。</value>
+  </data>
+  <data name="MissingCredential" xml:space="preserve">
+    <value>缺少認證資訊</value>
+  </data>
+  <data name="MissingReference" xml:space="preserve">
+    <value>遺失 · {reference}</value>
+  </data>
+  <data name="MoreActionsTooltip" xml:space="preserve">
+    <value>更多檔案動作</value>
+  </data>
+  <data name="MoveToTrashDenied" xml:space="preserve">
+    <value>無法將「{name}」移至垃圾桶，因為您沒有變更它的權限。</value>
+  </data>
+  <data name="MoveToTrashFailed" xml:space="preserve">
+    <value>無法將「{name}」移至垃圾桶。請確認它未在其他應用程式中開啟，然後再試一次。</value>
+  </data>
+  <data name="MoveToTrashFailedAction" xml:space="preserve">
+    <value>請確認您有權變更此資料夾，然後再試一次。</value>
+  </data>
+  <data name="MoveToTrashFailedTitle" xml:space="preserve">
+    <value>無法移至垃圾桶</value>
+  </data>
+  <data name="MustBindStartupLocation" xml:space="preserve">
+    <value>此「檔案」面板必須先繫結其儲存的確切啟動位置，才能瀏覽至其他位置。</value>
+  </data>
+  <data name="NameRefused" xml:space="preserve">
+    <value>無法使用該名稱。名稱不可為「.」或「..」，也不可包含「/」或空字元（null）。請選擇其他名稱。</value>
+  </data>
+  <data name="NewConnectionTitle" xml:space="preserve">
+    <value>新增檔案連線</value>
+  </data>
+  <data name="NewFolderButton" xml:space="preserve">
+    <value>建立</value>
+  </data>
+  <data name="NewFolderTitle" xml:space="preserve">
+    <value>新增資料夾</value>
+  </data>
+  <data name="NextArchivePageName" xml:space="preserve">
+    <value>封存檔下一頁</value>
+  </data>
+  <data name="NextPage" xml:space="preserve">
+    <value>下一頁</value>
+  </data>
+  <data name="NextPageTooltip" xml:space="preserve">
+    <value>下一頁</value>
+  </data>
+  <data name="NextPdfPageName" xml:space="preserve">
+    <value>PDF 下一頁</value>
+  </data>
+  <data name="NoHostedSession" xml:space="preserve">
+    <value>此面板沒有可用的託管檔案提供者工作階段。</value>
+  </data>
+  <data name="NoItems" xml:space="preserve">
+    <value>沒有項目</value>
+  </data>
+  <data name="NoLocalProviderForDownload" xml:space="preserve">
+    <value>此工作階段沒有可下載至其中的本機提供者。</value>
+  </data>
+  <data name="NoLongerInTrash" xml:space="preserve">
+    <value>「{name}」已不在垃圾桶中。</value>
+  </data>
+  <data name="NoMatchesForFilter" xml:space="preserve">
+    <value>沒有符合「{filter}」的檔案或資料夾。</value>
+  </data>
+  <data name="NoMatchingItems" xml:space="preserve">
+    <value>沒有符合的項目</value>
+  </data>
+  <data name="NoProvidersConfigured" xml:space="preserve">
+    <value>尚未設定任何檔案提供者</value>
+  </data>
+  <data name="NoSearchResultsName" xml:space="preserve">
+    <value>「檔案」搜尋沒有結果</value>
+  </data>
+  <data name="NoStoredCredential" xml:space="preserve">
+    <value>沒有已儲存的認證資訊</value>
+  </data>
+  <data name="OnlyRegularItemsTransfer" xml:space="preserve">
+    <value>僅可傳輸一般檔案與資料夾。</value>
+  </data>
+  <data name="OpenExternallyFailed" xml:space="preserve">
+    <value>無法使用預設應用程式開啟檔案。</value>
+  </data>
+  <data name="OpenMoreActionsName" xml:space="preserve">
+    <value>開啟更多檔案動作</value>
+  </data>
+  <data name="OpenSortAndViewOptionsName" xml:space="preserve">
+    <value>開啟檔案排序與檢視選項</value>
+  </data>
+  <data name="OpenSshConnectionToReview" xml:space="preserve">
+    <value>{detail} 請開啟參照的 SSH 連線以檢閱其主機金鑰。</value>
+  </data>
+  <data name="OpeningSavedConnection" xml:space="preserve">
+    <value>正在開啟已儲存的連線…</value>
+  </data>
+  <data name="PanelAccessRequiredName" xml:space="preserve">
+    <value>需要「檔案」面板存取權</value>
+  </data>
+  <data name="PanelClientContainerRoot" xml:space="preserve">
+    <value>容器根目錄</value>
+  </data>
+  <data name="PanelClientFileTooLargeToOpen" xml:space="preserve">
+    <value>此檔案大小為 {size} 位元組；在此開啟的上限為 {limit} 位元組。</value>
+  </data>
+  <data name="PanelClientItem" xml:space="preserve">
+    <value>項目</value>
+  </data>
+  <data name="PanelClientLocationGone" xml:space="preserve">
+    <value>該檔案位置已不存在。</value>
+  </data>
+  <data name="PanelClientLocationUnavailable" xml:space="preserve">
+    <value>Asura 無法在此連線上開啟該位置。</value>
+  </data>
+  <data name="PanelClientLostPlace" xml:space="preserve">
+    <value>Asura 在資料夾項目清單中遺失了目前位置。</value>
+  </data>
+  <data name="PanelClientOpenLimit" xml:space="preserve">
+    <value>在此開啟此檔案的上限為 {limit} 位元組。</value>
+  </data>
+  <data name="PanelClientPageTooLarge" xml:space="preserve">
+    <value>要求的頁面大小超過此提供者的上限。</value>
+  </data>
+  <data name="PanelClientPreviewCacheFailed" xml:space="preserve">
+    <value>無法將檔案保留在預覽快取中。</value>
+  </data>
+  <data name="PanelClientPreviewTooLarge" xml:space="preserve">
+    <value>預覽大小超過此位置允許的上限。</value>
+  </data>
+  <data name="PanelClientPreviewUnconfirmed" xml:space="preserve">
+    <value>此位置傳回了 Asura 無法確認的預覽。</value>
+  </data>
+  <data name="PanelClientRenameSameLocation" xml:space="preserve">
+    <value>項目只能在其所在位置內重新命名。</value>
+  </data>
+  <data name="PanelClientVersionUnknown" xml:space="preserve">
+    <value>Asura 無法判斷要變更此項目的哪個版本。</value>
+  </data>
+  <data name="PanelContentsName" xml:space="preserve">
+    <value>「檔案」面板內容</value>
+  </data>
+  <data name="PanelEmptyLocationName" xml:space="preserve">
+    <value>「檔案」面板空白位置</value>
+  </data>
+  <data name="PanelLoadingName" xml:space="preserve">
+    <value>「檔案」面板載入中</value>
+  </data>
+  <data name="PanelNoSearchResultsName" xml:space="preserve">
+    <value>「檔案」面板搜尋沒有結果</value>
+  </data>
+  <data name="PanelRecoverableErrorName" xml:space="preserve">
+    <value>「檔案」面板可復原錯誤</value>
+  </data>
+  <data name="PanelSessionClosed" xml:space="preserve">
+    <value>檔案面板工作階段已關閉。</value>
+  </data>
+  <data name="PanelSessionTransferNotOwned" xml:space="preserve">
+    <value>此傳輸不屬於目前的檔案面板工作階段。</value>
+  </data>
+  <data name="PanelUnavailableName" xml:space="preserve">
+    <value>「檔案」面板無法使用</value>
+  </data>
+  <data name="PanelUnsupportedName" xml:space="preserve">
+    <value>「檔案」面板不支援此位置</value>
+  </data>
+  <data name="ParentFolder" xml:space="preserve">
+    <value>上層資料夾</value>
+  </data>
+  <data name="PartiesOn" xml:space="preserve">
+    <value>{connection} 上的 {parties}</value>
+  </data>
+  <data name="PartyAuthenticatedUsers" xml:space="preserve">
+    <value>已驗證的使用者</value>
+  </data>
+  <data name="PartyEveryone" xml:space="preserve">
+    <value>所有人</value>
+  </data>
+  <data name="PartyGroup" xml:space="preserve">
+    <value>群組</value>
+  </data>
+  <data name="PartyLogDelivery" xml:space="preserve">
+    <value>記錄傳遞</value>
+  </data>
+  <data name="PartyOwner" xml:space="preserve">
+    <value>擁有者</value>
+  </data>
+  <data name="PasteNothing" xml:space="preserve">
+    <value>請先複製或剪下檔案或資料夾。</value>
+  </data>
+  <data name="PdfOpenFailed" xml:space="preserve">
+    <value>Asura 無法開啟此 PDF。請再試一次。</value>
+  </data>
+  <data name="PdfPageFailed" xml:space="preserve">
+    <value>Asura 無法顯示該頁面。請改試其他頁面。</value>
+  </data>
+  <data name="PdfPageStatus" xml:space="preserve">
+    <value>第 {page, number} 頁，共 {count, number} 頁</value>
+  </data>
+  <data name="PdfPreviewUnavailable" xml:space="preserve">
+    <value>此版本的 Asura 不提供 PDF 預覽。</value>
+  </data>
+  <data name="PdfUnreadable" xml:space="preserve">
+    <value>Asura 無法開啟此 PDF。檔案可能已損毀或受密碼保護。</value>
+  </data>
+  <data name="PermissionBitsName" xml:space="preserve">
+    <value>權限位元</value>
+  </data>
+  <data name="PermissionBitsOn" xml:space="preserve">
+    <value>{connection} 上的權限位元</value>
+  </data>
+  <data name="PermissionsTitle" xml:space="preserve">
+    <value>「{name}」的權限</value>
+  </data>
+  <data name="PreparingPreviewName" xml:space="preserve">
+    <value>正在準備預覽</value>
+  </data>
+  <data name="PreparingProvider" xml:space="preserve">
+    <value>正在準備檔案提供者</value>
+  </data>
+  <data name="PressSpaceToPreview" xml:space="preserve">
+    <value>按空白鍵預覽</value>
+  </data>
+  <data name="PreviewCacheOnDisk" xml:space="preserve">
+    <value>目前在磁碟上佔用 {size}。</value>
+  </data>
+  <data name="PreviewDownloadFile" xml:space="preserve">
+    <value>預覽會將此檔案下載至暫存位置。</value>
+  </data>
+  <data name="PreviewDownloadSize" xml:space="preserve">
+    <value>預覽會將 {size} 下載至暫存位置。</value>
+  </data>
+  <data name="PreviewFailed" xml:space="preserve">
+    <value>預覽時發生未預期的失敗。</value>
+  </data>
+  <data name="PreviewHidden" xml:space="preserve">
+    <value>已隱藏預覽</value>
+  </data>
+  <data name="PreviewOrHexName" xml:space="preserve">
+    <value>顯示預覽或十六進位</value>
+  </data>
+  <data name="PreviewOrOtherName" xml:space="preserve">
+    <value>顯示預覽或{label}</value>
+  </data>
+  <data name="PreviewOrSourceName" xml:space="preserve">
+    <value>顯示預覽或原始碼</value>
+  </data>
+  <data name="PreviewSegment" xml:space="preserve">
+    <value>預覽</value>
+  </data>
+  <data name="PreviewSegmentHex" xml:space="preserve">
+    <value>十六進位</value>
+  </data>
+  <data name="PreviewSegmentSource" xml:space="preserve">
+    <value>原始碼</value>
+  </data>
+  <data name="PreviewTableColumn" xml:space="preserve">
+    <value>第 {number, number} 欄</value>
+  </data>
+  <data name="PreviewTableRowsName" xml:space="preserve">
+    <value>資料列</value>
+  </data>
+  <data name="PreviewTitle" xml:space="preserve">
+    <value>預覽</value>
+  </data>
+  <data name="PreviewVisible" xml:space="preserve">
+    <value>已顯示預覽</value>
+  </data>
+  <data name="PreviewsNotCached" xml:space="preserve">
+    <value>不會快取預覽。</value>
+  </data>
+  <data name="PreviousArchivePageName" xml:space="preserve">
+    <value>上一頁封存檔內容</value>
+  </data>
+  <data name="PreviousPage" xml:space="preserve">
+    <value>上一頁</value>
+  </data>
+  <data name="PreviousPageTooltip" xml:space="preserve">
+    <value>上一頁</value>
+  </data>
+  <data name="PreviousPdfPageName" xml:space="preserve">
+    <value>上一頁 PDF</value>
+  </data>
+  <data name="PrivilegeFullControl" xml:space="preserve">
+    <value>完全控制</value>
+  </data>
+  <data name="PrivilegeNone" xml:space="preserve">
+    <value>無存取權</value>
+  </data>
+  <data name="PrivilegeOfParty" xml:space="preserve">
+    <value>{name} 的允許權限</value>
+  </data>
+  <data name="PrivilegeReadOnly" xml:space="preserve">
+    <value>唯讀</value>
+  </data>
+  <data name="PrivilegeReadWrite" xml:space="preserve">
+    <value>讀寫</value>
+  </data>
+  <data name="PrivilegeWriteOnly" xml:space="preserve">
+    <value>唯寫</value>
+  </data>
+  <data name="ProviderAccessControlUnsupported" xml:space="preserve">
+    <value>此連線未說明誰可以讀取或變更其檔案。</value>
+  </data>
+  <data name="ProviderConfigCredentialEncoding" xml:space="preserve">
+    <value>提供者憑證必須包含有效的 UTF-8 文字。</value>
+  </data>
+  <data name="ProviderConfigCredentialReadFailed" xml:space="preserve">
+    <value>Asura 無法從 {store} 讀取提供者的憑證。請確認其已解鎖，然後再試一次。</value>
+  </data>
+  <data name="ProviderConfigFtpDataMode" xml:space="preserve">
+    <value>FTP 資料連線模式無效。</value>
+  </data>
+  <data name="ProviderConfigFtpSecurity" xml:space="preserve">
+    <value>FTP 傳輸安全性模式無效。</value>
+  </data>
+  <data name="ProviderConfigKindUnsupported" xml:space="preserve">
+    <value>不支援此檔案提供者類型。</value>
+  </data>
+  <data name="ProviderConfigLocalRootAbsolute" xml:space="preserve">
+    <value>本機提供者根目錄必須是絕對路徑。</value>
+  </data>
+  <data name="ProviderConfigS3CredentialMissing" xml:space="preserve">
+    <value>S3 憑證缺少「{property}」。</value>
+  </data>
+  <data name="ProviderConfigS3CredentialShape" xml:space="preserve">
+    <value>S3 憑證必須是包含 accessKeyId 和 secretAccessKey 的 JSON 物件。</value>
+  </data>
+  <data name="ProviderConfigS3PrefixEmptySegment" xml:space="preserve">
+    <value>S3 初始前綴不能包含空的階層區段。</value>
+  </data>
+  <data name="ProviderConfigS3PrefixSlash" xml:space="preserve">
+    <value>S3 初始前綴不能以「/」開頭；以前導斜線開頭的精確金鑰並非階層式瀏覽器根目錄。</value>
+  </data>
+  <data name="ProviderConfigSftpConnection" xml:space="preserve">
+    <value>SFTP 提供者參照了無法使用或非 SSH 的連線設定檔。</value>
+  </data>
+  <data name="ProviderConfigSmbAuthentication" xml:space="preserve">
+    <value>SMB 驗證模式無效。</value>
+  </data>
+  <data name="ProviderDeferredCanceled" xml:space="preserve">
+    <value>提供者作業已取消。</value>
+  </data>
+  <data name="ProviderDeferredInitFailed" xml:space="preserve">
+    <value>無法初始化提供者。請檢查其端點與憑證。</value>
+  </data>
+  <data name="ProviderDeferredUnreachable" xml:space="preserve">
+    <value>無法初始化或連線至提供者。</value>
+  </data>
+  <data name="ProviderNameRequired" xml:space="preserve">
+    <value>必須填寫提供者名稱。</value>
+  </data>
+  <data name="ProviderProfileMissing" xml:space="preserve">
+    <value>選取的檔案提供者設定檔已不存在。</value>
+  </data>
+  <data name="ProviderRepeatedToken" xml:space="preserve">
+    <value>檔案提供者重複傳回了接續權杖。</value>
+  </data>
+  <data name="ProviderRuntimeFtpPlaintext" xml:space="preserve">
+    <value>FTP 憑證與檔案內容未使用 TLS 加密傳輸。</value>
+  </data>
+  <data name="ProviderRuntimeIdReserved" xml:space="preserve">
+    <value>設定檔 ID「builtin.files.home」保留給內建的 Home 提供者使用。</value>
+  </data>
+  <data name="ProviderRuntimeOpenFailed" xml:space="preserve">
+    <value>Asura 無法開啟此檔案位置。請檢查其設定，然後再試一次。</value>
+  </data>
+  <data name="ProviderRuntimeReloadFailed" xml:space="preserve">
+    <value>Asura 無法重新載入已儲存的檔案位置，因此仍沿用先前載入的位置。</value>
+  </data>
+  <data name="ProviderRuntimeRootDenied" xml:space="preserve">
+    <value>Asura 沒有權限開啟該位置的根資料夾。請檢查權限，或選擇其他資料夾。</value>
+  </data>
+  <data name="ProviderRuntimeRootMissing" xml:space="preserve">
+    <value>該位置的根資料夾不存在。請在「設定」中選擇其他資料夾。</value>
+  </data>
+  <data name="ProviderRuntimeS3Prefix" xml:space="preserve">
+    <value>S3 根前綴會決定瀏覽器的初始位置；貯體層級的存取權則由憑證原則控管。</value>
+  </data>
+  <data name="ProviderRuntimeSettingsInvalid" xml:space="preserve">
+    <value>此檔案位置的部分設定不完整或無效。請檢查設定後再試一次。</value>
+  </data>
+  <data name="ProviderRuntimeTestCanceled" xml:space="preserve">
+    <value>測試已取消。</value>
+  </data>
+  <data name="ProviderRuntimeTestSucceeded" xml:space="preserve">
+    <value>已連線至 {location} 並列出其設定的根目錄。</value>
+  </data>
+  <data name="ProviderRuntimeUnreachable" xml:space="preserve">
+    <value>Asura 無法連線至此檔案位置。請檢查其位址與登入資訊，然後重新測試。</value>
+  </data>
+  <data name="ProviderTestCanceled" xml:space="preserve">
+    <value>提供者測試已取消。</value>
+  </data>
+  <data name="ProviderTestFailed" xml:space="preserve">
+    <value>Asura 無法完成測試檔案提供者。請再試一次。</value>
+  </data>
+  <data name="ProviderTestHint" xml:space="preserve">
+    <value>您也可以不進行測試直接儲存。</value>
+  </data>
+  <data name="ProviderTestRefused" xml:space="preserve">
+    <value>Asura 無法使用這些設定測試檔案提供者。請檢查每個值，然後重新測試。</value>
+  </data>
+  <data name="PutBackByHandAction" xml:space="preserve">
+    <value>請在垃圾桶中使用「放回原處」，或手動將項目移回。</value>
+  </data>
+  <data name="PutBackDenied" xml:space="preserve">
+    <value>無法將「{name}」放回原處，因為您沒有權限變更其原本所在的資料夾。請檢查該資料夾的權限，然後再次選擇「還原」。</value>
+  </data>
+  <data name="PutBackFailed" xml:space="preserve">
+    <value>無法從垃圾桶將「{name}」放回原處。請再次選擇「還原」，或開啟垃圾桶並從該處放回。</value>
+  </data>
+  <data name="PutBackFailedTitle" xml:space="preserve">
+    <value>無法從垃圾桶放回原處</value>
+  </data>
+  <data name="PutBackNameTaken" xml:space="preserve">
+    <value>無法將「{name}」放回原處，因為原本的資料夾中已存在同名項目。請重新命名或移動該項目，然後再次選擇「還原」。</value>
+  </data>
+  <data name="PutBackNotInTrash" xml:space="preserve">
+    <value>無法將「{name}」放回原處，因為它已不在垃圾桶中。請重新整理資料夾，確認是否已還原。</value>
+  </data>
+  <data name="PutBackRestAction" xml:space="preserve">
+    <value>請再次選擇「還原」以放回其餘項目，或在垃圾桶中使用「放回原處」。</value>
+  </data>
+  <data name="QueueTransfer" xml:space="preserve">
+    <value>加入傳輸佇列</value>
+  </data>
+  <data name="ReadingPreviewHeading" xml:space="preserve">
+    <value>正在讀取預覽…</value>
+  </data>
+  <data name="RefreshFilesName" xml:space="preserve">
+    <value>重新整理檔案</value>
+  </data>
+  <data name="RefreshLocationTooltip" xml:space="preserve">
+    <value>重新整理位置</value>
+  </data>
+  <data name="RemoteDatabasePreviewUnavailable" xml:space="preserve">
+    <value>此版本的 Asura 不提供預覽其他電腦上的資料庫檔案。</value>
+  </data>
+  <data name="RemoteProviderBufferLimit" xml:space="preserve">
+    <value>要求的緩衝區超過提供者上限 {limit} 位元組。</value>
+  </data>
+  <data name="RemoteProviderCanceled" xml:space="preserve">
+    <value>{protocol} 作業已取消。</value>
+  </data>
+  <data name="RemoteProviderCommittedFileMissing" xml:space="preserve">
+    <value>遠端伺服器未公開已提交的檔案。</value>
+  </data>
+  <data name="RemoteProviderComponentLink" xml:space="preserve">
+    <value>遠端路徑的其中一個組成部分是符號連結。</value>
+  </data>
+  <data name="RemoteProviderComponentMissing" xml:space="preserve">
+    <value>找不到遠端路徑的組成部分。</value>
+  </data>
+  <data name="RemoteProviderComponentNotFolder" xml:space="preserve">
+    <value>遠端路徑的其中一個組成部分不是資料夾。</value>
+  </data>
+  <data name="RemoteProviderContinuationInvalid" xml:space="preserve">
+    <value>此資料夾的 {protocol} 接續權杖無效。</value>
+  </data>
+  <data name="RemoteProviderCopyLink" xml:space="preserve">
+    <value>無法透過檔案提供者邊界複製符號連結。</value>
+  </data>
+  <data name="RemoteProviderCopySpecial" xml:space="preserve">
+    <value>無法透過檔案提供者邊界複製特殊遠端項目。</value>
+  </data>
+  <data name="RemoteProviderCreatedFolderMissing" xml:space="preserve">
+    <value>遠端伺服器未公開已建立的資料夾。</value>
+  </data>
+  <data name="RemoteProviderDeleteLink" xml:space="preserve">
+    <value>此提供者不支援刪除符號連結。</value>
+  </data>
+  <data name="RemoteProviderDeleteSpecial" xml:space="preserve">
+    <value>此提供者不支援刪除特殊遠端項目。</value>
+  </data>
+  <data name="RemoteProviderDestinationExists" xml:space="preserve">
+    <value>遠端目的地已存在。</value>
+  </data>
+  <data name="RemoteProviderDestinationFolder" xml:space="preserve">
+    <value>目的地是一個資料夾。</value>
+  </data>
+  <data name="RemoteProviderDestinationMissing" xml:space="preserve">
+    <value>遠端目的地不存在。</value>
+  </data>
+  <data name="RemoteProviderDestinationNotWritable" xml:space="preserve">
+    <value>目的地串流無法寫入。</value>
+  </data>
+  <data name="RemoteProviderDestinationVersionStale" xml:space="preserve">
+    <value>遠端目的地版本已過時。</value>
+  </data>
+  <data name="RemoteProviderEntryNotFound" xml:space="preserve">
+    <value>找不到遠端項目。</value>
+  </data>
+  <data name="RemoteProviderFileChanged" xml:space="preserve">
+    <value>在限定讀取期間，遠端檔案已變更或提前結束。</value>
+  </data>
+  <data name="RemoteProviderFileNotFound" xml:space="preserve">
+    <value>找不到遠端檔案。</value>
+  </data>
+  <data name="RemoteProviderFilesystemRootLink" xml:space="preserve">
+    <value>遠端檔案系統根目錄是符號連結。</value>
+  </data>
+  <data name="RemoteProviderFilesystemRootMissing" xml:space="preserve">
+    <value>找不到遠端檔案系統根目錄。</value>
+  </data>
+  <data name="RemoteProviderFilesystemRootNotFolder" xml:space="preserve">
+    <value>遠端檔案系統根目錄不是資料夾。</value>
+  </data>
+  <data name="RemoteProviderFolderNotEmpty" xml:space="preserve">
+    <value>遠端資料夾不是空的。</value>
+  </data>
+  <data name="RemoteProviderFolderNotFound" xml:space="preserve">
+    <value>找不到遠端資料夾。</value>
+  </data>
+  <data name="RemoteProviderFolderTransfer" xml:space="preserve">
+    <value>此提供者不支援資料夾傳輸。</value>
+  </data>
+  <data name="RemoteProviderInvalidRevision" xml:space="preserve">
+    <value>{protocol} 伺服器傳回了無效的中繼資料修訂版本。</value>
+  </data>
+  <data name="RemoteProviderLocationIsFolder" xml:space="preserve">
+    <value>該遠端位置是資料夾。</value>
+  </data>
+  <data name="RemoteProviderMoveDeleteCanceled" xml:space="preserve">
+    <value>目的地已提交，但刪除遠端來源的操作已取消。</value>
+  </data>
+  <data name="RemoteProviderMoveDeleteFailed" xml:space="preserve">
+    <value>目的地已提交，但無法刪除遠端來源。</value>
+  </data>
+  <data name="RemoteProviderNoFileSize" xml:space="preserve">
+    <value>{protocol} 伺服器未回報限定的檔案大小。</value>
+  </data>
+  <data name="RemoteProviderNoPermissions" xml:space="preserve">
+    <value>{protocol} 伺服器未回報此項目的權限。</value>
+  </data>
+  <data name="RemoteProviderNoSourceSize" xml:space="preserve">
+    <value>{protocol} 伺服器未回報限定的來源大小。</value>
+  </data>
+  <data name="RemoteProviderNonFolderExists" xml:space="preserve">
+    <value>目的地已存在一個非資料夾的項目。</value>
+  </data>
+  <data name="RemoteProviderNotFolder" xml:space="preserve">
+    <value>該遠端位置不是資料夾。</value>
+  </data>
+  <data name="RemoteProviderOffsetBeyondEnd" xml:space="preserve">
+    <value>要求的偏移量超出遠端檔案範圍。</value>
+  </data>
+  <data name="RemoteProviderOtherLocation" xml:space="preserve">
+    <value>該位置不屬於此 {protocol} 提供者。</value>
+  </data>
+  <data name="RemoteProviderPageTooLarge" xml:space="preserve">
+    <value>要求的 {protocol} 清單分頁過大。</value>
+  </data>
+  <data name="RemoteProviderPermissionBitsOnly" xml:space="preserve">
+    <value>{protocol} 檔案系統是以權限位元描述，而非授權清單。</value>
+  </data>
+  <data name="RemoteProviderReadLink" xml:space="preserve">
+    <value>無法透過檔案提供者邊界讀取符號連結。</value>
+  </data>
+  <data name="RemoteProviderReadSpecial" xml:space="preserve">
+    <value>無法透過檔案提供者邊界讀取特殊遠端項目。</value>
+  </data>
+  <data name="RemoteProviderReadTooLarge" xml:space="preserve">
+    <value>要求的讀取超過提供者的限定讀取上限。</value>
+  </data>
+  <data name="RemoteProviderRecursiveLink" xml:space="preserve">
+    <value>遞迴刪除在遇到符號連結時停止。</value>
+  </data>
+  <data name="RemoteProviderRecursiveSpecial" xml:space="preserve">
+    <value>遞迴刪除在遇到特殊遠端項目時停止。</value>
+  </data>
+  <data name="RemoteProviderRecursiveUnsafeName" xml:space="preserve">
+    <value>遠端伺服器傳回了不安全的遞迴刪除名稱。</value>
+  </data>
+  <data name="RemoteProviderRenameIntoDescendant" xml:space="preserve">
+    <value>遠端項目無法重新命名為自身的下層項目。</value>
+  </data>
+  <data name="RemoteProviderRenameLink" xml:space="preserve">
+    <value>無法透過此提供者重新命名符號連結。</value>
+  </data>
+  <data name="RemoteProviderRenameOverFolder" xml:space="preserve">
+    <value>遠端資料夾無法透過重新命名來取代。</value>
+  </data>
+  <data name="RemoteProviderRenameOverLink" xml:space="preserve">
+    <value>符號連結無法透過重新命名來取代。</value>
+  </data>
+  <data name="RemoteProviderRenameOverSpecial" xml:space="preserve">
+    <value>特殊遠端項目無法透過重新命名來取代。</value>
+  </data>
+  <data name="RemoteProviderRenameSame" xml:space="preserve">
+    <value>遠端重新命名的來源與目的地可能指向同一個項目。</value>
+  </data>
+  <data name="RemoteProviderRenameSpecial" xml:space="preserve">
+    <value>無法透過此提供者重新命名特殊遠端項目。</value>
+  </data>
+  <data name="RemoteProviderRenamedEntryMissing" xml:space="preserve">
+    <value>遠端伺服器未公開已重新命名的項目。</value>
+  </data>
+  <data name="RemoteProviderRootCreate" xml:space="preserve">
+    <value>無法建立或取代已設定的遠端根目錄。</value>
+  </data>
+  <data name="RemoteProviderRootDelete" xml:space="preserve">
+    <value>無法刪除已設定的遠端根目錄。</value>
+  </data>
+  <data name="RemoteProviderRootMissing" xml:space="preserve">
+    <value>找不到已設定的遠端根目錄。</value>
+  </data>
+  <data name="RemoteProviderRootRename" xml:space="preserve">
+    <value>無法重新命名或取代已設定的遠端根目錄。</value>
+  </data>
+  <data name="RemoteProviderRootReplaceFile" xml:space="preserve">
+    <value>無法以檔案取代已設定的遠端根目錄。</value>
+  </data>
+  <data name="RemoteProviderSnapshotLimit" xml:space="preserve">
+    <value>遠端資料夾超過限定快照上限（{entries} 個項目或 {bytes} 個 UTF-8 名稱位元組）。</value>
+  </data>
+  <data name="RemoteProviderSourceChanged" xml:space="preserve">
+    <value>在提交目的地之前，遠端來源已變更。</value>
+  </data>
+  <data name="RemoteProviderSourceNotFound" xml:space="preserve">
+    <value>找不到遠端來源。</value>
+  </data>
+  <data name="RemoteProviderSourceNotReadable" xml:space="preserve">
+    <value>來源串流無法讀取。</value>
+  </data>
+  <data name="RemoteProviderStreamEnded" xml:space="preserve">
+    <value>{protocol} 串流在達到宣告的位元組數前即已結束。</value>
+  </data>
+  <data name="RemoteProviderTransferOverLink" xml:space="preserve">
+    <value>符號連結無法透過傳輸來取代。</value>
+  </data>
+  <data name="RemoteProviderTransferOverLinkStream" xml:space="preserve">
+    <value>符號連結無法透過傳輸來取代。</value>
+  </data>
+  <data name="RemoteProviderTransferOverSpecial" xml:space="preserve">
+    <value>特殊遠端項目無法透過傳輸來取代。</value>
+  </data>
+  <data name="RemoteProviderTransferOverSpecialStream" xml:space="preserve">
+    <value>特殊遠端項目無法透過傳輸來取代。</value>
+  </data>
+  <data name="RemoteProviderTransferRoot" xml:space="preserve">
+    <value>無法傳輸或取代已設定的遠端根目錄。</value>
+  </data>
+  <data name="RemoteProviderTransferSame" xml:space="preserve">
+    <value>遠端傳輸的來源與目的地必須是不同的路徑。</value>
+  </data>
+  <data name="RemoteProviderTransportFailed" xml:space="preserve">
+    <value>{protocol} 傳輸失敗。</value>
+  </data>
+  <data name="RemoteProviderUnrepresentableName" xml:space="preserve">
+    <value>{protocol} 伺服器傳回了無法表示的檔案名稱。</value>
+  </data>
+  <data name="RemoteProviderUnsafeName" xml:space="preserve">
+    <value>{protocol} 伺服器傳回了不安全的檔案名稱。</value>
+  </data>
+  <data name="RemoteProviderUnsupportedName" xml:space="preserve">
+    <value>路徑包含此 {protocol} 提供者不支援的名稱。</value>
+  </data>
+  <data name="RemoteProviderVersionStale" xml:space="preserve">
+    <value>遠端位置版本已過時。</value>
+  </data>
+  <data name="RemoteProviderVersionedDestination" xml:space="preserve">
+    <value>已啟用版本控制的目的地需要相同的版本比對前置條件。</value>
+  </data>
+  <data name="RemoteProviderWriteOverLink" xml:space="preserve">
+    <value>符號連結無法透過寫入來取代。</value>
+  </data>
+  <data name="RemoteProviderWriteOverSpecial" xml:space="preserve">
+    <value>特殊遠端項目無法透過寫入來取代。</value>
+  </data>
+  <data name="RemoteRootRequired" xml:space="preserve">
+    <value>必須填寫遠端根目錄。</value>
+  </data>
+  <data name="RemoteServiceBadRequest" xml:space="preserve">
+    <value>{service, select, s3 {S3 服務未接受此位置或要求。} other {WebDAV 伺服器未接受此位置或要求。}}</value>
+  </data>
+  <data name="RemoteServiceBusy" xml:space="preserve">
+    <value>{service, select, s3 {S3 服務目前忙碌中，並要求 Asura 稍候。} other {WebDAV 伺服器目前忙碌中，並要求 Asura 稍候。}}</value>
+  </data>
+  <data name="RemoteServiceClosedEarly" xml:space="preserve">
+    <value>{service, select, s3 {與 S3 服務的連線在傳輸完成前即已關閉。} other {與 WebDAV 伺服器的連線在傳輸完成前即已關閉。}}</value>
+  </data>
+  <data name="RemoteServiceConflict" xml:space="preserve">
+    <value>{service, select, s3 {S3 服務無法套用變更，因為同時有其他內容發生變更，或缺少上層資料夾。} other {WebDAV 伺服器無法套用變更，因為同時有其他內容發生變更，或缺少上層資料夾。}}</value>
+  </data>
+  <data name="RemoteServiceFailed" xml:space="preserve">
+    <value>{service, select, s3 {S3 服務無法完成此要求。} other {WebDAV 伺服器無法完成此要求。}}</value>
+  </data>
+  <data name="RemoteServiceForbidden" xml:space="preserve">
+    <value>{service, select, s3 {S3 服務不允許此帳號執行該操作。} other {WebDAV 伺服器不允許此帳號執行該操作。}}</value>
+  </data>
+  <data name="RemoteServiceInterrupted" xml:space="preserve">
+    <value>{service, select, s3 {與 S3 服務的連線已中斷。} other {與 WebDAV 伺服器的連線已中斷。}}</value>
+  </data>
+  <data name="RemoteServiceItemChanged" xml:space="preserve">
+    <value>{service, select, s3 {自 Asura 上次讀取後，S3 服務上的項目已變更。} other {自 Asura 上次讀取後，WebDAV 伺服器上的項目已變更。}}</value>
+  </data>
+  <data name="RemoteServiceItemGone" xml:space="preserve">
+    <value>{service, select, s3 {該項目已不在 S3 服務上。} other {該項目已不在 WebDAV 伺服器上。}}</value>
+  </data>
+  <data name="RemoteServiceItemLocked" xml:space="preserve">
+    <value>{service, select, s3 {該項目已在 S3 服務上鎖定。} other {該項目已在 WebDAV 伺服器上鎖定。}}</value>
+  </data>
+  <data name="RemoteServiceNameExists" xml:space="preserve">
+    <value>{service, select, s3 {S3 服務上已存在同名項目。} other {WebDAV 伺服器上已存在同名項目。}}</value>
+  </data>
+  <data name="RemoteServicePartial" xml:space="preserve">
+    <value>{service, select, s3 {S3 服務僅完成了部分變更。} other {WebDAV 伺服器僅完成了部分變更。}}</value>
+  </data>
+  <data name="RemoteServiceRangeUnavailable" xml:space="preserve">
+    <value>{service, select, s3 {S3 服務無法傳回檔案的該部分。} other {WebDAV 伺服器無法傳回檔案的該部分。}}</value>
+  </data>
+  <data name="RemoteServiceServerError" xml:space="preserve">
+    <value>{service, select, s3 {S3 服務發生問題，無法完成此要求。} other {WebDAV 伺服器發生問題，無法完成此要求。}}</value>
+  </data>
+  <data name="RemoteServiceSignInRejected" xml:space="preserve">
+    <value>{service, select, s3 {S3 服務未接受登入資訊。} other {WebDAV 伺服器未接受登入資訊。}}</value>
+  </data>
+  <data name="RemoteServiceStorageFull" xml:space="preserve">
+    <value>{service, select, s3 {S3 服務的儲存空間已滿。} other {WebDAV 伺服器的儲存空間已滿。}}</value>
+  </data>
+  <data name="RemoteServiceTimedOut" xml:space="preserve">
+    <value>{service, select, s3 {S3 服務未在時間內回應。} other {WebDAV 伺服器未在時間內回應。}}</value>
+  </data>
+  <data name="RemoteServiceUnreachable" xml:space="preserve">
+    <value>{service, select, s3 {Asura 無法連線至 S3 服務。} other {Asura 無法連線至 WebDAV 伺服器。}}</value>
+  </data>
+  <data name="RemoteServiceUnreadableReply" xml:space="preserve">
+    <value>{service, select, s3 {S3 服務傳回了 Asura 無法讀取的回應。} other {WebDAV 伺服器傳回了 Asura 無法讀取的回應。}}</value>
+  </data>
+  <data name="RemoteServiceUnsupported" xml:space="preserve">
+    <value>{service, select, s3 {S3 服務不支援此操作。} other {WebDAV 伺服器不支援此操作。}}</value>
+  </data>
+  <data name="RenameTitle" xml:space="preserve">
+    <value>重新命名項目</value>
+  </data>
+  <data name="ReplaceTrustedKey" xml:space="preserve">
+    <value>取代受信任的金鑰…</value>
+  </data>
+  <data name="ReplacingHostKey" xml:space="preserve">
+    <value>正在取代已檢視的精確主機金鑰…</value>
+  </data>
+  <data name="ResizeNameSizeColumnsName" xml:space="preserve">
+    <value>調整檔案名稱與大小欄寬</value>
+  </data>
+  <data name="ResizePreviewName" xml:space="preserve">
+    <value>調整檔案預覽大小</value>
+  </data>
+  <data name="ResizeSizeModifiedColumnsName" xml:space="preserve">
+    <value>調整檔案大小與修改時間欄寬</value>
+  </data>
+  <data name="RestoreNameTaken" xml:space="preserve">
+    <value>該資料夾中已有名為「{name}」的項目。</value>
+  </data>
+  <data name="ResultCount" xml:space="preserve">
+    <value>{count, plural, other {# 筆結果}}</value>
+  </data>
+  <data name="ResultCountAtLeast" xml:space="preserve">
+    <value>{count, plural, other {#+ 筆結果}}</value>
+  </data>
+  <data name="RetryLocationName" xml:space="preserve">
+    <value>重試讀取此位置</value>
+  </data>
+  <data name="S3ProviderBucketRoot" xml:space="preserve">
+    <value>S3 貯體根目錄不是物件。</value>
+  </data>
+  <data name="S3ProviderCanceled" xml:space="preserve">
+    <value>S3 作業已取消。</value>
+  </data>
+  <data name="S3ProviderContinuationInvalid" xml:space="preserve">
+    <value>此 S3 前綴的接續權杖無效。</value>
+  </data>
+  <data name="S3ProviderCopySame" xml:space="preserve">
+    <value>S3 複製的來源與目的地為相同的物件金鑰。</value>
+  </data>
+  <data name="S3ProviderDeleteExists" xml:space="preserve">
+    <value>S3 物件存在，但刪除條件要求該物件不得存在。</value>
+  </data>
+  <data name="S3ProviderGrantsOnly" xml:space="preserve">
+    <value>物件儲存體是以授權對象與授權內容來描述，而非權限位元。</value>
+  </data>
+  <data name="S3ProviderInvalidETag" xml:space="preserve">
+    <value>S3 服務傳回了無效或遺失的 ETag。</value>
+  </data>
+  <data name="S3ProviderKeyEncoding" xml:space="preserve">
+    <value>S3 物件金鑰必須是具備精確 UTF-8 表示法的有效 Unicode 文字。</value>
+  </data>
+  <data name="S3ProviderKeyLength" xml:space="preserve">
+    <value>S3 物件金鑰必須包含 1 到 1,024 個 UTF-8 位元組。</value>
+  </data>
+  <data name="S3ProviderKeyNotPrefix" xml:space="preserve">
+    <value>精確的 S3 物件金鑰並非可瀏覽的前綴。</value>
+  </data>
+  <data name="S3ProviderNoFolders" xml:space="preserve">
+    <value>S3 貯體不支援建立資料夾。</value>
+  </data>
+  <data name="S3ProviderNoMove" xml:space="preserve">
+    <value>S3 不支援直接移動，因為先複製再刪除可能只完成其中一邊。</value>
+  </data>
+  <data name="S3ProviderNoPrefixCopy" xml:space="preserve">
+    <value>不支援複製 S3 前綴。</value>
+  </data>
+  <data name="S3ProviderNoPrefixDelete" xml:space="preserve">
+    <value>刪除 S3 前綴需要無上限的多物件作業。</value>
+  </data>
+  <data name="S3ProviderNoRename" xml:space="preserve">
+    <value>跨 S3 相容服務不支援可攜式 S3 重新命名。</value>
+  </data>
+  <data name="S3ProviderObjectChanged" xml:space="preserve">
+    <value>在讀取要求的範圍前，S3 物件已變更。</value>
+  </data>
+  <data name="S3ProviderOtherLocation" xml:space="preserve">
+    <value>該位置屬於另一個 S3 設定檔或貯體授權來源。</value>
+  </data>
+  <data name="S3ProviderPageTooLarge" xml:space="preserve">
+    <value>要求的 S3 清單分頁過大。</value>
+  </data>
+  <data name="S3ProviderPrefixEmpty" xml:space="preserve">
+    <value>此 S3 前綴不包含任何物件。</value>
+  </data>
+  <data name="S3ProviderPrefixVersionInvalid" xml:space="preserve">
+    <value>S3 前綴位置版本無效。</value>
+  </data>
+  <data name="S3ProviderRangeEnded" xml:space="preserve">
+    <value>S3 範圍回應在收到所有宣告的位元組前即已結束。</value>
+  </data>
+  <data name="S3ProviderReadOffset" xml:space="preserve">
+    <value>要求的讀取偏移量超出 S3 物件結尾。</value>
+  </data>
+  <data name="S3ProviderReadPrefix" xml:space="preserve">
+    <value>無法將 S3 前綴當作物件讀取。</value>
+  </data>
+  <data name="S3ProviderReadTooLarge" xml:space="preserve">
+    <value>要求的讀取超過提供者的限定讀取上限。</value>
+  </data>
+  <data name="S3ProviderRepeatedToken" xml:space="preserve">
+    <value>S3 服務在列出此前綴時重複傳回了接續權杖。</value>
+  </data>
+  <data name="S3ProviderTooLarge" xml:space="preserve">
+    <value>S3 服務未接受此要求，因為項目過大或要求超出服務上限。</value>
+  </data>
+  <data name="S3ProviderTooManyEntries" xml:space="preserve">
+    <value>S3 服務傳回的項目數量超過要求。</value>
+  </data>
+  <data name="S3ProviderTruncatedList" xml:space="preserve">
+    <value>S3 服務截斷了清單回應且未提供接續權杖。</value>
+  </data>
+  <data name="S3ProviderUploadIncomplete" xml:space="preserve">
+    <value>S3 傳輸未完整取用宣告的物件內容。</value>
+  </data>
+  <data name="S3ProviderVersionStale" xml:space="preserve">
+    <value>要求的 S3 物件版本已過時。</value>
+  </data>
+  <data name="SavedProviderNotAvailableNow" xml:space="preserve">
+    <value>此面板的檔案提供者目前無法使用。</value>
+  </data>
+  <data name="SavedProviderUnavailable" xml:space="preserve">
+    <value>已儲存的檔案提供者無法使用</value>
+  </data>
+  <data name="SavedProviderUnavailableDetail" xml:space="preserve">
+    <value>此面板的檔案提供者無法使用。請在「設定」中為已儲存的畫面選擇其他檔案提供者，或檢查該檔案提供者的設定。</value>
+  </data>
+  <data name="SavedStartupLocationInvalid" xml:space="preserve">
+    <value>已儲存的啟動位置無效</value>
+  </data>
+  <data name="SavedStartupLocationInvalidDetail" xml:space="preserve">
+    <value>此面板的起始資料夾不存在於其檔案提供者上。請在「設定」中為已儲存的畫面選擇其他起始資料夾，然後重新開啟。</value>
+  </data>
+  <data name="SearchFailed" xml:space="preserve">
+    <value>檔案提供者在搜尋此位置時發生未預期的失敗。</value>
+  </data>
+  <data name="SearchLocationName" xml:space="preserve">
+    <value>搜尋此位置</value>
+  </data>
+  <data name="SearchResultCount" xml:space="preserve">
+    <value>{count, plural, other {# 筆搜尋結果}}</value>
+  </data>
+  <data name="SearchResultsFound" xml:space="preserve">
+    <value>{count, plural, other {已找到 # 筆搜尋結果…}}</value>
+  </data>
+  <data name="SearchWatermark" xml:space="preserve">
+    <value>搜尋</value>
+  </data>
+  <data name="SelectFileToPreview" xml:space="preserve">
+    <value>選取檔案以進行預覽。</value>
+  </data>
+  <data name="SelectItemToDownload" xml:space="preserve">
+    <value>選取要下載的檔案或資料夾。</value>
+  </data>
+  <data name="SelectedFileGone" xml:space="preserve">
+    <value>選取的檔案已不存在。請重新選擇。</value>
+  </data>
+  <data name="SelectionOutsideComputer" xml:space="preserve">
+    <value>選取項目包含此電腦檔案以外的項目。</value>
+  </data>
+  <data name="ServiceUriAbsolute" xml:space="preserve">
+    <value>服務 URI 必須是絕對 URI。</value>
+  </data>
+  <data name="ServiceUriRequired" xml:space="preserve">
+    <value>必須填寫服務 URI。</value>
+  </data>
+  <data name="SftpEndpoint" xml:space="preserve">
+    <value>SSH 連線 {connection} · {root}</value>
+  </data>
+  <data name="SftpSessionAdapterFailed" xml:space="preserve">
+    <value>SFTP 配接器失敗。</value>
+  </data>
+  <data name="SftpSessionAuthenticationFailed" xml:space="preserve">
+    <value>SFTP 驗證失敗。</value>
+  </data>
+  <data name="SftpSessionConnectionFailed" xml:space="preserve">
+    <value>SFTP 連線失敗。</value>
+  </data>
+  <data name="SftpSessionCredentialUnresolved" xml:space="preserve">
+    <value>無法解析 SFTP 憑證。</value>
+  </data>
+  <data name="SftpSessionDenied" xml:space="preserve">
+    <value>SFTP 伺服器拒絕此作業。</value>
+  </data>
+  <data name="SftpSessionHostKeyChanged" xml:space="preserve">
+    <value>SFTP 伺服器主機金鑰已變更。請先檢視 SFTP 提供者再重新連線。</value>
+  </data>
+  <data name="SftpSessionHostKeyStoreInvalid" xml:space="preserve">
+    <value>受信任的 SSH 主機金鑰存放區無法使用或格式錯誤。</value>
+  </data>
+  <data name="SftpSessionHostKeyUntrusted" xml:space="preserve">
+    <value>SFTP 伺服器主機金鑰不受信任。請先檢視 SFTP 提供者再重新連線。</value>
+  </data>
+  <data name="SftpSessionIsFolder" xml:space="preserve">
+    <value>該項目是資料夾。</value>
+  </data>
+  <data name="SftpSessionNetworkFailed" xml:space="preserve">
+    <value>SFTP 網路連線失敗。</value>
+  </data>
+  <data name="SftpSessionNoIdentity" xml:space="preserve">
+    <value>共用連線傳輸沒有可用的 SSH 身分識別。</value>
+  </data>
+  <data name="SftpSessionNotFolder" xml:space="preserve">
+    <value>該項目不是資料夾。</value>
+  </data>
+  <data name="SftpSessionPathNotFound" xml:space="preserve">
+    <value>找不到 SFTP 路徑。</value>
+  </data>
+  <data name="SftpSessionRejected" xml:space="preserve">
+    <value>SFTP 伺服器駁回此作業。</value>
+  </data>
+  <data name="SftpSessionStreamFailed" xml:space="preserve">
+    <value>SFTP 串流失敗。</value>
+  </data>
+  <data name="SftpSessionTimedOut" xml:space="preserve">
+    <value>SFTP 作業逾時。</value>
+  </data>
+  <data name="SftpSessionTooManyItems" xml:space="preserve">
+    <value>此資料夾的項目過多，Asura 無法檢查。</value>
+  </data>
+  <data name="SftpSessionUnsupported" xml:space="preserve">
+    <value>SFTP 伺服器不支援此作業。</value>
+  </data>
+  <data name="SftpSessionUsernameRequired" xml:space="preserve">
+    <value>此 SSH 設定檔必須為 SFTP 明確指定使用者名稱。</value>
+  </data>
+  <data name="ShowHiddenFiles" xml:space="preserve">
+    <value>顯示隱藏檔案</value>
+  </data>
+  <data name="ShownOfTotal" xml:space="preserve">
+    <value>顯示 {shown, number}（共 {total}）</value>
+  </data>
+  <data name="SmbServerRequired" xml:space="preserve">
+    <value>必須填寫 SMB 伺服器。</value>
+  </data>
+  <data name="SmbSessionAdapterFailed" xml:space="preserve">
+    <value>SMB 配接器失敗。</value>
+  </data>
+  <data name="SmbSessionAuthenticationRejected" xml:space="preserve">
+    <value>SMB 伺服器拒絕驗證。</value>
+  </data>
+  <data name="SmbSessionCredentialUnavailable" xml:space="preserve">
+    <value>Asura 無法取得此 SMB 連線的登入資訊。</value>
+  </data>
+  <data name="SmbSessionExtraBytes" xml:space="preserve">
+    <value>SMB 伺服器傳回的位元組數超過要求。</value>
+  </data>
+  <data name="SmbSessionInvalidTransferSize" xml:space="preserve">
+    <value>SMB 伺服器交涉了無效的傳輸大小。</value>
+  </data>
+  <data name="SmbSessionInvalidWriteLength" xml:space="preserve">
+    <value>SMB 伺服器回報了無效的寫入長度。</value>
+  </data>
+  <data name="SmbSessionNetworkFailed" xml:space="preserve">
+    <value>SMB 網路連線失敗。</value>
+  </data>
+  <data name="SmbSessionOpenFailed" xml:space="preserve">
+    <value>SMB 配接器無法開啟工作階段。</value>
+  </data>
+  <data name="SmbSessionPasswordEncoding" xml:space="preserve">
+    <value>SMB 密碼必須儲存為有效的 UTF-8 文字。</value>
+  </data>
+  <data name="SmbSessionPathInvalid" xml:space="preserve">
+    <value>SMB 路徑無效。</value>
+  </data>
+  <data name="SmbSessionPathTooLong" xml:space="preserve">
+    <value>SMB 路徑超過支援的長度。</value>
+  </data>
+  <data name="SmbSessionTransportFailed" xml:space="preserve">
+    <value>SMB 傳輸失敗。</value>
+  </data>
+  <data name="SmbSessionUnavailable" xml:space="preserve">
+    <value>SMB 連線已無法使用。</value>
+  </data>
+  <data name="SmbSessionUnreachable" xml:space="preserve">
+    <value>Asura 無法連線至 SMB 伺服器。</value>
+  </data>
+  <data name="SmbSessionUnsupportedIdentity" xml:space="preserve">
+    <value>SMB 伺服器傳回了不支援的項目身分識別。</value>
+  </data>
+  <data name="SmbSessionUnsupportedMetadata" xml:space="preserve">
+    <value>SMB 伺服器傳回了不支援的中繼資料。</value>
+  </data>
+  <data name="SmbSessionUnsupportedName" xml:space="preserve">
+    <value>SMB 路徑包含不支援的名稱。</value>
+  </data>
+  <data name="SmbShareRequired" xml:space="preserve">
+    <value>必須填寫 SMB 共用名稱。</value>
+  </data>
+  <data name="SmbUsernameRequired" xml:space="preserve">
+    <value>必須填寫 SMB 使用者名稱。</value>
+  </data>
+  <data name="SortAndViewOptionsTooltip" xml:space="preserve">
+    <value>排序與檢視選項</value>
+  </data>
+  <data name="SortByLabel" xml:space="preserve">
+    <value>排序依據</value>
+  </data>
+  <data name="SortByModifiedName" xml:space="preserve">
+    <value>依修改日期排序檔案</value>
+  </data>
+  <data name="SortByNameName" xml:space="preserve">
+    <value>依名稱排序檔案</value>
+  </data>
+  <data name="SortBySizeName" xml:space="preserve">
+    <value>依大小排序檔案</value>
+  </data>
+  <data name="SortDirectionName" xml:space="preserve">
+    <value>檔案排序方向</value>
+  </data>
+  <data name="SortFieldName" xml:space="preserve">
+    <value>檔案排序欄位</value>
+  </data>
+  <data name="SortOrderLabel" xml:space="preserve">
+    <value>順序</value>
+  </data>
+  <data name="SortedAscending" xml:space="preserve">
+    <value>已依遞增順序排序</value>
+  </data>
+  <data name="SortedDescending" xml:space="preserve">
+    <value>已依遞減順序排序</value>
+  </data>
+  <data name="SshAgentUnavailable" xml:space="preserve">
+    <value>系統 SSH 代理程式無法使用。</value>
+  </data>
+  <data name="SshBridgeAuthenticationFailed" xml:space="preserve">
+    <value>共用連線傳輸無法驗證此 SSH 連線。</value>
+  </data>
+  <data name="SshBridgeHostKeyChanged" xml:space="preserve">
+    <value>SSH 伺服器主機金鑰已變更。</value>
+  </data>
+  <data name="SshBridgeHostKeyUntrusted" xml:space="preserve">
+    <value>SSH 伺服器主機金鑰不受信任。</value>
+  </data>
+  <data name="SshBridgeUnavailable" xml:space="preserve">
+    <value>共用 SSH 連線傳輸無法使用。</value>
+  </data>
+  <data name="SshBridgeUnreachable" xml:space="preserve">
+    <value>共用連線傳輸無法連線至 SSH 伺服器。</value>
+  </data>
+  <data name="TestingLocation" xml:space="preserve">
+    <value>正在測試檔案位置</value>
+  </data>
+  <data name="TestingLocationDetail" xml:space="preserve">
+    <value>正在連線並列出起始資料夾…</value>
+  </data>
+  <data name="TogglePreviewName" xml:space="preserve">
+    <value>顯示或隱藏檔案預覽</value>
+  </data>
+  <data name="TogglePreviewTooltip" xml:space="preserve">
+    <value>顯示或隱藏預覽</value>
+  </data>
+  <data name="TrackedFileCountOrNone" xml:space="preserve">
+    <value>{count, plural, =0 {沒有追蹤的檔案} other {# 個追蹤的檔案}}</value>
+  </data>
+  <data name="TransferCompletedNotification" xml:space="preserve">
+    <value>檔案傳輸完成</value>
+  </data>
+  <data name="TransferConflictLabel" xml:space="preserve">
+    <value>目的地已存在時</value>
+  </data>
+  <data name="TransferCount" xml:space="preserve">
+    <value>{count, plural, other {# 項傳輸}}</value>
+  </data>
+  <data name="TransferDestinationLocationHint" xml:space="preserve">
+    <value>Asura 只會將此視為目的地上的位置，絕不會將其當作命令的一部分。</value>
+  </data>
+  <data name="TransferDestinationLocationLabel" xml:space="preserve">
+    <value>目的地位置</value>
+  </data>
+  <data name="TransferDestinationProviderLabel" xml:space="preserve">
+    <value>目的地提供者</value>
+  </data>
+  <data name="TransferDialogSubtitle" xml:space="preserve">
+    <value>檢視並管理檔案傳輸。</value>
+  </data>
+  <data name="TransferDialogTitle" xml:space="preserve">
+    <value>將檔案傳輸加入佇列</value>
+  </data>
+  <data name="TransferDropTargetName" xml:space="preserve">
+    <value>檔案傳輸拖放目標</value>
+  </data>
+  <data name="TransferFailedNotification" xml:space="preserve">
+    <value>檔案傳輸失敗</value>
+  </data>
+  <data name="TransferInProgress" xml:space="preserve">
+    <value>傳輸進行中</value>
+  </data>
+  <data name="TransferOperationCopy" xml:space="preserve">
+    <value>複製</value>
+  </data>
+  <data name="TransferOperationLabel" xml:space="preserve">
+    <value>操作</value>
+  </data>
+  <data name="TransferOperationMove" xml:space="preserve">
+    <value>移動</value>
+  </data>
+  <data name="TransferProgress" xml:space="preserve">
+    <value>傳輸 · {percent}</value>
+  </data>
+  <data name="TransferQueueAlreadyFinished" xml:space="preserve">
+    <value>此傳輸已經完成。</value>
+  </data>
+  <data name="TransferQueueCanceled" xml:space="preserve">
+    <value>傳輸已取消。</value>
+  </data>
+  <data name="TransferQueueDestinationFailed" xml:space="preserve">
+    <value>目的地串流在傳輸完成前失敗。</value>
+  </data>
+  <data name="TransferQueueFolderTooLarge" xml:space="preserve">
+    <value>此資料夾包含過多項目，無法透過單一佇列傳輸完成。</value>
+  </data>
+  <data name="TransferQueueFolderUnsupported" xml:space="preserve">
+    <value>資料夾傳輸需要來源支援列出與讀取，且目的地支援建立資料夾與串流寫入。</value>
+  </data>
+  <data name="TransferQueueIncompatible" xml:space="preserve">
+    <value>Asura 無法在這兩個位置之間傳輸檔案。</value>
+  </data>
+  <data name="TransferQueueIntoDescendant" xml:space="preserve">
+    <value>無法將資料夾傳輸至其自身的子資料夾中。</value>
+  </data>
+  <data name="TransferQueueKeepBothExhausted" xml:space="preserve">
+    <value>找不到可用的名稱來保留兩個項目。</value>
+  </data>
+  <data name="TransferQueueKeepBothUnavailable" xml:space="preserve">
+    <value>此目的地無法產生安全的名稱來保留兩個項目。</value>
+  </data>
+  <data name="TransferQueueNameless" xml:space="preserve">
+    <value>此資料夾中有項目沒有可傳輸的名稱。</value>
+  </data>
+  <data name="TransferQueueNoLongerActive" xml:space="preserve">
+    <value>要求的傳輸已不再處於作用中狀態。</value>
+  </data>
+  <data name="TransferQueueNotInQueue" xml:space="preserve">
+    <value>要求的傳輸已不在佇列中。</value>
+  </data>
+  <data name="TransferQueueNotRetryable" xml:space="preserve">
+    <value>只有失敗或已取消的傳輸可以重試。</value>
+  </data>
+  <data name="TransferQueueOperationCanceled" xml:space="preserve">
+    <value>檔案作業已取消。</value>
+  </data>
+  <data name="TransferQueueSizeMissing" xml:space="preserve">
+    <value>來源位置未回報該檔案的大小，因此 Asura 無法傳輸。</value>
+  </data>
+  <data name="TransferQueueSizeRequired" xml:space="preserve">
+    <value>在這兩個位置之間，Asura 只能傳輸已知大小的檔案。</value>
+  </data>
+  <data name="TransferQueueSourceEnded" xml:space="preserve">
+    <value>來源串流在達到回報的檔案大小前即已結束。</value>
+  </data>
+  <data name="TransferQueueSourceFailed" xml:space="preserve">
+    <value>來源串流在傳輸完成前失敗。</value>
+  </data>
+  <data name="TransferQueueSourceFolderNotDeleted" xml:space="preserve">
+    <value>目的地已寫入，但無法安全刪除來源資料夾。</value>
+  </data>
+  <data name="TransferQueueSourceNotDeleted" xml:space="preserve">
+    <value>目的地已寫入，但無法安全刪除來源項目。</value>
+  </data>
+  <data name="TransferQueueSpecialEntries" xml:space="preserve">
+    <value>資料夾傳輸僅支援一般檔案與資料夾。</value>
+  </data>
+  <data name="TransferQueueUnavailable" xml:space="preserve">
+    <value>傳輸佇列無法使用。</value>
+  </data>
+  <data name="TransferQueueUnexpected" xml:space="preserve">
+    <value>因為發生未預期的問題，傳輸已停止。</value>
+  </data>
+  <data name="TransferQueueUnsupported" xml:space="preserve">
+    <value>此位置不支援該傳輸。</value>
+  </data>
+  <data name="TransferQueued" xml:space="preserve">
+    <value>傳輸已加入佇列</value>
+  </data>
+  <data name="TransferSkippedExists" xml:space="preserve">
+    <value>因目的地已存在而略過傳輸</value>
+  </data>
+  <data name="TransferSourceHeading" xml:space="preserve">
+    <value>來源</value>
+  </data>
+  <data name="TransferStageCanceled" xml:space="preserve">
+    <value>已取消</value>
+  </data>
+  <data name="TransferStageCanceling" xml:space="preserve">
+    <value>正在取消</value>
+  </data>
+  <data name="TransferStageCompleted" xml:space="preserve">
+    <value>已完成</value>
+  </data>
+  <data name="TransferStageCreatingFolders" xml:space="preserve">
+    <value>正在建立資料夾</value>
+  </data>
+  <data name="TransferStageDeletingSource" xml:space="preserve">
+    <value>正在刪除來源</value>
+  </data>
+  <data name="TransferStageFailed" xml:space="preserve">
+    <value>失敗</value>
+  </data>
+  <data name="TransferStageFinishing" xml:space="preserve">
+    <value>正在完成</value>
+  </data>
+  <data name="TransferStagePreparing" xml:space="preserve">
+    <value>正在準備傳輸</value>
+  </data>
+  <data name="TransferStageQueued" xml:space="preserve">
+    <value>已排入佇列</value>
+  </data>
+  <data name="TransferStageReading" xml:space="preserve">
+    <value>正在讀取來源</value>
+  </data>
+  <data name="TransferStageSkipped" xml:space="preserve">
+    <value>已略過現有的目的地</value>
+  </data>
+  <data name="TransferStageWriting" xml:space="preserve">
+    <value>正在寫入目的地</value>
+  </data>
+  <data name="TransferStateDone" xml:space="preserve">
+    <value>完成</value>
+  </data>
+  <data name="TransferStateFailed" xml:space="preserve">
+    <value>失敗</value>
+  </data>
+  <data name="TransferStateQueued" xml:space="preserve">
+    <value>已排入佇列</value>
+  </data>
+  <data name="TransferStateRunning" xml:space="preserve">
+    <value>進行中</value>
+  </data>
+  <data name="TransferStateSkipped" xml:space="preserve">
+    <value>已略過</value>
+  </data>
+  <data name="TransferredBytes" xml:space="preserve">
+    <value>{transferred, plural, other {# 位元組}}</value>
+  </data>
+  <data name="TransferredOfTotal" xml:space="preserve">
+    <value>{transferred, number} / {total, plural, other {# 位元組}}</value>
+  </data>
+  <data name="TransfersActive" xml:space="preserve">
+    <value>{count, plural, other {目前有 # 項檔案傳輸正在進行。}}</value>
+  </data>
+  <data name="TransfersComplete" xml:space="preserve">
+    <value>傳輸完成</value>
+  </data>
+  <data name="TransfersFailed" xml:space="preserve">
+    <value>{count, plural, other {# 項傳輸失敗}}</value>
+  </data>
+  <data name="TrashFolderAction" xml:space="preserve">
+    <value>請將垃圾桶資料夾的擁有者設為您自己並限制為僅限個人存取，然後再試一次。它通常位於您家目錄下的 .local/share 中。</value>
+  </data>
+  <data name="TrashLostItem" xml:space="preserve">
+    <value>垃圾桶未回報「{name}」移至何處。</value>
+  </data>
+  <data name="TrashMoveFailed" xml:space="preserve">
+    <value>無法將「{name}」移至垃圾桶。請再試一次。</value>
+  </data>
+  <data name="TrashNoFreeName" xml:space="preserve">
+    <value>垃圾桶中沒有可用於「{name}」的空餘名稱。</value>
+  </data>
+  <data name="TrashOtherDisk" xml:space="preserve">
+    <value>「{name}」與垃圾桶位於不同的磁碟上，因此未予移動。請改為直接刪除。</value>
+  </data>
+  <data name="TrashOwnedByOther" xml:space="preserve">
+    <value>垃圾桶屬於其他使用者，因此未將任何項目移入其中。</value>
+  </data>
+  <data name="TrashPermissionDenied" xml:space="preserve">
+    <value>無法將「{name}」移至垃圾桶。請檢查其權限，然後再試一次。</value>
+  </data>
+  <data name="TrashRefused" xml:space="preserve">
+    <value>垃圾桶拒絕接收「{name}」。</value>
+  </data>
+  <data name="TrashWritableByOthers" xml:space="preserve">
+    <value>此電腦上的其他使用者可以變更垃圾桶內容，因此未將任何項目移入其中。</value>
+  </data>
+  <data name="TrustThisKey" xml:space="preserve">
+    <value>信任此金鑰…</value>
+  </data>
+  <data name="TrustingHostKey" xml:space="preserve">
+    <value>正在信任已檢視的精確主機金鑰…</value>
+  </data>
+  <data name="UnsupportedProvider" xml:space="preserve">
+    <value>不支援的提供者</value>
+  </data>
+  <data name="UploadPickerTitle" xml:space="preserve">
+    <value>上傳檔案</value>
+  </data>
+  <data name="VersionHeader" xml:space="preserve">
+    <value>版本</value>
+  </data>
+  <data name="ViewModeName" xml:space="preserve">
+    <value>檔案檢視模式</value>
+  </data>
+  <data name="ViewOptionsHeading" xml:space="preserve">
+    <value>檢視選項</value>
+  </data>
+  <data name="WaitForDestinationLoad" xml:space="preserve">
+    <value>請等待目的地資料夾完成載入。</value>
+  </data>
+  <data name="WaitingForSavedProvider" xml:space="preserve">
+    <value>正在等待已儲存的檔案提供者</value>
+  </data>
+  <data name="WaitingForSavedProviderDetail" xml:space="preserve">
+    <value>此檔案面板仍在等待其已儲存的檔案提供者。等待期間不會切換至其他檔案提供者。</value>
+  </data>
+  <data name="WatchStopped" xml:space="preserve">
+    <value>自動檔案更新已意外停止。請重新整理位置以重試。</value>
+  </data>
+  <data name="WebDavProviderCanceled" xml:space="preserve">
+    <value>WebDAV 作業已取消。</value>
+  </data>
+  <data name="WebDavProviderCollectionMissing" xml:space="preserve">
+    <value>前置條件要求的 WebDAV 集合不存在。</value>
+  </data>
+  <data name="WebDavProviderCollectionVersionMismatch" xml:space="preserve">
+    <value>現有的 WebDAV 集合與要求的版本不相符。</value>
+  </data>
+  <data name="WebDavProviderCollectionVersionMissing" xml:space="preserve">
+    <value>WebDAV 集合不存在，因此無法比對版本。</value>
+  </data>
+  <data name="WebDavProviderCollectionVersionStale" xml:space="preserve">
+    <value>要求的 WebDAV 集合版本已過時。</value>
+  </data>
+  <data name="WebDavProviderContinuationInvalid" xml:space="preserve">
+    <value>此集合的 WebDAV 接續權杖無效。</value>
+  </data>
+  <data name="WebDavProviderDeleteExists" xml:space="preserve">
+    <value>WebDAV 資源存在，但刪除條件要求該資源不得存在。</value>
+  </data>
+  <data name="WebDavProviderHrefBasePath" xml:space="preserve">
+    <value>WebDAV 回應的 href 逸出了設定的基底路徑。</value>
+  </data>
+  <data name="WebDavProviderHrefOrigin" xml:space="preserve">
+    <value>WebDAV 回應的 href 逸出了設定的來源（origin）。</value>
+  </data>
+  <data name="WebDavProviderInvalidLength" xml:space="preserve">
+    <value>WebDAV 檔案傳回了無效的內容長度。</value>
+  </data>
+  <data name="WebDavProviderNoHref" xml:space="preserve">
+    <value>WebDAV 屬性回應省略了 href。</value>
+  </data>
+  <data name="WebDavProviderNoRecursiveTransfer" xml:space="preserve">
+    <value>WebDAV 傳輸不支援遞迴集合 COPY 或 MOVE。</value>
+  </data>
+  <data name="WebDavProviderNoSelfDescription" xml:space="preserve">
+    <value>該 WebDAV 集合未描述自身資訊。</value>
+  </data>
+  <data name="WebDavProviderNoShallowDelete" xml:space="preserve">
+    <value>RFC 4918 的 DELETE 對集合而言屬於遞迴操作；無法進行無競爭條件的淺層刪除。</value>
+  </data>
+  <data name="WebDavProviderNoStrongETag" xml:space="preserve">
+    <value>該 WebDAV 資源未提供安全變更所需的強式 ETag。</value>
+  </data>
+  <data name="WebDavProviderNonCollectionExists" xml:space="preserve">
+    <value>WebDAV 目的地已存在非集合資源。</value>
+  </data>
+  <data name="WebDavProviderNotCollection" xml:space="preserve">
+    <value>此 WebDAV 位置不是集合。</value>
+  </data>
+  <data name="WebDavProviderOtherLocation" xml:space="preserve">
+    <value>該位置屬於另一個 WebDAV 設定檔或授權來源。</value>
+  </data>
+  <data name="WebDavProviderPageTooLarge" xml:space="preserve">
+    <value>要求的 WebDAV 清單分頁過大。</value>
+  </data>
+  <data name="WebDavProviderPathRequired" xml:space="preserve">
+    <value>WebDAV 需要階層式位置位址。</value>
+  </data>
+  <data name="WebDavProviderRangeIgnored" xml:space="preserve">
+    <value>WebDAV 伺服器忽略了非零位元組範圍；若讀取完整前綴將會違反讀取上限。</value>
+  </data>
+  <data name="WebDavProviderRangeMismatch" xml:space="preserve">
+    <value>WebDAV 伺服器針對不同的位元組範圍傳回了部分回應。</value>
+  </data>
+  <data name="WebDavProviderReadCollection" xml:space="preserve">
+    <value>無法將 WebDAV 集合當作檔案讀取。</value>
+  </data>
+  <data name="WebDavProviderReadOffset" xml:space="preserve">
+    <value>要求的偏移量超出 WebDAV 資源結尾。</value>
+  </data>
+  <data name="WebDavProviderReadTooLarge" xml:space="preserve">
+    <value>要求的讀取超過提供者的限定讀取上限。</value>
+  </data>
+  <data name="WebDavProviderRedirectBasePath" xml:space="preserve">
+    <value>WebDAV 要求被重新導向至設定的基底路徑之外。</value>
+  </data>
+  <data name="WebDavProviderRedirectOrigin" xml:space="preserve">
+    <value>WebDAV 要求被重新導向至設定的來源（origin）之外。</value>
+  </data>
+  <data name="WebDavProviderRenameSame" xml:space="preserve">
+    <value>WebDAV 重新命名的來源與目的地相同。</value>
+  </data>
+  <data name="WebDavProviderResourceChanged" xml:space="preserve">
+    <value>在讀取要求的範圍前，WebDAV 資源已變更。</value>
+  </data>
+  <data name="WebDavProviderResourceMissing" xml:space="preserve">
+    <value>在屬性回應中找不到該 WebDAV 資源。</value>
+  </data>
+  <data name="WebDavProviderResourceVersionStale" xml:space="preserve">
+    <value>要求的 WebDAV 資源版本已過時。</value>
+  </data>
+  <data name="WebDavProviderResponseEnded" xml:space="preserve">
+    <value>WebDAV 回應在收到所有要求的位元組前即已結束。</value>
+  </data>
+  <data name="WebDavProviderResponseTooLarge" xml:space="preserve">
+    <value>WebDAV 屬性回應超過設定的上限。</value>
+  </data>
+  <data name="WebDavProviderResponseTooManyEntries" xml:space="preserve">
+    <value>WebDAV 屬性回應包含過多項目。</value>
+  </data>
+  <data name="WebDavProviderRootCreate" xml:space="preserve">
+    <value>無法建立或取代 WebDAV 提供者根目錄。</value>
+  </data>
+  <data name="WebDavProviderRootDelete" xml:space="preserve">
+    <value>無法刪除 WebDAV 提供者根目錄。</value>
+  </data>
+  <data name="WebDavProviderRootRename" xml:space="preserve">
+    <value>無法重新命名或取代 WebDAV 提供者根目錄。</value>
+  </data>
+  <data name="WebDavProviderRootReplaceFile" xml:space="preserve">
+    <value>無法以檔案取代 WebDAV 提供者根目錄。</value>
+  </data>
+  <data name="WebDavProviderRootTransfer" xml:space="preserve">
+    <value>無法傳輸或取代 WebDAV 提供者根目錄。</value>
+  </data>
+  <data name="WebDavProviderTooManyEntries" xml:space="preserve">
+    <value>WebDAV 集合包含超過 {count} 個限定項目。</value>
+  </data>
+  <data name="WebDavProviderTransferSame" xml:space="preserve">
+    <value>WebDAV 傳輸的來源與目的地相同。</value>
+  </data>
+  <data name="WebDavProviderUnencodablePath" xml:space="preserve">
+    <value>WebDAV 路徑包含無法編碼為 URI 區段的文字。</value>
+  </data>
+  <data name="WebDavProviderUnreadableVersion" xml:space="preserve">
+    <value>WebDAV 伺服器傳送了 Asura 無法讀取的版本標記。請重新整理後再試一次。</value>
+  </data>
+  <data name="WebDavProviderUnsafeName" xml:space="preserve">
+    <value>WebDAV 的 href 包含無法安全表示的名稱。</value>
+  </data>
+  <data name="WebDavProviderUploadIncomplete" xml:space="preserve">
+    <value>WebDAV 傳輸未完整取用宣告的上傳內容。</value>
+  </data>
+  <data name="WebDavUriAbsolute" xml:space="preserve">
+    <value>WebDAV 基底 URI 必須是絕對 URI。</value>
+  </data>
+  <data name="WebDavUriRequired" xml:space="preserve">
+    <value>必須填寫 WebDAV 基底 URI。</value>
+  </data>
+  <data name="WebPageOpenFailed" xml:space="preserve">
+    <value>Asura 無法開啟網頁。請再試一次。</value>
+  </data>
+  <data name="WebPagePreviewUnavailable" xml:space="preserve">
+    <value>此位置不提供網頁預覽。</value>
+  </data>
+  <data name="WebPreviewUnavailable" xml:space="preserve">
+    <value>無法在此電腦上預覽網頁。</value>
+  </data>
+  <data name="WholeFileUnsupported" xml:space="preserve">
+    <value>無法從此位置開啟完整檔案。</value>
+  </data>
+</root>

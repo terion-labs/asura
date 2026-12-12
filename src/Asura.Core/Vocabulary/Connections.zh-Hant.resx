@@ -1,0 +1,2286 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="AddAnyConnectPasswordTitle" xml:space="preserve">
+    <value>新增 AnyConnect 密碼</value>
+  </data>
+  <data name="AddClientCertificateTitle" xml:space="preserve">
+    <value>新增用戶端憑證</value>
+  </data>
+  <data name="AddCredentialTitle" xml:space="preserve">
+    <value>新增憑證</value>
+  </data>
+  <data name="AddCredentialToRouteButton" xml:space="preserve">
+    <value>新增至路由</value>
+  </data>
+  <data name="AddCredentialToRouteButtonName" xml:space="preserve">
+    <value>將憑證新增至路由</value>
+  </data>
+  <data name="AddEllipsis" xml:space="preserve">
+    <value>新增…</value>
+  </data>
+  <data name="AddNewCredentialName" xml:space="preserve">
+    <value>新增{label}</value>
+  </data>
+  <data name="AddOpenVpnPasswordTitle" xml:space="preserve">
+    <value>新增 OpenVPN 密碼</value>
+  </data>
+  <data name="AddOpenVpnProfileTitle" xml:space="preserve">
+    <value>新增 OpenVPN 設定檔</value>
+  </data>
+  <data name="AddPrivateKeyTitle" xml:space="preserve">
+    <value>新增私鑰</value>
+  </data>
+  <data name="AddProxyPasswordTitle" xml:space="preserve">
+    <value>新增 Proxy 密碼</value>
+  </data>
+  <data name="AddTailscaleAuthKeyTitle" xml:space="preserve">
+    <value>新增 Tailscale 驗證金鑰</value>
+  </data>
+  <data name="AddWireGuardConfigurationTitle" xml:space="preserve">
+    <value>新增 WireGuard 設定</value>
+  </data>
+  <data name="AiProviderUnauthenticated" xml:space="preserve">
+    <value>此提供者已設定為本機未驗證存取。</value>
+  </data>
+  <data name="AllowUnencryptedHttpCheckBox" xml:space="preserve">
+    <value>允許未加密的 HTTP</value>
+  </data>
+  <data name="AnyConnectAuthenticationGroupFieldName" xml:space="preserve">
+    <value>AnyConnect 驗證群組</value>
+  </data>
+  <data name="AnyConnectAuthenticationGroupHint" xml:space="preserve">
+    <value>選填的閘道群組。</value>
+  </data>
+  <data name="AnyConnectAuthenticationGroupLabel" xml:space="preserve">
+    <value>驗證群組</value>
+  </data>
+  <data name="AnyConnectClientCertificateLabel" xml:space="preserve">
+    <value>用戶端憑證</value>
+  </data>
+  <data name="AnyConnectGatewayFieldName" xml:space="preserve">
+    <value>AnyConnect 閘道</value>
+  </data>
+  <data name="AnyConnectGatewayHint" xml:space="preserve">
+    <value>完整的 HTTPS URL。</value>
+  </data>
+  <data name="AnyConnectGatewayLabel" xml:space="preserve">
+    <value>閘道</value>
+  </data>
+  <data name="AnyConnectUsernameFieldName" xml:space="preserve">
+    <value>AnyConnect 使用者名稱</value>
+  </data>
+  <data name="AuthenticationLabel" xml:space="preserve">
+    <value>驗證</value>
+  </data>
+  <data name="CancelCredentialDraftButtonName" xml:space="preserve">
+    <value>取消新增憑證</value>
+  </data>
+  <data name="CancelTestBeforeAddingRoute" xml:space="preserve">
+    <value>請先取消測試，再新增其他路由。</value>
+  </data>
+  <data name="CancelTestBeforeChangingCredentials" xml:space="preserve">
+    <value>請先取消測試，再變更憑證。</value>
+  </data>
+  <data name="CancelTestBeforeDeletingRoute" xml:space="preserve">
+    <value>請先取消測試，再刪除路由。</value>
+  </data>
+  <data name="CancelTestBeforeEditingRoute" xml:space="preserve">
+    <value>請先取消測試，再編輯其他路由。</value>
+  </data>
+  <data name="CancelTestBeforeSavingRoute" xml:space="preserve">
+    <value>請先取消測試，再儲存路由。</value>
+  </data>
+  <data name="CancelTestButton" xml:space="preserve">
+    <value>取消測試</value>
+  </data>
+  <data name="CatalogConnectsThroughOwned" xml:space="preserve">
+    <value>此項目透過「{connection}」連線，但該連線僅供「{workspace}」工作區使用。請先移動「{connection}」，或選擇其他連線。</value>
+  </data>
+  <data name="CatalogNetworkRouteMissing" xml:space="preserve">
+    <value>網路設定使用的路由已不存在。請選擇其他路由。</value>
+  </data>
+  <data name="CatalogNetworkSettingsDamaged" xml:space="preserve">
+    <value>Asura 的網路設定已損毀，無法讀取。</value>
+  </data>
+  <data name="CatalogNetworkSettingsUndeletable" xml:space="preserve">
+    <value>Asura 的網路設定會持續存在，無法刪除。</value>
+  </data>
+  <data name="CatalogOnlyConnectionsAndRoutes" xml:space="preserve">
+    <value>只有連線和路由可以屬於工作區。</value>
+  </data>
+  <data name="CatalogRouteInUse" xml:space="preserve">
+    <value>預設路由或工作區的網路設定正在使用此路由，因此無法刪除。</value>
+  </data>
+  <data name="CatalogRouteOfferedElsewhere" xml:space="preserve">
+    <value>「{workspace}」工作區目前提供「{route}」。請先在該工作區的網路設定中取消選取。</value>
+  </data>
+  <data name="CatalogRouteOwnedElsewhere" xml:space="preserve">
+    <value>只有「{workspace}」工作區可以使用路由「{route}」。請選擇其他路由，或將「{route}」共用給所有工作區。</value>
+  </data>
+  <data name="CatalogTunnelMissing" xml:space="preserve">
+    <value>通道連線已不存在。請選擇其他連線。</value>
+  </data>
+  <data name="CheckingSecretStore" xml:space="preserve">
+    <value>正在檢查 {store}…</value>
+  </data>
+  <data name="CheckingStoredCredentialOption" xml:space="preserve">
+    <value>正在檢查已儲存的憑證…</value>
+  </data>
+  <data name="ChooseCredentialOption" xml:space="preserve">
+    <value>選擇憑證</value>
+  </data>
+  <data name="ChooseDatabaseFileButtonName" xml:space="preserve">
+    <value>選擇資料庫檔案</value>
+  </data>
+  <data name="ChooseDatabaseFilePickerTitle" xml:space="preserve">
+    <value>選擇 {driver} 資料庫</value>
+  </data>
+  <data name="ChooseExistingAiProviderForCredential" xml:space="preserve">
+    <value>為此憑證選擇現有的 AI 提供者設定檔。</value>
+  </data>
+  <data name="ChooseExistingConnectionForCredential" xml:space="preserve">
+    <value>為此憑證選擇現有的連線。</value>
+  </data>
+  <data name="ChooseExistingFileProviderForCredential" xml:space="preserve">
+    <value>為此憑證選擇現有的檔案提供者設定檔。</value>
+  </data>
+  <data name="ChooseKubeconfigFilePickerTitle" xml:space="preserve">
+    <value>選擇 Kubeconfig 檔案</value>
+  </data>
+  <data name="ChooseRepositoryPickerTitle" xml:space="preserve">
+    <value>選擇儲存庫</value>
+  </data>
+  <data name="ChooseRouteOrDirect" xml:space="preserve">
+    <value>請選擇路由，或選擇直接連線。</value>
+  </data>
+  <data name="ChooseShellPickerTitle" xml:space="preserve">
+    <value>選擇 Shell</value>
+  </data>
+  <data name="ChooseWorkingDirectoryPickerTitle" xml:space="preserve">
+    <value>選擇工作目錄</value>
+  </data>
+  <data name="CloseFolderBrowserButtonName" xml:space="preserve">
+    <value>關閉資料夾瀏覽器</value>
+  </data>
+  <data name="ConfigurationValidatedStatus" xml:space="preserve">
+    <value>設定已驗證</value>
+  </data>
+  <data name="ConnectInWorkspaceFirstDetail" xml:space="preserve">
+    <value>目前沒有工作區透過符合此設定的路由連線。請先儲存路由並從工作區連線以登入，再於此處測試。測試不會建立額外的 Tailscale 裝置。</value>
+  </data>
+  <data name="ConnectInWorkspaceFirstStatus" xml:space="preserve">
+    <value>請先在工作區中連線</value>
+  </data>
+  <data name="ConnectWorkspaceRouteName" xml:space="preserve">
+    <value>連線工作區路由</value>
+  </data>
+  <data name="ConnectionActionsName" xml:space="preserve">
+    <value>{name} 的操作</value>
+  </data>
+  <data name="ConnectionActionsTooltip" xml:space="preserve">
+    <value>連線操作</value>
+  </data>
+  <data name="ConnectionAuthenticationChoicePassword" xml:space="preserve">
+    <value>密碼</value>
+  </data>
+  <data name="ConnectionAuthenticationChoicePrivateKey" xml:space="preserve">
+    <value>私鑰</value>
+  </data>
+  <data name="ConnectionAuthenticationChoiceSshAgent" xml:space="preserve">
+    <value>SSH Agent</value>
+  </data>
+  <data name="ConnectionAuthenticationChoiceSystemConfiguration" xml:space="preserve">
+    <value>系統設定</value>
+  </data>
+  <data name="ConnectionCredentialPickerName" xml:space="preserve">
+    <value>連線憑證</value>
+  </data>
+  <data name="ConnectionCredentialStorageHint" xml:space="preserve">
+    <value>若您取消建立連線，已儲存的憑證仍會保留在 {store} 中。您可以在「設定 › 安全性與密鑰」中管理這些憑證；若連線屬於特定工作區，也可在該工作區的設定中管理。</value>
+  </data>
+  <data name="ConnectionEditorSubtitle" xml:space="preserve">
+    <value>設定連線及其憑證。</value>
+  </data>
+  <data name="ConnectionErrorAdapterUnavailable" xml:space="preserve">
+    <value>Asura 無法開啟這種類型的連線。請選擇其他連線類型。</value>
+  </data>
+  <data name="ConnectionErrorAuthenticationFailed" xml:space="preserve">
+    <value>伺服器不接受此使用者名稱、密碼或金鑰。</value>
+  </data>
+  <data name="ConnectionErrorAuthenticationRequired" xml:space="preserve">
+    <value>此連線需要您先登入。</value>
+  </data>
+  <data name="ConnectionErrorCancelled" xml:space="preserve">
+    <value>已取消連線。</value>
+  </data>
+  <data name="ConnectionErrorContainerNotFound" xml:space="preserve">
+    <value>選取的容器不存在或未在執行。</value>
+  </data>
+  <data name="ConnectionErrorDistributionNotFound" xml:space="preserve">
+    <value>尚未安裝選取的 WSL 發行版。</value>
+  </data>
+  <data name="ConnectionErrorHostKeyChanged" xml:space="preserve">
+    <value>自上次連線以來，伺服器的主機金鑰已變更。</value>
+  </data>
+  <data name="ConnectionErrorHostKeyReviewExpired" xml:space="preserve">
+    <value>主機金鑰審查已逾時。</value>
+  </data>
+  <data name="ConnectionErrorInvalidProfile" xml:space="preserve">
+    <value>此連線的部分設定不完整或無效。</value>
+  </data>
+  <data name="ConnectionErrorMultiplexerMissing" xml:space="preserve">
+    <value>SSH 已連線，但終端機連線延續性需要遠端主機上安裝 tmux 或 GNU Screen。</value>
+  </data>
+  <data name="ConnectionErrorMultiplexerSessionMissing" xml:space="preserve">
+    <value>SSH 已連線，但 Asura 找不到已儲存的 tmux 或 GNU Screen 工作階段。該工作階段可能已結束，或伺服器可能已重新啟動。</value>
+  </data>
+  <data name="ConnectionErrorOffline" xml:space="preserve">
+    <value>Asura 無法連線至伺服器。伺服器可能離線，或位址有誤。</value>
+  </data>
+  <data name="ConnectionErrorPermissionDenied" xml:space="preserve">
+    <value>Asura 沒有權限開啟此連線。</value>
+  </data>
+  <data name="ConnectionErrorProcessFailed" xml:space="preserve">
+    <value>連線意外停止。</value>
+  </data>
+  <data name="ConnectionErrorRuntimeMissing" xml:space="preserve">
+    <value>此連線所需的程式未安裝或無法執行。</value>
+  </data>
+  <data name="ConnectionErrorSecretAccessDenied" xml:space="preserve">
+    <value>{store} 不允許 Asura 讀取此連線所需的密碼或金鑰。</value>
+  </data>
+  <data name="ConnectionErrorSecretInvalid" xml:space="preserve">
+    <value>此連線所需的密碼或金鑰已損毀或格式錯誤。</value>
+  </data>
+  <data name="ConnectionErrorSecretNotFound" xml:space="preserve">
+    <value>找不到此連線所需的密碼或金鑰。</value>
+  </data>
+  <data name="ConnectionErrorSecretStoreFailure" xml:space="preserve">
+    <value>{store} 無法完成要求。</value>
+  </data>
+  <data name="ConnectionErrorSecretStoreUnavailable" xml:space="preserve">
+    <value>Asura 無法存取 {store}。</value>
+  </data>
+  <data name="ConnectionErrorTimeout" xml:space="preserve">
+    <value>伺服器未在時限內回應。</value>
+  </data>
+  <data name="ConnectionErrorUnknownHostKey" xml:space="preserve">
+    <value>Asura 尚未識別此伺服器的主機金鑰。</value>
+  </data>
+  <data name="ConnectionErrorUnsupportedPlatform" xml:space="preserve">
+    <value>此電腦不支援這種類型的連線。請選擇其他連線類型。</value>
+  </data>
+  <data name="ConnectionFamilyDatabase" xml:space="preserve">
+    <value>資料庫</value>
+  </data>
+  <data name="ConnectionFamilyFiles" xml:space="preserve">
+    <value>檔案</value>
+  </data>
+  <data name="ConnectionFamilyTerminal" xml:space="preserve">
+    <value>終端機</value>
+  </data>
+  <data name="ConnectionNameFieldName" xml:space="preserve">
+    <value>連線名稱</value>
+  </data>
+  <data name="ConnectionNameRequired" xml:space="preserve">
+    <value>必須填寫連線名稱。</value>
+  </data>
+  <data name="ConnectionNoLongerExists" xml:space="preserve">
+    <value>該連線已不存在。</value>
+  </data>
+  <data name="ConnectionProgressAuthenticating" xml:space="preserve">
+    <value>正在向端點驗證身分。</value>
+  </data>
+  <data name="ConnectionProgressBuildingPlan" xml:space="preserve">
+    <value>正在準備連線。</value>
+  </data>
+  <data name="ConnectionProgressCompleted" xml:space="preserve">
+    <value>已連線。</value>
+  </data>
+  <data name="ConnectionProgressDetectingRuntime" xml:space="preserve">
+    <value>正在偵測連線執行階段。</value>
+  </data>
+  <data name="ConnectionProgressInspectingHostKey" xml:space="preserve">
+    <value>正在檢查遠端 SSH 主機金鑰。</value>
+  </data>
+  <data name="ConnectionProgressProbing" xml:space="preserve">
+    <value>正在測試連線端點。</value>
+  </data>
+  <data name="ConnectionProgressReconnecting" xml:space="preserve">
+    <value>正在重新連線至端點。</value>
+  </data>
+  <data name="ConnectionProgressResolvingCredentials" xml:space="preserve">
+    <value>正在解析憑證。</value>
+  </data>
+  <data name="ConnectionProgressValidating" xml:space="preserve">
+    <value>正在驗證連線設定檔。</value>
+  </data>
+  <data name="ConnectionSaveRefusedFallback" xml:space="preserve">
+    <value>Asura 無法使用這些設定儲存連線。請檢查每個欄位值，然後再試一次。</value>
+  </data>
+  <data name="ConnectionSucceededStatus" xml:space="preserve">
+    <value>連線成功</value>
+  </data>
+  <data name="ConnectionTestCanceledDetail" xml:space="preserve">
+    <value>已取消連線測試。</value>
+  </data>
+  <data name="ConnectionTestCouldNotFinish" xml:space="preserve">
+    <value>Asura 無法完成測試連線。請再試一次。</value>
+  </data>
+  <data name="ConnectionTestCredentialsAvailable" xml:space="preserve">
+    <value>此連線所需的所有憑證皆可使用。</value>
+  </data>
+  <data name="ConnectionTestHostKeyCheckOff" xml:space="preserve">
+    <value>此設定檔已明確停用主機金鑰驗證。</value>
+  </data>
+  <data name="ConnectionTestHostKeyTrusted" xml:space="preserve">
+    <value>已為此連線釘選並強制執行受信任的 SSH 主機金鑰。</value>
+  </data>
+  <data name="ConnectionTestNoCredentialNeeded" xml:space="preserve">
+    <value>此設定檔不需要已儲存的憑證。</value>
+  </data>
+  <data name="ConnectionTestNotTestedDetail" xml:space="preserve">
+    <value>您可以不經測試直接儲存。</value>
+  </data>
+  <data name="ConnectionTestProfileValid" xml:space="preserve">
+    <value>連線設定檔有效。</value>
+  </data>
+  <data name="ConnectionTestRefusedFallback" xml:space="preserve">
+    <value>Asura 無法使用這些設定測試連線。請檢查每個欄位值，然後再測試一次。</value>
+  </data>
+  <data name="ConnectionTestRuntimeAvailable" xml:space="preserve">
+    <value>所需的連線執行階段可供使用。</value>
+  </data>
+  <data name="ConnectionTestVerifiedConfiguration" xml:space="preserve">
+    <value>連線設定有效。</value>
+  </data>
+  <data name="ConnectionTestVerifiedDocker" xml:space="preserve">
+    <value>可連線至該 Docker 容器。</value>
+  </data>
+  <data name="ConnectionTestVerifiedRuntime" xml:space="preserve">
+    <value>所需的執行階段可供使用。</value>
+  </data>
+  <data name="ConnectionTestVerifiedSsh" xml:space="preserve">
+    <value>SSH 端點已接受驗證。</value>
+  </data>
+  <data name="ConnectionTestVerifiedWsl" xml:space="preserve">
+    <value>可連線至該 WSL 發行版。</value>
+  </data>
+  <data name="ConnectionTypeKubeconfigContext" xml:space="preserve">
+    <value>Kubeconfig context</value>
+  </data>
+  <data name="ConnectionTypeLocal" xml:space="preserve">
+    <value>本機</value>
+  </data>
+  <data name="ConnectionTypeLocalFolder" xml:space="preserve">
+    <value>本機資料夾</value>
+  </data>
+  <data name="ConnectionTypeLocalRepository" xml:space="preserve">
+    <value>本機儲存庫</value>
+  </data>
+  <data name="ControlServerInvalid" xml:space="preserve">
+    <value>請輸入控制伺服器的完整 HTTPS 位址（例如 https://login.example.com），或保留空白。</value>
+  </data>
+  <data name="CredentialAvailableDetail" xml:space="preserve">
+    <value>{kind} · {storage} · 上次更新：{updated}</value>
+  </data>
+  <data name="CredentialDependentAiProvider" xml:space="preserve">
+    <value>AI 提供者 {name}</value>
+  </data>
+  <data name="CredentialDependentBrowserProfile" xml:space="preserve">
+    <value>瀏覽器設定檔 {name}</value>
+  </data>
+  <data name="CredentialDependentConnection" xml:space="preserve">
+    <value>連線 {name}</value>
+  </data>
+  <data name="CredentialDependentDatabase" xml:space="preserve">
+    <value>資料庫 {name}</value>
+  </data>
+  <data name="CredentialDependentFileProvider" xml:space="preserve">
+    <value>檔案提供者 {name}</value>
+  </data>
+  <data name="CredentialDependentKubernetesConnection" xml:space="preserve">
+    <value>Kubernetes 連線 {name}</value>
+  </data>
+  <data name="CredentialDependentMcpServer" xml:space="preserve">
+    <value>MCP 伺服器 {name}</value>
+  </data>
+  <data name="CredentialDependentRoute" xml:space="preserve">
+    <value>路由 {name}</value>
+  </data>
+  <data name="CredentialDetailsUnavailableDetail" xml:space="preserve">
+    <value>無法取得詳細資訊</value>
+  </data>
+  <data name="CredentialDetailsUnavailableProblem" xml:space="preserve">
+    <value>{store} 無法提供此憑證的詳細資訊。</value>
+  </data>
+  <data name="CredentialDraftCancelButtonName" xml:space="preserve">
+    <value>取消新增憑證</value>
+  </data>
+  <data name="CredentialDraftDescription" xml:space="preserve">
+    <value>在您儲存連線前，此值會暫存於記憶體中；儲存後會移至 {store} 並從此表單清除。</value>
+  </data>
+  <data name="CredentialDraftDocumentFieldName" xml:space="preserve">
+    <value>憑證文件</value>
+  </data>
+  <data name="CredentialDraftDocumentPlaceholder" xml:space="preserve">
+    <value>貼上檔案內容</value>
+  </data>
+  <data name="CredentialDraftIncomplete" xml:space="preserve">
+    <value>請選擇憑證類型、填寫標籤並輸入其值。</value>
+  </data>
+  <data name="CredentialDraftLabelFieldName" xml:space="preserve">
+    <value>憑證標籤</value>
+  </data>
+  <data name="CredentialDraftLabelHint" xml:space="preserve">
+    <value>此憑證在此處及「設定 › 安全性與密鑰」中的顯示名稱。</value>
+  </data>
+  <data name="CredentialDraftLabelPlaceholder" xml:space="preserve">
+    <value>辦公室 VPN 密碼</value>
+  </data>
+  <data name="CredentialDraftNewValueFieldName" xml:space="preserve">
+    <value>新的憑證值</value>
+  </data>
+  <data name="CredentialDraftSecretValueLabel" xml:space="preserve">
+    <value>密鑰值</value>
+  </data>
+  <data name="CredentialDraftValueFieldName" xml:space="preserve">
+    <value>憑證值</value>
+  </data>
+  <data name="CredentialHint" xml:space="preserve">
+    <value>為此連線選擇已儲存的憑證，或新增一個憑證。</value>
+  </data>
+  <data name="CredentialKindApiKey" xml:space="preserve">
+    <value>API 金鑰</value>
+  </data>
+  <data name="CredentialKindCertificate" xml:space="preserve">
+    <value>憑證</value>
+  </data>
+  <data name="CredentialKindConfiguration" xml:space="preserve">
+    <value>設定</value>
+  </data>
+  <data name="CredentialKindCredential" xml:space="preserve">
+    <value>憑證</value>
+  </data>
+  <data name="CredentialKindOther" xml:space="preserve">
+    <value>其他</value>
+  </data>
+  <data name="CredentialKindPassphrase" xml:space="preserve">
+    <value>密語</value>
+  </data>
+  <data name="CredentialKindPrivateKey" xml:space="preserve">
+    <value>私鑰</value>
+  </data>
+  <data name="CredentialKindToken" xml:space="preserve">
+    <value>權杖</value>
+  </data>
+  <data name="CredentialLabel" xml:space="preserve">
+    <value>憑證</value>
+  </data>
+  <data name="CredentialLabelAndValueRequired" xml:space="preserve">
+    <value>請輸入標籤和憑證值。</value>
+  </data>
+  <data name="CredentialLabelAndValueRequiredShort" xml:space="preserve">
+    <value>必須填寫憑證標籤和值。</value>
+  </data>
+  <data name="CredentialLabelRequired" xml:space="preserve">
+    <value>請輸入憑證的標籤。</value>
+  </data>
+  <data name="CredentialLabelRequiredTryAgain" xml:space="preserve">
+    <value>請輸入憑證的標籤，然後再試一次。</value>
+  </data>
+  <data name="CredentialLabelTooLong" xml:space="preserve">
+    <value>標籤過長。請使用 256 個字元以內的名稱，然後再試一次。</value>
+  </data>
+  <data name="CredentialMetadataUnavailableOption" xml:space="preserve">
+    <value>無法取得憑證中繼資料</value>
+  </data>
+  <data name="CredentialMissingDetail" xml:space="preserve">
+    <value>遺失</value>
+  </data>
+  <data name="CredentialNeverUsed" xml:space="preserve">
+    <value>從未</value>
+  </data>
+  <data name="CredentialNoLongerInStore" xml:space="preserve">
+    <value>此憑證已不存在於 {store} 中。請選擇其他憑證或新增一個。</value>
+  </data>
+  <data name="CredentialNotAddedDetail" xml:space="preserve">
+    <value>測試前請先將輸入的憑證新增至路由草稿。</value>
+  </data>
+  <data name="CredentialNotAddedStatus" xml:space="preserve">
+    <value>尚未新增憑證</value>
+  </data>
+  <data name="CredentialNotUsedBySavedItem" xml:space="preserve">
+    <value>未被任何已儲存的項目使用</value>
+  </data>
+  <data name="CredentialOptionPending" xml:space="preserve">
+    <value>{label} · 準備儲存</value>
+  </data>
+  <data name="CredentialPendingDetail" xml:space="preserve">
+    <value>{kind} · 將於儲存路由時一併儲存</value>
+  </data>
+  <data name="CredentialSaveFailed" xml:space="preserve">
+    <value>Asura 無法儲存憑證。請確認 {store} 已解鎖，然後再試一次。</value>
+  </data>
+  <data name="CredentialScopeAiProvider" xml:space="preserve">
+    <value>用於 AI 提供者</value>
+  </data>
+  <data name="CredentialScopeBrowserProfile" xml:space="preserve">
+    <value>用於瀏覽器設定檔</value>
+  </data>
+  <data name="CredentialScopeConnection" xml:space="preserve">
+    <value>用於連線</value>
+  </data>
+  <data name="CredentialScopeDatabaseConnection" xml:space="preserve">
+    <value>用於資料庫連線</value>
+  </data>
+  <data name="CredentialScopeDatabaseRecovery" xml:space="preserve">
+    <value>用於資料庫復原</value>
+  </data>
+  <data name="CredentialScopeFileProvider" xml:space="preserve">
+    <value>用於檔案連線</value>
+  </data>
+  <data name="CredentialScopeGlobal" xml:space="preserve">
+    <value>全域</value>
+  </data>
+  <data name="CredentialScopeKubernetesConnection" xml:space="preserve">
+    <value>用於 Kubernetes 連線</value>
+  </data>
+  <data name="CredentialScopeMcpServer" xml:space="preserve">
+    <value>用於 MCP 伺服器</value>
+  </data>
+  <data name="CredentialScopeNetworkConnection" xml:space="preserve">
+    <value>用於路由</value>
+  </data>
+  <data name="CredentialScopeOther" xml:space="preserve">
+    <value>用於其他項目</value>
+  </data>
+  <data name="CredentialScopeWorkspaceChat" xml:space="preserve">
+    <value>用於工作區聊天</value>
+  </data>
+  <data name="CredentialStillReferenced" xml:space="preserve">
+    <value>以下項目仍在使用此憑證：{items}。刪除前請先予以取代。</value>
+  </data>
+  <data name="CredentialStoragePassphraseVault" xml:space="preserve">
+    <value>受密語保護的保存庫</value>
+  </data>
+  <data name="CredentialStorageThisSession" xml:space="preserve">
+    <value>本次工作階段</value>
+  </data>
+  <data name="CredentialStorageUnavailable" xml:space="preserve">
+    <value>儲存空間無法使用</value>
+  </data>
+  <data name="CredentialStoreUnavailableFallback" xml:space="preserve">
+    <value>Asura 目前無法為此連線儲存憑證。請再試一次。</value>
+  </data>
+  <data name="CredentialTargetAnyConnectPassword" xml:space="preserve">
+    <value>AnyConnect 密碼</value>
+  </data>
+  <data name="CredentialTargetOpenVpnPassword" xml:space="preserve">
+    <value>OpenVPN 密碼</value>
+  </data>
+  <data name="CredentialTargetOpenVpnProfile" xml:space="preserve">
+    <value>OpenVPN 設定檔</value>
+  </data>
+  <data name="CredentialTargetProxyPassword" xml:space="preserve">
+    <value>Proxy 密碼</value>
+  </data>
+  <data name="CredentialTargetTailscaleAuthKey" xml:space="preserve">
+    <value>Tailscale 驗證金鑰</value>
+  </data>
+  <data name="CredentialTargetWireGuardConfiguration" xml:space="preserve">
+    <value>WireGuard 設定</value>
+  </data>
+  <data name="CredentialUnavailableOption" xml:space="preserve">
+    <value>無法使用憑證</value>
+  </data>
+  <data name="CredentialUnavailableStatus" xml:space="preserve">
+    <value>無法使用憑證</value>
+  </data>
+  <data name="CredentialUpdateRefusedFallback" xml:space="preserve">
+    <value>Asura 無法更新憑證。請檢查標籤與值，然後再試一次。</value>
+  </data>
+  <data name="CredentialUpdatedUnknown" xml:space="preserve">
+    <value>未知</value>
+  </data>
+  <data name="CredentialUsedBy" xml:space="preserve">
+    <value>使用項目：{items}</value>
+  </data>
+  <data name="CurrentLocalUserPlaceholder" xml:space="preserve">
+    <value>目前本機使用者</value>
+  </data>
+  <data name="DatabaseConnectionStringFieldName" xml:space="preserve">
+    <value>資料庫連接字串或 URL</value>
+  </data>
+  <data name="DatabaseConnectionStringHint" xml:space="preserve">
+    <value>URL（postgresql://…、mysql://…）或關鍵字字串。儲存時，字串中的密碼會存至 {store}，絕不會寫入已儲存的連線中。</value>
+  </data>
+  <data name="DatabaseFilePathFieldName" xml:space="preserve">
+    <value>資料庫檔案路徑</value>
+  </data>
+  <data name="DatabaseFileType" xml:space="preserve">
+    <value>{driver} 資料庫</value>
+  </data>
+  <data name="DatabaseHostFieldName" xml:space="preserve">
+    <value>資料庫主機</value>
+  </data>
+  <data name="DatabaseInputModeConnectionString" xml:space="preserve">
+    <value>連接字串</value>
+  </data>
+  <data name="DatabaseInputModeConnectionStringName" xml:space="preserve">
+    <value>使用單一字串描述連線</value>
+  </data>
+  <data name="DatabaseInputModeParameters" xml:space="preserve">
+    <value>參數</value>
+  </data>
+  <data name="DatabaseInputModeParametersName" xml:space="preserve">
+    <value>使用欄位描述連線</value>
+  </data>
+  <data name="DatabaseNameFieldName" xml:space="preserve">
+    <value>資料庫名稱</value>
+  </data>
+  <data name="DatabaseNamePlaceholder" xml:space="preserve">
+    <value>資料庫名稱</value>
+  </data>
+  <data name="DatabaseOptionsFieldName" xml:space="preserve">
+    <value>其他連線選項</value>
+  </data>
+  <data name="DatabaseOptionsLabel" xml:space="preserve">
+    <value>選項</value>
+  </data>
+  <data name="DatabasePasswordFieldName" xml:space="preserve">
+    <value>資料庫密碼</value>
+  </data>
+  <data name="DatabasePasswordNote" xml:space="preserve">
+    <value>已儲存的連線絕不會包含密碼。若未儲存密碼，Asura 會在每次連線時向您詢問。</value>
+  </data>
+  <data name="DatabasePortFieldName" xml:space="preserve">
+    <value>資料庫連接埠</value>
+  </data>
+  <data name="DatabaseUsernameFieldName" xml:space="preserve">
+    <value>資料庫使用者名稱</value>
+  </data>
+  <data name="DefaultRouteDeleted" xml:space="preserve">
+    <value>預設路由已刪除。請選擇其他路由，或選擇直接連線。</value>
+  </data>
+  <data name="DefaultRouteSaved" xml:space="preserve">
+    <value>已儲存預設路由。</value>
+  </data>
+  <data name="DeleteConnectionMenuItem" xml:space="preserve">
+    <value>刪除連線</value>
+  </data>
+  <data name="DeleteEllipsis" xml:space="preserve">
+    <value>刪除…</value>
+  </data>
+  <data name="DockerContainerLabel" xml:space="preserve">
+    <value>容器</value>
+  </data>
+  <data name="DockerContainerRequired" xml:space="preserve">
+    <value>必須指定 Docker 容器。</value>
+  </data>
+  <data name="DockerContextOptionalLabel" xml:space="preserve">
+    <value>Docker context（選填）</value>
+  </data>
+  <data name="EditConnectionMenuItem" xml:space="preserve">
+    <value>編輯連線…</value>
+  </data>
+  <data name="EditConnectionTitle" xml:space="preserve">
+    <value>編輯連線</value>
+  </data>
+  <data name="EditConnectionTooltip" xml:space="preserve">
+    <value>編輯連線…</value>
+  </data>
+  <data name="EditNamedItemName" xml:space="preserve">
+    <value>編輯 {name}</value>
+  </data>
+  <data name="EditRouteTitle" xml:space="preserve">
+    <value>編輯路由</value>
+  </data>
+  <data name="EditorEndpointSummary" xml:space="preserve">
+    <value>{endpoint} · 連接埠 {port}</value>
+  </data>
+  <data name="ExitNodeRequired" xml:space="preserve">
+    <value>請輸入出口節點的名稱或位址。</value>
+  </data>
+  <data name="FailureAuthenticationFailed" xml:space="preserve">
+    <value>驗證失敗</value>
+  </data>
+  <data name="FailureAuthenticationRequired" xml:space="preserve">
+    <value>需要驗證</value>
+  </data>
+  <data name="FailureHostKeyChanged" xml:space="preserve">
+    <value>主機金鑰已變更</value>
+  </data>
+  <data name="FailureOffline" xml:space="preserve">
+    <value>無法連線</value>
+  </data>
+  <data name="FailureOther" xml:space="preserve">
+    <value>測試發現問題</value>
+  </data>
+  <data name="FailurePermissionDenied" xml:space="preserve">
+    <value>權限遭拒</value>
+  </data>
+  <data name="FailureTimeout" xml:space="preserve">
+    <value>連線逾時</value>
+  </data>
+  <data name="FailureUnknownHostKey" xml:space="preserve">
+    <value>未知的主機金鑰</value>
+  </data>
+  <data name="FileCredentialDescription" xml:space="preserve">
+    <value>選擇為此連線儲存的憑證。S3 憑證為包含 accessKeyId、secretAccessKey 及選填 sessionToken 的 JSON。</value>
+  </data>
+  <data name="FileTransferFailedTitle" xml:space="preserve">
+    <value>檔案傳輸失敗</value>
+  </data>
+  <data name="FinishRouteBeforeAdding" xml:space="preserve">
+    <value>請先儲存或取消目前開啟的路由，再新增其他路由。</value>
+  </data>
+  <data name="FinishRouteBeforeEditing" xml:space="preserve">
+    <value>請先儲存或取消目前開啟的路由，再編輯其他路由。</value>
+  </data>
+  <data name="FromSavedConnectionLabel" xml:space="preserve">
+    <value>來自已儲存的連線</value>
+  </data>
+  <data name="FtpAllowPlaintextCheckBox" xml:space="preserve">
+    <value>我了解明文 FTP 會暴露憑證和檔案</value>
+  </data>
+  <data name="FtpConnectionModeActive" xml:space="preserve">
+    <value>主動</value>
+  </data>
+  <data name="FtpConnectionModeAutoPassive" xml:space="preserve">
+    <value>自動被動</value>
+  </data>
+  <data name="FtpConnectionModePassive" xml:space="preserve">
+    <value>被動</value>
+  </data>
+  <data name="FtpDataConnectionLabel" xml:space="preserve">
+    <value>資料連線</value>
+  </data>
+  <data name="FtpSecurityModeExplicitTls" xml:space="preserve">
+    <value>明確 TLS</value>
+  </data>
+  <data name="FtpSecurityModeImplicitTls" xml:space="preserve">
+    <value>隱含 TLS</value>
+  </data>
+  <data name="FtpSecurityModePlaintext" xml:space="preserve">
+    <value>明文</value>
+  </data>
+  <data name="FtpTlsModeLabel" xml:space="preserve">
+    <value>TLS 模式</value>
+  </data>
+  <data name="FtpUsernamePlaceholder" xml:space="preserve">
+    <value>留空表示匿名登入</value>
+  </data>
+  <data name="GatewayInvalid" xml:space="preserve">
+    <value>請輸入閘道的完整 HTTPS 位址，例如 https://vpn.example.com。</value>
+  </data>
+  <data name="GitUnavailableForBrowsing" xml:space="preserve">
+    <value>此版本的 Asura 未提供 Git，因此無法瀏覽儲存庫。</value>
+  </data>
+  <data name="HostKeyAlgorithmHeading" xml:space="preserve">
+    <value>演算法</value>
+  </data>
+  <data name="HostKeyChangedDialogTitle" xml:space="preserve">
+    <value>SSH 主機金鑰已變更</value>
+  </data>
+  <data name="HostKeyChangedExplanation" xml:space="preserve">
+    <value>伺服器提供的識別資訊與您先前信任的項目不同。這可能代表伺服器已重建、端點已變更，或有人嘗試攔截連線。</value>
+  </data>
+  <data name="HostKeyCurrentlyTrustedHeading" xml:space="preserve">
+    <value>目前信任</value>
+  </data>
+  <data name="HostKeyFirstSeenExplanation" xml:space="preserve">
+    <value>這是 Asura 首次看到此已儲存連線的主機金鑰。</value>
+  </data>
+  <data name="HostKeyNotTrustedStatus" xml:space="preserve">
+    <value>主機金鑰不受信任</value>
+  </data>
+  <data name="HostKeyPolicyLabel" xml:space="preserve">
+    <value>主機金鑰原則</value>
+  </data>
+  <data name="HostKeyPresentedHeading" xml:space="preserve">
+    <value>提供的金鑰</value>
+  </data>
+  <data name="HostKeyPreviousHeading" xml:space="preserve">
+    <value>先前</value>
+  </data>
+  <data name="HostKeyReviewCanceledDetail" xml:space="preserve">
+    <value>未變更受信任的主機金鑰。</value>
+  </data>
+  <data name="HostKeyReviewCanceledStatus" xml:space="preserve">
+    <value>已取消審查主機金鑰</value>
+  </data>
+  <data name="HostKeyReviewChangedTitle" xml:space="preserve">
+    <value>SSH 主機金鑰已變更</value>
+  </data>
+  <data name="HostKeyReviewEndpointLabel" xml:space="preserve">
+    <value>端點</value>
+  </data>
+  <data name="HostKeyReviewPresentedLabel" xml:space="preserve">
+    <value>提供的主機金鑰</value>
+  </data>
+  <data name="HostKeyReviewPreviouslyTrustedLabel" xml:space="preserve">
+    <value>先前信任的金鑰</value>
+  </data>
+  <data name="HostKeyReviewTrustedTitle" xml:space="preserve">
+    <value>已信任 SSH 主機金鑰</value>
+  </data>
+  <data name="HostKeyReviewUnknownTitle" xml:space="preserve">
+    <value>未知的 SSH 主機金鑰</value>
+  </data>
+  <data name="HostKeyReviewVerificationDisabledTitle" xml:space="preserve">
+    <value>已停用 SSH 主機金鑰驗證</value>
+  </data>
+  <data name="HostKeyReviewVerifyNotice" xml:space="preserve">
+    <value>繼續之前，請透過其他受信任的管道驗證此指紋。Asura 絕不會自動取代已變更的金鑰。</value>
+  </data>
+  <data name="HostKeyTrustCouldNotSave" xml:space="preserve">
+    <value>Asura 無法儲存您信任此主機金鑰的選擇。請再試一次。</value>
+  </data>
+  <data name="HostKeyTrustedDetail" xml:space="preserve">
+    <value>已信任此主機金鑰。請再次測試以確認連線。</value>
+  </data>
+  <data name="HostKeyTrustedStatus" xml:space="preserve">
+    <value>主機金鑰受信任</value>
+  </data>
+  <data name="HostProviderReadyStatus" xml:space="preserve">
+    <value>主機提供者已就緒</value>
+  </data>
+  <data name="HostVpnReadyDetail" xml:space="preserve">
+    <value>主機 VPN 工作階段已就緒。在工作區中選取路由時，系統會驗證隔離工作區的附加狀態。</value>
+  </data>
+  <data name="IsolatedConnectionKindUnsupported" xml:space="preserve">
+    <value>{kind} 連線無法在此隔離工作區內執行。請從未隔離的工作區開啟。</value>
+  </data>
+  <data name="IsolatedConnectionTestUnavailable" xml:space="preserve">
+    <value>在連線測試可於隔離工作區內執行之前，無法使用此功能。</value>
+  </data>
+  <data name="IsolationBindingMissing" xml:space="preserve">
+    <value>工作區隔離繫結無法使用。啟動另一個終端機前，請先關閉並重新開啟工作區。</value>
+  </data>
+  <data name="IsolationScopeChanged" xml:space="preserve">
+    <value>工作區隔離設定已在此工作區開啟期間變更。啟動另一個終端機前，請先關閉並重新開啟工作區。</value>
+  </data>
+  <data name="KeepAliveCheckBox" xml:space="preserve">
+    <value>保持連線活躍</value>
+  </data>
+  <data name="KeepAliveDescription" xml:space="preserve">
+    <value>Asura 會依此間隔檢查連線，並在連續這麼多次未獲回應後中斷連線。</value>
+  </data>
+  <data name="KeepAliveIntervalLabel" xml:space="preserve">
+    <value>間隔（秒）</value>
+  </data>
+  <data name="KeepAliveMaxFailuresLabel" xml:space="preserve">
+    <value>最大失敗次數</value>
+  </data>
+  <data name="KillSwitchBlockingTraffic" xml:space="preserve">
+    <value>工作區網路斷網開關正在封鎖流量。</value>
+  </data>
+  <data name="KillSwitchOnMenuItem" xml:space="preserve">
+    <value>斷網開關已開啟</value>
+  </data>
+  <data name="KillSwitchOnTooltip" xml:space="preserve">
+    <value>若路由失效，流量將持續遭到封鎖。</value>
+  </data>
+  <data name="KubeconfigFileLabel" xml:space="preserve">
+    <value>Kubeconfig 檔案</value>
+  </data>
+  <data name="KubernetesContextFieldName" xml:space="preserve">
+    <value>Kubernetes context</value>
+  </data>
+  <data name="KubernetesContextLabel" xml:space="preserve">
+    <value>Context</value>
+  </data>
+  <data name="KubernetesContextPlaceholder" xml:space="preserve">
+    <value>確切的 kubeconfig context 名稱</value>
+  </data>
+  <data name="KubernetesContextsPickerName" xml:space="preserve">
+    <value>偵測到的 Kubernetes context</value>
+  </data>
+  <data name="KubernetesDefaultNamespaceFieldName" xml:space="preserve">
+    <value>預設 Kubernetes 命名空間</value>
+  </data>
+  <data name="KubernetesDefaultNamespaceLabel" xml:space="preserve">
+    <value>預設命名空間</value>
+  </data>
+  <data name="KubernetesReviewConfigurationButton" xml:space="preserve">
+    <value>檢視設定</value>
+  </data>
+  <data name="KubernetesSavingDescription" xml:space="preserve">
+    <value>儲存不會建立連線或執行憑證外掛程式。選取的 context 會繫結至此連線；kubectl current-context 將維持不變。</value>
+  </data>
+  <data name="KubernetesTrustConfigurationCheckBox" xml:space="preserve">
+    <value>信任此端點、TLS 設定和憑證來源</value>
+  </data>
+  <data name="KubernetesTrustConfigurationDescription" xml:space="preserve">
+    <value>若未使用工作區隔離，憑證檔案與命令將使用本機電腦。隔離工作區則會在工作區內解析憑證。</value>
+  </data>
+  <data name="KubernetesTrustCredentialCommandCheckBox" xml:space="preserve">
+    <value>連線時信任此確切的憑證命令</value>
+  </data>
+  <data name="KubernetesTrustCredentialCommandDescription" xml:space="preserve">
+    <value>若未使用工作區隔離，驗證會在本機電腦上執行，並使用本機安裝的工具、登入檔案與網路；Kubernetes 流量則會使用工作區的網路連線。在隔離工作區中，驗證會在工作區內執行。</value>
+  </data>
+  <data name="LocalFolderHint" xml:space="preserve">
+    <value>Asura 會限制在此資料夾內操作，不會追蹤指向資料夾外部的連結。</value>
+  </data>
+  <data name="McpCredentialBindingChanged" xml:space="preserve">
+    <value>該 MCP 憑證繫結已變更。請重新開啟伺服器設定。</value>
+  </data>
+  <data name="NamePlaceholderDevelopmentContainer" xml:space="preserve">
+    <value>開發容器</value>
+  </data>
+  <data name="NamePlaceholderLocalShell" xml:space="preserve">
+    <value>本機 Shell</value>
+  </data>
+  <data name="NamePlaceholderProductionCluster" xml:space="preserve">
+    <value>正式環境叢集</value>
+  </data>
+  <data name="NamePlaceholderProductionDatabase" xml:space="preserve">
+    <value>正式環境資料庫</value>
+  </data>
+  <data name="NamePlaceholderProductionServer" xml:space="preserve">
+    <value>正式環境伺服器</value>
+  </data>
+  <data name="NamePlaceholderProjectFiles" xml:space="preserve">
+    <value>專案檔案</value>
+  </data>
+  <data name="NamePlaceholderProjectRepository" xml:space="preserve">
+    <value>專案儲存庫</value>
+  </data>
+  <data name="NamePlaceholderSharedFiles" xml:space="preserve">
+    <value>共用檔案</value>
+  </data>
+  <data name="NetworkAnyConnectConnectingProgress" xml:space="preserve">
+    <value>正在透過應用程式範圍的 SOCKS5 Proxy 連線 Cisco AnyConnect…</value>
+  </data>
+  <data name="NetworkAnyConnectEngineMissing" xml:space="preserve">
+    <value>內建的 Cisco AnyConnect 連線引擎遺失或無效。請重新安裝或更新 Asura 以還原。</value>
+  </data>
+  <data name="NetworkAnyConnectIsolatedRuntimeMissing" xml:space="preserve">
+    <value>隔離的 Cisco AnyConnect 路由需要主機上安裝 OpenConnect 及內建的工作區網路協助程式。</value>
+  </data>
+  <data name="NetworkAnyConnectWindowsUnavailable" xml:space="preserve">
+    <value>應用程式範圍的 Cisco AnyConnect 需要 OpenConnect script-tun 及內建的封包協助程式，但後者的使用者空間 socket 傳輸無法在 Windows 上使用。</value>
+  </data>
+  <data name="NetworkGatewayAlreadyActive" xml:space="preserve">
+    <value>此工作區環境已有使用中的主機封包閘道。</value>
+  </data>
+  <data name="NetworkGatewayAnyConnectAdapterMissing" xml:space="preserve">
+    <value>Cisco AnyConnect 目前僅提供主機 SOCKS 路由。隔離工作區需要 OpenConnect 原始封包配接器，但此版本並未包含。</value>
+  </data>
+  <data name="NetworkGatewayConnectingProgress" xml:space="preserve">
+    <value>正在連線主機封包閘道…</value>
+  </data>
+  <data name="NetworkGatewayHelperFailed" xml:space="preserve">
+    <value>工作區網路路由無法啟動。請重新啟動工作區，然後再試一次。</value>
+  </data>
+  <data name="NetworkGatewayHelperFailedWithGuest" xml:space="preserve">
+    <value>工作區網路路由無法啟動。請重新啟動工作區，然後再試一次。客體路由器：{detail}</value>
+  </data>
+  <data name="NetworkGatewayHelperMissing" xml:space="preserve">
+    <value>此 Asura 安裝中缺少工作區網路協助程式。</value>
+  </data>
+  <data name="NetworkGatewayHostDnsMissing" xml:space="preserve">
+    <value>Asura 無法讀取隔離工作區的主機 DNS 設定。</value>
+  </data>
+  <data name="NetworkGatewayHostOnlyMissing" xml:space="preserve">
+    <value>工作區環境沒有供封包閘道使用的僅限主機網路。</value>
+  </data>
+  <data name="NetworkGatewayProcessStopped" xml:space="preserve">
+    <value>{component, select, router {工作區封包路由器意外停止。} anyconnect {Cisco AnyConnect 意外停止。} other {主機封包閘道意外停止。}}</value>
+  </data>
+  <data name="NetworkGatewayProcessStoppedExitCode" xml:space="preserve">
+    <value>{component, select, router {工作區封包路由器意外停止。結束代碼：{exitCode}。} anyconnect {Cisco AnyConnect 意外停止。結束代碼：{exitCode}。} other {主機封包閘道意外停止。結束代碼：{exitCode}。}}</value>
+  </data>
+  <data name="NetworkGatewayProviderDnsMissing" xml:space="preserve">
+    <value>選取的連線未為隔離工作區提供 DNS 設定。</value>
+  </data>
+  <data name="NetworkGatewayProviderRouteUnsupported" xml:space="preserve">
+    <value>選取的連線未提供可供工作區閘道使用的主機路由。</value>
+  </data>
+  <data name="NetworkGatewayProviderStopped" xml:space="preserve">
+    <value>選取的工作區網路連線意外停止。</value>
+  </data>
+  <data name="NetworkGatewayProviderUnavailable" xml:space="preserve">
+    <value>{kind} 網路提供者無法使用。</value>
+  </data>
+  <data name="NetworkGatewayReasonChannelAuthentication" xml:space="preserve">
+    <value>封包通道驗證失敗。</value>
+  </data>
+  <data name="NetworkGatewayReasonChannelMalformed" xml:space="preserve">
+    <value>封包通道收到格式錯誤的封包。</value>
+  </data>
+  <data name="NetworkGatewayReasonChannelSequence" xml:space="preserve">
+    <value>封包通道遺失封包順序。</value>
+  </data>
+  <data name="NetworkGatewayReasonGatewayCrashed" xml:space="preserve">
+    <value>主機乙太網路閘道已當機。</value>
+  </data>
+  <data name="NetworkGatewayReasonGuestNicUnresponsive" xml:space="preserve">
+    <value>客體網路介面停止回應。</value>
+  </data>
+  <data name="NetworkGatewayReasonGuestRejectedPacket" xml:space="preserve">
+    <value>客體系統拒絕了傳入的網路封包。</value>
+  </data>
+  <data name="NetworkGatewayReasonHostChannelClosed" xml:space="preserve">
+    <value>主機至工作區封包通道已關閉。</value>
+  </data>
+  <data name="NetworkGatewayReasonNicCongestion" xml:space="preserve">
+    <value>主機工作區網路介面緩衝空間不足。</value>
+  </data>
+  <data name="NetworkGatewayReasonNicFailed" xml:space="preserve">
+    <value>主機工作區網路介面失敗。</value>
+  </data>
+  <data name="NetworkGatewayReasonShortBuffer" xml:space="preserve">
+    <value>網路封包超過路由的緩衝區大小。</value>
+  </data>
+  <data name="NetworkGatewayReasonVpnChannelClosed" xml:space="preserve">
+    <value>VPN 至工作區封包通道已關閉。</value>
+  </data>
+  <data name="NetworkGatewayReasonVpnChannelFailed" xml:space="preserve">
+    <value>VPN 至工作區封包通道失敗。</value>
+  </data>
+  <data name="NetworkGatewayReasonVpnHandshakeFailed" xml:space="preserve">
+    <value>無法建立 VPN 封包通道。</value>
+  </data>
+  <data name="NetworkGatewayReasonVpnSocketCongestion" xml:space="preserve">
+    <value>VPN 封包 socket 緩衝空間不足。</value>
+  </data>
+  <data name="NetworkGatewayReasonVpnSocketUnresponsive" xml:space="preserve">
+    <value>VPN 封包 socket 停止回應。</value>
+  </data>
+  <data name="NetworkGatewayRouteIncomplete" xml:space="preserve">
+    <value>主機路由必須為每個協商的工作區位址家族傳輸 TCP 流量。</value>
+  </data>
+  <data name="NetworkGatewayRouteStartCanceled" xml:space="preserve">
+    <value>已取消啟動工作區封包路由。</value>
+  </data>
+  <data name="NetworkGatewaySocketMissing" xml:space="preserve">
+    <value>工作區環境未公開其封包閘道 socket。</value>
+  </data>
+  <data name="NetworkGatewayStartCanceled" xml:space="preserve">
+    <value>已取消啟動主機封包閘道。</value>
+  </data>
+  <data name="NetworkGatewayStartFailed" xml:space="preserve">
+    <value>無法啟動主機封包閘道。未開啟任何封包路由。</value>
+  </data>
+  <data name="NetworkGatewayStartRace" xml:space="preserve">
+    <value>工作區封包路由在啟動過程中停止。</value>
+  </data>
+  <data name="NetworkGatewayStartingProgress" xml:space="preserve">
+    <value>正在啟動主機封包閘道…</value>
+  </data>
+  <data name="NetworkGuardHttpsProxyHostInvalid" xml:space="preserve">
+    <value>隔離工作區使用的 HTTPS Proxy 必須具有 DNS 名稱或 IPv4 位址。</value>
+  </data>
+  <data name="NetworkGuardHttpsProxyToolsMissing" xml:space="preserve">
+    <value>工作區映像檔需要 iproute2、nftables、procps、redsocks、socat 與 ca-certificates 才能強制套用此 HTTPS Proxy。</value>
+  </data>
+  <data name="NetworkGuardProxyCanceled" xml:space="preserve">
+    <value>啟用隔離工作區 Proxy 的作業在啟動後遭到取消。由於無法確認防護狀態，直接連外流量將視為已封鎖。</value>
+  </data>
+  <data name="NetworkGuardProxyDnsBlocked" xml:space="preserve">
+    <value>DNS 無法通過此 Proxy。Proxy 必須允許連線至連接埠 53 上的 DNS 解析程式的 TCP 連線。直接連外流量仍維持封鎖。</value>
+  </data>
+  <data name="NetworkGuardProxyDnsConfigFailed" xml:space="preserve">
+    <value>隔離工作區無法透過 Proxy 設定 DNS。直接連外流量仍維持封鎖。</value>
+  </data>
+  <data name="NetworkGuardProxyPasswordControlCharacters" xml:space="preserve">
+    <value>Proxy 密碼不可包含控制字元。</value>
+  </data>
+  <data name="NetworkGuardProxyPasswordNotUtf8" xml:space="preserve">
+    <value>Proxy 密碼必須是有效的 UTF-8 文字。</value>
+  </data>
+  <data name="NetworkGuardProxyPrivilegesMissing" xml:space="preserve">
+    <value>工作區使用者無法管理 Proxy 路由所需的隔離網路邊界。</value>
+  </data>
+  <data name="NetworkGuardProxyResolveFailed" xml:space="preserve">
+    <value>隔離工作區無法將 Proxy 伺服器解析為 IPv4 位址。直接連外流量仍維持封鎖。</value>
+  </data>
+  <data name="NetworkGuardProxyRouteFailed" xml:space="preserve">
+    <value>隔離工作區無法強制套用 Proxy 路由。直接連外流量仍維持封鎖。</value>
+  </data>
+  <data name="NetworkGuardProxyServiceFailed" xml:space="preserve">
+    <value>隔離工作區無法啟動透明 Proxy 服務。直接連外流量仍維持封鎖。</value>
+  </data>
+  <data name="NetworkGuardProxyStartUnconfirmed" xml:space="preserve">
+    <value>隔離工作區 Proxy 未完成啟動。由於無法確認防護狀態，直接連外流量將視為已封鎖。</value>
+  </data>
+  <data name="NetworkGuardProxyToolsMissing" xml:space="preserve">
+    <value>工作區映像檔需要 iproute2、nftables、procps 與 redsocks 才能強制套用此 Proxy。</value>
+  </data>
+  <data name="NetworkGuardStateUnconfirmed" xml:space="preserve">
+    <value>{reason} 由於無法確認防護狀態，直接連外流量將視為已封鎖。</value>
+  </data>
+  <data name="NetworkKillSwitchArmFailed" xml:space="preserve">
+    <value>無法在隔離環境內啟用工作區網路斷網開關。</value>
+  </data>
+  <data name="NetworkKillSwitchCanceled" xml:space="preserve">
+    <value>已取消變更工作區網路斷網開關。</value>
+  </data>
+  <data name="NetworkKillSwitchCanceledAfterLaunch" xml:space="preserve">
+    <value>變更工作區網路斷網開關的作業在啟動後遭到取消。由於無法確認防護狀態，直接連外流量將視為已封鎖。</value>
+  </data>
+  <data name="NetworkKillSwitchDisarmFailed" xml:space="preserve">
+    <value>工作區網路斷網開關無法還原隔離環境的直接連外流量。</value>
+  </data>
+  <data name="NetworkKillSwitchNeedsIsolation" xml:space="preserve">
+    <value>VPN 斷網開關需要啟用工作區隔離；系統絕不會變更主機全域路由。</value>
+  </data>
+  <data name="NetworkKillSwitchPrivilegesMissing" xml:space="preserve">
+    <value>工作區使用者無法管理斷網開關所需的隔離網路命名空間。</value>
+  </data>
+  <data name="NetworkKillSwitchToolsMissing" xml:space="preserve">
+    <value>隔離工作區需要 iproute2、nftables 與 procps 才能強制套用網路斷網開關。</value>
+  </data>
+  <data name="NetworkKillSwitchUnsupported" xml:space="preserve">
+    <value>此工作區隔離執行階段無法強制套用 VPN 斷網開關。</value>
+  </data>
+  <data name="NetworkPasswordNeeded" xml:space="preserve">
+    <value>{name} 需要密碼才能連線。</value>
+  </data>
+  <data name="NetworkProxyAdapterStartFailed" xml:space="preserve">
+    <value>無法啟動本機 Proxy 配接器。</value>
+  </data>
+  <data name="NetworkProxyConfigurationInvalid" xml:space="preserve">
+    <value>選取的網路連線不是 Proxy 設定。</value>
+  </data>
+  <data name="NetworkProxyCredentialAuthenticationRequired" xml:space="preserve">
+    <value>需要驗證才能存取 Proxy 憑證。</value>
+  </data>
+  <data name="NetworkProxyCredentialCanceled" xml:space="preserve">
+    <value>已取消存取 Proxy 憑證。</value>
+  </data>
+  <data name="NetworkProxyCredentialUnavailable" xml:space="preserve">
+    <value>Proxy 憑證無法使用。</value>
+  </data>
+  <data name="NetworkProxyEnabledStatus" xml:space="preserve">
+    <value>已啟用 Proxy</value>
+  </data>
+  <data name="NetworkProxyEnforcedInWorkspace" xml:space="preserve">
+    <value>Proxy 已在工作區環境內強制套用。</value>
+  </data>
+  <data name="NetworkProxyIsolatedUnavailable" xml:space="preserve">
+    <value>Proxy 路由目前尚無法涵蓋隔離工作區的所有流量。</value>
+  </data>
+  <data name="NetworkProxyPasswordRejected" xml:space="preserve">
+    <value>Proxy 拒絕了提供的密碼。</value>
+  </data>
+  <data name="NetworkProxyPreparingProgress" xml:space="preserve">
+    <value>正在準備 Proxy 配接器…</value>
+  </data>
+  <data name="NetworkProxyProbeDestinationRejected" xml:space="preserve">
+    <value>Proxy 拒絕了前往公開健康檢查對等端的連線。請檢查允許的目的地和存取原則。</value>
+  </data>
+  <data name="NetworkProxyProbeFailed" xml:space="preserve">
+    <value>Proxy 無法傳送公開健康檢查流量。請檢查其位址、憑證、允許的目的地與防火牆設定。</value>
+  </data>
+  <data name="NetworkProxyProbeHandshakeRejected" xml:space="preserve">
+    <value>Proxy 拒絕了 Asura 的 SOCKS5 健康檢查。</value>
+  </data>
+  <data name="NetworkProxyProbeInvalidResponse" xml:space="preserve">
+    <value>流量已通過 Proxy，但公開健康檢查對等端傳回了無效的回應。</value>
+  </data>
+  <data name="NetworkProxyProbeListenerUnavailable" xml:space="preserve">
+    <value>本機 Proxy 配接器在 Asura 進行測試前已停止。</value>
+  </data>
+  <data name="NetworkProxyProbeTimedOut" xml:space="preserve">
+    <value>Proxy 連線至公開健康檢查對等端時逾時。請檢查其位址、防火牆與存取原則。</value>
+  </data>
+  <data name="NetworkProxyProbeTlsRejected" xml:space="preserve">
+    <value>流量已通過 Proxy，但 TLS 驗證失敗。請檢查該路由是否有 TLS 攔截。</value>
+  </data>
+  <data name="NetworkProxyTestCanceled" xml:space="preserve">
+    <value>已取消 Proxy 路由測試。</value>
+  </data>
+  <data name="NetworkProxyVerifyingProgress" xml:space="preserve">
+    <value>正在驗證 Proxy 路由連線能力…</value>
+  </data>
+  <data name="NetworkReconnectingAutomatically" xml:space="preserve">
+    <value>{reason} 正在自動重新連線。</value>
+  </data>
+  <data name="NetworkRouteCleanupFailed" xml:space="preserve">
+    <value>無法安全關閉先前的路由。</value>
+  </data>
+  <data name="NetworkRouteConnectCanceled" xml:space="preserve">
+    <value>已取消連線路由。</value>
+  </data>
+  <data name="NetworkRouteConnectionLost" xml:space="preserve">
+    <value>路由已中斷連線。</value>
+  </data>
+  <data name="NetworkRouteGatewayNotReady" xml:space="preserve">
+    <value>隔離工作區網路閘道未就緒。</value>
+  </data>
+  <data name="NetworkRouteGatewayUnavailable" xml:space="preserve">
+    <value>此安裝無法啟動隔離工作區網路閘道。</value>
+  </data>
+  <data name="NetworkRoutePasswordRejectedWaiting" xml:space="preserve">
+    <value>已儲存的密碼遭拒。正在等待替代密碼…</value>
+  </data>
+  <data name="NetworkRouteProviderNotAvailable" xml:space="preserve">
+    <value>{kind} 網路提供者無法使用。</value>
+  </data>
+  <data name="NetworkRouteProviderUnusable" xml:space="preserve">
+    <value>網路提供者未傳回可用的工作區路由。</value>
+  </data>
+  <data name="NetworkRouteReconnectStopped" xml:space="preserve">
+    <value>自動網路重新連線意外停止。請重新選取路由以重試。</value>
+  </data>
+  <data name="NetworkRouteWaitingForPassword" xml:space="preserve">
+    <value>正在等待密碼…</value>
+  </data>
+  <data name="NetworkRouterHelperMissing" xml:space="preserve">
+    <value>缺少必要的協助程式，無法啟動工作區封包路由器。</value>
+  </data>
+  <data name="NetworkRouterStartingProgress" xml:space="preserve">
+    <value>正在啟動工作區封包路由器…</value>
+  </data>
+  <data name="NetworkSecretAccessCanceled" xml:space="preserve">
+    <value>已取消存取 {secret}。</value>
+  </data>
+  <data name="NetworkSecretAnyConnectCertificate" xml:space="preserve">
+    <value>Cisco AnyConnect 用戶端憑證</value>
+  </data>
+  <data name="NetworkSecretAnyConnectPassword" xml:space="preserve">
+    <value>Cisco AnyConnect 密碼</value>
+  </data>
+  <data name="NetworkSecretAuthenticationRequired" xml:space="preserve">
+    <value>需要驗證才能存取 {secret}。</value>
+  </data>
+  <data name="NetworkSecretOpenVpnPassword" xml:space="preserve">
+    <value>OpenVPN 密碼</value>
+  </data>
+  <data name="NetworkSecretTailscaleAuthKey" xml:space="preserve">
+    <value>Tailscale 驗證金鑰</value>
+  </data>
+  <data name="NetworkSecretUnavailable" xml:space="preserve">
+    <value>{secret}無法使用或無效。</value>
+  </data>
+  <data name="NetworkSecretVpnConfiguration" xml:space="preserve">
+    <value>{name} 設定</value>
+  </data>
+  <data name="NetworkSelectRouteToReconnect" xml:space="preserve">
+    <value>{reason} 請重新選取路由以重新連線。</value>
+  </data>
+  <data name="NetworkSettingsMenuItem" xml:space="preserve">
+    <value>網路設定…</value>
+  </data>
+  <data name="NetworkSettingsSaveFailed" xml:space="preserve">
+    <value>Asura 無法儲存網路設定。請再試一次。</value>
+  </data>
+  <data name="NetworkSettingsSaveRefusedFallback" xml:space="preserve">
+    <value>Asura 尚無法儲存網路設定。請選擇可用的路由，然後再試一次。</value>
+  </data>
+  <data name="NetworkTailscaleApprovalTimedOut" xml:space="preserve">
+    <value>Tailscale 未在五分鐘內核准此裝置。請確認登入頁面使用的是此 tailnet 所屬的帳號，且該 tailnet 的方案仍有效，然後再重新連線。在連線設定中使用驗證金鑰即可免透過瀏覽器登入。</value>
+  </data>
+  <data name="NetworkTailscaleAuthenticatingProgress" xml:space="preserve">
+    <value>正在驗證私人 Tailscale 網路…</value>
+  </data>
+  <data name="NetworkTailscaleAwaitingApproval" xml:space="preserve">
+    <value>請在 Tailscale 管理主控台中核准此裝置。正在等待裝置核准…</value>
+  </data>
+  <data name="NetworkTailscaleAwaitingSignIn" xml:space="preserve">
+    <value>請在瀏覽器中完成 Tailscale 登入。正在等待驗證…</value>
+  </data>
+  <data name="NetworkTailscaleBrowserUnavailable" xml:space="preserve">
+    <value>Asura 無法開啟 Tailscale 登入頁面。請檢查您的預設瀏覽器並重試，或在連線設定中新增驗證金鑰。</value>
+  </data>
+  <data name="NetworkTailscaleControlSocketMissing" xml:space="preserve">
+    <value>私人 Tailscale 背景服務未建立其本機控制 socket。</value>
+  </data>
+  <data name="NetworkTailscaleEngineMissing" xml:space="preserve">
+    <value>內建的 Tailscale 連線引擎遺失或無效。請重新安裝或更新 Asura 以還原。</value>
+  </data>
+  <data name="NetworkTailscaleExitNodeAmbiguous" xml:space="preserve">
+    <value>有多個可見裝置符合此出口節點名稱。請改用其 Tailscale IP 或完整 MagicDNS 名稱。</value>
+  </data>
+  <data name="NetworkTailscaleExitNodeCheckName" xml:space="preserve">
+    <value>請確認該名稱符合此用戶端所在 tailnet 中可見且已核准的出口節點。</value>
+  </data>
+  <data name="NetworkTailscaleExitNodeFailed" xml:space="preserve">
+    <value>Tailscale 已登入，但無法選取出口節點（結束代碼：{exitCode}）。{reason}</value>
+  </data>
+  <data name="NetworkTailscaleExitNodeIsSelf" xml:space="preserve">
+    <value>選取的位址屬於 Asura 自身的私人 Tailscale 用戶端。請選擇其他 Tailscale 裝置作為出口節點。</value>
+  </data>
+  <data name="NetworkTailscaleExitNodeNotAdvertised" xml:space="preserve">
+    <value>Tailscale 已找到該裝置，但該裝置未向此用戶端提供出口節點。請檢查出口節點宣告與路由核准狀態。</value>
+  </data>
+  <data name="NetworkTailscaleExitNodeNotVisible" xml:space="preserve">
+    <value>選取的名稱或 IP 不在此用戶端的對等節點對應表中。請檢查 tailnet 原則中的裝置可見性與出口節點存取權限，或改試該節點的 Tailscale IP。</value>
+  </data>
+  <data name="NetworkTailscaleExitNodeTimedOut" xml:space="preserve">
+    <value>Tailscale 出口節點選取未在時限內完成目前的連線步驟。</value>
+  </data>
+  <data name="NetworkTailscaleLoginFailed" xml:space="preserve">
+    <value>私人 Tailscale 用戶端無法登入（結束代碼：{exitCode}）。請檢查驗證金鑰、控制伺服器及裝置核准狀態。</value>
+  </data>
+  <data name="NetworkTailscaleNotRunning" xml:space="preserve">
+    <value>Tailscale 尚未回報執行中的工作階段。請在 tailnet 管理主控台中檢查裝置核准狀態，然後重試。</value>
+  </data>
+  <data name="NetworkTailscaleSelectingExitNodeProgress" xml:space="preserve">
+    <value>正在選取 Tailscale 出口節點…</value>
+  </data>
+  <data name="NetworkTailscaleSignInLinkInvalid" xml:space="preserve">
+    <value>Tailscale 傳回了無效的登入連結。請檢查路由設定中的控制伺服器。</value>
+  </data>
+  <data name="NetworkTailscaleSignInProcessFailed" xml:space="preserve">
+    <value>無法執行 Tailscale 登入程序。請嘗試重新連線。</value>
+  </data>
+  <data name="NetworkTailscaleSignedIn" xml:space="preserve">
+    <value>已登入 tailnet「{tailnet}」。</value>
+  </data>
+  <data name="NetworkTailscaleSignedInDifferent" xml:space="preserve">
+    <value>已登入 tailnet「{tailnet}」，而非此路由先前使用的「{previous}」。</value>
+  </data>
+  <data name="NetworkTailscaleSocksUnavailable" xml:space="preserve">
+    <value>Tailscale 回報工作階段正在執行中，但其本機 SOCKS 接聽程式無法使用。</value>
+  </data>
+  <data name="NetworkTailscaleStartingProgress" xml:space="preserve">
+    <value>正在啟動私人 Tailscale 使用者空間網路…</value>
+  </data>
+  <data name="NetworkTailscaleStatusUnreadable" xml:space="preserve">
+    <value>Tailscale 設定已完成，但無法讀取其本機狀態。</value>
+  </data>
+  <data name="NetworkTailscaleStillAwaitingSignIn" xml:space="preserve">
+    <value>仍在等待 Tailscale 核准此裝置。若登入頁面使用了不同的 Tailscale 帳號，或該 tailnet 的方案已終止，Tailscale 將不會核准此裝置。請在頁面上切換帳號，然後重新登入。</value>
+  </data>
+  <data name="NetworkTailscaleWindowsUnavailable" xml:space="preserve">
+    <value>此版本的 Windows 尚不支援應用程式範圍的私人 tailscaled 控制 socket。Asura 不會重複使用系統層級的 Tailscale 服務。</value>
+  </data>
+  <data name="NetworkVpnAuthenticationRejected" xml:space="preserve">
+    <value>{name} 拒絕了提供的驗證資訊。</value>
+  </data>
+  <data name="NetworkVpnConfigurationMissing" xml:space="preserve">
+    <value>選取的連線不包含 {name} 設定。</value>
+  </data>
+  <data name="NetworkVpnConnectCanceled" xml:space="preserve">
+    <value>已取消連線 {name}。</value>
+  </data>
+  <data name="NetworkVpnConnectingPacketRouteProgress" xml:space="preserve">
+    <value>正在將 {name} 連線至工作區封包路由…</value>
+  </data>
+  <data name="NetworkVpnConnectingUserspaceProgress" xml:space="preserve">
+    <value>正在透過應用程式範圍的使用者空間網路連線 {name}…</value>
+  </data>
+  <data name="NetworkVpnEngineMissing" xml:space="preserve">
+    <value>找不到隨附的 {name} 引擎。請重新安裝或更新 Asura。</value>
+  </data>
+  <data name="NetworkVpnEngineMissingOrInvalid" xml:space="preserve">
+    <value>隨附的 {name} 引擎遺失或無效。請重新安裝或更新 Asura。</value>
+  </data>
+  <data name="NetworkVpnIsolatedNeedsGateway" xml:space="preserve">
+    <value>隔離的工作區連線必須使用主機封包閘道。工作區映像檔內不需要安裝 VPN 軟體。</value>
+  </data>
+  <data name="NetworkVpnKillSwitchDisarmFailed" xml:space="preserve">
+    <value>工作區 VPN 斷網開關無法恢復隔離區的直接出口流量。</value>
+  </data>
+  <data name="NetworkVpnPacketRouteFailed" xml:space="preserve">
+    <value>{name} 無法建立工作區封包路由。</value>
+  </data>
+  <data name="NetworkVpnProcessStartFailed" xml:space="preserve">
+    <value>無法啟動 {name} 使用者空間處理程序。</value>
+  </data>
+  <data name="NetworkVpnProcessStopped" xml:space="preserve">
+    <value>應用程式範圍的 VPN 處理程序未預期停止。結束代碼：{exitCode}。</value>
+  </data>
+  <data name="NetworkVpnProcessStoppedRejected" xml:space="preserve">
+    <value>應用程式範圍的 VPN 處理程序未預期停止。結束代碼：{exitCode}。VPN 伺服器拒絕了驗證。</value>
+  </data>
+  <data name="NetworkVpnProcessUnmonitored" xml:space="preserve">
+    <value>無法再監控應用程式範圍的 VPN 處理程序。</value>
+  </data>
+  <data name="NetworkVpnSessionEstablished" xml:space="preserve">
+    <value>{name} 已建立應用程式範圍的 VPN 工作階段。</value>
+  </data>
+  <data name="NetworkVpnSocksRouteNotReady" xml:space="preserve">
+    <value>{name} 未公開就緒的應用程式範圍 SOCKS5 路由。</value>
+  </data>
+  <data name="NetworkVpnStepTimedOut" xml:space="preserve">
+    <value>{name} 未能在時限內完成目前的連線步驟。</value>
+  </data>
+  <data name="NetworkingAddRouteButtonName" xml:space="preserve">
+    <value>新增路由</value>
+  </data>
+  <data name="NetworkingDefaultGroupDescription" xml:space="preserve">
+    <value>所有工作區皆會使用此設定，除非工作區本身的設定將其覆寫。</value>
+  </data>
+  <data name="NetworkingDefaultGroupHeading" xml:space="preserve">
+    <value>工作區預設值</value>
+  </data>
+  <data name="NetworkingDefaultRouteDescription" xml:space="preserve">
+    <value>「直接連線」會使用這部電腦本身的網路。</value>
+  </data>
+  <data name="NetworkingDefaultRouteLabel" xml:space="preserve">
+    <value>路由</value>
+  </data>
+  <data name="NetworkingDefaultRouteName" xml:space="preserve">
+    <value>預設路由</value>
+  </data>
+  <data name="NetworkingDefaultRouteProblemName" xml:space="preserve">
+    <value>預設路由問題</value>
+  </data>
+  <data name="NetworkingDeleteRouteButtonName" xml:space="preserve">
+    <value>刪除選取的路由</value>
+  </data>
+  <data name="NetworkingDeleteRouteTooltip" xml:space="preserve">
+    <value>刪除路由…</value>
+  </data>
+  <data name="NetworkingDescription" xml:space="preserve">
+    <value>透過已儲存的 Proxy 或 VPN 傳送工作區流量。每個工作區可遵循下方的預設值，或自行選擇路由。</value>
+  </data>
+  <data name="NetworkingHeading" xml:space="preserve">
+    <value>網路</value>
+  </data>
+  <data name="NetworkingKillSwitchDescription" xml:space="preserve">
+    <value>當路由失敗時封鎖經由路由的流量，而非改為直接連線。忽略 Proxy 設定的程式不會受到限制；若必須限制所有處理程序，請隔離工作區。</value>
+  </data>
+  <data name="NetworkingKillSwitchLabel" xml:space="preserve">
+    <value>斷網開關</value>
+  </data>
+  <data name="NetworkingKillSwitchName" xml:space="preserve">
+    <value>預設斷網開關</value>
+  </data>
+  <data name="NetworkingMoveRouteToWorkspace" xml:space="preserve">
+    <value>移至工作區</value>
+  </data>
+  <data name="NetworkingNewRouteTooltip" xml:space="preserve">
+    <value>新增路由…</value>
+  </data>
+  <data name="NetworkingNoRoutesText" xml:space="preserve">
+    <value>新增 Proxy 或 VPN，然後將其選為預設值或提供給工作區使用。</value>
+  </data>
+  <data name="NetworkingNoRoutesTitle" xml:space="preserve">
+    <value>尚無路由</value>
+  </data>
+  <data name="NetworkingOwnRoutesWorkspacesDescription" xml:space="preserve">
+    <value>這些工作區保留了僅供其自身使用的路由。開啟工作區的「網路」設定即可檢視。</value>
+  </data>
+  <data name="NetworkingOwnRoutesWorkspacesLabel" xml:space="preserve">
+    <value>擁有獨立路由的工作區</value>
+  </data>
+  <data name="NetworkingOwnSettingsWorkspacesDescription" xml:space="preserve">
+    <value>這些工作區保留了各自的網路設定，因此這裡的變更不會套用至這些工作區。</value>
+  </data>
+  <data name="NetworkingOwnSettingsWorkspacesLabel" xml:space="preserve">
+    <value>擁有獨立設定的工作區</value>
+  </data>
+  <data name="NetworkingRoutesDescription" xml:space="preserve">
+    <value>可供所有工作區選用的已儲存 Proxy 與 VPN。憑證會保留在 {store} 中。</value>
+  </data>
+  <data name="NetworkingRoutesHeading" xml:space="preserve">
+    <value>路由</value>
+  </data>
+  <data name="NewConnectionCredentialButtonName" xml:space="preserve">
+    <value>新增連線憑證</value>
+  </data>
+  <data name="NewConnectionEllipsis" xml:space="preserve">
+    <value>新增連線…</value>
+  </data>
+  <data name="NewConnectionTitle" xml:space="preserve">
+    <value>新增連線</value>
+  </data>
+  <data name="NewCredentialButton" xml:space="preserve">
+    <value>新增憑證…</value>
+  </data>
+  <data name="NewFileCredentialButtonName" xml:space="preserve">
+    <value>新增檔案連線憑證</value>
+  </data>
+  <data name="NewPassphraseButton" xml:space="preserve">
+    <value>新增密語…</value>
+  </data>
+  <data name="NewPassphraseButtonName" xml:space="preserve">
+    <value>新增私鑰密語</value>
+  </data>
+  <data name="NewRouteDefaultName" xml:space="preserve">
+    <value>新路由</value>
+  </data>
+  <data name="NewRouteTitle" xml:space="preserve">
+    <value>新增路由</value>
+  </data>
+  <data name="NoCredentialDetail" xml:space="preserve">
+    <value>此欄位不使用憑證。</value>
+  </data>
+  <data name="NoPassphraseOption" xml:space="preserve">
+    <value>無密語</value>
+  </data>
+  <data name="NoPreviouslyTrustedKey" xml:space="preserve">
+    <value>無先前信任的金鑰</value>
+  </data>
+  <data name="NoRoutesOfferedMenuItem" xml:space="preserve">
+    <value>未提供任何路由</value>
+  </data>
+  <data name="NoStoredCredentialOption" xml:space="preserve">
+    <value>無已儲存的憑證</value>
+  </data>
+  <data name="OpenNetworkingSettingsName" xml:space="preserve">
+    <value>開啟網路設定</value>
+  </data>
+  <data name="OpenRouteBeforeSaving" xml:space="preserve">
+    <value>請先開啟路由，再進行儲存。</value>
+  </data>
+  <data name="OpenRouteBeforeTesting" xml:space="preserve">
+    <value>請先開啟路由，再進行測試。</value>
+  </data>
+  <data name="OpenVpnConfigurationHint" xml:space="preserve">
+    <value>用戶端設定檔，儲存在 {store} 中。</value>
+  </data>
+  <data name="OpenVpnPasswordHint" xml:space="preserve">
+    <value>選填。若未儲存密碼，每次連線此路由時都會提示您輸入。</value>
+  </data>
+  <data name="OpenVpnProfileCredentialLabel" xml:space="preserve">
+    <value>OpenVPN 設定檔憑證</value>
+  </data>
+  <data name="OpenVpnProfileReferenceRequired" xml:space="preserve">
+    <value>請輸入 OpenVPN 設定檔憑證參照。</value>
+  </data>
+  <data name="OpenVpnUsernameFieldName" xml:space="preserve">
+    <value>OpenVPN 使用者名稱</value>
+  </data>
+  <data name="OpenVpnUsernameHint" xml:space="preserve">
+    <value>用於密碼驗證（例如 Proton VPN）。若為僅使用憑證的設定檔，請留空。</value>
+  </data>
+  <data name="OpeningRepositoryStatus" xml:space="preserve">
+    <value>正在開啟存放庫</value>
+  </data>
+  <data name="OptionalHint" xml:space="preserve">
+    <value>選填。</value>
+  </data>
+  <data name="OptionalPlaceholder" xml:space="preserve">
+    <value>選填</value>
+  </data>
+  <data name="PanelConnectionFilterName" xml:space="preserve">
+    <value>篩選已儲存的連線</value>
+  </data>
+  <data name="PanelConnectionFilterPlaceholder" xml:space="preserve">
+    <value>篩選連線</value>
+  </data>
+  <data name="PanelConnectionNewButtonName" xml:space="preserve">
+    <value>建立並連線至新連線</value>
+  </data>
+  <data name="PanelConnectionNoMatches" xml:space="preserve">
+    <value>沒有符合的已儲存連線。</value>
+  </data>
+  <data name="PanelConnectionSelectorName" xml:space="preserve">
+    <value>連線：{name}</value>
+  </data>
+  <data name="PassphraseOptionalLabel" xml:space="preserve">
+    <value>密語（選填）</value>
+  </data>
+  <data name="PassphraseValueHint" xml:space="preserve">
+    <value>輸入用於解鎖私鑰的密語。</value>
+  </data>
+  <data name="PasswordNeedsUsername" xml:space="preserve">
+    <value>使用密碼需要搭配使用者名稱。請輸入使用者名稱，或移除密碼。</value>
+  </data>
+  <data name="PasswordPromptCanceled" xml:space="preserve">
+    <value>已取消密碼提示。</value>
+  </data>
+  <data name="PasswordPromptFailed" xml:space="preserve">
+    <value>Asura 無法顯示密碼提示。請再試一次連線。</value>
+  </data>
+  <data name="PasswordPromptNoWindow" xml:space="preserve">
+    <value>「{name}」需要密碼，但目前沒有開啟任何 Asura 視窗可供詢問。請開啟視窗後再重新連線。</value>
+  </data>
+  <data name="PasswordRequiredToConnect" xml:space="preserve">
+    <value>請輸入密碼以連線至「{name}」。</value>
+  </data>
+  <data name="PasswordSecretReferenceRequired" xml:space="preserve">
+    <value>必須提供密碼機密參照。</value>
+  </data>
+  <data name="PasswordValueHint" xml:space="preserve">
+    <value>輸入此連線的密碼。</value>
+  </data>
+  <data name="PreparingCredentialsDetail" xml:space="preserve">
+    <value>正在準備憑證…</value>
+  </data>
+  <data name="PreviousCredentialNotReplaced" xml:space="preserve">
+    <value>無法取代先前的憑證，因為 {store} 未將其移除。請再試一次。</value>
+  </data>
+  <data name="PrivateKeyPassphrasePickerName" xml:space="preserve">
+    <value>私鑰密語</value>
+  </data>
+  <data name="PrivateKeySecretReferenceRequired" xml:space="preserve">
+    <value>必須提供私鑰機密參照。</value>
+  </data>
+  <data name="PrivateKeyValueHint" xml:space="preserve">
+    <value>貼上完整的私鑰，包含 BEGIN 與 END 列。</value>
+  </data>
+  <data name="ProgressAuthenticating" xml:space="preserve">
+    <value>正在驗證</value>
+  </data>
+  <data name="ProgressBuildingLaunchPlan" xml:space="preserve">
+    <value>正在建立啟動計畫</value>
+  </data>
+  <data name="ProgressCheckingCredentials" xml:space="preserve">
+    <value>正在檢查憑證</value>
+  </data>
+  <data name="ProgressDetectingRuntime" xml:space="preserve">
+    <value>正在偵測執行階段</value>
+  </data>
+  <data name="ProgressInspectingHostKey" xml:space="preserve">
+    <value>正在檢查主機金鑰</value>
+  </data>
+  <data name="ProgressProbingEndpoint" xml:space="preserve">
+    <value>正在探測端點</value>
+  </data>
+  <data name="ProgressReconnecting" xml:space="preserve">
+    <value>正在重新連線</value>
+  </data>
+  <data name="ProgressTestComplete" xml:space="preserve">
+    <value>測試完成</value>
+  </data>
+  <data name="ProgressValidatingProfile" xml:space="preserve">
+    <value>正在驗證設定檔</value>
+  </data>
+  <data name="PromptCredentialDetail" xml:space="preserve">
+    <value>密碼僅供該次連線使用，不會儲存。</value>
+  </data>
+  <data name="PromptOnEachConnectionOption" xml:space="preserve">
+    <value>每次連線時提示</value>
+  </data>
+  <data name="ProxyHostFieldName" xml:space="preserve">
+    <value>Proxy 主機</value>
+  </data>
+  <data name="ProxyHostInvalid" xml:space="preserve">
+    <value>請輸入 Proxy 的主機名稱或 IP 位址，不可包含空格、斜線或通訊協定（例如 http://）。</value>
+  </data>
+  <data name="ProxyPortFieldName" xml:space="preserve">
+    <value>Proxy 連接埠</value>
+  </data>
+  <data name="ProxyPortInvalid" xml:space="preserve">
+    <value>請輸入介於 1 到 65535 之間的 Proxy 連接埠。</value>
+  </data>
+  <data name="ProxyProtocolLabel" xml:space="preserve">
+    <value>通訊協定</value>
+  </data>
+  <data name="ProxyProtocolPickerName" xml:space="preserve">
+    <value>Proxy 通訊協定</value>
+  </data>
+  <data name="ProxyReadyDetail" xml:space="preserve">
+    <value>此 Proxy 已通過這部電腦的檢查。在工作區中選取此路由時，將會驗證隔離工作區的附加狀態。</value>
+  </data>
+  <data name="ProxyUsernameFieldName" xml:space="preserve">
+    <value>Proxy 使用者名稱</value>
+  </data>
+  <data name="ProxyUsernameHint" xml:space="preserve">
+    <value>使用密碼時為必填。</value>
+  </data>
+  <data name="ReadingRouteCredentialsDetail" xml:space="preserve">
+    <value>正在從 {store} 讀取此路由的憑證…</value>
+  </data>
+  <data name="RecoveryEditProfile" xml:space="preserve">
+    <value>請編輯連線後再試一次。</value>
+  </data>
+  <data name="RecoveryGrantPermission" xml:space="preserve">
+    <value>請在系統設定中允許存取，然後再試一次。</value>
+  </data>
+  <data name="RecoveryInstallRuntime" xml:space="preserve">
+    <value>請安裝後再試一次。</value>
+  </data>
+  <data name="RecoveryProvideAuthentication" xml:space="preserve">
+    <value>請檢查登入設定後再試一次。</value>
+  </data>
+  <data name="RecoveryReviewHostKey" xml:space="preserve">
+    <value>請檢閱主機金鑰，然後重新連線。</value>
+  </data>
+  <data name="RecoverySelectContainer" xml:space="preserve">
+    <value>請選擇執行中的容器，然後再試一次。</value>
+  </data>
+  <data name="RecoverySelectDistribution" xml:space="preserve">
+    <value>請選擇已安裝的 WSL 發行版本，然後再試一次。</value>
+  </data>
+  <data name="RecoveryUnlockSecretStore" xml:space="preserve">
+    <value>請解鎖 {store} 後再試一次。</value>
+  </data>
+  <data name="ReferencedConnectionMissingDetail" xml:space="preserve">
+    <value>此設定檔參照的已儲存 SSH 連線已不存在。請手動輸入端點，或選擇其他已儲存的連線。</value>
+  </data>
+  <data name="ReferencedConnectionMissingStatus" xml:space="preserve">
+    <value>遺失參照的連線</value>
+  </data>
+  <data name="ReferencedConnectionNoLongerExists" xml:space="preserve">
+    <value>參照的連線已不存在。</value>
+  </data>
+  <data name="RemoteRootLabel" xml:space="preserve">
+    <value>遠端根目錄</value>
+  </data>
+  <data name="ReopenSignInMenuItem" xml:space="preserve">
+    <value>重新開啟登入頁面</value>
+  </data>
+  <data name="ReopenSignInName" xml:space="preserve">
+    <value>重新開啟網路登入頁面</value>
+  </data>
+  <data name="ReplaceTrustedKeyButton" xml:space="preserve">
+    <value>取代信任的金鑰…</value>
+  </data>
+  <data name="ReplaceTrustedKeyConfirm" xml:space="preserve">
+    <value>取代信任的金鑰</value>
+  </data>
+  <data name="ReplacementValueRequired" xml:space="preserve">
+    <value>輪替憑證前，請先輸入替代值。</value>
+  </data>
+  <data name="RepositoryBrowseRefusedFallback" xml:space="preserve">
+    <value>Asura 無法使用這些設定瀏覽存放庫。請檢查主機與登入資訊後再試一次。</value>
+  </data>
+  <data name="RepositoryNotOpenedStatus" xml:space="preserve">
+    <value>未開啟存放庫</value>
+  </data>
+  <data name="RepositoryOpenedDetail" xml:space="preserve">
+    <value>位於 {path} 的 Git 存放庫。</value>
+  </data>
+  <data name="RepositoryOpenedStatus" xml:space="preserve">
+    <value>已開啟存放庫</value>
+  </data>
+  <data name="RepositoryPathFieldName" xml:space="preserve">
+    <value>Git 存放庫路徑</value>
+  </data>
+  <data name="RepositoryPathHint" xml:space="preserve">
+    <value>連線將會在此存放庫中開啟。</value>
+  </data>
+  <data name="RepositoryPathLabel" xml:space="preserve">
+    <value>存放庫路徑</value>
+  </data>
+  <data name="RepositoryPathRequired" xml:space="preserve">
+    <value>必須填寫存放庫路徑。</value>
+  </data>
+  <data name="ResolvingRepositoryDetail" xml:space="preserve">
+    <value>正在目標上解析 {path}…</value>
+  </data>
+  <data name="ReviewHostKeyButton" xml:space="preserve">
+    <value>檢閱主機金鑰…</value>
+  </data>
+  <data name="RouteAlreadyConnectedDetail" xml:space="preserve">
+    <value>已有工作區使用這些 Tailscale 設定連線。其已驗證的工作階段處於作用中狀態，無需額外登入。</value>
+  </data>
+  <data name="RouteAlreadyConnectedStatus" xml:space="preserve">
+    <value>路由已連線</value>
+  </data>
+  <data name="RouteConnectFailed" xml:space="preserve">
+    <value>Asura 無法連線。請檢查路由設定後再試一次。</value>
+  </data>
+  <data name="RouteConnectionTestUnavailable" xml:space="preserve">
+    <value>在能使用目前作用中的工作區網路路由之前，無法進行連線測試。</value>
+  </data>
+  <data name="RouteCredentialDetailsUnavailable" xml:space="preserve">
+    <value>{store} 無法提供此路由的憑證詳細資料。</value>
+  </data>
+  <data name="RouteDeleteFailed" xml:space="preserve">
+    <value>Asura 無法刪除路由。請再試一次。</value>
+  </data>
+  <data name="RouteDeleted" xml:space="preserve">
+    <value>已刪除 {name}。</value>
+  </data>
+  <data name="RouteDeletedCredentialNotRemoved" xml:space="preserve">
+    <value>已刪除「{name}」，但無法從 {store} 中移除憑證。請前往「設定 › 安全性與機密」將其刪除。</value>
+  </data>
+  <data name="RouteDraftDiscardedCredentialNotRemoved" xml:space="preserve">
+    <value>已捨棄路由草稿，但無法從 {store} 中移除未使用的憑證。請前往「設定 › 安全性與機密」將其刪除。</value>
+  </data>
+  <data name="RouteEditorSubtitle" xml:space="preserve">
+    <value>連線僅儲存憑證的參照；實際值會保留在 {store} 中。</value>
+  </data>
+  <data name="RouteKindAnyConnectDescription" xml:space="preserve">
+    <value>透過 OpenConnect 連線的 Cisco AnyConnect 相容閘道。</value>
+  </data>
+  <data name="RouteKindOpenVpnDescription" xml:space="preserve">
+    <value>儲存在 {store} 中的 OpenVPN 用戶端設定檔。</value>
+  </data>
+  <data name="RouteKindProxy" xml:space="preserve">
+    <value>Proxy</value>
+  </data>
+  <data name="RouteKindProxyDescription" xml:space="preserve">
+    <value>SOCKS5、HTTP 或 HTTPS Proxy。</value>
+  </data>
+  <data name="RouteKindTailscaleDescription" xml:space="preserve">
+    <value>用於工作區流量的 Tailscale 出口節點。</value>
+  </data>
+  <data name="RouteKindWireGuardDescription" xml:space="preserve">
+    <value>儲存在 {store} 中的 WireGuard 用戶端設定。</value>
+  </data>
+  <data name="RouteNameFieldName" xml:space="preserve">
+    <value>路由名稱</value>
+  </data>
+  <data name="RouteNamePlaceholder" xml:space="preserve">
+    <value>辦公室 VPN</value>
+  </data>
+  <data name="RouteNameRequired" xml:space="preserve">
+    <value>請輸入此路由的名稱。</value>
+  </data>
+  <data name="RouteNoLongerExists" xml:space="preserve">
+    <value>該路由已不存在。</value>
+  </data>
+  <data name="RoutePasswordHint" xml:space="preserve">
+    <value>已儲存的密碼，或於每次連線此路由時提示輸入。</value>
+  </data>
+  <data name="RouteSaveFailed" xml:space="preserve">
+    <value>Asura 無法儲存路由。請再試一次。</value>
+  </data>
+  <data name="RouteSaveFailedCredentialNotRemoved" xml:space="preserve">
+    <value>{message} 無法從 {store} 中移除未使用的憑證。</value>
+  </data>
+  <data name="RouteSaveRefusedFallback" xml:space="preserve">
+    <value>Asura 無法使用這些設定儲存路由。請檢查各項數值後再重新儲存。</value>
+  </data>
+  <data name="RouteSaved" xml:space="preserve">
+    <value>已儲存 {name}。</value>
+  </data>
+  <data name="RouteSavedCredentialNotRemoved" xml:space="preserve">
+    <value>已儲存「{name}」，但無法從 {store} 中移除舊憑證。請前往「設定 › 安全性與機密」將其刪除。</value>
+  </data>
+  <data name="RouteSettingsControlCharacters" xml:space="preserve">
+    <value>請移除路由設定中的換行符號與其他控制字元。</value>
+  </data>
+  <data name="RouteSettingsNeedAttentionStatus" xml:space="preserve">
+    <value>設定需要注意</value>
+  </data>
+  <data name="RouteSettingsUnusable" xml:space="preserve">
+    <value>Asura 無法使用這些路由設定。請檢查各個欄位後再試一次。</value>
+  </data>
+  <data name="RouteSettingsValid" xml:space="preserve">
+    <value>路由設定有效。</value>
+  </data>
+  <data name="RouteStatusValid" xml:space="preserve">
+    <value>有效</value>
+  </data>
+  <data name="RouteTestCanceledDetail" xml:space="preserve">
+    <value>測試已取消，且其暫時連線已關閉。</value>
+  </data>
+  <data name="RouteTestCleanupFailedDetail" xml:space="preserve">
+    <value>Asura 無法完全關閉測試連線。請先重新啟動 Asura，再使用此路由。</value>
+  </data>
+  <data name="RouteTestCleanupFailedStatus" xml:space="preserve">
+    <value>清理失敗</value>
+  </data>
+  <data name="RouteTestCouldNotFinish" xml:space="preserve">
+    <value>Asura 無法完成路由測試。請再試一次。</value>
+  </data>
+  <data name="RouteTestCredentialCleanupFailedDetail" xml:space="preserve">
+    <value>無法從 {store} 中移除暫時測試憑證。請取消草稿以再試一次。</value>
+  </data>
+  <data name="RouteTestCredentialCleanupFailedStatus" xml:space="preserve">
+    <value>憑證清理失敗</value>
+  </data>
+  <data name="RouteTestNotTestedDetail" xml:space="preserve">
+    <value>測試目前的草稿而不儲存。</value>
+  </data>
+  <data name="RouteTestRefusedFallback" xml:space="preserve">
+    <value>Asura 無法使用這些設定測試路由。請檢查各項數值後再重新測試。</value>
+  </data>
+  <data name="RouteTestResultName" xml:space="preserve">
+    <value>路由測試結果</value>
+  </data>
+  <data name="RouteTestUnavailableDetail" xml:space="preserve">
+    <value>此版本的 Asura 尚未提供測試路由功能。</value>
+  </data>
+  <data name="RouteTestUnavailableStatus" xml:space="preserve">
+    <value>無法測試</value>
+  </data>
+  <data name="RouteTypePickerName" xml:space="preserve">
+    <value>路由類型</value>
+  </data>
+  <data name="RouteUsageDefaultRoute" xml:space="preserve">
+    <value>預設路由</value>
+  </data>
+  <data name="RouteUsageUsedBy" xml:space="preserve">
+    <value>由 {names} 使用</value>
+  </data>
+  <data name="S3BucketLabel" xml:space="preserve">
+    <value>貯體</value>
+  </data>
+  <data name="S3CredentialValueHint" xml:space="preserve">
+    <value>若為 S3，請輸入包含 accessKeyId、secretAccessKey 及選填 sessionToken 的 JSON。</value>
+  </data>
+  <data name="S3ForcePathStyleCheckBox" xml:space="preserve">
+    <value>強制使用路徑樣式要求</value>
+  </data>
+  <data name="S3Heading" xml:space="preserve">
+    <value>S3 / S3 相容服務</value>
+  </data>
+  <data name="S3InitialPrefixLabel" xml:space="preserve">
+    <value>初始前置詞</value>
+  </data>
+  <data name="S3InitialPrefixPlaceholder" xml:space="preserve">
+    <value>選填/路徑/前置詞</value>
+  </data>
+  <data name="S3RegionLabel" xml:space="preserve">
+    <value>區域</value>
+  </data>
+  <data name="S3ServiceUriLabel" xml:space="preserve">
+    <value>服務 URI</value>
+  </data>
+  <data name="S3ServiceUriPlaceholder" xml:space="preserve">
+    <value>相容服務的選填 HTTPS 端點</value>
+  </data>
+  <data name="SaveConnectionCheckBox" xml:space="preserve">
+    <value>儲存連線</value>
+  </data>
+  <data name="SaveConnectionCheckBoxName" xml:space="preserve">
+    <value>儲存此連線供日後使用</value>
+  </data>
+  <data name="SaveRouteButton" xml:space="preserve">
+    <value>儲存路由</value>
+  </data>
+  <data name="SavedCredentialHeading" xml:space="preserve">
+    <value>已儲存的憑證</value>
+  </data>
+  <data name="SavedCredentialUnavailableOption" xml:space="preserve">
+    <value>已儲存的憑證無法使用</value>
+  </data>
+  <data name="SavedSshConnectionPickerName" xml:space="preserve">
+    <value>使用已儲存的 SSH 連線</value>
+  </data>
+  <data name="SavedSshSourceManual" xml:space="preserve">
+    <value>手動輸入</value>
+  </data>
+  <data name="SavedSshSourceManualHint" xml:space="preserve">
+    <value>請在下方輸入主機與憑證。</value>
+  </data>
+  <data name="SavedSshSourceReferenceHint" xml:space="preserve">
+    <value>使用此連線的主機與憑證。對其所做的變更也會套用至此處。</value>
+  </data>
+  <data name="SecretEditorCredentialIdLabel" xml:space="preserve">
+    <value>憑證 ID</value>
+  </data>
+  <data name="SecretEditorLabelHint" xml:space="preserve">
+    <value>變更標籤不會影響此憑證的使用位置。</value>
+  </data>
+  <data name="SecretEditorReplacementValueHint" xml:space="preserve">
+    <value>輪替會直接覆寫已儲存的值，因此不需要編輯相依項目。</value>
+  </data>
+  <data name="SecretEditorReplacementValueLabel" xml:space="preserve">
+    <value>替代值</value>
+  </data>
+  <data name="SecretEditorReplacementValuePlaceholder" xml:space="preserve">
+    <value>輸入新值以進行輪替</value>
+  </data>
+  <data name="SecretEditorRotateValueButton" xml:space="preserve">
+    <value>輪替值</value>
+  </data>
+  <data name="SecretEditorSaveLabelButton" xml:space="preserve">
+    <value>儲存標籤</value>
+  </data>
+  <data name="SecretEditorSubtitle" xml:space="preserve">
+    <value>數值會保留在 {store} 中，絕不會顯示。</value>
+  </data>
+  <data name="SecretEditorTitle" xml:space="preserve">
+    <value>管理憑證</value>
+  </data>
+  <data name="SecretStoreLocalVault" xml:space="preserve">
+    <value>本機保存庫</value>
+  </data>
+  <data name="SecretStoreReadFailed" xml:space="preserve">
+    <value>Asura 無法讀取 {store}。請確認其已解鎖後再試一次。</value>
+  </data>
+  <data name="SecretStoreSaveIn" xml:space="preserve">
+    <value>儲存於 {store}</value>
+  </data>
+  <data name="SecretStoreStoredIn" xml:space="preserve">
+    <value>已儲存於 {store}</value>
+  </data>
+  <data name="SecretStoreUnreachable" xml:space="preserve">
+    <value>Asura 無法存取 {store}，因此無法儲存憑證。請稍後再試。</value>
+  </data>
+  <data name="SftpDescription" xml:space="preserve">
+    <value>SFTP 使用與終端機相同的 SSH 連線與憑證。</value>
+  </data>
+  <data name="ShellExecutableHint" xml:space="preserve">
+    <value>留空即可使用主機的預設 Shell。</value>
+  </data>
+  <data name="ShellExecutableLabel" xml:space="preserve">
+    <value>Shell 執行檔</value>
+  </data>
+  <data name="SmbCredentialModeGuest" xml:space="preserve">
+    <value>訪客</value>
+  </data>
+  <data name="SmbCredentialModeUsernamePassword" xml:space="preserve">
+    <value>使用者名稱與密碼</value>
+  </data>
+  <data name="SmbDomainLabel" xml:space="preserve">
+    <value>網域</value>
+  </data>
+  <data name="SmbServerLabel" xml:space="preserve">
+    <value>伺服器</value>
+  </data>
+  <data name="SmbShareLabel" xml:space="preserve">
+    <value>共用名稱</value>
+  </data>
+  <data name="SshConnectionLabel" xml:space="preserve">
+    <value>SSH 連線</value>
+  </data>
+  <data name="SshHostKeyPolicyAcceptNew" xml:space="preserve">
+    <value>接受新金鑰</value>
+  </data>
+  <data name="SshHostKeyPolicyInsecureIgnore" xml:space="preserve">
+    <value>略過（不安全）</value>
+  </data>
+  <data name="SshHostKeyPolicyNotApplicable" xml:space="preserve">
+    <value>不適用</value>
+  </data>
+  <data name="SshHostKeyPolicyStrict" xml:space="preserve">
+    <value>嚴格</value>
+  </data>
+  <data name="SshHostRequired" xml:space="preserve">
+    <value>必須填寫 SSH 主機。</value>
+  </data>
+  <data name="SshServerIdentityNeedsReview" xml:space="preserve">
+    <value>需要檢閱 SSH 伺服器身分識別</value>
+  </data>
+  <data name="SshTunnelBrowserHostKeyChanged" xml:space="preserve">
+    <value>SSH 伺服器主機金鑰已變更。請先檢閱連線，再透過其路由瀏覽器流量。</value>
+  </data>
+  <data name="SshTunnelBrowserHostKeyUntrusted" xml:space="preserve">
+    <value>SSH 伺服器主機金鑰不受信任。請先檢閱連線，再透過其路由瀏覽器流量。</value>
+  </data>
+  <data name="SshTunnelBrowserIdentityUnverified" xml:space="preserve">
+    <value>SSH 伺服器身分識別尚未驗證。</value>
+  </data>
+  <data name="SshTunnelBrowserNoIdentity" xml:space="preserve">
+    <value>沒有可用的 SSH 身分識別可用於路由瀏覽器流量。</value>
+  </data>
+  <data name="SshTunnelBrowserNotSsh" xml:space="preserve">
+    <value>「{connection}」不是 SSH 連線，因此瀏覽器無法透過其連線。</value>
+  </data>
+  <data name="SshTunnelBrowserUsernameRequired" xml:space="preserve">
+    <value>此 SSH 設定檔需要明確指定使用者名稱，才能路由瀏覽器流量。</value>
+  </data>
+  <data name="SshTunnelCredentialReadFailed" xml:space="preserve">
+    <value>Asura 無法從 {store} 讀取 SSH 憑證。請確認其已解鎖後再試一次。</value>
+  </data>
+  <data name="SshTunnelCredentialsRejected" xml:space="preserve">
+    <value>伺服器拒絕了憑證。請檢查連線中的使用者名稱與密碼或金鑰，然後再試一次。</value>
+  </data>
+  <data name="SshTunnelDatabaseHostKeyChanged" xml:space="preserve">
+    <value>SSH 伺服器主機金鑰已變更。請先檢閱連線，再建立通道。</value>
+  </data>
+  <data name="SshTunnelDatabaseHostKeyUntrusted" xml:space="preserve">
+    <value>SSH 伺服器主機金鑰不受信任。請先檢閱連線，再建立通道。</value>
+  </data>
+  <data name="SshTunnelDatabaseNoIdentity" xml:space="preserve">
+    <value>沒有可用的 SSH 身分識別可為此連線建立通道。</value>
+  </data>
+  <data name="SshTunnelDatabaseUsernameRequired" xml:space="preserve">
+    <value>此 SSH 設定檔需要明確指定使用者名稱，才能為資料庫建立通道。</value>
+  </data>
+  <data name="SshTunnelHostKeyStoreInvalid" xml:space="preserve">
+    <value>受信任的 SSH 主機金鑰存放區無法使用或格式錯誤。</value>
+  </data>
+  <data name="SshTunnelLabel" xml:space="preserve">
+    <value>SSH 通道</value>
+  </data>
+  <data name="SshTunnelNoResponse" xml:space="preserve">
+    <value>伺服器未回應。請確認主機可連線後再試一次。</value>
+  </data>
+  <data name="SshTunnelOpenFailed" xml:space="preserve">
+    <value>{target, select, browser {Asura 無法透過「{connection}」開啟瀏覽器路由。} other {Asura 無法透過「{connection}」開啟 SSH 通道。}}</value>
+  </data>
+  <data name="SshTunnelPickerName" xml:space="preserve">
+    <value>SSH 通道連線</value>
+  </data>
+  <data name="SshTunnelRetry" xml:space="preserve">
+    <value>請再試一次。若持續失敗，請在「設定」中測試連線。</value>
+  </data>
+  <data name="StartupCommandLabel" xml:space="preserve">
+    <value>啟動命令</value>
+  </data>
+  <data name="StartupCommandPlaceholder" xml:space="preserve">
+    <value>在 Shell 中執行的選填命令</value>
+  </data>
+  <data name="StartupCommandSingleLine" xml:space="preserve">
+    <value>啟動命令必須為單行。請移除其中的換行符號與定位字元（Tab）。</value>
+  </data>
+  <data name="StorePasswordInSecretStore" xml:space="preserve">
+    <value>將密碼儲存於 {store}</value>
+  </data>
+  <data name="StoredPasswordNotUpdatedDetail" xml:space="preserve">
+    <value>Asura 無法更新「{name}」的密碼。在此視窗開啟期間路由可能已變更，或是 {store} 已鎖定。</value>
+  </data>
+  <data name="StoredPasswordNotUpdatedHeading" xml:space="preserve">
+    <value>未更新已儲存的密碼</value>
+  </data>
+  <data name="StoredPasswordNotUpdatedNotice" xml:space="preserve">
+    <value>路由仍維持連線。您可以前往「設定 › 網路」取代已儲存的密碼。</value>
+  </data>
+  <data name="StoredPasswordNote" xml:space="preserve">
+    <value>此連線已儲存密碼。將欄位留空可保留原密碼；輸入新密碼則會將其取代。</value>
+  </data>
+  <data name="StoredPasswordRejected" xml:space="preserve">
+    <value>已儲存的密碼遭到拒絕。請輸入替代密碼以重試。連線成功後，您可以選擇是否更新已儲存的密碼。</value>
+  </data>
+  <data name="StoredTunnelPasswordNote" xml:space="preserve">
+    <value>此連線已儲存通道密碼。將欄位留空可保留原密碼；輸入新密碼則會將其取代。</value>
+  </data>
+  <data name="TailscaleAuthKeyHint" xml:space="preserve">
+    <value>選填。若未儲存金鑰，連線時會使用您的預設瀏覽器登入。</value>
+  </data>
+  <data name="TailscaleAuthKeyLabel" xml:space="preserve">
+    <value>驗證金鑰</value>
+  </data>
+  <data name="TailscaleControlServerFieldName" xml:space="preserve">
+    <value>Tailscale 控制伺服器</value>
+  </data>
+  <data name="TailscaleControlServerHint" xml:space="preserve">
+    <value>Headscale 或其他控制伺服器的選填 HTTPS URL。</value>
+  </data>
+  <data name="TailscaleControlServerLabel" xml:space="preserve">
+    <value>控制伺服器</value>
+  </data>
+  <data name="TailscaleExitNodeFieldName" xml:space="preserve">
+    <value>Tailscale 出口節點</value>
+  </data>
+  <data name="TailscaleExitNodeLabel" xml:space="preserve">
+    <value>出口節點</value>
+  </data>
+  <data name="TailscaleExitNodePlaceholder" xml:space="preserve">
+    <value>exit-node-name</value>
+  </data>
+  <data name="TestButton" xml:space="preserve">
+    <value>測試</value>
+  </data>
+  <data name="TestFailureDetailsName" xml:space="preserve">
+    <value>測試失敗詳細資料</value>
+  </data>
+  <data name="TestPassedStatus" xml:space="preserve">
+    <value>測試通過</value>
+  </data>
+  <data name="TestRouteButton" xml:space="preserve">
+    <value>測試路由</value>
+  </data>
+  <data name="TestRouteButtonName" xml:space="preserve">
+    <value>測試此路由</value>
+  </data>
+  <data name="TestingConnectionStatus" xml:space="preserve">
+    <value>正在測試連線</value>
+  </data>
+  <data name="TestingEllipsis" xml:space="preserve">
+    <value>正在測試…</value>
+  </data>
+  <data name="TestingRouteStatus" xml:space="preserve">
+    <value>正在測試路由</value>
+  </data>
+  <data name="TrustHostKeyButton" xml:space="preserve">
+    <value>信任主機金鑰…</value>
+  </data>
+  <data name="TrustHostKeyConfirm" xml:space="preserve">
+    <value>信任主機金鑰</value>
+  </data>
+  <data name="TrustHostKeyDialogTitle" xml:space="preserve">
+    <value>要信任此 SSH 主機金鑰嗎？</value>
+  </data>
+  <data name="TunnelAuthenticationChoicePassword" xml:space="preserve">
+    <value>密碼</value>
+  </data>
+  <data name="TunnelAuthenticationChoiceSshAgent" xml:space="preserve">
+    <value>SSH Agent</value>
+  </data>
+  <data name="TunnelAuthenticationPickerName" xml:space="preserve">
+    <value>通道驗證</value>
+  </data>
+  <data name="TunnelHostFieldName" xml:space="preserve">
+    <value>通道主機</value>
+  </data>
+  <data name="TunnelPasswordFieldName" xml:space="preserve">
+    <value>通道密碼</value>
+  </data>
+  <data name="TunnelPortFieldName" xml:space="preserve">
+    <value>通道連接埠</value>
+  </data>
+  <data name="TunnelUsernameFieldName" xml:space="preserve">
+    <value>通道使用者名稱</value>
+  </data>
+  <data name="TurnOffWorkspaceRouteName" xml:space="preserve">
+    <value>關閉工作區路由</value>
+  </data>
+  <data name="UnsupportedUrlParameterUnnamed" xml:space="preserve">
+    <value>此建置版本的 {engine} 驅動程式無法在 URL 中使用某個參數。請改以 keyword=value 配對格式撰寫連線。</value>
+  </data>
+  <data name="UnsupportedUrlParameters" xml:space="preserve">
+    <value>此建置版本的 {engine} 驅動程式無法辨識 {names}。{count, plural, other {請將其從 URL 中移除}}，或改以 keyword=value 配對格式撰寫連線。</value>
+  </data>
+  <data name="UpdatePasswordButton" xml:space="preserve">
+    <value>更新密碼</value>
+  </data>
+  <data name="UpdateStoredPasswordDetail" xml:space="preserve">
+    <value>替代密碼有效。</value>
+  </data>
+  <data name="UpdateStoredPasswordHeading" xml:space="preserve">
+    <value>要更新「{name}」已儲存的密碼嗎？</value>
+  </data>
+  <data name="UpdateStoredPasswordNotice" xml:space="preserve">
+    <value>否則已儲存的密碼會維持不變，且此路由會持續使用替代密碼直到中斷連線為止。</value>
+  </data>
+  <data name="UseConnectionName" xml:space="preserve">
+    <value>使用連線 {name}</value>
+  </data>
+  <data name="UseFolderButton" xml:space="preserve">
+    <value>使用資料夾</value>
+  </data>
+  <data name="UseRouteName" xml:space="preserve">
+    <value>使用路由 {name}</value>
+  </data>
+  <data name="UsernameOptionalLabel" xml:space="preserve">
+    <value>使用者名稱（選填）</value>
+  </data>
+  <data name="ValidatingProfileDetail" xml:space="preserve">
+    <value>正在驗證設定檔…</value>
+  </data>
+  <data name="VerificationAllChecksPassed" xml:space="preserve">
+    <value>所有已完成的檢查皆已通過。</value>
+  </data>
+  <data name="VerificationConfigurationValid" xml:space="preserve">
+    <value>連線設定有效。</value>
+  </data>
+  <data name="VerificationConfigurationValidatedTerminal" xml:space="preserve">
+    <value>執行階段與憑證參照皆有效。只有在終端機啟動時才會取用已儲存的憑證。</value>
+  </data>
+  <data name="VerificationContainerReachable" xml:space="preserve">
+    <value>Docker 容器可連線。</value>
+  </data>
+  <data name="VerificationDistributionReachable" xml:space="preserve">
+    <value>WSL 發行版本可連線。</value>
+  </data>
+  <data name="VerificationEndpointAuthenticated" xml:space="preserve">
+    <value>SSH 端點已接受驗證。</value>
+  </data>
+  <data name="VerificationRuntimeAvailable" xml:space="preserve">
+    <value>所需的本機執行階段可用。</value>
+  </data>
+  <data name="WebDavBaseUriLabel" xml:space="preserve">
+    <value>基底 URI</value>
+  </data>
+  <data name="WebDavUsernamePlaceholder" xml:space="preserve">
+    <value>不需要驗證時請留空</value>
+  </data>
+  <data name="WireGuardConfigurationCredentialLabel" xml:space="preserve">
+    <value>WireGuard 設定憑證</value>
+  </data>
+  <data name="WireGuardConfigurationReferenceRequired" xml:space="preserve">
+    <value>請輸入 WireGuard 設定憑證參照。</value>
+  </data>
+  <data name="WorkingDirectoryLabel" xml:space="preserve">
+    <value>工作目錄</value>
+  </data>
+  <data name="WorkspaceNetworkStatusName" xml:space="preserve">
+    <value>工作區網路狀態：{status}</value>
+  </data>
+  <data name="WslDistributionLabel" xml:space="preserve">
+    <value>發行版本</value>
+  </data>
+  <data name="WslDistributionRequired" xml:space="preserve">
+    <value>必須填寫 WSL 發行版本。</value>
+  </data>
+</root>

@@ -1,0 +1,3139 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="AboutComponentChromium" xml:space="preserve">
+    <value>Beépített Chromium-futtatókörnyezet</value>
+  </data>
+  <data name="AboutComponentChromiumBinding" xml:space="preserve">
+    <value>Avalonia képernyőn kívüli Chromium-kötés</value>
+  </data>
+  <data name="AboutComponentDesktopUi" xml:space="preserve">
+    <value>Platformfüggetlen asztali felhasználói felület</value>
+  </data>
+  <data name="AboutComponentIcons" xml:space="preserve">
+    <value>Felületi ikonográfia</value>
+  </data>
+  <data name="AboutComponentRuntime" xml:space="preserve">
+    <value>Felügyelt futtatókörnyezet</value>
+  </data>
+  <data name="AboutComponentSsh" xml:space="preserve">
+    <value>SSH- és SFTP-kapcsolat</value>
+  </data>
+  <data name="AboutComponentStorage" xml:space="preserve">
+    <value>Titkosított helyi tartós tárhely</value>
+  </data>
+  <data name="AboutComponentTerminal" xml:space="preserve">
+    <value>Natív terminálmegjelenítés és parancsértelmező-integráció</value>
+  </data>
+  <data name="ActivePanelNotTerminal" xml:space="preserve">
+    <value>Az aktív panel nem fogad terminálbemenetet.</value>
+  </data>
+  <data name="ActivePanelNotTerminalShort" xml:space="preserve">
+    <value>Az aktív panel nem terminál.</value>
+  </data>
+  <data name="AddPanelNoTab" xml:space="preserve">
+    <value>Panel hozzáadása előtt nyisson meg egy munkaterület-lapot.</value>
+  </data>
+  <data name="AppMenuQuit" xml:space="preserve">
+    <value>Kilépés az {app} alkalmazásból</value>
+  </data>
+  <data name="AppearanceMaterialWithTerminal" xml:space="preserve">
+    <value>{status}, áttetsző terminál</value>
+  </data>
+  <data name="BrowserRecoveryName" xml:space="preserve">
+    <value>Böngésző-helyreállítás</value>
+  </data>
+  <data name="BundleExportLocalOnly" xml:space="preserve">
+    <value>Válasszon egy helyet ezen a számítógépen az export mentéséhez.</value>
+  </data>
+  <data name="BundleExportPickerTitle" xml:space="preserve">
+    <value>Asura-konfiguráció exportálása</value>
+  </data>
+  <data name="BundleImportLocalOnly" xml:space="preserve">
+    <value>Válasszon egy fájlt ezen a számítógépen az importáláshoz.</value>
+  </data>
+  <data name="BundleImportPickerTitle" xml:space="preserve">
+    <value>Asura-konfiguráció importálása</value>
+  </data>
+  <data name="BundlePickerFileType" xml:space="preserve">
+    <value>Asura-konfiguráció</value>
+  </data>
+  <data name="CatalogDeleteConflict" xml:space="preserve">
+    <value>A törlés előtt máshol módosult. Nyissa meg újra, és próbálja meg ismét.</value>
+  </data>
+  <data name="CatalogItemGone" xml:space="preserve">
+    <value>Ez az elem már nem létezik.</value>
+  </data>
+  <data name="CatalogItemUndeletable" xml:space="preserve">
+    <value>Ez az elem nem törölhető.</value>
+  </data>
+  <data name="CatalogNameTaken" xml:space="preserve">
+    <value>Már létezik valami ezzel a névvel. Válasszon másik nevet.</value>
+  </data>
+  <data name="CatalogSaveConflict" xml:space="preserve">
+    <value>A mentés előtt máshol módosult. Nyissa meg újra, és próbálja meg ismét.</value>
+  </data>
+  <data name="CensusNothingRunning" xml:space="preserve">
+    <value>Semmi sem fut.</value>
+  </data>
+  <data name="CensusQuitEnds" xml:space="preserve">
+    <value>{coverage, select, partial {Más ablakokat nem sikerült ellenőrizni. } other {}}A kilépés {target, select, it {lezárja} other {lezárja őket}}.</value>
+  </data>
+  <data name="CensusUnconfirmed" xml:space="preserve">
+    <value>Az Asura nem tudta megerősíteni, hogy minden munkamenet tétlen-e. A kilépés minden még futó munkamenetet leállít.</value>
+  </data>
+  <data name="ChartLatest" xml:space="preserve">
+    <value>Legutóbbi: {value}</value>
+  </data>
+  <data name="ChartNoSample" xml:space="preserve">
+    <value>Nincs minta</value>
+  </data>
+  <data name="ChartNoSamples" xml:space="preserve">
+    <value>Még nincsenek minták</value>
+  </data>
+  <data name="ChartReadoutAgo" xml:space="preserve">
+    <value>{value} · {age}</value>
+  </data>
+  <data name="ChartReadoutNow" xml:space="preserve">
+    <value>{value} · most</value>
+  </data>
+  <data name="ChartScaleHelp" xml:space="preserve">
+    <value>Skála 0 és {ceiling} között</value>
+  </data>
+  <data name="ChartSummary" xml:space="preserve">
+    <value>Legutóbbi: {latest}, legalacsonyabb: {lowest}, legmagasabb: {highest}, {trend, select, rising {növekvő} falling {csökkenő} other {állandó}}</value>
+  </data>
+  <data name="CliInstallFailedReason" xml:space="preserve">
+    <value>Nem sikerült telepíteni a parancssori eszközt: {reason}</value>
+  </data>
+  <data name="CliInstallFailedTitle" xml:space="preserve">
+    <value>Nem sikerült telepíteni a parancssori eszközt</value>
+  </data>
+  <data name="CliInstallMacOnly" xml:space="preserve">
+    <value>A parancssori eszköz csak Macen, az Asura alkalmazásból telepíthető.</value>
+  </data>
+  <data name="CliInstallNeedsAdministrator" xml:space="preserve">
+    <value>A parancssori eszköz nem lett telepítve. A /usr/local/bin mappába való íráshoz rendszergazdai jogosultság szükséges.</value>
+  </data>
+  <data name="CliInstalledDetail" xml:space="preserve">
+    <value>Futtassa a következő parancsot egy terminálban: „{command}”, hogy megnyisson egy mappát az Asurában ottani terminálként, vagy adja hozzá a „{filesOption}” vagy „{gitOption}” kapcsolót.</value>
+  </data>
+  <data name="CliInstalledTitle" xml:space="preserve">
+    <value>Parancssori eszköz telepítve</value>
+  </data>
+  <data name="CloseConfirmationSaveFailed" xml:space="preserve">
+    <value>Az Asura nem tudta menteni ezt a beállítást, ezért bezárás előtt továbbra is rá fog kérdezni.</value>
+  </data>
+  <data name="CloseFailedDeadline" xml:space="preserve">
+    <value>Egy munkamenet nem zárult be időben, ezért továbbra is nyitva van. Próbálja meg újra bezárni.</value>
+  </data>
+  <data name="CloseFailedSessions" xml:space="preserve">
+    <value>Az Asura nem tudta bezárni a munkameneteket, ezért továbbra is nyitva vannak. Próbálja meg újra bezárni őket.</value>
+  </data>
+  <data name="CloseFailedUnconfirmed" xml:space="preserve">
+    <value>Az Asura nem tudta megerősíteni, hogy minden munkamenet bezárult-e. Próbálja meg újra a bezárást.</value>
+  </data>
+  <data name="CloseNeedsConfirmation" xml:space="preserve">
+    <value>Egy munkamenet bezárásához még meg kell erősítenie a műveletet.</value>
+  </data>
+  <data name="ClosedTabNone" xml:space="preserve">
+    <value>Nincs bezárt lap, amelyet újra meg lehetne nyitni ezen a munkaterületen.</value>
+  </data>
+  <data name="CodeEditorSqlDiagnosticsName" xml:space="preserve">
+    <value>SQL-diagnosztika</value>
+  </data>
+  <data name="CommandCannotRunHere" xml:space="preserve">
+    <value>A következő parancs innen nem futtatható: „{command}”.</value>
+  </data>
+  <data name="CommandCategoryAgent" xml:space="preserve">
+    <value>Ügynök</value>
+  </data>
+  <data name="CommandCategoryApplication" xml:space="preserve">
+    <value>Alkalmazás</value>
+  </data>
+  <data name="CommandCategoryBrowser" xml:space="preserve">
+    <value>Böngésző</value>
+  </data>
+  <data name="CommandCategoryDatabase" xml:space="preserve">
+    <value>Adatbázis</value>
+  </data>
+  <data name="CommandCategoryDocker" xml:space="preserve">
+    <value>Docker</value>
+  </data>
+  <data name="CommandCategoryEdit" xml:space="preserve">
+    <value>Szerkesztés</value>
+  </data>
+  <data name="CommandCategoryFiles" xml:space="preserve">
+    <value>Fájlok</value>
+  </data>
+  <data name="CommandCategoryGit" xml:space="preserve">
+    <value>Git</value>
+  </data>
+  <data name="CommandCategoryHelp" xml:space="preserve">
+    <value>Súgó</value>
+  </data>
+  <data name="CommandCategoryKubernetes" xml:space="preserve">
+    <value>Kubernetes</value>
+  </data>
+  <data name="CommandCategoryPanels" xml:space="preserve">
+    <value>Panelek</value>
+  </data>
+  <data name="CommandCategoryProcesses" xml:space="preserve">
+    <value>Folyamatok</value>
+  </data>
+  <data name="CommandCategoryRedis" xml:space="preserve">
+    <value>Redis</value>
+  </data>
+  <data name="CommandCategoryTabs" xml:space="preserve">
+    <value>Lapok</value>
+  </data>
+  <data name="CommandCategoryTerminal" xml:space="preserve">
+    <value>Terminál</value>
+  </data>
+  <data name="CommandCategoryView" xml:space="preserve">
+    <value>Nézet</value>
+  </data>
+  <data name="CommandCategoryWindow" xml:space="preserve">
+    <value>Ablak</value>
+  </data>
+  <data name="CommandCategoryWorkspaces" xml:space="preserve">
+    <value>Munkaterületek</value>
+  </data>
+  <data name="CommandFocusDirectionUnsupported" xml:space="preserve">
+    <value>A panelfókusz iránya nem támogatott.</value>
+  </data>
+  <data name="CommandOpenWorkspacePositionOutOfRange" xml:space="preserve">
+    <value>A megnyitott munkaterület pozíciójának 0 és 8 között kell lennie.</value>
+  </data>
+  <data name="CommandResourceUnavailable" xml:space="preserve">
+    <value>Az Asura nem tudta végrehajtani ezt a parancsot, mert egy szükséges fájl vagy munkamenet nem volt elérhető. Próbálja újra.</value>
+  </data>
+  <data name="CommandSplitOrientationUnsupported" xml:space="preserve">
+    <value>A felosztás tájolása nem támogatott.</value>
+  </data>
+  <data name="CommandTabNotOpen" xml:space="preserve">
+    <value>A(z) {position}. pozícióban nincs nyitott lap.</value>
+  </data>
+  <data name="CommandTabPositionOutOfRange" xml:space="preserve">
+    <value>A lap pozíciójának 0 és 9 között kell lennie.</value>
+  </data>
+  <data name="CommandUnavailable" xml:space="preserve">
+    <value>Ez a parancs nem érhető el.</value>
+  </data>
+  <data name="CommandUnavailableHere" xml:space="preserve">
+    <value>A következő parancs itt nem érhető el: „{command}”.</value>
+  </data>
+  <data name="CommandUnknown" xml:space="preserve">
+    <value>Az Asurában nincs ilyen parancs.</value>
+  </data>
+  <data name="CommandWorkspacePositionOutOfRange" xml:space="preserve">
+    <value>A munkaterület pozíciójának 0 és 8 között kell lennie.</value>
+  </data>
+  <data name="ConfirmAgentConversationDeleteAccessibleName" xml:space="preserve">
+    <value>Ügynökbeszélgetés törlésének megerősítése</value>
+  </data>
+  <data name="ConfirmAgentConversationDeleteButton" xml:space="preserve">
+    <value>Beszélgetés törlése</value>
+  </data>
+  <data name="ConfirmAgentConversationDeleteDetail" xml:space="preserve">
+    <value>A következő beszélgetés és tevékenységnaplója törlődik: „{title}”.</value>
+  </data>
+  <data name="ConfirmAgentConversationDeleteHeading" xml:space="preserve">
+    <value>Törli ezt a beszélgetést?</value>
+  </data>
+  <data name="ConfirmAgentConversationDeleteNotice" xml:space="preserve">
+    <value>A beszélgetés futás közben nem törölhető. Az Asura nem tudja visszavonni a törlést.</value>
+  </data>
+  <data name="ConfirmAgentRetentionAccessibleName" xml:space="preserve">
+    <value>Ügynökelőzmények megőrzési ideje módosításának megerősítése</value>
+  </data>
+  <data name="ConfirmAgentRetentionHeading" xml:space="preserve">
+    <value>Alkalmazza a korlátozást és ritkítja az ügynökelőzményeket?</value>
+  </data>
+  <data name="ConfirmAgentRetentionNotice" xml:space="preserve">
+    <value>Az új korláton kívül eső mentett beszélgetések és tevékenységnaplóik azonnal törlődnek. A folyamatban lévő futtatás megmarad. Az exportok soha nem tartalmaznak promptokat vagy eszköztartalmat.</value>
+  </data>
+  <data name="ConfirmAgentTabAccessibleName" xml:space="preserve">
+    <value>A megnyitott lap használatának engedélyezése az ügynök számára</value>
+  </data>
+  <data name="ConfirmAgentTabButton" xml:space="preserve">
+    <value>Lap engedélyezése</value>
+  </data>
+  <data name="ConfirmAgentTabDetail" xml:space="preserve">
+    <value>Ezen a megnyitott lapon {panels} van itt: „{workspace}”. A következő mentett képernyőről lett megnyitva: „{screen}” ({version}. verzió).</value>
+  </data>
+  <data name="ConfirmAgentTabHeading" xml:space="preserve">
+    <value>Engedélyezi az ügynöknek a következő lap használatát: „{tab}”?</value>
+  </data>
+  <data name="ConfirmAgentTabNotice" xml:space="preserve">
+    <value>Csak ez a megnyitott lap engedélyezett. A mentett képernyő önmagában nem ad jogosultságot, és a későbbi módosításai sem irányíthatják át ezt az engedélyt másik lapra.</value>
+  </data>
+  <data name="ConfirmApplyAndPruneButton" xml:space="preserve">
+    <value>Alkalmazás és ritkítás</value>
+  </data>
+  <data name="ConfirmCancelAgentConversationDeleteAccessibleName" xml:space="preserve">
+    <value>Ügynökbeszélgetés törlésének megszakítása</value>
+  </data>
+  <data name="ConfirmCancelAgentRetentionAccessibleName" xml:space="preserve">
+    <value>Ügynökelőzmények megőrzése módosításának megszakítása</value>
+  </data>
+  <data name="ConfirmCancelAgentTabAccessibleName" xml:space="preserve">
+    <value>Még nem engedélyezem az ügynöknek a lap használatát</value>
+  </data>
+  <data name="ConfirmCancelClearArtifactAccessibleName" xml:space="preserve">
+    <value>Alkalmazás által kezelt tárhely ürítésének megszakítása</value>
+  </data>
+  <data name="ConfirmCancelCloseAccessibleName" xml:space="preserve">
+    <value>Bezárás megszakítása</value>
+  </data>
+  <data name="ConfirmCancelDeleteAccessibleName" xml:space="preserve">
+    <value>Törlés megszakítása</value>
+  </data>
+  <data name="ConfirmCancelGitDeleteBranchAccessibleName" xml:space="preserve">
+    <value>Ág törlésének megszakítása</value>
+  </data>
+  <data name="ConfirmCancelGitDiscardAccessibleName" xml:space="preserve">
+    <value>Módosítás elvetésének megszakítása</value>
+  </data>
+  <data name="ConfirmCancelGitDropStashAccessibleName" xml:space="preserve">
+    <value>Stash elvetésének megszakítása</value>
+  </data>
+  <data name="ConfirmCancelGitMergeAccessibleName" xml:space="preserve">
+    <value>Ág beolvasztásának megszakítása</value>
+  </data>
+  <data name="ConfirmCancelGitPushAccessibleName" xml:space="preserve">
+    <value>Ág leküldésének megszakítása</value>
+  </data>
+  <data name="ConfirmCancelGitRebaseAccessibleName" xml:space="preserve">
+    <value>Ág újraalapozásának megszakítása</value>
+  </data>
+  <data name="ConfirmCancelGitRemoveRemoteAccessibleName" xml:space="preserve">
+    <value>Távoli tároló eltávolításának megszakítása</value>
+  </data>
+  <data name="ConfirmCancelGitTrustAccessibleName" xml:space="preserve">
+    <value>Tároló megbízhatónak jelölésének megszakítása</value>
+  </data>
+  <data name="ConfirmCancelHistoryClearAccessibleName" xml:space="preserve">
+    <value>Előzmények törlésének megszakítása</value>
+  </data>
+  <data name="ConfirmCancelHistoryResetAccessibleName" xml:space="preserve">
+    <value>Előzmények alaphelyzetbe állításának megszakítása</value>
+  </data>
+  <data name="ConfirmCancelHistoryRetentionAccessibleName" xml:space="preserve">
+    <value>Előzmények megőrzése módosításának megszakítása</value>
+  </data>
+  <data name="ConfirmCancelQuitAccessibleName" xml:space="preserve">
+    <value>Kilépés megszakítása</value>
+  </data>
+  <data name="ConfirmCancelRecoveryClearAccessibleName" xml:space="preserve">
+    <value>Összeomlás-helyreállítási adatok törlésének megszakítása</value>
+  </data>
+  <data name="ConfirmCancelRecreateEnvironmentAccessibleName" xml:space="preserve">
+    <value>Munkaterület-környezet újra létrehozásának megszakítása</value>
+  </data>
+  <data name="ConfirmCancelTerminateWorkspaceAccessibleName" xml:space="preserve">
+    <value>Munkaterület leállításának megszakítása</value>
+  </data>
+  <data name="ConfirmCancelWorkspaceRestartAccessibleName" xml:space="preserve">
+    <value>Munkaterület újraindításának megszakítása</value>
+  </data>
+  <data name="ConfirmClearArtifactDetail" xml:space="preserve">
+    <value>Jelenleg: {files}, {size}. A tisztítás indításakor ebben a kategóriában lévő minden fájl véglegesen törlődik az Asura saját tárolómappájából.</value>
+  </data>
+  <data name="ConfirmClearArtifactNotice" xml:space="preserve">
+    <value>A mentett munkaterületeket, képernyőket, kapcsolatokat, titkos adatokat, előzményeket, helyreállítási pillanatképeket, termináltartalmat, rendszer által kezelt adatokat és aktív munkameneteket ez nem érinti.</value>
+  </data>
+  <data name="ConfirmClearCacheAccessibleName" xml:space="preserve">
+    <value>Asura alkalmazás által kezelt gyorsítótár ürítésének megerősítése</value>
+  </data>
+  <data name="ConfirmClearCacheHeading" xml:space="preserve">
+    <value>Üríti az alkalmazás által kezelt gyorsítótárat?</value>
+  </data>
+  <data name="ConfirmClearFilesButton" xml:space="preserve">
+    <value>Fájlok törlése</value>
+  </data>
+  <data name="ConfirmClearFilesHeading" xml:space="preserve">
+    <value>Törli ezeket a fájlokat?</value>
+  </data>
+  <data name="ConfirmClearLogsAccessibleName" xml:space="preserve">
+    <value>Inaktív Asura alkalmazásnaplók törlésének megerősítése</value>
+  </data>
+  <data name="ConfirmClearLogsHeading" xml:space="preserve">
+    <value>Törli az inaktív alkalmazásnaplókat?</value>
+  </data>
+  <data name="ConfirmClearSelectedAccessibleName" xml:space="preserve">
+    <value>Kijelölt alkalmazás által kezelt fájlok törlésének megerősítése</value>
+  </data>
+  <data name="ConfirmClearSelectedDetail" xml:space="preserve">
+    <value>A kijelölt fájlok véglegesen el lesznek távolítva.</value>
+  </data>
+  <data name="ConfirmClearSelectedHeading" xml:space="preserve">
+    <value>Törli a kijelölt alkalmazás által kezelt fájlokat?</value>
+  </data>
+  <data name="ConfirmCloseAnywayButton" xml:space="preserve">
+    <value>Bezárás mindenképp</value>
+  </data>
+  <data name="ConfirmCloseDetail" xml:space="preserve">
+    <value>{sessions, plural, =0 {A bezárás leállítja az aktív munkameneteket. A nem mentett munka elveszhet.} one {Az Asura nem tudta megerősíteni, hogy ez a munkamenet tétlen-e. A bezárása leállítja a munkamenetet.} other {Az Asura nem tudta megerősíteni, hogy # munkamenet tétlen-e. A bezárás leállítja őket.}}</value>
+  </data>
+  <data name="ConfirmCloseErrorHeading" xml:space="preserve">
+    <value>Nem sikerült befejezni a bezárást</value>
+  </data>
+  <data name="ConfirmClosePanelHeading" xml:space="preserve">
+    <value>Bezárja ezt a panelt?</value>
+  </data>
+  <data name="ConfirmCloseSessionHeading" xml:space="preserve">
+    <value>Bezárja ezt a munkamenetet?</value>
+  </data>
+  <data name="ConfirmCloseSessionsHeading" xml:space="preserve">
+    <value>Bezárja az aktív munkameneteket?</value>
+  </data>
+  <data name="ConfirmCloseTabHeading" xml:space="preserve">
+    <value>Bezárja ezt a lapot?</value>
+  </data>
+  <data name="ConfirmCloseWindowButton" xml:space="preserve">
+    <value>Ablak bezárása</value>
+  </data>
+  <data name="ConfirmCloseWindowHeading" xml:space="preserve">
+    <value>Bezárja ezt az ablakot?</value>
+  </data>
+  <data name="ConfirmDefinitionDeleteDetail" xml:space="preserve">
+    <value>A következő elem véglegesen törlődik: „{name}”. Az Asura ezt nem tudja visszavonni.</value>
+  </data>
+  <data name="ConfirmDefinitionDeleteNotice" xml:space="preserve">
+    <value>Minden máshol még használatban lévő elem megmarad.</value>
+  </data>
+  <data name="ConfirmDeleteAccessibleName" xml:space="preserve">
+    <value>Törlés megerősítése</value>
+  </data>
+  <data name="ConfirmDeleteAiProviderHeading" xml:space="preserve">
+    <value>Törli az AI-szolgáltatót?</value>
+  </data>
+  <data name="ConfirmDeleteBrowserProfileHeading" xml:space="preserve">
+    <value>Törli a böngészőprofilt?</value>
+  </data>
+  <data name="ConfirmDeleteCredentialHeading" xml:space="preserve">
+    <value>Törli a hitelesítő adatot?</value>
+  </data>
+  <data name="ConfirmDeleteFileHeading" xml:space="preserve">
+    <value>Törli a fájlt?</value>
+  </data>
+  <data name="ConfirmDeleteFolderHeading" xml:space="preserve">
+    <value>Törli a mappát?</value>
+  </data>
+  <data name="ConfirmDeleteMcpServerHeading" xml:space="preserve">
+    <value>Törli az MCP-kiszolgálót?</value>
+  </data>
+  <data name="ConfirmDeleteRouteHeading" xml:space="preserve">
+    <value>Törli az útvonalat?</value>
+  </data>
+  <data name="ConfirmDiscardAccessibleName" xml:space="preserve">
+    <value>Nem mentett módosítások elvetése</value>
+  </data>
+  <data name="ConfirmDiscardLayoutDetail" xml:space="preserve">
+    <value>A rácsra, a panelméretekre, a sorrendre és a minimális méretekre vonatkozó nem mentett módosítások elvesznek.</value>
+  </data>
+  <data name="ConfirmDiscardLayoutHeading" xml:space="preserve">
+    <value>Elveti az elrendezés módosításait?</value>
+  </data>
+  <data name="ConfirmDismissErrorAccessibleName" xml:space="preserve">
+    <value>Hiba elvetése</value>
+  </data>
+  <data name="ConfirmDontAskAgain" xml:space="preserve">
+    <value>Ne kérdezze újra</value>
+  </data>
+  <data name="ConfirmDontSave" xml:space="preserve">
+    <value>Ne mentse</value>
+  </data>
+  <data name="ConfirmFileDeleteButton" xml:space="preserve">
+    <value>Végleges törlés</value>
+  </data>
+  <data name="ConfirmFileDeleteDetail" xml:space="preserve">
+    <value>„{name}” eltávolításra kerül a következő helyről: {provider}.</value>
+  </data>
+  <data name="ConfirmFileDeleteNoticePermanent" xml:space="preserve">
+    <value>Ennek a helynek nincs Kukája vagy verzióelőzménye, így a törlés végleges. Az Asura nem tudja visszavonni.</value>
+  </data>
+  <data name="ConfirmFileDeleteNoticeVersioned" xml:space="preserve">
+    <value>Az Asura ezt nem tudja visszavonni. A hely megőrzi a verzióelőzményeket, így egy rendszergazda visszaállíthat egy korábbi verziót.</value>
+  </data>
+  <data name="ConfirmForceCloseAccessibleName" xml:space="preserve">
+    <value>Kényszerített bezárás megerősítése</value>
+  </data>
+  <data name="ConfirmGitDeleteBranchAccessibleName" xml:space="preserve">
+    <value>Ág törlésének megerősítése</value>
+  </data>
+  <data name="ConfirmGitDeleteBranchButton" xml:space="preserve">
+    <value>Ág törlése</value>
+  </data>
+  <data name="ConfirmGitDeleteBranchDetail" xml:space="preserve">
+    <value>Az ág akkor is törlődik, ha nincs beolvasztva, így a csak belőle elérhető commitok hátramaradnak.</value>
+  </data>
+  <data name="ConfirmGitDeleteBranchHeading" xml:space="preserve">
+    <value>Törli a következő ágat: „{name}”?</value>
+  </data>
+  <data name="ConfirmGitDeleteBranchNotice" xml:space="preserve">
+    <value>Az Asura nem tudja visszavonni ezt a törlést; egy beolvasztatlan ágcsúcs csak a reflogban marad fenn, amíg a Git ki nem tisztítja.</value>
+  </data>
+  <data name="ConfirmGitDiscardAccessibleName" xml:space="preserve">
+    <value>Módosítás elvetésének megerősítése</value>
+  </data>
+  <data name="ConfirmGitDiscardNotice" xml:space="preserve">
+    <value>Az Asura nem tudja visszavonni a munkakönyvtárban elvetett módosítást.</value>
+  </data>
+  <data name="ConfirmGitDropStashAccessibleName" xml:space="preserve">
+    <value>Stash elvetésének megerősítése</value>
+  </data>
+  <data name="ConfirmGitDropStashButton" xml:space="preserve">
+    <value>Stash elvetése</value>
+  </data>
+  <data name="ConfirmGitDropStashDetail" xml:space="preserve">
+    <value>A következő elem alkalmazás nélkül törlődik a stash-listából: „{subject}”.</value>
+  </data>
+  <data name="ConfirmGitDropStashHeading" xml:space="preserve">
+    <value>Elveti ezt a stasht?</value>
+  </data>
+  <data name="ConfirmGitDropStashNotice" xml:space="preserve">
+    <value>Az Asura nem tudja visszavonni az elvetett stasht; a bejegyzése csak addig marad meg, amíg a Git ki nem tisztítja.</value>
+  </data>
+  <data name="ConfirmGitMergeAccessibleName" xml:space="preserve">
+    <value>Ág beolvasztásának megerősítése</value>
+  </data>
+  <data name="ConfirmGitMergeButton" xml:space="preserve">
+    <value>Beolvasztás</value>
+  </data>
+  <data name="ConfirmGitMergeDetail" xml:space="preserve">
+    <value>A beolvasztás az aktuális ágba commitol, és újraírja a munkakönyvtárat.</value>
+  </data>
+  <data name="ConfirmGitMergeHeading" xml:space="preserve">
+    <value>Beolvasztja a következő ágat („{source}”) ebbe: „{target}”?</value>
+  </data>
+  <data name="ConfirmGitMergeNotice" xml:space="preserve">
+    <value>Az ütköző fájlok ütközésként megjelölve maradnak a munkakészletben, amíg fel nem oldja és nem commitolja őket.</value>
+  </data>
+  <data name="ConfirmGitPushAccessibleName" xml:space="preserve">
+    <value>Ág leküldésének megerősítése</value>
+  </data>
+  <data name="ConfirmGitPushButton" xml:space="preserve">
+    <value>Leküldés</value>
+  </data>
+  <data name="ConfirmGitPushDetail" xml:space="preserve">
+    <value>Az ág helyi commitjai feltöltődnek a távoli tárolóba, és a távoli követő referencia együtt mozog velük.</value>
+  </data>
+  <data name="ConfirmGitPushHeading" xml:space="preserve">
+    <value>Leküldi a következő ágat („{branch}”) ide: „{remote}”?</value>
+  </data>
+  <data name="ConfirmGitRebaseAccessibleName" xml:space="preserve">
+    <value>Ág újraalapozásának megerősítése</value>
+  </data>
+  <data name="ConfirmGitRebaseButton" xml:space="preserve">
+    <value>Újraalapozás</value>
+  </data>
+  <data name="ConfirmGitRebaseDetail" xml:space="preserve">
+    <value>A kizárólag ehhez az ághoz („{current}”) tartozó commitok újrajátszódnak a következő ág tetejére: „{onto}”, ami újraírja az azonosítóikat.</value>
+  </data>
+  <data name="ConfirmGitRebaseHeading" xml:space="preserve">
+    <value>Újraalapozza ezt az ágat („{current}”) erre: „{onto}”?</value>
+  </data>
+  <data name="ConfirmGitRebaseNotice" xml:space="preserve">
+    <value>Az ütközésekbe ütköző újraalapozás automatikusan megszakad, az ágat az eredeti állapotában hagyva.</value>
+  </data>
+  <data name="ConfirmGitRemoveRemoteAccessibleName" xml:space="preserve">
+    <value>Távoli tároló eltávolításának megerősítése</value>
+  </data>
+  <data name="ConfirmGitRemoveRemoteButton" xml:space="preserve">
+    <value>Távoli tároló eltávolítása</value>
+  </data>
+  <data name="ConfirmGitRemoveRemoteDetail" xml:space="preserve">
+    <value>A távoli tároló és annak távoli követő ágai eltávolításra kerülnek ebből a tárolóból.</value>
+  </data>
+  <data name="ConfirmGitRemoveRemoteHeading" xml:space="preserve">
+    <value>Eltávolítja a következő távoli tárolót: „{name}”?</value>
+  </data>
+  <data name="ConfirmGitRemoveRemoteNotice" xml:space="preserve">
+    <value>Magán a távoli kiszolgálón semmi sem módosul; a távoli tároló újbóli hozzáadása visszaállítja azt.</value>
+  </data>
+  <data name="ConfirmGitTrustAccessibleName" xml:space="preserve">
+    <value>Tároló megbízhatónak jelölésének megerősítése</value>
+  </data>
+  <data name="ConfirmGitTrustButton" xml:space="preserve">
+    <value>Tároló megbízhatónak jelölése</value>
+  </data>
+  <data name="ConfirmGitTrustDetail" xml:space="preserve">
+    <value>A következő útvonal egy másik felhasználóhoz tartozik, mint amellyel ez a kapcsolat bejelentkezik, ezért a Git megtagadja a megnyitását: „{path}”. Az Asura a bejelentkezett felhasználó nevében futtatja a git config --global --add safe.directory {path} parancsot azon a gépen.</value>
+  </data>
+  <data name="ConfirmGitTrustHeading" xml:space="preserve">
+    <value>Megbízhatónak jelöli ezt a tárolót?</value>
+  </data>
+  <data name="ConfirmGitTrustNotice" xml:space="preserve">
+    <value>A Git ezután megbízik a tároló helyi konfigurációjában. Csak az Ön által felügyelt tárolókat jelölje megbízhatónak.</value>
+  </data>
+  <data name="ConfirmHistoryClearAccessibleName" xml:space="preserve">
+    <value>Előzmények törlésének megerősítése</value>
+  </data>
+  <data name="ConfirmHistoryClearDetail" xml:space="preserve">
+    <value>A nemrég megnyitott munkaterületek, képernyők és kapcsolatok listája törlődik.</value>
+  </data>
+  <data name="ConfirmHistoryClearHeading" xml:space="preserve">
+    <value>Törli a legutóbbi munkameneteket?</value>
+  </data>
+  <data name="ConfirmHistoryClearNotice" xml:space="preserve">
+    <value>Ez nem zárja be az aktív munkameneteket, és nem törli a mentett kapcsolatokat, képernyőket vagy munkaterületeket. A termináltartalom és a parancsok soha nem tárolódtak itt.</value>
+  </data>
+  <data name="ConfirmHistoryResetAccessibleName" xml:space="preserve">
+    <value>Olvashatatlan előzmények alaphelyzetbe állításának megerősítése</value>
+  </data>
+  <data name="ConfirmHistoryResetButton" xml:space="preserve">
+    <value>Előzmények alaphelyzetbe állítása</value>
+  </data>
+  <data name="ConfirmHistoryResetDetail" xml:space="preserve">
+    <value>Az Asura nem tudta beolvasni a mentett munkamenet-előzményeket. Az alaphelyzetbe állítás minden bejegyzést eltávolít, beleértve a sérülteket is, hogy az előzmények tiszta lappal indulhassanak.</value>
+  </data>
+  <data name="ConfirmHistoryResetHeading" xml:space="preserve">
+    <value>Alaphelyzetbe állítja az olvashatatlan előzményeket?</value>
+  </data>
+  <data name="ConfirmHistoryResetNotice" xml:space="preserve">
+    <value>Ez nem zárja be az aktív munkameneteket, és nem törli a mentett kapcsolatokat, képernyőket vagy munkaterületeket. Nem korlátozható a megjelenített bejegyzésekre, mert a sérült bejegyzések nem jeleníthetők meg.</value>
+  </data>
+  <data name="ConfirmHistoryRetentionAccessibleName" xml:space="preserve">
+    <value>Előzmények megőrzése módosításának megerősítése</value>
+  </data>
+  <data name="ConfirmHistoryRetentionHeading" xml:space="preserve">
+    <value>Alkalmazza a szigorúbb előzménymegőrzést?</value>
+  </data>
+  <data name="ConfirmHistoryRetentionNotice" xml:space="preserve">
+    <value>Az új korláton kívül eső előzmények azonnal törlődnek, és nem állíthatók vissza. Az aktív munkamenetek nyitva maradnak, a mentett kapcsolatok, képernyők és munkaterületek pedig nem változnak.</value>
+  </data>
+  <data name="ConfirmKeepEditingAccessibleName" xml:space="preserve">
+    <value>Szerkesztés folytatása</value>
+  </data>
+  <data name="ConfirmQuitAccessibleName" xml:space="preserve">
+    <value>Kilépés az Asurából és a futó munkamenetek leállítása</value>
+  </data>
+  <data name="ConfirmQuitButton" xml:space="preserve">
+    <value>Kilépés</value>
+  </data>
+  <data name="ConfirmQuitHeading" xml:space="preserve">
+    <value>Kilép az Asurából?</value>
+  </data>
+  <data name="ConfirmRecoveryClearAccessibleName" xml:space="preserve">
+    <value>Összeomlás-helyreállítási adatok törlésének megerősítése</value>
+  </data>
+  <data name="ConfirmRecoveryClearButton" xml:space="preserve">
+    <value>Helyreállítási adatok törlése</value>
+  </data>
+  <data name="ConfirmRecoveryClearDetail" xml:space="preserve">
+    <value>A korábbi futtatások helyreállítási pillanatképei véglegesen törlődnek.</value>
+  </data>
+  <data name="ConfirmRecoveryClearHeading" xml:space="preserve">
+    <value>Törli a mentett összeomlás-helyreállítási adatokat?</value>
+  </data>
+  <data name="ConfirmRecoveryClearNotice" xml:space="preserve">
+    <value>A mentett kapcsolatokat, képernyőket, munkaterületeket, titkos adatokat, munkamenet-előzményeket, aktív munkameneteket és ennek a futtatásnak a saját helyreállítási pillanatképét ez nem érinti.</value>
+  </data>
+  <data name="ConfirmRecreateEnvironmentAccessibleName" xml:space="preserve">
+    <value>Munkaterület-környezet újra létrehozásának megerősítése</value>
+  </data>
+  <data name="ConfirmRecreateEnvironmentButton" xml:space="preserve">
+    <value>Környezet újra létrehozása</value>
+  </data>
+  <data name="ConfirmRecreateEnvironmentDetail" xml:space="preserve">
+    <value>A munkaterület bezárul, és új környezetben indul el újra.</value>
+  </data>
+  <data name="ConfirmRecreateEnvironmentHeading" xml:space="preserve">
+    <value>Újra létrehozza a következő munkaterület környezetét: „{workspace}”?</value>
+  </data>
+  <data name="ConfirmRecreateEnvironmentNotice" xml:space="preserve">
+    <value>A telepített csomagok és a csak a vendégrendszerben lévő fájlok véglegesen törlődnek. A gazdagépről csatolt fájlok nem törlődnek.</value>
+  </data>
+  <data name="ConfirmSaveChangesAccessibleName" xml:space="preserve">
+    <value>Módosítások mentése</value>
+  </data>
+  <data name="ConfirmSaveLayoutHeading" xml:space="preserve">
+    <value>Menti a következő elrendezés módosításait: „{name}”?</value>
+  </data>
+  <data name="ConfirmSaveNewLayoutHeading" xml:space="preserve">
+    <value>Menti az új elrendezés módosításait?</value>
+  </data>
+  <data name="ConfirmSaveNewWorkspaceHeading" xml:space="preserve">
+    <value>Menti az új munkaterület módosításait?</value>
+  </data>
+  <data name="ConfirmSaveWorkspaceHeading" xml:space="preserve">
+    <value>Menti a következő munkaterület módosításait: „{name}”?</value>
+  </data>
+  <data name="ConfirmTerminateButton" xml:space="preserve">
+    <value>Leállítás</value>
+  </data>
+  <data name="ConfirmTerminateThisWorkspaceHeading" xml:space="preserve">
+    <value>Leállítja ezt a munkaterületet?</value>
+  </data>
+  <data name="ConfirmTerminateWorkspaceAccessibleName" xml:space="preserve">
+    <value>Munkaterület leállításának megerősítése</value>
+  </data>
+  <data name="ConfirmTerminateWorkspaceDetail" xml:space="preserve">
+    <value>{tabs, plural, =0 {A munkaterület leáll.} one {A lapja bezárul, és minden benne futó munkamenet véget ér.} other {# lapja bezárul, és minden bennük futó munkamenet véget ér.}} A munkaterület az oldalsávban marad, és újra megnyitható.</value>
+  </data>
+  <data name="ConfirmTerminateWorkspaceHeading" xml:space="preserve">
+    <value>Leállítja a következő munkaterületet: „{workspace}”?</value>
+  </data>
+  <data name="ConfirmWorkspaceRestartAccessibleName" xml:space="preserve">
+    <value>Munkaterület újraindításának megerősítése</value>
+  </data>
+  <data name="ConfirmWorkspaceRestartButton" xml:space="preserve">
+    <value>Munkaterület újraindítása</value>
+  </data>
+  <data name="ConfirmWorkspaceRestartDetail" xml:space="preserve">
+    <value>A munkaterület újraindul az új izolációs beállítások alkalmazásához.</value>
+  </data>
+  <data name="ConfirmWorkspaceRestartHeading" xml:space="preserve">
+    <value>Újraindítja a következő munkaterületet: „{workspace}”?</value>
+  </data>
+  <data name="ConfirmWorkspaceRestartNotice" xml:space="preserve">
+    <value>Az ebben a munkaterületben futó összes kapcsolat és helyi terminál leáll. A munkaterület a mentett beállításaival nyílik meg újra.</value>
+  </data>
+  <data name="ConfirmWorkspaceRestartNoticeRebuild" xml:space="preserve">
+    <value>Minden munkaterületi kapcsolat leáll. A futtatókörnyezeti lemezkép módosítása eltávolítja a telepített csomagokat és a csak a vendégrendszerben lévő fájlokat, mielőtt a munkaterület újra megnyílik. A gazdagépről csatolt fájlok nem törlődnek.</value>
+  </data>
+  <data name="ConfirmationDefaultDetail" xml:space="preserve">
+    <value>Ez a művelet megerősítést igényel a futtatás előtt.</value>
+  </data>
+  <data name="ConfirmationDefaultHeading" xml:space="preserve">
+    <value>Biztos benne?</value>
+  </data>
+  <data name="DatabaseDiscardManyMessage" xml:space="preserve">
+    <value>{count, plural, other {# adatbázis-panel nem mentett sormódosításai elvesznek.}}</value>
+  </data>
+  <data name="DatabaseDiscardOneMessage" xml:space="preserve">
+    <value>A következő objektum nem mentett sormódosításai elvesznek: {name}.</value>
+  </data>
+  <data name="DatabaseDiscardTitle" xml:space="preserve">
+    <value>Elveti az adatbázis-módosításokat?</value>
+  </data>
+  <data name="DefinitionBundleAiProviderDetached" xml:space="preserve">
+    <value>Az importált AI-szolgáltató le lett tiltva, és az API-kulcs- vagy OAuth-kötése le lett választva. Engedélyezés előtt ellenőrizze a végpontját, modelljét, képességeit és hitelesítését a Beállításokban.</value>
+  </data>
+  <data name="DefinitionBundleAppNetworkingDisabled" xml:space="preserve">
+    <value>Az importált alkalmazáshálózat-kezelés le lett tiltva. Engedélyezés előtt ellenőrizze a kiválasztott kapcsolatot és hitelesítő adatokat a Beállításokban.</value>
+  </data>
+  <data name="DefinitionBundleApprovalRequired" xml:space="preserve">
+    <value>Alkalmazás előtt tekintse át és kifejezetten hagyja jóvá az import végrehajtható tartalmát és kapcsolati jogosultságait.</value>
+  </data>
+  <data name="DefinitionBundleBrowserProfileDetached" xml:space="preserve">
+    <value>Az importált böngészőprofil le lett tiltva, és a helyi géphez kötött hitelesítőadat-társítása le lett választva. A konfiguráció-exportok soha nem tartalmaznak webes tartalmat.</value>
+  </data>
+  <data name="DefinitionBundleCheckFailed" xml:space="preserve">
+    <value>Az Asura nem tudta ellenőrizni ezt az importot. Próbálja újra.</value>
+  </data>
+  <data name="DefinitionBundleDatabaseSessionsLocal" xml:space="preserve">
+    <value>Ez a munkaterület eszközön tárolt helyi adatbázis-munkameneteket tartalmaz. A bizalmas célok és hitelesítő adatok nem importálódnak; a megnyitás után válassza ki újra ezeket az adatbázis-kapcsolatokat.</value>
+  </data>
+  <data name="DefinitionBundleDuplicateItem" xml:space="preserve">
+    <value>A fájl többször is tartalmazza ugyanazt az elemet.</value>
+  </data>
+  <data name="DefinitionBundleEmptyItem" xml:space="preserve">
+    <value>A fájl egy üres elemet tartalmaz.</value>
+  </data>
+  <data name="DefinitionBundleFileChanged" xml:space="preserve">
+    <value>A fájl módosult, miközben az Asura olvasta. Próbálja újra.</value>
+  </data>
+  <data name="DefinitionBundleImportFailed" xml:space="preserve">
+    <value>Az Asura nem tudta befejezni az importálást, így semmi nem változott. Próbálja újra.</value>
+  </data>
+  <data name="DefinitionBundleItemCount" xml:space="preserve">
+    <value>A fájl nem tartalmaz elemet, vagy több elemet tartalmaz, mint amennyit az Asura egyszerre importálni tud.</value>
+  </data>
+  <data name="DefinitionBundleItemsExist" xml:space="preserve">
+    <value>Néhány elem már létezik, így semmi nem lett importálva.</value>
+  </data>
+  <data name="DefinitionBundleKubernetesDetached" xml:space="preserve">
+    <value>Az importált Kubernetes-profil le lett tiltva; a felügyelt hitelesítő adatok és a végrehajtható fájlok megbízhatósága le lett választva. Csatlakozás előtt ellenőrizze a hivatkozott fájlt, az explicit környezetet és a hitelesítőadat-segédet.</value>
+  </data>
+  <data name="DefinitionBundleLegacyDatabaseTarget" xml:space="preserve">
+    <value>Egy régebbi adatbázis-cél nem ellenőrizhető a biztonságos exportáláshoz. Exportálás előtt nyissa meg és csatlakoztassa újra ezt a panelt; nem készült export.</value>
+  </data>
+  <data name="DefinitionBundleLinkedScreenCaptured" xml:space="preserve">
+    <value>Egy hivatkozott helyi képernyő külön pillanatképként lett rögzítve. Az adatbázis-munkamenetei újracsatlakozást igényelnek, és már nem követi az eredeti mentett képernyő frissítéseit.</value>
+  </data>
+  <data name="DefinitionBundleMcpServerDisabled" xml:space="preserve">
+    <value>Az importált MCP-kiszolgáló le lett tiltva. Bekapcsolás előtt ellenőrizze a programját, argumentumait, titkos adatait és engedélyezett eszközeit a Beállításokban.</value>
+  </data>
+  <data name="DefinitionBundleModeRefused" xml:space="preserve">
+    <value>Az Asura így nem tudja importálni a fájlt.</value>
+  </data>
+  <data name="DefinitionBundleRouteDetached" xml:space="preserve">
+    <value>Az importált útvonal helyi géphez kötött hitelesítőadat-társításai le lettek választva. Használat előtt adja hozzá a hitelesítő adatait a Beállításokban.</value>
+  </data>
+  <data name="DefinitionBundleSetupChanged" xml:space="preserve">
+    <value>A konfigurációja megváltozott, miután áttekintette az importot. A változások áttekintéséhez importálja újra a fájlt.</value>
+  </data>
+  <data name="DefinitionBundleTooManyScreens" xml:space="preserve">
+    <value>Az import több képernyőt hozna létre, mint amennyit az Asura tárolni tud. Importáljon egyszerre kevesebb munkaterületet.</value>
+  </data>
+  <data name="DefinitionBundleUnknownFormat" xml:space="preserve">
+    <value>A fájl olyan formátumot használ, amelyet az Asura jelenlegi verziója nem tud olvasni.</value>
+  </data>
+  <data name="DefinitionBundleUnreadable" xml:space="preserve">
+    <value>Az Asura nem tudta olvasni a fájlt. Lehet, hogy megsérült.</value>
+  </data>
+  <data name="DefinitionBundleWorkspaceNetworkingDisabled" xml:space="preserve">
+    <value>Az importált munkaterület-hálózatkezelés le lett tiltva. Engedélyezés előtt ellenőrizze a kiválasztott kapcsolatot és hitelesítő adatokat a Beállításokban.</value>
+  </data>
+  <data name="DefinitionBundlesUnavailable" xml:space="preserve">
+    <value>Az exportálás és importálás nem érhető el az Asura jelenlegi verziójában.</value>
+  </data>
+  <data name="DefinitionDeleteDismissName" xml:space="preserve">
+    <value>Törlési értesítés elvetése</value>
+  </data>
+  <data name="DefinitionDeleteUndoHelp" xml:space="preserve">
+    <value>Pontosan visszaállítja az imént törölt elemet.</value>
+  </data>
+  <data name="DefinitionDeleteUndoName" xml:space="preserve">
+    <value>Törlés visszavonása</value>
+  </data>
+  <data name="DefinitionDeleteUndoNoticeHelp" xml:space="preserve">
+    <value>A visszavonás pontosan visszaállítja a törölt elemet.</value>
+  </data>
+  <data name="DefinitionExportBadLocation" xml:space="preserve">
+    <value>Az Asura nem tud menteni erre a helyre. Válasszon másik fájlnevet vagy mappát.</value>
+  </data>
+  <data name="DefinitionExportCanceled" xml:space="preserve">
+    <value>Az exportálás meg lett szakítva.</value>
+  </data>
+  <data name="DefinitionExportDone" xml:space="preserve">
+    <value>{count, plural, =0 {0 elem exportálva} one {# elem exportálva} other {# elem exportálva}} ide: „{file}”.</value>
+  </data>
+  <data name="DefinitionExportPrepareFailed" xml:space="preserve">
+    <value>Az Asura nem tudta előkészíteni az exportálást. Próbálja újra.</value>
+  </data>
+  <data name="DefinitionExportReconnectWarning" xml:space="preserve">
+    <value>{count, plural, one {Ebben az exportban # régebbi adatbázis-panelhez újra ki kell választani a kapcsolatot} other {Ebben az exportban # régebbi adatbázis-panelhez újra ki kell választani a kapcsolatot}}, mert a mentett kapcsolataik hitelesítő adatokat tartalmaznak. A számítógépen tárolt kapcsolatai változatlanok maradnak.</value>
+  </data>
+  <data name="DefinitionExportUnwritableValue" xml:space="preserve">
+    <value>A konfigurációja olyan értéket tartalmaz, amelyet az Asura nem tud exportfájlba írni.</value>
+  </data>
+  <data name="DefinitionExportWriteFailed" xml:space="preserve">
+    <value>Az Asura nem tudta megírni az exportfájlt. Ellenőrizze, hogy tud-e menteni ebbe a mappába, majd próbálja újra.</value>
+  </data>
+  <data name="DefinitionGraphAgentProviderMissing" xml:space="preserve">
+    <value>Az ügynökbeállítások {item} esetében olyan AI-szolgáltatót használnak, amely már nem létezik. Válasszon másik AI-szolgáltatót, majd mentse újra.</value>
+  </data>
+  <data name="DefinitionGraphAgentProviderOff" xml:space="preserve">
+    <value>Az ügynökbeállítások {item} esetében a kikapcsolt „{provider}” AI-szolgáltatót használják. Kapcsolja be, vagy válasszon másik AI-szolgáltatót.</value>
+  </data>
+  <data name="DefinitionGraphAiProviderDamaged" xml:space="preserve">
+    <value>Egy mentett AI-szolgáltató sérült, és nem olvasható. Távolítsa el a Beállítások › AI-szolgáltatók menüpontban, majd adja hozzá újra.</value>
+  </data>
+  <data name="DefinitionGraphAiProviderOrder" xml:space="preserve">
+    <value>A következő két AI-szolgáltató azonos helyen áll a listában: „{first}” és „{second}”. Helyezze át az egyiket, majd mentse újra.</value>
+  </data>
+  <data name="DefinitionGraphFileProviderNeedsSsh" xml:space="preserve">
+    <value>{item} SSH-kapcsolatot igényel, de jelenleg {connection} van megadva. Válasszon egy SSH-kapcsolatot, majd mentse újra.</value>
+  </data>
+  <data name="DefinitionGraphHopNested" xml:space="preserve">
+    <value>{item}, amely maga is egy másik hoszton keresztül csatlakozik</value>
+  </data>
+  <data name="DefinitionGraphHopNotSsh" xml:space="preserve">
+    <value>{item}, amely nem SSH-kapcsolat</value>
+  </data>
+  <data name="DefinitionGraphHostHop" xml:space="preserve">
+    <value>{item} a következőn keresztül csatlakozik: {hop}. Válasszon olyan SSH-kapcsolatot, amely közvetlenül hosztként csatlakozik.</value>
+  </data>
+  <data name="DefinitionGraphKeymapBaseKind" xml:space="preserve">
+    <value>{item} csak azonos típusú billentyűkiosztásra épülhet, márpedig „{keymap}” nem ilyen. Válasszon másik alap-billentyűkiosztást.</value>
+  </data>
+  <data name="DefinitionGraphKeymapBaseMissing" xml:space="preserve">
+    <value>{item} olyan billentyűkiosztásra épül, amely már nem létezik. Válasszon másik alap-billentyűkiosztást.</value>
+  </data>
+  <data name="DefinitionGraphKeymapCycle" xml:space="preserve">
+    <value>{item} nem épülhet önmagára, sem közvetlenül, sem másik billentyűkiosztáson keresztül. Válasszon másik alap-billentyűkiosztást.</value>
+  </data>
+  <data name="DefinitionGraphMissingConnection" xml:space="preserve">
+    <value>egy már nem létező kapcsolat</value>
+  </data>
+  <data name="DefinitionGraphMissingReference" xml:space="preserve">
+    <value>{item} olyan elemet használ, amely már nem létezik ({target}). Válasszon egy másikat ({noun}), majd mentse újra.</value>
+  </data>
+  <data name="DefinitionGraphOwnerMissing" xml:space="preserve">
+    <value>Az Asura nem találta azt az elemet, amely ezt használja ({item}). Próbálja újra. Ha a hiba továbbra is fennáll, indítsa újra az Asurát.</value>
+  </data>
+  <data name="DefinitionGraphScreenLayoutMissing" xml:space="preserve">
+    <value>{item} olyan elrendezést használ, amely már nem létezik. Válasszon másik elrendezést.</value>
+  </data>
+  <data name="DefinitionGraphTabLayoutMissing" xml:space="preserve">
+    <value>A következő lap („{tab}”) itt: {workspace} olyan elrendezést használ, amely már nem létezik. Válasszon másik elrendezést.</value>
+  </data>
+  <data name="DefinitionGraphTerminalNeedsKeymap" xml:space="preserve">
+    <value>{item} terminál-billentyűkiosztást igényel. Válasszon egyet, majd mentse újra.</value>
+  </data>
+  <data name="DefinitionGraphTunnelHop" xml:space="preserve">
+    <value>{item} a következőn keresztül alagutazik: {hop}. Válasszon olyan SSH-kapcsolatot, amely közvetlenül alagútként csatlakozik.</value>
+  </data>
+  <data name="DefinitionGraphUsesItself" xml:space="preserve">
+    <value>{item} nem használhatja önmagát.</value>
+  </data>
+  <data name="DefinitionGraphWouldBreak" xml:space="preserve">
+    <value>Ez a módosítás hibát okozna a következő elemnél, amely ezt használja: {item}. {reason}</value>
+  </data>
+  <data name="DefinitionImportBadLayout" xml:space="preserve">
+    <value>A kiválasztott fájl olyan elrendezést tartalmaz, amely túl nagy vagy sérült.</value>
+  </data>
+  <data name="DefinitionImportBadLocation" xml:space="preserve">
+    <value>Az Asura nem tudja megnyitni ezt a helyet. Válasszon másik fájlt.</value>
+  </data>
+  <data name="DefinitionImportBlockedHint" xml:space="preserve">
+    <value>Javítsa ki a blokkoló hibákat, vagy válasszon másik fájlt. Ez a fájl nem importálható.</value>
+  </data>
+  <data name="DefinitionImportCanceled" xml:space="preserve">
+    <value>Az importálás meg lett szakítva.</value>
+  </data>
+  <data name="DefinitionImportCanceledUnchanged" xml:space="preserve">
+    <value>Az importálás meg lett szakítva. Semmi sem változott.</value>
+  </data>
+  <data name="DefinitionImportChooseFile" xml:space="preserve">
+    <value>Fájl kiválasztása…</value>
+  </data>
+  <data name="DefinitionImportCloseWorkspaces" xml:space="preserve">
+    <value>Zárja be azokat a munkaterületeket, amelyeket ez az importálás módosít, majd importáljon újra.</value>
+  </data>
+  <data name="DefinitionImportCommandsHeading" xml:space="preserve">
+    <value>Parancsok és kapcsolatok</value>
+  </data>
+  <data name="DefinitionImportDefaultFileName" xml:space="preserve">
+    <value>Asura-konfiguráció</value>
+  </data>
+  <data name="DefinitionImportModeSubtitle" xml:space="preserve">
+    <value>Válassza ki, mi történjen a már meglévő elemeivel. Az Asura minden módosítás előtt ellenőrzi a fájlt.</value>
+  </data>
+  <data name="DefinitionImportModeTitle" xml:space="preserve">
+    <value>Konfiguráció importálása</value>
+  </data>
+  <data name="DefinitionImportNeedsReview" xml:space="preserve">
+    <value>Importálás előtt tekintse át és hagyja jóvá az ebben az importban található parancsokat és kapcsolatokat.</value>
+  </data>
+  <data name="DefinitionImportNoIssues" xml:space="preserve">
+    <value>Nem találhatók ütközések vagy kompatibilitási problémák.</value>
+  </data>
+  <data name="DefinitionImportNotAnExport" xml:space="preserve">
+    <value>A kiválasztott fájl nem Asura-konfigurációexport.</value>
+  </data>
+  <data name="DefinitionImportReadFailed" xml:space="preserve">
+    <value>Az Asura nem tudta olvasni a kiválasztott fájlt. Ellenőrizze, hogy még létezik-e, majd próbálja újra.</value>
+  </data>
+  <data name="DefinitionImportRefreshFailed" xml:space="preserve">
+    <value>A konfigurációja importálva lett, de az Asura nem tudta frissíteni a listáit.</value>
+  </data>
+  <data name="DefinitionImportReplaceHint" xml:space="preserve">
+    <value>Az egyező elemek egyszerre lecserélődnek. Az importok soha nem tartalmaznak titkos értékeket: az AI-hitelesítő adatok hozzárendeletlenek maradnak, az AI-szolgáltatók és az MCP-kiszolgálók pedig kikapcsolva maradnak, amíg át nem tekinti őket.</value>
+  </data>
+  <data name="DefinitionImportReplaceMatching" xml:space="preserve">
+    <value>Egyező elemek cseréje</value>
+  </data>
+  <data name="DefinitionImportReplaceMatchingDescription" xml:space="preserve">
+    <value>A már meglévő elemei az import áttekintése után lecserélődnek az importáltakra.</value>
+  </data>
+  <data name="DefinitionImportResult" xml:space="preserve">
+    <value>{inserted, plural, =0 {{replaced, plural, =0 {Semmi nem lett importálva} one {# elem lecserélve} other {# elem lecserélve}}} one {# új elem importálva{replaced, plural, =0 {} one {, és # elem lecserélve} other {, és # elem lecserélve}}} other {# új elem importálva{replaced, plural, =0 {} one {, és # elem lecserélve} other {, és # elem lecserélve}}}}{outcome, select, reloaded {.} unavailable {, de az Asura nem tudta újratölteni a beállításait. Az importált munkaterületek az Asura újratöltéséig vagy újraindításáig nem érhetők el.} failed {, de az Asura nem tudta újratölteni a beállításait.} other {}}</value>
+  </data>
+  <data name="DefinitionImportReviewSubtitle" xml:space="preserve">
+    <value>Az Asura ellenőrizte a fájlt. Még semmi nem lett importálva.</value>
+  </data>
+  <data name="DefinitionImportReviewTitle" xml:space="preserve">
+    <value>Import áttekintése</value>
+  </data>
+  <data name="DefinitionImportStopHint" xml:space="preserve">
+    <value>Minden egyszerre importálódik, a már meglévő elemei pedig változatlanok maradnak. Az AI-hitelesítő adatok hozzárendeletlenek maradnak, az AI-szolgáltatók és az MCP-kiszolgálók pedig kikapcsolva maradnak, amíg át nem tekinti őket.</value>
+  </data>
+  <data name="DefinitionImportStopOnConflicts" xml:space="preserve">
+    <value>Leállás ütközés esetén</value>
+  </data>
+  <data name="DefinitionImportStopOnConflictsDescription" xml:space="preserve">
+    <value>A legbiztonságosabb. A már meglévő elemei soha nem cserélődnek le.</value>
+  </data>
+  <data name="DefinitionImportTrustConfirmation" xml:space="preserve">
+    <value>Áttekintettem ezeket a parancsokat, lemezképeket, gazdacsatolásokat és kapcsolati célokat, és megbízom bennük. Egy importált munkaterület vagy panel megnyitása futtathatja ezt a kódot vagy csatlakozhat ezekkel a beállításokkal.</value>
+  </data>
+  <data name="DefinitionImportUnknownFormat" xml:space="preserve">
+    <value>A kiválasztott fájl olyan formátumot használ, amelyet az Asura jelenlegi verziója nem tud olvasni.</value>
+  </data>
+  <data name="DefinitionImportWorkspacesAfterRestart" xml:space="preserve">
+    <value>{reason} Az importált munkaterületek az Asura újraindítása után nyílnak meg.</value>
+  </data>
+  <data name="DefinitionIssueAiProviderDisabled" xml:space="preserve">
+    <value>AI-szolgáltató letiltva áttekintésre</value>
+  </data>
+  <data name="DefinitionIssueBlocking" xml:space="preserve">
+    <value>Blokkoló</value>
+  </data>
+  <data name="DefinitionIssueDamagedFile" xml:space="preserve">
+    <value>Sérült fájl</value>
+  </data>
+  <data name="DefinitionIssueDuplicateIdentity" xml:space="preserve">
+    <value>Duplikált elem</value>
+  </data>
+  <data name="DefinitionIssueExistingIdentity" xml:space="preserve">
+    <value>Már létezik</value>
+  </data>
+  <data name="DefinitionIssueInvalidPayload" xml:space="preserve">
+    <value>Sérült elem</value>
+  </data>
+  <data name="DefinitionIssueMcpDisabled" xml:space="preserve">
+    <value>MCP-kiszolgáló letiltva áttekintésre</value>
+  </data>
+  <data name="DefinitionIssueMissingDependency" xml:space="preserve">
+    <value>Hiányzó függőség</value>
+  </data>
+  <data name="DefinitionIssueNotice" xml:space="preserve">
+    <value>Figyelmeztetés</value>
+  </data>
+  <data name="DefinitionIssueUnsafePayload" xml:space="preserve">
+    <value>Nem biztonságos tartalom elutasítva</value>
+  </data>
+  <data name="DefinitionIssueUnsupportedKind" xml:space="preserve">
+    <value>Nem támogatott elemtípus</value>
+  </data>
+  <data name="DefinitionIssueUnsupportedSchema" xml:space="preserve">
+    <value>Nem támogatott fájlverzió</value>
+  </data>
+  <data name="DefinitionItemAgentPermissionsUnknown" xml:space="preserve">
+    <value>Az ügynökbeállítások olyan jogosultságokat használnak, amelyeket az Asura jelenlegi verziója nem ismer fel.</value>
+  </data>
+  <data name="DefinitionItemBrowserDefaultUnusable" xml:space="preserve">
+    <value>Az alapértelmezett böngészőprofil olyan beállításokkal rendelkezik, amelyeket az Asura jelenlegi verziója nem tud használni.</value>
+  </data>
+  <data name="DefinitionItemDamaged" xml:space="preserve">
+    <value>Egy elem sérült, és nem olvasható.</value>
+  </data>
+  <data name="DefinitionItemEnterName" xml:space="preserve">
+    <value>Adjon meg egy nevet.</value>
+  </data>
+  <data name="DefinitionItemHasSecret" xml:space="preserve">
+    <value>Egy elem titkos adatokat tartalmaz, amelyeket az Asura soha nem importál és nem exportál.</value>
+  </data>
+  <data name="DefinitionItemKeymapUnusable" xml:space="preserve">
+    <value>A billentyűkiosztás olyan gyorsbillentyűt vagy alap-billentyűkiosztást tartalmaz, amelyet az Asura jelenlegi verziója nem tud használni.</value>
+  </data>
+  <data name="DefinitionItemNamed" xml:space="preserve">
+    <value>{kind, select, connection {a kapcsolat („{name}”)} layout {az elrendezés („{name}”)} screen {a képernyő („{name}”)} workspace {a munkaterület („{name}”)} theme {a téma („{name}”)} terminalProfile {a terminálprofil („{name}”)} keymap {a billentyűkiosztás („{name}”)} fileProvider {a fájlszolgáltató („{name}”)} aiProvider {az AI-szolgáltató („{name}”)} mcpServer {az MCP-kiszolgáló („{name}”)} browserProfile {a böngészőprofil („{name}”)} kubernetesConnection {a Kubernetes-kapcsolat („{name}”)} databaseConnection {az adatbázis-kapcsolat („{name}”)} quickTerminal {a Gyorsterminál-beállítás („{name}”)} route {az útvonal („{name}”)} networkSettings {a hálózati beállítás („{name}”)} other {az elem („{name}”)}}</value>
+  </data>
+  <data name="DefinitionItemNamedAtStart" xml:space="preserve">
+    <value>{kind, select, connection {A kapcsolat („{name}”)} layout {Az elrendezés („{name}”)} screen {A képernyő („{name}”)} workspace {A munkaterület („{name}”)} theme {A téma („{name}”)} terminalProfile {A terminálprofil („{name}”)} keymap {A billentyűkiosztás („{name}”)} fileProvider {A fájlszolgáltató („{name}”)} aiProvider {Az AI-szolgáltató („{name}”)} mcpServer {Az MCP-kiszolgáló („{name}”)} browserProfile {A böngészőprofil („{name}”)} kubernetesConnection {A Kubernetes-kapcsolat („{name}”)} databaseConnection {Az adatbázis-kapcsolat („{name}”)} quickTerminal {A Gyorsterminál-beállítás („{name}”)} route {Az útvonal („{name}”)} networkSettings {A hálózati beállítás („{name}”)} other {Az elem („{name}”)}}</value>
+  </data>
+  <data name="DefinitionItemNeedsUpdate" xml:space="preserve">
+    <value>Az Asura jelenlegi verziója nem tudja olvasni az egyik elemet. Frissítse az Asurát, majd próbálja újra.</value>
+  </data>
+  <data name="DefinitionItemNoun" xml:space="preserve">
+    <value>{kind, select, connection {kapcsolat} layout {elrendezés} screen {képernyő} workspace {munkaterület} theme {téma} terminalProfile {terminálprofil} keymap {billentyűkiosztás} fileProvider {fájlszolgáltató} aiProvider {AI-szolgáltató} mcpServer {MCP-kiszolgáló} browserProfile {böngészőprofil} kubernetesConnection {Kubernetes-kapcsolat} databaseConnection {adatbázis-kapcsolat} quickTerminal {Gyorsterminál-beállítás} route {útvonal} networkSettings {hálózati beállítás} other {elem}}</value>
+  </data>
+  <data name="DefinitionItemScreenIncomplete" xml:space="preserve">
+    <value>A képernyő olyan elrendezést, panelt vagy kapcsolatot használ, amely nem érhető el.</value>
+  </data>
+  <data name="DefinitionItemSettingsConflict" xml:space="preserve">
+    <value>Néhány beállítása nem illik össze. Ellenőrizze őket, majd mentse újra.</value>
+  </data>
+  <data name="DefinitionItemTerminalNeedsKeymap" xml:space="preserve">
+    <value>A terminálprofilhoz billentyűkiosztás szükséges. Válasszon egyet, majd mentse újra.</value>
+  </data>
+  <data name="DefinitionItemThis" xml:space="preserve">
+    <value>{kind, select, connection {Ez a kapcsolat} layout {Ez az elrendezés} screen {Ez a képernyő} workspace {Ez a munkaterület} theme {Ez a téma} terminalProfile {Ez a terminálprofil} keymap {Ez a billentyűkiosztás} fileProvider {Ez a fájlszolgáltató} aiProvider {Ez az AI-szolgáltató} mcpServer {Ez az MCP-kiszolgáló} browserProfile {Ez a böngészőprofil} kubernetesConnection {Ez a Kubernetes-kapcsolat} databaseConnection {Ez az adatbázis-kapcsolat} quickTerminal {Ez a Gyorsterminál-beállítás} route {Ez az útvonal} networkSettings {Ez a hálózati beállítás} other {Ez az elem}}</value>
+  </data>
+  <data name="DefinitionItemTooLarge" xml:space="preserve">
+    <value>Egy elem túl nagy az importáláshoz vagy exportáláshoz.</value>
+  </data>
+  <data name="DefinitionItemUnknownSetting" xml:space="preserve">
+    <value>Olyan beállítást használ, amelyet az Asura jelenlegi verziója nem ismer fel.</value>
+  </data>
+  <data name="DefinitionItemWithArticle" xml:space="preserve">
+    <value>{kind, select, connection {egy kapcsolat} layout {egy elrendezés} screen {egy képernyő} workspace {egy munkaterület} theme {egy téma} terminalProfile {egy terminálprofil} keymap {egy billentyűkiosztás} fileProvider {egy fájlszolgáltató} aiProvider {egy AI-szolgáltató} mcpServer {egy MCP-kiszolgáló} browserProfile {egy böngészőprofil} kubernetesConnection {egy Kubernetes-kapcsolat} databaseConnection {egy adatbázis-kapcsolat} quickTerminal {egy Gyorsterminál-beállítás} route {egy útvonal} networkSettings {egy hálózati beállítás} other {egy elem}}</value>
+  </data>
+  <data name="DefinitionItemWithArticleAtStart" xml:space="preserve">
+    <value>{kind, select, connection {Egy kapcsolat} layout {Egy elrendezés} screen {Egy képernyő} workspace {Egy munkaterület} theme {Egy téma} terminalProfile {Egy terminálprofil} keymap {Egy billentyűkiosztás} fileProvider {Egy fájlszolgáltató} aiProvider {Egy AI-szolgáltató} mcpServer {Egy MCP-kiszolgáló} browserProfile {Egy böngészőprofil} kubernetesConnection {Egy Kubernetes-kapcsolat} databaseConnection {Egy adatbázis-kapcsolat} quickTerminal {Egy Gyorsterminál-beállítás} route {Egy útvonal} networkSettings {Egy hálózati beállítás} other {Egy elem}}</value>
+  </data>
+  <data name="DefinitionItemYoloNotSaved" xml:space="preserve">
+    <value>A YOLO mód csak egyetlen futtatásra érvényes, és nem menthető ügynökszabályzatba.</value>
+  </data>
+  <data name="DefinitionReviewAuthenticationAgent" xml:space="preserve">
+    <value>gazdagép SSH-ügynöke (betöltött kulcsokkal hitelesíthet)</value>
+  </data>
+  <data name="DefinitionReviewAuthenticationKey" xml:space="preserve">
+    <value>tárolt privátkulcs-hivatkozás ({reference})</value>
+  </data>
+  <data name="DefinitionReviewAuthenticationNone" xml:space="preserve">
+    <value>nincs tárolt hitelesítő adat</value>
+  </data>
+  <data name="DefinitionReviewAuthenticationPassword" xml:space="preserve">
+    <value>tárolt jelszóhivatkozás ({reference})</value>
+  </data>
+  <data name="DefinitionReviewAuthenticationUnknown" xml:space="preserve">
+    <value>ismeretlen hitelesítés</value>
+  </data>
+  <data name="DefinitionReviewBootsImage" xml:space="preserve">
+    <value>Ennek a munkaterületnek a megnyitása elindítja a kódot ebből a lemezképből.</value>
+  </data>
+  <data name="DefinitionReviewBrowserStartupDetails" xml:space="preserve">
+    <value>Panel: {panelId}; kapcsolat: {connection}
+Cél: {address}
+Ennek a munkaterületnek vagy képernyőnek a megnyitása automatikusan betölti ezt a címet, beleértve a háttérben lévő lapokat is, még a kiválasztásuk előtt.</value>
+  </data>
+  <data name="DefinitionReviewBrowserStartupHeading" xml:space="preserve">
+    <value>Böngésző indítása — {owner} / {panel}</value>
+  </data>
+  <data name="DefinitionReviewConnectionHeading" xml:space="preserve">
+    <value>Kapcsolati jogosultság és indítás — {name}</value>
+  </data>
+  <data name="DefinitionReviewConnectionLine" xml:space="preserve">
+    <value>Kapcsolat: {id}</value>
+  </data>
+  <data name="DefinitionReviewCredentialLine" xml:space="preserve">
+    <value>Tárolt hitelesítőadat-hivatkozás: {reference}</value>
+  </data>
+  <data name="DefinitionReviewDatabaseAutoConnectDetails" xml:space="preserve">
+    <value>Cél/beállítások: {target}
+Ennek a panelnek a megnyitása automatikusan csatlakozik; az integrált hitelesítés felhasználhatja ennek a számítógépnek a fiókjogosultságát.</value>
+  </data>
+  <data name="DefinitionReviewDatabaseAutoConnectHeading" xml:space="preserve">
+    <value>Adatbázis automatikus csatlakozás — {owner} / {panel}</value>
+  </data>
+  <data name="DefinitionReviewDatabaseConnects" xml:space="preserve">
+    <value>Egy adatbázis-panel megnyitása automatikusan csatlakozhat. Konfigurálás esetén az integrált hitelesítés ennek a számítógépnek a fiókjogosultságát használja.</value>
+  </data>
+  <data name="DefinitionReviewDatabaseHeading" xml:space="preserve">
+    <value>Adatbázis-kapcsolat — {name}</value>
+  </data>
+  <data name="DefinitionReviewDatabaseReconnectDetails" xml:space="preserve">
+    <value>Az eszközön tárolt bizalmas cél nem importálódik. A munkaterület megnyitása után válassza ki újra ezt az adatbázis-kapcsolatot. Ez az importált panel nem fér hozzá semmilyen tárolt adatbázis- vagy SSH-hitelesítő adathoz.</value>
+  </data>
+  <data name="DefinitionReviewDatabaseReconnectHeading" xml:space="preserve">
+    <value>Adatbázis-újracsatlakozás szükséges — {owner} / {panel}</value>
+  </data>
+  <data name="DefinitionReviewDriverLine" xml:space="preserve">
+    <value>Illesztőprogram: {driver}</value>
+  </data>
+  <data name="DefinitionReviewEndpointLine" xml:space="preserve">
+    <value>Végpont: {endpoint}; hitelesítés: {authentication}</value>
+  </data>
+  <data name="DefinitionReviewEndpointLocal" xml:space="preserve">
+    <value>Helyi parancsértelmező: {shell}</value>
+  </data>
+  <data name="DefinitionReviewEnvironmentLine" xml:space="preserve">
+    <value>Környezet: {name}={value}</value>
+  </data>
+  <data name="DefinitionReviewGuestImageLine" xml:space="preserve">
+    <value>Vendég lemezkép: {image}</value>
+  </data>
+  <data name="DefinitionReviewInlineSshEndpointLine" xml:space="preserve">
+    <value>Beágyazott SSH-végpont: {endpoint}; hitelesítés: {authentication}</value>
+  </data>
+  <data name="DefinitionReviewIsolatedHeading" xml:space="preserve">
+    <value>Izolált munkaterület — {name}</value>
+  </data>
+  <data name="DefinitionReviewKubernetesDetails" xml:space="preserve">
+    <value>Kontextus: {context}
+Konfiguráció: {configuration}
+Az importált profilok letiltva maradnak. Csatlakozás előtt ellenőrizze a hitelesítőadat-programokat és a helyi fájlhozzáférést.</value>
+  </data>
+  <data name="DefinitionReviewKubernetesHeading" xml:space="preserve">
+    <value>Kubernetes-kapcsolat — {name}</value>
+  </data>
+  <data name="DefinitionReviewKubernetesManagedConfiguration" xml:space="preserve">
+    <value>felügyelt konfigurációt kell megadni</value>
+  </data>
+  <data name="DefinitionReviewLocalConnection" xml:space="preserve">
+    <value>helyi</value>
+  </data>
+  <data name="DefinitionReviewMountReadOnly" xml:space="preserve">
+    <value>Csak olvasható gazdacsatolás: {hostPath} → {guestPath}</value>
+  </data>
+  <data name="DefinitionReviewMountWritable" xml:space="preserve">
+    <value>ÍRHATÓ gazdacsatolás: {hostPath} → {guestPath}</value>
+  </data>
+  <data name="DefinitionReviewPanelStartupDetails" xml:space="preserve">
+    <value>Panel: {panelId}; kapcsolat: {connection}
+Automatikusan futtatja:
+{commands}</value>
+  </data>
+  <data name="DefinitionReviewPanelStartupHeading" xml:space="preserve">
+    <value>Panel indítása — {owner} / {panel}</value>
+  </data>
+  <data name="DefinitionReviewRunsLine" xml:space="preserve">
+    <value>Automatikusan futtatja: {command}</value>
+  </data>
+  <data name="DefinitionReviewScreenCopyDetails" xml:space="preserve">
+    <value>Ez az importált bejegyzés egy külön mentett képernyőmásolatot használ, leválasztva az eredeti képernyő jövőbeli frissítéseiről. A másolat megőrzi képernyőspecifikus ügynökszabályzatát és elrendezését, de az eszközre jellemző helyi adatbázis-munkamenetei újracsatlakozást igényelnek; az eredeti mentett képernyő változatlan marad.</value>
+  </data>
+  <data name="DefinitionReviewScreenSnapshotDetails" xml:space="preserve">
+    <value>Ez az importált bejegyzés munkaterület-specifikus helyi pillanatképpé válik, leválasztva a hivatkozott mentett képernyő jövőbeli frissítéseiről. Eszközre jellemző helyi adatbázis-munkamenetei újracsatlakozást igényelnek; az eredeti mentett képernyő változatlan marad.</value>
+  </data>
+  <data name="DefinitionReviewScreenSnapshotHeading" xml:space="preserve">
+    <value>Helyi képernyő-pillanatkép — {workspace} / {screen}</value>
+  </data>
+  <data name="DefinitionReviewSshEndpointLine" xml:space="preserve">
+    <value>SSH-végpont: {endpoint}; hitelesítés: {authentication}</value>
+  </data>
+  <data name="DefinitionReviewSshRouteLine" xml:space="preserve">
+    <value>Mentett SSH-útvonalat használ: {route}</value>
+  </data>
+  <data name="DefinitionReviewSystemDefaultShell" xml:space="preserve">
+    <value>(rendszer alapértelmezett)</value>
+  </data>
+  <data name="DefinitionReviewTargetLine" xml:space="preserve">
+    <value>Cél/beállítások: {target}</value>
+  </data>
+  <data name="DefinitionStillUsedFrom" xml:space="preserve">
+    <value>A következő elemet („{target}”) még használja {owner}. Először távolítsa el innen: „{ownerName}”, majd törölje.</value>
+  </data>
+  <data name="DefinitionStillUsedThere" xml:space="preserve">
+    <value>A következő elemet („{target}”) még használja {owner}. Először ott távolítsa el, majd törölje.</value>
+  </data>
+  <data name="DefinitionStoreAlreadyExists" xml:space="preserve">
+    <value>Már létezik. Nyissa meg újra, és próbálja meg ismét.</value>
+  </data>
+  <data name="DefinitionStoreDeleteCanceled" xml:space="preserve">
+    <value>A törlés meg lett szakítva.</value>
+  </data>
+  <data name="DefinitionStoreDeleteFailed" xml:space="preserve">
+    <value>Az Asura nem tudta törölni. Próbálja újra.</value>
+  </data>
+  <data name="DefinitionStoreDeleteFailedReopen" xml:space="preserve">
+    <value>Az Asura nem tudta törölni. Nyissa meg újra, és próbálja meg ismét.</value>
+  </data>
+  <data name="DefinitionStoreDependenciesCorrupt" xml:space="preserve">
+    <value>A tárolt függőségi metaadatok sérültek.</value>
+  </data>
+  <data name="DefinitionStoreGraphSaveCanceled" xml:space="preserve">
+    <value>Az elrendezés és a kapcsolódó elemek mentése meg lett szakítva és vissza lett vonva.</value>
+  </data>
+  <data name="DefinitionStoreItemDamaged" xml:space="preserve">
+    <value>Egy mentett elem sérült, és nem olvasható.</value>
+  </data>
+  <data name="DefinitionStoreLayoutSaveCanceled" xml:space="preserve">
+    <value>Az elrendezés mentése meg lett szakítva és vissza lett vonva.</value>
+  </data>
+  <data name="DefinitionStoreLayoutSaveFailed" xml:space="preserve">
+    <value>Az Asura nem tudta menteni az elrendezést. Próbálja újra.</value>
+  </data>
+  <data name="DefinitionStoreLayoutUnwritable" xml:space="preserve">
+    <value>Az Asura jelenlegi verziója nem tudja menteni ezt az elrendezést.</value>
+  </data>
+  <data name="DefinitionStoreLoadCanceled" xml:space="preserve">
+    <value>A betöltés meg lett szakítva.</value>
+  </data>
+  <data name="DefinitionStoreReadFailed" xml:space="preserve">
+    <value>Az Asura nem tudta beolvasni a mentett beállításait. Próbálja újra.</value>
+  </data>
+  <data name="DefinitionStoreSaveCanceled" xml:space="preserve">
+    <value>A mentés meg lett szakítva.</value>
+  </data>
+  <data name="DefinitionStoreSaveFailed" xml:space="preserve">
+    <value>Az Asura nem tudta menteni a módosítást. Próbálja újra.</value>
+  </data>
+  <data name="DefinitionStoreSaveFailedReopen" xml:space="preserve">
+    <value>Az Asura nem tudta menteni a módosítást. Nyissa meg újra, és próbálja meg ismét.</value>
+  </data>
+  <data name="DefinitionStoreScreenUnwritable" xml:space="preserve">
+    <value>Az Asura jelenlegi verziója nem tudja menteni az ezt az elrendezést használó egyik képernyőt.</value>
+  </data>
+  <data name="DefinitionStoreUnsupportedKind" xml:space="preserve">
+    <value>Az Asura nem tudja tárolni ezt az elemtípust.</value>
+  </data>
+  <data name="DefinitionStoreVersionCantSave" xml:space="preserve">
+    <value>Az Asura jelenlegi verziója nem tudja menteni ezt az elemet.</value>
+  </data>
+  <data name="DefinitionThisStillUsedFrom" xml:space="preserve">
+    <value>{item} még használatban van itt: {owner}. Először távolítsa el innen: „{ownerName}”, majd törölje.</value>
+  </data>
+  <data name="DefinitionThisStillUsedThere" xml:space="preserve">
+    <value>{item} még használatban van itt: {owner}. Először ott távolítsa el, majd törölje.</value>
+  </data>
+  <data name="DeleteChangedMeanwhile" xml:space="preserve">
+    <value>A következő elem megváltozott, mielőtt törölni lehetett volna: „{name}”.</value>
+  </data>
+  <data name="DeleteUndoAlreadyRestoring" xml:space="preserve">
+    <value>A törölt elem visszaállítása már folyamatban van.</value>
+  </data>
+  <data name="DeleteUndoConnectionGone" xml:space="preserve">
+    <value>Ez a kapcsolat már nem létezik.</value>
+  </data>
+  <data name="DeleteUndoDeleted" xml:space="preserve">
+    <value>Törölve: „{name}”.</value>
+  </data>
+  <data name="DeleteUndoIsolateKept" xml:space="preserve">
+    <value>Az izolátuma és a telepített csomagjai megmaradnak; a platform futtatókörnyezetével távolíthatja el őket.</value>
+  </data>
+  <data name="DeleteUndoNothing" xml:space="preserve">
+    <value>Nincs visszavonható törlés.</value>
+  </data>
+  <data name="DeleteUndoRestoreCanceled" xml:space="preserve">
+    <value>A következő elem visszaállítása meg lett szakítva: „{name}”. Próbálja újra, vagy vesse el ezt a visszavonást.</value>
+  </data>
+  <data name="DeleteUndoRestoreFailed" xml:space="preserve">
+    <value>Az Asura nem tudta visszaállítani a következőt: „{name}”. Próbálja újra, vagy vesse el ezt a visszavonást.</value>
+  </data>
+  <data name="DeleteUndoRestored" xml:space="preserve">
+    <value>Visszaállítva: „{name}”.</value>
+  </data>
+  <data name="DeleteUndoRestoring" xml:space="preserve">
+    <value>Visszaállítás: „{name}”…</value>
+  </data>
+  <data name="DeleteUndoTabsKeepRunning" xml:space="preserve">
+    <value>A nyitott lapjai a bezárásukig tovább futnak.</value>
+  </data>
+  <data name="DeleteUndoWorkspaceGone" xml:space="preserve">
+    <value>Ez a munkaterület már nem létezik.</value>
+  </data>
+  <data name="DeleteWaitForRestore" xml:space="preserve">
+    <value>Újabb elem törlése előtt várja meg, amíg az előző elem visszaáll.</value>
+  </data>
+  <data name="DraggedItemName" xml:space="preserve">
+    <value>Húzott elem</value>
+  </data>
+  <data name="EditSessionNotEditable" xml:space="preserve">
+    <value>Ez az elem itt nem szerkeszthető.</value>
+  </data>
+  <data name="EditSessionNothingChosen" xml:space="preserve">
+    <value>Válasszon egy munkaterületet vagy mentett képernyőt a szerkesztéshez.</value>
+  </data>
+  <data name="EditSessionScreenGone" xml:space="preserve">
+    <value>Ez a mentett képernyő már nem létezik.</value>
+  </data>
+  <data name="EditorTitleEditSavedScreen" xml:space="preserve">
+    <value>Mentett képernyő szerkesztése</value>
+  </data>
+  <data name="EditorTitleLayout" xml:space="preserve">
+    <value>Elrendezés</value>
+  </data>
+  <data name="EditorTitleLayoutDesigner" xml:space="preserve">
+    <value>Elrendezéstervező</value>
+  </data>
+  <data name="EditorTitleNewLayout" xml:space="preserve">
+    <value>Új elrendezés</value>
+  </data>
+  <data name="EditorTitleNewWorkspace" xml:space="preserve">
+    <value>Új munkaterület</value>
+  </data>
+  <data name="EditorTitleWorkspace" xml:space="preserve">
+    <value>Munkaterület</value>
+  </data>
+  <data name="EditorTitleWorkspaceSettings" xml:space="preserve">
+    <value>Munkaterület beállításai</value>
+  </data>
+  <data name="EncryptionChangeFailed" xml:space="preserve">
+    <value>Az Asura nem tudta módosítani az alkalmazástitkosítást. Adatai változatlanok maradtak. Próbálja újra.</value>
+  </data>
+  <data name="EncryptionDecrypting" xml:space="preserve">
+    <value>Konfigurációs adatbázis visszafejtése…</value>
+  </data>
+  <data name="EncryptionEncrypting" xml:space="preserve">
+    <value>Konfigurációs adatbázis titkosítása…</value>
+  </data>
+  <data name="EncryptionKeysKeptIn" xml:space="preserve">
+    <value>A titkosítási kulcsok itt tárolódnak: {store}, soha nem az adatok mellett.</value>
+  </data>
+  <data name="EncryptionNeedsPin" xml:space="preserve">
+    <value>Először adja meg a jelenlegi PIN-kódját az Indítás védelme alatt: az új kulcsok azzal lesznek lezárva.</value>
+  </data>
+  <data name="EncryptionUnavailable" xml:space="preserve">
+    <value>Az alkalmazástitkosítás nem érhető el az Asura jelenlegi verziójában.</value>
+  </data>
+  <data name="EncryptionVaultKeys" xml:space="preserve">
+    <value>A széfjelszava védi a titkosítási kulcsokat. Ehhez a munkaterülethez indítási védelem és titkosítás szükséges.</value>
+  </data>
+  <data name="ErrorNoticeDismiss" xml:space="preserve">
+    <value>Hiba elvetése</value>
+  </data>
+  <data name="FailureAiProviderEditor" xml:space="preserve">
+    <value>Az Asura nem tudta megnyitni vagy menteni az AI-szolgáltatót. Próbálja újra.</value>
+  </data>
+  <data name="FailureBrowserNavigation" xml:space="preserve">
+    <value>A böngésző most nem tudta ezt végrehajtani. Várja meg, amíg az oldal betöltődik, majd próbálja újra.</value>
+  </data>
+  <data name="FailureCommand" xml:space="preserve">
+    <value>Az Asura nem tudta végrehajtani ezt a parancsot. Próbálja újra.</value>
+  </data>
+  <data name="FailureConnectionEditor" xml:space="preserve">
+    <value>Az Asura nem tudta befejezni a kapcsolat szerkesztését. Ellenőrizze a beállításait, majd próbálja újra.</value>
+  </data>
+  <data name="FailureFileGone" xml:space="preserve">
+    <value>A fájl vagy mappa már nem létezik. Válassza ki újra.</value>
+  </data>
+  <data name="FailureFileIo" xml:space="preserve">
+    <value>A fájlt nem sikerült olvasni vagy írni. Ellenőrizze, hogy a lemez elérhető-e, majd próbálja újra.</value>
+  </data>
+  <data name="FailureFileTransfer" xml:space="preserve">
+    <value>Az Asura nem tudta várólistára tenni az átvitelt. Ellenőrizze a célhelyet, majd próbálja újra.</value>
+  </data>
+  <data name="FailureMcpServerEditor" xml:space="preserve">
+    <value>Az Asura nem tudta megnyitni vagy menteni az MCP-szervert. Próbálja újra.</value>
+  </data>
+  <data name="FailureNoPermission" xml:space="preserve">
+    <value>Az Asura nem rendelkezik jogosultsággal a fájl használatához. Válasszon másik helyet, vagy ellenőrizze a fájl jogosultságait.</value>
+  </data>
+  <data name="FailureNotUtf8" xml:space="preserve">
+    <value>A fájl nem UTF-8 kódolású szöveg.</value>
+  </data>
+  <data name="FailurePanelConnection" xml:space="preserve">
+    <value>Az Asura nem tudta átváltani a panelt erre a kapcsolatra. Válassza ki újra a kapcsolatot a panel kapcsolatmenüjéből.</value>
+  </data>
+  <data name="FailurePathTooLong" xml:space="preserve">
+    <value>A fájl elérési útja túl hosszú. Válasszon egy rövidebb elérési úttal rendelkező helyet.</value>
+  </data>
+  <data name="FailureSavedScreenEditor" xml:space="preserve">
+    <value>Az Asura nem tudta megnyitni a képernyőt. Próbálja újra.</value>
+  </data>
+  <data name="FailureUnexpected" xml:space="preserve">
+    <value>Váratlan hiba történt. Próbálja újra.</value>
+  </data>
+  <data name="FailureWorkspaceSave" xml:space="preserve">
+    <value>Az Asura nem tudta menteni a munkaterületet. Ellenőrizze a beállításait, majd mentse újra.</value>
+  </data>
+  <data name="HistoryChangeAlreadyRunning" xml:space="preserve">
+    <value>Egy másik munkamenet-előzményi módosítás már folyamatban van.</value>
+  </data>
+  <data name="HistoryExportCanceled" xml:space="preserve">
+    <value>A munkamenet-előzmények exportálása megszakítva.</value>
+  </data>
+  <data name="HistoryExportCleanupFailed" xml:space="preserve">
+    <value>A munkamenet-előzmények exportálása nem sikerült, és egy ideiglenes fájl maradt a kiválasztott mappában. Törölje, majd próbálja újra.</value>
+  </data>
+  <data name="HistoryExportDamaged" xml:space="preserve">
+    <value>A munkamenet-előzmények nem exportálhatók, mert az egyik bejegyzés sérült.</value>
+  </data>
+  <data name="HistoryExportDone" xml:space="preserve">
+    <value>{count, plural, =0 {0 munkamenet-előzményi bejegyzés exportálva} one {# munkamenet-előzményi bejegyzés exportálva} other {# munkamenet-előzményi bejegyzés exportálva}} a következő fájlba: „{file}”.</value>
+  </data>
+  <data name="HistoryExportFailed" xml:space="preserve">
+    <value>A munkamenet-előzmények nem exportálhatók. Válasszon másik célhelyet, és próbálja újra.</value>
+  </data>
+  <data name="HistoryExportLocalOnly" xml:space="preserve">
+    <value>A munkamenet-előzményeket helyi fájlrendszerbeli elérési útra kell exportálni.</value>
+  </data>
+  <data name="HistoryExportNothing" xml:space="preserve">
+    <value>Nincs exportálható munkamenet-előzmény.</value>
+  </data>
+  <data name="HistoryExportPreparing" xml:space="preserve">
+    <value>A csak metaadatokat tartalmazó előzményexportálás előkészítése…</value>
+  </data>
+  <data name="HistoryExportPrivacyNote" xml:space="preserve">
+    <value>Az előzményexportok csak neveket, időpontokat és hasonló adatokat tartalmaznak. A terminálparancsok és a kimenetek kimaradnak.</value>
+  </data>
+  <data name="HistoryExportTooMany" xml:space="preserve">
+    <value>A munkamenet-előzmények mennyisége meghaladja egyetlen exportálás korlátját.</value>
+  </data>
+  <data name="HistoryExportUnavailable" xml:space="preserve">
+    <value>A munkamenet-előzmények exportálása nem érhető el.</value>
+  </data>
+  <data name="HistoryFileCleanupFailed" xml:space="preserve">
+    <value>Az exportálás nem fejeződött be, és az Asura nem tudta eltávolítani a(z) „{file}” ideiglenes fájlt. Törölje a kiválasztott mappából, majd próbálja újra.</value>
+  </data>
+  <data name="HistoryFileExportCanceled" xml:space="preserve">
+    <value>A munkamenet-előzmények exportálása megszakítva.</value>
+  </data>
+  <data name="HistoryFileSaveFailed" xml:space="preserve">
+    <value>Az Asura nem tudta menteni az előzményfájlt. Válasszon másik helyet, majd próbálja újra.</value>
+  </data>
+  <data name="HistoryInProgress" xml:space="preserve">
+    <value>Folyamatban</value>
+  </data>
+  <data name="HistoryOutcomeActive" xml:space="preserve">
+    <value>Aktív</value>
+  </data>
+  <data name="HistoryOutcomeCanceled" xml:space="preserve">
+    <value>Megszakítva</value>
+  </data>
+  <data name="HistoryOutcomeClosed" xml:space="preserve">
+    <value>Bezárva</value>
+  </data>
+  <data name="HistoryOutcomeFailed" xml:space="preserve">
+    <value>Sikertelen</value>
+  </data>
+  <data name="HistoryOutcomeForceTerminated" xml:space="preserve">
+    <value>Kényszerítve leállítva</value>
+  </data>
+  <data name="HistoryOutcomeInterrupted" xml:space="preserve">
+    <value>Félbeszakadt</value>
+  </data>
+  <data name="HistoryPersistenceFailed" xml:space="preserve">
+    <value>Az Asura nem tudta befejezni a legutóbbi előzmények mentését. Próbálja újra.</value>
+  </data>
+  <data name="HistoryPersistenceWaitCanceled" xml:space="preserve">
+    <value>A legutóbbi munkamenetek mentésére való várakozás megszakítva.</value>
+  </data>
+  <data name="HistoryPickerFileType" xml:space="preserve">
+    <value>Asura munkamenet-előzmények</value>
+  </data>
+  <data name="HistoryReconcileCanceled" xml:space="preserve">
+    <value>A félbeszakadt legutóbbi munkamenetek egyeztetése megszakítva.</value>
+  </data>
+  <data name="HistoryReopenAvailable" xml:space="preserve">
+    <value>Az újranyitás a munkaterületet vagy a képernyőt a jelenlegi mentett állapotában nyitja meg. Az előzmények neveket és időpontokat őriznek meg, nem a képernyő tartalmát.</value>
+  </data>
+  <data name="HistoryReopenUnavailable" xml:space="preserve">
+    <value>A munkamenet forrásául szolgáló munkaterület vagy képernyő már nem létezik, vagy nem érhető el ezen a számítógépen. A részletei megtekinthetők maradnak itt.</value>
+  </data>
+  <data name="HistoryResultCountMatched" xml:space="preserve">
+    <value>{count, number} találat</value>
+  </data>
+  <data name="HistoryResultCountRetained" xml:space="preserve">
+    <value>{count, number} megőrzött</value>
+  </data>
+  <data name="HistoryRetentionChangedElsewhere" xml:space="preserve">
+    <value>Az előzmények adatvédelmi beállításai máshol módosultak; az aktuális házirend újratöltve.</value>
+  </data>
+  <data name="HistoryRetentionCustom" xml:space="preserve">
+    <value>Egyéni · {entries, number} / {days} nap</value>
+  </data>
+  <data name="HistoryRetentionCustomDescription" xml:space="preserve">
+    <value>Legfeljebb {entries, number} bejegyzés megőrzése akár {days} napig.</value>
+  </data>
+  <data name="HistoryRetentionDisabledSummary" xml:space="preserve">
+    <value>A munkamenet-előzmények le vannak tiltva; az újonnan megnyitott munkamenetek nem kerülnek megőrzésre.</value>
+  </data>
+  <data name="HistoryRetentionExtended" xml:space="preserve">
+    <value>Kiterjesztett · 500 / 90 nap</value>
+  </data>
+  <data name="HistoryRetentionExtendedDescription" xml:space="preserve">
+    <value>Legfeljebb 500 bejegyzés megőrzése akár 90 napig.</value>
+  </data>
+  <data name="HistoryRetentionLoading" xml:space="preserve">
+    <value>A helyi előzmények adatvédelmi beállításainak betöltése…</value>
+  </data>
+  <data name="HistoryRetentionMaximum" xml:space="preserve">
+    <value>Maximum · 1 000 / 365 nap</value>
+  </data>
+  <data name="HistoryRetentionMaximumDescription" xml:space="preserve">
+    <value>Legfeljebb 1 000 bejegyzés megőrzése akár 365 napig.</value>
+  </data>
+  <data name="HistoryRetentionOffDescription" xml:space="preserve">
+    <value>Ne őrizze meg a munkamenet-metaadatokat. A meglévő előzmények törlődnek.</value>
+  </data>
+  <data name="HistoryRetentionPrivate" xml:space="preserve">
+    <value>Privát · 20 / 7 nap</value>
+  </data>
+  <data name="HistoryRetentionPrivateDescription" xml:space="preserve">
+    <value>Legfeljebb 20 bejegyzés megőrzése akár 7 napig.</value>
+  </data>
+  <data name="HistoryRetentionSaveCanceled" xml:space="preserve">
+    <value>A legutóbbi munkamenetek megőrzési beállításainak mentése megszakítva.</value>
+  </data>
+  <data name="HistoryRetentionSaveFailed" xml:space="preserve">
+    <value>Az Asura nem tudta menteni az előzmények adatvédelmi beállításait. Próbálja újra.</value>
+  </data>
+  <data name="HistoryRetentionSaved" xml:space="preserve">
+    <value>Az előzmények adatvédelmi beállításai mentve.</value>
+  </data>
+  <data name="HistoryRetentionSavedPruned" xml:space="preserve">
+    <value>Az előzmények adatvédelmi beállításai mentve; {count, plural, one {# megőrzött bejegyzés} other {# megőrzött bejegyzés}} eltávolítva.</value>
+  </data>
+  <data name="HistoryRetentionSettingsUnavailable" xml:space="preserve">
+    <value>A legutóbbi munkamenetek megőrzési beállításai nem érhetők el.</value>
+  </data>
+  <data name="HistoryRetentionStandard" xml:space="preserve">
+    <value>Normál · 100 / 30 nap</value>
+  </data>
+  <data name="HistoryRetentionStandardDescription" xml:space="preserve">
+    <value>Legfeljebb 100 bejegyzés megőrzése akár 30 napig.</value>
+  </data>
+  <data name="HistoryRetentionSummary" xml:space="preserve">
+    <value>Helyi metaadat-megőrzés: legfeljebb {entries, number} bejegyzés {days} napig.</value>
+  </data>
+  <data name="HistoryRetentionUnavailable" xml:space="preserve">
+    <value>Az előzmények adatvédelmi beállításai nem érhetők el ({code}).</value>
+  </data>
+  <data name="HistorySaveListFailed" xml:space="preserve">
+    <value>Az Asura nem tudta menteni a legutóbbi munkamenetek listáját. {reason}</value>
+  </data>
+  <data name="HistorySearchNoMatch" xml:space="preserve">
+    <value>Egyetlen megőrzött munkamenet sem egyezik a következővel: „{query}”.</value>
+  </data>
+  <data name="HistorySourceConnection" xml:space="preserve">
+    <value>Kapcsolat</value>
+  </data>
+  <data name="HistorySourceScreen" xml:space="preserve">
+    <value>Képernyő</value>
+  </data>
+  <data name="HistorySourceWorkspace" xml:space="preserve">
+    <value>Munkaterület</value>
+  </data>
+  <data name="HistoryStatusDisabled" xml:space="preserve">
+    <value>A munkamenet-előzmények le vannak tiltva a helyi adatvédelmi beállításokban.</value>
+  </data>
+  <data name="HistoryStatusEmpty" xml:space="preserve">
+    <value>A megnyitott munkamenetek itt jelennek meg a terminál tartalmának és parancsainak tárolása nélkül.</value>
+  </data>
+  <data name="HistoryStatusListed" xml:space="preserve">
+    <value>A legutóbbi munkamenetek csak neveket, időpontokat és hasonló adatokat őriznek meg. A terminálparancsok és a kimenetek nem kerülnek tárolásra.</value>
+  </data>
+  <data name="HistoryTemporarilyUnavailable" xml:space="preserve">
+    <value>A legutóbbi munkamenetek metaadatai ideiglenesen nem érhetők el ({code}).</value>
+  </data>
+  <data name="HistoryUnavailable" xml:space="preserve">
+    <value>A legutóbbi munkamenetek metaadatai nem érhetők el ({code}).</value>
+  </data>
+  <data name="HostRefusedCanceled" xml:space="preserve">
+    <value>Meg lett szakítva.</value>
+  </data>
+  <data name="HostRefusedChangedMeanwhile" xml:space="preserve">
+    <value>A munkaterület módosult, miközben az Asura dolgozott rajta. Próbálja újra.</value>
+  </data>
+  <data name="HostRefusedDeadline" xml:space="preserve">
+    <value>Nem fejeződött be időben. Próbálja újra.</value>
+  </data>
+  <data name="HostRefusedInUse" xml:space="preserve">
+    <value>Valami más használja a munkaterületnek ezt a részét. Próbálja újra egy pillanat múlva.</value>
+  </data>
+  <data name="HostRefusedNoLongerOpen" xml:space="preserve">
+    <value>A munkaterület egy része már nincs megnyitva. Ellenőrizze, mi van megnyitva, majd próbálja újra.</value>
+  </data>
+  <data name="HostRefusedUnsupported" xml:space="preserve">
+    <value>A munkaterület nem tudja végrehajtani ezt a módosítást.</value>
+  </data>
+  <data name="ImageFitName" xml:space="preserve">
+    <value>Kép illesztése az előnézeti területhez</value>
+  </data>
+  <data name="ImageFitTooltip" xml:space="preserve">
+    <value>Illesztés az előnézeti területhez</value>
+  </data>
+  <data name="ImageRotateLeft" xml:space="preserve">
+    <value>Forgatás balra</value>
+  </data>
+  <data name="ImageRotateRight" xml:space="preserve">
+    <value>Forgatás jobbra</value>
+  </data>
+  <data name="ImageZoomIn" xml:space="preserve">
+    <value>Nagyítás</value>
+  </data>
+  <data name="ImageZoomOut" xml:space="preserve">
+    <value>Kicsinyítés</value>
+  </data>
+  <data name="KeySequenceSendFailed" xml:space="preserve">
+    <value>Az Asura nem tudta elküldeni ezt a billentyűparancsot a panelnek. Próbálja újra.</value>
+  </data>
+  <data name="KeySequenceStatusName" xml:space="preserve">
+    <value>Alkalmazás billentyűsorozatának állapota</value>
+  </data>
+  <data name="KeySequenceUnbound" xml:space="preserve">
+    <value>Ez a billentyű nincs hozzárendelve az alkalmazás előtagja után.</value>
+  </data>
+  <data name="KeySequenceWaiting" xml:space="preserve">
+    <value>{prefix} — parancsra vár · {profile}</value>
+  </data>
+  <data name="KindBadgeLocal" xml:space="preserve">
+    <value>Helyi</value>
+  </data>
+  <data name="KindBadgeNewPanel" xml:space="preserve">
+    <value>Új panel</value>
+  </data>
+  <data name="KubernetesDiscardMessage" xml:space="preserve">
+    <value>{count, plural, one {# Kubernetes-panel nem mentett manifeszt-módosításai elvesznek.} other {# Kubernetes-panel nem mentett manifeszt-módosításai elvesznek.}}</value>
+  </data>
+  <data name="KubernetesDiscardTitle" xml:space="preserve">
+    <value>Elveti a Kubernetes-manifeszt módosításait?</value>
+  </data>
+  <data name="LauncherAddConnection" xml:space="preserve">
+    <value>Kapcsolat hozzáadása…</value>
+  </data>
+  <data name="LauncherCloseName" xml:space="preserve">
+    <value>Új lap vagy munkamenet-indító bezárása</value>
+  </data>
+  <data name="LauncherCloseTooltip" xml:space="preserve">
+    <value>Indító bezárása</value>
+  </data>
+  <data name="LauncherDefaultTerminal" xml:space="preserve">
+    <value>Alapértelmezett terminál</value>
+  </data>
+  <data name="LauncherGettingStartedName" xml:space="preserve">
+    <value>Kezdeti lépések</value>
+  </data>
+  <data name="LauncherGettingStartedStatusName" xml:space="preserve">
+    <value>Kezdeti lépések állapota</value>
+  </data>
+  <data name="LauncherHistoryFilterHelp" xml:space="preserve">
+    <value>Címre, forrásra, típusra, eredményre vagy munkamenet-azonosítóra keres.</value>
+  </data>
+  <data name="LauncherHistoryFilterName" xml:space="preserve">
+    <value>Munkamenet-előzmények szűrése</value>
+  </data>
+  <data name="LauncherHistoryFilterTooltip" xml:space="preserve">
+    <value>Szűrés cím, forrás, típus, eredmény vagy munkamenet-azonosító alapján</value>
+  </data>
+  <data name="LauncherHistoryFilterWatermark" xml:space="preserve">
+    <value>Előzmények szűrése</value>
+  </data>
+  <data name="LauncherLayoutDesigner" xml:space="preserve">
+    <value>Elrendezéstervező…</value>
+  </data>
+  <data name="LauncherManageConnections" xml:space="preserve">
+    <value>Kapcsolatok kezelése…</value>
+  </data>
+  <data name="LauncherNoHistoryResults" xml:space="preserve">
+    <value>Nincsenek előzménytalálatok</value>
+  </data>
+  <data name="LauncherNoSavedWorkspaces" xml:space="preserve">
+    <value>Még nincsenek mentett munkaterületek.</value>
+  </data>
+  <data name="LauncherOpenSavedScreenName" xml:space="preserve">
+    <value>A(z) {name} mentett képernyő megnyitása lapon</value>
+  </data>
+  <data name="LauncherReopenSessionName" xml:space="preserve">
+    <value>A(z) {title} munkamenet újranyitása</value>
+  </data>
+  <data name="LauncherSavedConnectionsHeading" xml:space="preserve">
+    <value>Mentett kapcsolatok</value>
+  </data>
+  <data name="LauncherSavedScreensHeading" xml:space="preserve">
+    <value>Mentett képernyők</value>
+  </data>
+  <data name="LauncherSavedWorkspacesName" xml:space="preserve">
+    <value>Mentett munkaterületek</value>
+  </data>
+  <data name="LauncherSearchName" xml:space="preserve">
+    <value>Parancsok, kapcsolatok, képernyők, munkaterületek és munkamenet-előzmények keresése</value>
+  </data>
+  <data name="LauncherSearchPrompt" xml:space="preserve">
+    <value>Keresés…</value>
+  </data>
+  <data name="LauncherSecurePasswordStorage" xml:space="preserve">
+    <value>Biztonságos jelszótárolás</value>
+  </data>
+  <data name="LauncherSetupCheckFailed" xml:space="preserve">
+    <value>A beállítás ellenőrzése sikertelen</value>
+  </data>
+  <data name="LauncherStartSomethingNew" xml:space="preserve">
+    <value>Valami új indítása</value>
+  </data>
+  <data name="LauncherWorkspacesHeading" xml:space="preserve">
+    <value>Munkaterületek</value>
+  </data>
+  <data name="LockBiometricReason" xml:space="preserve">
+    <value>az Asura feloldása</value>
+  </data>
+  <data name="LockEnrollAction" xml:space="preserve">
+    <value>Titkosított széf létrehozása</value>
+  </data>
+  <data name="LockEnrollHeading" xml:space="preserve">
+    <value>Helyi széf védelme</value>
+  </data>
+  <data name="LockEnrollPrompt" xml:space="preserve">
+    <value>Az Asura nem érte el a következőt: {store}. Válasszon egy legalább {length, number} karakteres jelmondatot a munkaterület hitelesítő adatainak titkosításához. Ha elveszíti, az adatok nem állíthatók helyre.</value>
+  </data>
+  <data name="LockHeading" xml:space="preserve">
+    <value>Az Asura zárolva van</value>
+  </data>
+  <data name="LockPassphraseLabel" xml:space="preserve">
+    <value>Széf jelmondata</value>
+  </data>
+  <data name="LockPassphraseMismatch" xml:space="preserve">
+    <value>A jelmondatok nem egyeznek.</value>
+  </data>
+  <data name="LockPassphrasePrompt" xml:space="preserve">
+    <value>Adja meg a jelmondatot a helyi széf feloldásához.</value>
+  </data>
+  <data name="LockPinLabel" xml:space="preserve">
+    <value>Feloldási PIN-kód</value>
+  </data>
+  <data name="LockPinMismatch" xml:space="preserve">
+    <value>A két megadott PIN-kód nem egyezik.</value>
+  </data>
+  <data name="LockPinPrompt" xml:space="preserve">
+    <value>A folytatáshoz adja meg a PIN-kódját.</value>
+  </data>
+  <data name="LockPinRefused" xml:space="preserve">
+    <value>Ezt a PIN-kódot nem fogadta el a rendszer.</value>
+  </data>
+  <data name="LockRepeatPassphraseName" xml:space="preserve">
+    <value>Széf jelmondatának megismétlése</value>
+  </data>
+  <data name="LockRepeatPassphraseWatermark" xml:space="preserve">
+    <value>Jelmondat megismétlése</value>
+  </data>
+  <data name="LockRetryWait" xml:space="preserve">
+    <value>Várjon {seconds, number} mp-et a következő próbálkozás előtt.</value>
+  </data>
+  <data name="LockTimeoutFifteenMinutes" xml:space="preserve">
+    <value>15 perc után</value>
+  </data>
+  <data name="LockTimeoutFiveMinutes" xml:space="preserve">
+    <value>5 perc után</value>
+  </data>
+  <data name="LockTimeoutNever" xml:space="preserve">
+    <value>Soha</value>
+  </data>
+  <data name="LockTimeoutOneHour" xml:space="preserve">
+    <value>1 óra után</value>
+  </data>
+  <data name="LockTimeoutOneMinute" xml:space="preserve">
+    <value>1 perc után</value>
+  </data>
+  <data name="LockUnlockAction" xml:space="preserve">
+    <value>Feloldás</value>
+  </data>
+  <data name="LockUnlockBiometricsName" xml:space="preserve">
+    <value>Feloldás biometriával</value>
+  </data>
+  <data name="LockUnlockName" xml:space="preserve">
+    <value>Az Asura feloldása</value>
+  </data>
+  <data name="LockUnlockWith" xml:space="preserve">
+    <value>Feloldás ezzel: {method}</value>
+  </data>
+  <data name="LockVaultFileFailed" xml:space="preserve">
+    <value>Az Asura nem tudta megnyitni vagy menteni a széfet. Ellenőrizze a profilfájlokat, majd próbálja újra.</value>
+  </data>
+  <data name="LockedDiscardMessage" xml:space="preserve">
+    <value>A nem mentett módosítások elvesznek.</value>
+  </data>
+  <data name="LockedDiscardTitle" xml:space="preserve">
+    <value>Elveti a nem mentett módosításokat?</value>
+  </data>
+  <data name="LockedErrorHidden" xml:space="preserve">
+    <value>Oldja fel az Asurát a részletek megtekintéséhez.</value>
+  </data>
+  <data name="MainAgentChooseModels" xml:space="preserve">
+    <value>Válassza ki az ügynök által használt modelleket az AI-beállításokban, majd küldje el újra.</value>
+  </data>
+  <data name="MainAgentFinishedBody" xml:space="preserve">
+    <value>A(z) „{workspace}” munkaterületen futó ügynök befejezte a futtatást, és készen áll az ellenőrzésre.</value>
+  </data>
+  <data name="MainAgentFinishedTitle" xml:space="preserve">
+    <value>Az ügynök végzett</value>
+  </data>
+  <data name="MainAgentMixedPolicies" xml:space="preserve">
+    <value>Az itt megnyitott lapok egy része egy mentett képernyő saját ügynökszabályzatát követi, más része pedig az AI-beállításokat, ezért az ügynök nem tud egyszerre dolgozni rajtuk. Zárja be azokat a lapokat, amelyeken nincs rá szükség, vagy adjon azonos ügynökszabályzatot a mentett képernyőiknek.</value>
+  </data>
+  <data name="MainAgentNoTabs" xml:space="preserve">
+    <value>Nincs nyitva olyan lap, amelyben az ügynök dolgozhatna. Nyisson meg egy lapot, majd küldje el újra.</value>
+  </data>
+  <data name="MainAgentPanelPinTip" xml:space="preserve">
+    <value>Rögzítés a munkaterület elrendezéséhez</value>
+  </data>
+  <data name="MainAgentPanelUnpinTip" xml:space="preserve">
+    <value>Rögzítés feloldása — lebegtetés a munkaterület felett</value>
+  </data>
+  <data name="MainAgentPanelsClosed" xml:space="preserve">
+    <value>Néhány panel, amelyben az ügynöknek dolgoznia kellett volna, bezárult. Válassza ki, hol dolgozzon, majd küldje el újra.</value>
+  </data>
+  <data name="MainAgentPoliciesConflict" xml:space="preserve">
+    <value>Az itt megnyitott mentett képernyők ügynökszabályzatai nem vonhatók össze. Zárja be azokat a lapokat, amelyeken nincs szükség az ügynökre, vagy módosítsa a mentett képernyőik ügynökszabályzatát.</value>
+  </data>
+  <data name="MainAgentPolicyModelsDiffer" xml:space="preserve">
+    <value>Az itt lévő lapok olyan mentett képernyőkből származnak, amelyek ügynökszabályzatai eltérő AI-szolgáltatókat vagy modelleket használnak. Zárja be azokat a lapokat, amelyeken nincs szükség az ügynökre, vagy válassza ki ugyanazt a szolgáltatót és modellt ezekhez a mentett képernyőkhöz.</value>
+  </data>
+  <data name="MainAgentRunFailedBody" xml:space="preserve">
+    <value>A(z) „{workspace}” munkaterületen futó ügynök hibával leállt. Nyissa meg az ügynökpanelt a hiba okának megtekintéséhez.</value>
+  </data>
+  <data name="MainAgentRunFailedTitle" xml:space="preserve">
+    <value>Az ügynök futtatása sikertelen</value>
+  </data>
+  <data name="MainAgentRunning" xml:space="preserve">
+    <value>Fut</value>
+  </data>
+  <data name="MainAgentScreenAllowBeforeSending" xml:space="preserve">
+    <value>Küldés előtt nyissa meg a mentett képernyőt egy lapon, ellenőrizze, majd engedélyezze az ügynök számára a használatát.</value>
+  </data>
+  <data name="MainAgentScreenAllowed" xml:space="preserve">
+    <value>Az ügynök használhatja a(z) „{tab}” lapot ({panels}). A mentett képernyő későbbi módosításai nem változtatják meg, melyik lapot használja az ügynök.</value>
+  </data>
+  <data name="MainAgentScreenChanged" xml:space="preserve">
+    <value>A mentett képernyő megváltozott vagy el lett távolítva. Válassza ki újra, majd ellenőrizze.</value>
+  </data>
+  <data name="MainAgentScreenChangedBeforeOpening" xml:space="preserve">
+    <value>A mentett képernyő megváltozott vagy el lett távolítva. Válassza ki újra, mielőtt lapon megnyitná.</value>
+  </data>
+  <data name="MainAgentScreenMismatch" xml:space="preserve">
+    <value>Az új lap már nem egyezik a mentett képernyővel, így az ügynöknek nincs hozzáférése. Válassza ki újra a mentett képernyőt.</value>
+  </data>
+  <data name="MainAgentScreenNoAccess" xml:space="preserve">
+    <value>A mentett képernyő kiválasztása nem ad hozzáférést az ügynöknek. Nyissa meg egy lapon, ellenőrizze a lapot, majd engedélyezze az ügynök számára a használatát.</value>
+  </data>
+  <data name="MainAgentScreenOpenCanceled" xml:space="preserve">
+    <value>A mentett képernyő megnyitása megszakítva. Az ügynöknek nincs hozzáférése.</value>
+  </data>
+  <data name="MainAgentScreenOpenFailed" xml:space="preserve">
+    <value>Az Asura nem tudta megnyitni a mentett képernyőt egy lapon, így az ügynöknek nincs hozzáférése. Próbálja újra.</value>
+  </data>
+  <data name="MainAgentScreenOpenFailedWithReason" xml:space="preserve">
+    <value>Az Asura nem tudta megnyitni a mentett képernyőt egy lapon, így az ügynöknek nincs hozzáférése. {reason}</value>
+  </data>
+  <data name="MainAgentScreenOpenFirst" xml:space="preserve">
+    <value>Nyissa meg a mentett képernyőt egy lapon, mielőtt engedélyezné a használatát az ügynök számára.</value>
+  </data>
+  <data name="MainAgentScreenOpened" xml:space="preserve">
+    <value>Megnyitva: „{tab}” ({panels}). Ellenőrizze a lapot, majd engedélyezze az ügynök számára a használatát.</value>
+  </data>
+  <data name="MainAgentScreenOpening" xml:space="preserve">
+    <value>A(z) „{screen}” megnyitása új lapon. Az ügynöknek még nincs hozzáférése.</value>
+  </data>
+  <data name="MainAgentScreenSelected" xml:space="preserve">
+    <value>Kiválasztva: „{screen}”. Az ügynöknek még nincs hozzáférése. Nyissa meg egy lapon, ellenőrizze a lapot, majd engedélyezze a használatát az ügynök számára.</value>
+  </data>
+  <data name="MainAgentScreenTabClosed" xml:space="preserve">
+    <value>A lap, amelynek használata engedélyezve volt az ügynök számára, már nincs nyitva. Nyissa meg újra a mentett képernyőt, és ellenőrizze.</value>
+  </data>
+  <data name="MainAgentScreenTabNotVisible" xml:space="preserve">
+    <value>Az ellenőrzött lap már nem a látható lap. Térjen vissza rá, vagy nyissa meg újra a mentett képernyőt.</value>
+  </data>
+  <data name="MainAgentScreenUnavailable" xml:space="preserve">
+    <value>Ez a mentett képernyő már nem érhető el. Válasszon másikat.</value>
+  </data>
+  <data name="MainAgentTabClosed" xml:space="preserve">
+    <value>A lap, amelyben az ügynöknek dolgoznia kellett volna, bezárult. Válassza ki, hol dolgozzon, majd küldje el újra.</value>
+  </data>
+  <data name="MainAgentWaitingForAnswer" xml:space="preserve">
+    <value>Válaszra vár</value>
+  </data>
+  <data name="MainAgentWaitingForApproval" xml:space="preserve">
+    <value>Jóváhagyásra vár</value>
+  </data>
+  <data name="MainAgentWaitingForPermission" xml:space="preserve">
+    <value>Rendszerengedélyre vár</value>
+  </data>
+  <data name="MainAgentWorkingInPanel" xml:space="preserve">
+    <value>AI-ügynök dolgozik ebben a panelben</value>
+  </data>
+  <data name="MainAppearanceAppPreviewActive" xml:space="preserve">
+    <value>Az alkalmazás megjelenésének előnézete aktív.</value>
+  </data>
+  <data name="MainAppearanceAppRestored" xml:space="preserve">
+    <value>Az alkalmazás mentett megjelenése visszaállítva.</value>
+  </data>
+  <data name="MainAppearanceAppSaved" xml:space="preserve">
+    <value>Az alkalmazás megjelenése mentve.</value>
+  </data>
+  <data name="MainAppearanceAppSavedAutomatically" xml:space="preserve">
+    <value>Az alkalmazás megjelenése automatikusan mentve.</value>
+  </data>
+  <data name="MainAppearancePreviewIntro" xml:space="preserve">
+    <value>Tekintse meg a módosítások előnézetét, majd szakaszokra bontva alkalmazza vagy vonja vissza őket.</value>
+  </data>
+  <data name="MainAppearanceSavesAutomatically" xml:space="preserve">
+    <value>A megjelenés mentése automatikus.</value>
+  </data>
+  <data name="MainAppearanceTerminalPreviewActive" xml:space="preserve">
+    <value>A terminál megjelenésének előnézete aktív.</value>
+  </data>
+  <data name="MainAppearanceTerminalRestored" xml:space="preserve">
+    <value>A terminál mentett megjelenése visszaállítva.</value>
+  </data>
+  <data name="MainBrowserConnectionNotInCatalog" xml:space="preserve">
+    <value>A böngészőkapcsolat már nem szerepel a katalógusban. Javítsa ki a mentett képernyőt egy helyi vagy SSH-kapcsolattal.</value>
+  </data>
+  <data name="MainBrowserEngineMissing" xml:space="preserve">
+    <value>Az Asura ezen buildje nem tartalmazza a böngészőmotort. Böngészőpanelek hozzáadásához telepítse a teljes buildet.</value>
+  </data>
+  <data name="MainBrowserLinkFailed" xml:space="preserve">
+    <value>A böngésző nem tudta megnyitni a hivatkozást. Próbálja meg újra megnyitni.</value>
+  </data>
+  <data name="MainBrowserNeedsLocalOrSsh" xml:space="preserve">
+    <value>A böngésző csak helyi vagy SSH-kapcsolatot használhat.</value>
+  </data>
+  <data name="MainBrowserNeedsTab" xml:space="preserve">
+    <value>Először nyisson meg egy lapot, majd adjon hozzá egy böngészőpanelt.</value>
+  </data>
+  <data name="MainBrowserRouteGone" xml:space="preserve">
+    <value>Az oldal által használt böngészőútvonal már nem érhető el.</value>
+  </data>
+  <data name="MainBrowserRouteNotLocalOrSsh" xml:space="preserve">
+    <value>Ez a böngészőútvonal nem helyi és nem SSH-kapcsolat.</value>
+  </data>
+  <data name="MainBrowserStartFailedReopen" xml:space="preserve">
+    <value>A böngésző nem tudott elindulni. Zárja be a panelt, majd nyissa meg újra.</value>
+  </data>
+  <data name="MainBrowserStartFailedRestart" xml:space="preserve">
+    <value>A böngésző nem tudott elindulni. Indítsa újra az Asurát, majd próbálja újra.</value>
+  </data>
+  <data name="MainBrowserTitle" xml:space="preserve">
+    <value>Böngésző</value>
+  </data>
+  <data name="MainBrowserUnavailable" xml:space="preserve">
+    <value>A beágyazott böngésző nem érhető el ebben a buildben.</value>
+  </data>
+  <data name="MainBuildLacksDatabase" xml:space="preserve">
+    <value>Az Asura ezen buildje nem tartalmazza az adatbázis-illesztőprogramokat.</value>
+  </data>
+  <data name="MainBuildLacksDocker" xml:space="preserve">
+    <value>Az Asura ezen buildje nem tartalmaz Docker-támogatást.</value>
+  </data>
+  <data name="MainBuildLacksGit" xml:space="preserve">
+    <value>Az Asura ezen buildje nem tartalmaz Git-támogatást.</value>
+  </data>
+  <data name="MainChooseDatabaseConnection" xml:space="preserve">
+    <value>Válasszon egy adatbázis-kapcsolatot a panelválasztóból.</value>
+  </data>
+  <data name="MainChooseIsolatedWorkspace" xml:space="preserve">
+    <value>Válasszon egy mentett elkülönített munkaterületet a környezetének újbóli létrehozásához.</value>
+  </data>
+  <data name="MainCloseEditorBeforeSavedTab" xml:space="preserve">
+    <value>Zárja be az aktuális szerkesztőt, mielőtt mentett lapot adna hozzá.</value>
+  </data>
+  <data name="MainCloseOverlayBeforeChangingTabs" xml:space="preserve">
+    <value>Zárja be az aktuális átfedő nézetet a lapváltás előtt.</value>
+  </data>
+  <data name="MainCloseOverlayBeforeCreatingTab" xml:space="preserve">
+    <value>Zárja be az aktuális átfedő nézetet új lap létrehozása előtt.</value>
+  </data>
+  <data name="MainCloseOverlayBeforeTerminalTab" xml:space="preserve">
+    <value>Zárja be az aktuális átfedő nézetet terminállap létrehozása előtt.</value>
+  </data>
+  <data name="MainCommandNotAvailableHere" xml:space="preserve">
+    <value>Itt nem érhető el</value>
+  </data>
+  <data name="MainCommandPaletteAction" xml:space="preserve">
+    <value>{shortcut}  Keresés</value>
+  </data>
+  <data name="MainCommandPaletteSettingsAction" xml:space="preserve">
+    <value>{shortcut}  Keresés és parancsok</value>
+  </data>
+  <data name="MainConfiguredRoot" xml:space="preserve">
+    <value>Beállított gyökérmappa</value>
+  </data>
+  <data name="MainConnectionCannotOpenPanel" xml:space="preserve">
+    <value>A(z) „{connection}” kapcsolat nem tudja megnyitni a következőt: {panel}. Válasszon másik kapcsolatot.</value>
+  </data>
+  <data name="MainConnectionCantOpenFiles" xml:space="preserve">
+    <value>Ez a kapcsolat nem tud Fájlok panelt megnyitni. Válasszon egy fájlkapcsolatot a panelválasztóból.</value>
+  </data>
+  <data name="MainConnectionMissing" xml:space="preserve">
+    <value>Ez a kapcsolat már nem létezik.</value>
+  </data>
+  <data name="MainConnectionStillStarting" xml:space="preserve">
+    <value>A kapcsolat még indul.</value>
+  </data>
+  <data name="MainConnectionUnavailableOnPlatform" xml:space="preserve">
+    <value>Ez a kapcsolat nem érhető el ezen a platformon.</value>
+  </data>
+  <data name="MainDatabaseConnectionMissing" xml:space="preserve">
+    <value>Ez az adatbázis-kapcsolat már nem létezik.</value>
+  </data>
+  <data name="MainDatabaseDriversUnavailable" xml:space="preserve">
+    <value>Az adatbázis-illesztőprogramok nem érhetők el ebben a buildben.</value>
+  </data>
+  <data name="MainDatabaseDriversUnavailableStatus" xml:space="preserve">
+    <value>Az adatbázis-illesztőprogramok nem érhetők el ebben a buildben</value>
+  </data>
+  <data name="MainDatabasePanelChangedBeforeSwitch" xml:space="preserve">
+    <value>Az adatbázispanel megváltozott, mielőtt a kapcsolata átváltható lett volna.</value>
+  </data>
+  <data name="MainDatabasePanelClosed" xml:space="preserve">
+    <value>Ez az adatbázispanel már nincs megnyitva.</value>
+  </data>
+  <data name="MainDatabaseTitle" xml:space="preserve">
+    <value>Adatbázis</value>
+  </data>
+  <data name="MainDefaultLocalShell" xml:space="preserve">
+    <value>Alapértelmezett helyi shell</value>
+  </data>
+  <data name="MainDefinitionBundleIntro" xml:space="preserve">
+    <value>Az exportok tartalmazzák a mentett beállításokat, de a hitelesítő adatokat és a terminál tartalmát nem.</value>
+  </data>
+  <data name="MainDockerContainerDetail" xml:space="preserve">
+    <value>Konténer: {container}</value>
+  </data>
+  <data name="MainDockerNeedsLocalOrSsh" xml:space="preserve">
+    <value>A Docker-panel csak helyi vagy SSH-kapcsolatot használhat.</value>
+  </data>
+  <data name="MainDockerPanelClosed" xml:space="preserve">
+    <value>Ez a Docker-panel már nincs megnyitva.</value>
+  </data>
+  <data name="MainDockerPanelConnectionUnavailable" xml:space="preserve">
+    <value>A Docker-panel kapcsolata már nem érhető el.</value>
+  </data>
+  <data name="MainDockerPanelsNeedLocalOrSsh" xml:space="preserve">
+    <value>A Docker-panelek csak helyi vagy SSH-kapcsolatot használhatnak.</value>
+  </data>
+  <data name="MainDockerUnavailable" xml:space="preserve">
+    <value>A Docker-támogatás nem érhető el ebben a buildben.</value>
+  </data>
+  <data name="MainEnvironmentRecreateCanceled" xml:space="preserve">
+    <value>A munkaterület környezetének újbóli létrehozása megszakítva.</value>
+  </data>
+  <data name="MainEnvironmentRecreateFailed" xml:space="preserve">
+    <value>Az Asura nem tudta újra beállítani a munkaterületet. Zárja be a munkaterületet, majd nyissa meg újra.</value>
+  </data>
+  <data name="MainFileConnectionMissing" xml:space="preserve">
+    <value>Ez a fájlkapcsolat már nem létezik.</value>
+  </data>
+  <data name="MainFileConnectionNotReady" xml:space="preserve">
+    <value>Ez a fájlkapcsolat még nem áll készen.</value>
+  </data>
+  <data name="MainFileConnectionsUnavailable" xml:space="preserve">
+    <value>A fájlkapcsolatok nem érhetők el ebben a buildben</value>
+  </data>
+  <data name="MainFilesNeedWorkspaceOrConnection" xml:space="preserve">
+    <value>Először nyisson meg egy munkaterületet, vagy mentsen el egy kapcsolatot.</value>
+  </data>
+  <data name="MainFilesPanelChangedBeforeSwitch" xml:space="preserve">
+    <value>A Fájlok panel megváltozott, mielőtt a kapcsolata átváltható lett volna.</value>
+  </data>
+  <data name="MainFilesPanelClosed" xml:space="preserve">
+    <value>Ez a Fájlok panel már nincs megnyitva.</value>
+  </data>
+  <data name="MainFilesPanelNoSession" xml:space="preserve">
+    <value>Ehhez a Fájlok panelhez nem tartozik bezárható kiszolgált munkamenet.</value>
+  </data>
+  <data name="MainGitHostConnectionMissing" xml:space="preserve">
+    <value>A Git-kapcsolat által használt mentett kapcsolat már nem létezik. Szerkessze a Git-kapcsolatot, és válassza ki újra az SSH-kapcsolatát.</value>
+  </data>
+  <data name="MainGitNeedsLocalOrSsh" xml:space="preserve">
+    <value>A Git-panel csak helyi vagy SSH-kapcsolatot használhat.</value>
+  </data>
+  <data name="MainGitPanelConnectionUnavailable" xml:space="preserve">
+    <value>A Git-panel kapcsolata már nem érhető el.</value>
+  </data>
+  <data name="MainGitPanelsNeedLocalOrSsh" xml:space="preserve">
+    <value>A Git-panelek csak helyi vagy SSH-kapcsolatot használhatnak.</value>
+  </data>
+  <data name="MainGitUnavailable" xml:space="preserve">
+    <value>A Git-támogatás nem érhető el ebben a buildben.</value>
+  </data>
+  <data name="MainInvalidStartupLocation" xml:space="preserve">
+    <value>Ennek a panelnek érvénytelen a kezdőhelye. Javítsa ki a mentett képernyőt a fájlszolgáltatója által támogatott hellyel.</value>
+  </data>
+  <data name="MainInvalidStartupUrl" xml:space="preserve">
+    <value>Ennek a panelnek érvénytelen a kezdő URL-je. Javítsa ki a mentett képernyőt egy teljes HTTP- vagy HTTPS-címmel.</value>
+  </data>
+  <data name="MainIsolationChangedWhileOpen" xml:space="preserve">
+    <value>A munkaterület-elkülönítés módosult, miközben ez a munkaterület nyitva volt. Zárja be, majd nyissa meg újra az új elkülönítési beállítás alkalmazásához.</value>
+  </data>
+  <data name="MainIsolationChangedWhileOpening" xml:space="preserve">
+    <value>A munkaterület-elkülönítés vagy a gazdagép-csatolások módosultak a munkaterület megnyitása közben. Nyissa meg újra a mentett konfiguráció használatához.</value>
+  </data>
+  <data name="MainIsolationChangedWhileRecovering" xml:space="preserve">
+    <value>A munkaterület-elkülönítés vagy a gazdagép-csatolások módosultak a helyreállítás előkészítése közben. Vesse el a helyreállítási pillanatképet, vagy állítsa vissza újra a mentett konfigurációval.</value>
+  </data>
+  <data name="MainIsolationChangedWhileRestoring" xml:space="preserve">
+    <value>A munkaterület-elkülönítés vagy a gazdagép-csatolások módosultak a munkaterület visszaállítása közben. Állítsa vissza újra a mentett konfiguráció használatához.</value>
+  </data>
+  <data name="MainIsolationRestartFailed" xml:space="preserve">
+    <value>Az Asura nem tudta újraindítani a munkaterületet az új elkülönítési beállítások alkalmazásához. Zárja be a munkaterületet, majd nyissa meg újra.</value>
+  </data>
+  <data name="MainIsolationServicesUnavailable" xml:space="preserve">
+    <value>A munkaterület-elkülönítési szolgáltatások nem érhetők el az alkalmazás ezen buildjében. Nem indult folyamat a gazdagépen.</value>
+  </data>
+  <data name="MainIsolationUnavailableOnHost" xml:space="preserve">
+    <value>A munkaterület-elkülönítés nem érhető el ezen a gazdagépen.</value>
+  </data>
+  <data name="MainLauncherShortcutSummary" xml:space="preserve">
+    <value>{workspaces} munkaterületek   {settings} beállítások   {search} keresés</value>
+  </data>
+  <data name="MainLayoutSaveFailed" xml:space="preserve">
+    <value>Az Asura nem tudta menteni a munkaterület elrendezését. Próbálja újra.</value>
+  </data>
+  <data name="MainLocalConnectionMissing" xml:space="preserve">
+    <value>A helyi kapcsolat már nem létezik.</value>
+  </data>
+  <data name="MainLocalSystemWorkspaceName" xml:space="preserve">
+    <value>Helyi rendszer</value>
+  </data>
+  <data name="MainMcpAddMissingCredentials" xml:space="preserve">
+    <value>{count, plural, one {Adja hozzá a hiányzó hitelesítő adatot.} other {Adjon hozzá # hiányzó hitelesítő adatot.}}</value>
+  </data>
+  <data name="MainMcpChangedBeforeTest" xml:space="preserve">
+    <value>Az MCP-szerver módosult, mielőtt a teszt elindulhatott volna.</value>
+  </data>
+  <data name="MainMcpChooseTool" xml:space="preserve">
+    <value>Válasszon ki legalább egy eszközt a szerver engedélyezése előtt.</value>
+  </data>
+  <data name="MainMcpCleanupUncertain" xml:space="preserve">
+    <value>Bizonytalan leállítás</value>
+  </data>
+  <data name="MainMcpCleanupUncertainDetail" xml:space="preserve">
+    <value>Egy korábbi MCP-folyamat még mindig futhat. Indítsa újra az Asurát, mielőtt újra próbálkozna.</value>
+  </data>
+  <data name="MainMcpCredentialMissing" xml:space="preserve">
+    <value>Hiányzó hitelesítő adat</value>
+  </data>
+  <data name="MainMcpDegraded" xml:space="preserve">
+    <value>Csökkentett működés</value>
+  </data>
+  <data name="MainMcpEnabledForRuns" xml:space="preserve">
+    <value>Engedélyezve új futtatásokhoz</value>
+  </data>
+  <data name="MainMcpFailed" xml:space="preserve">
+    <value>Sikertelen</value>
+  </data>
+  <data name="MainMcpHealthy" xml:space="preserve">
+    <value>Egészséges</value>
+  </data>
+  <data name="MainMcpLastTestPassed" xml:space="preserve">
+    <value>Az utolsó teszt sikeres</value>
+  </data>
+  <data name="MainMcpNoTools" xml:space="preserve">
+    <value>Nincs engedélyezett eszköz</value>
+  </data>
+  <data name="MainMcpReady" xml:space="preserve">
+    <value>Kész.</value>
+  </data>
+  <data name="MainMcpReviewSettings" xml:space="preserve">
+    <value>Ellenőrizze a szerver beállításait a tesztelés vagy a bekapcsolás előtt.</value>
+  </data>
+  <data name="MainMcpStarting" xml:space="preserve">
+    <value>Indul</value>
+  </data>
+  <data name="MainMcpStopped" xml:space="preserve">
+    <value>Leállítva</value>
+  </data>
+  <data name="MainMcpTestCanceled" xml:space="preserve">
+    <value>Az MCP-szerver tesztelése megszakítva.</value>
+  </data>
+  <data name="MainMcpTestFailed" xml:space="preserve">
+    <value>Az Asura nem tudta befejezni az MCP-szerver tesztelését. Próbálja újra.</value>
+  </data>
+  <data name="MainMcpTestMismatch" xml:space="preserve">
+    <value>A teszt eredménye nem egyezik a mentett szerverbeállításokkal.</value>
+  </data>
+  <data name="MainMcpTestOnly" xml:space="preserve">
+    <value>Tesztelheti ezt a szervert, de az ügynök nem használhatja.</value>
+  </data>
+  <data name="MainMcpTestPassedDetail" xml:space="preserve">
+    <value>Tesztelve: {completed}. Találat: {discovered}; {enabled}</value>
+  </data>
+  <data name="MainMcpTestPassedDetailNoTools" xml:space="preserve">
+    <value>Tesztelve: {completed}. Találat: {discovered}; {enabled} Nincs engedélyezett eszköz az ügynökfuttatásokhoz.</value>
+  </data>
+  <data name="MainMcpTestUnavailable" xml:space="preserve">
+    <value>A teszt nem érhető el</value>
+  </data>
+  <data name="MainMcpTesting" xml:space="preserve">
+    <value>Tesztelés</value>
+  </data>
+  <data name="MainMcpTestingDetail" xml:space="preserve">
+    <value>A kapcsolat tesztelése és az eszközeinek betöltése…</value>
+  </data>
+  <data name="MainMcpTrustedDisabled" xml:space="preserve">
+    <value>Megbízható · futtatásokhoz letiltva</value>
+  </data>
+  <data name="MainMcpUntrusted" xml:space="preserve">
+    <value>Nem megbízható</value>
+  </data>
+  <data name="MainMonitoredConnectionNotInCatalog" xml:space="preserve">
+    <value>A panel által figyelt kapcsolat már nem szerepel a katalógusban. Javítsa ki a mentett képernyőt egy még létező kapcsolattal, vagy távolítsa el a panelből a helyi gazdagép figyeléséhez.</value>
+  </data>
+  <data name="MainNewWorkspace" xml:space="preserve">
+    <value>Új munkaterület</value>
+  </data>
+  <data name="MainOpenDocker" xml:space="preserve">
+    <value>Docker megnyitása</value>
+  </data>
+  <data name="MainOpenFiles" xml:space="preserve">
+    <value>Fájlok megnyitása</value>
+  </data>
+  <data name="MainOpenGit" xml:space="preserve">
+    <value>Git megnyitása</value>
+  </data>
+  <data name="MainOpenKubernetes" xml:space="preserve">
+    <value>Kubernetes megnyitása</value>
+  </data>
+  <data name="MainOpenLocalWorkspaceBeforeCreatingTab" xml:space="preserve">
+    <value>Nyisson meg egy helyi kapcsolattal rendelkező munkaterületet, mielőtt lapot hozna létre.</value>
+  </data>
+  <data name="MainOpenProcesses" xml:space="preserve">
+    <value>Folyamatok megnyitása</value>
+  </data>
+  <data name="MainOpenStatistics" xml:space="preserve">
+    <value>Statisztikák megnyitása</value>
+  </data>
+  <data name="MainOpenTabBeforeAddingBrowser" xml:space="preserve">
+    <value>Nyisson meg egy munkaterületlapot, mielőtt böngészőpanelt adna hozzá.</value>
+  </data>
+  <data name="MainOpenTabBeforeAddingDatabase" xml:space="preserve">
+    <value>Nyisson meg egy munkaterületlapot, mielőtt adatbázispanelt adna hozzá.</value>
+  </data>
+  <data name="MainOpenTabBeforeAddingDocker" xml:space="preserve">
+    <value>Nyisson meg egy munkaterületlapot, mielőtt Docker-panelt adna hozzá.</value>
+  </data>
+  <data name="MainOpenTabBeforeAddingFiles" xml:space="preserve">
+    <value>Nyisson meg egy munkaterületlapot, mielőtt Fájlok panelt adna hozzá.</value>
+  </data>
+  <data name="MainOpenTabBeforeAddingGit" xml:space="preserve">
+    <value>Nyisson meg egy munkaterületlapot, mielőtt Git-panelt adna hozzá.</value>
+  </data>
+  <data name="MainOpenTabBeforeAddingPanel" xml:space="preserve">
+    <value>Nyisson meg egy munkaterületlapot, mielőtt panelt adna hozzá.</value>
+  </data>
+  <data name="MainOpenTabBeforeAddingProcesses" xml:space="preserve">
+    <value>Nyisson meg egy munkaterületlapot, mielőtt Folyamatok panelt adna hozzá.</value>
+  </data>
+  <data name="MainOpenTabBeforeAddingStatistics" xml:space="preserve">
+    <value>Nyisson meg egy munkaterületlapot, mielőtt Statisztikák panelt adna hozzá.</value>
+  </data>
+  <data name="MainOpenTabBeforeSplittingPanel" xml:space="preserve">
+    <value>Nyisson meg egy munkaterületlapot, mielőtt felosztana egy panelt.</value>
+  </data>
+  <data name="MainOpenTerminal" xml:space="preserve">
+    <value>Terminál megnyitása</value>
+  </data>
+  <data name="MainOpenWorkspaceBeforeAddingPanel" xml:space="preserve">
+    <value>Nyisson meg egy munkaterületet, mielőtt panelt adna hozzá.</value>
+  </data>
+  <data name="MainOpenWorkspaceBeforeConnectionTab" xml:space="preserve">
+    <value>Nyisson meg egy munkaterületet, mielőtt mentett kapcsolatot adna hozzá lapként.</value>
+  </data>
+  <data name="MainOpenWorkspaceBeforeCreatingTab" xml:space="preserve">
+    <value>Nyisson meg egy munkaterületet, mielőtt lapot hozna létre.</value>
+  </data>
+  <data name="MainOpenWorkspaceBeforeDatabaseTab" xml:space="preserve">
+    <value>Nyisson meg egy munkaterületet, mielőtt adatbázislapot nyitna meg.</value>
+  </data>
+  <data name="MainOpenWorkspaceBeforeObjectPanel" xml:space="preserve">
+    <value>Nyisson meg egy munkaterületet, mielőtt objektumot nyitna meg egy panelben.</value>
+  </data>
+  <data name="MainOpenWorkspaceBeforeObjectTab" xml:space="preserve">
+    <value>Nyisson meg egy munkaterületet, mielőtt objektumot nyitna meg egy lapon.</value>
+  </data>
+  <data name="MainOpenWorkspaceBeforeScreenTab" xml:space="preserve">
+    <value>Nyisson meg egy munkaterületet, mielőtt mentett képernyőt adna hozzá lapként.</value>
+  </data>
+  <data name="MainPanelCantSwitchConnection" xml:space="preserve">
+    <value>Ez a paneltípus nem támogatja a kapcsolatváltást.</value>
+  </data>
+  <data name="MainPanelChangedBeforeSwitch" xml:space="preserve">
+    <value>A panel megváltozott, mielőtt a kapcsolata átváltható lett volna.</value>
+  </data>
+  <data name="MainPanelClosed" xml:space="preserve">
+    <value>Ez a panel már nincs megnyitva.</value>
+  </data>
+  <data name="MainPanelConnectionUnavailable" xml:space="preserve">
+    <value>Ez a panel egy olyan kapcsolatra hivatkozik, amely nem érhető el. Javítsa ki a mentett képernyőt a Beállításokban.</value>
+  </data>
+  <data name="MainPanelFallbackTitle" xml:space="preserve">
+    <value>Panel</value>
+  </data>
+  <data name="MainPanelTypeUnavailableInBuild" xml:space="preserve">
+    <value>A(z) {panel} típusú panelek nem érhetők el az Asura ezen verziójában.</value>
+  </data>
+  <data name="MainRecentKindUnsupported" xml:space="preserve">
+    <value>Az ilyen típusú legutóbbi munkamenet itt nem nyitható meg újra.</value>
+  </data>
+  <data name="MainRecentSourceUnavailable" xml:space="preserve">
+    <value>A munkamenet forrásául szolgáló munkaterület vagy képernyő már nem létezik, vagy nem érhető el ezen a számítógépen.</value>
+  </data>
+  <data name="MainRecoveredBrowserAddressInvalid" xml:space="preserve">
+    <value>A helyreállított böngészőcím érvénytelen.</value>
+  </data>
+  <data name="MainRecoveredBrowserConnectionUnavailable" xml:space="preserve">
+    <value>A helyreállított böngészőkapcsolat már nem érhető el.</value>
+  </data>
+  <data name="MainRecoveredBrowserProfileUnavailable" xml:space="preserve">
+    <value>A helyreállított böngészőprofil nem érhető el. {reason}</value>
+  </data>
+  <data name="MainRecoveredDockerUnavailable" xml:space="preserve">
+    <value>A helyreállított Docker-kapcsolat már nem érhető el.</value>
+  </data>
+  <data name="MainRecoveredGitUnavailable" xml:space="preserve">
+    <value>A helyreállított Git-kapcsolat már nem érhető el.</value>
+  </data>
+  <data name="MainRecoveredLayoutName" xml:space="preserve">
+    <value>Helyreállított futásidejű elrendezés</value>
+  </data>
+  <data name="MainRecoveredMonitorUnavailable" xml:space="preserve">
+    <value>A helyreállított megfigyelési kapcsolat már nem érhető el.</value>
+  </data>
+  <data name="MainRecoveredPanelTypeUnavailable" xml:space="preserve">
+    <value>Ez a helyreállított paneltípus nem érhető el a jelenlegi buildben.</value>
+  </data>
+  <data name="MainRecoveredTerminalUnavailable" xml:space="preserve">
+    <value>A helyreállított terminálkapcsolat már nem érhető el. Javítsa ki vagy hozza létre újra a kapcsolatot, majd nyissa meg újra a panelt.</value>
+  </data>
+  <data name="MainRecoveryInvalidTarget" xml:space="preserve">
+    <value>A helyreállítási állapot érvénytelen célt tartalmaz.</value>
+  </data>
+  <data name="MainRecoveryReopenFailed" xml:space="preserve">
+    <value>Az Asura nem tudta újranyitni a korábban nyitva lévő elemeket. Nyissa meg újra a munkaterületeit az oldalsávból.</value>
+  </data>
+  <data name="MainRedisUnavailable" xml:space="preserve">
+    <value>A Redis-támogatás nem érhető el ebben a buildben.</value>
+  </data>
+  <data name="MainRestorePreferenceLoadFailed" xml:space="preserve">
+    <value>Az Asura nem tudta betölteni az ablakok visszaállítására vonatkozó beállítást. Ellenőrizze a Beállításokban.</value>
+  </data>
+  <data name="MainRestorePreferenceSaveFailed" xml:space="preserve">
+    <value>Az Asura nem tudta menteni az ablakok visszaállítására vonatkozó beállítást. Próbálja újra.</value>
+  </data>
+  <data name="MainRestoreReadFailed" xml:space="preserve">
+    <value>Az Asura nem tudta beolvasni, mi volt korábban megnyitva. Nyissa meg újra a munkaterületeit az oldalsávból.</value>
+  </data>
+  <data name="MainRestoreWindowsFailed" xml:space="preserve">
+    <value>Az Asura nem tudta visszaállítani az előző ablakokat. Nyissa meg újra a munkaterületeit az oldalsávból.</value>
+  </data>
+  <data name="MainRestoringWorkspace" xml:space="preserve">
+    <value>A munkaterület paneljeinek és kapcsolatainak visszaállítása…</value>
+  </data>
+  <data name="MainRouteMissing" xml:space="preserve">
+    <value>Ez az útvonal már nem létezik.</value>
+  </data>
+  <data name="MainSavedDatabaseConnectionMissing" xml:space="preserve">
+    <value>A mentett adatbázis-kapcsolat már nem létezik.</value>
+  </data>
+  <data name="MainScreenDefaultDescription" xml:space="preserve">
+    <value>Újrahasználható képernyő</value>
+  </data>
+  <data name="MainScreenMissing" xml:space="preserve">
+    <value>Ez a mentett képernyő már nem létezik.</value>
+  </data>
+  <data name="MainScreenMissingLayout" xml:space="preserve">
+    <value>Hiányzó elrendezés</value>
+  </data>
+  <data name="MainSearchConnectionCategory" xml:space="preserve">
+    <value>Kapcsolat · {kind}</value>
+  </data>
+  <data name="MainSearchRecentCategory" xml:space="preserve">
+    <value>Legutóbbi munkamenet · {kind}</value>
+  </data>
+  <data name="MainSearchScreenCategory" xml:space="preserve">
+    <value>Mentett képernyő · {layout}</value>
+  </data>
+  <data name="MainSelectRunningContainer" xml:space="preserve">
+    <value>Válasszon ki egy futó konténert a shell megnyitása előtt.</value>
+  </data>
+  <data name="MainSftpDetail" xml:space="preserve">
+    <value>SSH-kapcsolat: {connection} · {root}</value>
+  </data>
+  <data name="MainSshTunnelMissing" xml:space="preserve">
+    <value>Ez az SSH-alagút-kapcsolat már nem létezik.</value>
+  </data>
+  <data name="MainTabMoved" xml:space="preserve">
+    <value>A(z) „{tab}” lap áthelyezve a(z) {position, number}. helyre (összesen: {count, number}).</value>
+  </data>
+  <data name="MainTerminalAddNeedsLocal" xml:space="preserve">
+    <value>Nyisson meg egy helyi kapcsolattal rendelkező munkaterületet, mielőtt terminálpanelt adna hozzá.</value>
+  </data>
+  <data name="MainTerminalChangedBeforeSwitch" xml:space="preserve">
+    <value>A terminál megváltozott, mielőtt a kapcsolata átváltható lett volna.</value>
+  </data>
+  <data name="MainTerminalPanelClosed" xml:space="preserve">
+    <value>Ez a terminálpanel már nincs megnyitva.</value>
+  </data>
+  <data name="MainTerminalSplitNeedsLocal" xml:space="preserve">
+    <value>Nyisson meg egy helyi kapcsolattal rendelkező munkaterületet, mielőtt terminálpanelt osztana fel.</value>
+  </data>
+  <data name="MainTerminalTitle" xml:space="preserve">
+    <value>Terminál</value>
+  </data>
+  <data name="MainTunnelPasswordNeedsSave" xml:space="preserve">
+    <value>Az alagútjelszavak tárolása itt történik: {store}. Mentse a kapcsolatot a jelszavas alagút használatához.</value>
+  </data>
+  <data name="MainTurnedOffInSettings" xml:space="preserve">
+    <value>Kikapcsolva a Beállításokban</value>
+  </data>
+  <data name="MainUnavailableOnPlatform" xml:space="preserve">
+    <value>Nem érhető el ezen a platformon</value>
+  </data>
+  <data name="MainUnknownPlatform" xml:space="preserve">
+    <value>Ismeretlen platform</value>
+  </data>
+  <data name="MainUnsupportedEndpoint" xml:space="preserve">
+    <value>Nem támogatott végpont</value>
+  </data>
+  <data name="MainUnsupportedProvider" xml:space="preserve">
+    <value>Nem támogatott szolgáltató</value>
+  </data>
+  <data name="MainValidatedOnConnect" xml:space="preserve">
+    <value>Csatlakozáskor ellenőrizve</value>
+  </data>
+  <data name="MainValidatedOnOpen" xml:space="preserve">
+    <value>Megnyitáskor ellenőrizve</value>
+  </data>
+  <data name="MainVersion" xml:space="preserve">
+    <value>Verzió: {version}</value>
+  </data>
+  <data name="MainVersionWithBuild" xml:space="preserve">
+    <value>Verzió: {version} ({build})</value>
+  </data>
+  <data name="MainWorkspaceBusyRestoreAgain" xml:space="preserve">
+    <value>Ez a munkaterület már megnyitás alatt áll ebben az ablakban, vagy éppen az elkülönítési beállításainak mentése zajlik. Várja meg a művelet befejezését, majd próbálja újra a visszaállítást.</value>
+  </data>
+  <data name="MainWorkspaceBusyTryAgain" xml:space="preserve">
+    <value>Ez a munkaterület már megnyitás alatt áll ebben az ablakban, vagy éppen az elkülönítési beállításainak mentése zajlik. Várja meg a művelet befejezését, majd próbálja újra.</value>
+  </data>
+  <data name="MainWorkspaceConnectionName" xml:space="preserve">
+    <value>Munkaterület</value>
+  </data>
+  <data name="MainWorkspaceEnvironmentName" xml:space="preserve">
+    <value>Munkaterület-környezet</value>
+  </data>
+  <data name="MainWorkspaceMissing" xml:space="preserve">
+    <value>Ez a munkaterület már nem létezik.</value>
+  </data>
+  <data name="MainWorkspaceNoDescription" xml:space="preserve">
+    <value>Nincs leírás</value>
+  </data>
+  <data name="MainWorkspacePanelLimit" xml:space="preserve">
+    <value>{count, plural, one {Egy munkaterület legfeljebb # panelt tartalmazhat.} other {Egy munkaterület legfeljebb # panelt tartalmazhat.}}</value>
+  </data>
+  <data name="MainWorkspacePositionUnavailable" xml:space="preserve">
+    <value>A(z) {position, number}. munkaterület-pozíció nem érhető el.</value>
+  </data>
+  <data name="MainWorkspaceSettingsChangedWhileOpening" xml:space="preserve">
+    <value>A munkaterület beállításai módosultak a megnyitás közben. Próbálja meg újra megnyitni.</value>
+  </data>
+  <data name="MainWorkspacesMenuName" xml:space="preserve">
+    <value>Munkaterületek</value>
+  </data>
+  <data name="MainWslDistributionDetail" xml:space="preserve">
+    <value>Disztribúció: {distribution}</value>
+  </data>
+  <data name="MarkdownCopyLink" xml:space="preserve">
+    <value>Hivatkozás másolása</value>
+  </data>
+  <data name="MarkdownOpenLink" xml:space="preserve">
+    <value>Hivatkozás megnyitása</value>
+  </data>
+  <data name="McpBindingEnvironment" xml:space="preserve">
+    <value>Környezet</value>
+  </data>
+  <data name="McpBindingHttpHeader" xml:space="preserve">
+    <value>HTTP-fejléc</value>
+  </data>
+  <data name="McpTestButton" xml:space="preserve">
+    <value>Tesztelés</value>
+  </data>
+  <data name="McpTestingButton" xml:space="preserve">
+    <value>Tesztelés…</value>
+  </data>
+  <data name="McpTransportStdio" xml:space="preserve">
+    <value>Helyi stdio</value>
+  </data>
+  <data name="McpTransportStreamableHttp" xml:space="preserve">
+    <value>Streamable HTTP</value>
+  </data>
+  <data name="NeedsAttentionCount" xml:space="preserve">
+    <value>{count, plural, one {{name}, # figyelmet igényel} other {{name}, # figyelmet igényel}}</value>
+  </data>
+  <data name="OpenFolderAsFilesDescription" xml:space="preserve">
+    <value>Mappa tallózása</value>
+  </data>
+  <data name="OpenFolderAsListName" xml:space="preserve">
+    <value>Mappa megnyitása mint</value>
+  </data>
+  <data name="OpenFolderAsNamedTitle" xml:space="preserve">
+    <value>„{name}” megnyitása mint</value>
+  </data>
+  <data name="OpenFolderAsNotRepository" xml:space="preserve">
+    <value>Nem Git-tárolóban van</value>
+  </data>
+  <data name="OpenFolderAsRepositoryAt" xml:space="preserve">
+    <value>A tároló itt: {path}</value>
+  </data>
+  <data name="OpenFolderAsTerminalDescription" xml:space="preserve">
+    <value>Shell ebben a mappában</value>
+  </data>
+  <data name="OpenFolderAsTitle" xml:space="preserve">
+    <value>Mappa megnyitása mint</value>
+  </data>
+  <data name="OpenFolderCreateWorkspace" xml:space="preserve">
+    <value>Hozzon létre egy munkaterületet a mappa megnyitása előtt.</value>
+  </data>
+  <data name="OpenFolderMissing" xml:space="preserve">
+    <value>Nem található mappa a következő helyen: {path}.</value>
+  </data>
+  <data name="OpenFolderNoWorkspace" xml:space="preserve">
+    <value>Nyisson meg egy munkaterületet a mappa megnyitása előtt.</value>
+  </data>
+  <data name="OpenFolderNotRepository" xml:space="preserve">
+    <value>A(z) {path} nem Git-tárolóban található.</value>
+  </data>
+  <data name="PaletteCloseName" xml:space="preserve">
+    <value>Parancspaletta bezárása</value>
+  </data>
+  <data name="PaletteDimmedResultsHint" xml:space="preserve">
+    <value>A halványított találatok jelenleg nem használhatók.</value>
+  </data>
+  <data name="PaletteKeyHint" xml:space="preserve">
+    <value>{choose} kiválasztás · {open} megnyitás · {close} bezárás</value>
+  </data>
+  <data name="PaletteListName" xml:space="preserve">
+    <value>Parancsok és indítási célok</value>
+  </data>
+  <data name="PaletteNoMatch" xml:space="preserve">
+    <value>Egyetlen parancs vagy indítási cél sem egyezik a következővel: „{query}”.</value>
+  </data>
+  <data name="PaletteNoResults" xml:space="preserve">
+    <value>Nincs találat</value>
+  </data>
+  <data name="PaletteNoResultsName" xml:space="preserve">
+    <value>Az indítókeresés nem hozott eredményt</value>
+  </data>
+  <data name="PaletteNoTargets" xml:space="preserve">
+    <value>Nem érhető el parancs vagy mentett indítási cél.</value>
+  </data>
+  <data name="PaletteSearchName" xml:space="preserve">
+    <value>Parancsok és indítási célok keresése</value>
+  </data>
+  <data name="PaletteSearchWatermark" xml:space="preserve">
+    <value>Parancsok, kapcsolatok, képernyők, munkaterületek és munkamenetek keresése</value>
+  </data>
+  <data name="PanelCloseName" xml:space="preserve">
+    <value>Panel bezárása</value>
+  </data>
+  <data name="PanelCollapseMenuItem" xml:space="preserve">
+    <value>Panel összecsukása</value>
+  </data>
+  <data name="PanelCollapseName" xml:space="preserve">
+    <value>Panel összecsukása</value>
+  </data>
+  <data name="PanelCollapseTooltip" xml:space="preserve">
+    <value>Panel összecsukása</value>
+  </data>
+  <data name="PanelDockBackMenuItem" xml:space="preserve">
+    <value>Visszahelyezés a munkaterületbe</value>
+  </data>
+  <data name="PanelDockBackName" xml:space="preserve">
+    <value>Panel visszahelyezése a munkaterületbe</value>
+  </data>
+  <data name="PanelDockBackTooltip" xml:space="preserve">
+    <value>Visszahelyezés a munkaterületbe</value>
+  </data>
+  <data name="PanelDockHandleName" xml:space="preserve">
+    <value>Panel átrendezése</value>
+  </data>
+  <data name="PanelDockHandleTooltip" xml:space="preserve">
+    <value>Húzza az átrendezéshez</value>
+  </data>
+  <data name="PanelExpandMenuItem" xml:space="preserve">
+    <value>Panel kibontása</value>
+  </data>
+  <data name="PanelExpandName" xml:space="preserve">
+    <value>Panel kibontása</value>
+  </data>
+  <data name="PanelMoreActions" xml:space="preserve">
+    <value>További panelműveletek</value>
+  </data>
+  <data name="PanelMoveChangedMeanwhile" xml:space="preserve">
+    <value>A munkaterület módosult, mielőtt a panel áthelyezhető lett volna. Próbálja meg újra áthúzni.</value>
+  </data>
+  <data name="PanelMoveToTabFailed" xml:space="preserve">
+    <value>Nem sikerült áthelyezni a panelt erre a lapra. Próbálja újra.</value>
+  </data>
+  <data name="PanelPopOutMenuItem" xml:space="preserve">
+    <value>Áthelyezés külön ablakba</value>
+  </data>
+  <data name="PanelPopOutName" xml:space="preserve">
+    <value>Panel áthelyezése külön ablakba</value>
+  </data>
+  <data name="PanelPopOutTooltip" xml:space="preserve">
+    <value>Áthelyezés külön ablakba</value>
+  </data>
+  <data name="PanelResizeName" xml:space="preserve">
+    <value>Panel átméretezése</value>
+  </data>
+  <data name="PanelRestoreAllMenuItem" xml:space="preserve">
+    <value>Összes panel visszaállítása</value>
+  </data>
+  <data name="PanelRestoreAllName" xml:space="preserve">
+    <value>Összes panel visszaállítása</value>
+  </data>
+  <data name="PanelSplitHorizontalMenuItem" xml:space="preserve">
+    <value>Felosztás balra és jobbra</value>
+  </data>
+  <data name="PanelSplitHorizontalName" xml:space="preserve">
+    <value>Panel felosztása balra és jobbra</value>
+  </data>
+  <data name="PanelSplitHorizontalTooltip" xml:space="preserve">
+    <value>Felosztás balra/jobbra</value>
+  </data>
+  <data name="PanelSplitVerticalMenuItem" xml:space="preserve">
+    <value>Felosztás felülre és alulra</value>
+  </data>
+  <data name="PanelSplitVerticalName" xml:space="preserve">
+    <value>Panel felosztása felülre és alulra</value>
+  </data>
+  <data name="PanelSplitVerticalTooltip" xml:space="preserve">
+    <value>Felosztás felülre/alulra</value>
+  </data>
+  <data name="PanelTypeBrowser" xml:space="preserve">
+    <value>Böngésző</value>
+  </data>
+  <data name="PanelTypeBrowserDescription" xml:space="preserve">
+    <value>Weboldalak egy panelben a munkája mellett</value>
+  </data>
+  <data name="PanelTypeDatabase" xml:space="preserve">
+    <value>Adatbázis</value>
+  </data>
+  <data name="PanelTypeDatabaseDescription" xml:space="preserve">
+    <value>SQLite-, PostgreSQL- vagy MySQL-lekérdezések</value>
+  </data>
+  <data name="PanelTypeDockerDescription" xml:space="preserve">
+    <value>Konténerek, lemezképek, kötetek és hálózatok</value>
+  </data>
+  <data name="PanelTypeFiles" xml:space="preserve">
+    <value>Fájlok</value>
+  </data>
+  <data name="PanelTypeFilesDescription" xml:space="preserve">
+    <value>Fájlok tallózása helyben vagy egy mentett kapcsolaton</value>
+  </data>
+  <data name="PanelTypeGitDescription" xml:space="preserve">
+    <value>Előkészítés, commitolás és előzmények böngészése</value>
+  </data>
+  <data name="PanelTypeKubernetesDescription" xml:space="preserve">
+    <value>Fürterőforrások, manifesztok és podnaplók</value>
+  </data>
+  <data name="PanelTypeProcesses" xml:space="preserve">
+    <value>Folyamatok</value>
+  </data>
+  <data name="PanelTypeProcessesDescription" xml:space="preserve">
+    <value>A számítógépen futó folyamatok figyelése</value>
+  </data>
+  <data name="PanelTypeStatistics" xml:space="preserve">
+    <value>Statisztikák</value>
+  </data>
+  <data name="PanelTypeStatisticsDescription" xml:space="preserve">
+    <value>Élő CPU-, memória-, lemez- és hálózathasználat</value>
+  </data>
+  <data name="PanelTypeTerminal" xml:space="preserve">
+    <value>Terminál</value>
+  </data>
+  <data name="PanelTypeTerminalDescription" xml:space="preserve">
+    <value>Az alapértelmezett shell ezen a számítógépen</value>
+  </data>
+  <data name="PanelUnreadNotificationTooltip" xml:space="preserve">
+    <value>Ennek a panelnek olvasatlan értesítése van</value>
+  </data>
+  <data name="PathFieldChooseFileName" xml:space="preserve">
+    <value>Fájl kiválasztása</value>
+  </data>
+  <data name="PathFieldChooseFolderName" xml:space="preserve">
+    <value>Mappa kiválasztása</value>
+  </data>
+  <data name="PathFieldChooseNamed" xml:space="preserve">
+    <value>{name} kiválasztása</value>
+  </data>
+  <data name="PathFieldFilePickerTitle" xml:space="preserve">
+    <value>Fájl kiválasztása</value>
+  </data>
+  <data name="PathFieldFolderPickerTitle" xml:space="preserve">
+    <value>Mappa kiválasztása</value>
+  </data>
+  <data name="PlaceholderPanelCloseName" xml:space="preserve">
+    <value>Új panel bezárása</value>
+  </data>
+  <data name="PlaceholderPanelName" xml:space="preserve">
+    <value>Új panel</value>
+  </data>
+  <data name="PortRequirement" xml:space="preserve">
+    <value>A portnak 1 és 65535 közötti számnak kell lennie.</value>
+  </data>
+  <data name="RecentSessionGone" xml:space="preserve">
+    <value>Ez a legutóbbi munkamenet már nem érhető el.</value>
+  </data>
+  <data name="RecoveryAlreadyRemoved" xml:space="preserve">
+    <value>A {subject, select, run {mentett helyreállítást} other {mentett helyreállítási adatokat}} már eltávolították.</value>
+  </data>
+  <data name="RecoveryClearAllButton" xml:space="preserve">
+    <value>Összes törlése…</value>
+  </data>
+  <data name="RecoveryClearAllName" xml:space="preserve">
+    <value>Összes korábbi összeomlás-helyreállítási adat törlése</value>
+  </data>
+  <data name="RecoveryClearFailed" xml:space="preserve">
+    <value>Az Asura nem tudta törölni a {subject, select, run {mentett helyreállítást} other {mentett helyreállítási adatokat}}. Próbálja újra.</value>
+  </data>
+  <data name="RecoveryClearSnapshotButton" xml:space="preserve">
+    <value>Törlés…</value>
+  </data>
+  <data name="RecoveryClearSnapshotButton2" xml:space="preserve">
+    <value>Pillanatkép törlése</value>
+  </data>
+  <data name="RecoveryClearSnapshotDetail" xml:space="preserve">
+    <value>{count, plural, one {Egy korábbi futtatás # pillanatképe véglegesen törlődik.} other {Egy korábbi futtatás # pillanatképe véglegesen törlődik.}}</value>
+  </data>
+  <data name="RecoveryClearSnapshotTitle" xml:space="preserve">
+    <value>Törli ezt a helyreállítási pillanatképet?</value>
+  </data>
+  <data name="RecoveryClearedReloadFailed" xml:space="preserve">
+    <value>{status} Az Asura nem tudta betölteni a fennmaradó helyreállítási adatok részleteit. Frissítsen az újrapróbálkozáshoz.</value>
+  </data>
+  <data name="RecoveryClearedReloading" xml:space="preserve">
+    <value>{status} A fennmaradó helyreállítási metaadatok betöltése…</value>
+  </data>
+  <data name="RecoveryClearing" xml:space="preserve">
+    <value>A {subject, select, run {mentett helyreállítás} other {mentett helyreállítási adatok}} törlése…</value>
+  </data>
+  <data name="RecoveryDescription" xml:space="preserve">
+    <value>Korábbi futtatások helyreállítási pillanatképeinek áttekintése.</value>
+  </data>
+  <data name="RecoveryEmptyBody" xml:space="preserve">
+    <value>Az aktuális futtatás saját pillanatképe védett, ezért nem szerepel a listában.</value>
+  </data>
+  <data name="RecoveryEmptyHeading" xml:space="preserve">
+    <value>Nincsenek pillanatképek korábbi futtatásokból</value>
+  </data>
+  <data name="RecoveryFootnote" xml:space="preserve">
+    <value>Az Asura azért őrzi meg ezeket, hogy összeomlás után újra megnyithassa a munkáját. Az aktuális futtatás saját pillanatképe nem szerepel a listában.</value>
+  </data>
+  <data name="RecoveryHeading" xml:space="preserve">
+    <value>Összeomlás-helyreállítási adatok</value>
+  </data>
+  <data name="RecoveryInventory" xml:space="preserve">
+    <value>{snapshots, plural, one {# pillanatkép} other {# pillanatkép}} {runs, plural, one {# korábbi futtatásból} other {# korábbi futtatásból}}.</value>
+  </data>
+  <data name="RecoveryInventoryPartial" xml:space="preserve">
+    <value>{snapshots, plural, one {# pillanatkép} other {# pillanatkép}} látható a legújabb {runs, plural, one {# korábbi futtatásból} other {# korábbi futtatásból}}. Régebbi helyreállítási futtatások is tárolva vannak.</value>
+  </data>
+  <data name="RecoveryLoadFailed" xml:space="preserve">
+    <value>Az Asura nem tudta betölteni az összeomlás-helyreállítási adatok részleteit. Próbálja újra.</value>
+  </data>
+  <data name="RecoveryLoadFailedBody" xml:space="preserve">
+    <value>Semmi sem lett eltávolítva. Kattintson a Frissítés gombra az újrapróbálkozáshoz.</value>
+  </data>
+  <data name="RecoveryLoadFailedHeading" xml:space="preserve">
+    <value>Nem sikerült betölteni a helyreállítási pillanatképeket</value>
+  </data>
+  <data name="RecoveryLoadingBody" xml:space="preserve">
+    <value>Az aktuális futtatás saját pillanatképe védett marad, miközben a korábbiak betöltődnek.</value>
+  </data>
+  <data name="RecoveryLoadingHeading" xml:space="preserve">
+    <value>Helyreállítási pillanatképek betöltése…</value>
+  </data>
+  <data name="RecoveryLoadingMetadata" xml:space="preserve">
+    <value>Mentett helyreállítási metaadatok betöltése…</value>
+  </data>
+  <data name="RecoveryMetadataUnavailable" xml:space="preserve">
+    <value>Az összeomlás-helyreállítási metaadatok nem érhetők el. A helyreállítási adatok nem változtak.</value>
+  </data>
+  <data name="RecoveryNoData" xml:space="preserve">
+    <value>Nincsenek mentett összeomlás-helyreállítási adatok korábbi futtatásokból.</value>
+  </data>
+  <data name="RecoveryOperationCanceled" xml:space="preserve">
+    <value>A helyreállítási adatokkal kapcsolatos művelet meg lett szakítva.</value>
+  </data>
+  <data name="RecoveryRefreshName" xml:space="preserve">
+    <value>Összeomlás-helyreállítási adatok frissítése</value>
+  </data>
+  <data name="RecoveryRunClearName" xml:space="preserve">
+    <value>Mentett helyreállítás {number} törlése</value>
+  </data>
+  <data name="RecoveryRunLastSaved" xml:space="preserve">
+    <value>Utoljára mentve: {date}</value>
+  </data>
+  <data name="RecoveryRunTitle" xml:space="preserve">
+    <value>Mentett helyreállítás {number}</value>
+  </data>
+  <data name="RecoveryStatusName" xml:space="preserve">
+    <value>Összeomlás-helyreállítási adatok állapota: {status}</value>
+  </data>
+  <data name="RouteDirect" xml:space="preserve">
+    <value>Közvetlen</value>
+  </data>
+  <data name="RouteKindMissing" xml:space="preserve">
+    <value>Hiányzó</value>
+  </data>
+  <data name="RouteKindProxy" xml:space="preserve">
+    <value>Proxy</value>
+  </data>
+  <data name="RouteMissingDetail" xml:space="preserve">
+    <value>Mentés előtt távolítsa el ezt a nem elérhető útvonalat.</value>
+  </data>
+  <data name="RouteMissingName" xml:space="preserve">
+    <value>Hiányzó útvonal ({id})</value>
+  </data>
+  <data name="RouteOpenVpnSummary" xml:space="preserve">
+    <value>OpenVPN-profil innen: {store}</value>
+  </data>
+  <data name="RouteRemoveMissingFirst" xml:space="preserve">
+    <value>Távolítsa el a hiányzó útvonalakat, majd mentés előtt válasszon egy elérhető útvonalat.</value>
+  </data>
+  <data name="RouteSummaryDirect" xml:space="preserve">
+    <value>A forgalom közvetlenül csatlakozik.</value>
+  </data>
+  <data name="RouteSummaryUses" xml:space="preserve">
+    <value>A forgalom a következőt használja: {name}.</value>
+  </data>
+  <data name="RouteTailscaleSummary" xml:space="preserve">
+    <value>Kilépési csomópont: {node}</value>
+  </data>
+  <data name="RouteWireGuardSummary" xml:space="preserve">
+    <value>WireGuard-konfiguráció innen: {store}</value>
+  </data>
+  <data name="RunningInQuickTerminal" xml:space="preserve">
+    <value> a Gyorsterminálban</value>
+  </data>
+  <data name="RunningInWindows" xml:space="preserve">
+    <value>{count, plural, one { # ablakban} other { # ablakban}}</value>
+  </data>
+  <data name="RunningInWindowsAndQuickTerminal" xml:space="preserve">
+    <value>{count, plural, one { # ablakban és a Gyorsterminálban} other { # ablakban és a Gyorsterminálban}}</value>
+  </data>
+  <data name="SaveChangesInvalidDetail" xml:space="preserve">
+    <value>Ezek a módosítások még nem menthetők: {problems}</value>
+  </data>
+  <data name="SaveChangesLostDetail" xml:space="preserve">
+    <value>A módosítások elvesznek, ha nem menti őket.</value>
+  </data>
+  <data name="SaveFailureNoPermission" xml:space="preserve">
+    <value>Az Asurának nincs jogosultsága ide menteni. Válasszon másik mappát.</value>
+  </data>
+  <data name="SaveFailureUnsupportedLocation" xml:space="preserve">
+    <value>Az Asura nem tud erre a helyre menteni. Válasszon egy mappát ezen a számítógépen.</value>
+  </data>
+  <data name="SaveFailureWriteFailed" xml:space="preserve">
+    <value>Nem sikerült írni a fájlt. Ellenőrizze, hogy van-e elegendő hely a lemezen, majd próbálja újra.</value>
+  </data>
+  <data name="SearchFieldClearName" xml:space="preserve">
+    <value>Keresés törlése</value>
+  </data>
+  <data name="SessionCloseFailed" xml:space="preserve">
+    <value>Egy munkamenetet nem sikerült bezárni, ezért továbbra is nyitva van. Próbálja meg újra bezárni.</value>
+  </data>
+  <data name="SessionCloseNeedsConfirmation" xml:space="preserve">
+    <value>Egy munkamenetben még fut feladat, ezért nem lett bezárva. A megerősítéshez zárja be újra.</value>
+  </data>
+  <data name="SessionsStillRunning" xml:space="preserve">
+    <value>{count, plural, one {# munkamenet még fut{place}.} other {# munkamenet még fut{place}.}}</value>
+  </data>
+  <data name="ShortcutsDiscardOnClose" xml:space="preserve">
+    <value>A nem mentett billentyűparancsok, az előtag és az ütközésfeloldások elvesznek, amikor {closing, select, quit {az Asura kilép} other {ez az ablak bezárul}}.</value>
+  </data>
+  <data name="ShortcutsDiscardTitle" xml:space="preserve">
+    <value>Elveti a billentyűparancsok módosításait?</value>
+  </data>
+  <data name="SingleInstanceActivationCanceled" xml:space="preserve">
+    <value>Az alkalmazás aktiválása meg lett szakítva.</value>
+  </data>
+  <data name="SingleInstanceActivationUnavailable" xml:space="preserve">
+    <value>Egy másik Asura-folyamat még nyitva tartja a profilját, és nem válaszol. Lépjen ki belőle a Tevékenységfigyelőben, majd próbálja újra.</value>
+  </data>
+  <data name="SingleInstanceProfileUnavailable" xml:space="preserve">
+    <value>Az Asura nem tudta megnyitni a profilját tartalmazó mappát. Ellenőrizze, hogy a lemez elérhető-e, majd próbálja újra.</value>
+  </data>
+  <data name="SliderRangeHelp" xml:space="preserve">
+    <value>{start} és {end} között</value>
+  </data>
+  <data name="StartupAuditTrailUnavailable" xml:space="preserve">
+    <value>A helyi ügynök auditnaplója nem érhető el vagy érvénytelen.</value>
+  </data>
+  <data name="StartupCatalogUnavailable" xml:space="preserve">
+    <value>A mentett kapcsolatok és munkaterületek nem érhetők el ({code}).</value>
+  </data>
+  <data name="StartupChooseRecoveryTitle" xml:space="preserve">
+    <value>Válasszon egy munkaterületet a helyreállításhoz</value>
+  </data>
+  <data name="StartupLocalDataUnavailable" xml:space="preserve">
+    <value>A helyi alkalmazásadatok nem érhetők el ({code}).</value>
+  </data>
+  <data name="StartupLocalVaultUnreadable" xml:space="preserve">
+    <value>Az Asura nem tudta beolvasni ezt a helyi tárolót. Ellenőrizze a profilfájlokat, vagy állítsa vissza őket biztonsági mentésből, majd nyissa meg újra az Asurát.</value>
+  </data>
+  <data name="StartupOpenFolderFailed" xml:space="preserve">
+    <value>Nem sikerült elindítani az Asurát a mappa megnyitásához.</value>
+  </data>
+  <data name="StartupOpenRecoveryAutomationName" xml:space="preserve">
+    <value>Külön helyreállítási munkaterület megnyitása</value>
+  </data>
+  <data name="StartupOpenRecoveryButton" xml:space="preserve">
+    <value>Helyreállítási munkaterület megnyitása</value>
+  </data>
+  <data name="StartupProfileFailedTitle" xml:space="preserve">
+    <value>Az Asura nem tudta megnyitni ezt a profilt</value>
+  </data>
+  <data name="StartupProfileKeptDetail" xml:space="preserve">
+    <value>A mentett profilja megmaradt. Próbálja újra, vagy használjon külön helyreállítási munkaterületet. Az ott végzett munka külön kerül mentésre.</value>
+  </data>
+  <data name="StartupQuitAutomationName" xml:space="preserve">
+    <value>Kilépés az Asurából</value>
+  </data>
+  <data name="StartupRecoverTitle" xml:space="preserve">
+    <value>Az Asurának helyreállításra van szüksége</value>
+  </data>
+  <data name="StartupRecoveryLaunchFailed" xml:space="preserve">
+    <value>Az Asura nem tudott új ablakot indítani. Ellenőrizze a szabad lemezterületet és az alkalmazáshoz való hozzáférést, majd próbálja újra.</value>
+  </data>
+  <data name="StartupRecoveryWindowQualifier" xml:space="preserve">
+    <value>Helyreállítási munkaterület</value>
+  </data>
+  <data name="StartupSavedDataFailed" xml:space="preserve">
+    <value>Nem sikerült megnyitni a mentett adatokat. A profilja megmaradt. Próbálja újra, vagy használjon külön helyreállítási munkaterületet.</value>
+  </data>
+  <data name="StartupSelectedWorkspaceFailedDetail" xml:space="preserve">
+    <value>Nem sikerült megnyitni a kijelölt munkaterületet. A mentett adatai megmaradtak.</value>
+  </data>
+  <data name="StartupTryAgainAutomationName" xml:space="preserve">
+    <value>Mentett profil megnyitásának újbóli megkísérlése</value>
+  </data>
+  <data name="StartupWorkspaceFailed" xml:space="preserve">
+    <value>Nem sikerült megnyitni a munkaterületet. Próbálja újra, vagy használjon külön helyreállítási munkaterületet.</value>
+  </data>
+  <data name="StartupWorkspaceHasSavedData" xml:space="preserve">
+    <value>Ez a munkaterület már tartalmaz mentett adatokat. Állítsa vissza az eredeti titoktárolóját vagy helyi tárolófejlécét, majd nyissa meg újra az Asurát.</value>
+  </data>
+  <data name="StartupWorkspaceStoppedDetail" xml:space="preserve">
+    <value>A munkaterület váratlanul leállt. A mentett profilja megmaradt.</value>
+  </data>
+  <data name="StateConflict" xml:space="preserve">
+    <value>Ütközés</value>
+  </data>
+  <data name="StateDestructive" xml:space="preserve">
+    <value>Visszafordíthatatlan művelet</value>
+  </data>
+  <data name="StateEmpty" xml:space="preserve">
+    <value>Üres</value>
+  </data>
+  <data name="StateFailed" xml:space="preserve">
+    <value>Sikertelen</value>
+  </data>
+  <data name="StateNoResults" xml:space="preserve">
+    <value>Nincs találat</value>
+  </data>
+  <data name="StateOffline" xml:space="preserve">
+    <value>Offline</value>
+  </data>
+  <data name="StatePartial" xml:space="preserve">
+    <value>Részben kész</value>
+  </data>
+  <data name="StatePermissionRequired" xml:space="preserve">
+    <value>Engedély szükséges</value>
+  </data>
+  <data name="StateRetry" xml:space="preserve">
+    <value>Újrapróbálkozás elérhető</value>
+  </data>
+  <data name="StateStale" xml:space="preserve">
+    <value>Elavult</value>
+  </data>
+  <data name="StateUnsupported" xml:space="preserve">
+    <value>Nem támogatott</value>
+  </data>
+  <data name="SwatchPickerOtherColorGenericName" xml:space="preserve">
+    <value>Bármilyen más szín</value>
+  </data>
+  <data name="SwatchPickerOtherColorTooltip" xml:space="preserve">
+    <value>Bármilyen más szín</value>
+  </data>
+  <data name="SwatchPickerOtherWorkspaceColorName" xml:space="preserve">
+    <value>Bármilyen más munkaterületszín</value>
+  </data>
+  <data name="SwatchPickerSampleColorGenericName" xml:space="preserve">
+    <value>Szín mintavételezése a képernyőről</value>
+  </data>
+  <data name="SwatchPickerSampleColorTooltip" xml:space="preserve">
+    <value>Szín mintavételezése a képernyőről</value>
+  </data>
+  <data name="SwatchPickerSampleWorkspaceColorName" xml:space="preserve">
+    <value>Munkaterületszín mintavételezése a képernyőről</value>
+  </data>
+  <data name="TabButtonHelp" xml:space="preserve">
+    <value>Húzza az átrendezéshez, vagy kattintson a középső egérgombbal a bezáráshoz. Nyissa meg a helyi menüt a lap átnevezéséhez, ikonjának módosításához, áthelyezéséhez vagy bezárásához.</value>
+  </data>
+  <data name="TabCloseButtonHelp" xml:space="preserve">
+    <value>Bezárja ezt a lapot. Futó munkameneteket tartalmazó lap esetén először megerősítést kér.</value>
+  </data>
+  <data name="TabCloseName" xml:space="preserve">
+    <value>{title} bezárása</value>
+  </data>
+  <data name="TabDragGhostAction" xml:space="preserve">
+    <value>Lap áthelyezése</value>
+  </data>
+  <data name="TabIconNeedsTabBar" xml:space="preserve">
+    <value>Jelenítse meg a lapsávot a lap ikonjának módosításához.</value>
+  </data>
+  <data name="TabIconTooltip" xml:space="preserve">
+    <value>Kattintson duplán az ikon módosításához</value>
+  </data>
+  <data name="TabMenuChangeIcon" xml:space="preserve">
+    <value>Ikon módosítása…</value>
+  </data>
+  <data name="TabMenuClose" xml:space="preserve">
+    <value>Lap bezárása</value>
+  </data>
+  <data name="TabMenuCloseOthers" xml:space="preserve">
+    <value>Többi lap bezárása</value>
+  </data>
+  <data name="TabMenuLastTabHint" xml:space="preserve">
+    <value>A munkaterület megtartja az utolsó lapját</value>
+  </data>
+  <data name="TabMenuLastTabTooltip" xml:space="preserve">
+    <value>A munkaterület megtartja az utolsó lapját</value>
+  </data>
+  <data name="TabMenuMoveToNewWindow" xml:space="preserve">
+    <value>Áthelyezés új ablakba</value>
+  </data>
+  <data name="TabMenuMoveToWorkspace" xml:space="preserve">
+    <value>Áthelyezés munkaterületre</value>
+  </data>
+  <data name="TabMenuNoOtherWorkspaces" xml:space="preserve">
+    <value>Nincs más nyitott munkaterület</value>
+  </data>
+  <data name="TabMenuRename" xml:space="preserve">
+    <value>Lap átnevezése…</value>
+  </data>
+  <data name="TabMoveFailed" xml:space="preserve">
+    <value>Nem sikerült áthelyezni a lapot oda. Próbálja újra.</value>
+  </data>
+  <data name="TabMoveToNewWindowFailed" xml:space="preserve">
+    <value>Az Asura nem tudta áthelyezni a lapot egy új ablakba. Próbálja újra.</value>
+  </data>
+  <data name="TabNameEditorName" xml:space="preserve">
+    <value>Lap neve</value>
+  </data>
+  <data name="TabStripOpenTabsName" xml:space="preserve">
+    <value>Nyitott lapok</value>
+  </data>
+  <data name="TabStripShowAllTabs" xml:space="preserve">
+    <value>Összes lap megjelenítése</value>
+  </data>
+  <data name="TabStripTabsName" xml:space="preserve">
+    <value>Lapok</value>
+  </data>
+  <data name="TerminalTranslucencyEnabled" xml:space="preserve">
+    <value>Engedélyezi, hogy az ablak anyaga átüssön a terminálokon a háttér átlátszatlanságával.</value>
+  </data>
+  <data name="TerminalTranslucencyHighContrast" xml:space="preserve">
+    <value>Nem érhető el, amíg a Kontraszt növelése be van kapcsolva.</value>
+  </data>
+  <data name="TerminalTranslucencyNotRequested" xml:space="preserve">
+    <value>Nem érhető el, amíg az ablak áttetszősége ki van kapcsolva.</value>
+  </data>
+  <data name="TerminalTranslucencyReducedTransparency" xml:space="preserve">
+    <value>Nem érhető el, amíg az Átlátszóság csökkentése be van kapcsolva.</value>
+  </data>
+  <data name="TerminalTranslucencyUnsupported" xml:space="preserve">
+    <value>Nem érhető el, mert ez a rendszer nem támogatja az ablakok áttetszőségét.</value>
+  </data>
+  <data name="WorkspaceCardAgentActive" xml:space="preserve">
+    <value>AI-ügynök aktív ebben a munkaterületben</value>
+  </data>
+  <data name="WorkspaceCardIsolationEnabled" xml:space="preserve">
+    <value>Munkaterület-elkülönítés engedélyezve</value>
+  </data>
+  <data name="WorkspaceCardOpenName" xml:space="preserve">
+    <value>Munkaterület megnyitása</value>
+  </data>
+  <data name="WorkspaceCardSaveLayout" xml:space="preserve">
+    <value>Munkaterület-elrendezés mentése</value>
+  </data>
+  <data name="WorkspaceCardTerminateName" xml:space="preserve">
+    <value>Munkaterület leállítása</value>
+  </data>
+  <data name="WorkspaceCardTerminateTooltip" xml:space="preserve">
+    <value>A munkaterület és minden benne futó folyamat leállítása</value>
+  </data>
+  <data name="WorkspaceDiscardChangesMessage" xml:space="preserve">
+    <value>A nem mentett munkaterület-sorrend, lapok, panelek és indítási beállítások elvesznek.</value>
+  </data>
+  <data name="WorkspaceDiscardChangesTitle" xml:space="preserve">
+    <value>Elveti a munkaterület módosításait?</value>
+  </data>
+  <data name="WorkspaceDiscardInvalidChanges" xml:space="preserve">
+    <value>Ezek a módosítások még nem menthetők, és munkaterület-váltáskor elvesznek.\n\n{problems}</value>
+  </data>
+  <data name="WorkspaceDiscardOnClose" xml:space="preserve">
+    <value>A nem mentett munkaterület-sorrend, lapok, panelek és indítási beállítások elvesznek, amikor {closing, select, quit {az Asura kilép} other {ez az ablak bezárul}}.</value>
+  </data>
+  <data name="WorkspaceIsolationChangeCanceled" xml:space="preserve">
+    <value>A munkaterület-elkülönítés módosítása meg lett szakítva.</value>
+  </data>
+  <data name="WorkspaceSaveBeforeRecreate" xml:space="preserve">
+    <value>Mentse a munkaterület módosításait a környezet újbóli létrehozása előtt.</value>
+  </data>
+  <data name="WorkspaceStartCancelName" xml:space="preserve">
+    <value>Munkaterület indításának megszakítása</value>
+  </data>
+</root>

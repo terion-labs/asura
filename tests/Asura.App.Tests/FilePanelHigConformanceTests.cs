@@ -54,7 +54,7 @@ public sealed class FilePanelHigConformanceTests
     [Fact]
     public void Modified_dates_are_written_in_the_readers_culture()
     {
-        using var culture = new CultureScope("de-DE");
+        using var culture = new CultureScope("de-DE", "en-US");
         var client = new StubFilePanelClient();
         var moment = new DateTimeOffset(2026, 8, 20, 21, 15, 0, TimeSpan.Zero);
         var entry = new FileEntryViewModel(Entry(client, "notes.md", modified: moment));
@@ -997,9 +997,14 @@ internal sealed class CultureScope : IDisposable
     private readonly CultureInfo _uiCulture = CultureInfo.CurrentUICulture;
 
     public CultureScope(string name)
+        : this(name, name)
     {
-        CultureInfo.CurrentCulture = CultureInfo.GetCultureInfo(name);
-        CultureInfo.CurrentUICulture = CultureInfo.GetCultureInfo(name);
+    }
+
+    public CultureScope(string culture, string uiCulture)
+    {
+        CultureInfo.CurrentCulture = CultureInfo.GetCultureInfo(culture);
+        CultureInfo.CurrentUICulture = CultureInfo.GetCultureInfo(uiCulture);
     }
 
     public void Dispose()

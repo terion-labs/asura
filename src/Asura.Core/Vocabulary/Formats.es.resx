@@ -1,0 +1,108 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="CpuCores" xml:space="preserve">
+    <value>{value, select, 1 {1 núcleo} other {{cores} núcleos}}</value>
+  </data>
+  <data name="DurationAbbreviatedDaysHours" xml:space="preserve">
+    <value>{days} d {hours} h</value>
+  </data>
+  <data name="DurationAbbreviatedHoursMinutes" xml:space="preserve">
+    <value>{hours} h {minutes} min</value>
+  </data>
+  <data name="DurationAbbreviatedMinutes" xml:space="preserve">
+    <value>{minutes} min</value>
+  </data>
+  <data name="DurationAbbreviatedSeconds" xml:space="preserve">
+    <value>{seconds} s</value>
+  </data>
+  <data name="DurationAgo" xml:space="preserve">
+    <value>hace {duration}</value>
+  </data>
+  <data name="DurationCompactDaysHoursMinutes" xml:space="preserve">
+    <value>{days}d {hours}h {minutes}m</value>
+  </data>
+  <data name="DurationCompactHoursMinutes" xml:space="preserve">
+    <value>{hours}h {minutes}m</value>
+  </data>
+  <data name="DurationMilliseconds" xml:space="preserve">
+    <value>{value} ms</value>
+  </data>
+  <data name="DurationMinutesSeconds" xml:space="preserve">
+    <value>{minutes} min {seconds} s</value>
+  </data>
+  <data name="DurationSeconds" xml:space="preserve">
+    <value>{value} s</value>
+  </data>
+  <data name="ListAndEnd" xml:space="preserve">
+    <value>{list} y {last}</value>
+  </data>
+  <data name="ListAndMiddle" xml:space="preserve">
+    <value>{list}, {item}</value>
+  </data>
+  <data name="ListAndPair" xml:space="preserve">
+    <value>{first} y {second}</value>
+  </data>
+  <data name="ListItem" xml:space="preserve">
+    <value>{list}, {item}</value>
+  </data>
+  <data name="Percent" xml:space="preserve">
+    <value>{value}%</value>
+  </data>
+  <data name="PercentSpoken" xml:space="preserve">
+    <value>{value} por ciento</value>
+  </data>
+  <data name="RatePerSecond" xml:space="preserve">
+    <value>{size}/s</value>
+  </data>
+  <data name="RelativeDaysAgo" xml:space="preserve">
+    <value>{count, plural, other {hace # d}}</value>
+  </data>
+  <data name="RelativeHoursAgo" xml:space="preserve">
+    <value>{count, plural, other {hace # h}}</value>
+  </data>
+  <data name="RelativeJustNow" xml:space="preserve">
+    <value>Ahora mismo</value>
+  </data>
+  <data name="RelativeMinutesAgo" xml:space="preserve">
+    <value>{count, plural, other {hace # min}}</value>
+  </data>
+  <data name="SizeBytes" xml:space="preserve">
+    <value>{value} B</value>
+  </data>
+  <data name="SizeGibibytes" xml:space="preserve">
+    <value>{value} GiB</value>
+  </data>
+  <data name="SizeGigabytes" xml:space="preserve">
+    <value>{value} GB</value>
+  </data>
+  <data name="SizeKibibytes" xml:space="preserve">
+    <value>{value} KiB</value>
+  </data>
+  <data name="SizeKilobytes" xml:space="preserve">
+    <value>{value} KB</value>
+  </data>
+  <data name="SizeMebibytes" xml:space="preserve">
+    <value>{value} MiB</value>
+  </data>
+  <data name="SizeMegabytes" xml:space="preserve">
+    <value>{value} MB</value>
+  </data>
+  <data name="SizePetabytes" xml:space="preserve">
+    <value>{value} PB</value>
+  </data>
+  <data name="SizeTerabytes" xml:space="preserve">
+    <value>{value} TB</value>
+  </data>
+</root>

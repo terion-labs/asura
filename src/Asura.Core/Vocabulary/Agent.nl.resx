@@ -1,0 +1,3531 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="ActiveToolName" xml:space="preserve">
+    <value>Tool: {tool}</value>
+  </data>
+  <data name="ActiveToolRunningIn" xml:space="preserve">
+    <value>Wordt uitgevoerd in {target}</value>
+  </data>
+  <data name="ActiveToolTarget" xml:space="preserve">
+    <value>Doel: {target}</value>
+  </data>
+  <data name="AgentActivityName" xml:space="preserve">
+    <value>Activiteit van AI-agent</value>
+  </data>
+  <data name="AgentHistoryLoading" xml:space="preserve">
+    <value>Besturingselementen voor agentgeschiedenis laden…</value>
+  </data>
+  <data name="AgentPanelTitle" xml:space="preserve">
+    <value>AI-agent</value>
+  </data>
+  <data name="AgentProgressHeading" xml:space="preserve">
+    <value>Voortgang van agent</value>
+  </data>
+  <data name="AgentProgressHelp" xml:space="preserve">
+    <value>Livestatus van het AI-model</value>
+  </data>
+  <data name="AgentProgressName" xml:space="preserve">
+    <value>Voortgang van AI-agent</value>
+  </data>
+  <data name="AgentStateChipName" xml:space="preserve">
+    <value>Toestand van AI-agent</value>
+  </data>
+  <data name="AgentStatusName" xml:space="preserve">
+    <value>Status van AI-agent</value>
+  </data>
+  <data name="AgentWorkingName" xml:space="preserve">
+    <value>AI-agent is bezig</value>
+  </data>
+  <data name="AgentWorkingStatusName" xml:space="preserve">
+    <value>Werkstatus van AI-agent</value>
+  </data>
+  <data name="AiProviderKindAnthropic" xml:space="preserve">
+    <value>Anthropic</value>
+  </data>
+  <data name="AiProviderKindBedrock" xml:space="preserve">
+    <value>Bedrock</value>
+  </data>
+  <data name="AiProviderKindDeepSeek" xml:space="preserve">
+    <value>DeepSeek</value>
+  </data>
+  <data name="AiProviderKindGitHubCopilot" xml:space="preserve">
+    <value>GitHub Copilot</value>
+  </data>
+  <data name="AiProviderKindGoogle" xml:space="preserve">
+    <value>Google</value>
+  </data>
+  <data name="AiProviderKindMoonshotAi" xml:space="preserve">
+    <value>Moonshot AI</value>
+  </data>
+  <data name="AiProviderKindOllama" xml:space="preserve">
+    <value>Ollama</value>
+  </data>
+  <data name="AiProviderKindOpenAi" xml:space="preserve">
+    <value>OpenAI</value>
+  </data>
+  <data name="AiProviderKindOpenAiCompatible" xml:space="preserve">
+    <value>OpenAI-compatibel</value>
+  </data>
+  <data name="AiProviderKindOpenRouter" xml:space="preserve">
+    <value>OpenRouter</value>
+  </data>
+  <data name="AiProviderKindXAi" xml:space="preserve">
+    <value>xAI</value>
+  </data>
+  <data name="AiProviderProtocolAmazonBedrockConverse" xml:space="preserve">
+    <value>Amazon Bedrock Converse</value>
+  </data>
+  <data name="AiProviderProtocolAnthropicMessages" xml:space="preserve">
+    <value>Anthropic Messages</value>
+  </data>
+  <data name="AiProviderProtocolGitHubCopilot" xml:space="preserve">
+    <value>GitHub Copilot</value>
+  </data>
+  <data name="AiProviderProtocolGoogleGenerativeAi" xml:space="preserve">
+    <value>Google Generative AI</value>
+  </data>
+  <data name="AiProviderProtocolOpenAiChatCompletions" xml:space="preserve">
+    <value>OpenAI Chat Completions</value>
+  </data>
+  <data name="AiProviderProtocolOpenAiResponses" xml:space="preserve">
+    <value>OpenAI Responses API</value>
+  </data>
+  <data name="AiSettingsButton" xml:space="preserve">
+    <value>AI-instellingen…</value>
+  </data>
+  <data name="AnnounceApproval" xml:space="preserve">
+    <value>Goedkeuring vereist: {tool} in {target}</value>
+  </data>
+  <data name="AnnouncePermission" xml:space="preserve">
+    <value>Machtiging aangevraagd: {title}</value>
+  </data>
+  <data name="AnnounceQuestion" xml:space="preserve">
+    <value>De agent vraagt: {question}</value>
+  </data>
+  <data name="AnnounceResponseComplete" xml:space="preserve">
+    <value>Antwoord voltooid</value>
+  </data>
+  <data name="AnnounceRunStarted" xml:space="preserve">
+    <value>Agentuitvoering gestart</value>
+  </data>
+  <data name="AnnounceRunStopped" xml:space="preserve">
+    <value>Uitvoering gestopt</value>
+  </data>
+  <data name="ApprovalApproveOnceButton" xml:space="preserve">
+    <value>Eenmalig goedkeuren</value>
+  </data>
+  <data name="ApprovalApproveOnceName" xml:space="preserve">
+    <value>Actie van AI-agent eenmalig goedkeuren</value>
+  </data>
+  <data name="ApprovalArgumentChange" xml:space="preserve">
+    <value>Wijziging</value>
+  </data>
+  <data name="ApprovalArgumentDestination" xml:space="preserve">
+    <value>Bestemming</value>
+  </data>
+  <data name="ApprovalArgumentPanel" xml:space="preserve">
+    <value>Paneel</value>
+  </data>
+  <data name="ApprovalArgumentPreview" xml:space="preserve">
+    <value>Voorbeeld</value>
+  </data>
+  <data name="ApprovalArgumentResource" xml:space="preserve">
+    <value>Resource</value>
+  </data>
+  <data name="ApprovalArgumentReviewedJson" xml:space="preserve">
+    <value>Beoordeelde wijziging (JSON)</value>
+  </data>
+  <data name="ApprovalArgumentSession" xml:space="preserve">
+    <value>Sessie</value>
+  </data>
+  <data name="ApprovalArgumentSplit" xml:space="preserve">
+    <value>Splitsing</value>
+  </data>
+  <data name="ApprovalArgumentStartingAt" xml:space="preserve">
+    <value>Beginnend bij</value>
+  </data>
+  <data name="ApprovalArgumentTab" xml:space="preserve">
+    <value>Tabblad</value>
+  </data>
+  <data name="ApprovalArgumentUrlPattern" xml:space="preserve">
+    <value>URL-patroon</value>
+  </data>
+  <data name="ApprovalArgumentWindow" xml:space="preserve">
+    <value>Venster</value>
+  </data>
+  <data name="ApprovalCardHeading" xml:space="preserve">
+    <value>Goedkeuring vereist</value>
+  </data>
+  <data name="ApprovalCardHelp" xml:space="preserve">
+    <value>Controleer de actie, waar deze wordt uitgevoerd en de argumenten voordat je kiest. De exacte id’s staan onder Technische details. Goedkeuring geldt eenmalig voor deze exacte actie.</value>
+  </data>
+  <data name="ApprovalCardName" xml:space="preserve">
+    <value>Goedkeuring vereist · {tool} · in {target} · {risk}</value>
+  </data>
+  <data name="ApprovalDenyButton" xml:space="preserve">
+    <value>Weigeren</value>
+  </data>
+  <data name="ApprovalDenyName" xml:space="preserve">
+    <value>Actie van AI-agent weigeren</value>
+  </data>
+  <data name="ApprovalExactTargetLabel" xml:space="preserve">
+    <value>Exact doel</value>
+  </data>
+  <data name="ApprovalExpiresLabel" xml:space="preserve">
+    <value>Verloopt</value>
+  </data>
+  <data name="ApprovalModeAskMenu" xml:space="preserve">
+    <value>Om goedkeuring vragen</value>
+  </data>
+  <data name="ApprovalModeAskTooltip" xml:space="preserve">
+    <value>Vragen vóór elke agentactie die iets wijzigt</value>
+  </data>
+  <data name="ApprovalModeButtonName" xml:space="preserve">
+    <value>Kiezen hoe AI-acties worden goedgekeurd</value>
+  </data>
+  <data name="ApprovalModeFullAccessMenu" xml:space="preserve">
+    <value>Volledige toegang</value>
+  </data>
+  <data name="ApprovalModeFullAccessTooltip" xml:space="preserve">
+    <value>De agent zonder te vragen laten handelen voor de rest van deze uitvoering</value>
+  </data>
+  <data name="ApprovalPermissionLabel" xml:space="preserve">
+    <value>Machtiging</value>
+  </data>
+  <data name="ApprovalRiskLabel" xml:space="preserve">
+    <value>Risico</value>
+  </data>
+  <data name="ApprovalRuntimeTargetLabel" xml:space="preserve">
+    <value>Uitvoeringsdoel</value>
+  </data>
+  <data name="ApprovalScopeNote" xml:space="preserve">
+    <value>Goedkeuring geldt alleen voor deze actie.</value>
+  </data>
+  <data name="ApprovalTargetFact" xml:space="preserve">
+    <value>Doel</value>
+  </data>
+  <data name="ApprovalTargetIn" xml:space="preserve">
+    <value>In {target}</value>
+  </data>
+  <data name="ApprovalTechnicalDetails" xml:space="preserve">
+    <value>Technische details</value>
+  </data>
+  <data name="ApprovalToolIdLabel" xml:space="preserve">
+    <value>Tool-ID</value>
+  </data>
+  <data name="ArgumentCount" xml:space="preserve">
+    <value>{count, plural, one {# argument} other {# argumenten}}</value>
+  </data>
+  <data name="AttachFileName" xml:space="preserve">
+    <value>Bestand bijvoegen bij de AI-agentprompt</value>
+  </data>
+  <data name="AttachFileTooltip" xml:space="preserve">
+    <value>Bestand bijvoegen</value>
+  </data>
+  <data name="AttachFilesTitle" xml:space="preserve">
+    <value>Bestanden bijvoegen</value>
+  </data>
+  <data name="AttachedFilesName" xml:space="preserve">
+    <value>Bestanden bijgevoegd bij het volgende bericht</value>
+  </data>
+  <data name="AttachedImagesName" xml:space="preserve">
+    <value>Afbeeldingen bijgevoegd bij het volgende bericht</value>
+  </data>
+  <data name="AttachmentBadName" xml:space="preserve">
+    <value>Een van de bestanden kan niet worden bijgevoegd vanwege de naam. Geef het een eenvoudige naam van maximaal 255 tekens en voeg het opnieuw toe.</value>
+  </data>
+  <data name="AttachmentClipboardTimeout" xml:space="preserve">
+    <value>Het klembord reageerde niet op tijd. Kopieer de items opnieuw en plak ze daarna.</value>
+  </data>
+  <data name="AttachmentComposerChanged" xml:space="preserve">
+    <value>Het invoerveld is gewijzigd tijdens het importeren van bestanden. Voeg ze opnieuw toe.</value>
+  </data>
+  <data name="AttachmentFailed" xml:space="preserve">
+    <value>Asura kon de bestanden niet bijvoegen. Probeer het opnieuw.</value>
+  </data>
+  <data name="AttachmentFileGone" xml:space="preserve">
+    <value>Een van de bestanden bestaat niet meer. Kies het opnieuw.</value>
+  </data>
+  <data name="AttachmentFilesNotFolders" xml:space="preserve">
+    <value>Kies bestanden, geen mappen.</value>
+  </data>
+  <data name="AttachmentImageLimit" xml:space="preserve">
+    <value>Je kunt maximaal vier afbeeldingen van in totaal 8 MiB bij één prompt voegen.</value>
+  </data>
+  <data name="AttachmentIoFailed" xml:space="preserve">
+    <value>Een van de bestanden kon niet worden gelezen of opgeslagen. Controleer of het nog bestaat en of er voldoende schijfruimte is, en voeg het opnieuw toe.</value>
+  </data>
+  <data name="AttachmentLimit" xml:space="preserve">
+    <value>Je kunt maximaal acht bijlagen aan één prompt toevoegen.</value>
+  </data>
+  <data name="AttachmentNoPermission" xml:space="preserve">
+    <value>Asura heeft geen machtiging om een van de bestanden te lezen. Controleer de bestandsmachtigingen en voeg het opnieuw toe.</value>
+  </data>
+  <data name="AttachmentProviderNoImages" xml:space="preserve">
+    <value>De geselecteerde provider ondersteunt geen afbeeldingen. Kies een provider die afbeeldingen ondersteunt.</value>
+  </data>
+  <data name="AttachmentStorageFull" xml:space="preserve">
+    <value>De agentgesprekken van deze werkruimte hebben alle 1 GiB aan bijlageopslag gebruikt. Verwijder oudere gesprekken uit de gespreksgeschiedenis en voeg de bestanden opnieuw toe.</value>
+  </data>
+  <data name="AttachmentTooLarge" xml:space="preserve">
+    <value>Een bijlage mag niet groter zijn dan 50 MiB.</value>
+  </data>
+  <data name="AttachmentTotalTooLarge" xml:space="preserve">
+    <value>Bijlagen mogen samen niet groter zijn dan 200 MiB. Verwijder er enkele en probeer het opnieuw.</value>
+  </data>
+  <data name="AttachmentWaitForRun" xml:space="preserve">
+    <value>Wacht tot de huidige uitvoering is voltooid voordat je bestanden bijvoegt.</value>
+  </data>
+  <data name="AttachmentWaitForRunImages" xml:space="preserve">
+    <value>Wacht tot de huidige uitvoering is voltooid of stop deze voordat je afbeeldingen bijvoegt.</value>
+  </data>
+  <data name="AuditAccessEnds" xml:space="preserve">
+    <value>Toegang eindigt {time}</value>
+  </data>
+  <data name="AuditChanged" xml:space="preserve">
+    <value>Vastgelegde acties zijn gewijzigd. Vernieuw om de nieuwste te zien.</value>
+  </data>
+  <data name="AuditEmpty" xml:space="preserve">
+    <value>Nog geen vastgelegde acties in dit gesprek.</value>
+  </data>
+  <data name="AuditEntryCount" xml:space="preserve">
+    <value>{count, plural, =0 {Geen acties} one {# vermelding} other {# vermeldingen}}</value>
+  </data>
+  <data name="AuditEntryDetailsName" xml:space="preserve">
+    <value>Details voor {entry}</value>
+  </data>
+  <data name="AuditErrorCode" xml:space="preserve">
+    <value>Foutcode</value>
+  </data>
+  <data name="AuditExpandToLoad" xml:space="preserve">
+    <value>Vouw uit om vastgelegde acties voor dit gesprek te laden.</value>
+  </data>
+  <data name="AuditExpanderHelp" xml:space="preserve">
+    <value>Vastgelegde acties voor dit gesprek weergeven</value>
+  </data>
+  <data name="AuditExpanderName" xml:space="preserve">
+    <value>Activiteit van AI-agent bekijken</value>
+  </data>
+  <data name="AuditHeading" xml:space="preserve">
+    <value>Vastgelegde acties</value>
+  </data>
+  <data name="AuditKindAction" xml:space="preserve">
+    <value>Actie</value>
+  </data>
+  <data name="AuditKindPermissions" xml:space="preserve">
+    <value>Machtigingen</value>
+  </data>
+  <data name="AuditLoadCanceled" xml:space="preserve">
+    <value>Laden van vastgelegde acties geannuleerd.</value>
+  </data>
+  <data name="AuditLoadOlderButton" xml:space="preserve">
+    <value>Oudere laden</value>
+  </data>
+  <data name="AuditLoadOlderName" xml:space="preserve">
+    <value>Oudere vastgelegde agentacties laden</value>
+  </data>
+  <data name="AuditLoading" xml:space="preserve">
+    <value>Vastgelegde acties laden…</value>
+  </data>
+  <data name="AuditLoadingName" xml:space="preserve">
+    <value>Agentactiviteit laden</value>
+  </data>
+  <data name="AuditLoadingOlder" xml:space="preserve">
+    <value>Oudere acties laden…</value>
+  </data>
+  <data name="AuditNotRun" xml:space="preserve">
+    <value>Niet uitgevoerd · {reason}</value>
+  </data>
+  <data name="AuditOutcomeApproved" xml:space="preserve">
+    <value>Goedgekeurd</value>
+  </data>
+  <data name="AuditOutcomeDenied" xml:space="preserve">
+    <value>Geweigerd</value>
+  </data>
+  <data name="AuditOutcomeFailed" xml:space="preserve">
+    <value>Mislukt</value>
+  </data>
+  <data name="AuditOutcomeRequested" xml:space="preserve">
+    <value>Aangevraagd</value>
+  </data>
+  <data name="AuditOutcomeStarted" xml:space="preserve">
+    <value>Gestart</value>
+  </data>
+  <data name="AuditOutcomeSucceeded" xml:space="preserve">
+    <value>Geslaagd</value>
+  </data>
+  <data name="AuditPolicyGeneration" xml:space="preserve">
+    <value>Beleidsgeneratie</value>
+  </data>
+  <data name="AuditPrivacyNote" xml:space="preserve">
+    <value>Alleen de acties worden vastgelegd. Gevoelige inhoud wordt niet weergegeven.</value>
+  </data>
+  <data name="AuditReadFailed" xml:space="preserve">
+    <value>Asura kon de vastgelegde acties van deze uitvoering niet lezen, dus ze zijn verborgen.</value>
+  </data>
+  <data name="AuditRefreshName" xml:space="preserve">
+    <value>Vastgelegde agentacties vernieuwen</value>
+  </data>
+  <data name="AuditResultCode" xml:space="preserve">
+    <value>Resultaatcode</value>
+  </data>
+  <data name="AuditResultUnknown" xml:space="preserve">
+    <value>Resultaat onbekend · Asura is afgesloten voordat de actie was voltooid</value>
+  </data>
+  <data name="AuditSendToRecord" xml:space="preserve">
+    <value>Stuur een bericht om agentacties vast te leggen.</value>
+  </data>
+  <data name="AuditShowingAll" xml:space="preserve">
+    <value>Alle vastgelegde acties worden weergegeven.</value>
+  </data>
+  <data name="AuditShowingNewest" xml:space="preserve">
+    <value>De nieuwste acties worden weergegeven. Oudere vermeldingen zijn beschikbaar.</value>
+  </data>
+  <data name="AuditStatusName" xml:space="preserve">
+    <value>Status van vastgelegde agentacties</value>
+  </data>
+  <data name="AuditTook" xml:space="preserve">
+    <value>Duur: {duration}</value>
+  </data>
+  <data name="AuditUnavailable" xml:space="preserve">
+    <value>Vastgelegde acties zijn tijdelijk niet beschikbaar.</value>
+  </data>
+  <data name="AuditVerifiedTarget" xml:space="preserve">
+    <value>Geverifieerd doel</value>
+  </data>
+  <data name="AuthorYou" xml:space="preserve">
+    <value>Jij</value>
+  </data>
+  <data name="AuthorizationErrorAlreadyCompleted" xml:space="preserve">
+    <value>Een al voltooide actie werd herhaald</value>
+  </data>
+  <data name="AuthorizationErrorApprovalActorMismatch" xml:space="preserve">
+    <value>Het antwoord kwam van buiten dit gesprek</value>
+  </data>
+  <data name="AuthorizationErrorApprovalDenied" xml:space="preserve">
+    <value>Je hebt dit geweigerd</value>
+  </data>
+  <data name="AuthorizationErrorApprovalExpired" xml:space="preserve">
+    <value>De goedkeuring is verlopen</value>
+  </data>
+  <data name="AuthorizationErrorApprovalNotFound" xml:space="preserve">
+    <value>De goedkeuring stond niet meer open</value>
+  </data>
+  <data name="AuthorizationErrorAuditUnavailable" xml:space="preserve">
+    <value>Asura kon het niet vastleggen</value>
+  </data>
+  <data name="AuthorizationErrorAuthorizationExpired" xml:space="preserve">
+    <value>De machtiging is verlopen</value>
+  </data>
+  <data name="AuthorizationErrorAuthorizationMismatch" xml:space="preserve">
+    <value>De actie is gewijzigd nadat deze was toegestaan</value>
+  </data>
+  <data name="AuthorizationErrorAuthorizationNotFound" xml:space="preserve">
+    <value>De machtiging was niet meer beschikbaar</value>
+  </data>
+  <data name="AuthorizationErrorCancelled" xml:space="preserve">
+    <value>Deze is geannuleerd</value>
+  </data>
+  <data name="AuthorizationErrorCapacityExceeded" xml:space="preserve">
+    <value>Er stonden te veel acties in de wacht</value>
+  </data>
+  <data name="AuthorizationErrorDuplicateAction" xml:space="preserve">
+    <value>Dezelfde actie was al aangevraagd</value>
+  </data>
+  <data name="AuthorizationErrorInvalidRequest" xml:space="preserve">
+    <value>Het verzoek kon niet worden gelezen</value>
+  </data>
+  <data name="AuthorizationErrorPolicyChanged" xml:space="preserve">
+    <value>De machtigingen van de agent zijn gewijzigd vóór uitvoering</value>
+  </data>
+  <data name="AuthorizationErrorPolicyDenied" xml:space="preserve">
+    <value>De machtigingen van de agent staan dit niet toe</value>
+  </data>
+  <data name="AuthorizationErrorRunActorMismatch" xml:space="preserve">
+    <value>Het verzoek kwam uit een ander gesprek</value>
+  </data>
+  <data name="AuthorizationErrorRunAlreadyRegistered" xml:space="preserve">
+    <value>Het gesprek is twee keer gestart</value>
+  </data>
+  <data name="AuthorizationErrorRunCancelled" xml:space="preserve">
+    <value>Het gesprek is gestopt</value>
+  </data>
+  <data name="AuthorizationErrorRunNotFound" xml:space="preserve">
+    <value>Het gesprek was beëindigd</value>
+  </data>
+  <data name="AuthorizationErrorRunSuspended" xml:space="preserve">
+    <value>Het gesprek was gepauzeerd</value>
+  </data>
+  <data name="AuthorizationErrorTargetOutsideRunScope" xml:space="preserve">
+    <value>Het viel buiten wat de agent mag gebruiken</value>
+  </data>
+  <data name="AuthorizationErrorUnknownTool" xml:space="preserve">
+    <value>De agent vroeg om een tool die Asura niet heeft</value>
+  </data>
+  <data name="AuthorizationErrorYoloConfirmationRequired" xml:space="preserve">
+    <value>Volledige toegang was niet bevestigd</value>
+  </data>
+  <data name="AuthorizedByAutoPolicy" xml:space="preserve">
+    <value>Automatisch toegestaan</value>
+  </data>
+  <data name="AuthorizedByHumanApproval" xml:space="preserve">
+    <value>Goedgekeurd door jou</value>
+  </data>
+  <data name="AuthorizedByYoloPolicy" xml:space="preserve">
+    <value>Toegestaan via volledige toegang</value>
+  </data>
+  <data name="BrowserToolsAvailableNotice" xml:space="preserve">
+    <value>Browsertools zijn beschikbaar.</value>
+  </data>
+  <data name="CancelAction" xml:space="preserve">
+    <value>Actie annuleren</value>
+  </data>
+  <data name="CancelActionName" xml:space="preserve">
+    <value>AI-agent · {action}</value>
+  </data>
+  <data name="CancelTerminalActionHelp" xml:space="preserve">
+    <value>De huidige terminalactie annuleren</value>
+  </data>
+  <data name="CancelingAction" xml:space="preserve">
+    <value>Actie annuleren…</value>
+  </data>
+  <data name="CapabilityArtifactTransfer" xml:space="preserve">
+    <value>Artifactoverdracht</value>
+  </data>
+  <data name="CapabilityBrowserData" xml:space="preserve">
+    <value>Browsergegevens</value>
+  </data>
+  <data name="CapabilityBrowserDiagnostics" xml:space="preserve">
+    <value>Browserdiagnostiek</value>
+  </data>
+  <data name="CapabilityBrowserInteraction" xml:space="preserve">
+    <value>Browserinteractie</value>
+  </data>
+  <data name="CapabilityBrowserNavigation" xml:space="preserve">
+    <value>Browsernavigatie</value>
+  </data>
+  <data name="CapabilityBrowserScripting" xml:space="preserve">
+    <value>Browserscripting</value>
+  </data>
+  <data name="CapabilityCheck" xml:space="preserve">
+    <value>Mogelijkheidscontrole</value>
+  </data>
+  <data name="CapabilityDatabaseRead" xml:space="preserve">
+    <value>Database lezen</value>
+  </data>
+  <data name="CapabilityDatabaseWrite" xml:space="preserve">
+    <value>Database schrijven</value>
+  </data>
+  <data name="CapabilityDescriptionArtifactTransfer" xml:space="preserve">
+    <value>Goedgekeurde browser- en paneeloverschrijdende artifacts overdragen.</value>
+  </data>
+  <data name="CapabilityDescriptionBrowserData" xml:space="preserve">
+    <value>Status van browserpagina lezen.</value>
+  </data>
+  <data name="CapabilityDescriptionBrowserDiagnostics" xml:space="preserve">
+    <value>Browserconsole, netwerk en goedgekeurde DevTools-diagnostiek gebruiken.</value>
+  </data>
+  <data name="CapabilityDescriptionBrowserInteraction" xml:space="preserve">
+    <value>Met paginabesturingselementen werken.</value>
+  </data>
+  <data name="CapabilityDescriptionBrowserNavigation" xml:space="preserve">
+    <value>Navigeren in browserpanelen.</value>
+  </data>
+  <data name="CapabilityDescriptionBrowserScripting" xml:space="preserve">
+    <value>JavaScript uitvoeren in een exact browserdocument.</value>
+  </data>
+  <data name="CapabilityDescriptionDatabaseRead" xml:space="preserve">
+    <value>Begrensde relationele database- en Redis-gegevens lezen.</value>
+  </data>
+  <data name="CapabilityDescriptionDatabaseWrite" xml:space="preserve">
+    <value>Relationele database- en Redis-gegevens wijzigen.</value>
+  </data>
+  <data name="CapabilityDescriptionDesktopControl" xml:space="preserve">
+    <value>Andere apps openen, activeren, afsluiten en toetsen indrukken.</value>
+  </data>
+  <data name="CapabilityDescriptionDesktopData" xml:space="preserve">
+    <value>Besturingselementen van andere apps op deze computer lezen via toegankelijkheid.</value>
+  </data>
+  <data name="CapabilityDescriptionDesktopInteraction" xml:space="preserve">
+    <value>Klikken, typen en scrollen in besturingselementen van andere apps zonder je aanwijzer te verplaatsen.</value>
+  </data>
+  <data name="CapabilityDescriptionDestructiveTerminalActions" xml:space="preserve">
+    <value>Terminalacties uitvoeren die als destructief zijn geclassificeerd.</value>
+  </data>
+  <data name="CapabilityDescriptionDocker" xml:space="preserve">
+    <value>Levenscyclus van Docker-workloads beheren.</value>
+  </data>
+  <data name="CapabilityDescriptionDockerData" xml:space="preserve">
+    <value>Docker-workloads inspecteren zonder levenscyclusbeheer.</value>
+  </data>
+  <data name="CapabilityDescriptionEditFiles" xml:space="preserve">
+    <value>Bestanden maken, wijzigen en verwijderen.</value>
+  </data>
+  <data name="CapabilityDescriptionGit" xml:space="preserve">
+    <value>Git-repository’s wijzigen.</value>
+  </data>
+  <data name="CapabilityDescriptionGitData" xml:space="preserve">
+    <value>Git-repository’s inspecteren zonder ze te wijzigen.</value>
+  </data>
+  <data name="CapabilityDescriptionKubernetesControl" xml:space="preserve">
+    <value>Beoordeelde resourcewijzigingen proefdraaien en doorvoeren.</value>
+  </data>
+  <data name="CapabilityDescriptionKubernetesData" xml:space="preserve">
+    <value>Kubernetes-resources en begrensde logboeken lezen zonder het cluster te wijzigen.</value>
+  </data>
+  <data name="CapabilityDescriptionKubernetesExec" xml:space="preserve">
+    <value>Invoer verzenden naar expliciet geopende pod-terminals.</value>
+  </data>
+  <data name="CapabilityDescriptionMcpTools" xml:space="preserve">
+    <value>Tools gebruiken die door geconfigureerde MCP-servers worden aangeboden.</value>
+  </data>
+  <data name="CapabilityDescriptionProcessControl" xml:space="preserve">
+    <value>Lokale processen beheren wanneer wijzigingstools beschikbaar zijn.</value>
+  </data>
+  <data name="CapabilityDescriptionProcessData" xml:space="preserve">
+    <value>Begrensde informatie over lokale processen lezen.</value>
+  </data>
+  <data name="CapabilityDescriptionReadFiles" xml:space="preserve">
+    <value>Bestanden lezen en mappen weergeven.</value>
+  </data>
+  <data name="CapabilityDescriptionRunCommands" xml:space="preserve">
+    <value>Opdrachten verzenden naar terminalsessies.</value>
+  </data>
+  <data name="CapabilityDescriptionSearch" xml:space="preserve">
+    <value>Bestandsinhoud en -paden doorzoeken.</value>
+  </data>
+  <data name="CapabilityDescriptionSecretUse" xml:space="preserve">
+    <value>Goedgekeurde geheimverwijzingen omzetten voor tools.</value>
+  </data>
+  <data name="CapabilityDescriptionSystemData" xml:space="preserve">
+    <value>Geaggregeerde lokale systeemstatistieken lezen.</value>
+  </data>
+  <data name="CapabilityDescriptionTerminalRead" xml:space="preserve">
+    <value>Zichtbare terminaluitvoer lezen.</value>
+  </data>
+  <data name="CapabilityDescriptionWebFetch" xml:space="preserve">
+    <value>Internetbronnen zoeken en ophalen.</value>
+  </data>
+  <data name="CapabilityDescriptionWorkspaceLayout" xml:space="preserve">
+    <value>Tabbladen en panelen in deze werkruimte maken, splitsen en sluiten.</value>
+  </data>
+  <data name="CapabilityDesktopControl" xml:space="preserve">
+    <value>Bediening van desktopapps</value>
+  </data>
+  <data name="CapabilityDesktopData" xml:space="preserve">
+    <value>Gegevens van desktopapps</value>
+  </data>
+  <data name="CapabilityDesktopInteraction" xml:space="preserve">
+    <value>Interactie met desktopapps</value>
+  </data>
+  <data name="CapabilityDestructiveTerminalActions" xml:space="preserve">
+    <value>Destructieve terminalacties</value>
+  </data>
+  <data name="CapabilityDockerData" xml:space="preserve">
+    <value>Docker-gegevens</value>
+  </data>
+  <data name="CapabilityEditFiles" xml:space="preserve">
+    <value>Bestanden bewerken</value>
+  </data>
+  <data name="CapabilityEnableAskButton" xml:space="preserve">
+    <value>Vragen inschakelen voor deze uitvoering</value>
+  </data>
+  <data name="CapabilityEnableAskHelp" xml:space="preserve">
+    <value>Wijzigt deze mogelijkheid voor de huidige uitvoering van Uit naar Vragen zonder een actie goed te keuren</value>
+  </data>
+  <data name="CapabilityEnableAskName" xml:space="preserve">
+    <value>Vragen inschakelen voor deze mogelijkheid voor deze uitvoering</value>
+  </data>
+  <data name="CapabilityGitData" xml:space="preserve">
+    <value>Git-gegevens</value>
+  </data>
+  <data name="CapabilityGrantWarning" xml:space="preserve">
+    <value>Door Vragen in te schakelen wordt geen enkele actie goedgekeurd. Elke terminal-, bestands-, browser- of procesactie vereist nog steeds een eigen goedkeuring.</value>
+  </data>
+  <data name="CapabilityKeepOffButton" xml:space="preserve">
+    <value>Uit laten</value>
+  </data>
+  <data name="CapabilityKeepOffHelp" xml:space="preserve">
+    <value>Dit verzoek afwijzen</value>
+  </data>
+  <data name="CapabilityKeepOffName" xml:space="preserve">
+    <value>Deze AI-agentmogelijkheid uit laten</value>
+  </data>
+  <data name="CapabilityKubernetesControl" xml:space="preserve">
+    <value>Kubernetes-wijzigingen</value>
+  </data>
+  <data name="CapabilityKubernetesData" xml:space="preserve">
+    <value>Kubernetes-gegevens</value>
+  </data>
+  <data name="CapabilityKubernetesExec" xml:space="preserve">
+    <value>Kubernetes-podopdrachten</value>
+  </data>
+  <data name="CapabilityMcpTools" xml:space="preserve">
+    <value>MCP-tools</value>
+  </data>
+  <data name="CapabilityProcessControl" xml:space="preserve">
+    <value>Procesbeheer</value>
+  </data>
+  <data name="CapabilityProcessData" xml:space="preserve">
+    <value>Procesgegevens</value>
+  </data>
+  <data name="CapabilityReadFiles" xml:space="preserve">
+    <value>Bestanden lezen</value>
+  </data>
+  <data name="CapabilityRequestAllowsLabel" xml:space="preserve">
+    <value>Staat toe te vragen om:</value>
+  </data>
+  <data name="CapabilityRequestChange" xml:space="preserve">
+    <value>Uit → Vragen</value>
+  </data>
+  <data name="CapabilityRequestDetailsName" xml:space="preserve">
+    <value>Verzoekdetails</value>
+  </data>
+  <data name="CapabilityRequestExpires" xml:space="preserve">
+    <value>Verloopt {time}</value>
+  </data>
+  <data name="CapabilityRequestHeading" xml:space="preserve">
+    <value>Machtigingsaanvraag</value>
+  </data>
+  <data name="CapabilityRequestName" xml:space="preserve">
+    <value>Aanvraag voor AI-agentmogelijkheid · {title} · Uit naar Vragen voor deze uitvoering · doel {target} · verloopt {time}</value>
+  </data>
+  <data name="CapabilityRunCommands" xml:space="preserve">
+    <value>Opdrachten uitvoeren</value>
+  </data>
+  <data name="CapabilitySearch" xml:space="preserve">
+    <value>Zoeken</value>
+  </data>
+  <data name="CapabilitySecretUse" xml:space="preserve">
+    <value>Gebruik van geheimen</value>
+  </data>
+  <data name="CapabilitySystemData" xml:space="preserve">
+    <value>Systeemgegevens</value>
+  </data>
+  <data name="CapabilityTerminalAccess" xml:space="preserve">
+    <value>Terminaltoegang</value>
+  </data>
+  <data name="CapabilityTerminalRead" xml:space="preserve">
+    <value>Terminal lezen</value>
+  </data>
+  <data name="CapabilityWebFetch" xml:space="preserve">
+    <value>Webzoeken en ophalen</value>
+  </data>
+  <data name="CapabilityWorkspaceLayout" xml:space="preserve">
+    <value>Werkruimte-indeling</value>
+  </data>
+  <data name="CatalogPolicyProviderMissing" xml:space="preserve">
+    <value>De agentinstellingen vereisen een AI-provider die bestaat en is ingeschakeld.</value>
+  </data>
+  <data name="CatalogProviderInUseDelete" xml:space="preserve">
+    <value>Een opgeslagen scherm of werkruimte gebruikt deze AI-provider voor de agent, dus deze kan niet worden verwijderd.</value>
+  </data>
+  <data name="CatalogProviderInUseDisable" xml:space="preserve">
+    <value>Een opgeslagen scherm of werkruimte gebruikt deze AI-provider voor de agent, dus deze kan niet worden uitgeschakeld.</value>
+  </data>
+  <data name="CatalogProviderOrderTaken" xml:space="preserve">
+    <value>Elke AI-provider heeft een eigen plek in de lijst nodig.</value>
+  </data>
+  <data name="ChatSecretPlaceholder" xml:space="preserve">
+    <value>&lt;geheim&gt;</value>
+  </data>
+  <data name="ChooseProviderStatus" xml:space="preserve">
+    <value>Kies een provider</value>
+  </data>
+  <data name="ClearAgentSessionButton" xml:space="preserve">
+    <value>Agentsessie wissen</value>
+  </data>
+  <data name="ClearAgentSessionName" xml:space="preserve">
+    <value>Agentsessie wissen</value>
+  </data>
+  <data name="ClearFailedRunButton" xml:space="preserve">
+    <value>Mislukte uitvoering wissen</value>
+  </data>
+  <data name="ClearFailedRunHelp" xml:space="preserve">
+    <value>Verwijdert deze uitvoering zodat je het bericht opnieuw kunt verzenden.</value>
+  </data>
+  <data name="ClearFailedRunName" xml:space="preserve">
+    <value>Mislukte AI-agentuitvoering wissen</value>
+  </data>
+  <data name="ClearWhileWorking" xml:space="preserve">
+    <value>Je kunt de uitvoering niet wissen terwijl de agent bezig is. Stop de agent eerst.</value>
+  </data>
+  <data name="CloseImagePreview" xml:space="preserve">
+    <value>Afbeeldingsvoorbeeld sluiten</value>
+  </data>
+  <data name="CompactContextName" xml:space="preserve">
+    <value>Gesprekscontext nu comprimeren</value>
+  </data>
+  <data name="CompactContextTooltip" xml:space="preserve">
+    <value>Oudere context samenvatten met behoud van de laatste beurt en je chatgeschiedenis</value>
+  </data>
+  <data name="CompactNowLabel" xml:space="preserve">
+    <value>Nu comprimeren</value>
+  </data>
+  <data name="CompactUnavailableBusy" xml:space="preserve">
+    <value>Je kunt comprimeren zodra de agent deze uitvoering heeft voltooid.</value>
+  </data>
+  <data name="CompactUnavailableTooShort" xml:space="preserve">
+    <value>Het gesprek is nog te kort om te comprimeren.</value>
+  </data>
+  <data name="CompactingLabel" xml:space="preserve">
+    <value>Comprimeren…</value>
+  </data>
+  <data name="CompactionCanceled" xml:space="preserve">
+    <value>Comprimeren geannuleerd.</value>
+  </data>
+  <data name="CompactionFailed" xml:space="preserve">
+    <value>Asura kon het gesprek niet inkorten. Probeer het opnieuw.</value>
+  </data>
+  <data name="CompactionSummarizing" xml:space="preserve">
+    <value>Oudere context wordt samengevat. Je chatgeschiedenis blijft beschikbaar.</value>
+  </data>
+  <data name="ConnectProviderBody" xml:space="preserve">
+    <value>Voeg een modelprovider toe om de AI-agent te gebruiken.</value>
+  </data>
+  <data name="ConnectProviderHeading" xml:space="preserve">
+    <value>AI-provider koppelen</value>
+  </data>
+  <data name="ContextActiveWork" xml:space="preserve">
+    <value>werk in uitvoering</value>
+  </data>
+  <data name="ContextBrowserAvailable" xml:space="preserve">
+    <value>Browsertools zijn beschikbaar</value>
+  </data>
+  <data name="ContextFilesRoot" xml:space="preserve">
+    <value>{profile} · vertrouwde hoofdmap {root}</value>
+  </data>
+  <data name="ContextInspectorName" xml:space="preserve">
+    <value>Agentcontext inspecteren · {summary}</value>
+  </data>
+  <data name="ContextItemName" xml:space="preserve">
+    <value>{title}; tabblad {tab}; {state}; exacte identiteit {identity}; context {context}; bewerkingen {operations}</value>
+  </data>
+  <data name="ContextNoFiles" xml:space="preserve">
+    <value>Er is geen paneel Bestanden beschikbaar</value>
+  </data>
+  <data name="ContextNoOperations" xml:space="preserve">
+    <value>Geen bewerkingen voor paneel {kind}</value>
+  </data>
+  <data name="ContextNotReported" xml:space="preserve">
+    <value>Verbinding en werkmap niet gemeld</value>
+  </data>
+  <data name="ContextOverBudget" xml:space="preserve">
+    <value>{used} tokens gebruikt. Het werkbudget is {budget}.</value>
+  </data>
+  <data name="ContextProcessesAvailable" xml:space="preserve">
+    <value>Lokale processen zijn beschikbaar</value>
+  </data>
+  <data name="ContextStatisticsAvailable" xml:space="preserve">
+    <value>Lokale bronstatistieken zijn beschikbaar</value>
+  </data>
+  <data name="ContextUsage" xml:space="preserve">
+    <value>{used} / {budget} tokens gebruikt. Oudere context wordt automatisch gecomprimeerd.</value>
+  </data>
+  <data name="ContextUsageLocalBudget" xml:space="preserve">
+    <value>{used} / {budget} tokens gebruikt · Lokaal werkbudget; modellimiet niet beschikbaar. Oudere context wordt automatisch gecomprimeerd.</value>
+  </data>
+  <data name="ContextWindowLabel" xml:space="preserve">
+    <value>Contextvenster</value>
+  </data>
+  <data name="ContextWindowName" xml:space="preserve">
+    <value>Context: {percent} gebruikt</value>
+  </data>
+  <data name="ConversationDamaged" xml:space="preserve">
+    <value>Beschadigd — kan niet openen of exporteren · {updated}</value>
+  </data>
+  <data name="ConversationDeleteHelp" xml:space="preserve">
+    <value>Druk op Delete om dit gesprek te verwijderen.</value>
+  </data>
+  <data name="ConversationDeleted" xml:space="preserve">
+    <value>Het gesprek en de bijbehorende auditgeschiedenis zijn verwijderd.</value>
+  </data>
+  <data name="ConversationFilterName" xml:space="preserve">
+    <value>Opgeslagen AI-gesprekken filteren</value>
+  </data>
+  <data name="ConversationFilterWatermark" xml:space="preserve">
+    <value>Gesprekken filteren</value>
+  </data>
+  <data name="ConversationPartial" xml:space="preserve">
+    <value>Gedeeltelijke metagegevens · {updated}</value>
+  </data>
+  <data name="ConversationProviderDisabled" xml:space="preserve">
+    <value>De provider van dit gesprek is niet meer ingeschakeld. Kies een andere provider om door te gaan.</value>
+  </data>
+  <data name="ConversationTemporarilyUnavailable" xml:space="preserve">
+    <value>Tijdelijk niet beschikbaar · {updated}</value>
+  </data>
+  <data name="ConversationUnavailable" xml:space="preserve">
+    <value>Niet beschikbaar · {updated}</value>
+  </data>
+  <data name="ConversationsButtonName" xml:space="preserve">
+    <value>Opgeslagen AI-gesprekken openen</value>
+  </data>
+  <data name="ConversationsEmpty" xml:space="preserve">
+    <value>Nog geen opgeslagen gesprekken</value>
+  </data>
+  <data name="ConversationsNoMatches" xml:space="preserve">
+    <value>Geen overeenkomende gesprekken</value>
+  </data>
+  <data name="ConversationsTooltip" xml:space="preserve">
+    <value>Gesprekken</value>
+  </data>
+  <data name="CopyConversationFailed" xml:space="preserve">
+    <value>Asura kon het gesprek niet kopiëren. Probeer het opnieuw.</value>
+  </data>
+  <data name="CopyMessageName" xml:space="preserve">
+    <value>Dit bericht kopiëren</value>
+  </data>
+  <data name="CopyMessageTooltip" xml:space="preserve">
+    <value>Bericht kopiëren</value>
+  </data>
+  <data name="CopyQuestionName" xml:space="preserve">
+    <value>Vraag kopiëren</value>
+  </data>
+  <data name="CopyRevealedContent" xml:space="preserve">
+    <value>Onthulde inhoud kopiëren</value>
+  </data>
+  <data name="CopyYourAnswerName" xml:space="preserve">
+    <value>Je antwoord kopiëren</value>
+  </data>
+  <data name="CurrentModelStatus" xml:space="preserve">
+    <value>Huidig model</value>
+  </data>
+  <data name="DefaultPolicyCannotTurnOff" xml:space="preserve">
+    <value>De standaard AI-instellingen kunnen niet worden uitgeschakeld. Kies eerst een andere standaard.</value>
+  </data>
+  <data name="DefaultPolicyLoadBusy" xml:space="preserve">
+    <value>Asura kon de standaard AI-instellingen niet lezen omdat de instellingenopslag bezet is, dus zijn agentmogelijkheden uitgeschakeld. Start Asura opnieuw of controleer de instellingen en sla ze op om agentmogelijkheden weer in te schakelen.</value>
+  </data>
+  <data name="DefaultPolicyLoadFailed" xml:space="preserve">
+    <value>Asura kon de opgeslagen standaard AI-instellingen niet lezen, dus zijn agentmogelijkheden uitgeschakeld. Controleer de instellingen en sla ze op om agentmogelijkheden weer in te schakelen.</value>
+  </data>
+  <data name="DefaultPolicySaveBusy" xml:space="preserve">
+    <value>Asura kon de standaard AI-instellingen niet opslaan omdat de instellingenopslag bezet is. Probeer het zo meteen opnieuw.</value>
+  </data>
+  <data name="DefaultPolicySaveCanceled" xml:space="preserve">
+    <value>Het opslaan van de standaard AI-instellingen is geannuleerd. Je wijzigingen staan er nog; sla opnieuw op om ze te bewaren.</value>
+  </data>
+  <data name="DefaultPolicySaveFailed" xml:space="preserve">
+    <value>Asura kon de standaard AI-instellingen niet opslaan. Probeer het opnieuw.</value>
+  </data>
+  <data name="DefaultPolicySaveRefused" xml:space="preserve">
+    <value>Kies een beschikbare AI-provider, voer een model in en sla opnieuw op.</value>
+  </data>
+  <data name="DefaultPolicyStorageUnavailable" xml:space="preserve">
+    <value>De opslag voor de standaard AI-configuratie is niet beschikbaar.</value>
+  </data>
+  <data name="DeleteConversationButton" xml:space="preserve">
+    <value>Gesprek verwijderen…</value>
+  </data>
+  <data name="DeleteConversationFailed" xml:space="preserve">
+    <value>Asura kon het opgeslagen gesprek niet verwijderen. Probeer het opnieuw.</value>
+  </data>
+  <data name="DeleteConversationHelp" xml:space="preserve">
+    <value>Verwijdert het opgeslagen gesprek met de mislukte uitvoering nadat je dit hebt bevestigd.</value>
+  </data>
+  <data name="DeleteConversationWithFailedRunName" xml:space="preserve">
+    <value>Het gesprek “{title}” met de mislukte uitvoering verwijderen</value>
+  </data>
+  <data name="DesktopAccessAccessNotGranted" xml:space="preserve">
+    <value>Toegang niet verleend</value>
+  </data>
+  <data name="DesktopAccessChecking" xml:space="preserve">
+    <value>Controleren…</value>
+  </data>
+  <data name="DesktopAccessCheckingDetail" xml:space="preserve">
+    <value>Asura leest de toegankelijkheidsinstelling van het systeem.</value>
+  </data>
+  <data name="DesktopAccessGrantedDetail" xml:space="preserve">
+    <value>Het systeem staat Asura toe om andere apps te bedienen. De agent heeft ook de machtigingen voor desktopapps nodig onder Toolmachtigingen.</value>
+  </data>
+  <data name="DesktopAccessHeading" xml:space="preserve">
+    <value>Systeemmachtiging</value>
+  </data>
+  <data name="DesktopAccessInstructionsMac" xml:space="preserve">
+    <value>De agent moet een andere app gebruiken. Schakel Asura in via Systeeminstellingen › Privacy en beveiliging › {list}. De agent gaat verder zodra dit is ingeschakeld.</value>
+  </data>
+  <data name="DesktopAccessInstructionsOther" xml:space="preserve">
+    <value>De agent moet een andere app gebruiken, maar het systeem staat Asura nog niet toe om andere apps te bedienen. Schakel de toegankelijkheidsondersteuning van je bureaublad in, dan gaat de agent verder zodra dit beschikbaar is.</value>
+  </data>
+  <data name="DesktopAccessNotGrantedDetail" xml:space="preserve">
+    <value>Het systeem heeft Asura nog geen toegang tot toegankelijkheid gegeven. De agent vraagt je hierom wanneer een andere app nodig is.</value>
+  </data>
+  <data name="DesktopAccessNotNowButton" xml:space="preserve">
+    <value>Niet nu</value>
+  </data>
+  <data name="DesktopAccessNotNowHelp" xml:space="preserve">
+    <value>Stopt met wachten; de agent krijgt te horen dat toegang niet is verleend</value>
+  </data>
+  <data name="DesktopAccessNotNowName" xml:space="preserve">
+    <value>Asura nu geen andere apps laten bedienen</value>
+  </data>
+  <data name="DesktopAccessOpenListName" xml:space="preserve">
+    <value>{list} openen in Systeeminstellingen</value>
+  </data>
+  <data name="DesktopAccessOpenSettingsButton" xml:space="preserve">
+    <value>Systeeminstellingen openen</value>
+  </data>
+  <data name="DesktopAccessOpenSettingsHelp" xml:space="preserve">
+    <value>Opent de lijst in Systeeminstellingen waar Asura wordt ingeschakeld</value>
+  </data>
+  <data name="DesktopAccessReassurance" xml:space="preserve">
+    <value>Hierdoor kan Asura andere apps zien en gebruiken. De agent vraagt nog steeds vóór elke actie die iets wijzigt.</value>
+  </data>
+  <data name="DesktopAccessSettingsDidNotOpen" xml:space="preserve">
+    <value>Systeeminstellingen is niet geopend. Open het zelf en ga naar Privacy en beveiliging.</value>
+  </data>
+  <data name="DesktopAccessSettingsFailedDetail" xml:space="preserve">
+    <value>Asura kon Systeeminstellingen niet openen. Open het, ga naar Privacy en beveiliging › {list} en schakel Asura in.</value>
+  </data>
+  <data name="DesktopAccessTitle" xml:space="preserve">
+    <value>Asura andere apps laten bedienen</value>
+  </data>
+  <data name="DesktopAccessTurnOnDetail" xml:space="preserve">
+    <value>Schakel Asura in bij Privacy en beveiliging › {list} in Systeeminstellingen. Tot die tijd vraagt de agent je hierom wanneer een andere app nodig is.</value>
+  </data>
+  <data name="DesktopAccessUnavailableDetail" xml:space="preserve">
+    <value>Deze kopie van Asura kan geen andere apps op deze computer bedienen, dus krijgt de agent de tools voor desktopapps niet aangeboden.</value>
+  </data>
+  <data name="DesktopAccessWaitingChip" xml:space="preserve">
+    <value>Wachten</value>
+  </data>
+  <data name="EnabledToolCount" xml:space="preserve">
+    <value>{count, plural, =0 {Geen ingeschakelde tools} one {# ingeschakelde tool} other {# ingeschakelde tools}}</value>
+  </data>
+  <data name="ExportHistoryTitle" xml:space="preserve">
+    <value>Agentgeschiedenis exporteren</value>
+  </data>
+  <data name="FailureHeadingGeneric" xml:space="preserve">
+    <value>Het antwoord is mislukt</value>
+  </data>
+  <data name="FailureHeadingModel" xml:space="preserve">
+    <value>{model} kon niet antwoorden</value>
+  </data>
+  <data name="FavoriteAddName" xml:space="preserve">
+    <value>{model} toevoegen aan favoriete modellen</value>
+  </data>
+  <data name="FavoriteRemoveName" xml:space="preserve">
+    <value>{model} verwijderen uit favoriete modellen</value>
+  </data>
+  <data name="FavoriteSaveFailed" xml:space="preserve">
+    <value>Asura kon het favoriete model niet opslaan. Probeer het opnieuw.</value>
+  </data>
+  <data name="FileAttachmentsUnavailable" xml:space="preserve">
+    <value>Bestandsbijlagen zijn niet beschikbaar in deze werkruimte.</value>
+  </data>
+  <data name="FileToolsScopeNotice" xml:space="preserve">
+    <value>Bestandstools hebben alleen toegang tot de map die open is in het geselecteerde paneel Bestanden.</value>
+  </data>
+  <data name="ForkConversationName" xml:space="preserve">
+    <value>Gesprek vertakken vanaf dit bericht</value>
+  </data>
+  <data name="ForkConversationTooltip" xml:space="preserve">
+    <value>Gesprek hier vertakken</value>
+  </data>
+  <data name="HideRevealedContentName" xml:space="preserve">
+    <value>Onthulde inhoud verbergen</value>
+  </data>
+  <data name="HistoryControlsCorrupt" xml:space="preserve">
+    <value>Besturingselementen voor agentgeschiedenis zijn niet beschikbaar omdat bewaarde metagegevens beschadigd zijn.</value>
+  </data>
+  <data name="HistoryControlsUnavailable" xml:space="preserve">
+    <value>Besturingselementen voor agentgeschiedenis zijn tijdelijk niet beschikbaar.</value>
+  </data>
+  <data name="HistoryExportCanceled" xml:space="preserve">
+    <value>Exporteren van agentgeschiedenis geannuleerd.</value>
+  </data>
+  <data name="HistoryExportChooseFolder" xml:space="preserve">
+    <value>Kies een map voor de export.</value>
+  </data>
+  <data name="HistoryExportCleanupFailed" xml:space="preserve">
+    <value>Asura kon de agentgeschiedenis niet exporteren en het tijdelijke bestand niet verwijderen. Probeer het opnieuw.</value>
+  </data>
+  <data name="HistoryExportFailedNoFile" xml:space="preserve">
+    <value>Exporteren van agentgeschiedenis mislukt. Er is geen bestand aangemaakt.</value>
+  </data>
+  <data name="HistoryExportFailedPreserved" xml:space="preserve">
+    <value>Exporteren van agentgeschiedenis mislukt. Het bestaande bestand is niet gewijzigd.</value>
+  </data>
+  <data name="HistoryExportSaveFailed" xml:space="preserve">
+    <value>Asura kon het bestand met agentgeschiedenis niet opslaan. Kies een andere locatie en probeer het opnieuw.</value>
+  </data>
+  <data name="HistoryExportStoppedCorrupt" xml:space="preserve">
+    <value>Export gestopt: een bewaard auditlog is onvolledig of beschadigd.</value>
+  </data>
+  <data name="HistoryExported" xml:space="preserve">
+    <value>{count, plural, one {# agentuitvoering met alleen metagegevens geëxporteerd.} other {# agentuitvoeringen met alleen metagegevens geëxporteerd.}}</value>
+  </data>
+  <data name="HistoryFileType" xml:space="preserve">
+    <value>Asura-agentgeschiedenis</value>
+  </data>
+  <data name="HistoryOperationActive" xml:space="preserve">
+    <value>Er is al een andere bewerking op de agentgeschiedenis actief.</value>
+  </data>
+  <data name="HistoryRetentionApplied" xml:space="preserve">
+    <value>Bewaartermijn toegepast en oudere uitvoeringen verwijderd.</value>
+  </data>
+  <data name="HistoryRetentionBalanced" xml:space="preserve">
+    <value>Gebalanceerd</value>
+  </data>
+  <data name="HistoryRetentionCompact" xml:space="preserve">
+    <value>Compact</value>
+  </data>
+  <data name="HistoryRetentionConflict" xml:space="preserve">
+    <value>Bewaarinstelling van agentgeschiedenis is elders gewijzigd. Laad opnieuw en probeer het nog eens.</value>
+  </data>
+  <data name="HistoryRetentionCorrupt" xml:space="preserve">
+    <value>Bewaarinstelling van agentgeschiedenis is beschadigd en niet gewijzigd.</value>
+  </data>
+  <data name="HistoryRetentionDescription" xml:space="preserve">
+    <value>{runs, plural, one {# uitvoering} other {# uitvoeringen}} · {days, plural, one {# dag} other {# dagen}}</value>
+  </data>
+  <data name="HistoryRetentionEffect" xml:space="preserve">
+    <value>Als je deze instelling toepast, worden oudere opgeslagen gesprekken buiten {runs, plural, one {# uitvoering} other {# uitvoeringen}} of {days, plural, one {# dag} other {# dagen}} direct verwijderd. De huidige actieve uitvoering blijft beschermd.</value>
+  </data>
+  <data name="HistoryRetentionExtended" xml:space="preserve">
+    <value>Uitgebreid</value>
+  </data>
+  <data name="HistoryRetentionFailed" xml:space="preserve">
+    <value>Asura kon niet wijzigen hoe lang agentgeschiedenis wordt bewaard. Probeer het opnieuw.</value>
+  </data>
+  <data name="HistoryRetentionKeeping" xml:space="preserve">
+    <value>Maximaal {runs, plural, one {# uitvoering} other {# uitvoeringen}} bewaren gedurende {days, plural, one {# dag} other {# dagen}}.</value>
+  </data>
+  <data name="ImageDefaultName" xml:space="preserve">
+    <value>Afbeelding</value>
+  </data>
+  <data name="ImageFallback" xml:space="preserve">
+    <value>Afbeelding · {name}</value>
+  </data>
+  <data name="ImageLimit" xml:space="preserve">
+    <value>Je kunt maximaal vier afbeeldingen bij één prompt voegen.</value>
+  </data>
+  <data name="ImageLoading" xml:space="preserve">
+    <value>Afbeelding laden…</value>
+  </data>
+  <data name="ImagePreviewUnavailable" xml:space="preserve">
+    <value>Afbeeldingsvoorbeeld niet beschikbaar</value>
+  </data>
+  <data name="ImagePreviewUnavailableNamed" xml:space="preserve">
+    <value>Afbeeldingsvoorbeeld niet beschikbaar · {name}</value>
+  </data>
+  <data name="ImageSizeLimit" xml:space="preserve">
+    <value>De afbeeldingen bij één prompt overschrijden de limiet van 8 MiB.</value>
+  </data>
+  <data name="InputYieldWarning" xml:space="preserve">
+    <value>Door goed te keuren geef je terminalinvoer tijdelijk over aan de agent voor deze ene actie. Je volgende fysieke invoer neemt deze weer over.</value>
+  </data>
+  <data name="LocalMcpAccepting" xml:space="preserve">
+    <value>Accepteert verbindingen van agents op deze computer.</value>
+  </data>
+  <data name="LocalMcpActionFailed" xml:space="preserve">
+    <value>Asura kon dat niet voltooien. Probeer het opnieuw.</value>
+  </data>
+  <data name="LocalMcpApplyPortName" xml:space="preserve">
+    <value>Poort van Asura MCP-server toepassen of opnieuw proberen</value>
+  </data>
+  <data name="LocalMcpApplying" xml:space="preserve">
+    <value>MCP-instellingen toepassen…</value>
+  </data>
+  <data name="LocalMcpApplyingDetail" xml:space="preserve">
+    <value>De instellingen worden toegepast…</value>
+  </data>
+  <data name="LocalMcpCopyTokenButton" xml:space="preserve">
+    <value>Token kopiëren</value>
+  </data>
+  <data name="LocalMcpCopyTokenName" xml:space="preserve">
+    <value>Authenticatietoken van Asura MCP-server kopiëren</value>
+  </data>
+  <data name="LocalMcpCopyUrlName" xml:space="preserve">
+    <value>URL van Asura MCP-server kopiëren</value>
+  </data>
+  <data name="LocalMcpCopyUrlTooltip" xml:space="preserve">
+    <value>Server-URL kopiëren</value>
+  </data>
+  <data name="LocalMcpDescription" xml:space="preserve">
+    <value>Laat een agent op deze computer de tools van Asura aanroepen via MCP. Werkruimtemachtigingen en goedkeuringsverzoeken blijven van kracht.</value>
+  </data>
+  <data name="LocalMcpErrorTitle" xml:space="preserve">
+    <value>Fout met MCP-server</value>
+  </data>
+  <data name="LocalMcpHeading" xml:space="preserve">
+    <value>Asura gebruiken vanuit een andere agent</value>
+  </data>
+  <data name="LocalMcpListenFailed" xml:space="preserve">
+    <value>Kan de MCP-server niet starten. De poort is mogelijk al in gebruik of het token is onleesbaar. Kies een andere poort of vervang het token en probeer het opnieuw.</value>
+  </data>
+  <data name="LocalMcpMessageName" xml:space="preserve">
+    <value>Melding van Asura MCP-server</value>
+  </data>
+  <data name="LocalMcpNotListening" xml:space="preserve">
+    <value>Luistert niet. Schakel dit in om een agent op deze computer de tools van Asura te laten aanroepen.</value>
+  </data>
+  <data name="LocalMcpPortDescription" xml:space="preserve">
+    <value>Luistert alleen op deze computer. Als je de poort wijzigt, wordt de server opnieuw gestart.</value>
+  </data>
+  <data name="LocalMcpPortInvalid" xml:space="preserve">
+    <value>Voer een poortnummer in van 1024 tot en met 65535.</value>
+  </data>
+  <data name="LocalMcpPortName" xml:space="preserve">
+    <value>Poort van Asura MCP-server</value>
+  </data>
+  <data name="LocalMcpReplaceTokenButton" xml:space="preserve">
+    <value>Token vervangen</value>
+  </data>
+  <data name="LocalMcpReplaceTokenName" xml:space="preserve">
+    <value>Authenticatietoken van Asura MCP-server vervangen</value>
+  </data>
+  <data name="LocalMcpRunningStatus" xml:space="preserve">
+    <value>Actief · accepteert verbindingen op deze computer</value>
+  </data>
+  <data name="LocalMcpServerLabel" xml:space="preserve">
+    <value>MCP-server</value>
+  </data>
+  <data name="LocalMcpSettingsNotApplied" xml:space="preserve">
+    <value>Kan de MCP-instellingen niet toepassen. Controleer de poort en probeer het opnieuw.</value>
+  </data>
+  <data name="LocalMcpStartFailed" xml:space="preserve">
+    <value>Kan de MCP-server niet starten. Controleer de instellingen en probeer het opnieuw.</value>
+  </data>
+  <data name="LocalMcpStateApplying" xml:space="preserve">
+    <value>Toepassen</value>
+  </data>
+  <data name="LocalMcpStateRunning" xml:space="preserve">
+    <value>Actief</value>
+  </data>
+  <data name="LocalMcpStatusName" xml:space="preserve">
+    <value>Status van Asura MCP-server</value>
+  </data>
+  <data name="LocalMcpToggleName" xml:space="preserve">
+    <value>Asura MCP-server inschakelen</value>
+  </data>
+  <data name="LocalMcpTokenCopied" xml:space="preserve">
+    <value>Token gekopieerd. Plak dit in de MCP-authenticatie-instellingen van je agent.</value>
+  </data>
+  <data name="LocalMcpTokenDescription" xml:space="preserve">
+    <value>Wordt bij elk verzoek meegestuurd als bearer-token. Als je dit vervangt, wordt de verbinding met elke gekoppelde agent verbroken totdat deze het nieuwe token gebruikt.</value>
+  </data>
+  <data name="LocalMcpTokenLabel" xml:space="preserve">
+    <value>Toegangstoken</value>
+  </data>
+  <data name="LocalMcpTokenNotReplaced" xml:space="preserve">
+    <value>Kan het MCP-token niet vervangen. Probeer het opnieuw.</value>
+  </data>
+  <data name="LocalMcpTokenReplaced" xml:space="preserve">
+    <value>Token vervangen. Kopieer het nieuwe token om je agents opnieuw te verbinden.</value>
+  </data>
+  <data name="LocalMcpUnavailable" xml:space="preserve">
+    <value>De MCP-server is niet beschikbaar.</value>
+  </data>
+  <data name="LocalMcpUrlCopied" xml:space="preserve">
+    <value>Server-URL gekopieerd.</value>
+  </data>
+  <data name="LocalMcpUrlDescription" xml:space="preserve">
+    <value>Kies in de MCP-instellingen van de agent voor Streamable HTTP en plak dit adres.</value>
+  </data>
+  <data name="LocalMcpUrlLabel" xml:space="preserve">
+    <value>Server-URL</value>
+  </data>
+  <data name="LocalMcpUrlName" xml:space="preserve">
+    <value>URL van Asura MCP-server</value>
+  </data>
+  <data name="MacAccessibilityListName" xml:space="preserve">
+    <value>Toegankelijkheid</value>
+  </data>
+  <data name="MacDeviceControlListName" xml:space="preserve">
+    <value>Apparaatbesturing en gegevenstoegang</value>
+  </data>
+  <data name="McpAddArgumentButton" xml:space="preserve">
+    <value>Argument toevoegen</value>
+  </data>
+  <data name="McpAddArgumentName" xml:space="preserve">
+    <value>MCP-serverargument toevoegen</value>
+  </data>
+  <data name="McpAddBindingButton" xml:space="preserve">
+    <value>Koppeling toevoegen</value>
+  </data>
+  <data name="McpAddBindingName" xml:space="preserve">
+    <value>MCP-omgevingskoppeling toevoegen</value>
+  </data>
+  <data name="McpAddHeaderButton" xml:space="preserve">
+    <value>Header toevoegen</value>
+  </data>
+  <data name="McpAddHeaderName" xml:space="preserve">
+    <value>MCP HTTP-headerkoppeling toevoegen</value>
+  </data>
+  <data name="McpAddToolButton" xml:space="preserve">
+    <value>Tool toevoegen</value>
+  </data>
+  <data name="McpAddToolName" xml:space="preserve">
+    <value>Ingeschakelde MCP-tool toevoegen</value>
+  </data>
+  <data name="McpArgumentLimit" xml:space="preserve">
+    <value>{maximum, plural, one {Een MCP-server kan niet meer dan # argument hebben. Verwijder er een voordat je een nieuw argument toevoegt.} other {Een MCP-server kan niet meer dan # argumenten hebben. Verwijder er een voordat je een nieuw argument toevoegt.}}</value>
+  </data>
+  <data name="McpArgumentName" xml:space="preserve">
+    <value>Argument {position, number}</value>
+  </data>
+  <data name="McpArgumentWatermark" xml:space="preserve">
+    <value>Eén argument</value>
+  </data>
+  <data name="McpArgumentsHeading" xml:space="preserve">
+    <value>Geordende argumenten</value>
+  </data>
+  <data name="McpArgumentsInvalid" xml:space="preserve">
+    <value>De server heeft de argumenten van een tool geweigerd.</value>
+  </data>
+  <data name="McpArgumentsNote" xml:space="preserve">
+    <value>Elke rij wordt als één argument aan de server doorgegeven, precies zoals geschreven. Rijen worden nooit samengevoegd tot een shell-opdracht.</value>
+  </data>
+  <data name="McpChangeAddLocal" xml:space="preserve">
+    <value>Een nieuw lokaal MCP-serverproces toevoegen</value>
+  </data>
+  <data name="McpChangeAddRemote" xml:space="preserve">
+    <value>Een nieuwe externe Streamable HTTP MCP-server toevoegen</value>
+  </data>
+  <data name="McpChangeArguments" xml:space="preserve">
+    <value>De geordende argumentenlijst wijzigen</value>
+  </data>
+  <data name="McpChangeEnable" xml:space="preserve">
+    <value>Deze server inschakelen</value>
+  </data>
+  <data name="McpChangeEnableTool" xml:space="preserve">
+    <value>MCP-tool “{tool}” inschakelen</value>
+  </data>
+  <data name="McpChangeEnableTools" xml:space="preserve">
+    <value>{count, plural, one {# extra MCP-tool inschakelen} other {# extra MCP-tools inschakelen}}</value>
+  </data>
+  <data name="McpChangeEndpoint" xml:space="preserve">
+    <value>Het externe endpoint wijzigen</value>
+  </data>
+  <data name="McpChangeEnvironment" xml:space="preserve">
+    <value>Omgevingsvariabelen wijzigen die opgeslagen referenties gebruiken</value>
+  </data>
+  <data name="McpChangeExecutable" xml:space="preserve">
+    <value>Het uitvoerbare bestand wijzigen</value>
+  </data>
+  <data name="McpChangeHeaders" xml:space="preserve">
+    <value>HTTP-headers wijzigen die opgeslagen referenties gebruiken</value>
+  </data>
+  <data name="McpChangeRefused" xml:space="preserve">
+    <value>Asura kon die wijziging niet doorvoeren voor de MCP-server. Probeer het opnieuw.</value>
+  </data>
+  <data name="McpChangeTransport" xml:space="preserve">
+    <value>Het transport van de MCP-server wijzigen</value>
+  </data>
+  <data name="McpChangeTrustImported" xml:space="preserve">
+    <value>Deze geïmporteerde server vertrouwen</value>
+  </data>
+  <data name="McpChangeWorkingDirectory" xml:space="preserve">
+    <value>De werkmap wijzigen</value>
+  </data>
+  <data name="McpCleanupUncertain" xml:space="preserve">
+    <value>Asura kon niet bevestigen dat het proces van de server is beëindigd. Start Asura opnieuw voordat je het opnieuw probeert.</value>
+  </data>
+  <data name="McpConfirmTrustBeforeSaving" xml:space="preserve">
+    <value>Bevestig de vertrouwde MCP-transportgegevens voordat je dit profiel opslaat.</value>
+  </data>
+  <data name="McpConnectedLoadedTools" xml:space="preserve">
+    <value>Verbonden en tools geladen.</value>
+  </data>
+  <data name="McpCredentialAutomationName" xml:space="preserve">
+    <value>{binding} opgeslagen referentie: {metadata}; {state}</value>
+  </data>
+  <data name="McpCredentialAvailable" xml:space="preserve">
+    <value>Beschikbaar voor dit MCP-serverprofiel</value>
+  </data>
+  <data name="McpCredentialIdWatermark" xml:space="preserve">
+    <value>Opgeslagen referentie-ID</value>
+  </data>
+  <data name="McpCredentialMetadataNotFound" xml:space="preserve">
+    <value>Metagegevens van referentie niet gevonden</value>
+  </data>
+  <data name="McpCredentialMissing" xml:space="preserve">
+    <value>Ontbrekende referentie</value>
+  </data>
+  <data name="McpCredentialNotFound" xml:space="preserve">
+    <value>Niet gevonden</value>
+  </data>
+  <data name="McpCredentialWrongScope" xml:space="preserve">
+    <value>Verkeerd bereik · niet beschikbaar voor dit MCP-serverprofiel</value>
+  </data>
+  <data name="McpDegraded" xml:space="preserve">
+    <value>Een toolaanroep is mislukt. De server wordt nog uitgevoerd.</value>
+  </data>
+  <data name="McpDiscoveryFailed" xml:space="preserve">
+    <value>De server is mislukt tijdens het starten of het laden van de tools.</value>
+  </data>
+  <data name="McpEditTitle" xml:space="preserve">
+    <value>MCP-server bewerken</value>
+  </data>
+  <data name="McpEditorCancelName" xml:space="preserve">
+    <value>Wijzigingen aan MCP-server annuleren</value>
+  </data>
+  <data name="McpEditorErrorsName" xml:space="preserve">
+    <value>Validatiefouten voor MCP-server</value>
+  </data>
+  <data name="McpEditorFooterHint" xml:space="preserve">
+    <value>Serverinstellingen en opgeslagen referenties worden afzonderlijk beheerd.</value>
+  </data>
+  <data name="McpEditorReviewAndSaveButton" xml:space="preserve">
+    <value>Controleren en opslaan…</value>
+  </data>
+  <data name="McpEditorReviewAndSaveName" xml:space="preserve">
+    <value>MCP-server controleren en opslaan</value>
+  </data>
+  <data name="McpEmptyArgument" xml:space="preserve">
+    <value>(leeg argument)</value>
+  </data>
+  <data name="McpEnableCheckBox" xml:space="preserve">
+    <value>Deze server inschakelen</value>
+  </data>
+  <data name="McpEnabledToolsHeading" xml:space="preserve">
+    <value>Ingeschakelde tools</value>
+  </data>
+  <data name="McpEnabledToolsMatched" xml:space="preserve">
+    <value>{count, plural, =0 {Geen ingeschakelde tools kwamen overeen.} one {# ingeschakelde tool kwam overeen.} other {# ingeschakelde tools kwamen overeen.}}</value>
+  </data>
+  <data name="McpEnabledToolsNote" xml:space="preserve">
+    <value>De agent krijgt alleen de hier genoemde tools aangeboden, exact zo gespeld en hoofdlettergevoelig.</value>
+  </data>
+  <data name="McpEndpointFieldName" xml:space="preserve">
+    <value>MCP Streamable HTTP-endpoint</value>
+  </data>
+  <data name="McpEndpointHint" xml:space="preserve">
+    <value>Gebruik HTTPS. Onversleuteld HTTP wordt alleen geaccepteerd voor localhost of een exact loopback-IP-adres.</value>
+  </data>
+  <data name="McpEndpointLabel" xml:space="preserve">
+    <value>Streamable HTTP-endpoint</value>
+  </data>
+  <data name="McpEndpointNotAbsolute" xml:space="preserve">
+    <value>Streamable HTTP-endpoint moet een absolute HTTPS-URI zijn.</value>
+  </data>
+  <data name="McpEndpointNotHttps" xml:space="preserve">
+    <value>Streamable HTTP-endpoint moet HTTPS gebruiken; onversleuteld HTTP is alleen toegestaan voor een exacte loopback-host.</value>
+  </data>
+  <data name="McpEndpointRequired" xml:space="preserve">
+    <value>Streamable HTTP-endpoint is vereist.</value>
+  </data>
+  <data name="McpEnvironmentCredentialHelp" xml:space="preserve">
+    <value>Selecteer een opgeslagen referentie. Voer niet de geheime waarde in.</value>
+  </data>
+  <data name="McpEnvironmentHeading" xml:space="preserve">
+    <value>Omgevingskoppelingen</value>
+  </data>
+  <data name="McpEnvironmentLimit" xml:space="preserve">
+    <value>{maximum, plural, one {Een MCP-server kan niet meer dan # omgevingskoppeling hebben. Verwijder er een voordat je een nieuwe toevoegt.} other {Een MCP-server kan niet meer dan # omgevingskoppelingen hebben. Verwijder er een voordat je een nieuwe toevoegt.}}</value>
+  </data>
+  <data name="McpEnvironmentNameField" xml:space="preserve">
+    <value>Variabelenaam voor omgevingskoppeling {position, number}</value>
+  </data>
+  <data name="McpEnvironmentNameRequired" xml:space="preserve">
+    <value>Naam van omgevingsvariabele is vereist.</value>
+  </data>
+  <data name="McpEnvironmentNote" xml:space="preserve">
+    <value>Kies een naam voor de omgevingsvariabele en de opgeslagen referentie die moet worden gebruikt.</value>
+  </data>
+  <data name="McpEnvironmentReferenceField" xml:space="preserve">
+    <value>Geheime referentie voor omgevingskoppeling {position, number}</value>
+  </data>
+  <data name="McpEnvironmentReferenceRequired" xml:space="preserve">
+    <value>Geheime referentie voor omgeving is vereist.</value>
+  </data>
+  <data name="McpEnvironmentRemove" xml:space="preserve">
+    <value>Omgevingskoppeling {position, number} verwijderen</value>
+  </data>
+  <data name="McpEnvironmentVariableNamePlaceholder" xml:space="preserve">
+    <value>VARIABELE_NAAM</value>
+  </data>
+  <data name="McpExecutableFieldName" xml:space="preserve">
+    <value>Pad naar uitvoerbaar bestand van MCP-server</value>
+  </data>
+  <data name="McpExecutableHint" xml:space="preserve">
+    <value>Voer één volledig gekwalificeerd pad naar een uitvoerbaar bestand in. Asura start het rechtstreeks; dit veld is geen shell-opdracht.</value>
+  </data>
+  <data name="McpExecutableLabel" xml:space="preserve">
+    <value>Uitvoerbaar bestand</value>
+  </data>
+  <data name="McpExecutableNotFullPath" xml:space="preserve">
+    <value>Uitvoerbaar bestand moet een volledig gekwalificeerd lokaal pad zijn.</value>
+  </data>
+  <data name="McpExecutableRequired" xml:space="preserve">
+    <value>Uitvoerbaar bestand is vereist.</value>
+  </data>
+  <data name="McpExecutableWatermark" xml:space="preserve">
+    <value>/absoluut/pad/naar/server</value>
+  </data>
+  <data name="McpHeaderCredentialHelp" xml:space="preserve">
+    <value>Selecteer een opgeslagen referentie. Voer niet de HTTP-headerwaarde in.</value>
+  </data>
+  <data name="McpHeaderLimit" xml:space="preserve">
+    <value>{maximum, plural, one {Een MCP-server kan niet meer dan # HTTP-headerkoppeling hebben. Verwijder er een voordat je een nieuwe toevoegt.} other {Een MCP-server kan niet meer dan # HTTP-headerkoppelingen hebben. Verwijder er een voordat je een nieuwe toevoegt.}}</value>
+  </data>
+  <data name="McpHeaderNameField" xml:space="preserve">
+    <value>Naam van HTTP-headerkoppeling {position, number}</value>
+  </data>
+  <data name="McpHeaderNameRequired" xml:space="preserve">
+    <value>HTTP-headernaam is vereist.</value>
+  </data>
+  <data name="McpHeaderReferenceField" xml:space="preserve">
+    <value>Geheime referentie voor HTTP-headerkoppeling {position, number}</value>
+  </data>
+  <data name="McpHeaderReferenceRequired" xml:space="preserve">
+    <value>Geheime referentie voor HTTP-header is vereist.</value>
+  </data>
+  <data name="McpHeaderRemove" xml:space="preserve">
+    <value>HTTP-headerkoppeling {position, number} verwijderen</value>
+  </data>
+  <data name="McpHeadersHeading" xml:space="preserve">
+    <value>Geheime HTTP-headers</value>
+  </data>
+  <data name="McpHeadersNote" xml:space="preserve">
+    <value>Kies een HTTP-headernaam en de opgeslagen referentie die moet worden gebruikt.</value>
+  </data>
+  <data name="McpLaunchFailed" xml:space="preserve">
+    <value>De server kon niet worden gestart. Controleer de opdracht en argumenten.</value>
+  </data>
+  <data name="McpLaunchPathInvalid" xml:space="preserve">
+    <value>De opdracht en werkmap van de server moeten volledige paden zijn.</value>
+  </data>
+  <data name="McpLimitExceeded" xml:space="preserve">
+    <value>De server heeft een limiet overschreden die Asura voor antwoorden instelt.</value>
+  </data>
+  <data name="McpMessageInvalid" xml:space="preserve">
+    <value>De server heeft een antwoord verzonden dat Asura niet kon lezen.</value>
+  </data>
+  <data name="McpMessageTooLarge" xml:space="preserve">
+    <value>De server heeft een antwoord verzonden dat groter is dan Asura accepteert.</value>
+  </data>
+  <data name="McpMoveArgumentDownTooltip" xml:space="preserve">
+    <value>Argument omlaag verplaatsen</value>
+  </data>
+  <data name="McpMoveArgumentUpTooltip" xml:space="preserve">
+    <value>Argument omhoog verplaatsen</value>
+  </data>
+  <data name="McpMoveRowDownName" xml:space="preserve">
+    <value>{row} omlaag verplaatsen</value>
+  </data>
+  <data name="McpMoveRowUpName" xml:space="preserve">
+    <value>{row} omhoog verplaatsen</value>
+  </data>
+  <data name="McpNameFieldName" xml:space="preserve">
+    <value>Naam van MCP-server</value>
+  </data>
+  <data name="McpNameRequired" xml:space="preserve">
+    <value>Servernaam is vereist.</value>
+  </data>
+  <data name="McpNameWatermark" xml:space="preserve">
+    <value>Lokale tools</value>
+  </data>
+  <data name="McpNetworkKillSwitch" xml:space="preserve">
+    <value>De netwerk-killswitch van de werkruimte blokkeert de server.</value>
+  </data>
+  <data name="McpNewTitle" xml:space="preserve">
+    <value>Nieuwe MCP-server</value>
+  </data>
+  <data name="McpProfileNotFound" xml:space="preserve">
+    <value>Deze server is verwijderd.</value>
+  </data>
+  <data name="McpProfileRevisionMismatch" xml:space="preserve">
+    <value>De instellingen van de server zijn tijdens de test gewijzigd. Test de server opnieuw.</value>
+  </data>
+  <data name="McpProgramFolder" xml:space="preserve">
+    <value>De map van het programma</value>
+  </data>
+  <data name="McpProtocolUnsupported" xml:space="preserve">
+    <value>De server gebruikt een versie van MCP die Asura niet ondersteunt.</value>
+  </data>
+  <data name="McpRemoteError" xml:space="preserve">
+    <value>De server heeft een fout gemeld.</value>
+  </data>
+  <data name="McpRemoveArgumentTooltip" xml:space="preserve">
+    <value>Argument verwijderen</value>
+  </data>
+  <data name="McpRemoveBindingTooltip" xml:space="preserve">
+    <value>Omgevingskoppeling verwijderen</value>
+  </data>
+  <data name="McpRemoveHeaderTooltip" xml:space="preserve">
+    <value>HTTP-headerkoppeling verwijderen</value>
+  </data>
+  <data name="McpRemoveRowName" xml:space="preserve">
+    <value>{row} verwijderen</value>
+  </data>
+  <data name="McpRemoveToolTooltip" xml:space="preserve">
+    <value>Ingeschakelde tool verwijderen</value>
+  </data>
+  <data name="McpRequestCanceled" xml:space="preserve">
+    <value>Het verzoek is geannuleerd.</value>
+  </data>
+  <data name="McpRunningForAgentRun" xml:space="preserve">
+    <value>Actief voor een agentuitvoering.</value>
+  </data>
+  <data name="McpSaveRefused" xml:space="preserve">
+    <value>Asura kan de MCP-server niet opslaan met deze instellingen. Controleer elke waarde en probeer het opnieuw.</value>
+  </data>
+  <data name="McpSecretInvalid" xml:space="preserve">
+    <value>Een referentie die deze server gebruikt heeft geen indeling die kan worden verzonden.</value>
+  </data>
+  <data name="McpSecretLimitExceeded" xml:space="preserve">
+    <value>De referenties van deze server zijn te groot om te verzenden.</value>
+  </data>
+  <data name="McpSecretUnavailable" xml:space="preserve">
+    <value>Een referentie die deze server gebruikt is niet beschikbaar.</value>
+  </data>
+  <data name="McpServerDisabled" xml:space="preserve">
+    <value>Deze server is uitgeschakeld voor agentuitvoeringen.</value>
+  </data>
+  <data name="McpServerExited" xml:space="preserve">
+    <value>De server is onverwacht afgesloten.</value>
+  </data>
+  <data name="McpServerFailed" xml:space="preserve">
+    <value>De server werkt niet meer. Test deze opnieuw.</value>
+  </data>
+  <data name="McpServerNoLongerExists" xml:space="preserve">
+    <value>Die MCP-server bestaat niet meer.</value>
+  </data>
+  <data name="McpServerPickerTitle" xml:space="preserve">
+    <value>MCP-server kiezen</value>
+  </data>
+  <data name="McpServerStillRunning" xml:space="preserve">
+    <value>De server wordt nog uitgevoerd.</value>
+  </data>
+  <data name="McpServerStopped" xml:space="preserve">
+    <value>De server is gestopt.</value>
+  </data>
+  <data name="McpServerStoppedWithErrors" xml:space="preserve">
+    <value>De server is gestopt na het schrijven naar de foutuitvoer.</value>
+  </data>
+  <data name="McpStartingForAgentRun" xml:space="preserve">
+    <value>Server starten voor een agentuitvoering…</value>
+  </data>
+  <data name="McpStartingServer" xml:space="preserve">
+    <value>Server starten…</value>
+  </data>
+  <data name="McpTestCanceled" xml:space="preserve">
+    <value>De test is geannuleerd.</value>
+  </data>
+  <data name="McpTestTimedOut" xml:space="preserve">
+    <value>De server heeft het laden van de tools niet op tijd voltooid.</value>
+  </data>
+  <data name="McpTestUnfinished" xml:space="preserve">
+    <value>De test is niet voltooid. Probeer het opnieuw.</value>
+  </data>
+  <data name="McpTestingConnection" xml:space="preserve">
+    <value>Verbinding testen en tools laden…</value>
+  </data>
+  <data name="McpToolCallFailed" xml:space="preserve">
+    <value>Een toolaanroep is mislukt.</value>
+  </data>
+  <data name="McpToolCapacityExceeded" xml:space="preserve">
+    <value>Er zijn te veel tools ingeschakeld voor één uitvoering. Schakel er enkele uit.</value>
+  </data>
+  <data name="McpToolCount" xml:space="preserve">
+    <value>{count, plural, =0 {Geen tools} one {# tool} other {# tools}}</value>
+  </data>
+  <data name="McpToolLimit" xml:space="preserve">
+    <value>{maximum, plural, one {Een MCP-server kan niet meer dan # ingeschakelde tool hebben. Verwijder er een voordat je een nieuwe toevoegt.} other {Een MCP-server kan niet meer dan # ingeschakelde tools hebben. Verwijder er een voordat je een nieuwe toevoegt.}}</value>
+  </data>
+  <data name="McpToolNameField" xml:space="preserve">
+    <value>Naam van ingeschakelde MCP-tool {position, number}</value>
+  </data>
+  <data name="McpToolNamePlaceholder" xml:space="preserve">
+    <value>exacte.tool.naam</value>
+  </data>
+  <data name="McpToolNameRequired" xml:space="preserve">
+    <value>Naam van ingeschakelde tool is vereist.</value>
+  </data>
+  <data name="McpToolOutcomeUnknown" xml:space="preserve">
+    <value>Asura kon niet bevestigen of de laatste toolaanroep is voltooid.</value>
+  </data>
+  <data name="McpToolRemove" xml:space="preserve">
+    <value>Ingeschakelde MCP-tool {position, number} verwijderen</value>
+  </data>
+  <data name="McpToolsChanged" xml:space="preserve">
+    <value>De tools van de server zijn gewijzigd. Test de server opnieuw om ze te bekijken.</value>
+  </data>
+  <data name="McpToolsUnsupported" xml:space="preserve">
+    <value>De server biedt geen tools aan.</value>
+  </data>
+  <data name="McpTransportClosed" xml:space="preserve">
+    <value>De verbinding met de server is verbroken.</value>
+  </data>
+  <data name="McpTransportComboName" xml:space="preserve">
+    <value>Transport voor MCP-server</value>
+  </data>
+  <data name="McpTransportHint" xml:space="preserve">
+    <value>Kies een rechtstreeks gestart lokaal proces of één extern Streamable HTTP-endpoint.</value>
+  </data>
+  <data name="McpTransportHttp" xml:space="preserve">
+    <value>Externe server (Streamable HTTP)</value>
+  </data>
+  <data name="McpTransportHttpDetail" xml:space="preserve">
+    <value>Verbinden met één HTTPS-endpoint; onversleuteld HTTP is beperkt tot loopback.</value>
+  </data>
+  <data name="McpTransportLabel" xml:space="preserve">
+    <value>Transport</value>
+  </data>
+  <data name="McpTransportSecurityLocal" xml:space="preserve">
+    <value>Lokaal proces</value>
+  </data>
+  <data name="McpTransportSecurityPlaintext" xml:space="preserve">
+    <value>Onversleutelde loopback · expliciet bevestigd</value>
+  </data>
+  <data name="McpTransportSecurityTls" xml:space="preserve">
+    <value>HTTPS · TLS vereist</value>
+  </data>
+  <data name="McpTransportStdio" xml:space="preserve">
+    <value>Lokaal proces (stdio)</value>
+  </data>
+  <data name="McpTransportStdioDetail" xml:space="preserve">
+    <value>Eén volledig gekwalificeerd uitvoerbaar bestand rechtstreeks starten.</value>
+  </data>
+  <data name="McpTransportUnsupported" xml:space="preserve">
+    <value>Asura kan geen verbinding maken met dit type server.</value>
+  </data>
+  <data name="McpTrustAcknowledgeHelp" xml:space="preserve">
+    <value>Vereist voordat je deze wijzigingen aan de MCP-server opslaat</value>
+  </data>
+  <data name="McpTrustAcknowledgeName" xml:space="preserve">
+    <value>Ik heb deze MCP-server, de referenties en de ingeschakelde tools gecontroleerd</value>
+  </data>
+  <data name="McpTrustAcknowledgeText" xml:space="preserve">
+    <value>Ik heb deze server, de referenties en de ingeschakelde tools gecontroleerd.</value>
+  </data>
+  <data name="McpTrustBeforeTesting" xml:space="preserve">
+    <value>Vertrouw deze server voordat je deze test.</value>
+  </data>
+  <data name="McpTrustBeforeUsing" xml:space="preserve">
+    <value>Vertrouw deze server voordat je deze gebruikt.</value>
+  </data>
+  <data name="McpTrustCancelName" xml:space="preserve">
+    <value>MCP-vertrouwensbevestiging annuleren</value>
+  </data>
+  <data name="McpTrustChangesHeading" xml:space="preserve">
+    <value>Wijzigingen</value>
+  </data>
+  <data name="McpTrustCredentialReference" xml:space="preserve">
+    <value>Referentie · {reference}</value>
+  </data>
+  <data name="McpTrustCredentialValuesHidden" xml:space="preserve">
+    <value>Referentiewaarden worden nooit weergegeven.</value>
+  </data>
+  <data name="McpTrustDirectLaunch" xml:space="preserve">
+    <value>Rechtstreekse start</value>
+  </data>
+  <data name="McpTrustEndpointLabel" xml:space="preserve">
+    <value>Endpoint</value>
+  </data>
+  <data name="McpTrustEndpointName" xml:space="preserve">
+    <value>Vertrouwd MCP Streamable HTTP-endpoint</value>
+  </data>
+  <data name="McpTrustEnvironmentCredentials" xml:space="preserve">
+    <value>Omgevingsreferenties</value>
+  </data>
+  <data name="McpTrustExecutableName" xml:space="preserve">
+    <value>Vertrouwd uitvoerbaar bestand van MCP</value>
+  </data>
+  <data name="McpTrustHeaderCredentials" xml:space="preserve">
+    <value>HTTP-headerreferenties</value>
+  </data>
+  <data name="McpTrustHeaderValuesHidden" xml:space="preserve">
+    <value>Headerwaarden worden nooit weergegeven.</value>
+  </data>
+  <data name="McpTrustLocalFootnote" xml:space="preserve">
+    <value>Controleer het uitvoerbare bestand, de argumenten en de variabelenamen voordat je dit toestaat.</value>
+  </data>
+  <data name="McpTrustLocalText" xml:space="preserve">
+    <value>Asura zal dit uitvoerbare bestand uitvoeren en de geselecteerde omgevingsvariabelen doorgeven.</value>
+  </data>
+  <data name="McpTrustLocalTitle" xml:space="preserve">
+    <value>Een lokale server uitvoeren</value>
+  </data>
+  <data name="McpTrustNoArguments" xml:space="preserve">
+    <value>Geen argumenten</value>
+  </data>
+  <data name="McpTrustNoEnvironmentBindings" xml:space="preserve">
+    <value>Geen omgevingskoppelingen</value>
+  </data>
+  <data name="McpTrustNoHeaders" xml:space="preserve">
+    <value>Geen geheime HTTP-headers</value>
+  </data>
+  <data name="McpTrustNoToolsEnabled" xml:space="preserve">
+    <value>Geen tools ingeschakeld</value>
+  </data>
+  <data name="McpTrustRemoteEndpoint" xml:space="preserve">
+    <value>Extern endpoint</value>
+  </data>
+  <data name="McpTrustRemoteFootnote" xml:space="preserve">
+    <value>Controleer het adres en de headernamen voordat je dit toestaat.</value>
+  </data>
+  <data name="McpTrustRemoteText" xml:space="preserve">
+    <value>Asura zal verbinding maken met dit adres en de geselecteerde HTTP-headers verzenden.</value>
+  </data>
+  <data name="McpTrustRemoteTitle" xml:space="preserve">
+    <value>Verbinden met een externe server</value>
+  </data>
+  <data name="McpTrustSaveButton" xml:space="preserve">
+    <value>Vertrouwen en opslaan</value>
+  </data>
+  <data name="McpTrustSaveName" xml:space="preserve">
+    <value>Wijzigingen aan MCP-server vertrouwen en opslaan</value>
+  </data>
+  <data name="McpTrustSubtitle" xml:space="preserve">
+    <value>Controleer de wijzigingen aan “{server}” voordat je opslaat.</value>
+  </data>
+  <data name="McpTrustTitle" xml:space="preserve">
+    <value>Deze wijzigingen aan de MCP-server vertrouwen?</value>
+  </data>
+  <data name="McpTrustTransportSecurityLabel" xml:space="preserve">
+    <value>Transportbeveiliging</value>
+  </data>
+  <data name="McpTrustTransportSecurityName" xml:space="preserve">
+    <value>Vertrouwde MCP-transportbeveiliging</value>
+  </data>
+  <data name="McpTrustWorkingDirectoryName" xml:space="preserve">
+    <value>Vertrouwde MCP-werkmap</value>
+  </data>
+  <data name="McpWorkingDirectoryFieldName" xml:space="preserve">
+    <value>Werkmap van MCP-server</value>
+  </data>
+  <data name="McpWorkingDirectoryLabel" xml:space="preserve">
+    <value>Werkmap</value>
+  </data>
+  <data name="McpWorkingDirectoryNotFullPath" xml:space="preserve">
+    <value>Voer de werkmap in als een volledig pad op deze computer.</value>
+  </data>
+  <data name="McpWorkingDirectoryPickerTitle" xml:space="preserve">
+    <value>Werkmap kiezen</value>
+  </data>
+  <data name="McpWorkingDirectoryRequired" xml:space="preserve">
+    <value>Werkmap is vereist.</value>
+  </data>
+  <data name="McpWorkingDirectoryWatermark" xml:space="preserve">
+    <value>Optioneel absoluut pad</value>
+  </data>
+  <data name="McpWorkspaceRouteUnavailable" xml:space="preserve">
+    <value>De server kon de werkruimteomgeving niet bereiken.</value>
+  </data>
+  <data name="MessageFiles" xml:space="preserve">
+    <value>Bestanden · {files}</value>
+  </data>
+  <data name="ModelFilterName" xml:space="preserve">
+    <value>Beschikbare AI-modellen filteren</value>
+  </data>
+  <data name="ModelFilterWatermark" xml:space="preserve">
+    <value>Modellen filteren</value>
+  </data>
+  <data name="ModelListName" xml:space="preserve">
+    <value>Modellen</value>
+  </data>
+  <data name="ModelPickerButtonName" xml:space="preserve">
+    <value>AI-provider en model kiezen</value>
+  </data>
+  <data name="ModelRowCurrentName" xml:space="preserve">
+    <value>{model}, {provider}, huidig model</value>
+  </data>
+  <data name="ModelUnavailable" xml:space="preserve">
+    <value>Model niet beschikbaar</value>
+  </data>
+  <data name="ModelsAvailable" xml:space="preserve">
+    <value>{count, plural, one {# model is beschikbaar.} other {# modellen zijn beschikbaar.}}</value>
+  </data>
+  <data name="ModelsNoMatches" xml:space="preserve">
+    <value>Geen overeenkomende modellen</value>
+  </data>
+  <data name="NewConversationButton" xml:space="preserve">
+    <value>Nieuw gesprek</value>
+  </data>
+  <data name="NewConversationButtonName" xml:space="preserve">
+    <value>Een nieuw AI-gesprek starten</value>
+  </data>
+  <data name="NewConversationWhileWorking" xml:space="preserve">
+    <value>Kan geen nieuw gesprek starten terwijl de agent bezig is. Stop de agent eerst.</value>
+  </data>
+  <data name="NoModel" xml:space="preserve">
+    <value>Geen model</value>
+  </data>
+  <data name="NoPanelSelected" xml:space="preserve">
+    <value>Geen paneel geselecteerd</value>
+  </data>
+  <data name="NotReported" xml:space="preserve">
+    <value>Niet gerapporteerd</value>
+  </data>
+  <data name="OpenConversationFailed" xml:space="preserve">
+    <value>Asura kon het opgeslagen gesprek niet openen. Probeer het opnieuw.</value>
+  </data>
+  <data name="OpenConversationName" xml:space="preserve">
+    <value>Gesprek {title} openen</value>
+  </data>
+  <data name="OpenImagePreviewName" xml:space="preserve">
+    <value>Afbeeldingsvoorbeeld {name} openen</value>
+  </data>
+  <data name="PastedImageTooBig" xml:space="preserve">
+    <value>De geplakte afbeelding is groter dan 4 MiB. Verklein deze of voeg deze als bestand toe.</value>
+  </data>
+  <data name="PastedImageTooLarge" xml:space="preserve">
+    <value>De geplakte afbeelding is te groot. Verklein deze voordat je opnieuw plakt.</value>
+  </data>
+  <data name="PendingCapabilityNotice" xml:space="preserve">
+    <value>Mogelijkheden worden bij verzending gecontroleerd aan de hand van het geselecteerde paneelbereik.</value>
+  </data>
+  <data name="PendingImagesCount" xml:space="preserve">
+    <value>{count, plural, one {# afbeelding bijgevoegd} other {# afbeeldingen bijgevoegd}}</value>
+  </data>
+  <data name="PermissionAsk" xml:space="preserve">
+    <value>Vragen</value>
+  </data>
+  <data name="PermissionAuto" xml:space="preserve">
+    <value>Automatisch</value>
+  </data>
+  <data name="PermissionOff" xml:space="preserve">
+    <value>Uit</value>
+  </data>
+  <data name="PersistenceConversationNotSaved" xml:space="preserve">
+    <value>Gesprek niet opgeslagen</value>
+  </data>
+  <data name="PersistenceHiddenNotSaved" xml:space="preserve">
+    <value>Verborgen inhoud niet opgeslagen</value>
+  </data>
+  <data name="PinAgentPanelName" xml:space="preserve">
+    <value>AI-agentpaneel vastmaken of losmaken</value>
+  </data>
+  <data name="PlaceAnotherWindow" xml:space="preserve">
+    <value>Een ander venster</value>
+  </data>
+  <data name="PlacePanel" xml:space="preserve">
+    <value>Paneel</value>
+  </data>
+  <data name="PlacePanels" xml:space="preserve">
+    <value>Panelen</value>
+  </data>
+  <data name="PlaceTab" xml:space="preserve">
+    <value>Tabblad</value>
+  </data>
+  <data name="PlaceThisWindow" xml:space="preserve">
+    <value>Dit venster</value>
+  </data>
+  <data name="PlaceUntitledPanel" xml:space="preserve">
+    <value>Naamloos paneel</value>
+  </data>
+  <data name="PlaceWindow" xml:space="preserve">
+    <value>Venster</value>
+  </data>
+  <data name="PolicyAppDefault" xml:space="preserve">
+    <value>App-standaard: {permission}</value>
+  </data>
+  <data name="PolicyComparisonName" xml:space="preserve">
+    <value>{capability} · basislijn {baseline} · uitvoering {run} · effectief {effective}</value>
+  </data>
+  <data name="PolicyComparisonSummary" xml:space="preserve">
+    <value>Basislijn → uitvoering → effectief · generatie {generation}</value>
+  </data>
+  <data name="PolicyModeFullAccess" xml:space="preserve">
+    <value>Volledige toegang</value>
+  </data>
+  <data name="PolicyPermissionsDiffer" xml:space="preserve">
+    <value>{count, plural, =0 {Elke machtiging komt overeen met de app-standaard.} one {# machtiging wijkt af van de app-standaard, gemarkeerd met een stip.} other {# machtigingen wijken af van de app-standaard, gemarkeerd met een stip.}}</value>
+  </data>
+  <data name="PolicyProviderDisabled" xml:space="preserve">
+    <value>Uitgeschakeld · {name}</value>
+  </data>
+  <data name="PolicyProviderUnavailable" xml:space="preserve">
+    <value>Niet beschikbaar · {id}</value>
+  </data>
+  <data name="PolicyTransitionUpdated" xml:space="preserve">
+    <value>Machtigingen gewijzigd</value>
+  </data>
+  <data name="PolicyTransitionYoloDisabled" xml:space="preserve">
+    <value>Volledige toegang uitgeschakeld</value>
+  </data>
+  <data name="PolicyTransitionYoloEnabled" xml:space="preserve">
+    <value>Volledige toegang ingeschakeld</value>
+  </data>
+  <data name="PolicyTransitionYoloExpired" xml:space="preserve">
+    <value>Volledige toegang beëindigd</value>
+  </data>
+  <data name="PresenceBackground" xml:space="preserve">
+    <value>Achtergrond</value>
+  </data>
+  <data name="PresenceFocused" xml:space="preserve">
+    <value>Met focus</value>
+  </data>
+  <data name="PresenceVisible" xml:space="preserve">
+    <value>Zichtbaar</value>
+  </data>
+  <data name="ProcessAvailableNotice" xml:space="preserve">
+    <value>Lokale procesinformatie is beschikbaar.</value>
+  </data>
+  <data name="ProcessDisabledNotice" xml:space="preserve">
+    <value>Procestools zijn uitgeschakeld in deze werkruimte.</value>
+  </data>
+  <data name="ProgressNameInProgress" xml:space="preserve">
+    <value>Voortgang van AI-agent · {message} · bezig</value>
+  </data>
+  <data name="ProgressNamePercent" xml:space="preserve">
+    <value>Voortgang van AI-agent · {message} · {percent}</value>
+  </data>
+  <data name="PromptBoxName" xml:space="preserve">
+    <value>Prompt voor AI-agent</value>
+  </data>
+  <data name="PromptPlaceholder" xml:space="preserve">
+    <value>Vraag het aan Asura…</value>
+  </data>
+  <data name="PromptPlaceholderFailed" xml:space="preserve">
+    <value>Wis de mislukte uitvoering om een nieuw bericht te schrijven</value>
+  </data>
+  <data name="ProviderAccessDenied" xml:space="preserve">
+    <value>De AI-provider heeft de toegang tot deze bewerking geweigerd.</value>
+  </data>
+  <data name="ProviderAddApiKeyBelow" xml:space="preserve">
+    <value>Voeg hieronder een API-sleutel toe</value>
+  </data>
+  <data name="ProviderAddNewApiKeyBelow" xml:space="preserve">
+    <value>Voeg hieronder een nieuwe API-sleutel toe</value>
+  </data>
+  <data name="ProviderApiKeyWatermark" xml:space="preserve">
+    <value>Plak een API-sleutel</value>
+  </data>
+  <data name="ProviderAuthApiKey" xml:space="preserve">
+    <value>API-sleutel</value>
+  </data>
+  <data name="ProviderAuthApiKeyDetail" xml:space="preserve">
+    <value>Gebruik een API-sleutel die is opgeslagen in {store}.</value>
+  </data>
+  <data name="ProviderAuthAws" xml:space="preserve">
+    <value>AWS-referentieketen</value>
+  </data>
+  <data name="ProviderAuthAwsDetail" xml:space="preserve">
+    <value>Alleen getypeerde configuratie; Bedrock-verzoeken worden fail-closed geweigerd totdat SigV4 beschikbaar is.</value>
+  </data>
+  <data name="ProviderAuthBrowser" xml:space="preserve">
+    <value>Browser-OAuth</value>
+  </data>
+  <data name="ProviderAuthBrowserDetail" xml:space="preserve">
+    <value>Meld je aan via je browser. Asura bewaart de sessie in {store}.</value>
+  </data>
+  <data name="ProviderAuthDevice" xml:space="preserve">
+    <value>Apparaatautorisatie</value>
+  </data>
+  <data name="ProviderAuthDeviceDetail" xml:space="preserve">
+    <value>Voer een korte code in de browserstroom van de provider in.</value>
+  </data>
+  <data name="ProviderAuthNone" xml:space="preserve">
+    <value>Geen authenticatie</value>
+  </data>
+  <data name="ProviderAuthNoneDetail" xml:space="preserve">
+    <value>Alleen toegestaan voor exacte loopback-endpoints.</value>
+  </data>
+  <data name="ProviderAuthenticationCanceled" xml:space="preserve">
+    <value>Authenticatie is geannuleerd.</value>
+  </data>
+  <data name="ProviderAuthenticationDenied" xml:space="preserve">
+    <value>Authenticatie is geweigerd.</value>
+  </data>
+  <data name="ProviderAuthenticationFailed" xml:space="preserve">
+    <value>Authenticatie is mislukt.</value>
+  </data>
+  <data name="ProviderAuthenticationFlowUnsupported" xml:space="preserve">
+    <value>Deze provider ondersteunt de geselecteerde authenticatiestroom niet.</value>
+  </data>
+  <data name="ProviderAuthenticationLabel" xml:space="preserve">
+    <value>Authenticatie</value>
+  </data>
+  <data name="ProviderAuthenticationPrompt" xml:space="preserve">
+    <value>Kies hoe Asura zich bij deze provider authenticeert.</value>
+  </data>
+  <data name="ProviderAvailable" xml:space="preserve">
+    <value>Deze provider is beschikbaar.</value>
+  </data>
+  <data name="ProviderCategoryDirect" xml:space="preserve">
+    <value>Direct</value>
+  </data>
+  <data name="ProviderCategoryGateway" xml:space="preserve">
+    <value>Gateway</value>
+  </data>
+  <data name="ProviderCategoryLocal" xml:space="preserve">
+    <value>Lokaal</value>
+  </data>
+  <data name="ProviderChatAlreadyRunning" xml:space="preserve">
+    <value>De ingebouwde agent verwerkt al een antwoord.</value>
+  </data>
+  <data name="ProviderChatBusy" xml:space="preserve">
+    <value>Wacht op het huidige antwoord of annuleer het.</value>
+  </data>
+  <data name="ProviderChatCanceledStatus" xml:space="preserve">
+    <value>Antwoord geannuleerd.</value>
+  </data>
+  <data name="ProviderChatCancelingStatus" xml:space="preserve">
+    <value>Antwoord annuleren…</value>
+  </data>
+  <data name="ProviderChatChooseProvider" xml:space="preserve">
+    <value>Kies een provider om een sessie met alleen chat te starten.</value>
+  </data>
+  <data name="ProviderChatClearBeforeSwitching" xml:space="preserve">
+    <value>Wis de huidige chat voordat je van provider wisselt.</value>
+  </data>
+  <data name="ProviderChatInvalidStream" xml:space="preserve">
+    <value>De provider heeft een ongeldig streamingantwoord geretourneerd.</value>
+  </data>
+  <data name="ProviderChatLimitExceeded" xml:space="preserve">
+    <value>Het antwoord heeft de veiligheidslimieten van de ingebouwde agent overschreden.</value>
+  </data>
+  <data name="ProviderChatNotCompleted" xml:space="preserve">
+    <value>Kan het ingebouwde chatantwoord niet voltooien.</value>
+  </data>
+  <data name="ProviderChatPromptTooLarge" xml:space="preserve">
+    <value>De prompt overschrijdt de invoerlimiet voor chat.</value>
+  </data>
+  <data name="ProviderChatReady" xml:space="preserve">
+    <value>Gereed · {name}</value>
+  </data>
+  <data name="ProviderChatRequestFailed" xml:space="preserve">
+    <value>Het verzoek aan de provider is mislukt. Controleer het endpoint en de referentie.</value>
+  </data>
+  <data name="ProviderChatResponseCanceled" xml:space="preserve">
+    <value>Het chatantwoord is geannuleerd.</value>
+  </data>
+  <data name="ProviderChatResponseCompleted" xml:space="preserve">
+    <value>Het antwoord is voltooid.</value>
+  </data>
+  <data name="ProviderChatWaiting" xml:space="preserve">
+    <value>Wachten op {name}…</value>
+  </data>
+  <data name="ProviderChooseAuthentication" xml:space="preserve">
+    <value>Kies een authenticatiemethode.</value>
+  </data>
+  <data name="ProviderCodexVersionUnavailable" xml:space="preserve">
+    <value>Kan de geïnstalleerde Codex-versie niet lezen. Installeer Codex, voeg deze toe aan PATH en probeer het opnieuw.</value>
+  </data>
+  <data name="ProviderComboName" xml:space="preserve">
+    <value>AI-provider</value>
+  </data>
+  <data name="ProviderComingSoon" xml:space="preserve">
+    <value>{category} · Binnenkort beschikbaar</value>
+  </data>
+  <data name="ProviderCompleteInBrowser" xml:space="preserve">
+    <value>Voltooi de authenticatie in de browser.</value>
+  </data>
+  <data name="ProviderConfigurationInvalid" xml:space="preserve">
+    <value>De configuratie van de AI-provider is ongeldig.</value>
+  </data>
+  <data name="ProviderConfigurationValid" xml:space="preserve">
+    <value>Configuratie geldig</value>
+  </data>
+  <data name="ProviderConnectBeforeSaving" xml:space="preserve">
+    <value>Verbind deze provider voordat je de OAuth-authenticatiemethode opslaat.</value>
+  </data>
+  <data name="ProviderConnectInBrowser" xml:space="preserve">
+    <value>Verbinden in browser</value>
+  </data>
+  <data name="ProviderConnectWithDeviceCode" xml:space="preserve">
+    <value>Verbinden met apparaatcode</value>
+  </data>
+  <data name="ProviderConnected" xml:space="preserve">
+    <value>Provider verbonden</value>
+  </data>
+  <data name="ProviderConnectedModels" xml:space="preserve">
+    <value>Verbonden met {name}. {count, plural, one {# model is beschikbaar.} other {# modellen zijn beschikbaar.}}</value>
+  </data>
+  <data name="ProviderConnectionDropped" xml:space="preserve">
+    <value>De verbinding met de AI-provider is verbroken voordat het antwoord was voltooid. Verzend het bericht opnieuw.</value>
+  </data>
+  <data name="ProviderCredentialLabel" xml:space="preserve">
+    <value>Referentie</value>
+  </data>
+  <data name="ProviderCredentialMissing" xml:space="preserve">
+    <value>Ontbreekt · {reference}</value>
+  </data>
+  <data name="ProviderCredentialMissingStatus" xml:space="preserve">
+    <value>Referentie ontbreekt</value>
+  </data>
+  <data name="ProviderCredentialRejected" xml:space="preserve">
+    <value>De AI-provider heeft de referentie geweigerd.</value>
+  </data>
+  <data name="ProviderCredentialUnavailable" xml:space="preserve">
+    <value>De referentie van de AI-provider is niet beschikbaar.</value>
+  </data>
+  <data name="ProviderDefaultModelLabel" xml:space="preserve">
+    <value>Standaardmodel</value>
+  </data>
+  <data name="ProviderDefaultModelNotReturned" xml:space="preserve">
+    <value>Het endpoint is bereikbaar, maar heeft het geconfigureerde standaardmodel niet geretourneerd.</value>
+  </data>
+  <data name="ProviderDefaultModelRequired" xml:space="preserve">
+    <value>Standaardmodel is vereist.</value>
+  </data>
+  <data name="ProviderDefaultModelWatermark" xml:space="preserve">
+    <value>Gebruik Testen om modellen te ontdekken, of voer een model-ID in</value>
+  </data>
+  <data name="ProviderDeviceCodeExpired" xml:space="preserve">
+    <value>De apparaatcode is verlopen.</value>
+  </data>
+  <data name="ProviderDeviceCodeLabel" xml:space="preserve">
+    <value>Apparaatcode</value>
+  </data>
+  <data name="ProviderDisabledDetail" xml:space="preserve">
+    <value>Deze provider is uitgeschakeld.</value>
+  </data>
+  <data name="ProviderDisplayOrderLabel" xml:space="preserve">
+    <value>Weergavevolgorde</value>
+  </data>
+  <data name="ProviderEditTitle" xml:space="preserve">
+    <value>AI-provider bewerken</value>
+  </data>
+  <data name="ProviderEditorFooterHint" xml:space="preserve">
+    <value>Tests laden de modellenlijst van de provider.</value>
+  </data>
+  <data name="ProviderEnableCheckBox" xml:space="preserve">
+    <value>Deze provider inschakelen voor toekomstige agentselectie</value>
+  </data>
+  <data name="ProviderEndedWithoutReason" xml:space="preserve">
+    <value>De AI-provider heeft het antwoord beëindigd met een fout zonder reden op te geven. Verzend het bericht opnieuw.</value>
+  </data>
+  <data name="ProviderEndpointInvalid" xml:space="preserve">
+    <value>Endpoint moet een absolute HTTP(S)-URI zijn.</value>
+  </data>
+  <data name="ProviderEndpointLabel" xml:space="preserve">
+    <value>API-basisendpoint</value>
+  </data>
+  <data name="ProviderEndpointPolicy" xml:space="preserve">
+    <value>HTTPS is vereist, behalve voor een exact loopback-endpoint. Omleidingen, ingesloten referenties, query's en fragmenten worden geweigerd.</value>
+  </data>
+  <data name="ProviderEndpointPolicyOAuth" xml:space="preserve">
+    <value>OAuth-verzoekbestemmingen zijn vastgezet op het officiële endpoint van de provider.</value>
+  </data>
+  <data name="ProviderEndpointRequired" xml:space="preserve">
+    <value>Endpoint is vereist.</value>
+  </data>
+  <data name="ProviderEnterApiKeyFirst" xml:space="preserve">
+    <value>Voer een API-sleutel in voordat je deze bewaart.</value>
+  </data>
+  <data name="ProviderEnterDeviceCode" xml:space="preserve">
+    <value>Voer de apparaatcode in de browser in en keer daarna hier terug.</value>
+  </data>
+  <data name="ProviderFieldLabel" xml:space="preserve">
+    <value>Provider</value>
+  </data>
+  <data name="ProviderInteractiveUnavailableBuild" xml:space="preserve">
+    <value>Interactieve authenticatie is niet beschikbaar in deze build.</value>
+  </data>
+  <data name="ProviderInvalidResponse" xml:space="preserve">
+    <value>De AI-provider heeft een niet-ondersteund of ongeldig antwoord geretourneerd.</value>
+  </data>
+  <data name="ProviderKeyStored" xml:space="preserve">
+    <value>De API-sleutel is opgeslagen in {store} en geselecteerd voor deze provider.</value>
+  </data>
+  <data name="ProviderLastModelsLabel" xml:space="preserve">
+    <value>Laatst ontdekte modellen</value>
+  </data>
+  <data name="ProviderLimitReached" xml:space="preserve">
+    <value>Asura kan niet meer AI-providers toevoegen. Verwijder er een die je niet gebruikt en voeg daarna de nieuwe toe.</value>
+  </data>
+  <data name="ProviderLoadingModels" xml:space="preserve">
+    <value>Modellenlijst van de provider laden…</value>
+  </data>
+  <data name="ProviderMalformedResponse" xml:space="preserve">
+    <value>De AI-provider heeft een antwoord geretourneerd dat Asura niet kon lezen ({site}).</value>
+  </data>
+  <data name="ProviderMissingCredential" xml:space="preserve">
+    <value>Ontbrekende referentie</value>
+  </data>
+  <data name="ProviderModelUnavailable" xml:space="preserve">
+    <value>Het geconfigureerde AI-model is niet beschikbaar.</value>
+  </data>
+  <data name="ProviderModelsNotLoaded" xml:space="preserve">
+    <value>Kan geen modellen laden van deze provider.</value>
+  </data>
+  <data name="ProviderNameRequired" xml:space="preserve">
+    <value>Providernaam is vereist.</value>
+  </data>
+  <data name="ProviderNameWatermark" xml:space="preserve">
+    <value>Productie OpenAI</value>
+  </data>
+  <data name="ProviderNewApiKeyLabel" xml:space="preserve">
+    <value>Nieuwe API-sleutel</value>
+  </data>
+  <data name="ProviderNewApiKeyName" xml:space="preserve">
+    <value>Nieuwe API-sleutel van provider</value>
+  </data>
+  <data name="ProviderNewTitle" xml:space="preserve">
+    <value>Nieuwe AI-provider</value>
+  </data>
+  <data name="ProviderNoAuthenticationNotAllowed" xml:space="preserve">
+    <value>Alleen een OpenAI-compatibele provider die op deze computer wordt uitgevoerd kan zonder authenticatie werken. Kies een authenticatiemethode.</value>
+  </data>
+  <data name="ProviderNoImageInput" xml:space="preserve">
+    <value>De geselecteerde AI-provider ondersteunt geen afbeeldingsinvoer.</value>
+  </data>
+  <data name="ProviderNoLongerExists" xml:space="preserve">
+    <value>Die AI-provider bestaat niet meer.</value>
+  </data>
+  <data name="ProviderNotSupported" xml:space="preserve">
+    <value>Asura ondersteunt deze AI-provider nog niet, dus je kunt deze niet opslaan of testen.</value>
+  </data>
+  <data name="ProviderOAuthExchangeRejected" xml:space="preserve">
+    <value>OpenAI heeft de OAuth-tokenuitwisseling geweigerd. Start de authenticatie opnieuw.</value>
+  </data>
+  <data name="ProviderOAuthExchangeUnavailable" xml:space="preserve">
+    <value>De OAuth-tokenuitwisseling van OpenAI is tijdelijk niet beschikbaar.</value>
+  </data>
+  <data name="ProviderOAuthInvalidExpiry" xml:space="preserve">
+    <value>Het OAuth-antwoord van OpenAI bevatte een ongeldige vervaltijd voor het token.</value>
+  </data>
+  <data name="ProviderOAuthInvalidResponse" xml:space="preserve">
+    <value>OpenAI heeft een ongeldig OAuth-tokenantwoord geretourneerd.</value>
+  </data>
+  <data name="ProviderOAuthMissingAccessToken" xml:space="preserve">
+    <value>Het OAuth-antwoord van OpenAI bevatte geen geldig toegangstoken.</value>
+  </data>
+  <data name="ProviderOAuthMissingRefreshToken" xml:space="preserve">
+    <value>Het OAuth-antwoord van OpenAI bevatte geen vernieuwingstoken.</value>
+  </data>
+  <data name="ProviderOAuthPageComplete" xml:space="preserve">
+    <value>Authenticatie voltooid. Keer terug naar Asura.</value>
+  </data>
+  <data name="ProviderOAuthPageFailed" xml:space="preserve">
+    <value>{reason} Keer terug naar Asura.</value>
+  </data>
+  <data name="ProviderOAuthResponseMissingAccessToken" xml:space="preserve">
+    <value>Het OAuth-antwoord van OpenAI bevatte geen geldig toegangstoken.</value>
+  </data>
+  <data name="ProviderOAuthResponseMissingRefreshToken" xml:space="preserve">
+    <value>Het OAuth-antwoord van OpenAI bevatte geen vernieuwingstoken.</value>
+  </data>
+  <data name="ProviderOAuthSessionStored" xml:space="preserve">
+    <value>De OAuth-sessie is opgeslagen in {store}.</value>
+  </data>
+  <data name="ProviderOAuthStoreFailed" xml:space="preserve">
+    <value>Asura kon de OAuth-sessie niet opslaan in {store}. Controleer of deze ontgrendeld is en probeer het opnieuw.</value>
+  </data>
+  <data name="ProviderProfileDisabledNotSelected" xml:space="preserve">
+    <value>Dit AI-providerprofiel is uitgeschakeld en wordt niet geselecteerd.</value>
+  </data>
+  <data name="ProviderProtocolNotImplemented" xml:space="preserve">
+    <value>Dit AI-providerprotocol is niet geïmplementeerd en wordt niet geselecteerd.</value>
+  </data>
+  <data name="ProviderQuotaExceeded" xml:space="preserve">
+    <value>Het AI-provideraccount heeft geen beschikbaar quotum meer.</value>
+  </data>
+  <data name="ProviderRateLimited" xml:space="preserve">
+    <value>De AI-provider heeft het verzoek tijdelijk beperkt vanwege de snelheidslimiet.</value>
+  </data>
+  <data name="ProviderReadyDetail" xml:space="preserve">
+    <value>Gereed.</value>
+  </data>
+  <data name="ProviderReadyToAuthenticate" xml:space="preserve">
+    <value>Gereed om interactieve authenticatie te starten.</value>
+  </data>
+  <data name="ProviderRejectedWithCode" xml:space="preserve">
+    <value>De AI-provider heeft het verzoek geweigerd ({code}).</value>
+  </data>
+  <data name="ProviderRequestCanceled" xml:space="preserve">
+    <value>Het verzoek aan de AI-provider is geannuleerd.</value>
+  </data>
+  <data name="ProviderRequestRejected" xml:space="preserve">
+    <value>De AI-provider heeft het verzoek geweigerd.</value>
+  </data>
+  <data name="ProviderRequestTimedOut" xml:space="preserve">
+    <value>Er is een time-out opgetreden voor het verzoek aan de AI-provider.</value>
+  </data>
+  <data name="ProviderRequestTooLarge" xml:space="preserve">
+    <value>Het gesprek en de bijlagen zijn te groot om te verzenden. Start een nieuwe chat of gebruik kleinere bijlagen.</value>
+  </data>
+  <data name="ProviderResponseTooLarge" xml:space="preserve">
+    <value>Het antwoord van de AI-provider heeft de veiligheidslimiet overschreden.</value>
+  </data>
+  <data name="ProviderSaveButton" xml:space="preserve">
+    <value>Provider opslaan</value>
+  </data>
+  <data name="ProviderSaveRefused" xml:space="preserve">
+    <value>Asura kan de provider niet opslaan met deze instellingen. Controleer elke waarde en probeer het opnieuw.</value>
+  </data>
+  <data name="ProviderSecretKindApiKey" xml:space="preserve">
+    <value>API-sleutel</value>
+  </data>
+  <data name="ProviderSelectedProfileUnavailable" xml:space="preserve">
+    <value>Het geselecteerde AI-providerprofiel is niet beschikbaar.</value>
+  </data>
+  <data name="ProviderSignInPageFailed" xml:space="preserve">
+    <value>Kan de aanmeldpagina niet openen. Probeer het opnieuw.</value>
+  </data>
+  <data name="ProviderSignInSessionStored" xml:space="preserve">
+    <value>Verbonden. De aanmeldsessie is opgeslagen in {store}.</value>
+  </data>
+  <data name="ProviderSignInStartFailed" xml:space="preserve">
+    <value>Asura kon het aanmelden niet starten. Probeer het opnieuw.</value>
+  </data>
+  <data name="ProviderStartingAuthentication" xml:space="preserve">
+    <value>Authenticatie starten…</value>
+  </data>
+  <data name="ProviderStoreApiKeyButton" xml:space="preserve">
+    <value>API-sleutel bewaren</value>
+  </data>
+  <data name="ProviderStoreApiKeyName" xml:space="preserve">
+    <value>De API-sleutel bewaren in {store}</value>
+  </data>
+  <data name="ProviderStoreApiKeyNote" xml:space="preserve">
+    <value>Bewaren, Testen of Opslaan schrijft de ingevoerde sleutel naar {store} en selecteert deze hier. Een bewaarde sleutel blijft in {store} als je annuleert; bestaande sleutels worden niet overschreven.</value>
+  </data>
+  <data name="ProviderStoreKeyBeforeSaving" xml:space="preserve">
+    <value>Bewaar de ingevoerde API-sleutel voordat je de provider opslaat.</value>
+  </data>
+  <data name="ProviderStoreKeyBeforeTesting" xml:space="preserve">
+    <value>Bewaar de API-sleutel in {store} voordat je test.</value>
+  </data>
+  <data name="ProviderStoreKeyCanceled" xml:space="preserve">
+    <value>Het bewaren van de API-sleutel is geannuleerd.</value>
+  </data>
+  <data name="ProviderStoreKeyFailed" xml:space="preserve">
+    <value>Asura kon de API-sleutel niet bewaren. Voer een providernaam en sleutel in en probeer het opnieuw.</value>
+  </data>
+  <data name="ProviderStoreKeyFailedLocked" xml:space="preserve">
+    <value>Asura kon de API-sleutel niet bewaren. Controleer of {store} ontgrendeld is en probeer het opnieuw.</value>
+  </data>
+  <data name="ProviderTestButton" xml:space="preserve">
+    <value>Testen</value>
+  </data>
+  <data name="ProviderTestCanceledDetail" xml:space="preserve">
+    <value>De providertest is geannuleerd.</value>
+  </data>
+  <data name="ProviderTestCanceledStatus" xml:space="preserve">
+    <value>Test geannuleerd</value>
+  </data>
+  <data name="ProviderTestCannotStart" xml:space="preserve">
+    <value>Asura kan de provider niet testen met deze instellingen. Controleer het endpoint en de authenticatie en test opnieuw.</value>
+  </data>
+  <data name="ProviderTestDetailInitial" xml:space="preserve">
+    <value>Tests gebruiken de opgeslagen referentie om de modellenlijst van de provider te laden.</value>
+  </data>
+  <data name="ProviderTestFailed" xml:space="preserve">
+    <value>Test mislukt</value>
+  </data>
+  <data name="ProviderTestUnfinished" xml:space="preserve">
+    <value>Asura kon het testen van de AI-provider niet voltooien. Probeer het opnieuw.</value>
+  </data>
+  <data name="ProviderTesting" xml:space="preserve">
+    <value>Provider testen</value>
+  </data>
+  <data name="ProviderUnavailable" xml:space="preserve">
+    <value>De AI-provider is niet beschikbaar.</value>
+  </data>
+  <data name="ProviderUnavailableName" xml:space="preserve">
+    <value>Provider niet beschikbaar</value>
+  </data>
+  <data name="ProviderUnavailableSend" xml:space="preserve">
+    <value>De AI-provider is niet beschikbaar. Kies een ingeschakelde provider in de modelkiezer en verzend opnieuw.</value>
+  </data>
+  <data name="ProviderUnavailableStatus" xml:space="preserve">
+    <value>Provider niet beschikbaar</value>
+  </data>
+  <data name="ProviderUnavailableWithCode" xml:space="preserve">
+    <value>De AI-provider is niet beschikbaar ({code}). Verzend het bericht opnieuw.</value>
+  </data>
+  <data name="ProviderUnreachable" xml:space="preserve">
+    <value>Asura kon de AI-provider niet bereiken. Controleer de netwerkverbinding en verzend opnieuw.</value>
+  </data>
+  <data name="ProviderUnsupportedResponsePart" xml:space="preserve">
+    <value>{kind, select, output {De AI-provider heeft een type uitvoer verzonden dat Asura nog niet kan lezen (“{identifier}”). Werk Asura bij of kies een ander model.} stop {De AI-provider heeft een reden voor vroegtijdig stoppen verzonden die Asura nog niet kan lezen (“{identifier}”). Werk Asura bij of kies een ander model.} other {De AI-provider heeft een antwoord verzonden dat Asura nog niet kan lezen (“{identifier}”). Werk Asura bij of kies een ander model.}}</value>
+  </data>
+  <data name="ProviderUsesProtocol" xml:space="preserve">
+    <value>Gebruikt de {protocol}.</value>
+  </data>
+  <data name="ProvidersUnavailable" xml:space="preserve">
+    <value>AI-providers zijn niet beschikbaar in deze versie van Asura.</value>
+  </data>
+  <data name="ProvisionalThought" xml:space="preserve">
+    <value>Gedacht</value>
+  </data>
+  <data name="QuestionAnswerBoxName" xml:space="preserve">
+    <value>De vraag van de AI-agent beantwoorden</value>
+  </data>
+  <data name="QuestionAnswerInvalid" xml:space="preserve">
+    <value>Voer een afdrukbaar antwoord op één regel in zonder wachtwoorden, tokens, privésleutels of andere referenties.</value>
+  </data>
+  <data name="QuestionAnswerLabel" xml:space="preserve">
+    <value>Jouw antwoord</value>
+  </data>
+  <data name="QuestionCardHeading" xml:space="preserve">
+    <value>Invoer vereist</value>
+  </data>
+  <data name="QuestionCardName" xml:space="preserve">
+    <value>Vraag van AI-agent · {question} · verloopt {time}</value>
+  </data>
+  <data name="QuestionExpires" xml:space="preserve">
+    <value>Verloopt · {time}</value>
+  </data>
+  <data name="QuestionLabel" xml:space="preserve">
+    <value>Vraag</value>
+  </data>
+  <data name="QuestionSendButton" xml:space="preserve">
+    <value>Antwoord verzenden</value>
+  </data>
+  <data name="QuestionSendName" xml:space="preserve">
+    <value>Antwoord naar de AI-agent verzenden</value>
+  </data>
+  <data name="QuestionSkipButton" xml:space="preserve">
+    <value>Overslaan</value>
+  </data>
+  <data name="QuestionSkipHelp" xml:space="preserve">
+    <value>Doorgaan zonder te antwoorden</value>
+  </data>
+  <data name="QuestionSkipName" xml:space="preserve">
+    <value>De vraag van de AI-agent overslaan</value>
+  </data>
+  <data name="QueueBlockedBySecrets" xml:space="preserve">
+    <value>Vergrendel berichtgeheimen en schakel Onbewerkte geheimen verzenden uit om in de wachtrij te plaatsen, of wacht tot de agent klaar is voordat je verzendt.</value>
+  </data>
+  <data name="QueueMessageButton" xml:space="preserve">
+    <value>Bericht in wachtrij plaatsen</value>
+  </data>
+  <data name="QueueMessageName" xml:space="preserve">
+    <value>Een bericht voor de AI-agent in de wachtrij plaatsen</value>
+  </data>
+  <data name="QueuedFollowUps" xml:space="preserve">
+    <value>{count, plural, one {# vervolgbericht in wachtrij} other {# vervolgberichten in wachtrij}}</value>
+  </data>
+  <data name="QueuedMessageDeleteName" xml:space="preserve">
+    <value>Agentbericht in wachtrij verwijderen</value>
+  </data>
+  <data name="QueuedMessageDeleteTooltip" xml:space="preserve">
+    <value>Bericht in wachtrij verwijderen</value>
+  </data>
+  <data name="QueuedMessageDragName" xml:space="preserve">
+    <value>Sleep agentbericht in wachtrij om te herschikken</value>
+  </data>
+  <data name="QueuedMessageDragTooltip" xml:space="preserve">
+    <value>Slepen om te herschikken</value>
+  </data>
+  <data name="QueuedMessageEditMenu" xml:space="preserve">
+    <value>Bericht bewerken</value>
+  </data>
+  <data name="QueuedMessageEditName" xml:space="preserve">
+    <value>Agentbericht in wachtrij bewerken</value>
+  </data>
+  <data name="QueuedMessageOptionsName" xml:space="preserve">
+    <value>Opties voor agentbericht in wachtrij</value>
+  </data>
+  <data name="QueuedMessageOptionsTooltip" xml:space="preserve">
+    <value>Opties voor bericht in wachtrij</value>
+  </data>
+  <data name="QueuedMessageSendNextName" xml:space="preserve">
+    <value>Dit bericht in de wachtrij verzenden op het volgende veilige punt</value>
+  </data>
+  <data name="QueuedNextLabel" xml:space="preserve">
+    <value>Volgende</value>
+  </data>
+  <data name="QueuedSteerLabel" xml:space="preserve">
+    <value>Bijsturen</value>
+  </data>
+  <data name="ReasonedEffort" xml:space="preserve">
+    <value>Geredeneerd · {effort}</value>
+  </data>
+  <data name="ReasonedTokens" xml:space="preserve">
+    <value>Geredeneerd · {tokens} tokens</value>
+  </data>
+  <data name="ReasoningEffortAutomatic" xml:space="preserve">
+    <value>Automatisch</value>
+  </data>
+  <data name="ReasoningEffortExtraHigh" xml:space="preserve">
+    <value>Extra hoog</value>
+  </data>
+  <data name="ReasoningEffortHigh" xml:space="preserve">
+    <value>Hoog</value>
+  </data>
+  <data name="ReasoningEffortLow" xml:space="preserve">
+    <value>Laag</value>
+  </data>
+  <data name="ReasoningEffortMax" xml:space="preserve">
+    <value>Max</value>
+  </data>
+  <data name="ReasoningEffortMedium" xml:space="preserve">
+    <value>Gemiddeld</value>
+  </data>
+  <data name="ReasoningEffortMinimal" xml:space="preserve">
+    <value>Minimaal</value>
+  </data>
+  <data name="ReasoningEffortName" xml:space="preserve">
+    <value>AI-redeneerniveau</value>
+  </data>
+  <data name="ReasoningEffortOptionExtraHigh" xml:space="preserve">
+    <value>Extra hoog</value>
+  </data>
+  <data name="ReasoningEffortTooltip" xml:space="preserve">
+    <value>Redeneerniveau</value>
+  </data>
+  <data name="ReasoningInProgressName" xml:space="preserve">
+    <value>Bezig met redeneren</value>
+  </data>
+  <data name="ReasoningInProgressSummaryName" xml:space="preserve">
+    <value>AI-redeneersamenvatting wordt opgesteld</value>
+  </data>
+  <data name="ReasoningInProgressToggleName" xml:space="preserve">
+    <value>Lopende redenering tonen of verbergen</value>
+  </data>
+  <data name="ReasoningOff" xml:space="preserve">
+    <value>Redeneren uit</value>
+  </data>
+  <data name="ReasoningRequested" xml:space="preserve">
+    <value>{effort, select, automatic {Automatisch redeneren aangevraagd} minimal {Minimaal redeneerniveau aangevraagd} low {Laag redeneerniveau aangevraagd} medium {Gemiddeld redeneerniveau aangevraagd} high {Hoog redeneerniveau aangevraagd} extraHigh {Extra hoog redeneerniveau aangevraagd} max {Maximaal redeneerniveau aangevraagd} other {Redeneren aangevraagd}}</value>
+  </data>
+  <data name="ReasoningRequestedReported" xml:space="preserve">
+    <value>{effort, select, automatic {Automatisch redeneren aangevraagd} minimal {Minimaal redeneerniveau aangevraagd} low {Laag redeneerniveau aangevraagd} medium {Gemiddeld redeneerniveau aangevraagd} high {Hoog redeneerniveau aangevraagd} extraHigh {Extra hoog redeneerniveau aangevraagd} max {Maximaal redeneerniveau aangevraagd} other {Redeneren aangevraagd}} · provider meldde {tokens} redeneertokens</value>
+  </data>
+  <data name="ReasoningStatusName" xml:space="preserve">
+    <value>Redeneerstatus</value>
+  </data>
+  <data name="ReasoningSummaryName" xml:space="preserve">
+    <value>Samenvatting van AI-redenering</value>
+  </data>
+  <data name="ReasoningSummaryToggleName" xml:space="preserve">
+    <value>Samenvatting van AI-redenering tonen of verbergen</value>
+  </data>
+  <data name="ReasoningTitle" xml:space="preserve">
+    <value>Redenering</value>
+  </data>
+  <data name="RefreshModelsTooltip" xml:space="preserve">
+    <value>Modellen vernieuwen bij provider</value>
+  </data>
+  <data name="RemoveAttachedFileName" xml:space="preserve">
+    <value>Bijgevoegd bestand {file} verwijderen</value>
+  </data>
+  <data name="RemoveAttachedImageName" xml:space="preserve">
+    <value>Bijgevoegde afbeelding {file} verwijderen</value>
+  </data>
+  <data name="RemoveFileTooltip" xml:space="preserve">
+    <value>Bestand verwijderen</value>
+  </data>
+  <data name="RemoveImageTooltip" xml:space="preserve">
+    <value>Afbeelding verwijderen</value>
+  </data>
+  <data name="ResizeFloatingPanelHeightName" xml:space="preserve">
+    <value>Hoogte van het zwevende agentpaneel wijzigen</value>
+  </data>
+  <data name="ResizePanelHeightTooltip" xml:space="preserve">
+    <value>Hoogte wijzigen</value>
+  </data>
+  <data name="ResizePanelName" xml:space="preserve">
+    <value>Grootte van het agentpaneel wijzigen</value>
+  </data>
+  <data name="ResizePanelTooltip" xml:space="preserve">
+    <value>Grootte wijzigen</value>
+  </data>
+  <data name="ResponseInProgressName" xml:space="preserve">
+    <value>AI-antwoord wordt gegenereerd</value>
+  </data>
+  <data name="ResultCount" xml:space="preserve">
+    <value>{count, plural, one {# resultaat} other {# resultaten}}</value>
+  </data>
+  <data name="RevealHiddenContentName" xml:space="preserve">
+    <value>Verborgen inhoud {reference} tonen</value>
+  </data>
+  <data name="RiskDestructive" xml:space="preserve">
+    <value>Kan gegevens verwijderen</value>
+  </data>
+  <data name="RiskMutation" xml:space="preserve">
+    <value>Brengt wijzigingen aan</value>
+  </data>
+  <data name="RiskObservation" xml:space="preserve">
+    <value>Alleen-lezen</value>
+  </data>
+  <data name="RiskPrivileged" xml:space="preserve">
+    <value>Vereist verhoogde toegang</value>
+  </data>
+  <data name="RiskRoutine" xml:space="preserve">
+    <value>Routine</value>
+  </data>
+  <data name="RuntimeActionApprovedOnce" xml:space="preserve">
+    <value>De exacte actie is eenmalig goedgekeurd.</value>
+  </data>
+  <data name="RuntimeActionDenied" xml:space="preserve">
+    <value>De exacte actie is geweigerd.</value>
+  </data>
+  <data name="RuntimeActionDeniedReturning" xml:space="preserve">
+    <value>Actie geweigerd; dat resultaat wordt teruggestuurd naar de provider…</value>
+  </data>
+  <data name="RuntimeActionStillNeedsApproval" xml:space="preserve">
+    <value>De actie vereist nog steeds goedkeuring.</value>
+  </data>
+  <data name="RuntimeAlreadyClearing" xml:space="preserve">
+    <value>De agentuitvoering wordt al gewist.</value>
+  </data>
+  <data name="RuntimeAnswerAccepted" xml:space="preserve">
+    <value>Het antwoord is geaccepteerd; de agent gaat verder.</value>
+  </data>
+  <data name="RuntimeAnswerAcceptedChecking" xml:space="preserve">
+    <value>Antwoord geaccepteerd; uitvoeringsdoel wordt gecontroleerd…</value>
+  </data>
+  <data name="RuntimeAnswerAcceptedReturning" xml:space="preserve">
+    <value>Antwoord geaccepteerd; wordt teruggestuurd naar de provider…</value>
+  </data>
+  <data name="RuntimeApplyingQueuedSteering" xml:space="preserve">
+    <value>Bijsturing uit wachtrij toepassen…</value>
+  </data>
+  <data name="RuntimeApplyingSteering" xml:space="preserve">
+    <value>Bijsturing toepassen…</value>
+  </data>
+  <data name="RuntimeApprovalAcceptedPreparing" xml:space="preserve">
+    <value>Goedkeuring geaccepteerd; de exacte actie wordt voorbereid…</value>
+  </data>
+  <data name="RuntimeApprovalCanceled" xml:space="preserve">
+    <value>Het goedkeuringsbesluit is geannuleerd.</value>
+  </data>
+  <data name="RuntimeApprovalCouldNotApply" xml:space="preserve">
+    <value>Kan de goedkeuring niet toepassen.</value>
+  </data>
+  <data name="RuntimeApprovalExpiredPreparing" xml:space="preserve">
+    <value>Goedkeuring verlopen; een nieuw verzoek wordt voorbereid…</value>
+  </data>
+  <data name="RuntimeApprovalInProgress" xml:space="preserve">
+    <value>Er wordt al een goedkeuringsbesluit toegepast.</value>
+  </data>
+  <data name="RuntimeApprovalModeRetry" xml:space="preserve">
+    <value>Kan de wijziging van de goedkeuringsmodus niet bevestigen. Probeer het opnieuw.</value>
+  </data>
+  <data name="RuntimeApprovalNotApplied" xml:space="preserve">
+    <value>Kan de goedkeuring niet toepassen.</value>
+  </data>
+  <data name="RuntimeApprovalNotPending" xml:space="preserve">
+    <value>Die goedkeuring staat niet meer in behandeling.</value>
+  </data>
+  <data name="RuntimeApprovalServiceUnavailable" xml:space="preserve">
+    <value>De goedkeuringsservice is tijdelijk niet beschikbaar.</value>
+  </data>
+  <data name="RuntimeAuditOutcomeUnresolved" xml:space="preserve">
+    <value>De actie is mogelijk voltooid, maar het auditresultaat is onbeslist. De uitvoering is in quarantaine geplaatst en moet worden gewist vóór hergebruik.</value>
+  </data>
+  <data name="RuntimeCancelAlreadyRequested" xml:space="preserve">
+    <value>Annulering is al aangevraagd voor deze agentactie.</value>
+  </data>
+  <data name="RuntimeCancelRequested" xml:space="preserve">
+    <value>Annulering is aangevraagd voor deze agentactie.</value>
+  </data>
+  <data name="RuntimeCancelingAction" xml:space="preserve">
+    <value>Deze actie annuleren…</value>
+  </data>
+  <data name="RuntimeCapabilityAllowedContinuing" xml:space="preserve">
+    <value>Toegestaan voor deze uitvoering. Elke actie vraagt nog steeds eerst om bevestiging. Doorgaan…</value>
+  </data>
+  <data name="RuntimeCapabilityArtifactTransfer" xml:space="preserve">
+    <value>Artefactoverdrachten</value>
+  </data>
+  <data name="RuntimeCapabilityAskGranted" xml:space="preserve">
+    <value>De machtiging gebruikt nu standaardgoedkeuring per actie voor deze uitvoering.</value>
+  </data>
+  <data name="RuntimeCapabilityAuditNotPersisted" xml:space="preserve">
+    <value>Kan de audit van het machtigingsverzoek niet opslaan.</value>
+  </data>
+  <data name="RuntimeCapabilityAuditUnconfirmed" xml:space="preserve">
+    <value>Kan de audit van het machtigingsbesluit niet bevestigen.</value>
+  </data>
+  <data name="RuntimeCapabilityDatabaseRead" xml:space="preserve">
+    <value>Database lezen</value>
+  </data>
+  <data name="RuntimeCapabilityDatabaseWrite" xml:space="preserve">
+    <value>Databasewijzigingen</value>
+  </data>
+  <data name="RuntimeCapabilityDecisionChecking" xml:space="preserve">
+    <value>Machtigingsbesluit geaccepteerd; uitvoeringsdoel en beleid worden gecontroleerd…</value>
+  </data>
+  <data name="RuntimeCapabilityDecisionDiscarded" xml:space="preserve">
+    <value>Het uitvoeringsdoel is gewijzigd; het machtigingsbesluit is verworpen.</value>
+  </data>
+  <data name="RuntimeCapabilityDecisionInProgress" xml:space="preserve">
+    <value>Er wordt al een besluit toegepast voor dat machtigingsverzoek.</value>
+  </data>
+  <data name="RuntimeCapabilityDocker" xml:space="preserve">
+    <value>Docker-beheer</value>
+  </data>
+  <data name="RuntimeCapabilityDockerData" xml:space="preserve">
+    <value>Docker-inspectie</value>
+  </data>
+  <data name="RuntimeCapabilityEditFiles" xml:space="preserve">
+    <value>Bestandswijzigingen</value>
+  </data>
+  <data name="RuntimeCapabilityExpiredBeforeDecision" xml:space="preserve">
+    <value>Dat machtigingsverzoek is verlopen voordat het besluit werd geaccepteerd.</value>
+  </data>
+  <data name="RuntimeCapabilityExpiredReturning" xml:space="preserve">
+    <value>Machtigingsverzoek verlopen; dat resultaat wordt teruggestuurd naar de provider…</value>
+  </data>
+  <data name="RuntimeCapabilityGit" xml:space="preserve">
+    <value>Git-wijzigingen</value>
+  </data>
+  <data name="RuntimeCapabilityKeptOffContinuing" xml:space="preserve">
+    <value>Machtiging uitgeschakeld gelaten; de providerbeurt wordt voortgezet…</value>
+  </data>
+  <data name="RuntimeCapabilityKeptOffReturning" xml:space="preserve">
+    <value>Machtiging uitgeschakeld gelaten; dat resultaat wordt teruggestuurd naar de provider…</value>
+  </data>
+  <data name="RuntimeCapabilityNoLongerAvailable" xml:space="preserve">
+    <value>Die machtiging is niet meer beschikbaar voor deze uitvoering.</value>
+  </data>
+  <data name="RuntimeCapabilityPolicyChanged" xml:space="preserve">
+    <value>Het uitvoeringsbeleid is gewijzigd voordat het besluit kon worden toegepast.</value>
+  </data>
+  <data name="RuntimeCapabilityPolicyChangedDiscarded" xml:space="preserve">
+    <value>Het uitvoeringsbeleid is gewijzigd; het machtigingsbesluit is verworpen.</value>
+  </data>
+  <data name="RuntimeCapabilityProcessData" xml:space="preserve">
+    <value>Procesinspectie</value>
+  </data>
+  <data name="RuntimeCapabilityQuarantined" xml:space="preserve">
+    <value>De update van het machtigingsbeleid is veilig geblokkeerd (fail-closed). De uitvoering is in quarantaine geplaatst en de bevoegdheid is ingetrokken.</value>
+  </data>
+  <data name="RuntimeCapabilityQuarantinedClear" xml:space="preserve">
+    <value>De update van het machtigingsbeleid is veilig geblokkeerd (fail-closed). Wis de uitvoering in quarantaine voordat je doorgaat.</value>
+  </data>
+  <data name="RuntimeCapabilityReadFiles" xml:space="preserve">
+    <value>Bestanden lezen</value>
+  </data>
+  <data name="RuntimeCapabilityRemainsOff" xml:space="preserve">
+    <value>De machtiging blijft uitgeschakeld.</value>
+  </data>
+  <data name="RuntimeCapabilityRequestCanceled" xml:space="preserve">
+    <value>Het machtigingsverzoek is geannuleerd.</value>
+  </data>
+  <data name="RuntimeCapabilityRequestExpired" xml:space="preserve">
+    <value>Dat machtigingsverzoek is verlopen.</value>
+  </data>
+  <data name="RuntimeCapabilityRequestNotPending" xml:space="preserve">
+    <value>Dat machtigingsverzoek staat niet meer in behandeling.</value>
+  </data>
+  <data name="RuntimeCapabilityRunCommands" xml:space="preserve">
+    <value>Terminalopdrachten</value>
+  </data>
+  <data name="RuntimeCapabilitySearch" xml:space="preserve">
+    <value>Werkruimte doorzoeken</value>
+  </data>
+  <data name="RuntimeCapabilitySetToAsk" xml:space="preserve">
+    <value>Machtiging ingesteld op Vragen voor deze uitvoering; latere acties vereisen nog steeds goedkeuring.</value>
+  </data>
+  <data name="RuntimeCapabilitySystemData" xml:space="preserve">
+    <value>Systeemstatistieken</value>
+  </data>
+  <data name="RuntimeCapabilityTargetChanged" xml:space="preserve">
+    <value>Het uitvoeringsdoel is gewijzigd voordat het besluit kon worden toegepast.</value>
+  </data>
+  <data name="RuntimeCapabilityTerminalRead" xml:space="preserve">
+    <value>Terminal lezen</value>
+  </data>
+  <data name="RuntimeCapabilityUnavailableDiscarded" xml:space="preserve">
+    <value>De machtiging is niet meer beschikbaar; het besluit is verworpen.</value>
+  </data>
+  <data name="RuntimeCapabilityUpdateFailedClosed" xml:space="preserve">
+    <value>De update van de machtiging is veilig geblokkeerd (fail-closed); de uitvoering is gestopt.</value>
+  </data>
+  <data name="RuntimeCapabilityUpdateUnconfirmed" xml:space="preserve">
+    <value>Kan de update van het machtigingsbeleid niet bevestigen.</value>
+  </data>
+  <data name="RuntimeCapabilityWebFetch" xml:space="preserve">
+    <value>Webtoegang</value>
+  </data>
+  <data name="RuntimeChooseProvider" xml:space="preserve">
+    <value>Kies een ingeschakeld AI-providerprofiel.</value>
+  </data>
+  <data name="RuntimeChooseProviderAndTerminal" xml:space="preserve">
+    <value>Kies een AI-provider en een actieve terminal.</value>
+  </data>
+  <data name="RuntimeClearBeforePolicyChange" xml:space="preserve">
+    <value>Wis de huidige uitvoering voordat je het vertrouwde beleid wijzigt.</value>
+  </data>
+  <data name="RuntimeClearBeforeScopeChange" xml:space="preserve">
+    <value>Wis de huidige uitvoering voordat je het paneelbereik wijzigt.</value>
+  </data>
+  <data name="RuntimeClearExternalRunFirst" xml:space="preserve">
+    <value>Wis de externe MCP-uitvoering voordat je de interne agent start.</value>
+  </data>
+  <data name="RuntimeClearFailedRunFirst" xml:space="preserve">
+    <value>Wis de mislukte uitvoering voordat je een nieuwe start.</value>
+  </data>
+  <data name="RuntimeCompactingStatus" xml:space="preserve">
+    <value>Gesprek comprimeren…</value>
+  </data>
+  <data name="RuntimeCompactionBeforeRequestReasonRetry" xml:space="preserve">
+    <value>Kan het gesprek niet comprimeren vóór het volgende providerverzoek. {reason} Probeer het opnieuw.</value>
+  </data>
+  <data name="RuntimeCompactionBeforeRequestRetry" xml:space="preserve">
+    <value>Kan het gesprek niet comprimeren vóór het volgende providerverzoek. Probeer het opnieuw.</value>
+  </data>
+  <data name="RuntimeCompactionCanceledUnchanged" xml:space="preserve">
+    <value>Compressie geannuleerd. Je gesprek is ongewijzigd.</value>
+  </data>
+  <data name="RuntimeCompactionCompleted" xml:space="preserve">
+    <value>Context gecomprimeerd. Je chatgeschiedenis blijft behouden.</value>
+  </data>
+  <data name="RuntimeCompactionFailedReasonUnchanged" xml:space="preserve">
+    <value>Kan het gesprek niet comprimeren. {reason} Je gesprek is ongewijzigd.</value>
+  </data>
+  <data name="RuntimeCompactionFailedTryAgain" xml:space="preserve">
+    <value>Kan het gesprek niet comprimeren. Probeer het opnieuw.</value>
+  </data>
+  <data name="RuntimeCompactionFailedUnchanged" xml:space="preserve">
+    <value>Kan het gesprek niet comprimeren. Je gesprek is ongewijzigd.</value>
+  </data>
+  <data name="RuntimeCompactionNeedsIdle" xml:space="preserve">
+    <value>Voor compressie is een inactief gesprek met geschiedenis nodig om samen te vatten.</value>
+  </data>
+  <data name="RuntimeCompactionSaveFailed" xml:space="preserve">
+    <value>Context gecomprimeerd, maar het bijgewerkte gesprek kon niet worden opgeslagen.</value>
+  </data>
+  <data name="RuntimeCompactionToFitReasonStartNew" xml:space="preserve">
+    <value>Kan het gesprek niet comprimeren om binnen het model te passen. {reason} Start een nieuwe chat.</value>
+  </data>
+  <data name="RuntimeCompactionToFitStartNew" xml:space="preserve">
+    <value>Kan het gesprek niet comprimeren om binnen het model te passen. Start een nieuwe chat.</value>
+  </data>
+  <data name="RuntimeContextOverflowCompacting" xml:space="preserve">
+    <value>Het gesprek is groter geworden dan de context van het model. Oudere berichten worden gecomprimeerd…</value>
+  </data>
+  <data name="RuntimeContextTerminalConnections" xml:space="preserve">
+    <value>{count, plural, one {# terminalverbinding} other {# terminalverbindingen}}</value>
+  </data>
+  <data name="RuntimeContextUnavailableRetry" xml:space="preserve">
+    <value>De geselecteerde werkruimtecontext is tijdelijk niet beschikbaar. Probeer het opnieuw.</value>
+  </data>
+  <data name="RuntimeContextWorkingDirectories" xml:space="preserve">
+    <value>{count, plural, one {# werkmap} other {# werkmappen}}</value>
+  </data>
+  <data name="RuntimeConversationOtherWorkspace" xml:space="preserve">
+    <value>Het agentgesprek hoort bij een andere werkruimte.</value>
+  </data>
+  <data name="RuntimeConversationTitleCorrupt" xml:space="preserve">
+    <value>Beschadigd gesprek</value>
+  </data>
+  <data name="RuntimeConversationTitleCorruptMetadata" xml:space="preserve">
+    <value>Beschadigde gespreksmetadata</value>
+  </data>
+  <data name="RuntimeConversationTitleImage" xml:space="preserve">
+    <value>Afbeeldingsgesprek</value>
+  </data>
+  <data name="RuntimeConversationTitleUnavailable" xml:space="preserve">
+    <value>Niet-beschikbaar gesprek</value>
+  </data>
+  <data name="RuntimeConversationTitleUntitled" xml:space="preserve">
+    <value>Naamloos gesprek</value>
+  </data>
+  <data name="RuntimeDesktopFaultedRevocationUnconfirmed" xml:space="preserve">
+    <value>Desktopautomatisering is intern mislukt. De uitvoering is gestopt, maar het intrekken van de agentbevoegdheid kon niet worden bevestigd.</value>
+  </data>
+  <data name="RuntimeDesktopFaultedRevoked" xml:space="preserve">
+    <value>Desktopautomatisering is intern mislukt. De uitvoering is gestopt en de bevoegdheid is ingetrokken; controleer de andere toepassing voordat je doorgaat.</value>
+  </data>
+  <data name="RuntimeDisposed" xml:space="preserve">
+    <value>Agentruntime vrijgegeven.</value>
+  </data>
+  <data name="RuntimeDisposedAuthorityDiscarded" xml:space="preserve">
+    <value>Agentruntime vrijgegeven; uitvoeringslokale bevoegdheid is verworpen.</value>
+  </data>
+  <data name="RuntimeExternalActionFinished" xml:space="preserve">
+    <value>Externe MCP-actie voltooid.</value>
+  </data>
+  <data name="RuntimeExternalOutcomeUncertain" xml:space="preserve">
+    <value>Een externe actie heeft een onzeker resultaat. Inspecteer de werkruimte en wis de uitvoering voordat je doorgaat.</value>
+  </data>
+  <data name="RuntimeExternalPolicyRetry" xml:space="preserve">
+    <value>Kan het beleid voor externe acties niet vernieuwen. Probeer de actie opnieuw.</value>
+  </data>
+  <data name="RuntimeFailureRevocationUnconfirmed" xml:space="preserve">
+    <value>{message} Het intrekken van de agentbevoegdheid kon niet worden bevestigd.</value>
+  </data>
+  <data name="RuntimeFollowUpEditTooLarge" xml:space="preserve">
+    <value>Het bewerkte bericht overschrijdt de maximale grootte van de wachtrij.</value>
+  </data>
+  <data name="RuntimeFollowUpMoved" xml:space="preserve">
+    <value>Het bericht in de wachtrij is verplaatst.</value>
+  </data>
+  <data name="RuntimeFollowUpNotFound" xml:space="preserve">
+    <value>Het bericht in de wachtrij is niet meer beschikbaar.</value>
+  </data>
+  <data name="RuntimeFollowUpPositionUnavailable" xml:space="preserve">
+    <value>De gevraagde positie in de wachtrij is niet meer beschikbaar.</value>
+  </data>
+  <data name="RuntimeFollowUpQueueFull" xml:space="preserve">
+    <value>De begrensde wachtrij voor vervolgberichten is vol.</value>
+  </data>
+  <data name="RuntimeFollowUpQueued" xml:space="preserve">
+    <value>Het vervolgbericht wordt uitgevoerd wanneer de agent anders zou stoppen.</value>
+  </data>
+  <data name="RuntimeFollowUpRemoved" xml:space="preserve">
+    <value>Het bericht in de wachtrij is verwijderd.</value>
+  </data>
+  <data name="RuntimeFollowUpSteeringAhead" xml:space="preserve">
+    <value>Bijsturingsberichten behouden voorrang op gewone vervolgberichten.</value>
+  </data>
+  <data name="RuntimeFollowUpSteeringQueued" xml:space="preserve">
+    <value>Het bericht wordt verzonden bij de eerstvolgende veilige agentgrens.</value>
+  </data>
+  <data name="RuntimeFollowUpTargetRefreshFailed" xml:space="preserve">
+    <value>Kan het doel van het vervolgbericht in de wachtrij niet vernieuwen en het intrekken van de agentbevoegdheid kon niet worden bevestigd.</value>
+  </data>
+  <data name="RuntimeFollowUpUnavailable" xml:space="preserve">
+    <value>Berichten kunnen alleen in de wachtrij worden geplaatst terwijl een beheerde beurt actief is.</value>
+  </data>
+  <data name="RuntimeFollowUpUpdated" xml:space="preserve">
+    <value>Het bericht in de wachtrij is bijgewerkt.</value>
+  </data>
+  <data name="RuntimeFullAccessAlreadyOn" xml:space="preserve">
+    <value>Volledige toegang is al ingeschakeld voor deze uitvoering.</value>
+  </data>
+  <data name="RuntimeFullAccessEnabled" xml:space="preserve">
+    <value>Volledige toegang is ingeschakeld voor agentacties in deze uitvoering.</value>
+  </data>
+  <data name="RuntimeFullAccessEnabledStatus" xml:space="preserve">
+    <value>Volledige toegang ingeschakeld voor agentacties in deze uitvoering. Schakel dit op elk moment uit of stop de uitvoering.</value>
+  </data>
+  <data name="RuntimeFullAccessExpiredRetry" xml:space="preserve">
+    <value>Volledige toegang is verlopen, maar de beleidswijziging kon niet worden bevestigd. Probeer het opnieuw.</value>
+  </data>
+  <data name="RuntimeFullAccessRetry" xml:space="preserve">
+    <value>Kan volledige toegang niet bevestigen. Probeer de modus opnieuw te wijzigen.</value>
+  </data>
+  <data name="RuntimeHiddenContentOtherConversation" xml:space="preserve">
+    <value>Kies verborgen inhoud uit dit werkruimtegesprek voordat je het verzendt.</value>
+  </data>
+  <data name="RuntimeHiddenContentUnlock" xml:space="preserve">
+    <value>De geselecteerde verborgen inhoud is niet beschikbaar. Ontgrendel {secretStore} of verzend zonder de originelen.</value>
+  </data>
+  <data name="RuntimeHiddenOriginalsNotStored" xml:space="preserve">
+    <value>Het gesprek is opgeslagen met verborgen inhoud, maar sommige originelen konden niet worden opgeslagen in {secretStore}. Ze zijn niet meer beschikbaar nadat Asura opnieuw is opgestart.</value>
+  </data>
+  <data name="RuntimeManifestNotFrozen" xml:space="preserve">
+    <value>Kan het geconfigureerde MCP-toolmanifest niet veilig vastzetten.</value>
+  </data>
+  <data name="RuntimeMcpManifestChangedQuarantined" xml:space="preserve">
+    <value>Het MCP-manifest is tijdens de uitvoering gewijzigd. De MCP-sessie is gesloten en de uitvoering is in quarantaine geplaatst totdat deze wordt gewist.</value>
+  </data>
+  <data name="RuntimeMcpManifestChangedRevocationUnconfirmed" xml:space="preserve">
+    <value>Het MCP-manifest is tijdens de uitvoering gewijzigd. De MCP-sessie is gesloten, maar het intrekken van de agentbevoegdheid kon niet worden bevestigd.</value>
+  </data>
+  <data name="RuntimeNamingConversation" xml:space="preserve">
+    <value>Gesprek een naam geven…</value>
+  </data>
+  <data name="RuntimeNoActionToCancel" xml:space="preserve">
+    <value>Er is geen agentactie om te annuleren.</value>
+  </data>
+  <data name="RuntimeNoLiveRun" xml:space="preserve">
+    <value>Er is geen actieve uitvoering om bij te werken; het invoerveld past de geselecteerde modus toe op de volgende prompt.</value>
+  </data>
+  <data name="RuntimeNoRunToStop" xml:space="preserve">
+    <value>Er is geen agentuitvoering om te stoppen.</value>
+  </data>
+  <data name="RuntimePanelMembershipChanged" xml:space="preserve">
+    <value>De exacte paneelsamenstelling van deze uitvoering is gewijzigd. Wis deze voordat je doorgaat.</value>
+  </data>
+  <data name="RuntimePolicyAlreadyChanging" xml:space="preserve">
+    <value>Er wordt al een andere wijziging in het agentbeleid uitgevoerd.</value>
+  </data>
+  <data name="RuntimePolicyChangeInProgress" xml:space="preserve">
+    <value>Er wordt al een andere wijziging in de levenscyclus of het beleid van de agent uitgevoerd.</value>
+  </data>
+  <data name="RuntimePolicyProviderMismatch" xml:space="preserve">
+    <value>Het vertrouwde agentbeleid komt niet overeen met een beschikbaar providerprofiel en model.</value>
+  </data>
+  <data name="RuntimePreparingFollowUp" xml:space="preserve">
+    <value>Vervolgbericht in wachtrij voorbereiden…</value>
+  </data>
+  <data name="RuntimeProviderChangedSendAgain" xml:space="preserve">
+    <value>Het AI-providerprofiel is gewijzigd tijdens het voorbereiden van het verzoek. Verzend opnieuw.</value>
+  </data>
+  <data name="RuntimeProviderMismatch" xml:space="preserve">
+    <value>Het gevonden AI-providerprofiel komt niet overeen met het geselecteerde profiel.</value>
+  </data>
+  <data name="RuntimeProviderNotPrepared" xml:space="preserve">
+    <value>Kan de geselecteerde AI-provider of het model niet voorbereiden. Controleer de selectie en verzend opnieuw.</value>
+  </data>
+  <data name="RuntimeProviderRequestFailed" xml:space="preserve">
+    <value>Het providerverzoek is mislukt voordat een antwoord was voltooid.</value>
+  </data>
+  <data name="RuntimeQuestionCanceled" xml:space="preserve">
+    <value>De agentvraag is geannuleerd.</value>
+  </data>
+  <data name="RuntimeQuestionExpired" xml:space="preserve">
+    <value>Die agentvraag is verlopen.</value>
+  </data>
+  <data name="RuntimeQuestionExpiredBeforeResponse" xml:space="preserve">
+    <value>Die vraag is verlopen voordat het antwoord werd geaccepteerd.</value>
+  </data>
+  <data name="RuntimeQuestionExpiredReturning" xml:space="preserve">
+    <value>Vraag verlopen; dat resultaat wordt teruggestuurd naar de provider…</value>
+  </data>
+  <data name="RuntimeQuestionNotPending" xml:space="preserve">
+    <value>Die agentvraag staat niet meer in behandeling.</value>
+  </data>
+  <data name="RuntimeQuestionResponseDiscarded" xml:space="preserve">
+    <value>Het uitvoeringsdoel is gewijzigd; het antwoord is verworpen.</value>
+  </data>
+  <data name="RuntimeQuestionResponseInProgress" xml:space="preserve">
+    <value>Er wordt al een antwoord op die agentvraag toegepast.</value>
+  </data>
+  <data name="RuntimeQuestionSkipped" xml:space="preserve">
+    <value>De vraag is overgeslagen.</value>
+  </data>
+  <data name="RuntimeQuestionSkippedContinuing" xml:space="preserve">
+    <value>Vraag overgeslagen; de providerbeurt wordt voortgezet…</value>
+  </data>
+  <data name="RuntimeQuestionSkippedReturning" xml:space="preserve">
+    <value>Vraag overgeslagen; dat resultaat wordt teruggestuurd naar de provider…</value>
+  </data>
+  <data name="RuntimeQuestionTargetChanged" xml:space="preserve">
+    <value>Het uitvoeringsdoel is gewijzigd voordat het antwoord kon worden toegepast.</value>
+  </data>
+  <data name="RuntimeRecentMessagesNotSaved" xml:space="preserve">
+    <value>Kan recente berichten niet opslaan.</value>
+  </data>
+  <data name="RuntimeResolvingScope" xml:space="preserve">
+    <value>Geselecteerd paneelbereik bepalen…</value>
+  </data>
+  <data name="RuntimeResumingConversation" xml:space="preserve">
+    <value>Gesprek hervatten…</value>
+  </data>
+  <data name="RuntimeReturningToolResult" xml:space="preserve">
+    <value>Beheerd toolresultaat terugsturen naar de provider…</value>
+  </data>
+  <data name="RuntimeReturningToolResults" xml:space="preserve">
+    <value>Beheerde toolresultaten terugsturen naar de provider…</value>
+  </data>
+  <data name="RuntimeRouteNotUpdated" xml:space="preserve">
+    <value>Kan de gespreksroute niet veilig bijwerken.</value>
+  </data>
+  <data name="RuntimeRunNotRegistered" xml:space="preserve">
+    <value>Kan de beheerde agentuitvoering niet registreren.</value>
+  </data>
+  <data name="RuntimeRunningTool" xml:space="preserve">
+    <value>{tool} uitvoeren…</value>
+  </data>
+  <data name="RuntimeSaveBlockedByCredentialFilter" xml:space="preserve">
+    <value>Het inloggegevensfilter heeft het opslaan van een deel van dit gesprek geblokkeerd.</value>
+  </data>
+  <data name="RuntimeSaveDataInvalid" xml:space="preserve">
+    <value>Kan de lokale gespreksgegevens niet valideren.</value>
+  </data>
+  <data name="RuntimeSaveDatabaseFailed" xml:space="preserve">
+    <value>De lokale database kon dit gesprek niet opslaan.</value>
+  </data>
+  <data name="RuntimeSaveFailedKeepOpen" xml:space="preserve">
+    <value>{reason} Houd deze werkruimte geopend en kopieer de berichten die je nodig hebt voordat je opnieuw opstart.</value>
+  </data>
+  <data name="RuntimeSaveFailedStatus" xml:space="preserve">
+    <value>Kan dit gesprek niet lokaal opslaan.</value>
+  </data>
+  <data name="RuntimeSaveInterrupted" xml:space="preserve">
+    <value>Het opslaan van het gesprek is onderbroken.</value>
+  </data>
+  <data name="RuntimeSaveNotReady" xml:space="preserve">
+    <value>Het gesprek was nog niet gereed om op te slaan.</value>
+  </data>
+  <data name="RuntimeSaveOverLimits" xml:space="preserve">
+    <value>Kan het gesprek niet voorbereiden binnen de lokale opslaglimieten.</value>
+  </data>
+  <data name="RuntimeSaveRevisionConflict" xml:space="preserve">
+    <value>Een conflicterende opgeslagen versie heeft voorkomen dat dit gesprek werd bijgewerkt.</value>
+  </data>
+  <data name="RuntimeSavedContextNotRefreshed" xml:space="preserve">
+    <value>Kan de opgeslagen systeemcontext van het gesprek niet veilig vernieuwen.</value>
+  </data>
+  <data name="RuntimeSavedNotResumable" xml:space="preserve">
+    <value>Kan het opgeslagen gesprek niet veilig hervatten.</value>
+  </data>
+  <data name="RuntimeSetupConversationRetry" xml:space="preserve">
+    <value>Kan het gesprek niet voorbereiden voor deze beurt. Probeer het opnieuw.</value>
+  </data>
+  <data name="RuntimeSetupManifestRetry" xml:space="preserve">
+    <value>De agent kon het toolmanifest niet initialiseren. Probeer het opnieuw.</value>
+  </data>
+  <data name="RuntimeSetupProviderRetry" xml:space="preserve">
+    <value>Kan de geselecteerde AI-provider niet initialiseren. Probeer het opnieuw.</value>
+  </data>
+  <data name="RuntimeSetupRegisterRetry" xml:space="preserve">
+    <value>De agent kon deze uitvoering niet registreren. Probeer het opnieuw.</value>
+  </data>
+  <data name="RuntimeSetupTurnRetry" xml:space="preserve">
+    <value>De agent kon deze beurt niet starten. Probeer het opnieuw.</value>
+  </data>
+  <data name="RuntimeSteeringAlreadyChecking" xml:space="preserve">
+    <value>Er wordt al een andere bijsturingsupdate gecontroleerd.</value>
+  </data>
+  <data name="RuntimeSteeringApplied" xml:space="preserve">
+    <value>De bijsturingsupdate is toegepast op dit providerantwoord.</value>
+  </data>
+  <data name="RuntimeSteeringAppliedWaiting" xml:space="preserve">
+    <value>Bijsturing toegepast · wachten op het herziene providerantwoord…</value>
+  </data>
+  <data name="RuntimeSteeringCanceled" xml:space="preserve">
+    <value>De bijsturingsupdate is geannuleerd.</value>
+  </data>
+  <data name="RuntimeSteeringCannotRestart" xml:space="preserve">
+    <value>De provider kan het herziene antwoord niet starten.</value>
+  </data>
+  <data name="RuntimeSteeringChecking" xml:space="preserve">
+    <value>Bijsturingsupdate controleren aan de hand van de huidige uitvoering…</value>
+  </data>
+  <data name="RuntimeSteeringEarlierResponse" xml:space="preserve">
+    <value>Die bijsturingsupdate hoort bij een eerder providerantwoord.</value>
+  </data>
+  <data name="RuntimeSteeringInputTooLarge" xml:space="preserve">
+    <value>De gecombineerde gebruikersinvoer overschrijdt de limiet voor de providerbeurt.</value>
+  </data>
+  <data name="RuntimeSteeringLifecycleChanged" xml:space="preserve">
+    <value>De levenscyclus van de uitvoering is gewijzigd voordat de bijsturing kon worden toegepast.</value>
+  </data>
+  <data name="RuntimeSteeringOnlyWhileStreaming" xml:space="preserve">
+    <value>Bijsturing is alleen beschikbaar terwijl het eerste providerantwoord wordt gestreamd.</value>
+  </data>
+  <data name="RuntimeSteeringPolicyChanged" xml:space="preserve">
+    <value>Het beheerde uitvoeringsbeleid is gewijzigd voordat de bijsturing kon worden toegepast.</value>
+  </data>
+  <data name="RuntimeSteeringProviderChanged" xml:space="preserve">
+    <value>Het vastgezette AI-providerprofiel is gewijzigd voordat de bijsturing kon worden toegepast.</value>
+  </data>
+  <data name="RuntimeSteeringResponseFinished" xml:space="preserve">
+    <value>Het eerste providerantwoord is voltooid voordat de bijsturing kon worden toegepast.</value>
+  </data>
+  <data name="RuntimeSteeringRunInactive" xml:space="preserve">
+    <value>Die agentuitvoering is niet meer actief.</value>
+  </data>
+  <data name="RuntimeSteeringTargetChanged" xml:space="preserve">
+    <value>Het agentdoel is gewijzigd voordat de bijsturing kon worden toegepast.</value>
+  </data>
+  <data name="RuntimeSteeringTargetNotRechecked" xml:space="preserve">
+    <value>Kan het exacte agentdoel niet opnieuw controleren.</value>
+  </data>
+  <data name="RuntimeSteeringTargetUnavailable" xml:space="preserve">
+    <value>Het exacte agentdoel is niet meer beschikbaar.</value>
+  </data>
+  <data name="RuntimeSteeringTranscriptChanged" xml:space="preserve">
+    <value>Het uitvoeringstranscript is gewijzigd voordat de bijsturing kon worden toegepast.</value>
+  </data>
+  <data name="RuntimeStopped" xml:space="preserve">
+    <value>De agent is gestopt.</value>
+  </data>
+  <data name="RuntimeStoppedBeforeYolo" xml:space="preserve">
+    <value>De uitvoering is gestopt voordat YOLO actief kon worden.</value>
+  </data>
+  <data name="RuntimeStoppedNotResumable" xml:space="preserve">
+    <value>Kan het gestopte gesprek niet veilig hervatten.</value>
+  </data>
+  <data name="RuntimeStoppedRevocationUnconfirmed" xml:space="preserve">
+    <value>Agent lokaal gestopt; het intrekken van de bevoegdheid kon niet worden bevestigd.</value>
+  </data>
+  <data name="RuntimeStoppedRevocationUnconfirmedResult" xml:space="preserve">
+    <value>De agent is gestopt, maar het intrekken van de bevoegdheid kon niet worden bevestigd.</value>
+  </data>
+  <data name="RuntimeStoppedRevoked" xml:space="preserve">
+    <value>Agent gestopt. De paneelbevoegdheid is ingetrokken.</value>
+  </data>
+  <data name="RuntimeStopping" xml:space="preserve">
+    <value>Agent stoppen en bevoegdheid intrekken…</value>
+  </data>
+  <data name="RuntimeTerminalsPartlyWritable" xml:space="preserve">
+    <value>Beheerde invoer is beschikbaar in {available, number} van de {total, number} terminals; de overige blijven alleen-lezen/wachten.</value>
+  </data>
+  <data name="RuntimeTerminalsReadOnly" xml:space="preserve">
+    <value>{count, plural, =1 {Deze terminalrenderer ondersteunt momenteel alleen beheerd lezen en wachten. Agentinvoer blijft uitgeschakeld totdat fysieke menselijke invoer deze veilig kan onderbreken.} other {Alle # terminals ondersteunen momenteel alleen beheerd lezen en wachten. Agentinvoer blijft uitgeschakeld totdat fysieke menselijke invoer deze veilig kan onderbreken.}}</value>
+  </data>
+  <data name="RuntimeTopologyRefreshFailed" xml:space="preserve">
+    <value>Kan de werkruimtetopologie niet vernieuwen en het intrekken van de agentbevoegdheid kon niet worden bevestigd.</value>
+  </data>
+  <data name="RuntimeTurnCanceled" xml:space="preserve">
+    <value>De beheerde agentbeurt is geannuleerd.</value>
+  </data>
+  <data name="RuntimeTurnCompleted" xml:space="preserve">
+    <value>De beheerde agentbeurt is voltooid.</value>
+  </data>
+  <data name="RuntimeTurnStoppedInternally" xml:space="preserve">
+    <value>Iets binnen Asura heeft de beurt van de agent gestopt. Probeer het bericht opnieuw te verzenden.</value>
+  </data>
+  <data name="RuntimeWaitForCurrentWork" xml:space="preserve">
+    <value>Wacht tot de huidige provideractie, paneelactie of beleidswijziging is voltooid.</value>
+  </data>
+  <data name="RuntimeWaitingForApproval" xml:space="preserve">
+    <value>Wachten op je goedkeuring voor één actie…</value>
+  </data>
+  <data name="RuntimeWaitingForCapability" xml:space="preserve">
+    <value>Wachten tot je {title} toestaat of uitgeschakeld houdt…</value>
+  </data>
+  <data name="RuntimeWaitingForClarification" xml:space="preserve">
+    <value>Wachten op je niet-gevoelige toelichting…</value>
+  </data>
+  <data name="RuntimeWaitingForDesktopAccess" xml:space="preserve">
+    <value>Wachten tot je Asura toestaat andere apps te bedienen…</value>
+  </data>
+  <data name="RuntimeWorkspaceIdentityChanged" xml:space="preserve">
+    <value>De werkruimte-identiteit van deze uitvoering is gewijzigd. Wis deze voordat je doorgaat.</value>
+  </data>
+  <data name="RuntimeYoloDisabled" xml:space="preserve">
+    <value>YOLO is uitgeschakeld.</value>
+  </data>
+  <data name="RuntimeYoloDisabledStatus" xml:space="preserve">
+    <value>YOLO uitgeschakeld. Terminalbeleid per actie is weer actief.</value>
+  </data>
+  <data name="RuntimeYoloExpired" xml:space="preserve">
+    <value>Het YOLO-tijdvenster is verlopen.</value>
+  </data>
+  <data name="RuntimeYoloExpiredStatus" xml:space="preserve">
+    <value>YOLO verlopen. Terminalbeleid per actie is weer actief.</value>
+  </data>
+  <data name="RuntimeYoloNotEnabled" xml:space="preserve">
+    <value>YOLO is niet ingeschakeld voor deze uitvoering.</value>
+  </data>
+  <data name="RuntimeYoloNotExpired" xml:space="preserve">
+    <value>Het YOLO-tijdvenster is nog niet verlopen.</value>
+  </data>
+  <data name="ScopeActingIn" xml:space="preserve">
+    <value>actief in · {target}</value>
+  </data>
+  <data name="ScopeActivePanel" xml:space="preserve">
+    <value>Actief paneel</value>
+  </data>
+  <data name="ScopeChooseTerminals" xml:space="preserve">
+    <value>{maximum, plural, other {Kies tussen 1 en # actieve terminals uit deze werkruimte.}}</value>
+  </data>
+  <data name="ScopeCurrentTab" xml:space="preserve">
+    <value>Huidig tabblad</value>
+  </data>
+  <data name="ScopeNoLiveTerminals" xml:space="preserve">
+    <value>Er zijn geen actieve terminalsessies beschikbaar in deze werkruimte.</value>
+  </data>
+  <data name="ScopeNoPanelOpen" xml:space="preserve">
+    <value>Open een paneel voor Terminal, Browser, Bestanden, Statistieken of Processen voordat je een verzoek naar de agent stuurt.</value>
+  </data>
+  <data name="ScopeSelectAtLeastOne" xml:space="preserve">
+    <value>Selecteer ten minste één actieve terminal voordat je verzendt.</value>
+  </data>
+  <data name="ScopeSelectCapablePanel" xml:space="preserve">
+    <value>Selecteer een paneel voor Terminal, Browser, Bestanden, Statistieken of Processen, of kies een breder agentbereik.</value>
+  </data>
+  <data name="ScopeSelectNoMore" xml:space="preserve">
+    <value>{maximum, plural, other {Selecteer maximaal # terminals.}}</value>
+  </data>
+  <data name="ScopeSelectPanel" xml:space="preserve">
+    <value>Selecteer een actief paneel</value>
+  </data>
+  <data name="ScopeSelectedCount" xml:space="preserve">
+    <value>{count, plural, other {# geselecteerd}}</value>
+  </data>
+  <data name="ScopeSelectedTerminals" xml:space="preserve">
+    <value>Geselecteerde terminals</value>
+  </data>
+  <data name="ScopeTerminalNotLive" xml:space="preserve">
+    <value>Een geselecteerde terminal is niet meer actief. Controleer de geselecteerde terminals voordat je verzendt.</value>
+  </data>
+  <data name="ScopeTerminalsSelected" xml:space="preserve">
+    <value>{count, plural, one {# terminal geselecteerd. De selectie wordt vergrendeld zodra de uitvoering start.} other {# terminals geselecteerd. De selectie wordt vergrendeld zodra de uitvoering start.}}</value>
+  </data>
+  <data name="SecretsPreviouslySent" xml:space="preserve">
+    <value>Eerder onbewerkte geheimen verzonden naar {destination}.</value>
+  </data>
+  <data name="SecretsWillBeSent" xml:space="preserve">
+    <value>De geheimen van dit bericht worden bij het volgende verzoek naar {destination} verzonden. Klik om ze verborgen te houden.</value>
+  </data>
+  <data name="SecretsWillStayHidden" xml:space="preserve">
+    <value>De geheimen van dit bericht blijven verborgen bij het volgende verzoek. Klik om ze eenmalig te verzenden.</value>
+  </data>
+  <data name="SelectedProviderFallback" xml:space="preserve">
+    <value>de geselecteerde provider</value>
+  </data>
+  <data name="SendButton" xml:space="preserve">
+    <value>Verzenden</value>
+  </data>
+  <data name="SendFailed" xml:space="preserve">
+    <value>Asura kon dit bericht niet verzenden. Probeer het opnieuw.</value>
+  </data>
+  <data name="SendPromptName" xml:space="preserve">
+    <value>Prompt naar AI-agent verzenden</value>
+  </data>
+  <data name="SendRawSecretsCheckBox" xml:space="preserve">
+    <value>Onbewerkte geheimen verzenden</value>
+  </data>
+  <data name="SendRawSecretsExplanation" xml:space="preserve">
+    <value>Verzend geheimen in dit nieuwe bericht naar {provider} / {model}. Wordt na verzending uitgeschakeld. Gebruik de vergrendelknop van een bericht om de geheimen bij het volgende verzoek te verzenden. Een geheim tonen geeft het alleen lokaal weer.</value>
+  </data>
+  <data name="SendRawSecretsHelpOff" xml:space="preserve">
+    <value>Geheimen in dit bericht blijven verborgen voor het model.</value>
+  </data>
+  <data name="SendRawSecretsHelpOn" xml:space="preserve">
+    <value>Geheimen in dit bericht gaan naar {provider} / {model}. Wordt na verzending uitgeschakeld.</value>
+  </data>
+  <data name="ServiceTierComboName" xml:space="preserve">
+    <value>AI-serviceniveau</value>
+  </data>
+  <data name="ServiceTierFlex" xml:space="preserve">
+    <value>Flex</value>
+  </data>
+  <data name="ServiceTierLabel" xml:space="preserve">
+    <value>Snelheid</value>
+  </data>
+  <data name="ServiceTierPriority" xml:space="preserve">
+    <value>Prioriteit</value>
+  </data>
+  <data name="ServiceTierStandard" xml:space="preserve">
+    <value>Standaard</value>
+  </data>
+  <data name="SessionClosed" xml:space="preserve">
+    <value>Gesloten</value>
+  </data>
+  <data name="SessionClosing" xml:space="preserve">
+    <value>Bezig met sluiten</value>
+  </data>
+  <data name="SessionConnecting" xml:space="preserve">
+    <value>Verbinden</value>
+  </data>
+  <data name="SessionDegraded" xml:space="preserve">
+    <value>Verminderd</value>
+  </data>
+  <data name="SessionEnded" xml:space="preserve">
+    <value>Beëindigd</value>
+  </data>
+  <data name="SessionFailed" xml:space="preserve">
+    <value>Mislukt</value>
+  </data>
+  <data name="SessionHealthy" xml:space="preserve">
+    <value>Gezond</value>
+  </data>
+  <data name="SessionNotResponding" xml:space="preserve">
+    <value>Reageert niet</value>
+  </data>
+  <data name="SessionRunning" xml:space="preserve">
+    <value>Actief</value>
+  </data>
+  <data name="SessionStarting" xml:space="preserve">
+    <value>Wordt gestart</value>
+  </data>
+  <data name="SetupCredentialsHelp" xml:space="preserve">
+    <value>Kies standaardinstellingen voor de agent en koppel AI-providers. Inloggegevens blijven in {store}.</value>
+  </data>
+  <data name="SetupRequiredBody" xml:space="preserve">
+    <value>Kies in AI-instellingen de modellen die de agent gebruikt.</value>
+  </data>
+  <data name="SetupRequiredHeading" xml:space="preserve">
+    <value>AI-configuratie vereist</value>
+  </data>
+  <data name="StateApproval" xml:space="preserve">
+    <value>Goedkeuring</value>
+  </data>
+  <data name="StateCapabilityRequest" xml:space="preserve">
+    <value>Machtigingsverzoek</value>
+  </data>
+  <data name="StateFailed" xml:space="preserve">
+    <value>Mislukt</value>
+  </data>
+  <data name="StateInputNeeded" xml:space="preserve">
+    <value>Invoer vereist</value>
+  </data>
+  <data name="StateStopped" xml:space="preserve">
+    <value>Gestopt</value>
+  </data>
+  <data name="StateStopping" xml:space="preserve">
+    <value>Bezig met stoppen</value>
+  </data>
+  <data name="StateThinking" xml:space="preserve">
+    <value>Aan het denken</value>
+  </data>
+  <data name="StateToolActive" xml:space="preserve">
+    <value>Tool actief</value>
+  </data>
+  <data name="StatisticsAvailableNotice" xml:space="preserve">
+    <value>Lokale bronstatistieken zijn beschikbaar.</value>
+  </data>
+  <data name="StatisticsDisabledNotice" xml:space="preserve">
+    <value>Lokale bronstatistieken zijn uitgeschakeld in deze werkruimte.</value>
+  </data>
+  <data name="StopRunName" xml:space="preserve">
+    <value>AI-agentuitvoering stoppen</value>
+  </data>
+  <data name="StopRunTooltip" xml:space="preserve">
+    <value>Stop deze uitvoering om het model te wijzigen of een nieuw bericht te verzenden</value>
+  </data>
+  <data name="StoredCredentialCount" xml:space="preserve">
+    <value>{count, plural, one {# opgeslagen inloggegeven} other {# opgeslagen inloggegevens}}</value>
+  </data>
+  <data name="TargetNounDatabase" xml:space="preserve">
+    <value>Database</value>
+  </data>
+  <data name="TargetNounGitRepository" xml:space="preserve">
+    <value>Git-repository</value>
+  </data>
+  <data name="TargetNounWeb" xml:space="preserve">
+    <value>Web</value>
+  </data>
+  <data name="TargetSelectedPanels" xml:space="preserve">
+    <value>geselecteerde panelen</value>
+  </data>
+  <data name="TargetSelectedPanelsIn" xml:space="preserve">
+    <value>geselecteerde panelen in {workspace}</value>
+  </data>
+  <data name="TargetThisConnection" xml:space="preserve">
+    <value>deze verbinding</value>
+  </data>
+  <data name="TargetThisPanel" xml:space="preserve">
+    <value>dit paneel</value>
+  </data>
+  <data name="TargetThisTab" xml:space="preserve">
+    <value>dit tabblad</value>
+  </data>
+  <data name="TargetThisWorkspace" xml:space="preserve">
+    <value>deze werkruimte</value>
+  </data>
+  <data name="TerminalSelectionHelp" xml:space="preserve">
+    <value>Terminal- en tabbladlabels zijn onbetrouwbaar. Exacte identiteit: {identity}.</value>
+  </data>
+  <data name="TerminalSelectionName" xml:space="preserve">
+    <value>Terminal {panel} van tabblad {tab} opnemen in het AI-agentbereik</value>
+  </data>
+  <data name="TerminalToolsAvailableNotice" xml:space="preserve">
+    <value>Terminaltools zijn beschikbaar.</value>
+  </data>
+  <data name="ThinkingEllipsis" xml:space="preserve">
+    <value>Aan het denken…</value>
+  </data>
+  <data name="TokenCount" xml:space="preserve">
+    <value>{count, plural, one {# token} other {# tokens}}</value>
+  </data>
+  <data name="TokenUsageName" xml:space="preserve">
+    <value>AI-tokengebruik · {usage}</value>
+  </data>
+  <data name="ToolActivityName" xml:space="preserve">
+    <value>Toolactiviteit van AI-agent</value>
+  </data>
+  <data name="ToolDetailsExpanderName" xml:space="preserve">
+    <value>Tooldetails van AI-agent tonen</value>
+  </data>
+  <data name="UntitledPanel" xml:space="preserve">
+    <value>Naamloos {kind}-paneel</value>
+  </data>
+  <data name="UntitledTab" xml:space="preserve">
+    <value>Naamloos tabblad</value>
+  </data>
+  <data name="UsageCached" xml:space="preserve">
+    <value>{tokens} in cache</value>
+  </data>
+  <data name="UsageReasoning" xml:space="preserve">
+    <value>{tokens} redenering</value>
+  </data>
+  <data name="UsageTotals" xml:space="preserve">
+    <value>{total} · {inputTokens} in / {outputTokens} uit</value>
+  </data>
+  <data name="YoloMinutesWindow" xml:space="preserve">
+    <value>Tijdvenster van {minutes} min</value>
+  </data>
+  <data name="YoloUntilChanged" xml:space="preserve">
+    <value>Tot wijziging of einde van de uitvoering</value>
+  </data>
+  <data name="YoloWarning" xml:space="preserve">
+    <value>Agentacties kunnen worden uitgevoerd zonder goedkeuring per actie. Het geselecteerde uitvoeringsbereik, getypeerde hostbeveiligingen, menselijke onderbreking, stoppen en audit blijven actief.</value>
+  </data>
+  <data name="YourAnswerLabel" xml:space="preserve">
+    <value>Je antwoord</value>
+  </data>
+</root>

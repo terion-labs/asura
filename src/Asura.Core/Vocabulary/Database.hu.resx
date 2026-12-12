@@ -1,0 +1,1377 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="AddFileFailed" xml:space="preserve">
+    <value>Az Asura nem tudta hozzáadni a kijelölt fájlt. {reason}</value>
+  </data>
+  <data name="AddFilterConditionName" xml:space="preserve">
+    <value>Szűrőfeltétel hozzáadása</value>
+  </data>
+  <data name="AddFilterConditionTooltip" xml:space="preserve">
+    <value>Feltétel hozzáadása</value>
+  </data>
+  <data name="AddRow" xml:space="preserve">
+    <value>Sor hozzáadása</value>
+  </data>
+  <data name="AddRowMenuName" xml:space="preserve">
+    <value>Adatbázissor hozzáadása a helyi menüből</value>
+  </data>
+  <data name="AddRowName" xml:space="preserve">
+    <value>Adatbázissor hozzáadása</value>
+  </data>
+  <data name="AddRowTooltip" xml:space="preserve">
+    <value>Sor hozzáadása</value>
+  </data>
+  <data name="ApplyCellEditorName" xml:space="preserve">
+    <value>Az adatbázis-cellaszerkesztő értékének alkalmazása</value>
+  </data>
+  <data name="ApplyFilterName" xml:space="preserve">
+    <value>A táblaszűrő alkalmazása</value>
+  </data>
+  <data name="CatalogExtractionTimedOut" xml:space="preserve">
+    <value>A katalógus kinyerése {seconds} másodperc után leállt.</value>
+  </data>
+  <data name="CatalogFirstObjectsOnly" xml:space="preserve">
+    <value>Csak az első {loaded} objektum lett betöltve az összesen {total} közül.</value>
+  </data>
+  <data name="CatalogIntrinsicLimit" xml:space="preserve">
+    <value>A beépített szimbólumok katalógusa elérte a biztonságos metaadatkorlátot.</value>
+  </data>
+  <data name="CatalogIntrinsicTimedOut" xml:space="preserve">
+    <value>A beépített szimbólumok kinyerése {seconds} másodperc után leállt.</value>
+  </data>
+  <data name="CatalogIntrinsicUnavailable" xml:space="preserve">
+    <value>A beépített SQL-metaadatok nem voltak elérhetők ehhez a kapcsolathoz.</value>
+  </data>
+  <data name="CatalogParameterCountLimit" xml:space="preserve">
+    <value>A rutinkatalógus elérte a biztonságos paraméterszám-korlátot.</value>
+  </data>
+  <data name="CatalogRoutineArityContradicts" xml:space="preserve">
+    <value>A rutinlista kihagyja a következőt: „{routine}”, mert az argumentumszáma ellentmond a paramétereinek.</value>
+  </data>
+  <data name="CatalogRoutineArityInvalid" xml:space="preserve">
+    <value>A rutinlista kihagyja a következőt: „{routine}”, mert az argumentumszám-metaadata érvénytelen.</value>
+  </data>
+  <data name="CatalogRoutineArityTooLarge" xml:space="preserve">
+    <value>A rutinlista kihagyja a következőt: „{routine}”, mert az argumentumszáma meghaladja a biztonsági határt.</value>
+  </data>
+  <data name="CatalogRoutineBudgetSpent" xml:space="preserve">
+    <value>A rutinkatalógusnak nem maradt metaadat-kerete.</value>
+  </data>
+  <data name="CatalogRoutineCountLimit" xml:space="preserve">
+    <value>A rutinkatalógus elérte a biztonságos rutinszám-korlátot.</value>
+  </data>
+  <data name="CatalogRoutineLimit" xml:space="preserve">
+    <value>A rutinkatalógus elérte a biztonságos metaadatkorlátot.</value>
+  </data>
+  <data name="CatalogRoutineParametersInconsistent" xml:space="preserve">
+    <value>A rutinlista kihagyja a következőt: „{routine}”, mert a paraméter-metaadata inkonzisztens.</value>
+  </data>
+  <data name="CatalogRoutineSizeLimit" xml:space="preserve">
+    <value>A rutinkatalógus elérte a biztonságos metaadatméret-korlátot.</value>
+  </data>
+  <data name="CatalogRoutineTimedOut" xml:space="preserve">
+    <value>A rutinok kinyerése {seconds} másodperc után leállt.</value>
+  </data>
+  <data name="CatalogRoutinesUnavailable" xml:space="preserve">
+    <value>A rutinmetaadatok nem voltak elérhetők ehhez a kapcsolathoz.</value>
+  </data>
+  <data name="CatalogSizeLimit" xml:space="preserve">
+    <value>A katalógus elérte a biztonságos metaadatméret-korlátot.</value>
+  </data>
+  <data name="CellEditorDialogName" xml:space="preserve">
+    <value>Adatbázis-cellaszerkesztő párbeszédablak</value>
+  </data>
+  <data name="CellEditorTitle" xml:space="preserve">
+    <value>Cellaszerkesztő</value>
+  </data>
+  <data name="CellEditorValueName" xml:space="preserve">
+    <value>{column} oszlop cellaszerkesztő-értéke</value>
+  </data>
+  <data name="ChooseFileForColumnTitle" xml:space="preserve">
+    <value>Fájl kiválasztása a következő oszlophoz: „{column}”</value>
+  </data>
+  <data name="ChooseFilterColumnAndOperator" xml:space="preserve">
+    <value>Először válasszon egy oszlopot és egy operátort.</value>
+  </data>
+  <data name="ClearFilterName" xml:space="preserve">
+    <value>A táblaszűrő törlése</value>
+  </data>
+  <data name="ClipboardCopyTooLarge" xml:space="preserve">
+    <value>Az adat túl nagy a vágólaphoz. Exportálja inkább az aktuális oldalt fájlba.</value>
+  </data>
+  <data name="ClipboardNoText" xml:space="preserve">
+    <value>A vágólap nem tartalmaz szöveget.</value>
+  </data>
+  <data name="ClipboardValueTooLarge" xml:space="preserve">
+    <value>A vágólapon lévő érték nagyobb, mint 16 MiB.</value>
+  </data>
+  <data name="ClipboardWriteFailed" xml:space="preserve">
+    <value>Az Asura nem tudott a vágólapra másolni. {reason}</value>
+  </data>
+  <data name="CloseCellEditorName" xml:space="preserve">
+    <value>Az adatbázis-cellaszerkesztő bezárása</value>
+  </data>
+  <data name="ClosePanel" xml:space="preserve">
+    <value>Adatbázis panel bezárása</value>
+  </data>
+  <data name="CloseRowInspectorName" xml:space="preserve">
+    <value>A sorvizsgáló bezárása</value>
+  </data>
+  <data name="CloseRowInspectorTooltip" xml:space="preserve">
+    <value>Sorvizsgáló bezárása</value>
+  </data>
+  <data name="ColumnNotEditable" xml:space="preserve">
+    <value>{column} olyan értéket igényel, amely itt nem szerkeszthető biztonságosan. Szerkessze inkább SQL-lel.</value>
+  </data>
+  <data name="ColumnNotNullable" xml:space="preserve">
+    <value>{column} nem engedélyezi a NULL értéket.</value>
+  </data>
+  <data name="ColumnRequiresBoolean" xml:space="preserve">
+    <value>{column} logikai értéket (true vagy false) igényel.</value>
+  </data>
+  <data name="ColumnRequiresFile" xml:space="preserve">
+    <value>{column} fájlértéket igényel.</value>
+  </data>
+  <data name="ColumnRequiresValue" xml:space="preserve">
+    <value>{column} értéket igényel.</value>
+  </data>
+  <data name="ConnectionNameRequired" xml:space="preserve">
+    <value>A kapcsolat neve kötelező.</value>
+  </data>
+  <data name="ConnectionStatusConnected" xml:space="preserve">
+    <value>Csatlakozva: {name}</value>
+  </data>
+  <data name="ConnectionStatusConnecting" xml:space="preserve">
+    <value>Csatlakozás: {name}</value>
+  </data>
+  <data name="ConnectionStatusFailed" xml:space="preserve">
+    <value>Sikertelen csatlakozás: {name}</value>
+  </data>
+  <data name="ConnectionStatusNone" xml:space="preserve">
+    <value>Nincs kapcsolat</value>
+  </data>
+  <data name="ConnectionStringUnreadable" xml:space="preserve">
+    <value>Az Asura nem tudja értelmezni ezt a(z) {driver} kapcsolati karakterláncot. Ellenőrizze a formátumát, vagy válassza a Paraméterek lehetőséget, és töltse ki a mezőket.</value>
+  </data>
+  <data name="ConnectionSummaryName" xml:space="preserve">
+    <value>Kapcsolat összegzése</value>
+  </data>
+  <data name="CopyCellValue" xml:space="preserve">
+    <value>Cellaérték másolása</value>
+  </data>
+  <data name="CopyCellValueName" xml:space="preserve">
+    <value>Az aktív adatbáziscella értékének másolása</value>
+  </data>
+  <data name="CopyColumnValues" xml:space="preserve">
+    <value>Az oszlop összes értékének másolása</value>
+  </data>
+  <data name="CopyColumnValuesName" xml:space="preserve">
+    <value>Az aktív adatbázisoszlop összes értékének másolása</value>
+  </data>
+  <data name="CopyObjectNameName" xml:space="preserve">
+    <value>Az objektum nevének másolása</value>
+  </data>
+  <data name="CopyRow" xml:space="preserve">
+    <value>Sor másolása</value>
+  </data>
+  <data name="CopyRowAs" xml:space="preserve">
+    <value>Sor másolása mint</value>
+  </data>
+  <data name="CopyRowAsCsvName" xml:space="preserve">
+    <value>A kijelölt adatbázissor másolása CSV-ként</value>
+  </data>
+  <data name="CopyRowAsInsertName" xml:space="preserve">
+    <value>A kijelölt adatbázissor másolása SQL INSERT utasításként</value>
+  </data>
+  <data name="CopyRowAsInsertTooltip" xml:space="preserve">
+    <value>Végrehajtható INSERT másolása az aktív adatbázishoz.</value>
+  </data>
+  <data name="CopyRowAsInsertUnavailable" xml:space="preserve">
+    <value>Az INSERT-ként való másoláshoz egyetlen táblából származó sorok szükségesek.</value>
+  </data>
+  <data name="CopyRowAsJsonName" xml:space="preserve">
+    <value>A kijelölt adatbázissor másolása JSON-ként</value>
+  </data>
+  <data name="CopyRowAsName" xml:space="preserve">
+    <value>A kijelölt adatbázissor másolása mint</value>
+  </data>
+  <data name="CopyRowFailed" xml:space="preserve">
+    <value>Az Asura nem tudta másolni a kijelölt sort. {reason}</value>
+  </data>
+  <data name="CopyRowName" xml:space="preserve">
+    <value>A kijelölt adatbázissor másolása</value>
+  </data>
+  <data name="CopyValueFailed" xml:space="preserve">
+    <value>Az Asura nem tudta másolni a kijelölt értéket. {reason}</value>
+  </data>
+  <data name="CsvColumnNameTooLong" xml:space="preserve">
+    <value>A CSV-fájl első sorában szereplő egyik oszlopnév hosszabb {limit} karakternél. Rövidítse le, majd importálja újra.</value>
+  </data>
+  <data name="CsvColumnNotText" xml:space="preserve">
+    <value>A „{column}” oszlop nem tárolhat szöveget, így nem importálható CSV-ből.</value>
+  </data>
+  <data name="CsvDuplicateColumns" xml:space="preserve">
+    <value>{count, plural, one {A CSV-fájl oszlopneveinek egyedinek kell lenniük, de a következő többször szerepel: {names}. Nevezze át az ismétlődő oszlopokat, majd importálja újra.} other {A CSV-fájl oszlopneveinek egyedinek kell lenniük, de a következők többször szerepelnek: {names}. Nevezze át az ismétlődő oszlopokat, majd importálja újra.}}</value>
+  </data>
+  <data name="CsvEmpty" xml:space="preserve">
+    <value>A CSV-fájl üres. Válasszon olyan fájlt, amelynek első sora tartalmazza az oszlopneveket.</value>
+  </data>
+  <data name="CsvFileTooLarge" xml:space="preserve">
+    <value>A CSV-fájl túl nagy az importáláshoz. Legfeljebb 16 MB méretű fájlt importáljon, vagy ossza fel kisebb fájlokra.</value>
+  </data>
+  <data name="CsvGeneratedColumn" xml:space="preserve">
+    <value>A „{column}” CSV-oszlopot az adatbázis tölti ki, ezért nem importálható.</value>
+  </data>
+  <data name="CsvMissingColumnName" xml:space="preserve">
+    <value>A CSV-fájl első sorában minden oszlopnak nevet kell adni. Adja meg a hiányzó neveket, majd importálja újra.</value>
+  </data>
+  <data name="CsvNoRows" xml:space="preserve">
+    <value>A CSV-fájl nem tartalmaz adatsorokat.</value>
+  </data>
+  <data name="CsvQuoteInsideValue" xml:space="preserve">
+    <value>A CSV-fájl egy idézőjelek nélküli értéken belül idézőjelet tartalmaz a(z) {position, number}. karakternél. Tegye az értéket idézőjelek közé, a belső idézőjelet pedig duplázza meg, majd importálja újra.</value>
+  </data>
+  <data name="CsvReadFailed" xml:space="preserve">
+    <value>Az Asura nem tudta beolvasni a CSV-fájlt. Ellenőrizze, hogy vesszővel tagolt szöveg-e, amelynek első sorában az oszlopnevek szerepelnek, majd importálja újra.</value>
+  </data>
+  <data name="CsvRowError" xml:space="preserve">
+    <value>CSV {row, number}. sor: {error}</value>
+  </data>
+  <data name="CsvRowWidthMismatch" xml:space="preserve">
+    <value>A CSV-fájl {row, number}. sorában {values, plural, one {# érték} other {# érték}} van, de a fejlécben {columns, plural, one {# oszlop} other {# oszlop}} szerepel. Javítsa ezt a sort, majd importálja újra.</value>
+  </data>
+  <data name="CsvTextAfterQuote" xml:space="preserve">
+    <value>A CSV-fájlban szöveg áll egy záró idézőjel után a(z) {position, number}. karakternél. Javítsa az idézőjelezést, majd importálja újra.</value>
+  </data>
+  <data name="CsvTooLargeToStage" xml:space="preserve">
+    <value>Az importálás túl nagy ahhoz, hogy egyszerre előkészíthető legyen. Egyszerre kevesebb sort importáljon.</value>
+  </data>
+  <data name="CsvTooManyCells" xml:space="preserve">
+    <value>Az importálás több mint {limit} cellát módosítana. Egyszerre kevesebb sort importáljon.</value>
+  </data>
+  <data name="CsvTooManyColumns" xml:space="preserve">
+    <value>A CSV-fájl egyik sora több mint {count, plural, one {# oszlopot} other {# oszlopot}} tartalmaz. Távolítsa el a felesleges oszlopokat, majd importálja újra.</value>
+  </data>
+  <data name="CsvTooManyRows" xml:space="preserve">
+    <value>A CSV-fájl több mint {limit} sort tartalmaz. Ossza fel legfeljebb ennyi sort tartalmazó fájlokra, majd importálja őket külön-külön.</value>
+  </data>
+  <data name="CsvUnclosedQuote" xml:space="preserve">
+    <value>A CSV-fájl egy idézőjeles értéken belül ér véget. Pótolja a hiányzó záró idézőjelet, majd importálja újra.</value>
+  </data>
+  <data name="CsvUnknownColumn" xml:space="preserve">
+    <value>A „{column}” CSV-oszlop nem szerepel ebben a táblában.</value>
+  </data>
+  <data name="CurrentDatabaseName" xml:space="preserve">
+    <value>Aktuális adatbázis</value>
+  </data>
+  <data name="DatabasePerspectiveDiagram" xml:space="preserve">
+    <value>ER-diagram</value>
+  </data>
+  <data name="DatabasePerspectiveDiagramName" xml:space="preserve">
+    <value>Adatbázis Mermaid ER-diagramjának megjelenítése</value>
+  </data>
+  <data name="DatabasePerspectiveName" xml:space="preserve">
+    <value>Adatbázisnézet</value>
+  </data>
+  <data name="DatabasePerspectiveObjects" xml:space="preserve">
+    <value>Objektumok</value>
+  </data>
+  <data name="DatabasePerspectiveObjectsName" xml:space="preserve">
+    <value>Adatbázis-objektumok megjelenítése</value>
+  </data>
+  <data name="DatabaseProfileValidationConnectionString" xml:space="preserve">
+    <value>A mentett adatbázis-kapcsolathoz kapcsolati karakterlánc szükséges.</value>
+  </data>
+  <data name="DatabaseProfileValidationInlineTunnel" xml:space="preserve">
+    <value>A beágyazott adatbázis-alagútnak SSH-végpontnak kell lennie.</value>
+  </data>
+  <data name="DatabaseProfileValidationTunnelBoth" xml:space="preserve">
+    <value>Egy adatbázis-kapcsolat vagy mentett kapcsolaton, vagy saját alagúton keresztül alagutazhat, mindkettőn egyszerre nem.</value>
+  </data>
+  <data name="DeleteRow" xml:space="preserve">
+    <value>Sor törlése</value>
+  </data>
+  <data name="DeleteRowMenuName" xml:space="preserve">
+    <value>A kijelölt adatbázissor törlése a helyi menüből</value>
+  </data>
+  <data name="DeleteRowsMenu" xml:space="preserve">
+    <value>{count, plural, one {# sor törlése} other {# sor törlése}}</value>
+  </data>
+  <data name="DeleteRowsName" xml:space="preserve">
+    <value>A kijelölt adatbázissorok törlése</value>
+  </data>
+  <data name="DeleteRowsTooltip" xml:space="preserve">
+    <value>Kijelölt sorok törlése</value>
+  </data>
+  <data name="DiagramChangedWhileSaving" xml:space="preserve">
+    <value>Az adatbázis-diagram megváltozott, amíg a mentési párbeszédablak nyitva volt. Mentse el újra.</value>
+  </data>
+  <data name="DiagramCopyFailed" xml:space="preserve">
+    <value>Az Asura nem tudta másolni a diagramot. {reason}</value>
+  </data>
+  <data name="DiagramCopySource" xml:space="preserve">
+    <value>Forrás másolása</value>
+  </data>
+  <data name="DiagramCopySourceName" xml:space="preserve">
+    <value>A Mermaid ER-diagram forrásának másolása</value>
+  </data>
+  <data name="DiagramCopySvg" xml:space="preserve">
+    <value>SVG másolása</value>
+  </data>
+  <data name="DiagramCopySvgName" xml:space="preserve">
+    <value>A renderelt Mermaid ER-diagram SVG másolása</value>
+  </data>
+  <data name="DiagramFit" xml:space="preserve">
+    <value>Illesztés</value>
+  </data>
+  <data name="DiagramFitName" xml:space="preserve">
+    <value>ER-diagram illesztése</value>
+  </data>
+  <data name="DiagramFitTooltip" xml:space="preserve">
+    <value>Teljes diagram illesztése</value>
+  </data>
+  <data name="DiagramMustRenderForSvg" xml:space="preserve">
+    <value>A diagram renderelésének be kell fejeződnie, mielőtt SVG-ként exportálható lenne. Válassza a Mermaid Markdown formátumot a teljes séma renderelés nélküli exportálásához.</value>
+  </data>
+  <data name="DiagramName" xml:space="preserve">
+    <value>Renderelt Mermaid ER-diagram</value>
+  </data>
+  <data name="DiagramRenderFailed" xml:space="preserve">
+    <value>Az Asura nem tudta megrajzolni az ER-diagramot. {reason}</value>
+  </data>
+  <data name="DiagramSave" xml:space="preserve">
+    <value>Mentés…</value>
+  </data>
+  <data name="DiagramSaveFailed" xml:space="preserve">
+    <value>Az Asura nem tudta menteni a diagramot. {reason}</value>
+  </data>
+  <data name="DiagramSaveName" xml:space="preserve">
+    <value>A Mermaid ER-diagram mentése</value>
+  </data>
+  <data name="DiagramStoppedResponding" xml:space="preserve">
+    <value>A diagram nem válaszol. Nyissa meg újra az újbóli megrajzoláshoz.</value>
+  </data>
+  <data name="DiagramTooLargeForClipboard" xml:space="preserve">
+    <value>Ez a diagram túl nagy a vágólaphoz. Mentse fájlba a teljes diagram megőrzéséhez.</value>
+  </data>
+  <data name="DiagramZoomInName" xml:space="preserve">
+    <value>Nagyítás az ER-diagramon</value>
+  </data>
+  <data name="DiagramZoomInTooltip" xml:space="preserve">
+    <value>Nagyítás</value>
+  </data>
+  <data name="DiagramZoomOutName" xml:space="preserve">
+    <value>Kicsinyítés az ER-diagramon</value>
+  </data>
+  <data name="DiagramZoomOutTooltip" xml:space="preserve">
+    <value>Kicsinyítés</value>
+  </data>
+  <data name="Disconnect" xml:space="preserve">
+    <value>Leválasztás</value>
+  </data>
+  <data name="DriverDatabasePathLabel" xml:space="preserve">
+    <value>Adatbázis elérési útja</value>
+  </data>
+  <data name="DriverServiceLabel" xml:space="preserve">
+    <value>Szolgáltatás</value>
+  </data>
+  <data name="DuplicateRow" xml:space="preserve">
+    <value>Sor duplikálása</value>
+  </data>
+  <data name="DuplicateRowName" xml:space="preserve">
+    <value>A kijelölt adatbázissor duplikálása</value>
+  </data>
+  <data name="EditConnectionName" xml:space="preserve">
+    <value>Adatbázis-kapcsolat szerkesztése</value>
+  </data>
+  <data name="EditConnectionTooltip" xml:space="preserve">
+    <value>Kapcsolat szerkesztése…</value>
+  </data>
+  <data name="EditingInnoDbOnly" xml:space="preserve">
+    <value>Csak a tranzakciós InnoDB-táblák támogatják a biztonságos sorszerkesztést.</value>
+  </data>
+  <data name="EditingKeyNotParameterizable" xml:space="preserve">
+    <value>Ez az elsődlegeskulcs-típus nem paraméterezhető biztonságosan.</value>
+  </data>
+  <data name="EditingNeedsPrimaryKey" xml:space="preserve">
+    <value>A biztonságos sorszerkesztéshez elsődleges kulcs szükséges.</value>
+  </data>
+  <data name="EditingNotAdvertised" xml:space="preserve">
+    <value>Ez az adatbázis nem jelez támogatást a biztonságos sorszerkesztéshez.</value>
+  </data>
+  <data name="EditingRowChanged" xml:space="preserve">
+    <value>A sor megváltozott a betöltése óta.</value>
+  </data>
+  <data name="EditingViewsReadOnly" xml:space="preserve">
+    <value>A nézetek csak olvashatók.</value>
+  </data>
+  <data name="EmptyResultHint" xml:space="preserve">
+    <value>Csatlakozzon, majd futtasson egy utasítást, vagy válasszon egy objektumot a sorai előnézetéhez.</value>
+  </data>
+  <data name="EnterConnectionStringFirst" xml:space="preserve">
+    <value>Először adjon meg egy kapcsolati karakterláncot.</value>
+  </data>
+  <data name="EnterConnectionStringOrUrl" xml:space="preserve">
+    <value>Először adjon meg egy kapcsolati karakterláncot vagy URL-t.</value>
+  </data>
+  <data name="EnterStatement" xml:space="preserve">
+    <value>Adjon meg egy futtatandó utasítást.</value>
+  </data>
+  <data name="ErrorConnectionLost" xml:space="preserve">
+    <value>Az adatbázis-kapcsolat megszakadt.</value>
+  </data>
+  <data name="ErrorNoticeTitle" xml:space="preserve">
+    <value>Adatbázishiba</value>
+  </data>
+  <data name="ErrorOutcomeUnknown" xml:space="preserve">
+    <value>Az Asura elvesztette a kapcsolatot az adatbázissal, mielőtt az megerősítette volna az eredményt, így a módosítás esetleg végbement, de lehet, hogy nem. Töltse újra az adatokat és ellenőrizze őket, mielőtt újra próbálkozna.</value>
+  </data>
+  <data name="ErrorReconnectNextStep" xml:space="preserve">
+    <value>Csatlakozzon újra, majd próbálja meg ismét.</value>
+  </data>
+  <data name="ErrorSecureConnection" xml:space="preserve">
+    <value>Az Asura nem tudott biztonságos kapcsolatot létesíteni. Ellenőrizze a kapcsolat TLS-beállításait, majd próbálja újra.</value>
+  </data>
+  <data name="ErrorServerSaid" xml:space="preserve">
+    <value>Az adatbázis válasza: {reason}</value>
+  </data>
+  <data name="ErrorServerUnreachable" xml:space="preserve">
+    <value>Az Asura nem érte el az adatbázis-kiszolgálót. Ellenőrizze a kiszolgálónevet és a portot, valamint hogy a kiszolgáló fut-e, majd csatlakozzon újra.</value>
+  </data>
+  <data name="ErrorStatementsMayHaveRun" xml:space="preserve">
+    <value>Az előtte lévő utasítások már lefuthattak. Ellenőrizze az adatbázist, mielőtt újra futtatná.</value>
+  </data>
+  <data name="ErrorTimedOut" xml:space="preserve">
+    <value>Az adatbázis nem válaszolt időben.</value>
+  </data>
+  <data name="ErrorTimedOutNextStep" xml:space="preserve">
+    <value>Ellenőrizze a kapcsolatot, majd próbálja újra.</value>
+  </data>
+  <data name="ExpandedCellEditorName" xml:space="preserve">
+    <value>Kibontott cellaszerkesztő</value>
+  </data>
+  <data name="ExportChooseFolder" xml:space="preserve">
+    <value>Válasszon egy mappát az oldal exportálásához.</value>
+  </data>
+  <data name="ExportLocationUnsafe" xml:space="preserve">
+    <value>Ez a hely nem írható felül biztonságosan. Válasszon egy mappát ezen a számítógépen, hogy egy megszakadt exportálás ne károsíthasson egy meglévő fájlt.</value>
+  </data>
+  <data name="ExportPage" xml:space="preserve">
+    <value>Oldal exportálása…</value>
+  </data>
+  <data name="ExportPageChanged" xml:space="preserve">
+    <value>Az adatbázisoldal megváltozott, amíg a mentési párbeszédablak nyitva volt. Kezdje újra az exportálást.</value>
+  </data>
+  <data name="ExportPageDialogTitle" xml:space="preserve">
+    <value>Oldal exportálása</value>
+  </data>
+  <data name="ExportPageFailed" xml:space="preserve">
+    <value>Az Asura nem tudta exportálni az oldalt. {reason}</value>
+  </data>
+  <data name="ExportPageName" xml:space="preserve">
+    <value>Az aktuális adatbázisoldal exportálása</value>
+  </data>
+  <data name="ExportUnsupportedExtension" xml:space="preserve">
+    <value>Az Asura nem tud oldalt exportálni „{extension}” fájlként. Használjon .csv vagy .json végződésű nevet.</value>
+  </data>
+  <data name="FailedConnect" xml:space="preserve">
+    <value>Az Asura nem tudott csatlakozni az adatbázishoz.</value>
+  </data>
+  <data name="FailedLoadRows" xml:space="preserve">
+    <value>Az Asura nem tudta betölteni a sorokat.</value>
+  </data>
+  <data name="FailedOpenDiagram" xml:space="preserve">
+    <value>Az Asura nem tudta megnyitni a diagramot.</value>
+  </data>
+  <data name="FailedOpenValue" xml:space="preserve">
+    <value>Az Asura nem tudta megnyitni a teljes értéket.</value>
+  </data>
+  <data name="FailedReloadAfterSave" xml:space="preserve">
+    <value>A módosítások mentése sikerült, de az Asura nem tudta újratölteni a sorokat.</value>
+  </data>
+  <data name="FailedRunStatement" xml:space="preserve">
+    <value>Az Asura nem tudta futtatni az utasítást.</value>
+  </data>
+  <data name="FailedSaveChanges" xml:space="preserve">
+    <value>Az Asura nem tudta menteni a módosításokat.</value>
+  </data>
+  <data name="FieldDatabaseLabel" xml:space="preserve">
+    <value>Adatbázis</value>
+  </data>
+  <data name="FilePathRequired" xml:space="preserve">
+    <value>Az adatbázisfájl elérési útja kötelező.</value>
+  </data>
+  <data name="FileTypeCsv" xml:space="preserve">
+    <value>CSV-adatok</value>
+  </data>
+  <data name="FileTypeJson" xml:space="preserve">
+    <value>JSON-adatok</value>
+  </data>
+  <data name="FileTypeMermaidMarkdown" xml:space="preserve">
+    <value>Mermaid Markdown</value>
+  </data>
+  <data name="FileTypeSvgDiagram" xml:space="preserve">
+    <value>SVG-diagram</value>
+  </data>
+  <data name="FilterColumnGone" xml:space="preserve">
+    <value>A „{column}” oszlop már nem érhető el.</value>
+  </data>
+  <data name="FilterColumnName" xml:space="preserve">
+    <value>Szűrőoszlop</value>
+  </data>
+  <data name="FilterColumnWatermark" xml:space="preserve">
+    <value>Oszlop</value>
+  </data>
+  <data name="FilterConditionEnabledName" xml:space="preserve">
+    <value>Szűrőfeltétel belefoglalása</value>
+  </data>
+  <data name="FilterConditionEnabledTooltip" xml:space="preserve">
+    <value>Feltétel figyelembevétele a szűrő alkalmazásakor</value>
+  </data>
+  <data name="FilterListCount" xml:space="preserve">
+    <value>Az IN szűrőkhöz 1 és {max} közötti, vesszővel elválasztott érték szükséges.</value>
+  </data>
+  <data name="FilterListTooLong" xml:space="preserve">
+    <value>A szűrőlisták hossza legfeljebb 64 KiB szöveg lehet.</value>
+  </data>
+  <data name="FilterOperatorAtLeast" xml:space="preserve">
+    <value>Legalább</value>
+  </data>
+  <data name="FilterOperatorAtMost" xml:space="preserve">
+    <value>Legfeljebb</value>
+  </data>
+  <data name="FilterOperatorContains" xml:space="preserve">
+    <value>Tartalmazza</value>
+  </data>
+  <data name="FilterOperatorEndsWith" xml:space="preserve">
+    <value>Ezzel végződik</value>
+  </data>
+  <data name="FilterOperatorEqual" xml:space="preserve">
+    <value>Egyenlő</value>
+  </data>
+  <data name="FilterOperatorGreaterThan" xml:space="preserve">
+    <value>Nagyobb mint</value>
+  </data>
+  <data name="FilterOperatorIn" xml:space="preserve">
+    <value>Szerepel a listában</value>
+  </data>
+  <data name="FilterOperatorIsNotNull" xml:space="preserve">
+    <value>Értéke nem NULL</value>
+  </data>
+  <data name="FilterOperatorIsNull" xml:space="preserve">
+    <value>Értéke NULL</value>
+  </data>
+  <data name="FilterOperatorLessThan" xml:space="preserve">
+    <value>Kisebb mint</value>
+  </data>
+  <data name="FilterOperatorName" xml:space="preserve">
+    <value>Szűrőoperátor</value>
+  </data>
+  <data name="FilterOperatorNotContains" xml:space="preserve">
+    <value>Nem tartalmazza</value>
+  </data>
+  <data name="FilterOperatorNotEqual" xml:space="preserve">
+    <value>Nem egyenlő</value>
+  </data>
+  <data name="FilterOperatorNotIn" xml:space="preserve">
+    <value>Nem szerepel a listában</value>
+  </data>
+  <data name="FilterOperatorStartsWith" xml:space="preserve">
+    <value>Ezzel kezdődik</value>
+  </data>
+  <data name="FilterOperatorWatermark" xml:space="preserve">
+    <value>Operátor</value>
+  </data>
+  <data name="FilterToggle" xml:space="preserve">
+    <value>Szűrő</value>
+  </data>
+  <data name="FilterValueName" xml:space="preserve">
+    <value>Szűrőérték</value>
+  </data>
+  <data name="ImportBusy" xml:space="preserve">
+    <value>A sorok jelenleg nem importálhatók. Próbálja újra, amint az aktuális módosítás befejeződik.</value>
+  </data>
+  <data name="ImportCsv" xml:space="preserve">
+    <value>CSV importálása…</value>
+  </data>
+  <data name="ImportCsvDialogTitle" xml:space="preserve">
+    <value>CSV-sorok importálása</value>
+  </data>
+  <data name="ImportCsvFailed" xml:space="preserve">
+    <value>Az Asura nem tudta importálni a CSV-fájlt. {reason}</value>
+  </data>
+  <data name="ImportCsvName" xml:space="preserve">
+    <value>Adatbázissorok importálása CSV-ből</value>
+  </data>
+  <data name="ImportPageChangedWhileOpen" xml:space="preserve">
+    <value>Az adatbázisoldal megváltozott, amíg a CSV-fájl nyitva volt. Kezdje újra az importálást.</value>
+  </data>
+  <data name="ImportPageChangedWhileReading" xml:space="preserve">
+    <value>Az adatbázisoldal megváltozott a CSV-fájl olvasása közben. Kezdje újra az importálást.</value>
+  </data>
+  <data name="ImportedPanelNeedsConnection" xml:space="preserve">
+    <value>Ennek az importált adatbázispanelnek kapcsolatra van szüksége. Az eszközhelyi célhelye és hitelesítő adatai nem lettek importálva.</value>
+  </data>
+  <data name="IndexesColumnsHeader" xml:space="preserve">
+    <value>Oszlopok</value>
+  </data>
+  <data name="IndexesGridName" xml:space="preserve">
+    <value>Adatbázis-objektum indexei</value>
+  </data>
+  <data name="IndexesNameHeader" xml:space="preserve">
+    <value>Index</value>
+  </data>
+  <data name="IndexesPredicateHeader" xml:space="preserve">
+    <value>Predikátum vagy kifejezés</value>
+  </data>
+  <data name="IndexesStatusHeader" xml:space="preserve">
+    <value>Állapot</value>
+  </data>
+  <data name="IndexesUniqueHeader" xml:space="preserve">
+    <value>Egyedi</value>
+  </data>
+  <data name="InsertValueUnsafe" xml:space="preserve">
+    <value>A „{column}” oszlopban lévő érték nem írható be biztonságosan egy INSERT szkriptbe. Másolja a sorokat más módon, például CSV-ként.</value>
+  </data>
+  <data name="InspectorApplyFieldName" xml:space="preserve">
+    <value>{name} alkalmazása</value>
+  </data>
+  <data name="InspectorApplyValueTooltip" xml:space="preserve">
+    <value>Alkalmazás (előkészíti a módosítást; a Mentés véglegesíti a sort)</value>
+  </data>
+  <data name="InspectorCopyAsCsvName" xml:space="preserve">
+    <value>Sor másolása CSV-ként</value>
+  </data>
+  <data name="InspectorCopyAsInsertName" xml:space="preserve">
+    <value>Sor másolása SQL INSERT utasításként</value>
+  </data>
+  <data name="InspectorCopyAsInsertTooltip" xml:space="preserve">
+    <value>Végrehajtható INSERT az aktív adatbázishoz</value>
+  </data>
+  <data name="InspectorCopyAsJsonName" xml:space="preserve">
+    <value>Sor másolása JSON-ként</value>
+  </data>
+  <data name="InspectorCopyAsLabel" xml:space="preserve">
+    <value>Másolás mint</value>
+  </data>
+  <data name="InspectorCopyAsName" xml:space="preserve">
+    <value>Sor másolása más formátumban</value>
+  </data>
+  <data name="InspectorCopyAsTooltip" xml:space="preserve">
+    <value>Sor másolása más formátumban</value>
+  </data>
+  <data name="InspectorDraftValueName" xml:space="preserve">
+    <value>Piszkozatérték a következőhöz: {name}</value>
+  </data>
+  <data name="InspectorEditFieldName" xml:space="preserve">
+    <value>{name} szerkesztése</value>
+  </data>
+  <data name="InspectorEditValueTooltip" xml:space="preserve">
+    <value>Érték szerkesztése</value>
+  </data>
+  <data name="InspectorRevertFieldName" xml:space="preserve">
+    <value>{name} visszaállítása</value>
+  </data>
+  <data name="InspectorRevertValueTooltip" xml:space="preserve">
+    <value>Szerkesztés visszavonása</value>
+  </data>
+  <data name="InvalidValueBoolean" xml:space="preserve">
+    <value>„{value}” nem true vagy false érték.</value>
+  </data>
+  <data name="InvalidValueDate" xml:space="preserve">
+    <value>„{value}” nem érvényes dátum, például 2026-10-08.</value>
+  </data>
+  <data name="InvalidValueDuration" xml:space="preserve">
+    <value>„{value}” nem érvényes időtartam, például 01:30:00.</value>
+  </data>
+  <data name="InvalidValueGuid" xml:space="preserve">
+    <value>„{value}” nem UUID.</value>
+  </data>
+  <data name="InvalidValueInteger" xml:space="preserve">
+    <value>„{value}” nem egész szám.</value>
+  </data>
+  <data name="InvalidValueJson" xml:space="preserve">
+    <value>„{value}” nem érvényes JSON.</value>
+  </data>
+  <data name="InvalidValueNumber" xml:space="preserve">
+    <value>„{value}” nem szám.</value>
+  </data>
+  <data name="InvalidValueOther" xml:space="preserve">
+    <value>„{value}” nem elfogadható érték ebben az oszlopban.</value>
+  </data>
+  <data name="InvalidValueTime" xml:space="preserve">
+    <value>„{value}” nem érvényes időpont, például 14:30:00.</value>
+  </data>
+  <data name="InvalidValueTimestamp" xml:space="preserve">
+    <value>„{value}” nem érvényes dátum és idő, például 2026-10-08 14:30:00.</value>
+  </data>
+  <data name="InvalidValueTimestampWithZone" xml:space="preserve">
+    <value>„{value}” nem érvényes időzónás dátum és idő, például 2026-10-08 14:30:00+02:00.</value>
+  </data>
+  <data name="InvalidValueUnsignedInteger" xml:space="preserve">
+    <value>„{value}” nem 0 vagy annál nagyobb egész szám.</value>
+  </data>
+  <data name="JsonExportDuplicateColumn" xml:space="preserve">
+    <value>A JSON-exportáláshoz egyedi oszlopnevek szükségesek, de a „{column}” név többször is szerepel. Exportáljon inkább CSV-ként.</value>
+  </data>
+  <data name="KillSwitchBlocking" xml:space="preserve">
+    <value>A munkaterület útvonala nem működik, a vészleállítója pedig blokkolja a forgalmat, amíg helyre nem áll. Csatlakoztassa újra a munkaterület hálózatát, vagy kapcsolja ki a vészleállítót a Munkaterület beállításaiban, majd próbálja újra.</value>
+  </data>
+  <data name="NextPageName" xml:space="preserve">
+    <value>Következő adatbázisoldal megjelenítése</value>
+  </data>
+  <data name="NextPageTooltip" xml:space="preserve">
+    <value>Következő oldal</value>
+  </data>
+  <data name="NextStepCheckConnection" xml:space="preserve">
+    <value>Ellenőrizze a kapcsolat beállításait, majd csatlakozzon újra.</value>
+  </data>
+  <data name="NextStepCheckFilters" xml:space="preserve">
+    <value>Ellenőrizze a szűrőket és a rendezést, majd próbálja újra.</value>
+  </data>
+  <data name="NextStepCorrectValues" xml:space="preserve">
+    <value>A módosításai megmaradtak. Javítsa az értékeket, majd mentse újra.</value>
+  </data>
+  <data name="NextStepReloadTable" xml:space="preserve">
+    <value>Töltse újra a táblát a megtekintésükhöz.</value>
+  </data>
+  <data name="NextStepSaveAgain" xml:space="preserve">
+    <value>A módosításai megmaradtak. Mentse újra; ha továbbra sem sikerül, csatlakozzon újra.</value>
+  </data>
+  <data name="NextStepTryAgain" xml:space="preserve">
+    <value>Próbálja újra; ha továbbra sem sikerül, csatlakozzon újra.</value>
+  </data>
+  <data name="NoConnectionHint" xml:space="preserve">
+    <value>Nincs kapcsolat — válasszon egyet a kapcsolat menüből.</value>
+  </data>
+  <data name="ObjectActionsName" xml:space="preserve">
+    <value>Adatbázis-objektum műveletei</value>
+  </data>
+  <data name="ObjectCount" xml:space="preserve">
+    <value>{count, plural, =0 {Nincs objektum} one {# objektum} other {# objektum}}</value>
+  </data>
+  <data name="ObjectFilterName" xml:space="preserve">
+    <value>Adatbázis-objektumok szűrése</value>
+  </data>
+  <data name="ObjectFilterWatermark" xml:space="preserve">
+    <value>Objektumok szűrése</value>
+  </data>
+  <data name="ObjectKindTable" xml:space="preserve">
+    <value>Tábla</value>
+  </data>
+  <data name="ObjectKindView" xml:space="preserve">
+    <value>Nézet</value>
+  </data>
+  <data name="ObjectListSplitterName" xml:space="preserve">
+    <value>Az adatbázis-objektumok listájának átméretezése</value>
+  </data>
+  <data name="ObjectPerspectiveData" xml:space="preserve">
+    <value>Adatok</value>
+  </data>
+  <data name="ObjectPerspectiveDataName" xml:space="preserve">
+    <value>Táblaadatok megjelenítése</value>
+  </data>
+  <data name="ObjectPerspectiveIndexes" xml:space="preserve">
+    <value>Indexek</value>
+  </data>
+  <data name="ObjectPerspectiveIndexesName" xml:space="preserve">
+    <value>Táblaindexek megjelenítése</value>
+  </data>
+  <data name="ObjectPerspectiveName" xml:space="preserve">
+    <value>Objektumnézet</value>
+  </data>
+  <data name="ObjectPerspectiveStructure" xml:space="preserve">
+    <value>Szerkezet</value>
+  </data>
+  <data name="ObjectPerspectiveStructureName" xml:space="preserve">
+    <value>Táblaszerkezet megjelenítése</value>
+  </data>
+  <data name="ObjectPickerName" xml:space="preserve">
+    <value>Adatbázis-objektum kiválasztása</value>
+  </data>
+  <data name="ObjectPickerPlaceholder" xml:space="preserve">
+    <value>Objektumok</value>
+  </data>
+  <data name="OpenCellEditor" xml:space="preserve">
+    <value>Cellaszerkesztő megnyitása…</value>
+  </data>
+  <data name="OpenCellEditorName" xml:space="preserve">
+    <value>Az aktív adatbáziscella megnyitása a cellaszerkesztőben</value>
+  </data>
+  <data name="OpenInNewPanel" xml:space="preserve">
+    <value>Megnyitás új panelen</value>
+  </data>
+  <data name="OpenInNewPanelName" xml:space="preserve">
+    <value>Objektum megnyitása egy új panelen emellett</value>
+  </data>
+  <data name="OpenInNewTab" xml:space="preserve">
+    <value>Megnyitás új lapon</value>
+  </data>
+  <data name="OpenInNewTabName" xml:space="preserve">
+    <value>Objektum megnyitása új lapon</value>
+  </data>
+  <data name="OpenInViewer" xml:space="preserve">
+    <value>Megnyitás a megjelenítőben</value>
+  </data>
+  <data name="OpenInViewerName" xml:space="preserve">
+    <value>Adatbázis megnyitása egy Adatbázis lapon</value>
+  </data>
+  <data name="OpenInViewerTooltip" xml:space="preserve">
+    <value>Adatbázis megnyitása teljes megjelenítő lapon</value>
+  </data>
+  <data name="OpenObjectName" xml:space="preserve">
+    <value>{name} megnyitása</value>
+  </data>
+  <data name="OpenStructure" xml:space="preserve">
+    <value>Szerkezet megnyitása</value>
+  </data>
+  <data name="OpenStructureName" xml:space="preserve">
+    <value>Objektum szerkezetének megnyitása</value>
+  </data>
+  <data name="OracleEmptyText" xml:space="preserve">
+    <value>Az Oracle az üres szöveget NULL értékként tárolja. Adjon meg egy értéket a „{column}” oszlophoz, vagy állítsa NULL-ra.</value>
+  </data>
+  <data name="OtherCount" xml:space="preserve">
+    <value>{count, plural, one {# további} other {# további}}</value>
+  </data>
+  <data name="OverviewSchemaHeader" xml:space="preserve">
+    <value>Séma</value>
+  </data>
+  <data name="PageEmptySummary" xml:space="preserve">
+    <value>Nincs sor · {elapsed} ms</value>
+  </data>
+  <data name="PagePosition" xml:space="preserve">
+    <value>{page, number}. oldal</value>
+  </data>
+  <data name="PagePositionName" xml:space="preserve">
+    <value>Adatbázisoldal helyzete</value>
+  </data>
+  <data name="PagePositionOfTotal" xml:space="preserve">
+    <value>{page, number} / {pages, number}. oldal</value>
+  </data>
+  <data name="PageSizeOutOfRange" xml:space="preserve">
+    <value>Az oldalméretnek 1 és {max} között kell lennie.</value>
+  </data>
+  <data name="PageSummary" xml:space="preserve">
+    <value>{first, number}–{last, number}. sor · {elapsed} ms</value>
+  </data>
+  <data name="PageTruncatedSummary" xml:space="preserve">
+    <value>{count, plural, one {Első # sor · a lapozáshoz elsődleges kulcs szükséges · {elapsed} ms} other {Első # sor · a lapozáshoz elsődleges kulcs szükséges · {elapsed} ms}}</value>
+  </data>
+  <data name="PanelKindLabel" xml:space="preserve">
+    <value>Adatbázis</value>
+  </data>
+  <data name="PanelName" xml:space="preserve">
+    <value>Adatbázis panel</value>
+  </data>
+  <data name="PasswordPromptBody" xml:space="preserve">
+    <value>Ez a kapcsolat jelszó nélkül van mentve. A megadott jelszó csak ebben a munkamenetben kerül felhasználásra.</value>
+  </data>
+  <data name="PasswordPromptCancelName" xml:space="preserve">
+    <value>Jelszókérés megszakítása</value>
+  </data>
+  <data name="PasswordPromptConnectName" xml:space="preserve">
+    <value>Csatlakozás ezzel a jelszóval</value>
+  </data>
+  <data name="PasswordPromptFallbackName" xml:space="preserve">
+    <value>Adatbázis</value>
+  </data>
+  <data name="PasswordPromptFieldName" xml:space="preserve">
+    <value>Adatbázis-jelszó</value>
+  </data>
+  <data name="PasswordPromptFieldNameFor" xml:space="preserve">
+    <value>{name} jelszava</value>
+  </data>
+  <data name="PasswordPromptSaveBody" xml:space="preserve">
+    <value>Használja ezt a jelszót az aktuális munkamenethez, vagy mentse el biztonságosan a jövőbeli kapcsolatokhoz.</value>
+  </data>
+  <data name="PasswordPromptSavePasswordName" xml:space="preserve">
+    <value>Jelszó mentése itt: {store}</value>
+  </data>
+  <data name="PasswordPromptTitle" xml:space="preserve">
+    <value>Adatbázis-jelszó</value>
+  </data>
+  <data name="PasswordPromptTitleFor" xml:space="preserve">
+    <value>{name} jelszava</value>
+  </data>
+  <data name="PasteCell" xml:space="preserve">
+    <value>Beillesztés</value>
+  </data>
+  <data name="PasteCellName" xml:space="preserve">
+    <value>Adatbáziscella értékének beillesztése a vágólapról</value>
+  </data>
+  <data name="PasteFailed" xml:space="preserve">
+    <value>Az Asura nem tudott beilleszteni a vágólapról. {reason}</value>
+  </data>
+  <data name="PendingChangesBeforeConnectionChange" xml:space="preserve">
+    <value>Mentse vagy vonja vissza a függőben lévő sormódosításokat a kapcsolat módosítása előtt.</value>
+  </data>
+  <data name="PendingChangesBeforeDatabaseSwitch" xml:space="preserve">
+    <value>Mentse vagy vonja vissza a függőben lévő sormódosításokat az adatbázisváltás előtt.</value>
+  </data>
+  <data name="PendingChangesBeforeDisconnect" xml:space="preserve">
+    <value>Mentse vagy vonja vissza a függőben lévő sormódosításokat a leválasztás előtt.</value>
+  </data>
+  <data name="PendingChangesBeforeDriverChange" xml:space="preserve">
+    <value>Mentse vagy vonja vissza a függőben lévő sormódosításokat az adatbázis-illesztőprogram módosítása előtt.</value>
+  </data>
+  <data name="PendingChangesBeforeLeavingObject" xml:space="preserve">
+    <value>Mentse vagy vonja vissza a függőben lévő sormódosításokat az objektum elhagyása előtt.</value>
+  </data>
+  <data name="PendingChangesBeforeOpeningObject" xml:space="preserve">
+    <value>Mentse vagy vonja vissza a függőben lévő sormódosításokat egy másik objektum megnyitása előtt.</value>
+  </data>
+  <data name="PendingChangesBeforeReconnect" xml:space="preserve">
+    <value>Mentse vagy vonja vissza a függőben lévő sormódosításokat az újracsatlakozás előtt.</value>
+  </data>
+  <data name="PendingChangesBeforeRouteChange" xml:space="preserve">
+    <value>Mentse vagy vonja vissza a függőben lévő sormódosításokat a kapcsolat útvonalának módosítása előtt.</value>
+  </data>
+  <data name="PendingChangesBeforeRunningSql" xml:space="preserve">
+    <value>Mentse vagy vonja vissza a függőben lévő sormódosításokat az SQL futtatása előtt.</value>
+  </data>
+  <data name="PendingChangesFirst" xml:space="preserve">
+    <value>Először mentse vagy vonja vissza a függőben lévő sormódosításokat.</value>
+  </data>
+  <data name="PortOutOfRange" xml:space="preserve">
+    <value>A portnak 1 és 65535 közötti számnak kell lennie.</value>
+  </data>
+  <data name="PreviousPageName" xml:space="preserve">
+    <value>Előző adatbázisoldal megjelenítése</value>
+  </data>
+  <data name="PreviousPageTooltip" xml:space="preserve">
+    <value>Előző oldal</value>
+  </data>
+  <data name="QueryResultsTitle" xml:space="preserve">
+    <value>Lekérdezés eredményei</value>
+  </data>
+  <data name="QuerySummary" xml:space="preserve">
+    <value>{count, plural, =0 {Nincs sor · {elapsed} ms} one {# sor · {elapsed} ms} other {# sor · {elapsed} ms}}</value>
+  </data>
+  <data name="QueryTruncatedSummary" xml:space="preserve">
+    <value>{count, plural, one {Első # sor (csonkolva) · {elapsed} ms} other {Első # sor (csonkolva) · {elapsed} ms}}</value>
+  </data>
+  <data name="QuickFilter" xml:space="preserve">
+    <value>Gyorsszűrő</value>
+  </data>
+  <data name="QuickFilterContains" xml:space="preserve">
+    <value>{column} tartalmazza: {value}</value>
+  </data>
+  <data name="QuickFilterHasPrefix" xml:space="preserve">
+    <value>{column} ezzel kezdődik: {value}</value>
+  </data>
+  <data name="QuickFilterHasSuffix" xml:space="preserve">
+    <value>{column} ezzel végződik: {value}</value>
+  </data>
+  <data name="QuickFilterItemName" xml:space="preserve">
+    <value>{column} gyorsszűrése a következő operátorral: {filterOperator}</value>
+  </data>
+  <data name="QuickFilterName" xml:space="preserve">
+    <value>Az aktív adatbáziscella gyorsszűrése</value>
+  </data>
+  <data name="QuickFilterNoValue" xml:space="preserve">
+    <value>{column} nem tartalmaz érvényes szűrőértéket.</value>
+  </data>
+  <data name="QuickFilterNotContains" xml:space="preserve">
+    <value>{column} nem tartalmazza: {value}</value>
+  </data>
+  <data name="QuickFilterUnavailable" xml:space="preserve">
+    <value>Ez az operátor ({filterOperator}) nem érhető el a következő oszlophoz: {column}.</value>
+  </data>
+  <data name="ReadOnlyDisplayOnlyKey" xml:space="preserve">
+    <value>Ez az elsődlegeskulcs-érték itt nem szerkeszthető biztonságosan. Szerkessze inkább SQL-lel.</value>
+  </data>
+  <data name="ReadOnlyQueryNotOneTable" xml:space="preserve">
+    <value>Ez a lekérdezési eredmény nem feleltethető meg pontosan egyetlen szerkeszthető táblának.</value>
+  </data>
+  <data name="ReadOnlyReasonName" xml:space="preserve">
+    <value>Az adatbázis írásvédettségének oka</value>
+  </data>
+  <data name="ReadOnlyRunPreview" xml:space="preserve">
+    <value>A sorok szerkesztéséhez futtasson táblaelőnézetet.</value>
+  </data>
+  <data name="ReadOnlyStatementResult" xml:space="preserve">
+    <value>Ez az utasításeredmény másolható vagy exportálható, de nem futtatható újra, nem szűrhető, nem rendezhető, és nem szerkeszthető biztonságosan.</value>
+  </data>
+  <data name="Reconnect" xml:space="preserve">
+    <value>Újracsatlakozás</value>
+  </data>
+  <data name="RecoveryError" xml:space="preserve">
+    <value>Az Asura nem tudta helyreállítani az adatbázis-kapcsolatot. Oldja fel a tárolót ({store}) és próbálja újra, vagy válassza ki ismét a kapcsolatot.</value>
+  </data>
+  <data name="RecoveryFailed" xml:space="preserve">
+    <value>Az Asura nem tudta helyreállítani ezt az adatbázis-kapcsolatot a tárolóból ({store}). Oldja fel a tárolót ({store}) és próbálja újra, vagy válassza ki ismét a kapcsolatot.</value>
+  </data>
+  <data name="RecoveryHeading" xml:space="preserve">
+    <value>Adatbázis-kapcsolat</value>
+  </data>
+  <data name="RecoveryRestoring" xml:space="preserve">
+    <value>Adatbázis-kapcsolat helyreállítása innen: {store}…</value>
+  </data>
+  <data name="RefreshPageName" xml:space="preserve">
+    <value>Az aktuális adatbázisoldal frissítése</value>
+  </data>
+  <data name="RemoveFilterConditionName" xml:space="preserve">
+    <value>Szűrőfeltétel eltávolítása</value>
+  </data>
+  <data name="RemoveFilterConditionTooltip" xml:space="preserve">
+    <value>Feltétel eltávolítása</value>
+  </data>
+  <data name="RevertChanges" xml:space="preserve">
+    <value>Visszaállítás</value>
+  </data>
+  <data name="RevertChangesName" xml:space="preserve">
+    <value>Nem mentett adatbázis-módosítások visszaállítása</value>
+  </data>
+  <data name="RevertChangesTooltip" xml:space="preserve">
+    <value>Nem mentett módosítások visszaállítása</value>
+  </data>
+  <data name="RowCountPlain" xml:space="preserve">
+    <value>{count, plural, one {# sor} other {# sor}}</value>
+  </data>
+  <data name="RowsAffectedSummary" xml:space="preserve">
+    <value>{count, plural, one {# érintett sor · {elapsed} ms} other {# érintett sor · {elapsed} ms}}</value>
+  </data>
+  <data name="RowsContextMenuName" xml:space="preserve">
+    <value>Adatbázissorok helyi menüje</value>
+  </data>
+  <data name="RowsGridName" xml:space="preserve">
+    <value>Adatbázissorok</value>
+  </data>
+  <data name="RowsPerPageHelp" xml:space="preserve">
+    <value>Adjon meg egy értéket 1 és 5000 között, majd nyomja meg az Enter billentyűt</value>
+  </data>
+  <data name="RowsPerPageLabel" xml:space="preserve">
+    <value>Sorok száma oldalanként:</value>
+  </data>
+  <data name="RowsPerPageName" xml:space="preserve">
+    <value>Adatbázisoldal sorkorlátja</value>
+  </data>
+  <data name="RowsPerPageTooltip" xml:space="preserve">
+    <value>Sorok száma oldalanként, 1 és 5000 között</value>
+  </data>
+  <data name="RunSqlName" xml:space="preserve">
+    <value>SQL-utasítás futtatása</value>
+  </data>
+  <data name="SaveChangesName" xml:space="preserve">
+    <value>Adatbázis-módosítások mentése</value>
+  </data>
+  <data name="SaveChangesTooltip" xml:space="preserve">
+    <value>Módosítások mentése</value>
+  </data>
+  <data name="SaveConflict" xml:space="preserve">
+    <value>A sor megváltozott az adatbázisban. Töltse újra, mielőtt ismét mentené.</value>
+  </data>
+  <data name="SaveConnectionFailed" xml:space="preserve">
+    <value>Az Asura nem tudta menteni a kapcsolatot a tárolóba ({store}). A korábban mentett kapcsolat változatlan maradt.</value>
+  </data>
+  <data name="SaveConnectionFailedCleanup" xml:space="preserve">
+    <value>Az Asura nem tudta menteni a kapcsolatot a tárolóba ({store}). A korábban mentett kapcsolat változatlan maradt. Előfordulhat, hogy el kell távolítania egy nem használt helyreállítási hitelesítő adatot a Biztonság és titkok részben.</value>
+  </data>
+  <data name="SaveDiagramDialogTitle" xml:space="preserve">
+    <value>ER-diagram mentése</value>
+  </data>
+  <data name="SavedChanges" xml:space="preserve">
+    <value>{count, plural, one {# módosítás mentve} other {# módosítás mentve}}</value>
+  </data>
+  <data name="SelectConnection" xml:space="preserve">
+    <value>Kapcsolat kiválasztása</value>
+  </data>
+  <data name="SelectedFileTooLarge" xml:space="preserve">
+    <value>A kijelölt fájl nagyobb, mint 16 MiB.</value>
+  </data>
+  <data name="SelectedRowTitle" xml:space="preserve">
+    <value>{row, number}. sor</value>
+  </data>
+  <data name="SelectedRowsTitle" xml:space="preserve">
+    <value>{row, number}. sor · {count, number} kijelölve</value>
+  </data>
+  <data name="ServerReasonLine" xml:space="preserve">
+    <value>{line}. sor</value>
+  </data>
+  <data name="ServerReasonPosition" xml:space="preserve">
+    <value>{position}. pozíció</value>
+  </data>
+  <data name="SetCellDefaultName" xml:space="preserve">
+    <value>Az aktív adatbáziscella beállítása DEFAULT értékre a helyi menüből</value>
+  </data>
+  <data name="SetCellEmpty" xml:space="preserve">
+    <value>Üres</value>
+  </data>
+  <data name="SetCellEmptyName" xml:space="preserve">
+    <value>Az aktív adatbáziscella beállítása üres szövegre</value>
+  </data>
+  <data name="SetCellFromFile" xml:space="preserve">
+    <value>Fájl kiválasztása…</value>
+  </data>
+  <data name="SetCellFromFileName" xml:space="preserve">
+    <value>Az aktív adatbáziscella beállítása fájlból</value>
+  </data>
+  <data name="SetCellNullName" xml:space="preserve">
+    <value>Az aktív adatbáziscella beállítása NULL értékre a helyi menüből</value>
+  </data>
+  <data name="SetCellValue" xml:space="preserve">
+    <value>Érték beállítása</value>
+  </data>
+  <data name="SetCellValueName" xml:space="preserve">
+    <value>Az aktív adatbáziscella értékének beállítása</value>
+  </data>
+  <data name="SettingsConnectionGone" xml:space="preserve">
+    <value>Ez az adatbázis-kapcsolat már nem létezik.</value>
+  </data>
+  <data name="SettingsConnectionNameRequired" xml:space="preserve">
+    <value>A mentett adatbázis-kapcsolatnak névre van szüksége.</value>
+  </data>
+  <data name="SettingsDraftAlreadySaved" xml:space="preserve">
+    <value>Ez az adatbázis-piszkozat már el lett mentve. Szerkesztés előtt nyissa meg újra.</value>
+  </data>
+  <data name="SettingsEnterPasswordFirst" xml:space="preserve">
+    <value>Mentés előtt adjon meg egy jelszót.</value>
+  </data>
+  <data name="SettingsUnusedPasswordNotRemoved" xml:space="preserve">
+    <value>Az Asura nem tudott eltávolítani egy nem használt adatbázis-jelszót a tárolóból ({store}). Törölje a Beállítások › Biztonság és titkok menüpontban.</value>
+  </data>
+  <data name="ShowObjectsTooltip" xml:space="preserve">
+    <value>Adatbázis-objektumok megjelenítése</value>
+  </data>
+  <data name="ShowOverviewName" xml:space="preserve">
+    <value>Adatbázis-áttekintés megjelenítése</value>
+  </data>
+  <data name="SingleRowOnly" xml:space="preserve">
+    <value>Ennek használatához válasszon ki egyetlen sort.</value>
+  </data>
+  <data name="SortHeaderHelp" xml:space="preserve">
+    <value>{state, select, ascending {{type}; növekvő} descending {{type}; csökkenő} other {{type}; nincs rendezve}}</value>
+  </data>
+  <data name="SortHeaderName" xml:space="preserve">
+    <value>{state, select, ascending {{column} adatbázisoszlop rendezése, növekvő} descending {{column} adatbázisoszlop rendezése, csökkenő} other {{column} adatbázisoszlop rendezése, nincs rendezve}}</value>
+  </data>
+  <data name="SpreadsheetRiskName" xml:space="preserve">
+    <value>Táblázatképlet-kockázat</value>
+  </data>
+  <data name="SpreadsheetRiskNotice" xml:space="preserve">
+    <value>Ezek az adatok képletszerű cellákat vagy fejléceket tartalmaznak. A táblázatkezelő alkalmazások beillesztéskor vagy importáláskor végrehajthatják őket. Az értékek változatlanok; táblázatkezelőben való megnyitás előtt ellenőrizze őket.</value>
+  </data>
+  <data name="SqlCompletionUnavailable" xml:space="preserve">
+    <value>Az SQL-kiegészítés nem érhető el.</value>
+  </data>
+  <data name="SqlCoverageNoFunctions" xml:space="preserve">
+    <value>A kiszolgálói függvénymetaadatok nem érhetők el; az ellenőrizetlen beépített elemek kimaradnak.</value>
+  </data>
+  <data name="SqlCoverageNoIntrinsics" xml:space="preserve">
+    <value>A beépített operátorok metaadatai nem érhetők el; az ellenőrizetlen csupasz beépített elemek kimaradnak.</value>
+  </data>
+  <data name="SqlCoveragePartial" xml:space="preserve">
+    <value>A kiszolgálói függvénymetaadatok hiányosak; az ellenőrizetlen beépített elemek kimaradnak.</value>
+  </data>
+  <data name="SqlCoverageUserRoutinesOnly" xml:space="preserve">
+    <value>A kiszolgáló metaadatai csak a felhasználó által definiált rutinokra terjednek ki; az ellenőrizetlen beépített elemek kimaradnak.</value>
+  </data>
+  <data name="SqlEditorName" xml:space="preserve">
+    <value>SQL-utasítás</value>
+  </data>
+  <data name="SqlErrorCount" xml:space="preserve">
+    <value>{count, plural, one {# hiba} other {# hiba}}</value>
+  </data>
+  <data name="SqlLanguageAvailable" xml:space="preserve">
+    <value>Az SQL-kiegészítés és -ellenőrzés elérhető.</value>
+  </data>
+  <data name="SqlLanguageConnectFirst" xml:space="preserve">
+    <value>Csatlakozzon egy adatbázishoz az SQL-kiegészítés és -ellenőrzés engedélyezéséhez.</value>
+  </data>
+  <data name="SqlLanguageFailed" xml:space="preserve">
+    <value>Az SQL-kiegészítés és -ellenőrzés nem érhető el ehhez a kapcsolathoz. Csatlakozzon újra az ismételt próbálkozáshoz.</value>
+  </data>
+  <data name="SqlLanguageKnows" xml:space="preserve">
+    <value>Az SQL-kiegészítés és -ellenőrzés {objects, plural, one {# adatbázis-objektumot} other {# adatbázis-objektumot}} és {routines, plural, one {# kiszolgálói rutint} other {# kiszolgálói rutint}} ismer. {coverage}</value>
+  </data>
+  <data name="SqlLanguageKnowsPartial" xml:space="preserve">
+    <value>Az SQL-kiegészítés és -ellenőrzés {objects, plural, one {# adatbázis-objektumot} other {# adatbázis-objektumot}} és {routines, plural, one {# kiszolgálói rutint} other {# kiszolgálói rutint}} ismer egy korlátozott katalógusból. {limitation} {coverage}</value>
+  </data>
+  <data name="SqlLanguageLoading" xml:space="preserve">
+    <value>Az adatbázis-katalógus betöltése az SQL-kiegészítéshez…</value>
+  </data>
+  <data name="SqlLanguageNotInVersion" xml:space="preserve">
+    <value>Az SQL-kiegészítés és -ellenőrzés nem érhető el az Asura ezen verziójában.</value>
+  </data>
+  <data name="SqlLanguageNotInstalled" xml:space="preserve">
+    <value>Az SQL-kiegészítés és -ellenőrzés nincs telepítve az Asura ezen példányával.</value>
+  </data>
+  <data name="SqlLanguageUnavailable" xml:space="preserve">
+    <value>Az SQL-kiegészítés és -ellenőrzés nem érhető el.</value>
+  </data>
+  <data name="SqlLanguageWorkerRefused" xml:space="preserve">
+    <value>Az SQL-kiegészítés és -ellenőrzés nem érhető el ehhez a kapcsolathoz.</value>
+  </data>
+  <data name="SqlLanguageWorkerStartFailed" xml:space="preserve">
+    <value>Az SQL-kiegészítés és -ellenőrzés nem tudott elindulni. Az Asura hamarosan újra megpróbálja.</value>
+  </data>
+  <data name="SqlLanguageWorkerStopped" xml:space="preserve">
+    <value>Az SQL-kiegészítés és -ellenőrzés leállt. Az Asura hamarosan újraindítja.</value>
+  </data>
+  <data name="SqlLanguageWorkerTimedOut" xml:space="preserve">
+    <value>Az SQL-kiegészítés és -ellenőrzés túl sokáig nem válaszolt. Az Asura hamarosan újra megpróbálja.</value>
+  </data>
+  <data name="SqlNoteCount" xml:space="preserve">
+    <value>{count, plural, one {# megjegyzés} other {# megjegyzés}}</value>
+  </data>
+  <data name="SqlWarningCount" xml:space="preserve">
+    <value>{count, plural, one {# figyelmeztetés} other {# figyelmeztetés}}</value>
+  </data>
+  <data name="StateName" xml:space="preserve">
+    <value>Adatbázis állapota</value>
+  </data>
+  <data name="StatusConnectedObjects" xml:space="preserve">
+    <value>{count, plural, one {Csatlakozva · # objektum} other {Csatlakozva · # objektum}}</value>
+  </data>
+  <data name="StatusNotConnected" xml:space="preserve">
+    <value>Nincs csatlakozva</value>
+  </data>
+  <data name="StatusWorking" xml:space="preserve">
+    <value>Folyamatban…</value>
+  </data>
+  <data name="StructureColumnHeader" xml:space="preserve">
+    <value>Oszlop</value>
+  </data>
+  <data name="StructureDefaultHeader" xml:space="preserve">
+    <value>Alapértelmezett</value>
+  </data>
+  <data name="StructureFlagsHeader" xml:space="preserve">
+    <value>Jelzők</value>
+  </data>
+  <data name="StructureGridName" xml:space="preserve">
+    <value>Adatbázis-objektum szerkezete</value>
+  </data>
+  <data name="StructureKeyHeader" xml:space="preserve">
+    <value>Kulcs</value>
+  </data>
+  <data name="StructureNullableHeader" xml:space="preserve">
+    <value>Nullázható</value>
+  </data>
+  <data name="TestCantOpenTunnel" xml:space="preserve">
+    <value>Az Asura nem tudja megnyitni az SSH-alagutat ehhez a teszthez. Ellenőrizze az alagút beállításait, majd tesztelje újra.</value>
+  </data>
+  <data name="TestCantTestSettings" xml:space="preserve">
+    <value>Az Asura nem tudja tesztelni a kapcsolatot ezekkel a beállításokkal. Ellenőrizze az egyes értékeket, majd tesztelje újra.</value>
+  </data>
+  <data name="TestConnectFailed" xml:space="preserve">
+    <value>Az Asura nem tudott csatlakozni az adatbázishoz. Ellenőrizze a kapcsolat beállításait, majd tesztelje újra.</value>
+  </data>
+  <data name="TestConnected" xml:space="preserve">
+    <value>Csatlakozva</value>
+  </data>
+  <data name="TestFactNoTls" xml:space="preserve">
+    <value>TLS nélkül</value>
+  </data>
+  <data name="TestFactViaSsh" xml:space="preserve">
+    <value>SSH-n keresztül ({name})</value>
+  </data>
+  <data name="TestFileUnavailable" xml:space="preserve">
+    <value>Az Asura nem tudta megnyitni az adatbázisfájlt. Ellenőrizze az elérési utat és a jogosultságokat, majd tesztelje újra.</value>
+  </data>
+  <data name="TestHostKeyNotTrusted" xml:space="preserve">
+    <value>A kiszolgálókulcs nem megbízható</value>
+  </data>
+  <data name="TestHostKeyUnavailable" xml:space="preserve">
+    <value>A kiszolgálókulcs nem érhető el</value>
+  </data>
+  <data name="TestNotTested" xml:space="preserve">
+    <value>Nincs tesztelve</value>
+  </data>
+  <data name="TestOpening" xml:space="preserve">
+    <value>Kapcsolat megnyitása és kiszolgálóadatok beolvasása…</value>
+  </data>
+  <data name="TestRefused" xml:space="preserve">
+    <value>A kiszolgáló elutasította a kapcsolatot. Ellenőrizze a felhasználónevet, a jelszót és az adatbázist, majd tesztelje újra.</value>
+  </data>
+  <data name="TestReviewHostKey" xml:space="preserve">
+    <value>SSH-kiszolgálókulcs ellenőrzése</value>
+  </data>
+  <data name="TestSaveWithoutTesting" xml:space="preserve">
+    <value>Tesztelés nélkül is mentheti.</value>
+  </data>
+  <data name="TestSecureConnection" xml:space="preserve">
+    <value>Az Asura nem tudott biztonságos kapcsolatot létesíteni. Ellenőrizze a kiszolgáló TLS-beállításait, majd tesztelje újra.</value>
+  </data>
+  <data name="TestServerTimedOut" xml:space="preserve">
+    <value>A kiszolgáló nem válaszolt időben. Ellenőrizze a kiszolgálónevet és a portot, majd tesztelje újra.</value>
+  </data>
+  <data name="TestServerUnreachable" xml:space="preserve">
+    <value>Az Asura nem érte el a kiszolgálót. Ellenőrizze a kiszolgálónevet és a portot, győződjön meg róla, hogy a kiszolgáló fut, majd tesztelje újra.</value>
+  </data>
+  <data name="TestTesting" xml:space="preserve">
+    <value>Kapcsolat tesztelése</value>
+  </data>
+  <data name="TestUnavailable" xml:space="preserve">
+    <value>A tesztelés nem érhető el</value>
+  </data>
+  <data name="TestValidating" xml:space="preserve">
+    <value>Kapcsolati paraméterek ellenőrzése…</value>
+  </data>
+  <data name="TestVerifyFingerprint" xml:space="preserve">
+    <value>Csatlakozás előtt ellenőrizze az ujjlenyomatot egy megbízható csatornán keresztül.</value>
+  </data>
+  <data name="TotalRowsName" xml:space="preserve">
+    <value>Összes egyező adatbázissor</value>
+  </data>
+  <data name="TunnelConnectionGone" xml:space="preserve">
+    <value>Az alagúthoz választott SSH-kapcsolat már nem létezik. Válasszon egy másikat, majd tesztelje újra.</value>
+  </data>
+  <data name="TunnelCustom" xml:space="preserve">
+    <value>Egyéni — csak ehhez a kapcsolathoz</value>
+  </data>
+  <data name="TunnelHostRequired" xml:space="preserve">
+    <value>Az SSH-alagúthoz kiszolgálónév szükséges.</value>
+  </data>
+  <data name="TunnelMissing" xml:space="preserve">
+    <value>Hiányzik · {id}</value>
+  </data>
+  <data name="TunnelNoStoredPassword" xml:space="preserve">
+    <value>Az SSH-alagútnak nincs tárolt jelszava a teszteléshez. Adja meg a jelszavát, mentse el a kapcsolatot, majd tesztelje.</value>
+  </data>
+  <data name="TunnelNone" xml:space="preserve">
+    <value>Nincs alagút</value>
+  </data>
+  <data name="TunnelPasswordRequired" xml:space="preserve">
+    <value>Adjon meg egy jelszót az SSH-alagúthoz, vagy váltson SSH-ügynökre.</value>
+  </data>
+  <data name="TunnelPasswordSavedOnSave" xml:space="preserve">
+    <value>Az alagút jelszava mentéskor a tárolóba ({store}) kerül. Mentse el a kapcsolatot, majd tesztelje.</value>
+  </data>
+  <data name="TunnelPortOutOfRange" xml:space="preserve">
+    <value>Az alagút portjának 1 és 65535 közötti számnak kell lennie.</value>
+  </data>
+  <data name="UnsupportedParameter" xml:space="preserve">
+    <value>{engine} nem tudja használni a kapcsolati URL {list} paraméterét. Távolítsa el az URL-ből, vagy írja meg a kapcsolatot inkább keyword=value párokként.</value>
+  </data>
+  <data name="UnsupportedParameterUnnamed" xml:space="preserve">
+    <value>{engine} nem tudja használni a kapcsolati URL egyik paraméterét. Írja meg a kapcsolatot inkább keyword=value párokként.</value>
+  </data>
+  <data name="UnsupportedParameters" xml:space="preserve">
+    <value>{engine} nem tudja használni a kapcsolati URL {list} paramétereit. Távolítsa el őket az URL-ből, vagy írja meg a kapcsolatot inkább keyword=value párokként.</value>
+  </data>
+  <data name="UnsupportedParametersAndOthers" xml:space="preserve">
+    <value>A(z) {engine} nem tudja használni a kapcsolati URL egyes paramétereit ({list} és egyebek). Távolítsa el őket az URL-ből, vagy adja meg helyette a kapcsolatot keyword=value párokként.</value>
+  </data>
+  <data name="ValueBinaryTooLarge" xml:space="preserve">
+    <value>A bináris érték meghaladja a(z) {limit} bájtos méretkorlátot.</value>
+  </data>
+  <data name="ValueBinaryTooLargeSized" xml:space="preserve">
+    <value>A bináris érték meghaladja a(z) {limit} bájtos méretkorlátot ({size} bájt).</value>
+  </data>
+  <data name="ValueTooLargeForEditor" xml:space="preserve">
+    <value>Nincs elég memória a teljes érték megnyitásához a szövegszerkesztőben. Exportálja a teljes értéket fájlba, vagy szabadítson fel memóriát, és próbálja újra.</value>
+  </data>
+</root>

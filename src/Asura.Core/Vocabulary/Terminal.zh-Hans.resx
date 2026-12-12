@@ -1,0 +1,948 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="AgentAnnouncementsName" xml:space="preserve">
+    <value>AI 智能体通知</value>
+  </data>
+  <data name="AgentChooseTerminals" xml:space="preserve">
+    <value>{max, plural, other {请从此工作区选择 1 到 # 个终端。}}</value>
+  </data>
+  <data name="AgentScopeActivePanel" xml:space="preserve">
+    <value>当前活动面板</value>
+  </data>
+  <data name="AgentScopeCurrentTab" xml:space="preserve">
+    <value>当前标签页</value>
+  </data>
+  <data name="AgentScopeSelectedTerminals" xml:space="preserve">
+    <value>已选终端</value>
+  </data>
+  <data name="AgentScopeUnavailable" xml:space="preserve">
+    <value>所选智能体作用域不可用。</value>
+  </data>
+  <data name="AgentScopeWorkspace" xml:space="preserve">
+    <value>工作区</value>
+  </data>
+  <data name="AgentSelectAtLeastOne" xml:space="preserve">
+    <value>发送前请至少选择一个已连接的终端。</value>
+  </data>
+  <data name="AgentSelectNoMore" xml:space="preserve">
+    <value>{max, plural, other {最多选择 # 个终端。}}</value>
+  </data>
+  <data name="AgentSelectedCount" xml:space="preserve">
+    <value>{count, plural, other {已选择 # 个}}</value>
+  </data>
+  <data name="AgentSelectionStale" xml:space="preserve">
+    <value>所选终端中存在已断开的连接。发送前请检查所选终端。</value>
+  </data>
+  <data name="AgentTerminalsSelected" xml:space="preserve">
+    <value>{count, plural, other {已选择 # 个终端。开始运行后将锁定选择。}}</value>
+  </data>
+  <data name="AgentWorkingInPanel" xml:space="preserve">
+    <value>AI 智能体正在此面板中运行</value>
+  </data>
+  <data name="AnsiBlack" xml:space="preserve">
+    <value>黑色</value>
+  </data>
+  <data name="AnsiBlue" xml:space="preserve">
+    <value>蓝色</value>
+  </data>
+  <data name="AnsiCyan" xml:space="preserve">
+    <value>青色</value>
+  </data>
+  <data name="AnsiGreen" xml:space="preserve">
+    <value>绿色</value>
+  </data>
+  <data name="AnsiMagenta" xml:space="preserve">
+    <value>洋红色</value>
+  </data>
+  <data name="AnsiRed" xml:space="preserve">
+    <value>红色</value>
+  </data>
+  <data name="AnsiWhite" xml:space="preserve">
+    <value>白色</value>
+  </data>
+  <data name="AnsiYellow" xml:space="preserve">
+    <value>黄色</value>
+  </data>
+  <data name="BackgroundColorInvalid" xml:space="preserve">
+    <value>请以六位十六进制数字格式输入背景颜色，例如 #1E1E2E。</value>
+  </data>
+  <data name="BlankLine" xml:space="preserve">
+    <value>空行</value>
+  </data>
+  <data name="CancelConnection" xml:space="preserve">
+    <value>取消连接</value>
+  </data>
+  <data name="CancelReconnect" xml:space="preserve">
+    <value>取消重连</value>
+  </data>
+  <data name="CanceledDetail" xml:space="preserve">
+    <value>终端仍处于断开状态。准备好后可重试。</value>
+  </data>
+  <data name="CannotClearScrollback" xml:space="preserve">
+    <value>此终端无法清除滚动历史。</value>
+  </data>
+  <data name="CatalogKeymapMissing" xml:space="preserve">
+    <value>所选终端键位映射已不存在。请选择其他键位映射。</value>
+  </data>
+  <data name="ChooseConnectionToStart" xml:space="preserve">
+    <value>选择一个连接以启动终端。</value>
+  </data>
+  <data name="ChooseFont" xml:space="preserve">
+    <value>选择字体。</value>
+  </data>
+  <data name="ChooseSavedConnection" xml:space="preserve">
+    <value>从选择器中选择一个已保存的连接以启动此标签页。</value>
+  </data>
+  <data name="ClipboardAllow" xml:space="preserve">
+    <value>允许</value>
+  </data>
+  <data name="ClipboardDeny" xml:space="preserve">
+    <value>拒绝</value>
+  </data>
+  <data name="ClipboardEmptyOrOff" xml:space="preserve">
+    <value>剪贴板为空，或者已在设置中为此终端关闭读取剪贴板功能。</value>
+  </data>
+  <data name="ClipboardWriteDetail" xml:space="preserve">
+    <value>正在运行的终端程序想要替换您剪贴板中的文本。</value>
+  </data>
+  <data name="ClipboardWriteHeading" xml:space="preserve">
+    <value>允许写入剪贴板？</value>
+  </data>
+  <data name="CloseFindTip" xml:space="preserve">
+    <value>关闭查找栏 ({key})</value>
+  </data>
+  <data name="CommandNotAvailable" xml:space="preserve">
+    <value>此版本的 Asura 暂不支持该命令。</value>
+  </data>
+  <data name="CommandNotInTerminal" xml:space="preserve">
+    <value>{command} 暂不支持在终端中使用。</value>
+  </data>
+  <data name="CommandStatusName" xml:space="preserve">
+    <value>终端命令状态</value>
+  </data>
+  <data name="ConfigureAgentModels" xml:space="preserve">
+    <value>请在 AI 设置中配置主模型、压缩模型和标题模型。</value>
+  </data>
+  <data name="ConnectedDetail" xml:space="preserve">
+    <value>终端会话已连接。</value>
+  </data>
+  <data name="ConnectedStatus" xml:space="preserve">
+    <value>已连接</value>
+  </data>
+  <data name="ConnectionCanceledStatus" xml:space="preserve">
+    <value>连接已取消</value>
+  </data>
+  <data name="ConnectionFailedStatus" xml:space="preserve">
+    <value>连接失败</value>
+  </data>
+  <data name="ConnectionFailedTitle" xml:space="preserve">
+    <value>终端连接失败</value>
+  </data>
+  <data name="ConnectionUnavailableStatus" xml:space="preserve">
+    <value>连接不可用</value>
+  </data>
+  <data name="ContainerShellName" xml:space="preserve">
+    <value>容器 Shell</value>
+  </data>
+  <data name="ContinuityCleanupPending" xml:space="preserve">
+    <value>待清理</value>
+  </data>
+  <data name="ContinuityConnectionUnavailable" xml:space="preserve">
+    <value>此托管远程会话的连接不可用。</value>
+  </data>
+  <data name="ContinuityDetachedOrActive" xml:space="preserve">
+    <value>已分离或活动</value>
+  </data>
+  <data name="ContinuityEnabled" xml:space="preserve">
+    <value>连续性已启用</value>
+  </data>
+  <data name="ContinuityLoadFailed" xml:space="preserve">
+    <value>Asura 无法加载终端连续性设置。请关闭“设置”后重新打开。</value>
+  </data>
+  <data name="ContinuitySaveFailed" xml:space="preserve">
+    <value>Asura 无法保存终端连续性设置。请重试。</value>
+  </data>
+  <data name="ContinuityUnavailable" xml:space="preserve">
+    <value>终端连续性不可用</value>
+  </data>
+  <data name="ContrastAnsi" xml:space="preserve">
+    <value>{count, plural, other {# 种 ANSI 颜色与背景的对比度低于 4.5:1}}</value>
+  </data>
+  <data name="ContrastCursor" xml:space="preserve">
+    <value>光标对比度为 {ratio}:1，建议达到 3:1</value>
+  </data>
+  <data name="ContrastSelectedText" xml:space="preserve">
+    <value>选中文本对比度为 {ratio}:1，建议达到 4.5:1</value>
+  </data>
+  <data name="ContrastSelectionEdge" xml:space="preserve">
+    <value>选区边缘对比度为 {ratio}:1，建议达到 3:1</value>
+  </data>
+  <data name="ContrastText" xml:space="preserve">
+    <value>文本对比度为 {ratio}:1，建议达到 4.5:1</value>
+  </data>
+  <data name="ContrastWarning" xml:space="preserve">
+    <value>对比度警告：{warnings}。</value>
+  </data>
+  <data name="Copied" xml:space="preserve">
+    <value>已复制</value>
+  </data>
+  <data name="CopyModeHint" xml:space="preserve">
+    <value>复制模式：{up} {down} 移动  ·  {selectUp} {selectDown} 选择行  ·  {copyKey} 复制  ·  {exitKey} 退出</value>
+  </data>
+  <data name="CopyModeOff" xml:space="preserve">
+    <value>已退出复制模式</value>
+  </data>
+  <data name="CopyModeOn" xml:space="preserve">
+    <value>复制模式。{line}</value>
+  </data>
+  <data name="CopyTurnedOff" xml:space="preserve">
+    <value>已在设置中为此终端关闭复制到剪贴板功能。</value>
+  </data>
+  <data name="CredentialDeliveryUnavailable" xml:space="preserve">
+    <value>凭据传递不可用</value>
+  </data>
+  <data name="CredentialDeliveryUnavailableDetail" xml:space="preserve">
+    <value>已保存的密码已就绪，但此版本的 Asura 无法在不暴露密码的情况下将其传递给 SSH 终端。在“设置”中测试连接时仍可使用该密码登录。</value>
+  </data>
+  <data name="CursorColorInvalid" xml:space="preserve">
+    <value>请以六位十六进制数字格式输入光标颜色，例如 #1E1E2E。</value>
+  </data>
+  <data name="DismissWithEscape" xml:space="preserve">
+    <value>可通过全局快捷键、{closeKey} 或 Escape 隐藏此面板。</value>
+  </data>
+  <data name="DismissWithoutEscape" xml:space="preserve">
+    <value>可通过全局快捷键或 {closeKey} 隐藏此面板。Escape 键将发送给终端。</value>
+  </data>
+  <data name="DisplayActiveWindow" xml:space="preserve">
+    <value>活动窗口</value>
+  </data>
+  <data name="DisplayAsuraWindow" xml:space="preserve">
+    <value>Asura 窗口</value>
+  </data>
+  <data name="DisplayPrimary" xml:space="preserve">
+    <value>主显示器</value>
+  </data>
+  <data name="FindInTerminalName" xml:space="preserve">
+    <value>在终端中查找</value>
+  </data>
+  <data name="FindMatchOrdinal" xml:space="preserve">
+    <value>第 {ordinal, number} 项，共 {count, number} 项</value>
+  </data>
+  <data name="FindMatchOrdinalTruncated" xml:space="preserve">
+    <value>第 {ordinal, number} 项，共 {count, number} 项（搜索已截断）</value>
+  </data>
+  <data name="FindNextTip" xml:space="preserve">
+    <value>下一项 ({key} 或 {returnKey})</value>
+  </data>
+  <data name="FindNoMatches" xml:space="preserve">
+    <value>无匹配项</value>
+  </data>
+  <data name="FindNoMatchesInPart" xml:space="preserve">
+    <value>在已搜索范围内无匹配项</value>
+  </data>
+  <data name="FindNotAvailable" xml:space="preserve">
+    <value>此终端无法使用查找功能。</value>
+  </data>
+  <data name="FindPreviousTip" xml:space="preserve">
+    <value>上一项 ({key} 或 {returnKey})</value>
+  </data>
+  <data name="FindQueryTooLong" xml:space="preserve">
+    <value>查找内容不能超过 {count, plural, other {# 个字符}}。</value>
+  </data>
+  <data name="FindResultName" xml:space="preserve">
+    <value>查找结果</value>
+  </data>
+  <data name="FindSearching" xml:space="preserve">
+    <value>正在搜索…</value>
+  </data>
+  <data name="FindUnavailable" xml:space="preserve">
+    <value>此终端的查找功能不可用。</value>
+  </data>
+  <data name="FindWatermark" xml:space="preserve">
+    <value>查找</value>
+  </data>
+  <data name="FontNameOneLine" xml:space="preserve">
+    <value>字体名称必须为单行文本。请重新选择字体。</value>
+  </data>
+  <data name="FontSizeRange" xml:space="preserve">
+    <value>请选择 6 到 96 磅之间的字体大小。</value>
+  </data>
+  <data name="HideQuickTerminal" xml:space="preserve">
+    <value>隐藏快速终端</value>
+  </data>
+  <data name="InteractiveTerminalHelp" xml:space="preserve">
+    <value>当前活动面板的终端输入和输出。终端状态变更将以非打断方式朗读提示。</value>
+  </data>
+  <data name="InteractiveTerminalName" xml:space="preserve">
+    <value>交互式终端</value>
+  </data>
+  <data name="KeySequenceUnassigned" xml:space="preserve">
+    <value>该快捷键序列未绑定任何命令。</value>
+  </data>
+  <data name="KeymapMissing" xml:space="preserve">
+    <value>{name}（缺失）</value>
+  </data>
+  <data name="LeaveCopyModeToType" xml:space="preserve">
+    <value>请先退出复制模式，再向终端输入或粘贴内容。</value>
+  </data>
+  <data name="LineHeightRange" xml:space="preserve">
+    <value>请选择 0.8 到 3 之间的行高。</value>
+  </data>
+  <data name="LinkAddressName" xml:space="preserve">
+    <value>链接地址</value>
+  </data>
+  <data name="MenuClearScrollback" xml:space="preserve">
+    <value>清除滚动历史</value>
+  </data>
+  <data name="MenuFind" xml:space="preserve">
+    <value>查找…</value>
+  </data>
+  <data name="MenuSplitDown" xml:space="preserve">
+    <value>向下拆分</value>
+  </data>
+  <data name="MenuSplitRight" xml:space="preserve">
+    <value>向右拆分</value>
+  </data>
+  <data name="MillisecondsUnit" xml:space="preserve">
+    <value>毫秒</value>
+  </data>
+  <data name="MultiplexerAlreadyEnded" xml:space="preserve">
+    <value>远程复用器会话已结束。</value>
+  </data>
+  <data name="MultiplexerSshOnly" xml:space="preserve">
+    <value>仅 SSH 终端支持托管复用器会话。</value>
+  </data>
+  <data name="MultiplexerTerminated" xml:space="preserve">
+    <value>远程复用器会话已终止。</value>
+  </data>
+  <data name="MultiplexerUnreachable" xml:space="preserve">
+    <value>无法连接到远程会话。Asura 将从“托管远程会话”中重试清理。</value>
+  </data>
+  <data name="NewLinesEndingWith" xml:space="preserve">
+    <value>{count, plural, other {新增 # 行，末尾为：{text}}}</value>
+  </data>
+  <data name="NextMatch" xml:space="preserve">
+    <value>下一项</value>
+  </data>
+  <data name="NoConnectedTerminals" xml:space="preserve">
+    <value>快速终端中没有可用的已连接终端会话。</value>
+  </data>
+  <data name="NoConnection" xml:space="preserve">
+    <value>无连接</value>
+  </data>
+  <data name="NoProfileToEdit" xml:space="preserve">
+    <value>没有可供编辑的终端配置文件。</value>
+  </data>
+  <data name="NoSelection" xml:space="preserve">
+    <value>未选中任何终端文本。</value>
+  </data>
+  <data name="NoSelectionMouse" xml:space="preserve">
+    <value>未选中任何终端文本。当正在运行的程序接管鼠标时，请按住 Shift 并拖动以选择。</value>
+  </data>
+  <data name="NotReadyToSelect" xml:space="preserve">
+    <value>终端尚未就绪，暂无法选择文本。</value>
+  </data>
+  <data name="NothingToCopy" xml:space="preserve">
+    <value>没有可复制的内容</value>
+  </data>
+  <data name="OpenLinkName" xml:space="preserve">
+    <value>打开链接</value>
+  </data>
+  <data name="OpenLinkPrompt" xml:space="preserve">
+    <value>确定要打开此链接吗？</value>
+  </data>
+  <data name="OpenTerminalBeforeAgent" xml:space="preserve">
+    <value>请先打开终端，然后再向智能体发送请求。</value>
+  </data>
+  <data name="OutputName" xml:space="preserve">
+    <value>终端输出</value>
+  </data>
+  <data name="OutputReadOnly" xml:space="preserve">
+    <value>终端输出为只读。请直接键入以向会话发送输入。</value>
+  </data>
+  <data name="PaletteInvalid" xml:space="preserve">
+    <value>保存此调色板前，请输入有效的六位 RGB 颜色值。</value>
+  </data>
+  <data name="PanelStatusDescription" xml:space="preserve">
+    <value>终端会话：{status}</value>
+  </data>
+  <data name="PinAgentPanel" xml:space="preserve">
+    <value>固定到快速终端布局</value>
+  </data>
+  <data name="PlanReadyDetail" xml:space="preserve">
+    <value>连接方案已就绪。</value>
+  </data>
+  <data name="PlatformDefaults" xml:space="preserve">
+    <value>平台默认</value>
+  </data>
+  <data name="PrepareFailedDetail" xml:space="preserve">
+    <value>Asura 无法准备连接。请重试。</value>
+  </data>
+  <data name="PreparingConnection" xml:space="preserve">
+    <value>正在准备连接…</value>
+  </data>
+  <data name="PreparingConnectionStatus" xml:space="preserve">
+    <value>正在准备连接</value>
+  </data>
+  <data name="PreparingQuickTerminal" xml:space="preserve">
+    <value>正在准备快速终端</value>
+  </data>
+  <data name="PreviousMatch" xml:space="preserve">
+    <value>上一项</value>
+  </data>
+  <data name="ProceedWithoutContinuity" xml:space="preserve">
+    <value>不使用连续性继续</value>
+  </data>
+  <data name="ProfileSaveRefused" xml:space="preserve">
+    <value>Asura 无法使用当前设置保存终端配置文件。请检查字体、字号和颜色后重试。</value>
+  </data>
+  <data name="ProgressBuildingLaunchPlan" xml:space="preserve">
+    <value>正在准备终端</value>
+  </data>
+  <data name="ProgressCompleted" xml:space="preserve">
+    <value>连接已就绪</value>
+  </data>
+  <data name="ProgressProbingEndpoint" xml:space="preserve">
+    <value>正在测试端点</value>
+  </data>
+  <data name="ProgressValidatingProfile" xml:space="preserve">
+    <value>正在验证连接</value>
+  </data>
+  <data name="QuickTerminal" xml:space="preserve">
+    <value>快速终端</value>
+  </data>
+  <data name="QuickTerminalActivationDescription" xml:space="preserve">
+    <value>可在任意应用中显示或隐藏快速终端的快捷键。</value>
+  </data>
+  <data name="QuickTerminalActivationHeading" xml:space="preserve">
+    <value>唤起方式</value>
+  </data>
+  <data name="QuickTerminalAnimateDescription" xml:space="preserve">
+    <value>滑入和滑出面板，而不是直接切换显示。</value>
+  </data>
+  <data name="QuickTerminalAnimateLabel" xml:space="preserve">
+    <value>启用下拉动画</value>
+  </data>
+  <data name="QuickTerminalAnimateName" xml:space="preserve">
+    <value>快速终端动画</value>
+  </data>
+  <data name="QuickTerminalAnimationDurationDescription" xml:space="preserve">
+    <value>启用动态效果时滑动动画的持续时间（毫秒）。</value>
+  </data>
+  <data name="QuickTerminalAnimationDurationLabel" xml:space="preserve">
+    <value>动画时长</value>
+  </data>
+  <data name="QuickTerminalAnimationDurationName" xml:space="preserve">
+    <value>快速终端动画时长</value>
+  </data>
+  <data name="QuickTerminalBackgroundDescription" xml:space="preserve">
+    <value>控制透过快速终端显示桌面的程度。</value>
+  </data>
+  <data name="QuickTerminalBackgroundHeading" xml:space="preserve">
+    <value>背景</value>
+  </data>
+  <data name="QuickTerminalBlurNote" xml:space="preserve">
+    <value>部分平台仅支持开启或关闭模糊效果，因此 Asura 会按最接近的支持级别应用已保存的模糊半径。</value>
+  </data>
+  <data name="QuickTerminalConnectFailed" xml:space="preserve">
+    <value>Asura 无法连接快速终端。请在“设置”中检查其连接后重试。</value>
+  </data>
+  <data name="QuickTerminalDisplayDescription" xml:space="preserve">
+    <value>选择显示面板的显示器及其占用的工作区比例。</value>
+  </data>
+  <data name="QuickTerminalDisplayHeading" xml:space="preserve">
+    <value>显示器与大小</value>
+  </data>
+  <data name="QuickTerminalDisplayName" xml:space="preserve">
+    <value>快速终端显示器</value>
+  </data>
+  <data name="QuickTerminalEscapeHides" xml:space="preserve">
+    <value>按 Escape 隐藏快速终端</value>
+  </data>
+  <data name="QuickTerminalEscapeHidesDescription" xml:space="preserve">
+    <value>使用 Escape 键关闭面板。关闭此选项时，Escape 键将发送给终端中的程序（如 vim 或 less）。</value>
+  </data>
+  <data name="QuickTerminalGlobalShortcutLabel" xml:space="preserve">
+    <value>全局快捷键</value>
+  </data>
+  <data name="QuickTerminalGlobalShortcutName" xml:space="preserve">
+    <value>快速终端全局快捷键</value>
+  </data>
+  <data name="QuickTerminalHeightDescription" xml:space="preserve">
+    <value>占所选显示器工作区高度的百分比。</value>
+  </data>
+  <data name="QuickTerminalHeightLabel" xml:space="preserve">
+    <value>面板高度</value>
+  </data>
+  <data name="QuickTerminalHeightName" xml:space="preserve">
+    <value>快速终端面板高度</value>
+  </data>
+  <data name="QuickTerminalHideOnFocusLossDescription" xml:space="preserve">
+    <value>当焦点切换到其他应用时自动关闭面板。</value>
+  </data>
+  <data name="QuickTerminalHideOnFocusLossLabel" xml:space="preserve">
+    <value>失去焦点时隐藏</value>
+  </data>
+  <data name="QuickTerminalHideOnFocusLossName" xml:space="preserve">
+    <value>失去焦点时隐藏快速终端</value>
+  </data>
+  <data name="QuickTerminalKeepSessionDescription" xml:space="preserve">
+    <value>在多次打开之间保留终端和滚动历史。关闭此选项将在下次打开时启动新的 Shell。</value>
+  </data>
+  <data name="QuickTerminalKeepSessionLabel" xml:space="preserve">
+    <value>保留终端会话</value>
+  </data>
+  <data name="QuickTerminalKeepSessionName" xml:space="preserve">
+    <value>保留快速终端会话</value>
+  </data>
+  <data name="QuickTerminalMotionDescription" xml:space="preserve">
+    <value>控制面板的显示、隐藏方式以及终端会话的保留行为。</value>
+  </data>
+  <data name="QuickTerminalMotionHeading" xml:space="preserve">
+    <value>动态效果与行为</value>
+  </data>
+  <data name="QuickTerminalOpacityDescription" xml:space="preserve">
+    <value>终端背景的不透明度；文本、光标和控件仍保持清晰锐利。</value>
+  </data>
+  <data name="QuickTerminalOpacityLabel" xml:space="preserve">
+    <value>背景不透明度</value>
+  </data>
+  <data name="QuickTerminalOpacityName" xml:space="preserve">
+    <value>快速终端背景不透明度</value>
+  </data>
+  <data name="QuickTerminalPageDescription" xml:space="preserve">
+    <value>一键即达的全局下拉式终端。可配置其显示位置和行为方式。</value>
+  </data>
+  <data name="QuickTerminalReduceMotionDescription" xml:space="preserve">
+    <value>即使已启用动画，也禁用滑动动画。</value>
+  </data>
+  <data name="QuickTerminalReduceMotionLabel" xml:space="preserve">
+    <value>减弱动态效果</value>
+  </data>
+  <data name="QuickTerminalReduceMotionName" xml:space="preserve">
+    <value>减弱快速终端动态效果</value>
+  </data>
+  <data name="QuickTerminalRestoreOnStartDescription" xml:space="preserve">
+    <value>在 Asura 启动时重新打开快速终端标签页及其连接，类似主窗口会话恢复。</value>
+  </data>
+  <data name="QuickTerminalRestoreOnStartLabel" xml:space="preserve">
+    <value>启动时恢复</value>
+  </data>
+  <data name="QuickTerminalRestoreOnStartName" xml:space="preserve">
+    <value>启动时恢复快速终端</value>
+  </data>
+  <data name="QuickTerminalSaveRefused" xml:space="preserve">
+    <value>Asura 无法保存快速终端设置。请检查快捷键、高度和不透明度后重试。</value>
+  </data>
+  <data name="QuickTerminalSettingsUnavailable" xml:space="preserve">
+    <value>快速终端设置不可用。</value>
+  </data>
+  <data name="QuickTerminalShowOnDisplayDescription" xml:space="preserve">
+    <value>“活动窗口”会跟随当前位于最前方的应用，若无法获取则跟随 Asura。“Asura 窗口”会跟随 Asura 所在显示器。“主显示器”始终使用主显示屏。</value>
+  </data>
+  <data name="QuickTerminalShowOnDisplayLabel" xml:space="preserve">
+    <value>显示位置</value>
+  </data>
+  <data name="QuickTerminalStartFailed" xml:space="preserve">
+    <value>快速终端无法启动。请先隐藏后再重新显示。</value>
+  </data>
+  <data name="QuickTerminalTabsName" xml:space="preserve">
+    <value>快速终端标签页</value>
+  </data>
+  <data name="QuickTerminalTranslucencyDescription" xml:space="preserve">
+    <value>使用系统的半透明材质，使桌面透过终端显示。模糊程度由系统平台控制。</value>
+  </data>
+  <data name="QuickTerminalTranslucencyLabel" xml:space="preserve">
+    <value>半透明效果</value>
+  </data>
+  <data name="QuickTerminalTranslucencyName" xml:space="preserve">
+    <value>快速终端半透明效果</value>
+  </data>
+  <data name="QuickTerminalUnavailable" xml:space="preserve">
+    <value>快速终端不可用</value>
+  </data>
+  <data name="ReconnectAttempting" xml:space="preserve">
+    <value>正在尝试第 {attempt}/{maximum} 次重连</value>
+  </data>
+  <data name="ReconnectCanceled" xml:space="preserve">
+    <value>已取消自动重连</value>
+  </data>
+  <data name="ReconnectCanceledStatus" xml:space="preserve">
+    <value>重连已取消</value>
+  </data>
+  <data name="ReconnectConnected" xml:space="preserve">
+    <value>连接已恢复</value>
+  </data>
+  <data name="ReconnectExhausted" xml:space="preserve">
+    <value>自动重连次数已用尽</value>
+  </data>
+  <data name="ReconnectExhaustedDetail" xml:space="preserve">
+    <value>所有自动重连尝试均已失败。</value>
+  </data>
+  <data name="ReconnectWaiting" xml:space="preserve">
+    <value>第 {attempt}/{maximum} 次重连将在 {seconds} 秒后开始</value>
+  </data>
+  <data name="ReconnectWaitingForSession" xml:space="preserve">
+    <value>正在等待已重连的终端</value>
+  </data>
+  <data name="RecordQuickTerminalShortcutName" xml:space="preserve">
+    <value>录制快速终端全局快捷键</value>
+  </data>
+  <data name="RecordShortcut" xml:space="preserve">
+    <value>录制…</value>
+  </data>
+  <data name="RecoveryInstallRuntime" xml:space="preserve">
+    <value>请安装此连接所需的程序后重试。</value>
+  </data>
+  <data name="RecoveryMultiplexerMissing" xml:space="preserve">
+    <value>选择“不使用连续性继续”将打开一个普通终端，以便您在远程主机上安装 tmux 或 GNU Screen。之后再打开新终端即可使用连续性功能。“不使用连续性继续”仅对当前标签页生效，您的工作区设置将保持不变。</value>
+  </data>
+  <data name="RecoveryProvideAuthentication" xml:space="preserve">
+    <value>请检查此连接的登录设置后重试。</value>
+  </data>
+  <data name="RecoverySelectContainer" xml:space="preserve">
+    <value>请编辑此连接以选择一个正在运行的容器。</value>
+  </data>
+  <data name="RecoverySelectDistribution" xml:space="preserve">
+    <value>请编辑此连接以选择一个已安装的 WSL 发行版。</value>
+  </data>
+  <data name="RecoverySessionMissing" xml:space="preserve">
+    <value>要启动新会话，请关闭此失败的标签页并重新打开连接。“不使用连续性继续”仅对当前标签页生效，您的工作区设置将保持不变。</value>
+  </data>
+  <data name="ResizeQuickTerminalName" xml:space="preserve">
+    <value>调整快速终端大小</value>
+  </data>
+  <data name="ResizeQuickTerminalTooltip" xml:space="preserve">
+    <value>拖动以调整快速终端大小</value>
+  </data>
+  <data name="RestoredConnectionGone" xml:space="preserve">
+    <value>已恢复的连接不再可用。请选择其他连接。</value>
+  </data>
+  <data name="RetryConnection" xml:space="preserve">
+    <value>重试连接</value>
+  </data>
+  <data name="SavedSessionUnavailable" xml:space="preserve">
+    <value>已保存的终端会话不可用</value>
+  </data>
+  <data name="ScrollbackRange" xml:space="preserve">
+    <value>请选择 0 到 10,000,000 行之间的滚动历史长度。</value>
+  </data>
+  <data name="SecretBrokerRequired" xml:space="preserve">
+    <value>此连接需要传递机密凭据，但在安装安全凭据代理前该功能不可用。</value>
+  </data>
+  <data name="SelectionColorInvalid" xml:space="preserve">
+    <value>请以六位十六进制数字格式输入选区颜色，例如 #1E1E2E。</value>
+  </data>
+  <data name="SessionClosedStatus" xml:space="preserve">
+    <value>终端会话已关闭。</value>
+  </data>
+  <data name="SessionEndedStatus" xml:space="preserve">
+    <value>会话已结束</value>
+  </data>
+  <data name="SessionInputFailed" xml:space="preserve">
+    <value>Asura 无法向此终端发送输入。如果未能自动重连，请关闭此标签页并打开新终端。</value>
+  </data>
+  <data name="SessionIsClosed" xml:space="preserve">
+    <value>终端会话已关闭。</value>
+  </data>
+  <data name="SessionOutputFailed" xml:space="preserve">
+    <value>Asura 已停止接收此终端的输出。如果未能自动重连，请关闭此标签页并打开新终端。</value>
+  </data>
+  <data name="SessionSshEnded" xml:space="preserve">
+    <value>SSH 会话已结束。</value>
+  </data>
+  <data name="SessionSshEndedNormally" xml:space="preserve">
+    <value>SSH 会话已正常结束。</value>
+  </data>
+  <data name="SessionSshExited" xml:space="preserve">
+    <value>OpenSSH 进程已退出。</value>
+  </data>
+  <data name="SessionSshExitedWithCode" xml:space="preserve">
+    <value>OpenSSH 进程已退出，退出码为 {code}。</value>
+  </data>
+  <data name="SessionTerminalExited" xml:space="preserve">
+    <value>终端进程已退出。</value>
+  </data>
+  <data name="SessionTerminalExitedWithCode" xml:space="preserve">
+    <value>终端进程已退出，退出码为 {code}。</value>
+  </data>
+  <data name="ShortcutBackendUnsupported" xml:space="preserve">
+    <value>当前桌面后端不支持全局快速终端快捷键。</value>
+  </data>
+  <data name="ShortcutEmpty" xml:space="preserve">
+    <value>请输入快速终端快捷键，例如 {example}。</value>
+  </data>
+  <data name="ShortcutInUse" xml:space="preserve">
+    <value>另一个应用已占用此快捷键。</value>
+  </data>
+  <data name="ShortcutNeedsModifier" xml:space="preserve">
+    <value>按键需至少搭配一个修饰键，例如 {example}。</value>
+  </data>
+  <data name="ShortcutNotChecked" xml:space="preserve">
+    <value>尚未检查快捷键注册状态。</value>
+  </data>
+  <data name="ShortcutNotPassed" xml:space="preserve">
+    <value>无法安全地将该快捷键传递给终端。</value>
+  </data>
+  <data name="ShortcutPending" xml:space="preserve">
+    <value>正在等待终端快捷键的后续按键。</value>
+  </data>
+  <data name="ShortcutRegistered" xml:space="preserve">
+    <value>{shortcut} 已注册为全局快捷键。</value>
+  </data>
+  <data name="ShortcutRegistrationFailed" xml:space="preserve">
+    <value>Asura 无法将 {shortcut} 设为全局快捷键。{reason}在您选择其他快捷键前，快速终端将没有全局快捷键。在此期间，您可以通过“视图”菜单显示它。</value>
+  </data>
+  <data name="ShortcutReservedByMenu" xml:space="preserve">
+    <value>{shortcut} 是 Asura 中“{owner}”的菜单快捷键。全局快捷键会覆盖菜单快捷键，请选择其他快捷键。</value>
+  </data>
+  <data name="ShortcutReservedBySystem" xml:space="preserve">
+    <value>{shortcut} 已被 macOS 保留用于“{owner}”。全局快捷键会在所有应用中生效，请选择其他快捷键。</value>
+  </data>
+  <data name="ShortcutTimedOut" xml:space="preserve">
+    <value>快捷键等待超时，无法安全地传递给终端。</value>
+  </data>
+  <data name="ShortcutUnreadable" xml:space="preserve">
+    <value>请输入一个按键并搭配至少一个修饰键，例如 {example}。</value>
+  </data>
+  <data name="ShortcutWaylandUnsupported" xml:space="preserve">
+    <value>全局快速终端快捷键需要 X11 会话；当前 Wayland 合成器未向 Asura 提供安全的全局快捷键协议。</value>
+  </data>
+  <data name="ShortcutWindowsNotGlobal" xml:space="preserve">
+    <value>Windows 无法将此快捷键用作全局快捷键。请选择其他快捷键。</value>
+  </data>
+  <data name="ShortcutWindowsRejected" xml:space="preserve">
+    <value>Windows 未接受此快捷键。请选择其他快捷键。</value>
+  </data>
+  <data name="ShortcutWindowsRejectedRetry" xml:space="preserve">
+    <value>Windows 未接受此快捷键。请重试或选择其他快捷键。</value>
+  </data>
+  <data name="ShortcutX11DisplayUnavailable" xml:space="preserve">
+    <value>全局快速终端快捷键需要可访问的 X11 DISPLAY。</value>
+  </data>
+  <data name="ShortcutX11NotGlobal" xml:space="preserve">
+    <value>窗口系统无法将此快捷键用作全局快捷键。请选择其他快捷键。</value>
+  </data>
+  <data name="ShortcutX11Rejected" xml:space="preserve">
+    <value>窗口系统未接受此快捷键。请选择其他快捷键。</value>
+  </data>
+  <data name="ShortcutX11RejectedRetry" xml:space="preserve">
+    <value>窗口系统未接受此快捷键。请重试或选择其他快捷键。</value>
+  </data>
+  <data name="Starting" xml:space="preserve">
+    <value>正在启动终端</value>
+  </data>
+  <data name="StartingReconnected" xml:space="preserve">
+    <value>正在启动已重连的终端</value>
+  </data>
+  <data name="StartingTerminal" xml:space="preserve">
+    <value>正在启动终端</value>
+  </data>
+  <data name="StartupCommandsAuditUnavailable" xml:space="preserve">
+    <value>由于审计日志不可用，未能发送启动命令。</value>
+  </data>
+  <data name="StartupCommandsCanceled" xml:space="preserve">
+    <value>已取消发送保存的启动命令。</value>
+  </data>
+  <data name="StartupCommandsNotAcknowledged" xml:space="preserve">
+    <value>终端未确认已保存的启动命令。Asura 将重试发送同一批命令。</value>
+  </data>
+  <data name="StartupCommandsRejected" xml:space="preserve">
+    <value>当前活动终端拒绝了已保存的启动命令。</value>
+  </data>
+  <data name="StartupCommandsSentAuditFailed" xml:space="preserve">
+    <value>启动命令已发送，但无法保存其审计记录。这些命令不会再次发送。</value>
+  </data>
+  <data name="StatusAlternateScreen" xml:space="preserve">
+    <value>备用屏幕</value>
+  </data>
+  <data name="StatusCopyMode" xml:space="preserve">
+    <value>复制模式</value>
+  </data>
+  <data name="StatusExited" xml:space="preserve">
+    <value>已退出</value>
+  </data>
+  <data name="StatusFind" xml:space="preserve">
+    <value>查找“{query}”，{status}</value>
+  </data>
+  <data name="StatusInputReady" xml:space="preserve">
+    <value>输入就绪</value>
+  </data>
+  <data name="StatusInputUnavailable" xml:space="preserve">
+    <value>输入不可用</value>
+  </data>
+  <data name="StatusLive" xml:space="preserve">
+    <value>运行中</value>
+  </data>
+  <data name="StatusNormalScreen" xml:space="preserve">
+    <value>普通屏幕</value>
+  </data>
+  <data name="StatusSize" xml:space="preserve">
+    <value>{rows, plural, other {# 行}}，{columns, plural, other {# 列}}</value>
+  </data>
+  <data name="StatusStarting" xml:space="preserve">
+    <value>正在启动</value>
+  </data>
+  <data name="StatusStopped" xml:space="preserve">
+    <value>已停止</value>
+  </data>
+  <data name="StatusWaiting" xml:space="preserve">
+    <value>等待中</value>
+  </data>
+  <data name="SurfaceHelp" xml:space="preserve">
+    <value>终端的文本即为其内容值。新输出到达时会实时朗读提示。进入复制模式后可使用方向键逐行查看输出。</value>
+  </data>
+  <data name="TabOpenFailed" xml:space="preserve">
+    <value>快速终端无法打开此标签页。请关闭后重试。</value>
+  </data>
+  <data name="TerminalAccessibleName" xml:space="preserve">
+    <value>终端</value>
+  </data>
+  <data name="TerminalBellModeDisabled" xml:space="preserve">
+    <value>已禁用</value>
+  </data>
+  <data name="TerminalBellModeSystem" xml:space="preserve">
+    <value>系统</value>
+  </data>
+  <data name="TerminalBellModeSystemAndVisual" xml:space="preserve">
+    <value>系统与视觉</value>
+  </data>
+  <data name="TerminalBellModeVisual" xml:space="preserve">
+    <value>视觉</value>
+  </data>
+  <data name="TerminalClipboardAccessAllow" xml:space="preserve">
+    <value>允许</value>
+  </data>
+  <data name="TerminalClipboardAccessAsk" xml:space="preserve">
+    <value>询问</value>
+  </data>
+  <data name="TerminalClipboardAccessDeny" xml:space="preserve">
+    <value>拒绝</value>
+  </data>
+  <data name="TerminalCompatibilityProfileGhostty" xml:space="preserve">
+    <value>Ghostty</value>
+  </data>
+  <data name="TerminalCompatibilityProfileLegacy" xml:space="preserve">
+    <value>旧版</value>
+  </data>
+  <data name="TerminalCompatibilityProfileXterm256Color" xml:space="preserve">
+    <value>xterm-256color</value>
+  </data>
+  <data name="TerminalCouldNotStart" xml:space="preserve">
+    <value>终端无法启动。</value>
+  </data>
+  <data name="TerminalCursorStyleBar" xml:space="preserve">
+    <value>竖线</value>
+  </data>
+  <data name="TerminalCursorStyleBlock" xml:space="preserve">
+    <value>方块</value>
+  </data>
+  <data name="TerminalCursorStyleUnderline" xml:space="preserve">
+    <value>下划线</value>
+  </data>
+  <data name="TerminalDrawFailed" xml:space="preserve">
+    <value>终端无法开始绘制文本。</value>
+  </data>
+  <data name="TerminalLinkPolicyConfirmBeforeOpen" xml:space="preserve">
+    <value>打开前确认</value>
+  </data>
+  <data name="TerminalLinkPolicyDisabled" xml:space="preserve">
+    <value>已禁用</value>
+  </data>
+  <data name="TerminalLinkPolicyOpen" xml:space="preserve">
+    <value>打开</value>
+  </data>
+  <data name="TerminalNotAvailable" xml:space="preserve">
+    <value>终端不可用。</value>
+  </data>
+  <data name="TerminalNotResponding" xml:space="preserve">
+    <value>终端已停止响应。请关闭此面板并打开新终端。</value>
+  </data>
+  <data name="TerminalPanelTitle" xml:space="preserve">
+    <value>终端</value>
+  </data>
+  <data name="TerminalSessionEnded" xml:space="preserve">
+    <value>终端会话已结束。</value>
+  </data>
+  <data name="TerminalShellIntegrationModeBash" xml:space="preserve">
+    <value>Bash</value>
+  </data>
+  <data name="TerminalShellIntegrationModeDetect" xml:space="preserve">
+    <value>自动检测</value>
+  </data>
+  <data name="TerminalShellIntegrationModeDisabled" xml:space="preserve">
+    <value>已禁用</value>
+  </data>
+  <data name="TerminalShellIntegrationModeElvish" xml:space="preserve">
+    <value>Elvish</value>
+  </data>
+  <data name="TerminalShellIntegrationModeFish" xml:space="preserve">
+    <value>Fish</value>
+  </data>
+  <data name="TerminalShellIntegrationModeNushell" xml:space="preserve">
+    <value>Nushell</value>
+  </data>
+  <data name="TerminalShellIntegrationModeZsh" xml:space="preserve">
+    <value>Zsh</value>
+  </data>
+  <data name="TerminalStartFailedClose" xml:space="preserve">
+    <value>终端无法启动。请关闭此面板并打开新终端。</value>
+  </data>
+  <data name="TextColorInvalid" xml:space="preserve">
+    <value>请以六位十六进制数字格式输入文本颜色，例如 #1E1E2E。</value>
+  </data>
+  <data name="TextSizeNotReady" xml:space="preserve">
+    <value>终端就绪后才能更改文本大小。</value>
+  </data>
+  <data name="ToggleAgentPanel" xml:space="preserve">
+    <value>显示或隐藏智能体面板</value>
+  </data>
+  <data name="UnpinAgentPanel" xml:space="preserve">
+    <value>取消固定 — 悬浮在快速终端上方</value>
+  </data>
+  <data name="UseDefaultQuickTerminalShortcutName" xml:space="preserve">
+    <value>使用默认快速终端全局快捷键</value>
+  </data>
+  <data name="UseDefaultShortcut" xml:space="preserve">
+    <value>使用默认</value>
+  </data>
+  <data name="ValidatingProfileDetail" xml:space="preserve">
+    <value>正在验证已保存的连接配置文件…</value>
+  </data>
+  <data name="WaitForActiveTerminal" xml:space="preserve">
+    <value>请等待当前活动终端连接，或选择更大范围的作用域。</value>
+  </data>
+  <data name="WaitingToReconnect" xml:space="preserve">
+    <value>等待重连</value>
+  </data>
+  <data name="WarningHostKeyVerificationDisabled" xml:space="preserve">
+    <value>SSH 主机密钥验证已禁用。</value>
+  </data>
+  <data name="WarningRemoteEnvironment" xml:space="preserve">
+    <value>SSH 环境变量转发需要远程服务器上存在匹配的 AcceptEnv 规则。</value>
+  </data>
+  <data name="WarningSecretBrokerRequired" xml:space="preserve">
+    <value>此连接需要安全凭据代理。</value>
+  </data>
+  <data name="WarningStartupDirectory" xml:space="preserve">
+    <value>通过 SSH 在指定工作目录启动需要远程主机提供 /bin/sh。运行 Windows OpenSSH 的主机不支持此选项。</value>
+  </data>
+  <data name="WorkspaceContextUnavailable" xml:space="preserve">
+    <value>快速终端的工作区上下文暂时不可用。</value>
+  </data>
+  <data name="WorkspaceReopenFailed" xml:space="preserve">
+    <value>快速终端无法重新打开其工作区。请重新打开快速终端。</value>
+  </data>
+</root>

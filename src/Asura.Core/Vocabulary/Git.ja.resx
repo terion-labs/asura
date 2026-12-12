@@ -1,0 +1,3151 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="AbortOperationConfirm" xml:space="preserve">
+    <value>操作を中止</value>
+  </data>
+  <data name="AbortOperationDetail" xml:space="preserve">
+    <value>Git がこの操作の前の状態に復元します。競合解決の編集内容は失われる可能性があります。</value>
+  </data>
+  <data name="AbortOperationHeading" xml:space="preserve">
+    <value>{kind, select, Merge {マージを中止しますか？} Rebase {リベースを中止しますか？} CherryPick {チェリーピックを中止しますか？} Revert {リバートを中止しますか？} Bisect {バイセクトを中止しますか？} other {操作を中止しますか？}}</value>
+  </data>
+  <data name="ActivityFailureOutcome" xml:space="preserve">
+    <value>{code, select, Unsupported {Unsupported} GitUnavailable {GitUnavailable} NotARepository {NotARepository} CommandFailed {CommandFailed} InvalidResponse {InvalidResponse} ConnectionFailed {ConnectionFailed} TimedOut {TimedOut} Cancelled {Cancelled} OwnershipUntrusted {OwnershipUntrusted} CredentialStorageFailed {CredentialStorageFailed} AuthenticationRequired {AuthenticationRequired} other {{identifier}}}</value>
+  </data>
+  <data name="ActivityLogEmpty" xml:space="preserve">
+    <value>このパネルでの操作はまだありません。</value>
+  </data>
+  <data name="ActivityLogTitle" xml:space="preserve">
+    <value>Git アクティビティ</value>
+  </data>
+  <data name="ActivityRefreshed" xml:space="preserve">
+    <value>リポジトリの状態を更新しました。</value>
+  </data>
+  <data name="ActivitySucceeded" xml:space="preserve">
+    <value>成功</value>
+  </data>
+  <data name="AddRemoteAction" xml:space="preserve">
+    <value>リモートを追加</value>
+  </data>
+  <data name="AddRemoteTitle" xml:space="preserve">
+    <value>リモートの追加</value>
+  </data>
+  <data name="AddWorktreeAction" xml:space="preserve">
+    <value>ワークツリーを追加</value>
+  </data>
+  <data name="AddWorktreeDetail" xml:space="preserve">
+    <value>Git はこのパスにリンクされたワークツリーを作成し、開始リビジョンをそこにチェックアウトします。</value>
+  </data>
+  <data name="AddWorktreeTitle" xml:space="preserve">
+    <value>ワークツリーの追加</value>
+  </data>
+  <data name="AuthorEmailField" xml:space="preserve">
+    <value>作成者のメールアドレス</value>
+  </data>
+  <data name="AuthorNameField" xml:space="preserve">
+    <value>作成者名</value>
+  </data>
+  <data name="BaseRevisionField" xml:space="preserve">
+    <value>ベースリビジョン</value>
+  </data>
+  <data name="BisectBadRevisionField" xml:space="preserve">
+    <value>既知の不良リビジョン</value>
+  </data>
+  <data name="BisectCandidate" xml:space="preserve">
+    <value>バイセクト候補: {sha}</value>
+  </data>
+  <data name="BisectFirstBad" xml:space="preserve">
+    <value>バイセクトで最初の不良コミットを特定しました: {sha}</value>
+  </data>
+  <data name="BisectGoodRevisionField" xml:space="preserve">
+    <value>既知の正常リビジョン</value>
+  </data>
+  <data name="BranchNameField" xml:space="preserve">
+    <value>ブランチ名</value>
+  </data>
+  <data name="ChangeAccessibleSummary" xml:space="preserve">
+    <value>{kind, select, Modified {変更済み {path}} Added {追加 {path}} Deleted {削除 {path}} Renamed {名前変更 {path}} Copied {コピー {path}} TypeChanged {種類変更 {path}} Untracked {未追跡 {path}} Conflicted {競合 {path}} other {変更 {path}}}</value>
+  </data>
+  <data name="ChangeCount" xml:space="preserve">
+    <value>{count, plural, =0 {変更なし} other {# 件の変更}}</value>
+  </data>
+  <data name="ChangeKindAdded" xml:space="preserve">
+    <value>追加</value>
+  </data>
+  <data name="ChangeKindChanged" xml:space="preserve">
+    <value>変更</value>
+  </data>
+  <data name="ChangeKindConflicted" xml:space="preserve">
+    <value>競合</value>
+  </data>
+  <data name="ChangeKindCopied" xml:space="preserve">
+    <value>コピー</value>
+  </data>
+  <data name="ChangeKindDeleted" xml:space="preserve">
+    <value>削除</value>
+  </data>
+  <data name="ChangeKindModified" xml:space="preserve">
+    <value>変更済み</value>
+  </data>
+  <data name="ChangeKindRenamed" xml:space="preserve">
+    <value>名前変更</value>
+  </data>
+  <data name="ChangeKindTypeChanged" xml:space="preserve">
+    <value>種類変更</value>
+  </data>
+  <data name="ChangeKindUntracked" xml:space="preserve">
+    <value>未追跡</value>
+  </data>
+  <data name="ChangeOriginDetail" xml:space="preserve">
+    <value>{path} から</value>
+  </data>
+  <data name="CheckoutWorktreeAction" xml:space="preserve">
+    <value>ワークツリーを作成</value>
+  </data>
+  <data name="CheckoutWorktreeDescription" xml:space="preserve">
+    <value>「{branch}」をこのパスの新しいリンクされたワークツリーにチェックアウトします。</value>
+  </data>
+  <data name="CheckoutWorktreeTitle" xml:space="preserve">
+    <value>ワークツリーとしてチェックアウト</value>
+  </data>
+  <data name="ClientAuthenticationFailed" xml:space="preserve">
+    <value>Git で認証が必要な操作を完了できませんでした。資格情報とリポジトリへのアクセス権を確認してください。</value>
+  </data>
+  <data name="ClientCanceled" xml:space="preserve">
+    <value>操作がキャンセルされました。</value>
+  </data>
+  <data name="ClientComparisonCommitInvalid" xml:space="preserve">
+    <value>Git から無効な比較コミットが返されました。</value>
+  </data>
+  <data name="ClientConflictChanged" xml:space="preserve">
+    <value>競合リゾルバーを開いた後に競合が変更されました。解決内容を保存する前に開き直してください。</value>
+  </data>
+  <data name="ClientConflictResolved" xml:space="preserve">
+    <value>このファイルには未解決の競合がもうありません。</value>
+  </data>
+  <data name="ClientConflictTooLarge" xml:space="preserve">
+    <value>この解決内容は編集可能なコンテンツの上限（1 MiB）を超えています。外部マージツールを使用してください。</value>
+  </data>
+  <data name="ClientConflictUnreadable" xml:space="preserve">
+    <value>競合インデックスエントリを読み取れませんでした。</value>
+  </data>
+  <data name="ClientConnectionFailed" xml:space="preserve">
+    <value>接続に失敗しました。</value>
+  </data>
+  <data name="ClientCredentialsNotSaved" xml:space="preserve">
+    <value>Git 操作は成功しましたが、資格情報を保存できませんでした。</value>
+  </data>
+  <data name="ClientExitCode" xml:space="preserve">
+    <value>Git が終了コード {code} で終了しました。</value>
+  </data>
+  <data name="ClientFlowFinishPending" xml:space="preserve">
+    <value>このワークツリーでは別の Git Flow 完了処理が保留中です。先にその完了処理を再開するか、完了プランを破棄してください。</value>
+  </data>
+  <data name="ClientFlowFinishStopped" xml:space="preserve">
+    <value>Git Flow の完了処理は {count, plural, other {# ステップの完了}} 後に停止しました。問題を解決してから同じ完了処理を再開してください。{reason}</value>
+  </data>
+  <data name="ClientFlowPlanInvalid" xml:space="preserve">
+    <value>保存された Git Flow 完了プランが無効です。</value>
+  </data>
+  <data name="ClientFlowPlanUnreadable" xml:space="preserve">
+    <value>保存された Git Flow 完了プランを読み取れませんでした。</value>
+  </data>
+  <data name="ClientFlowRequestInvalid" xml:space="preserve">
+    <value>保存された Git Flow 完了リクエストが無効です。</value>
+  </data>
+  <data name="ClientFlowResolveFirst" xml:space="preserve">
+    <value>この Git Flow 完了処理を再開する前に、現在の Git 操作を解決して続行するか、中止してください。</value>
+  </data>
+  <data name="ClientFlowSourceInvalid" xml:space="preserve">
+    <value>保存された Git Flow ソースコミットが無効です。</value>
+  </data>
+  <data name="ClientFlowSourceMoved" xml:space="preserve">
+    <value>完了処理の開始後に Git Flow ソースブランチが移動しました。ブランチは保持されました。</value>
+  </data>
+  <data name="ClientFlowStopped" xml:space="preserve">
+    <value>Git Flow は {count, plural, other {# ステップの完了}} 後に停止しました。{reason}</value>
+  </data>
+  <data name="ClientFlowTagMoved" xml:space="preserve">
+    <value>バージョンタグはすでに別のコミットを指しています。タグは保持されました。</value>
+  </data>
+  <data name="ClientFlowTargetInvalid" xml:space="preserve">
+    <value>保存された Git Flow ターゲットコミットが無効です。</value>
+  </data>
+  <data name="ClientFlowTargetMoved" xml:space="preserve">
+    <value>保留中のマージ外で Git Flow ターゲットブランチが移動しました。続行する前に完了プランを破棄し、新しい完了処理を確認してください。</value>
+  </data>
+  <data name="ClientFlowTopicBranchSame" xml:space="preserve">
+    <value>Git Flow トピックブランチは、メインブランチおよび開発ブランチとは異なる必要があります。</value>
+  </data>
+  <data name="ClientFlowVersionTargetInvalid" xml:space="preserve">
+    <value>保存された Git Flow バージョンターゲットが無効です。</value>
+  </data>
+  <data name="ClientFolderUnavailable" xml:space="preserve">
+    <value>この接続ではそのフォルダーを開けません。</value>
+  </data>
+  <data name="ClientFolderUnreadable" xml:space="preserve">
+    <value>Asura はそのフォルダーを読み取れませんでした。もう一度お試しください。</value>
+  </data>
+  <data name="ClientForcePushNeedsBranch" xml:space="preserve">
+    <value>強制プッシュ先のブランチを選択してください。</value>
+  </data>
+  <data name="ClientForcePushNeedsReview" xml:space="preserve">
+    <value>強制プッシュには、プッシュ先ブランチと確認済みのリモートコミットが必要です。先に最新の状態に更新してプッシュ先を確認してください。</value>
+  </data>
+  <data name="ClientHostingAccountNotSaved" xml:space="preserve">
+    <value>サインインに成功しましたが、アカウントを保存できませんでした。</value>
+  </data>
+  <data name="ClientHostingAccountUnavailable" xml:space="preserve">
+    <value>このワークスペースではこのアカウントを利用できません。</value>
+  </data>
+  <data name="ClientHostingAccountsUnreadable" xml:space="preserve">
+    <value>Asura は {store} からホスティングアカウントを読み取れませんでした。ロックが解除されていることを確認してから、もう一度お試しください。</value>
+  </data>
+  <data name="ClientHostingApiAddress" xml:space="preserve">
+    <value>資格情報、クエリ、フラグメントを含まない HTTPS API ベース URL を使用してください。</value>
+  </data>
+  <data name="ClientHostingCloneMismatch" xml:space="preserve">
+    <value>クローンアドレスは選択したホスティングアカウントに属していません。</value>
+  </data>
+  <data name="ClientHostingCredentialsInvalid" xml:space="preserve">
+    <value>保存されているアカウントの資格情報が無効です。</value>
+  </data>
+  <data name="ClientHostingHttpStatus" xml:space="preserve">
+    <value>ホスティングプロバイダーから HTTP {status} が返されました。</value>
+  </data>
+  <data name="ClientHostingListUnreadable" xml:space="preserve">
+    <value>ホスティングリポジトリの一覧を読み取れませんでした。接続と API アドレスを確認してください。</value>
+  </data>
+  <data name="ClientHostingRemoveFailed" xml:space="preserve">
+    <value>ホスティングの資格情報を削除できませんでした。</value>
+  </data>
+  <data name="ClientHostingResponseTooLarge" xml:space="preserve">
+    <value>プロバイダーの応答がリポジトリブラウザーの上限を超えています。</value>
+  </data>
+  <data name="ClientHostingSignInCanceled" xml:space="preserve">
+    <value>ホスティングへのサインインがキャンセルされました。</value>
+  </data>
+  <data name="ClientHostingSignInFailed" xml:space="preserve">
+    <value>ホスティングへのサインインに失敗しました。</value>
+  </data>
+  <data name="ClientHostingTokenRejected" xml:space="preserve">
+    <value>ホスティングプロバイダーがこのトークンを拒否しました。リポジトリの読み取り権限を確認してください。</value>
+  </data>
+  <data name="ClientHostingUnavailable" xml:space="preserve">
+    <value>この接続ではホスティングアクセスを利用できません。</value>
+  </data>
+  <data name="ClientIdentityPartlySaved" xml:space="preserve">
+    <value>{setting} を保存できませんでした。前のフィールドは保存されている可能性があります。{reason}</value>
+  </data>
+  <data name="ClientIdentityRequired" xml:space="preserve">
+    <value>名前とメールアドレスは必須です。</value>
+  </data>
+  <data name="ClientImageIndex" xml:space="preserve">
+    <value>インデックス</value>
+  </data>
+  <data name="ClientImageTooLarge" xml:space="preserve">
+    <value>画像がプレビューの上限（16 MiB）を超えています。</value>
+  </data>
+  <data name="ClientImageWorkingTree" xml:space="preserve">
+    <value>ワークツリー</value>
+  </data>
+  <data name="ClientLfsForceReviewedOnly" xml:space="preserve">
+    <value>強制解除は、確認済みのロックの解除にのみ適用されます。</value>
+  </data>
+  <data name="ClientLfsLockChanged" xml:space="preserve">
+    <value>確認済みのロックが変更されました。解除する前にロックを更新してください。</value>
+  </data>
+  <data name="ClientLfsLockOwned" xml:space="preserve">
+    <value>このロックは {owner} が所有しています。削除するには強制解除を確認してください。</value>
+  </data>
+  <data name="ClientLfsLocksInvalid" xml:space="preserve">
+    <value>Git LFS から無効なロック一覧が返されました。</value>
+  </data>
+  <data name="ClientLfsNoRemote" xml:space="preserve">
+    <value>LFS 用の Git リモートが構成されていません。オブジェクトのダウンロードやロックの管理を行う前にリモートを追加してください。</value>
+  </data>
+  <data name="ClientLfsRemoteAmbiguous" xml:space="preserve">
+    <value>LFS リモートが曖昧です。リモートを選択するか、remote.lfsdefault を構成してください。</value>
+  </data>
+  <data name="ClientLfsRemoteGone" xml:space="preserve">
+    <value>選択した LFS リモートはもう存在しません。</value>
+  </data>
+  <data name="ClientLfsReviewLock" xml:space="preserve">
+    <value>解除する前に現在のロックを選択して確認してください。</value>
+  </data>
+  <data name="ClientLfsStatusInvalid" xml:space="preserve">
+    <value>Git LFS から無効なステータス一覧が返されました。</value>
+  </data>
+  <data name="ClientLfsUnknownOwner" xml:space="preserve">
+    <value>不明な所有者</value>
+  </data>
+  <data name="ClientNotSigned" xml:space="preserve">
+    <value>未署名</value>
+  </data>
+  <data name="ClientOperationChanged" xml:space="preserve">
+    <value>Git 操作が変更されました。続行する前に更新してください。</value>
+  </data>
+  <data name="ClientOperationUnreadable" xml:space="preserve">
+    <value>Git 操作の状態を読み取れませんでした。</value>
+  </data>
+  <data name="ClientOutputTooLarge" xml:space="preserve">
+    <value>Git の出力がパネルで読み取れる量を超えました。</value>
+  </data>
+  <data name="ClientOutputUnreadable" xml:space="preserve">
+    <value>Git から Asura が読み取れない出力が返されました。更新してからもう一度お試しください。</value>
+  </data>
+  <data name="ClientPanelConnectionUnsupported" xml:space="preserve">
+    <value>Git パネルはローカル接続と SSH 接続をサポートしています。</value>
+  </data>
+  <data name="ClientPatchDiffChanged" xml:space="preserve">
+    <value>差分が変更されたか、部分的に適用できません。更新してから行をもう一度選択してください。</value>
+  </data>
+  <data name="ClientPatchNeedsCanonicalDiff" xml:space="preserve">
+    <value>部分的な操作には標準の作業差分が必要です。先に空白の変更を表示してください。</value>
+  </data>
+  <data name="ClientPatchTooLarge" xml:space="preserve">
+    <value>選択したパッチが入力の上限（1 MiB）を超えています。この変更にはファイル全体の操作を使用してください。</value>
+  </data>
+  <data name="ClientPatchWrongSide" xml:space="preserve">
+    <value>この操作は選択した側の差分には適用されません。</value>
+  </data>
+  <data name="ClientRebaseHeadChanged" xml:space="preserve">
+    <value>リベースプランを開いた後に HEAD が変更されました。適用する前にプランを開き直してください。</value>
+  </data>
+  <data name="ClientRebaseRangeChanged" xml:space="preserve">
+    <value>リベースプランを開いた後にリベース範囲が変更されました。適用する前にプランを開き直してください。</value>
+  </data>
+  <data name="ClientReflogMalformed" xml:space="preserve">
+    <value>reflog エントリの形式が不正です。</value>
+  </data>
+  <data name="ClientRepositoryConnectionUnsupported" xml:space="preserve">
+    <value>Git リポジトリにはローカル接続または SSH 接続が必要です。</value>
+  </data>
+  <data name="ClientSignInCanceled" xml:space="preserve">
+    <value>Git へのサインインがキャンセルされました。</value>
+  </data>
+  <data name="ClientSignatureExpired" xml:space="preserve">
+    <value>署名の有効期限切れ</value>
+  </data>
+  <data name="ClientSignatureInvalid" xml:space="preserve">
+    <value>無効な署名</value>
+  </data>
+  <data name="ClientSignatureUnavailable" xml:space="preserve">
+    <value>署名ステータスを利用できません</value>
+  </data>
+  <data name="ClientSignatureUntrusted" xml:space="preserve">
+    <value>署名は有効です（鍵の信頼性は不明）</value>
+  </data>
+  <data name="ClientSignatureUnverified" xml:space="preserve">
+    <value>署名を検証できませんでした</value>
+  </data>
+  <data name="ClientSignatureValid" xml:space="preserve">
+    <value>有効な署名</value>
+  </data>
+  <data name="ClientSigningKeyExpired" xml:space="preserve">
+    <value>署名鍵の有効期限切れ</value>
+  </data>
+  <data name="ClientSigningKeyRevoked" xml:space="preserve">
+    <value>署名鍵は失効済み</value>
+  </data>
+  <data name="ClientSubmoduleGone" xml:space="preserve">
+    <value>選択したパスは記録されたサブモジュールではなくなっています。</value>
+  </data>
+  <data name="ClientSubmoduleIndexInvalid" xml:space="preserve">
+    <value>Git から無効なサブモジュールインデックスエントリが返されました。</value>
+  </data>
+  <data name="ClientSubmoduleIndexTooLarge" xml:space="preserve">
+    <value>サブモジュールインデックスが出力上限を超えました。</value>
+  </data>
+  <data name="ClientSubmoduleNotInitialized" xml:space="preserve">
+    <value>サブモジュールを開いたりリビジョンを比較したりする前に、サブモジュールを初期化してください。</value>
+  </data>
+  <data name="ClientSubmoduleReplaced" xml:space="preserve">
+    <value>サブモジュールフォルダーが置き換えられたか、シンボリックリンクになっています。開く前に更新してください。</value>
+  </data>
+  <data name="ClientTaskAuthenticated" xml:space="preserve">
+    <value>Git で認証が必要な操作が完了しました。</value>
+  </data>
+  <data name="ClientTaskOneIgnorePattern" xml:space="preserve">
+    <value>無視パターンを 1 つ入力してください。</value>
+  </data>
+  <data name="ClientTaskPastePatch" xml:space="preserve">
+    <value>先にパッチを貼り付けてください。</value>
+  </data>
+  <data name="ClientTaskPatchTooLarge" xml:space="preserve">
+    <value>このパッチは入力の上限（1 MiB）を超えています。</value>
+  </data>
+  <data name="ClientTaskStatusTiming" xml:space="preserve">
+    <value>ステータス読み取り: {milliseconds} ms</value>
+  </data>
+  <data name="ClientTimedOut" xml:space="preserve">
+    <value>Git が時間内に応答しませんでした。</value>
+  </data>
+  <data name="ClientTreeEntryMalformed" xml:space="preserve">
+    <value>ツリーエントリの形式が不正です。</value>
+  </data>
+  <data name="ClientUnavailable" xml:space="preserve">
+    <value>この接続で Git を起動できませんでした。</value>
+  </data>
+  <data name="CloneAction" xml:space="preserve">
+    <value>クローン</value>
+  </data>
+  <data name="CloneChooseFolderTitle" xml:space="preserve">
+    <value>クローン先のフォルダーを選択</value>
+  </data>
+  <data name="CloneDestinationField" xml:space="preserve">
+    <value>保存先パス</value>
+  </data>
+  <data name="CloneDestinationNotEmpty" xml:space="preserve">
+    <value>このフォルダーは空ではありません。空のフォルダーまたは新しいフォルダー名を選択してください。</value>
+  </data>
+  <data name="CloneDestinationNotEmptyUseFolder" xml:space="preserve">
+    <value>このフォルダーは空ではありません。このフォルダー内の新しいフォルダーにクローンするには、{path} を使用してください。</value>
+  </data>
+  <data name="CloneFormTitle" xml:space="preserve">
+    <value>リポジトリのクローン</value>
+  </data>
+  <data name="CloneProtocolField" xml:space="preserve">
+    <value>プロトコル</value>
+  </data>
+  <data name="CommitAccessibleSummary" xml:space="preserve">
+    <value>{subject}、作成者: {author}、{date}、{sha}</value>
+  </data>
+  <data name="CommitCountInSentence" xml:space="preserve">
+    <value>{count, plural, =0 {コミットなし} other {# 件のコミット}}</value>
+  </data>
+  <data name="CommitNoSubject" xml:space="preserve">
+    <value>(件名なし)</value>
+  </data>
+  <data name="CommitSpellingTitle" xml:space="preserve">
+    <value>コミットのスペルチェック</value>
+  </data>
+  <data name="CommitSubjectGuide" xml:space="preserve">
+    <value>{length}/{guide} 文字 · 目安のみ</value>
+  </data>
+  <data name="CompareAction" xml:space="preserve">
+    <value>比較</value>
+  </data>
+  <data name="CompareFormDetail" xml:space="preserve">
+    <value>変更ビューにはベースに対するターゲットの差分が表示されます。</value>
+  </data>
+  <data name="CompareFormTitle" xml:space="preserve">
+    <value>リビジョンの比較</value>
+  </data>
+  <data name="ComparisonLabel" xml:space="preserve">
+    <value>{baseRevision} → {target} を比較中</value>
+  </data>
+  <data name="ComparisonLocalChanges" xml:space="preserve">
+    <value>ローカル変更</value>
+  </data>
+  <data name="ConflictAcceptCurrentDeletionButton" xml:space="preserve">
+    <value>現在の削除を採用</value>
+  </data>
+  <data name="ConflictAcceptIncomingDeletionButton" xml:space="preserve">
+    <value>受信側の削除を採用</value>
+  </data>
+  <data name="ConflictBaseIdentity" xml:space="preserve">
+    <value>共通祖先のファイルオブジェクト（ステージ 1）: {fileObject}</value>
+  </data>
+  <data name="ConflictBaseMissing" xml:space="preserve">
+    <value>このファイルは共通祖先に存在しませんでした。</value>
+  </data>
+  <data name="ConflictBaseName" xml:space="preserve">
+    <value>ベース</value>
+  </data>
+  <data name="ConflictBaseSegment" xml:space="preserve">
+    <value>ベース</value>
+  </data>
+  <data name="ConflictBaseTab" xml:space="preserve">
+    <value>ベース</value>
+  </data>
+  <data name="ConflictBinaryPath" xml:space="preserve">
+    <value>{path} · バイナリファイル。どちらかのバージョンを保持するか削除してください</value>
+  </data>
+  <data name="ConflictCombineCurrentAndIncomingButton" xml:space="preserve">
+    <value>現在と受信側を結合</value>
+  </data>
+  <data name="ConflictCombineTooltip" xml:space="preserve">
+    <value>結果を現在のバージョンの後に受信側のバージョンが続く内容に置き換えます</value>
+  </data>
+  <data name="ConflictCommonAncestorFileObjectName" xml:space="preserve">
+    <value>共通祖先のファイルオブジェクト</value>
+  </data>
+  <data name="ConflictCommonAncestorName" xml:space="preserve">
+    <value>共通祖先</value>
+  </data>
+  <data name="ConflictConflictVersionName" xml:space="preserve">
+    <value>競合バージョン</value>
+  </data>
+  <data name="ConflictCurrentDeleted" xml:space="preserve">
+    <value>このファイルは現在のバージョンで削除されました。</value>
+  </data>
+  <data name="ConflictCurrentIdentity" xml:space="preserve">
+    <value>リビジョン: {revision}\nファイルオブジェクト（ステージ 2）: {fileObject}</value>
+  </data>
+  <data name="ConflictCurrentName" xml:space="preserve">
+    <value>現在</value>
+  </data>
+  <data name="ConflictCurrentRebaseTip" xml:space="preserve">
+    <value>「{branch}」のリベース先ブランチ</value>
+  </data>
+  <data name="ConflictCurrentRebaseTipNoBranch" xml:space="preserve">
+    <value>チェックアウト中のブランチのリベース先ブランチ</value>
+  </data>
+  <data name="ConflictCurrentRevisionAndFileObjectName" xml:space="preserve">
+    <value>現在のリビジョンとファイルオブジェクト</value>
+  </data>
+  <data name="ConflictCurrentSegment" xml:space="preserve">
+    <value>現在</value>
+  </data>
+  <data name="ConflictCurrentTab" xml:space="preserve">
+    <value>現在</value>
+  </data>
+  <data name="ConflictCurrentTip" xml:space="preserve">
+    <value>「{branch}」上のバージョン</value>
+  </data>
+  <data name="ConflictCurrentTipNoBranch" xml:space="preserve">
+    <value>チェックアウト中のブランチ上のバージョン</value>
+  </data>
+  <data name="ConflictCurrentVersionName" xml:space="preserve">
+    <value>現在のバージョン</value>
+  </data>
+  <data name="ConflictDeleteConfirm" xml:space="preserve">
+    <value>ファイルを削除</value>
+  </data>
+  <data name="ConflictDeleteDetail" xml:space="preserve">
+    <value>ファイルはワークツリーから削除され、その削除が解決結果としてマークされます。</value>
+  </data>
+  <data name="ConflictDeleteFileButton" xml:space="preserve">
+    <value>ファイルを削除…</value>
+  </data>
+  <data name="ConflictDeleteHeading" xml:space="preserve">
+    <value>「{name}」を削除しますか？</value>
+  </data>
+  <data name="ConflictDeleteNotice" xml:space="preserve">
+    <value>両方のバージョンはリポジトリの履歴に残ります。</value>
+  </data>
+  <data name="ConflictIncomingDeleted" xml:space="preserve">
+    <value>このファイルは受信側のバージョンで削除されました。</value>
+  </data>
+  <data name="ConflictIncomingIdentity" xml:space="preserve">
+    <value>リビジョン: {revision}\nファイルオブジェクト（ステージ 3）: {fileObject}</value>
+  </data>
+  <data name="ConflictIncomingName" xml:space="preserve">
+    <value>受信側</value>
+  </data>
+  <data name="ConflictIncomingRebaseTip" xml:space="preserve">
+    <value>リプレイ中のコミット</value>
+  </data>
+  <data name="ConflictIncomingRevisionAndFileObjectName" xml:space="preserve">
+    <value>受信側のリビジョンとファイルオブジェクト</value>
+  </data>
+  <data name="ConflictIncomingSegment" xml:space="preserve">
+    <value>受信側</value>
+  </data>
+  <data name="ConflictIncomingTab" xml:space="preserve">
+    <value>受信側</value>
+  </data>
+  <data name="ConflictIncomingTip" xml:space="preserve">
+    <value>競合の相手側のバージョン</value>
+  </data>
+  <data name="ConflictIncomingVersionName" xml:space="preserve">
+    <value>受信側のバージョン</value>
+  </data>
+  <data name="ConflictKeepCurrentButton" xml:space="preserve">
+    <value>現在を保持</value>
+  </data>
+  <data name="ConflictKeepIncomingButton" xml:space="preserve">
+    <value>受信側を保持</value>
+  </data>
+  <data name="ConflictNoIncomingCommit" xml:space="preserve">
+    <value>既知の受信側コミットに関連付けられていません</value>
+  </data>
+  <data name="ConflictNotAvailable" xml:space="preserve">
+    <value>利用不可</value>
+  </data>
+  <data name="ConflictObjectAbsent" xml:space="preserve">
+    <value>なし</value>
+  </data>
+  <data name="ConflictResolveConflictTitle" xml:space="preserve">
+    <value>競合の解決</value>
+  </data>
+  <data name="ConflictResolvedFileContentName" xml:space="preserve">
+    <value>解決済みのファイル内容</value>
+  </data>
+  <data name="ConflictResultName" xml:space="preserve">
+    <value>結果</value>
+  </data>
+  <data name="ConflictResultSegment" xml:space="preserve">
+    <value>結果</value>
+  </data>
+  <data name="ConflictResultTab" xml:space="preserve">
+    <value>結果</value>
+  </data>
+  <data name="ConflictSaveAndMarkResolvedButton" xml:space="preserve">
+    <value>保存して解決済みにする</value>
+  </data>
+  <data name="ConflictTheFileAsItWasWhereTooltip" xml:space="preserve">
+    <value>両者が分岐した時点のファイル</value>
+  </data>
+  <data name="CreateBranchAction" xml:space="preserve">
+    <value>ブランチを作成</value>
+  </data>
+  <data name="CreateBranchFormDetail" xml:space="preserve">
+    <value>選択したリビジョンにブランチを作成します（チェックアウトは任意）。</value>
+  </data>
+  <data name="CreateBranchFormTitle" xml:space="preserve">
+    <value>リビジョンにブランチを作成</value>
+  </data>
+  <data name="CreateRepositoryConnectionDetail" xml:space="preserve">
+    <value>接続: {name}</value>
+  </data>
+  <data name="CredentialGitPasswordOrAccessTokenName" xml:space="preserve">
+    <value>Git パスワードまたはアクセストークン</value>
+  </data>
+  <data name="CredentialGitUsernameName" xml:space="preserve">
+    <value>Git ユーザー名</value>
+  </data>
+  <data name="CredentialPasswordEmpty" xml:space="preserve">
+    <value>パスワードまたはトークンを入力してください。</value>
+  </data>
+  <data name="CredentialPasswordLineBreak" xml:space="preserve">
+    <value>改行を含まないパスワードまたはトークンを入力してください。</value>
+  </data>
+  <data name="CredentialPasswordOrAccessTokenLabel" xml:space="preserve">
+    <value>パスワードまたはアクセストークン</value>
+  </data>
+  <data name="CredentialRejectedSubtitle" xml:space="preserve">
+    <value>{host} に保存されている資格情報が機能しませんでした。ユーザー名とパスワードまたはアクセストークンを入力して再試行してください。</value>
+  </data>
+  <data name="CredentialSignInButton" xml:space="preserve">
+    <value>サインイン</value>
+  </data>
+  <data name="CredentialSignInToGitTitle" xml:space="preserve">
+    <value>Git にサインイン</value>
+  </data>
+  <data name="CredentialSubtitle" xml:space="preserve">
+    <value>続行するには、{host} のユーザー名とパスワードまたは個人用アクセストークンを入力してください。</value>
+  </data>
+  <data name="CredentialUsernameEmpty" xml:space="preserve">
+    <value>ユーザー名を入力してください。</value>
+  </data>
+  <data name="CredentialUsernameLineBreak" xml:space="preserve">
+    <value>改行を含まないユーザー名を入力してください。</value>
+  </data>
+  <data name="CurrentRevisionField" xml:space="preserve">
+    <value>現在のリビジョン</value>
+  </data>
+  <data name="CustomCommandArgumentsField" xml:space="preserve">
+    <value>引数（1 行に 1 つ）</value>
+  </data>
+  <data name="CustomCommandDeleteAction" xml:space="preserve">
+    <value>コマンドを削除</value>
+  </data>
+  <data name="CustomCommandDeleteChoice" xml:space="preserve">
+    <value>保存済みコマンドを削除</value>
+  </data>
+  <data name="CustomCommandExecutableField" xml:space="preserve">
+    <value>実行ファイル</value>
+  </data>
+  <data name="CustomCommandField" xml:space="preserve">
+    <value>コマンド</value>
+  </data>
+  <data name="CustomCommandFormDetail" xml:space="preserve">
+    <value>接続: {name}。リポジトリ: {path}。各引数は別の行に入力します。プレースホルダー: '{repository}'、'{path}'、'{revision}'。リポジトリフォルダー内で直接実行されます。実行前に確認してください。</value>
+  </data>
+  <data name="CustomCommandFormTitle" xml:space="preserve">
+    <value>リポジトリコマンドを実行</value>
+  </data>
+  <data name="CustomCommandNewChoice" xml:space="preserve">
+    <value>新しいコマンド</value>
+  </data>
+  <data name="CustomCommandOutputTitle" xml:space="preserve">
+    <value>リポジトリコマンドの出力</value>
+  </data>
+  <data name="CustomCommandPickAction" xml:space="preserve">
+    <value>続行…</value>
+  </data>
+  <data name="CustomCommandPickDetail" xml:space="preserve">
+    <value>保存済みコマンドを選択するか、新しいコマンドを構成してください。</value>
+  </data>
+  <data name="CustomCommandPickTitle" xml:space="preserve">
+    <value>リポジトリコマンド</value>
+  </data>
+  <data name="CustomCommandRunAction" xml:space="preserve">
+    <value>実行</value>
+  </data>
+  <data name="CustomCommandRunChoice" xml:space="preserve">
+    <value>実行</value>
+  </data>
+  <data name="CustomCommandSaveAsField" xml:space="preserve">
+    <value>名前を付けて保存（任意）</value>
+  </data>
+  <data name="CustomCommandSaveChoice" xml:space="preserve">
+    <value>実行せずに保存</value>
+  </data>
+  <data name="CustomCommandWhenDoneField" xml:space="preserve">
+    <value>完了時の動作</value>
+  </data>
+  <data name="DiffAddedLineSummary" xml:space="preserve">
+    <value>追加された行 {line}: {text}</value>
+  </data>
+  <data name="DiffBinaryFileDetail" xml:space="preserve">
+    <value>この変更には行単位の比較がありません。</value>
+  </data>
+  <data name="DiffBinaryFileTitle" xml:space="preserve">
+    <value>バイナリファイル</value>
+  </data>
+  <data name="DiffContextLineSummary" xml:space="preserve">
+    <value>コンテキスト、旧行 {oldLine}、新行 {newLine}: {text}</value>
+  </data>
+  <data name="DiffDiffLinesName" xml:space="preserve">
+    <value>差分行</value>
+  </data>
+  <data name="DiffDiscardLinesConfirm" xml:space="preserve">
+    <value>選択範囲を破棄</value>
+  </data>
+  <data name="DiffDiscardLinesDetail" xml:space="preserve">
+    <value>「{name}」内の選択した編集内容は、最後にステージングまたはコミットされた内容に戻ります。</value>
+  </data>
+  <data name="DiffDiscardLinesDetailNoName" xml:space="preserve">
+    <value>このファイル内の選択した編集内容は、最後にステージングまたはコミットされた内容に戻ります。</value>
+  </data>
+  <data name="DiffDiscardLinesHeading" xml:space="preserve">
+    <value>選択した行を破棄しますか？</value>
+  </data>
+  <data name="DiffDiscardLinesNotice" xml:space="preserve">
+    <value>この操作は元に戻せません。</value>
+  </data>
+  <data name="DiffDiscardSelectionButton" xml:space="preserve">
+    <value>選択範囲を破棄…</value>
+  </data>
+  <data name="DiffFindInDiffName" xml:space="preserve">
+    <value>差分内を検索</value>
+  </data>
+  <data name="DiffFindInDiffWatermark" xml:space="preserve">
+    <value>差分内を検索</value>
+  </data>
+  <data name="DiffHighlightWordChangesMenu" xml:space="preserve">
+    <value>単語の変更を強調表示</value>
+  </data>
+  <data name="DiffHowTheComparisonIsDrawnTooltip" xml:space="preserve">
+    <value>比較の表示方法</value>
+  </data>
+  <data name="DiffHunkHeaderSummary" xml:space="preserve">
+    <value>ハンクヘッダー: {text}</value>
+  </data>
+  <data name="DiffHunkSummary" xml:space="preserve">
+    <value>ハンク {number, number}: {text}</value>
+  </data>
+  <data name="DiffIgnoreWhitespaceChangesName" xml:space="preserve">
+    <value>空白の変更を無視</value>
+  </data>
+  <data name="DiffIgnoreWhitespaceChangesTooltip" xml:space="preserve">
+    <value>空白の変更を無視</value>
+  </data>
+  <data name="DiffNextChangeName" xml:space="preserve">
+    <value>次の変更</value>
+  </data>
+  <data name="DiffNextFileName" xml:space="preserve">
+    <value>次のファイル</value>
+  </data>
+  <data name="DiffNextMatchName" xml:space="preserve">
+    <value>次の一致</value>
+  </data>
+  <data name="DiffNoDiffSelectedBody" xml:space="preserve">
+    <value>バージョンを比較する変更を選択してください。</value>
+  </data>
+  <data name="DiffNoDiffSelectedHeading" xml:space="preserve">
+    <value>差分が選択されていません</value>
+  </data>
+  <data name="DiffPreviousChangeName" xml:space="preserve">
+    <value>前の変更</value>
+  </data>
+  <data name="DiffPreviousFileName" xml:space="preserve">
+    <value>前のファイル</value>
+  </data>
+  <data name="DiffPreviousMatchName" xml:space="preserve">
+    <value>前の一致</value>
+  </data>
+  <data name="DiffReadingDiffHeading" xml:space="preserve">
+    <value>差分を読み込み中…</value>
+  </data>
+  <data name="DiffRemovedLineSummary" xml:space="preserve">
+    <value>削除された行 {line}: {text}</value>
+  </data>
+  <data name="DiffShowInvisibleCharactersMenu" xml:space="preserve">
+    <value>不可視文字を表示</value>
+  </data>
+  <data name="DiffShowWholeFileMenu" xml:space="preserve">
+    <value>ファイル全体を表示</value>
+  </data>
+  <data name="DiffSideAddedNewLine" xml:space="preserve">
+    <value>追加された新しい行 {line}: {text}</value>
+  </data>
+  <data name="DiffSideBySideComparisonName" xml:space="preserve">
+    <value>左右並べて比較</value>
+  </data>
+  <data name="DiffSideBySideComparisonTooltip" xml:space="preserve">
+    <value>左右並べて比較</value>
+  </data>
+  <data name="DiffSideBySideDiffLinesName" xml:space="preserve">
+    <value>左右並べて比較の差分行</value>
+  </data>
+  <data name="DiffSideContextNewLine" xml:space="preserve">
+    <value>コンテキスト新しい行 {line}: {text}</value>
+  </data>
+  <data name="DiffSideContextOldLine" xml:space="preserve">
+    <value>コンテキスト古い行 {line}: {text}</value>
+  </data>
+  <data name="DiffSideRemovedOldLine" xml:space="preserve">
+    <value>削除された古い行 {line}: {text}</value>
+  </data>
+  <data name="DiffStageSelectionButton" xml:space="preserve">
+    <value>選択範囲をステージング</value>
+  </data>
+  <data name="DiffTruncatedChip" xml:space="preserve">
+    <value>省略表示</value>
+  </data>
+  <data name="DiffUnstageSelectionButton" xml:space="preserve">
+    <value>選択範囲のステージングを解除</value>
+  </data>
+  <data name="DiffViewLabel" xml:space="preserve">
+    <value>表示</value>
+  </data>
+  <data name="DiffViewName" xml:space="preserve">
+    <value>表示</value>
+  </data>
+  <data name="DiffWrapLinesMenu" xml:space="preserve">
+    <value>行を折り返す</value>
+  </data>
+  <data name="DiscardChangesButton" xml:space="preserve">
+    <value>{count, plural, other {変更を破棄}}</value>
+  </data>
+  <data name="DiscardChangesDetail" xml:space="preserve">
+    <value>{count, plural, other {「{path}」（他 {more, number} 件）は最後にステージングまたはコミットされた内容に戻ります。未追跡のファイルは削除されます。}}</value>
+  </data>
+  <data name="DiscardChangesHeading" xml:space="preserve">
+    <value>{count, plural, other {# 件の変更を破棄しますか？}}</value>
+  </data>
+  <data name="DraftRestoreFailed" xml:space="preserve">
+    <value>Asura は作成中だったコミットメッセージを復元できませんでした。</value>
+  </data>
+  <data name="DraftSaveFailed" xml:space="preserve">
+    <value>コミットメッセージはこのパネルに残っていますが、Asura はコピーを保存できませんでした。パネルを閉じる前にコミットするかコピーしてください。</value>
+  </data>
+  <data name="EditRemoteTitle" xml:space="preserve">
+    <value>リモートの編集</value>
+  </data>
+  <data name="ExecutableEmpty" xml:space="preserve">
+    <value>git などのコマンド名、またはフルパスを入力してください。</value>
+  </data>
+  <data name="ExecutableHyphen" xml:space="preserve">
+    <value>コマンド名またはパスを入力してください。ハイフンで始めることはできません。</value>
+  </data>
+  <data name="ExecutableLineBreak" xml:space="preserve">
+    <value>コマンド名またはパスを 1 行で入力してください。</value>
+  </data>
+  <data name="FetchPruneOption" xml:space="preserve">
+    <value>削除されたリモートブランチを整理（prune）</value>
+  </data>
+  <data name="FileHistoryAction" xml:space="preserve">
+    <value>履歴を表示</value>
+  </data>
+  <data name="FileHistoryBinary" xml:space="preserve">
+    <value>バイナリファイルです。画像比較を使用するか、このリビジョンを保存してください。</value>
+  </data>
+  <data name="FileHistoryBlameName" xml:space="preserve">
+    <value>Blame</value>
+  </data>
+  <data name="FileHistoryBlameSegment" xml:space="preserve">
+    <value>Blame</value>
+  </data>
+  <data name="FileHistoryBlameTab" xml:space="preserve">
+    <value>Blame</value>
+  </data>
+  <data name="FileHistoryChangesName" xml:space="preserve">
+    <value>変更</value>
+  </data>
+  <data name="FileHistoryChangesSegment" xml:space="preserve">
+    <value>変更</value>
+  </data>
+  <data name="FileHistoryChangesTab" xml:space="preserve">
+    <value>変更</value>
+  </data>
+  <data name="FileHistoryCopyPatchButton" xml:space="preserve">
+    <value>パッチをコピー</value>
+  </data>
+  <data name="FileHistoryFileHistoryTitle" xml:space="preserve">
+    <value>ファイル履歴</value>
+  </data>
+  <data name="FileHistoryFileName" xml:space="preserve">
+    <value>ファイル</value>
+  </data>
+  <data name="FileHistoryFileRevisionsName" xml:space="preserve">
+    <value>ファイルのリビジョン</value>
+  </data>
+  <data name="FileHistoryFileSegment" xml:space="preserve">
+    <value>ファイル</value>
+  </data>
+  <data name="FileHistoryFileTab" xml:space="preserve">
+    <value>ファイル</value>
+  </data>
+  <data name="FileHistoryFolder" xml:space="preserve">
+    <value>フォルダーの履歴です。Git ツリーでファイルを選択すると、記録された内容や Blame を確認できます。</value>
+  </data>
+  <data name="FileHistoryFormDetail" xml:space="preserve">
+    <value>名前変更をまたいで 1 つの追跡ファイルの履歴を追跡します。</value>
+  </data>
+  <data name="FileHistoryFormTitle" xml:space="preserve">
+    <value>ファイル履歴</value>
+  </data>
+  <data name="FileHistoryHistoryOfSelectedLinesButton" xml:space="preserve">
+    <value>選択した行の履歴…</value>
+  </data>
+  <data name="FileHistoryLineAttributionName" xml:space="preserve">
+    <value>行の帰属情報</value>
+  </data>
+  <data name="FileHistoryLoadMoreRevisionsButton" xml:space="preserve">
+    <value>さらにリビジョンを読み込む</value>
+  </data>
+  <data name="FileHistoryOpenResponsibleCommitName" xml:space="preserve">
+    <value>該当のコミットを開く</value>
+  </data>
+  <data name="FileHistoryRevisionViewName" xml:space="preserve">
+    <value>リビジョンビュー</value>
+  </data>
+  <data name="FileHistorySaveRevisionButton" xml:space="preserve">
+    <value>リビジョンを保存…</value>
+  </data>
+  <data name="FileHistoryShowCommitInPanelButton" xml:space="preserve">
+    <value>パネルでコミットを表示</value>
+  </data>
+  <data name="FileHistoryStartingRevisionName" xml:space="preserve">
+    <value>ファイル履歴の開始リビジョン</value>
+  </data>
+  <data name="FileHistorySubtitle" xml:space="preserve">
+    <value>リビジョンの追跡、変更の比較、各行のコミット元の特定を行います。</value>
+  </data>
+  <data name="FilePathField" xml:space="preserve">
+    <value>ファイルパス</value>
+  </data>
+  <data name="FirstLineField" xml:space="preserve">
+    <value>最初の行</value>
+  </data>
+  <data name="FolderPickerChooseButton" xml:space="preserve">
+    <value>選択</value>
+  </data>
+  <data name="FolderSummaryCollapsed" xml:space="preserve">
+    <value>フォルダー {path}、折りたたみ</value>
+  </data>
+  <data name="FolderSummaryExpanded" xml:space="preserve">
+    <value>フォルダー {path}、展開</value>
+  </data>
+  <data name="ForcePushConfirm" xml:space="preserve">
+    <value>強制プッシュ</value>
+  </data>
+  <data name="ForcePushDetail" xml:space="preserve">
+    <value>{source} でリモートブランチが置き換えられます。{source} に含まれないリモート上のコミットはブランチから削除されます。</value>
+  </data>
+  <data name="ForcePushEllipsisAction" xml:space="preserve">
+    <value>強制プッシュ…</value>
+  </data>
+  <data name="ForcePushExpectedNotice" xml:space="preserve">
+    <value>想定されるリモートリビジョン: {sha}。そのリビジョンが変更されている場合、Git はプッシュを拒否します。</value>
+  </data>
+  <data name="ForcePushHeading" xml:space="preserve">
+    <value>「{remote}/{branch}」に強制プッシュしますか？</value>
+  </data>
+  <data name="ForcePushNeedsDestination" xml:space="preserve">
+    <value>Force with lease には、想定されるリモートリビジョンを確認するためのプッシュ先ブランチが必要です。</value>
+  </data>
+  <data name="ForcePushNewBranchNotice" xml:space="preserve">
+    <value>このブランチはまだリモートに存在しません。プッシュ前にリモート上に作成された場合、Git はプッシュを拒否します。</value>
+  </data>
+  <data name="GitFlowActionContinue" xml:space="preserve">
+    <value>続行</value>
+  </data>
+  <data name="GitFlowActionDiscardFinish" xml:space="preserve">
+    <value>完了を破棄</value>
+  </data>
+  <data name="GitFlowActionFinish" xml:space="preserve">
+    <value>完了</value>
+  </data>
+  <data name="GitFlowActionHeading" xml:space="preserve">
+    <value>{action, select, Initialize {{topic} を初期化しますか？} Start {{topic} を開始しますか？} Finish {{topic} を完了しますか？} Publish {{topic} を公開しますか？} CancelFinish {{topic} の完了処理を破棄しますか？} other {{topic} を続行しますか？}}</value>
+  </data>
+  <data name="GitFlowActionInitialize" xml:space="preserve">
+    <value>初期化</value>
+  </data>
+  <data name="GitFlowActionPublish" xml:space="preserve">
+    <value>公開</value>
+  </data>
+  <data name="GitFlowActionStart" xml:space="preserve">
+    <value>開始</value>
+  </data>
+  <data name="GitFlowBranchKindField" xml:space="preserve">
+    <value>ブランチの種類</value>
+  </data>
+  <data name="GitFlowCompletedSteps" xml:space="preserve">
+    <value>{total, plural, other {# ステップ中 {completed, number} ステップがすでに完了しています。}}</value>
+  </data>
+  <data name="GitFlowDevelopBranchField" xml:space="preserve">
+    <value>開発ブランチ</value>
+  </data>
+  <data name="GitFlowDiscardPendingHeading" xml:space="preserve">
+    <value>{kind, select, Feature {保留中の feature「{name}」の完了処理を破棄しますか？} Release {保留中の release「{name}」の完了処理を破棄しますか？} Hotfix {保留中の hotfix「{name}」の完了処理を破棄しますか？} other {保留中のブランチ「{name}」の完了処理を破棄しますか？}}</value>
+  </data>
+  <data name="GitFlowDiscardPendingNotice" xml:space="preserve">
+    <value>保存された完了プランが破棄されます。完了済みのマージとタグは残ります。実行中の Git 操作がある場合は別途中止してください。</value>
+  </data>
+  <data name="GitFlowDiscardPlanConfirm" xml:space="preserve">
+    <value>プランを破棄</value>
+  </data>
+  <data name="GitFlowFeaturePrefixField" xml:space="preserve">
+    <value>Feature プレフィックス</value>
+  </data>
+  <data name="GitFlowFormDetail" xml:space="preserve">
+    <value>完了すると、feature ブランチが develop にマージされます。release または hotfix を完了すると、main にもマージされてバージョンタグが作成されます。各ステップは失敗時に停止します。続行する前に競合を解決してください。</value>
+  </data>
+  <data name="GitFlowFormTitle" xml:space="preserve">
+    <value>{action, select, Initialize {Git Flow · 初期化} Start {Git Flow · 開始} Finish {Git Flow · 完了} Publish {Git Flow · 公開} CancelFinish {Git Flow · 完了を破棄} other {Git Flow · 続行}}</value>
+  </data>
+  <data name="GitFlowHotfixPrefixField" xml:space="preserve">
+    <value>Hotfix プレフィックス</value>
+  </data>
+  <data name="GitFlowKindFeature" xml:space="preserve">
+    <value>Feature</value>
+  </data>
+  <data name="GitFlowKindHotfix" xml:space="preserve">
+    <value>Hotfix</value>
+  </data>
+  <data name="GitFlowKindRelease" xml:space="preserve">
+    <value>Release</value>
+  </data>
+  <data name="GitFlowMainBranchField" xml:space="preserve">
+    <value>メインブランチ</value>
+  </data>
+  <data name="GitFlowNameField" xml:space="preserve">
+    <value>名前 / バージョン</value>
+  </data>
+  <data name="GitFlowPendingLabel" xml:space="preserve">
+    <value>{kind, select, Feature {Git Flow 完了処理 · Feature {name} · {completed}/{total} ステップ完了} Release {Git Flow 完了処理 · Release {name} · {completed}/{total} ステップ完了} Hotfix {Git Flow 完了処理 · Hotfix {name} · {completed}/{total} ステップ完了} other {Git Flow 完了処理 · {identifier} {name} · {completed}/{total} ステップ完了}}</value>
+  </data>
+  <data name="GitFlowPendingReadFailed" xml:space="preserve">
+    <value>Git Flow 完了処理を読み取れませんでした</value>
+  </data>
+  <data name="GitFlowPreviewNotice" xml:space="preserve">
+    <value>リポジトリ: {path}\nGit Flow は失敗時に停止します。この保存されたプランを再開する前に、進行中のマージを解決して続行してください。</value>
+  </data>
+  <data name="GitFlowReleasePrefixField" xml:space="preserve">
+    <value>Release プレフィックス</value>
+  </data>
+  <data name="GitFlowRemoteField" xml:space="preserve">
+    <value>公開先リモート</value>
+  </data>
+  <data name="GitFlowResumeFinishConfirm" xml:space="preserve">
+    <value>完了処理を再開</value>
+  </data>
+  <data name="GitFlowResumeHeading" xml:space="preserve">
+    <value>{kind, select, Feature {feature「{name}」の完了処理を再開しますか？} Release {release「{name}」の完了処理を再開しますか？} Hotfix {hotfix「{name}」の完了処理を再開しますか？} other {ブランチ「{name}」の完了処理を再開しますか？}}</value>
+  </data>
+  <data name="GitFlowReviewAction" xml:space="preserve">
+    <value>手順を確認…</value>
+  </data>
+  <data name="GitFlowReviewedSource" xml:space="preserve">
+    <value>確認済みのソース: {revision}</value>
+  </data>
+  <data name="GitFlowStepCheckOut" xml:space="preserve">
+    <value>{branch} をチェックアウト</value>
+  </data>
+  <data name="GitFlowStepCompleted" xml:space="preserve">
+    <value>完了 · {step}</value>
+  </data>
+  <data name="GitFlowStepConfigure" xml:space="preserve">
+    <value>Git Flow を構成: main {main}、development {develop}</value>
+  </data>
+  <data name="GitFlowStepCreateDevelop" xml:space="preserve">
+    <value>{develop} が存在しない場合は {main} から作成</value>
+  </data>
+  <data name="GitFlowStepCreateTopic" xml:space="preserve">
+    <value>{start} から {topic} を作成してチェックアウト</value>
+  </data>
+  <data name="GitFlowStepDeleteBranch" xml:space="preserve">
+    <value>ローカルブランチ {topic} を削除</value>
+  </data>
+  <data name="GitFlowStepMerge" xml:space="preserve">
+    <value>マージコミットを作成して {topic} を {branch} にマージ</value>
+  </data>
+  <data name="GitFlowStepPublish" xml:space="preserve">
+    <value>{topic} を {remote} にプッシュしてアップストリームを設定</value>
+  </data>
+  <data name="GitFlowStepTag" xml:space="preserve">
+    <value>完了した main マージに注釈付きタグ {name} を作成</value>
+  </data>
+  <data name="GitHostingProviderGitHub" xml:space="preserve">
+    <value>GitHub</value>
+  </data>
+  <data name="GitHostingProviderGitLab" xml:space="preserve">
+    <value>GitLab</value>
+  </data>
+  <data name="GitRebaseActionDrop" xml:space="preserve">
+    <value>ドロップ</value>
+  </data>
+  <data name="GitRebaseActionEdit" xml:space="preserve">
+    <value>編集</value>
+  </data>
+  <data name="GitRebaseActionFixup" xml:space="preserve">
+    <value>フィックスアップ</value>
+  </data>
+  <data name="GitRebaseActionPick" xml:space="preserve">
+    <value>ピック</value>
+  </data>
+  <data name="GitRebaseActionReword" xml:space="preserve">
+    <value>リワード</value>
+  </data>
+  <data name="GitRebaseActionSquash" xml:space="preserve">
+    <value>スカッシュ</value>
+  </data>
+  <data name="HistoryActionNotice" xml:space="preserve">
+    <value>この操作は現在のチェックアウト（{branch}）に適用されます。競合が発生した場合はパネルに残り、解決できるようになります。</value>
+  </data>
+  <data name="HistoryConfirmHeading" xml:space="preserve">
+    <value>{action, select, SoftReset {{count, plural, =1 {{sha} をソフトリセットしますか？} other {# 件のコミットをソフトリセットしますか？}}} MixedReset {{count, plural, =1 {{sha} をミックスリセットしますか？} other {# 件のコミットをミックスリセットしますか？}}} HardReset {{count, plural, =1 {{sha} をハードリセットしますか？} other {# 件のコミットをハードリセットしますか？}}} CherryPick {{count, plural, =1 {{sha} をチェリーピックしますか？} other {# 件のコミットをチェリーピックしますか？}}} Checkout {{count, plural, =1 {{sha} をチェックアウトしますか？} other {# 件のコミットをチェックアウトしますか？}}} other {{count, plural, =1 {{sha} をリバートしますか？} other {# 件のコミットをリバートしますか？}}}}</value>
+  </data>
+  <data name="HistoryConfirmVerb" xml:space="preserve">
+    <value>{action, select, SoftReset {ソフトリセット} MixedReset {ミックスリセット} HardReset {ハードリセット} CherryPick {チェリーピック} Checkout {チェックアウト} other {リバート}}</value>
+  </data>
+  <data name="HostingAccountRemoved" xml:space="preserve">
+    <value>Asura からアカウントを削除しました。</value>
+  </data>
+  <data name="HostingCloneRepositoryButton" xml:space="preserve">
+    <value>リポジトリをクローン…</value>
+  </data>
+  <data name="HostingCloneTitle" xml:space="preserve">
+    <value>{name} をクローン</value>
+  </data>
+  <data name="HostingEnterApiAddress" xml:space="preserve">
+    <value>プロバイダーの HTTPS API ベース URL を入力してください。</value>
+  </data>
+  <data name="HostingFilterHostingRepositoriesName" xml:space="preserve">
+    <value>ホスティングリポジトリをフィルター</value>
+  </data>
+  <data name="HostingFilterRepositoriesWatermark" xml:space="preserve">
+    <value>リポジトリをフィルター</value>
+  </data>
+  <data name="HostingHostingAccountName" xml:space="preserve">
+    <value>ホスティングアカウント</value>
+  </data>
+  <data name="HostingHostingProviderName" xml:space="preserve">
+    <value>ホスティングプロバイダー</value>
+  </data>
+  <data name="HostingHostingRepositoriesName" xml:space="preserve">
+    <value>ホスティングリポジトリ</value>
+  </data>
+  <data name="HostingLoadHint" xml:space="preserve">
+    <value>このアカウントのリポジトリを一覧表示するには「リポジトリを読み込む」を選択してください。</value>
+  </data>
+  <data name="HostingLoadMoreButton" xml:space="preserve">
+    <value>さらに読み込む</value>
+  </data>
+  <data name="HostingLoadRepositoriesButton" xml:space="preserve">
+    <value>リポジトリを読み込む</value>
+  </data>
+  <data name="HostingLoadStarredHint" xml:space="preserve">
+    <value>このアカウントのスター付きリポジトリを一覧表示するには「リポジトリを読み込む」を選択してください。</value>
+  </data>
+  <data name="HostingNoMatches" xml:space="preserve">
+    <value>「{filter}」に一致するリポジトリはありません。</value>
+  </data>
+  <data name="HostingNoRepositories" xml:space="preserve">
+    <value>このアカウントにはリポジトリがありません。</value>
+  </data>
+  <data name="HostingNoStarred" xml:space="preserve">
+    <value>このアカウントにはスター付きリポジトリがありません。</value>
+  </data>
+  <data name="HostingPrivateLabel" xml:space="preserve">
+    <value>プライベート</value>
+  </data>
+  <data name="HostingProviderAPIBaseURLName" xml:space="preserve">
+    <value>プロバイダー API ベース URL</value>
+  </data>
+  <data name="HostingRemoveAccountButton" xml:space="preserve">
+    <value>アカウントを削除…</value>
+  </data>
+  <data name="HostingRemoveAccountConfirm" xml:space="preserve">
+    <value>アカウントを削除</value>
+  </data>
+  <data name="HostingRemoveAccountDetail" xml:space="preserve">
+    <value>Asura はこの {provider} アカウントの情報を削除し、{store} からトークンを削除します。</value>
+  </data>
+  <data name="HostingRemoveAccountHeading" xml:space="preserve">
+    <value>Asura から「{username}」を削除しますか？</value>
+  </data>
+  <data name="HostingRemoveAccountNotice" xml:space="preserve">
+    <value>ホスト側のアカウントは変更されません。再度サインインすると追加し直せます。</value>
+  </data>
+  <data name="HostingRepositoriesMoreAvailable" xml:space="preserve">
+    <value>{repositories} · さらに表示可能</value>
+  </data>
+  <data name="HostingRequestCanceled" xml:space="preserve">
+    <value>リポジトリのリクエストがキャンセルされたか、タイムアウトしました。</value>
+  </data>
+  <data name="HostingSavedHostingAccountWatermark" xml:space="preserve">
+    <value>保存済みのホスティングアカウント</value>
+  </data>
+  <data name="HostingSignInButton" xml:space="preserve">
+    <value>サインイン…</value>
+  </data>
+  <data name="HostingSignInHint" xml:space="preserve">
+    <value>リポジトリを一覧表示するにはホスティングアカウントにサインインしてください。</value>
+  </data>
+  <data name="HostingStarredOnlyOption" xml:space="preserve">
+    <value>スター付きのみ</value>
+  </data>
+  <data name="HostingSubtitle" xml:space="preserve">
+    <value>アカウントのリポジトリやスター付きプロジェクトを参照します。認証情報は {store} に保存され、リクエストは接続のネットワーク経路を使用します。</value>
+  </data>
+  <data name="HostingTitle" xml:space="preserve">
+    <value>ホスティングアカウントとリポジトリ</value>
+  </data>
+  <data name="IdentityFormDetail" xml:space="preserve">
+    <value>グローバル設定を含め、現在有効な Git 設定です。リポジトリの上書き設定はこのリポジトリのみに適用されます。署名に失敗した場合でも、コミットメッセージは保持されます。</value>
+  </data>
+  <data name="IdentityFormTitle" xml:space="preserve">
+    <value>リポジトリの識別情報と署名</value>
+  </data>
+  <data name="IdentityInheritGlobal" xml:space="preserve">
+    <value>グローバル設定を継承</value>
+  </data>
+  <data name="IdentityRepositoryOverrides" xml:space="preserve">
+    <value>リポジトリの上書き設定</value>
+  </data>
+  <data name="IdentitySourceField" xml:space="preserve">
+    <value>設定元</value>
+  </data>
+  <data name="IgnoreFilesAction" xml:space="preserve">
+    <value>.gitignore に追加</value>
+  </data>
+  <data name="IgnoreFilesFormDetail" xml:space="preserve">
+    <value>このパターンを .gitignore に追記します。すでに追跡されているファイルは追跡されたままになります。</value>
+  </data>
+  <data name="IgnoreFilesFormTitle" xml:space="preserve">
+    <value>作業ファイルを無視</value>
+  </data>
+  <data name="IgnorePatternField" xml:space="preserve">
+    <value>無視パターン</value>
+  </data>
+  <data name="ImageDiffChangedPixels" xml:space="preserve">
+    <value>表示中のプレビューで変更されたピクセル（透明度を含む）</value>
+  </data>
+  <data name="ImageDiffComparing" xml:space="preserve">
+    <value>プレビューのピクセルを比較中…</value>
+  </data>
+  <data name="ImageDiffComparisonUnavailable" xml:space="preserve">
+    <value>ピクセル比較には、画像サイズが一致し、かつ 400 万ピクセル以下である必要があります。</value>
+  </data>
+  <data name="ImageDiffDescription" xml:space="preserve">
+    <value>{width} × {height}、{bytes, plural, other {# バイト}} · {format}</value>
+  </data>
+  <data name="ImageDiffDownloadLFSObjectsButton" xml:space="preserve">
+    <value>LFS オブジェクトをダウンロード</value>
+  </data>
+  <data name="ImageDiffFormatFallback" xml:space="preserve">
+    <value>画像</value>
+  </data>
+  <data name="ImageDiffImageComparisonModeName" xml:space="preserve">
+    <value>画像比較モード</value>
+  </data>
+  <data name="ImageDiffImageOverlayOpacityName" xml:space="preserve">
+    <value>画像オーバーレイの不透明度</value>
+  </data>
+  <data name="ImageDiffImageZoomName" xml:space="preserve">
+    <value>画像の拡大率</value>
+  </data>
+  <data name="ImageDiffInfo" xml:space="preserve">
+    <value>変更前: {before} · 変更後: {after}</value>
+  </data>
+  <data name="ImageDiffLfsPointer" xml:space="preserve">
+    <value>Git LFS 内、未ダウンロード</value>
+  </data>
+  <data name="ImageDiffModeOnionSkin" xml:space="preserve">
+    <value>オニオンスキン</value>
+  </data>
+  <data name="ImageDiffModePixelDifference" xml:space="preserve">
+    <value>ピクセル差分</value>
+  </data>
+  <data name="ImageDiffModeSideBySide" xml:space="preserve">
+    <value>並べて比較</value>
+  </data>
+  <data name="ImageDiffModeSwipe" xml:space="preserve">
+    <value>スワイプ</value>
+  </data>
+  <data name="ImageDiffNoPreview" xml:space="preserve">
+    <value>大きすぎてプレビューできないか、非対応の画像形式です</value>
+  </data>
+  <data name="ImageDiffNone" xml:space="preserve">
+    <value>なし</value>
+  </data>
+  <data name="ImageDiffUnreadable" xml:space="preserve">
+    <value>このファイルは画像として表示できません。Git LFS に保存されている場合は、「ツール › Git LFS › チェックアウトオブジェクトをダウンロード」からダウンロードしてください。</value>
+  </data>
+  <data name="IncomingRevisionField" xml:space="preserve">
+    <value>取り込むリビジョン</value>
+  </data>
+  <data name="InitAction" xml:space="preserve">
+    <value>初期化</value>
+  </data>
+  <data name="InitChooseFolderTitle" xml:space="preserve">
+    <value>初期化するフォルダーを選択</value>
+  </data>
+  <data name="InitFormTitle" xml:space="preserve">
+    <value>リポジトリを初期化</value>
+  </data>
+  <data name="InitialBranchField" xml:space="preserve">
+    <value>初期ブランチ</value>
+  </data>
+  <data name="IssueActionNotStarted" xml:space="preserve">
+    <value>Git 操作が開始されませんでした</value>
+  </data>
+  <data name="IssueBrowseRepositories" xml:space="preserve">
+    <value>リポジトリを参照できませんでした</value>
+  </data>
+  <data name="IssueChooseLines" xml:space="preserve">
+    <value>行を選択してください</value>
+  </data>
+  <data name="IssueCloneCredentialsNotSaved" xml:space="preserve">
+    <value>リポジトリはクローンできましたが、認証情報を保存できませんでした</value>
+  </data>
+  <data name="IssueCloneRepository" xml:space="preserve">
+    <value>リポジトリをクローンできませんでした</value>
+  </data>
+  <data name="IssueCommitSavedPushFailed" xml:space="preserve">
+    <value>コミットは保存されましたが、プッシュに失敗しました</value>
+  </data>
+  <data name="IssueCompareRevisions" xml:space="preserve">
+    <value>リビジョンを比較できませんでした</value>
+  </data>
+  <data name="IssueCreateRepository" xml:space="preserve">
+    <value>リポジトリを作成できませんでした</value>
+  </data>
+  <data name="IssueDraftStorage" xml:space="preserve">
+    <value>下書きストレージを利用できません</value>
+  </data>
+  <data name="IssueExportStash" xml:space="preserve">
+    <value>スタッシュをエクスポートできませんでした</value>
+  </data>
+  <data name="IssueFindCommit" xml:space="preserve">
+    <value>コミットが見つかりませんでした</value>
+  </data>
+  <data name="IssueGitUnavailable" xml:space="preserve">
+    <value>Git を利用できません</value>
+  </data>
+  <data name="IssueInitializeRepository" xml:space="preserve">
+    <value>リポジトリを初期化できませんでした</value>
+  </data>
+  <data name="IssueInspectStash" xml:space="preserve">
+    <value>スタッシュを検査できませんでした</value>
+  </data>
+  <data name="IssueOpenRepository" xml:space="preserve">
+    <value>リポジトリを開けませんでした</value>
+  </data>
+  <data name="IssueOperationCanceled" xml:space="preserve">
+    <value>Git 操作がキャンセルされました</value>
+  </data>
+  <data name="IssueOperationCanceledDetail" xml:space="preserve">
+    <value>操作がキャンセルされました。リポジトリは更新済みです。再試行する前に状態を確認してください。</value>
+  </data>
+  <data name="IssueOperationFailed" xml:space="preserve">
+    <value>Git 操作に失敗しました</value>
+  </data>
+  <data name="IssuePatchIncomplete" xml:space="preserve">
+    <value>パッチが不完全です</value>
+  </data>
+  <data name="IssuePlanRebase" xml:space="preserve">
+    <value>リベースを計画できませんでした</value>
+  </data>
+  <data name="IssuePrepareRebase" xml:space="preserve">
+    <value>リベースを準備できません</value>
+  </data>
+  <data name="IssueReadCommit" xml:space="preserve">
+    <value>コミットを読み取れませんでした</value>
+  </data>
+  <data name="IssueReadConflict" xml:space="preserve">
+    <value>競合を読み取れませんでした</value>
+  </data>
+  <data name="IssueReadDiff" xml:space="preserve">
+    <value>差分を読み取れませんでした</value>
+  </data>
+  <data name="IssueReadFile" xml:space="preserve">
+    <value>ファイルを読み取れませんでした</value>
+  </data>
+  <data name="IssueReadGitFlowSettings" xml:space="preserve">
+    <value>Git Flow 設定を読み取れませんでした</value>
+  </data>
+  <data name="IssueReadHistory" xml:space="preserve">
+    <value>履歴を読み取れませんでした</value>
+  </data>
+  <data name="IssueReadIdentity" xml:space="preserve">
+    <value>Git 識別情報を読み取れませんでした</value>
+  </data>
+  <data name="IssueReadOperationState" xml:space="preserve">
+    <value>操作状態を読み取れませんでした</value>
+  </data>
+  <data name="IssueReadPatch" xml:space="preserve">
+    <value>パッチを読み取れませんでした</value>
+  </data>
+  <data name="IssueReadRebaseHead" xml:space="preserve">
+    <value>リベース HEAD を読み取れませんでした</value>
+  </data>
+  <data name="IssueReadRebaseMessage" xml:space="preserve">
+    <value>リベースのコミットメッセージを読み取れませんでした</value>
+  </data>
+  <data name="IssueReadRebaseRange" xml:space="preserve">
+    <value>リベース範囲を読み取れませんでした</value>
+  </data>
+  <data name="IssueReadReflog" xml:space="preserve">
+    <value>reflog を読み取れませんでした</value>
+  </data>
+  <data name="IssueReadStagedChanges" xml:space="preserve">
+    <value>ステージ済みの変更を読み取れませんでした</value>
+  </data>
+  <data name="IssueReadStatistics" xml:space="preserve">
+    <value>統計情報を読み取れませんでした</value>
+  </data>
+  <data name="IssueReadTree" xml:space="preserve">
+    <value>ツリーを読み取れませんでした</value>
+  </data>
+  <data name="IssueRecentRepositories" xml:space="preserve">
+    <value>最近使用したリポジトリを利用できません</value>
+  </data>
+  <data name="IssueRepositoryCreationCanceled" xml:space="preserve">
+    <value>リポジトリの作成がキャンセルされました</value>
+  </data>
+  <data name="IssueSearchHistory" xml:space="preserve">
+    <value>履歴を検索できませんでした</value>
+  </data>
+  <data name="IssueStagedDiffTooLarge" xml:space="preserve">
+    <value>ステージ済みの差分が大きすぎます</value>
+  </data>
+  <data name="IssueStashNoNewFiles" xml:space="preserve">
+    <value>このスタッシュには新規ファイルのリビジョンがありません</value>
+  </data>
+  <data name="IssueTrustRepository" xml:space="preserve">
+    <value>リポジトリを信頼できませんでした</value>
+  </data>
+  <data name="LastLineField" xml:space="preserve">
+    <value>最終行</value>
+  </data>
+  <data name="LfsChangedFilesSegment" xml:space="preserve">
+    <value>変更されたファイル</value>
+  </data>
+  <data name="LfsChangedLFSFilesName" xml:space="preserve">
+    <value>変更された LFS ファイル</value>
+  </data>
+  <data name="LfsChangedLFSFilesTab" xml:space="preserve">
+    <value>変更された LFS ファイル</value>
+  </data>
+  <data name="LfsEnterPath" xml:space="preserve">
+    <value>ロックするファイルパスを入力してください。</value>
+  </data>
+  <data name="LfsFilePathToLockName" xml:space="preserve">
+    <value>ロックするファイルパス</value>
+  </data>
+  <data name="LfsFilePathToLockWatermark" xml:space="preserve">
+    <value>ロックするファイルパス</value>
+  </data>
+  <data name="LfsForceUnlockConfirm" xml:space="preserve">
+    <value>強制ロック解除</value>
+  </data>
+  <data name="LfsForceUnlockDetail" xml:space="preserve">
+    <value>所有者: {owner}
+ロック ID: {id}
+リモート: {remote}</value>
+  </data>
+  <data name="LfsForceUnlockHeading" xml:space="preserve">
+    <value>「{path}」のロックを強制解除しますか？</value>
+  </data>
+  <data name="LfsForceUnlockNotice" xml:space="preserve">
+    <value>他のアカウントが所有している場合でもロックを解除します。そのユーザーのファイル上の作業は保護されなくなります。</value>
+  </data>
+  <data name="LfsForceUnlockSelectedButton" xml:space="preserve">
+    <value>選択項目のロックを強制解除…</value>
+  </data>
+  <data name="LfsLFSRemoteName" xml:space="preserve">
+    <value>LFS リモート</value>
+  </data>
+  <data name="LfsLFSStatusAndPendingUploadsName" xml:space="preserve">
+    <value>LFS ステータスと保留中のアップロード</value>
+  </data>
+  <data name="LfsLFSViewName" xml:space="preserve">
+    <value>LFS ビュー</value>
+  </data>
+  <data name="LfsLockChangeFailed" xml:space="preserve">
+    <value>ロックを変更できませんでした。更新してからもう一度お試しください。</value>
+  </data>
+  <data name="LfsLockFileButton" xml:space="preserve">
+    <value>ファイルをロック</value>
+  </data>
+  <data name="LfsLockIdTooltip" xml:space="preserve">
+    <value>ロック ID {id}</value>
+  </data>
+  <data name="LfsLockOther" xml:space="preserve">
+    <value>他のアカウントのロック</value>
+  </data>
+  <data name="LfsLockOwnerUnknown" xml:space="preserve">
+    <value>所有者不明</value>
+  </data>
+  <data name="LfsLockYours" xml:space="preserve">
+    <value>自分のロック</value>
+  </data>
+  <data name="LfsLocksName" xml:space="preserve">
+    <value>ロック</value>
+  </data>
+  <data name="LfsLocksSegment" xml:space="preserve">
+    <value>ロック</value>
+  </data>
+  <data name="LfsLocksTab" xml:space="preserve">
+    <value>ロック</value>
+  </data>
+  <data name="LfsNoLocks" xml:space="preserve">
+    <value>このリモートにロックはありません。</value>
+  </data>
+  <data name="LfsPendingUploadsAndSummaryName" xml:space="preserve">
+    <value>保留中のアップロードと概要</value>
+  </data>
+  <data name="LfsPendingUploadsAndSummaryTab" xml:space="preserve">
+    <value>保留中のアップロードと概要</value>
+  </data>
+  <data name="LfsSubtitle" xml:space="preserve">
+    <value>ロックはリモートと照合されます。ロック解除できるのは、自分のアカウントが所有するファイルのみです。</value>
+  </data>
+  <data name="LfsSummarySegment" xml:space="preserve">
+    <value>概要</value>
+  </data>
+  <data name="LfsTitle" xml:space="preserve">
+    <value>Git LFS</value>
+  </data>
+  <data name="LfsUnlockSelectedButton" xml:space="preserve">
+    <value>選択項目のロックを解除</value>
+  </data>
+  <data name="LfsVerifiedLFSLocksName" xml:space="preserve">
+    <value>確認済みの LFS ロック</value>
+  </data>
+  <data name="LineHistoryFormDetail" xml:space="preserve">
+    <value>選択したリビジョンから {path} のこれらの行を追跡します。</value>
+  </data>
+  <data name="LineHistoryFormTitle" xml:space="preserve">
+    <value>行履歴</value>
+  </data>
+  <data name="LineNumberTooSmall" xml:space="preserve">
+    <value>1 以上の行番号を入力してください。</value>
+  </data>
+  <data name="LineRangePathEmpty" xml:space="preserve">
+    <value>リポジトリ内のファイルのパスを入力してください。</value>
+  </data>
+  <data name="LineRangePathOutside" xml:space="preserve">
+    <value>src/app.cs のように、リポジトリ内のファイルパスを入力してください。</value>
+  </data>
+  <data name="LineRangeReversed" xml:space="preserve">
+    <value>最初の行以降の最終行を入力してください。</value>
+  </data>
+  <data name="LinesNotSelectedDetail" xml:space="preserve">
+    <value>先に変更された行またはハンクヘッダーを選択してください。</value>
+  </data>
+  <data name="LocalBranchField" xml:space="preserve">
+    <value>ローカルブランチ</value>
+  </data>
+  <data name="LocalConnectionName" xml:space="preserve">
+    <value>ローカル</value>
+  </data>
+  <data name="MainlineAction" xml:space="preserve">
+    <value>親を使用</value>
+  </data>
+  <data name="MainlineField" xml:space="preserve">
+    <value>メインラインの親</value>
+  </data>
+  <data name="MainlineFormDetail" xml:space="preserve">
+    <value>変更は、選択した各マージコミットのこの親に対して計算されます。親 1 はマージを受け入れたブランチをたどります。選択したコミットは 1 つの連続した処理として実行され、競合が発生すると停止します。</value>
+  </data>
+  <data name="MainlineFormTitle" xml:space="preserve">
+    <value>マージの親を選択</value>
+  </data>
+  <data name="MainlineRootCommitDetail" xml:space="preserve">
+    <value>ルートコミットとマージコミットではメインラインの選択を共有できません。ルートコミットは個別に適用してください。</value>
+  </data>
+  <data name="MainlineRootCommitTitle" xml:space="preserve">
+    <value>別のコミットシーケンスを選択してください</value>
+  </data>
+  <data name="MergeAction" xml:space="preserve">
+    <value>マージ</value>
+  </data>
+  <data name="MergeBranchField" xml:space="preserve">
+    <value>マージするブランチ</value>
+  </data>
+  <data name="MergeFormDetail" xml:space="preserve">
+    <value>現在のブランチにマージし、作業ツリーを書き換えます。競合したファイルは、解決してコミットするまで競合状態のままになります。</value>
+  </data>
+  <data name="MergeFormTitle" xml:space="preserve">
+    <value>「{branch}」にマージ</value>
+  </data>
+  <data name="MessageField" xml:space="preserve">
+    <value>メッセージ</value>
+  </data>
+  <data name="NetworkAction" xml:space="preserve">
+    <value>{action, select, Fetch {フェッチ} Pull {プル} other {プッシュ}}</value>
+  </data>
+  <data name="NetworkFormDetail" xml:space="preserve">
+    <value>リポジトリ: {path}。続行する前に転送元と転送先を確認してください。</value>
+  </data>
+  <data name="NetworkIncludeTagsOption" xml:space="preserve">
+    <value>タグを含める</value>
+  </data>
+  <data name="NewBranchDescription" xml:space="preserve">
+    <value>HEAD の位置にブランチを作成してチェックアウトします。ブランチ名は Git によって検証されます。</value>
+  </data>
+  <data name="NewBranchNameField" xml:space="preserve">
+    <value>新しいブランチ名（任意）</value>
+  </data>
+  <data name="NewBranchTitle" xml:space="preserve">
+    <value>新しいブランチ</value>
+  </data>
+  <data name="NoLinkedWorktreesDetail" xml:space="preserve">
+    <value>このリポジトリにはメインのワークツリーのみがあり、Git ではロックや削除ができません。先にワークツリーを追加してください。</value>
+  </data>
+  <data name="NoLinkedWorktreesTitle" xml:space="preserve">
+    <value>リンクされたワークツリーがありません</value>
+  </data>
+  <data name="OpenContextFileMissing" xml:space="preserve">
+    <value>選択したファイルは現在の作業ツリーに存在しません。</value>
+  </data>
+  <data name="OpenContextNoRepository" xml:space="preserve">
+    <value>ファイルやターミナルを開く前に Git リポジトリを開いてください。</value>
+  </data>
+  <data name="OpenRepositoryPickerTitle" xml:space="preserve">
+    <value>リポジトリを開く</value>
+  </data>
+  <data name="OperationInProgress" xml:space="preserve">
+    <value>{kind, select, Normal {Normal 進行中 · {files}} Merge {Merge 進行中 · {files}} Rebase {Rebase 進行中 · {files}} CherryPick {CherryPick 進行中 · {files}} Revert {Revert 進行中 · {files}} other {Bisect 進行中 · {files}}}</value>
+  </data>
+  <data name="OutputGitOperationOutputName" xml:space="preserve">
+    <value>Git 操作の出力</value>
+  </data>
+  <data name="OutputSaveButton" xml:space="preserve">
+    <value>保存…</value>
+  </data>
+  <data name="OutputSavePickerTitle" xml:space="preserve">
+    <value>Git 出力を保存</value>
+  </data>
+  <data name="PanelAbortButton" xml:space="preserve">
+    <value>中止…</value>
+  </data>
+  <data name="PanelAccountsAndRepositoriesButton" xml:space="preserve">
+    <value>アカウントとリポジトリ…</value>
+  </data>
+  <data name="PanelAccountsAndRepositoriesMenu" xml:space="preserve">
+    <value>アカウントとリポジトリ…</value>
+  </data>
+  <data name="PanelActivityLogMenu" xml:space="preserve">
+    <value>アクティビティログ…</value>
+  </data>
+  <data name="PanelAddIgnorePatternMenu" xml:space="preserve">
+    <value>無視パターンを追加…</value>
+  </data>
+  <data name="PanelAddRemoteName" xml:space="preserve">
+    <value>リモートを追加</value>
+  </data>
+  <data name="PanelAddRemoteTooltip" xml:space="preserve">
+    <value>リモートを追加…</value>
+  </data>
+  <data name="PanelAddSubmoduleMenu" xml:space="preserve">
+    <value>サブモジュールを追加…</value>
+  </data>
+  <data name="PanelAddWorktreeMenu" xml:space="preserve">
+    <value>ワークツリーを追加…</value>
+  </data>
+  <data name="PanelAllCommitsLabel" xml:space="preserve">
+    <value>すべてのコミット</value>
+  </data>
+  <data name="PanelAllCommitsName" xml:space="preserve">
+    <value>すべてのコミット</value>
+  </data>
+  <data name="PanelAllCommitsSegment" xml:space="preserve">
+    <value>すべてのコミット</value>
+  </data>
+  <data name="PanelAmendOption" xml:space="preserve">
+    <value>直前のコミットを修正</value>
+  </data>
+  <data name="PanelApplyPatchMenu" xml:space="preserve">
+    <value>パッチを適用…</value>
+  </data>
+  <data name="PanelAuthorLabel" xml:space="preserve">
+    <value>作成者</value>
+  </data>
+  <data name="PanelBadButton" xml:space="preserve">
+    <value>不良</value>
+  </data>
+  <data name="PanelBinaryFileDetail" xml:space="preserve">
+    <value>このファイルにはテキストプレビューがありません。</value>
+  </data>
+  <data name="PanelBinaryFileTitle" xml:space="preserve">
+    <value>バイナリファイル</value>
+  </data>
+  <data name="PanelBranchLabel" xml:space="preserve">
+    <value>ブランチ</value>
+  </data>
+  <data name="PanelBranchMenuTooltip" xml:space="preserve">
+    <value>ブランチ、履歴、ワークツリーのコマンド</value>
+  </data>
+  <data name="PanelBranchName" xml:space="preserve">
+    <value>ブランチ</value>
+  </data>
+  <data name="PanelBranchesLabel" xml:space="preserve">
+    <value>ブランチ</value>
+  </data>
+  <data name="PanelBranchesName" xml:space="preserve">
+    <value>ブランチ</value>
+  </data>
+  <data name="PanelCancelOperationButton" xml:space="preserve">
+    <value>操作をキャンセル</value>
+  </data>
+  <data name="PanelChangesSegment" xml:space="preserve">
+    <value>変更</value>
+  </data>
+  <data name="PanelChooseRepositoryFolderName" xml:space="preserve">
+    <value>リポジトリフォルダーを選択</value>
+  </data>
+  <data name="PanelCloneButton" xml:space="preserve">
+    <value>クローン…</value>
+  </data>
+  <data name="PanelCloseGitPanelCloseName" xml:space="preserve">
+    <value>Git パネルを閉じる</value>
+  </data>
+  <data name="PanelCommitButton" xml:space="preserve">
+    <value>コミット</value>
+  </data>
+  <data name="PanelCommitChangesName" xml:space="preserve">
+    <value>変更をコミット</value>
+  </data>
+  <data name="PanelCommitDescriptionName" xml:space="preserve">
+    <value>コミットの説明</value>
+  </data>
+  <data name="PanelCommitDetailViewName" xml:space="preserve">
+    <value>コミット詳細ビュー</value>
+  </data>
+  <data name="PanelCommitFileTreeName" xml:space="preserve">
+    <value>コミットファイルツリー</value>
+  </data>
+  <data name="PanelCommitHistoryName" xml:space="preserve">
+    <value>コミット履歴</value>
+  </data>
+  <data name="PanelCommitSegment" xml:space="preserve">
+    <value>コミット</value>
+  </data>
+  <data name="PanelCommitSignatureMenu" xml:space="preserve">
+    <value>コミット署名…</value>
+  </data>
+  <data name="PanelCommitSubjectName" xml:space="preserve">
+    <value>コミット件名</value>
+  </data>
+  <data name="PanelCommitSubjectWatermark" xml:space="preserve">
+    <value>コミット件名</value>
+  </data>
+  <data name="PanelCompareRevisionsMenu" xml:space="preserve">
+    <value>リビジョンを比較…</value>
+  </data>
+  <data name="PanelCopySelectedPatchMenu" xml:space="preserve">
+    <value>選択したパッチをコピー</value>
+  </data>
+  <data name="PanelCreateTagName" xml:space="preserve">
+    <value>タグを作成</value>
+  </data>
+  <data name="PanelCreateTagTooltip" xml:space="preserve">
+    <value>タグを作成…</value>
+  </data>
+  <data name="PanelCurrentBranchTooltip" xml:space="preserve">
+    <value>現在のブランチ</value>
+  </data>
+  <data name="PanelDescriptionOptionalWatermark" xml:space="preserve">
+    <value>説明（任意）</value>
+  </data>
+  <data name="PanelDiffToolMenu" xml:space="preserve">
+    <value>差分ツール…</value>
+  </data>
+  <data name="PanelDiffToolTooltip" xml:space="preserve">
+    <value>設定された差分ツールで選択項目を比較</value>
+  </data>
+  <data name="PanelDiscardPendingFinishMenu" xml:space="preserve">
+    <value>保留中の完了処理を破棄…</value>
+  </data>
+  <data name="PanelDiscardPendingPlanButton" xml:space="preserve">
+    <value>保留中のプランを破棄…</value>
+  </data>
+  <data name="PanelDiscardSelectedChangesName" xml:space="preserve">
+    <value>選択した変更を破棄</value>
+  </data>
+  <data name="PanelDiscardSelectedChangesTooltip" xml:space="preserve">
+    <value>選択した変更を破棄</value>
+  </data>
+  <data name="PanelDownloadCheckoutObjectsMenu" xml:space="preserve">
+    <value>チェックアウトオブジェクトをダウンロード</value>
+  </data>
+  <data name="PanelExpandFolderName" xml:space="preserve">
+    <value>フォルダーを展開</value>
+  </data>
+  <data name="PanelExportPatchMenu" xml:space="preserve">
+    <value>パッチをエクスポート…</value>
+  </data>
+  <data name="PanelFetchMenu" xml:space="preserve">
+    <value>フェッチ…</value>
+  </data>
+  <data name="PanelFetchObjectsMenu" xml:space="preserve">
+    <value>オブジェクトをフェッチ</value>
+  </data>
+  <data name="PanelFileHistoryAndBlameMenu" xml:space="preserve">
+    <value>ファイル履歴と Blame…</value>
+  </data>
+  <data name="PanelFileTreeSegment" xml:space="preserve">
+    <value>ファイルツリー</value>
+  </data>
+  <data name="PanelFilesMenu" xml:space="preserve">
+    <value>ファイル</value>
+  </data>
+  <data name="PanelFilterBranchesAndTagsName" xml:space="preserve">
+    <value>ブランチとタグをフィルター</value>
+  </data>
+  <data name="PanelFilterBranchesAndTagsWatermark" xml:space="preserve">
+    <value>ブランチとタグをフィルター</value>
+  </data>
+  <data name="PanelFinishMenu" xml:space="preserve">
+    <value>完了…</value>
+  </data>
+  <data name="PanelFooterConnection" xml:space="preserve">
+    <value>接続 · {name}</value>
+  </data>
+  <data name="PanelFooterGitUser" xml:space="preserve">
+    <value>· Git 実行ユーザー: {user}</value>
+  </data>
+  <data name="PanelGitFlowMenu" xml:space="preserve">
+    <value>Git Flow</value>
+  </data>
+  <data name="PanelGitLFSMenu" xml:space="preserve">
+    <value>Git LFS</value>
+  </data>
+  <data name="PanelGitPanelName" xml:space="preserve">
+    <value>Git パネル</value>
+  </data>
+  <data name="PanelGitSettingsMenu" xml:space="preserve">
+    <value>Git 設定…</value>
+  </data>
+  <data name="PanelGitSettingsTooltip" xml:space="preserve">
+    <value>すべての Git パネルで共有される Git 設定</value>
+  </data>
+  <data name="PanelGoodButton" xml:space="preserve">
+    <value>正常</value>
+  </data>
+  <data name="PanelInitializeButton" xml:space="preserve">
+    <value>初期化…</value>
+  </data>
+  <data name="PanelInitializeMenu" xml:space="preserve">
+    <value>初期化…</value>
+  </data>
+  <data name="PanelInitializeSubmodulesMenu" xml:space="preserve">
+    <value>サブモジュールを初期化…</value>
+  </data>
+  <data name="PanelInteractiveRebaseMenu" xml:space="preserve">
+    <value>インタラクティブリベース…</value>
+  </data>
+  <data name="PanelInvestigateMenu" xml:space="preserve">
+    <value>調査</value>
+  </data>
+  <data name="PanelLineHistoryMenu" xml:space="preserve">
+    <value>行履歴…</value>
+  </data>
+  <data name="PanelLoadMoreCommitsButton" xml:space="preserve">
+    <value>さらにコミットを読み込む</value>
+  </data>
+  <data name="PanelLocalChangesLabel" xml:space="preserve">
+    <value>ローカルの変更</value>
+  </data>
+  <data name="PanelLocalChangesName" xml:space="preserve">
+    <value>ローカルの変更</value>
+  </data>
+  <data name="PanelLocalChangesSegment" xml:space="preserve">
+    <value>ローカルの変更</value>
+  </data>
+  <data name="PanelLockFileMenu" xml:space="preserve">
+    <value>ファイルをロック…</value>
+  </data>
+  <data name="PanelLockWorktreeMenu" xml:space="preserve">
+    <value>ワークツリーをロック…</value>
+  </data>
+  <data name="PanelMeasureStatusReadTimeMenu" xml:space="preserve">
+    <value>ステータス読み取り時間を計測…</value>
+  </data>
+  <data name="PanelMergeToolMenu" xml:space="preserve">
+    <value>マージツール…</value>
+  </data>
+  <data name="PanelMergeToolTooltip" xml:space="preserve">
+    <value>設定されたマージツールで選択した競合を解決</value>
+  </data>
+  <data name="PanelNewBranchAtRevisionMenu" xml:space="preserve">
+    <value>リビジョンに新しいブランチを作成…</value>
+  </data>
+  <data name="PanelNextConflictName" xml:space="preserve">
+    <value>次の競合</value>
+  </data>
+  <data name="PanelNextConflictTooltip" xml:space="preserve">
+    <value>次の競合</value>
+  </data>
+  <data name="PanelNoFileSelectedBody" xml:space="preserve">
+    <value>このコミットでの内容を表示するファイルを選択してください。</value>
+  </data>
+  <data name="PanelNoFileSelectedHeading" xml:space="preserve">
+    <value>ファイルが選択されていません</value>
+  </data>
+  <data name="PanelOpenARecentlyUsedRepositoryTooltip" xml:space="preserve">
+    <value>最近使用したリポジトリを開く</value>
+  </data>
+  <data name="PanelOpenARepositoryLabel" xml:space="preserve">
+    <value>リポジトリを開く</value>
+  </data>
+  <data name="PanelOpenCurrentBranchOnHostMenu" xml:space="preserve">
+    <value>現在のブランチをホストで開く</value>
+  </data>
+  <data name="PanelOpenInMenu" xml:space="preserve">
+    <value>次で開く</value>
+  </data>
+  <data name="PanelOpenNotificationsMenu" xml:space="preserve">
+    <value>通知を開く</value>
+  </data>
+  <data name="PanelOpenPullRequestMenu" xml:space="preserve">
+    <value>プルリクエストを開く…</value>
+  </data>
+  <data name="PanelOpenRecentLabel" xml:space="preserve">
+    <value>最近使った項目を開く</value>
+  </data>
+  <data name="PanelOpenRecentName" xml:space="preserve">
+    <value>最近使った項目を開く</value>
+  </data>
+  <data name="PanelOpenRepositoryButton" xml:space="preserve">
+    <value>リポジトリを開く</value>
+  </data>
+  <data name="PanelOpenRepositoryDescription" xml:space="preserve">
+    <value>この接続上のリポジトリフォルダーを選択してください。Asura はそこにインストールされている Git を使用します。</value>
+  </data>
+  <data name="PanelOpenRepositoryOnHostMenu" xml:space="preserve">
+    <value>リポジトリをホストで開く</value>
+  </data>
+  <data name="PanelOpenSelectedCommitOnHostMenu" xml:space="preserve">
+    <value>選択したコミットをホストで開く</value>
+  </data>
+  <data name="PanelParentsLabel" xml:space="preserve">
+    <value>親コミット</value>
+  </data>
+  <data name="PanelPatchesMenu" xml:space="preserve">
+    <value>パッチ</value>
+  </data>
+  <data name="PanelPreviewMergeConflictsMenu" xml:space="preserve">
+    <value>マージの競合をプレビュー…</value>
+  </data>
+  <data name="PanelPreviousConflictName" xml:space="preserve">
+    <value>前の競合</value>
+  </data>
+  <data name="PanelPreviousConflictTooltip" xml:space="preserve">
+    <value>前の競合</value>
+  </data>
+  <data name="PanelPruneStaleRemoteBranchesMenu" xml:space="preserve">
+    <value>古いリモートブランチを整理…</value>
+  </data>
+  <data name="PanelPublishMenu" xml:space="preserve">
+    <value>公開…</value>
+  </data>
+  <data name="PanelPullMenu" xml:space="preserve">
+    <value>プル…</value>
+  </data>
+  <data name="PanelPullName" xml:space="preserve">
+    <value>プル</value>
+  </data>
+  <data name="PanelPullThenPushName" xml:space="preserve">
+    <value>プルしてからプッシュ</value>
+  </data>
+  <data name="PanelPullThenPushTooltip" xml:space="preserve">
+    <value>プルしてからプッシュ</value>
+  </data>
+  <data name="PanelPullTooltip" xml:space="preserve">
+    <value>プル</value>
+  </data>
+  <data name="PanelPushMenu" xml:space="preserve">
+    <value>プッシュ…</value>
+  </data>
+  <data name="PanelPushName" xml:space="preserve">
+    <value>プッシュ</value>
+  </data>
+  <data name="PanelPushTooltip" xml:space="preserve">
+    <value>プッシュ</value>
+  </data>
+  <data name="PanelReadingFileHeading" xml:space="preserve">
+    <value>ファイルを読み込み中…</value>
+  </data>
+  <data name="PanelRecoverFromReflogMenu" xml:space="preserve">
+    <value>reflog から復元…</value>
+  </data>
+  <data name="PanelRefreshRepositoryStateName" xml:space="preserve">
+    <value>リポジトリの状態を更新</value>
+  </data>
+  <data name="PanelRefreshRepositoryStateTooltip" xml:space="preserve">
+    <value>リポジトリの状態を更新</value>
+  </data>
+  <data name="PanelRefsLabel" xml:space="preserve">
+    <value>参照</value>
+  </data>
+  <data name="PanelRemoteLabel" xml:space="preserve">
+    <value>リモート</value>
+  </data>
+  <data name="PanelRemoteMenuTooltip" xml:space="preserve">
+    <value>リモートおよびホスティングのコマンド</value>
+  </data>
+  <data name="PanelRemoteName" xml:space="preserve">
+    <value>リモート</value>
+  </data>
+  <data name="PanelRemotesLabel" xml:space="preserve">
+    <value>リモート</value>
+  </data>
+  <data name="PanelRemotesName" xml:space="preserve">
+    <value>リモート</value>
+  </data>
+  <data name="PanelRemoveSubmoduleMenu" xml:space="preserve">
+    <value>サブモジュールを削除…</value>
+  </data>
+  <data name="PanelRemoveUpstreamMenu" xml:space="preserve">
+    <value>アップストリームを削除…</value>
+  </data>
+  <data name="PanelRemoveWorktreeMenu" xml:space="preserve">
+    <value>ワークツリーを削除…</value>
+  </data>
+  <data name="PanelRepositoryIdentityAndSigningMenu" xml:space="preserve">
+    <value>リポジトリの識別情報と署名…</value>
+  </data>
+  <data name="PanelRepositoryMenu" xml:space="preserve">
+    <value>リポジトリ</value>
+  </data>
+  <data name="PanelRepositoryPathLabel" xml:space="preserve">
+    <value>リポジトリパス</value>
+  </data>
+  <data name="PanelRepositoryPathName" xml:space="preserve">
+    <value>リポジトリパス</value>
+  </data>
+  <data name="PanelRepositoryPathPlaceholder" xml:space="preserve">
+    <value>/リポジトリ/への/パス</value>
+  </data>
+  <data name="PanelRepositorySectionName" xml:space="preserve">
+    <value>リポジトリセクション</value>
+  </data>
+  <data name="PanelRepositorySectionsName" xml:space="preserve">
+    <value>リポジトリセクション</value>
+  </data>
+  <data name="PanelRepositoryStatisticsMenu" xml:space="preserve">
+    <value>リポジトリの統計情報…</value>
+  </data>
+  <data name="PanelResetBisectButton" xml:space="preserve">
+    <value>Bisect をリセット</value>
+  </data>
+  <data name="PanelResizeCommitDetailsName" xml:space="preserve">
+    <value>コミット詳細のサイズを変更</value>
+  </data>
+  <data name="PanelResizeCommitDiffName" xml:space="preserve">
+    <value>コミット差分のサイズを変更</value>
+  </data>
+  <data name="PanelResizeDiffName" xml:space="preserve">
+    <value>差分のサイズを変更</value>
+  </data>
+  <data name="PanelResizeRepositorySidebarName" xml:space="preserve">
+    <value>リポジトリサイドバーのサイズを変更</value>
+  </data>
+  <data name="PanelResolveConflictButton" xml:space="preserve">
+    <value>競合を解決…</value>
+  </data>
+  <data name="PanelRestoreFileFromRevisionMenu" xml:space="preserve">
+    <value>リビジョンからファイルを復元…</value>
+  </data>
+  <data name="PanelResumePendingFinishMenu" xml:space="preserve">
+    <value>保留中の完了処理を再開…</value>
+  </data>
+  <data name="PanelReviewAndResumeFinishButton" xml:space="preserve">
+    <value>確認して完了処理を再開…</value>
+  </data>
+  <data name="PanelReviewSelectionWithAgentMenu" xml:space="preserve">
+    <value>エージェントで選択項目をレビュー</value>
+  </data>
+  <data name="PanelRunCustomCommandMenu" xml:space="preserve">
+    <value>カスタムコマンドを実行…</value>
+  </data>
+  <data name="PanelSHALabel" xml:space="preserve">
+    <value>SHA</value>
+  </data>
+  <data name="PanelSaveSelectedPatchMenu" xml:space="preserve">
+    <value>選択したパッチを保存…</value>
+  </data>
+  <data name="PanelSelectedFileMenu" xml:space="preserve">
+    <value>選択したファイル</value>
+  </data>
+  <data name="PanelSetUpForRepositoryMenu" xml:space="preserve">
+    <value>リポジトリ用に設定</value>
+  </data>
+  <data name="PanelSetUpstreamMenu" xml:space="preserve">
+    <value>アップストリームを設定…</value>
+  </data>
+  <data name="PanelShowOrHideThisFoldersChangesTooltip" xml:space="preserve">
+    <value>このフォルダーの変更を表示または非表示</value>
+  </data>
+  <data name="PanelShowOrHideThisFoldersFilesTooltip" xml:space="preserve">
+    <value>このフォルダーのファイルを表示または非表示</value>
+  </data>
+  <data name="PanelShowOrHideThisFoldersRefsTooltip" xml:space="preserve">
+    <value>このフォルダーの参照を表示または非表示にします</value>
+  </data>
+  <data name="PanelSkipButton" xml:space="preserve">
+    <value>スキップ</value>
+  </data>
+  <data name="PanelSkipCandidateButton" xml:space="preserve">
+    <value>候補をスキップ</value>
+  </data>
+  <data name="PanelStageAllButton" xml:space="preserve">
+    <value>すべてステージ</value>
+  </data>
+  <data name="PanelStageAllName" xml:space="preserve">
+    <value>すべてステージ</value>
+  </data>
+  <data name="PanelStageButton" xml:space="preserve">
+    <value>ステージ</value>
+  </data>
+  <data name="PanelStageEveryUnstagedChangeTooltip" xml:space="preserve">
+    <value>未ステージのすべての変更をステージします</value>
+  </data>
+  <data name="PanelStageSelectedChangesName" xml:space="preserve">
+    <value>選択した変更をステージ</value>
+  </data>
+  <data name="PanelStageSelectedChangesTooltip" xml:space="preserve">
+    <value>選択した変更をステージします</value>
+  </data>
+  <data name="PanelStagedChangesName" xml:space="preserve">
+    <value>ステージ済みの変更</value>
+  </data>
+  <data name="PanelStagedChangesTreeName" xml:space="preserve">
+    <value>ステージ済みの変更ツリー</value>
+  </data>
+  <data name="PanelStagedLabel" xml:space="preserve">
+    <value>ステージ済み</value>
+  </data>
+  <data name="PanelStartBisectMenu" xml:space="preserve">
+    <value>バイセクトを開始…</value>
+  </data>
+  <data name="PanelStartMenu" xml:space="preserve">
+    <value>開始…</value>
+  </data>
+  <data name="PanelStashSelectedFilesMenu" xml:space="preserve">
+    <value>選択したファイルをスタッシュ…</value>
+  </data>
+  <data name="PanelStashWorkingChangesName" xml:space="preserve">
+    <value>作業中の変更をスタッシュ</value>
+  </data>
+  <data name="PanelStashWorkingChangesTooltip" xml:space="preserve">
+    <value>作業中の変更をスタッシュします</value>
+  </data>
+  <data name="PanelStashesLabel" xml:space="preserve">
+    <value>スタッシュ</value>
+  </data>
+  <data name="PanelStashesName" xml:space="preserve">
+    <value>スタッシュ</value>
+  </data>
+  <data name="PanelStatusAndLocksMenu" xml:space="preserve">
+    <value>ステータスとロック…</value>
+  </data>
+  <data name="PanelStatusNoRepository" xml:space="preserve">
+    <value>リポジトリを開く</value>
+  </data>
+  <data name="PanelSubmodulesLabel" xml:space="preserve">
+    <value>サブモジュール</value>
+  </data>
+  <data name="PanelSubmodulesMenu" xml:space="preserve">
+    <value>サブモジュール</value>
+  </data>
+  <data name="PanelSubmodulesName" xml:space="preserve">
+    <value>サブモジュール</value>
+  </data>
+  <data name="PanelSyncSubmodulesMenu" xml:space="preserve">
+    <value>サブモジュールを同期…</value>
+  </data>
+  <data name="PanelTagsLabel" xml:space="preserve">
+    <value>タグ</value>
+  </data>
+  <data name="PanelTagsName" xml:space="preserve">
+    <value>タグ</value>
+  </data>
+  <data name="PanelTerminalMenu" xml:space="preserve">
+    <value>ターミナル</value>
+  </data>
+  <data name="PanelToolsLabel" xml:space="preserve">
+    <value>ツール</value>
+  </data>
+  <data name="PanelToolsMenuTooltip" xml:space="preserve">
+    <value>検査、パッチ、リポジトリツール</value>
+  </data>
+  <data name="PanelToolsName" xml:space="preserve">
+    <value>ツール</value>
+  </data>
+  <data name="PanelTrackPatternMenu" xml:space="preserve">
+    <value>パターンを追跡…</value>
+  </data>
+  <data name="PanelTrackingMenu" xml:space="preserve">
+    <value>追跡</value>
+  </data>
+  <data name="PanelTrustRepositoryButton" xml:space="preserve">
+    <value>リポジトリを信頼…</value>
+  </data>
+  <data name="PanelUnlockFileMenu" xml:space="preserve">
+    <value>ファイルのロックを解除…</value>
+  </data>
+  <data name="PanelUnlockWorktreeMenu" xml:space="preserve">
+    <value>ワークツリーのロックを解除…</value>
+  </data>
+  <data name="PanelUnstageAllButton" xml:space="preserve">
+    <value>すべてステージ解除</value>
+  </data>
+  <data name="PanelUnstageAllName" xml:space="preserve">
+    <value>すべてステージ解除</value>
+  </data>
+  <data name="PanelUnstageButton" xml:space="preserve">
+    <value>ステージ解除</value>
+  </data>
+  <data name="PanelUnstageEveryStagedChangeTooltip" xml:space="preserve">
+    <value>ステージ済みのすべての変更をステージ解除します</value>
+  </data>
+  <data name="PanelUnstageSelectedChangesName" xml:space="preserve">
+    <value>選択した変更をステージ解除</value>
+  </data>
+  <data name="PanelUnstageSelectedChangesTooltip" xml:space="preserve">
+    <value>選択した変更をステージ解除します</value>
+  </data>
+  <data name="PanelUnstagedChangesName" xml:space="preserve">
+    <value>未ステージの変更</value>
+  </data>
+  <data name="PanelUnstagedChangesTreeName" xml:space="preserve">
+    <value>未ステージの変更ツリー</value>
+  </data>
+  <data name="PanelUnstagedLabel" xml:space="preserve">
+    <value>未ステージ</value>
+  </data>
+  <data name="PanelUntrackPatternMenu" xml:space="preserve">
+    <value>パターンの追跡を解除…</value>
+  </data>
+  <data name="PanelUpdateSubmodulesMenu" xml:space="preserve">
+    <value>サブモジュールを更新…</value>
+  </data>
+  <data name="PanelWorktreesLabel" xml:space="preserve">
+    <value>ワークツリー</value>
+  </data>
+  <data name="PanelWorktreesMenu" xml:space="preserve">
+    <value>ワークツリー</value>
+  </data>
+  <data name="PanelWorktreesName" xml:space="preserve">
+    <value>ワークツリー</value>
+  </data>
+  <data name="PatchContentField" xml:space="preserve">
+    <value>パッチの内容</value>
+  </data>
+  <data name="PatchTooLargeDetail" xml:space="preserve">
+    <value>このパッチはプレビューの上限を超えています。代わりにコミット範囲をエクスポートしてください。</value>
+  </data>
+  <data name="PathPatternField" xml:space="preserve">
+    <value>パスパターン</value>
+  </data>
+  <data name="PickerBrowsingConnection" xml:space="preserve">
+    <value>「{name}」を参照中です。</value>
+  </data>
+  <data name="PickerBrowsingThisComputer" xml:space="preserve">
+    <value>このコンピューターを参照中です。</value>
+  </data>
+  <data name="PickerBrowsingThisMac" xml:space="preserve">
+    <value>この Mac を参照中です。</value>
+  </data>
+  <data name="PickerFolderRow" xml:space="preserve">
+    <value>フォルダー {name}</value>
+  </data>
+  <data name="PickerNewFolderNote" xml:space="preserve">
+    <value>選択したフォルダー内に「{name}」という名前の新しいフォルダーが作成されます。</value>
+  </data>
+  <data name="PickerRepositoriesMarked" xml:space="preserve">
+    <value>リポジトリを含むフォルダーにはマークが付いています。</value>
+  </data>
+  <data name="PickerRepositoryRow" xml:space="preserve">
+    <value>リポジトリ {name}</value>
+  </data>
+  <data name="PullAutostashOption" xml:space="preserve">
+    <value>ローカルの変更を先にスタッシュし、後で復元する</value>
+  </data>
+  <data name="PullRequestAction" xml:space="preserve">
+    <value>プルリクエストを開く</value>
+  </data>
+  <data name="PullRequestFormDetail" xml:space="preserve">
+    <value>これらのブランチを指定してホスティングサイトを開きます。サイト上で内容を確認し、プルリクエストを送信してください。</value>
+  </data>
+  <data name="PullRequestFormTitle" xml:space="preserve">
+    <value>プルリクエストを開く</value>
+  </data>
+  <data name="PullRequestSourceField" xml:space="preserve">
+    <value>ソースブランチ</value>
+  </data>
+  <data name="PullRequestTargetField" xml:space="preserve">
+    <value>ターゲットブランチ</value>
+  </data>
+  <data name="PullSourceField" xml:space="preserve">
+    <value>リモートブランチ（任意）</value>
+  </data>
+  <data name="PullStrategyFastForward" xml:space="preserve">
+    <value>Fast-Forward のみ</value>
+  </data>
+  <data name="PullStrategyField" xml:space="preserve">
+    <value>プル戦略</value>
+  </data>
+  <data name="PullStrategyMerge" xml:space="preserve">
+    <value>マージ</value>
+  </data>
+  <data name="PullStrategyRebase" xml:space="preserve">
+    <value>リベース</value>
+  </data>
+  <data name="PushDestinationField" xml:space="preserve">
+    <value>プッシュ先ブランチ（任意）</value>
+  </data>
+  <data name="PushForceOption" xml:space="preserve">
+    <value>Force with lease</value>
+  </data>
+  <data name="PushSourceField" xml:space="preserve">
+    <value>ソースブランチまたはリビジョン（任意）</value>
+  </data>
+  <data name="RebaseAction" xml:space="preserve">
+    <value>リベース</value>
+  </data>
+  <data name="RebaseDialogAutostashOption" xml:space="preserve">
+    <value>ローカルの変更をスタッシュし、後で復元する</value>
+  </data>
+  <data name="RebaseDialogBaseLabel" xml:space="preserve">
+    <value>{revision} の上にリベース</value>
+  </data>
+  <data name="RebaseDialogCommitMessageName" xml:space="preserve">
+    <value>コミットメッセージ</value>
+  </data>
+  <data name="RebaseDialogDragHandleTooltip" xml:space="preserve">
+    <value>ドラッグしてこのコミットの順序を変更するか、矢印ボタンを使用してください。</value>
+  </data>
+  <data name="RebaseDialogDragHint" xml:space="preserve">
+    <value>「{subject}」を「{target}」に移動します。離すとプランが更新されます。</value>
+  </data>
+  <data name="RebaseDialogInteractiveRebaseTitle" xml:space="preserve">
+    <value>インタラクティブリベース</value>
+  </data>
+  <data name="RebaseDialogInvalidPlan" xml:space="preserve">
+    <value>Squash と fixup には直前のコミットが必要です。Reword にはメッセージが必要です。</value>
+  </data>
+  <data name="RebaseDialogMoveEarlierTooltip" xml:space="preserve">
+    <value>前へ移動</value>
+  </data>
+  <data name="RebaseDialogMoveLaterTooltip" xml:space="preserve">
+    <value>後ろへ移動</value>
+  </data>
+  <data name="RebaseDialogRebaseActionName" xml:space="preserve">
+    <value>リベースアクション</value>
+  </data>
+  <data name="RebaseDialogRebaseButton" xml:space="preserve">
+    <value>リベース</value>
+  </data>
+  <data name="RebaseDialogRebaseStepsName" xml:space="preserve">
+    <value>リベースステップ</value>
+  </data>
+  <data name="RebaseDialogSubtitle" xml:space="preserve">
+    <value>コミットは上から順に実行されます。履歴が書き換わるため、公開済みのコミットには force-with-lease でのプッシュが必要になる場合があります。</value>
+  </data>
+  <data name="RebaseDialogUpdateAffectedBranchesOption" xml:space="preserve">
+    <value>影響を受けるブランチを更新</value>
+  </data>
+  <data name="RebaseFormDetail" xml:space="preserve">
+    <value>「{branch}」固有のコミットを選択したブランチの先頭に再適用し、コミット ID を書き換えます。競合が発生した場合、リベースは中止され、ブランチは元の状態のままになります。</value>
+  </data>
+  <data name="RebaseFormTitle" xml:space="preserve">
+    <value>「{branch}」をリベース</value>
+  </data>
+  <data name="RebaseMoveEarlierName" xml:space="preserve">
+    <value>「{subject}」を前へ移動</value>
+  </data>
+  <data name="RebaseMoveLaterName" xml:space="preserve">
+    <value>「{subject}」を後ろへ移動</value>
+  </data>
+  <data name="RebaseOntoField" xml:space="preserve">
+    <value>リベース先ブランチ</value>
+  </data>
+  <data name="RebaseRangeAction" xml:space="preserve">
+    <value>リベースプランを編集…</value>
+  </data>
+  <data name="RebaseRangeDetail" xml:space="preserve">
+    <value>このベースから HEAD までのコミットがリベースプランエディターで開きます。</value>
+  </data>
+  <data name="RebaseRangeTitle" xml:space="preserve">
+    <value>リベース範囲を選択</value>
+  </data>
+  <data name="RebaseRangeUnsupported" xml:space="preserve">
+    <value>マージコミットを含まない最大 1,000 件のコミットを選択してください。マージコミットをリベースするには、ターミナルでリベースを実行してください。</value>
+  </data>
+  <data name="RecoveryBranchField" xml:space="preserve">
+    <value>復元ブランチ名</value>
+  </data>
+  <data name="RefCurrentBranch" xml:space="preserve">
+    <value>現在のブランチ</value>
+  </data>
+  <data name="ReflogCreateBranchAction" xml:space="preserve">
+    <value>ブランチを作成</value>
+  </data>
+  <data name="ReflogEntryField" xml:space="preserve">
+    <value>Reflog エントリ</value>
+  </data>
+  <data name="ReflogFormDetail" xml:space="preserve">
+    <value>新しいブランチとして保存するエントリを選択してください。</value>
+  </data>
+  <data name="ReflogFormTitle" xml:space="preserve">
+    <value>Reflog から復元</value>
+  </data>
+  <data name="RefusalCommit" xml:space="preserve">
+    <value>Asura はそのコミットを見つけられませんでした。ID を確認して、もう一度お試しください。</value>
+  </data>
+  <data name="RefusalComparison" xml:space="preserve">
+    <value>Asura はそれらのリビジョンを比較できません。リビジョンを選択し直して、もう一度お試しください。</value>
+  </data>
+  <data name="RefusalFileHistory" xml:space="preserve">
+    <value>Asura はそのリビジョンにおけるこのファイルの履歴を読み取れません。別のリビジョンを選択して、もう一度お試しください。</value>
+  </data>
+  <data name="RefusalHistoryFilter" xml:space="preserve">
+    <value>Asura はそのフィルターで履歴を検索できません。ブランチ、作成者、パス、テキストを確認して、もう一度お試しください。</value>
+  </data>
+  <data name="RefusalHostedRepositories" xml:space="preserve">
+    <value>Asura はこのアカウントのリポジトリ一覧を取得できませんでした。HTTPS API アドレスとアカウントを確認して、もう一度お試しください。</value>
+  </data>
+  <data name="RefusalOpenRepository" xml:space="preserve">
+    <value>Asura はそのパスのリポジトリを開けません。リポジトリのフォルダーを選択して、もう一度お試しください。</value>
+  </data>
+  <data name="RefusalOperation" xml:space="preserve">
+    <value>内容の一部が現在のリポジトリの状態と一致しなくなったため、Asura はその Git 操作を開始しませんでした。最新の状態に更新し、選択したブランチ、コミット、またはファイルを確認して、もう一度お試しください。</value>
+  </data>
+  <data name="RefusalRebaseRange" xml:space="preserve">
+    <value>Asura はそれらのコミットのリベースプランを作成できません。コミットを選択し直して、もう一度お試しください。</value>
+  </data>
+  <data name="RefusalRecentRepositories" xml:space="preserve">
+    <value>Asura は最近使ったリポジトリの一覧を読み取れませんでした。代わりにフォルダーを選択してリポジトリを開いてください。</value>
+  </data>
+  <data name="RefusalRepositoryDestination" xml:space="preserve">
+    <value>Asura はそこにリポジトリを作成できません。書き込み可能な空のフォルダーと有効なブランチ名を指定して、もう一度お試しください。</value>
+  </data>
+  <data name="RefusalSpecialist" xml:space="preserve">
+    <value>Asura は現在の選択内容に対してこのビューを読み込めません。更新してから、もう一度選択してください。</value>
+  </data>
+  <data name="RemoteEditorNameEmpty" xml:space="preserve">
+    <value>リモートの名前を入力してください。</value>
+  </data>
+  <data name="RemoteEditorNameName" xml:space="preserve">
+    <value>リモート名</value>
+  </data>
+  <data name="RemoteEditorRemoteURLName" xml:space="preserve">
+    <value>リモート URL</value>
+  </data>
+  <data name="RemoteEditorSubtitle" xml:space="preserve">
+    <value>次回このリモートが使用される際に、URL に到達可能かどうかが Git によって確認されます。</value>
+  </data>
+  <data name="RemoteEditorURLLabel" xml:space="preserve">
+    <value>URL</value>
+  </data>
+  <data name="RemoteEditorUrlEmpty" xml:space="preserve">
+    <value>リモートの URL を入力してください。</value>
+  </data>
+  <data name="RemoteField" xml:space="preserve">
+    <value>リモート</value>
+  </data>
+  <data name="RenameBranchAction" xml:space="preserve">
+    <value>名前を変更</value>
+  </data>
+  <data name="RenameBranchDescription" xml:space="preserve">
+    <value>ブランチ自体の名前のみが変更され、上流ブランチの参照先はそのまま維持されます。</value>
+  </data>
+  <data name="RenameBranchTitle" xml:space="preserve">
+    <value>ブランチ名を変更</value>
+  </data>
+  <data name="RepositoryBrowserEmptyBody" xml:space="preserve">
+    <value>このフォルダーをリポジトリとして開くか、上の階層に移動してください。</value>
+  </data>
+  <data name="RepositoryBrowserFolderPathName" xml:space="preserve">
+    <value>フォルダーパス</value>
+  </data>
+  <data name="RepositoryBrowserFoldersName" xml:space="preserve">
+    <value>フォルダー</value>
+  </data>
+  <data name="RepositoryBrowserGoToParentFolderName" xml:space="preserve">
+    <value>親フォルダーへ移動</value>
+  </data>
+  <data name="RepositoryBrowserNoFoldersHereHeading" xml:space="preserve">
+    <value>フォルダーがありません</value>
+  </data>
+  <data name="RepositoryBrowserParentFolderTooltip" xml:space="preserve">
+    <value>親フォルダー</value>
+  </data>
+  <data name="RepositoryBrowserReadingFolderHeading" xml:space="preserve">
+    <value>フォルダーを読み込み中…</value>
+  </data>
+  <data name="RepositoryBrowserRepositoryChip" xml:space="preserve">
+    <value>リポジトリ</value>
+  </data>
+  <data name="RepositoryCount" xml:space="preserve">
+    <value>{count, plural, =0 {リポジトリなし} other {# 件のリポジトリ}}</value>
+  </data>
+  <data name="RepositoryCreationCanceledDetail" xml:space="preserve">
+    <value>リポジトリの作成がキャンセルされました。作成先を確認してから再試行してください。</value>
+  </data>
+  <data name="RepositoryFilesTitle" xml:space="preserve">
+    <value>リポジトリファイル</value>
+  </data>
+  <data name="RepositoryPickerOpenGitRepositoryTitle" xml:space="preserve">
+    <value>Git リポジトリを開く</value>
+  </data>
+  <data name="RepositoryStatusAccessibleName" xml:space="preserve">
+    <value>リポジトリのステータス: {status}</value>
+  </data>
+  <data name="RepositoryStatusConflicts" xml:space="preserve">
+    <value>未解決の競合</value>
+  </data>
+  <data name="RepositoryStatusNone" xml:space="preserve">
+    <value>開いているリポジトリはありません</value>
+  </data>
+  <data name="RepositoryStatusOpening" xml:space="preserve">
+    <value>リポジトリを開いています</value>
+  </data>
+  <data name="RepositoryStatusReady" xml:space="preserve">
+    <value>リポジトリの準備完了</value>
+  </data>
+  <data name="RepositoryStatusRunning" xml:space="preserve">
+    <value>Git 操作を実行中</value>
+  </data>
+  <data name="RepositoryStatusUnavailable" xml:space="preserve">
+    <value>リポジトリを利用できません</value>
+  </data>
+  <data name="RepositoryTerminalTitle" xml:space="preserve">
+    <value>リポジトリターミナル</value>
+  </data>
+  <data name="RepositoryUrlField" xml:space="preserve">
+    <value>リポジトリ URL</value>
+  </data>
+  <data name="ResetNotice" xml:space="preserve">
+    <value>{mode, select, Soft {Soft リセットは {branch} を移動します。Hard リセットでは追跡対象ファイルの編集も破棄されます。公開済みの履歴には force-with-lease でのプッシュが必要になる場合があります。} Mixed {Mixed リセットは {branch} を移動します。Hard リセットでは追跡対象ファイルの編集も破棄されます。公開済みの履歴には force-with-lease でのプッシュが必要になる場合があります。} other {Hard リセットは {branch} を移動し、追跡対象ファイルの編集を破棄します。公開済みの履歴には force-with-lease でのプッシュが必要になる場合があります。}}</value>
+  </data>
+  <data name="RestoreFileAction" xml:space="preserve">
+    <value>ファイルを復元</value>
+  </data>
+  <data name="RestoreFileFormDetail" xml:space="preserve">
+    <value>作業ツリー内のファイルを記録されたバージョンで置き換えます。インデックスは変更されません。</value>
+  </data>
+  <data name="RestoreFileFormTitle" xml:space="preserve">
+    <value>リビジョンからファイルを復元</value>
+  </data>
+  <data name="RevisionCount" xml:space="preserve">
+    <value>{count, plural, =0 {リビジョンなし} other {# 件のリビジョン}}</value>
+  </data>
+  <data name="RevisionField" xml:space="preserve">
+    <value>リビジョン</value>
+  </data>
+  <data name="RevisionRangeField" xml:space="preserve">
+    <value>リビジョン範囲</value>
+  </data>
+  <data name="RevisionsMoreAvailable" xml:space="preserve">
+    <value>{revisions} · さらに表示可能</value>
+  </data>
+  <data name="SavePatchFailed" xml:space="preserve">
+    <value>パッチを保存できませんでした</value>
+  </data>
+  <data name="SavePatchPickerTitle" xml:space="preserve">
+    <value>パッチを保存</value>
+  </data>
+  <data name="SaveRevisionFailed" xml:space="preserve">
+    <value>リビジョンを保存できませんでした</value>
+  </data>
+  <data name="SaveRevisionPickerTitle" xml:space="preserve">
+    <value>リビジョンを保存</value>
+  </data>
+  <data name="SaveStashAction" xml:space="preserve">
+    <value>スタッシュを保存</value>
+  </data>
+  <data name="SaveStashDetail" xml:space="preserve">
+    <value>{count, plural, =0 {作業中のすべての変更をスタッシュします。} other {選択した # 件のファイルをスタッシュします。}}</value>
+  </data>
+  <data name="SaveStashTitle" xml:space="preserve">
+    <value>スタッシュを保存</value>
+  </data>
+  <data name="SettingsBackgroundFetchDescription" xml:space="preserve">
+    <value>リポジトリを開いている間、5 分ごとにすべてのリモートからフェッチします。</value>
+  </data>
+  <data name="SettingsCharactersLabel" xml:space="preserve">
+    <value>文字</value>
+  </data>
+  <data name="SettingsChooseSpellingDictionaryFileName" xml:space="preserve">
+    <value>スペルチェック辞書ファイルを選択</value>
+  </data>
+  <data name="SettingsCommitMessagesHeading" xml:space="preserve">
+    <value>コミットメッセージ</value>
+  </data>
+  <data name="SettingsDeleteCommandTooltip" xml:space="preserve">
+    <value>コマンドを削除</value>
+  </data>
+  <data name="SettingsDeleteSelectedCommandName" xml:space="preserve">
+    <value>選択したコマンドを削除</value>
+  </data>
+  <data name="SettingsDiffsDescription" xml:space="preserve">
+    <value>Git パネルでの変更の表示方法です。パネルの「表示」メニューからも同じ設定を変更できます。</value>
+  </data>
+  <data name="SettingsDiffsHeading" xml:space="preserve">
+    <value>差分</value>
+  </data>
+  <data name="SettingsFetchInTheBackgroundLabel" xml:space="preserve">
+    <value>バックグラウンドでフェッチ</value>
+  </data>
+  <data name="SettingsFetchInTheBackgroundName" xml:space="preserve">
+    <value>バックグラウンドでフェッチ</value>
+  </data>
+  <data name="SettingsGitCommandDescription" xml:space="preserve">
+    <value>ここでの設定はすべての Git パネルに適用されます。リポジトリのユーザー情報と署名は、各パネルの「ツール ▸ リポジトリ」で設定します。</value>
+  </data>
+  <data name="SettingsGitCommandHeading" xml:space="preserve">
+    <value>Git コマンド</value>
+  </data>
+  <data name="SettingsGitExecutableDescription" xml:space="preserve">
+    <value>各 Git パネルがそれぞれの接続先で実行するプログラムです。git などのコマンド名、またはフルパスを指定します。</value>
+  </data>
+  <data name="SettingsGitExecutableLabel" xml:space="preserve">
+    <value>Git 実行ファイル</value>
+  </data>
+  <data name="SettingsGitExecutableName" xml:space="preserve">
+    <value>Git 実行ファイル</value>
+  </data>
+  <data name="SettingsHighlightChangedWordsInDiffsName" xml:space="preserve">
+    <value>差分で変更された単語を強調表示</value>
+  </data>
+  <data name="SettingsHighlightChangedWordsLabel" xml:space="preserve">
+    <value>変更された単語を強調表示</value>
+  </data>
+  <data name="SettingsIgnoreWhitespaceChangesInDiffsName" xml:space="preserve">
+    <value>差分で空白の変更を無視</value>
+  </data>
+  <data name="SettingsIgnoreWhitespaceChangesLabel" xml:space="preserve">
+    <value>空白の変更を無視</value>
+  </data>
+  <data name="SettingsNoSavedCommandsLabel" xml:space="preserve">
+    <value>保存されたコマンドはありません。</value>
+  </data>
+  <data name="SettingsPageDescription" xml:space="preserve">
+    <value>すべての Git パネルに適用される設定です。リポジトリのユーザー情報と署名は、各パネルの「ツール ▸ リポジトリ」で設定します。</value>
+  </data>
+  <data name="SettingsSavedCommandsDescription" xml:space="preserve">
+    <value>Git パネルの「カスタムコマンドを実行…」から保存されたコマンドです。すべての Git パネルで利用できます。</value>
+  </data>
+  <data name="SettingsSavedCommandsHeading" xml:space="preserve">
+    <value>保存されたコマンド</value>
+  </data>
+  <data name="SettingsSavedCommandsName" xml:space="preserve">
+    <value>保存されたコマンド</value>
+  </data>
+  <data name="SettingsShowDiffsSideBySideName" xml:space="preserve">
+    <value>差分を並べて表示</value>
+  </data>
+  <data name="SettingsShowSideBySideLabel" xml:space="preserve">
+    <value>並べて表示</value>
+  </data>
+  <data name="SettingsShowWhitespaceCharactersInDiffsName" xml:space="preserve">
+    <value>差分で空白文字を表示</value>
+  </data>
+  <data name="SettingsShowWhitespaceCharactersLabel" xml:space="preserve">
+    <value>空白文字を表示</value>
+  </data>
+  <data name="SettingsSpellingDictionaryDescription" xml:space="preserve">
+    <value>このコンピューター上の、1 行に 1 単語が記載された UTF-8 テキストファイルです。スペルチェックでコミットメッセージの単語を照合する際に使用します。</value>
+  </data>
+  <data name="SettingsSpellingDictionaryFileName" xml:space="preserve">
+    <value>スペルチェック辞書ファイル</value>
+  </data>
+  <data name="SettingsSpellingDictionaryLabel" xml:space="preserve">
+    <value>スペルチェック辞書</value>
+  </data>
+  <data name="SettingsSubjectLengthGuideDescription" xml:space="preserve">
+    <value>件名の入力中に表示される文字数の目安です。ガイド表示のみであり、コミットをブロックすることはありません。</value>
+  </data>
+  <data name="SettingsSubjectLengthGuideInCharactersName" xml:space="preserve">
+    <value>件名の長さガイド（文字数）</value>
+  </data>
+  <data name="SettingsSubjectLengthGuideLabel" xml:space="preserve">
+    <value>件名の長さガイド</value>
+  </data>
+  <data name="SettingsWrapLongLinesInDiffsName" xml:space="preserve">
+    <value>差分で長い行を折り返す</value>
+  </data>
+  <data name="SettingsWrapLongLinesLabel" xml:space="preserve">
+    <value>長い行を折り返す</value>
+  </data>
+  <data name="SignCommitsOption" xml:space="preserve">
+    <value>コミットに署名する</value>
+  </data>
+  <data name="SignatureUnavailable" xml:space="preserve">
+    <value>署名を検証できません</value>
+  </data>
+  <data name="SigningKeyField" xml:space="preserve">
+    <value>署名キーのフィンガープリントまたは識別子</value>
+  </data>
+  <data name="SigningKeyManualChoice" xml:space="preserve">
+    <value>下の欄にキーを入力</value>
+  </data>
+  <data name="SigningKeysField" xml:space="preserve">
+    <value>利用可能な署名キー</value>
+  </data>
+  <data name="SourceRevisionField" xml:space="preserve">
+    <value>ソースリビジョン</value>
+  </data>
+  <data name="SpecialistLoadingCanceled" xml:space="preserve">
+    <value>読み込みがキャンセルされました。</value>
+  </data>
+  <data name="SpecialistRepositoryChanged" xml:space="preserve">
+    <value>読み込み中にリポジトリが変更されました。このビューを更新してください。</value>
+  </data>
+  <data name="SpecialistRepositoryClosed" xml:space="preserve">
+    <value>リポジトリが閉じられています。</value>
+  </data>
+  <data name="SpellingAllFound" xml:space="preserve">
+    <value>すべての単語がこの辞書に見つかりました。</value>
+  </data>
+  <data name="SpellingDictionaryMissing" xml:space="preserve">
+    <value>このパスにファイルが見つかりませんでした。1 行に 1 単語が記載された UTF-8 テキストファイルを選択してください。</value>
+  </data>
+  <data name="SpellingDictionaryPickerTitle" xml:space="preserve">
+    <value>スペルチェック辞書を選択</value>
+  </data>
+  <data name="SpellingDictionaryTooLarge" xml:space="preserve">
+    <value>8 MiB 未満のスペルチェック辞書を選択してください。</value>
+  </data>
+  <data name="SpellingNoDictionary" xml:space="preserve">
+    <value>「設定 ▸ Git」でスペルチェック辞書を選択してください。1 行に 1 単語が記載された UTF-8 ファイルを使用します。</value>
+  </data>
+  <data name="SpellingReadFailed" xml:space="preserve">
+    <value>Asura はスペルチェック辞書を読み取れませんでした。辞書ファイルが引き続き存在することを確認して、もう一度お試しください。</value>
+  </data>
+  <data name="SpellingWordsToReview" xml:space="preserve">
+    <value>確認が必要な単語（固有名詞やコードの識別子は意図的なものである可能性があります）:
+
+{words}</value>
+  </data>
+  <data name="StagedDiffTooLargeDetail" xml:space="preserve">
+    <value>ステージ済みの変更がアシスタンスの上限を超えています。より小さいコミットを選択してください。</value>
+  </data>
+  <data name="StagedShowListTooltip" xml:space="preserve">
+    <value>ステージ済みをリストで表示</value>
+  </data>
+  <data name="StagedShowTreeTooltip" xml:space="preserve">
+    <value>ステージ済みをツリーで表示</value>
+  </data>
+  <data name="StartingBranchField" xml:space="preserve">
+    <value>開始ブランチまたはリビジョン</value>
+  </data>
+  <data name="StartingRevisionField" xml:space="preserve">
+    <value>開始リビジョン</value>
+  </data>
+  <data name="StashIncludeNewFilesOption" xml:space="preserve">
+    <value>新規ファイルを含める</value>
+  </data>
+  <data name="StashKeepStagedOption" xml:space="preserve">
+    <value>ステージ済みの変更を保持する</value>
+  </data>
+  <data name="StashPatchTitle" xml:space="preserve">
+    <value>スタッシュパッチ · {reference}</value>
+  </data>
+  <data name="StashPushMessageOptionalLabel" xml:space="preserve">
+    <value>メッセージ（任意）</value>
+  </data>
+  <data name="StashPushStashButton" xml:space="preserve">
+    <value>スタッシュ</value>
+  </data>
+  <data name="StashPushStashChangesTitle" xml:space="preserve">
+    <value>変更をスタッシュ</value>
+  </data>
+  <data name="StashPushStashMessageName" xml:space="preserve">
+    <value>スタッシュメッセージ</value>
+  </data>
+  <data name="StashPushSubtitle" xml:space="preserve">
+    <value>作業中の変更がスタッシュ一覧に移動し、作業ツリーが HEAD の状態に戻ります。</value>
+  </data>
+  <data name="StatisticsCommitsLabel" xml:space="preserve">
+    <value>コミット数</value>
+  </data>
+  <data name="StatisticsContributorLabel" xml:space="preserve">
+    <value>コントリビューター</value>
+  </data>
+  <data name="StatisticsContributorsByCommitCountName" xml:space="preserve">
+    <value>コミット数別のコントリビューター</value>
+  </data>
+  <data name="StatisticsNoCommitsYetLabel" xml:space="preserve">
+    <value>コミットはまだありません。</value>
+  </data>
+  <data name="StatisticsRepositorySizeTreemapName" xml:space="preserve">
+    <value>リポジトリサイズのツリーマップ</value>
+  </data>
+  <data name="StatisticsRepositoryStatisticsTitle" xml:space="preserve">
+    <value>リポジトリ統計</value>
+  </data>
+  <data name="StatisticsSubtitle" xml:space="preserve">
+    <value>HEAD 時点の追跡対象 Blob サイズです。各四角形はトップレベルフォルダーを表します。サブモジュールの内容はそれぞれ独自のリポジトリで集計されます。</value>
+  </data>
+  <data name="SubjectGuideRange" xml:space="preserve">
+    <value>{minimum} から {maximum} までの整数を入力してください。</value>
+  </data>
+  <data name="SubmoduleAction" xml:space="preserve">
+    <value>{action, select, Add {追加} Initialize {初期化} Update {更新} Sync {同期} other {削除}}</value>
+  </data>
+  <data name="SubmoduleActionFailed" xml:space="preserve">
+    <value>サブモジュールの操作を完了できませんでした。更新してから、もう一度お試しください。</value>
+  </data>
+  <data name="SubmoduleActionsLabel" xml:space="preserve">
+    <value>アクション</value>
+  </data>
+  <data name="SubmoduleActionsName" xml:space="preserve">
+    <value>アクション</value>
+  </data>
+  <data name="SubmoduleActionsTooltip" xml:space="preserve">
+    <value>このサブモジュールを更新または比較します</value>
+  </data>
+  <data name="SubmoduleCheckedOutRevisionLabel" xml:space="preserve">
+    <value>チェックアウト済みリビジョン</value>
+  </data>
+  <data name="SubmoduleCheckoutRevisionName" xml:space="preserve">
+    <value>サブモジュールのチェックアウト済みリビジョン</value>
+  </data>
+  <data name="SubmoduleCompareHint" xml:space="preserve">
+    <value>「アクション」から「記録済みとチェックアウトを比較」を選択すると、差分のあるファイル一覧が表示されます。</value>
+  </data>
+  <data name="SubmoduleCompareRecordedAndCheckoutMenu" xml:space="preserve">
+    <value>記録済みとチェックアウトを比較</value>
+  </data>
+  <data name="SubmoduleComparisonNote" xml:space="preserve">
+    <value>記録済みリビジョンに対するチェックアウト済みリビジョンを表示しています。未コミットのローカル変更は、開いたサブモジュールパネルに表示されます。</value>
+  </data>
+  <data name="SubmoduleConfirmHeading" xml:space="preserve">
+    <value>{action, select, Add {サブモジュール「{path}」を追加しますか？} Initialize {サブモジュール「{path}」を初期化しますか？} Update {サブモジュール「{path}」を更新しますか？} Sync {サブモジュール「{path}」を同期しますか？} other {サブモジュール「{path}」を削除しますか？}}</value>
+  </data>
+  <data name="SubmoduleDialogTitle" xml:space="preserve">
+    <value>サブモジュール {path}</value>
+  </data>
+  <data name="SubmoduleDirtyNotice" xml:space="preserve">
+    <value>このサブモジュールにはローカルでの編集があります。保存されるまで、Git がチェックアウトの移動を拒否する場合があります。</value>
+  </data>
+  <data name="SubmoduleField" xml:space="preserve">
+    <value>サブモジュール</value>
+  </data>
+  <data name="SubmoduleFormDetail" xml:space="preserve">
+    <value>更新と初期化は再帰的に実行されます。サブモジュールを削除すると、親リポジトリでその削除がステージされます。</value>
+  </data>
+  <data name="SubmoduleFormTitle" xml:space="preserve">
+    <value>{action, select, Add {サブモジュールを追加} Initialize {サブモジュールを初期化} Update {サブモジュールを更新} Sync {サブモジュールを同期} other {サブモジュールを削除}}</value>
+  </data>
+  <data name="SubmoduleInitializeMenu" xml:space="preserve">
+    <value>初期化…</value>
+  </data>
+  <data name="SubmoduleNoLongerRecorded" xml:space="preserve">
+    <value>このサブモジュールはリポジトリに記録されなくなりました。</value>
+  </data>
+  <data name="SubmoduleNotCheckedOut" xml:space="preserve">
+    <value>未チェックアウト</value>
+  </data>
+  <data name="SubmoduleOpenFailed" xml:space="preserve">
+    <value>サブモジュールを開けませんでした</value>
+  </data>
+  <data name="SubmoduleOpenSubmoduleButton" xml:space="preserve">
+    <value>サブモジュールを開く</value>
+  </data>
+  <data name="SubmodulePathField" xml:space="preserve">
+    <value>サブモジュールパス</value>
+  </data>
+  <data name="SubmoduleRecordedRevisionDetail" xml:space="preserve">
+    <value>記録済みリビジョン: {revision}</value>
+  </data>
+  <data name="SubmoduleRecordedRevisionLabel" xml:space="preserve">
+    <value>記録済みリビジョン</value>
+  </data>
+  <data name="SubmoduleRecordedRevisionName" xml:space="preserve">
+    <value>親インデックスに記録されたサブモジュールリビジョン</value>
+  </data>
+  <data name="SubmoduleRecursiveNotice" xml:space="preserve">
+    <value>この操作はこのサブモジュールに再帰的に適用されます。</value>
+  </data>
+  <data name="SubmoduleSameFiles" xml:space="preserve">
+    <value>記録済みリビジョンとチェックアウト済みリビジョンには同じファイルが含まれています。</value>
+  </data>
+  <data name="SubmoduleSelectFileHint" xml:space="preserve">
+    <value>変更内容を確認するファイルを選択してください。</value>
+  </data>
+  <data name="SubmoduleSelectedSubmoduleFilePatchName" xml:space="preserve">
+    <value>選択したサブモジュールファイルのパッチ</value>
+  </data>
+  <data name="SubmoduleStateClean" xml:space="preserve">
+    <value>初期化済み · クリーン</value>
+  </data>
+  <data name="SubmoduleStateCleanMoved" xml:space="preserve">
+    <value>初期化済み · クリーン · チェックアウトが記録済みリビジョンと異なります</value>
+  </data>
+  <data name="SubmoduleStateDirty" xml:space="preserve">
+    <value>初期化済み · ローカル変更あり</value>
+  </data>
+  <data name="SubmoduleStateDirtyMoved" xml:space="preserve">
+    <value>初期化済み · ローカル変更あり · チェックアウトが記録済みリビジョンと異なります</value>
+  </data>
+  <data name="SubmoduleStateNotInitialized" xml:space="preserve">
+    <value>未初期化</value>
+  </data>
+  <data name="SubmoduleSubmoduleRevisionChangesName" xml:space="preserve">
+    <value>サブモジュールリビジョンの変更</value>
+  </data>
+  <data name="SubmoduleSubmoduleTitle" xml:space="preserve">
+    <value>サブモジュール</value>
+  </data>
+  <data name="SubmoduleSyncConfiguredURLMenu" xml:space="preserve">
+    <value>設定された URL を同期…</value>
+  </data>
+  <data name="SubmoduleUpdateCheckoutMenu" xml:space="preserve">
+    <value>チェックアウトを更新…</value>
+  </data>
+  <data name="SwitchToNewBranchOption" xml:space="preserve">
+    <value>新しいブランチに切り替える</value>
+  </data>
+  <data name="TagCreateCreateTagButton" xml:space="preserve">
+    <value>タグを作成</value>
+  </data>
+  <data name="TagCreateCreateTagTitle" xml:space="preserve">
+    <value>タグを作成</value>
+  </data>
+  <data name="TagCreateMessageOptionalLabel" xml:space="preserve">
+    <value>メッセージ（任意）</value>
+  </data>
+  <data name="TagCreateNameEmpty" xml:space="preserve">
+    <value>タグの名前を入力してください。</value>
+  </data>
+  <data name="TagCreateSubtitle" xml:space="preserve">
+    <value>タグは現在の HEAD コミットを指します。メッセージを入力すると注釈付きタグになります。</value>
+  </data>
+  <data name="TagCreateTagMessageName" xml:space="preserve">
+    <value>タグメッセージ</value>
+  </data>
+  <data name="TagCreateTagNameName" xml:space="preserve">
+    <value>タグ名</value>
+  </data>
+  <data name="TagDeleteAlsoDeleteTheTagOnRemotesName" xml:space="preserve">
+    <value>リモート上のタグも削除</value>
+  </data>
+  <data name="TagDeleteConfirmDeleteTagName" xml:space="preserve">
+    <value>タグ削除の確認</value>
+  </data>
+  <data name="TagDeleteDeleteTagButton" xml:space="preserve">
+    <value>タグを削除</value>
+  </data>
+  <data name="TagDeleteDetail" xml:space="preserve">
+    <value>指しているコミットに影響を与えずに、このリポジトリからタグを削除します。</value>
+  </data>
+  <data name="TagDeleteRemotesOption" xml:space="preserve">
+    <value>リモート（{remotes}）上でも削除する</value>
+  </data>
+  <data name="TagDeleteTitle" xml:space="preserve">
+    <value>タグ「{name}」を削除しますか？</value>
+  </data>
+  <data name="TargetRevisionField" xml:space="preserve">
+    <value>ターゲットリビジョン</value>
+  </data>
+  <data name="TaskAddPatternAction" xml:space="preserve">
+    <value>パターンを追加</value>
+  </data>
+  <data name="TaskApplyPatchAction" xml:space="preserve">
+    <value>パッチを適用</value>
+  </data>
+  <data name="TaskApplyPatchDetail" xml:space="preserve">
+    <value>Unified パッチを作業ツリーに適用します。ファイルを書き込む前に Git がコンテキストを確認します。</value>
+  </data>
+  <data name="TaskApplyPatchTitle" xml:space="preserve">
+    <value>パッチを適用</value>
+  </data>
+  <data name="TaskBenchmarkTitle" xml:space="preserve">
+    <value>ステータス読み取り時間</value>
+  </data>
+  <data name="TaskBisectStartAction" xml:space="preserve">
+    <value>バイセクトを開始</value>
+  </data>
+  <data name="TaskBisectStartDetail" xml:space="preserve">
+    <value>Git がこれらのリビジョン間の候補をチェックアウトします。操作コントロールで各候補を「Good」「Bad」または「スキップ」としてマークしてください。</value>
+  </data>
+  <data name="TaskBisectStartTitle" xml:space="preserve">
+    <value>バイセクトを開始</value>
+  </data>
+  <data name="TaskBlameAction" xml:space="preserve">
+    <value>Blame を表示</value>
+  </data>
+  <data name="TaskBlameTitle" xml:space="preserve">
+    <value>ファイルの Blame</value>
+  </data>
+  <data name="TaskConflictForecastDetail" xml:space="preserve">
+    <value>ブランチの移動やインデックス・作業ツリーの変更を行わずに試行マージを実行します。</value>
+  </data>
+  <data name="TaskConflictForecastTitle" xml:space="preserve">
+    <value>マージ競合をプレビュー</value>
+  </data>
+  <data name="TaskDefaultDetail" xml:space="preserve">
+    <value>実行する前に、この操作の範囲を確認してください。</value>
+  </data>
+  <data name="TaskExportPatchAction" xml:space="preserve">
+    <value>パッチをエクスポート</value>
+  </data>
+  <data name="TaskExportPatchTitle" xml:space="preserve">
+    <value>パッチをエクスポート</value>
+  </data>
+  <data name="TaskExternalDiffAction" xml:space="preserve">
+    <value>差分ツールを開く</value>
+  </data>
+  <data name="TaskExternalDiffTitle" xml:space="preserve">
+    <value>外部差分ツール</value>
+  </data>
+  <data name="TaskExternalMergeAction" xml:space="preserve">
+    <value>マージツールを開く</value>
+  </data>
+  <data name="TaskExternalMergeTitle" xml:space="preserve">
+    <value>外部マージツール</value>
+  </data>
+  <data name="TaskIgnorePatternDetail" xml:space="preserve">
+    <value>.gitignore にパターンを 1 つ追記します。追跡中のファイルは引き続き追跡されます。</value>
+  </data>
+  <data name="TaskIgnorePatternTitle" xml:space="preserve">
+    <value>除外パターンを追加</value>
+  </data>
+  <data name="TaskLfsLockAction" xml:space="preserve">
+    <value>ロック</value>
+  </data>
+  <data name="TaskLfsTitle" xml:space="preserve">
+    <value>{task, select, LfsInstall {Git LFS · インストール} LfsFetch {Git LFS · フェッチ} LfsPull {Git LFS · プル} LfsTrack {Git LFS · 追跡} LfsUntrack {Git LFS · 追跡解除} LfsLock {Git LFS · ロック} LfsUnlock {Git LFS · ロック解除} other {Git LFS · ステータス}}</value>
+  </data>
+  <data name="TaskLfsTrackAction" xml:space="preserve">
+    <value>追跡</value>
+  </data>
+  <data name="TaskLfsUnlockAction" xml:space="preserve">
+    <value>ロック解除</value>
+  </data>
+  <data name="TaskLfsUntrackAction" xml:space="preserve">
+    <value>追跡解除</value>
+  </data>
+  <data name="TaskPreviewAction" xml:space="preserve">
+    <value>プレビュー</value>
+  </data>
+  <data name="TaskPruneAction" xml:space="preserve">
+    <value>整理</value>
+  </data>
+  <data name="TaskPruneRemoteTitle" xml:space="preserve">
+    <value>リモートブランチを整理</value>
+  </data>
+  <data name="TaskRangeHistoryAction" xml:space="preserve">
+    <value>履歴を表示</value>
+  </data>
+  <data name="TaskRangeHistoryTitle" xml:space="preserve">
+    <value>行の履歴</value>
+  </data>
+  <data name="TaskRunAction" xml:space="preserve">
+    <value>実行</value>
+  </data>
+  <data name="TaskSetUpstreamAction" xml:space="preserve">
+    <value>追跡ブランチを設定</value>
+  </data>
+  <data name="TaskSetUpstreamTitle" xml:space="preserve">
+    <value>追跡ブランチを設定</value>
+  </data>
+  <data name="TaskSignatureAction" xml:space="preserve">
+    <value>署名を検証</value>
+  </data>
+  <data name="TaskSignatureTitle" xml:space="preserve">
+    <value>コミットの署名</value>
+  </data>
+  <data name="TaskStatisticsTitle" xml:space="preserve">
+    <value>リポジトリ統計</value>
+  </data>
+  <data name="TaskUnsetUpstreamAction" xml:space="preserve">
+    <value>追跡ブランチを削除</value>
+  </data>
+  <data name="TaskUnsetUpstreamTitle" xml:space="preserve">
+    <value>追跡ブランチを削除</value>
+  </data>
+  <data name="TrackingBranchField" xml:space="preserve">
+    <value>追跡ブランチ</value>
+  </data>
+  <data name="UnbornBranchStatus" xml:space="preserve">
+    <value>{branch}（コミットなし）</value>
+  </data>
+  <data name="UnresolvedFileCount" xml:space="preserve">
+    <value>{count, plural, =0 {未解決のファイルなし} other {# 件の未解決ファイル}}</value>
+  </data>
+  <data name="UnstagedShowListTooltip" xml:space="preserve">
+    <value>未ステージの変更をリストで表示</value>
+  </data>
+  <data name="UnstagedShowTreeTooltip" xml:space="preserve">
+    <value>未ステージの変更をツリーで表示</value>
+  </data>
+  <data name="WorkflowChooseFieldName" xml:space="preserve">
+    <value>{field} を選択</value>
+  </data>
+  <data name="WorkflowValueRequired" xml:space="preserve">
+    <value>続行するには値を入力してください。</value>
+  </data>
+  <data name="WorktreeChooseFolderForBranchTitle" xml:space="preserve">
+    <value>「{branch}」用のフォルダーを選択</value>
+  </data>
+  <data name="WorktreeChooseFolderTitle" xml:space="preserve">
+    <value>ワークツリー用のフォルダーを選択</value>
+  </data>
+  <data name="WorktreeField" xml:space="preserve">
+    <value>ワークツリー</value>
+  </data>
+  <data name="WorktreeFormTitle" xml:space="preserve">
+    <value>{action, select, Lock {ワークツリーをロック} Unlock {ワークツリーのロックを解除} other {ワークツリーを削除}}</value>
+  </data>
+  <data name="WorktreeLockAction" xml:space="preserve">
+    <value>ロック</value>
+  </data>
+  <data name="WorktreeLockDetail" xml:space="preserve">
+    <value>ロックされたワークツリーは、そのフォルダーが接続されていないドライブ上にあっても登録されたままになります。</value>
+  </data>
+  <data name="WorktreePathField" xml:space="preserve">
+    <value>ワークツリーパス</value>
+  </data>
+  <data name="WorktreeRemoveAction" xml:space="preserve">
+    <value>ワークツリーを削除</value>
+  </data>
+  <data name="WorktreeRemoveDetail" xml:space="preserve">
+    <value>Git はクリーンなワークツリーのみを削除します。ローカルでの編集があるワークツリーやロックされているワークツリーは削除されません。</value>
+  </data>
+  <data name="WorktreeRemoveVerb" xml:space="preserve">
+    <value>削除</value>
+  </data>
+  <data name="WorktreeUnlockAction" xml:space="preserve">
+    <value>ロック解除</value>
+  </data>
+</root>

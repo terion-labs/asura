@@ -83,7 +83,7 @@ public sealed class DatabasePanelClientSqliteMetadataEdgeTests : IDisposable
         var opaque = await DetailsAsync(client, "opaque_key");
         Assert.Equal(DatabaseValueKind.Other, Assert.Single(opaque.PrimaryKey).ValueKind);
         Assert.False(opaque.CanEdit);
-        Assert.Contains("cannot be parameterized safely", opaque.ReadOnlyReason, StringComparison.Ordinal);
+        Assert.Contains("can't be parameterized safely", opaque.ReadOnlyReason, StringComparison.Ordinal);
 
         var binary = await DetailsAsync(client, "binary_key");
         Assert.Equal(DatabaseValueKind.Binary, Assert.Single(binary.PrimaryKey).ValueKind);

@@ -1,0 +1,2286 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="AddAnyConnectPasswordTitle" xml:space="preserve">
+    <value>Додати пароль AnyConnect</value>
+  </data>
+  <data name="AddClientCertificateTitle" xml:space="preserve">
+    <value>Додати сертифікат клієнта</value>
+  </data>
+  <data name="AddCredentialTitle" xml:space="preserve">
+    <value>Додати облікові дані</value>
+  </data>
+  <data name="AddCredentialToRouteButton" xml:space="preserve">
+    <value>Додати до маршруту</value>
+  </data>
+  <data name="AddCredentialToRouteButtonName" xml:space="preserve">
+    <value>Додати облікові дані до маршруту</value>
+  </data>
+  <data name="AddEllipsis" xml:space="preserve">
+    <value>Додати…</value>
+  </data>
+  <data name="AddNewCredentialName" xml:space="preserve">
+    <value>Додати нові облікові дані — {label}</value>
+  </data>
+  <data name="AddOpenVpnPasswordTitle" xml:space="preserve">
+    <value>Додати пароль OpenVPN</value>
+  </data>
+  <data name="AddOpenVpnProfileTitle" xml:space="preserve">
+    <value>Додати профіль OpenVPN</value>
+  </data>
+  <data name="AddPrivateKeyTitle" xml:space="preserve">
+    <value>Додати приватний ключ</value>
+  </data>
+  <data name="AddProxyPasswordTitle" xml:space="preserve">
+    <value>Додати пароль проксі</value>
+  </data>
+  <data name="AddTailscaleAuthKeyTitle" xml:space="preserve">
+    <value>Додати ключ авторизації Tailscale</value>
+  </data>
+  <data name="AddWireGuardConfigurationTitle" xml:space="preserve">
+    <value>Додати конфігурацію WireGuard</value>
+  </data>
+  <data name="AiProviderUnauthenticated" xml:space="preserve">
+    <value>Цей провайдер налаштований для локального доступу без автентифікації.</value>
+  </data>
+  <data name="AllowUnencryptedHttpCheckBox" xml:space="preserve">
+    <value>Дозволити незашифрований HTTP</value>
+  </data>
+  <data name="AnyConnectAuthenticationGroupFieldName" xml:space="preserve">
+    <value>Група автентифікації AnyConnect</value>
+  </data>
+  <data name="AnyConnectAuthenticationGroupHint" xml:space="preserve">
+    <value>Необов’язкова група шлюзу.</value>
+  </data>
+  <data name="AnyConnectAuthenticationGroupLabel" xml:space="preserve">
+    <value>Група автентифікації</value>
+  </data>
+  <data name="AnyConnectClientCertificateLabel" xml:space="preserve">
+    <value>Сертифікат клієнта</value>
+  </data>
+  <data name="AnyConnectGatewayFieldName" xml:space="preserve">
+    <value>Шлюз AnyConnect</value>
+  </data>
+  <data name="AnyConnectGatewayHint" xml:space="preserve">
+    <value>Абсолютний HTTPS URL.</value>
+  </data>
+  <data name="AnyConnectGatewayLabel" xml:space="preserve">
+    <value>Шлюз</value>
+  </data>
+  <data name="AnyConnectUsernameFieldName" xml:space="preserve">
+    <value>Ім’я користувача AnyConnect</value>
+  </data>
+  <data name="AuthenticationLabel" xml:space="preserve">
+    <value>Автентифікація</value>
+  </data>
+  <data name="CancelCredentialDraftButtonName" xml:space="preserve">
+    <value>Скасувати додавання облікових даних</value>
+  </data>
+  <data name="CancelTestBeforeAddingRoute" xml:space="preserve">
+    <value>Скасуйте перевірку, перш ніж додавати інший маршрут.</value>
+  </data>
+  <data name="CancelTestBeforeChangingCredentials" xml:space="preserve">
+    <value>Скасуйте перевірку, перш ніж змінювати облікові дані.</value>
+  </data>
+  <data name="CancelTestBeforeDeletingRoute" xml:space="preserve">
+    <value>Скасуйте перевірку, перш ніж видаляти маршрут.</value>
+  </data>
+  <data name="CancelTestBeforeEditingRoute" xml:space="preserve">
+    <value>Скасуйте перевірку, перш ніж редагувати інший маршрут.</value>
+  </data>
+  <data name="CancelTestBeforeSavingRoute" xml:space="preserve">
+    <value>Скасуйте перевірку, перш ніж зберігати маршрут.</value>
+  </data>
+  <data name="CancelTestButton" xml:space="preserve">
+    <value>Скасувати перевірку</value>
+  </data>
+  <data name="CatalogConnectsThroughOwned" xml:space="preserve">
+    <value>Підключення відбувається через «{connection}», яке може використовувати лише робочий простір «{workspace}». Спочатку перемістіть «{connection}» або виберіть інше з’єднання.</value>
+  </data>
+  <data name="CatalogNetworkRouteMissing" xml:space="preserve">
+    <value>У налаштуваннях мережі використовується маршрут, якого більше не існує. Виберіть інший маршрут.</value>
+  </data>
+  <data name="CatalogNetworkSettingsDamaged" xml:space="preserve">
+    <value>Мережеві налаштування Asura пошкоджені, їх неможливо прочитати.</value>
+  </data>
+  <data name="CatalogNetworkSettingsUndeletable" xml:space="preserve">
+    <value>Мережеві налаштування Asura існують завжди і не можуть бути видалені.</value>
+  </data>
+  <data name="CatalogOnlyConnectionsAndRoutes" xml:space="preserve">
+    <value>Лише з’єднання та маршрути можуть належати робочому простору.</value>
+  </data>
+  <data name="CatalogRouteInUse" xml:space="preserve">
+    <value>Цей маршрут використовується як маршрут за замовчуванням або в налаштуваннях мережі робочого простору, тому його не можна видалити.</value>
+  </data>
+  <data name="CatalogRouteOfferedElsewhere" xml:space="preserve">
+    <value>Робочий простір «{workspace}» надає маршрут «{route}». Спочатку зніміть його вибір у налаштуваннях мережі цього робочого простору.</value>
+  </data>
+  <data name="CatalogRouteOwnedElsewhere" xml:space="preserve">
+    <value>Лише робочий простір «{workspace}» може використовувати маршрут «{route}». Виберіть інший маршрут або надайте спільний доступ до «{route}» усім робочим просторам.</value>
+  </data>
+  <data name="CatalogTunnelMissing" xml:space="preserve">
+    <value>Тунельного з’єднання більше не існує. Виберіть інше з’єднання.</value>
+  </data>
+  <data name="CheckingSecretStore" xml:space="preserve">
+    <value>Перевірка {store}…</value>
+  </data>
+  <data name="CheckingStoredCredentialOption" xml:space="preserve">
+    <value>Перевірка збережених облікових даних…</value>
+  </data>
+  <data name="ChooseCredentialOption" xml:space="preserve">
+    <value>Виберіть облікові дані</value>
+  </data>
+  <data name="ChooseDatabaseFileButtonName" xml:space="preserve">
+    <value>Вибрати файл бази даних</value>
+  </data>
+  <data name="ChooseDatabaseFilePickerTitle" xml:space="preserve">
+    <value>Виберіть базу даних {driver}</value>
+  </data>
+  <data name="ChooseExistingAiProviderForCredential" xml:space="preserve">
+    <value>Виберіть наявний профіль ШІ-провайдера для цих облікових даних.</value>
+  </data>
+  <data name="ChooseExistingConnectionForCredential" xml:space="preserve">
+    <value>Виберіть наявне з’єднання для цих облікових даних.</value>
+  </data>
+  <data name="ChooseExistingFileProviderForCredential" xml:space="preserve">
+    <value>Виберіть наявний профіль файлового провайдера для цих облікових даних.</value>
+  </data>
+  <data name="ChooseKubeconfigFilePickerTitle" xml:space="preserve">
+    <value>Виберіть файл kubeconfig</value>
+  </data>
+  <data name="ChooseRepositoryPickerTitle" xml:space="preserve">
+    <value>Виберіть репозиторій</value>
+  </data>
+  <data name="ChooseRouteOrDirect" xml:space="preserve">
+    <value>Виберіть маршрут або «Напряму».</value>
+  </data>
+  <data name="ChooseShellPickerTitle" xml:space="preserve">
+    <value>Виберіть оболонку</value>
+  </data>
+  <data name="ChooseWorkingDirectoryPickerTitle" xml:space="preserve">
+    <value>Виберіть робочий каталог</value>
+  </data>
+  <data name="CloseFolderBrowserButtonName" xml:space="preserve">
+    <value>Закрити оглядач папок</value>
+  </data>
+  <data name="ConfigurationValidatedStatus" xml:space="preserve">
+    <value>Конфігурацію перевірено</value>
+  </data>
+  <data name="ConnectInWorkspaceFirstDetail" xml:space="preserve">
+    <value>Жоден робочий простір не підключений через маршрут із такими налаштуваннями. Збережіть маршрут і підключіться з робочого простору для входу, а потім виконайте перевірку тут. Перевірка не створить ще один пристрій Tailscale.</value>
+  </data>
+  <data name="ConnectInWorkspaceFirstStatus" xml:space="preserve">
+    <value>Спочатку підключіться в робочому просторі</value>
+  </data>
+  <data name="ConnectWorkspaceRouteName" xml:space="preserve">
+    <value>Підключити маршрут робочого простору</value>
+  </data>
+  <data name="ConnectionActionsName" xml:space="preserve">
+    <value>Дії для {name}</value>
+  </data>
+  <data name="ConnectionActionsTooltip" xml:space="preserve">
+    <value>Дії зі з’єднанням</value>
+  </data>
+  <data name="ConnectionAuthenticationChoicePassword" xml:space="preserve">
+    <value>Пароль</value>
+  </data>
+  <data name="ConnectionAuthenticationChoicePrivateKey" xml:space="preserve">
+    <value>Приватний ключ</value>
+  </data>
+  <data name="ConnectionAuthenticationChoiceSshAgent" xml:space="preserve">
+    <value>SSH-агент</value>
+  </data>
+  <data name="ConnectionAuthenticationChoiceSystemConfiguration" xml:space="preserve">
+    <value>Системна конфігурація</value>
+  </data>
+  <data name="ConnectionCredentialPickerName" xml:space="preserve">
+    <value>Облікові дані з’єднання</value>
+  </data>
+  <data name="ConnectionCredentialStorageHint" xml:space="preserve">
+    <value>Збережені облікові дані залишаються в {store}, якщо ви скасуєте створення з’єднання. Керуйте ними в розділі «Налаштування › Безпека та секрети» або в налаштуваннях робочого простору, якщо з’єднання належить йому.</value>
+  </data>
+  <data name="ConnectionEditorSubtitle" xml:space="preserve">
+    <value>Налаштуйте з’єднання та його облікові дані.</value>
+  </data>
+  <data name="ConnectionErrorAdapterUnavailable" xml:space="preserve">
+    <value>Asura не може відкрити цей тип з’єднання. Виберіть інший тип з’єднання.</value>
+  </data>
+  <data name="ConnectionErrorAuthenticationFailed" xml:space="preserve">
+    <value>Сервер не прийняв ім’я користувача, пароль або ключ.</value>
+  </data>
+  <data name="ConnectionErrorAuthenticationRequired" xml:space="preserve">
+    <value>Це з’єднання потребує входу.</value>
+  </data>
+  <data name="ConnectionErrorCancelled" xml:space="preserve">
+    <value>З’єднання скасовано.</value>
+  </data>
+  <data name="ConnectionErrorContainerNotFound" xml:space="preserve">
+    <value>Вибраний контейнер не існує або не запущений.</value>
+  </data>
+  <data name="ConnectionErrorDistributionNotFound" xml:space="preserve">
+    <value>Вибраний дистрибутив WSL не встановлено.</value>
+  </data>
+  <data name="ConnectionErrorHostKeyChanged" xml:space="preserve">
+    <value>Ключ хоста сервера змінився з моменту останнього підключення.</value>
+  </data>
+  <data name="ConnectionErrorHostKeyReviewExpired" xml:space="preserve">
+    <value>Час очікування перевірки ключа хоста вичерпано.</value>
+  </data>
+  <data name="ConnectionErrorInvalidProfile" xml:space="preserve">
+    <value>Деякі налаштування цього з’єднання неповні або недійсні.</value>
+  </data>
+  <data name="ConnectionErrorMultiplexerMissing" xml:space="preserve">
+    <value>SSH-з’єднання встановлено, але для неперервності термінала на віддаленому хості потрібен tmux або GNU Screen.</value>
+  </data>
+  <data name="ConnectionErrorMultiplexerSessionMissing" xml:space="preserve">
+    <value>SSH-з’єднання встановлено, але Asura не змогла знайти збережений сеанс tmux або GNU Screen. Можливо, він завершився або сервер перезавантажився.</value>
+  </data>
+  <data name="ConnectionErrorOffline" xml:space="preserve">
+    <value>Asura не змогла зв’язатися із сервером. Можливо, він не в мережі або адреса вказана неправильно.</value>
+  </data>
+  <data name="ConnectionErrorPermissionDenied" xml:space="preserve">
+    <value>Asura не має дозволу на відкриття цього з’єднання.</value>
+  </data>
+  <data name="ConnectionErrorProcessFailed" xml:space="preserve">
+    <value>З’єднання несподівано перервалося.</value>
+  </data>
+  <data name="ConnectionErrorRuntimeMissing" xml:space="preserve">
+    <value>Програма, необхідна для цього з’єднання, не встановлена або не може запуститися.</value>
+  </data>
+  <data name="ConnectionErrorSecretAccessDenied" xml:space="preserve">
+    <value>{store} не дозволив Asura прочитати пароль або ключ, необхідний для цього з’єднання.</value>
+  </data>
+  <data name="ConnectionErrorSecretInvalid" xml:space="preserve">
+    <value>Пароль або ключ, необхідний для цього з’єднання, пошкоджений або має неправильний формат.</value>
+  </data>
+  <data name="ConnectionErrorSecretNotFound" xml:space="preserve">
+    <value>Пароль або ключ, необхідний для цього з’єднання, відсутній.</value>
+  </data>
+  <data name="ConnectionErrorSecretStoreFailure" xml:space="preserve">
+    <value>{store} не зміг виконати запит.</value>
+  </data>
+  <data name="ConnectionErrorSecretStoreUnavailable" xml:space="preserve">
+    <value>Asura не змогла звернутися до {store}.</value>
+  </data>
+  <data name="ConnectionErrorTimeout" xml:space="preserve">
+    <value>Сервер не відповів вчасно.</value>
+  </data>
+  <data name="ConnectionErrorUnknownHostKey" xml:space="preserve">
+    <value>Asura ще не розпізнає ключ хоста цього сервера.</value>
+  </data>
+  <data name="ConnectionErrorUnsupportedPlatform" xml:space="preserve">
+    <value>Цей тип з’єднання недоступний на цьому комп’ютері. Виберіть інший тип з’єднання.</value>
+  </data>
+  <data name="ConnectionFamilyDatabase" xml:space="preserve">
+    <value>База даних</value>
+  </data>
+  <data name="ConnectionFamilyFiles" xml:space="preserve">
+    <value>Файли</value>
+  </data>
+  <data name="ConnectionFamilyTerminal" xml:space="preserve">
+    <value>Термінал</value>
+  </data>
+  <data name="ConnectionNameFieldName" xml:space="preserve">
+    <value>Назва з’єднання</value>
+  </data>
+  <data name="ConnectionNameRequired" xml:space="preserve">
+    <value>Потрібно вказати назву з’єднання.</value>
+  </data>
+  <data name="ConnectionNoLongerExists" xml:space="preserve">
+    <value>Цього з’єднання більше не існує.</value>
+  </data>
+  <data name="ConnectionProgressAuthenticating" xml:space="preserve">
+    <value>Автентифікація на кінцевій точці.</value>
+  </data>
+  <data name="ConnectionProgressBuildingPlan" xml:space="preserve">
+    <value>Підготовка з’єднання.</value>
+  </data>
+  <data name="ConnectionProgressCompleted" xml:space="preserve">
+    <value>Підключено.</value>
+  </data>
+  <data name="ConnectionProgressDetectingRuntime" xml:space="preserve">
+    <value>Визначення середовища виконання для з’єднання.</value>
+  </data>
+  <data name="ConnectionProgressInspectingHostKey" xml:space="preserve">
+    <value>Перевірка ключа віддаленого SSH-хоста.</value>
+  </data>
+  <data name="ConnectionProgressProbing" xml:space="preserve">
+    <value>Перевірка кінцевої точки з’єднання.</value>
+  </data>
+  <data name="ConnectionProgressReconnecting" xml:space="preserve">
+    <value>Повторне підключення до кінцевої точки.</value>
+  </data>
+  <data name="ConnectionProgressResolvingCredentials" xml:space="preserve">
+    <value>Отримання облікових даних.</value>
+  </data>
+  <data name="ConnectionProgressValidating" xml:space="preserve">
+    <value>Перевірка профілю з’єднання.</value>
+  </data>
+  <data name="ConnectionSaveRefusedFallback" xml:space="preserve">
+    <value>Asura не може зберегти з’єднання з такими налаштуваннями. Перевірте кожне значення й повторіть спробу.</value>
+  </data>
+  <data name="ConnectionSucceededStatus" xml:space="preserve">
+    <value>З’єднання успішне</value>
+  </data>
+  <data name="ConnectionTestCanceledDetail" xml:space="preserve">
+    <value>Перевірку з’єднання скасовано.</value>
+  </data>
+  <data name="ConnectionTestCouldNotFinish" xml:space="preserve">
+    <value>Asura не змогла завершити перевірку з’єднання. Повторіть спробу.</value>
+  </data>
+  <data name="ConnectionTestCredentialsAvailable" xml:space="preserve">
+    <value>Усі необхідні облікові дані доступні для цього з’єднання.</value>
+  </data>
+  <data name="ConnectionTestHostKeyCheckOff" xml:space="preserve">
+    <value>Перевірку ключа хоста явно вимкнено для цього профілю.</value>
+  </data>
+  <data name="ConnectionTestHostKeyTrusted" xml:space="preserve">
+    <value>Довірений ключ SSH-хоста закріплено й застосовується для цього з’єднання.</value>
+  </data>
+  <data name="ConnectionTestNoCredentialNeeded" xml:space="preserve">
+    <value>Цей профіль не потребує збережених облікових даних.</value>
+  </data>
+  <data name="ConnectionTestNotTestedDetail" xml:space="preserve">
+    <value>Можна зберегти без перевірки.</value>
+  </data>
+  <data name="ConnectionTestProfileValid" xml:space="preserve">
+    <value>Профіль з’єднання дійсний.</value>
+  </data>
+  <data name="ConnectionTestRefusedFallback" xml:space="preserve">
+    <value>Asura не може перевірити з’єднання з такими налаштуваннями. Перевірте кожне значення й повторіть перевірку.</value>
+  </data>
+  <data name="ConnectionTestRuntimeAvailable" xml:space="preserve">
+    <value>Необхідне середовище виконання з’єднання доступне.</value>
+  </data>
+  <data name="ConnectionTestVerifiedConfiguration" xml:space="preserve">
+    <value>Конфігурація з’єднання дійсна.</value>
+  </data>
+  <data name="ConnectionTestVerifiedDocker" xml:space="preserve">
+    <value>Контейнер Docker доступний.</value>
+  </data>
+  <data name="ConnectionTestVerifiedRuntime" xml:space="preserve">
+    <value>Необхідне середовище виконання доступне.</value>
+  </data>
+  <data name="ConnectionTestVerifiedSsh" xml:space="preserve">
+    <value>Кінцева точка SSH прийняла автентифікацію.</value>
+  </data>
+  <data name="ConnectionTestVerifiedWsl" xml:space="preserve">
+    <value>Дистрибутив WSL доступний.</value>
+  </data>
+  <data name="ConnectionTypeKubeconfigContext" xml:space="preserve">
+    <value>Контекст kubeconfig</value>
+  </data>
+  <data name="ConnectionTypeLocal" xml:space="preserve">
+    <value>Локальний</value>
+  </data>
+  <data name="ConnectionTypeLocalFolder" xml:space="preserve">
+    <value>Локальна папка</value>
+  </data>
+  <data name="ConnectionTypeLocalRepository" xml:space="preserve">
+    <value>Локальний репозиторій</value>
+  </data>
+  <data name="ControlServerInvalid" xml:space="preserve">
+    <value>Укажіть сервер керування як повну HTTPS-адресу, наприклад https://login.example.com, або залиште поле порожнім.</value>
+  </data>
+  <data name="CredentialAvailableDetail" xml:space="preserve">
+    <value>{kind} · {storage} · Оновлено: {updated}</value>
+  </data>
+  <data name="CredentialDependentAiProvider" xml:space="preserve">
+    <value>ШІ-провайдер {name}</value>
+  </data>
+  <data name="CredentialDependentBrowserProfile" xml:space="preserve">
+    <value>профіль браузера {name}</value>
+  </data>
+  <data name="CredentialDependentConnection" xml:space="preserve">
+    <value>з’єднання {name}</value>
+  </data>
+  <data name="CredentialDependentDatabase" xml:space="preserve">
+    <value>база даних {name}</value>
+  </data>
+  <data name="CredentialDependentFileProvider" xml:space="preserve">
+    <value>файловий провайдер {name}</value>
+  </data>
+  <data name="CredentialDependentKubernetesConnection" xml:space="preserve">
+    <value>з’єднання Kubernetes {name}</value>
+  </data>
+  <data name="CredentialDependentMcpServer" xml:space="preserve">
+    <value>MCP-сервер {name}</value>
+  </data>
+  <data name="CredentialDependentRoute" xml:space="preserve">
+    <value>маршрут {name}</value>
+  </data>
+  <data name="CredentialDetailsUnavailableDetail" xml:space="preserve">
+    <value>Відомості недоступні</value>
+  </data>
+  <data name="CredentialDetailsUnavailableProblem" xml:space="preserve">
+    <value>{store} не зміг надати відомості про ці облікові дані.</value>
+  </data>
+  <data name="CredentialDraftCancelButtonName" xml:space="preserve">
+    <value>Скасувати нові облікові дані</value>
+  </data>
+  <data name="CredentialDraftDescription" xml:space="preserve">
+    <value>Значення залишається в пам’яті, доки ви не збережете з’єднання, після чого переноситься до {store} і очищується з цієї форми.</value>
+  </data>
+  <data name="CredentialDraftDocumentFieldName" xml:space="preserve">
+    <value>Документ облікових даних</value>
+  </data>
+  <data name="CredentialDraftDocumentPlaceholder" xml:space="preserve">
+    <value>Вставте вміст файлу</value>
+  </data>
+  <data name="CredentialDraftIncomplete" xml:space="preserve">
+    <value>Виберіть тип облікових даних, вкажіть мітку та введіть значення.</value>
+  </data>
+  <data name="CredentialDraftLabelFieldName" xml:space="preserve">
+    <value>Мітка облікових даних</value>
+  </data>
+  <data name="CredentialDraftLabelHint" xml:space="preserve">
+    <value>Як ці облікові дані відображаються тут і в розділі «Налаштування › Безпека та секрети».</value>
+  </data>
+  <data name="CredentialDraftLabelPlaceholder" xml:space="preserve">
+    <value>Пароль офісного VPN</value>
+  </data>
+  <data name="CredentialDraftNewValueFieldName" xml:space="preserve">
+    <value>Нове значення облікових даних</value>
+  </data>
+  <data name="CredentialDraftSecretValueLabel" xml:space="preserve">
+    <value>Значення секрету</value>
+  </data>
+  <data name="CredentialDraftValueFieldName" xml:space="preserve">
+    <value>Значення облікових даних</value>
+  </data>
+  <data name="CredentialHint" xml:space="preserve">
+    <value>Виберіть збережені облікові дані для цього з’єднання або додайте нові.</value>
+  </data>
+  <data name="CredentialKindApiKey" xml:space="preserve">
+    <value>Ключ API</value>
+  </data>
+  <data name="CredentialKindCertificate" xml:space="preserve">
+    <value>Сертифікат</value>
+  </data>
+  <data name="CredentialKindConfiguration" xml:space="preserve">
+    <value>Конфігурація</value>
+  </data>
+  <data name="CredentialKindCredential" xml:space="preserve">
+    <value>Облікові дані</value>
+  </data>
+  <data name="CredentialKindOther" xml:space="preserve">
+    <value>Інше</value>
+  </data>
+  <data name="CredentialKindPassphrase" xml:space="preserve">
+    <value>Парольна фраза</value>
+  </data>
+  <data name="CredentialKindPrivateKey" xml:space="preserve">
+    <value>Приватний ключ</value>
+  </data>
+  <data name="CredentialKindToken" xml:space="preserve">
+    <value>Токен</value>
+  </data>
+  <data name="CredentialLabel" xml:space="preserve">
+    <value>Облікові дані</value>
+  </data>
+  <data name="CredentialLabelAndValueRequired" xml:space="preserve">
+    <value>Введіть мітку та значення облікових даних.</value>
+  </data>
+  <data name="CredentialLabelAndValueRequiredShort" xml:space="preserve">
+    <value>Потрібно вказати мітку та значення облікових даних.</value>
+  </data>
+  <data name="CredentialLabelRequired" xml:space="preserve">
+    <value>Введіть мітку для облікових даних.</value>
+  </data>
+  <data name="CredentialLabelRequiredTryAgain" xml:space="preserve">
+    <value>Введіть мітку для облікових даних і повторіть спробу.</value>
+  </data>
+  <data name="CredentialLabelTooLong" xml:space="preserve">
+    <value>Ця мітка задовга. Використовуйте не більше 256 символів і повторіть спробу.</value>
+  </data>
+  <data name="CredentialMetadataUnavailableOption" xml:space="preserve">
+    <value>Метадані облікових даних недоступні</value>
+  </data>
+  <data name="CredentialMissingDetail" xml:space="preserve">
+    <value>Відсутні</value>
+  </data>
+  <data name="CredentialNeverUsed" xml:space="preserve">
+    <value>Ніколи</value>
+  </data>
+  <data name="CredentialNoLongerInStore" xml:space="preserve">
+    <value>Цих облікових даних більше немає в {store}. Виберіть інші або додайте нові.</value>
+  </data>
+  <data name="CredentialNotAddedDetail" xml:space="preserve">
+    <value>Додайте введені облікові дані до чернетки маршруту перед перевіркою.</value>
+  </data>
+  <data name="CredentialNotAddedStatus" xml:space="preserve">
+    <value>Облікові дані не додано</value>
+  </data>
+  <data name="CredentialNotUsedBySavedItem" xml:space="preserve">
+    <value>Не використовується жодним збереженим елементом</value>
+  </data>
+  <data name="CredentialOptionPending" xml:space="preserve">
+    <value>{label} · Готово до збереження</value>
+  </data>
+  <data name="CredentialPendingDetail" xml:space="preserve">
+    <value>{kind} · Зберігається після збереження маршруту</value>
+  </data>
+  <data name="CredentialSaveFailed" xml:space="preserve">
+    <value>Asura не змогла зберегти облікові дані. Переконайтеся, що {store} розблоковано, і повторіть спробу.</value>
+  </data>
+  <data name="CredentialScopeAiProvider" xml:space="preserve">
+    <value>Для ШІ-провайдера</value>
+  </data>
+  <data name="CredentialScopeBrowserProfile" xml:space="preserve">
+    <value>Для профілю браузера</value>
+  </data>
+  <data name="CredentialScopeConnection" xml:space="preserve">
+    <value>Для з’єднання</value>
+  </data>
+  <data name="CredentialScopeDatabaseConnection" xml:space="preserve">
+    <value>Для з’єднання з базою даних</value>
+  </data>
+  <data name="CredentialScopeDatabaseRecovery" xml:space="preserve">
+    <value>Для відновлення бази даних</value>
+  </data>
+  <data name="CredentialScopeFileProvider" xml:space="preserve">
+    <value>Для файлового з’єднання</value>
+  </data>
+  <data name="CredentialScopeGlobal" xml:space="preserve">
+    <value>Глобальні</value>
+  </data>
+  <data name="CredentialScopeKubernetesConnection" xml:space="preserve">
+    <value>Для з’єднання Kubernetes</value>
+  </data>
+  <data name="CredentialScopeMcpServer" xml:space="preserve">
+    <value>Для MCP-сервера</value>
+  </data>
+  <data name="CredentialScopeNetworkConnection" xml:space="preserve">
+    <value>Для маршруту</value>
+  </data>
+  <data name="CredentialScopeOther" xml:space="preserve">
+    <value>Для іншого елемента</value>
+  </data>
+  <data name="CredentialScopeWorkspaceChat" xml:space="preserve">
+    <value>Для чату робочого простору</value>
+  </data>
+  <data name="CredentialStillReferenced" xml:space="preserve">
+    <value>Ці облікові дані досі використовуються: {items}. Замініть їх перед видаленням.</value>
+  </data>
+  <data name="CredentialStoragePassphraseVault" xml:space="preserve">
+    <value>Сховище під парольною фразою</value>
+  </data>
+  <data name="CredentialStorageThisSession" xml:space="preserve">
+    <value>Цей сеанс</value>
+  </data>
+  <data name="CredentialStorageUnavailable" xml:space="preserve">
+    <value>Сховище недоступне</value>
+  </data>
+  <data name="CredentialStoreUnavailableFallback" xml:space="preserve">
+    <value>Asura зараз не може зберегти облікові дані для цього з’єднання. Повторіть спробу.</value>
+  </data>
+  <data name="CredentialTargetAnyConnectPassword" xml:space="preserve">
+    <value>Пароль AnyConnect</value>
+  </data>
+  <data name="CredentialTargetOpenVpnPassword" xml:space="preserve">
+    <value>Пароль OpenVPN</value>
+  </data>
+  <data name="CredentialTargetOpenVpnProfile" xml:space="preserve">
+    <value>Профіль OpenVPN</value>
+  </data>
+  <data name="CredentialTargetProxyPassword" xml:space="preserve">
+    <value>Пароль проксі</value>
+  </data>
+  <data name="CredentialTargetTailscaleAuthKey" xml:space="preserve">
+    <value>Ключ авторизації Tailscale</value>
+  </data>
+  <data name="CredentialTargetWireGuardConfiguration" xml:space="preserve">
+    <value>Конфігурація WireGuard</value>
+  </data>
+  <data name="CredentialUnavailableOption" xml:space="preserve">
+    <value>Облікові дані недоступні</value>
+  </data>
+  <data name="CredentialUnavailableStatus" xml:space="preserve">
+    <value>Облікові дані недоступні</value>
+  </data>
+  <data name="CredentialUpdateRefusedFallback" xml:space="preserve">
+    <value>Asura не змогла оновити облікові дані. Перевірте мітку та значення й повторіть спробу.</value>
+  </data>
+  <data name="CredentialUpdatedUnknown" xml:space="preserve">
+    <value>невідомо</value>
+  </data>
+  <data name="CredentialUsedBy" xml:space="preserve">
+    <value>Використовують: {items}</value>
+  </data>
+  <data name="CurrentLocalUserPlaceholder" xml:space="preserve">
+    <value>Поточний локальний користувач</value>
+  </data>
+  <data name="DatabaseConnectionStringFieldName" xml:space="preserve">
+    <value>Рядок підключення або URL бази даних</value>
+  </data>
+  <data name="DatabaseConnectionStringHint" xml:space="preserve">
+    <value>URL (postgresql://…, mysql://…) або рядок із ключовими словами. Під час збереження пароль із рядка потрапляє до {store}, а не до збереженого з’єднання.</value>
+  </data>
+  <data name="DatabaseFilePathFieldName" xml:space="preserve">
+    <value>Шлях до файлу бази даних</value>
+  </data>
+  <data name="DatabaseFileType" xml:space="preserve">
+    <value>Бази даних {driver}</value>
+  </data>
+  <data name="DatabaseHostFieldName" xml:space="preserve">
+    <value>Хост бази даних</value>
+  </data>
+  <data name="DatabaseInputModeConnectionString" xml:space="preserve">
+    <value>Рядок підключення</value>
+  </data>
+  <data name="DatabaseInputModeConnectionStringName" xml:space="preserve">
+    <value>Описати з’єднання одним рядком</value>
+  </data>
+  <data name="DatabaseInputModeParameters" xml:space="preserve">
+    <value>Параметри</value>
+  </data>
+  <data name="DatabaseInputModeParametersName" xml:space="preserve">
+    <value>Описати з’єднання за полями</value>
+  </data>
+  <data name="DatabaseNameFieldName" xml:space="preserve">
+    <value>Назва бази даних</value>
+  </data>
+  <data name="DatabaseNamePlaceholder" xml:space="preserve">
+    <value>Назва бази даних</value>
+  </data>
+  <data name="DatabaseOptionsFieldName" xml:space="preserve">
+    <value>Додаткові параметри з’єднання</value>
+  </data>
+  <data name="DatabaseOptionsLabel" xml:space="preserve">
+    <value>Параметри</value>
+  </data>
+  <data name="DatabasePasswordFieldName" xml:space="preserve">
+    <value>Пароль бази даних</value>
+  </data>
+  <data name="DatabasePasswordNote" xml:space="preserve">
+    <value>Збережене з’єднання ніколи не містить пароля. Якщо його не збережено, Asura запитуватиме його під час кожного підключення.</value>
+  </data>
+  <data name="DatabasePortFieldName" xml:space="preserve">
+    <value>Порт бази даних</value>
+  </data>
+  <data name="DatabaseUsernameFieldName" xml:space="preserve">
+    <value>Ім’я користувача бази даних</value>
+  </data>
+  <data name="DefaultRouteDeleted" xml:space="preserve">
+    <value>Маршрут за замовчуванням видалено. Виберіть інший маршрут або «Напряму».</value>
+  </data>
+  <data name="DefaultRouteSaved" xml:space="preserve">
+    <value>Маршрут за замовчуванням збережено.</value>
+  </data>
+  <data name="DeleteConnectionMenuItem" xml:space="preserve">
+    <value>Видалити з’єднання</value>
+  </data>
+  <data name="DeleteEllipsis" xml:space="preserve">
+    <value>Видалити…</value>
+  </data>
+  <data name="DockerContainerLabel" xml:space="preserve">
+    <value>Контейнер</value>
+  </data>
+  <data name="DockerContainerRequired" xml:space="preserve">
+    <value>Потрібно вказати контейнер Docker.</value>
+  </data>
+  <data name="DockerContextOptionalLabel" xml:space="preserve">
+    <value>Контекст Docker (необов’язково)</value>
+  </data>
+  <data name="EditConnectionMenuItem" xml:space="preserve">
+    <value>Редагувати з’єднання…</value>
+  </data>
+  <data name="EditConnectionTitle" xml:space="preserve">
+    <value>Редагувати з’єднання</value>
+  </data>
+  <data name="EditConnectionTooltip" xml:space="preserve">
+    <value>Редагувати з’єднання…</value>
+  </data>
+  <data name="EditNamedItemName" xml:space="preserve">
+    <value>Редагувати {name}</value>
+  </data>
+  <data name="EditRouteTitle" xml:space="preserve">
+    <value>Редагувати маршрут</value>
+  </data>
+  <data name="EditorEndpointSummary" xml:space="preserve">
+    <value>{endpoint} · порт {port}</value>
+  </data>
+  <data name="ExitNodeRequired" xml:space="preserve">
+    <value>Введіть назву або адресу вихідного вузла.</value>
+  </data>
+  <data name="FailureAuthenticationFailed" xml:space="preserve">
+    <value>Помилка автентифікації</value>
+  </data>
+  <data name="FailureAuthenticationRequired" xml:space="preserve">
+    <value>Потрібна автентифікація</value>
+  </data>
+  <data name="FailureHostKeyChanged" xml:space="preserve">
+    <value>Ключ хоста змінився</value>
+  </data>
+  <data name="FailureOffline" xml:space="preserve">
+    <value>З’єднання недоступне</value>
+  </data>
+  <data name="FailureOther" xml:space="preserve">
+    <value>Під час перевірки виявлено проблему</value>
+  </data>
+  <data name="FailurePermissionDenied" xml:space="preserve">
+    <value>У доступі відмовлено</value>
+  </data>
+  <data name="FailureTimeout" xml:space="preserve">
+    <value>Час очікування з’єднання вичерпано</value>
+  </data>
+  <data name="FailureUnknownHostKey" xml:space="preserve">
+    <value>Невідомий ключ хоста</value>
+  </data>
+  <data name="FileCredentialDescription" xml:space="preserve">
+    <value>Виберіть облікові дані, збережені для цього з’єднання. Облікові дані S3 — це JSON із полями accessKeyId, secretAccessKey і необов’язковим sessionToken.</value>
+  </data>
+  <data name="FileTransferFailedTitle" xml:space="preserve">
+    <value>Помилка передавання файлу</value>
+  </data>
+  <data name="FinishRouteBeforeAdding" xml:space="preserve">
+    <value>Збережіть або скасуйте відкритий маршрут, перш ніж додавати інший.</value>
+  </data>
+  <data name="FinishRouteBeforeEditing" xml:space="preserve">
+    <value>Збережіть або скасуйте відкритий маршрут, перш ніж редагувати інший.</value>
+  </data>
+  <data name="FromSavedConnectionLabel" xml:space="preserve">
+    <value>Зі збереженого з’єднання</value>
+  </data>
+  <data name="FtpAllowPlaintextCheckBox" xml:space="preserve">
+    <value>Я розумію, що незашифрований FTP відкриває облікові дані та файли</value>
+  </data>
+  <data name="FtpConnectionModeActive" xml:space="preserve">
+    <value>Активний</value>
+  </data>
+  <data name="FtpConnectionModeAutoPassive" xml:space="preserve">
+    <value>Автопасивний</value>
+  </data>
+  <data name="FtpConnectionModePassive" xml:space="preserve">
+    <value>Пасивний</value>
+  </data>
+  <data name="FtpDataConnectionLabel" xml:space="preserve">
+    <value>З’єднання даних</value>
+  </data>
+  <data name="FtpSecurityModeExplicitTls" xml:space="preserve">
+    <value>Явний TLS</value>
+  </data>
+  <data name="FtpSecurityModeImplicitTls" xml:space="preserve">
+    <value>Неявний TLS</value>
+  </data>
+  <data name="FtpSecurityModePlaintext" xml:space="preserve">
+    <value>Без шифрування</value>
+  </data>
+  <data name="FtpTlsModeLabel" xml:space="preserve">
+    <value>Режим TLS</value>
+  </data>
+  <data name="FtpUsernamePlaceholder" xml:space="preserve">
+    <value>Порожнє для анонімного доступу</value>
+  </data>
+  <data name="GatewayInvalid" xml:space="preserve">
+    <value>Введіть шлюз як повну HTTPS-адресу, наприклад https://vpn.example.com.</value>
+  </data>
+  <data name="GitUnavailableForBrowsing" xml:space="preserve">
+    <value>Git недоступний у цій версії Asura, тому переглядати репозиторії неможливо.</value>
+  </data>
+  <data name="HostKeyAlgorithmHeading" xml:space="preserve">
+    <value>Алгоритм</value>
+  </data>
+  <data name="HostKeyChangedDialogTitle" xml:space="preserve">
+    <value>Ключ SSH-хоста змінився</value>
+  </data>
+  <data name="HostKeyChangedExplanation" xml:space="preserve">
+    <value>Сервер надав інший ідентифікатор, ніж той, якому ви довіряли раніше. Це може свідчити про перезібраний сервер, зміну кінцевої точки або спробу перехоплення.</value>
+  </data>
+  <data name="HostKeyCurrentlyTrustedHeading" xml:space="preserve">
+    <value>Поточний довірений</value>
+  </data>
+  <data name="HostKeyFirstSeenExplanation" xml:space="preserve">
+    <value>Це перший ключ хоста, який Asura бачить для цього збереженого з’єднання.</value>
+  </data>
+  <data name="HostKeyNotTrustedStatus" xml:space="preserve">
+    <value>Ключ хоста не є довіреним</value>
+  </data>
+  <data name="HostKeyPolicyLabel" xml:space="preserve">
+    <value>Політика ключа хоста</value>
+  </data>
+  <data name="HostKeyPresentedHeading" xml:space="preserve">
+    <value>Наданий</value>
+  </data>
+  <data name="HostKeyPreviousHeading" xml:space="preserve">
+    <value>Попередній</value>
+  </data>
+  <data name="HostKeyReviewCanceledDetail" xml:space="preserve">
+    <value>Довірений ключ хоста не змінено.</value>
+  </data>
+  <data name="HostKeyReviewCanceledStatus" xml:space="preserve">
+    <value>Перевірку ключа хоста скасовано</value>
+  </data>
+  <data name="HostKeyReviewChangedTitle" xml:space="preserve">
+    <value>Ключ SSH-хоста змінився</value>
+  </data>
+  <data name="HostKeyReviewEndpointLabel" xml:space="preserve">
+    <value>Кінцева точка</value>
+  </data>
+  <data name="HostKeyReviewPresentedLabel" xml:space="preserve">
+    <value>Наданий ключ хоста</value>
+  </data>
+  <data name="HostKeyReviewPreviouslyTrustedLabel" xml:space="preserve">
+    <value>Раніше довірений</value>
+  </data>
+  <data name="HostKeyReviewTrustedTitle" xml:space="preserve">
+    <value>Ключ SSH-хоста додано до довірених</value>
+  </data>
+  <data name="HostKeyReviewUnknownTitle" xml:space="preserve">
+    <value>Невідомий ключ SSH-хоста</value>
+  </data>
+  <data name="HostKeyReviewVerificationDisabledTitle" xml:space="preserve">
+    <value>Перевірку ключа SSH-хоста вимкнено</value>
+  </data>
+  <data name="HostKeyReviewVerifyNotice" xml:space="preserve">
+    <value>Перш ніж продовжити, перевірте цей відбиток через окремий довірений канал. Asura ніколи не замінює змінений ключ автоматично.</value>
+  </data>
+  <data name="HostKeyTrustCouldNotSave" xml:space="preserve">
+    <value>Asura не змогла зберегти ваш вибір довіряти цьому ключу хоста. Повторіть спробу.</value>
+  </data>
+  <data name="HostKeyTrustedDetail" xml:space="preserve">
+    <value>Ключу хоста надано довіру. Виконайте перевірку ще раз, щоб перевірити з’єднання.</value>
+  </data>
+  <data name="HostKeyTrustedStatus" xml:space="preserve">
+    <value>Ключу хоста надано довіру</value>
+  </data>
+  <data name="HostProviderReadyStatus" xml:space="preserve">
+    <value>Провайдер хоста готовий</value>
+  </data>
+  <data name="HostVpnReadyDetail" xml:space="preserve">
+    <value>VPN-сеанс хоста готовий. Підключення ізольованого робочого простору перевіряється, коли маршрут вибрано в робочому просторі.</value>
+  </data>
+  <data name="IsolatedConnectionKindUnsupported" xml:space="preserve">
+    <value>З’єднання {kind} не може працювати всередині цього ізольованого робочого простору. Відкрийте його з робочого простору без ізоляції.</value>
+  </data>
+  <data name="IsolatedConnectionTestUnavailable" xml:space="preserve">
+    <value>Перевірки з’єднання недоступні, доки їх не можна буде виконувати всередині ізольованого робочого простору.</value>
+  </data>
+  <data name="IsolationBindingMissing" xml:space="preserve">
+    <value>Прив’язка ізоляції робочого простору недоступна. Закрийте й знову відкрийте робочий простір, перш ніж запускати інший термінал.</value>
+  </data>
+  <data name="IsolationScopeChanged" xml:space="preserve">
+    <value>Ізоляція робочого простору змінилася, поки він був відкритий. Закрийте й знову відкрийте його, перш ніж запускати інший термінал.</value>
+  </data>
+  <data name="KeepAliveCheckBox" xml:space="preserve">
+    <value>Підтримувати з’єднання активним</value>
+  </data>
+  <data name="KeepAliveDescription" xml:space="preserve">
+    <value>Asura перевіряє з’єднання з цим інтервалом і відключається після вказаної кількості перевірок без відповіді.</value>
+  </data>
+  <data name="KeepAliveIntervalLabel" xml:space="preserve">
+    <value>Інтервал (секунд)</value>
+  </data>
+  <data name="KeepAliveMaxFailuresLabel" xml:space="preserve">
+    <value>Макс. збоїв</value>
+  </data>
+  <data name="KillSwitchBlockingTraffic" xml:space="preserve">
+    <value>Мережевий аварійний вимикач робочого простору блокує трафік.</value>
+  </data>
+  <data name="KillSwitchOnMenuItem" xml:space="preserve">
+    <value>Аварійний вимикач увімкнено</value>
+  </data>
+  <data name="KillSwitchOnTooltip" xml:space="preserve">
+    <value>У разі збою маршруту трафік залишається заблокованим.</value>
+  </data>
+  <data name="KubeconfigFileLabel" xml:space="preserve">
+    <value>Файл kubeconfig</value>
+  </data>
+  <data name="KubernetesContextFieldName" xml:space="preserve">
+    <value>Контекст Kubernetes</value>
+  </data>
+  <data name="KubernetesContextLabel" xml:space="preserve">
+    <value>Контекст</value>
+  </data>
+  <data name="KubernetesContextPlaceholder" xml:space="preserve">
+    <value>Точна назва контексту kubeconfig</value>
+  </data>
+  <data name="KubernetesContextsPickerName" xml:space="preserve">
+    <value>Виявлені контексти Kubernetes</value>
+  </data>
+  <data name="KubernetesDefaultNamespaceFieldName" xml:space="preserve">
+    <value>Простір імен Kubernetes за замовчуванням</value>
+  </data>
+  <data name="KubernetesDefaultNamespaceLabel" xml:space="preserve">
+    <value>Простір імен за замовчуванням</value>
+  </data>
+  <data name="KubernetesReviewConfigurationButton" xml:space="preserve">
+    <value>Переглянути конфігурацію</value>
+  </data>
+  <data name="KubernetesSavingDescription" xml:space="preserve">
+    <value>Збереження не виконує підключення та не запускає плагіни облікових даних. Вибраний контекст прив’язується до цього з’єднання; kubectl current-context залишається незмінним.</value>
+  </data>
+  <data name="KubernetesTrustConfigurationCheckBox" xml:space="preserve">
+    <value>Довіряти цій кінцевій точці, конфігурації TLS і джерелам облікових даних</value>
+  </data>
+  <data name="KubernetesTrustConfigurationDescription" xml:space="preserve">
+    <value>Без ізоляції робочого простору файли та команди облікових даних використовують цей комп’ютер. Ізольовані робочі простори отримують облікові дані всередині робочого простору.</value>
+  </data>
+  <data name="KubernetesTrustCredentialCommandCheckBox" xml:space="preserve">
+    <value>Довіряти саме цій команді облікових даних під час підключення</value>
+  </data>
+  <data name="KubernetesTrustCredentialCommandDescription" xml:space="preserve">
+    <value>Без ізоляції робочого простору автентифікація виконується на цьому комп’ютері з використанням установлених на ньому інструментів, файлів входу та мережі. Трафік Kubernetes використовує мережеве з’єднання робочого простору. В ізольованих робочих просторах автентифікація виконується всередині робочого простору.</value>
+  </data>
+  <data name="LocalFolderHint" xml:space="preserve">
+    <value>Asura залишається в межах цієї папки й не переходить за посиланнями, що ведуть за її межі.</value>
+  </data>
+  <data name="McpCredentialBindingChanged" xml:space="preserve">
+    <value>Прив’язка облікових даних MCP змінилася. Повторно відкрийте налаштування сервера.</value>
+  </data>
+  <data name="NamePlaceholderDevelopmentContainer" xml:space="preserve">
+    <value>Контейнер розробки</value>
+  </data>
+  <data name="NamePlaceholderLocalShell" xml:space="preserve">
+    <value>Локальна оболонка</value>
+  </data>
+  <data name="NamePlaceholderProductionCluster" xml:space="preserve">
+    <value>Продакшн-кластер</value>
+  </data>
+  <data name="NamePlaceholderProductionDatabase" xml:space="preserve">
+    <value>Продакшн-база даних</value>
+  </data>
+  <data name="NamePlaceholderProductionServer" xml:space="preserve">
+    <value>Продакшн-сервер</value>
+  </data>
+  <data name="NamePlaceholderProjectFiles" xml:space="preserve">
+    <value>Файли проєкту</value>
+  </data>
+  <data name="NamePlaceholderProjectRepository" xml:space="preserve">
+    <value>Репозиторій проєкту</value>
+  </data>
+  <data name="NamePlaceholderSharedFiles" xml:space="preserve">
+    <value>Спільні файли</value>
+  </data>
+  <data name="NetworkAnyConnectConnectingProgress" xml:space="preserve">
+    <value>Підключення Cisco AnyConnect через проксі SOCKS5 на рівні застосунку…</value>
+  </data>
+  <data name="NetworkAnyConnectEngineMissing" xml:space="preserve">
+    <value>Вбудований рушій з’єднання Cisco AnyConnect відсутній або пошкоджений. Перевстановіть або оновіть Asura, щоб відновити його.</value>
+  </data>
+  <data name="NetworkAnyConnectIsolatedRuntimeMissing" xml:space="preserve">
+    <value>Ізольований маршрут Cisco AnyConnect потребує OpenConnect і вбудованого мережевого помічника робочого простору на хості.</value>
+  </data>
+  <data name="NetworkAnyConnectWindowsUnavailable" xml:space="preserve">
+    <value>Cisco AnyConnect на рівні застосунку потребує OpenConnect script-tun і вбудованого пакетного помічника, чий транспорт сокетів у просторі користувача недоступний у Windows.</value>
+  </data>
+  <data name="NetworkGatewayAlreadyActive" xml:space="preserve">
+    <value>У цьому середовищі робочого простору вже є активний пакетний шлюз хоста.</value>
+  </data>
+  <data name="NetworkGatewayAnyConnectAdapterMissing" xml:space="preserve">
+    <value>Cisco AnyConnect наразі надає лише маршрут SOCKS хоста. Ізольованим робочим просторам потрібен адаптер необроблених пакетів OpenConnect, якого немає в цій збірці.</value>
+  </data>
+  <data name="NetworkGatewayConnectingProgress" xml:space="preserve">
+    <value>Підключення пакетного шлюзу хоста…</value>
+  </data>
+  <data name="NetworkGatewayHelperFailed" xml:space="preserve">
+    <value>Не вдалося запустити мережевий маршрут робочого простору. Перезапустіть робочий простір і повторіть спробу.</value>
+  </data>
+  <data name="NetworkGatewayHelperFailedWithGuest" xml:space="preserve">
+    <value>Не вдалося запустити мережевий маршрут робочого простору. Перезапустіть робочий простір і повторіть спробу. Гостьовий маршрутизатор: {detail}</value>
+  </data>
+  <data name="NetworkGatewayHelperMissing" xml:space="preserve">
+    <value>У цьому встановленні Asura відсутній мережевий помічник робочого простору.</value>
+  </data>
+  <data name="NetworkGatewayHostDnsMissing" xml:space="preserve">
+    <value>Asura не змогла прочитати налаштування DNS хоста для ізольованого робочого простору.</value>
+  </data>
+  <data name="NetworkGatewayHostOnlyMissing" xml:space="preserve">
+    <value>Середовище робочого простору не має мережі типу host-only для свого пакетного шлюзу.</value>
+  </data>
+  <data name="NetworkGatewayProcessStopped" xml:space="preserve">
+    <value>{component, select, router {Пакетний маршрутизатор робочого простору несподівано зупинився.} anyconnect {Cisco AnyConnect несподівано зупинився.} other {Пакетний шлюз хоста несподівано зупинився.}}</value>
+  </data>
+  <data name="NetworkGatewayProcessStoppedExitCode" xml:space="preserve">
+    <value>{component, select, router {Пакетний маршрутизатор робочого простору несподівано зупинився. Код завершення: {exitCode}.} anyconnect {Cisco AnyConnect несподівано зупинився. Код завершення: {exitCode}.} other {Пакетний шлюз хоста несподівано зупинився. Код завершення: {exitCode}.}}</value>
+  </data>
+  <data name="NetworkGatewayProviderDnsMissing" xml:space="preserve">
+    <value>Вибране з’єднання не надало налаштувань DNS для ізольованого робочого простору.</value>
+  </data>
+  <data name="NetworkGatewayProviderRouteUnsupported" xml:space="preserve">
+    <value>Вибране з’єднання не надає маршруту хоста, який міг би використовувати шлюз робочого простору.</value>
+  </data>
+  <data name="NetworkGatewayProviderStopped" xml:space="preserve">
+    <value>Вибране мережеве з’єднання робочого простору несподівано зупинилося.</value>
+  </data>
+  <data name="NetworkGatewayProviderUnavailable" xml:space="preserve">
+    <value>Мережевий провайдер {kind} недоступний.</value>
+  </data>
+  <data name="NetworkGatewayReasonChannelAuthentication" xml:space="preserve">
+    <value>Пакетний канал не пройшов автентифікацію.</value>
+  </data>
+  <data name="NetworkGatewayReasonChannelMalformed" xml:space="preserve">
+    <value>Пакетний канал отримав пошкоджений пакет.</value>
+  </data>
+  <data name="NetworkGatewayReasonChannelSequence" xml:space="preserve">
+    <value>У пакетному каналі порушено порядок пакетів.</value>
+  </data>
+  <data name="NetworkGatewayReasonGatewayCrashed" xml:space="preserve">
+    <value>Аварійно завершився Ethernet-шлюз хоста.</value>
+  </data>
+  <data name="NetworkGatewayReasonGuestNicUnresponsive" xml:space="preserve">
+    <value>Гостьовий мережевий інтерфейс перестав відповідати.</value>
+  </data>
+  <data name="NetworkGatewayReasonGuestRejectedPacket" xml:space="preserve">
+    <value>Гостьова система відхилила вхідний мережевий пакет.</value>
+  </data>
+  <data name="NetworkGatewayReasonHostChannelClosed" xml:space="preserve">
+    <value>Пакетний канал між хостом і робочим простором закрився.</value>
+  </data>
+  <data name="NetworkGatewayReasonNicCongestion" xml:space="preserve">
+    <value>У мережевому інтерфейсі робочого простору на хості закінчилося місце в буфері.</value>
+  </data>
+  <data name="NetworkGatewayReasonNicFailed" xml:space="preserve">
+    <value>Стався збій мережевого інтерфейсу робочого простору на хості.</value>
+  </data>
+  <data name="NetworkGatewayReasonShortBuffer" xml:space="preserve">
+    <value>Розмір мережевого пакета перевищив розмір буфера маршруту.</value>
+  </data>
+  <data name="NetworkGatewayReasonVpnChannelClosed" xml:space="preserve">
+    <value>Пакетний канал між VPN і робочим простором закрився.</value>
+  </data>
+  <data name="NetworkGatewayReasonVpnChannelFailed" xml:space="preserve">
+    <value>Стався збій пакетного каналу між VPN і робочим простором.</value>
+  </data>
+  <data name="NetworkGatewayReasonVpnHandshakeFailed" xml:space="preserve">
+    <value>Не вдалося встановити пакетний канал VPN.</value>
+  </data>
+  <data name="NetworkGatewayReasonVpnSocketCongestion" xml:space="preserve">
+    <value>У пакетному сокеті VPN закінчилося місце в буфері.</value>
+  </data>
+  <data name="NetworkGatewayReasonVpnSocketUnresponsive" xml:space="preserve">
+    <value>Пакетний сокет VPN перестав відповідати.</value>
+  </data>
+  <data name="NetworkGatewayRouteIncomplete" xml:space="preserve">
+    <value>Маршрут хоста має передавати TCP-трафік для кожного узгодженого сімейства адрес робочого простору.</value>
+  </data>
+  <data name="NetworkGatewayRouteStartCanceled" xml:space="preserve">
+    <value>Запуск пакетного маршруту робочого простору скасовано.</value>
+  </data>
+  <data name="NetworkGatewaySocketMissing" xml:space="preserve">
+    <value>Середовище робочого простору не надає сокет свого пакетного шлюзу.</value>
+  </data>
+  <data name="NetworkGatewayStartCanceled" xml:space="preserve">
+    <value>Запуск пакетного шлюзу хоста скасовано.</value>
+  </data>
+  <data name="NetworkGatewayStartFailed" xml:space="preserve">
+    <value>Не вдалося запустити пакетний шлюз хоста. Жодного пакетного маршруту не відкрито.</value>
+  </data>
+  <data name="NetworkGatewayStartRace" xml:space="preserve">
+    <value>Пакетний маршрут робочого простору зупинився під час запуску.</value>
+  </data>
+  <data name="NetworkGatewayStartingProgress" xml:space="preserve">
+    <value>Запуск пакетного шлюзу хоста…</value>
+  </data>
+  <data name="NetworkGuardHttpsProxyHostInvalid" xml:space="preserve">
+    <value>HTTPS-проксі, який використовує ізольований робочий простір, повинен мати DNS-ім’я або IPv4-адресу.</value>
+  </data>
+  <data name="NetworkGuardHttpsProxyToolsMissing" xml:space="preserve">
+    <value>Для примусового застосування цього HTTPS-проксі в образі робочого простору потрібні iproute2, nftables, procps, redsocks, socat і ca-certificates.</value>
+  </data>
+  <data name="NetworkGuardProxyCanceled" xml:space="preserve">
+    <value>Увімкнення проксі ізольованого робочого простору було скасовано після запуску. Прямий вихідний трафік вважається заблокованим, оскільки не вдалося підтвердити стан захисту.</value>
+  </data>
+  <data name="NetworkGuardProxyDnsBlocked" xml:space="preserve">
+    <value>DNS не зміг пройти через проксі. Проксі має дозволяти TCP-з’єднання з DNS-резолвером на порту 53. Прямий вихідний трафік залишається заблокованим.</value>
+  </data>
+  <data name="NetworkGuardProxyDnsConfigFailed" xml:space="preserve">
+    <value>Ізольований робочий простір не зміг налаштувати DNS через проксі. Прямий вихідний трафік залишається заблокованим.</value>
+  </data>
+  <data name="NetworkGuardProxyPasswordControlCharacters" xml:space="preserve">
+    <value>Пароль проксі не може містити керівних символів.</value>
+  </data>
+  <data name="NetworkGuardProxyPasswordNotUtf8" xml:space="preserve">
+    <value>Пароль проксі має бути коректним текстом у кодуванні UTF-8.</value>
+  </data>
+  <data name="NetworkGuardProxyPrivilegesMissing" xml:space="preserve">
+    <value>Користувач робочого простору не може адмініструвати ізольовану межу мережі, необхідну для маршруту проксі.</value>
+  </data>
+  <data name="NetworkGuardProxyResolveFailed" xml:space="preserve">
+    <value>Ізольований робочий простір не зміг визначити IPv4-адресу проксі-сервера. Прямий вихідний трафік залишається заблокованим.</value>
+  </data>
+  <data name="NetworkGuardProxyRouteFailed" xml:space="preserve">
+    <value>Ізольований робочий простір не зміг примусово застосувати маршрут проксі. Прямий вихідний трафік залишається заблокованим.</value>
+  </data>
+  <data name="NetworkGuardProxyServiceFailed" xml:space="preserve">
+    <value>Ізольований робочий простір не зміг запустити службу прозорого проксі. Прямий вихідний трафік залишається заблокованим.</value>
+  </data>
+  <data name="NetworkGuardProxyStartUnconfirmed" xml:space="preserve">
+    <value>Проксі ізольованого робочого простору не завершив запуск. Прямий вихідний трафік вважається заблокованим, оскільки не вдалося підтвердити стан захисту.</value>
+  </data>
+  <data name="NetworkGuardProxyToolsMissing" xml:space="preserve">
+    <value>Для примусового застосування цього проксі в образі робочого простору потрібні iproute2, nftables, procps і redsocks.</value>
+  </data>
+  <data name="NetworkGuardStateUnconfirmed" xml:space="preserve">
+    <value>{reason} Прямий вихідний трафік вважається заблокованим, оскільки не вдалося підтвердити стан захисту.</value>
+  </data>
+  <data name="NetworkKillSwitchArmFailed" xml:space="preserve">
+    <value>Не вдалося ввімкнути мережевий аварійний вимикач робочого простору в ізольованому середовищі.</value>
+  </data>
+  <data name="NetworkKillSwitchCanceled" xml:space="preserve">
+    <value>Зміну мережевого аварійного вимикача робочого простору скасовано.</value>
+  </data>
+  <data name="NetworkKillSwitchCanceledAfterLaunch" xml:space="preserve">
+    <value>Зміну мережевого аварійного вимикача робочого простору було скасовано після запуску. Прямий вихідний трафік вважається заблокованим, оскільки не вдалося підтвердити стан захисту.</value>
+  </data>
+  <data name="NetworkKillSwitchDisarmFailed" xml:space="preserve">
+    <value>Мережевий аварійний вимикач робочого простору не зміг відновити прямий вихідний трафік з ізольованого середовища.</value>
+  </data>
+  <data name="NetworkKillSwitchNeedsIsolation" xml:space="preserve">
+    <value>Аварійний вимикач VPN потребує ізоляції робочого простору; маршрутизація всього хоста ніколи не змінюється.</value>
+  </data>
+  <data name="NetworkKillSwitchPrivilegesMissing" xml:space="preserve">
+    <value>Користувач робочого простору не може адмініструвати ізольований мережевий простір імен, необхідний для аварійного вимикача.</value>
+  </data>
+  <data name="NetworkKillSwitchToolsMissing" xml:space="preserve">
+    <value>Ізольованому робочому простору потрібні iproute2, nftables і procps для роботи мережевого аварійного вимикача.</value>
+  </data>
+  <data name="NetworkKillSwitchUnsupported" xml:space="preserve">
+    <value>Це середовище ізоляції робочого простору не підтримує примусову роботу аварійного вимикача VPN.</value>
+  </data>
+  <data name="NetworkPasswordNeeded" xml:space="preserve">
+    <value>Для підключення до «{name}» потрібен пароль.</value>
+  </data>
+  <data name="NetworkProxyAdapterStartFailed" xml:space="preserve">
+    <value>Не вдалося запустити локальний проксі-адаптер.</value>
+  </data>
+  <data name="NetworkProxyConfigurationInvalid" xml:space="preserve">
+    <value>Вибране мережеве з’єднання не є конфігурацією проксі.</value>
+  </data>
+  <data name="NetworkProxyCredentialAuthenticationRequired" xml:space="preserve">
+    <value>Для доступу до облікових даних проксі потрібна автентифікація.</value>
+  </data>
+  <data name="NetworkProxyCredentialCanceled" xml:space="preserve">
+    <value>Доступ до облікових даних проксі скасовано.</value>
+  </data>
+  <data name="NetworkProxyCredentialUnavailable" xml:space="preserve">
+    <value>Облікові дані проксі недоступні.</value>
+  </data>
+  <data name="NetworkProxyEnabledStatus" xml:space="preserve">
+    <value>Проксі ввімкнено</value>
+  </data>
+  <data name="NetworkProxyEnforcedInWorkspace" xml:space="preserve">
+    <value>Проксі примусово застосовується всередині середовища робочого простору.</value>
+  </data>
+  <data name="NetworkProxyIsolatedUnavailable" xml:space="preserve">
+    <value>Маршрутизація через проксі поки не може охопити весь трафік з ізольованого робочого простору.</value>
+  </data>
+  <data name="NetworkProxyPasswordRejected" xml:space="preserve">
+    <value>Проксі відхилив наданий пароль.</value>
+  </data>
+  <data name="NetworkProxyPreparingProgress" xml:space="preserve">
+    <value>Підготовка проксі-адаптера…</value>
+  </data>
+  <data name="NetworkProxyProbeDestinationRejected" xml:space="preserve">
+    <value>Проксі відхилив підключення до публічних вузлів перевірки стану. Перевірте дозволені адреси призначення та політику доступу.</value>
+  </data>
+  <data name="NetworkProxyProbeFailed" xml:space="preserve">
+    <value>Проксі не зміг передати публічну перевірку стану. Перевірте його адресу, облікові дані, дозволені адреси призначення та брандмауер.</value>
+  </data>
+  <data name="NetworkProxyProbeHandshakeRejected" xml:space="preserve">
+    <value>Проксі відхилив перевірку стану SOCKS5 від Asura.</value>
+  </data>
+  <data name="NetworkProxyProbeInvalidResponse" xml:space="preserve">
+    <value>Трафік пройшов через проксі, але публічний вузол перевірки стану повернув некоректну відповідь.</value>
+  </data>
+  <data name="NetworkProxyProbeListenerUnavailable" xml:space="preserve">
+    <value>Локальний проксі-адаптер зупинився до того, як Asura встигла його перевірити.</value>
+  </data>
+  <data name="NetworkProxyProbeTimedOut" xml:space="preserve">
+    <value>Вичерпано час очікування проксі під час звернення до публічних вузлів перевірки стану. Перевірте його адресу, брандмауер і політику доступу.</value>
+  </data>
+  <data name="NetworkProxyProbeTlsRejected" xml:space="preserve">
+    <value>Трафік пройшов через проксі, але перевірка TLS не вдалася. Перевірте, чи немає перехоплення TLS на маршруті.</value>
+  </data>
+  <data name="NetworkProxyTestCanceled" xml:space="preserve">
+    <value>Перевірку маршруту проксі скасовано.</value>
+  </data>
+  <data name="NetworkProxyVerifyingProgress" xml:space="preserve">
+    <value>Перевірка доступності маршруту проксі…</value>
+  </data>
+  <data name="NetworkReconnectingAutomatically" xml:space="preserve">
+    <value>{reason} Автоматичне повторне підключення.</value>
+  </data>
+  <data name="NetworkRouteCleanupFailed" xml:space="preserve">
+    <value>Не вдалося безпечно закрити попередній маршрут.</value>
+  </data>
+  <data name="NetworkRouteConnectCanceled" xml:space="preserve">
+    <value>Підключення маршруту скасовано.</value>
+  </data>
+  <data name="NetworkRouteConnectionLost" xml:space="preserve">
+    <value>Маршрут втратив з’єднання.</value>
+  </data>
+  <data name="NetworkRouteGatewayNotReady" xml:space="preserve">
+    <value>Мережевий шлюз ізольованого робочого простору не перейшов у стан готовності.</value>
+  </data>
+  <data name="NetworkRouteGatewayUnavailable" xml:space="preserve">
+    <value>Це встановлення не може запустити мережевий шлюз ізольованого робочого простору.</value>
+  </data>
+  <data name="NetworkRoutePasswordRejectedWaiting" xml:space="preserve">
+    <value>Збережений пароль відхилено. Очікування нового…</value>
+  </data>
+  <data name="NetworkRouteProviderNotAvailable" xml:space="preserve">
+    <value>Мережевий провайдер {kind} недоступний.</value>
+  </data>
+  <data name="NetworkRouteProviderUnusable" xml:space="preserve">
+    <value>Мережевий провайдер не повернув придатного маршруту для робочого простору.</value>
+  </data>
+  <data name="NetworkRouteReconnectStopped" xml:space="preserve">
+    <value>Автоматичне повторне підключення до мережі несподівано зупинилося. Виберіть маршрут ще раз, щоб повторити спробу.</value>
+  </data>
+  <data name="NetworkRouteWaitingForPassword" xml:space="preserve">
+    <value>Очікування пароля…</value>
+  </data>
+  <data name="NetworkRouterHelperMissing" xml:space="preserve">
+    <value>Не вдалося запустити пакетний маршрутизатор робочого простору, оскільки відсутній потрібний помічник.</value>
+  </data>
+  <data name="NetworkRouterStartingProgress" xml:space="preserve">
+    <value>Запуск пакетного маршрутизатора робочого простору…</value>
+  </data>
+  <data name="NetworkSecretAccessCanceled" xml:space="preserve">
+    <value>Доступ до секрету «{secret}» скасовано.</value>
+  </data>
+  <data name="NetworkSecretAnyConnectCertificate" xml:space="preserve">
+    <value>сертифікат клієнта Cisco AnyConnect</value>
+  </data>
+  <data name="NetworkSecretAnyConnectPassword" xml:space="preserve">
+    <value>пароль Cisco AnyConnect</value>
+  </data>
+  <data name="NetworkSecretAuthenticationRequired" xml:space="preserve">
+    <value>Для доступу до секрету «{secret}» потрібна автентифікація.</value>
+  </data>
+  <data name="NetworkSecretOpenVpnPassword" xml:space="preserve">
+    <value>пароль OpenVPN</value>
+  </data>
+  <data name="NetworkSecretTailscaleAuthKey" xml:space="preserve">
+    <value>ключ авторизації Tailscale</value>
+  </data>
+  <data name="NetworkSecretUnavailable" xml:space="preserve">
+    <value>Секрет «{secret}» недоступний або недійсний.</value>
+  </data>
+  <data name="NetworkSecretVpnConfiguration" xml:space="preserve">
+    <value>конфігурація {name}</value>
+  </data>
+  <data name="NetworkSelectRouteToReconnect" xml:space="preserve">
+    <value>{reason} Виберіть маршрут ще раз, щоб підключитися повторно.</value>
+  </data>
+  <data name="NetworkSettingsMenuItem" xml:space="preserve">
+    <value>Налаштування мережі…</value>
+  </data>
+  <data name="NetworkSettingsSaveFailed" xml:space="preserve">
+    <value>Asura не змогла зберегти налаштування мережі. Повторіть спробу.</value>
+  </data>
+  <data name="NetworkSettingsSaveRefusedFallback" xml:space="preserve">
+    <value>Asura поки не може зберегти налаштування мережі. Виберіть доступний маршрут і повторіть спробу.</value>
+  </data>
+  <data name="NetworkTailscaleApprovalTimedOut" xml:space="preserve">
+    <value>Tailscale не схвалив цей пристрій протягом п’яти хвилин. Перевірте, чи на сторінці входу використано обліковий запис для цієї мережі tailnet і чи активний тарифний план tailnet, а потім підключіться знову. Ключ авторизації в налаштуваннях з’єднання дає змогу увійти без браузера.</value>
+  </data>
+  <data name="NetworkTailscaleAuthenticatingProgress" xml:space="preserve">
+    <value>Автентифікація в приватній мережі Tailscale…</value>
+  </data>
+  <data name="NetworkTailscaleAwaitingApproval" xml:space="preserve">
+    <value>Схваліть цей пристрій у консолі адміністратора Tailscale. Очікування схвалення пристрою…</value>
+  </data>
+  <data name="NetworkTailscaleAwaitingSignIn" xml:space="preserve">
+    <value>Завершіть вхід у Tailscale у браузері. Очікування автентифікації…</value>
+  </data>
+  <data name="NetworkTailscaleBrowserUnavailable" xml:space="preserve">
+    <value>Asura не змогла відкрити сторінку входу Tailscale. Перевірте браузер за замовчуванням і повторіть спробу або додайте ключ авторизації в налаштуваннях з’єднання.</value>
+  </data>
+  <data name="NetworkTailscaleControlSocketMissing" xml:space="preserve">
+    <value>Приватний демон Tailscale не створив локальний керуючий сокет.</value>
+  </data>
+  <data name="NetworkTailscaleEngineMissing" xml:space="preserve">
+    <value>Вбудований рушій з’єднання Tailscale відсутній або пошкоджений. Перевстановіть або оновіть Asura, щоб відновити його.</value>
+  </data>
+  <data name="NetworkTailscaleExitNodeAmbiguous" xml:space="preserve">
+    <value>Цій назві вихідного вузла відповідає кілька видимих пристроїв. Використайте його IP-адресу Tailscale або повне ім’я MagicDNS.</value>
+  </data>
+  <data name="NetworkTailscaleExitNodeCheckName" xml:space="preserve">
+    <value>Перевірте, чи відповідає назва видимому та схваленому вихідному вузлу в мережі tailnet цього клієнта.</value>
+  </data>
+  <data name="NetworkTailscaleExitNodeFailed" xml:space="preserve">
+    <value>Tailscale виконав вхід, але не зміг вибрати вихідний вузол (код завершення {exitCode}). {reason}</value>
+  </data>
+  <data name="NetworkTailscaleExitNodeIsSelf" xml:space="preserve">
+    <value>Вибрана адреса належить самому приватному клієнту Tailscale в Asura. Виберіть інший пристрій Tailscale як вихідний вузол.</value>
+  </data>
+  <data name="NetworkTailscaleExitNodeNotAdvertised" xml:space="preserve">
+    <value>Tailscale знайшов пристрій, але він не пропонує цьому клієнту вихідний вузол. Перевірте оголошення вихідного вузла та схвалення маршруту.</value>
+  </data>
+  <data name="NetworkTailscaleExitNodeNotVisible" xml:space="preserve">
+    <value>Вибраної назви або IP-адреси немає на карті вузлів цього клієнта. Перевірте видимість пристрою та доступ до вихідного вузла в політиці tailnet або спробуйте IP-адресу вузла в Tailscale.</value>
+  </data>
+  <data name="NetworkTailscaleExitNodeTimedOut" xml:space="preserve">
+    <value>Вибір вихідного вузла Tailscale не завершив поточний етап підключення вчасно.</value>
+  </data>
+  <data name="NetworkTailscaleLoginFailed" xml:space="preserve">
+    <value>Приватний клієнт Tailscale не зміг увійти (код завершення {exitCode}). Перевірте ключ авторизації, сервер керування та схвалення пристрою.</value>
+  </data>
+  <data name="NetworkTailscaleNotRunning" xml:space="preserve">
+    <value>Tailscale не повідомив про активний сеанс. Перевірте схвалення пристрою в консолі адміністратора tailnet і повторіть спробу.</value>
+  </data>
+  <data name="NetworkTailscaleSelectingExitNodeProgress" xml:space="preserve">
+    <value>Вибір вихідного вузла Tailscale…</value>
+  </data>
+  <data name="NetworkTailscaleSignInLinkInvalid" xml:space="preserve">
+    <value>Tailscale повернув недійсне посилання для входу. Перевірте сервер керування в налаштуваннях маршруту.</value>
+  </data>
+  <data name="NetworkTailscaleSignInProcessFailed" xml:space="preserve">
+    <value>Не вдалося запустити процес входу Tailscale. Спробуйте підключитися ще раз.</value>
+  </data>
+  <data name="NetworkTailscaleSignedIn" xml:space="preserve">
+    <value>Виконано вхід у tailnet «{tailnet}».</value>
+  </data>
+  <data name="NetworkTailscaleSignedInDifferent" xml:space="preserve">
+    <value>Виконано вхід у tailnet «{tailnet}», а не в «{previous}», який цей маршрут використовував раніше.</value>
+  </data>
+  <data name="NetworkTailscaleSocksUnavailable" xml:space="preserve">
+    <value>Tailscale повідомляє про активний сеанс, але його локальний прослуховувач SOCKS недоступний.</value>
+  </data>
+  <data name="NetworkTailscaleStartingProgress" xml:space="preserve">
+    <value>Запуск приватної мережі Tailscale у просторі користувача…</value>
+  </data>
+  <data name="NetworkTailscaleStatusUnreadable" xml:space="preserve">
+    <value>Налаштування Tailscale завершено, але не вдалося прочитати його локальний стан.</value>
+  </data>
+  <data name="NetworkTailscaleStillAwaitingSignIn" xml:space="preserve">
+    <value>Досі очікується схвалення цього пристрою в Tailscale. Якщо на сторінці входу використано інший обліковий запис Tailscale або мережу tailnet, тарифний план якої закінчився, Tailscale не схвалить його. Перемкніть обліковий запис на сторінці й увійдіть знову.</value>
+  </data>
+  <data name="NetworkTailscaleWindowsUnavailable" xml:space="preserve">
+    <value>Приватний керуючий сокет tailscaled на рівні застосунку ще недоступний у Windows у цій збірці. Asura не використовуватиме загальносистемну службу Tailscale повторно.</value>
+  </data>
+  <data name="NetworkVpnAuthenticationRejected" xml:space="preserve">
+    <value>{name} відхилив надані дані автентифікації.</value>
+  </data>
+  <data name="NetworkVpnConfigurationMissing" xml:space="preserve">
+    <value>Вибране підключення не містить конфігурації {name}.</value>
+  </data>
+  <data name="NetworkVpnConnectCanceled" xml:space="preserve">
+    <value>Підключення {name} скасовано.</value>
+  </data>
+  <data name="NetworkVpnConnectingPacketRouteProgress" xml:space="preserve">
+    <value>Підключення {name} до пакетного маршруту робочої області…</value>
+  </data>
+  <data name="NetworkVpnConnectingUserspaceProgress" xml:space="preserve">
+    <value>Підключення {name} через мережу простору користувача на рівні програми…</value>
+  </data>
+  <data name="NetworkVpnEngineMissing" xml:space="preserve">
+    <value>Вбудований рушій {name} відсутній. Перевстановіть або оновіть Asura.</value>
+  </data>
+  <data name="NetworkVpnEngineMissingOrInvalid" xml:space="preserve">
+    <value>Вбудований рушій {name} відсутній або недійсний. Перевстановіть або оновіть Asura.</value>
+  </data>
+  <data name="NetworkVpnIsolatedNeedsGateway" xml:space="preserve">
+    <value>Ізольовані підключення робочої області мають використовувати пакетний шлюз хоста. Програмне забезпечення VPN усередині образу робочої області не потрібне.</value>
+  </data>
+  <data name="NetworkVpnKillSwitchDisarmFailed" xml:space="preserve">
+    <value>Аварійний вимикач VPN робочої області не зміг відновити прямий вихідний трафік ізольованого середовища.</value>
+  </data>
+  <data name="NetworkVpnPacketRouteFailed" xml:space="preserve">
+    <value>{name} не зміг встановити пакетний маршрут робочої області.</value>
+  </data>
+  <data name="NetworkVpnProcessStartFailed" xml:space="preserve">
+    <value>Не вдалося запустити процес {name} у просторі користувача.</value>
+  </data>
+  <data name="NetworkVpnProcessStopped" xml:space="preserve">
+    <value>Процес VPN на рівні програми несподівано зупинився. Код завершення: {exitCode}.</value>
+  </data>
+  <data name="NetworkVpnProcessStoppedRejected" xml:space="preserve">
+    <value>Процес VPN на рівні програми несподівано зупинився. Код завершення: {exitCode}. VPN-сервер відхилив автентифікацію.</value>
+  </data>
+  <data name="NetworkVpnProcessUnmonitored" xml:space="preserve">
+    <value>Процес VPN на рівні програми більше не вдається відстежувати.</value>
+  </data>
+  <data name="NetworkVpnSessionEstablished" xml:space="preserve">
+    <value>{name} встановив сеанс VPN на рівні програми.</value>
+  </data>
+  <data name="NetworkVpnSocksRouteNotReady" xml:space="preserve">
+    <value>{name} не надав готовий маршрут SOCKS5 на рівні програми.</value>
+  </data>
+  <data name="NetworkVpnStepTimedOut" xml:space="preserve">
+    <value>{name} не завершив поточний етап підключення вчасно.</value>
+  </data>
+  <data name="NetworkingAddRouteButtonName" xml:space="preserve">
+    <value>Додати маршрут</value>
+  </data>
+  <data name="NetworkingDefaultGroupDescription" xml:space="preserve">
+    <value>Використовується кожною робочою областю, якщо не перевизначено її власними налаштуваннями.</value>
+  </data>
+  <data name="NetworkingDefaultGroupHeading" xml:space="preserve">
+    <value>За замовчуванням для робочих областей</value>
+  </data>
+  <data name="NetworkingDefaultRouteDescription" xml:space="preserve">
+    <value>«Прямий» використовує власну мережу цього комп’ютера.</value>
+  </data>
+  <data name="NetworkingDefaultRouteLabel" xml:space="preserve">
+    <value>Маршрут</value>
+  </data>
+  <data name="NetworkingDefaultRouteName" xml:space="preserve">
+    <value>Маршрут за замовчуванням</value>
+  </data>
+  <data name="NetworkingDefaultRouteProblemName" xml:space="preserve">
+    <value>Проблема з маршрутом за замовчуванням</value>
+  </data>
+  <data name="NetworkingDeleteRouteButtonName" xml:space="preserve">
+    <value>Видалити вибраний маршрут</value>
+  </data>
+  <data name="NetworkingDeleteRouteTooltip" xml:space="preserve">
+    <value>Видалити маршрут…</value>
+  </data>
+  <data name="NetworkingDescription" xml:space="preserve">
+    <value>Спрямовуйте трафік робочої області через збережений проксі або VPN. Кожна робоча область використовує маршрут за замовчуванням нижче або вибирає власний.</value>
+  </data>
+  <data name="NetworkingHeading" xml:space="preserve">
+    <value>Мережа</value>
+  </data>
+  <data name="NetworkingKillSwitchDescription" xml:space="preserve">
+    <value>Блокувати маршрутизований трафік у разі збою маршруту замість прямого підключення. Програми, що ігнорують налаштування проксі, не обмежуються; ізолюйте робочу область, якщо потрібно обмежити кожен процес.</value>
+  </data>
+  <data name="NetworkingKillSwitchLabel" xml:space="preserve">
+    <value>Аварійний вимикач</value>
+  </data>
+  <data name="NetworkingKillSwitchName" xml:space="preserve">
+    <value>Аварійний вимикач за замовчуванням</value>
+  </data>
+  <data name="NetworkingMoveRouteToWorkspace" xml:space="preserve">
+    <value>Перемістити до робочої області</value>
+  </data>
+  <data name="NetworkingNewRouteTooltip" xml:space="preserve">
+    <value>Новий маршрут…</value>
+  </data>
+  <data name="NetworkingNoRoutesText" xml:space="preserve">
+    <value>Додайте проксі або VPN, а потім виберіть його за замовчуванням або запропонуйте робочій області.</value>
+  </data>
+  <data name="NetworkingNoRoutesTitle" xml:space="preserve">
+    <value>Маршрутів ще немає</value>
+  </data>
+  <data name="NetworkingOwnRoutesWorkspacesDescription" xml:space="preserve">
+    <value>Вони зберігають маршрути, доступні лише для них. Відкрийте налаштування мережі робочої області, щоб переглянути їх.</value>
+  </data>
+  <data name="NetworkingOwnRoutesWorkspacesLabel" xml:space="preserve">
+    <value>Робочі області з власними маршрутами</value>
+  </data>
+  <data name="NetworkingOwnSettingsWorkspacesDescription" xml:space="preserve">
+    <value>Вони мають власні налаштування мережі, тому зміни тут на них не впливають.</value>
+  </data>
+  <data name="NetworkingOwnSettingsWorkspacesLabel" xml:space="preserve">
+    <value>Робочі області з власними налаштуваннями</value>
+  </data>
+  <data name="NetworkingRoutesDescription" xml:space="preserve">
+    <value>Збережені проксі та VPN, які можна запропонувати кожній робочій області. Облікові дані залишаються у сховищі {store}.</value>
+  </data>
+  <data name="NetworkingRoutesHeading" xml:space="preserve">
+    <value>Маршрути</value>
+  </data>
+  <data name="NewConnectionCredentialButtonName" xml:space="preserve">
+    <value>Нові облікові дані підключення</value>
+  </data>
+  <data name="NewConnectionEllipsis" xml:space="preserve">
+    <value>Нове підключення…</value>
+  </data>
+  <data name="NewConnectionTitle" xml:space="preserve">
+    <value>Нове підключення</value>
+  </data>
+  <data name="NewCredentialButton" xml:space="preserve">
+    <value>Нові облікові дані…</value>
+  </data>
+  <data name="NewFileCredentialButtonName" xml:space="preserve">
+    <value>Нові облікові дані файлового підключення</value>
+  </data>
+  <data name="NewPassphraseButton" xml:space="preserve">
+    <value>Нова парольна фраза…</value>
+  </data>
+  <data name="NewPassphraseButtonName" xml:space="preserve">
+    <value>Нова парольна фраза приватного ключа</value>
+  </data>
+  <data name="NewRouteDefaultName" xml:space="preserve">
+    <value>Новий маршрут</value>
+  </data>
+  <data name="NewRouteTitle" xml:space="preserve">
+    <value>Новий маршрут</value>
+  </data>
+  <data name="NoCredentialDetail" xml:space="preserve">
+    <value>Не використовувати облікові дані для цього поля.</value>
+  </data>
+  <data name="NoPassphraseOption" xml:space="preserve">
+    <value>Без парольної фрази</value>
+  </data>
+  <data name="NoPreviouslyTrustedKey" xml:space="preserve">
+    <value>Немає раніше довіреного ключа</value>
+  </data>
+  <data name="NoRoutesOfferedMenuItem" xml:space="preserve">
+    <value>Немає запропонованих маршрутів</value>
+  </data>
+  <data name="NoStoredCredentialOption" xml:space="preserve">
+    <value>Без збережених облікових даних</value>
+  </data>
+  <data name="OpenNetworkingSettingsName" xml:space="preserve">
+    <value>Відкрити налаштування мережі</value>
+  </data>
+  <data name="OpenRouteBeforeSaving" xml:space="preserve">
+    <value>Відкрийте маршрут перед збереженням.</value>
+  </data>
+  <data name="OpenRouteBeforeTesting" xml:space="preserve">
+    <value>Відкрийте маршрут перед перевіркою.</value>
+  </data>
+  <data name="OpenVpnConfigurationHint" xml:space="preserve">
+    <value>Файл конфігурації клієнта, збережений у сховищі {store}.</value>
+  </data>
+  <data name="OpenVpnPasswordHint" xml:space="preserve">
+    <value>Необов’язково. Без збереженого пароля запит з’являтиметься під час кожного підключення маршруту.</value>
+  </data>
+  <data name="OpenVpnProfileCredentialLabel" xml:space="preserve">
+    <value>Облікові дані профілю OpenVPN</value>
+  </data>
+  <data name="OpenVpnProfileReferenceRequired" xml:space="preserve">
+    <value>Введіть посилання на облікові дані профілю OpenVPN.</value>
+  </data>
+  <data name="OpenVpnUsernameFieldName" xml:space="preserve">
+    <value>Ім’я користувача OpenVPN</value>
+  </data>
+  <data name="OpenVpnUsernameHint" xml:space="preserve">
+    <value>Для автентифікації за паролем, наприклад у Proton VPN. Залиште порожнім для профілів лише із сертифікатом.</value>
+  </data>
+  <data name="OpeningRepositoryStatus" xml:space="preserve">
+    <value>Відкриття репозиторію</value>
+  </data>
+  <data name="OptionalHint" xml:space="preserve">
+    <value>Необов’язково.</value>
+  </data>
+  <data name="OptionalPlaceholder" xml:space="preserve">
+    <value>Необов’язково</value>
+  </data>
+  <data name="PanelConnectionFilterName" xml:space="preserve">
+    <value>Фільтрувати збережені підключення</value>
+  </data>
+  <data name="PanelConnectionFilterPlaceholder" xml:space="preserve">
+    <value>Фільтрувати підключення</value>
+  </data>
+  <data name="PanelConnectionNewButtonName" xml:space="preserve">
+    <value>Створити й встановити нове підключення</value>
+  </data>
+  <data name="PanelConnectionNoMatches" xml:space="preserve">
+    <value>Немає відповідних збережених підключень.</value>
+  </data>
+  <data name="PanelConnectionSelectorName" xml:space="preserve">
+    <value>Підключення: {name}</value>
+  </data>
+  <data name="PassphraseOptionalLabel" xml:space="preserve">
+    <value>Парольна фраза (необов’язково)</value>
+  </data>
+  <data name="PassphraseValueHint" xml:space="preserve">
+    <value>Введіть парольну фразу, яка розблоковує приватний ключ.</value>
+  </data>
+  <data name="PasswordNeedsUsername" xml:space="preserve">
+    <value>Для пароля потрібне ім’я користувача. Введіть ім’я користувача або видаліть пароль.</value>
+  </data>
+  <data name="PasswordPromptCanceled" xml:space="preserve">
+    <value>Запит пароля скасовано.</value>
+  </data>
+  <data name="PasswordPromptFailed" xml:space="preserve">
+    <value>Asura не вдалося показати запит пароля. Спробуйте підключитися ще раз.</value>
+  </data>
+  <data name="PasswordPromptNoWindow" xml:space="preserve">
+    <value>Для «{name}» потрібен пароль, але жодного вікна Asura не відкрито, щоб його запитати. Відкрийте вікно й підключіться ще раз.</value>
+  </data>
+  <data name="PasswordRequiredToConnect" xml:space="preserve">
+    <value>Введіть пароль для підключення до «{name}».</value>
+  </data>
+  <data name="PasswordSecretReferenceRequired" xml:space="preserve">
+    <value>Потрібне посилання на секрет пароля.</value>
+  </data>
+  <data name="PasswordValueHint" xml:space="preserve">
+    <value>Введіть пароль для цього підключення.</value>
+  </data>
+  <data name="PreparingCredentialsDetail" xml:space="preserve">
+    <value>Підготовка облікових даних…</value>
+  </data>
+  <data name="PreviousCredentialNotReplaced" xml:space="preserve">
+    <value>Не вдалося замінити попередні облікові дані, оскільки сховище {store} не видалило їх. Спробуйте ще раз.</value>
+  </data>
+  <data name="PrivateKeyPassphrasePickerName" xml:space="preserve">
+    <value>Парольна фраза приватного ключа</value>
+  </data>
+  <data name="PrivateKeySecretReferenceRequired" xml:space="preserve">
+    <value>Потрібне посилання на секрет приватного ключа.</value>
+  </data>
+  <data name="PrivateKeyValueHint" xml:space="preserve">
+    <value>Вставте повний приватний ключ разом із рядками BEGIN і END.</value>
+  </data>
+  <data name="ProgressAuthenticating" xml:space="preserve">
+    <value>Автентифікація</value>
+  </data>
+  <data name="ProgressBuildingLaunchPlan" xml:space="preserve">
+    <value>Формування плану запуску</value>
+  </data>
+  <data name="ProgressCheckingCredentials" xml:space="preserve">
+    <value>Перевірка облікових даних</value>
+  </data>
+  <data name="ProgressDetectingRuntime" xml:space="preserve">
+    <value>Виявлення середовища виконання</value>
+  </data>
+  <data name="ProgressInspectingHostKey" xml:space="preserve">
+    <value>Перевірка ключа хоста</value>
+  </data>
+  <data name="ProgressProbingEndpoint" xml:space="preserve">
+    <value>Перевірка кінцевої точки</value>
+  </data>
+  <data name="ProgressReconnecting" xml:space="preserve">
+    <value>Повторне підключення</value>
+  </data>
+  <data name="ProgressTestComplete" xml:space="preserve">
+    <value>Перевірку завершено</value>
+  </data>
+  <data name="ProgressValidatingProfile" xml:space="preserve">
+    <value>Перевірка профілю</value>
+  </data>
+  <data name="PromptCredentialDetail" xml:space="preserve">
+    <value>Пароль використовується лише для цього підключення й не зберігається.</value>
+  </data>
+  <data name="PromptOnEachConnectionOption" xml:space="preserve">
+    <value>Запитувати під час кожного підключення</value>
+  </data>
+  <data name="ProxyHostFieldName" xml:space="preserve">
+    <value>Хост проксі</value>
+  </data>
+  <data name="ProxyHostInvalid" xml:space="preserve">
+    <value>Введіть ім’я хоста або IP-адресу проксі без пробілів, скісних рисок і схеми, як-от http://.</value>
+  </data>
+  <data name="ProxyPortFieldName" xml:space="preserve">
+    <value>Порт проксі</value>
+  </data>
+  <data name="ProxyPortInvalid" xml:space="preserve">
+    <value>Введіть порт проксі від 1 до 65535.</value>
+  </data>
+  <data name="ProxyProtocolLabel" xml:space="preserve">
+    <value>Протокол</value>
+  </data>
+  <data name="ProxyProtocolPickerName" xml:space="preserve">
+    <value>Протокол проксі</value>
+  </data>
+  <data name="ProxyReadyDetail" xml:space="preserve">
+    <value>Проксі пройшов перевірку на цьому комп’ютері. Приєднання ізольованої робочої області перевіряється після вибору маршруту в робочій області.</value>
+  </data>
+  <data name="ProxyUsernameFieldName" xml:space="preserve">
+    <value>Ім’я користувача проксі</value>
+  </data>
+  <data name="ProxyUsernameHint" xml:space="preserve">
+    <value>Обов’язково, якщо використовується пароль.</value>
+  </data>
+  <data name="ReadingRouteCredentialsDetail" xml:space="preserve">
+    <value>Зчитування облікових даних цього маршруту зі сховища {store}…</value>
+  </data>
+  <data name="RecoveryEditProfile" xml:space="preserve">
+    <value>Змініть підключення, а потім спробуйте ще раз.</value>
+  </data>
+  <data name="RecoveryGrantPermission" xml:space="preserve">
+    <value>Дозвольте доступ у системних налаштуваннях, а потім спробуйте ще раз.</value>
+  </data>
+  <data name="RecoveryInstallRuntime" xml:space="preserve">
+    <value>Встановіть його, а потім спробуйте ще раз.</value>
+  </data>
+  <data name="RecoveryProvideAuthentication" xml:space="preserve">
+    <value>Перевірте налаштування входу, а потім спробуйте ще раз.</value>
+  </data>
+  <data name="RecoveryReviewHostKey" xml:space="preserve">
+    <value>Перегляньте ключ хоста, а потім підключіться ще раз.</value>
+  </data>
+  <data name="RecoverySelectContainer" xml:space="preserve">
+    <value>Виберіть запущений контейнер, а потім спробуйте ще раз.</value>
+  </data>
+  <data name="RecoverySelectDistribution" xml:space="preserve">
+    <value>Виберіть установлений дистрибутив WSL, а потім спробуйте ще раз.</value>
+  </data>
+  <data name="RecoveryUnlockSecretStore" xml:space="preserve">
+    <value>Розблокуйте сховище {store}, а потім спробуйте ще раз.</value>
+  </data>
+  <data name="ReferencedConnectionMissingDetail" xml:space="preserve">
+    <value>Збережене підключення SSH, на яке посилався цей профіль, більше не існує. Введіть кінцеву точку вручну або виберіть інше збережене підключення.</value>
+  </data>
+  <data name="ReferencedConnectionMissingStatus" xml:space="preserve">
+    <value>Пов’язане підключення відсутнє</value>
+  </data>
+  <data name="ReferencedConnectionNoLongerExists" xml:space="preserve">
+    <value>Пов’язане підключення більше не існує.</value>
+  </data>
+  <data name="RemoteRootLabel" xml:space="preserve">
+    <value>Віддалений корінь</value>
+  </data>
+  <data name="ReopenSignInMenuItem" xml:space="preserve">
+    <value>Знову відкрити сторінку входу</value>
+  </data>
+  <data name="ReopenSignInName" xml:space="preserve">
+    <value>Знову відкрити сторінку входу в мережу</value>
+  </data>
+  <data name="ReplaceTrustedKeyButton" xml:space="preserve">
+    <value>Замінити довірений ключ…</value>
+  </data>
+  <data name="ReplaceTrustedKeyConfirm" xml:space="preserve">
+    <value>Замінити довірений ключ</value>
+  </data>
+  <data name="ReplacementValueRequired" xml:space="preserve">
+    <value>Введіть значення для заміни, перш ніж виконувати ротацію облікових даних.</value>
+  </data>
+  <data name="RepositoryBrowseRefusedFallback" xml:space="preserve">
+    <value>Asura не може виконати огляд репозиторіїв із цими налаштуваннями. Перевірте хост і дані входу, а потім спробуйте ще раз.</value>
+  </data>
+  <data name="RepositoryNotOpenedStatus" xml:space="preserve">
+    <value>Репозиторій не відкрито</value>
+  </data>
+  <data name="RepositoryOpenedDetail" xml:space="preserve">
+    <value>Репозиторій Git у {path}.</value>
+  </data>
+  <data name="RepositoryOpenedStatus" xml:space="preserve">
+    <value>Репозиторій відкрито</value>
+  </data>
+  <data name="RepositoryPathFieldName" xml:space="preserve">
+    <value>Шлях до репозиторію Git</value>
+  </data>
+  <data name="RepositoryPathHint" xml:space="preserve">
+    <value>Підключення відкривається в цьому репозиторії.</value>
+  </data>
+  <data name="RepositoryPathLabel" xml:space="preserve">
+    <value>Шлях до репозиторію</value>
+  </data>
+  <data name="RepositoryPathRequired" xml:space="preserve">
+    <value>Потрібно вказати шлях до репозиторію.</value>
+  </data>
+  <data name="ResolvingRepositoryDetail" xml:space="preserve">
+    <value>Визначення {path} на цільовому вузлі…</value>
+  </data>
+  <data name="ReviewHostKeyButton" xml:space="preserve">
+    <value>Переглянути ключ хоста…</value>
+  </data>
+  <data name="RouteAlreadyConnectedDetail" xml:space="preserve">
+    <value>Робоча область підключена з цими налаштуваннями Tailscale. Її автентифікований сеанс активний; додатковий вхід не потрібен.</value>
+  </data>
+  <data name="RouteAlreadyConnectedStatus" xml:space="preserve">
+    <value>Маршрут уже підключено</value>
+  </data>
+  <data name="RouteConnectFailed" xml:space="preserve">
+    <value>Asura не вдалося підключитися. Перевірте налаштування маршруту, а потім спробуйте ще раз.</value>
+  </data>
+  <data name="RouteConnectionTestUnavailable" xml:space="preserve">
+    <value>Перевірка підключення недоступна, доки не зможе використовувати активний мережевий маршрут робочої області.</value>
+  </data>
+  <data name="RouteCredentialDetailsUnavailable" xml:space="preserve">
+    <value>Сховищу {store} не вдалося надати відомості про облікові дані для цього маршруту.</value>
+  </data>
+  <data name="RouteDeleteFailed" xml:space="preserve">
+    <value>Asura не вдалося видалити маршрут. Спробуйте ще раз.</value>
+  </data>
+  <data name="RouteDeleted" xml:space="preserve">
+    <value>Видалено {name}.</value>
+  </data>
+  <data name="RouteDeletedCredentialNotRemoved" xml:space="preserve">
+    <value>Видалено «{name}», але облікові дані не вдалося вилучити зі сховища {store}. Видаліть їх у розділі Налаштування › Безпека й секрети.</value>
+  </data>
+  <data name="RouteDraftDiscardedCredentialNotRemoved" xml:space="preserve">
+    <value>Чернетку маршруту відхилено, але невикористані облікові дані не вдалося вилучити зі сховища {store}. Видаліть їх у розділі Налаштування › Безпека й секрети.</value>
+  </data>
+  <data name="RouteEditorSubtitle" xml:space="preserve">
+    <value>Підключення зберігає посилання на облікові дані; самі значення залишаються у сховищі {store}.</value>
+  </data>
+  <data name="RouteKindAnyConnectDescription" xml:space="preserve">
+    <value>Шлюз, сумісний із Cisco AnyConnect, через OpenConnect.</value>
+  </data>
+  <data name="RouteKindOpenVpnDescription" xml:space="preserve">
+    <value>Профіль клієнта OpenVPN, збережений у сховищі {store}.</value>
+  </data>
+  <data name="RouteKindProxy" xml:space="preserve">
+    <value>Проксі</value>
+  </data>
+  <data name="RouteKindProxyDescription" xml:space="preserve">
+    <value>Проксі SOCKS5, HTTP або HTTPS.</value>
+  </data>
+  <data name="RouteKindTailscaleDescription" xml:space="preserve">
+    <value>Вихідний вузол Tailscale для трафіку робочої області.</value>
+  </data>
+  <data name="RouteKindWireGuardDescription" xml:space="preserve">
+    <value>Конфігурація клієнта WireGuard, збережена у сховищі {store}.</value>
+  </data>
+  <data name="RouteNameFieldName" xml:space="preserve">
+    <value>Назва маршруту</value>
+  </data>
+  <data name="RouteNamePlaceholder" xml:space="preserve">
+    <value>Офісний VPN</value>
+  </data>
+  <data name="RouteNameRequired" xml:space="preserve">
+    <value>Введіть назву для цього маршруту.</value>
+  </data>
+  <data name="RouteNoLongerExists" xml:space="preserve">
+    <value>Цей маршрут більше не існує.</value>
+  </data>
+  <data name="RoutePasswordHint" xml:space="preserve">
+    <value>Збережений пароль або запит під час кожного підключення маршруту.</value>
+  </data>
+  <data name="RouteSaveFailed" xml:space="preserve">
+    <value>Asura не вдалося зберегти маршрут. Спробуйте ще раз.</value>
+  </data>
+  <data name="RouteSaveFailedCredentialNotRemoved" xml:space="preserve">
+    <value>{message} Невикористані облікові дані не вдалося вилучити зі сховища {store}.</value>
+  </data>
+  <data name="RouteSaveRefusedFallback" xml:space="preserve">
+    <value>Asura не може зберегти маршрут із цими налаштуваннями. Перевірте кожне значення й збережіть ще раз.</value>
+  </data>
+  <data name="RouteSaved" xml:space="preserve">
+    <value>Збережено {name}.</value>
+  </data>
+  <data name="RouteSavedCredentialNotRemoved" xml:space="preserve">
+    <value>Збережено «{name}», але старі облікові дані не вдалося вилучити зі сховища {store}. Видаліть їх у розділі Налаштування › Безпека й секрети.</value>
+  </data>
+  <data name="RouteSettingsControlCharacters" xml:space="preserve">
+    <value>Видаліть розриви рядків та інші керівні символи з налаштувань маршруту.</value>
+  </data>
+  <data name="RouteSettingsNeedAttentionStatus" xml:space="preserve">
+    <value>Налаштування потребують уваги</value>
+  </data>
+  <data name="RouteSettingsUnusable" xml:space="preserve">
+    <value>Asura не може використати ці налаштування маршруту. Перевірте кожне поле й спробуйте ще раз.</value>
+  </data>
+  <data name="RouteSettingsValid" xml:space="preserve">
+    <value>Налаштування маршруту дійсні.</value>
+  </data>
+  <data name="RouteStatusValid" xml:space="preserve">
+    <value>Дійсно</value>
+  </data>
+  <data name="RouteTestCanceledDetail" xml:space="preserve">
+    <value>Перевірку скасовано, а її тимчасове підключення закрито.</value>
+  </data>
+  <data name="RouteTestCleanupFailedDetail" xml:space="preserve">
+    <value>Asura не вдалося повністю закрити тестове підключення. Перезапустіть Asura перед використанням цього маршруту.</value>
+  </data>
+  <data name="RouteTestCleanupFailedStatus" xml:space="preserve">
+    <value>Помилка очищення</value>
+  </data>
+  <data name="RouteTestCouldNotFinish" xml:space="preserve">
+    <value>Asura не вдалося завершити перевірку маршруту. Спробуйте ще раз.</value>
+  </data>
+  <data name="RouteTestCredentialCleanupFailedDetail" xml:space="preserve">
+    <value>Тимчасові тестові облікові дані не вдалося видалити зі сховища {store}. Скасуйте чернетку, щоб спробувати ще раз.</value>
+  </data>
+  <data name="RouteTestCredentialCleanupFailedStatus" xml:space="preserve">
+    <value>Не вдалося очистити облікові дані</value>
+  </data>
+  <data name="RouteTestNotTestedDetail" xml:space="preserve">
+    <value>Перевіряє поточну чернетку без її збереження.</value>
+  </data>
+  <data name="RouteTestRefusedFallback" xml:space="preserve">
+    <value>Asura не може перевірити маршрут із цими налаштуваннями. Перевірте кожне значення й повторіть перевірку.</value>
+  </data>
+  <data name="RouteTestResultName" xml:space="preserve">
+    <value>Результат перевірки маршруту</value>
+  </data>
+  <data name="RouteTestUnavailableDetail" xml:space="preserve">
+    <value>Перевірка маршруту недоступна в цій версії Asura.</value>
+  </data>
+  <data name="RouteTestUnavailableStatus" xml:space="preserve">
+    <value>Перевірка недоступна</value>
+  </data>
+  <data name="RouteTypePickerName" xml:space="preserve">
+    <value>Тип маршруту</value>
+  </data>
+  <data name="RouteUsageDefaultRoute" xml:space="preserve">
+    <value>Маршрут за замовчуванням</value>
+  </data>
+  <data name="RouteUsageUsedBy" xml:space="preserve">
+    <value>Використовується: {names}</value>
+  </data>
+  <data name="S3BucketLabel" xml:space="preserve">
+    <value>Бакет</value>
+  </data>
+  <data name="S3CredentialValueHint" xml:space="preserve">
+    <value>Для S3 введіть JSON із полями accessKeyId, secretAccessKey і необов’язковим sessionToken.</value>
+  </data>
+  <data name="S3ForcePathStyleCheckBox" xml:space="preserve">
+    <value>Примусово використовувати path-style запити</value>
+  </data>
+  <data name="S3Heading" xml:space="preserve">
+    <value>S3 / S3-сумісні</value>
+  </data>
+  <data name="S3InitialPrefixLabel" xml:space="preserve">
+    <value>Початковий префікс</value>
+  </data>
+  <data name="S3InitialPrefixPlaceholder" xml:space="preserve">
+    <value>Необов’язковий/шлях/префікс</value>
+  </data>
+  <data name="S3RegionLabel" xml:space="preserve">
+    <value>Регіон</value>
+  </data>
+  <data name="S3ServiceUriLabel" xml:space="preserve">
+    <value>URI сервісу</value>
+  </data>
+  <data name="S3ServiceUriPlaceholder" xml:space="preserve">
+    <value>Необов’язкова кінцева точка HTTPS для сумісних сервісів</value>
+  </data>
+  <data name="SaveConnectionCheckBox" xml:space="preserve">
+    <value>Зберегти підключення</value>
+  </data>
+  <data name="SaveConnectionCheckBoxName" xml:space="preserve">
+    <value>Зберегти це підключення на потім</value>
+  </data>
+  <data name="SaveRouteButton" xml:space="preserve">
+    <value>Зберегти маршрут</value>
+  </data>
+  <data name="SavedCredentialHeading" xml:space="preserve">
+    <value>Збережені облікові дані</value>
+  </data>
+  <data name="SavedCredentialUnavailableOption" xml:space="preserve">
+    <value>Збережені облікові дані недоступні</value>
+  </data>
+  <data name="SavedSshConnectionPickerName" xml:space="preserve">
+    <value>Використовувати збережене підключення SSH</value>
+  </data>
+  <data name="SavedSshSourceManual" xml:space="preserve">
+    <value>Ввести вручну</value>
+  </data>
+  <data name="SavedSshSourceManualHint" xml:space="preserve">
+    <value>Введіть хост і облікові дані нижче.</value>
+  </data>
+  <data name="SavedSshSourceReferenceHint" xml:space="preserve">
+    <value>Використовує хост і облікові дані цього підключення. Зміни в ньому застосовуються й тут.</value>
+  </data>
+  <data name="SecretEditorCredentialIdLabel" xml:space="preserve">
+    <value>Ідентифікатор облікових даних</value>
+  </data>
+  <data name="SecretEditorLabelHint" xml:space="preserve">
+    <value>Зміна мітки не впливає на те, де використовуються ці облікові дані.</value>
+  </data>
+  <data name="SecretEditorReplacementValueHint" xml:space="preserve">
+    <value>Ротація замінює збережене значення на місці, тому залежності не потребують редагування.</value>
+  </data>
+  <data name="SecretEditorReplacementValueLabel" xml:space="preserve">
+    <value>Значення для заміни</value>
+  </data>
+  <data name="SecretEditorReplacementValuePlaceholder" xml:space="preserve">
+    <value>Введіть нове значення для ротації</value>
+  </data>
+  <data name="SecretEditorRotateValueButton" xml:space="preserve">
+    <value>Виконати ротацію значення</value>
+  </data>
+  <data name="SecretEditorSaveLabelButton" xml:space="preserve">
+    <value>Зберегти мітку</value>
+  </data>
+  <data name="SecretEditorSubtitle" xml:space="preserve">
+    <value>Значення залишаються у сховищі {store} й ніколи не відображаються.</value>
+  </data>
+  <data name="SecretEditorTitle" xml:space="preserve">
+    <value>Керування обліковими даними</value>
+  </data>
+  <data name="SecretStoreLocalVault" xml:space="preserve">
+    <value>«Локальний сейф»</value>
+  </data>
+  <data name="SecretStoreReadFailed" xml:space="preserve">
+    <value>Asura не вдалося прочитати сховище {store}. Перевірте, чи воно розблоковане, і спробуйте ще раз.</value>
+  </data>
+  <data name="SecretStoreSaveIn" xml:space="preserve">
+    <value>Зберегти у сховищі {store}</value>
+  </data>
+  <data name="SecretStoreStoredIn" xml:space="preserve">
+    <value>Збережено у сховищі {store}</value>
+  </data>
+  <data name="SecretStoreUnreachable" xml:space="preserve">
+    <value>Asura не може отримати доступ до сховища {store}, тому не може зберегти облікові дані. Спробуйте пізніше.</value>
+  </data>
+  <data name="SftpDescription" xml:space="preserve">
+    <value>SFTP використовує те саме підключення SSH й облікові дані, що й термінал.</value>
+  </data>
+  <data name="ShellExecutableHint" xml:space="preserve">
+    <value>Залиште порожнім, щоб використовувати оболонку хоста за замовчуванням.</value>
+  </data>
+  <data name="ShellExecutableLabel" xml:space="preserve">
+    <value>Виконуваний файл оболонки</value>
+  </data>
+  <data name="SmbCredentialModeGuest" xml:space="preserve">
+    <value>Гість</value>
+  </data>
+  <data name="SmbCredentialModeUsernamePassword" xml:space="preserve">
+    <value>Ім’я користувача й пароль</value>
+  </data>
+  <data name="SmbDomainLabel" xml:space="preserve">
+    <value>Домен</value>
+  </data>
+  <data name="SmbServerLabel" xml:space="preserve">
+    <value>Сервер</value>
+  </data>
+  <data name="SmbShareLabel" xml:space="preserve">
+    <value>Спільний ресурс</value>
+  </data>
+  <data name="SshConnectionLabel" xml:space="preserve">
+    <value>Підключення SSH</value>
+  </data>
+  <data name="SshHostKeyPolicyAcceptNew" xml:space="preserve">
+    <value>Приймати нові</value>
+  </data>
+  <data name="SshHostKeyPolicyInsecureIgnore" xml:space="preserve">
+    <value>Ігнорувати (небезпечно)</value>
+  </data>
+  <data name="SshHostKeyPolicyNotApplicable" xml:space="preserve">
+    <value>Не застосовується</value>
+  </data>
+  <data name="SshHostKeyPolicyStrict" xml:space="preserve">
+    <value>Сувора перевірка</value>
+  </data>
+  <data name="SshHostRequired" xml:space="preserve">
+    <value>Потрібно вказати хост SSH.</value>
+  </data>
+  <data name="SshServerIdentityNeedsReview" xml:space="preserve">
+    <value>Ідентичність сервера SSH потребує перевірки</value>
+  </data>
+  <data name="SshTunnelBrowserHostKeyChanged" xml:space="preserve">
+    <value>Ключ хоста сервера SSH змінився. Перевірте підключення перед маршрутизацією браузера.</value>
+  </data>
+  <data name="SshTunnelBrowserHostKeyUntrusted" xml:space="preserve">
+    <value>Ключ хоста сервера SSH не є довіреним. Перевірте підключення перед маршрутизацією браузера.</value>
+  </data>
+  <data name="SshTunnelBrowserIdentityUnverified" xml:space="preserve">
+    <value>Ідентичність сервера SSH не підтверджено.</value>
+  </data>
+  <data name="SshTunnelBrowserNoIdentity" xml:space="preserve">
+    <value>Немає доступної ідентичності SSH для маршрутизації браузера.</value>
+  </data>
+  <data name="SshTunnelBrowserNotSsh" xml:space="preserve">
+    <value>«{connection}» не є підключенням SSH, тому браузер не може працювати через нього.</value>
+  </data>
+  <data name="SshTunnelBrowserUsernameRequired" xml:space="preserve">
+    <value>Для маршрутизації браузера профіль SSH вимагає явно вказаного імені користувача.</value>
+  </data>
+  <data name="SshTunnelCredentialReadFailed" xml:space="preserve">
+    <value>Asura не вдалося прочитати облікові дані SSH зі сховища {store}. Перевірте, чи воно розблоковане, і спробуйте ще раз.</value>
+  </data>
+  <data name="SshTunnelCredentialsRejected" xml:space="preserve">
+    <value>Сервер не прийняв облікові дані. Перевірте ім’я користувача й пароль або ключ у підключенні, а потім спробуйте ще раз.</value>
+  </data>
+  <data name="SshTunnelDatabaseHostKeyChanged" xml:space="preserve">
+    <value>Ключ хоста сервера SSH змінився. Перевірте підключення перед тунелюванням.</value>
+  </data>
+  <data name="SshTunnelDatabaseHostKeyUntrusted" xml:space="preserve">
+    <value>Ключ хоста сервера SSH не є довіреним. Перевірте підключення перед тунелюванням.</value>
+  </data>
+  <data name="SshTunnelDatabaseNoIdentity" xml:space="preserve">
+    <value>Немає доступної ідентичності SSH для тунелювання цього підключення.</value>
+  </data>
+  <data name="SshTunnelDatabaseUsernameRequired" xml:space="preserve">
+    <value>Для тунелювання бази даних профіль SSH вимагає явно вказаного імені користувача.</value>
+  </data>
+  <data name="SshTunnelHostKeyStoreInvalid" xml:space="preserve">
+    <value>Сховище довірених ключів хостів SSH недоступне або пошкоджене.</value>
+  </data>
+  <data name="SshTunnelLabel" xml:space="preserve">
+    <value>SSH-тунель</value>
+  </data>
+  <data name="SshTunnelNoResponse" xml:space="preserve">
+    <value>Сервер не відповів. Перевірте доступність хоста, а потім спробуйте ще раз.</value>
+  </data>
+  <data name="SshTunnelOpenFailed" xml:space="preserve">
+    <value>{target, select, browser {Asura не вдалося відкрити маршрут браузера через «{connection}».} other {Asura не вдалося відкрити SSH-тунель через «{connection}».}}</value>
+  </data>
+  <data name="SshTunnelPickerName" xml:space="preserve">
+    <value>Підключення SSH-тунелю</value>
+  </data>
+  <data name="SshTunnelRetry" xml:space="preserve">
+    <value>Спробуйте ще раз. Якщо помилка повторюється, перевірте підключення в Налаштуваннях.</value>
+  </data>
+  <data name="StartupCommandLabel" xml:space="preserve">
+    <value>Команда запуску</value>
+  </data>
+  <data name="StartupCommandPlaceholder" xml:space="preserve">
+    <value>Необов’язкова команда, що виконується в оболонці</value>
+  </data>
+  <data name="StartupCommandSingleLine" xml:space="preserve">
+    <value>Команда запуску має бути в один рядок. Видаліть із неї розриви рядків і символи табуляції.</value>
+  </data>
+  <data name="StorePasswordInSecretStore" xml:space="preserve">
+    <value>Зберегти пароль у сховищі {store}</value>
+  </data>
+  <data name="StoredPasswordNotUpdatedDetail" xml:space="preserve">
+    <value>Asura не вдалося оновити пароль для «{name}». Можливо, маршрут змінився, поки це вікно було відкрито, або сховище {store} заблоковане.</value>
+  </data>
+  <data name="StoredPasswordNotUpdatedHeading" xml:space="preserve">
+    <value>Збережений пароль не оновлено</value>
+  </data>
+  <data name="StoredPasswordNotUpdatedNotice" xml:space="preserve">
+    <value>Маршрут залишається підключеним. Ви можете замінити збережений пароль у розділі Налаштування › Мережа.</value>
+  </data>
+  <data name="StoredPasswordNote" xml:space="preserve">
+    <value>Для цього підключення збережено пароль. Якщо залишити поле порожнім, він залишиться без змін; збереження нового пароля замінить його.</value>
+  </data>
+  <data name="StoredPasswordRejected" xml:space="preserve">
+    <value>Збережений пароль відхилено. Введіть новий, щоб повторити спробу. Коли він спрацює, ви зможете вибрати, чи оновлювати збережений пароль.</value>
+  </data>
+  <data name="StoredTunnelPasswordNote" xml:space="preserve">
+    <value>Для цього підключення збережено пароль тунелю. Якщо залишити поле порожнім, він залишиться без змін; збереження нового пароля замінить його.</value>
+  </data>
+  <data name="TailscaleAuthKeyHint" xml:space="preserve">
+    <value>Необов’язково. Без збереженого ключа під час підключення виконайте вхід через браузер за замовчуванням.</value>
+  </data>
+  <data name="TailscaleAuthKeyLabel" xml:space="preserve">
+    <value>Ключ автентифікації</value>
+  </data>
+  <data name="TailscaleControlServerFieldName" xml:space="preserve">
+    <value>Сервер керування Tailscale</value>
+  </data>
+  <data name="TailscaleControlServerHint" xml:space="preserve">
+    <value>Необов’язковий HTTPS URL для Headscale або іншого сервера керування.</value>
+  </data>
+  <data name="TailscaleControlServerLabel" xml:space="preserve">
+    <value>Сервер керування</value>
+  </data>
+  <data name="TailscaleExitNodeFieldName" xml:space="preserve">
+    <value>Вихідний вузол Tailscale</value>
+  </data>
+  <data name="TailscaleExitNodeLabel" xml:space="preserve">
+    <value>Вихідний вузол</value>
+  </data>
+  <data name="TailscaleExitNodePlaceholder" xml:space="preserve">
+    <value>назва-вихідного-вузла</value>
+  </data>
+  <data name="TestButton" xml:space="preserve">
+    <value>Перевірити</value>
+  </data>
+  <data name="TestFailureDetailsName" xml:space="preserve">
+    <value>Подробиці збою перевірки</value>
+  </data>
+  <data name="TestPassedStatus" xml:space="preserve">
+    <value>Перевірку пройдено</value>
+  </data>
+  <data name="TestRouteButton" xml:space="preserve">
+    <value>Перевірити маршрут</value>
+  </data>
+  <data name="TestRouteButtonName" xml:space="preserve">
+    <value>Перевірити маршрут</value>
+  </data>
+  <data name="TestingConnectionStatus" xml:space="preserve">
+    <value>Перевірка підключення</value>
+  </data>
+  <data name="TestingEllipsis" xml:space="preserve">
+    <value>Перевірка…</value>
+  </data>
+  <data name="TestingRouteStatus" xml:space="preserve">
+    <value>Перевірка маршруту</value>
+  </data>
+  <data name="TrustHostKeyButton" xml:space="preserve">
+    <value>Довіряти ключу хоста…</value>
+  </data>
+  <data name="TrustHostKeyConfirm" xml:space="preserve">
+    <value>Довіряти ключу хоста</value>
+  </data>
+  <data name="TrustHostKeyDialogTitle" xml:space="preserve">
+    <value>Довіряти цьому ключу хоста SSH?</value>
+  </data>
+  <data name="TunnelAuthenticationChoicePassword" xml:space="preserve">
+    <value>Пароль</value>
+  </data>
+  <data name="TunnelAuthenticationChoiceSshAgent" xml:space="preserve">
+    <value>Агент SSH</value>
+  </data>
+  <data name="TunnelAuthenticationPickerName" xml:space="preserve">
+    <value>Автентифікація тунелю</value>
+  </data>
+  <data name="TunnelHostFieldName" xml:space="preserve">
+    <value>Хост тунелю</value>
+  </data>
+  <data name="TunnelPasswordFieldName" xml:space="preserve">
+    <value>Пароль тунелю</value>
+  </data>
+  <data name="TunnelPortFieldName" xml:space="preserve">
+    <value>Порт тунелю</value>
+  </data>
+  <data name="TunnelUsernameFieldName" xml:space="preserve">
+    <value>Ім’я користувача тунелю</value>
+  </data>
+  <data name="TurnOffWorkspaceRouteName" xml:space="preserve">
+    <value>Вимкнути маршрут робочої області</value>
+  </data>
+  <data name="UnsupportedUrlParameterUnnamed" xml:space="preserve">
+    <value>Драйвер {engine} у цій збірці не може використовувати параметр в URL. Запишіть підключення у вигляді пар «ключ=значення».</value>
+  </data>
+  <data name="UnsupportedUrlParameters" xml:space="preserve">
+    <value>Драйвер {engine} у цій збірці не розпізнає {names}. Вилучіть {count, plural, one {його} few {їх} many {їх} other {їх}} з URL або запишіть підключення у вигляді пар «ключ=значення».</value>
+  </data>
+  <data name="UpdatePasswordButton" xml:space="preserve">
+    <value>Оновити пароль</value>
+  </data>
+  <data name="UpdateStoredPasswordDetail" xml:space="preserve">
+    <value>Новий пароль спрацював.</value>
+  </data>
+  <data name="UpdateStoredPasswordHeading" xml:space="preserve">
+    <value>Оновити збережений пароль для «{name}»?</value>
+  </data>
+  <data name="UpdateStoredPasswordNotice" xml:space="preserve">
+    <value>Інакше збережений пароль залишиться без змін, а цей маршрут використовуватиме новий пароль до відключення.</value>
+  </data>
+  <data name="UseConnectionName" xml:space="preserve">
+    <value>Використовувати підключення {name}</value>
+  </data>
+  <data name="UseFolderButton" xml:space="preserve">
+    <value>Використовувати папку</value>
+  </data>
+  <data name="UseRouteName" xml:space="preserve">
+    <value>Використовувати маршрут {name}</value>
+  </data>
+  <data name="UsernameOptionalLabel" xml:space="preserve">
+    <value>Ім’я користувача (необов’язково)</value>
+  </data>
+  <data name="ValidatingProfileDetail" xml:space="preserve">
+    <value>Перевірка профілю…</value>
+  </data>
+  <data name="VerificationAllChecksPassed" xml:space="preserve">
+    <value>Усі виконані перевірки пройдено.</value>
+  </data>
+  <data name="VerificationConfigurationValid" xml:space="preserve">
+    <value>Конфігурація підключення дійсна.</value>
+  </data>
+  <data name="VerificationConfigurationValidatedTerminal" xml:space="preserve">
+    <value>Посилання на середовище виконання й облікові дані дійсні. Збережені облікові дані запитуються лише під час запуску термінала.</value>
+  </data>
+  <data name="VerificationContainerReachable" xml:space="preserve">
+    <value>Контейнер Docker доступний.</value>
+  </data>
+  <data name="VerificationDistributionReachable" xml:space="preserve">
+    <value>Дистрибутив WSL доступний.</value>
+  </data>
+  <data name="VerificationEndpointAuthenticated" xml:space="preserve">
+    <value>Кінцева точка SSH прийняла автентифікацію.</value>
+  </data>
+  <data name="VerificationRuntimeAvailable" xml:space="preserve">
+    <value>Потрібне локальне середовище виконання доступне.</value>
+  </data>
+  <data name="WebDavBaseUriLabel" xml:space="preserve">
+    <value>Базовий URI</value>
+  </data>
+  <data name="WebDavUsernamePlaceholder" xml:space="preserve">
+    <value>Порожнє, якщо автентифікація не потрібна</value>
+  </data>
+  <data name="WireGuardConfigurationCredentialLabel" xml:space="preserve">
+    <value>Облікові дані конфігурації WireGuard</value>
+  </data>
+  <data name="WireGuardConfigurationReferenceRequired" xml:space="preserve">
+    <value>Введіть посилання на облікові дані конфігурації WireGuard.</value>
+  </data>
+  <data name="WorkingDirectoryLabel" xml:space="preserve">
+    <value>Робочий каталог</value>
+  </data>
+  <data name="WorkspaceNetworkStatusName" xml:space="preserve">
+    <value>Стан мережі робочої області: {status}</value>
+  </data>
+  <data name="WslDistributionLabel" xml:space="preserve">
+    <value>Дистрибутив</value>
+  </data>
+  <data name="WslDistributionRequired" xml:space="preserve">
+    <value>Потрібно вказати дистрибутив WSL.</value>
+  </data>
+</root>

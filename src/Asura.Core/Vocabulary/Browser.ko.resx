@@ -1,0 +1,651 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="ActionCanceled" xml:space="preserve">
+    <value>브라우저 작업이 취소되었습니다.</value>
+  </data>
+  <data name="ActionFailed" xml:space="preserve">
+    <value>브라우저가 해당 작업을 완료하지 못했습니다.</value>
+  </data>
+  <data name="ActionFailedTryAgain" xml:space="preserve">
+    <value>브라우저가 해당 작업을 완료하지 못했습니다. 다시 시도하세요.</value>
+  </data>
+  <data name="ActionTimedOut" xml:space="preserve">
+    <value>브라우저가 제한 시간 내에 해당 작업을 완료하지 못했습니다. 다시 시도하세요.</value>
+  </data>
+  <data name="ActionsMenu" xml:space="preserve">
+    <value>브라우저 작업</value>
+  </data>
+  <data name="AddressName" xml:space="preserve">
+    <value>브라우저 주소</value>
+  </data>
+  <data name="AddressSuggestionsName" xml:space="preserve">
+    <value>브라우저 주소 추천</value>
+  </data>
+  <data name="AuthenticationAdded" xml:space="preserve">
+    <value>HTTP 인증이 추가되었습니다. 비밀번호는 {store}에만 저장됩니다.</value>
+  </data>
+  <data name="AuthenticationDetached" xml:space="preserve">
+    <value>이 프로필에서 HTTP 인증이 분리되었습니다.</value>
+  </data>
+  <data name="AuthenticationPasswordRequired" xml:space="preserve">
+    <value>HTTP 인증을 연결하기 전에 비밀번호를 입력하세요.</value>
+  </data>
+  <data name="AuthenticationPasswordTooLong" xml:space="preserve">
+    <value>{max, plural, other {HTTP 인증 비밀번호는 # UTF-8바이트를 초과할 수 없습니다.}}</value>
+  </data>
+  <data name="AuthenticationPortInvalid" xml:space="preserve">
+    <value>HTTP 인증 포트는 비워 두거나 1~65535 사이의 숫자여야 합니다.</value>
+  </data>
+  <data name="AuthenticationRefused" xml:space="preserve">
+    <value>Asura에서 이 값으로 로그인 정보를 저장할 수 없습니다. 호스트, 포트, 영역(realm), 사용자 이름을 확인한 후 다시 저장하세요.</value>
+  </data>
+  <data name="AuthenticationRemovedSecretKept" xml:space="preserve">
+    <value>HTTP 인증이 제거되었지만 {store}에서 비밀번호를 제거하지 못했습니다. 설정 › 보안 및 비밀에서 삭제하세요.</value>
+  </data>
+  <data name="AuthenticationRouteRequired" xml:space="preserve">
+    <value>이 비밀번호 사용이 허용된 네트워크 경로를 선택하세요.</value>
+  </data>
+  <data name="AuthenticationUpdated" xml:space="preserve">
+    <value>HTTP 인증이 업데이트되었습니다. 열려 있는 브라우저 패널은 고정된 프로필 리비전을 유지합니다.</value>
+  </data>
+  <data name="AuthenticationUpdatedSecretKept" xml:space="preserve">
+    <value>HTTP 인증이 업데이트되었지만 {store}에서 이전 비밀번호를 제거하지 못했습니다. 설정 › 보안 및 비밀에서 삭제하세요.</value>
+  </data>
+  <data name="AutomationPausedNewTab" xml:space="preserve">
+    <value>불확실하거나 허용되지 않은 작업으로 인해 브라우저 자동화가 일시 중지되었습니다. 페이지는 보존되었으며, 자동화를 계속하려면 새 탭을 여세요.</value>
+  </data>
+  <data name="BrowserAuthenticationSchemeBasic" xml:space="preserve">
+    <value>Basic</value>
+  </data>
+  <data name="BrowserAuthenticationSchemeDigest" xml:space="preserve">
+    <value>Digest</value>
+  </data>
+  <data name="BrowserCouldNotStart" xml:space="preserve">
+    <value>브라우저를 시작하지 못했습니다.</value>
+  </data>
+  <data name="BrowserStateUnavailable" xml:space="preserve">
+    <value>브라우저 상태를 사용할 수 없습니다.</value>
+  </data>
+  <data name="BrowserStopped" xml:space="preserve">
+    <value>브라우저가 중지되었습니다.</value>
+  </data>
+  <data name="BuiltInProfilePerWorkspace" xml:space="preserve">
+    <value>기본 제공 프로필에는 워크스페이스당 하나의 암호화된 브라우저 세션이 있습니다. 설정에서는 워크스페이스 전체의 데이터를 삭제하지 않습니다.</value>
+  </data>
+  <data name="CatalogDefaultProfileRules" xml:space="preserve">
+    <value>기본 브라우저 프로필은 켜져 있어야 하며 저장된 자격 증명을 사용할 수 없습니다.</value>
+  </data>
+  <data name="CatalogDefaultProfileUndeletable" xml:space="preserve">
+    <value>기본 브라우저 프로필은 삭제할 수 없습니다.</value>
+  </data>
+  <data name="CertificateRejectedBody" xml:space="preserve">
+    <value>Asura가 {address}의 인증서를 신뢰하지 않습니다.</value>
+  </data>
+  <data name="CertificateRejectedTitle" xml:space="preserve">
+    <value>인증서 거부됨</value>
+  </data>
+  <data name="ChooseDownloadLocationBody" xml:space="preserve">
+    <value>{fileName} 파일을 저장할 위치를 선택하세요. 저장된 파일은 암호화된 브라우저 프로필 외부에 위치합니다.</value>
+  </data>
+  <data name="ChooseDownloadLocationTitle" xml:space="preserve">
+    <value>다운로드 위치 선택</value>
+  </data>
+  <data name="ClearCategoriesDone" xml:space="preserve">
+    <value>선택한 브라우저 데이터 범주가 이 프로필 리비전에서 삭제되었습니다.</value>
+  </data>
+  <data name="ClearCloseTabsFirst" xml:space="preserve">
+    <value>이 프로필을 사용 중인 브라우저 탭을 닫은 다음 저장된 웹 콘텐츠를 재설정하세요.</value>
+  </data>
+  <data name="ClearCookiesDone" xml:space="preserve">
+    <value>이 브라우저 프로필 리비전에서 쿠키가 삭제되었습니다.</value>
+  </data>
+  <data name="ClearDataCanceled" xml:space="preserve">
+    <value>브라우저 데이터 삭제가 취소되었습니다.</value>
+  </data>
+  <data name="ClearDataKeptWhileRecoveryPending" xml:space="preserve">
+    <value>복구가 보류 중인 동안에는 저장된 브라우저 데이터가 유지됩니다. 삭제하기 전에 복구를 다시 시도하세요.</value>
+  </data>
+  <data name="ClearDataUnavailable" xml:space="preserve">
+    <value>이 버전의 Asura에서는 브라우저 데이터 삭제를 사용할 수 없습니다.</value>
+  </data>
+  <data name="ClearEncryptedStateDeleted" xml:space="preserve">
+    <value>선택한 프로필의 암호화된 브라우저 상태가 삭제되었습니다.</value>
+  </data>
+  <data name="ClearHistory" xml:space="preserve">
+    <value>방문 기록 삭제</value>
+  </data>
+  <data name="ClearHistoryCanceled" xml:space="preserve">
+    <value>브라우저 데이터는 삭제되었지만 방문 기록 삭제는 취소되었습니다.</value>
+  </data>
+  <data name="ClearHistoryFailed" xml:space="preserve">
+    <value>브라우저 데이터는 삭제되었지만 Asura에서 방문 기록을 삭제하지 못했습니다. 다시 삭제해 보세요.</value>
+  </data>
+  <data name="ClearHttpAuthenticationDone" xml:space="preserve">
+    <value>이 브라우저 프로필 리비전에서 HTTP 인증이 삭제되었습니다.</value>
+  </data>
+  <data name="ClearNoData" xml:space="preserve">
+    <value>이 프로필 리비전에는 브라우저 데이터가 없습니다.</value>
+  </data>
+  <data name="ClearNotConfirmed" xml:space="preserve">
+    <value>내장 브라우저가 프로필 데이터 삭제를 확인하지 못했습니다.</value>
+  </data>
+  <data name="ClearOtherRevisionOpen" xml:space="preserve">
+    <value>열려 있는 브라우저가 아직 이 프로필의 다른 리비전을 사용 중입니다. 데이터를 삭제하기 전에 먼저 닫으세요.</value>
+  </data>
+  <data name="ClearProfileCanceled" xml:space="preserve">
+    <value>브라우저 프로필 삭제가 취소되었습니다.</value>
+  </data>
+  <data name="ClearProfileNotOpened" xml:space="preserve">
+    <value>암호화된 브라우저 프로필을 열어 삭제할 수 없습니다.</value>
+  </data>
+  <data name="ClearRevisionFailed" xml:space="preserve">
+    <value>내장 브라우저가 이 프로필 리비전을 삭제하지 못했습니다.</value>
+  </data>
+  <data name="CloseFindName" xml:space="preserve">
+    <value>페이지 내 찾기 닫기</value>
+  </data>
+  <data name="CloseFindTooltip" xml:space="preserve">
+    <value>찾기 닫기</value>
+  </data>
+  <data name="ClosePanel" xml:space="preserve">
+    <value>브라우저 패널 닫기</value>
+  </data>
+  <data name="ConnectionFailedTitle" xml:space="preserve">
+    <value>브라우저 연결 실패</value>
+  </data>
+  <data name="ContextCopyImageAddress" xml:space="preserve">
+    <value>이미지 주소 복사</value>
+  </data>
+  <data name="ContextCopyLinkAddress" xml:space="preserve">
+    <value>링크 주소 복사</value>
+  </data>
+  <data name="ContextDeveloperTools" xml:space="preserve">
+    <value>개발자 도구</value>
+  </data>
+  <data name="ContextOpenImageInNewTab" xml:space="preserve">
+    <value>새 탭에서 이미지 열기</value>
+  </data>
+  <data name="ContextOpenLinkInNewPanel" xml:space="preserve">
+    <value>새 패널에서 링크 열기</value>
+  </data>
+  <data name="DataKeptWhileUnavailable" xml:space="preserve">
+    <value>브라우저를 사용할 수 없는 동안에는 저장된 브라우저 데이터가 유지됩니다. 복구하려면 '브라우저 다시 시도'를 사용하세요.</value>
+  </data>
+  <data name="DevToolsTooltip" xml:space="preserve">
+    <value>개발자 도구</value>
+  </data>
+  <data name="DevToolsUnavailable" xml:space="preserve">
+    <value>브라우저가 준비될 때까지 개발자 도구를 사용할 수 없습니다.</value>
+  </data>
+  <data name="DialogBlockedBody" xml:space="preserve">
+    <value>이 페이지가 대화 상자로 브라우저를 중단하려고 했습니다.</value>
+  </data>
+  <data name="DialogBlockedTitle" xml:space="preserve">
+    <value>페이지 대화 상자 차단됨</value>
+  </data>
+  <data name="DismissEventNoticeName" xml:space="preserve">
+    <value>브라우저 이벤트 알림 닫기</value>
+  </data>
+  <data name="DocumentChangedAfterNavigation" xml:space="preserve">
+    <value>탐색이 승인된 후 브라우저 문서가 변경되었습니다.</value>
+  </data>
+  <data name="DownloadCanceledBody" xml:space="preserve">
+    <value>저장된 파일이 없습니다.</value>
+  </data>
+  <data name="DownloadCanceledTitle" xml:space="preserve">
+    <value>다운로드 취소됨</value>
+  </data>
+  <data name="DownloadCompleteBody" xml:space="preserve">
+    <value>선택한 위치에 파일이 저장되었습니다.</value>
+  </data>
+  <data name="DownloadCompleteNamedBody" xml:space="preserve">
+    <value>선택한 위치에 {fileName} 파일이 저장되었습니다.</value>
+  </data>
+  <data name="DownloadCompleteTitle" xml:space="preserve">
+    <value>다운로드 완료</value>
+  </data>
+  <data name="DownloadProgressName" xml:space="preserve">
+    <value>다운로드 진행률</value>
+  </data>
+  <data name="DownloadReceived" xml:space="preserve">
+    <value>{received} 수신됨.</value>
+  </data>
+  <data name="DownloadReceivedOfTotal" xml:space="preserve">
+    <value>{total} 중 {received} 수신됨.</value>
+  </data>
+  <data name="DownloadingTitle" xml:space="preserve">
+    <value>{fileName} 다운로드 중</value>
+  </data>
+  <data name="DurableDataEncrypted" xml:space="preserve">
+    <value>영구 브라우저 세션 데이터는 앱 실행 간에 암호화됩니다.</value>
+  </data>
+  <data name="EngineFailed" xml:space="preserve">
+    <value>내장 브라우저 엔진에 오류가 발생했습니다.</value>
+  </data>
+  <data name="EnterCompleteAddress" xml:space="preserve">
+    <value>https://example.com과 같은 전체 HTTP 또는 HTTPS 주소를 입력하세요.</value>
+  </data>
+  <data name="EventNoticeName" xml:space="preserve">
+    <value>브라우저 이벤트 알림</value>
+  </data>
+  <data name="FileTypeAudio" xml:space="preserve">
+    <value>오디오</value>
+  </data>
+  <data name="FileTypeVideos" xml:space="preserve">
+    <value>비디오</value>
+  </data>
+  <data name="FindInPage" xml:space="preserve">
+    <value>페이지에서 찾기</value>
+  </data>
+  <data name="FindInPageWatermark" xml:space="preserve">
+    <value>페이지에서 찾기</value>
+  </data>
+  <data name="FindMatchOrdinal" xml:space="preserve">
+    <value>{ordinal, number}/{count, number}</value>
+  </data>
+  <data name="FindNoMatches" xml:space="preserve">
+    <value>일치하는 항목 없음</value>
+  </data>
+  <data name="FindResultCountName" xml:space="preserve">
+    <value>찾기 결과 수</value>
+  </data>
+  <data name="FindSearching" xml:space="preserve">
+    <value>검색 중…</value>
+  </data>
+  <data name="FindTextInPageName" xml:space="preserve">
+    <value>페이지 내 텍스트 찾기</value>
+  </data>
+  <data name="ForwardTooltip" xml:space="preserve">
+    <value>앞으로</value>
+  </data>
+  <data name="GoBackName" xml:space="preserve">
+    <value>뒤로 가기</value>
+  </data>
+  <data name="GoForwardName" xml:space="preserve">
+    <value>앞으로 가기</value>
+  </data>
+  <data name="HistoryClearFailed" xml:space="preserve">
+    <value>Asura에서 방문 기록을 삭제하지 못했습니다. 다시 시도하세요.</value>
+  </data>
+  <data name="HistoryNoNext" xml:space="preserve">
+    <value>브라우저 방문 기록에 다음 항목이 없습니다.</value>
+  </data>
+  <data name="HistoryNoPrevious" xml:space="preserve">
+    <value>브라우저 방문 기록에 이전 항목이 없습니다.</value>
+  </data>
+  <data name="HistoryUnavailableNotSaving" xml:space="preserve">
+    <value>현재 방문 기록을 사용할 수 없습니다. 방문하는 페이지가 방문 기록에 저장되지 않습니다.</value>
+  </data>
+  <data name="HistoryUnavailableRetry" xml:space="preserve">
+    <value>현재 방문 기록을 사용할 수 없습니다. 다시 시도하세요.</value>
+  </data>
+  <data name="NavigateNotReady" xml:space="preserve">
+    <value>네이티브 렌더러가 준비되기 전에는 브라우저가 이동할 수 없습니다.</value>
+  </data>
+  <data name="NavigationAddressMissing" xml:space="preserve">
+    <value>브라우저가 완료된 최상위 주소를 보고하지 않았습니다.</value>
+  </data>
+  <data name="NavigationAlreadyInProgress" xml:space="preserve">
+    <value>브라우저에서 이미 최상위 탐색이 진행 중입니다.</value>
+  </data>
+  <data name="NavigationCertificateRejected" xml:space="preserve">
+    <value>인증서를 신뢰할 수 없어 페이지가 차단되었습니다.</value>
+  </data>
+  <data name="NavigationLoadFailed" xml:space="preserve">
+    <value>브라우저가 요청한 페이지를 로드하지 못했습니다.</value>
+  </data>
+  <data name="NavigationNetworkUnavailable" xml:space="preserve">
+    <value>네트워크에 연결할 수 없어 페이지를 사용할 수 없습니다.</value>
+  </data>
+  <data name="NavigationPolicyBlocked" xml:space="preserve">
+    <value>브라우저가 승인된 대상 정책을 벗어난 최상위 탐색을 차단했습니다.</value>
+  </data>
+  <data name="NavigationTimedOut" xml:space="preserve">
+    <value>페이지 응답 시간이 초과되었습니다.</value>
+  </data>
+  <data name="NavigationUnsupportedAddress" xml:space="preserve">
+    <value>브라우저가 지원되지 않는 최상위 주소를 차단했습니다.</value>
+  </data>
+  <data name="NextFindMatchName" xml:space="preserve">
+    <value>다음 일치 항목 찾기</value>
+  </data>
+  <data name="NextMatchTooltip" xml:space="preserve">
+    <value>다음 일치 항목</value>
+  </data>
+  <data name="NoWebData" xml:space="preserve">
+    <value>이 프로필에 저장되거나 활성화된 웹 데이터가 없습니다.</value>
+  </data>
+  <data name="OpenDevToolsName" xml:space="preserve">
+    <value>브라우저 개발자 도구 열기</value>
+  </data>
+  <data name="OpenInSystemBrowserName" xml:space="preserve">
+    <value>시스템 브라우저에서 현재 페이지 열기</value>
+  </data>
+  <data name="OpenInSystemBrowserTooltip" xml:space="preserve">
+    <value>로그인을 위해 시스템 브라우저에서 열기</value>
+  </data>
+  <data name="OperationCanceled" xml:space="preserve">
+    <value>브라우저 작업이 취소되었습니다.</value>
+  </data>
+  <data name="OverflowFindInPage" xml:space="preserve">
+    <value>페이지에서 찾기…</value>
+  </data>
+  <data name="OverflowOpenInSystemBrowser" xml:space="preserve">
+    <value>시스템 브라우저에서 열기</value>
+  </data>
+  <data name="PageRestartedBody" xml:space="preserve">
+    <value>페이지가 예기치 않게 중지되어 다시 시작되었습니다. 쿠키와 저장된 사이트 데이터는 유지되지만, 저장되지 않은 양식 입력 및 기타 페이지 상태는 손실되었습니다.</value>
+  </data>
+  <data name="PageRestartedTitle" xml:space="preserve">
+    <value>페이지 다시 시작됨</value>
+  </data>
+  <data name="PageStoppedBody" xml:space="preserve">
+    <value>브라우저가 페이지를 다시 시작하지 못했습니다. 저장되지 않은 페이지 상태가 손실되었습니다.</value>
+  </data>
+  <data name="PageStoppedTitle" xml:space="preserve">
+    <value>페이지 중지됨</value>
+  </data>
+  <data name="PanelClosed" xml:space="preserve">
+    <value>이 브라우저 패널이 닫혔습니다. 새 브라우저 패널을 연 다음 다시 시도하세요.</value>
+  </data>
+  <data name="PanelStatusDescription" xml:space="preserve">
+    <value>브라우저: {status}</value>
+  </data>
+  <data name="PermissionAny" xml:space="preserve">
+    <value>브라우저 권한</value>
+  </data>
+  <data name="PermissionCamera" xml:space="preserve">
+    <value>카메라</value>
+  </data>
+  <data name="PermissionClipboard" xml:space="preserve">
+    <value>클립보드</value>
+  </data>
+  <data name="PermissionDeniedBody" xml:space="preserve">
+    <value>{origin}에서 {permissions} 사용을 요청했습니다. Asura에서 허용하지 않았습니다.</value>
+  </data>
+  <data name="PermissionDeniedTitle" xml:space="preserve">
+    <value>권한 거부됨</value>
+  </data>
+  <data name="PermissionDevice" xml:space="preserve">
+    <value>연결된 기기</value>
+  </data>
+  <data name="PermissionFileSystem" xml:space="preserve">
+    <value>이 컴퓨터의 파일</value>
+  </data>
+  <data name="PermissionLocation" xml:space="preserve">
+    <value>위치 정보</value>
+  </data>
+  <data name="PermissionMicrophone" xml:space="preserve">
+    <value>마이크</value>
+  </data>
+  <data name="PermissionNotifications" xml:space="preserve">
+    <value>알림</value>
+  </data>
+  <data name="PermissionOther" xml:space="preserve">
+    <value>다른 브라우저 기능</value>
+  </data>
+  <data name="PermissionScreenCapture" xml:space="preserve">
+    <value>화면 녹화</value>
+  </data>
+  <data name="PermissionStorage" xml:space="preserve">
+    <value>사이트 저장소</value>
+  </data>
+  <data name="PersistenceDurable" xml:space="preserve">
+    <value>암호화된 세션, 실행 간에 복원됨</value>
+  </data>
+  <data name="PersistencePrivate" xml:space="preserve">
+    <value>비공개 세션, 패널을 닫을 때 삭제됨</value>
+  </data>
+  <data name="PersistenceUnsupported" xml:space="preserve">
+    <value>지원되지 않는 정책</value>
+  </data>
+  <data name="PinnedProfileLabel" xml:space="preserve">
+    <value>프로필: {profile}</value>
+  </data>
+  <data name="PinnedProfileName" xml:space="preserve">
+    <value>고정된 브라우저 프로필</value>
+  </data>
+  <data name="PopupClose" xml:space="preserve">
+    <value>팝업 닫기</value>
+  </data>
+  <data name="PopupOrigin" xml:space="preserve">
+    <value>팝업 · {origin}</value>
+  </data>
+  <data name="PreviousFindMatchName" xml:space="preserve">
+    <value>이전 일치 항목 찾기</value>
+  </data>
+  <data name="PreviousMatchTooltip" xml:space="preserve">
+    <value>이전 일치 항목</value>
+  </data>
+  <data name="PrivatePanelsOwnContext" xml:space="preserve">
+    <value>각 비공개 패널은 자체 메모리 내 세션을 사용합니다. 쿠키, 캐시 및 사이트 데이터를 지우려면 패널을 닫으세요.</value>
+  </data>
+  <data name="PrivateProfileCreated" xml:space="preserve">
+    <value>비공개 브라우저 프로필이 생성되었습니다. 패널을 닫으면 세션이 삭제됩니다.</value>
+  </data>
+  <data name="ProcessStoppedUnexpectedly" xml:space="preserve">
+    <value>내장 브라우저 프로세스가 예기치 않게 중지되었습니다.</value>
+  </data>
+  <data name="ProfileChoiceDurable" xml:space="preserve">
+    <value>실행 간에 복원되는 암호화된 세션</value>
+  </data>
+  <data name="ProfileChoicePrivate" xml:space="preserve">
+    <value>이 새 브라우저 패널 전용 비공개</value>
+  </data>
+  <data name="ProfileChoiceUnsupported" xml:space="preserve">
+    <value>지원되지 않는 브라우저 정책</value>
+  </data>
+  <data name="ProfileCreated" xml:space="preserve">
+    <value>브라우저 프로필이 생성되었습니다. 세션은 암호화된 저장소에서 복원됩니다.</value>
+  </data>
+  <data name="ProfileDataState" xml:space="preserve">
+    <value>{sessions, plural, other {열린 브라우저 세션 #개}}, {panels, plural, other {사용 중인 패널 #개}}, {bytes, plural, other {실행 간에 저장된 암호화된 데이터 #바이트}}.</value>
+  </data>
+  <data name="ProfileDeleted" xml:space="preserve">
+    <value>브라우저 프로필 메타데이터가 삭제되었습니다. 열려 있는 패널은 닫힐 때까지 고정된 리비전을 유지합니다.</value>
+  </data>
+  <data name="ProfileDeletedSecretKept" xml:space="preserve">
+    <value>브라우저 프로필은 삭제되었지만 {store}에서 이전 비밀번호를 제거하지 못했습니다. 설정 › 보안 및 비밀에서 삭제하세요.</value>
+  </data>
+  <data name="ProfileDisabled" xml:space="preserve">
+    <value>브라우저 프로필이 비활성화되었습니다. 열려 있는 패널은 고정된 리비전을 유지합니다.</value>
+  </data>
+  <data name="ProfileEnabled" xml:space="preserve">
+    <value>새 패널에 대해 브라우저 프로필이 활성화되었습니다.</value>
+  </data>
+  <data name="ProfileGone" xml:space="preserve">
+    <value>해당 브라우저 프로필이 더 이상 존재하지 않습니다.</value>
+  </data>
+  <data name="ProfileIsolatedWorkspace" xml:space="preserve">
+    <value>{profile} · 격리된 워크스페이스</value>
+  </data>
+  <data name="ProfileNameInvalid" xml:space="preserve">
+    <value>{max, plural, other {줄 바꿈 없이 최대 #자 이내의 프로필 이름을 입력한 다음 다시 만드세요.}}</value>
+  </data>
+  <data name="ProfilePinDisabled" xml:space="preserve">
+    <value>브라우저 프로필 “{name}”이(가) 꺼져 있습니다. 프로필을 켜거나 다른 프로필을 선택한 다음 이 패널을 다시 여세요.</value>
+  </data>
+  <data name="ProfilePinMissing" xml:space="preserve">
+    <value>선택한 브라우저 프로필이 더 이상 존재하지 않습니다. 브라우저 설정에서 다른 프로필을 선택한 다음 이 패널을 다시 여세요.</value>
+  </data>
+  <data name="RecoveringFromSnapshot" xml:space="preserve">
+    <value>내장 브라우저 렌더러가 시간 초과된 문서 스냅샷에서 복구하는 중입니다.</value>
+  </data>
+  <data name="ReloadNotReady" xml:space="preserve">
+    <value>네이티브 렌더러가 준비되기 전에는 브라우저를 새로고침할 수 없습니다.</value>
+  </data>
+  <data name="ReloadPage" xml:space="preserve">
+    <value>페이지 새로고침</value>
+  </data>
+  <data name="ReloadPageName" xml:space="preserve">
+    <value>페이지 새로고침</value>
+  </data>
+  <data name="ReloadTooltip" xml:space="preserve">
+    <value>새로고침</value>
+  </data>
+  <data name="RendererDetached" xml:space="preserve">
+    <value>브라우저 렌더러가 분리되었습니다.</value>
+  </data>
+  <data name="RendererFailed" xml:space="preserve">
+    <value>브라우저 렌더러에 오류가 발생했습니다.</value>
+  </data>
+  <data name="RestartAsura" xml:space="preserve">
+    <value>Asura 다시 시작</value>
+  </data>
+  <data name="Retrying" xml:space="preserve">
+    <value>다시 시도 중…</value>
+  </data>
+  <data name="RouteDirect" xml:space="preserve">
+    <value>직접 연결</value>
+  </data>
+  <data name="RouteSsh" xml:space="preserve">
+    <value>SSH · {connection}</value>
+  </data>
+  <data name="RouteWorkspaceNetwork" xml:space="preserve">
+    <value>워크스페이스 네트워크 · {route}</value>
+  </data>
+  <data name="RunRecoveryActionName" xml:space="preserve">
+    <value>브라우저 복구 작업 실행</value>
+  </data>
+  <data name="SandboxHelperNotSetUp" xml:space="preserve">
+    <value>브라우저 샌드박스 도우미가 설정되지 않았고 이 시스템에서 비특권 사용자 네임스페이스를 허용하지 않습니다. {path}의 소유자를 root로 설정하고 권한 모드를 4755로 지정하거나, Asura에 대해 사용자 네임스페이스를 허용하세요. 두 방법 모두 README의 Linux 섹션에 안내되어 있습니다.</value>
+  </data>
+  <data name="SandboxNoUserNamespaces" xml:space="preserve">
+    <value>브라우저에 비특권 사용자 네임스페이스가 필요하지만 이 시스템에서 허용하지 않습니다. 대신 .deb 또는 .rpm 패키지를 설치하거나 Asura에 대해 사용자 네임스페이스를 허용하세요. 두 방법 모두 README의 Linux 섹션에 안내되어 있습니다.</value>
+  </data>
+  <data name="SandboxRunningAsRoot" xml:space="preserve">
+    <value>Asura가 root 권한으로 실행 중일 때는 브라우저를 실행할 수 없습니다. 일반 사용자로 Asura를 시작하세요.</value>
+  </data>
+  <data name="SessionClosed" xml:space="preserve">
+    <value>브라우저 세션이 닫혔습니다.</value>
+  </data>
+  <data name="SessionStatusName" xml:space="preserve">
+    <value>브라우저 세션 상태</value>
+  </data>
+  <data name="SharingPerWorkspace" xml:space="preserve">
+    <value>워크스페이스별로 분리</value>
+  </data>
+  <data name="SharingPerWorkspaceDescription" xml:space="preserve">
+    <value>레거시 기본 패널은 워크스페이스마다 별도의 암호화된 브라우저 세션을 유지합니다.</value>
+  </data>
+  <data name="SharingShared" xml:space="preserve">
+    <value>워크스페이스 간 공유</value>
+  </data>
+  <data name="SharingSharedDescription" xml:space="preserve">
+    <value>레거시 기본 패널이 하나의 암호화된 브라우저 세션을 공유합니다.</value>
+  </data>
+  <data name="SocksProxyUnsupported" xml:space="preserve">
+    <value>이 브라우저는 SOCKS 프록시를 사용할 수 없습니다. 다른 경로를 선택하세요.</value>
+  </data>
+  <data name="StartFailed" xml:space="preserve">
+    <value>Asura가 이 연결에서 브라우저를 시작하지 못했습니다. 다시 시도하거나 연결 메뉴에서 다른 연결을 선택하세요.</value>
+  </data>
+  <data name="StartTimedOut" xml:space="preserve">
+    <value>브라우저가 제한 시간 내에 시작되지 않았습니다. 다시 시도하거나 연결 메뉴에서 다른 연결을 선택하세요.</value>
+  </data>
+  <data name="StartingBrowser" xml:space="preserve">
+    <value>브라우저 시작 중…</value>
+  </data>
+  <data name="StartupClosing" xml:space="preserve">
+    <value>브라우저가 닫히는 중입니다.</value>
+  </data>
+  <data name="StartupCouldNotStart" xml:space="preserve">
+    <value>브라우저를 시작하지 못했습니다.</value>
+  </data>
+  <data name="StartupCouldNotStartRestart" xml:space="preserve">
+    <value>브라우저를 시작하지 못했습니다. 다른 도구를 사용하다가 Asura를 다시 시작하여 브라우저를 다시 시도할 수 있습니다.</value>
+  </data>
+  <data name="StartupFailedTitle" xml:space="preserve">
+    <value>브라우저 시작 실패</value>
+  </data>
+  <data name="StartupProfileRecoveryUnfinished" xml:space="preserve">
+    <value>브라우저 프로필 복구가 완료되지 않았습니다.</value>
+  </data>
+  <data name="StartupSavedDataUnavailable" xml:space="preserve">
+    <value>저장된 브라우저 데이터를 사용할 수 없습니다.</value>
+  </data>
+  <data name="StartupSessionsNeedRecovery" xml:space="preserve">
+    <value>저장된 브라우저 세션에 복구가 필요합니다. 이 워크스페이스가 완전히 열린 후 브라우저를 다시 시도하세요.</value>
+  </data>
+  <data name="StartupStarting" xml:space="preserve">
+    <value>브라우저가 시작 중입니다. 이 패널을 다시 열어 보세요.</value>
+  </data>
+  <data name="StartupStillUnavailable" xml:space="preserve">
+    <value>브라우저를 여전히 사용할 수 없습니다. 다른 도구를 사용하다가 다시 시도할 수 있습니다.</value>
+  </data>
+  <data name="StartupUnavailableRetry" xml:space="preserve">
+    <value>브라우저를 사용할 수 없습니다. 다른 도구를 사용하다가 사용 가능한 디스크 공간을 확인한 후 다시 시도할 수 있습니다.</value>
+  </data>
+  <data name="StartupWebsiteDataNotRestored" xml:space="preserve">
+    <value>저장된 웹사이트 데이터를 복원하지 못했습니다. 다시 로그인해야 할 수 있습니다.</value>
+  </data>
+  <data name="StatusBlocked" xml:space="preserve">
+    <value>차단됨</value>
+  </data>
+  <data name="StatusFailed" xml:space="preserve">
+    <value>실패함</value>
+  </data>
+  <data name="StatusOffline" xml:space="preserve">
+    <value>오프라인</value>
+  </data>
+  <data name="StatusProcessStopped" xml:space="preserve">
+    <value>프로세스 중지됨</value>
+  </data>
+  <data name="StatusStarting" xml:space="preserve">
+    <value>시작 중</value>
+  </data>
+  <data name="StatusStopped" xml:space="preserve">
+    <value>중지됨</value>
+  </data>
+  <data name="StatusTimedOut" xml:space="preserve">
+    <value>시간 초과</value>
+  </data>
+  <data name="StatusWaiting" xml:space="preserve">
+    <value>대기 중</value>
+  </data>
+  <data name="StopLoadingPageName" xml:space="preserve">
+    <value>페이지 로드 중지</value>
+  </data>
+  <data name="StopLoadingTooltip" xml:space="preserve">
+    <value>로드 중지</value>
+  </data>
+  <data name="StopNotReady" xml:space="preserve">
+    <value>네이티브 렌더러가 준비되기 전에는 브라우저를 중지할 수 없습니다.</value>
+  </data>
+  <data name="SurfaceDisposedBeforeNavigation" xml:space="preserve">
+    <value>탐색이 완료되기 전에 내장 브라우저 영역이 해제되었습니다.</value>
+  </data>
+  <data name="SurfaceHelpText" xml:space="preserve">
+    <value>활성 브라우저 패널의 내장 Chromium 콘텐츠입니다.</value>
+  </data>
+  <data name="SystemBrowserFailed" xml:space="preserve">
+    <value>시스템 브라우저를 열지 못했습니다.</value>
+  </data>
+  <data name="SystemBrowserNeedsWebPage" xml:space="preserve">
+    <value>시스템 브라우저에서 열기 전에 이 패널을 HTTP 또는 HTTPS 페이지로 이동하세요.</value>
+  </data>
+  <data name="UnavailableHeading" xml:space="preserve">
+    <value>브라우저를 사용할 수 없음</value>
+  </data>
+  <data name="WaitingForBrowserStart" xml:space="preserve">
+    <value>브라우저 시작 대기 중…</value>
+  </data>
+  <data name="WebBrowserHelp" xml:space="preserve">
+    <value>이 브라우저 패널의 웹 콘텐츠입니다.</value>
+  </data>
+  <data name="WebBrowserName" xml:space="preserve">
+    <value>웹 브라우저</value>
+  </data>
+</root>

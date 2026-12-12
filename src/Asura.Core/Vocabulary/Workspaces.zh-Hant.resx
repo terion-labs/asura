@@ -1,0 +1,3075 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="AccentAmber" xml:space="preserve">
+    <value>琥珀色</value>
+  </data>
+  <data name="AccentBlue" xml:space="preserve">
+    <value>藍色</value>
+  </data>
+  <data name="AccentBronze" xml:space="preserve">
+    <value>古銅色</value>
+  </data>
+  <data name="AccentGreen" xml:space="preserve">
+    <value>綠色</value>
+  </data>
+  <data name="AccentRose" xml:space="preserve">
+    <value>玫瑰色</value>
+  </data>
+  <data name="AccentSlate" xml:space="preserve">
+    <value>岩灰色</value>
+  </data>
+  <data name="AccentTeal" xml:space="preserve">
+    <value>藍綠色</value>
+  </data>
+  <data name="AccentViolet" xml:space="preserve">
+    <value>紫羅蘭色</value>
+  </data>
+  <data name="AddPanelAbove" xml:space="preserve">
+    <value>上方</value>
+  </data>
+  <data name="AddPanelBelow" xml:space="preserve">
+    <value>下方</value>
+  </data>
+  <data name="AddPanelConnections" xml:space="preserve">
+    <value>連線</value>
+  </data>
+  <data name="AddPanelLauncher" xml:space="preserve">
+    <value>啟動器</value>
+  </data>
+  <data name="AddPanelNeedsTabBrowser" xml:space="preserve">
+    <value>請先開啟工作區或連線，再新增瀏覽器面板。</value>
+  </data>
+  <data name="AddPanelNeedsTabDatabase" xml:space="preserve">
+    <value>請先開啟工作區或連線，再新增資料庫面板。</value>
+  </data>
+  <data name="AddPanelNeedsTabFiles" xml:space="preserve">
+    <value>請先開啟工作區或連線，再新增檔案面板。</value>
+  </data>
+  <data name="AddPanelNeedsWorkspaceDocker" xml:space="preserve">
+    <value>請先開啟工作區，再新增 Docker 面板。</value>
+  </data>
+  <data name="AddPanelNeedsWorkspaceGit" xml:space="preserve">
+    <value>請先開啟工作區，再新增 Git 面板。</value>
+  </data>
+  <data name="AddPanelToTheLeft" xml:space="preserve">
+    <value>左側</value>
+  </data>
+  <data name="AddPanelToTheRight" xml:space="preserve">
+    <value>右側</value>
+  </data>
+  <data name="AddTabCopyScreen" xml:space="preserve">
+    <value>複製到此工作區</value>
+  </data>
+  <data name="AddTabCopyScreenAccessibleName" xml:space="preserve">
+    <value>將畫面複製到此工作區，而非連結</value>
+  </data>
+  <data name="AddTabCopyScreenNote" xml:space="preserve">
+    <value>若採用連結，畫面會維持共用，後續對它的編輯也會套用到這裡。若採用複製，此工作區會保留自己的獨立複本。</value>
+  </data>
+  <data name="AddTabFilter" xml:space="preserve">
+    <value>篩選連線與畫面</value>
+  </data>
+  <data name="AddTabListName" xml:space="preserve">
+    <value>連線與畫面</value>
+  </data>
+  <data name="AddTabNewScreenName" xml:space="preserve">
+    <value>新畫面</value>
+  </data>
+  <data name="AddTabNewScreenRow" xml:space="preserve">
+    <value>此工作區的新畫面</value>
+  </data>
+  <data name="AddTabNewScreenRowDetail" xml:space="preserve">
+    <value>先選擇版面配置，再為每個面板選擇連線</value>
+  </data>
+  <data name="AddTabOwnScreenNote" xml:space="preserve">
+    <value>此畫面專屬於這個工作區。其他地方不會開啟它，編輯它也不會影響其他項目。</value>
+  </data>
+  <data name="AddTabScreenBadge" xml:space="preserve">
+    <value>畫面</value>
+  </data>
+  <data name="AddTabScreenLayoutAccessibleName" xml:space="preserve">
+    <value>新畫面的版面配置</value>
+  </data>
+  <data name="AddTabScreenNameAccessibleName" xml:space="preserve">
+    <value>新畫面的名稱</value>
+  </data>
+  <data name="AddTabSubtitle" xml:space="preserve">
+    <value>每個分頁可開啟一個連線或一個畫面。</value>
+  </data>
+  <data name="AddTabTitle" xml:space="preserve">
+    <value>新增分頁</value>
+  </data>
+  <data name="AiModeCustomSummary" xml:space="preserve">
+    <value>此工作區擁有專屬的提供者、模型、指示與工具權限。</value>
+  </data>
+  <data name="AutoSaveNotReady" xml:space="preserve">
+    <value>工作區版面配置尚未準備好儲存。請等待其面板完成開啟後再試一次。</value>
+  </data>
+  <data name="AutoSaveSecretStoreLocked" xml:space="preserve">
+    <value>因為無法保護資料庫連線，所以未儲存工作區版面配置。請解鎖 {store} 或還原該連線，然後再試一次。先前的工作區維持不變。</value>
+  </data>
+  <data name="BrowserProfileDescription" xml:space="preserve">
+    <value>在此應用程式工作階段中與其他工作區共用 Cookie 與網站儲存空間，或讓此工作區保持隔離。</value>
+  </data>
+  <data name="BrowserProfileDescriptionDefaultIsolated" xml:space="preserve">
+    <value>在此應用程式工作階段中與其他工作區共用 Cookie 與網站儲存空間，或讓此工作區保持隔離。應用程式預設會隔離每個工作區。</value>
+  </data>
+  <data name="BrowserProfileDescriptionDefaultShared" xml:space="preserve">
+    <value>在此應用程式工作階段中與其他工作區共用 Cookie 與網站儲存空間，或讓此工作區保持隔離。應用程式預設會共用單一設定檔。</value>
+  </data>
+  <data name="BrowserProfileIsolatedOption" xml:space="preserve">
+    <value>隔離此工作區</value>
+  </data>
+  <data name="BrowserProfileSharedOption" xml:space="preserve">
+    <value>共用全域設定檔</value>
+  </data>
+  <data name="CannotSaveLayoutYet" xml:space="preserve">
+    <value>Asura 尚無法儲存此版面配置。{problems}</value>
+  </data>
+  <data name="CannotSaveYet" xml:space="preserve">
+    <value>Asura 尚無法儲存此工作區。{problems}</value>
+  </data>
+  <data name="CatalogDefaultWorkspaceUndeletable" xml:space="preserve">
+    <value>「{name}」工作區永遠存在，無法刪除。</value>
+  </data>
+  <data name="CatalogLayoutMissing" xml:space="preserve">
+    <value>所選的版面配置已不存在。</value>
+  </data>
+  <data name="CatalogPanelConnectionMissing" xml:space="preserve">
+    <value>有個面板使用了已不存在的連線。請為它選擇其他連線。</value>
+  </data>
+  <data name="CatalogScreenWouldBreak" xml:space="preserve">
+    <value>這項變更會導致已儲存的畫面「{screen}」失效。請先修改該畫面，再重新儲存版面配置。</value>
+  </data>
+  <data name="CatalogWorkspaceDependencyMissing" xml:space="preserve">
+    <value>{kind, select, connection {此工作區使用了已不存在的連線。請選擇其他連線，或將它從工作區中移除。} screen {此工作區使用了已不存在的已儲存畫面。請選擇其他已儲存畫面，或將它從工作區中移除。} layout {此工作區使用了已不存在的版面配置。請選擇其他版面配置，或將它從工作區中移除。} fileProvider {此工作區使用了已不存在的檔案提供者。請選擇其他檔案提供者，或將它從工作區中移除。} other {此工作區使用了已不存在的項目。請將它從工作區中移除。}}</value>
+  </data>
+  <data name="CatalogWorkspaceGoneNothingAdded" xml:space="preserve">
+    <value>該工作區已不存在，因此無法將任何項目新增至其中。</value>
+  </data>
+  <data name="CatalogWorkspaceOrderChanged" xml:space="preserve">
+    <value>工作區清單已變更。請再試一次拖曳工作區。</value>
+  </data>
+  <data name="CatchUpFailed" xml:space="preserve">
+    <value>Asura 無法同步工作區的變更。請關閉視窗後再重新開啟。</value>
+  </data>
+  <data name="ChooseWorkspaceBeforeSaving" xml:space="preserve">
+    <value>請先選擇要編輯的工作區，再進行儲存。</value>
+  </data>
+  <data name="CloseBeforeIsolationChange" xml:space="preserve">
+    <value>請先關閉此工作區，再變更隔離設定或主機掛載。</value>
+  </data>
+  <data name="CloseBeforeIsolationChangeDetail" xml:space="preserve">
+    <value>請先關閉此工作區，再變更隔離設定或主機掛載。已經在執行的處理程序無法移轉至新的隔離設定。</value>
+  </data>
+  <data name="CommandClearScreen" xml:space="preserve">
+    <value>清除畫面</value>
+  </data>
+  <data name="CommandDeleteNextWord" xml:space="preserve">
+    <value>刪除下一個字詞</value>
+  </data>
+  <data name="CommandDeletePreviousWord" xml:space="preserve">
+    <value>刪除上一個字詞</value>
+  </data>
+  <data name="CommandFocusPanel" xml:space="preserve">
+    <value>聚焦面板</value>
+  </data>
+  <data name="CommandGoToTabAt" xml:space="preserve">
+    <value>前往第 {position} 個分頁</value>
+  </data>
+  <data name="CommandGoToTabByPosition" xml:space="preserve">
+    <value>依位置前往分頁</value>
+  </data>
+  <data name="CommandGoToWorkspaceByPosition" xml:space="preserve">
+    <value>依位置前往工作區</value>
+  </data>
+  <data name="CommandMovePanelToOpenWorkspace" xml:space="preserve">
+    <value>將面板移至已開啟的工作區</value>
+  </data>
+  <data name="CommandMovePanelToWorkspaceAt" xml:space="preserve">
+    <value>將面板移至第 {position} 個工作區</value>
+  </data>
+  <data name="CommandMoveTabToOpenWorkspace" xml:space="preserve">
+    <value>將分頁移至已開啟的工作區</value>
+  </data>
+  <data name="CommandMoveTabToWorkspaceAt" xml:space="preserve">
+    <value>將分頁移至第 {position} 個工作區</value>
+  </data>
+  <data name="CommandMoveToLineEnd" xml:space="preserve">
+    <value>移至行尾</value>
+  </data>
+  <data name="CommandMoveToLineStart" xml:space="preserve">
+    <value>移至行首</value>
+  </data>
+  <data name="CommandMoveWordLeft" xml:space="preserve">
+    <value>向左移動一個字詞</value>
+  </data>
+  <data name="CommandMoveWordRight" xml:space="preserve">
+    <value>向右移動一個字詞</value>
+  </data>
+  <data name="CommandSelectVisibleTerminalContent" xml:space="preserve">
+    <value>選取可見的終端機內容</value>
+  </data>
+  <data name="CommandSendEndOfFile" xml:space="preserve">
+    <value>傳送檔案結尾</value>
+  </data>
+  <data name="CommandSendInterrupt" xml:space="preserve">
+    <value>傳送中斷訊號</value>
+  </data>
+  <data name="CommandSendLiteralPrefix" xml:space="preserve">
+    <value>傳送字面前置鍵</value>
+  </data>
+  <data name="CommandSplitPanel" xml:space="preserve">
+    <value>分割面板</value>
+  </data>
+  <data name="ConnectionGone" xml:space="preserve">
+    <value>該連線已無法使用。請選擇其他連線。</value>
+  </data>
+  <data name="DefaultRouteDirect" xml:space="preserve">
+    <value>直連。工作區流量會使用這部電腦本身的網路。</value>
+  </data>
+  <data name="DefaultRouteGone" xml:space="preserve">
+    <value>預設路由已無法使用。</value>
+  </data>
+  <data name="DefaultRouteWithKillSwitch" xml:space="preserve">
+    <value>{name}，已開啟斷線保護開關。</value>
+  </data>
+  <data name="DefaultWorkspaceDescription" xml:space="preserve">
+    <value>Asura 工作區。</value>
+  </data>
+  <data name="DefaultWorkspaceName" xml:space="preserve">
+    <value>工作區</value>
+  </data>
+  <data name="DeliveryFailureRetryWhileLive" xml:space="preserve">
+    <value>執行期間重試</value>
+  </data>
+  <data name="DeliveryFailureStopAfterFirst" xml:space="preserve">
+    <value>首次傳送失敗後停止</value>
+  </data>
+  <data name="DesignerAddPanel" xml:space="preserve">
+    <value>新增面板</value>
+  </data>
+  <data name="DesignerAddPanelAccessibleName" xml:space="preserve">
+    <value>新增面板</value>
+  </data>
+  <data name="DesignerCanvasName" xml:space="preserve">
+    <value>可編輯的版面配置畫布</value>
+  </data>
+  <data name="DesignerGridHint" xml:space="preserve">
+    <value>從面板標題列分割 · 拖曳分隔線調整大小 · 將面板拖曳到另一個面板上重新排列</value>
+  </data>
+  <data name="DesignerLayoutName" xml:space="preserve">
+    <value>版面配置名稱</value>
+  </data>
+  <data name="DesignerLayoutNameWatermark" xml:space="preserve">
+    <value>我的版面配置</value>
+  </data>
+  <data name="DesignerNeedsOnePanel" xml:space="preserve">
+    <value>版面配置必須至少包含一個面板。</value>
+  </data>
+  <data name="DesignerNothingToSplit" xml:space="preserve">
+    <value>此版面配置沒有可分割的面板。</value>
+  </data>
+  <data name="DesignerPanelGone" xml:space="preserve">
+    <value>該面板已不在此版面配置中。</value>
+  </data>
+  <data name="DesignerPanelLabel" xml:space="preserve">
+    <value>面板 {order}</value>
+  </data>
+  <data name="DesignerPanelTitle" xml:space="preserve">
+    <value>面板</value>
+  </data>
+  <data name="DesignerPanelsNote" xml:space="preserve">
+    <value>版面配置中的面板一開始都是空的。在畫面中使用此版面配置時，請選擇每個面板要開啟的項目。</value>
+  </data>
+  <data name="DesignerRemovePanelAccessibleName" xml:space="preserve">
+    <value>移除 {panel}</value>
+  </data>
+  <data name="DesignerResetLayout" xml:space="preserve">
+    <value>重設版面配置</value>
+  </data>
+  <data name="DesignerResetLayoutTooltip" xml:space="preserve">
+    <value>還原已儲存的版面配置</value>
+  </data>
+  <data name="DesignerSavedLayoutsHeading" xml:space="preserve">
+    <value>已儲存的版面配置</value>
+  </data>
+  <data name="DesignerSelectPanelFirst" xml:space="preserve">
+    <value>請先選取一個面板。</value>
+  </data>
+  <data name="DesignerSplitLeftRight" xml:space="preserve">
+    <value>左右分割</value>
+  </data>
+  <data name="DesignerSplitLeftRightAccessibleName" xml:space="preserve">
+    <value>將 {panel} 左右分割</value>
+  </data>
+  <data name="DesignerSplitTopBottom" xml:space="preserve">
+    <value>上下分割</value>
+  </data>
+  <data name="DesignerSplitTopBottomAccessibleName" xml:space="preserve">
+    <value>將 {panel} 上下分割</value>
+  </data>
+  <data name="DesignerTitle" xml:space="preserve">
+    <value>版面配置設計工具</value>
+  </data>
+  <data name="DirtyStatusNew" xml:space="preserve">
+    <value>未儲存的新工作區</value>
+  </data>
+  <data name="DirtyStatusNewLayout" xml:space="preserve">
+    <value>未儲存的新版面配置</value>
+  </data>
+  <data name="DirtyStatusNewScreen" xml:space="preserve">
+    <value>未儲存的新畫面</value>
+  </data>
+  <data name="DirtyStatusSaving" xml:space="preserve">
+    <value>儲存中</value>
+  </data>
+  <data name="DirtyStatusUnsaved" xml:space="preserve">
+    <value>未儲存的變更</value>
+  </data>
+  <data name="DockEmptyPanelTitle" xml:space="preserve">
+    <value>空白面板</value>
+  </data>
+  <data name="DockRootTitle" xml:space="preserve">
+    <value>Asura 工作區</value>
+  </data>
+  <data name="DockerGuideOpenFailed" xml:space="preserve">
+    <value>無法開啟 Docker 安裝指南。</value>
+  </data>
+  <data name="DuplicateName" xml:space="preserve">
+    <value>{name} 複本</value>
+  </data>
+  <data name="DuplicateScreenName" xml:space="preserve">
+    <value>已儲存的畫面複本</value>
+  </data>
+  <data name="EditorAddBrowser" xml:space="preserve">
+    <value>新增瀏覽器</value>
+  </data>
+  <data name="EditorAddConnectionAccessibleName" xml:space="preserve">
+    <value>將連線新增至此工作區</value>
+  </data>
+  <data name="EditorAddConnectionTooltip" xml:space="preserve">
+    <value>新增連線…</value>
+  </data>
+  <data name="EditorAddDatabase" xml:space="preserve">
+    <value>新增資料庫</value>
+  </data>
+  <data name="EditorAddDocker" xml:space="preserve">
+    <value>新增 Docker</value>
+  </data>
+  <data name="EditorAddFiles" xml:space="preserve">
+    <value>新增檔案</value>
+  </data>
+  <data name="EditorAddFolderAccessibleName" xml:space="preserve">
+    <value>新增共用資料夾</value>
+  </data>
+  <data name="EditorAddFolderButton" xml:space="preserve">
+    <value>新增資料夾</value>
+  </data>
+  <data name="EditorAddGit" xml:space="preserve">
+    <value>新增 Git</value>
+  </data>
+  <data name="EditorAddKubernetes" xml:space="preserve">
+    <value>新增 Kubernetes</value>
+  </data>
+  <data name="EditorAddProcesses" xml:space="preserve">
+    <value>新增處理程序</value>
+  </data>
+  <data name="EditorAddRouteAccessibleName" xml:space="preserve">
+    <value>僅為此工作區新增路由</value>
+  </data>
+  <data name="EditorAddRouteButton" xml:space="preserve">
+    <value>新增路由至此工作區…</value>
+  </data>
+  <data name="EditorAddStatistics" xml:space="preserve">
+    <value>新增統計</value>
+  </data>
+  <data name="EditorAddTabAccessibleName" xml:space="preserve">
+    <value>將分頁新增至此工作區</value>
+  </data>
+  <data name="EditorAddTabButton" xml:space="preserve">
+    <value>新增分頁…</value>
+  </data>
+  <data name="EditorAddTabHint" xml:space="preserve">
+    <value>已儲存的連線或畫面，或專屬於此工作區的畫面。</value>
+  </data>
+  <data name="EditorAddTerminal" xml:space="preserve">
+    <value>新增終端機</value>
+  </data>
+  <data name="EditorAgentInEnvironmentDescription" xml:space="preserve">
+    <value>開啟時，會透過此工作區的路由連線至提供者，且無法選擇僅限此電腦使用的提供者。關閉時，會透過這部電腦的網路連線至提供者。</value>
+  </data>
+  <data name="EditorAgentInEnvironmentLabel" xml:space="preserve">
+    <value>在工作區環境中執行 AI 代理</value>
+  </data>
+  <data name="EditorAiDescription" xml:space="preserve">
+    <value>代理在此工作區中使用的提供者、模型、指示與工具權限。</value>
+  </data>
+  <data name="EditorAiIncomplete" xml:space="preserve">
+    <value>請選擇可用且已開啟的 AI 提供者，並輸入模型名稱。</value>
+  </data>
+  <data name="EditorAiIncompleteAccessibleName" xml:space="preserve">
+    <value>選擇可用且已開啟的 AI 提供者，並輸入模型名稱</value>
+  </data>
+  <data name="EditorAiSettingsLabel" xml:space="preserve">
+    <value>AI 設定</value>
+  </data>
+  <data name="EditorAiTab" xml:space="preserve">
+    <value>AI</value>
+  </data>
+  <data name="EditorAppearanceDescription" xml:space="preserve">
+    <value>此工作區在分頁、側邊欄與啟動器中的辨識外觀。</value>
+  </data>
+  <data name="EditorAppearanceHeading" xml:space="preserve">
+    <value>外觀</value>
+  </data>
+  <data name="EditorAutosaveAccessibleName" xml:space="preserve">
+    <value>自動儲存工作區變更</value>
+  </data>
+  <data name="EditorAutosaveDescription" xml:space="preserve">
+    <value>在您作業時，將分頁與面板變更自動儲存回此工作區。</value>
+  </data>
+  <data name="EditorAutosaveLabel" xml:space="preserve">
+    <value>自動儲存</value>
+  </data>
+  <data name="EditorBrowserProfileAccessibleName" xml:space="preserve">
+    <value>工作區瀏覽器設定檔</value>
+  </data>
+  <data name="EditorBrowserProfileLabel" xml:space="preserve">
+    <value>瀏覽器設定檔</value>
+  </data>
+  <data name="EditorChangeDefaultAiAccessibleName" xml:space="preserve">
+    <value>在 AI 設定中變更預設值</value>
+  </data>
+  <data name="EditorChangeDefaultButton" xml:space="preserve">
+    <value>變更預設值…</value>
+  </data>
+  <data name="EditorChangeDefaultRouteAccessibleName" xml:space="preserve">
+    <value>在網路設定中變更預設路由</value>
+  </data>
+  <data name="EditorChangedBeforeSave" xml:space="preserve">
+    <value>在開始儲存前，工作區編輯器已發生變更。</value>
+  </data>
+  <data name="EditorChooseHostFolder" xml:space="preserve">
+    <value>選擇主機資料夾</value>
+  </data>
+  <data name="EditorColorDescription" xml:space="preserve">
+    <value>此工作區在各處顯示時所帶有的色彩標記。</value>
+  </data>
+  <data name="EditorColorLabel" xml:space="preserve">
+    <value>色彩</value>
+  </data>
+  <data name="EditorCompactionModelAccessibleName" xml:space="preserve">
+    <value>工作區對話壓縮模型</value>
+  </data>
+  <data name="EditorCompactionModelLabel" xml:space="preserve">
+    <value>壓縮模型</value>
+  </data>
+  <data name="EditorConnectionsTab" xml:space="preserve">
+    <value>連線</value>
+  </data>
+  <data name="EditorCredentialsDescription" xml:space="preserve">
+    <value>儲存於 {store}，供此工作區專屬的連線與路由使用。</value>
+  </data>
+  <data name="EditorCredentialsHeading" xml:space="preserve">
+    <value>憑證</value>
+  </data>
+  <data name="EditorDefaultProviderLabel" xml:space="preserve">
+    <value>預設提供者與模型</value>
+  </data>
+  <data name="EditorDefaultRouteLabel" xml:space="preserve">
+    <value>預設路由</value>
+  </data>
+  <data name="EditorDeleteConnectionAccessibleName" xml:space="preserve">
+    <value>刪除所選連線</value>
+  </data>
+  <data name="EditorDeleteConnectionTooltip" xml:space="preserve">
+    <value>刪除連線</value>
+  </data>
+  <data name="EditorDeleteCredentialAccessibleName" xml:space="preserve">
+    <value>刪除所選憑證</value>
+  </data>
+  <data name="EditorDeleteCredentialTooltip" xml:space="preserve">
+    <value>刪除憑證…</value>
+  </data>
+  <data name="EditorDeleteEllipsis" xml:space="preserve">
+    <value>刪除…</value>
+  </data>
+  <data name="EditorDeliveryFailureAccessibleName" xml:space="preserve">
+    <value>{kind} 面板傳送失敗時的動作</value>
+  </data>
+  <data name="EditorDeliveryFailureHint" xml:space="preserve">
+    <value>當啟動命令無法傳送至執行中的終端機，或無法確認是否已傳送時要採取的動作。命令本身的結束狀態不計入此情況。</value>
+  </data>
+  <data name="EditorDeliveryFailureLabel" xml:space="preserve">
+    <value>傳送失敗時</value>
+  </data>
+  <data name="EditorDescriptionAccessibleName" xml:space="preserve">
+    <value>工作區說明</value>
+  </data>
+  <data name="EditorDescriptionDescription" xml:space="preserve">
+    <value>說明此工作區的用途。會顯示在啟動器與設定中。</value>
+  </data>
+  <data name="EditorDescriptionWatermark" xml:space="preserve">
+    <value>監控正式環境 API 的發行狀態</value>
+  </data>
+  <data name="EditorDragToReorderTooltip" xml:space="preserve">
+    <value>拖曳以重新排序</value>
+  </data>
+  <data name="EditorEditRouteAccessibleName" xml:space="preserve">
+    <value>編輯路由 {name}</value>
+  </data>
+  <data name="EditorEntryConnectionAccessibleName" xml:space="preserve">
+    <value>工作區項目連線</value>
+  </data>
+  <data name="EditorEntryConnectionHint" xml:space="preserve">
+    <value>選擇任何可用的連線以修復遺失的參照。</value>
+  </data>
+  <data name="EditorFileProviderLabel" xml:space="preserve">
+    <value>檔案提供者</value>
+  </data>
+  <data name="EditorGeneralTab" xml:space="preserve">
+    <value>一般</value>
+  </data>
+  <data name="EditorGuestPathAccessibleName" xml:space="preserve">
+    <value>環境內部路徑</value>
+  </data>
+  <data name="EditorGuestPathWatermark" xml:space="preserve">
+    <value>環境內部路徑，例如 /workspace</value>
+  </data>
+  <data name="EditorHostFolderAccessibleName" xml:space="preserve">
+    <value>主機資料夾</value>
+  </data>
+  <data name="EditorHostFolderWatermark" xml:space="preserve">
+    <value>這部電腦上的資料夾，例如 /Users/me/projects</value>
+  </data>
+  <data name="EditorIconDescription" xml:space="preserve">
+    <value>可搜尋整組圖示；精選清單涵蓋常見的工作區命名主題。</value>
+  </data>
+  <data name="EditorIconLabel" xml:space="preserve">
+    <value>圖示</value>
+  </data>
+  <data name="EditorInstructionsAccessibleName" xml:space="preserve">
+    <value>工作區代理系統提示</value>
+  </data>
+  <data name="EditorInstructionsDescription" xml:space="preserve">
+    <value>會附加到此工作區中的每個分頁，除非已儲存的畫面有自己的指示。</value>
+  </data>
+  <data name="EditorInstructionsLabel" xml:space="preserve">
+    <value>指示</value>
+  </data>
+  <data name="EditorInstructionsWatermark" xml:space="preserve">
+    <value>留空以使用應用程式的指示。</value>
+  </data>
+  <data name="EditorIsolateDescription" xml:space="preserve">
+    <value>此工作區會在自己的獨立 Linux 環境中執行，並保留您安裝的內容。其面板、連線與終端機都會在該環境中執行並透過該環境連網。</value>
+  </data>
+  <data name="EditorIsolateLabel" xml:space="preserve">
+    <value>隔離工作區</value>
+  </data>
+  <data name="EditorIsolationDescription" xml:space="preserve">
+    <value>隔離功能會讓此工作區在自己的持續性環境中執行，與主機及其他工作區分開。</value>
+  </data>
+  <data name="EditorIsolationHeading" xml:space="preserve">
+    <value>隔離</value>
+  </data>
+  <data name="EditorKillSwitchAccessibleName" xml:space="preserve">
+    <value>工作區斷線保護開關</value>
+  </data>
+  <data name="EditorKillSwitchDescription" xml:space="preserve">
+    <value>當路由失敗時封鎖經由該路由的流量，而非改為直連。受隔離的工作區會強制所有程式遵守此規則；其他程式可能會忽略代理伺服器設定。</value>
+  </data>
+  <data name="EditorKillSwitchLabel" xml:space="preserve">
+    <value>斷線保護開關</value>
+  </data>
+  <data name="EditorKubernetesConnectionLabel" xml:space="preserve">
+    <value>Kubernetes 連線</value>
+  </data>
+  <data name="EditorKubernetesNamespaceAccessibleName" xml:space="preserve">
+    <value>Kubernetes 命名空間</value>
+  </data>
+  <data name="EditorLayoutLabel" xml:space="preserve">
+    <value>版面配置</value>
+  </data>
+  <data name="EditorLayoutMissing" xml:space="preserve">
+    <value>已儲存的版面配置或其中一個面板遺失。</value>
+  </data>
+  <data name="EditorLayoutSlotLabel" xml:space="preserve">
+    <value>版面配置位置</value>
+  </data>
+  <data name="EditorManageButton" xml:space="preserve">
+    <value>管理…</value>
+  </data>
+  <data name="EditorManageConnectionsAccessibleName" xml:space="preserve">
+    <value>在設定中管理共用連線</value>
+  </data>
+  <data name="EditorManageRoutesAccessibleName" xml:space="preserve">
+    <value>在網路設定中管理共用路由</value>
+  </data>
+  <data name="EditorManageRoutesButton" xml:space="preserve">
+    <value>管理共用路由…</value>
+  </data>
+  <data name="EditorMissingReferences" xml:space="preserve">
+    <value>請為 {count, plural, other {# 個分頁}}中遺失的項目選擇替代項目。選取每個標有警告的分頁即可進行修復。</value>
+  </data>
+  <data name="EditorMissingRoutes" xml:space="preserve">
+    <value>儲存此工作區前，請先取消選取遺失的路由。</value>
+  </data>
+  <data name="EditorModelAccessibleName" xml:space="preserve">
+    <value>工作區 AI 模型</value>
+  </data>
+  <data name="EditorModelLabel" xml:space="preserve">
+    <value>模型</value>
+  </data>
+  <data name="EditorMountAccessAccessibleName" xml:space="preserve">
+    <value>主機資料夾的存取權限</value>
+  </data>
+  <data name="EditorMountReadOnly" xml:space="preserve">
+    <value>唯讀</value>
+  </data>
+  <data name="EditorMountReadOnlyAccessibleName" xml:space="preserve">
+    <value>以唯讀方式掛載主機路徑</value>
+  </data>
+  <data name="EditorMountReadWrite" xml:space="preserve">
+    <value>讀寫</value>
+  </data>
+  <data name="EditorMountReadWriteAccessibleName" xml:space="preserve">
+    <value>以讀寫方式掛載主機路徑</value>
+  </data>
+  <data name="EditorMovePanelEarlier" xml:space="preserve">
+    <value>將面板往前移</value>
+  </data>
+  <data name="EditorMovePanelLater" xml:space="preserve">
+    <value>將面板往後移</value>
+  </data>
+  <data name="EditorNameAccessibleName" xml:space="preserve">
+    <value>工作區名稱</value>
+  </data>
+  <data name="EditorNameWatermark" xml:space="preserve">
+    <value>維運</value>
+  </data>
+  <data name="EditorNamespaceWatermark" xml:space="preserve">
+    <value>所有允許的命名空間</value>
+  </data>
+  <data name="EditorNetworkDescription" xml:space="preserve">
+    <value>此工作區的面板、連線與終端機所使用的代理伺服器或 VPN 路由。</value>
+  </data>
+  <data name="EditorNetworkSettingsLabel" xml:space="preserve">
+    <value>網路設定</value>
+  </data>
+  <data name="EditorNetworkTab" xml:space="preserve">
+    <value>網路</value>
+  </data>
+  <data name="EditorNoOwnConnectionsBody" xml:space="preserve">
+    <value>在此處新增連線，或在「設定 › 連線」中對共用連線按右鍵，然後選擇「移至工作區」。</value>
+  </data>
+  <data name="EditorNoOwnConnectionsHeading" xml:space="preserve">
+    <value>沒有專屬連線</value>
+  </data>
+  <data name="EditorNoProviders" xml:space="preserve">
+    <value>尚未在 AI 設定中設定任何提供者</value>
+  </data>
+  <data name="EditorNoRoutes" xml:space="preserve">
+    <value>尚未儲存任何路由。</value>
+  </data>
+  <data name="EditorNoSharedFolders" xml:space="preserve">
+    <value>尚未共用任何資料夾。在您新增共用資料夾前，環境內的檔案將完全隔離。</value>
+  </data>
+  <data name="EditorNoTabSelected" xml:space="preserve">
+    <value>請在上方選取一個分頁，以設定其名稱、開啟的項目與面板。</value>
+  </data>
+  <data name="EditorNoTabs" xml:space="preserve">
+    <value>此工作區開啟時為空白。請在下方新增連線或畫面。</value>
+  </data>
+  <data name="EditorOfferRouteAccessibleName" xml:space="preserve">
+    <value>在此工作區中提供 {name}</value>
+  </data>
+  <data name="EditorOfferedRoutesDescription" xml:space="preserve">
+    <value>此工作區可切換的路由：包含共用路由，以及在此處僅為此工作區新增的路由。</value>
+  </data>
+  <data name="EditorOfferedRoutesLabel" xml:space="preserve">
+    <value>此工作區可用的路由</value>
+  </data>
+  <data name="EditorOwnAiTooltip" xml:space="preserve">
+    <value>此工作區擁有專屬的 AI 設定</value>
+  </data>
+  <data name="EditorOwnConnectionsDescription" xml:space="preserve">
+    <value>僅在此工作區列出的連線。每筆連線會在您新增或修改時個別儲存，與其他分頁分開管理。</value>
+  </data>
+  <data name="EditorOwnConnectionsListName" xml:space="preserve">
+    <value>此工作區的連線</value>
+  </data>
+  <data name="EditorOwnConnectionsTooltip" xml:space="preserve">
+    <value>此工作區擁有專屬連線</value>
+  </data>
+  <data name="EditorOwnCredentialsListName" xml:space="preserve">
+    <value>此工作區的憑證</value>
+  </data>
+  <data name="EditorOwnNetworkTooltip" xml:space="preserve">
+    <value>此工作區擁有專屬的網路設定</value>
+  </data>
+  <data name="EditorOwnScreenDescription" xml:space="preserve">
+    <value>此畫面專屬於這個工作區。其他地方不會開啟它。</value>
+  </data>
+  <data name="EditorOwnScreenHeading" xml:space="preserve">
+    <value>工作區專用畫面</value>
+  </data>
+  <data name="EditorPanelIncomplete" xml:space="preserve">
+    <value>儲存前，請先選擇可用的位置與面板要開啟的項目。</value>
+  </data>
+  <data name="EditorPanelTitleLabel" xml:space="preserve">
+    <value>標題</value>
+  </data>
+  <data name="EditorPanelsHeading" xml:space="preserve">
+    <value>面板</value>
+  </data>
+  <data name="EditorProviderProfileAccessibleName" xml:space="preserve">
+    <value>工作區 AI 提供者設定檔</value>
+  </data>
+  <data name="EditorProviderProfileLabel" xml:space="preserve">
+    <value>提供者設定檔</value>
+  </data>
+  <data name="EditorReadWriteNote" xml:space="preserve">
+    <value>「讀寫」權限允許環境中的程式修改這些檔案。</value>
+  </data>
+  <data name="EditorRecreateAccessibleName" xml:space="preserve">
+    <value>重新建立工作區環境</value>
+  </data>
+  <data name="EditorRecreateButton" xml:space="preserve">
+    <value>重新建立環境…</value>
+  </data>
+  <data name="EditorRecreateDescription" xml:space="preserve">
+    <value>從上方的映像檔重新開始。僅在環境內安裝或儲存的所有項目都會被移除；您在這部電腦上的資料夾則不會受影響。</value>
+  </data>
+  <data name="EditorRecreateLabel" xml:space="preserve">
+    <value>重新建立環境</value>
+  </data>
+  <data name="EditorRemovePanel" xml:space="preserve">
+    <value>移除面板</value>
+  </data>
+  <data name="EditorRemoveSharedFolderTooltip" xml:space="preserve">
+    <value>移除此共用資料夾</value>
+  </data>
+  <data name="EditorRemoveTabAccessibleName" xml:space="preserve">
+    <value>從工作區移除此分頁</value>
+  </data>
+  <data name="EditorRemoveTabTooltip" xml:space="preserve">
+    <value>從此工作區移除</value>
+  </data>
+  <data name="EditorReorderTabAccessibleName" xml:space="preserve">
+    <value>重新排序此分頁</value>
+  </data>
+  <data name="EditorRepairRequired" xml:space="preserve">
+    <value>需要修復</value>
+  </data>
+  <data name="EditorRouteAccessibleName" xml:space="preserve">
+    <value>工作區路由</value>
+  </data>
+  <data name="EditorRouteDescription" xml:space="preserve">
+    <value>直連，或使用下方提供的其中一條路由。工作區的標題列可直接切換這些路由，無需開啟設定。</value>
+  </data>
+  <data name="EditorRouteLabel" xml:space="preserve">
+    <value>路由</value>
+  </data>
+  <data name="EditorRuntimeImageAccessibleName" xml:space="preserve">
+    <value>工作區環境映像檔</value>
+  </data>
+  <data name="EditorRuntimeImageLabel" xml:space="preserve">
+    <value>執行階段映像檔</value>
+  </data>
+  <data name="EditorSaveFirstBody" xml:space="preserve">
+    <value>儲存工作區後，即可擁有專屬的連線。</value>
+  </data>
+  <data name="EditorSaveFirstHeading" xml:space="preserve">
+    <value>請先儲存工作區</value>
+  </data>
+  <data name="EditorSavedScreenAccessibleName" xml:space="preserve">
+    <value>工作區項目已儲存的畫面</value>
+  </data>
+  <data name="EditorSavedScreenHint" xml:space="preserve">
+    <value>連結的畫面仍可重複使用；未來對畫面的編輯會在開啟此工作區時套用。</value>
+  </data>
+  <data name="EditorSavedScreenLabel" xml:space="preserve">
+    <value>已儲存的畫面</value>
+  </data>
+  <data name="EditorScreenNameLabel" xml:space="preserve">
+    <value>畫面名稱</value>
+  </data>
+  <data name="EditorSectionsName" xml:space="preserve">
+    <value>工作區設定</value>
+  </data>
+  <data name="EditorShareWithAll" xml:space="preserve">
+    <value>與所有工作區共用</value>
+  </data>
+  <data name="EditorSharedByAllHeading" xml:space="preserve">
+    <value>所有工作區共用</value>
+  </data>
+  <data name="EditorSharedConnectionsLabel" xml:space="preserve">
+    <value>共用連線</value>
+  </data>
+  <data name="EditorSharedFoldersDescription" xml:space="preserve">
+    <value>只有這部電腦上的這些資料夾會在環境內顯示，並各自掛載於您指定的路徑。儲存此處的變更時，會在詢問後重新啟動已開啟的工作區。</value>
+  </data>
+  <data name="EditorSharedFoldersLabel" xml:space="preserve">
+    <value>共用資料夾</value>
+  </data>
+  <data name="EditorStartupCommandsAccessibleName" xml:space="preserve">
+    <value>{kind} 面板的啟動命令</value>
+  </data>
+  <data name="EditorStartupCommandsLabel" xml:space="preserve">
+    <value>啟動命令</value>
+  </data>
+  <data name="EditorStartupCommandsWatermark" xml:space="preserve">
+    <value>每行一個命令</value>
+  </data>
+  <data name="EditorStartupLocationLabel" xml:space="preserve">
+    <value>啟動位置</value>
+  </data>
+  <data name="EditorStartupLocationWatermark" xml:space="preserve">
+    <value>選填的工作目錄或 URL</value>
+  </data>
+  <data name="EditorTabNameLabel" xml:space="preserve">
+    <value>此工作區中的分頁名稱</value>
+  </data>
+  <data name="EditorTabNameWatermark" xml:space="preserve">
+    <value>僅在此工作區使用的選填標籤</value>
+  </data>
+  <data name="EditorTabsDescription" xml:space="preserve">
+    <value>每個分頁會開啟已儲存的連線或畫面，或是專為此工作區建立的畫面，並依此順序開啟。</value>
+  </data>
+  <data name="EditorTabsListName" xml:space="preserve">
+    <value>工作區分頁</value>
+  </data>
+  <data name="EditorTabsTab" xml:space="preserve">
+    <value>分頁</value>
+  </data>
+  <data name="EditorTerminalContinuityAccessibleName" xml:space="preserve">
+    <value>工作區終端機連續性</value>
+  </data>
+  <data name="EditorTerminalContinuityLabel" xml:space="preserve">
+    <value>終端機連續性</value>
+  </data>
+  <data name="EditorTerminalsBrowserDescription" xml:space="preserve">
+    <value>「使用應用程式預設值」會套用「設定」中的全應用程式設定。</value>
+  </data>
+  <data name="EditorTerminalsBrowserHeading" xml:space="preserve">
+    <value>終端機與瀏覽器</value>
+  </data>
+  <data name="EditorThisWorkspaceOnly" xml:space="preserve">
+    <value>僅限此工作區</value>
+  </data>
+  <data name="EditorTitleModelAccessibleName" xml:space="preserve">
+    <value>工作區對話標題模型</value>
+  </data>
+  <data name="EditorTitleModelLabel" xml:space="preserve">
+    <value>標題模型</value>
+  </data>
+  <data name="EditorToolPermissionsHeading" xml:space="preserve">
+    <value>工具權限</value>
+  </data>
+  <data name="EditorUseAppDefault" xml:space="preserve">
+    <value>使用應用程式預設值</value>
+  </data>
+  <data name="EntryAddFailed" xml:space="preserve">
+    <value>無法將項目新增至工作區。</value>
+  </data>
+  <data name="EntryAlreadyFirst" xml:space="preserve">
+    <value>該項目已經在第一位，或已無法使用。</value>
+  </data>
+  <data name="EntryAlreadyLast" xml:space="preserve">
+    <value>該項目已經在最後一位，或已無法使用。</value>
+  </data>
+  <data name="EntryAvailable" xml:space="preserve">
+    <value>可用</value>
+  </data>
+  <data name="EntryBadgeSaved" xml:space="preserve">
+    <value>已儲存</value>
+  </data>
+  <data name="EntryBadgeWorkspaceOnly" xml:space="preserve">
+    <value>工作區專用</value>
+  </data>
+  <data name="EntryDestinationOutside" xml:space="preserve">
+    <value>目標位置超出工作區項目順序的範圍。</value>
+  </data>
+  <data name="EntryGone" xml:space="preserve">
+    <value>該項目已不在此工作區中。</value>
+  </data>
+  <data name="EntryMissingConnection" xml:space="preserve">
+    <value>遺失連線</value>
+  </data>
+  <data name="EntryMissingReference" xml:space="preserve">
+    <value>「{name}」使用了已不存在的畫面或版面配置。請選擇其他項目或將其移除。</value>
+  </data>
+  <data name="EntryMissingScreen" xml:space="preserve">
+    <value>遺失已儲存的畫面</value>
+  </data>
+  <data name="EntryRemoveFailed" xml:space="preserve">
+    <value>無法從工作區移除該項目。</value>
+  </data>
+  <data name="EntrySelectConnection" xml:space="preserve">
+    <value>選取連線</value>
+  </data>
+  <data name="EntrySelectScreen" xml:space="preserve">
+    <value>選取已儲存的畫面</value>
+  </data>
+  <data name="EntryTabUnavailable" xml:space="preserve">
+    <value>分頁無法使用</value>
+  </data>
+  <data name="EntryWorkspaceScreen" xml:space="preserve">
+    <value>工作區畫面</value>
+  </data>
+  <data name="FallbackThisConnection" xml:space="preserve">
+    <value>此連線</value>
+  </data>
+  <data name="FollowsDefaultSummary" xml:space="preserve">
+    <value>此工作區沿用所有工作區的預設值。</value>
+  </data>
+  <data name="GraphOperationAgentPanelCreation" xml:space="preserve">
+    <value>代理面板建立</value>
+  </data>
+  <data name="GraphOperationAgentPanelReadiness" xml:space="preserve">
+    <value>代理面板設定</value>
+  </data>
+  <data name="GraphOperationAgentPanelSplit" xml:space="preserve">
+    <value>代理面板分割</value>
+  </data>
+  <data name="GraphOperationAgentTabCreation" xml:space="preserve">
+    <value>代理分頁建立</value>
+  </data>
+  <data name="GraphOperationBrowserCreation" xml:space="preserve">
+    <value>瀏覽器建立</value>
+  </data>
+  <data name="GraphOperationBrowserLinkPanelSplit" xml:space="preserve">
+    <value>瀏覽器連結面板分割</value>
+  </data>
+  <data name="GraphOperationBrowserNewTabCreation" xml:space="preserve">
+    <value>瀏覽器新分頁建立</value>
+  </data>
+  <data name="GraphOperationChangedBeforeRetry" xml:space="preserve">
+    <value>在重試{operation}前，工作區已變更。請再試一次。</value>
+  </data>
+  <data name="GraphOperationChangedBeforeStart" xml:space="preserve">
+    <value>在開始{operation}前，工作區已變更。請再試一次。</value>
+  </data>
+  <data name="GraphOperationChangedDuring" xml:space="preserve">
+    <value>在執行{operation}期間，工作區已變更。請再試一次。</value>
+  </data>
+  <data name="GraphOperationClosedTabReopen" xml:space="preserve">
+    <value>重新開啟已關閉的分頁</value>
+  </data>
+  <data name="GraphOperationConnectionPanelTabCreation" xml:space="preserve">
+    <value>{panel} 連線分頁建立</value>
+  </data>
+  <data name="GraphOperationConnectionTabCreation" xml:space="preserve">
+    <value>連線分頁建立</value>
+  </data>
+  <data name="GraphOperationContainerShellTabCreation" xml:space="preserve">
+    <value>容器 Shell 分頁建立</value>
+  </data>
+  <data name="GraphOperationDatabaseConnectionTabCreation" xml:space="preserve">
+    <value>資料庫連線分頁建立</value>
+  </data>
+  <data name="GraphOperationDatabaseObjectTabCreation" xml:space="preserve">
+    <value>資料庫物件分頁建立</value>
+  </data>
+  <data name="GraphOperationDatabasePanelCreation" xml:space="preserve">
+    <value>資料庫面板建立</value>
+  </data>
+  <data name="GraphOperationDatabaseViewerTabCreation" xml:space="preserve">
+    <value>資料庫檢視器分頁建立</value>
+  </data>
+  <data name="GraphOperationDockerPanelCreation" xml:space="preserve">
+    <value>Docker 面板建立</value>
+  </data>
+  <data name="GraphOperationFailed" xml:space="preserve">
+    <value>Asura 無法完成{operation}。請再試一次。</value>
+  </data>
+  <data name="GraphOperationFailedWithReason" xml:space="preserve">
+    <value>Asura 無法完成{operation}。{reason}</value>
+  </data>
+  <data name="GraphOperationFileConnectionTabCreation" xml:space="preserve">
+    <value>檔案連線分頁建立</value>
+  </data>
+  <data name="GraphOperationFilesPanelCreation" xml:space="preserve">
+    <value>檔案面板建立</value>
+  </data>
+  <data name="GraphOperationFolderTabCreation" xml:space="preserve">
+    <value>資料夾分頁建立</value>
+  </data>
+  <data name="GraphOperationGitPanelCreation" xml:space="preserve">
+    <value>Git 面板建立</value>
+  </data>
+  <data name="GraphOperationKubernetesConnectionTabCreation" xml:space="preserve">
+    <value>Kubernetes 連線分頁建立</value>
+  </data>
+  <data name="GraphOperationKubernetesContainerFiles" xml:space="preserve">
+    <value>Kubernetes 容器檔案建立</value>
+  </data>
+  <data name="GraphOperationKubernetesForwardBrowser" xml:space="preserve">
+    <value>Kubernetes 轉發瀏覽器建立</value>
+  </data>
+  <data name="GraphOperationKubernetesForwardDatabase" xml:space="preserve">
+    <value>Kubernetes 轉發資料庫建立</value>
+  </data>
+  <data name="GraphOperationKubernetesPanelCreation" xml:space="preserve">
+    <value>Kubernetes 面板建立</value>
+  </data>
+  <data name="GraphOperationKubernetesPodTerminal" xml:space="preserve">
+    <value>Kubernetes Pod 終端機建立</value>
+  </data>
+  <data name="GraphOperationLastTabRemoval" xml:space="preserve">
+    <value>最後一個分頁移除</value>
+  </data>
+  <data name="GraphOperationLauncherTabCreation" xml:space="preserve">
+    <value>啟動器分頁建立</value>
+  </data>
+  <data name="GraphOperationNamedPanelCreation" xml:space="preserve">
+    <value>{panel} 面板建立</value>
+  </data>
+  <data name="GraphOperationNotConfirmed" xml:space="preserve">
+    <value>Asura 無法確認{operation}。請再試一次。</value>
+  </data>
+  <data name="GraphOperationPanelActivation" xml:space="preserve">
+    <value>面板啟用</value>
+  </data>
+  <data name="GraphOperationPanelAddition" xml:space="preserve">
+    <value>面板新增</value>
+  </data>
+  <data name="GraphOperationPanelCreation" xml:space="preserve">
+    <value>面板建立</value>
+  </data>
+  <data name="GraphOperationPanelPlacement" xml:space="preserve">
+    <value>面板放置</value>
+  </data>
+  <data name="GraphOperationPanelRemoval" xml:space="preserve">
+    <value>面板移除</value>
+  </data>
+  <data name="GraphOperationPanelSplit" xml:space="preserve">
+    <value>面板分割</value>
+  </data>
+  <data name="GraphOperationPanelTransfer" xml:space="preserve">
+    <value>面板轉移</value>
+  </data>
+  <data name="GraphOperationPanelTypeCreation" xml:space="preserve">
+    <value>{panel} 建立</value>
+  </data>
+  <data name="GraphOperationReconciliation" xml:space="preserve">
+    <value>{operation}結果核對</value>
+  </data>
+  <data name="GraphOperationRepositoryFilesCreation" xml:space="preserve">
+    <value>儲存庫檔案建立</value>
+  </data>
+  <data name="GraphOperationRepositoryTerminalCreation" xml:space="preserve">
+    <value>儲存庫終端機建立</value>
+  </data>
+  <data name="GraphOperationResultNotShown" xml:space="preserve">
+    <value>Asura 已完成{operation}，但無法顯示結果。請關閉工作區並重新開啟。</value>
+  </data>
+  <data name="GraphOperationSavedScreenTabCreation" xml:space="preserve">
+    <value>已儲存畫面分頁建立</value>
+  </data>
+  <data name="GraphOperationSinglePanelTabCreation" xml:space="preserve">
+    <value>{panel} 分頁建立</value>
+  </data>
+  <data name="GraphOperationTabActivation" xml:space="preserve">
+    <value>分頁啟用</value>
+  </data>
+  <data name="GraphOperationTabCreation" xml:space="preserve">
+    <value>分頁建立</value>
+  </data>
+  <data name="GraphOperationTabIdentityUpdate" xml:space="preserve">
+    <value>分頁識別更新</value>
+  </data>
+  <data name="GraphOperationTabRemoval" xml:space="preserve">
+    <value>分頁移除</value>
+  </data>
+  <data name="GraphOperationTabReorder" xml:space="preserve">
+    <value>分頁重新排序</value>
+  </data>
+  <data name="GraphOperationTabTransfer" xml:space="preserve">
+    <value>分頁轉移</value>
+  </data>
+  <data name="GraphOperationWorkspaceEvent" xml:space="preserve">
+    <value>工作區事件</value>
+  </data>
+  <data name="GraphOperationWorkspaceRefresh" xml:space="preserve">
+    <value>工作區重新整理</value>
+  </data>
+  <data name="GraphOperationWorkspaceRegistration" xml:space="preserve">
+    <value>工作區註冊</value>
+  </data>
+  <data name="GraphOperationWorkspaceResynchronization" xml:space="preserve">
+    <value>工作區重新同步</value>
+  </data>
+  <data name="HomeProviderBadge" xml:space="preserve">
+    <value>本機</value>
+  </data>
+  <data name="HostFolderPickerTitle" xml:space="preserve">
+    <value>選擇主機資料夾</value>
+  </data>
+  <data name="IconArchive" xml:space="preserve">
+    <value>封存</value>
+  </data>
+  <data name="IconBeaker" xml:space="preserve">
+    <value>實驗</value>
+  </data>
+  <data name="IconBook" xml:space="preserve">
+    <value>文件</value>
+  </data>
+  <data name="IconBookmark" xml:space="preserve">
+    <value>已儲存</value>
+  </data>
+  <data name="IconBot" xml:space="preserve">
+    <value>代理</value>
+  </data>
+  <data name="IconBox" xml:space="preserve">
+    <value>容器</value>
+  </data>
+  <data name="IconBranch" xml:space="preserve">
+    <value>分支</value>
+  </data>
+  <data name="IconBug" xml:space="preserve">
+    <value>偵錯</value>
+  </data>
+  <data name="IconBuilding" xml:space="preserve">
+    <value>組織</value>
+  </data>
+  <data name="IconCalendar" xml:space="preserve">
+    <value>排程</value>
+  </data>
+  <data name="IconCloud" xml:space="preserve">
+    <value>雲端</value>
+  </data>
+  <data name="IconCode" xml:space="preserve">
+    <value>程式碼</value>
+  </data>
+  <data name="IconDatabase" xml:space="preserve">
+    <value>資料庫</value>
+  </data>
+  <data name="IconDesktop" xml:space="preserve">
+    <value>本機</value>
+  </data>
+  <data name="IconFire" xml:space="preserve">
+    <value>異常事件</value>
+  </data>
+  <data name="IconFlag" xml:space="preserve">
+    <value>里程碑</value>
+  </data>
+  <data name="IconFlash" xml:space="preserve">
+    <value>自動化</value>
+  </data>
+  <data name="IconFolder" xml:space="preserve">
+    <value>資料夾</value>
+  </data>
+  <data name="IconGauge" xml:space="preserve">
+    <value>效能</value>
+  </data>
+  <data name="IconGlobe" xml:space="preserve">
+    <value>全球</value>
+  </data>
+  <data name="IconGrid" xml:space="preserve">
+    <value>畫面</value>
+  </data>
+  <data name="IconHeart" xml:space="preserve">
+    <value>我的最愛</value>
+  </data>
+  <data name="IconHome" xml:space="preserve">
+    <value>首頁</value>
+  </data>
+  <data name="IconKey" xml:space="preserve">
+    <value>憑證</value>
+  </data>
+  <data name="IconLayers" xml:space="preserve">
+    <value>堆疊</value>
+  </data>
+  <data name="IconPeople" xml:space="preserve">
+    <value>團隊</value>
+  </data>
+  <data name="IconPulse" xml:space="preserve">
+    <value>監控</value>
+  </data>
+  <data name="IconRocket" xml:space="preserve">
+    <value>火箭</value>
+  </data>
+  <data name="IconServer" xml:space="preserve">
+    <value>伺服器</value>
+  </data>
+  <data name="IconShield" xml:space="preserve">
+    <value>安全性</value>
+  </data>
+  <data name="IconStar" xml:space="preserve">
+    <value>星號</value>
+  </data>
+  <data name="IconStorage" xml:space="preserve">
+    <value>儲存空間</value>
+  </data>
+  <data name="IconTerminal" xml:space="preserve">
+    <value>終端機</value>
+  </data>
+  <data name="IconTimer" xml:space="preserve">
+    <value>計時器</value>
+  </data>
+  <data name="IconWorkspace" xml:space="preserve">
+    <value>工作區</value>
+  </data>
+  <data name="IconWrench" xml:space="preserve">
+    <value>維護</value>
+  </data>
+  <data name="InvalidAgentPolicy" xml:space="preserve">
+    <value>請為此工作區選擇已啟用的 AI 提供者與有效的預設模型。</value>
+  </data>
+  <data name="InvalidColor" xml:space="preserve">
+    <value>工作區色彩必須包含六位十六進位數字。</value>
+  </data>
+  <data name="IsolationCancelled" xml:space="preserve">
+    <value>已取消啟動工作區環境。</value>
+  </data>
+  <data name="IsolationDefault" xml:space="preserve">
+    <value>Asura 無法啟動工作區環境。</value>
+  </data>
+  <data name="IsolationDefaultWithStep" xml:space="preserve">
+    <value>Asura 無法啟動工作區環境。請再試一次。</value>
+  </data>
+  <data name="IsolationExecutableMappingUnavailable" xml:space="preserve">
+    <value>此程式在工作區環境中無法使用。</value>
+  </data>
+  <data name="IsolationExecutableMappingUnavailableWithStep" xml:space="preserve">
+    <value>此程式在工作區環境中無法使用。若要執行它，請關閉此工作區的隔離功能。</value>
+  </data>
+  <data name="IsolationHostCredentialBrokerUnavailable" xml:space="preserve">
+    <value>此連線會使用這部電腦上的協助程式登入，而工作區環境無法使用該協助程式。</value>
+  </data>
+  <data name="IsolationHostCredentialBrokerUnavailableWithStep" xml:space="preserve">
+    <value>此連線會使用這部電腦上的協助程式登入，而工作區環境無法使用該協助程式。若要使用此連線，請關閉此工作區的隔離功能。</value>
+  </data>
+  <data name="IsolationImageDescription" xml:space="preserve">
+    <value>環境啟動時使用的系統映像檔；該映像檔必須能夠獨立啟動。預設為 {image}。變更映像檔會重新建置環境，並移除僅在環境內安裝或儲存的所有內容。</value>
+  </data>
+  <data name="IsolationImageNotBootable" xml:space="preserve">
+    <value>所選的映像檔無法作為工作區環境啟動。</value>
+  </data>
+  <data name="IsolationImageNotBootableWithStep" xml:space="preserve">
+    <value>所選的映像檔無法作為工作區環境啟動。請選擇可啟動完整 Linux 系統的映像檔。</value>
+  </data>
+  <data name="IsolationInstallNamedRuntimeAccessibleName" xml:space="preserve">
+    <value>安裝 {runtime} 執行階段</value>
+  </data>
+  <data name="IsolationInstallNamedRuntimeButton" xml:space="preserve">
+    <value>安裝 {runtime}…</value>
+  </data>
+  <data name="IsolationInstallRuntimeAccessibleName" xml:space="preserve">
+    <value>安裝工作區隔離執行階段</value>
+  </data>
+  <data name="IsolationInstallRuntimeButton" xml:space="preserve">
+    <value>安裝隔離執行階段…</value>
+  </data>
+  <data name="IsolationInstallRuntimeDescription" xml:space="preserve">
+    <value>Asura 使用 {runtime} 來建立此工作區的持續性隔離環境。請安裝並啟動它，然後重新啟動 Asura。</value>
+  </data>
+  <data name="IsolationInstallRuntimeLabel" xml:space="preserve">
+    <value>安裝 {runtime} 以啟用隔離</value>
+  </data>
+  <data name="IsolationNeedsRuntime" xml:space="preserve">
+    <value>啟用隔離前，請先安裝受支援的工作區隔離執行階段。</value>
+  </data>
+  <data name="IsolationNoInstaller" xml:space="preserve">
+    <value>此主機上沒有可用的工作區隔離執行階段安裝程式。</value>
+  </data>
+  <data name="IsolationNoRuntimeDescription" xml:space="preserve">
+    <value>此平台沒有可用的工作區隔離執行階段。</value>
+  </data>
+  <data name="IsolationOpenCanceled" xml:space="preserve">
+    <value>已取消開啟受隔離的工作區。</value>
+  </data>
+  <data name="IsolationPersistentEnvironmentResetRequired" xml:space="preserve">
+    <value>此工作區環境是使用舊版設定建立的。</value>
+  </data>
+  <data name="IsolationPersistentEnvironmentResetRequiredWithStep" xml:space="preserve">
+    <value>此工作區環境是使用舊版設定建立的。請在工作區設定中選擇「重新建立環境」。重新建立會移除環境內安裝的套件與檔案，但不會移除從這部電腦共用的資料夾。</value>
+  </data>
+  <data name="IsolationPrepareFailed" xml:space="preserve">
+    <value>Asura 無法準備工作區環境。</value>
+  </data>
+  <data name="IsolationPrepareFailedWithStep" xml:space="preserve">
+    <value>Asura 無法準備工作區環境。請再試一次。</value>
+  </data>
+  <data name="IsolationPreparing" xml:space="preserve">
+    <value>正在準備工作區的隔離環境。</value>
+  </data>
+  <data name="IsolationPreparingNamed" xml:space="preserve">
+    <value>正在準備「{name}」的隔離環境。</value>
+  </data>
+  <data name="IsolationProgressBuildingPreservedImage" xml:space="preserve">
+    <value>正在建置保留的工作區映像檔…</value>
+  </data>
+  <data name="IsolationProgressCheckingAppleMachine" xml:space="preserve">
+    <value>正在檢查 Apple 容器機器服務…</value>
+  </data>
+  <data name="IsolationProgressCheckingAppleRuntime" xml:space="preserve">
+    <value>正在檢查 Apple 容器執行階段…</value>
+  </data>
+  <data name="IsolationProgressCheckingIsolate" xml:space="preserve">
+    <value>正在檢查工作區隔離環境…</value>
+  </data>
+  <data name="IsolationProgressCheckingPreparedImage" xml:space="preserve">
+    <value>正在檢查已備妥的 {image} 工作區映像檔…</value>
+  </data>
+  <data name="IsolationProgressCopySavedFilesFailed" xml:space="preserve">
+    <value>無法複製已儲存的工作區檔案：{detail}</value>
+  </data>
+  <data name="IsolationProgressCopyingSavedFiles" xml:space="preserve">
+    <value>正在複製已儲存的工作區檔案…</value>
+  </data>
+  <data name="IsolationProgressCreatingIsolate" xml:space="preserve">
+    <value>正在建立持續性工作區隔離環境…</value>
+  </data>
+  <data name="IsolationProgressDownloadingBootImages" xml:space="preserve">
+    <value>正在下載首次使用所需的工作區開機映像檔…</value>
+  </data>
+  <data name="IsolationProgressDownloadingBootImagesPercent" xml:space="preserve">
+    <value>正在下載工作區開機映像檔… {percent}%</value>
+  </data>
+  <data name="IsolationProgressDownloadingImage" xml:space="preserve">
+    <value>正在下載工作區映像檔…</value>
+  </data>
+  <data name="IsolationProgressDownloadingImagePercent" xml:space="preserve">
+    <value>正在下載工作區映像檔… {percent}%</value>
+  </data>
+  <data name="IsolationProgressDownloadingKernel" xml:space="preserve">
+    <value>正在下載 Apple 容器 Linux 核心…</value>
+  </data>
+  <data name="IsolationProgressDownloadingKernelPercent" xml:space="preserve">
+    <value>正在下載 Apple 容器 Linux 核心… {percent}%</value>
+  </data>
+  <data name="IsolationProgressDownloadingSelectedImage" xml:space="preserve">
+    <value>正在下載所選的工作區映像檔…</value>
+  </data>
+  <data name="IsolationProgressInstallingBaseTools" xml:space="preserve">
+    <value>正在透過主機閘道安裝工作區的基礎工具…</value>
+  </data>
+  <data name="IsolationProgressInstallingBootImages" xml:space="preserve">
+    <value>正在安裝已驗證的工作區開機映像檔…</value>
+  </data>
+  <data name="IsolationProgressInstallingKernel" xml:space="preserve">
+    <value>正在下載並安裝 Apple 容器 Linux 核心…</value>
+  </data>
+  <data name="IsolationProgressPreparingBootableImage" xml:space="preserve">
+    <value>正在從 {image} 準備可開機的工作區映像檔…</value>
+  </data>
+  <data name="IsolationProgressPreparingHostOnlyNetwork" xml:space="preserve">
+    <value>正在準備工作區僅限主機網路…</value>
+  </data>
+  <data name="IsolationProgressPreparingSdkDisk" xml:space="preserve">
+    <value>正在準備 SDK 工作區磁碟…</value>
+  </data>
+  <data name="IsolationProgressPreviousDiskRetained" xml:space="preserve">
+    <value>先前的工作區磁碟已保留於 {path}</value>
+  </data>
+  <data name="IsolationProgressRebuildingIsolate" xml:space="preserve">
+    <value>正在使用所選映像檔重建工作區隔離環境…</value>
+  </data>
+  <data name="IsolationProgressRemovingEnvironment" xml:space="preserve">
+    <value>正在移除現有的工作區環境…</value>
+  </data>
+  <data name="IsolationProgressReplacingIsolate" xml:space="preserve">
+    <value>正在以更新的設定取代工作區隔離環境…</value>
+  </data>
+  <data name="IsolationProgressSaveFilesFailed" xml:space="preserve">
+    <value>無法儲存工作區檔案：{detail}</value>
+  </data>
+  <data name="IsolationProgressSavingFiles" xml:space="preserve">
+    <value>正在儲存已安裝的套件與客體檔案…</value>
+  </data>
+  <data name="IsolationProgressStartingAppleServices" xml:space="preserve">
+    <value>正在啟動 Apple 容器服務…</value>
+  </data>
+  <data name="IsolationProgressStartingAppleServicesKernel" xml:space="preserve">
+    <value>正在啟動 Apple 容器服務並檢查 Linux 核心…</value>
+  </data>
+  <data name="IsolationProgressStartingIsolate" xml:space="preserve">
+    <value>正在啟動永久工作區隔離環境…</value>
+  </data>
+  <data name="IsolationProgressStartingSdk" xml:space="preserve">
+    <value>正在啟動 SDK 工作區…</value>
+  </data>
+  <data name="IsolationProgressStartingToSave" xml:space="preserve">
+    <value>正在啟動工作區隔離環境以儲存其檔案…</value>
+  </data>
+  <data name="IsolationProgressStoppingToApply" xml:space="preserve">
+    <value>套用設定前正在停止工作區隔離環境…</value>
+  </data>
+  <data name="IsolationProgressStoppingToChangeImage" xml:space="preserve">
+    <value>變更執行階段映像檔前正在停止工作區隔離環境…</value>
+  </data>
+  <data name="IsolationProgressUnpackingKernel" xml:space="preserve">
+    <value>正在解壓縮 Apple 容器 Linux 核心…</value>
+  </data>
+  <data name="IsolationProgressVerifyingCachedBootImages" xml:space="preserve">
+    <value>正在驗證已快取的工作區開機映像檔…</value>
+  </data>
+  <data name="IsolationProgressVerifyingKernel" xml:space="preserve">
+    <value>正在驗證 Apple 容器 Linux 核心…</value>
+  </data>
+  <data name="IsolationProgressVerifyingSavedBootImages" xml:space="preserve">
+    <value>正在驗證此工作區已儲存的開機映像檔…</value>
+  </data>
+  <data name="IsolationProgressWaitingAppleServices" xml:space="preserve">
+    <value>正在等待 Apple 容器服務…</value>
+  </data>
+  <data name="IsolationProviderContainerRelay" xml:space="preserve">
+    <value>容器轉送</value>
+  </data>
+  <data name="IsolationRefusalBaseToolsInstallFailed" xml:space="preserve">
+    <value>Asura 無法安裝工作區的基礎工具。請檢查您的網際網路連線後再試一次。Asura 將會從已準備好的磁碟繼續。</value>
+  </data>
+  <data name="IsolationRefusalBaseToolsNetworkStopped" xml:space="preserve">
+    <value>Asura 用於安裝工作區基礎工具的網路連線已中斷。請再試一次。Asura 將會從已準備好的磁碟繼續。</value>
+  </data>
+  <data name="IsolationRefusalBootIdentityInvalid" xml:space="preserve">
+    <value>此工作區已儲存的開機映像檔識別無效。請從備份還原，或在工作區設定中選擇「重新建立環境」。</value>
+  </data>
+  <data name="IsolationRefusalBootIdentityMissing" xml:space="preserve">
+    <value>遺失此工作區已儲存的開機映像檔識別。請從備份還原，或在工作區設定中選擇「重新建立環境」。</value>
+  </data>
+  <data name="IsolationRefusalBootImagesChanged" xml:space="preserve">
+    <value>此工作區已儲存的開機映像檔已變更。請從備份還原，或在工作區設定中選擇「重新建立環境」。</value>
+  </data>
+  <data name="IsolationRefusalBootImagesDownloadFailed" xml:space="preserve">
+    <value>Asura 無法下載工作區的開機映像檔。請連線至網際網路後再試一次。下載完成後即可離線使用。</value>
+  </data>
+  <data name="IsolationRefusalBootImagesDownloadInterrupted" xml:space="preserve">
+    <value>工作區開機映像檔的下載已中斷。請再試一次以下載新副本。</value>
+  </data>
+  <data name="IsolationRefusalBootImagesIntegrity" xml:space="preserve">
+    <value>工作區的開機映像檔在下載後未通過完整性檢查。請再試一次以下載新副本。</value>
+  </data>
+  <data name="IsolationRefusalBootImagesInvalid" xml:space="preserve">
+    <value>此工作區已儲存的開機映像檔遺失或無效。請從備份還原，或在工作區設定中選擇「重新建立環境」。</value>
+  </data>
+  <data name="IsolationRefusalBootSettingsDamaged" xml:space="preserve">
+    <value>Asura 的工作區開機設定已損毀。請重新安裝 Asura 後再試一次。</value>
+  </data>
+  <data name="IsolationRefusalBootSettingsIncomplete" xml:space="preserve">
+    <value>此工作區已儲存的開機設定不完整。請從備份還原，或在工作區設定中選擇「重新建立環境」。</value>
+  </data>
+  <data name="IsolationRefusalBootSettingsMismatch" xml:space="preserve">
+    <value>此工作區已儲存的開機設定與其環境不相符。請從備份還原，或在工作區設定中選擇「重新建立環境」。</value>
+  </data>
+  <data name="IsolationRefusalDiskMissing" xml:space="preserve">
+    <value>遺失永久工作區磁碟。請從備份還原，或在工作區設定中選擇「重新建立環境」。</value>
+  </data>
+  <data name="IsolationRefusalDiskWithoutImageIdentity" xml:space="preserve">
+    <value>此工作區磁碟沒有已驗證的映像檔識別。請在工作區設定中選擇「重新建立環境」，以全新的磁碟重新開始。</value>
+  </data>
+  <data name="IsolationRefusalExistingBootIdentityMissing" xml:space="preserve">
+    <value>遺失現有工作區的開機映像檔識別。請從備份還原已儲存的開機檔案，或在工作區設定中選擇「重新建立環境」。</value>
+  </data>
+  <data name="IsolationRefusalImageChangeWhileRunning" xml:space="preserve">
+    <value>變更映像檔或掛載前，請先停止工作區。</value>
+  </data>
+  <data name="IsolationRefusalImageUnpackFailed" xml:space="preserve">
+    <value>Asura 無法解壓縮工作區的映像檔，現有的工作區磁碟未受影響。請檢查工作區設定中的映像檔後再試一次。</value>
+  </data>
+  <data name="IsolationRefusalMadeFromAnotherImage" xml:space="preserve">
+    <value>此工作區環境是由其他映像檔建立的。若要變更映像檔，請在工作區設定中選擇「重新建立環境」。</value>
+  </data>
+  <data name="IsolationRefusalServiceCleanupFailed" xml:space="preserve">
+    <value>連線服務無法啟動，且 Asura 無法移除其私人檔案。請重新啟動 Asura 後再試一次。</value>
+  </data>
+  <data name="IsolationRuntimeAsuraName" xml:space="preserve">
+    <value>Asura 工作區執行階段</value>
+  </data>
+  <data name="IsolationRuntimeDownloadPageFailed" xml:space="preserve">
+    <value>Asura 無法開啟應用程式下載頁面。</value>
+  </data>
+  <data name="IsolationRuntimeMissing" xml:space="preserve">
+    <value>隔離工作區需要尚未安裝的執行階段。</value>
+  </data>
+  <data name="IsolationRuntimeMissingWithStep" xml:space="preserve">
+    <value>隔離工作區需要尚未安裝的執行階段。請從工作區設定安裝後再試一次。</value>
+  </data>
+  <data name="IsolationRuntimeUnavailable" xml:space="preserve">
+    <value>隔離工作區的執行階段尚未執行。</value>
+  </data>
+  <data name="IsolationRuntimeUnavailableWithStep" xml:space="preserve">
+    <value>隔離工作區的執行階段尚未執行。請啟動它後再試一次。</value>
+  </data>
+  <data name="IsolationRuntimeVersionTooOld" xml:space="preserve">
+    <value>隔離工作區的執行階段版本過舊。</value>
+  </data>
+  <data name="IsolationRuntimeVersionTooOldWithStep" xml:space="preserve">
+    <value>隔離工作區的執行階段版本過舊。請從工作區設定更新後再試一次。</value>
+  </data>
+  <data name="IsolationSetupFailed" xml:space="preserve">
+    <value>Asura 無法設定隔離工作區。請檢查工作區的隔離設定後再試一次。</value>
+  </data>
+  <data name="IsolationSshHostKeyTrustUnavailable" xml:space="preserve">
+    <value>會檢查伺服器主機金鑰的 SSH 連線目前尚無法在隔離工作區中執行。</value>
+  </data>
+  <data name="IsolationSshHostKeyTrustUnavailableWithStep" xml:space="preserve">
+    <value>會檢查伺服器主機金鑰的 SSH 連線目前尚無法在隔離工作區中執行。若要使用此連線，請關閉此工作區的隔離功能。</value>
+  </data>
+  <data name="IsolationStartFailed" xml:space="preserve">
+    <value>Asura 無法啟動隔離工作區。請關閉工作區並重新開啟。</value>
+  </data>
+  <data name="IsolationStartingDefaultRuntime" xml:space="preserve">
+    <value>正在啟動工作區隔離執行階段…</value>
+  </data>
+  <data name="IsolationStartingRuntime" xml:space="preserve">
+    <value>正在啟動 {runtime}…</value>
+  </data>
+  <data name="IsolationStopFailed" xml:space="preserve">
+    <value>Asura 無法停止工作區環境。</value>
+  </data>
+  <data name="IsolationStopFailedWithStep" xml:space="preserve">
+    <value>Asura 無法停止工作區環境。請再試一次。</value>
+  </data>
+  <data name="IsolationTimeout" xml:space="preserve">
+    <value>工作區環境未及時回應。</value>
+  </data>
+  <data name="IsolationTimeoutWithStep" xml:space="preserve">
+    <value>工作區環境未及時回應。請再試一次。</value>
+  </data>
+  <data name="IsolationUnavailableLabel" xml:space="preserve">
+    <value>無法使用工作區隔離</value>
+  </data>
+  <data name="IsolationUnavailableOnPlatform" xml:space="preserve">
+    <value>此平台不支援工作區隔離功能。</value>
+  </data>
+  <data name="IsolationUnsupportedConnectionKind" xml:space="preserve">
+    <value>這種類型的連線無法在隔離工作區中執行。</value>
+  </data>
+  <data name="IsolationUnsupportedConnectionKindWithStep" xml:space="preserve">
+    <value>這種類型的連線無法在隔離工作區中執行。若要使用，請關閉此工作區的隔離功能。</value>
+  </data>
+  <data name="IsolationWorkingDirectoryNotMounted" xml:space="preserve">
+    <value>此資料夾未與工作區環境共用。</value>
+  </data>
+  <data name="IsolationWorkingDirectoryNotMountedWithStep" xml:space="preserve">
+    <value>此資料夾未與工作區環境共用。請選擇已共用的資料夾，或在工作區設定的「共用資料夾」下新增此資料夾。</value>
+  </data>
+  <data name="LauncherTabTitle" xml:space="preserve">
+    <value>新分頁</value>
+  </data>
+  <data name="LayoutGone" xml:space="preserve">
+    <value>該版面配置已無法使用。請選擇其他版面配置。</value>
+  </data>
+  <data name="LayoutGridSummary" xml:space="preserve">
+    <value>{columns} × {rows} 網格 · {count, plural, other {# 個面板}}</value>
+  </data>
+  <data name="LayoutNameRequired" xml:space="preserve">
+    <value>必須輸入版面配置名稱。</value>
+  </data>
+  <data name="LayoutPositionBottom" xml:space="preserve">
+    <value>下方</value>
+  </data>
+  <data name="LayoutPositionBottomLeft" xml:space="preserve">
+    <value>左下</value>
+  </data>
+  <data name="LayoutPositionBottomMiddle" xml:space="preserve">
+    <value>中下</value>
+  </data>
+  <data name="LayoutPositionBottomRight" xml:space="preserve">
+    <value>右下</value>
+  </data>
+  <data name="LayoutPositionCenter" xml:space="preserve">
+    <value>中央</value>
+  </data>
+  <data name="LayoutPositionLeft" xml:space="preserve">
+    <value>左側</value>
+  </data>
+  <data name="LayoutPositionMiddleColumn" xml:space="preserve">
+    <value>中間</value>
+  </data>
+  <data name="LayoutPositionMiddleLeft" xml:space="preserve">
+    <value>左中</value>
+  </data>
+  <data name="LayoutPositionMiddleRight" xml:space="preserve">
+    <value>右中</value>
+  </data>
+  <data name="LayoutPositionMiddleRow" xml:space="preserve">
+    <value>中間</value>
+  </data>
+  <data name="LayoutPositionRight" xml:space="preserve">
+    <value>右側</value>
+  </data>
+  <data name="LayoutPositionTop" xml:space="preserve">
+    <value>上方</value>
+  </data>
+  <data name="LayoutPositionTopLeft" xml:space="preserve">
+    <value>左上</value>
+  </data>
+  <data name="LayoutPositionTopMiddle" xml:space="preserve">
+    <value>中上</value>
+  </data>
+  <data name="LayoutPositionTopRight" xml:space="preserve">
+    <value>右上</value>
+  </data>
+  <data name="LayoutPositionWholeScreen" xml:space="preserve">
+    <value>整個畫面</value>
+  </data>
+  <data name="LayoutSlotOption" xml:space="preserve">
+    <value>面板 {number} · {slot}</value>
+  </data>
+  <data name="LayoutSlotsInvalid" xml:space="preserve">
+    <value>部分面板重疊或超出網格範圍。請移動或調整大小，使每個面板都能正確放入。</value>
+  </data>
+  <data name="LayoutValid" xml:space="preserve">
+    <value>版面配置有效。</value>
+  </data>
+  <data name="LayoutValidationGridEmpty" xml:space="preserve">
+    <value>版面配置網格必須至少包含一欄和一列。</value>
+  </data>
+  <data name="LayoutValidationIdRequired" xml:space="preserve">
+    <value>必須提供版面配置 ID。</value>
+  </data>
+  <data name="LayoutValidationNoSlots" xml:space="preserve">
+    <value>版面配置必須至少包含一個格位。</value>
+  </data>
+  <data name="LayoutValidationSchemaVersion" xml:space="preserve">
+    <value>版面配置結構描述版本必須至少為 1。</value>
+  </data>
+  <data name="LayoutValidationSlotBounds" xml:space="preserve">
+    <value>格位邊界需要非負數的起點與正數的跨距。</value>
+  </data>
+  <data name="LayoutValidationSlotIdsUnique" xml:space="preserve">
+    <value>必須提供版面配置格位 ID，且不可重複。</value>
+  </data>
+  <data name="LayoutValidationSlotMinimumSize" xml:space="preserve">
+    <value>版面配置格位的最小大小必須為有限正數。</value>
+  </data>
+  <data name="LayoutValidationSlotOutsideGrid" xml:space="preserve">
+    <value>有版面配置格位超出了邏輯網格範圍。</value>
+  </data>
+  <data name="LayoutValidationSlotsOverlap" xml:space="preserve">
+    <value>格位「{first}」與「{second}」重疊。</value>
+  </data>
+  <data name="LiveUpdatesUnavailable" xml:space="preserve">
+    <value>即時工作區更新暫時無法使用。</value>
+  </data>
+  <data name="LostTrackOfPanels" xml:space="preserve">
+    <value>Asura 無法追蹤此工作區中的面板。請關閉工作區並重新開啟。</value>
+  </data>
+  <data name="MenuAboutAsura" xml:space="preserve">
+    <value>關於 Asura</value>
+  </data>
+  <data name="MenuActualSize" xml:space="preserve">
+    <value>實際大小</value>
+  </data>
+  <data name="MenuAddPanelEllipsis" xml:space="preserve">
+    <value>新增面板…</value>
+  </data>
+  <data name="MenuAddRow" xml:space="preserve">
+    <value>新增資料列</value>
+  </data>
+  <data name="MenuApplyStash" xml:space="preserve">
+    <value>套用儲藏</value>
+  </data>
+  <data name="MenuAsuraHelp" xml:space="preserve">
+    <value>Asura 說明</value>
+  </data>
+  <data name="MenuBigger" xml:space="preserve">
+    <value>放大</value>
+  </data>
+  <data name="MenuBranchMenu" xml:space="preserve">
+    <value>分支</value>
+  </data>
+  <data name="MenuBringAllToFront" xml:space="preserve">
+    <value>將所有視窗移至最前</value>
+  </data>
+  <data name="MenuBrowseFiles" xml:space="preserve">
+    <value>瀏覽檔案</value>
+  </data>
+  <data name="MenuBrowserMenu" xml:space="preserve">
+    <value>瀏覽器</value>
+  </data>
+  <data name="MenuChangeTabIconEllipsis" xml:space="preserve">
+    <value>變更分頁圖示…</value>
+  </data>
+  <data name="MenuCheckForUpdatesEllipsis" xml:space="preserve">
+    <value>檢查更新…</value>
+  </data>
+  <data name="MenuCheckOutBranch" xml:space="preserve">
+    <value>簽出分支</value>
+  </data>
+  <data name="MenuCheckOutBranchAsWorktreeEllipsis" xml:space="preserve">
+    <value>將分支簽出為工作樹…</value>
+  </data>
+  <data name="MenuCheckOutCommitEllipsis" xml:space="preserve">
+    <value>簽出提交…</value>
+  </data>
+  <data name="MenuCherryPickCommitEllipsis" xml:space="preserve">
+    <value>挑選提交…</value>
+  </data>
+  <data name="MenuCherryPickCommitsEllipsis" xml:space="preserve">
+    <value>挑選多個提交…</value>
+  </data>
+  <data name="MenuClearScrollback" xml:space="preserve">
+    <value>清除捲動緩衝區</value>
+  </data>
+  <data name="MenuCloseOtherTabs" xml:space="preserve">
+    <value>關閉其他分頁</value>
+  </data>
+  <data name="MenuClosePanel" xml:space="preserve">
+    <value>關閉面板</value>
+  </data>
+  <data name="MenuCloseTab" xml:space="preserve">
+    <value>關閉分頁</value>
+  </data>
+  <data name="MenuCloseWindow" xml:space="preserve">
+    <value>關閉視窗</value>
+  </data>
+  <data name="MenuCollapseStack" xml:space="preserve">
+    <value>摺疊堆疊</value>
+  </data>
+  <data name="MenuCommandPaletteEllipsis" xml:space="preserve">
+    <value>命令選擇區…</value>
+  </data>
+  <data name="MenuCommitMenu" xml:space="preserve">
+    <value>提交</value>
+  </data>
+  <data name="MenuCommitStagedChanges" xml:space="preserve">
+    <value>提交已暫存的變更</value>
+  </data>
+  <data name="MenuCompareInExternalDiffToolEllipsis" xml:space="preserve">
+    <value>在外部差異工具中比較…</value>
+  </data>
+  <data name="MenuCompareRevisionsEllipsis" xml:space="preserve">
+    <value>比較修訂版本…</value>
+  </data>
+  <data name="MenuCompareWithLocalChanges" xml:space="preserve">
+    <value>與本機變更比較</value>
+  </data>
+  <data name="MenuCopyAllColumnValues" xml:space="preserve">
+    <value>複製所有欄位值</value>
+  </data>
+  <data name="MenuCopyBranchName" xml:space="preserve">
+    <value>複製分支名稱</value>
+  </data>
+  <data name="MenuCopyCellValue" xml:space="preserve">
+    <value>複製儲存格值</value>
+  </data>
+  <data name="MenuCopyCommitSha" xml:space="preserve">
+    <value>複製提交 SHA</value>
+  </data>
+  <data name="MenuCopyId" xml:space="preserve">
+    <value>複製 ID</value>
+  </data>
+  <data name="MenuCopyNames" xml:space="preserve">
+    <value>複製名稱</value>
+  </data>
+  <data name="MenuCopyPatch" xml:space="preserve">
+    <value>複製修補檔</value>
+  </data>
+  <data name="MenuCopyPath" xml:space="preserve">
+    <value>複製路徑</value>
+  </data>
+  <data name="MenuCopyProcessId" xml:space="preserve">
+    <value>複製處理程序 ID</value>
+  </data>
+  <data name="MenuCopyRow" xml:space="preserve">
+    <value>複製資料列</value>
+  </data>
+  <data name="MenuCopyRowAsCsv" xml:space="preserve">
+    <value>將資料列複製為 CSV</value>
+  </data>
+  <data name="MenuCopyRowAsJson" xml:space="preserve">
+    <value>將資料列複製為 JSON</value>
+  </data>
+  <data name="MenuCopyRowAsSqlInsert" xml:space="preserve">
+    <value>將資料列複製為 SQL INSERT</value>
+  </data>
+  <data name="MenuCopyTagName" xml:space="preserve">
+    <value>複製標籤名稱</value>
+  </data>
+  <data name="MenuDatabaseMenu" xml:space="preserve">
+    <value>資料庫</value>
+  </data>
+  <data name="MenuDeleteBranchEllipsis" xml:space="preserve">
+    <value>刪除分支…</value>
+  </data>
+  <data name="MenuDeleteConversationEllipsis" xml:space="preserve">
+    <value>刪除對話…</value>
+  </data>
+  <data name="MenuDeleteEllipsis" xml:space="preserve">
+    <value>刪除…</value>
+  </data>
+  <data name="MenuDeleteRow" xml:space="preserve">
+    <value>刪除資料列</value>
+  </data>
+  <data name="MenuDeleteRows" xml:space="preserve">
+    <value>刪除多個資料列</value>
+  </data>
+  <data name="MenuDeleteTagEllipsis" xml:space="preserve">
+    <value>刪除標籤…</value>
+  </data>
+  <data name="MenuDockerMenu" xml:space="preserve">
+    <value>Docker</value>
+  </data>
+  <data name="MenuDownloadEllipsis" xml:space="preserve">
+    <value>下載…</value>
+  </data>
+  <data name="MenuDropStashEllipsis" xml:space="preserve">
+    <value>捨棄儲藏…</value>
+  </data>
+  <data name="MenuDuplicateRow" xml:space="preserve">
+    <value>建立資料列副本</value>
+  </data>
+  <data name="MenuEditManifestEllipsis" xml:space="preserve">
+    <value>編輯資訊清單…</value>
+  </data>
+  <data name="MenuEditMenu" xml:space="preserve">
+    <value>編輯</value>
+  </data>
+  <data name="MenuEditRemoteEllipsis" xml:space="preserve">
+    <value>編輯遠端…</value>
+  </data>
+  <data name="MenuEnterCopyMode" xml:space="preserve">
+    <value>進入複製模式</value>
+  </data>
+  <data name="MenuEnterFullScreen" xml:space="preserve">
+    <value>進入全螢幕</value>
+  </data>
+  <data name="MenuExitFullScreen" xml:space="preserve">
+    <value>離開全螢幕</value>
+  </data>
+  <data name="MenuExpandStack" xml:space="preserve">
+    <value>展開堆疊</value>
+  </data>
+  <data name="MenuExportPageEllipsis" xml:space="preserve">
+    <value>匯出頁面…</value>
+  </data>
+  <data name="MenuFastForwardToUpstream" xml:space="preserve">
+    <value>快轉至上游分支</value>
+  </data>
+  <data name="MenuFetchEllipsis" xml:space="preserve">
+    <value>提取…</value>
+  </data>
+  <data name="MenuFetchRemote" xml:space="preserve">
+    <value>提取遠端</value>
+  </data>
+  <data name="MenuFileHistoryAndBlameEllipsis" xml:space="preserve">
+    <value>檔案歷程與 Blame…</value>
+  </data>
+  <data name="MenuFileMenu" xml:space="preserve">
+    <value>檔案</value>
+  </data>
+  <data name="MenuFilesMenu" xml:space="preserve">
+    <value>檔案</value>
+  </data>
+  <data name="MenuFilterByCellValue" xml:space="preserve">
+    <value>依儲存格值篩選</value>
+  </data>
+  <data name="MenuFilterContainingCellValue" xml:space="preserve">
+    <value>篩選包含儲存格值的項目</value>
+  </data>
+  <data name="MenuFilterEndingWithCellValue" xml:space="preserve">
+    <value>篩選結尾為儲存格值的項目</value>
+  </data>
+  <data name="MenuFilterExcludingCellValue" xml:space="preserve">
+    <value>篩選排除儲存格值的項目</value>
+  </data>
+  <data name="MenuFilterGreaterThanCellValue" xml:space="preserve">
+    <value>篩選大於儲存格值的項目</value>
+  </data>
+  <data name="MenuFilterGreaterThanOrEqualToCellValue" xml:space="preserve">
+    <value>篩選大於或等於儲存格值的項目</value>
+  </data>
+  <data name="MenuFilterLessThanCellValue" xml:space="preserve">
+    <value>篩選小於儲存格值的項目</value>
+  </data>
+  <data name="MenuFilterLessThanOrEqualToCellValue" xml:space="preserve">
+    <value>篩選小於或等於儲存格值的項目</value>
+  </data>
+  <data name="MenuFilterNotContainingCellValue" xml:space="preserve">
+    <value>篩選不包含儲存格值的項目</value>
+  </data>
+  <data name="MenuFilterStartingWithCellValue" xml:space="preserve">
+    <value>篩選開頭為儲存格值的項目</value>
+  </data>
+  <data name="MenuFilterWhereColumnInCellValue" xml:space="preserve">
+    <value>篩選欄位 IN 儲存格值的項目</value>
+  </data>
+  <data name="MenuFilterWhereColumnIsNotNull" xml:space="preserve">
+    <value>篩選欄位不為 NULL 的項目</value>
+  </data>
+  <data name="MenuFilterWhereColumnIsNull" xml:space="preserve">
+    <value>篩選欄位為 NULL 的項目</value>
+  </data>
+  <data name="MenuFilterWhereColumnNotInCellValue" xml:space="preserve">
+    <value>篩選欄位 NOT IN 儲存格值的項目</value>
+  </data>
+  <data name="MenuFindEllipsis" xml:space="preserve">
+    <value>尋找…</value>
+  </data>
+  <data name="MenuFindMenu" xml:space="preserve">
+    <value>尋找</value>
+  </data>
+  <data name="MenuFindNext" xml:space="preserve">
+    <value>尋找下一個</value>
+  </data>
+  <data name="MenuFindPrevious" xml:space="preserve">
+    <value>尋找上一個</value>
+  </data>
+  <data name="MenuFocusNextPanel" xml:space="preserve">
+    <value>聚焦下一個面板</value>
+  </data>
+  <data name="MenuFocusPanelDown" xml:space="preserve">
+    <value>聚焦下方面板</value>
+  </data>
+  <data name="MenuFocusPanelLeft" xml:space="preserve">
+    <value>聚焦左側面板</value>
+  </data>
+  <data name="MenuFocusPanelRight" xml:space="preserve">
+    <value>聚焦右側面板</value>
+  </data>
+  <data name="MenuFocusPanelUp" xml:space="preserve">
+    <value>聚焦上方面板</value>
+  </data>
+  <data name="MenuFocusPreviousPanel" xml:space="preserve">
+    <value>聚焦上一個面板</value>
+  </data>
+  <data name="MenuGitMenu" xml:space="preserve">
+    <value>Git</value>
+  </data>
+  <data name="MenuGoToTabMenu" xml:space="preserve">
+    <value>前往分頁</value>
+  </data>
+  <data name="MenuGoToWorkspace" xml:space="preserve">
+    <value>前往工作區 {position}</value>
+  </data>
+  <data name="MenuHelpMenu" xml:space="preserve">
+    <value>說明</value>
+  </data>
+  <data name="MenuHideAgentPanel" xml:space="preserve">
+    <value>隱藏代理面板</value>
+  </data>
+  <data name="MenuHideQuickTerminal" xml:space="preserve">
+    <value>隱藏快速終端機</value>
+  </data>
+  <data name="MenuHideSidebar" xml:space="preserve">
+    <value>隱藏側邊欄</value>
+  </data>
+  <data name="MenuIgnoreExtensionEllipsis" xml:space="preserve">
+    <value>忽略副檔名…</value>
+  </data>
+  <data name="MenuIgnoreFileEllipsis" xml:space="preserve">
+    <value>忽略檔案…</value>
+  </data>
+  <data name="MenuImportCsvEllipsis" xml:space="preserve">
+    <value>匯入 CSV…</value>
+  </data>
+  <data name="MenuInstallCommandLineToolEllipsis" xml:space="preserve">
+    <value>安裝命令列工具…</value>
+  </data>
+  <data name="MenuInteractiveRebaseEllipsis" xml:space="preserve">
+    <value>互動式變基…</value>
+  </data>
+  <data name="MenuJumpToSelection" xml:space="preserve">
+    <value>跳至所選範圍</value>
+  </data>
+  <data name="MenuKeyboardShortcuts" xml:space="preserve">
+    <value>鍵盤快速鍵</value>
+  </data>
+  <data name="MenuKubernetesMenu" xml:space="preserve">
+    <value>Kubernetes</value>
+  </data>
+  <data name="MenuLayoutDesignerEllipsis" xml:space="preserve">
+    <value>版面配置設計工具…</value>
+  </data>
+  <data name="MenuLockWorktreeEllipsis" xml:space="preserve">
+    <value>鎖定工作樹…</value>
+  </data>
+  <data name="MenuMergeBranchEllipsis" xml:space="preserve">
+    <value>合併分支…</value>
+  </data>
+  <data name="MenuMergeIntoCurrentBranchEllipsis" xml:space="preserve">
+    <value>合併至目前分支…</value>
+  </data>
+  <data name="MenuMinimize" xml:space="preserve">
+    <value>縮到最小</value>
+  </data>
+  <data name="MenuMoveFocusToNextArea" xml:space="preserve">
+    <value>將焦點移至下一個區域</value>
+  </data>
+  <data name="MenuMoveFocusToPreviousArea" xml:space="preserve">
+    <value>將焦點移至上一個區域</value>
+  </data>
+  <data name="MenuMovePanelToWorkspaceMenu" xml:space="preserve">
+    <value>將面板移至工作區</value>
+  </data>
+  <data name="MenuMoveTabLeft" xml:space="preserve">
+    <value>向左移動分頁</value>
+  </data>
+  <data name="MenuMoveTabRight" xml:space="preserve">
+    <value>向右移動分頁</value>
+  </data>
+  <data name="MenuMoveTabToNewWindow" xml:space="preserve">
+    <value>將分頁移至新視窗</value>
+  </data>
+  <data name="MenuMoveTabToWorkspaceMenu" xml:space="preserve">
+    <value>將分頁移至工作區</value>
+  </data>
+  <data name="MenuMoveToTrash" xml:space="preserve">
+    <value>移至垃圾桶</value>
+  </data>
+  <data name="MenuNewBranchAtCommitEllipsis" xml:space="preserve">
+    <value>在提交建立新分支…</value>
+  </data>
+  <data name="MenuNewBranchEllipsis" xml:space="preserve">
+    <value>新增分支…</value>
+  </data>
+  <data name="MenuNewFolderEllipsis" xml:space="preserve">
+    <value>新增資料夾…</value>
+  </data>
+  <data name="MenuNewTabEllipsis" xml:space="preserve">
+    <value>新增分頁…</value>
+  </data>
+  <data name="MenuNewTagAtBranchEllipsis" xml:space="preserve">
+    <value>在分支建立新標籤…</value>
+  </data>
+  <data name="MenuNewTagAtCommitEllipsis" xml:space="preserve">
+    <value>在提交建立新標籤…</value>
+  </data>
+  <data name="MenuNewTerminalTab" xml:space="preserve">
+    <value>新增終端機分頁</value>
+  </data>
+  <data name="MenuOpenCellEditorEllipsis" xml:space="preserve">
+    <value>開啟儲存格編輯器…</value>
+  </data>
+  <data name="MenuOpenCommitOnHost" xml:space="preserve">
+    <value>在託管平台開啟提交</value>
+  </data>
+  <data name="MenuOpenInNewPanel" xml:space="preserve">
+    <value>在新面板中開啟</value>
+  </data>
+  <data name="MenuOpenInNewTab" xml:space="preserve">
+    <value>在新分頁中開啟</value>
+  </data>
+  <data name="MenuOpenPodTerminal" xml:space="preserve">
+    <value>開啟 Pod 終端機</value>
+  </data>
+  <data name="MenuOpenShellInNewTab" xml:space="preserve">
+    <value>在新分頁中開啟 Shell</value>
+  </data>
+  <data name="MenuOpenStructure" xml:space="preserve">
+    <value>開啟結構</value>
+  </data>
+  <data name="MenuOpenSubmodule" xml:space="preserve">
+    <value>開啟子模組</value>
+  </data>
+  <data name="MenuOpenWithDefaultApp" xml:space="preserve">
+    <value>使用預設應用程式開啟</value>
+  </data>
+  <data name="MenuOpenWorktree" xml:space="preserve">
+    <value>開啟工作樹</value>
+  </data>
+  <data name="MenuPanelMenu" xml:space="preserve">
+    <value>面板</value>
+  </data>
+  <data name="MenuPasteAndMatchStyle" xml:space="preserve">
+    <value>貼上並符合樣式</value>
+  </data>
+  <data name="MenuPause" xml:space="preserve">
+    <value>暫停</value>
+  </data>
+  <data name="MenuPauseRunning" xml:space="preserve">
+    <value>暫停執行中項目</value>
+  </data>
+  <data name="MenuPermissionsEllipsis" xml:space="preserve">
+    <value>權限…</value>
+  </data>
+  <data name="MenuPopStash" xml:space="preserve">
+    <value>彈出儲藏</value>
+  </data>
+  <data name="MenuPortForwardEllipsis" xml:space="preserve">
+    <value>連接埠轉送…</value>
+  </data>
+  <data name="MenuProcessesMenu" xml:space="preserve">
+    <value>處理程序</value>
+  </data>
+  <data name="MenuPull" xml:space="preserve">
+    <value>拉取</value>
+  </data>
+  <data name="MenuPush" xml:space="preserve">
+    <value>推送</value>
+  </data>
+  <data name="MenuPushBranchEllipsis" xml:space="preserve">
+    <value>推送分支…</value>
+  </data>
+  <data name="MenuRebaseBranchEllipsis" xml:space="preserve">
+    <value>變基分支…</value>
+  </data>
+  <data name="MenuRebaseCurrentBranchOntoBranchEllipsis" xml:space="preserve">
+    <value>將目前分支變基至分支…</value>
+  </data>
+  <data name="MenuReconnect" xml:space="preserve">
+    <value>重新連線</value>
+  </data>
+  <data name="MenuRedisMenu" xml:space="preserve">
+    <value>Redis</value>
+  </data>
+  <data name="MenuRedo" xml:space="preserve">
+    <value>重做</value>
+  </data>
+  <data name="MenuRefreshRepository" xml:space="preserve">
+    <value>重新整理存放庫</value>
+  </data>
+  <data name="MenuReleaseNotes" xml:space="preserve">
+    <value>版本資訊</value>
+  </data>
+  <data name="MenuReloadPage" xml:space="preserve">
+    <value>重新載入頁面</value>
+  </data>
+  <data name="MenuRemoteMenu" xml:space="preserve">
+    <value>遠端</value>
+  </data>
+  <data name="MenuRemoveEntry" xml:space="preserve">
+    <value>移除項目</value>
+  </data>
+  <data name="MenuRemoveRemoteEllipsis" xml:space="preserve">
+    <value>移除遠端…</value>
+  </data>
+  <data name="MenuRemoveSubmoduleEllipsis" xml:space="preserve">
+    <value>移除子模組…</value>
+  </data>
+  <data name="MenuRemoveWorktreeEllipsis" xml:space="preserve">
+    <value>移除工作樹…</value>
+  </data>
+  <data name="MenuRenameBranchEllipsis" xml:space="preserve">
+    <value>重新命名分支…</value>
+  </data>
+  <data name="MenuRenameEllipsis" xml:space="preserve">
+    <value>重新命名…</value>
+  </data>
+  <data name="MenuRenameTabEllipsis" xml:space="preserve">
+    <value>重新命名分頁…</value>
+  </data>
+  <data name="MenuReopenClosedTab" xml:space="preserve">
+    <value>重新開啟已關閉的分頁</value>
+  </data>
+  <data name="MenuReportAnIssueEllipsis" xml:space="preserve">
+    <value>回報問題…</value>
+  </data>
+  <data name="MenuResetBranchToCommitDiscardingTrackedChangesEllipsis" xml:space="preserve">
+    <value>將分支重設至提交並捨棄已追蹤的變更…</value>
+  </data>
+  <data name="MenuResetBranchToCommitKeepingStagedChangesEllipsis" xml:space="preserve">
+    <value>將分支重設至提交並保留已暫存的變更…</value>
+  </data>
+  <data name="MenuResetBranchToCommitKeepingWorkingChangesEllipsis" xml:space="preserve">
+    <value>將分支重設至提交並保留工作變更…</value>
+  </data>
+  <data name="MenuRestartRunning" xml:space="preserve">
+    <value>重新啟動執行中項目</value>
+  </data>
+  <data name="MenuResume" xml:space="preserve">
+    <value>繼續</value>
+  </data>
+  <data name="MenuResumePaused" xml:space="preserve">
+    <value>繼續已暫停項目</value>
+  </data>
+  <data name="MenuRevertCommitEllipsis" xml:space="preserve">
+    <value>還原提交…</value>
+  </data>
+  <data name="MenuRevertCommitsEllipsis" xml:space="preserve">
+    <value>還原多個提交…</value>
+  </data>
+  <data name="MenuSaveCommitAsPatchEllipsis" xml:space="preserve">
+    <value>將提交另存為修補檔…</value>
+  </data>
+  <data name="MenuSavePatchEllipsis" xml:space="preserve">
+    <value>儲存修補檔…</value>
+  </data>
+  <data name="MenuSaveWorkspaceLayout" xml:space="preserve">
+    <value>儲存工作區版面配置</value>
+  </data>
+  <data name="MenuSearchInPanel" xml:space="preserve">
+    <value>在面板中搜尋</value>
+  </data>
+  <data name="MenuSetValueFromFileEllipsis" xml:space="preserve">
+    <value>從檔案設定值…</value>
+  </data>
+  <data name="MenuSetValueToDefault" xml:space="preserve">
+    <value>將值設為 DEFAULT</value>
+  </data>
+  <data name="MenuSetValueToEmpty" xml:space="preserve">
+    <value>將值設為空白</value>
+  </data>
+  <data name="MenuSetValueToNull" xml:space="preserve">
+    <value>將值設為 NULL</value>
+  </data>
+  <data name="MenuSettingsEllipsis" xml:space="preserve">
+    <value>設定…</value>
+  </data>
+  <data name="MenuShowAgentPanel" xml:space="preserve">
+    <value>顯示代理面板</value>
+  </data>
+  <data name="MenuShowJson" xml:space="preserve">
+    <value>顯示 JSON</value>
+  </data>
+  <data name="MenuShowLastActiveTab" xml:space="preserve">
+    <value>顯示上次使用中分頁</value>
+  </data>
+  <data name="MenuShowLogs" xml:space="preserve">
+    <value>顯示日誌</value>
+  </data>
+  <data name="MenuShowNextTab" xml:space="preserve">
+    <value>顯示下一個分頁</value>
+  </data>
+  <data name="MenuShowNextWorkspace" xml:space="preserve">
+    <value>顯示下一個工作區</value>
+  </data>
+  <data name="MenuShowPreviousTab" xml:space="preserve">
+    <value>顯示上一個分頁</value>
+  </data>
+  <data name="MenuShowPreviousWorkspace" xml:space="preserve">
+    <value>顯示上一個工作區</value>
+  </data>
+  <data name="MenuShowQuickTerminal" xml:space="preserve">
+    <value>顯示快速終端機</value>
+  </data>
+  <data name="MenuShowSidebar" xml:space="preserve">
+    <value>顯示側邊欄</value>
+  </data>
+  <data name="MenuShowStashPatchEllipsis" xml:space="preserve">
+    <value>顯示儲藏修補檔…</value>
+  </data>
+  <data name="MenuSmaller" xml:space="preserve">
+    <value>縮小</value>
+  </data>
+  <data name="MenuSplitDown" xml:space="preserve">
+    <value>向下分割</value>
+  </data>
+  <data name="MenuSplitRight" xml:space="preserve">
+    <value>向右分割</value>
+  </data>
+  <data name="MenuStageAllChanges" xml:space="preserve">
+    <value>暫存所有變更</value>
+  </data>
+  <data name="MenuStageHunk" xml:space="preserve">
+    <value>暫存變更區塊</value>
+  </data>
+  <data name="MenuStartAll" xml:space="preserve">
+    <value>全部啟動</value>
+  </data>
+  <data name="MenuStashChangesEllipsis" xml:space="preserve">
+    <value>儲藏變更…</value>
+  </data>
+  <data name="MenuStashMenu" xml:space="preserve">
+    <value>儲藏</value>
+  </data>
+  <data name="MenuStopAll" xml:space="preserve">
+    <value>全部停止</value>
+  </data>
+  <data name="MenuSubmoduleDetailsEllipsis" xml:space="preserve">
+    <value>子模組詳細資料…</value>
+  </data>
+  <data name="MenuSubmoduleMenu" xml:space="preserve">
+    <value>子模組</value>
+  </data>
+  <data name="MenuSyncSubmoduleEllipsis" xml:space="preserve">
+    <value>同步子模組…</value>
+  </data>
+  <data name="MenuSyncWithRemote" xml:space="preserve">
+    <value>與遠端同步</value>
+  </data>
+  <data name="MenuTabAtPosition" xml:space="preserve">
+    <value>分頁 {position}</value>
+  </data>
+  <data name="MenuTagMenu" xml:space="preserve">
+    <value>標籤</value>
+  </data>
+  <data name="MenuTerminalMenu" xml:space="preserve">
+    <value>終端機</value>
+  </data>
+  <data name="MenuTerminateWorkspaceEllipsis" xml:space="preserve">
+    <value>終止工作區…</value>
+  </data>
+  <data name="MenuTransferEllipsis" xml:space="preserve">
+    <value>傳輸…</value>
+  </data>
+  <data name="MenuUnlockWorktreeEllipsis" xml:space="preserve">
+    <value>解除鎖定工作樹…</value>
+  </data>
+  <data name="MenuUnstageAllChanges" xml:space="preserve">
+    <value>取消暫存所有變更</value>
+  </data>
+  <data name="MenuUnstageHunk" xml:space="preserve">
+    <value>取消暫存變更區塊</value>
+  </data>
+  <data name="MenuUpdateSubmoduleEllipsis" xml:space="preserve">
+    <value>更新子模組…</value>
+  </data>
+  <data name="MenuUploadEllipsis" xml:space="preserve">
+    <value>上傳…</value>
+  </data>
+  <data name="MenuUseSelectionForFind" xml:space="preserve">
+    <value>使用所選範圍尋找</value>
+  </data>
+  <data name="MenuViewMenu" xml:space="preserve">
+    <value>檢視</value>
+  </data>
+  <data name="MenuWindowMenu" xml:space="preserve">
+    <value>視窗</value>
+  </data>
+  <data name="MenuWorkspaceAtPosition" xml:space="preserve">
+    <value>工作區 {position}</value>
+  </data>
+  <data name="MenuWorkspaceMenu" xml:space="preserve">
+    <value>工作區</value>
+  </data>
+  <data name="MenuWorkspaceSettingsEllipsis" xml:space="preserve">
+    <value>工作區設定…</value>
+  </data>
+  <data name="MenuWorktreeMenu" xml:space="preserve">
+    <value>工作樹</value>
+  </data>
+  <data name="MenuZoom" xml:space="preserve">
+    <value>縮放</value>
+  </data>
+  <data name="MenuZoomPanel" xml:space="preserve">
+    <value>縮放面板</value>
+  </data>
+  <data name="MissingChoiceConnection" xml:space="preserve">
+    <value>連線</value>
+  </data>
+  <data name="MissingChoiceFileProvider" xml:space="preserve">
+    <value>檔案提供者</value>
+  </data>
+  <data name="MissingChoiceKubernetes" xml:space="preserve">
+    <value>Kubernetes 連線</value>
+  </data>
+  <data name="MissingChoicesOr" xml:space="preserve">
+    <value>{first}或{rest}</value>
+  </data>
+  <data name="MissingOption" xml:space="preserve">
+    <value>遺失 · {name}</value>
+  </data>
+  <data name="MissingRoutes" xml:space="preserve">
+    <value>請移除遺失的路由，然後選擇可用的路由。</value>
+  </data>
+  <data name="MissingSetup" xml:space="preserve">
+    <value>{count, plural, other {請為缺少項目的 # 個面板選擇{choices}，然後再儲存一次。}}</value>
+  </data>
+  <data name="MountRemoveAccessibleName" xml:space="preserve">
+    <value>移除主機掛載</value>
+  </data>
+  <data name="MountRemoveAtAccessibleName" xml:space="preserve">
+    <value>移除位於 {path} 的主機掛載</value>
+  </data>
+  <data name="NetworkApplying" xml:space="preserve">
+    <value>正在套用 {route}。</value>
+  </data>
+  <data name="NetworkAutomationLabel" xml:space="preserve">
+    <value>工作區網路。{state}。{status}</value>
+  </data>
+  <data name="NetworkBlocked" xml:space="preserve">
+    <value>工作區流量已封鎖。</value>
+  </data>
+  <data name="NetworkBlockedBecause" xml:space="preserve">
+    <value>工作區流量已封鎖。{reason}</value>
+  </data>
+  <data name="NetworkBrowserSignInResetFailed" xml:space="preserve">
+    <value>由於 Asura 無法清除瀏覽器為新路由儲存的登入資訊，流量仍保持封鎖狀態。請再次選取路由以重試。</value>
+  </data>
+  <data name="NetworkCompactBlocked" xml:space="preserve">
+    <value>流量已封鎖</value>
+  </data>
+  <data name="NetworkCompactConnected" xml:space="preserve">
+    <value>{route} · 已連線</value>
+  </data>
+  <data name="NetworkCompactConnecting" xml:space="preserve">
+    <value>{route} · 正在連線</value>
+  </data>
+  <data name="NetworkCompactFailed" xml:space="preserve">
+    <value>{route} · 失敗</value>
+  </data>
+  <data name="NetworkConnectedAll" xml:space="preserve">
+    <value>工作區流量使用 {route}。</value>
+  </data>
+  <data name="NetworkConnectedTcpDns" xml:space="preserve">
+    <value>工作區 TCP 流量與 DNS 使用 {route}。此路由不支援其他 UDP 流量或 ping。</value>
+  </data>
+  <data name="NetworkConnectedTcpUdp" xml:space="preserve">
+    <value>工作區 TCP 與 UDP 流量使用 {route}。此路由不支援 ping 或其他 IP 通訊協定。</value>
+  </data>
+  <data name="NetworkConnectingTo" xml:space="preserve">
+    <value>正在連線至 {route}。</value>
+  </data>
+  <data name="NetworkDirect" xml:space="preserve">
+    <value>直接連線</value>
+  </data>
+  <data name="NetworkFallbackName" xml:space="preserve">
+    <value>網路</value>
+  </data>
+  <data name="NetworkModeCustomSummary" xml:space="preserve">
+    <value>此工作區保留自己的路由、斷線防護和可用路由清單。</value>
+  </data>
+  <data name="NetworkModeDefaultSummary" xml:space="preserve">
+    <value>{count, plural, =0 {此工作區遵循所有工作區的預設設定。} other {此工作區遵循所有工作區的預設設定。它有 # 個專屬路由；選擇「自訂」即可使用。}}</value>
+  </data>
+  <data name="NetworkRouteFailed" xml:space="preserve">
+    <value>路由失敗。</value>
+  </data>
+  <data name="NetworkStateBlocked" xml:space="preserve">
+    <value>已封鎖</value>
+  </data>
+  <data name="NetworkStateConnected" xml:space="preserve">
+    <value>已連線</value>
+  </data>
+  <data name="NetworkStateConnecting" xml:space="preserve">
+    <value>正在連線</value>
+  </data>
+  <data name="NetworkStateFailed" xml:space="preserve">
+    <value>失敗</value>
+  </data>
+  <data name="NetworkStatusDirect" xml:space="preserve">
+    <value>未使用任何路由。工作區流量會直接連線。</value>
+  </data>
+  <data name="NetworkSwitchingToDirect" xml:space="preserve">
+    <value>正在切換為直接連線。</value>
+  </data>
+  <data name="NetworkUnavailableInBuild" xml:space="preserve">
+    <value>此組建無法使用工作區網路功能。</value>
+  </data>
+  <data name="NewScreenDescription" xml:space="preserve">
+    <value>可重複使用的面板版面配置。</value>
+  </data>
+  <data name="NewScreenName" xml:space="preserve">
+    <value>已儲存畫面</value>
+  </data>
+  <data name="NewWindowWorkspaceFailed" xml:space="preserve">
+    <value>新視窗無法為此分頁開啟工作區。請再試一次。</value>
+  </data>
+  <data name="NewWorkspaceName" xml:space="preserve">
+    <value>新工作區</value>
+  </data>
+  <data name="NoAiDefault" xml:space="preserve">
+    <value>尚未設定預設值。請在 AI 設定中選擇提供者與模型。</value>
+  </data>
+  <data name="OpenFailed" xml:space="preserve">
+    <value>Asura 無法開啟此工作區。請再試一次。</value>
+  </data>
+  <data name="OpenFailedBecause" xml:space="preserve">
+    <value>Asura 無法開啟此工作區。{reason}</value>
+  </data>
+  <data name="OpenNotConfirmed" xml:space="preserve">
+    <value>Asura 無法確認工作區是否已開啟。請再試一次。</value>
+  </data>
+  <data name="PanelAlreadyFirst" xml:space="preserve">
+    <value>面板已位於第一位。</value>
+  </data>
+  <data name="PanelAlreadyLast" xml:space="preserve">
+    <value>面板已位於最後一位。</value>
+  </data>
+  <data name="PanelGoneFromTab" xml:space="preserve">
+    <value>面板已不在此分頁中。</value>
+  </data>
+  <data name="PanelMovedBetweenWorkspaces" xml:space="preserve">
+    <value>已將面板「{panel}」從「{source}」移至「{destination}」。</value>
+  </data>
+  <data name="PanelNoFreeSlot" xml:space="preserve">
+    <value>所選版面配置沒有可容納其他面板的空餘格位。</value>
+  </data>
+  <data name="PanelTransferWorkspacesChanged" xml:space="preserve">
+    <value>在開始轉移面板前，執行階段工作區已變更。</value>
+  </data>
+  <data name="PanelUnavailableHeading" xml:space="preserve">
+    <value>面板無法使用</value>
+  </data>
+  <data name="PlaceholderPanelKindLabel" xml:space="preserve">
+    <value>選擇</value>
+  </data>
+  <data name="RailOpenThisWorkspace" xml:space="preserve">
+    <value>開啟此工作區</value>
+  </data>
+  <data name="RailOpenWorkspace" xml:space="preserve">
+    <value>開啟 {name}</value>
+  </data>
+  <data name="RailSaveThisWorkspaceLayout" xml:space="preserve">
+    <value>儲存此工作區的版面配置</value>
+  </data>
+  <data name="RailSaveWorkspaceLayout" xml:space="preserve">
+    <value>儲存 {name} 的版面配置</value>
+  </data>
+  <data name="RailStatusAgentWorking" xml:space="preserve">
+    <value>代理運作中</value>
+  </data>
+  <data name="RailStatusCurrent" xml:space="preserve">
+    <value>目前</value>
+  </data>
+  <data name="RailStatusIsolated" xml:space="preserve">
+    <value>已隔離</value>
+  </data>
+  <data name="RailStatusRunning" xml:space="preserve">
+    <value>執行中</value>
+  </data>
+  <data name="RailTerminateThisWorkspace" xml:space="preserve">
+    <value>終止此工作區</value>
+  </data>
+  <data name="RailTerminateWorkspace" xml:space="preserve">
+    <value>終止 {name}</value>
+  </data>
+  <data name="RailTileHelp" xml:space="preserve">
+    <value>拖曳即可重新排列工作區。按 {up} 或 {down} 可移動目前焦點所在的工作區。按 {menu} 可開啟其選單。</value>
+  </data>
+  <data name="RecoveryImageChanged" xml:space="preserve">
+    <value>自寫入此復原快照以來，工作區執行階段映像檔已變更。請捨棄此快照並重新開啟工作區。</value>
+  </data>
+  <data name="RecoveryIsolationChanged" xml:space="preserve">
+    <value>自寫入此復原快照以來，工作區隔離設定已變更。請捨棄此快照並重新開啟工作區。</value>
+  </data>
+  <data name="RecoveryIsolationNoIdentity" xml:space="preserve">
+    <value>復原的隔離工作區沒有已儲存的工作區識別。已停止復原以防止在主機上執行。</value>
+  </data>
+  <data name="RecoveryIsolationSettingsMissing" xml:space="preserve">
+    <value>Asura 找不到此隔離工作區已儲存的設定，因此未進行還原。若在沒有設定的情況下還原，其命令將會在隔離環境之外執行。</value>
+  </data>
+  <data name="RecoveryMountsChanged" xml:space="preserve">
+    <value>自寫入此復原快照以來，工作區掛載已變更。請捨棄此快照並重新開啟工作區。</value>
+  </data>
+  <data name="RecoveryNoticeMessage" xml:space="preserve">
+    <value>您的工作區安全地保存在設定檔中，但 Asura 剛才無法開啟該設定檔。您在此處的操作將會分開保存。</value>
+  </data>
+  <data name="RecoveryNoticeOnPurpose" xml:space="preserve">
+    <value>此復原工作區是刻意開啟的。</value>
+  </data>
+  <data name="RecoveryNoticeOpenProfile" xml:space="preserve">
+    <value>開啟我的工作區</value>
+  </data>
+  <data name="RecoveryNoticeTitle" xml:space="preserve">
+    <value>您目前位於復原工作區</value>
+  </data>
+  <data name="RecoverySaveFailed" xml:space="preserve">
+    <value>Asura 無法儲存重新啟動後重新開啟分頁所需的資料。您的工作未受影響。</value>
+  </data>
+  <data name="RecoveryUnavailable" xml:space="preserve">
+    <value>執行階段復原無法使用（{code}）。</value>
+  </data>
+  <data name="RefreshFailed" xml:space="preserve">
+    <value>Asura 無法重新整理此工作區。請再試一次。</value>
+  </data>
+  <data name="RefreshFailedBecause" xml:space="preserve">
+    <value>Asura 無法重新整理此工作區。{reason}</value>
+  </data>
+  <data name="RefreshNotConfirmed" xml:space="preserve">
+    <value>Asura 無法確認工作區是否已重新整理。請再試一次。</value>
+  </data>
+  <data name="RemovalUpdateFailed" xml:space="preserve">
+    <value>工作區關閉後，Asura 無法更新視窗。請關閉視窗並重新開啟。</value>
+  </data>
+  <data name="RenameTabDescription" xml:space="preserve">
+    <value>這只會重新命名目前開啟的分頁。已儲存畫面會保留其原有名稱。</value>
+  </data>
+  <data name="RenameTabTitle" xml:space="preserve">
+    <value>重新命名分頁</value>
+  </data>
+  <data name="RouteFallbackName" xml:space="preserve">
+    <value>路由</value>
+  </data>
+  <data name="RouteKindProxy" xml:space="preserve">
+    <value>代理伺服器</value>
+  </data>
+  <data name="SaveBeforeCreatingAnother" xml:space="preserve">
+    <value>建立另一個工作區前，請先儲存或捨棄目前的工作區變更。</value>
+  </data>
+  <data name="SaveBeforeEditingAnother" xml:space="preserve">
+    <value>編輯另一個工作區前，請先儲存或捨棄目前的工作區變更。</value>
+  </data>
+  <data name="SaveCanceledDraftOpen" xml:space="preserve">
+    <value>已取消儲存。草稿仍保持開啟狀態。</value>
+  </data>
+  <data name="SaveErrorCanceled" xml:space="preserve">
+    <value>已取消儲存</value>
+  </data>
+  <data name="SaveErrorFailed" xml:space="preserve">
+    <value>儲存失敗</value>
+  </data>
+  <data name="SaveErrorMissingDependency" xml:space="preserve">
+    <value>缺少相依項目</value>
+  </data>
+  <data name="SaveErrorRevisionConflict" xml:space="preserve">
+    <value>修訂版本衝突</value>
+  </data>
+  <data name="SaveErrorStorageFailure" xml:space="preserve">
+    <value>儲存體失敗</value>
+  </data>
+  <data name="SaveErrorStorageUnavailable" xml:space="preserve">
+    <value>儲存體無法使用</value>
+  </data>
+  <data name="SavedScreenUndoWrongKind" xml:space="preserve">
+    <value>只有已儲存畫面能透過已儲存畫面復原功能刪除。</value>
+  </data>
+  <data name="ScreenChangedBeforeDelete" xml:space="preserve">
+    <value>該已儲存畫面在刪除前已變更。</value>
+  </data>
+  <data name="ScreenEditorAgentPolicyHeading" xml:space="preserve">
+    <value>代理原則</value>
+  </data>
+  <data name="ScreenEditorBrowserAddress" xml:space="preserve">
+    <value>請輸入完整的 HTTP 或 HTTPS URL，或留空以使用 about:blank。</value>
+  </data>
+  <data name="ScreenEditorBrowserAddresses" xml:space="preserve">
+    <value>請將每個瀏覽器啟動網址輸入為完整的 HTTP 或 HTTPS URL，例如 https://example.com。</value>
+  </data>
+  <data name="ScreenEditorBrowserAddressesAccessibleName" xml:space="preserve">
+    <value>將每個瀏覽器啟動網址輸入為完整的 HTTP 或 HTTPS URL</value>
+  </data>
+  <data name="ScreenEditorCancelAccessibleName" xml:space="preserve">
+    <value>取消編輯已儲存畫面</value>
+  </data>
+  <data name="ScreenEditorCompactionModelAccessibleName" xml:space="preserve">
+    <value>已儲存畫面的對話壓縮模型</value>
+  </data>
+  <data name="ScreenEditorConnectionAccessibleName" xml:space="preserve">
+    <value>{panel} 的連線</value>
+  </data>
+  <data name="ScreenEditorCreateButton" xml:space="preserve">
+    <value>建立畫面</value>
+  </data>
+  <data name="ScreenEditorDeliveryFailureAccessibleName" xml:space="preserve">
+    <value>{panel} 傳遞失敗時的處理方式</value>
+  </data>
+  <data name="ScreenEditorDescriptionAccessibleName" xml:space="preserve">
+    <value>已儲存畫面說明</value>
+  </data>
+  <data name="ScreenEditorDiscardDetail" xml:space="preserve">
+    <value>未儲存的名稱、說明、面板指派與啟動設定將會遺失。</value>
+  </data>
+  <data name="ScreenEditorDiscardTitle" xml:space="preserve">
+    <value>要捨棄已儲存畫面的變更嗎？</value>
+  </data>
+  <data name="ScreenEditorDuplicateAccessibleName" xml:space="preserve">
+    <value>建立已儲存畫面副本</value>
+  </data>
+  <data name="ScreenEditorEditTitle" xml:space="preserve">
+    <value>編輯已儲存畫面</value>
+  </data>
+  <data name="ScreenEditorFileProviderAccessibleName" xml:space="preserve">
+    <value>{panel} 的檔案提供者</value>
+  </data>
+  <data name="ScreenEditorFooterHint" xml:space="preserve">
+    <value>變更會在下次開啟此畫面時套用。目前已開啟的分頁不會改變。</value>
+  </data>
+  <data name="ScreenEditorLayoutAccessibleName" xml:space="preserve">
+    <value>已儲存畫面的版面配置</value>
+  </data>
+  <data name="ScreenEditorLayoutUnavailable" xml:space="preserve">
+    <value>先前的版面配置已無法使用。儲存前請選擇可用的版面配置。</value>
+  </data>
+  <data name="ScreenEditorLayoutUnavailableAccessibleName" xml:space="preserve">
+    <value>已儲存畫面的版面配置無法使用</value>
+  </data>
+  <data name="ScreenEditorLiveStructure" xml:space="preserve">
+    <value>即時結構</value>
+  </data>
+  <data name="ScreenEditorMissingDefinitions" xml:space="preserve">
+    <value>儲存前，請為 {count, plural, other {# 個面板}} 中缺少的項目選擇替代項目。</value>
+  </data>
+  <data name="ScreenEditorMissingDefinitionsAccessibleName" xml:space="preserve">
+    <value>為 {count, plural, other {# 個面板}} 中缺少的項目選擇替代項目</value>
+  </data>
+  <data name="ScreenEditorNameAccessibleName" xml:space="preserve">
+    <value>已儲存畫面名稱</value>
+  </data>
+  <data name="ScreenEditorNewTitle" xml:space="preserve">
+    <value>新增已儲存畫面</value>
+  </data>
+  <data name="ScreenEditorOverridePolicy" xml:space="preserve">
+    <value>覆寫此已儲存畫面的代理原則</value>
+  </data>
+  <data name="ScreenEditorOverridePolicyAccessibleName" xml:space="preserve">
+    <value>覆寫此已儲存畫面的 AI 代理原則</value>
+  </data>
+  <data name="ScreenEditorPanelTitleAccessibleName" xml:space="preserve">
+    <value>{panel} 的標題</value>
+  </data>
+  <data name="ScreenEditorPanelTitleLabel" xml:space="preserve">
+    <value>面板標題</value>
+  </data>
+  <data name="ScreenEditorPanelTypeAccessibleName" xml:space="preserve">
+    <value>{panel} 的面板類型</value>
+  </data>
+  <data name="ScreenEditorPanelTypeLabel" xml:space="preserve">
+    <value>面板類型</value>
+  </data>
+  <data name="ScreenEditorPanelsHeading" xml:space="preserve">
+    <value>面板與連線</value>
+  </data>
+  <data name="ScreenEditorPolicyModelAccessibleName" xml:space="preserve">
+    <value>已儲存畫面的代理原則模型</value>
+  </data>
+  <data name="ScreenEditorPolicyModelLabel" xml:space="preserve">
+    <value>原則模型</value>
+  </data>
+  <data name="ScreenEditorPolicyNote" xml:space="preserve">
+    <value>「關閉」、「詢問」與「自動」會隨此畫面一併儲存。「完整存取權」可從代理程式變更。</value>
+  </data>
+  <data name="ScreenEditorProviderProfileAccessibleName" xml:space="preserve">
+    <value>已儲存畫面的代理程式原則提供者設定檔</value>
+  </data>
+  <data name="ScreenEditorSaveButton" xml:space="preserve">
+    <value>儲存畫面</value>
+  </data>
+  <data name="ScreenEditorSaveRefused" xml:space="preserve">
+    <value>Asura 無法儲存此畫面。請檢查其版面配置與面板，然後再儲存一次。</value>
+  </data>
+  <data name="ScreenEditorSavedLayoutLabel" xml:space="preserve">
+    <value>已儲存的版面配置</value>
+  </data>
+  <data name="ScreenEditorStartupCommandsAccessibleName" xml:space="preserve">
+    <value>{panel} 的啟動命令</value>
+  </data>
+  <data name="ScreenEditorStartupLocationAccessibleName" xml:space="preserve">
+    <value>{panel} 的啟動位置</value>
+  </data>
+  <data name="ScreenEditorStartupLocationWatermark" xml:space="preserve">
+    <value>工作目錄、URL 或提供者路徑</value>
+  </data>
+  <data name="ScreenEditorStatusAccessibleName" xml:space="preserve">
+    <value>已儲存畫面編輯器狀態：{status}</value>
+  </data>
+  <data name="ScreenEditorSubtitle" xml:space="preserve">
+    <value>選擇版面配置，然後設定其中的每個面板。</value>
+  </data>
+  <data name="ScreenEditorSystemPromptAccessibleName" xml:space="preserve">
+    <value>已儲存畫面的代理程式系統提示詞</value>
+  </data>
+  <data name="ScreenEditorSystemPromptLabel" xml:space="preserve">
+    <value>系統提示詞覆寫</value>
+  </data>
+  <data name="ScreenEditorSystemPromptWatermark" xml:space="preserve">
+    <value>留空以繼承工作區或全域指示。</value>
+  </data>
+  <data name="ScreenEditorTitleModelAccessibleName" xml:space="preserve">
+    <value>已儲存畫面的對話標題模型</value>
+  </data>
+  <data name="ScreenGone" xml:space="preserve">
+    <value>該已儲存的畫面已不再可用。請選擇其他畫面。</value>
+  </data>
+  <data name="ScreenGoneFromSettings" xml:space="preserve">
+    <value>該已儲存的畫面已不存在。</value>
+  </data>
+  <data name="ScreenInvalidAgentPolicy" xml:space="preserve">
+    <value>請為此畫面的代理程式選擇可用的 AI 提供者並輸入模型，或關閉代理程式。</value>
+  </data>
+  <data name="ScreenInvalidBrowserAddress" xml:space="preserve">
+    <value>請為每個瀏覽器面板輸入完整的 HTTP 或 HTTPS 啟動位址，或將位址留空。</value>
+  </data>
+  <data name="ScreenLayoutRequired" xml:space="preserve">
+    <value>儲存前請先選擇可用的版面配置。</value>
+  </data>
+  <data name="ScreenNameRequired" xml:space="preserve">
+    <value>請輸入畫面名稱。</value>
+  </data>
+  <data name="ScreenNeedsLayout" xml:space="preserve">
+    <value>建立已儲存的畫面之前，請先建立版面配置。</value>
+  </data>
+  <data name="ScreenSaveFailed" xml:space="preserve">
+    <value>Asura 無法儲存此畫面。請再試一次。</value>
+  </data>
+  <data name="ScreenUndoCanceled" xml:space="preserve">
+    <value>已取消還原「{name}」。請再試一次，或關閉此復原通知。</value>
+  </data>
+  <data name="ScreenUndoDeleted" xml:space="preserve">
+    <value>已刪除「{name}」。執行中的執行個體未受影響。復原可還原此已儲存的畫面。</value>
+  </data>
+  <data name="ScreenUndoDismissed" xml:space="preserve">
+    <value>已關閉已儲存畫面的刪除復原。</value>
+  </data>
+  <data name="ScreenUndoFailed" xml:space="preserve">
+    <value>Asura 無法還原「{name}」。請再試一次，或關閉此復原通知。</value>
+  </data>
+  <data name="ScreenUndoInProgress" xml:space="preserve">
+    <value>正在還原此已儲存的畫面。</value>
+  </data>
+  <data name="ScreenUndoNothing" xml:space="preserve">
+    <value>沒有可還原的已刪除畫面。刪除已儲存的畫面不會變更已經開啟的分頁。</value>
+  </data>
+  <data name="ScreenUndoRestored" xml:space="preserve">
+    <value>已還原「{name}」。</value>
+  </data>
+  <data name="ScreenUndoRestoring" xml:space="preserve">
+    <value>正在還原「{name}」…</value>
+  </data>
+  <data name="ScreenUndoUnavailable" xml:space="preserve">
+    <value>沒有可復原的已儲存畫面刪除操作。</value>
+  </data>
+  <data name="ScreenValidationAgentPolicy" xml:space="preserve">
+    <value>已儲存畫面的代理程式原則必須有效。YOLO 僅適用於目前執行，無法儲存。</value>
+  </data>
+  <data name="ScreenValidationConnectionEmpty" xml:space="preserve">
+    <value>面板的連線參考不可為空。</value>
+  </data>
+  <data name="ScreenValidationDeliveryPolicyKind" xml:space="preserve">
+    <value>只有終端機面板支援非預設的啟動命令傳送失敗原則。</value>
+  </data>
+  <data name="ScreenValidationFileProviderEmpty" xml:space="preserve">
+    <value>面板的檔案提供者設定檔參考不可為空。</value>
+  </data>
+  <data name="ScreenValidationFileProviderKind" xml:space="preserve">
+    <value>只有「檔案」面板可以繫結檔案提供者設定檔。</value>
+  </data>
+  <data name="ScreenValidationIdRequired" xml:space="preserve">
+    <value>必須提供畫面 ID。</value>
+  </data>
+  <data name="ScreenValidationKubernetesTarget" xml:space="preserve">
+    <value>只有 Kubernetes 面板可以繫結 Kubernetes 目標，且需要有效的目標且不得包含 Shell 連線。</value>
+  </data>
+  <data name="ScreenValidationLayoutMismatch" xml:space="preserve">
+    <value>提供的版面配置與畫面的版面配置 ID 不相符。</value>
+  </data>
+  <data name="ScreenValidationLayoutRequired" xml:space="preserve">
+    <value>畫面必須提供版面配置參考。</value>
+  </data>
+  <data name="ScreenValidationNameRequired" xml:space="preserve">
+    <value>必須提供畫面名稱。</value>
+  </data>
+  <data name="ScreenValidationPanelIdentity" xml:space="preserve">
+    <value>畫面面板必須同時具備面板 ID 與版面配置插槽 ID。</value>
+  </data>
+  <data name="ScreenValidationPanelIdsUnique" xml:space="preserve">
+    <value>畫面面板 ID 必須存在且不可重複。</value>
+  </data>
+  <data name="ScreenValidationPanelKindUnknown" xml:space="preserve">
+    <value>無法辨識畫面面板類型。</value>
+  </data>
+  <data name="ScreenValidationSchemaVersion" xml:space="preserve">
+    <value>畫面結構描述版本必須至少為 1。</value>
+  </data>
+  <data name="ScreenValidationSlotMappedOnce" xml:space="preserve">
+    <value>每個版面配置插槽只能對應到一個畫面面板。</value>
+  </data>
+  <data name="ScreenValidationSlotNotInLayout" xml:space="preserve">
+    <value>有面板使用了不在所選版面配置中的插槽。</value>
+  </data>
+  <data name="ScreenValidationSlotUnmapped" xml:space="preserve">
+    <value>每個版面配置插槽都必須有對應的畫面面板。</value>
+  </data>
+  <data name="ScreenValidationStartupCommandsEmpty" xml:space="preserve">
+    <value>面板啟動命令不可為空。</value>
+  </data>
+  <data name="ScreenValidationStartupCommandsKind" xml:space="preserve">
+    <value>只有終端機面板支援啟動命令。</value>
+  </data>
+  <data name="ScreenValidationStartupLocationKind" xml:space="preserve">
+    <value>此面板類型不支援啟動位置。</value>
+  </data>
+  <data name="ScreenValidationStartupRequired" xml:space="preserve">
+    <value>畫面面板必須指定啟動行為。</value>
+  </data>
+  <data name="ScreenValidationTagsUnique" xml:space="preserve">
+    <value>畫面標籤不可為空且不可重複。</value>
+  </data>
+  <data name="SelectedLayoutGone" xml:space="preserve">
+    <value>所選的版面配置已不再可用。</value>
+  </data>
+  <data name="SettingsLinkAccessibleName" xml:space="preserve">
+    <value>開啟「{name}」的「{section}」設定</value>
+  </data>
+  <data name="SharedConnectionsSummary" xml:space="preserve">
+    <value>{count, plural, =0 {尚未共用任何連線。} other {所有工作區（包含此工作區）共用 # 個連線。}}</value>
+  </data>
+  <data name="ShowProblemIn" xml:space="preserve">
+    <value>在「{section}」中顯示</value>
+  </data>
+  <data name="StartupCommandAuditUnavailable" xml:space="preserve">
+    <value>無法使用啟動命令稽核</value>
+  </data>
+  <data name="StartupCommandsNotConfirmed" xml:space="preserve">
+    <value>未確認啟動命令</value>
+  </data>
+  <data name="StartupCommandsRetrying" xml:space="preserve">
+    <value>{message} 只要此工作階段仍在執行中，便會持續重試。</value>
+  </data>
+  <data name="StartupCommandsStopped" xml:space="preserve">
+    <value>{message} 已儲存的啟動命令將不會自動重試。終端機仍會保持開啟。</value>
+  </data>
+  <data name="TabMovedBetweenWorkspaces" xml:space="preserve">
+    <value>已將分頁「{tab}」從「{source}」移至「{destination}」。</value>
+  </data>
+  <data name="TabMovedToNewWindow" xml:space="preserve">
+    <value>已將分頁「{tab}」從「{source}」移至新視窗。</value>
+  </data>
+  <data name="TabStayedWorkspacesChanged" xml:space="preserve">
+    <value>移動分頁期間工作區已變更，因此分頁保留在原處。請再嘗試移動一次。</value>
+  </data>
+  <data name="TabTransferWorkspacesChanged" xml:space="preserve">
+    <value>在分頁開始轉移前工作區已變更。</value>
+  </data>
+  <data name="TabWindowWorkspaceChanged" xml:space="preserve">
+    <value>在分頁移至新視窗前工作區已變更。</value>
+  </data>
+  <data name="TerminalContinuityAutomaticOption" xml:space="preserve">
+    <value>tmux（以 Screen 作為備援）</value>
+  </data>
+  <data name="TerminalContinuityDescription" xml:space="preserve">
+    <value>選擇此工作區中的 SSH 終端機是否使用由應用程式管理的 tmux，並以 GNU Screen 作為備援。</value>
+  </data>
+  <data name="TerminalContinuityDescriptionDefaultAutomatic" xml:space="preserve">
+    <value>選擇此工作區中的 SSH 終端機是否使用由應用程式管理的 tmux，並以 GNU Screen 作為備援。應用程式預設為使用 tmux 並以 Screen 作為備援。</value>
+  </data>
+  <data name="TerminalContinuityDescriptionDefaultOff" xml:space="preserve">
+    <value>選擇此工作區中的 SSH 終端機是否使用由應用程式管理的 tmux，並以 GNU Screen 作為備援。應用程式預設為關閉。</value>
+  </data>
+  <data name="TerminalContinuityOffOption" xml:space="preserve">
+    <value>對此工作區關閉</value>
+  </data>
+  <data name="TerminalNeedsConnection" xml:space="preserve">
+    <value>開啟終端機前請先建立連線。</value>
+  </data>
+  <data name="TooManyPanels" xml:space="preserve">
+    <value>{count, plural, other {工作區最多只能包含 # 個面板。}}</value>
+  </data>
+  <data name="TooManySharedFolders" xml:space="preserve">
+    <value>工作區最多只能有 {count, plural, other {# 個共用資料夾}}。請先移除一個，再新增此資料夾。</value>
+  </data>
+  <data name="TransferIsolationMismatch" xml:space="preserve">
+    <value>開啟的分頁與面板無法在隔離方式不同的工作區之間移動。請在另一個工作區中重新開啟該項目。</value>
+  </data>
+  <data name="UntitledLayoutName" xml:space="preserve">
+    <value>未命名的版面配置</value>
+  </data>
+  <data name="UntitledWorkspaceName" xml:space="preserve">
+    <value>未命名的工作區</value>
+  </data>
+  <data name="ViewAddPanel" xml:space="preserve">
+    <value>新增面板</value>
+  </data>
+  <data name="ViewAgentAnnouncements" xml:space="preserve">
+    <value>AI 代理程式公告</value>
+  </data>
+  <data name="ViewCancelTransferAccessibleName" xml:space="preserve">
+    <value>取消傳輸</value>
+  </data>
+  <data name="ViewCancelTransferTooltip" xml:space="preserve">
+    <value>取消傳輸</value>
+  </data>
+  <data name="ViewCloseTransfers" xml:space="preserve">
+    <value>關閉傳輸管理員</value>
+  </data>
+  <data name="ViewLockAsura" xml:space="preserve">
+    <value>鎖定 Asura</value>
+  </data>
+  <data name="ViewNewWorkspaceAccessibleName" xml:space="preserve">
+    <value>建立新工作區</value>
+  </data>
+  <data name="ViewNewWorkspaceTooltip" xml:space="preserve">
+    <value>新增工作區…</value>
+  </data>
+  <data name="ViewNoWorkspace" xml:space="preserve">
+    <value>從啟動器開啟工作區。</value>
+  </data>
+  <data name="ViewOpenLauncher" xml:space="preserve">
+    <value>開啟啟動器</value>
+  </data>
+  <data name="ViewOpenTransfers" xml:space="preserve">
+    <value>開啟傳輸管理員</value>
+  </data>
+  <data name="ViewRetryTransferAccessibleName" xml:space="preserve">
+    <value>重試傳輸</value>
+  </data>
+  <data name="ViewRetryTransferTooltip" xml:space="preserve">
+    <value>重試傳輸</value>
+  </data>
+  <data name="ViewTabOrderStatusAccessibleName" xml:space="preserve">
+    <value>分頁順序狀態 · {status}</value>
+  </data>
+  <data name="ViewToggleAgentPanel" xml:space="preserve">
+    <value>顯示或隱藏代理程式面板</value>
+  </data>
+  <data name="ViewTransferStatusAccessibleName" xml:space="preserve">
+    <value>工作區傳輸狀態 · {status}</value>
+  </data>
+  <data name="ViewTransfersDescription" xml:space="preserve">
+    <value>傳輸會透過此電腦在檔案提供者之間串流進行。</value>
+  </data>
+  <data name="ViewTransfersHeading" xml:space="preserve">
+    <value>檔案傳輸</value>
+  </data>
+  <data name="ViewTransfersName" xml:space="preserve">
+    <value>檔案傳輸管理員</value>
+  </data>
+  <data name="ViewWorkspacesTooltip" xml:space="preserve">
+    <value>工作區</value>
+  </data>
+  <data name="WindowClosingCannotOpen" xml:space="preserve">
+    <value>此視窗正在關閉，因此無法在此開啟工作區。請在其他視窗中開啟。</value>
+  </data>
+  <data name="WorkspaceGone" xml:space="preserve">
+    <value>該工作區已不存在。</value>
+  </data>
+  <data name="WorkspaceValid" xml:space="preserve">
+    <value>工作區有效。</value>
+  </data>
+  <data name="WorkspaceValidationAgentIsolation" xml:space="preserve">
+    <value>只有在工作區已隔離時，AI 代理程式才能使用工作區隔離。</value>
+  </data>
+  <data name="WorkspaceValidationAgentPolicy" xml:space="preserve">
+    <value>已儲存的工作區代理程式原則必須有效。YOLO 僅適用於目前執行，無法儲存。</value>
+  </data>
+  <data name="WorkspaceValidationConnectionEntry" xml:space="preserve">
+    <value>工作區連線項目必須提供連線 ID。</value>
+  </data>
+  <data name="WorkspaceValidationEntryIdsUnique" xml:space="preserve">
+    <value>工作區項目 ID 必須存在且不可重複。</value>
+  </data>
+  <data name="WorkspaceValidationIconIdentifier" xml:space="preserve">
+    <value>工作區圖示必須是小寫的語意識別碼。</value>
+  </data>
+  <data name="WorkspaceValidationIdRequired" xml:space="preserve">
+    <value>必須提供工作區 ID。</value>
+  </data>
+  <data name="WorkspaceValidationIsolationImage" xml:space="preserve">
+    <value>工作區隔離映像檔必須是有效的 OCI 映像檔參考，且不得包含空白或控制字元。</value>
+  </data>
+  <data name="WorkspaceValidationMountCount" xml:space="preserve">
+    <value>工作區最多只能有 {count, plural, other {# 個主機掛載}}。</value>
+  </data>
+  <data name="WorkspaceValidationMountGuestPath" xml:space="preserve">
+    <value>每個主機掛載都需要一個位於客體系統資料夾之外的絕對客體路徑。</value>
+  </data>
+  <data name="WorkspaceValidationMountGuestPathDuplicate" xml:space="preserve">
+    <value>有多個主機掛載使用客體路徑「{path}」。</value>
+  </data>
+  <data name="WorkspaceValidationMountHostPath" xml:space="preserve">
+    <value>每個主機掛載都需要一個絕對主機路徑。</value>
+  </data>
+  <data name="WorkspaceValidationNameRequired" xml:space="preserve">
+    <value>必須提供工作區名稱。</value>
+  </data>
+  <data name="WorkspaceValidationSchemaVersion" xml:space="preserve">
+    <value>工作區結構描述版本必須至少為 1。</value>
+  </data>
+  <data name="WorkspaceValidationScreenEntry" xml:space="preserve">
+    <value>工作區畫面項目必須提供畫面 ID。</value>
+  </data>
+  <data name="WorkspaceValidationTabIdsUnique" xml:space="preserve">
+    <value>僅限工作區分頁的面板與插槽 ID 不可重複。</value>
+  </data>
+  <data name="WorkspaceValidationTabIncomplete" xml:space="preserve">
+    <value>僅限工作區的分頁必須包含名稱、版面配置，以及至少一個面板。</value>
+  </data>
+  <data name="WorkspacesMenuAgentWorking" xml:space="preserve">
+    <value>代理程式運作中</value>
+  </data>
+  <data name="WorkspacesMenuTerminate" xml:space="preserve">
+    <value>終止工作區</value>
+  </data>
+  <data name="WorkspacesMenuTerminateItem" xml:space="preserve">
+    <value>終止「{name}」…</value>
+  </data>
+</root>

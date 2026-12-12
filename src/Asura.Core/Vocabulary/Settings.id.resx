@@ -1,0 +1,2934 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="AboutAboutAsuraTitle" xml:space="preserve">
+    <value>Tentang Asura</value>
+  </data>
+  <data name="AboutAcknowledgmentsButton" xml:space="preserve">
+    <value>Ucapan Terima Kasih…</value>
+  </data>
+  <data name="AboutAcknowledgmentsMissing" xml:space="preserve">
+    <value>Asura tidak dapat menemukan file ucapan terima kasihnya. Instal ulang Asura untuk memulihkannya.</value>
+  </data>
+  <data name="AboutAcknowledgmentsNoApp" xml:space="preserve">
+    <value>Asura tidak dapat menemukan aplikasi untuk membuka file ucapan terima kasih.</value>
+  </data>
+  <data name="AboutApplicationUpdateStatusAccessibleName" xml:space="preserve">
+    <value>Status pembaruan aplikasi</value>
+  </data>
+  <data name="AboutBundledText" xml:space="preserve">
+    <value>Disertakan</value>
+  </data>
+  <data name="AboutChannelDevelopment" xml:space="preserve">
+    <value>Build pengembangan</value>
+  </data>
+  <data name="AboutChannelGitHub" xml:space="preserve">
+    <value>Langsung · GitHub · {channel}</value>
+  </data>
+  <data name="AboutChannelLinuxPackageManager" xml:space="preserve">
+    <value>Manajer paket Linux</value>
+  </data>
+  <data name="AboutChannelMacAppStore" xml:space="preserve">
+    <value>Mac App Store</value>
+  </data>
+  <data name="AboutChannelMicrosoftStore" xml:space="preserve">
+    <value>Microsoft Store</value>
+  </data>
+  <data name="AboutCheckApplicationUpdatesAccessibleName" xml:space="preserve">
+    <value>Periksa pembaruan aplikasi</value>
+  </data>
+  <data name="AboutCheckUpdatesButton" xml:space="preserve">
+    <value>Periksa Pembaruan</value>
+  </data>
+  <data name="AboutDownloadApplicationUpdateAccessibleName" xml:space="preserve">
+    <value>Unduh pembaruan aplikasi</value>
+  </data>
+  <data name="AboutDownloadUpdateButton" xml:space="preserve">
+    <value>Unduh Pembaruan</value>
+  </data>
+  <data name="AboutOpenSourceComponentsHeading" xml:space="preserve">
+    <value>Komponen sumber terbuka</value>
+  </data>
+  <data name="AboutPreparingUpdateRestartAccessibleName" xml:space="preserve">
+    <value>Menyiapkan mulai ulang pembaruan</value>
+  </data>
+  <data name="AboutRestartApplyApplicationUpdateAccessibleName" xml:space="preserve">
+    <value>Mulai ulang untuk menerapkan pembaruan aplikasi</value>
+  </data>
+  <data name="AboutRestartUpdateButton" xml:space="preserve">
+    <value>Mulai Ulang untuk Memperbarui</value>
+  </data>
+  <data name="AboutUpToDate" xml:space="preserve">
+    <value>Asura sudah versi terbaru.</value>
+  </data>
+  <data name="AboutUpdateApplyFailed" xml:space="preserve">
+    <value>Asura tidak dapat memulai ulang untuk menyelesaikan pembaruan, sehingga pembaruan tidak diterapkan. Coba lagi.</value>
+  </data>
+  <data name="AboutUpdateAvailable" xml:space="preserve">
+    <value>Versi {version} tersedia.</value>
+  </data>
+  <data name="AboutUpdateCheckFailed" xml:space="preserve">
+    <value>Pemeriksaan pembaruan gagal. Periksa koneksi Anda dan coba lagi.</value>
+  </data>
+  <data name="AboutUpdateChecking" xml:space="preserve">
+    <value>Memeriksa pembaruan…</value>
+  </data>
+  <data name="AboutUpdateDownloadFailed" xml:space="preserve">
+    <value>Tidak dapat mengunduh pembaruan. Coba lagi.</value>
+  </data>
+  <data name="AboutUpdateDownloadProgressAccessibleName" xml:space="preserve">
+    <value>Progres pengunduhan pembaruan</value>
+  </data>
+  <data name="AboutUpdateDownloading" xml:space="preserve">
+    <value>Mengunduh versi {version} · {percent}</value>
+  </data>
+  <data name="AboutUpdateFailed" xml:space="preserve">
+    <value>Asura tidak dapat memperbarui. Coba lagi.</value>
+  </data>
+  <data name="AboutUpdateIdle" xml:space="preserve">
+    <value>Asura belum memeriksa pembaruan. Pemeriksaan dilakukan sesaat setelah aplikasi dimulai, lalu setiap beberapa jam.</value>
+  </data>
+  <data name="AboutUpdateManagedExternally" xml:space="preserve">
+    <value>Sumber instalasi Anda yang memeriksa, mengunduh, dan menerapkan pembaruan.</value>
+  </data>
+  <data name="AboutUpdateNotInstalledByInstaller" xml:space="preserve">
+    <value>Salinan Asura ini tidak diinstal menggunakan penginstal Asura, sehingga tidak dapat memperbarui dirinya sendiri. Unduh versi terbaru saja.</value>
+  </data>
+  <data name="AboutUpdateNowTooltip" xml:space="preserve">
+    <value>Perbarui ke versi {version} dan mulai ulang</value>
+  </data>
+  <data name="AboutUpdatePreparingRestart" xml:space="preserve">
+    <value>Menutup sesi dan menyimpan status workspace sebelum memulai ulang…</value>
+  </data>
+  <data name="AboutUpdateReady" xml:space="preserve">
+    <value>Versi {version} siap. Mulai ulang untuk menerapkannya.</value>
+  </data>
+  <data name="AboutUpdateUnavailable" xml:space="preserve">
+    <value>Pembaruan tidak tersedia untuk build ini.</value>
+  </data>
+  <data name="AboutVersionUpdatesOpenSourceDescription" xml:space="preserve">
+    <value>Versi, pembaruan, dan komponen sumber terbuka yang disertakan Asura.</value>
+  </data>
+  <data name="AiAIProvidersAccessibleName" xml:space="preserve">
+    <value>Penyedia AI</value>
+  </data>
+  <data name="AiAPIKeyLabel" xml:space="preserve">
+    <value>Kunci API</value>
+  </data>
+  <data name="AiAddAIProviderAccessibleName" xml:space="preserve">
+    <value>Tambah penyedia AI</value>
+  </data>
+  <data name="AiAddFirstAIProviderAccessibleName" xml:space="preserve">
+    <value>Tambah penyedia AI pertama</value>
+  </data>
+  <data name="AiAddInstructionsHowAgentWatermark" xml:space="preserve">
+    <value>Tambahkan instruksi tentang cara kerja agen…</value>
+  </data>
+  <data name="AiAddLocalRemoteMCPDescription" xml:space="preserve">
+    <value>Tambahkan server MCP lokal atau jarak jauh agar alat yang dipilih tersedia untuk agen.</value>
+  </data>
+  <data name="AiAddMCPServerAccessibleName" xml:space="preserve">
+    <value>Tambah server MCP</value>
+  </data>
+  <data name="AiAddProviderBelowThenText" xml:space="preserve">
+    <value>Tambahkan penyedia di bawah, lalu pilih penyedia dan model default di sini.</value>
+  </data>
+  <data name="AiAddProviderButton" xml:space="preserve">
+    <value>Tambah Penyedia…</value>
+  </data>
+  <data name="AiAddProviderStartUsingDescription" xml:space="preserve">
+    <value>Tambahkan penyedia untuk mulai menggunakan agen AI.</value>
+  </data>
+  <data name="AiAddProviderTooltip" xml:space="preserve">
+    <value>Tambah penyedia…</value>
+  </data>
+  <data name="AiAddServerTooltip" xml:space="preserve">
+    <value>Tambah server…</value>
+  </data>
+  <data name="AiAgentCanReadOperateDescription" xml:space="preserve">
+    <value>Agen dapat membaca dan mengoperasikan aplikasi lain melalui aksesibilitas setelah sistem mengizinkannya dan Anda mengaktifkan izin aplikasi desktop.</value>
+  </data>
+  <data name="AiAgentHistoryHeading" xml:space="preserve">
+    <value>Riwayat agen</value>
+  </data>
+  <data name="AiAgentHistoryRetentionAccessibleName" xml:space="preserve">
+    <value>Retensi riwayat agen</value>
+  </data>
+  <data name="AiAgentHistoryStatusAccessibleName" xml:space="preserve">
+    <value>Status riwayat agen</value>
+  </data>
+  <data name="AiAskButton" xml:space="preserve">
+    <value>Tanya</value>
+  </data>
+  <data name="AiBaseInstructionsAddedEveryDescription" xml:space="preserve">
+    <value>Instruksi dasar yang ditambahkan ke setiap percakapan agen baru. Workspace atau layar tersimpan dapat menggantinya.</value>
+  </data>
+  <data name="AiCapabilityPermissionAccessibleName" xml:space="preserve">
+    <value>Izin {name}</value>
+  </data>
+  <data name="AiChooseAgentDefaultsConnectDescription" xml:space="preserve">
+    <value>Pilih pengaturan default agen, hubungkan penyedia model, dan kelola server MCP. Workspace dan layar tersimpan dapat mengganti pengaturan default agen.</value>
+  </data>
+  <data name="AiChooseAvailableProviderValidText" xml:space="preserve">
+    <value>Pilih penyedia yang tersedia dan model yang valid. Pengaturan default tersimpan setelah keduanya ditetapkan.</value>
+  </data>
+  <data name="AiChooseCredentialBindingAboveText" xml:space="preserve">
+    <value>Pilih pengikatan kredensial di atas.</value>
+  </data>
+  <data name="AiChooseHowMuchAgentDescription" xml:space="preserve">
+    <value>Pilih seberapa banyak riwayat agen yang disimpan, atau ekspor catatan eksekusi sebelumnya.</value>
+  </data>
+  <data name="AiChooseProviderError" xml:space="preserve">
+    <value>Pilih penyedia untuk kunci API ini.</value>
+  </data>
+  <data name="AiChooseProviderWatermark" xml:space="preserve">
+    <value>Pilih penyedia</value>
+  </data>
+  <data name="AiChooseServerSettingError" xml:space="preserve">
+    <value>Pilih pengaturan server yang diisi oleh kredensial ini.</value>
+  </data>
+  <data name="AiChooseServerSettingWatermark" xml:space="preserve">
+    <value>Pilih server dan pengaturan</value>
+  </data>
+  <data name="AiClearHistoryButton" xml:space="preserve">
+    <value>Hapus Riwayat</value>
+  </data>
+  <data name="AiClearMCPDiagnosticHistoryAccessibleName" xml:space="preserve">
+    <value>Hapus riwayat diagnostik MCP</value>
+  </data>
+  <data name="AiCompactionModelLabel" xml:space="preserve">
+    <value>Model pemadatan</value>
+  </data>
+  <data name="AiConnectLocalRemoteMCPText" xml:space="preserve">
+    <value>Hubungkan server MCP lokal atau jarak jauh dan pilih alat yang disediakannya, atau izinkan agen lain di komputer ini menggunakan alat Asura.</value>
+  </data>
+  <data name="AiConnectedMCPServersAccessibleName" xml:space="preserve">
+    <value>Server MCP terhubung</value>
+  </data>
+  <data name="AiConnectedServersHeading" xml:space="preserve">
+    <value>Server terhubung</value>
+  </data>
+  <data name="AiCredentialBindingLabel" xml:space="preserve">
+    <value>Pengikatan kredensial</value>
+  </data>
+  <data name="AiDefaultAIModelAccessibleName" xml:space="preserve">
+    <value>Model AI default</value>
+  </data>
+  <data name="AiDefaultAIProviderProfileAccessibleName" xml:space="preserve">
+    <value>Profil penyedia AI default</value>
+  </data>
+  <data name="AiDefaultAgentConfigurationHeading" xml:space="preserve">
+    <value>Konfigurasi agen default</value>
+  </data>
+  <data name="AiDefaultAgentSystemPromptAccessibleName" xml:space="preserve">
+    <value>Prompt sistem agen default</value>
+  </data>
+  <data name="AiDefaultAgentToolPermissionsAccessibleName" xml:space="preserve">
+    <value>Izin alat agen default</value>
+  </data>
+  <data name="AiDefaultEveryWorkspaceAgentDescription" xml:space="preserve">
+    <value>Pengaturan default untuk setiap workspace. Agen menggunakannya kecuali workspace atau layar tersimpan saat ini memiliki pengaturan AI sendiri.</value>
+  </data>
+  <data name="AiDefaultModelLabel" xml:space="preserve">
+    <value>Model default</value>
+  </data>
+  <data name="AiDeleteProviderTooltip" xml:space="preserve">
+    <value>Hapus penyedia…</value>
+  </data>
+  <data name="AiDeleteSelectedAIProviderAccessibleName" xml:space="preserve">
+    <value>Hapus penyedia AI yang dipilih</value>
+  </data>
+  <data name="AiDeleteSelectedMCPServerAccessibleName" xml:space="preserve">
+    <value>Hapus server MCP yang dipilih</value>
+  </data>
+  <data name="AiDeleteServerTooltip" xml:space="preserve">
+    <value>Hapus server…</value>
+  </data>
+  <data name="AiDesktopAutomationHeading" xml:space="preserve">
+    <value>Otomatisasi desktop</value>
+  </data>
+  <data name="AiEditMcpServerAccessibleName" xml:space="preserve">
+    <value>Edit server MCP {name}</value>
+  </data>
+  <data name="AiEditProviderAccessibleName" xml:space="preserve">
+    <value>Edit penyedia AI {name}</value>
+  </data>
+  <data name="AiExpandEditOffAskHelpText" xml:space="preserve">
+    <value>Luaskan untuk mengedit izin Mati, Tanya, dan Otomatis untuk setiap kapabilitas.</value>
+  </data>
+  <data name="AiExportAgentHistoryAccessibleName" xml:space="preserve">
+    <value>Ekspor riwayat agen</value>
+  </data>
+  <data name="AiExportHistoryLabel" xml:space="preserve">
+    <value>Ekspor riwayat</value>
+  </data>
+  <data name="AiKeepHistoryLabel" xml:space="preserve">
+    <value>Simpan riwayat</value>
+  </data>
+  <data name="AiLongConversationsCompactAutomaticallyDescription" xml:space="preserve">
+    <value>Percakapan panjang dipadatkan secara otomatis sebelum mencapai batas konteks penyedia.</value>
+  </data>
+  <data name="AiMCPCredentialBindingAccessibleName" xml:space="preserve">
+    <value>Pengikatan kredensial MCP</value>
+  </data>
+  <data name="AiMCPCredentialKindAccessibleName" xml:space="preserve">
+    <value>Jenis kredensial MCP</value>
+  </data>
+  <data name="AiMCPCredentialLabelAccessibleName" xml:space="preserve">
+    <value>Label kredensial MCP</value>
+  </data>
+  <data name="AiMCPCredentialValueAccessibleName" xml:space="preserve">
+    <value>Nilai kredensial MCP</value>
+  </data>
+  <data name="AiMcpCredentialDescription" xml:space="preserve">
+    <value>Simpan kredensial untuk server MCP tersimpan. Nilai tetap tersimpan di {store}.</value>
+  </data>
+  <data name="AiMcpServerAccessibleName" xml:space="preserve">
+    <value>Server MCP {name}</value>
+  </data>
+  <data name="AiMcpServerStatusAccessibleName" xml:space="preserve">
+    <value>Status server MCP · {status}</value>
+  </data>
+  <data name="AiModelProvidersSharedAllWorkspacesDescription" xml:space="preserve">
+    <value>Penyedia model, dibagikan oleh semua workspace.</value>
+  </data>
+  <data name="AiModelUsedCompactLongAccessibleName" xml:space="preserve">
+    <value>Model yang digunakan untuk memadatkan percakapan AI yang panjang</value>
+  </data>
+  <data name="AiModelUsedGenerateAIAccessibleName" xml:space="preserve">
+    <value>Model yang digunakan untuk membuat judul percakapan AI</value>
+  </data>
+  <data name="AiNoMCPServerConfiguredHeading" xml:space="preserve">
+    <value>Belum ada server MCP yang dikonfigurasi</value>
+  </data>
+  <data name="AiNoProviderConfiguredHeading" xml:space="preserve">
+    <value>Belum ada penyedia yang dikonfigurasi</value>
+  </data>
+  <data name="AiOpenSystemSettingsButton" xml:space="preserve">
+    <value>Buka Pengaturan Sistem…</value>
+  </data>
+  <data name="AiProviderAPIKeyHeading" xml:space="preserve">
+    <value>Kunci API penyedia</value>
+  </data>
+  <data name="AiProviderApiKeyDescription" xml:space="preserve">
+    <value>Simpan kunci API untuk penyedia tersimpan. Kunci tetap tersimpan di {store}.</value>
+  </data>
+  <data name="AiProviderDefaultModel" xml:space="preserve">
+    <value>Model default: {model}</value>
+  </data>
+  <data name="AiProviderLabel" xml:space="preserve">
+    <value>Penyedia</value>
+  </data>
+  <data name="AiProviderOrder" xml:space="preserve">
+    <value>Urutan {order}</value>
+  </data>
+  <data name="AiProviderProfileLabel" xml:space="preserve">
+    <value>Profil penyedia</value>
+  </data>
+  <data name="AiProvidersHeading" xml:space="preserve">
+    <value>Penyedia</value>
+  </data>
+  <data name="AiRecordPastRunsOneFileDescription" xml:space="preserve">
+    <value>Catatan eksekusi sebelumnya, sebagai satu file.</value>
+  </data>
+  <data name="AiServerTokenWatermark" xml:space="preserve">
+    <value>Token server</value>
+  </data>
+  <data name="AiServersAgentCanCallDescription" xml:space="preserve">
+    <value>Server yang dapat dipanggil agen. Masing-masing mencantumkan alat yang ditawarkan; aktifkan hanya yang Anda inginkan.</value>
+  </data>
+  <data name="AiStoreAIProviderCredentialAccessibleName" xml:space="preserve">
+    <value>Simpan kredensial penyedia AI</value>
+  </data>
+  <data name="AiStoreMCPCredentialHeading" xml:space="preserve">
+    <value>Simpan kredensial MCP</value>
+  </data>
+  <data name="AiSystemPromptHeading" xml:space="preserve">
+    <value>Prompt sistem</value>
+  </data>
+  <data name="AiTestMcpServerAccessibleName" xml:space="preserve">
+    <value>Uji server MCP {name}</value>
+  </data>
+  <data name="AiTheseKeepAISettingsDescription" xml:space="preserve">
+    <value>Item ini memiliki pengaturan AI sendiri, sehingga perubahan di sini tidak memengaruhinya.</value>
+  </data>
+  <data name="AiTitleModelLabel" xml:space="preserve">
+    <value>Model judul</value>
+  </data>
+  <data name="AiToolPermissionsMenuItem" xml:space="preserve">
+    <value>Izin alat</value>
+  </data>
+  <data name="AiWhenConfiguredTitleGenerationDescription" xml:space="preserve">
+    <value>Jika dikonfigurasi, pembuatan judul dijalankan sekali setelah respons pertama selesai.</value>
+  </data>
+  <data name="AiWorkspacesTheirOwnSettingsLabel" xml:space="preserve">
+    <value>Workspace dengan pengaturannya sendiri</value>
+  </data>
+  <data name="AppearanceAccentFollowSystem" xml:space="preserve">
+    <value>Ikuti aksen sistem</value>
+  </data>
+  <data name="AppearanceAccentHeading" xml:space="preserve">
+    <value>Aksen</value>
+  </data>
+  <data name="AppearanceAccentModeAccessibleName" xml:space="preserve">
+    <value>Mode aksen</value>
+  </data>
+  <data name="AppearanceAccentSourceBrand" xml:space="preserve">
+    <value>aksen merek Asura</value>
+  </data>
+  <data name="AppearanceAccentSourceCustom" xml:space="preserve">
+    <value>aksen kustom</value>
+  </data>
+  <data name="AppearanceAccentSourceHost" xml:space="preserve">
+    <value>aksen host</value>
+  </data>
+  <data name="AppearanceAccentStatus" xml:space="preserve">
+    <value>Aksen: {source}</value>
+  </data>
+  <data name="AppearanceAccentStatusAdjusted" xml:space="preserve">
+    <value>Aksen: {source} · kontras disesuaikan</value>
+  </data>
+  <data name="AppearanceAppearanceValidationStatusAccessibleName" xml:space="preserve">
+    <value>Status validasi tampilan</value>
+  </data>
+  <data name="AppearanceApplicationSavesAutomatically" xml:space="preserve">
+    <value>Tampilan aplikasi tersimpan secara otomatis.</value>
+  </data>
+  <data name="AppearanceApplicationTextSizeLabel" xml:space="preserve">
+    <value>Ukuran teks aplikasi</value>
+  </data>
+  <data name="AppearanceAppliesOnlyWhenSourceCustomDescription" xml:space="preserve">
+    <value>Hanya berlaku jika sumbernya Kustom.</value>
+  </data>
+  <data name="AppearanceAsuraFollowsSystemsAppearanceDescription" xml:space="preserve">
+    <value>Asura mengikuti tampilan sistem. Timpa hanya jika Anda ingin Asura terlihat berbeda.</value>
+  </data>
+  <data name="AppearanceAsuraOrangeButton" xml:space="preserve">
+    <value>Oranye Asura</value>
+  </data>
+  <data name="AppearanceBackgroundLabel" xml:space="preserve">
+    <value>Latar belakang</value>
+  </data>
+  <data name="AppearanceBackgroundOpacityLabel" xml:space="preserve">
+    <value>Opasitas latar belakang</value>
+  </data>
+  <data name="AppearanceBackgroundOpacityRange" xml:space="preserve">
+    <value>Opasitas latar belakang harus antara {minimum}% hingga {maximum}%.</value>
+  </data>
+  <data name="AppearanceBottomText" xml:space="preserve">
+    <value>Bawah</value>
+  </data>
+  <data name="AppearanceColorFormatInvalid" xml:space="preserve">
+    <value>Masukkan setiap warna sebagai enam digit hex, seperti #FF8800.</value>
+  </data>
+  <data name="AppearanceColorModeDarkAccessibleName" xml:space="preserve">
+    <value>Mode warna Gelap</value>
+  </data>
+  <data name="AppearanceColorModeLightAccessibleName" xml:space="preserve">
+    <value>Mode warna Terang</value>
+  </data>
+  <data name="AppearanceColorModeSystemAccessibleName" xml:space="preserve">
+    <value>Mode warna Sistem</value>
+  </data>
+  <data name="AppearanceColorsHeading" xml:space="preserve">
+    <value>Warna</value>
+  </data>
+  <data name="AppearanceCompactButton" xml:space="preserve">
+    <value>Ringkas</value>
+  </data>
+  <data name="AppearanceCompactDensityAccessibleName" xml:space="preserve">
+    <value>Kepadatan ringkas</value>
+  </data>
+  <data name="AppearanceContentGlass" xml:space="preserve">
+    <value>konten kaca</value>
+  </data>
+  <data name="AppearanceContentOpaque" xml:space="preserve">
+    <value>konten solid</value>
+  </data>
+  <data name="AppearanceContrastAccentWarning" xml:space="preserve">
+    <value>aksen kustom mungkin sulit dibedakan dalam salah satu mode warna</value>
+  </data>
+  <data name="AppearanceContrastAnsiWarning" xml:space="preserve">
+    <value>{count, plural, other {# warna ANSI berada di bawah 4,5:1 terhadap latar belakang terminal}}</value>
+  </data>
+  <data name="AppearanceContrastCursorWarning" xml:space="preserve">
+    <value>kontras kursor terminal adalah {ratio}:1 (disarankan 3:1)</value>
+  </data>
+  <data name="AppearanceContrastSelectedTextWarning" xml:space="preserve">
+    <value>kontras teks terminal yang dipilih adalah {ratio}:1 (disarankan 4,5:1)</value>
+  </data>
+  <data name="AppearanceContrastSelectionEdgeWarning" xml:space="preserve">
+    <value>kontras tepi seleksi terminal adalah {ratio}:1 (disarankan 3:1)</value>
+  </data>
+  <data name="AppearanceContrastTextWarning" xml:space="preserve">
+    <value>kontras teks terminal adalah {ratio}:1 (disarankan 4,5:1)</value>
+  </data>
+  <data name="AppearanceContrastWarning" xml:space="preserve">
+    <value>Peringatan kontras: {warnings}.</value>
+  </data>
+  <data name="AppearanceCornersUIHeading" xml:space="preserve">
+    <value>Sudut &amp; UI</value>
+  </data>
+  <data name="AppearanceCursorLabel" xml:space="preserve">
+    <value>Kursor</value>
+  </data>
+  <data name="AppearanceCustomAccentColorAccessibleName" xml:space="preserve">
+    <value>Warna aksen kustom</value>
+  </data>
+  <data name="AppearanceCustomColorLabel" xml:space="preserve">
+    <value>Warna kustom</value>
+  </data>
+  <data name="AppearanceCustomizeHowAppLooksDescription" xml:space="preserve">
+    <value>Sesuaikan tampilan aplikasi — skema warna, aksen, dan gaya jendela.</value>
+  </data>
+  <data name="AppearanceDarkText" xml:space="preserve">
+    <value>Gelap</value>
+  </data>
+  <data name="AppearanceDensityLabel" xml:space="preserve">
+    <value>Kepadatan</value>
+  </data>
+  <data name="AppearanceDensityTranslucencyHasBeenTooltip" xml:space="preserve">
+    <value>Kepadatan atau translusensi berbeda dari pengaturan default profil ini.</value>
+  </data>
+  <data name="AppearanceDiscardChangesButton" xml:space="preserve">
+    <value>Buang Perubahan</value>
+  </data>
+  <data name="AppearanceDiscardChangesDetail" xml:space="preserve">
+    <value>Beberapa perubahan tampilan tidak dapat disimpan. Membuangnya akan memulihkan tampilan terakhir yang disimpan.</value>
+  </data>
+  <data name="AppearanceDiscardChangesHeading" xml:space="preserve">
+    <value>Buang Perubahan Tampilan?</value>
+  </data>
+  <data name="AppearanceDiscardUnsavedAppearanceChangesAccessibleName" xml:space="preserve">
+    <value>Buang perubahan tampilan yang belum disimpan</value>
+  </data>
+  <data name="AppearanceEffectiveAccentStatusAccessibleName" xml:space="preserve">
+    <value>Status aksen efektif</value>
+  </data>
+  <data name="AppearanceEffectiveAppearanceStatusAccessibleName" xml:space="preserve">
+    <value>Status tampilan efektif</value>
+  </data>
+  <data name="AppearanceEffectiveMaterialStatusAccessibleName" xml:space="preserve">
+    <value>Status material efektif</value>
+  </data>
+  <data name="AppearanceEffectiveStatus" xml:space="preserve">
+    <value>Efektif: {profile} · {mode}</value>
+  </data>
+  <data name="AppearanceEffectiveStatusHighContrast" xml:space="preserve">
+    <value>Efektif: {profile} · {mode} · Kontras tinggi</value>
+  </data>
+  <data name="AppearanceExportDialogTitle" xml:space="preserve">
+    <value>Ekspor Tampilan</value>
+  </data>
+  <data name="AppearanceExportFailed" xml:space="preserve">
+    <value>Tidak dapat mengekspor tema tampilan.</value>
+  </data>
+  <data name="AppearanceExportWaitForSave" xml:space="preserve">
+    <value>Tunggu hingga tampilan selesai disimpan, lalu ekspor.</value>
+  </data>
+  <data name="AppearanceExported" xml:space="preserve">
+    <value>Tema tampilan portabel diekspor.</value>
+  </data>
+  <data name="AppearanceFamilyLabel" xml:space="preserve">
+    <value>Keluarga font</value>
+  </data>
+  <data name="AppearanceFileInvalid" xml:space="preserve">
+    <value>File ini bukan tema tampilan Asura, atau file ini rusak.</value>
+  </data>
+  <data name="AppearanceFileNoPermission" xml:space="preserve">
+    <value>Asura tidak memiliki izin untuk membuka file tersebut.</value>
+  </data>
+  <data name="AppearanceFileUnreadable" xml:space="preserve">
+    <value>Tidak dapat membaca tema tampilan. Pastikan file masih ada, lalu coba lagi.</value>
+  </data>
+  <data name="AppearanceFineTuneTerminalPaletteDescription" xml:space="preserve">
+    <value>Sesuaikan palet terminal secara mendetail dan tinjau warna ANSI-nya.</value>
+  </data>
+  <data name="AppearanceFollowSystemButton" xml:space="preserve">
+    <value>Ikuti Sistem</value>
+  </data>
+  <data name="AppearanceFollowSystemUsesSystemsDescription" xml:space="preserve">
+    <value>Ikuti Sistem menggunakan ukuran teks sistem. Perubahan langsung berlaku.</value>
+  </data>
+  <data name="AppearanceFontFamilyInvalid" xml:space="preserve">
+    <value>Masukkan nama keluarga font dalam satu baris.</value>
+  </data>
+  <data name="AppearanceFontHeading" xml:space="preserve">
+    <value>Font</value>
+  </data>
+  <data name="AppearanceFontSizeRange" xml:space="preserve">
+    <value>Ukuran font harus dari 6 hingga 96 poin.</value>
+  </data>
+  <data name="AppearanceForegroundLabel" xml:space="preserve">
+    <value>Latar depan</value>
+  </data>
+  <data name="AppearanceGlassPanelsLabel" xml:space="preserve">
+    <value>Panel kaca</value>
+  </data>
+  <data name="AppearanceImportDialogTitle" xml:space="preserve">
+    <value>Impor Tampilan</value>
+  </data>
+  <data name="AppearanceLeftText" xml:space="preserve">
+    <value>Kiri</value>
+  </data>
+  <data name="AppearanceLetDesktopShowThroughDescription" xml:space="preserve">
+    <value>Biarkan desktop terlihat menembus panel juga, bukan hanya sidebar dan bilah judul.</value>
+  </data>
+  <data name="AppearanceLightText" xml:space="preserve">
+    <value>Terang</value>
+  </data>
+  <data name="AppearanceLineHeightLabel" xml:space="preserve">
+    <value>Tinggi baris</value>
+  </data>
+  <data name="AppearanceLineHeightLoose" xml:space="preserve">
+    <value>Longgar</value>
+  </data>
+  <data name="AppearanceLineHeightRange" xml:space="preserve">
+    <value>Tinggi baris harus dari 0,8 hingga 3.</value>
+  </data>
+  <data name="AppearanceLineHeightTight" xml:space="preserve">
+    <value>Rapat</value>
+  </data>
+  <data name="AppearanceLiquidGlassUnavailable" xml:space="preserve">
+    <value>Liquid Glass tidak tersedia; menggunakan macOS Classic</value>
+  </data>
+  <data name="AppearanceMaterialActive" xml:space="preserve">
+    <value>Material jendela: aktif · {content}</value>
+  </data>
+  <data name="AppearanceMaterialGlassSidebar" xml:space="preserve">
+    <value>Material jendela: sidebar dan rail kaca · {content}</value>
+  </data>
+  <data name="AppearanceMaterialHighContrast" xml:space="preserve">
+    <value>Material jendela: pengganti solid (kontras tinggi)</value>
+  </data>
+  <data name="AppearanceMaterialOff" xml:space="preserve">
+    <value>Material jendela: mati</value>
+  </data>
+  <data name="AppearanceMaterialReducedTransparency" xml:space="preserve">
+    <value>Material jendela: pengganti solid (transparansi dikurangi)</value>
+  </data>
+  <data name="AppearanceMaterialUnsupported" xml:space="preserve">
+    <value>Material jendela: pengganti solid (tidak didukung oleh host ini)</value>
+  </data>
+  <data name="AppearanceModeMatchSystem" xml:space="preserve">
+    <value>Sesuai sistem</value>
+  </data>
+  <data name="AppearanceModeSummary" xml:space="preserve">
+    <value>Mode: {mode}</value>
+  </data>
+  <data name="AppearanceNoTerminalProfile" xml:space="preserve">
+    <value>Tidak ada profil terminal untuk dipratinjau.</value>
+  </data>
+  <data name="AppearanceNormalButton" xml:space="preserve">
+    <value>Normal</value>
+  </data>
+  <data name="AppearanceNormalDensityAccessibleName" xml:space="preserve">
+    <value>Kepadatan normal</value>
+  </data>
+  <data name="AppearanceOffLeavesMaterialsOwnDescription" xml:space="preserve">
+    <value>Mati membiarkan translusensi asli material apa adanya. Aktif melapisi warna jendela di atasnya: nilai lebih rendah membuat desktop lebih terlihat; pada nilai penuh, tampilannya menjadi bingkai di sekitar panel alih-alih kaca.</value>
+  </data>
+  <data name="AppearanceOpacityClear" xml:space="preserve">
+    <value>Bening</value>
+  </data>
+  <data name="AppearanceOpacityOpaque" xml:space="preserve">
+    <value>Pekat</value>
+  </data>
+  <data name="AppearanceOverrideBackgroundOpacityAccessibleName" xml:space="preserve">
+    <value>Timpa opasitas latar belakang</value>
+  </data>
+  <data name="AppearanceOverrideSystemAppearanceAccessibleName" xml:space="preserve">
+    <value>Timpa tampilan sistem</value>
+  </data>
+  <data name="AppearancePaddingSpacingCornerRoundingDescription" xml:space="preserve">
+    <value>Padding, jarak, dan pembulatan sudut di seluruh antarmuka.</value>
+  </data>
+  <data name="AppearancePaletteLabel" xml:space="preserve">
+    <value>Palet</value>
+  </data>
+  <data name="AppearancePickCustomAccentColorAccessibleName" xml:space="preserve">
+    <value>Pilih warna aksen kustom</value>
+  </data>
+  <data name="AppearancePickPresetStartCustomDescription" xml:space="preserve">
+    <value>Pilih preset atau mulai dari palet kustom. Perubahan langsung berlaku untuk semua terminal.</value>
+  </data>
+  <data name="AppearancePickTerminalBackgroundColorAccessibleName" xml:space="preserve">
+    <value>Pilih warna latar belakang terminal</value>
+  </data>
+  <data name="AppearancePickTerminalCursorColorAccessibleName" xml:space="preserve">
+    <value>Pilih warna kursor terminal</value>
+  </data>
+  <data name="AppearancePickTerminalForegroundColorAccessibleName" xml:space="preserve">
+    <value>Pilih warna latar depan terminal</value>
+  </data>
+  <data name="AppearancePickTerminalSelectionColorAccessibleName" xml:space="preserve">
+    <value>Pilih warna seleksi terminal</value>
+  </data>
+  <data name="AppearancePlatformProfileLabel" xml:space="preserve">
+    <value>Profil platform</value>
+  </data>
+  <data name="AppearancePlatformSummary" xml:space="preserve">
+    <value>Platform: {platform}</value>
+  </data>
+  <data name="AppearancePreviewFailed" xml:space="preserve">
+    <value>Tidak dapat mempratinjau pengaturan ini. Periksa nilainya dan coba lagi.</value>
+  </data>
+  <data name="AppearancePreviewHeading" xml:space="preserve">
+    <value>Pratinjau</value>
+  </data>
+  <data name="AppearancePreviewInUse" xml:space="preserve">
+    <value>Tampilan sedang diedit di jendela lain. Terapkan atau batalkan pratinjau tersebut sebelum mengedit di sini.</value>
+  </data>
+  <data name="AppearanceProfileMacOsClassic" xml:space="preserve">
+    <value>macOS Classic</value>
+  </data>
+  <data name="AppearanceProfileMacOsLiquidGlass" xml:space="preserve">
+    <value>macOS Liquid Glass</value>
+  </data>
+  <data name="AppearanceProfileSettingsChangedAccessibleName" xml:space="preserve">
+    <value>Pengaturan profil berubah</value>
+  </data>
+  <data name="AppearancePutsBackTerminalPaletteHelpText" xml:space="preserve">
+    <value>Memulihkan palet dan font terminal ke kondisi saat halaman ini dibuka.</value>
+  </data>
+  <data name="AppearanceResetAppDefaultsButton" xml:space="preserve">
+    <value>Reset ke Default Aplikasi</value>
+  </data>
+  <data name="AppearanceResetApplicationAppearanceDefaultsAccessibleName" xml:space="preserve">
+    <value>Reset tampilan aplikasi ke default</value>
+  </data>
+  <data name="AppearanceRetrySavingAppearanceChangesAccessibleName" xml:space="preserve">
+    <value>Coba lagi menyimpan perubahan tampilan</value>
+  </data>
+  <data name="AppearanceRevertButton" xml:space="preserve">
+    <value>Kembalikan</value>
+  </data>
+  <data name="AppearanceRevertTerminalPaletteFontAccessibleName" xml:space="preserve">
+    <value>Kembalikan palet dan font terminal</value>
+  </data>
+  <data name="AppearanceRightText" xml:space="preserve">
+    <value>Kanan</value>
+  </data>
+  <data name="AppearanceSampleAccentColorScreenAccessibleName" xml:space="preserve">
+    <value>Ambil sampel warna aksen dari layar</value>
+  </data>
+  <data name="AppearanceSampleColorHint" xml:space="preserve">
+    <value>Klik di mana saja untuk mengambil sampel warna {field} · Esc untuk membatalkan</value>
+  </data>
+  <data name="AppearanceSampleColorScreenTooltip" xml:space="preserve">
+    <value>Ambil sampel warna dari layar</value>
+  </data>
+  <data name="AppearanceSampleColorWindowTooltip" xml:space="preserve">
+    <value>Ambil sampel warna dari jendela</value>
+  </data>
+  <data name="AppearanceSampleTerminalBackgroundColorWindowAccessibleName" xml:space="preserve">
+    <value>Ambil sampel warna latar belakang terminal dari jendela</value>
+  </data>
+  <data name="AppearanceSampleTerminalCursorColorWindowAccessibleName" xml:space="preserve">
+    <value>Ambil sampel warna kursor terminal dari jendela</value>
+  </data>
+  <data name="AppearanceSampleTerminalForegroundColorWindowAccessibleName" xml:space="preserve">
+    <value>Ambil sampel warna latar depan terminal dari jendela</value>
+  </data>
+  <data name="AppearanceSampleTerminalSelectionColorWindowAccessibleName" xml:space="preserve">
+    <value>Ambil sampel warna seleksi terminal dari jendela</value>
+  </data>
+  <data name="AppearanceSaveCanceled" xml:space="preserve">
+    <value>Penyimpanan perubahan tampilan dibatalkan.</value>
+  </data>
+  <data name="AppearanceSaveChangesFailed" xml:space="preserve">
+    <value>Asura tidak dapat menyimpan perubahan tampilan. Coba lagi.</value>
+  </data>
+  <data name="AppearanceSaveFailed" xml:space="preserve">
+    <value>Tidak dapat menyimpan tampilan. Periksa nilainya dan coba lagi.</value>
+  </data>
+  <data name="AppearanceSaved" xml:space="preserve">
+    <value>Tampilan disimpan.</value>
+  </data>
+  <data name="AppearanceSavedAppearanceHeading" xml:space="preserve">
+    <value>Tampilan tersimpan</value>
+  </data>
+  <data name="AppearanceSavedConnectionsText" xml:space="preserve">
+    <value>Koneksi Tersimpan</value>
+  </data>
+  <data name="AppearanceSavedProfileShellRendersDescription" xml:space="preserve">
+    <value>Profil tersimpan sebagaimana dirender oleh shell saat ini.</value>
+  </data>
+  <data name="AppearanceSavedRestored" xml:space="preserve">
+    <value>Tampilan tersimpan dipulihkan.</value>
+  </data>
+  <data name="AppearanceScaleApplicationTextAcrossDescription" xml:space="preserve">
+    <value>Skalakan teks aplikasi di setiap jendela Asura.</value>
+  </data>
+  <data name="AppearanceScreensText" xml:space="preserve">
+    <value>Layar</value>
+  </data>
+  <data name="AppearanceScrollbackRange" xml:space="preserve">
+    <value>Scrollback harus dari 0 hingga 10.000.000 baris.</value>
+  </data>
+  <data name="AppearanceSelectionLabel" xml:space="preserve">
+    <value>Seleksi</value>
+  </data>
+  <data name="AppearanceSetBackgroundOpacityLabel" xml:space="preserve">
+    <value>Atur opasitas latar belakang</value>
+  </data>
+  <data name="AppearanceSettingsText" xml:space="preserve">
+    <value>Pengaturan</value>
+  </data>
+  <data name="AppearanceShowDesktopThroughWindowsDescription" xml:space="preserve">
+    <value>Tampilkan desktop menembus sidebar dan bilah judul jendela.</value>
+  </data>
+  <data name="AppearanceShowTabBarLabel" xml:space="preserve">
+    <value>Tampilkan bilah tab</value>
+  </data>
+  <data name="AppearanceShowWorkspacesPanelLabel" xml:space="preserve">
+    <value>Tampilkan panel workspace</value>
+  </data>
+  <data name="AppearanceSizeLabel" xml:space="preserve">
+    <value>Ukuran</value>
+  </data>
+  <data name="AppearanceSourceLabel" xml:space="preserve">
+    <value>Sumber</value>
+  </data>
+  <data name="AppearanceSpaciousButton" xml:space="preserve">
+    <value>Lega</value>
+  </data>
+  <data name="AppearanceSpaciousDensityAccessibleName" xml:space="preserve">
+    <value>Kepadatan lega</value>
+  </data>
+  <data name="AppearanceSystemText" xml:space="preserve">
+    <value>Sistem</value>
+  </data>
+  <data name="AppearanceTabPlacementLabel" xml:space="preserve">
+    <value>Penempatan tab</value>
+  </data>
+  <data name="AppearanceTabStripBottomAccessibleName" xml:space="preserve">
+    <value>Bilah tab di bawah</value>
+  </data>
+  <data name="AppearanceTabStripOnLeftAccessibleName" xml:space="preserve">
+    <value>Bilah tab di kiri</value>
+  </data>
+  <data name="AppearanceTabStripOnRightAccessibleName" xml:space="preserve">
+    <value>Bilah tab di kanan</value>
+  </data>
+  <data name="AppearanceTabStripTopAccessibleName" xml:space="preserve">
+    <value>Bilah tab di atas</value>
+  </data>
+  <data name="AppearanceTabsWorkspacesHeading" xml:space="preserve">
+    <value>Tab &amp; workspace</value>
+  </data>
+  <data name="AppearanceTerminalBackgroundColorAccessibleName" xml:space="preserve">
+    <value>Warna latar belakang terminal</value>
+  </data>
+  <data name="AppearanceTerminalContrastStatusAccessibleName" xml:space="preserve">
+    <value>Status kontras terminal</value>
+  </data>
+  <data name="AppearanceTerminalCursorColorAccessibleName" xml:space="preserve">
+    <value>Warna kursor terminal</value>
+  </data>
+  <data name="AppearanceTerminalFontFamilyAccessibleName" xml:space="preserve">
+    <value>Keluarga font terminal</value>
+  </data>
+  <data name="AppearanceTerminalFontSizeAccessibleName" xml:space="preserve">
+    <value>Ukuran font terminal</value>
+  </data>
+  <data name="AppearanceTerminalForegroundColorAccessibleName" xml:space="preserve">
+    <value>Warna latar depan terminal</value>
+  </data>
+  <data name="AppearanceTerminalLineHeightAccessibleName" xml:space="preserve">
+    <value>Tinggi baris terminal</value>
+  </data>
+  <data name="AppearanceTerminalPaletteHeading" xml:space="preserve">
+    <value>Palet terminal</value>
+  </data>
+  <data name="AppearanceTerminalProfilesTypefaceSizeDescription" xml:space="preserve">
+    <value>Jenis huruf, ukuran, dan tinggi baris profil terminal.</value>
+  </data>
+  <data name="AppearanceTerminalSaveFailed" xml:space="preserve">
+    <value>Tidak dapat menyimpan tampilan terminal.</value>
+  </data>
+  <data name="AppearanceTerminalSaveRefused" xml:space="preserve">
+    <value>Asura tidak dapat menyimpan tampilan terminal. Periksa font, ukuran, dan warna, lalu coba lagi.</value>
+  </data>
+  <data name="AppearanceTerminalSavesAutomatically" xml:space="preserve">
+    <value>Tampilan terminal tersimpan secara otomatis. Kembalikan akan memulihkan palet dan font ke kondisi saat halaman ini dibuka.</value>
+  </data>
+  <data name="AppearanceTerminalSelectionColorAccessibleName" xml:space="preserve">
+    <value>Warna seleksi terminal</value>
+  </data>
+  <data name="AppearanceTextScaleFollowHost" xml:space="preserve">
+    <value>Ikuti host</value>
+  </data>
+  <data name="AppearanceTextSizeRange" xml:space="preserve">
+    <value>Ukuran teks harus dari 50% hingga 400%.</value>
+  </data>
+  <data name="AppearanceTextSizeSummary" xml:space="preserve">
+    <value>Ukuran teks: {size}</value>
+  </data>
+  <data name="AppearanceThemeFileType" xml:space="preserve">
+    <value>Tema Tampilan Asura</value>
+  </data>
+  <data name="AppearanceThemeHeading" xml:space="preserve">
+    <value>Tema</value>
+  </data>
+  <data name="AppearanceTopText" xml:space="preserve">
+    <value>Atas</value>
+  </data>
+  <data name="AppearanceTranslucencyLabel" xml:space="preserve">
+    <value>Translusensi</value>
+  </data>
+  <data name="AppearanceTranslucentTerminalBackgroundLabel" xml:space="preserve">
+    <value>Latar belakang terminal translusen</value>
+  </data>
+  <data name="AppearanceTryAgainButton" xml:space="preserve">
+    <value>Coba Lagi</value>
+  </data>
+  <data name="AppearanceTypographyHeading" xml:space="preserve">
+    <value>Tipografi</value>
+  </data>
+  <data name="AppearanceUsePaletteAccessibleName" xml:space="preserve">
+    <value>Gunakan palet {name}</value>
+  </data>
+  <data name="AppearanceWhereInterfaceAccentComesDescription" xml:space="preserve">
+    <value>Dari mana asal aksen antarmuka.</value>
+  </data>
+  <data name="AppearanceWhereTabStripSitsDescription" xml:space="preserve">
+    <value>Letak bilah tab, serta cara panel workspace ditata.</value>
+  </data>
+  <data name="AppearanceWhereTabStripSitsDescription2" xml:space="preserve">
+    <value>Letak bilah tab</value>
+  </data>
+  <data name="AppearanceWhichEdgeWorkspacesPanelDescription" xml:space="preserve">
+    <value>Di tepi mana panel workspace berada</value>
+  </data>
+  <data name="AppearanceWhichSystemsLookMatchDescription" xml:space="preserve">
+    <value>Tampilan sistem mana yang diikuti: kontrol jendela, radius sudut, dan kepadatan.</value>
+  </data>
+  <data name="AppearanceWindowCornersDensityInterfaceBehaviorDescription" xml:space="preserve">
+    <value>Sudut jendela, kepadatan, dan perilaku antarmuka.</value>
+  </data>
+  <data name="AppearanceWorkspacesPanelOnLeftAccessibleName" xml:space="preserve">
+    <value>Panel workspace di kiri</value>
+  </data>
+  <data name="AppearanceWorkspacesPanelOnRightAccessibleName" xml:space="preserve">
+    <value>Panel workspace di kanan</value>
+  </data>
+  <data name="AppearanceWorkspacesPanelPlacementLabel" xml:space="preserve">
+    <value>Penempatan panel workspace</value>
+  </data>
+  <data name="ArtifactCount" xml:space="preserve">
+    <value>{count, plural, other {# artefak}}</value>
+  </data>
+  <data name="BrowserAddBrowserProfileAccessibleName" xml:space="preserve">
+    <value>Tambah profil browser</value>
+  </data>
+  <data name="BrowserAddPersistentBrowserProfileAccessibleName" xml:space="preserve">
+    <value>Tambah profil browser persisten</value>
+  </data>
+  <data name="BrowserAddPersistentButton" xml:space="preserve">
+    <value>Tambah Persisten</value>
+  </data>
+  <data name="BrowserAddPrivateButton" xml:space="preserve">
+    <value>Tambah Privat</value>
+  </data>
+  <data name="BrowserAddPrivateSessionBrowserProfileAccessibleName" xml:space="preserve">
+    <value>Tambah profil browser sesi privat</value>
+  </data>
+  <data name="BrowserAddProfileTooltip" xml:space="preserve">
+    <value>Tambah profil…</value>
+  </data>
+  <data name="BrowserBrowserHTTPAuthenticationHostAccessibleName" xml:space="preserve">
+    <value>Host autentikasi HTTP browser</value>
+  </data>
+  <data name="BrowserBrowserHTTPAuthenticationNetworkRouteAccessibleName" xml:space="preserve">
+    <value>Rute jaringan autentikasi HTTP browser</value>
+  </data>
+  <data name="BrowserBrowserHTTPAuthenticationPasswordAccessibleName" xml:space="preserve">
+    <value>Kata sandi autentikasi HTTP browser</value>
+  </data>
+  <data name="BrowserBrowserHTTPAuthenticationPortAccessibleName" xml:space="preserve">
+    <value>Port autentikasi HTTP browser</value>
+  </data>
+  <data name="BrowserBrowserHTTPAuthenticationProtocolAccessibleName" xml:space="preserve">
+    <value>Protokol autentikasi HTTP browser</value>
+  </data>
+  <data name="BrowserBrowserHTTPAuthenticationRealmAccessibleName" xml:space="preserve">
+    <value>Realm autentikasi HTTP browser</value>
+  </data>
+  <data name="BrowserBrowserHTTPAuthenticationSchemeAccessibleName" xml:space="preserve">
+    <value>Skema autentikasi HTTP browser</value>
+  </data>
+  <data name="BrowserBrowserHTTPAuthenticationUsernameAccessibleName" xml:space="preserve">
+    <value>Nama pengguna autentikasi HTTP browser</value>
+  </data>
+  <data name="BrowserBrowsingDataHeading" xml:space="preserve">
+    <value>Data penjelajahan</value>
+  </data>
+  <data name="BrowserCancelBrowserProfileClearingAccessibleName" xml:space="preserve">
+    <value>Batalkan penghapusan profil browser</value>
+  </data>
+  <data name="BrowserClearCookiesButton" xml:space="preserve">
+    <value>Hapus Cookie</value>
+  </data>
+  <data name="BrowserClearCookiesHTTPAuthenticationDescription" xml:space="preserve">
+    <value>Hapus cookie atau autentikasi HTTP untuk profil yang dipilih secara terpisah. Untuk mereset semua datanya, tutup terlebih dahulu setiap panel browser yang menggunakannya. Unduhan diblokir, dan penghapusan tidak pernah menyentuh file Anda sendiri.</value>
+  </data>
+  <data name="BrowserClearCookiesSelectedBrowserProfileAccessibleName" xml:space="preserve">
+    <value>Hapus cookie untuk profil browser yang dipilih</value>
+  </data>
+  <data name="BrowserClearHTTPAuthenticationButton" xml:space="preserve">
+    <value>Hapus Autentikasi HTTP</value>
+  </data>
+  <data name="BrowserClearHTTPAuthenticationSelectedAccessibleName" xml:space="preserve">
+    <value>Hapus autentikasi HTTP untuk profil browser yang dipilih</value>
+  </data>
+  <data name="BrowserConnectThroughLabel" xml:space="preserve">
+    <value>Terhubung melalui</value>
+  </data>
+  <data name="BrowserDefaultBrowserProfileSharingAccessibleName" xml:space="preserve">
+    <value>Berbagi profil browser default</value>
+  </data>
+  <data name="BrowserDefaultNamedBrowserProfileAccessibleName" xml:space="preserve">
+    <value>Profil browser bernama default</value>
+  </data>
+  <data name="BrowserDefaultNamedProfileLabel" xml:space="preserve">
+    <value>Profil bernama default</value>
+  </data>
+  <data name="BrowserDefaultProfileSharingLabel" xml:space="preserve">
+    <value>Berbagi profil default</value>
+  </data>
+  <data name="BrowserDefaultsHeading" xml:space="preserve">
+    <value>Default</value>
+  </data>
+  <data name="BrowserDeleteMenuItem" xml:space="preserve">
+    <value>Hapus…</value>
+  </data>
+  <data name="BrowserDeleteProfileTooltip" xml:space="preserve">
+    <value>Hapus profil…</value>
+  </data>
+  <data name="BrowserDeleteSelectedBrowserProfileAccessibleName" xml:space="preserve">
+    <value>Hapus profil browser yang dipilih</value>
+  </data>
+  <data name="BrowserDetachButton" xml:space="preserve">
+    <value>Lepaskan</value>
+  </data>
+  <data name="BrowserDetachSelectedBrowserProfileAccessibleName" xml:space="preserve">
+    <value>Lepaskan autentikasi HTTP profil browser yang dipilih</value>
+  </data>
+  <data name="BrowserDiscardAuthenticationDetail" xml:space="preserve">
+    <value>Autentikasi HTTP yang Anda masukkan untuk profil browser ini belum disimpan. Jika dibuang, profil tetap menggunakan autentikasi sebelumnya.</value>
+  </data>
+  <data name="BrowserDiscardAuthenticationHeading" xml:space="preserve">
+    <value>Buang Perubahan Autentikasi HTTP?</value>
+  </data>
+  <data name="BrowserDiscardedWhenPanelClosesTooltip" xml:space="preserve">
+    <value>Dibuang saat panelnya ditutup</value>
+  </data>
+  <data name="BrowserEnableProfileAccessibleName" xml:space="preserve">
+    <value>Aktifkan profil browser {name}</value>
+  </data>
+  <data name="BrowserHTTPAuthenticationHeading" xml:space="preserve">
+    <value>Autentikasi HTTP</value>
+  </data>
+  <data name="BrowserHttpAuthenticationDescription" xml:space="preserve">
+    <value>Menjawab permintaan masuk Basic atau Digest dari satu situs, yang diakses melalui satu rute, untuk profil yang dipilih. Kata sandi tetap tersimpan di {store}.</value>
+  </data>
+  <data name="BrowserKeptBetweenRunsEncryptedTooltip" xml:space="preserve">
+    <value>Disimpan antar-sesi, dienkripsi saat Asura keluar</value>
+  </data>
+  <data name="BrowserLeavePasswordEmptyKeepText" xml:space="preserve">
+    <value>Biarkan kata sandi kosong untuk mempertahankan kata sandi yang tersimpan. Profil bawaan tidak dapat menyimpan autentikasi. Panel browser yang sedang terbuka tetap menggunakan pengaturan profil awalnya hingga ditutup.</value>
+  </data>
+  <data name="BrowserManageBrowserProfilesPersistentDescription" xml:space="preserve">
+    <value>Kelola profil browser. Profil persisten menyimpan cookie, penyimpanan situs, cache, dan riwayat dalam penyimpanan terenkripsi antar-sesi. Permintaan izin dan unduhan diblokir.</value>
+  </data>
+  <data name="BrowserNamedBrowserProfilesAccessibleName" xml:space="preserve">
+    <value>Profil browser bernama</value>
+  </data>
+  <data name="BrowserNamedProfilesHeading" xml:space="preserve">
+    <value>Profil bernama</value>
+  </data>
+  <data name="BrowserNewBrowserProfileNameAccessibleName" xml:space="preserve">
+    <value>Nama profil browser baru</value>
+  </data>
+  <data name="BrowserNewProfileNameWatermark" xml:space="preserve">
+    <value>Nama profil baru</value>
+  </data>
+  <data name="BrowserOperationsWatermark" xml:space="preserve">
+    <value>Operasional</value>
+  </data>
+  <data name="BrowserPersistentProfilesEncryptedWhenDescription" xml:space="preserve">
+    <value>Profil persisten dienkripsi saat Asura keluar dan dipulihkan saat dibuka kembali. Profil privat dibuang saat panelnya ditutup. Pilih profil untuk mengelola autentikasi dan data tersimpannya di bawah.</value>
+  </data>
+  <data name="BrowserPersistentProfilesKeepCookiesDescription" xml:space="preserve">
+    <value>Profil persisten menyimpan cookie, penyimpanan situs, cache, dan riwayat dalam penyimpanan terenkripsi antar-sesi. Permintaan izin dan unduhan diblokir.</value>
+  </data>
+  <data name="BrowserProfileNameLabel" xml:space="preserve">
+    <value>Nama profil</value>
+  </data>
+  <data name="BrowserProtocolLabel" xml:space="preserve">
+    <value>Protokol</value>
+  </data>
+  <data name="BrowserRealmOptionalLabel" xml:space="preserve">
+    <value>Realm (opsional)</value>
+  </data>
+  <data name="BrowserRequiredWhenAttachingLeaveHelpText" xml:space="preserve">
+    <value>Wajib diisi saat melampirkan; biarkan kosong untuk mempertahankan kata sandi tersimpan.</value>
+  </data>
+  <data name="BrowserRequiredWhenAttachingWatermark" xml:space="preserve">
+    <value>Wajib saat melampirkan</value>
+  </data>
+  <data name="BrowserResetAllDataButton" xml:space="preserve">
+    <value>Reset Semua Data</value>
+  </data>
+  <data name="BrowserResetAllDataSelectedAccessibleName" xml:space="preserve">
+    <value>Reset semua data untuk profil browser yang dipilih</value>
+  </data>
+  <data name="BrowserSaveAuthenticationButton" xml:space="preserve">
+    <value>Simpan Autentikasi</value>
+  </data>
+  <data name="BrowserSaveSelectedBrowserProfileAccessibleName" xml:space="preserve">
+    <value>Simpan autentikasi HTTP profil browser yang dipilih</value>
+  </data>
+  <data name="BrowserSavedDataLabel" xml:space="preserve">
+    <value>Data tersimpan</value>
+  </data>
+  <data name="BrowserSchemeLabel" xml:space="preserve">
+    <value>Skema</value>
+  </data>
+  <data name="BrowserUsedNewBrowserPanelsDescription" xml:space="preserve">
+    <value>Digunakan oleh panel browser baru. Jika dinonaktifkan atau tidak ada, panel akan memberi tahu alih-alih menggunakan profil lain.</value>
+  </data>
+  <data name="BrowserWhetherBrowserPanelsUseDescription" xml:space="preserve">
+    <value>Apakah panel browser yang menggunakan profil Default bawaan berbagi satu sesi di semua workspace atau menyimpan satu sesi untuk masing-masing workspace.</value>
+  </data>
+  <data name="ClearedSnapshots" xml:space="preserve">
+    <value>{count, plural, other {# snapshot dihapus.}}</value>
+  </data>
+  <data name="ConflictCountOrNone" xml:space="preserve">
+    <value>{count, plural, =0 {Tidak ada konflik} other {# konflik}}</value>
+  </data>
+  <data name="ConnectionsAddConnectionAccessibleName" xml:space="preserve">
+    <value>Tambah koneksi</value>
+  </data>
+  <data name="ConnectionsAddConnectionReachServerDescription" xml:space="preserve">
+    <value>Tambahkan koneksi untuk menjangkau server, kluster, database, atau file jarak jauh.</value>
+  </data>
+  <data name="ConnectionsAddConnectionTooltip" xml:space="preserve">
+    <value>Tambah koneksi…</value>
+  </data>
+  <data name="ConnectionsCredentialsStayIn" xml:space="preserve">
+    <value>Kredensial untuk koneksi tersimpan tetap berada di {store}.</value>
+  </data>
+  <data name="ConnectionsDeleteConnectionTooltip" xml:space="preserve">
+    <value>Hapus koneksi</value>
+  </data>
+  <data name="ConnectionsDeleteSelectedConnectionAccessibleName" xml:space="preserve">
+    <value>Hapus koneksi yang dipilih</value>
+  </data>
+  <data name="ConnectionsEditConnectionAccessibleName" xml:space="preserve">
+    <value>Edit koneksi {name}</value>
+  </data>
+  <data name="ConnectionsFilterConnectionsWatermark" xml:space="preserve">
+    <value>Filter koneksi</value>
+  </data>
+  <data name="ConnectionsFilterSavedConnectionsAccessibleName" xml:space="preserve">
+    <value>Filter koneksi tersimpan</value>
+  </data>
+  <data name="ConnectionsManageSavedTerminalFileDescription" xml:space="preserve">
+    <value>Kelola koneksi terminal, file, database, dan Kubernetes tersimpan Anda.</value>
+  </data>
+  <data name="ConnectionsMoveWorkspaceMenuItem" xml:space="preserve">
+    <value>Pindahkan ke Workspace</value>
+  </data>
+  <data name="ConnectionsNoMatchesHeading" xml:space="preserve">
+    <value>Tidak ada yang cocok</value>
+  </data>
+  <data name="ConnectionsNoSavedConnectionMatchesFilterDescription" xml:space="preserve">
+    <value>Tidak ada koneksi tersimpan yang cocok dengan filter.</value>
+  </data>
+  <data name="ConnectionsNoSavedConnectionsHeading" xml:space="preserve">
+    <value>Belum ada koneksi tersimpan</value>
+  </data>
+  <data name="ConnectionsSavedConnectionsHeading" xml:space="preserve">
+    <value>Koneksi tersimpan</value>
+  </data>
+  <data name="ConnectionsSharedAllWorkspacesAnyDescription" xml:space="preserve">
+    <value>Dibagikan oleh semua workspace: workspace mana pun dapat membukanya di tab atau panel.</value>
+  </data>
+  <data name="ConnectionsTheseKeepConnectionsOnlyDescription" xml:space="preserve">
+    <value>Workspace ini menyimpan koneksinya sendiri. Buka pengaturan workspace untuk melihatnya.</value>
+  </data>
+  <data name="ConnectionsWorkspacesTheirOwnConnectionsLabel" xml:space="preserve">
+    <value>Workspace dengan koneksinya sendiri</value>
+  </data>
+  <data name="DataCurrentSessionHistoryPrivacyAccessibleName" xml:space="preserve">
+    <value>Privasi riwayat sesi saat ini</value>
+  </data>
+  <data name="DataExportSupportInformationWithoutDescription" xml:space="preserve">
+    <value>Ekspor informasi dukungan tanpa konten terminal, perintah, kredensial, atau nilai environment.</value>
+  </data>
+  <data name="DataGettingStartedLocalPrivacyLabel" xml:space="preserve">
+    <value>Memulai &amp; privasi lokal</value>
+  </data>
+  <data name="DataOpenSessionHistoryPrivacyControlsAccessibleName" xml:space="preserve">
+    <value>Buka kontrol privasi riwayat sesi</value>
+  </data>
+  <data name="DataReviewGettingStartedSetupAccessibleName" xml:space="preserve">
+    <value>Tinjau penyiapan awal</value>
+  </data>
+  <data name="DataReviewSetupButton" xml:space="preserve">
+    <value>Tinjau Penyiapan…</value>
+  </data>
+  <data name="DataReviewSetupImportExportDescription" xml:space="preserve">
+    <value>Tinjau penyiapan, impor atau ekspor pengaturan, dan kelola retensi riwayat sesi.</value>
+  </data>
+  <data name="DataSessionHistoryButton" xml:space="preserve">
+    <value>Riwayat Sesi</value>
+  </data>
+  <data name="DataSetupPrivacyHeading" xml:space="preserve">
+    <value>Penyiapan &amp; privasi</value>
+  </data>
+  <data name="DiagnosticsActionUnavailable" xml:space="preserve">
+    <value>Tindakan itu tidak tersedia di komputer ini.</value>
+  </data>
+  <data name="DiagnosticsBundleActionCanceled" xml:space="preserve">
+    <value>Tindakan bundel dibatalkan.</value>
+  </data>
+  <data name="DiagnosticsBundleCreated" xml:space="preserve">
+    <value>Bundel diagnostik {name} telah dibuat.</value>
+  </data>
+  <data name="DiagnosticsBundleFileType" xml:space="preserve">
+    <value>Bundel diagnostik Asura</value>
+  </data>
+  <data name="DiagnosticsCancelDiagnosticsExportAccessibleName" xml:space="preserve">
+    <value>Batalkan ekspor diagnostik</value>
+  </data>
+  <data name="DiagnosticsChooseDetailMessage" xml:space="preserve">
+    <value>Pilih seberapa banyak detail diagnostik yang memenuhi syarat untuk disertakan. Pemfilteran rahasia selalu diterapkan.</value>
+  </data>
+  <data name="DiagnosticsCollecting" xml:space="preserve">
+    <value>Mengumpulkan diagnostik yang dipilih.</value>
+  </data>
+  <data name="DiagnosticsCompleteSaveDialog" xml:space="preserve">
+    <value>Selesaikan atau tutup dialog penyimpanan sistem untuk melanjutkan.</value>
+  </data>
+  <data name="DiagnosticsCreateBundleButton" xml:space="preserve">
+    <value>Buat Bundel…</value>
+  </data>
+  <data name="DiagnosticsCreateDiagnosticsBundleAccessibleName" xml:space="preserve">
+    <value>Buat bundel diagnostik</value>
+  </data>
+  <data name="DiagnosticsCreateFailed" xml:space="preserve">
+    <value>Asura tidak dapat membuat file diagnostik. Coba lagi.</value>
+  </data>
+  <data name="DiagnosticsCreateFailedNothingShared" xml:space="preserve">
+    <value>Asura tidak dapat membuat file diagnostik. Tidak ada detail diagnostik yang dibagikan. Coba lagi.</value>
+  </data>
+  <data name="DiagnosticsCreateSupportArchiveAfterDescription" xml:space="preserve">
+    <value>Buat arsip dukungan setelah meninjau isinya.</value>
+  </data>
+  <data name="DiagnosticsDestinationUnavailable" xml:space="preserve">
+    <value>Tujuan diagnostik yang dipilih tidak tersedia atau tidak dapat ditulisi.</value>
+  </data>
+  <data name="DiagnosticsDiagnosticDetailLabel" xml:space="preserve">
+    <value>Detail diagnostik</value>
+  </data>
+  <data name="DiagnosticsDiagnosticsBundleHeading" xml:space="preserve">
+    <value>Bundel diagnostik</value>
+  </data>
+  <data name="DiagnosticsDiagnosticsDetailRedactionLevelAccessibleName" xml:space="preserve">
+    <value>Tingkat detail dan redaksi diagnostik</value>
+  </data>
+  <data name="DiagnosticsDiagnosticsExportProgressAccessibleName" xml:space="preserve">
+    <value>Progres ekspor diagnostik</value>
+  </data>
+  <data name="DiagnosticsExportCanceled" xml:space="preserve">
+    <value>Ekspor diagnostik dibatalkan.</value>
+  </data>
+  <data name="DiagnosticsExportDialogTitle" xml:space="preserve">
+    <value>Ekspor Diagnostik</value>
+  </data>
+  <data name="DiagnosticsFullDescription" xml:space="preserve">
+    <value>Menambahkan log aplikasi dan laporan kerusakan yang memenuhi syarat; pemfilteran rahasia wajib tetap berlaku.</value>
+  </data>
+  <data name="DiagnosticsFullOption" xml:space="preserve">
+    <value>Diagnostik lengkap</value>
+  </data>
+  <data name="DiagnosticsInvalidRequest" xml:space="preserve">
+    <value>Sumber diagnostik menghasilkan permintaan ekspor yang tidak valid.</value>
+  </data>
+  <data name="DiagnosticsLastExportedBundleHeading" xml:space="preserve">
+    <value>Bundel terakhir diekspor</value>
+  </data>
+  <data name="DiagnosticsOpenLastDiagnosticsBundleAccessibleName" xml:space="preserve">
+    <value>Buka bundel diagnostik terakhir</value>
+  </data>
+  <data name="DiagnosticsOpenedBundle" xml:space="preserve">
+    <value>Membuka bundel diagnostik terakhir.</value>
+  </data>
+  <data name="DiagnosticsReceiptSummary" xml:space="preserve">
+    <value>{artifacts} · arsip {size}</value>
+  </data>
+  <data name="DiagnosticsRevealLastDiagnosticsBundleAccessibleName" xml:space="preserve">
+    <value>Tampilkan bundel diagnostik terakhir di pengelola file</value>
+  </data>
+  <data name="DiagnosticsRevealedBundle" xml:space="preserve">
+    <value>Menampilkan bundel diagnostik terakhir di pengelola file.</value>
+  </data>
+  <data name="DiagnosticsSafeOnlyMessage" xml:space="preserve">
+    <value>Instalasi ini hanya mendukung ekspor ringkasan aman. Pemfilteran rahasia selalu diterapkan.</value>
+  </data>
+  <data name="DiagnosticsSafeSummaryDescription" xml:space="preserve">
+    <value>Mengekspor status komponen dan ringkasan performa dengan detail diagnostik paling minimal.</value>
+  </data>
+  <data name="DiagnosticsSafeSummaryOption" xml:space="preserve">
+    <value>Ringkasan aman</value>
+  </data>
+  <data name="DiagnosticsSecretsNeverIncludedTitle" xml:space="preserve">
+    <value>Rahasia tidak pernah disertakan</value>
+  </data>
+  <data name="DiagnosticsShowFailed" xml:space="preserve">
+    <value>Asura tidak dapat menampilkan file diagnostik. Temukan di folder yang Anda pilih.</value>
+  </data>
+  <data name="DiagnosticsShowFolderButton" xml:space="preserve">
+    <value>Tampilkan di Folder</value>
+  </data>
+  <data name="DiagnosticsStatusAccessibleName" xml:space="preserve">
+    <value>Status ekspor diagnostik</value>
+  </data>
+  <data name="DiagnosticsStatusCanceled" xml:space="preserve">
+    <value>Dibatalkan</value>
+  </data>
+  <data name="DiagnosticsStatusChoosing" xml:space="preserve">
+    <value>Memilih</value>
+  </data>
+  <data name="DiagnosticsStatusCollecting" xml:space="preserve">
+    <value>Mengumpulkan</value>
+  </data>
+  <data name="DiagnosticsStatusCreated" xml:space="preserve">
+    <value>Dibuat</value>
+  </data>
+  <data name="DiagnosticsStatusError" xml:space="preserve">
+    <value>Kesalahan</value>
+  </data>
+  <data name="DiagnosticsStatusExporting" xml:space="preserve">
+    <value>Mengekspor</value>
+  </data>
+  <data name="DiagnosticsStatusWithMessageAccessibleName" xml:space="preserve">
+    <value>Status ekspor diagnostik: {message}</value>
+  </data>
+  <data name="DiagnosticsTerminalContentsCommandsCredentialsFootnote" xml:space="preserve">
+    <value>Konten terminal, perintah, kredensial, nilai environment, dan rahasia lainnya tidak pernah ditambahkan ke bundel.</value>
+  </data>
+  <data name="DiagnosticsTooLarge" xml:space="preserve">
+    <value>Diagnostik yang dipilih melebihi batas ukuran ekspor aman.</value>
+  </data>
+  <data name="DiagnosticsUnsafeContent" xml:space="preserve">
+    <value>Ekspor dihentikan karena diagnostik tidak lolos peninjauan keamanan wajib.</value>
+  </data>
+  <data name="DiagnosticsWritingBundle" xml:space="preserve">
+    <value>Meninjau dan menulis bundel diagnostik.</value>
+  </data>
+  <data name="ExportSessionHistoryTitle" xml:space="preserve">
+    <value>{count, plural, other {Ekspor Riwayat Sesi (# Sesi)}}</value>
+  </data>
+  <data name="FailedSequenceBehaviorDiscardAndShowHint" xml:space="preserve">
+    <value>Buang dan Tampilkan Petunjuk</value>
+  </data>
+  <data name="FailedSequenceBehaviorPassThrough" xml:space="preserve">
+    <value>Teruskan</value>
+  </data>
+  <data name="FileCount" xml:space="preserve">
+    <value>{count, plural, other {# file}}</value>
+  </data>
+  <data name="FilesAutoLoadPreviewThresholdMegabytesAccessibleName" xml:space="preserve">
+    <value>Ambang muat otomatis pratinjau dalam megabita</value>
+  </data>
+  <data name="FilesAutoLoadPreviewsUpLabel" xml:space="preserve">
+    <value>Muat otomatis pratinjau hingga</value>
+  </data>
+  <data name="FilesChooseHowRemoteFilesDescription" xml:space="preserve">
+    <value>Pilih cara file jarak jauh dipratinjau dan di-cache. Koneksi file ada di halaman Koneksi.</value>
+  </data>
+  <data name="FilesClearCacheButton" xml:space="preserve">
+    <value>Bersihkan Cache</value>
+  </data>
+  <data name="FilesClearPreviewCacheAccessibleName" xml:space="preserve">
+    <value>Bersihkan cache pratinjau</value>
+  </data>
+  <data name="FilesKeepDownloadedPreviewsBetweenRunsLabel" xml:space="preserve">
+    <value>Simpan pratinjau yang diunduh antar sesi berjalan</value>
+  </data>
+  <data name="FilesMBText" xml:space="preserve">
+    <value>MB</value>
+  </data>
+  <data name="FilesMostDiskPreviewCacheDescription" xml:space="preserve">
+    <value>Ruang disk maksimum yang dapat digunakan cache pratinjau. Saat penuh, salinan yang paling jarang dilihat baru-baru ini akan dihapus lebih dulu. Pengaturan ini hanya membatasi ukuran cache dan tidak pernah mencegah pratinjau.</value>
+  </data>
+  <data name="FilesPreviewCacheLabel" xml:space="preserve">
+    <value>Cache pratinjau</value>
+  </data>
+  <data name="FilesPreviewCacheSizeLimitLabel" xml:space="preserve">
+    <value>Batas ukuran cache pratinjau</value>
+  </data>
+  <data name="FilesPreviewCacheSizeLimitMegabytesAccessibleName" xml:space="preserve">
+    <value>Batas ukuran cache pratinjau dalam megabita</value>
+  </data>
+  <data name="FilesRemotePreviewsHeading" xml:space="preserve">
+    <value>Pratinjau jarak jauh</value>
+  </data>
+  <data name="FilesSelectingRemoteFileDownloadsDescription" xml:space="preserve">
+    <value>Memilih file jarak jauh akan mengunduhnya untuk pratinjau. File hingga ukuran ini langsung diambil saat dipilih; file yang lebih besar akan menampilkan tindakan unduh, sehingga menggulir daftar tidak pernah menghabiskan bandwidth tanpa Anda minta. File lokal tidak terpengaruh — tidak ada yang diunduh untuk file tersebut.</value>
+  </data>
+  <data name="FilesWhenOnDownloadedFilesDescription" xml:space="preserve">
+    <value>Saat aktif, file yang diunduh tetap berada di disk sehingga membukanya lagi berlangsung instan, bahkan setelah dimulai ulang. Saat nonaktif, pratinjau hanya disimpan selama Asura berjalan, di memori atau di file terenkripsi, dan dihapus saat Anda menutup aplikasi. Salinan yang tertinggal jika Asura berhenti mendadak tidak dapat dibaca.</value>
+  </data>
+  <data name="FormatSample" xml:space="preserve">
+    <value>{date} · {time} · {number} · {size}</value>
+  </data>
+  <data name="FormatSampleName" xml:space="preserve">
+    <value>Contoh format</value>
+  </data>
+  <data name="IconPickerAllText" xml:space="preserve">
+    <value>Semua</value>
+  </data>
+  <data name="IconPickerFilterIconsWatermark" xml:space="preserve">
+    <value>Filter ikon</value>
+  </data>
+  <data name="IconPickerIconCount" xml:space="preserve">
+    <value>{count, plural, other {# ikon}}</value>
+  </data>
+  <data name="IconPickerNoMatches" xml:space="preserve">
+    <value>Tidak ada ikon yang cocok dengan pencarian tersebut.</value>
+  </data>
+  <data name="IconPickerPickOrNarrow" xml:space="preserve">
+    <value>Pilih satu, atau persempit pencarian.</value>
+  </data>
+  <data name="IconPickerSearchForMore" xml:space="preserve">
+    <value>Cari untuk melihat sisa koleksi ikon.</value>
+  </data>
+  <data name="IconPickerShowEveryIconTooltip" xml:space="preserve">
+    <value>Tampilkan semua ikon</value>
+  </data>
+  <data name="KeybindingConflictsBeforeSave" xml:space="preserve">
+    <value>{count, plural, other {Selesaikan # konflik pintasan sebelum menyimpan. {issues}}}</value>
+  </data>
+  <data name="KeymapIssueExactBinding" xml:space="preserve">
+    <value>“{shortcut}” ditetapkan lebih dari satu kali di {contexts}.</value>
+  </data>
+  <data name="KeymapIssueMenuShortcut" xml:space="preserve">
+    <value>“{shortcut}” adalah pintasan menu untuk {owner}, sehingga menu yang dijalankan, bukan perintah ini.</value>
+  </data>
+  <data name="KeymapIssueOverlappingContexts" xml:space="preserve">
+    <value>“{shortcut}” bersifat ambigu dalam konteks yang dapat aktif secara bersamaan.</value>
+  </data>
+  <data name="KeymapIssuePrefixCollision" xml:space="preserve">
+    <value>“{first}” dan “{second}” tidak dapat diselesaikan bersama selama konteksnya tumpang tindih.</value>
+  </data>
+  <data name="KeymapIssueShadowedBinding" xml:space="preserve">
+    <value>“{shortcut}” pada konteks berprioritas lebih rendah akan tertutup setiap kali kedua konteks aktif.</value>
+  </data>
+  <data name="KeymapIssueSystemShortcut" xml:space="preserve">
+    <value>“{shortcut}” dicadangkan oleh macOS untuk {owner}, sehingga pintasan ini tidak pernah sampai ke Asura.</value>
+  </data>
+  <data name="KeymapIssueTerminalSequence" xml:space="preserve">
+    <value>Pintasan terminal “{shortcut}” harus berisi tepat satu ketukan tombol. Urutan multi-ketukan tersedia di peta tombol aplikasi.</value>
+  </data>
+  <data name="KeymapIssueUnknownCommand" xml:space="preserve">
+    <value>Asura versi ini tidak memiliki perintah “{command}”. Pintasannya tetap disimpan untuk versi mendatang.</value>
+  </data>
+  <data name="KeymapIssueUnsupportedTerminalKey" xml:space="preserve">
+    <value>Tombol terminal “{key}” tidak didukung oleh semua perender desktop.</value>
+  </data>
+  <data name="LanguageLabel" xml:space="preserve">
+    <value>Bahasa</value>
+  </data>
+  <data name="LanguageRegionDescription" xml:space="preserve">
+    <value>Bahasa yang digunakan teks Asura, serta wilayah yang diikuti untuk format tanggal, waktu, dan angka.</value>
+  </data>
+  <data name="LanguageRegionHeading" xml:space="preserve">
+    <value>Bahasa &amp; wilayah</value>
+  </data>
+  <data name="NavAILabel" xml:space="preserve">
+    <value>AI</value>
+  </data>
+  <data name="NavAboutLabel" xml:space="preserve">
+    <value>Tentang</value>
+  </data>
+  <data name="NavAppearanceLabel" xml:space="preserve">
+    <value>Tampilan</value>
+  </data>
+  <data name="NavBackToAccessibleName" xml:space="preserve">
+    <value>Kembali ke {page}</value>
+  </data>
+  <data name="NavBackToTooltip" xml:space="preserve">
+    <value>Kembali ke {page} (⌘[)</value>
+  </data>
+  <data name="NavBackTooltip" xml:space="preserve">
+    <value>Kembali (⌘[)</value>
+  </data>
+  <data name="NavBrowserLabel" xml:space="preserve">
+    <value>Peramban</value>
+  </data>
+  <data name="NavConnectionsLabel" xml:space="preserve">
+    <value>Koneksi</value>
+  </data>
+  <data name="NavDataDiagnosticsLabel" xml:space="preserve">
+    <value>Data &amp; Diagnostik</value>
+  </data>
+  <data name="NavFilesTransfersLabel" xml:space="preserve">
+    <value>File &amp; Transfer</value>
+  </data>
+  <data name="NavForwardAccessibleName" xml:space="preserve">
+    <value>Maju</value>
+  </data>
+  <data name="NavForwardToTooltip" xml:space="preserve">
+    <value>Maju ke {page} (⌘])</value>
+  </data>
+  <data name="NavForwardTooltip" xml:space="preserve">
+    <value>Maju (⌘])</value>
+  </data>
+  <data name="NavGeneralText" xml:space="preserve">
+    <value>Umum</value>
+  </data>
+  <data name="NavKeyboardShortcutsLabel" xml:space="preserve">
+    <value>Pintasan Papan Ketik</value>
+  </data>
+  <data name="NavNetworkingLabel" xml:space="preserve">
+    <value>Jaringan</value>
+  </data>
+  <data name="NavNoResultsOnPageText" xml:space="preserve">
+    <value>Tidak Ada Hasil di Halaman Ini</value>
+  </data>
+  <data name="NavNoResultsText" xml:space="preserve">
+    <value>Tidak Ada Hasil</value>
+  </data>
+  <data name="NavNotificationsLabel" xml:space="preserve">
+    <value>Notifikasi</value>
+  </data>
+  <data name="NavPanelsText" xml:space="preserve">
+    <value>Panel</value>
+  </data>
+  <data name="NavQuickTerminalLabel" xml:space="preserve">
+    <value>Terminal Cepat</value>
+  </data>
+  <data name="NavSearchSettingsAccessibleName" xml:space="preserve">
+    <value>Cari pengaturan</value>
+  </data>
+  <data name="NavSecuritySecretsLabel" xml:space="preserve">
+    <value>Keamanan &amp; Rahasia</value>
+  </data>
+  <data name="NavSettingsPagesAccessibleName" xml:space="preserve">
+    <value>Halaman pengaturan</value>
+  </data>
+  <data name="NavSharedAllWorkspacesText" xml:space="preserve">
+    <value>Dipakai Bersama Semua Ruang Kerja</value>
+  </data>
+  <data name="NavTerminalLabel" xml:space="preserve">
+    <value>Terminal</value>
+  </data>
+  <data name="NavWorkspacesScreensLabel" xml:space="preserve">
+    <value>Ruang Kerja &amp; Layar</value>
+  </data>
+  <data name="NetworkConnectionMovedToWorkspace" xml:space="preserve">
+    <value>“{connection}” kini menjadi milik ruang kerja “{workspace}”.</value>
+  </data>
+  <data name="NetworkConnectionNowShared" xml:space="preserve">
+    <value>“{connection}” kini dipakai bersama oleh semua ruang kerja.</value>
+  </data>
+  <data name="NetworkCredentialReady" xml:space="preserve">
+    <value>{credential} siap digunakan. Simpan rute untuk menyimpannya di {store}.</value>
+  </data>
+  <data name="NotificationsAgentCompletedBody" xml:space="preserve">
+    <value>Agen telah menyelesaikan pekerjaannya.</value>
+  </data>
+  <data name="NotificationsAgentFailedBody" xml:space="preserve">
+    <value>Eksekusi agen gagal.</value>
+  </data>
+  <data name="NotificationsAgentRunFinishesFailsDescription" xml:space="preserve">
+    <value>Eksekusi agen yang selesai atau gagal saat panelnya tidak terlihat.</value>
+  </data>
+  <data name="NotificationsAgentRunNotificationsAccessibleName" xml:space="preserve">
+    <value>Notifikasi eksekusi agen</value>
+  </data>
+  <data name="NotificationsAgentRunsLabel" xml:space="preserve">
+    <value>Eksekusi agen</value>
+  </data>
+  <data name="NotificationsAllowed" xml:space="preserve">
+    <value>Diizinkan</value>
+  </data>
+  <data name="NotificationsAsuraPostsSystemsNotificationDescription" xml:space="preserve">
+    <value>Asura mengirim notifikasi ke pusat notifikasi sistem saat Anda bekerja di aplikasi lain. Saat Asura berada di depan, aplikasi menampilkan tanda perhatian pada panel, tab, dan ruang kerja alih-alih spanduk.</value>
+  </data>
+  <data name="NotificationsAuthorizedDetail" xml:space="preserve">
+    <value>Sistem menampilkan notifikasi Asura. Tampilannya diatur di Pengaturan Sistem.</value>
+  </data>
+  <data name="NotificationsBackgroundWorkBody" xml:space="preserve">
+    <value>Pekerjaan di “{workspace}” selesai.</value>
+  </data>
+  <data name="NotificationsBackgroundWorkTitle" xml:space="preserve">
+    <value>Pekerjaan Latar Belakang Selesai</value>
+  </data>
+  <data name="NotificationsBellBody" xml:space="preserve">
+    <value>Terminal membunyikan belnya.</value>
+  </data>
+  <data name="NotificationsChooseWhatAsuraPostsDescription" xml:space="preserve">
+    <value>Pilih notifikasi yang dikirim Asura ke pusat notifikasi sistem saat Anda bekerja di aplikasi lain. Saat Asura berada di depan, aplikasi menampilkan tanda perhatian pada panel, tab, dan ruang kerja alih-alih spanduk.</value>
+  </data>
+  <data name="NotificationsDefaultBody" xml:space="preserve">
+    <value>Notifikasi baru</value>
+  </data>
+  <data name="NotificationsDeniedDetail" xml:space="preserve">
+    <value>Notifikasi untuk Asura dinonaktifkan di Pengaturan Sistem, sehingga tidak satu pun sumber di bawah yang dapat mengirim notifikasi. Tanda perhatian di dalam Asura tetap muncul.</value>
+  </data>
+  <data name="NotificationsEachSourcePostsOnDescription" xml:space="preserve">
+    <value>Setiap sumber mengirim notifikasi secara terpisah. Menonaktifkan salah satunya akan menghentikan spanduknya; tanda perhatiannya di dalam Asura tetap muncul.</value>
+  </data>
+  <data name="NotificationsFileTransferFinishesFailsDescription" xml:space="preserve">
+    <value>Transfer file yang selesai atau gagal.</value>
+  </data>
+  <data name="NotificationsFileTransferNotificationsAccessibleName" xml:space="preserve">
+    <value>Notifikasi transfer file</value>
+  </data>
+  <data name="NotificationsFileTransfersLabel" xml:space="preserve">
+    <value>Transfer file</value>
+  </data>
+  <data name="NotificationsNotDeterminedDetail" xml:space="preserve">
+    <value>Sistem akan meminta izin saat pertama kali Asura perlu memberi tahu Anda sesuatu.</value>
+  </data>
+  <data name="NotificationsNotYetAsked" xml:space="preserve">
+    <value>Belum diminta</value>
+  </data>
+  <data name="NotificationsNotificationsAsuraLabel" xml:space="preserve">
+    <value>Notifikasi untuk Asura</value>
+  </data>
+  <data name="NotificationsNotificationsProgramsSendTerminalDescription" xml:space="preserve">
+    <value>Notifikasi yang dikirim program dari terminal, bel saat profil terminal mengirimkannya ke sistem, dan pekerjaan yang selesai di ruang kerja latar belakang.</value>
+  </data>
+  <data name="NotificationsOpenNotificationSettingsAsuraAccessibleName" xml:space="preserve">
+    <value>Buka pengaturan notifikasi untuk Asura di Pengaturan Sistem</value>
+  </data>
+  <data name="NotificationsSourcesHeading" xml:space="preserve">
+    <value>Sumber</value>
+  </data>
+  <data name="NotificationsSystemPermissionHeading" xml:space="preserve">
+    <value>Izin sistem</value>
+  </data>
+  <data name="NotificationsTerminalNotificationsAccessibleName" xml:space="preserve">
+    <value>Notifikasi terminal</value>
+  </data>
+  <data name="NotificationsTransferCompletedBody" xml:space="preserve">
+    <value>Transfer file selesai.</value>
+  </data>
+  <data name="NotificationsTransferFailedBody" xml:space="preserve">
+    <value>Transfer file gagal.</value>
+  </data>
+  <data name="NotificationsTurnedOff" xml:space="preserve">
+    <value>Dimatikan</value>
+  </data>
+  <data name="NotificationsUnavailableDetail" xml:space="preserve">
+    <value>Sistem ini tidak memiliki pusat notifikasi yang dapat menerima kiriman dari Asura. Tanda perhatian di dalam Asura tetap muncul.</value>
+  </data>
+  <data name="NotificationsUnknownDetail" xml:space="preserve">
+    <value>Sistem tidak menyatakan apakah Asura boleh mengirim notifikasi.</value>
+  </data>
+  <data name="OnboardingCheckFailed" xml:space="preserve">
+    <value>Kami tidak dapat memeriksa penyiapan Anda. Tidak ada yang diubah.</value>
+  </data>
+  <data name="OnboardingCheckingSetup" xml:space="preserve">
+    <value>Memeriksa penyiapan Anda…</value>
+  </data>
+  <data name="OnboardingCheckingShell" xml:space="preserve">
+    <value>Memeriksa ketersediaan shell default Anda.</value>
+  </data>
+  <data name="OnboardingCheckingState" xml:space="preserve">
+    <value>Memeriksa</value>
+  </data>
+  <data name="OnboardingCheckingVault" xml:space="preserve">
+    <value>Memeriksa ketersediaan penyimpanan kata sandi yang aman.</value>
+  </data>
+  <data name="OnboardingLoadFailed" xml:space="preserve">
+    <value>Kami tidak dapat memuat status penyiapan Anda. Coba lagi.</value>
+  </data>
+  <data name="OnboardingNeedsAttention" xml:space="preserve">
+    <value>Ada bagian di bawah yang memerlukan perhatian, tetapi Anda tetap dapat menggunakan peluncur.</value>
+  </data>
+  <data name="OnboardingNoLocalTerminal" xml:space="preserve">
+    <value>Belum ada terminal lokal yang disiapkan. Tambahkan di Koneksi.</value>
+  </data>
+  <data name="OnboardingNothingAccessed" xml:space="preserve">
+    <value>Tidak ada terminal yang dibuka dan tidak ada kata sandi yang diakses selama pemeriksaan ini.</value>
+  </data>
+  <data name="OnboardingReviewIntroduction" xml:space="preserve">
+    <value>Pastikan terminal dan penyimpanan kata sandi aman Anda siap digunakan.</value>
+  </data>
+  <data name="OnboardingReviewTitle" xml:space="preserve">
+    <value>Periksa Penyiapan Anda</value>
+  </data>
+  <data name="OnboardingSaveStepFailed" xml:space="preserve">
+    <value>Kami tidak dapat menyimpan langkah ini. Coba lagi.</value>
+  </data>
+  <data name="OnboardingSaveStepFailedNothingChanged" xml:space="preserve">
+    <value>Kami tidak dapat menyimpan langkah ini. Tidak ada hal lain yang diubah.</value>
+  </data>
+  <data name="OnboardingSaving" xml:space="preserve">
+    <value>Menyimpan…</value>
+  </data>
+  <data name="OnboardingSetupReady" xml:space="preserve">
+    <value>Penyiapan Anda sudah siap.</value>
+  </data>
+  <data name="OnboardingShellAvailable" xml:space="preserve">
+    <value>Shell default Anda tersedia.</value>
+  </data>
+  <data name="OnboardingShellFailed" xml:space="preserve">
+    <value>{error} Buka Koneksi untuk memperbaikinya.</value>
+  </data>
+  <data name="OnboardingStillLoading" xml:space="preserve">
+    <value>Status penyiapan Anda masih dimuat. Coba lagi sebentar lagi.</value>
+  </data>
+  <data name="OnboardingVaultMemoryOnly" xml:space="preserve">
+    <value>Hanya memori</value>
+  </data>
+  <data name="OnboardingVaultMemoryOnlyDetail" xml:space="preserve">
+    <value>Kata sandi hanya akan disimpan hingga Asura ditutup.</value>
+  </data>
+  <data name="OnboardingVaultPassphrase" xml:space="preserve">
+    <value>Frasa sandi Anda melindungi kata sandi yang disimpan di ruang kerja ini.</value>
+  </data>
+  <data name="OnboardingVaultSystem" xml:space="preserve">
+    <value>Kata sandi dapat disimpan dengan aman oleh sistem operasi Anda.</value>
+  </data>
+  <data name="OnboardingVaultUnavailableDetail" xml:space="preserve">
+    <value>Asura tidak dapat menyimpan kata sandi dengan aman. Terminal yang tidak memerlukan kata sandi tersimpan tetap dapat berfungsi.</value>
+  </data>
+  <data name="OnboardingWelcomeIntroduction" xml:space="preserve">
+    <value>Asura telah memeriksa dasar-dasar yang Anda perlukan untuk memulai.</value>
+  </data>
+  <data name="OnboardingWelcomeTitle" xml:space="preserve">
+    <value>Selamat Datang di Asura</value>
+  </data>
+  <data name="OwnedNowShared" xml:space="preserve">
+    <value>{connections, plural, =0 {{routes, plural, other {# rute miliknya kini dipakai bersama oleh semua ruang kerja.}}} other {{routes, plural, =0 {{connectionTotal, number} koneksi miliknya kini dipakai bersama oleh semua ruang kerja.} other {{connectionTotal, number} koneksi dan # rute miliknya kini dipakai bersama oleh semua ruang kerja.}}}}</value>
+  </data>
+  <data name="PlatformProfileAsura" xml:space="preserve">
+    <value>Asura</value>
+  </data>
+  <data name="PlatformProfileAutomatic" xml:space="preserve">
+    <value>Otomatis</value>
+  </data>
+  <data name="PlatformProfileCustom" xml:space="preserve">
+    <value>Kustom</value>
+  </data>
+  <data name="PlatformProfileGnome" xml:space="preserve">
+    <value>GNOME</value>
+  </data>
+  <data name="PlatformProfileKde" xml:space="preserve">
+    <value>KDE</value>
+  </data>
+  <data name="PlatformProfileMacOsClassic" xml:space="preserve">
+    <value>macOS Classic</value>
+  </data>
+  <data name="PlatformProfileMacOsLiquidGlass" xml:space="preserve">
+    <value>macOS Liquid Glass</value>
+  </data>
+  <data name="PlatformProfileWindows11" xml:space="preserve">
+    <value>Windows 11</value>
+  </data>
+  <data name="PseudoLanguageName" xml:space="preserve">
+    <value>Bahasa Inggris Pseudolokalisasi</value>
+  </data>
+  <data name="RecordStrokesSubtitle" xml:space="preserve">
+    <value>{maximum, plural, other {Rekam hingga # ketukan. Konflik diperiksa sebelum profil dapat disimpan.}}</value>
+  </data>
+  <data name="RecorderAddNonModifierKey" xml:space="preserve">
+    <value>Tambahkan tombol non-pengubah untuk melengkapi ketukan.</value>
+  </data>
+  <data name="RecorderClickHereThenPressShortcutText" xml:space="preserve">
+    <value>Klik di sini, lalu tekan pintasan</value>
+  </data>
+  <data name="RecorderConflictsCheckedBeforeProfileSubtitle" xml:space="preserve">
+    <value>Konflik diperiksa sebelum profil dapat disimpan.</value>
+  </data>
+  <data name="RecorderMenuShortcut" xml:space="preserve">
+    <value>{shortcut} adalah pintasan menu untuk {owner}.</value>
+  </data>
+  <data name="RecorderNoKeysRecordedText" xml:space="preserve">
+    <value>Belum ada tombol yang direkam</value>
+  </data>
+  <data name="RecorderPressKeys" xml:space="preserve">
+    <value>Tekan tombol untuk pintasan. Escape untuk membatalkan.</value>
+  </data>
+  <data name="RecorderPressToAddStroke" xml:space="preserve">
+    <value>Tekan kombinasi tombol lain untuk menambahkan ketukan, atau pilih Gunakan Pintasan.</value>
+  </data>
+  <data name="RecorderPressToReplace" xml:space="preserve">
+    <value>Tekan pintasan baru untuk menggantikan yang ini, atau pilih Gunakan Pintasan.</value>
+  </data>
+  <data name="RecorderRecordShortcutTitle" xml:space="preserve">
+    <value>Rekam Pintasan</value>
+  </data>
+  <data name="RecorderRemoveLastButton" xml:space="preserve">
+    <value>Hapus Terakhir</value>
+  </data>
+  <data name="RecorderReservedBySystem" xml:space="preserve">
+    <value>{shortcut} dicadangkan oleh macOS untuk {owner}. Asura tidak pernah menerimanya.</value>
+  </data>
+  <data name="RecorderShortcutCaptureAreaAccessibleName" xml:space="preserve">
+    <value>Area tangkapan pintasan</value>
+  </data>
+  <data name="RecorderShortcutReady" xml:space="preserve">
+    <value>Pintasan siap digunakan.</value>
+  </data>
+  <data name="RecorderTabMovesControlsEscapeCancelsText" xml:space="preserve">
+    <value>Tab memindahkan fokus ke kontrol; Escape membatalkan.</value>
+  </data>
+  <data name="RecorderTooManyStrokes" xml:space="preserve">
+    <value>Pintasan tidak boleh memiliki lebih dari {maximum, number} ketukan.</value>
+  </data>
+  <data name="RecorderUseShortcutButton" xml:space="preserve">
+    <value>Gunakan Pintasan</value>
+  </data>
+  <data name="RegionLabel" xml:space="preserve">
+    <value>Wilayah</value>
+  </data>
+  <data name="RemoveExtraStrokes" xml:space="preserve">
+    <value>{extra, plural, other {Pintasan yang diimpor ini memiliki terlalu banyak ketukan. Hapus # ketukan untuk memperbaikinya.}}</value>
+  </data>
+  <data name="RestartNote" xml:space="preserve">
+    <value>Perubahan bahasa dan wilayah berlaku setelah Asura dimulai ulang.</value>
+  </data>
+  <data name="SecretKindApiKey" xml:space="preserve">
+    <value>Kunci API</value>
+  </data>
+  <data name="SecretKindCertificate" xml:space="preserve">
+    <value>Sertifikat</value>
+  </data>
+  <data name="SecretKindOther" xml:space="preserve">
+    <value>Lainnya</value>
+  </data>
+  <data name="SecretKindPassphrase" xml:space="preserve">
+    <value>Frasa Sandi</value>
+  </data>
+  <data name="SecretKindPassword" xml:space="preserve">
+    <value>Kata Sandi</value>
+  </data>
+  <data name="SecretKindPrivateKey" xml:space="preserve">
+    <value>Kunci Privat</value>
+  </data>
+  <data name="SecretKindToken" xml:space="preserve">
+    <value>Token</value>
+  </data>
+  <data name="SecretVaultAccessDenied" xml:space="preserve">
+    <value>{store} menolak akses ke kredensial.</value>
+  </data>
+  <data name="SecretVaultAlreadyExists" xml:space="preserve">
+    <value>Kredensial tersebut sudah ada di {store}. Pilih kredensial itu daripada menambahkannya lagi.</value>
+  </data>
+  <data name="SecretVaultAuditFailed" xml:space="preserve">
+    <value>Perubahan kredensial berhasil, tetapi Asura tidak dapat mencatatnya di log audit. Periksa kredensial di Pengaturan › Keamanan &amp; Rahasia sebelum mencoba lagi.</value>
+  </data>
+  <data name="SecretVaultAuthenticationRequired" xml:space="preserve">
+    <value>Buka kunci {store} untuk melanjutkan.</value>
+  </data>
+  <data name="SecretVaultCancelled" xml:space="preserve">
+    <value>Permintaan kredensial dibatalkan.</value>
+  </data>
+  <data name="SecretVaultCorruptEntry" xml:space="preserve">
+    <value>Kredensial yang tersimpan di {store} rusak. Hapus dan simpan lagi.</value>
+  </data>
+  <data name="SecretVaultInvalidRequest" xml:space="preserve">
+    <value>Sebagian detail kredensial tidak lengkap. Periksa kembali, lalu coba lagi.</value>
+  </data>
+  <data name="SecretVaultNotFound" xml:space="preserve">
+    <value>Kredensial tersebut tidak lagi ada di {store}. Simpan lagi.</value>
+  </data>
+  <data name="SecretVaultPlatformFailure" xml:space="preserve">
+    <value>{store} tidak dapat menyelesaikan permintaan. Coba lagi.</value>
+  </data>
+  <data name="SecretVaultUnavailable" xml:space="preserve">
+    <value>{store} tidak tersedia. Pastikan sudah disiapkan dan tidak terkunci, lalu coba lagi.</value>
+  </data>
+  <data name="SecurityApplicationSecurityHeading" xml:space="preserve">
+    <value>Keamanan aplikasi</value>
+  </data>
+  <data name="SecurityBackupKeyMissing" xml:space="preserve">
+    <value>Cadangan migrasi terenkripsi sudah ada, tetapi kunci pemulihannya hilang dari {store}. Pulihkan kunci tersebut sebelum mengaktifkan enkripsi aplikasi.</value>
+  </data>
+  <data name="SecurityBackupKeyNotKept" xml:space="preserve">
+    <value>Cadangan migrasi terenkripsi masih bergantung pada kunci konfigurasi aktif, dan {store} tidak menyimpannya. Pastikan tidak terkunci, lalu coba lagi.</value>
+  </data>
+  <data name="SecurityCancelExportButton" xml:space="preserve">
+    <value>Batalkan Ekspor</value>
+  </data>
+  <data name="SecurityCancelSessionHistoryExportAccessibleName" xml:space="preserve">
+    <value>Batalkan ekspor riwayat sesi</value>
+  </data>
+  <data name="SecurityChooseConnectionError" xml:space="preserve">
+    <value>Pilih koneksi untuk kredensial ini.</value>
+  </data>
+  <data name="SecurityChooseConnectionWatermark" xml:space="preserve">
+    <value>Pilih koneksi</value>
+  </data>
+  <data name="SecurityChooseFileProviderError" xml:space="preserve">
+    <value>Pilih penyedia file untuk kredensial ini.</value>
+  </data>
+  <data name="SecurityChooseFileProviderWatermark" xml:space="preserve">
+    <value>Pilih penyedia file</value>
+  </data>
+  <data name="SecurityChooseKindError" xml:space="preserve">
+    <value>Pilih jenis kredensial ini.</value>
+  </data>
+  <data name="SecurityChoosePINLabel" xml:space="preserve">
+    <value>Pilih PIN</value>
+  </data>
+  <data name="SecurityClearHistoryButton" xml:space="preserve">
+    <value>Hapus Riwayat…</value>
+  </data>
+  <data name="SecurityClearSessionHistoryAccessibleName" xml:space="preserve">
+    <value>Hapus riwayat sesi</value>
+  </data>
+  <data name="SecurityConfigKeyUnavailable" xml:space="preserve">
+    <value>Kunci basis data konfigurasi tidak tersedia.</value>
+  </data>
+  <data name="SecurityConfirmLockAppNowDescription" xml:space="preserve">
+    <value>Konfirmasikan untuk mengunci aplikasi sekarang atau mematikan perlindungan.</value>
+  </data>
+  <data name="SecurityConnectionsRoutesProvidersEveryDescription" xml:space="preserve">
+    <value>Untuk koneksi, rute, dan penyedia yang dipakai bersama oleh setiap ruang kerja.</value>
+  </data>
+  <data name="SecurityCredentialIDAccessibleName" xml:space="preserve">
+    <value>ID Kredensial</value>
+  </data>
+  <data name="SecurityCredentialLastUsed" xml:space="preserve">
+    <value>Terakhir digunakan: {time}</value>
+  </data>
+  <data name="SecurityCredentialsWorkspacesOwnConnectionsDescription" xml:space="preserve">
+    <value>Kredensial untuk koneksi dan rute milik ruang kerja sendiri tercantum di pengaturannya.</value>
+  </data>
+  <data name="SecurityCurrentPINLabel" xml:space="preserve">
+    <value>PIN saat ini</value>
+  </data>
+  <data name="SecurityCurrentStartupPINAccessibleName" xml:space="preserve">
+    <value>PIN startup saat ini</value>
+  </data>
+  <data name="SecurityDecryptFailed" xml:space="preserve">
+    <value>Asura tidak dapat mendekripsi basis data pengaturannya. Tidak ada yang diubah. Coba lagi.</value>
+  </data>
+  <data name="SecurityDecryptFailedKeptKeys" xml:space="preserve">
+    <value>Asura tidak dapat mendekripsi basis data pengaturannya, sehingga kunci yang ada tetap disimpan. Mulai ulang Asura agar dapat memeriksa kunci mana yang digunakan basis data.</value>
+  </data>
+  <data name="SecurityDeleteCredentialTooltip" xml:space="preserve">
+    <value>Hapus kredensial…</value>
+  </data>
+  <data name="SecurityDeleteSelectedCredentialAccessibleName" xml:space="preserve">
+    <value>Hapus kredensial yang dipilih</value>
+  </data>
+  <data name="SecurityEditCredentialAccessibleName" xml:space="preserve">
+    <value>Edit kredensial {label}</value>
+  </data>
+  <data name="SecurityEnableAppEncryptionLabel" xml:space="preserve">
+    <value>Aktifkan enkripsi aplikasi</value>
+  </data>
+  <data name="SecurityEncryptFailed" xml:space="preserve">
+    <value>Asura tidak dapat mengenkripsi basis data pengaturannya. Tidak ada yang diubah. Coba lagi.</value>
+  </data>
+  <data name="SecurityEncryptFailedKeptKeys" xml:space="preserve">
+    <value>Asura tidak dapat mengenkripsi basis data pengaturannya, sehingga kunci yang ada tetap disimpan. Mulai ulang Asura agar dapat memeriksa kunci mana yang digunakan basis data.</value>
+  </data>
+  <data name="SecurityEncryptionNeedsStore" xml:space="preserve">
+    <value>Enkripsi aplikasi memerlukan {store}, yang saat ini tidak tersedia. {reason}</value>
+  </data>
+  <data name="SecurityEncryptionRequiredForVault" xml:space="preserve">
+    <value>Enkripsi aplikasi diperlukan untuk brankas lokal.</value>
+  </data>
+  <data name="SecurityEncryptionUnverified" xml:space="preserve">
+    <value>Asura tidak dapat memverifikasi perubahan enkripsi sebelumnya. Mulai ulang Asura untuk menyelaraskan basis data dan kunci yang tersimpan dengan aman.</value>
+  </data>
+  <data name="SecurityEncryptsConfigurationDatabasePreviewDescription" xml:space="preserve">
+    <value>Mengenkripsi basis data konfigurasi, cache pratinjau, dan sesi peramban yang tersimpan. Menonaktifkan enkripsi akan menghapus sesi peramban yang tersimpan.</value>
+  </data>
+  <data name="SecurityEnterTwiceTurnStartupDescription" xml:space="preserve">
+    <value>Masukkan dua kali untuk mengaktifkan perlindungan startup.</value>
+  </data>
+  <data name="SecurityExportAllButton" xml:space="preserve">
+    <value>Ekspor Semua…</value>
+  </data>
+  <data name="SecurityExportAllSessionHistoryAccessibleName" xml:space="preserve">
+    <value>Ekspor semua riwayat sesi</value>
+  </data>
+  <data name="SecurityFileProviderLabel" xml:space="preserve">
+    <value>Penyedia file</value>
+  </data>
+  <data name="SecurityHistoryExportStatusAccessibleName" xml:space="preserve">
+    <value>Status ekspor riwayat</value>
+  </data>
+  <data name="SecurityHistoryRetentionStatusAccessibleName" xml:space="preserve">
+    <value>Status penyimpanan riwayat</value>
+  </data>
+  <data name="SecurityHistorySettingsBecomeAvailableDescription" xml:space="preserve">
+    <value>Pengaturan riwayat tersedia setelah pengaturan yang tersimpan dimuat.</value>
+  </data>
+  <data name="SecurityHowLongAppMayDescription" xml:space="preserve">
+    <value>Berapa lama aplikasi boleh diam sebelum mengunci dirinya sendiri. Input tombol atau penunjuk apa pun dihitung sebagai aktivitas.</value>
+  </data>
+  <data name="SecurityHowLongLauncherKeepsDescription" xml:space="preserve">
+    <value>Berapa lama peluncur menyimpan catatan tentang hal yang telah dibuka.</value>
+  </data>
+  <data name="SecurityKeepSessionHistoryLabel" xml:space="preserve">
+    <value>Simpan riwayat sesi</value>
+  </data>
+  <data name="SecurityKeysNotAccepted" xml:space="preserve">
+    <value>{store} tidak menerima kunci enkripsi. Pastikan tidak terkunci, lalu coba lagi.</value>
+  </data>
+  <data name="SecurityKeysNotSaved" xml:space="preserve">
+    <value>Asura tidak dapat menyimpan kunci enkripsi. Pastikan folder profil dapat ditulis, lalu coba lagi.</value>
+  </data>
+  <data name="SecurityKeysNotTakenBack" xml:space="preserve">
+    <value>{store} tidak menerima kembali kunci enkripsi, sehingga perlindungan PIN tetap aktif.</value>
+  </data>
+  <data name="SecurityKeysProtectedCopiesRemain" xml:space="preserve">
+    <value>Kunci enkripsi telah dilindungi, tetapi {store} tidak dapat menghapus semua salinan yang tidak terlindungi. Perlindungan PIN belum selesai. Coba lagi saat {store} tersedia.</value>
+  </data>
+  <data name="SecurityLoadingSessionHistoryHeading" xml:space="preserve">
+    <value>Memuat riwayat sesi…</value>
+  </data>
+  <data name="SecurityLocalVaultLabel" xml:space="preserve">
+    <value>Brankas lokal</value>
+  </data>
+  <data name="SecurityLockAsuraNowAccessibleName" xml:space="preserve">
+    <value>Kunci Asura sekarang</value>
+  </data>
+  <data name="SecurityLockLocalVaultAccessibleName" xml:space="preserve">
+    <value>Kunci brankas lokal</value>
+  </data>
+  <data name="SecurityLockNowButton" xml:space="preserve">
+    <value>Kunci Sekarang</value>
+  </data>
+  <data name="SecurityLockTimeoutLabel" xml:space="preserve">
+    <value>Batas waktu penguncian</value>
+  </data>
+  <data name="SecurityLocksAsuraOnStartupDescription" xml:space="preserve">
+    <value>Mengunci Asura saat mulai dan setelah batas waktu diam yang dipilih.</value>
+  </data>
+  <data name="SecurityManageAppEncryptionSavedCredentialsDescription" xml:space="preserve">
+    <value>Kelola enkripsi aplikasi dan kredensial yang tersimpan.</value>
+  </data>
+  <data name="SecurityNeverDisplayedAgainWatermark" xml:space="preserve">
+    <value>Tidak akan ditampilkan lagi</value>
+  </data>
+  <data name="SecurityNewConnectionCredentialHeading" xml:space="preserve">
+    <value>Kredensial koneksi baru</value>
+  </data>
+  <data name="SecurityNewFileProviderCredentialHeading" xml:space="preserve">
+    <value>Kredensial penyedia file baru</value>
+  </data>
+  <data name="SecurityNewStartupPINAccessibleName" xml:space="preserve">
+    <value>PIN startup baru</value>
+  </data>
+  <data name="SecurityNoStoredCredentialsHeading" xml:space="preserve">
+    <value>Tidak ada kredensial tersimpan</value>
+  </data>
+  <data name="SecurityOffUnlessTurnOnDescription" xml:space="preserve">
+    <value>Nonaktif kecuali Anda mengaktifkannya. Saat aktif, peluncur mengingat apa yang Anda buka: hanya nama dan lokasi, tidak pernah perintah, output, nilai lingkungan, atau kredensial.</value>
+  </data>
+  <data name="SecurityPassphraseRefused" xml:space="preserve">
+    <value>Frasa sandi tidak dapat membuka kunci brankas ini.</value>
+  </data>
+  <data name="SecurityPassphraseTooShort" xml:space="preserve">
+    <value>Gunakan frasa sandi minimal {count, plural, other {# karakter}}.</value>
+  </data>
+  <data name="SecurityPinKeyMissing" xml:space="preserve">
+    <value>{store} tidak mengembalikan kunci perlindungan PIN. Pastikan tidak terkunci, lalu coba lagi.</value>
+  </data>
+  <data name="SecurityPinKeyNotAccepted" xml:space="preserve">
+    <value>{store} tidak menerima kunci perlindungan PIN. Pastikan tidak terkunci, lalu coba lagi.</value>
+  </data>
+  <data name="SecurityPinRefused" xml:space="preserve">
+    <value>PIN salah.</value>
+  </data>
+  <data name="SecurityPinRefusedRetry" xml:space="preserve">
+    <value>PIN salah. Coba lagi dalam {seconds} dtk.</value>
+  </data>
+  <data name="SecurityPinSavedCopiesRemain" xml:space="preserve">
+    <value>PIN telah disimpan, tetapi {store} tidak dapat menghapus semua salinan kunci enkripsi yang tidak terlindungi. Perlindungan PIN belum selesai. Simpan PIN lagi saat {store} tersedia.</value>
+  </data>
+  <data name="SecurityPinTooOld" xml:space="preserve">
+    <value>PIN ini ditetapkan sebelum kunci tersegel tersedia; matikan lalu nyalakan lagi perlindungannya untuk memperbaruinya.</value>
+  </data>
+  <data name="SecurityPinTooShort" xml:space="preserve">
+    <value>PIN memerlukan minimal empat karakter.</value>
+  </data>
+  <data name="SecurityProductionPasswordWatermark" xml:space="preserve">
+    <value>Kata sandi produksi</value>
+  </data>
+  <data name="SecurityProductionProviderCredentialWatermark" xml:space="preserve">
+    <value>Kredensial penyedia produksi</value>
+  </data>
+  <data name="SecurityProtectionNeedsStore" xml:space="preserve">
+    <value>Perlindungan startup memerlukan {store}, yang saat ini tidak tersedia. {reason}</value>
+  </data>
+  <data name="SecurityProtectionRequiredForVault" xml:space="preserve">
+    <value>Perlindungan startup diperlukan untuk brankas lokal.</value>
+  </data>
+  <data name="SecurityRepeatPINWatermark" xml:space="preserve">
+    <value>Ulangi PIN</value>
+  </data>
+  <data name="SecurityRepeatStartupPINAccessibleName" xml:space="preserve">
+    <value>Ulangi PIN startup</value>
+  </data>
+  <data name="SecurityResetUnreadableHistoryButton" xml:space="preserve">
+    <value>Atur Ulang Riwayat Tidak Terbaca…</value>
+  </data>
+  <data name="SecurityResetUnreadableSessionHistoryAccessibleName" xml:space="preserve">
+    <value>Atur ulang riwayat sesi yang tidak terbaca</value>
+  </data>
+  <data name="SecuritySaveProviderFirstThenText" xml:space="preserve">
+    <value>Simpan penyedia terlebih dahulu, lalu simpan dan pilih kredensialnya.</value>
+  </data>
+  <data name="SecuritySavedCredentialsAppearHereDescription" xml:space="preserve">
+    <value>Kredensial yang tersimpan akan muncul di sini.</value>
+  </data>
+  <data name="SecuritySavedCredentialsHeading" xml:space="preserve">
+    <value>Kredensial tersimpan</value>
+  </data>
+  <data name="SecuritySessionHistoryHeading" xml:space="preserve">
+    <value>Riwayat sesi</value>
+  </data>
+  <data name="SecuritySessionHistoryRetentionAccessibleName" xml:space="preserve">
+    <value>Retensi riwayat sesi</value>
+  </data>
+  <data name="SecuritySessionHistoryUnavailableHeading" xml:space="preserve">
+    <value>Riwayat sesi tidak tersedia</value>
+  </data>
+  <data name="SecurityStartupCacheKeyUnreadable" xml:space="preserve">
+    <value>Brankas lokal tidak dapat membaca kunci cache. Pulihkan file profil dari cadangan.</value>
+  </data>
+  <data name="SecurityStartupConfigKeyMissing" xml:space="preserve">
+    <value>Basis data konfigurasi terenkripsi, tetapi kuncinya tidak ada di {store}. Data Anda tetap tersimpan. Coba lagi, atau buka ruang kerja pemulihan terpisah.</value>
+  </data>
+  <data name="SecurityStartupConfigKeyUnreadable" xml:space="preserve">
+    <value>Brankas lokal tidak dapat membaca kunci konfigurasi. Pulihkan file profil dari cadangan.</value>
+  </data>
+  <data name="SecurityStartupDatabaseTruncated" xml:space="preserve">
+    <value>Basis data konfigurasi terpotong dan tidak dapat dibuka dengan aman. Data Anda tetap tersimpan. Coba lagi, atau buka ruang kerja pemulihan terpisah.</value>
+  </data>
+  <data name="SecurityStartupDatabaseUnencrypted" xml:space="preserve">
+    <value>Basis data konfigurasi brankas lokal tiba-tiba tidak terenkripsi. Pulihkan profil terenkripsi untuk melanjutkan.</value>
+  </data>
+  <data name="SecurityStartupProtectionHeading" xml:space="preserve">
+    <value>Perlindungan startup</value>
+  </data>
+  <data name="SecurityStartupProtectionIsntAvailableText" xml:space="preserve">
+    <value>Perlindungan startup tidak tersedia di versi Asura ini.</value>
+  </data>
+  <data name="SecurityStartupProtectionOnText" xml:space="preserve">
+    <value>Perlindungan startup aktif.</value>
+  </data>
+  <data name="SecurityStoreConnectionCredentialAccessibleName" xml:space="preserve">
+    <value>Simpan kredensial koneksi</value>
+  </data>
+  <data name="SecurityStoreCredentialButton" xml:space="preserve">
+    <value>Simpan Kredensial</value>
+  </data>
+  <data name="SecurityStoreFileProviderCredentialAccessibleName" xml:space="preserve">
+    <value>Simpan kredensial penyedia file</value>
+  </data>
+  <data name="SecurityStoredCredentialsAccessibleName" xml:space="preserve">
+    <value>Kredensial tersimpan</value>
+  </data>
+  <data name="SecurityTurnOffButton" xml:space="preserve">
+    <value>Matikan</value>
+  </data>
+  <data name="SecurityTurnOffStartupProtectionAccessibleName" xml:space="preserve">
+    <value>Nonaktifkan perlindungan startup</value>
+  </data>
+  <data name="SecurityTurnOnButton" xml:space="preserve">
+    <value>Nyalakan</value>
+  </data>
+  <data name="SecurityTurnOnStartupProtectionAccessibleName" xml:space="preserve">
+    <value>Aktifkan perlindungan startup</value>
+  </data>
+  <data name="SecurityUseCredentialWhenEditingConnectionText" xml:space="preserve">
+    <value>Gunakan kredensial ini saat mengedit koneksi.</value>
+  </data>
+  <data name="SecurityVaultAlreadyOpening" xml:space="preserve">
+    <value>Brankas sudah sedang dibuka.</value>
+  </data>
+  <data name="SecurityVaultLocked" xml:space="preserve">
+    <value>Brankas terkunci.</value>
+  </data>
+  <data name="SecurityWorkspacesTheirOwnCredentialsLabel" xml:space="preserve">
+    <value>Ruang kerja dengan kredensialnya sendiri</value>
+  </data>
+  <data name="SettingsWindowTitle" xml:space="preserve">
+    <value>Pengaturan</value>
+  </data>
+  <data name="ShortcutContextBrowser" xml:space="preserve">
+    <value>Peramban</value>
+  </data>
+  <data name="ShortcutContextGlobal" xml:space="preserve">
+    <value>Global</value>
+  </data>
+  <data name="ShortcutContextModal" xml:space="preserve">
+    <value>Modal</value>
+  </data>
+  <data name="ShortcutContextPanel" xml:space="preserve">
+    <value>Panel</value>
+  </data>
+  <data name="ShortcutContextQuickTerminal" xml:space="preserve">
+    <value>Terminal Cepat</value>
+  </data>
+  <data name="ShortcutContextTab" xml:space="preserve">
+    <value>Tab</value>
+  </data>
+  <data name="ShortcutContextTerminal" xml:space="preserve">
+    <value>Terminal</value>
+  </data>
+  <data name="ShortcutContextTextEditing" xml:space="preserve">
+    <value>Pengeditan Teks</value>
+  </data>
+  <data name="ShortcutContextWindow" xml:space="preserve">
+    <value>Jendela</value>
+  </data>
+  <data name="ShortcutContextWorkspace" xml:space="preserve">
+    <value>Ruang Kerja</value>
+  </data>
+  <data name="ShortcutOwnerApplicationWindows" xml:space="preserve">
+    <value>Jendela aplikasi</value>
+  </data>
+  <data name="ShortcutOwnerBrowserReload" xml:space="preserve">
+    <value>Muat Ulang Halaman di panel Peramban</value>
+  </data>
+  <data name="ShortcutOwnerCharacterViewer" xml:space="preserve">
+    <value>Penampil Karakter</value>
+  </data>
+  <data name="ShortcutOwnerDatabaseAddRow" xml:space="preserve">
+    <value>Tambah Baris di panel Basis Data</value>
+  </data>
+  <data name="ShortcutOwnerDatabaseCellEditor" xml:space="preserve">
+    <value>Buka Editor Sel… di panel Basis Data</value>
+  </data>
+  <data name="ShortcutOwnerDatabaseCopyCell" xml:space="preserve">
+    <value>Salin Nilai Sel di panel Basis Data</value>
+  </data>
+  <data name="ShortcutOwnerDatabaseRefresh" xml:space="preserve">
+    <value>Muat Ulang di panel Basis Data</value>
+  </data>
+  <data name="ShortcutOwnerDock" xml:space="preserve">
+    <value>Tampilkan atau sembunyikan Dock</value>
+  </data>
+  <data name="ShortcutOwnerFilesMoveToTrash" xml:space="preserve">
+    <value>Pindahkan ke Sampah di panel File</value>
+  </data>
+  <data name="ShortcutOwnerFilesNewFolder" xml:space="preserve">
+    <value>Folder Baru… di panel File</value>
+  </data>
+  <data name="ShortcutOwnerFilesOpen" xml:space="preserve">
+    <value>Buka di panel File</value>
+  </data>
+  <data name="ShortcutOwnerFocusDock" xml:space="preserve">
+    <value>Pindahkan fokus ke Dock</value>
+  </data>
+  <data name="ShortcutOwnerFocusMenuBar" xml:space="preserve">
+    <value>Pindahkan fokus ke bar menu</value>
+  </data>
+  <data name="ShortcutOwnerFocusStatusMenus" xml:space="preserve">
+    <value>Pindahkan fokus ke menu status</value>
+  </data>
+  <data name="ShortcutOwnerFocusToolbar" xml:space="preserve">
+    <value>Pindahkan fokus ke bar alat jendela</value>
+  </data>
+  <data name="ShortcutOwnerFocusWindow" xml:space="preserve">
+    <value>Pindahkan fokus ke jendela aktif atau berikutnya</value>
+  </data>
+  <data name="ShortcutOwnerForceQuit" xml:space="preserve">
+    <value>Tutup Paksa</value>
+  </data>
+  <data name="ShortcutOwnerHelp" xml:space="preserve">
+    <value>Bantuan</value>
+  </data>
+  <data name="ShortcutOwnerHideAsura" xml:space="preserve">
+    <value>Sembunyikan Asura</value>
+  </data>
+  <data name="ShortcutOwnerHideOthers" xml:space="preserve">
+    <value>Sembunyikan Lainnya</value>
+  </data>
+  <data name="ShortcutOwnerKeyboardAccess" xml:space="preserve">
+    <value>Nyalakan atau matikan akses papan ketik</value>
+  </data>
+  <data name="ShortcutOwnerLockScreen" xml:space="preserve">
+    <value>Kunci Layar</value>
+  </data>
+  <data name="ShortcutOwnerLogOut" xml:space="preserve">
+    <value>Keluar</value>
+  </data>
+  <data name="ShortcutOwnerLookUp" xml:space="preserve">
+    <value>Cari Tahu</value>
+  </data>
+  <data name="ShortcutOwnerMinimizeAll" xml:space="preserve">
+    <value>Minimalkan Semua</value>
+  </data>
+  <data name="ShortcutOwnerNextInputSource" xml:space="preserve">
+    <value>Pilih sumber input berikutnya</value>
+  </data>
+  <data name="ShortcutOwnerNextWindow" xml:space="preserve">
+    <value>Pindahkan fokus ke jendela berikutnya</value>
+  </data>
+  <data name="ShortcutOwnerPreviousInputSource" xml:space="preserve">
+    <value>Pilih sumber input sebelumnya</value>
+  </data>
+  <data name="ShortcutOwnerPreviousWindow" xml:space="preserve">
+    <value>Pindahkan fokus ke jendela sebelumnya</value>
+  </data>
+  <data name="ShortcutOwnerQuitAsura" xml:space="preserve">
+    <value>Tutup Asura</value>
+  </data>
+  <data name="ShortcutOwnerScreenshot" xml:space="preserve">
+    <value>Tangkapan Layar</value>
+  </data>
+  <data name="ShortcutOwnerScreenshotOptions" xml:space="preserve">
+    <value>Opsi tangkapan layar dan perekaman</value>
+  </data>
+  <data name="ShortcutOwnerScreenshotSelection" xml:space="preserve">
+    <value>Tangkapan layar dari pilihan</value>
+  </data>
+  <data name="ShortcutOwnerScreenshotToClipboard" xml:space="preserve">
+    <value>Tangkapan layar ke papan klip</value>
+  </data>
+  <data name="ShortcutOwnerScreenshotTouchBar" xml:space="preserve">
+    <value>Tangkapan layar Touch Bar</value>
+  </data>
+  <data name="ShortcutOwnerSelectionScreenshotToClipboard" xml:space="preserve">
+    <value>Tangkapan layar pilihan ke papan klip</value>
+  </data>
+  <data name="ShortcutOwnerSpaceLeft" xml:space="preserve">
+    <value>Pindah satu ruang ke kiri</value>
+  </data>
+  <data name="ShortcutOwnerSpaceRight" xml:space="preserve">
+    <value>Pindah satu ruang ke kanan</value>
+  </data>
+  <data name="ShortcutOwnerSpotlightInFinder" xml:space="preserve">
+    <value>Spotlight di Finder</value>
+  </data>
+  <data name="ShortcutOwnerSwitchApps" xml:space="preserve">
+    <value>Beralih aplikasi</value>
+  </data>
+  <data name="ShortcutOwnerTabFocusMode" xml:space="preserve">
+    <value>Ubah cara Tab memindahkan fokus</value>
+  </data>
+  <data name="ShortcutsActionsText" xml:space="preserve">
+    <value>Tindakan</value>
+  </data>
+  <data name="ShortcutsActiveApplicationProfile" xml:space="preserve">
+    <value>Profil aplikasi aktif · {name}</value>
+  </data>
+  <data name="ShortcutsApplicationPrefixHeading" xml:space="preserve">
+    <value>Awalan aplikasi</value>
+  </data>
+  <data name="ShortcutsCantSave" xml:space="preserve">
+    <value>Asura belum dapat menyimpan pintasan. Selesaikan semua konflik, lalu simpan lagi.</value>
+  </data>
+  <data name="ShortcutsCategoryText" xml:space="preserve">
+    <value>Kategori</value>
+  </data>
+  <data name="ShortcutsChangeSearchQueryChooseDescription" xml:space="preserve">
+    <value>Ubah kueri pencarian atau pilih profil lain.</value>
+  </data>
+  <data name="ShortcutsClearApplicationPrefixAccessibleName" xml:space="preserve">
+    <value>Hapus awalan aplikasi</value>
+  </data>
+  <data name="ShortcutsClonePresetButton" xml:space="preserve">
+    <value>Klon Prasetel</value>
+  </data>
+  <data name="ShortcutsClonePresetToEdit" xml:space="preserve">
+    <value>Pilih Klon Prasetel untuk mengedit salinan pintasan bawaan.</value>
+  </data>
+  <data name="ShortcutsClonedProfileName" xml:space="preserve">
+    <value>Salinan {name}</value>
+  </data>
+  <data name="ShortcutsCommandText" xml:space="preserve">
+    <value>Perintah</value>
+  </data>
+  <data name="ShortcutsContextText" xml:space="preserve">
+    <value>Konteks</value>
+  </data>
+  <data name="ShortcutsDiscardChangesDetail" xml:space="preserve">
+    <value>Pintasan, awalan, dan penyelesaian konflik yang belum disimpan akan hilang.</value>
+  </data>
+  <data name="ShortcutsDiscardChangesHeading" xml:space="preserve">
+    <value>Buang Perubahan Pintasan Papan Ketik?</value>
+  </data>
+  <data name="ShortcutsFilterCommandsShortcutsWatermark" xml:space="preserve">
+    <value>Filter perintah atau pintasan</value>
+  </data>
+  <data name="ShortcutsFilterKeyboardShortcutsAccessibleName" xml:space="preserve">
+    <value>Filter pintasan papan ketik</value>
+  </data>
+  <data name="ShortcutsKeyboardShortcutProfileAccessibleName" xml:space="preserve">
+    <value>Profil pintasan papan ketik</value>
+  </data>
+  <data name="ShortcutsMsText" xml:space="preserve">
+    <value>ms</value>
+  </data>
+  <data name="ShortcutsNewProfileUnsaved" xml:space="preserve">
+    <value>Profil pintasan baru belum disimpan.</value>
+  </data>
+  <data name="ShortcutsNewestCustomApplicationProfileText" xml:space="preserve">
+    <value>Profil aplikasi kustom terbaru Anda adalah profil yang aktif. Untuk menggunakan awalan bergaya tmux, pilih prasetelnya lalu klon.</value>
+  </data>
+  <data name="ShortcutsNoMatchingShortcutsHeading" xml:space="preserve">
+    <value>Tidak ada pintasan yang cocok</value>
+  </data>
+  <data name="ShortcutsNoPrefix" xml:space="preserve">
+    <value>Tanpa awalan</value>
+  </data>
+  <data name="ShortcutsOnUnknownSequenceLabel" xml:space="preserve">
+    <value>Saat urutan tidak dikenal</value>
+  </data>
+  <data name="ShortcutsPrefixSingleKeystroke" xml:space="preserve">
+    <value>Awalan harus berupa satu ketukan tombol.</value>
+  </data>
+  <data name="ShortcutsPrefixTimeoutMillisecondsAccessibleName" xml:space="preserve">
+    <value>Batas waktu awalan dalam milidetik</value>
+  </data>
+  <data name="ShortcutsPresetMissing" xml:space="preserve">
+    <value>Prasetel pintasan bawaan tersebut sudah tidak ada.</value>
+  </data>
+  <data name="ShortcutsPresetReadOnly" xml:space="preserve">
+    <value>Prasetel bawaan bersifat hanya-baca. Klon prasetel ini untuk menyesuaikannya.</value>
+  </data>
+  <data name="ShortcutsProfileHeading" xml:space="preserve">
+    <value>Profil</value>
+  </data>
+  <data name="ShortcutsProfileMissing" xml:space="preserve">
+    <value>Profil pintasan tersebut sudah tidak ada.</value>
+  </data>
+  <data name="ShortcutsProfileSaved" xml:space="preserve">
+    <value>Profil pintasan disimpan.</value>
+  </data>
+  <data name="ShortcutsProfileStatePreset" xml:space="preserve">
+    <value>Prasetel</value>
+  </data>
+  <data name="ShortcutsProfileStateUnsaved" xml:space="preserve">
+    <value>Belum disimpan</value>
+  </data>
+  <data name="ShortcutsRecordButton" xml:space="preserve">
+    <value>Rekam…</value>
+  </data>
+  <data name="ShortcutsRecordForCommandAccessibleName" xml:space="preserve">
+    <value>Rekam pintasan untuk {command}</value>
+  </data>
+  <data name="ShortcutsRecordPrefixButton" xml:space="preserve">
+    <value>Rekam Awalan…</value>
+  </data>
+  <data name="ShortcutsRecordUnbindResetCheckDescription" xml:space="preserve">
+    <value>Rekam, lepas ikatan, atur ulang, dan periksa pintasan aplikasi serta terminal. Pintasan dengan konflik pemblokiran tidak dapat disimpan.</value>
+  </data>
+  <data name="ShortcutsRepeatableLabel" xml:space="preserve">
+    <value>Dapat diulang</value>
+  </data>
+  <data name="ShortcutsRepeatablePrefixAccessibleName" xml:space="preserve">
+    <value>Awalan dapat diulang</value>
+  </data>
+  <data name="ShortcutsResetButton" xml:space="preserve">
+    <value>Atur Ulang</value>
+  </data>
+  <data name="ShortcutsResetProfileButton" xml:space="preserve">
+    <value>Atur Ulang Profil</value>
+  </data>
+  <data name="ShortcutsResolveConflicts" xml:space="preserve">
+    <value>{count, plural, other {Selesaikan # konflik sebelum menyimpan.}}</value>
+  </data>
+  <data name="ShortcutsRowStateActive" xml:space="preserve">
+    <value>Aktif</value>
+  </data>
+  <data name="ShortcutsRowStateConflict" xml:space="preserve">
+    <value>Konflik</value>
+  </data>
+  <data name="ShortcutsRowStateNeverFires" xml:space="preserve">
+    <value>Tidak pernah terpicu</value>
+  </data>
+  <data name="ShortcutsRowStateUnbound" xml:space="preserve">
+    <value>Tidak terikat</value>
+  </data>
+  <data name="ShortcutsSaveShortcutsButton" xml:space="preserve">
+    <value>Simpan Pintasan</value>
+  </data>
+  <data name="ShortcutsSelectPresetToClone" xml:space="preserve">
+    <value>Pilih prasetel pintasan bawaan untuk diklon.</value>
+  </data>
+  <data name="ShortcutsSelectProfileBeforeSaving" xml:space="preserve">
+    <value>Pilih profil pintasan sebelum menyimpan.</value>
+  </data>
+  <data name="ShortcutsShortcutConflictsBlockSavingHeading" xml:space="preserve">
+    <value>Konflik pintasan menghalangi penyimpanan</value>
+  </data>
+  <data name="ShortcutsShortcutProfileLabel" xml:space="preserve">
+    <value>Profil pintasan</value>
+  </data>
+  <data name="ShortcutsShortcutText" xml:space="preserve">
+    <value>Pintasan</value>
+  </data>
+  <data name="ShortcutsShortcutsBlockingConflictsCantSavedDescription" xml:space="preserve">
+    <value>Pintasan dengan konflik pemblokiran tidak dapat disimpan.</value>
+  </data>
+  <data name="ShortcutsShortcutsCommandsVersionDoesntText" xml:space="preserve">
+    <value>Pintasan untuk perintah yang tidak dikenal oleh versi ini tetap dipertahankan, sehingga versi lama tidak pernah menghapusnya.</value>
+  </data>
+  <data name="ShortcutsShortcutsText" xml:space="preserve">
+    <value>Pintasan</value>
+  </data>
+  <data name="ShortcutsStatusText" xml:space="preserve">
+    <value>Status</value>
+  </data>
+  <data name="ShortcutsTimeoutLabel" xml:space="preserve">
+    <value>Batas waktu</value>
+  </data>
+  <data name="ShortcutsUnbindButton" xml:space="preserve">
+    <value>Lepas Ikatan</value>
+  </data>
+  <data name="ShortcutsUnsavedChanges" xml:space="preserve">
+    <value>Perubahan pintasan belum disimpan.</value>
+  </data>
+  <data name="ShortcutsUnsavedShortcutsRemainEditorDescription" xml:space="preserve">
+    <value>Pintasan Anda yang belum disimpan tetap berada di editor. Selesaikan konflik yang ditandai, lalu simpan draf yang sama.</value>
+  </data>
+  <data name="ShortcutsUntilTimeoutPassesFurtherDescription" xml:space="preserve">
+    <value>Hingga batas waktu berakhir, pintasan berikutnya tetap berfungsi tanpa menekan awalan lagi.</value>
+  </data>
+  <data name="SlotCountOrNone" xml:space="preserve">
+    <value>{count, plural, =0 {Tidak ada slot} other {# slot}}</value>
+  </data>
+  <data name="SnapshotCount" xml:space="preserve">
+    <value>{count, plural, other {# snapshot}}</value>
+  </data>
+  <data name="StorageAlreadyEmpty" xml:space="preserve">
+    <value>Penyimpanan terkelola aplikasi yang dipilih sudah kosong.</value>
+  </data>
+  <data name="StorageAppManagedCacheLogsHeading" xml:space="preserve">
+    <value>Cache &amp; log terkelola aplikasi</value>
+  </data>
+  <data name="StorageCacheDescription" xml:space="preserve">
+    <value>File sementara yang disimpan di lokasi cache khusus Asura.</value>
+  </data>
+  <data name="StorageCacheTitle" xml:space="preserve">
+    <value>Cache terkelola aplikasi</value>
+  </data>
+  <data name="StorageCanceled" xml:space="preserve">
+    <value>Operasi penyimpanan terkelola aplikasi dibatalkan.</value>
+  </data>
+  <data name="StorageCanceledBeforeRemoval" xml:space="preserve">
+    <value>Operasi penyimpanan terkelola aplikasi dibatalkan sebelum file apa pun dihapus.</value>
+  </data>
+  <data name="StorageClearButton" xml:space="preserve">
+    <value>Bersihkan…</value>
+  </data>
+  <data name="StorageClearCacheAccessibleName" xml:space="preserve">
+    <value>Bersihkan cache terkelola aplikasi Asura</value>
+  </data>
+  <data name="StorageClearFailed" xml:space="preserve">
+    <value>Asura tidak dapat membersihkan file yang dipilih. Coba lagi.</value>
+  </data>
+  <data name="StorageClearLogsAccessibleName" xml:space="preserve">
+    <value>Bersihkan log aplikasi Asura yang tidak aktif</value>
+  </data>
+  <data name="StorageCleared" xml:space="preserve">
+    <value>{files} ({size}) telah dibersihkan.</value>
+  </data>
+  <data name="StorageClearedReloading" xml:space="preserve">
+    <value>{status} Memuat metadata penyimpanan terkelola aplikasi saat ini…</value>
+  </data>
+  <data name="StorageClearing" xml:space="preserve">
+    <value>Membersihkan {name}…</value>
+  </data>
+  <data name="StorageClickRefreshSeeWhatDescription" xml:space="preserve">
+    <value>Klik Muat Ulang untuk melihat apa yang disimpan Asura.</value>
+  </data>
+  <data name="StorageFilesAsuraKeepsOwnDescription" xml:space="preserve">
+    <value>File yang disimpan Asura di folder cache dan log miliknya sendiri. Log yang sedang digunakan tidak dicantumkan.</value>
+  </data>
+  <data name="StorageFilesTakeUp" xml:space="preserve">
+    <value>{count, plural, other {# file memakai total {size}.}}</value>
+  </data>
+  <data name="StorageLoadFailed" xml:space="preserve">
+    <value>Asura tidak dapat memuat detail tentang cache dan log-nya. Coba lagi.</value>
+  </data>
+  <data name="StorageLoading" xml:space="preserve">
+    <value>Memuat metadata cache dan log terkelola aplikasi…</value>
+  </data>
+  <data name="StorageLoadingCacheLogDetailsHeading" xml:space="preserve">
+    <value>Memuat detail cache dan log…</value>
+  </data>
+  <data name="StorageLogsDescription" xml:space="preserve">
+    <value>Log yang disimpan dari sesi Asura sebelumnya. Versi Asura ini tidak menyimpan log dari sesi saat ini.</value>
+  </data>
+  <data name="StorageLogsTitle" xml:space="preserve">
+    <value>Log aplikasi tidak aktif</value>
+  </data>
+  <data name="StorageMetadataUnavailable" xml:space="preserve">
+    <value>Metadata cache dan log terkelola aplikasi tidak tersedia. Tidak ada file lain yang dihapus.</value>
+  </data>
+  <data name="StorageNothingListedYetHeading" xml:space="preserve">
+    <value>Belum ada yang tercantum</value>
+  </data>
+  <data name="StorageNothingRemovedWhileAsuraDescription" xml:space="preserve">
+    <value>Tidak ada yang dihapus saat Asura memeriksa penyimpanannya.</value>
+  </data>
+  <data name="StorageNothingStored" xml:space="preserve">
+    <value>Tidak ada file cache terkelola aplikasi atau log persisten yang tidak aktif.</value>
+  </data>
+  <data name="StorageNothingWasRemovedClickDescription" xml:space="preserve">
+    <value>Tidak ada yang dihapus. Klik Muat Ulang untuk mencoba lagi.</value>
+  </data>
+  <data name="StoragePartialRemoval" xml:space="preserve">
+    <value>{files} telah dihapus, tetapi pembersihan belum selesai. Muat ulang sebelum mencoba lagi.</value>
+  </data>
+  <data name="StorageRefreshCacheLogListAccessibleName" xml:space="preserve">
+    <value>Muat ulang daftar cache dan log</value>
+  </data>
+  <data name="StorageReloadFailed" xml:space="preserve">
+    <value>{status} Asura tidak dapat memuat detail terkini tentang cache dan log-nya. Muat ulang untuk mencoba lagi.</value>
+  </data>
+  <data name="StorageSavedWorkspacesScreensConnectionsText" xml:space="preserve">
+    <value>Ruang kerja, layar, koneksi, rahasia, riwayat, snapshot pemulihan, konten terminal, cache sistem, jejak debug, dan log yang sedang digunakan tidak pernah dibersihkan di sini.</value>
+  </data>
+  <data name="StorageStatusAccessibleName" xml:space="preserve">
+    <value>Status penyimpanan terkelola aplikasi: {status}</value>
+  </data>
+  <data name="StorageStorageCouldntCheckedHeading" xml:space="preserve">
+    <value>Tidak dapat memeriksa penyimpanan</value>
+  </data>
+  <data name="StrokesOfMaximum" xml:space="preserve">
+    <value>{count, number} dari {maximum, plural, other {# ketukan}}</value>
+  </data>
+  <data name="SystemDefault" xml:space="preserve">
+    <value>Bawaan Sistem</value>
+  </data>
+  <data name="SystemDefaultWithValue" xml:space="preserve">
+    <value>Bawaan Sistem ({value})</value>
+  </data>
+  <data name="TabCountOrNone" xml:space="preserve">
+    <value>{count, plural, =0 {Tidak ada tab} other {# tab}}</value>
+  </data>
+  <data name="TerminalAskBeforeClosingRunningSessionsLabel" xml:space="preserve">
+    <value>Tanyakan sebelum menutup sesi yang berjalan</value>
+  </data>
+  <data name="TerminalBellLabel" xml:space="preserve">
+    <value>Bel</value>
+  </data>
+  <data name="TerminalBlinkCursorLabel" xml:space="preserve">
+    <value>Kedipkan kursor</value>
+  </data>
+  <data name="TerminalClipboardReadLabel" xml:space="preserve">
+    <value>Baca papan klip</value>
+  </data>
+  <data name="TerminalClipboardWriteLabel" xml:space="preserve">
+    <value>Tulis papan klip</value>
+  </data>
+  <data name="TerminalCompatibilityLabel" xml:space="preserve">
+    <value>Kompatibilitas</value>
+  </data>
+  <data name="TerminalConnectionStartupSettingsLiveText" xml:space="preserve">
+    <value>Pengaturan startup koneksi tersimpan di masing-masing koneksi atau panel layar tersimpan; profil ini hanya mengontrol perilaku dan perenderan terminal.</value>
+  </data>
+  <data name="TerminalContinuityHeading" xml:space="preserve">
+    <value>Kontinuitas</value>
+  </data>
+  <data name="TerminalCursorBufferHeading" xml:space="preserve">
+    <value>Kursor &amp; buffer</value>
+  </data>
+  <data name="TerminalCursorShapeLabel" xml:space="preserve">
+    <value>Bentuk kursor</value>
+  </data>
+  <data name="TerminalCustomizeTerminalBehaviorAppearanceDescription" xml:space="preserve">
+    <value>Sesuaikan perilaku dan tampilan terminal. Perubahan berlaku untuk sesi baru.</value>
+  </data>
+  <data name="TerminalEnableIMEInputLabel" xml:space="preserve">
+    <value>Aktifkan input IME</value>
+  </data>
+  <data name="TerminalEndManagedRemoteSessionAccessibleName" xml:space="preserve">
+    <value>Akhiri sesi jarak jauh terkelola</value>
+  </data>
+  <data name="TerminalEndSessionButton" xml:space="preserve">
+    <value>Akhiri Sesi</value>
+  </data>
+  <data name="TerminalForgetButton" xml:space="preserve">
+    <value>Lupakan</value>
+  </data>
+  <data name="TerminalForgetManagedRemoteSessionRecordAccessibleName" xml:space="preserve">
+    <value>Lupakan catatan sesi jarak jauh terkelola</value>
+  </data>
+  <data name="TerminalHowCaretDrawnHowDescription" xml:space="preserve">
+    <value>Cara kursor digambar dan seberapa banyak riwayat yang disimpan tiap sesi.</value>
+  </data>
+  <data name="TerminalInputSafetyHeading" xml:space="preserve">
+    <value>Input &amp; keamanan</value>
+  </data>
+  <data name="TerminalIntegrationCompatibilityHeading" xml:space="preserve">
+    <value>Integrasi &amp; kompatibilitas</value>
+  </data>
+  <data name="TerminalManagedRemoteSessionsHeading" xml:space="preserve">
+    <value>Sesi jarak jauh terkelola</value>
+  </data>
+  <data name="TerminalMultiplexSSHTerminalsLabel" xml:space="preserve">
+    <value>Multipleks terminal SSH</value>
+  </data>
+  <data name="TerminalNewSSHTerminalsUseDescription" xml:space="preserve">
+    <value>Terminal SSH baru menggunakan sesi tmux yang dikelola aplikasi, dengan GNU Screen sebagai cadangan. Memutuskan koneksi atau menutup Asura akan mempertahankannya; menutup panel, tab, atau ruang kerja secara eksplisit akan mengakhirinya.</value>
+  </data>
+  <data name="TerminalNoManagedRemoteSessionsText" xml:space="preserve">
+    <value>Tidak ada sesi jarak jauh terkelola</value>
+  </data>
+  <data name="TerminalOpenTerminalLinksLabel" xml:space="preserve">
+    <value>Buka tautan terminal</value>
+  </data>
+  <data name="TerminalScrollbackLinesLabel" xml:space="preserve">
+    <value>Baris scrollback</value>
+  </data>
+  <data name="TerminalSessionsCreatedAsuraRemainDescription" xml:space="preserve">
+    <value>Sesi yang dibuat oleh Asura tetap berada di sini hingga Anda mengakhiri atau melupakannya.</value>
+  </data>
+  <data name="TerminalShellIntegrationLabel" xml:space="preserve">
+    <value>Integrasi shell</value>
+  </data>
+  <data name="TerminalTerminalKeymapLabel" xml:space="preserve">
+    <value>Peta tombol terminal</value>
+  </data>
+  <data name="TerminalTerminalSettingsApplyNewSessionsDescription" xml:space="preserve">
+    <value>Pengaturan terminal berlaku untuk sesi baru.</value>
+  </data>
+  <data name="TimeFormatLabel" xml:space="preserve">
+    <value>Format waktu</value>
+  </data>
+  <data name="TipAddPanel" xml:space="preserve">
+    <value>Tambah panel</value>
+  </data>
+  <data name="TipCloseTab" xml:space="preserve">
+    <value>Tutup tab</value>
+  </data>
+  <data name="TipNewTab" xml:space="preserve">
+    <value>Tab baru</value>
+  </data>
+  <data name="TipRunStatement" xml:space="preserve">
+    <value>Jalankan pernyataan</value>
+  </data>
+  <data name="TipToggleAgentPanel" xml:space="preserve">
+    <value>Tampilkan atau sembunyikan panel agen</value>
+  </data>
+  <data name="TwelveHour" xml:space="preserve">
+    <value>12 jam</value>
+  </data>
+  <data name="TwentyFourHour" xml:space="preserve">
+    <value>24 jam</value>
+  </data>
+  <data name="VaultDpapiStatus" xml:space="preserve">
+    <value>Kredensial dienkripsi untuk akun pengguna Windows Anda.</value>
+  </data>
+  <data name="VaultDpapiUnavailable" xml:space="preserve">
+    <value>Brankas DPAPI Windows hanya tersedia di Windows.</value>
+  </data>
+  <data name="VaultInstallSecretTool" xml:space="preserve">
+    <value>Untuk menyimpan kata sandi di {store}, pasang perintah secret-tool dari libsecret, lalu mulai ulang Asura.</value>
+  </data>
+  <data name="VaultKeychainUnavailable" xml:space="preserve">
+    <value>Keychain Services hanya tersedia di macOS.</value>
+  </data>
+  <data name="VaultMemoryOnlyStatus" xml:space="preserve">
+    <value>Kredensial hanya tersedia untuk proses saat ini dan tidak akan bertahan setelah dimulai ulang.</value>
+  </data>
+  <data name="VaultOpenFailed" xml:space="preserve">
+    <value>Asura tidak dapat membuka {store}. Mulai ulang Asura, lalu coba lagi.</value>
+  </data>
+  <data name="VaultPassphraseStatus" xml:space="preserve">
+    <value>Kredensial dienkripsi dengan frasa sandi brankas Anda.</value>
+  </data>
+  <data name="VaultPlatformUnsupported" xml:space="preserve">
+    <value>Asura tidak dapat menyimpan kata sandi dan kunci di sistem operasi ini.</value>
+  </data>
+  <data name="VaultSecretServiceUnavailable" xml:space="preserve">
+    <value>Secret Service memerlukan Linux dan program secret-tool yang tersedia.</value>
+  </data>
+  <data name="VaultStoredInLoginStatus" xml:space="preserve">
+    <value>Kredensial disimpan di {store} login Anda.</value>
+  </data>
+  <data name="VaultStoredInStatus" xml:space="preserve">
+    <value>Kredensial disimpan di {store}.</value>
+  </data>
+  <data name="VaultWindowsOnly" xml:space="preserve">
+    <value>{store} hanya tersedia di Windows.</value>
+  </data>
+  <data name="WarningCountOrNone" xml:space="preserve">
+    <value>{count, plural, =0 {Tidak ada peringatan} other {# peringatan}}</value>
+  </data>
+  <data name="WorkspacesAsuraUsesAppleContainerText" xml:space="preserve">
+    <value>Asura menggunakan Apple container di Mac ini untuk menjalankan setiap ruang kerja terisolasi di lingkungan persistennya sendiri. Pasang dan jalankan Apple container, lalu mulai ulang Asura.</value>
+  </data>
+  <data name="WorkspacesCustomAIButton" xml:space="preserve">
+    <value>AI kustom</value>
+  </data>
+  <data name="WorkspacesCustomNetworkButton" xml:space="preserve">
+    <value>Jaringan kustom</value>
+  </data>
+  <data name="WorkspacesDeleteSavedScreenTooltip" xml:space="preserve">
+    <value>Hapus layar tersimpan</value>
+  </data>
+  <data name="WorkspacesDeleteSelectedSavedScreenAccessibleName" xml:space="preserve">
+    <value>Hapus layar tersimpan yang dipilih</value>
+  </data>
+  <data name="WorkspacesDeleteSelectedWorkspaceAccessibleName" xml:space="preserve">
+    <value>Hapus ruang kerja yang dipilih</value>
+  </data>
+  <data name="WorkspacesDeleteWorkspaceTooltip" xml:space="preserve">
+    <value>Hapus ruang kerja</value>
+  </data>
+  <data name="WorkspacesDismissButton" xml:space="preserve">
+    <value>Tutup</value>
+  </data>
+  <data name="WorkspacesDismissSavedScreenDeleteNoticeAccessibleName" xml:space="preserve">
+    <value>Tutup pemberitahuan penghapusan layar tersimpan</value>
+  </data>
+  <data name="WorkspacesEditLayoutAccessibleName" xml:space="preserve">
+    <value>Edit tata letak {name}</value>
+  </data>
+  <data name="WorkspacesEditScreenAccessibleName" xml:space="preserve">
+    <value>Edit layar tersimpan {name}</value>
+  </data>
+  <data name="WorkspacesEditWorkspaceAccessibleName" xml:space="preserve">
+    <value>Edit ruang kerja {name}</value>
+  </data>
+  <data name="WorkspacesExportAsuraSetupAccessibleName" xml:space="preserve">
+    <value>Ekspor pengaturan Asura Anda</value>
+  </data>
+  <data name="WorkspacesExportButton" xml:space="preserve">
+    <value>Ekspor…</value>
+  </data>
+  <data name="WorkspacesExportImportConnectionsScreensDescription" xml:space="preserve">
+    <value>Ekspor atau impor koneksi, layar, tata letak, profil, tema, dan pintasan keyboard sebagai satu file JSON.</value>
+  </data>
+  <data name="WorkspacesExportImportHeading" xml:space="preserve">
+    <value>Ekspor dan impor</value>
+  </data>
+  <data name="WorkspacesHasAISettingsOwnTooltip" xml:space="preserve">
+    <value>Menggunakan pengaturan AI sendiri alih-alih bawaan aplikasi</value>
+  </data>
+  <data name="WorkspacesHasNetworkSettingsOwnTooltip" xml:space="preserve">
+    <value>Menggunakan pengaturan jaringan sendiri alih-alih bawaan aplikasi</value>
+  </data>
+  <data name="WorkspacesImportAsuraSetupAccessibleName" xml:space="preserve">
+    <value>Impor pengaturan Asura</value>
+  </data>
+  <data name="WorkspacesImportButton" xml:space="preserve">
+    <value>Impor…</value>
+  </data>
+  <data name="WorkspacesInstallAppleContainerButton" xml:space="preserve">
+    <value>Pasang Apple container…</value>
+  </data>
+  <data name="WorkspacesInstallAppleContainerEnableTitle" xml:space="preserve">
+    <value>Pasang Apple container untuk mengaktifkan isolasi ruang kerja</value>
+  </data>
+  <data name="WorkspacesInstallAppleContainerRuntimeAccessibleName" xml:space="preserve">
+    <value>Pasang runtime Apple container</value>
+  </data>
+  <data name="WorkspacesIsolatedText" xml:space="preserve">
+    <value>Terisolasi</value>
+  </data>
+  <data name="WorkspacesIsolatedWorkspaceAccessibleName" xml:space="preserve">
+    <value>{name} terisolasi</value>
+  </data>
+  <data name="WorkspacesLayoutCantSave" xml:space="preserve">
+    <value>Asura belum dapat menyimpan tata letak. Pastikan setiap slot memiliki tempat di kisi, lalu simpan lagi.</value>
+  </data>
+  <data name="WorkspacesLayoutChangesPending" xml:space="preserve">
+    <value>Simpan atau buang perubahan tata letak saat ini terlebih dahulu.</value>
+  </data>
+  <data name="WorkspacesLayoutDefaultName" xml:space="preserve">
+    <value>Tata letak</value>
+  </data>
+  <data name="WorkspacesLayoutDesignerButton" xml:space="preserve">
+    <value>Perancang Tata Letak…</value>
+  </data>
+  <data name="WorkspacesLayoutGridRange" xml:space="preserve">
+    <value>Baris dan kolom tata letak harus antara satu hingga empat.</value>
+  </data>
+  <data name="WorkspacesLayoutMissing" xml:space="preserve">
+    <value>Tata letak tersebut sudah tidak ada.</value>
+  </data>
+  <data name="WorkspacesLayoutsHeading" xml:space="preserve">
+    <value>Tata letak</value>
+  </data>
+  <data name="WorkspacesManageSavedWorkspacesScreensDescription" xml:space="preserve">
+    <value>Kelola ruang kerja tersimpan, layar yang dibukanya, dan tata letak peluncuran.</value>
+  </data>
+  <data name="WorkspacesMoveAsuraSetupLabel" xml:space="preserve">
+    <value>Pindahkan pengaturan Asura Anda</value>
+  </data>
+  <data name="WorkspacesNewSavedScreenAccessibleName" xml:space="preserve">
+    <value>Layar tersimpan baru</value>
+  </data>
+  <data name="WorkspacesNewSavedScreenTooltip" xml:space="preserve">
+    <value>Layar tersimpan baru…</value>
+  </data>
+  <data name="WorkspacesNewWorkspaceAccessibleName" xml:space="preserve">
+    <value>Ruang kerja baru</value>
+  </data>
+  <data name="WorkspacesNewWorkspaceTooltip" xml:space="preserve">
+    <value>Ruang kerja baru…</value>
+  </data>
+  <data name="WorkspacesNoLayoutsHeading" xml:space="preserve">
+    <value>Tidak ada tata letak</value>
+  </data>
+  <data name="WorkspacesOpenLayoutDesignerFirst" xml:space="preserve">
+    <value>Buka perancang tata letak sebelum menyimpan tata letak.</value>
+  </data>
+  <data name="WorkspacesOpenLayoutDesignerMakeOneDescription" xml:space="preserve">
+    <value>Buka Perancang Tata Letak untuk membuatnya.</value>
+  </data>
+  <data name="WorkspacesOwnAiAccessibleName" xml:space="preserve">
+    <value>{name} memiliki pengaturan AI sendiri</value>
+  </data>
+  <data name="WorkspacesOwnNetworkAccessibleName" xml:space="preserve">
+    <value>{name} memiliki pengaturan jaringan sendiri</value>
+  </data>
+  <data name="WorkspacesReopenTabsPanelsConnectionsDescription" xml:space="preserve">
+    <value>Buka kembali tab, panel, koneksi, dan lokasi dari sesi sebelumnya.</value>
+  </data>
+  <data name="WorkspacesRestoreSavedScreenJustDeletedHelpText" xml:space="preserve">
+    <value>Pulihkan layar tersimpan yang baru saja Anda hapus.</value>
+  </data>
+  <data name="WorkspacesRestoreSessionsOnStartLabel" xml:space="preserve">
+    <value>Pulihkan sesi saat mulai</value>
+  </data>
+  <data name="WorkspacesRunsOwnPersistentEnvironmentTooltip" xml:space="preserve">
+    <value>Berjalan di lingkungan persistennya sendiri</value>
+  </data>
+  <data name="WorkspacesSavedScreensHeading" xml:space="preserve">
+    <value>Layar tersimpan</value>
+  </data>
+  <data name="WorkspacesStartupHeading" xml:space="preserve">
+    <value>Saat mulai</value>
+  </data>
+  <data name="WorkspacesUndoBringsBackSavedHelpText" xml:space="preserve">
+    <value>Urungkan mengembalikan layar tersimpan persis seperti semula. Tab yang sudah menampilkannya tidak berubah.</value>
+  </data>
+  <data name="WorkspacesUndoButton" xml:space="preserve">
+    <value>Urungkan</value>
+  </data>
+  <data name="WorkspacesUndoDeletedSavedScreenAccessibleName" xml:space="preserve">
+    <value>Urungkan penghapusan layar tersimpan</value>
+  </data>
+  <data name="WorkspacesWorkspacesHeading" xml:space="preserve">
+    <value>Ruang kerja</value>
+  </data>
+</root>

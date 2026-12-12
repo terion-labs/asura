@@ -1,0 +1,684 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="AddFields" xml:space="preserve">
+    <value>เพิ่มฟิลด์</value>
+  </data>
+  <data name="AddHeadingEntry" xml:space="preserve">
+    <value>รายการใหม่</value>
+  </data>
+  <data name="AddHeadingFields" xml:space="preserve">
+    <value>ฟิลด์ใหม่</value>
+  </data>
+  <data name="AddHeadingJson" xml:space="preserve">
+    <value>JSON ใหม่</value>
+  </data>
+  <data name="AddHeadingMembers" xml:space="preserve">
+    <value>สมาชิกใหม่</value>
+  </data>
+  <data name="AddHeadingSample" xml:space="preserve">
+    <value>แซมเปิลใหม่</value>
+  </data>
+  <data name="AddHeadingValue" xml:space="preserve">
+    <value>ค่าใหม่</value>
+  </data>
+  <data name="AddHeadingValues" xml:space="preserve">
+    <value>ค่าใหม่</value>
+  </data>
+  <data name="AddMembers" xml:space="preserve">
+    <value>เพิ่มสมาชิก</value>
+  </data>
+  <data name="AddRow" xml:space="preserve">
+    <value>เพิ่มแถว</value>
+  </data>
+  <data name="AddRowName" xml:space="preserve">
+    <value>เพิ่มรายการอื่น</value>
+  </data>
+  <data name="AddSample" xml:space="preserve">
+    <value>เพิ่มแซมเปิล</value>
+  </data>
+  <data name="AddValueName" xml:space="preserve">
+    <value>ค่า Redis ที่จะเพิ่ม</value>
+  </data>
+  <data name="Append" xml:space="preserve">
+    <value>ต่อท้าย</value>
+  </data>
+  <data name="AppendEntry" xml:space="preserve">
+    <value>ต่อท้ายรายการ</value>
+  </data>
+  <data name="ApplyTtlName" xml:space="preserve">
+    <value>ใช้ระยะเวลาคงอยู่ (TTL) ของ Redis</value>
+  </data>
+  <data name="ClosePanel" xml:space="preserve">
+    <value>ปิดแผง Redis</value>
+  </data>
+  <data name="ClusterDatabaseZeroOnly" xml:space="preserve">
+    <value>Redis Cluster มีเฉพาะฐานข้อมูล 0 เท่านั้น โปรดเลือกฐานข้อมูล 0 เพื่อดำเนินการต่อ</value>
+  </data>
+  <data name="CommandFailed" xml:space="preserve">
+    <value>Asura ไม่สามารถดำเนินการคำสั่ง Redis นั้นให้เสร็จสมบูรณ์ได้ โปรดลองอีกครั้ง หากยังไม่สำเร็จ ให้เชื่อมต่อใหม่</value>
+  </data>
+  <data name="CommandOutOfMemory" xml:space="preserve">
+    <value>เซิร์ฟเวอร์ Redis หน่วยความจำเต็มและปฏิเสธการเขียน โปรดเพิ่มพื้นที่หน่วยความจำว่างบนเซิร์ฟเวอร์ แล้วลองอีกครั้ง</value>
+  </data>
+  <data name="CommandPermission" xml:space="preserve">
+    <value>ผู้ใช้ Redis นี้ไม่ได้รับอนุญาตให้เรียกใช้คำสั่งดังกล่าว โปรดขอสิทธิ์การเข้าถึงจากผู้ดูแลเซิร์ฟเวอร์ หรือเชื่อมต่อด้วยผู้ใช้อื่น</value>
+  </data>
+  <data name="CommandReadOnly" xml:space="preserve">
+    <value>เซิร์ฟเวอร์ Redis นี้เป็นแบบอ่านอย่างเดียว โปรดเชื่อมต่อกับเซิร์ฟเวอร์หลัก (primary) เพื่อทำการเปลี่ยนแปลง</value>
+  </data>
+  <data name="CommandRefused" xml:space="preserve">
+    <value>Redis ปฏิเสธคำสั่ง โปรดตรวจสอบค่าที่คุณป้อน แล้วลองอีกครั้ง</value>
+  </data>
+  <data name="CommandTimedOut" xml:space="preserve">
+    <value>เซิร์ฟเวอร์ Redis ไม่ตอบกลับภายในเวลาที่กำหนด โปรดลองอีกครั้ง หรือจำกัดขอบเขตคำขอให้แคบลง</value>
+  </data>
+  <data name="CommandTls" xml:space="preserve">
+    <value>การเชื่อมต่อแบบปลอดภัยไปยังเซิร์ฟเวอร์ Redis ล้มเหลว โปรดเชื่อมต่อใหม่ แล้วลองอีกครั้ง</value>
+  </data>
+  <data name="CommandUnreachable" xml:space="preserve">
+    <value>การเชื่อมต่อกับเซิร์ฟเวอร์ Redis ขาดหายไป โปรดเชื่อมต่อใหม่ แล้วลองอีกครั้ง</value>
+  </data>
+  <data name="CommandWrongType" xml:space="preserve">
+    <value>คีย์นั้นเก็บค่าประเภทอื่นอยู่แล้วในขณะนี้ โปรดรีเฟรชคีย์ แล้วลองอีกครั้ง</value>
+  </data>
+  <data name="ConfirmDelete" xml:space="preserve">
+    <value>ยืนยันการลบ</value>
+  </data>
+  <data name="ConnectDescription" xml:space="preserve">
+    <value>เชื่อมต่อกับ Redis</value>
+  </data>
+  <data name="ConnectFailed" xml:space="preserve">
+    <value>Asura ไม่สามารถเชื่อมต่อกับเซิร์ฟเวอร์ Redis ได้ โปรดตรวจสอบการตั้งค่าการเชื่อมต่อ แล้วลองอีกครั้ง</value>
+  </data>
+  <data name="ConnectPermission" xml:space="preserve">
+    <value>ผู้ใช้ Redis นี้ไม่ได้รับอนุญาตให้เชื่อมต่อ โปรดตรวจสอบชื่อผู้ใช้ หรือขอสิทธิ์การเข้าถึงจากผู้ดูแลเซิร์ฟเวอร์</value>
+  </data>
+  <data name="ConnectRefused" xml:space="preserve">
+    <value>เซิร์ฟเวอร์ Redis ปฏิเสธการเชื่อมต่อ โปรดตรวจสอบการตั้งค่าการเชื่อมต่อ แล้วลองอีกครั้ง</value>
+  </data>
+  <data name="ConnectTimedOut" xml:space="preserve">
+    <value>เซิร์ฟเวอร์ Redis ไม่ตอบกลับภายในเวลาที่กำหนด โปรดตรวจสอบการเชื่อมต่อแล้วลองอีกครั้ง</value>
+  </data>
+  <data name="ConnectTls" xml:space="preserve">
+    <value>Asura ไม่สามารถตั้งค่าการเชื่อมต่อแบบปลอดภัยไปยังเซิร์ฟเวอร์ Redis ได้ โปรดตรวจสอบการตั้งค่า TLS ของการเชื่อมต่อ แล้วลองอีกครั้ง</value>
+  </data>
+  <data name="ConnectUnreachable" xml:space="preserve">
+    <value>Asura ไม่สามารถเข้าถึงเซิร์ฟเวอร์ Redis ได้ โปรดตรวจสอบว่าเซิร์ฟเวอร์ทำงานอยู่ รวมถึงโฮสต์และพอร์ตถูกต้อง แล้วลองอีกครั้ง</value>
+  </data>
+  <data name="ConnectionStatusConnected" xml:space="preserve">
+    <value>เชื่อมต่อกับ {name} แล้ว</value>
+  </data>
+  <data name="ConnectionStatusConnecting" xml:space="preserve">
+    <value>กำลังเชื่อมต่อกับ {name}</value>
+  </data>
+  <data name="ConnectionStatusFailed" xml:space="preserve">
+    <value>ไม่สามารถเชื่อมต่อกับ {name} ได้</value>
+  </data>
+  <data name="ConnectionStatusNone" xml:space="preserve">
+    <value>ไม่มีการเชื่อมต่อ</value>
+  </data>
+  <data name="ConnectionStatusNotConnected" xml:space="preserve">
+    <value>ไม่ได้เชื่อมต่อ</value>
+  </data>
+  <data name="ConnectionStatusPasswordRequired" xml:space="preserve">
+    <value>{name} ต้องใช้รหัสผ่าน</value>
+  </data>
+  <data name="CreateKey" xml:space="preserve">
+    <value>สร้างคีย์</value>
+  </data>
+  <data name="CreateKeySubmitName" xml:space="preserve">
+    <value>สร้างคีย์ Redis</value>
+  </data>
+  <data name="DatabaseOutOfRange" xml:space="preserve">
+    <value>เซิร์ฟเวอร์ Redis นี้มีฐานข้อมูล 0 ถึง {last} โปรดเลือกฐานข้อมูลในช่วงนี้เพื่อดำเนินการต่อ</value>
+  </data>
+  <data name="DeleteKey" xml:space="preserve">
+    <value>ลบคีย์</value>
+  </data>
+  <data name="DeleteKeyName" xml:space="preserve">
+    <value>ลบคีย์ Redis ที่เลือก</value>
+  </data>
+  <data name="Disconnect" xml:space="preserve">
+    <value>ตัดการเชื่อมต่อ</value>
+  </data>
+  <data name="DisconnectDescription" xml:space="preserve">
+    <value>ตัดการเชื่อมต่อจาก Redis</value>
+  </data>
+  <data name="DriverDatabaseLabel" xml:space="preserve">
+    <value>ฐานข้อมูลเชิงตรรกะ</value>
+  </data>
+  <data name="EditConnectionName" xml:space="preserve">
+    <value>แก้ไขการเชื่อมต่อ Redis</value>
+  </data>
+  <data name="EditConnectionTooltip" xml:space="preserve">
+    <value>แก้ไขการเชื่อมต่อ…</value>
+  </data>
+  <data name="EditJsonName" xml:space="preserve">
+    <value>เอกสาร JSON ของ Redis ที่จะเขียนกลับ</value>
+  </data>
+  <data name="EditValueName" xml:space="preserve">
+    <value>ค่า Redis ที่จะเขียนกลับ</value>
+  </data>
+  <data name="EnterAtLeastOneEntry" xml:space="preserve">
+    <value>ป้อนอย่างน้อยหนึ่งรายการ</value>
+  </data>
+  <data name="EnterConnectionString" xml:space="preserve">
+    <value>ป้อนสตริงการเชื่อมต่อ Redis หรือ URL แล้วเชื่อมต่ออีกครั้ง</value>
+  </data>
+  <data name="EnterDatabaseNumber" xml:space="preserve">
+    <value>ป้อนหมายเลขฐานข้อมูลตั้งแต่ 0 ขึ้นไป แล้วเชื่อมต่ออีกครั้ง</value>
+  </data>
+  <data name="EnterFieldName" xml:space="preserve">
+    <value>ป้อนชื่อฟิลด์</value>
+  </data>
+  <data name="EnterFieldNameEveryRow" xml:space="preserve">
+    <value>ป้อนชื่อฟิลด์สำหรับทุกแถว</value>
+  </data>
+  <data name="EnterHost" xml:space="preserve">
+    <value>ป้อนชื่อโฮสต์หรือที่อยู่ของเซิร์ฟเวอร์ Redis แล้วเชื่อมต่ออีกครั้ง</value>
+  </data>
+  <data name="EnterKeyName" xml:space="preserve">
+    <value>ป้อนชื่อคีย์</value>
+  </data>
+  <data name="EnterNewKeyFieldName" xml:space="preserve">
+    <value>ป้อนชื่อฟิลด์สำหรับคีย์ใหม่</value>
+  </data>
+  <data name="EnterSampleValue" xml:space="preserve">
+    <value>ป้อนค่าแซมเปิลอนุกรมเวลาที่ถูกต้อง</value>
+  </data>
+  <data name="EnterScoreEveryRow" xml:space="preserve">
+    <value>ป้อนคะแนนของ sorted set ที่ถูกต้องสำหรับทุกแถว</value>
+  </data>
+  <data name="EnterSortedSetScore" xml:space="preserve">
+    <value>ป้อนคะแนนของ sorted set ที่ถูกต้อง</value>
+  </data>
+  <data name="EntriesFields" xml:space="preserve">
+    <value>ฟิลด์</value>
+  </data>
+  <data name="EntriesMembers" xml:space="preserve">
+    <value>สมาชิก</value>
+  </data>
+  <data name="EntriesNotRemovable" xml:space="preserve">
+    <value>ไม่สามารถลบรายการประเภทนี้ทีละรายการได้ ให้ลบทั้งคีย์แทน</value>
+  </data>
+  <data name="EntriesValues" xml:space="preserve">
+    <value>ค่า</value>
+  </data>
+  <data name="EntryChanged" xml:space="preserve">
+    <value>รายการ Redis มีการเปลี่ยนแปลงหลังจากที่แสดงผล Asura จึงรีเฟรชค่าแทนการลบ</value>
+  </data>
+  <data name="EntryHeadingDocument" xml:space="preserve">
+    <value>เอกสาร</value>
+  </data>
+  <data name="EntryHeadingSelected" xml:space="preserve">
+    <value>รายการที่เลือก</value>
+  </data>
+  <data name="EntryHeadingValue" xml:space="preserve">
+    <value>ค่า</value>
+  </data>
+  <data name="EntryNotEditable" xml:space="preserve">
+    <value>ไม่สามารถแก้ไขรายการนี้โดยตรงได้ โปรดลบออกแล้วเพิ่มใหม่อีกครั้ง</value>
+  </data>
+  <data name="ErrorNoticeTitle" xml:space="preserve">
+    <value>ข้อผิดพลาด Redis</value>
+  </data>
+  <data name="ExpiryNotPositive" xml:space="preserve">
+    <value>เวลาหมดอายุต้องเป็นจำนวนวินาทีที่เป็นค่าบวก</value>
+  </data>
+  <data name="FieldHeader" xml:space="preserve">
+    <value>ฟิลด์</value>
+  </data>
+  <data name="FormFieldLabel" xml:space="preserve">
+    <value>ฟิลด์</value>
+  </data>
+  <data name="FormMemberLabel" xml:space="preserve">
+    <value>สมาชิก</value>
+  </data>
+  <data name="FormSampleLabel" xml:space="preserve">
+    <value>แซมเปิล</value>
+  </data>
+  <data name="FormScoreLabel" xml:space="preserve">
+    <value>คะแนน</value>
+  </data>
+  <data name="FormValueLabel" xml:space="preserve">
+    <value>ค่า</value>
+  </data>
+  <data name="IdentityEntry" xml:space="preserve">
+    <value>รายการ</value>
+  </data>
+  <data name="IdentityField" xml:space="preserve">
+    <value>ฟิลด์</value>
+  </data>
+  <data name="IdentityHeader" xml:space="preserve">
+    <value>ตัวระบุ</value>
+  </data>
+  <data name="IdentityMember" xml:space="preserve">
+    <value>สมาชิก</value>
+  </data>
+  <data name="IdentityPosition" xml:space="preserve">
+    <value>ตำแหน่ง</value>
+  </data>
+  <data name="KeyCount" xml:space="preserve">
+    <value>{count, plural, other {# คีย์}}</value>
+  </data>
+  <data name="KeyFilterName" xml:space="preserve">
+    <value>กรองคีย์ Redis</value>
+  </data>
+  <data name="KeyFilterTooltip" xml:space="preserve">
+    <value>รูปแบบ Glob; กด Return เพื่อกรองรายการคีย์</value>
+  </data>
+  <data name="KeyFilterWatermark" xml:space="preserve">
+    <value>กรองคีย์ เช่น user:*</value>
+  </data>
+  <data name="KeyListSplitterName" xml:space="preserve">
+    <value>ปรับขนาดรายการคีย์ Redis</value>
+  </data>
+  <data name="KeyPersistent" xml:space="preserve">
+    <value>ไม่หมดอายุ</value>
+  </data>
+  <data name="KeyRowName" xml:space="preserve">
+    <value>คีย์ Redis {name}</value>
+  </data>
+  <data name="KeySizeUnknown" xml:space="preserve">
+    <value>ไม่ทราบขนาด</value>
+  </data>
+  <data name="KeySnapshotGone" xml:space="preserve">
+    <value>ไม่มีคีย์นี้อยู่แล้ว</value>
+  </data>
+  <data name="KeySnapshotJsonLimit" xml:space="preserve">
+    <value>การแสดงตัวอย่าง JSON จำกัดไม่เกิน {limit} อักขระ</value>
+  </data>
+  <data name="KeyTimeToLive" xml:space="preserve">
+    <value>TTL {remaining}</value>
+  </data>
+  <data name="KeyValueName" xml:space="preserve">
+    <value>ค่าของคีย์ Redis</value>
+  </data>
+  <data name="KeysListName" xml:space="preserve">
+    <value>คีย์ Redis</value>
+  </data>
+  <data name="KeysView" xml:space="preserve">
+    <value>คีย์</value>
+  </data>
+  <data name="KeysViewName" xml:space="preserve">
+    <value>เรียกดูคีย์ Redis</value>
+  </data>
+  <data name="ListElementByPosition" xml:space="preserve">
+    <value>องค์ประกอบของลิสต์ถูกอ้างอิงด้วยตำแหน่งของมัน</value>
+  </data>
+  <data name="LoadMoreKeys" xml:space="preserve">
+    <value>โหลดคีย์เพิ่มเติม</value>
+  </data>
+  <data name="LoadMoreKeysName" xml:space="preserve">
+    <value>โหลดคีย์ Redis เพิ่มเติม</value>
+  </data>
+  <data name="LogicalDatabaseName" xml:space="preserve">
+    <value>ฐานข้อมูลเชิงตรรกะของ Redis</value>
+  </data>
+  <data name="LogicalDatabaseOption" xml:space="preserve">
+    <value>DB {index}</value>
+  </data>
+  <data name="MessageChannelHeader" xml:space="preserve">
+    <value>แชนเนล</value>
+  </data>
+  <data name="MessagePayloadHeader" xml:space="preserve">
+    <value>เพย์โหลด</value>
+  </data>
+  <data name="MessageTimeHeader" xml:space="preserve">
+    <value>เวลา</value>
+  </data>
+  <data name="MessagesListName" xml:space="preserve">
+    <value>ข้อความ Redis</value>
+  </data>
+  <data name="NewKeyAddRowName" xml:space="preserve">
+    <value>เพิ่มรายการคีย์ใหม่อื่น</value>
+  </data>
+  <data name="NewKeyJsonName" xml:space="preserve">
+    <value>เอกสาร JSON ของ Redis ใหม่</value>
+  </data>
+  <data name="NewKeyName" xml:space="preserve">
+    <value>สร้างคีย์ Redis</value>
+  </data>
+  <data name="NewKeyNameLabel" xml:space="preserve">
+    <value>คีย์</value>
+  </data>
+  <data name="NewKeyNameName" xml:space="preserve">
+    <value>ชื่อคีย์ Redis ใหม่</value>
+  </data>
+  <data name="NewKeyRemoveRowName" xml:space="preserve">
+    <value>ลบรายการคีย์ใหม่นี้</value>
+  </data>
+  <data name="NewKeyTitle" xml:space="preserve">
+    <value>คีย์ใหม่</value>
+  </data>
+  <data name="NewKeyTooltip" xml:space="preserve">
+    <value>คีย์ใหม่…</value>
+  </data>
+  <data name="NewKeyTtlHint" xml:space="preserve">
+    <value>เว้นว่างไว้หากไม่ต้องการให้หมดอายุ</value>
+  </data>
+  <data name="NewKeyTtlName" xml:space="preserve">
+    <value>ระยะเวลาคงอยู่ (TTL) ของคีย์ Redis ใหม่เป็นวินาที</value>
+  </data>
+  <data name="NewKeyTypeName" xml:space="preserve">
+    <value>ประเภทคีย์ Redis ใหม่</value>
+  </data>
+  <data name="NewKeyValueName" xml:space="preserve">
+    <value>ค่าคีย์ Redis ใหม่</value>
+  </data>
+  <data name="NoConnectionHint" xml:space="preserve">
+    <value>ไม่มีการเชื่อมต่อ — เลือกจากเมนูการเชื่อมต่อ</value>
+  </data>
+  <data name="NoEntriesBody" xml:space="preserve">
+    <value>คีย์นี้ไม่มีรายการที่จะแสดงในหน้านี้</value>
+  </data>
+  <data name="NoEntriesHeading" xml:space="preserve">
+    <value>ไม่มีรายการ</value>
+  </data>
+  <data name="NoKeySelectedBody" xml:space="preserve">
+    <value>ระบบจะโหลดค่าทีละหน้า พร้อมตัวแก้ไขที่เหมาะกับคีย์แต่ละประเภท</value>
+  </data>
+  <data name="NoKeySelectedHeading" xml:space="preserve">
+    <value>เลือกคีย์ Redis</value>
+  </data>
+  <data name="NoKeysBody" xml:space="preserve">
+    <value>เชื่อมต่อ แล้วทำการสแกน ระบบจะอ่านเฉพาะคีย์ที่ตรงกับรูปแบบด้านบนเท่านั้น</value>
+  </data>
+  <data name="NoKeysHeading" xml:space="preserve">
+    <value>ยังไม่มีคีย์</value>
+  </data>
+  <data name="NoMessagesBody" xml:space="preserve">
+    <value>ใหม่ล่าสุดขึ้นก่อน แผงนี้จะเก็บข้อความล่าสุดที่ได้รับไว้สูงสุด 500 ข้อความ</value>
+  </data>
+  <data name="NoMessagesHeading" xml:space="preserve">
+    <value>ไม่มีข้อความ</value>
+  </data>
+  <data name="NoResultsBody" xml:space="preserve">
+    <value>เลือกดัชนีแล้วรันคิวรี</value>
+  </data>
+  <data name="NoResultsHeading" xml:space="preserve">
+    <value>ไม่พบผลลัพธ์</value>
+  </data>
+  <data name="NoSshTunnels" xml:space="preserve">
+    <value>Asura บิลด์นี้ไม่สามารถเปิด SSH tunnel ได้ โปรดเลือกการเชื่อมต่อโดยตรงไปยังเซิร์ฟเวอร์ Redis แทน</value>
+  </data>
+  <data name="PanelName" xml:space="preserve">
+    <value>แผง Redis</value>
+  </data>
+  <data name="PubSubDeliveryNote" xml:space="preserve">
+    <value>ส่งแบบอย่างมากหนึ่งครั้ง: ข้อความที่ส่งขณะไม่ได้สมัครรับจะสูญหาย</value>
+  </data>
+  <data name="PubSubView" xml:space="preserve">
+    <value>Pub/Sub</value>
+  </data>
+  <data name="PubSubViewName" xml:space="preserve">
+    <value>แสดงการเผยแพร่และสมัครรับ (Pub/Sub) ของ Redis</value>
+  </data>
+  <data name="Publish" xml:space="preserve">
+    <value>เผยแพร่</value>
+  </data>
+  <data name="PublishChannelName" xml:space="preserve">
+    <value>แชนเนล Redis ที่จะเผยแพร่</value>
+  </data>
+  <data name="PublishChannelWatermark" xml:space="preserve">
+    <value>แชนเนล</value>
+  </data>
+  <data name="PublishHeading" xml:space="preserve">
+    <value>เผยแพร่</value>
+  </data>
+  <data name="PublishName" xml:space="preserve">
+    <value>เผยแพร่ข้อความ Redis</value>
+  </data>
+  <data name="PublishPayloadName" xml:space="preserve">
+    <value>เพย์โหลดข้อความ Redis</value>
+  </data>
+  <data name="PublishPayloadWatermark" xml:space="preserve">
+    <value>เพย์โหลด</value>
+  </data>
+  <data name="PublishSharded" xml:space="preserve">
+    <value>แบบแบ่งชาร์ด</value>
+  </data>
+  <data name="PublishShardedName" xml:space="preserve">
+    <value>เผยแพร่ไปยังแชนเนลชาร์ด</value>
+  </data>
+  <data name="RedisSubscriptionKindChannel" xml:space="preserve">
+    <value>แชนเนล</value>
+  </data>
+  <data name="RedisSubscriptionKindPattern" xml:space="preserve">
+    <value>รูปแบบ</value>
+  </data>
+  <data name="RedisSubscriptionKindShard" xml:space="preserve">
+    <value>ชาร์ด</value>
+  </data>
+  <data name="RefreshIndexes" xml:space="preserve">
+    <value>รีเฟรชดัชนี</value>
+  </data>
+  <data name="RefreshIndexesName" xml:space="preserve">
+    <value>รีเฟรชดัชนีการค้นหาของ Redis</value>
+  </data>
+  <data name="RemoveEntry" xml:space="preserve">
+    <value>ลบรายการ</value>
+  </data>
+  <data name="RemoveEntryName" xml:space="preserve">
+    <value>ลบรายการ Redis ที่เลือก</value>
+  </data>
+  <data name="RemoveField" xml:space="preserve">
+    <value>ลบฟิลด์</value>
+  </data>
+  <data name="RemoveMember" xml:space="preserve">
+    <value>ลบสมาชิก</value>
+  </data>
+  <data name="RemoveRowName" xml:space="preserve">
+    <value>ลบรายการนี้</value>
+  </data>
+  <data name="RemoveRowTooltip" xml:space="preserve">
+    <value>ลบแถวนี้</value>
+  </data>
+  <data name="RemoveValue" xml:space="preserve">
+    <value>ลบค่า</value>
+  </data>
+  <data name="ReplaceDocument" xml:space="preserve">
+    <value>แทนที่เอกสาร</value>
+  </data>
+  <data name="ReplaceMember" xml:space="preserve">
+    <value>แทนที่สมาชิก</value>
+  </data>
+  <data name="RestartScanName" xml:space="preserve">
+    <value>เริ่มการสแกนคีย์ Redis ใหม่</value>
+  </data>
+  <data name="RestartScanTooltip" xml:space="preserve">
+    <value>เริ่มสแกนใหม่</value>
+  </data>
+  <data name="RunSearchName" xml:space="preserve">
+    <value>รันการค้นหา Redis</value>
+  </data>
+  <data name="SaveConnectionFailed" xml:space="preserve">
+    <value>Asura ไม่สามารถบันทึกการเชื่อมต่อลงใน {store} ได้ การเชื่อมต่อที่บันทึกไว้ก่อนหน้านี้ยังคงเดิม</value>
+  </data>
+  <data name="SaveConnectionFailedCleanup" xml:space="preserve">
+    <value>Asura ไม่สามารถบันทึกการเชื่อมต่อลงใน {store} ได้ การเชื่อมต่อที่บันทึกไว้ก่อนหน้านี้ยังคงเดิม คุณอาจต้องลบข้อมูลรับรองการกู้คืนที่ไม่ได้ใช้งานออกในความปลอดภัยและความลับ</value>
+  </data>
+  <data name="SaveField" xml:space="preserve">
+    <value>บันทึกฟิลด์</value>
+  </data>
+  <data name="SaveMember" xml:space="preserve">
+    <value>บันทึกสมาชิก</value>
+  </data>
+  <data name="SaveValue" xml:space="preserve">
+    <value>บันทึกค่า</value>
+  </data>
+  <data name="ScanComplete" xml:space="preserve">
+    <value>{count, plural, other {สแกนเสร็จสมบูรณ์ · โหลดแล้ว # คีย์}}</value>
+  </data>
+  <data name="ScanLive" xml:space="preserve">
+    <value>{count, plural, other {โหลดแล้ว # คีย์ · กำลัง SCAN}}</value>
+  </data>
+  <data name="ScanProgressName" xml:space="preserve">
+    <value>ความคืบหน้าการสแกนคีย์ Redis</value>
+  </data>
+  <data name="ScoreHeader" xml:space="preserve">
+    <value>คะแนน</value>
+  </data>
+  <data name="SearchDocumentHeader" xml:space="preserve">
+    <value>เอกสาร</value>
+  </data>
+  <data name="SearchIndexLabel" xml:space="preserve">
+    <value>ดัชนี</value>
+  </data>
+  <data name="SearchIndexName" xml:space="preserve">
+    <value>ดัชนีการค้นหาของ Redis</value>
+  </data>
+  <data name="SearchMatched" xml:space="preserve">
+    <value>ค้นหาพบ {total, number} รายการ</value>
+  </data>
+  <data name="SearchMatchedTruncated" xml:space="preserve">
+    <value>ค้นหาพบ {total, number} รายการ; แสดง 200 รายการแรก</value>
+  </data>
+  <data name="SearchQueryLabel" xml:space="preserve">
+    <value>คิวรี</value>
+  </data>
+  <data name="SearchQueryName" xml:space="preserve">
+    <value>คิวรีการค้นหาของ Redis</value>
+  </data>
+  <data name="SearchResultHeader" xml:space="preserve">
+    <value>ผลลัพธ์</value>
+  </data>
+  <data name="SearchResultsName" xml:space="preserve">
+    <value>ผลการค้นหาของ Redis</value>
+  </data>
+  <data name="SearchUnavailableBody" xml:space="preserve">
+    <value>เซิร์ฟเวอร์นี้ไม่รองรับ FT.SEARCH หรือผู้ใช้ Redis ของคุณไม่สามารถตรวจสอบคำสั่งที่เซิร์ฟเวอร์รองรับได้</value>
+  </data>
+  <data name="SearchUnavailableHeading" xml:space="preserve">
+    <value>Redis Search ไม่พร้อมใช้งาน</value>
+  </data>
+  <data name="SearchView" xml:space="preserve">
+    <value>ค้นหา</value>
+  </data>
+  <data name="SearchViewName" xml:space="preserve">
+    <value>คิวรีดัชนีการค้นหาของ Redis</value>
+  </data>
+  <data name="SelectConnection" xml:space="preserve">
+    <value>เลือกการเชื่อมต่อ</value>
+  </data>
+  <data name="SelectKeyHint" xml:space="preserve">
+    <value>เลือกคีย์เพื่อตรวจสอบค่า</value>
+  </data>
+  <data name="SelectRowHint" xml:space="preserve">
+    <value>เลือกแถวด้านบนเพื่อแก้ไข</value>
+  </data>
+  <data name="SelectedEntryName" xml:space="preserve">
+    <value>รายการ Redis ที่เลือก</value>
+  </data>
+  <data name="SelectedKeyName" xml:space="preserve">
+    <value>คีย์ Redis ที่เลือก</value>
+  </data>
+  <data name="ServerFacts" xml:space="preserve">
+    <value>Redis {version} · {topology} · DB {database}</value>
+  </data>
+  <data name="ServerSummaryName" xml:space="preserve">
+    <value>ข้อมูลสรุปเซิร์ฟเวอร์ Redis</value>
+  </data>
+  <data name="SetValue" xml:space="preserve">
+    <value>กำหนดค่า</value>
+  </data>
+  <data name="StateName" xml:space="preserve">
+    <value>สถานะ Redis</value>
+  </data>
+  <data name="StatusConnected" xml:space="preserve">
+    <value>เชื่อมต่อแล้ว</value>
+  </data>
+  <data name="StatusConnecting" xml:space="preserve">
+    <value>กำลังเชื่อมต่อ</value>
+  </data>
+  <data name="StatusConnectionFailed" xml:space="preserve">
+    <value>การเชื่อมต่อล้มเหลว</value>
+  </data>
+  <data name="StatusDisconnected" xml:space="preserve">
+    <value>ตัดการเชื่อมต่อแล้ว</value>
+  </data>
+  <data name="StatusPasswordRequired" xml:space="preserve">
+    <value>ต้องใช้รหัสผ่าน</value>
+  </data>
+  <data name="Subscribe" xml:space="preserve">
+    <value>สมัครรับ</value>
+  </data>
+  <data name="SubscribeHeading" xml:space="preserve">
+    <value>สมัครรับ</value>
+  </data>
+  <data name="SubscribeName" xml:space="preserve">
+    <value>สมัครรับแชนเนล Redis</value>
+  </data>
+  <data name="SubscribeTargetName" xml:space="preserve">
+    <value>แชนเนลหรือรูปแบบของ Redis</value>
+  </data>
+  <data name="SubscribeTargetWatermark" xml:space="preserve">
+    <value>แชนเนลหรือรูปแบบ</value>
+  </data>
+  <data name="SubscriptionKindName" xml:space="preserve">
+    <value>ประเภทการสมัครรับของ Redis</value>
+  </data>
+  <data name="SubscriptionsListName" xml:space="preserve">
+    <value>รายการสมัครรับของ Redis</value>
+  </data>
+  <data name="TcpOnly" xml:space="preserve">
+    <value>Asura เชื่อมต่อกับ Redis ผ่าน TCP เท่านั้น โปรดป้อนโฮสต์และพอร์ตของเซิร์ฟเวอร์</value>
+  </data>
+  <data name="TopologyCluster" xml:space="preserve">
+    <value>Cluster</value>
+  </data>
+  <data name="TopologySentinel" xml:space="preserve">
+    <value>Sentinel</value>
+  </data>
+  <data name="TopologyStandalone" xml:space="preserve">
+    <value>Standalone</value>
+  </data>
+  <data name="TopologyUnknown" xml:space="preserve">
+    <value>ไม่ทราบ</value>
+  </data>
+  <data name="TtlName" xml:space="preserve">
+    <value>ระยะเวลาคงอยู่ (TTL) ของ Redis เป็นวินาที</value>
+  </data>
+  <data name="TtlSecondsLabel" xml:space="preserve">
+    <value>TTL (วินาที)</value>
+  </data>
+  <data name="TtlTooltip" xml:space="preserve">
+    <value>จำนวนวินาทีก่อนที่คีย์จะหมดอายุ เว้นว่างไว้เพื่อลบการหมดอายุ</value>
+  </data>
+  <data name="UnknownVersion" xml:space="preserve">
+    <value>ไม่ทราบ</value>
+  </data>
+  <data name="Unsubscribe" xml:space="preserve">
+    <value>ยกเลิกการสมัครรับ</value>
+  </data>
+  <data name="UnsubscribeName" xml:space="preserve">
+    <value>ยกเลิกการสมัครรับจากรายการสมัครรับ Redis ที่เลือก</value>
+  </data>
+  <data name="UnsupportedNewKeyType" xml:space="preserve">
+    <value>Asura ไม่สามารถสร้างคีย์ประเภทนั้นได้ โปรดเลือกประเภทอื่น</value>
+  </data>
+  <data name="ViewPickerName" xml:space="preserve">
+    <value>มุมมอง Redis</value>
+  </data>
+  <data name="WithServerReply" xml:space="preserve">
+    <value>{message} Redis ตอบกลับว่า: {reply}</value>
+  </data>
+  <data name="WriteBackName" xml:space="preserve">
+    <value>เขียนค่า Redis ที่แก้ไขกลับไป</value>
+  </data>
+  <data name="WriteValueName" xml:space="preserve">
+    <value>เขียนค่า Redis</value>
+  </data>
+</root>
