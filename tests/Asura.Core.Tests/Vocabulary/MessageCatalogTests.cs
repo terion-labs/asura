@@ -68,6 +68,24 @@ public sealed class MessageCatalogTests
     }
 
     [Fact]
+    public void Portuguese_variants_use_their_own_resources_and_plural_rules()
+    {
+        using (new CultureScope("pt-PT", "pt-PT"))
+        {
+            Assert.Equal("Definições", CommonText.Settings);
+            Assert.Equal("0 itens", CommonText.ItemCountPlain(0));
+            Assert.Equal("1 item", CommonText.ItemCountPlain(1));
+        }
+
+        using (new CultureScope("pt-BR", "pt-BR"))
+        {
+            Assert.Equal("Configurações", CommonText.Settings);
+            Assert.Equal("0 item", CommonText.ItemCountPlain(0));
+            Assert.Equal("1 item", CommonText.ItemCountPlain(1));
+        }
+    }
+
+    [Fact]
     public void The_pseudo_language_accents_and_pads_only_literal_text()
     {
         using var scope = new CultureScope("en-US", PseudoLocalization.CultureName);

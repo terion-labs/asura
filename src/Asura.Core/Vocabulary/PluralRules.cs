@@ -121,6 +121,7 @@ public static class PluralRules
         ["pl"] = Polish,
         ["pt"] = FrenchPortugueseOneManyOther,
         ["pt-BR"] = FrenchPortugueseOneManyOther,
+        ["pt-PT"] = RomanceOneManyOther,
         ["ro"] = Romanian,
         ["ru"] = EastSlavic,
         ["sv"] = GermanicOneOther,

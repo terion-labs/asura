@@ -36,6 +36,33 @@ public sealed class LocaleResolutionTests
         Assert.Equal("en", resolved.Language);
     }
 
+    [Theory]
+    [InlineData("pt-BR", "pt-BR")]
+    [InlineData("pt-PT", "pt-PT")]
+    [InlineData("pt", "pt-PT")]
+    [InlineData("pt-AO", "pt-PT")]
+    [InlineData("pt-CV", "pt-PT")]
+    [InlineData("pt-GQ", "pt-PT")]
+    [InlineData("pt-GW", "pt-PT")]
+    [InlineData("pt-LU", "pt-PT")]
+    [InlineData("pt-MO", "pt-PT")]
+    [InlineData("pt-MZ", "pt-PT")]
+    [InlineData("pt-ST", "pt-PT")]
+    [InlineData("pt-TL", "pt-PT")]
+    public void PortugueseVariantsKeepBrazilianAndFallBackOthersToEuropeanPortuguese(string preferred, string expected)
+    {
+        var resolved = LocaleResolution.Resolve(LocalePreferences.Default, System(preferred, preferred), Production);
+
+        Assert.Equal(expected, resolved.Language);
+    }
+
+    [Fact]
+    public void PortugueseFallbackRespectsWhichVariantsShip()
+    {
+        Assert.Equal("pt-BR", LocaleResolution.MatchShipped("pt-AO", ["en", "pt-BR"]));
+        Assert.Null(LocaleResolution.MatchShipped("pt-AO", ["en"]));
+    }
+
     [Fact]
     public void TheLanguageOverrideCountsOnlyWhenItShips()
     {

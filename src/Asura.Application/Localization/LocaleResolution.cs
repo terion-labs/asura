@@ -35,6 +35,7 @@ public static class LocaleResolution
         "nl",
         "pl",
         "pt-BR",
+        "pt-PT",
         "ro",
         "ru",
         "sv",
@@ -45,6 +46,11 @@ public static class LocaleResolution
         "zh-Hans",
         "zh-Hant",
     ];
+
+    private static readonly Dictionary<string, string[]> FallbackShipped = new(StringComparer.OrdinalIgnoreCase)
+    {
+        ["pt"] = ["pt-PT", "pt-BR"],
+    };
 
     private static readonly string[] DevelopmentLanguages =
     [
@@ -91,7 +97,8 @@ public static class LocaleResolution
 
     /// <summary>
     /// The shipped language a preferred language falls back to through its
-    /// parents (<c>en-GB</c>, then <c>en</c>), or null.
+    /// parents (<c>en-GB</c>, then <c>en</c>) or regional fallback (<c>pt-AO</c>
+    /// to <c>pt-PT</c>), or null.
     /// </summary>
     public static string? MatchShipped(string? candidate, IReadOnlyList<string> shippedLanguages)
     {
@@ -106,6 +113,17 @@ public static class LocaleResolution
             if (ShippedName(culture.Name, shippedLanguages) is { } shipped)
             {
                 return shipped;
+            }
+
+            if (FallbackShipped.TryGetValue(culture.Name, out var fallbacks))
+            {
+                foreach (var fallback in fallbacks)
+                {
+                    if (ShippedName(fallback, shippedLanguages) is { } fallbackShipped)
+                    {
+                        return fallbackShipped;
+                    }
+                }
             }
 
             culture = culture.Parent;

@@ -1,0 +1,435 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="BlockIo" xml:space="preserve">
+    <value>E/S de bloco</value>
+  </data>
+  <data name="ChooseViewTooltip" xml:space="preserve">
+    <value>Escolher uma vista</value>
+  </data>
+  <data name="ClosePanel" xml:space="preserve">
+    <value>Fechar painel do Docker</value>
+  </data>
+  <data name="CollapseStack" xml:space="preserve">
+    <value>Recolher {name}</value>
+  </data>
+  <data name="ConnectionLabel" xml:space="preserve">
+    <value>Ligação · {name}</value>
+  </data>
+  <data name="ConnectionLocal" xml:space="preserve">
+    <value>Local</value>
+  </data>
+  <data name="ContainerActionDone" xml:space="preserve">
+    <value>{action, select, start {Contentor iniciado} stop {Contentor parado} restart {Contentor reiniciado} pause {Contentor em pausa} resume {Contentor retomado} other {Contentor atualizado}}</value>
+  </data>
+  <data name="ContainerActionFailed" xml:space="preserve">
+    <value>{action, select, start {Não foi possível iniciar o contentor} stop {Não foi possível parar o contentor} restart {Não foi possível reiniciar o contentor} pause {Não foi possível pausar o contentor} resume {Não foi possível retomar o contentor} other {Não foi possível atualizar o contentor}}</value>
+  </data>
+  <data name="ContainersNavName" xml:space="preserve">
+    <value>Contentores, {count, number}</value>
+  </data>
+  <data name="ContainersSection" xml:space="preserve">
+    <value>Contentores</value>
+  </data>
+  <data name="DownloadLogs" xml:space="preserve">
+    <value>Transferir todos os registos do contentor</value>
+  </data>
+  <data name="DownloadLogsNoSelection" xml:space="preserve">
+    <value>Selecione um contentor antes de transferir os registos.</value>
+  </data>
+  <data name="EmptySectionBody" xml:space="preserve">
+    <value>Escolha outro tipo de recurso ou atualize o motor.</value>
+  </data>
+  <data name="EmptySectionHeading" xml:space="preserve">
+    <value>Sem recursos nesta secção</value>
+  </data>
+  <data name="EngineCanceled" xml:space="preserve">
+    <value>A operação do Docker foi cancelada.</value>
+  </data>
+  <data name="EngineCommandFailed" xml:space="preserve">
+    <value>O Docker não conseguiu concluir esta operação.</value>
+  </data>
+  <data name="EngineConnectFailed" xml:space="preserve">
+    <value>O Asura não conseguiu ligar-se a este destino.</value>
+  </data>
+  <data name="EngineConnectedStatus" xml:space="preserve">
+    <value>Motor Docker ligado · {name}</value>
+  </data>
+  <data name="EngineConnectingStatus" xml:space="preserve">
+    <value>A ligar ao motor Docker · {name}</value>
+  </data>
+  <data name="EngineConnectionUnsupported" xml:space="preserve">
+    <value>Os painéis do Docker suportam ligações locais e SSH.</value>
+  </data>
+  <data name="EngineFileProbeInvalid" xml:space="preserve">
+    <value>A verificação do sistema de ficheiros do contentor devolveu uma resposta inválida.</value>
+  </data>
+  <data name="EngineHeading" xml:space="preserve">
+    <value>Motor</value>
+  </data>
+  <data name="EngineLogSliceTooLarge" xml:space="preserve">
+    <value>O excerto de registo selecionado excede o limite de apresentação de 16 MB. Refine a pesquisa ou transfira o registo completo.</value>
+  </data>
+  <data name="EngineNetworkNoFilesystem" xml:space="preserve">
+    <value>As redes do Docker não têm um sistema de ficheiros.</value>
+  </data>
+  <data name="EngineNoBrowseShell" xml:space="preserve">
+    <value>Este recurso do Docker não tem nenhuma shell POSIX suportada para a navegação superficial no sistema de ficheiros.</value>
+  </data>
+  <data name="EngineNoShell" xml:space="preserve">
+    <value>O contentor não tem nenhuma das shells interativas suportadas: {shells}.</value>
+  </data>
+  <data name="EngineNotConnectedStatus" xml:space="preserve">
+    <value>Motor Docker sem ligação · {name}</value>
+  </data>
+  <data name="EngineOutputTooLarge" xml:space="preserve">
+    <value>O Docker devolveu mais de {megabytes} MB de dados.</value>
+  </data>
+  <data name="EnginePlatformUnknown" xml:space="preserve">
+    <value>Motor Docker</value>
+  </data>
+  <data name="EngineResponseUnreadable" xml:space="preserve">
+    <value>O Docker devolveu uma resposta que o Asura não conseguiu ler.</value>
+  </data>
+  <data name="EngineRunningStatus" xml:space="preserve">
+    <value>{count, number} em execução · Docker {version}</value>
+  </data>
+  <data name="EngineRuntimeUnavailable" xml:space="preserve">
+    <value>O Docker não está instalado neste ambiente ou o respetivo daemon não está em execução. Instale ou inicie o Docker e tente novamente.</value>
+  </data>
+  <data name="EngineTimedOut" xml:space="preserve">
+    <value>O Docker não respondeu dentro do tempo limite da operação.</value>
+  </data>
+  <data name="EngineUnavailableStatus" xml:space="preserve">
+    <value>Motor Docker indisponível · {name}</value>
+  </data>
+  <data name="EngineVersionLabel" xml:space="preserve">
+    <value>Docker {version}</value>
+  </data>
+  <data name="EngineVolumeNeedsImage" xml:space="preserve">
+    <value>Explorar um volume requer uma imagem Docker local para o montar. Transfira ou crie uma imagem e tente novamente.</value>
+  </data>
+  <data name="EngineVolumeNeedsShellImage" xml:space="preserve">
+    <value>Explorar um volume requer uma imagem local com uma shell POSIX suportada.</value>
+  </data>
+  <data name="ExpandStack" xml:space="preserve">
+    <value>Expandir {name}</value>
+  </data>
+  <data name="FilesBrowserTitle" xml:space="preserve">
+    <value>Ficheiros de {name}</value>
+  </data>
+  <data name="FilesContinuationInvalid" xml:space="preserve">
+    <value>O token de continuação de ficheiros do Docker é inválido.</value>
+  </data>
+  <data name="FilesLocationOutside" xml:space="preserve">
+    <value>Esta localização não pertence ao recurso do Docker selecionado.</value>
+  </data>
+  <data name="FilesNeedResume" xml:space="preserve">
+    <value>Retome o contentor para explorar os respetivos ficheiros</value>
+  </data>
+  <data name="FilesNeedStart" xml:space="preserve">
+    <value>Inicie o contentor para explorar os respetivos ficheiros</value>
+  </data>
+  <data name="FilesReadOnly" xml:space="preserve">
+    <value>A exploração de recursos do Docker é só de leitura.</value>
+  </data>
+  <data name="FilesView" xml:space="preserve">
+    <value>Ficheiros</value>
+  </data>
+  <data name="FollowLogs" xml:space="preserve">
+    <value>Seguir</value>
+  </data>
+  <data name="FollowLogsName" xml:space="preserve">
+    <value>Seguir registos do contentor</value>
+  </data>
+  <data name="FollowLogsTooltip" xml:space="preserve">
+    <value>Continuar a mostrar novas linhas de registo à medida que chegam</value>
+  </data>
+  <data name="ImagesNavName" xml:space="preserve">
+    <value>Imagens, {count, number}</value>
+  </data>
+  <data name="ImagesSection" xml:space="preserve">
+    <value>Imagens</value>
+  </data>
+  <data name="InfoView" xml:space="preserve">
+    <value>Informações</value>
+  </data>
+  <data name="InlineShellMessage" xml:space="preserve">
+    <value>Esta shell permanece no painel do Docker. Para a manter junto de outro trabalho, utilize «Abrir shell num novo separador» na barra de ferramentas.</value>
+  </data>
+  <data name="InspectCommand" xml:space="preserve">
+    <value>Comando</value>
+  </data>
+  <data name="InspectCreated" xml:space="preserve">
+    <value>Criado</value>
+  </data>
+  <data name="InspectDriver" xml:space="preserve">
+    <value>Controlador</value>
+  </data>
+  <data name="InspectEntrypoint" xml:space="preserve">
+    <value>Ponto de entrada</value>
+  </data>
+  <data name="InspectFailedTitle" xml:space="preserve">
+    <value>Não foi possível inspecionar o recurso</value>
+  </data>
+  <data name="InspectHostName" xml:space="preserve">
+    <value>Nome do anfitrião</value>
+  </data>
+  <data name="InspectId" xml:space="preserve">
+    <value>ID</value>
+  </data>
+  <data name="InspectImage" xml:space="preserve">
+    <value>Imagem</value>
+  </data>
+  <data name="InspectInternal" xml:space="preserve">
+    <value>Interna</value>
+  </data>
+  <data name="InspectIpAddress" xml:space="preserve">
+    <value>Endereço IP</value>
+  </data>
+  <data name="InspectLabels" xml:space="preserve">
+    <value>Etiquetas</value>
+  </data>
+  <data name="InspectMountPoint" xml:space="preserve">
+    <value>Ponto de montagem</value>
+  </data>
+  <data name="InspectName" xml:space="preserve">
+    <value>Nome</value>
+  </data>
+  <data name="InspectNetworkMode" xml:space="preserve">
+    <value>Modo de rede</value>
+  </data>
+  <data name="InspectOs" xml:space="preserve">
+    <value>SO</value>
+  </data>
+  <data name="InspectRunning" xml:space="preserve">
+    <value>Em execução</value>
+  </data>
+  <data name="InspectScope" xml:space="preserve">
+    <value>Âmbito</value>
+  </data>
+  <data name="InspectStarted" xml:space="preserve">
+    <value>Iniciado</value>
+  </data>
+  <data name="InspectState" xml:space="preserve">
+    <value>Estado</value>
+  </data>
+  <data name="InspectSubnets" xml:space="preserve">
+    <value>Sub-redes</value>
+  </data>
+  <data name="InspectTimeNeverSet" xml:space="preserve">
+    <value>Nunca</value>
+  </data>
+  <data name="InspectWorkingDirectory" xml:space="preserve">
+    <value>Diretório de trabalho</value>
+  </data>
+  <data name="InstallDocker" xml:space="preserve">
+    <value>Instalar o Docker</value>
+  </data>
+  <data name="InstallGuideName" xml:space="preserve">
+    <value>Abrir o guia de instalação do Docker</value>
+  </data>
+  <data name="LoadedRowCount" xml:space="preserve">
+    <value>{count, plural, =0 {Nenhuma linha carregada} one {# linha carregada} other {# linhas carregadas}}</value>
+  </data>
+  <data name="LoadingResourcesName" xml:space="preserve">
+    <value>A carregar recursos do Docker</value>
+  </data>
+  <data name="LogFileTypeName" xml:space="preserve">
+    <value>Registos do contentor</value>
+  </data>
+  <data name="LogSearchContextLabel" xml:space="preserve">
+    <value>Contexto</value>
+  </data>
+  <data name="LogSearchContextName" xml:space="preserve">
+    <value>Linhas de contexto da pesquisa</value>
+  </data>
+  <data name="LogSearchTooltip" xml:space="preserve">
+    <value>Pesquisar nos registos deste contentor no anfitrião Docker. Prima Return para pesquisar.</value>
+  </data>
+  <data name="LogSearchWatermark" xml:space="preserve">
+    <value>Pesquisar nos registos deste contentor</value>
+  </data>
+  <data name="LogsErrorTitle" xml:space="preserve">
+    <value>Registos do Docker</value>
+  </data>
+  <data name="LogsView" xml:space="preserve">
+    <value>Registos</value>
+  </data>
+  <data name="MatchingRowCount" xml:space="preserve">
+    <value>{count, plural, =0 {Nenhuma linha correspondente} one {# linha correspondente} other {# linhas correspondentes}}</value>
+  </data>
+  <data name="NetworkIo" xml:space="preserve">
+    <value>E/S de rede</value>
+  </data>
+  <data name="NetworksNavName" xml:space="preserve">
+    <value>Redes, {count, number}</value>
+  </data>
+  <data name="NetworksSection" xml:space="preserve">
+    <value>Redes</value>
+  </data>
+  <data name="NoLogRowsBody" xml:space="preserve">
+    <value>Este contentor não tem registos para a vista atual.</value>
+  </data>
+  <data name="NoLogRowsHeading" xml:space="preserve">
+    <value>Sem linhas de registo</value>
+  </data>
+  <data name="OpenShellInNewTab" xml:space="preserve">
+    <value>Abrir shell num novo separador</value>
+  </data>
+  <data name="PanelName" xml:space="preserve">
+    <value>Painel do Docker</value>
+  </data>
+  <data name="PauseContainer" xml:space="preserve">
+    <value>Pausar contentor</value>
+  </data>
+  <data name="PauseStackName" xml:space="preserve">
+    <value>Pausar {stack}</value>
+  </data>
+  <data name="PauseStackTooltip" xml:space="preserve">
+    <value>Pausar os contentores em execução em {stack}</value>
+  </data>
+  <data name="ReadingResourcesBody" xml:space="preserve">
+    <value>O Docker funciona da mesma forma neste computador e através de uma ligação SSH guardada.</value>
+  </data>
+  <data name="ReadingResourcesHeading" xml:space="preserve">
+    <value>A ler recursos do Docker…</value>
+  </data>
+  <data name="RefreshResources" xml:space="preserve">
+    <value>Atualizar recursos do Docker</value>
+  </data>
+  <data name="ResourceCount" xml:space="preserve">
+    <value>{count, plural, =0 {Nenhum recurso} one {# recurso} other {# recursos}}</value>
+  </data>
+  <data name="ResourceSummaryLoadingSizes" xml:space="preserve">
+    <value>{count, plural, =0 {Nenhum recurso} one {# recurso} other {# recursos}} · A carregar tamanhos…</value>
+  </data>
+  <data name="ResourceTypesName" xml:space="preserve">
+    <value>Tipos de recursos do Docker</value>
+  </data>
+  <data name="ResourceViewName" xml:space="preserve">
+    <value>Vista do recurso</value>
+  </data>
+  <data name="RestartContainer" xml:space="preserve">
+    <value>Reiniciar contentor</value>
+  </data>
+  <data name="RestartStackName" xml:space="preserve">
+    <value>Reiniciar {stack}</value>
+  </data>
+  <data name="RestartStackTooltip" xml:space="preserve">
+    <value>Reiniciar os contentores em execução em {stack}</value>
+  </data>
+  <data name="ResumeContainer" xml:space="preserve">
+    <value>Retomar contentor</value>
+  </data>
+  <data name="ResumeStackName" xml:space="preserve">
+    <value>Retomar {stack}</value>
+  </data>
+  <data name="ResumeStackTooltip" xml:space="preserve">
+    <value>Retomar os contentores em pausa em {stack}</value>
+  </data>
+  <data name="RunningContainerCount" xml:space="preserve">
+    <value>{count, number} em execução</value>
+  </data>
+  <data name="SaveLogsDialogTitle" xml:space="preserve">
+    <value>Guardar registos do contentor</value>
+  </data>
+  <data name="SectionListName" xml:space="preserve">
+    <value>{section, select, Containers {Contentores do Docker} Images {Imagens do Docker} Volumes {Volumes do Docker} Networks {Redes do Docker} other {Docker}}</value>
+  </data>
+  <data name="ShellFindingMessage" xml:space="preserve">
+    <value>A verificar caminhos comuns de shells interativas dentro deste contentor.</value>
+  </data>
+  <data name="ShellFindingTitle" xml:space="preserve">
+    <value>A procurar uma shell do contentor…</value>
+  </data>
+  <data name="ShellNeedsResume" xml:space="preserve">
+    <value>Retome o contentor para abrir uma shell</value>
+  </data>
+  <data name="ShellNeedsStart" xml:space="preserve">
+    <value>Inicie o contentor para abrir uma shell</value>
+  </data>
+  <data name="ShellNotFoundTitle" xml:space="preserve">
+    <value>Nenhuma shell interativa encontrada</value>
+  </data>
+  <data name="ShellNotRunningMessage" xml:space="preserve">
+    <value>Inicie este contentor para abrir uma shell no seu interior.</value>
+  </data>
+  <data name="ShellNotRunningTitle" xml:space="preserve">
+    <value>O contentor não está em execução</value>
+  </data>
+  <data name="ShellOpeningTitle" xml:space="preserve">
+    <value>A abrir shell do contentor…</value>
+  </data>
+  <data name="ShellUnavailableTitle" xml:space="preserve">
+    <value>Shell do contentor indisponível</value>
+  </data>
+  <data name="ShellView" xml:space="preserve">
+    <value>Shell</value>
+  </data>
+  <data name="StackActionDone" xml:space="preserve">
+    <value>{action, select, start {{stack} iniciado · {count, plural, one {# contentor} other {# contentores}}} stop {{stack} parado · {count, plural, one {# contentor} other {# contentores}}} restart {{stack} reiniciado · {count, plural, one {# contentor} other {# contentores}}} pause {{stack} em pausa · {count, plural, one {# contentor} other {# contentores}}} resume {{stack} retomado · {count, plural, one {# contentor} other {# contentores}}} other {{stack} atualizado · {count, plural, one {# contentor} other {# contentores}}}}</value>
+  </data>
+  <data name="StackActionFailed" xml:space="preserve">
+    <value>{action, select, start {Não foi possível iniciar todos os contentores em {stack}} stop {Não foi possível parar todos os contentores em {stack}} restart {Não foi possível reiniciar todos os contentores em {stack}} pause {Não foi possível pausar todos os contentores em {stack}} resume {Não foi possível retomar todos os contentores em {stack}} other {Não foi possível atualizar todos os contentores em {stack}}}</value>
+  </data>
+  <data name="StackRunningSummary" xml:space="preserve">
+    <value>{running, number}/{count, number} em execução</value>
+  </data>
+  <data name="StackStandaloneContainers" xml:space="preserve">
+    <value>Contentores autónomos</value>
+  </data>
+  <data name="StackStoppedSummary" xml:space="preserve">
+    <value>{count, number} parados</value>
+  </data>
+  <data name="StartContainer" xml:space="preserve">
+    <value>Iniciar contentor</value>
+  </data>
+  <data name="StartStackName" xml:space="preserve">
+    <value>Iniciar {stack}</value>
+  </data>
+  <data name="StartStackTooltip" xml:space="preserve">
+    <value>Iniciar todos os contentores em {stack}</value>
+  </data>
+  <data name="StatusConnecting" xml:space="preserve">
+    <value>A ligar ao Docker…</value>
+  </data>
+  <data name="StatusRetryAvailable" xml:space="preserve">
+    <value>Nova tentativa disponível</value>
+  </data>
+  <data name="StopContainer" xml:space="preserve">
+    <value>Parar contentor</value>
+  </data>
+  <data name="StopStackName" xml:space="preserve">
+    <value>Parar {stack}</value>
+  </data>
+  <data name="StopStackTooltip" xml:space="preserve">
+    <value>Parar todos os contentores em {stack}</value>
+  </data>
+  <data name="UnavailableBody" xml:space="preserve">
+    <value>Utilize «Tentar novamente» para voltar a verificar.</value>
+  </data>
+  <data name="UnavailableHeading" xml:space="preserve">
+    <value>Recursos do Docker indisponíveis</value>
+  </data>
+  <data name="UnavailableTitle" xml:space="preserve">
+    <value>Docker indisponível</value>
+  </data>
+  <data name="VolumesNavName" xml:space="preserve">
+    <value>Volumes, {count, number}</value>
+  </data>
+  <data name="VolumesSection" xml:space="preserve">
+    <value>Volumes</value>
+  </data>
+</root>
