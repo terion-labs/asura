@@ -1159,13 +1159,13 @@
     <value>Die ausgewählte Netzwerkverbindung ist keine Proxy-Konfiguration.</value>
   </data>
   <data name="NetworkProxyCredentialAuthenticationRequired" xml:space="preserve">
-    <value>Für den Zugriff auf die Proxy-Anmeldedaten ist eine Authentifizierung erforderlich.</value>
+    <value>Für den Zugriff auf die Proxy-Zugangsdaten ist eine Authentifizierung erforderlich.</value>
   </data>
   <data name="NetworkProxyCredentialCanceled" xml:space="preserve">
-    <value>Der Zugriff auf die Proxy-Anmeldedaten wurde abgebrochen.</value>
+    <value>Der Zugriff auf die Proxy-Zugangsdaten wurde abgebrochen.</value>
   </data>
   <data name="NetworkProxyCredentialUnavailable" xml:space="preserve">
-    <value>Die Proxy-Anmeldedaten sind nicht verfügbar.</value>
+    <value>Die Proxy-Zugangsdaten sind nicht verfügbar.</value>
   </data>
   <data name="NetworkProxyEnabledStatus" xml:space="preserve">
     <value>Proxy aktiviert</value>
@@ -1186,7 +1186,7 @@
     <value>Der Proxy hat Verbindungen zu den öffentlichen Gegenstellen für die Funktionsprüfung abgelehnt. Prüfen Sie die zulässigen Ziele und die Zugriffsrichtlinie.</value>
   </data>
   <data name="NetworkProxyProbeFailed" xml:space="preserve">
-    <value>Der Proxy konnte die öffentliche Funktionsprüfung nicht durchführen. Prüfen Sie Adresse, Anmeldedaten, zulässige Ziele und Firewall.</value>
+    <value>Der Proxy konnte die öffentliche Funktionsprüfung nicht durchführen. Prüfen Sie Adresse, Zugangsdaten, zulässige Ziele und Firewall.</value>
   </data>
   <data name="NetworkProxyProbeHandshakeRejected" xml:space="preserve">
     <value>Der Proxy hat die SOCKS5-Funktionsprüfung von Asura abgelehnt.</value>
@@ -1480,13 +1480,13 @@
     <value>Arbeitsbereiche mit eigenen Einstellungen</value>
   </data>
   <data name="NetworkingRoutesDescription" xml:space="preserve">
-    <value>Gespeicherte Proxys und VPNs, die jedem Arbeitsbereich angeboten werden können. Anmeldedaten bleiben in {store}.</value>
+    <value>Gespeicherte Proxys und VPNs, die jedem Arbeitsbereich angeboten werden können. Zugangsdaten bleiben in {store}.</value>
   </data>
   <data name="NetworkingRoutesHeading" xml:space="preserve">
     <value>Routen</value>
   </data>
   <data name="NewConnectionCredentialButtonName" xml:space="preserve">
-    <value>Neue Verbindungs-Anmeldedaten</value>
+    <value>Neue Verbindungs-Zugangsdaten</value>
   </data>
   <data name="NewConnectionEllipsis" xml:space="preserve">
     <value>Neue Verbindung…</value>
@@ -1495,7 +1495,7 @@
     <value>Neue Verbindung</value>
   </data>
   <data name="NewCredentialButton" xml:space="preserve">
-    <value>Neue Anmeldedaten…</value>
+    <value>Neue Zugangsdaten…</value>
   </data>
   <data name="NewFileCredentialButtonName" xml:space="preserve">
     <value>Neue Datei-Verbindungsanmeldedaten</value>
@@ -1513,7 +1513,7 @@
     <value>Neue Route</value>
   </data>
   <data name="NoCredentialDetail" xml:space="preserve">
-    <value>Für dieses Feld keine Anmeldedaten verwenden.</value>
+    <value>Für dieses Feld keine Zugangsdaten verwenden.</value>
   </data>
   <data name="NoPassphraseOption" xml:space="preserve">
     <value>Keine Passphrase</value>
@@ -1525,7 +1525,7 @@
     <value>Keine Routen angeboten</value>
   </data>
   <data name="NoStoredCredentialOption" xml:space="preserve">
-    <value>Keine gespeicherten Anmeldedaten</value>
+    <value>Keine gespeicherten Zugangsdaten</value>
   </data>
   <data name="OpenNetworkingSettingsName" xml:space="preserve">
     <value>Netzwerkeinstellungen öffnen</value>
@@ -1606,10 +1606,10 @@
     <value>Geben Sie das Passwort für diese Verbindung ein.</value>
   </data>
   <data name="PreparingCredentialsDetail" xml:space="preserve">
-    <value>Anmeldedaten werden vorbereitet…</value>
+    <value>Zugangsdaten werden vorbereitet…</value>
   </data>
   <data name="PreviousCredentialNotReplaced" xml:space="preserve">
-    <value>Die vorherigen Anmeldedaten konnten nicht ersetzt werden, da {store} sie nicht entfernt hat. Versuchen Sie es erneut.</value>
+    <value>Die vorherigen Zugangsdaten konnten nicht ersetzt werden, da {store} sie nicht entfernt hat. Versuchen Sie es erneut.</value>
   </data>
   <data name="PrivateKeyPassphrasePickerName" xml:space="preserve">
     <value>Passphrase für privaten Schlüssel</value>
@@ -1627,7 +1627,7 @@
     <value>Startplan wird erstellt</value>
   </data>
   <data name="ProgressCheckingCredentials" xml:space="preserve">
-    <value>Anmeldedaten werden geprüft</value>
+    <value>Zugangsdaten werden geprüft</value>
   </data>
   <data name="ProgressDetectingRuntime" xml:space="preserve">
     <value>Laufzeitumgebung wird erkannt</value>

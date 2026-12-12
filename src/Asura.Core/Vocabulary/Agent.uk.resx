@@ -727,16 +727,16 @@
     <value>Макет робочого простору</value>
   </data>
   <data name="CatalogPolicyProviderMissing" xml:space="preserve">
-    <value>Для налаштувань агента потрібен ШІ-провайдер, який існує та увімкнений.</value>
+    <value>Для налаштувань агента потрібен AI-постачальник, який існує та увімкнений.</value>
   </data>
   <data name="CatalogProviderInUseDelete" xml:space="preserve">
-    <value>Збережений екран або робочий простір використовує цього ШІ-провайдера для свого агента, тому його не можна видалити.</value>
+    <value>Збережений екран або робочий простір використовує цього AI-постачальника для свого агента, тому його не можна видалити.</value>
   </data>
   <data name="CatalogProviderInUseDisable" xml:space="preserve">
-    <value>Збережений екран або робочий простір використовує цього ШІ-провайдера для свого агента, тому його не можна вимкнути.</value>
+    <value>Збережений екран або робочий простір використовує цього AI-постачальника для свого агента, тому його не можна вимкнути.</value>
   </data>
   <data name="CatalogProviderOrderTaken" xml:space="preserve">
-    <value>Кожен ШІ-провайдер має займати окреме місце у списку.</value>
+    <value>Кожен AI-постачальник має займати окреме місце у списку.</value>
   </data>
   <data name="ChatSecretPlaceholder" xml:space="preserve">
     <value>&lt;секрет&gt;</value>
@@ -796,7 +796,7 @@
     <value>Додайте провайдера моделей, щоб почати користуватися ШІ-агентом.</value>
   </data>
   <data name="ConnectProviderHeading" xml:space="preserve">
-    <value>Підключіть ШІ-провайдера</value>
+    <value>Підключіть AI-постачальника</value>
   </data>
   <data name="ContextActiveWork" xml:space="preserve">
     <value>активна робота</value>
@@ -922,7 +922,7 @@
     <value>Asura не змогла зберегти типові налаштування ШІ. Спробуйте ще раз.</value>
   </data>
   <data name="DefaultPolicySaveRefused" xml:space="preserve">
-    <value>Виберіть доступного ШІ-провайдера, введіть модель і збережіть знову.</value>
+    <value>Виберіть доступного AI-постачальника, введіть модель і збережіть знову.</value>
   </data>
   <data name="DefaultPolicyStorageUnavailable" xml:space="preserve">
     <value>Сховище типової конфігурації ШІ недоступне.</value>
@@ -1831,7 +1831,7 @@
     <value>Моделі</value>
   </data>
   <data name="ModelPickerButtonName" xml:space="preserve">
-    <value>Вибрати ШІ-провайдера та модель</value>
+    <value>Вибрати AI-постачальника та модель</value>
   </data>
   <data name="ModelRowCurrentName" xml:space="preserve">
     <value>{model}, {provider}, поточна модель</value>
@@ -1987,7 +1987,7 @@
     <value>Очистьте невдалий запуск, щоб написати нове повідомлення</value>
   </data>
   <data name="ProviderAccessDenied" xml:space="preserve">
-    <value>ШІ-провайдер заборонив доступ до цієї операції.</value>
+    <value>AI-постачальник заборонив доступ до цієї операції.</value>
   </data>
   <data name="ProviderAddApiKeyBelow" xml:space="preserve">
     <value>Додайте API-ключ нижче</value>
@@ -2110,7 +2110,7 @@
     <value>Не вдалося прочитати версію встановленого Codex. Установіть Codex, додайте його до PATH і спробуйте ще раз.</value>
   </data>
   <data name="ProviderComboName" xml:space="preserve">
-    <value>ШІ-провайдер</value>
+    <value>AI-постачальник</value>
   </data>
   <data name="ProviderComingSoon" xml:space="preserve">
     <value>{category} · Незабаром</value>
@@ -2140,7 +2140,7 @@
     <value>Підключено до {name}. {count, plural, one {Доступна # модель.} few {Доступні # моделі.} many {Доступно # моделей.} other {Доступно # моделей.}}</value>
   </data>
   <data name="ProviderConnectionDropped" xml:space="preserve">
-    <value>З'єднання із ШІ-провайдером обірвалося до завершення відповіді. Надішліть повідомлення ще раз.</value>
+    <value>З'єднання з AI-постачальником обірвалося до завершення відповіді. Надішліть повідомлення ще раз.</value>
   </data>
   <data name="ProviderCredentialLabel" xml:space="preserve">
     <value>Облікові дані</value>
@@ -2152,7 +2152,7 @@
     <value>Облікові дані відсутні</value>
   </data>
   <data name="ProviderCredentialRejected" xml:space="preserve">
-    <value>ШІ-провайдер відхилив свої облікові дані.</value>
+    <value>AI-постачальник відхилив свої облікові дані.</value>
   </data>
   <data name="ProviderCredentialUnavailable" xml:space="preserve">
     <value>Облікові дані ШІ-провайдера недоступні.</value>
@@ -2182,7 +2182,7 @@
     <value>Порядок відображення</value>
   </data>
   <data name="ProviderEditTitle" xml:space="preserve">
-    <value>Редагування ШІ-провайдера</value>
+    <value>Редагування AI-постачальника</value>
   </data>
   <data name="ProviderEditorFooterHint" xml:space="preserve">
     <value>Перевірки завантажують список моделей провайдера.</value>
@@ -2191,7 +2191,7 @@
     <value>Увімкнути цього провайдера для майбутнього вибору агентом</value>
   </data>
   <data name="ProviderEndedWithoutReason" xml:space="preserve">
-    <value>ШІ-провайдер завершив відповідь із помилкою без пояснення причини. Надішліть повідомлення ще раз.</value>
+    <value>AI-постачальник завершив відповідь із помилкою без пояснення причини. Надішліть повідомлення ще раз.</value>
   </data>
   <data name="ProviderEndpointInvalid" xml:space="preserve">
     <value>Кінцева точка має бути абсолютним HTTP(S) URI.</value>
@@ -2221,7 +2221,7 @@
     <value>Інтерактивна автентифікація недоступна в цій збірці.</value>
   </data>
   <data name="ProviderInvalidResponse" xml:space="preserve">
-    <value>ШІ-провайдер повернув непідтримувану або некоректну відповідь.</value>
+    <value>AI-постачальник повернув непідтримувану або некоректну відповідь.</value>
   </data>
   <data name="ProviderKeyStored" xml:space="preserve">
     <value>API-ключ збережено в {store} і вибрано для цього провайдера.</value>
@@ -2230,13 +2230,13 @@
     <value>Останні знайдені моделі</value>
   </data>
   <data name="ProviderLimitReached" xml:space="preserve">
-    <value>Asura не може додати більше ШІ-провайдерів. Видаліть один із тих, що не використовуються, і додайте новий.</value>
+    <value>Asura не може додати більше AI-постачальників. Видаліть один із тих, що не використовуються, і додайте новий.</value>
   </data>
   <data name="ProviderLoadingModels" xml:space="preserve">
     <value>Завантаження списку моделей провайдера…</value>
   </data>
   <data name="ProviderMalformedResponse" xml:space="preserve">
-    <value>ШІ-провайдер повернув відповідь, яку Asura не змогла прочитати ({site}).</value>
+    <value>AI-постачальник повернув відповідь, яку Asura не змогла прочитати ({site}).</value>
   </data>
   <data name="ProviderMissingCredential" xml:space="preserve">
     <value>Відсутні облікові дані</value>
@@ -2260,19 +2260,19 @@
     <value>Новий API-ключ провайдера</value>
   </data>
   <data name="ProviderNewTitle" xml:space="preserve">
-    <value>Новий ШІ-провайдер</value>
+    <value>Новий AI-постачальник</value>
   </data>
   <data name="ProviderNoAuthenticationNotAllowed" xml:space="preserve">
     <value>Без автентифікації може працювати лише OpenAI-сумісний провайдер, запущений на цьому комп'ютері. Виберіть спосіб автентифікації.</value>
   </data>
   <data name="ProviderNoImageInput" xml:space="preserve">
-    <value>Вибраний ШІ-провайдер не підтримує введення зображень.</value>
+    <value>Вибраний AI-постачальник не підтримує введення зображень.</value>
   </data>
   <data name="ProviderNoLongerExists" xml:space="preserve">
-    <value>Цей ШІ-провайдер більше не існує.</value>
+    <value>Цей AI-постачальник більше не існує.</value>
   </data>
   <data name="ProviderNotSupported" xml:space="preserve">
-    <value>Asura ще не підтримує цього ШІ-провайдера, тому ви не можете зберегти або перевірити його.</value>
+    <value>Asura ще не підтримує цього AI-постачальника, тому ви не можете зберегти або перевірити його.</value>
   </data>
   <data name="ProviderOAuthExchangeRejected" xml:space="preserve">
     <value>OpenAI відхилив обмін токенів OAuth. Почніть автентифікацію знову.</value>
@@ -2320,7 +2320,7 @@
     <value>В облікового запису ШІ-провайдера вичерпано доступну квоту.</value>
   </data>
   <data name="ProviderRateLimited" xml:space="preserve">
-    <value>ШІ-провайдер тимчасово обмежив частоту запитів.</value>
+    <value>AI-постачальник тимчасово обмежив частоту запитів.</value>
   </data>
   <data name="ProviderReadyDetail" xml:space="preserve">
     <value>Готово.</value>
@@ -2329,13 +2329,13 @@
     <value>Готово до початку інтерактивної автентифікації.</value>
   </data>
   <data name="ProviderRejectedWithCode" xml:space="preserve">
-    <value>ШІ-провайдер відхилив запит ({code}).</value>
+    <value>AI-постачальник відхилив запит ({code}).</value>
   </data>
   <data name="ProviderRequestCanceled" xml:space="preserve">
     <value>Запит до ШІ-провайдера скасовано.</value>
   </data>
   <data name="ProviderRequestRejected" xml:space="preserve">
-    <value>ШІ-провайдер відхилив запит.</value>
+    <value>AI-постачальник відхилив запит.</value>
   </data>
   <data name="ProviderRequestTimedOut" xml:space="preserve">
     <value>Час очікування запиту до ШІ-провайдера минув.</value>
@@ -2413,37 +2413,37 @@
     <value>Перевірка не вдалася</value>
   </data>
   <data name="ProviderTestUnfinished" xml:space="preserve">
-    <value>Asura не змогла завершити перевірку ШІ-провайдера. Спробуйте ще раз.</value>
+    <value>Asura не змогла завершити перевірку AI-постачальника. Спробуйте ще раз.</value>
   </data>
   <data name="ProviderTesting" xml:space="preserve">
     <value>Перевірка провайдера</value>
   </data>
   <data name="ProviderUnavailable" xml:space="preserve">
-    <value>ШІ-провайдер недоступний.</value>
+    <value>AI-постачальник недоступний.</value>
   </data>
   <data name="ProviderUnavailableName" xml:space="preserve">
     <value>Провайдер недоступний</value>
   </data>
   <data name="ProviderUnavailableSend" xml:space="preserve">
-    <value>ШІ-провайдер недоступний. Виберіть увімкненого провайдера в засобі вибору моделі й надішліть знову.</value>
+    <value>AI-постачальник недоступний. Виберіть увімкненого постачальника в засобі вибору моделі й надішліть знову.</value>
   </data>
   <data name="ProviderUnavailableStatus" xml:space="preserve">
     <value>Провайдер недоступний</value>
   </data>
   <data name="ProviderUnavailableWithCode" xml:space="preserve">
-    <value>ШІ-провайдер недоступний ({code}). Надішліть повідомлення ще раз.</value>
+    <value>AI-постачальник недоступний ({code}). Надішліть повідомлення ще раз.</value>
   </data>
   <data name="ProviderUnreachable" xml:space="preserve">
-    <value>Asura не змогла зв'язатися із ШІ-провайдером. Перевірте мережеве з'єднання й надішліть знову.</value>
+    <value>Asura не змогла зв'язатися з AI-постачальником. Перевірте мережеве з'єднання й надішліть знову.</value>
   </data>
   <data name="ProviderUnsupportedResponsePart" xml:space="preserve">
-    <value>{kind, select, output {ШІ-провайдер надіслав тип виводу, який Asura ще не вміє читати («{identifier}»). Оновіть Asura або виберіть іншу модель.} stop {ШІ-провайдер надіслав причину дострокової зупинки, яку Asura ще не вміє читати («{identifier}»). Оновіть Asura або виберіть іншу модель.} other {ШІ-провайдер надіслав відповідь, яку Asura ще не вміє читати («{identifier}»). Оновіть Asura або виберіть іншу модель.}}</value>
+    <value>{kind, select, output {AI-постачальник надіслав тип виводу, який Asura ще не вміє читати («{identifier}»). Оновіть Asura або виберіть іншу модель.} stop {AI-постачальник надіслав причину дострокової зупинки, яку Asura ще не вміє читати («{identifier}»). Оновіть Asura або виберіть іншу модель.} other {AI-постачальник надіслав відповідь, яку Asura ще не вміє читати («{identifier}»). Оновіть Asura або виберіть іншу модель.}}</value>
   </data>
   <data name="ProviderUsesProtocol" xml:space="preserve">
     <value>Використовує {protocol}.</value>
   </data>
   <data name="ProvidersUnavailable" xml:space="preserve">
-    <value>ШІ-провайдери недоступні в цій версії Asura.</value>
+    <value>AI-постачальники недоступні в цій версії Asura.</value>
   </data>
   <data name="ProvisionalThought" xml:space="preserve">
     <value>Обдумано</value>
@@ -2806,7 +2806,7 @@
     <value>Команди термінала</value>
   </data>
   <data name="RuntimeCapabilitySearch" xml:space="preserve">
-    <value>Пошук у робочій області</value>
+    <value>Пошук у робочому просторі</value>
   </data>
   <data name="RuntimeCapabilitySetToAsk" xml:space="preserve">
     <value>Для цієї можливості в цьому запуску встановлено режим «Запитувати»; подальші дії все одно потребуватимуть підтвердження.</value>
@@ -2836,7 +2836,7 @@
     <value>Виберіть увімкнений профіль ШІ-провайдера.</value>
   </data>
   <data name="RuntimeChooseProviderAndTerminal" xml:space="preserve">
-    <value>Виберіть ШІ-провайдера й активний термінал.</value>
+    <value>Виберіть AI-постачальника й активний термінал.</value>
   </data>
   <data name="RuntimeClearBeforePolicyChange" xml:space="preserve">
     <value>Очистьте поточний запуск перед зміною його довіреної політики.</value>
@@ -2893,13 +2893,13 @@
     <value>{count, plural, one {# підключення термінала} few {# підключення термінала} many {# підключень термінала} other {# підключень термінала}}</value>
   </data>
   <data name="RuntimeContextUnavailableRetry" xml:space="preserve">
-    <value>Вибраний контекст робочої області тимчасово недоступний. Спробуйте ще раз.</value>
+    <value>Вибраний контекст робочого простору тимчасово недоступний. Спробуйте ще раз.</value>
   </data>
   <data name="RuntimeContextWorkingDirectories" xml:space="preserve">
     <value>{count, plural, one {# робочий каталог} few {# робочі каталоги} many {# робочих каталогів} other {# робочих каталогів}}</value>
   </data>
   <data name="RuntimeConversationOtherWorkspace" xml:space="preserve">
-    <value>Ця розмова агента належить до іншої робочої області.</value>
+    <value>Ця розмова агента належить до іншого робочого простору.</value>
   </data>
   <data name="RuntimeConversationTitleCorrupt" xml:space="preserve">
     <value>Пошкоджена розмова</value>
@@ -2932,7 +2932,7 @@
     <value>Зовнішню дію MCP завершено.</value>
   </data>
   <data name="RuntimeExternalOutcomeUncertain" xml:space="preserve">
-    <value>Результат зовнішньої дії невизначений. Перевірте робочу область і очистьте запуск перед продовженням.</value>
+    <value>Результат зовнішньої дії невизначений. Перевірте робочий простір і очистьте запуск перед продовженням.</value>
   </data>
   <data name="RuntimeExternalPolicyRetry" xml:space="preserve">
     <value>Не вдалося оновити політику зовнішніх дій. Спробуйте виконати дію ще раз.</value>
@@ -2992,7 +2992,7 @@
     <value>Не вдалося підтвердити повний доступ. Спробуйте змінити режим ще раз.</value>
   </data>
   <data name="RuntimeHiddenContentOtherConversation" xml:space="preserve">
-    <value>Виберіть прихований вміст із цієї розмови робочої області перед надсиланням.</value>
+    <value>Виберіть прихований вміст із цієї розмови робочого простору перед надсиланням.</value>
   </data>
   <data name="RuntimeHiddenContentUnlock" xml:space="preserve">
     <value>Вибраний прихований вміст недоступний. Розблокуйте {secretStore} або надішліть без оригіналів.</value>
@@ -3043,7 +3043,7 @@
     <value>Визначений профіль ШІ-провайдера не відповідає вибраному профілю.</value>
   </data>
   <data name="RuntimeProviderNotPrepared" xml:space="preserve">
-    <value>Не вдалося підготувати вибраного ШІ-провайдера або модель. Перевірте вибір і надішліть ще раз.</value>
+    <value>Не вдалося підготувати вибраного AI-постачальника або модель. Перевірте вибір і надішліть ще раз.</value>
   </data>
   <data name="RuntimeProviderRequestFailed" xml:space="preserve">
     <value>Запит до провайдера завершився помилкою до отримання повної відповіді.</value>
@@ -3115,7 +3115,7 @@
     <value>Локальній базі даних не вдалося зберегти цю розмову.</value>
   </data>
   <data name="RuntimeSaveFailedKeepOpen" xml:space="preserve">
-    <value>{reason} Залиште цю робочу область відкритою та скопіюйте потрібні повідомлення перед перезапуском.</value>
+    <value>{reason} Залиште цей робочий простір відкритим та скопіюйте потрібні повідомлення перед перезапуском.</value>
   </data>
   <data name="RuntimeSaveFailedStatus" xml:space="preserve">
     <value>Не вдалося зберегти цю розмову локально.</value>
@@ -3145,7 +3145,7 @@
     <value>Агенту не вдалося ініціалізувати маніфест інструментів. Спробуйте ще раз.</value>
   </data>
   <data name="RuntimeSetupProviderRetry" xml:space="preserve">
-    <value>Не вдалося ініціалізувати вибраного ШІ-провайдера. Спробуйте ще раз.</value>
+    <value>Не вдалося ініціалізувати вибраного AI-постачальника. Спробуйте ще раз.</value>
   </data>
   <data name="RuntimeSetupRegisterRetry" xml:space="preserve">
     <value>Агенту не вдалося зареєструвати цей запуск. Спробуйте ще раз.</value>
@@ -3235,7 +3235,7 @@
     <value>{count, plural, =1 {Цей рендерер термінала наразі підтримує лише кероване читання й очікування. Введення агента залишається вимкненим, доки фізичне введення людини не зможе безпечно його перехоплювати.} one {# термінал наразі підтримує лише кероване читання й очікування. Введення агента залишається вимкненим, доки фізичне введення людини не зможе безпечно його перехоплювати.} few {Усі # термінали наразі підтримують лише кероване читання й очікування. Введення агента залишається вимкненим, доки фізичне введення людини не зможе безпечно його перехоплювати.} many {Усі # терміналів наразі підтримують лише кероване читання й очікування. Введення агента залишається вимкненим, доки фізичне введення людини не зможе безпечно його перехоплювати.} other {Усі # терміналів наразі підтримують лише кероване читання й очікування. Введення агента залишається вимкненим, доки фізичне введення людини не зможе безпечно його перехоплювати.}}</value>
   </data>
   <data name="RuntimeTopologyRefreshFailed" xml:space="preserve">
-    <value>Не вдалося оновити топологію робочої області, а також не вдалося підтвердити відкликання повноважень агента.</value>
+    <value>Не вдалося оновити топологію робочого простору, а також не вдалося підтвердити відкликання повноважень агента.</value>
   </data>
   <data name="RuntimeTurnCanceled" xml:space="preserve">
     <value>Керований хід агента скасовано.</value>
@@ -3262,7 +3262,7 @@
     <value>Очікування вашого дозволу для Asura на керування іншими програмами…</value>
   </data>
   <data name="RuntimeWorkspaceIdentityChanged" xml:space="preserve">
-    <value>Ідентифікатор робочої області цього запуску змінився. Очистьте запуск перед продовженням.</value>
+    <value>Ідентифікатор робочого простору цього запуску змінився. Очистьте запуск перед продовженням.</value>
   </data>
   <data name="RuntimeYoloDisabled" xml:space="preserve">
     <value>Режим YOLO вимкнено.</value>
@@ -3289,13 +3289,13 @@
     <value>Активна панель</value>
   </data>
   <data name="ScopeChooseTerminals" xml:space="preserve">
-    <value>{maximum, plural, one {Виберіть від 1 до # активного термінала з цієї робочої області.} few {Виберіть від 1 до # активних терміналів з цієї робочої області.} many {Виберіть від 1 до # активних терміналів з цієї робочої області.} other {Виберіть від 1 до # активних терміналів з цієї робочої області.}}</value>
+    <value>{maximum, plural, one {Виберіть від 1 до # активного термінала з цього робочого простору.} few {Виберіть від 1 до # активних терміналів з цього робочого простору.} many {Виберіть від 1 до # активних терміналів з цього робочого простору.} other {Виберіть від 1 до # активних терміналів з цього робочого простору.}}</value>
   </data>
   <data name="ScopeCurrentTab" xml:space="preserve">
     <value>Поточна вкладка</value>
   </data>
   <data name="ScopeNoLiveTerminals" xml:space="preserve">
-    <value>У цій робочій області немає доступних активних сеансів термінала.</value>
+    <value>У цьому робочому просторі немає доступних активних сеансів термінала.</value>
   </data>
   <data name="ScopeNoPanelOpen" xml:space="preserve">
     <value>Відкрийте панель «Термінал», «Браузер», «Файли», «Статистика» або «Процеси», перш ніж надсилати запит агенту.</value>
@@ -3403,7 +3403,7 @@
     <value>Запуск</value>
   </data>
   <data name="SetupCredentialsHelp" xml:space="preserve">
-    <value>Виберіть типові параметри агента й підключіть ШІ-провайдерів. Облікові дані зберігаються в {store}.</value>
+    <value>Виберіть типові параметри агента й підключіть AI-постачальників. Облікові дані зберігаються в {store}.</value>
   </data>
   <data name="SetupRequiredBody" xml:space="preserve">
     <value>Виберіть моделі для агента в налаштуваннях ШІ.</value>
@@ -3439,7 +3439,7 @@
     <value>Доступна статистика локальних ресурсів.</value>
   </data>
   <data name="StatisticsDisabledNotice" xml:space="preserve">
-    <value>Статистику локальних ресурсів вимкнено в цій робочій області.</value>
+    <value>Статистику локальних ресурсів вимкнено в цьому робочому просторі.</value>
   </data>
   <data name="StopRunName" xml:space="preserve">
     <value>Зупинити запуск ШІ-агента</value>
@@ -3475,7 +3475,7 @@
     <value>цій вкладці</value>
   </data>
   <data name="TargetThisWorkspace" xml:space="preserve">
-    <value>цій робочій області</value>
+    <value>цьому робочому просторі</value>
   </data>
   <data name="TerminalSelectionHelp" xml:space="preserve">
     <value>Назви терміналів і вкладок не є довіреними. Точний ідентифікатор: {identity}.</value>

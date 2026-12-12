@@ -112,7 +112,7 @@
     <value>Kubernetes-Cluster verbinden</value>
   </data>
   <data name="ConnectSettingsError" xml:space="preserve">
-    <value>Asura kann mit den Kubernetes-Einstellungen dieser Verbindung keine Verbindung herstellen. Bearbeiten Sie die Verbindung, um Kontext, Anmeldedaten und Server zu prüfen, und aktualisieren Sie anschließend.</value>
+    <value>Asura kann mit den Kubernetes-Einstellungen dieser Verbindung keine Verbindung herstellen. Bearbeiten Sie die Verbindung, um Kontext, Zugangsdaten und Server zu prüfen, und aktualisieren Sie anschließend.</value>
   </data>
   <data name="ConnectionFailedError" xml:space="preserve">
     <value>Asura konnte den Cluster nicht erreichen. Prüfen Sie die Netzwerkverbindung des Arbeitsbereichs sowie die Adresse des Clusters und aktualisieren Sie anschließend.</value>
@@ -481,7 +481,7 @@ Fingerabdruck: {fingerprint}</value>
     <value>Weitergeleiteter Datenbankname</value>
   </data>
   <data name="ForwardDatabaseNote" xml:space="preserve">
-    <value>Temporäre Verbindung. Öffnen Sie die Weiterleitung nach einem Neustart von Asura erneut. Anmeldedaten werden nicht gespeichert.</value>
+    <value>Temporäre Verbindung. Öffnen Sie die Weiterleitung nach einem Neustart von Asura erneut. Zugangsdaten werden nicht gespeichert.</value>
   </data>
   <data name="ForwardDatabaseWatermark" xml:space="preserve">
     <value>Datenbank</value>
@@ -1576,7 +1576,7 @@ Fingerabdruck: {fingerprint}</value>
     <value>Der Cluster ist ausgelastet und hat Asura gebeten, langsamer zu machen. Warten Sie einen Moment und aktualisieren Sie dann.</value>
   </data>
   <data name="UnauthorizedError" xml:space="preserve">
-    <value>Der Cluster hat die Anmeldedaten der Verbindung nicht akzeptiert. Melden Sie sich dort, wo dieser Workspace Befehle ausführt, erneut mit dem Befehlszeilentool des Clusters an und aktualisieren Sie anschließend.</value>
+    <value>Der Cluster hat die Zugangsdaten der Verbindung nicht akzeptiert. Melden Sie sich dort, wo dieser Arbeitsbereich Befehle ausführt, erneut mit dem Befehlszeilentool des Clusters an und aktualisieren Sie anschließend.</value>
   </data>
   <data name="UnavailableInEnvironment" xml:space="preserve">
     <value>Kubernetes ist in dieser Ausführungsumgebung des Workspaces nicht verfügbar.</value>

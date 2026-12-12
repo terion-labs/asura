@@ -277,7 +277,7 @@
     <value>Wybrany dostawca nie obsługuje obrazów. Wybierz dostawcę, który obsługuje obrazy.</value>
   </data>
   <data name="AttachmentStorageFull" xml:space="preserve">
-    <value>Konwersacje agenta w tym obszarze roboczym wykorzystały cały 1 GiB przestrzeni na załączniki. Usuń starsze konwersacje z historii, a następnie załącz pliki ponownie.</value>
+    <value>Konwersacje agenta w tej przestrzeni roboczej wykorzystały cały 1 GiB przestrzeni na załączniki. Usuń starsze konwersacje z historii, a następnie załącz pliki ponownie.</value>
   </data>
   <data name="AttachmentTooLarge" xml:space="preserve">
     <value>Rozmiar pojedynczego załącznika nie może przekraczać 50 MiB.</value>
@@ -619,7 +619,7 @@
     <value>Wyszukiwanie i pobieranie zasobów internetowych.</value>
   </data>
   <data name="CapabilityDescriptionWorkspaceLayout" xml:space="preserve">
-    <value>Tworzenie, dzielenie i zamykanie kart oraz paneli w tym obszarze roboczym.</value>
+    <value>Tworzenie, dzielenie i zamykanie kart oraz paneli w tej przestrzeni roboczej.</value>
   </data>
   <data name="CapabilityDesktopControl" xml:space="preserve">
     <value>Sterowanie aplikacjami desktopowymi</value>
@@ -724,16 +724,16 @@
     <value>Wyszukiwanie i pobieranie z sieci</value>
   </data>
   <data name="CapabilityWorkspaceLayout" xml:space="preserve">
-    <value>Układ obszaru roboczego</value>
+    <value>Układ przestrzeni roboczej</value>
   </data>
   <data name="CatalogPolicyProviderMissing" xml:space="preserve">
     <value>Ustawienia agenta wymagają istniejącego i włączonego dostawcy AI.</value>
   </data>
   <data name="CatalogProviderInUseDelete" xml:space="preserve">
-    <value>Zapisany ekran lub obszar roboczy używa tego dostawcy AI dla swojego agenta, więc nie można go usunąć.</value>
+    <value>Zapisany ekran lub przestrzeń robocza używa tego dostawcy AI dla swojego agenta, więc nie można go usunąć.</value>
   </data>
   <data name="CatalogProviderInUseDisable" xml:space="preserve">
-    <value>Zapisany ekran lub obszar roboczy używa tego dostawcy AI dla swojego agenta, więc nie można go wyłączyć.</value>
+    <value>Zapisany ekran lub przestrzeń robocza używa tego dostawcy AI dla swojego agenta, więc nie można go wyłączyć.</value>
   </data>
   <data name="CatalogProviderOrderTaken" xml:space="preserve">
     <value>Każdy dostawca AI musi mieć własną pozycję na liście.</value>
@@ -1024,7 +1024,7 @@
     <value>Asura nie mogła zapisać ulubionego modelu. Spróbuj ponownie.</value>
   </data>
   <data name="FileAttachmentsUnavailable" xml:space="preserve">
-    <value>Załączniki plików są niedostępne w tym obszarze roboczym.</value>
+    <value>Załączniki plików są niedostępne w tej przestrzeni roboczej.</value>
   </data>
   <data name="FileToolsScopeNotice" xml:space="preserve">
     <value>Narzędzia plikowe mają dostęp wyłącznie do folderu otwartego w wybranym panelu Pliki.</value>
@@ -1156,7 +1156,7 @@
     <value>Kopiuj adres URL serwera</value>
   </data>
   <data name="LocalMcpDescription" xml:space="preserve">
-    <value>Pozwól agentowi na tym komputerze wywoływać narzędzia Asury przez MCP. Uprawnienia obszaru roboczego i monity o zatwierdzenie nadal obowiązują.</value>
+    <value>Pozwól agentowi na tym komputerze wywoływać narzędzia Asury przez MCP. Uprawnienia przestrzeni roboczej i monity o zatwierdzenie nadal obowiązują.</value>
   </data>
   <data name="LocalMcpErrorTitle" xml:space="preserve">
     <value>Błąd serwera MCP</value>
@@ -2806,7 +2806,7 @@
     <value>Polecenia terminala</value>
   </data>
   <data name="RuntimeCapabilitySearch" xml:space="preserve">
-    <value>Przeszukiwanie obszaru roboczego</value>
+    <value>Przeszukiwanie przestrzeni roboczej</value>
   </data>
   <data name="RuntimeCapabilitySetToAsk" xml:space="preserve">
     <value>Dla uprawnienia ustawiono tryb „Pytaj” w tym przebiegu; kolejne akcje nadal będą wymagać zatwierdzenia.</value>
@@ -2893,13 +2893,13 @@
     <value>{count, plural, one {# połączenie terminala} few {# połączenia terminala} many {# połączeń terminala} other {# połączeń terminala}}</value>
   </data>
   <data name="RuntimeContextUnavailableRetry" xml:space="preserve">
-    <value>Wybrany kontekst obszaru roboczego jest tymczasowo niedostępny. Spróbuj ponownie.</value>
+    <value>Wybrany kontekst przestrzeni roboczej jest tymczasowo niedostępny. Spróbuj ponownie.</value>
   </data>
   <data name="RuntimeContextWorkingDirectories" xml:space="preserve">
     <value>{count, plural, one {# katalog roboczy} few {# katalogi robocze} many {# katalogów roboczych} other {# katalogów roboczych}}</value>
   </data>
   <data name="RuntimeConversationOtherWorkspace" xml:space="preserve">
-    <value>Rozmowa z agentem należy do innego obszaru roboczego.</value>
+    <value>Rozmowa z agentem należy do innej przestrzeni roboczej.</value>
   </data>
   <data name="RuntimeConversationTitleCorrupt" xml:space="preserve">
     <value>Uszkodzona rozmowa</value>
@@ -2932,7 +2932,7 @@
     <value>Zewnętrzna akcja MCP zakończona.</value>
   </data>
   <data name="RuntimeExternalOutcomeUncertain" xml:space="preserve">
-    <value>Wynik zewnętrznej akcji jest niepewny. Sprawdź obszar roboczy i wyczyść przebieg przed kontynuowaniem.</value>
+    <value>Wynik zewnętrznej akcji jest niepewny. Sprawdź przestrzeń roboczą i wyczyść uruchomienie przed kontynuowaniem.</value>
   </data>
   <data name="RuntimeExternalPolicyRetry" xml:space="preserve">
     <value>Nie udało się odświeżyć polityki zewnętrznej akcji. Spróbuj ponownie wykonać akcję.</value>
@@ -2992,7 +2992,7 @@
     <value>Nie udało się potwierdzić pełnego dostępu. Spróbuj ponownie zmienić tryb.</value>
   </data>
   <data name="RuntimeHiddenContentOtherConversation" xml:space="preserve">
-    <value>Przed wysłaniem wybierz ukrytą zawartość z rozmowy w tym obszarze roboczym.</value>
+    <value>Przed wysłaniem wybierz ukrytą zawartość z rozmowy w tej przestrzeni roboczej.</value>
   </data>
   <data name="RuntimeHiddenContentUnlock" xml:space="preserve">
     <value>Wybrana ukryta zawartość nie jest dostępna. Odblokuj {secretStore} lub wyślij bez oryginałów.</value>
@@ -3115,7 +3115,7 @@
     <value>Lokalna baza danych nie mogła zapisać tej rozmowy.</value>
   </data>
   <data name="RuntimeSaveFailedKeepOpen" xml:space="preserve">
-    <value>{reason} Pozostaw ten obszar roboczy otwarty i skopiuj potrzebne wiadomości przed ponownym uruchomieniem.</value>
+    <value>{reason} Pozostaw tę przestrzeń roboczą otwartą i skopiuj potrzebne wiadomości przed ponownym uruchomieniem.</value>
   </data>
   <data name="RuntimeSaveFailedStatus" xml:space="preserve">
     <value>Nie udało się zapisać tej rozmowy lokalnie.</value>
@@ -3235,7 +3235,7 @@
     <value>{count, plural, =1 {Ten renderer terminala obsługuje obecnie tylko nadzorowany odczyt i oczekiwanie. Wprowadzanie danych przez agenta pozostaje wyłączone, dopóki fizyczne działania użytkownika nie będą mogły go bezpiecznie przerwać.} one {Ten # terminal obsługuje obecnie tylko nadzorowany odczyt i oczekiwanie. Wprowadzanie danych przez agenta pozostaje wyłączone, dopóki fizyczne działania użytkownika nie będą mogły go bezpiecznie przerwać.} few {Wszystkie # terminale obsługują obecnie tylko nadzorowany odczyt i oczekiwanie. Wprowadzanie danych przez agenta pozostaje wyłączone, dopóki fizyczne działania użytkownika nie będą mogły go bezpiecznie przerwać.} many {Wszystkie # terminali obsługuje obecnie tylko nadzorowany odczyt i oczekiwanie. Wprowadzanie danych przez agenta pozostaje wyłączone, dopóki fizyczne działania użytkownika nie będą mogły go bezpiecznie przerwać.} other {Wszystkie # terminali obsługuje obecnie tylko nadzorowany odczyt i oczekiwanie. Wprowadzanie danych przez agenta pozostaje wyłączone, dopóki fizyczne działania użytkownika nie będą mogły go bezpiecznie przerwać.}}</value>
   </data>
   <data name="RuntimeTopologyRefreshFailed" xml:space="preserve">
-    <value>Nie udało się odświeżyć topologii obszaru roboczego ani potwierdzić cofnięcia uprawnień agenta.</value>
+    <value>Nie udało się odświeżyć topologii przestrzeni roboczej ani potwierdzić cofnięcia uprawnień agenta.</value>
   </data>
   <data name="RuntimeTurnCanceled" xml:space="preserve">
     <value>Nadzorowana tura agenta została anulowana.</value>
@@ -3262,7 +3262,7 @@
     <value>Oczekiwanie na zezwolenie aplikacji Asura na obsługę innych aplikacji…</value>
   </data>
   <data name="RuntimeWorkspaceIdentityChanged" xml:space="preserve">
-    <value>Tożsamość obszaru roboczego tego przebiegu uległa zmianie. Wyczyść go przed kontynuowaniem.</value>
+    <value>Tożsamość przestrzeni roboczej tego uruchomienia uległa zmianie. Wyczyść je przed kontynuowaniem.</value>
   </data>
   <data name="RuntimeYoloDisabled" xml:space="preserve">
     <value>Tryb YOLO został wyłączony.</value>
@@ -3289,13 +3289,13 @@
     <value>Aktywny panel</value>
   </data>
   <data name="ScopeChooseTerminals" xml:space="preserve">
-    <value>{maximum, plural, one {Wybierz od 1 do # aktywnego terminala z tego obszaru roboczego.} few {Wybierz od 1 do # aktywnych terminali z tego obszaru roboczego.} many {Wybierz od 1 do # aktywnych terminali z tego obszaru roboczego.} other {Wybierz od 1 do # aktywnych terminali z tego obszaru roboczego.}}</value>
+    <value>{maximum, plural, one {Wybierz od 1 do # aktywnego terminala z tej przestrzeni roboczej.} few {Wybierz od 1 do # aktywnych terminali z tej przestrzeni roboczej.} many {Wybierz od 1 do # aktywnych terminali z tej przestrzeni roboczej.} other {Wybierz od 1 do # aktywnych terminali z tej przestrzeni roboczej.}}</value>
   </data>
   <data name="ScopeCurrentTab" xml:space="preserve">
     <value>Bieżąca karta</value>
   </data>
   <data name="ScopeNoLiveTerminals" xml:space="preserve">
-    <value>W tym obszarze roboczym nie ma dostępnych aktywnych sesji terminala.</value>
+    <value>W tej przestrzeni roboczej nie ma dostępnych aktywnych sesji terminala.</value>
   </data>
   <data name="ScopeNoPanelOpen" xml:space="preserve">
     <value>Otwórz panel Terminal, Przeglądarka, Pliki, Statystyki lub Procesy przed wysłaniem żądania do agenta.</value>
@@ -3439,7 +3439,7 @@
     <value>Lokalne statystyki zasobów są dostępne.</value>
   </data>
   <data name="StatisticsDisabledNotice" xml:space="preserve">
-    <value>Lokalne statystyki zasobów są wyłączone w tym obszarze roboczym.</value>
+    <value>Lokalne statystyki zasobów są wyłączone w tej przestrzeni roboczej.</value>
   </data>
   <data name="StopRunName" xml:space="preserve">
     <value>Zatrzymaj przebieg agenta AI</value>
@@ -3475,7 +3475,7 @@
     <value>tej karcie</value>
   </data>
   <data name="TargetThisWorkspace" xml:space="preserve">
-    <value>tym obszarze roboczym</value>
+    <value>tej przestrzeni roboczej</value>
   </data>
   <data name="TerminalSelectionHelp" xml:space="preserve">
     <value>Etykiety terminala i karty są niezaufane. Dokładny identyfikator: {identity}.</value>

@@ -1312,13 +1312,13 @@
     <value>Ändra fjärrslutpunkten</value>
   </data>
   <data name="McpChangeEnvironment" xml:space="preserve">
-    <value>Ändra miljövariabler som använder lagrade autentiseringsuppgifter</value>
+    <value>Ändra miljövariabler som använder lagrade inloggningsuppgifter</value>
   </data>
   <data name="McpChangeExecutable" xml:space="preserve">
     <value>Ändra den körbara filen</value>
   </data>
   <data name="McpChangeHeaders" xml:space="preserve">
-    <value>Ändra HTTP-headers som använder lagrade autentiseringsuppgifter</value>
+    <value>Ändra HTTP-headers som använder lagrade inloggningsuppgifter</value>
   </data>
   <data name="McpChangeRefused" xml:space="preserve">
     <value>Asura kunde inte göra den ändringen i MCP-servern. Försök igen.</value>
@@ -1342,19 +1342,19 @@
     <value>Ansluten och dess verktyg har lästs in.</value>
   </data>
   <data name="McpCredentialAutomationName" xml:space="preserve">
-    <value>{binding} lagrad autentiseringsuppgift: {metadata}; {state}</value>
+    <value>{binding} lagrad inloggningsuppgift: {metadata}; {state}</value>
   </data>
   <data name="McpCredentialAvailable" xml:space="preserve">
     <value>Tillgänglig för den här MCP-serverprofilen</value>
   </data>
   <data name="McpCredentialIdWatermark" xml:space="preserve">
-    <value>ID för sparad autentiseringsuppgift</value>
+    <value>ID för sparad inloggningsuppgift</value>
   </data>
   <data name="McpCredentialMetadataNotFound" xml:space="preserve">
-    <value>Metadata för autentiseringsuppgift hittades inte</value>
+    <value>Metadata för inloggningsuppgift hittades inte</value>
   </data>
   <data name="McpCredentialMissing" xml:space="preserve">
-    <value>Autentiseringsuppgift saknas</value>
+    <value>Inloggningsuppgift saknas</value>
   </data>
   <data name="McpCredentialNotFound" xml:space="preserve">
     <value>Hittades inte</value>
@@ -1378,7 +1378,7 @@
     <value>Valideringsfel för MCP-server</value>
   </data>
   <data name="McpEditorFooterHint" xml:space="preserve">
-    <value>Serverinställningar och sparade autentiseringsuppgifter hanteras separat.</value>
+    <value>Serverinställningar och sparade inloggningsuppgifter hanteras separat.</value>
   </data>
   <data name="McpEditorReviewAndSaveButton" xml:space="preserve">
     <value>Granska och spara…</value>
@@ -1420,7 +1420,7 @@
     <value>Streamable HTTP-slutpunkt krävs.</value>
   </data>
   <data name="McpEnvironmentCredentialHelp" xml:space="preserve">
-    <value>Välj en sparad autentiseringsuppgift. Ange inte det hemliga värdet.</value>
+    <value>Välj en sparad inloggningsuppgift. Ange inte det hemliga värdet.</value>
   </data>
   <data name="McpEnvironmentHeading" xml:space="preserve">
     <value>Miljöbindningar</value>
@@ -1435,7 +1435,7 @@
     <value>Miljövariabelns namn krävs.</value>
   </data>
   <data name="McpEnvironmentNote" xml:space="preserve">
-    <value>Välj ett miljövariabelnamn och den sparade autentiseringsuppgift som ska användas.</value>
+    <value>Välj ett miljövariabelnamn och den sparade inloggningsuppgift som ska användas.</value>
   </data>
   <data name="McpEnvironmentReferenceField" xml:space="preserve">
     <value>Hemlighetsreferens för miljöbindning {position, number}</value>
@@ -1468,7 +1468,7 @@
     <value>/absolut/sökväg/till/server</value>
   </data>
   <data name="McpHeaderCredentialHelp" xml:space="preserve">
-    <value>Välj en sparad autentiseringsuppgift. Ange inte HTTP-huvudets värde.</value>
+    <value>Välj en sparad inloggningsuppgift. Ange inte HTTP-huvudets värde.</value>
   </data>
   <data name="McpHeaderLimit" xml:space="preserve">
     <value>{maximum, plural, other {En MCP-server kan inte ha fler än # HTTP-huvudbindningar. Ta bort en innan du lägger till en ny.}}</value>
@@ -1492,7 +1492,7 @@
     <value>Hemliga HTTP-huvuden</value>
   </data>
   <data name="McpHeadersNote" xml:space="preserve">
-    <value>Välj ett namn på HTTP-huvud och den sparade autentiseringsuppgift som ska användas.</value>
+    <value>Välj ett namn på HTTP-huvud och den sparade inloggningsuppgift som ska användas.</value>
   </data>
   <data name="McpLaunchFailed" xml:space="preserve">
     <value>Servern kunde inte starta. Kontrollera dess kommando och argument.</value>
@@ -1576,13 +1576,13 @@
     <value>Asura kan inte spara MCP-servern med dessa inställningar. Kontrollera varje värde och försök igen.</value>
   </data>
   <data name="McpSecretInvalid" xml:space="preserve">
-    <value>En autentiseringsuppgift som servern använder är inte i ett format som kan skickas.</value>
+    <value>En inloggningsuppgift som servern använder är inte i ett format som kan skickas.</value>
   </data>
   <data name="McpSecretLimitExceeded" xml:space="preserve">
-    <value>Den här serverns autentiseringsuppgifter är för stora för att skickas.</value>
+    <value>Den här serverns inloggningsuppgifter är för stora för att skickas.</value>
   </data>
   <data name="McpSecretUnavailable" xml:space="preserve">
-    <value>En autentiseringsuppgift som den här servern använder är inte tillgänglig.</value>
+    <value>En inloggningsuppgift som den här servern använder är inte tillgänglig.</value>
   </data>
   <data name="McpServerDisabled" xml:space="preserve">
     <value>Den här servern är avstängd för agentkörningar.</value>
@@ -1699,10 +1699,10 @@
     <value>Krävs innan du sparar dessa ändringar av MCP-servern</value>
   </data>
   <data name="McpTrustAcknowledgeName" xml:space="preserve">
-    <value>Jag har granskat den här MCP-servern, dess autentiseringsuppgifter och aktiverade verktyg</value>
+    <value>Jag har granskat den här MCP-servern, dess inloggningsuppgifter och aktiverade verktyg</value>
   </data>
   <data name="McpTrustAcknowledgeText" xml:space="preserve">
-    <value>Jag har granskat den här servern, dess autentiseringsuppgifter och aktiverade verktyg.</value>
+    <value>Jag har granskat den här MCP-servern, dess inloggningsuppgifter och aktiverade verktyg.</value>
   </data>
   <data name="McpTrustBeforeTesting" xml:space="preserve">
     <value>Lita på den här servern innan du testar den.</value>
@@ -1717,10 +1717,10 @@
     <value>Ändringar</value>
   </data>
   <data name="McpTrustCredentialReference" xml:space="preserve">
-    <value>Autentiseringsuppgift · {reference}</value>
+    <value>Inloggningsuppgift · {reference}</value>
   </data>
   <data name="McpTrustCredentialValuesHidden" xml:space="preserve">
-    <value>Värden för autentiseringsuppgifter visas aldrig.</value>
+    <value>Värden för inloggningsuppgifter visas aldrig.</value>
   </data>
   <data name="McpTrustDirectLaunch" xml:space="preserve">
     <value>Direktstart</value>
@@ -1732,13 +1732,13 @@
     <value>Betrodd MCP Streamable HTTP-slutpunkt</value>
   </data>
   <data name="McpTrustEnvironmentCredentials" xml:space="preserve">
-    <value>Autentiseringsuppgifter för miljö</value>
+    <value>Inloggningsuppgifter för miljö</value>
   </data>
   <data name="McpTrustExecutableName" xml:space="preserve">
     <value>Betrodd körbar MCP-fil</value>
   </data>
   <data name="McpTrustHeaderCredentials" xml:space="preserve">
-    <value>Autentiseringsuppgifter för HTTP-huvud</value>
+    <value>Inloggningsuppgifter för HTTP-huvud</value>
   </data>
   <data name="McpTrustHeaderValuesHidden" xml:space="preserve">
     <value>Huvudvärden visas aldrig.</value>
@@ -2092,7 +2092,7 @@
     <value>Redo · {name}</value>
   </data>
   <data name="ProviderChatRequestFailed" xml:space="preserve">
-    <value>Begäran till leverantören misslyckades. Kontrollera dess slutpunkt och autentiseringsuppgift.</value>
+    <value>Begäran till leverantören misslyckades. Kontrollera dess slutpunkt och inloggningsuppgift.</value>
   </data>
   <data name="ProviderChatResponseCanceled" xml:space="preserve">
     <value>Chattsvaret avbröts.</value>
@@ -2143,19 +2143,19 @@
     <value>Anslutningen till AI-leverantören bröts innan svaret blev klart. Skicka meddelandet igen.</value>
   </data>
   <data name="ProviderCredentialLabel" xml:space="preserve">
-    <value>Autentiseringsuppgift</value>
+    <value>Inloggningsuppgift</value>
   </data>
   <data name="ProviderCredentialMissing" xml:space="preserve">
     <value>Saknas · {reference}</value>
   </data>
   <data name="ProviderCredentialMissingStatus" xml:space="preserve">
-    <value>Autentiseringsuppgift saknas</value>
+    <value>Inloggningsuppgift saknas</value>
   </data>
   <data name="ProviderCredentialRejected" xml:space="preserve">
-    <value>AI-leverantören avvisade sin autentiseringsuppgift.</value>
+    <value>AI-leverantören avvisade sin inloggningsuppgift.</value>
   </data>
   <data name="ProviderCredentialUnavailable" xml:space="preserve">
-    <value>AI-leverantörens autentiseringsuppgift är inte tillgänglig.</value>
+    <value>AI-leverantörens inloggningsuppgift är inte tillgänglig.</value>
   </data>
   <data name="ProviderDefaultModelLabel" xml:space="preserve">
     <value>Standardmodell</value>
@@ -2200,7 +2200,7 @@
     <value>API-basslutpunkt</value>
   </data>
   <data name="ProviderEndpointPolicy" xml:space="preserve">
-    <value>HTTPS krävs förutom för en exakt loopback-slutpunkt. Omdirigeringar, inbäddade autentiseringsuppgifter, frågesträngar och fragment avvisas.</value>
+    <value>HTTPS krävs förutom för en exakt loopback-slutpunkt. Omdirigeringar, inbäddade inloggningsuppgifter, frågesträngar och fragment avvisas.</value>
   </data>
   <data name="ProviderEndpointPolicyOAuth" xml:space="preserve">
     <value>Mål för OAuth-begäranden är låsta till leverantörens officiella slutpunkt.</value>
@@ -2239,7 +2239,7 @@
     <value>AI-leverantören returnerade ett svar som Asura inte kunde läsa ({site}).</value>
   </data>
   <data name="ProviderMissingCredential" xml:space="preserve">
-    <value>Autentiseringsuppgift saknas</value>
+    <value>Inloggningsuppgift saknas</value>
   </data>
   <data name="ProviderModelUnavailable" xml:space="preserve">
     <value>Den konfigurerade AI-modellen är inte tillgänglig.</value>
@@ -2407,7 +2407,7 @@
     <value>Asura kan inte testa leverantören med dessa inställningar. Kontrollera slutpunkt och autentisering och testa sedan igen.</value>
   </data>
   <data name="ProviderTestDetailInitial" xml:space="preserve">
-    <value>Tester använder den sparade autentiseringsuppgiften för att läsa in leverantörens modellista.</value>
+    <value>Tester använder den sparade inloggningsuppgiften för att läsa in leverantörens modellista.</value>
   </data>
   <data name="ProviderTestFailed" xml:space="preserve">
     <value>Test misslyckades</value>
@@ -2452,7 +2452,7 @@
     <value>Svara på AI-agentens fråga</value>
   </data>
   <data name="QuestionAnswerInvalid" xml:space="preserve">
-    <value>Ange ett utskrivbart enradigt svar utan lösenord, token, privata nycklar eller andra autentiseringsuppgifter.</value>
+    <value>Ange ett utskrivbart enradigt svar utan lösenord, token, privata nycklar eller andra inloggningsuppgifter.</value>
   </data>
   <data name="QuestionAnswerLabel" xml:space="preserve">
     <value>Ditt svar</value>
@@ -3106,7 +3106,7 @@
     <value>Kör {tool}…</value>
   </data>
   <data name="RuntimeSaveBlockedByCredentialFilter" xml:space="preserve">
-    <value>Filtret för autentiseringsuppgifter blockerade sparandet av en del av den här konversationen.</value>
+    <value>Filtret för inloggningsuppgifter blockerade sparandet av en del av den här konversationen.</value>
   </data>
   <data name="RuntimeSaveDataInvalid" xml:space="preserve">
     <value>Det gick inte att validera lokal konversationsdata.</value>
@@ -3403,7 +3403,7 @@
     <value>Startar</value>
   </data>
   <data name="SetupCredentialsHelp" xml:space="preserve">
-    <value>Välj standardinställningar för agenten och anslut AI-leverantörer. Autentiseringsuppgifter stannar i {store}.</value>
+    <value>Välj standardinställningar för agenten och anslut AI-leverantörer. Inloggningsuppgifter stannar i {store}.</value>
   </data>
   <data name="SetupRequiredBody" xml:space="preserve">
     <value>Välj vilka modeller agenten ska använda i AI-inställningar.</value>
@@ -3448,7 +3448,7 @@
     <value>Stoppa den här körningen för att byta modell eller skicka ett nytt meddelande</value>
   </data>
   <data name="StoredCredentialCount" xml:space="preserve">
-    <value>{count, plural, one {# lagrad autentiseringsuppgift} other {# lagrade autentiseringsuppgifter}}</value>
+    <value>{count, plural, one {# lagrad inloggningsuppgift} other {# lagrade inloggningsuppgifter}}</value>
   </data>
   <data name="TargetNounDatabase" xml:space="preserve">
     <value>Databas</value>

@@ -271,13 +271,13 @@
     <value>Diesen Tab erlauben</value>
   </data>
   <data name="ConfirmAgentTabDetail" xml:space="preserve">
-    <value>Dieser geöffnete Tab enthält {panels} in „{workspace}“. Er wurde aus der gespeicherten Ansicht „{screen}“ (Version {version}) geöffnet.</value>
+    <value>Dieser geöffnete Tab enthält {panels} in „{workspace}“. Er wurde aus dem gespeicherten Bildschirm „{screen}“ (Version {version}) geöffnet.</value>
   </data>
   <data name="ConfirmAgentTabHeading" xml:space="preserve">
     <value>Soll der Agent den Tab „{tab}“ verwenden dürfen?</value>
   </data>
   <data name="ConfirmAgentTabNotice" xml:space="preserve">
-    <value>Nur dieser geöffnete Tab ist erlaubt. Die gespeicherte Ansicht gewährt für sich genommen keine Berechtigung, und spätere Änderungen daran können diese Berechtigung nicht auf einen anderen Tab übertragen.</value>
+    <value>Nur dieser geöffnete Tab ist erlaubt. Der gespeicherte Bildschirm gewährt für sich genommen keine Berechtigung, und spätere Änderungen daran können diese Berechtigung nicht auf einen anderen Tab übertragen.</value>
   </data>
   <data name="ConfirmApplyAndPruneButton" xml:space="preserve">
     <value>Anwenden und bereinigen</value>
@@ -724,19 +724,19 @@
     <value>Der importierte KI-Anbieter wurde deaktiviert und seine API-Schlüssel- oder OAuth-Verknüpfung wurde getrennt. Überprüfen Sie Endpunkt, Modell, Funktionen und Authentifizierung in den Einstellungen, bevor Sie ihn aktivieren.</value>
   </data>
   <data name="DefinitionBundleAppNetworkingDisabled" xml:space="preserve">
-    <value>Die importierte Anwendungs-Netzwerkkonfiguration wurde deaktiviert. Überprüfen Sie die ausgewählte Verbindung und die Anmeldedaten in den Einstellungen, bevor Sie sie aktivieren.</value>
+    <value>Die importierte Anwendungs-Netzwerkkonfiguration wurde deaktiviert. Überprüfen Sie die ausgewählte Verbindung und die Zugangsdaten in den Einstellungen, bevor Sie sie aktivieren.</value>
   </data>
   <data name="DefinitionBundleApprovalRequired" xml:space="preserve">
     <value>Überprüfen und genehmigen Sie die ausführbaren Inhalte und Verbindungsberechtigungen dieses Imports ausdrücklich, bevor Sie ihn anwenden.</value>
   </data>
   <data name="DefinitionBundleBrowserProfileDetached" xml:space="preserve">
-    <value>Das importierte Browserprofil wurde deaktiviert und seine rechnerlokale Verknüpfung zu Anmeldedaten wurde getrennt. Webinhalte werden nie in einem Setup-Export gespeichert.</value>
+    <value>Das importierte Browserprofil wurde deaktiviert und seine rechnerlokale Verknüpfung zu Zugangsdaten wurde getrennt. Webinhalte werden nie in einem Setup-Export gespeichert.</value>
   </data>
   <data name="DefinitionBundleCheckFailed" xml:space="preserve">
     <value>Asura konnte diesen Import nicht prüfen. Versuchen Sie es erneut.</value>
   </data>
   <data name="DefinitionBundleDatabaseSessionsLocal" xml:space="preserve">
-    <value>Dieser Arbeitsbereich enthält gerätelokale Datenbanksitzungen. Deren vertrauliche Ziele und Anmeldedaten werden nicht importiert; wählen Sie diese Datenbankverbindungen nach dem Öffnen erneut aus.</value>
+    <value>Dieser Arbeitsbereich enthält gerätelokale Datenbanksitzungen. Deren vertrauliche Ziele und Zugangsdaten werden nicht importiert; wählen Sie diese Datenbankverbindungen nach dem Öffnen erneut aus.</value>
   </data>
   <data name="DefinitionBundleDuplicateItem" xml:space="preserve">
     <value>Die Datei enthält dasselbe Element mehrfach.</value>
@@ -757,7 +757,7 @@
     <value>Einige Elemente sind bereits vorhanden, daher wurde nichts importiert.</value>
   </data>
   <data name="DefinitionBundleKubernetesDetached" xml:space="preserve">
-    <value>Das importierte Kubernetes-Profil wurde deaktiviert; verwaltete Anmeldedaten und das Vertrauen für ausführbare Dateien wurden getrennt. Überprüfen Sie die verknüpfte Datei, den expliziten Kontext und den Credential Helper vor dem Verbinden.</value>
+    <value>Das importierte Kubernetes-Profil wurde deaktiviert; verwaltete Zugangsdaten und das Vertrauen für ausführbare Dateien wurden getrennt. Überprüfen Sie die verknüpfte Datei, den expliziten Kontext und den Credential Helper vor dem Verbinden.</value>
   </data>
   <data name="DefinitionBundleLegacyDatabaseTarget" xml:space="preserve">
     <value>Ein älteres Datenbankziel kann nicht auf sicheren Export geprüft werden. Öffnen Sie dieses Panel und verbinden Sie es vor dem Export erneut; es wurde kein Export erstellt.</value>
@@ -772,7 +772,7 @@
     <value>Asura kann die Datei auf diese Weise nicht importieren.</value>
   </data>
   <data name="DefinitionBundleRouteDetached" xml:space="preserve">
-    <value>Die rechnerlokalen Verknüpfungen zu Anmeldedaten der importierten Route wurden getrennt. Fügen Sie deren Anmeldedaten in den Einstellungen hinzu, bevor Sie sie verwenden.</value>
+    <value>Die rechnerlokalen Verknüpfungen zu Zugangsdaten der importierten Route wurden getrennt. Fügen Sie deren Zugangsdaten in den Einstellungen hinzu, bevor Sie sie verwenden.</value>
   </data>
   <data name="DefinitionBundleSetupChanged" xml:space="preserve">
     <value>Ihre Konfiguration hat sich nach der Überprüfung des Imports geändert. Importieren Sie die Datei erneut, um die Änderungen zu prüfen.</value>
@@ -787,7 +787,7 @@
     <value>Asura konnte die Datei nicht lesen. Sie ist möglicherweise beschädigt.</value>
   </data>
   <data name="DefinitionBundleWorkspaceNetworkingDisabled" xml:space="preserve">
-    <value>Die importierte Arbeitsbereichs-Netzwerkkonfiguration wurde deaktiviert. Überprüfen Sie die ausgewählte Verbindung und die Anmeldedaten in den Einstellungen, bevor Sie sie aktivieren.</value>
+    <value>Die importierte Arbeitsbereichs-Netzwerkkonfiguration wurde deaktiviert. Überprüfen Sie die ausgewählte Verbindung und die Zugangsdaten in den Einstellungen, bevor Sie sie aktivieren.</value>
   </data>
   <data name="DefinitionBundlesUnavailable" xml:space="preserve">
     <value>Export und Import sind in dieser Version von Asura nicht verfügbar.</value>
@@ -817,7 +817,7 @@
     <value>Asura konnte den Export nicht vorbereiten. Versuchen Sie es erneut.</value>
   </data>
   <data name="DefinitionExportReconnectWarning" xml:space="preserve">
-    <value>{count, plural, one {Bei # älteren Datenbank-Panel in diesem Export muss die Verbindung erneut ausgewählt werden} other {Bei # älteren Datenbank-Panels in diesem Export müssen die Verbindungen erneut ausgewählt werden}}, da die gespeicherten Verbindungen Anmeldedaten enthalten. Ihre gespeicherten Verbindungen auf diesem Computer bleiben unverändert.</value>
+    <value>{count, plural, one {Bei # älteren Datenbank-Panel in diesem Export muss die Verbindung erneut ausgewählt werden} other {Bei # älteren Datenbank-Panels in diesem Export müssen die Verbindungen erneut ausgewählt werden}}, da die gespeicherten Verbindungen Zugangsdaten enthalten. Ihre gespeicherten Verbindungen auf diesem Computer bleiben unverändert.</value>
   </data>
   <data name="DefinitionExportUnwritableValue" xml:space="preserve">
     <value>Ihre Konfiguration enthält einen Wert, den Asura nicht in eine Exportdatei schreiben kann.</value>
@@ -934,7 +934,7 @@
     <value>Ihr Setup wurde importiert, aber Asura konnte seine Listen nicht aktualisieren.</value>
   </data>
   <data name="DefinitionImportReplaceHint" xml:space="preserve">
-    <value>Übereinstimmende Elemente werden auf einmal ersetzt. Importe enthalten niemals geheime Werte: KI-Anmeldedaten bleiben nicht zugewiesen, und KI-Anbieter sowie MCP-Server bleiben deaktiviert, bis Sie sie überprüfen.</value>
+    <value>Übereinstimmende Elemente werden auf einmal ersetzt. Importe enthalten niemals geheime Werte: KI-Zugangsdaten bleiben nicht zugewiesen, und KI-Anbieter sowie MCP-Server bleiben deaktiviert, bis Sie sie überprüfen.</value>
   </data>
   <data name="DefinitionImportReplaceMatching" xml:space="preserve">
     <value>Übereinstimmende Elemente ersetzen</value>
@@ -952,7 +952,7 @@
     <value>Import überprüfen</value>
   </data>
   <data name="DefinitionImportStopHint" xml:space="preserve">
-    <value>Alles wird auf einmal importiert, und bereits vorhandene Elemente bleiben unverändert. KI-Anmeldedaten bleiben nicht zugewiesen, und KI-Anbieter sowie MCP-Server bleiben deaktiviert, bis Sie sie überprüfen.</value>
+    <value>Alles wird auf einmal importiert, und bereits vorhandene Elemente bleiben unverändert. KI-Zugangsdaten bleiben nicht zugewiesen, und KI-Anbieter sowie MCP-Server bleiben deaktiviert, bis Sie sie überprüfen.</value>
   </data>
   <data name="DefinitionImportStopOnConflicts" xml:space="preserve">
     <value>Bei Konflikten anhalten</value>
@@ -1069,7 +1069,7 @@
     <value>gespeicherte Referenz auf privaten Schlüssel {reference}</value>
   </data>
   <data name="DefinitionReviewAuthenticationNone" xml:space="preserve">
-    <value>keine gespeicherten Anmeldedaten</value>
+    <value>keine gespeicherten Zugangsdaten</value>
   </data>
   <data name="DefinitionReviewAuthenticationPassword" xml:space="preserve">
     <value>gespeicherte Passwortreferenz {reference}</value>
@@ -1111,7 +1111,7 @@ Beim Öffnen dieses Panels wird automatisch eine Verbindung hergestellt; die int
     <value>Datenbankverbindung — {name}</value>
   </data>
   <data name="DefinitionReviewDatabaseReconnectDetails" xml:space="preserve">
-    <value>Das gerätelokale vertrauliche Ziel wird nicht importiert. Wählen Sie diese Datenbankverbindung nach dem Öffnen des Arbeitsbereichs erneut aus. Dieses importierte Panel greift auf keine gespeicherten Datenbank- oder SSH-Anmeldedaten zu.</value>
+    <value>Das gerätelokale vertrauliche Ziel wird nicht importiert. Wählen Sie diese Datenbankverbindung nach dem Öffnen des Arbeitsbereichs erneut aus. Dieses importierte Panel greift auf keine gespeicherten Datenbank- oder SSH-Zugangsdaten zu.</value>
   </data>
   <data name="DefinitionReviewDatabaseReconnectHeading" xml:space="preserve">
     <value>Erneute Datenbankverbindung erforderlich — {owner} / {panel}</value>
@@ -1140,7 +1140,7 @@ Beim Öffnen dieses Panels wird automatisch eine Verbindung hergestellt; die int
   <data name="DefinitionReviewKubernetesDetails" xml:space="preserve">
     <value>Kontext: {context}
 Konfiguration: {configuration}
-Importierte Profile bleiben deaktiviert. Prüfen Sie ausführbare Programme für Anmeldedaten und lokale Dateizugriffe vor dem Verbinden.</value>
+Importierte Profile bleiben deaktiviert. Prüfen Sie ausführbare Programme für Zugangsdaten und lokale Dateizugriffe vor dem Verbinden.</value>
   </data>
   <data name="DefinitionReviewKubernetesHeading" xml:space="preserve">
     <value>Kubernetes-Verbindung — {name}</value>
@@ -1190,10 +1190,10 @@ Wird automatisch ausgeführt:
     <value>Ziel/Optionen: {target}</value>
   </data>
   <data name="DefinitionStillUsedFrom" xml:space="preserve">
-    <value>„{target}“ wird noch von {owner} verwendet. Entfernen Sie es zuerst aus „{ownerName}“, bevor Sie es löschen.</value>
+    <value>„{target}“ wird noch durch {owner} verwendet. Entfernen Sie es zuerst aus „{ownerName}“, bevor Sie es löschen.</value>
   </data>
   <data name="DefinitionStillUsedThere" xml:space="preserve">
-    <value>„{target}“ wird noch von {owner} verwendet. Entfernen Sie es zuerst dort, bevor Sie es löschen.</value>
+    <value>„{target}“ wird noch durch {owner} verwendet. Entfernen Sie es zuerst dort, bevor Sie es löschen.</value>
   </data>
   <data name="DefinitionStoreAlreadyExists" xml:space="preserve">
     <value>Es ist bereits vorhanden. Öffnen Sie es erneut und versuchen Sie es noch einmal.</value>
@@ -1250,10 +1250,10 @@ Wird automatisch ausgeführt:
     <value>Diese Version von Asura kann dieses Element nicht speichern.</value>
   </data>
   <data name="DefinitionThisStillUsedFrom" xml:space="preserve">
-    <value>{item} wird noch von {owner} verwendet. Entfernen Sie es zuerst aus „{ownerName}“, bevor Sie es löschen.</value>
+    <value>{item} wird noch durch {owner} verwendet. Entfernen Sie es zuerst aus „{ownerName}“, bevor Sie es löschen.</value>
   </data>
   <data name="DefinitionThisStillUsedThere" xml:space="preserve">
-    <value>{item} wird noch von {owner} verwendet. Entfernen Sie es zuerst dort, bevor Sie es löschen.</value>
+    <value>{item} wird noch durch {owner} verwendet. Entfernen Sie es zuerst dort, bevor Sie es löschen.</value>
   </data>
   <data name="DeleteChangedMeanwhile" xml:space="preserve">
     <value>„{name}“ wurde geändert, bevor es gelöscht werden konnte.</value>
@@ -2216,7 +2216,7 @@ Wird automatisch ausgeführt:
     <value>Nicht vertrauenswürdig</value>
   </data>
   <data name="MainMonitoredConnectionNotInCatalog" xml:space="preserve">
-    <value>Die von diesem Panel überwachte Verbindung befindet sich nicht mehr im Katalog. Reparieren Sie die gespeicherte Ansicht mit einer noch vorhandenen Verbindung oder entfernen Sie sie aus dem Panel, um den lokalen Host zu überwachen.</value>
+    <value>Die von diesem Panel überwachte Verbindung befindet sich nicht mehr im Katalog. Reparieren Sie den gespeicherten Bildschirm mit einer noch vorhandenen Verbindung oder entfernen Sie sie aus dem Panel, um den lokalen Host zu überwachen.</value>
   </data>
   <data name="MainNewWorkspace" xml:space="preserve">
     <value>Neuer Arbeitsbereich</value>
@@ -2291,7 +2291,7 @@ Wird automatisch ausgeführt:
     <value>Öffnen Sie einen Arbeitsbereich, bevor Sie ein Objekt in einem Tab öffnen.</value>
   </data>
   <data name="MainOpenWorkspaceBeforeScreenTab" xml:space="preserve">
-    <value>Öffnen Sie einen Arbeitsbereich, bevor Sie eine gespeicherte Ansicht als Tab hinzufügen.</value>
+    <value>Öffnen Sie einen Arbeitsbereich, bevor Sie einen gespeicherten Bildschirm als Tab hinzufügen.</value>
   </data>
   <data name="MainPanelCantSwitchConnection" xml:space="preserve">
     <value>Dieser Paneltyp unterstützt keinen Verbindungswechsel.</value>
@@ -2303,7 +2303,7 @@ Wird automatisch ausgeführt:
     <value>Dieses Panel ist nicht mehr geöffnet.</value>
   </data>
   <data name="MainPanelConnectionUnavailable" xml:space="preserve">
-    <value>Dieses Panel verweist auf eine nicht verfügbare Verbindung. Reparieren Sie die gespeicherte Ansicht in den Einstellungen.</value>
+    <value>Dieses Panel verweist auf eine nicht verfügbare Verbindung. Reparieren Sie den gespeicherten Bildschirm in den Einstellungen.</value>
   </data>
   <data name="MainPanelFallbackTitle" xml:space="preserve">
     <value>Panel</value>
@@ -2378,7 +2378,7 @@ Wird automatisch ausgeführt:
     <value>Wiederverwendbare Ansicht</value>
   </data>
   <data name="MainScreenMissing" xml:space="preserve">
-    <value>Diese gespeicherte Ansicht existiert nicht mehr.</value>
+    <value>Dieser gespeicherte Bildschirm existiert nicht mehr.</value>
   </data>
   <data name="MainScreenMissingLayout" xml:space="preserve">
     <value>Fehlendes Layout</value>
@@ -2390,7 +2390,7 @@ Wird automatisch ausgeführt:
     <value>Letzte Sitzung · {kind}</value>
   </data>
   <data name="MainSearchScreenCategory" xml:space="preserve">
-    <value>Gespeicherte Ansicht · {layout}</value>
+    <value>Gespeicherter Bildschirm · {layout}</value>
   </data>
   <data name="MainSelectRunningContainer" xml:space="preserve">
     <value>Wählen Sie einen laufenden Container aus, bevor Sie eine Shell öffnen.</value>

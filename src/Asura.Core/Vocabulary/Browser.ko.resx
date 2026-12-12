@@ -82,7 +82,7 @@
     <value>브라우저가 중지되었습니다.</value>
   </data>
   <data name="BuiltInProfilePerWorkspace" xml:space="preserve">
-    <value>기본 제공 프로필에는 워크스페이스당 하나의 암호화된 브라우저 세션이 있습니다. 설정에서는 워크스페이스 전체의 데이터를 삭제하지 않습니다.</value>
+    <value>기본 제공 프로필에는 작업 공간당 하나의 암호화된 브라우저 세션이 있습니다. 설정에서는 작업 공간 전체의 데이터를 삭제하지 않습니다.</value>
   </data>
   <data name="CatalogDefaultProfileRules" xml:space="preserve">
     <value>기본 브라우저 프로필은 켜져 있어야 하며 저장된 자격 증명을 사용할 수 없습니다.</value>
@@ -469,7 +469,7 @@
     <value>해당 브라우저 프로필이 더 이상 존재하지 않습니다.</value>
   </data>
   <data name="ProfileIsolatedWorkspace" xml:space="preserve">
-    <value>{profile} · 격리된 워크스페이스</value>
+    <value>{profile} · 격리된 작업 공간</value>
   </data>
   <data name="ProfileNameInvalid" xml:space="preserve">
     <value>{max, plural, other {줄 바꿈 없이 최대 #자 이내의 프로필 이름을 입력한 다음 다시 만드세요.}}</value>
@@ -514,7 +514,7 @@
     <value>SSH · {connection}</value>
   </data>
   <data name="RouteWorkspaceNetwork" xml:space="preserve">
-    <value>워크스페이스 네트워크 · {route}</value>
+    <value>작업 공간 네트워크 · {route}</value>
   </data>
   <data name="RunRecoveryActionName" xml:space="preserve">
     <value>브라우저 복구 작업 실행</value>
@@ -535,13 +535,13 @@
     <value>브라우저 세션 상태</value>
   </data>
   <data name="SharingPerWorkspace" xml:space="preserve">
-    <value>워크스페이스별로 분리</value>
+    <value>작업 공간별로 분리</value>
   </data>
   <data name="SharingPerWorkspaceDescription" xml:space="preserve">
-    <value>레거시 기본 패널은 워크스페이스마다 별도의 암호화된 브라우저 세션을 유지합니다.</value>
+    <value>레거시 기본 패널은 작업 공간마다 별도의 암호화된 브라우저 세션을 유지합니다.</value>
   </data>
   <data name="SharingShared" xml:space="preserve">
-    <value>워크스페이스 간 공유</value>
+    <value>작업 공간 간 공유</value>
   </data>
   <data name="SharingSharedDescription" xml:space="preserve">
     <value>레거시 기본 패널이 하나의 암호화된 브라우저 세션을 공유합니다.</value>
@@ -577,7 +577,7 @@
     <value>저장된 브라우저 데이터를 사용할 수 없습니다.</value>
   </data>
   <data name="StartupSessionsNeedRecovery" xml:space="preserve">
-    <value>저장된 브라우저 세션에 복구가 필요합니다. 이 워크스페이스가 완전히 열린 후 브라우저를 다시 시도하세요.</value>
+    <value>저장된 브라우저 세션에 복구가 필요합니다. 이 작업 공간이 완전히 열린 후 브라우저를 다시 시도하세요.</value>
   </data>
   <data name="StartupStarting" xml:space="preserve">
     <value>브라우저가 시작 중입니다. 이 패널을 다시 열어 보세요.</value>

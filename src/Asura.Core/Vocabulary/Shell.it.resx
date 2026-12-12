@@ -43,7 +43,7 @@
     <value>Il pannello attivo non è un terminale.</value>
   </data>
   <data name="AddPanelNoTab" xml:space="preserve">
-    <value>Apri una scheda del workspace prima di aggiungere un pannello.</value>
+    <value>Apri una scheda dell’area di lavoro prima di aggiungere un pannello.</value>
   </data>
   <data name="AppMenuQuit" xml:space="preserve">
     <value>Esci da {app}</value>
@@ -148,7 +148,7 @@
     <value>Una sessione richiede ancora la tua conferma prima di poter essere chiusa.</value>
   </data>
   <data name="ClosedTabNone" xml:space="preserve">
-    <value>Non c’è alcuna scheda chiusa da riaprire in questo workspace.</value>
+    <value>Non c’è alcuna scheda chiusa da riaprire in questa area di lavoro.</value>
   </data>
   <data name="CodeEditorSqlDiagnosticsName" xml:space="preserve">
     <value>Diagnostica SQL</value>
@@ -208,13 +208,13 @@
     <value>Finestra</value>
   </data>
   <data name="CommandCategoryWorkspaces" xml:space="preserve">
-    <value>Workspace</value>
+    <value>Aree di lavoro</value>
   </data>
   <data name="CommandFocusDirectionUnsupported" xml:space="preserve">
     <value>La direzione del focus sul pannello non è supportata.</value>
   </data>
   <data name="CommandOpenWorkspacePositionOutOfRange" xml:space="preserve">
-    <value>La posizione del workspace aperto deve essere compresa tra 0 e 8.</value>
+    <value>La posizione dell’area di lavoro aperta deve essere compresa tra 0 e 8.</value>
   </data>
   <data name="CommandResourceUnavailable" xml:space="preserve">
     <value>Asura non ha potuto completare il comando perché un file o una sessione necessaria non era disponibile. Riprova.</value>
@@ -238,7 +238,7 @@
     <value>Asura non dispone di questo comando.</value>
   </data>
   <data name="CommandWorkspacePositionOutOfRange" xml:space="preserve">
-    <value>La posizione del workspace deve essere compresa tra 0 e 8.</value>
+    <value>La posizione dell’area di lavoro deve essere compresa tra 0 e 8.</value>
   </data>
   <data name="ConfirmAgentConversationDeleteAccessibleName" xml:space="preserve">
     <value>Conferma eliminazione conversazione dell’agente</value>
@@ -340,19 +340,19 @@
     <value>Annulla cancellazione dati di ripristino da arresto anomalo</value>
   </data>
   <data name="ConfirmCancelRecreateEnvironmentAccessibleName" xml:space="preserve">
-    <value>Annulla ricreazione ambiente del workspace</value>
+    <value>Annulla ricreazione ambiente dell’area di lavoro</value>
   </data>
   <data name="ConfirmCancelTerminateWorkspaceAccessibleName" xml:space="preserve">
-    <value>Annulla terminazione workspace</value>
+    <value>Annulla terminazione area di lavoro</value>
   </data>
   <data name="ConfirmCancelWorkspaceRestartAccessibleName" xml:space="preserve">
-    <value>Annulla riavvio workspace</value>
+    <value>Annulla riavvio area di lavoro</value>
   </data>
   <data name="ConfirmClearArtifactDetail" xml:space="preserve">
     <value>Attualmente: {files}, {size}. Ogni file in questa categoria presente all’avvio della pulizia verrà eliminato definitivamente dalla cartella di archiviazione di Asura.</value>
   </data>
   <data name="ConfirmClearArtifactNotice" xml:space="preserve">
-    <value>Workspace, schermate, connessioni, segreti, cronologia, istantanee di ripristino, contenuto del terminale, dati gestiti dal sistema e sessioni attive non vengono interessati.</value>
+    <value>Aree di lavoro, schermate, connessioni, segreti, cronologia, istantanee di ripristino, contenuto del terminale, dati gestiti dal sistema e sessioni attive non vengono interessati.</value>
   </data>
   <data name="ConfirmClearCacheAccessibleName" xml:space="preserve">
     <value>Conferma pulizia cache gestita da Asura</value>
@@ -583,13 +583,13 @@
     <value>Conferma cancellazione cronologia</value>
   </data>
   <data name="ConfirmHistoryClearDetail" xml:space="preserve">
-    <value>L’elenco di workspace, schermate e connessioni aperti di recente verrà cancellato.</value>
+    <value>L’elenco di aree di lavoro, schermate e connessioni aperte di recente verrà cancellato.</value>
   </data>
   <data name="ConfirmHistoryClearHeading" xml:space="preserve">
     <value>Cancellare le sessioni recenti?</value>
   </data>
   <data name="ConfirmHistoryClearNotice" xml:space="preserve">
-    <value>Questo non chiude le sessioni attive né elimina connessioni, schermate o workspace salvati. Il contenuto e i comandi del terminale non vengono mai salvati qui.</value>
+    <value>Questo non chiude le sessioni attive né elimina connessioni, schermate o aree di lavoro salvate. Il contenuto e i comandi del terminale non vengono mai salvati qui.</value>
   </data>
   <data name="ConfirmHistoryResetAccessibleName" xml:space="preserve">
     <value>Conferma ripristino cronologia illeggibile</value>
@@ -604,7 +604,7 @@
     <value>Ripristinare la cronologia illeggibile?</value>
   </data>
   <data name="ConfirmHistoryResetNotice" xml:space="preserve">
-    <value>Questo non chiude le sessioni attive né elimina connessioni, schermate o workspace salvati. Non può essere limitato alle voci mostrate, perché le voci danneggiate non possono essere visualizzate.</value>
+    <value>Questo non chiude le sessioni attive né elimina connessioni, schermate o aree di lavoro salvate. Non può essere limitato alle voci mostrate, perché le voci danneggiate non possono essere visualizzate.</value>
   </data>
   <data name="ConfirmHistoryRetentionAccessibleName" xml:space="preserve">
     <value>Conferma modifica conservazione cronologia</value>
@@ -613,7 +613,7 @@
     <value>Applicare una conservazione della cronologia più restrittiva?</value>
   </data>
   <data name="ConfirmHistoryRetentionNotice" xml:space="preserve">
-    <value>La cronologia oltre il nuovo limite viene rimossa subito e non può essere ripristinata. Le sessioni attive restano aperte e connessioni, schermate e workspace salvati non cambiano.</value>
+    <value>La cronologia oltre il nuovo limite viene rimossa subito e non può essere ripristinata. Le sessioni attive restano aperte e connessioni, schermate e aree di lavoro salvate non cambiano.</value>
   </data>
   <data name="ConfirmKeepEditingAccessibleName" xml:space="preserve">
     <value>Continua a modificare</value>
@@ -640,16 +640,16 @@
     <value>Cancellare i dati di ripristino da arresto anomalo salvati?</value>
   </data>
   <data name="ConfirmRecoveryClearNotice" xml:space="preserve">
-    <value>Connessioni salvate, schermate, workspace, segreti, cronologia delle sessioni, sessioni attive e l’istantanea di ripristino di questa esecuzione non vengono interessati.</value>
+    <value>Connessioni salvate, schermate, aree di lavoro, segreti, cronologia delle sessioni, sessioni attive e l’istantanea di ripristino di questa esecuzione non vengono interessati.</value>
   </data>
   <data name="ConfirmRecreateEnvironmentAccessibleName" xml:space="preserve">
-    <value>Conferma ricreazione ambiente del workspace</value>
+    <value>Conferma ricreazione ambiente dell’area di lavoro</value>
   </data>
   <data name="ConfirmRecreateEnvironmentButton" xml:space="preserve">
     <value>Ricrea ambiente</value>
   </data>
   <data name="ConfirmRecreateEnvironmentDetail" xml:space="preserve">
-    <value>Il workspace verrà chiuso e riavviato in un nuovo ambiente.</value>
+    <value>L’area di lavoro verrà chiusa e riavviata in un nuovo ambiente.</value>
   </data>
   <data name="ConfirmRecreateEnvironmentHeading" xml:space="preserve">
     <value>Ricreare l’ambiente di “{workspace}”?</value>
@@ -667,43 +667,43 @@
     <value>Vuoi salvare le modifiche al nuovo layout?</value>
   </data>
   <data name="ConfirmSaveNewWorkspaceHeading" xml:space="preserve">
-    <value>Vuoi salvare le modifiche al nuovo workspace?</value>
+    <value>Vuoi salvare le modifiche alla nuova area di lavoro?</value>
   </data>
   <data name="ConfirmSaveWorkspaceHeading" xml:space="preserve">
-    <value>Vuoi salvare le modifiche al workspace “{name}”?</value>
+    <value>Vuoi salvare le modifiche all’area di lavoro “{name}”?</value>
   </data>
   <data name="ConfirmTerminateButton" xml:space="preserve">
     <value>Termina</value>
   </data>
   <data name="ConfirmTerminateThisWorkspaceHeading" xml:space="preserve">
-    <value>Terminare questo workspace?</value>
+    <value>Terminare questa area di lavoro?</value>
   </data>
   <data name="ConfirmTerminateWorkspaceAccessibleName" xml:space="preserve">
-    <value>Conferma terminazione workspace</value>
+    <value>Conferma terminazione area di lavoro</value>
   </data>
   <data name="ConfirmTerminateWorkspaceDetail" xml:space="preserve">
-    <value>{tabs, plural, =0 {Il workspace si arresta.} one {La sua scheda si chiude e ogni sessione in esecuzione al suo interno termina.} other {Le sue # schede si chiudono e ogni sessione in esecuzione al loro interno termina.}} Il workspace rimane nella barra laterale e può essere riaperto.</value>
+    <value>{tabs, plural, =0 {L’area di lavoro si arresta.} one {La sua scheda si chiude e ogni sessione in esecuzione al suo interno termina.} other {Le sue # schede si chiudono e ogni sessione in esecuzione al loro interno termina.}} L’area di lavoro rimane nella barra laterale e può essere riaperta.</value>
   </data>
   <data name="ConfirmTerminateWorkspaceHeading" xml:space="preserve">
     <value>Terminare “{workspace}”?</value>
   </data>
   <data name="ConfirmWorkspaceRestartAccessibleName" xml:space="preserve">
-    <value>Conferma riavvio workspace</value>
+    <value>Conferma riavvio area di lavoro</value>
   </data>
   <data name="ConfirmWorkspaceRestartButton" xml:space="preserve">
-    <value>Riavvia workspace</value>
+    <value>Riavvia area di lavoro</value>
   </data>
   <data name="ConfirmWorkspaceRestartDetail" xml:space="preserve">
-    <value>Il workspace viene riavviato per applicare le nuove impostazioni di isolamento.</value>
+    <value>L’area di lavoro viene riavviata per applicare le nuove impostazioni di isolamento.</value>
   </data>
   <data name="ConfirmWorkspaceRestartHeading" xml:space="preserve">
     <value>Riavviare “{workspace}”?</value>
   </data>
   <data name="ConfirmWorkspaceRestartNotice" xml:space="preserve">
-    <value>Tutte le connessioni e i terminali locali in esecuzione in questo workspace si fermeranno. Il workspace si riaprirà con le impostazioni salvate.</value>
+    <value>Tutte le connessioni e i terminali locali in esecuzione in questa area di lavoro si fermeranno. L’area di lavoro si riaprirà con le impostazioni salvate.</value>
   </data>
   <data name="ConfirmWorkspaceRestartNoticeRebuild" xml:space="preserve">
-    <value>Tutte le connessioni del workspace si fermeranno. La modifica dell’immagine runtime rimuove i pacchetti installati e i file presenti solo nel guest prima della riapertura del workspace. I file montati dall’host non vengono rimossi.</value>
+    <value>Tutte le connessioni dell’area di lavoro si fermeranno. La modifica dell’immagine runtime rimuove i pacchetti installati e i file presenti solo nel guest prima della riapertura dell’area di lavoro. I file montati dall’host non vengono rimossi.</value>
   </data>
   <data name="ConfirmationDefaultDetail" xml:space="preserve">
     <value>Questa azione richiede una verifica prima di essere eseguita.</value>
@@ -736,7 +736,7 @@
     <value>Asura non ha potuto verificare questa importazione. Riprova.</value>
   </data>
   <data name="DefinitionBundleDatabaseSessionsLocal" xml:space="preserve">
-    <value>Questo workspace contiene sessioni database locali del dispositivo. Le relative destinazioni riservate e credenziali non vengono importate; scegli di nuovo quelle connessioni database dopo averlo aperto.</value>
+    <value>Questa area di lavoro contiene sessioni database locali del dispositivo. Le relative destinazioni riservate e credenziali non vengono importate; scegli di nuovo quelle connessioni database dopo averla aperta.</value>
   </data>
   <data name="DefinitionBundleDuplicateItem" xml:space="preserve">
     <value>Il file contiene lo stesso elemento più di una volta.</value>
@@ -778,7 +778,7 @@
     <value>La tua configurazione è cambiata dopo la revisione dell’importazione. Importa di nuovo il file per esaminare le modifiche.</value>
   </data>
   <data name="DefinitionBundleTooManyScreens" xml:space="preserve">
-    <value>L’importazione creerebbe più schermate di quante Asura possa contenerne. Importa meno workspace alla volta.</value>
+    <value>L’importazione creerebbe più schermate di quante Asura possa contenerne. Importa meno aree di lavoro alla volta.</value>
   </data>
   <data name="DefinitionBundleUnknownFormat" xml:space="preserve">
     <value>Il file utilizza un formato che questa versione di Asura non è in grado di leggere.</value>
@@ -787,7 +787,7 @@
     <value>Asura non ha potuto leggere il file. Potrebbe essere danneggiato.</value>
   </data>
   <data name="DefinitionBundleWorkspaceNetworkingDisabled" xml:space="preserve">
-    <value>La rete del workspace importata è stata disabilitata. Verifica la connessione selezionata e le credenziali nelle Impostazioni prima di abilitarla.</value>
+    <value>La rete dell’area di lavoro importata è stata disabilitata. Verifica la connessione selezionata e le credenziali nelle Impostazioni prima di abilitarla.</value>
   </data>
   <data name="DefinitionBundlesUnavailable" xml:space="preserve">
     <value>Esportazione e importazione non sono disponibili in questa versione di Asura.</value>
@@ -904,7 +904,7 @@
     <value>Scegli file…</value>
   </data>
   <data name="DefinitionImportCloseWorkspaces" xml:space="preserve">
-    <value>Chiudi i workspace modificati da questa importazione, poi importa di nuovo.</value>
+    <value>Chiudi le aree di lavoro modificate da questa importazione, poi importa di nuovo.</value>
   </data>
   <data name="DefinitionImportCommandsHeading" xml:space="preserve">
     <value>Comandi e connessioni</value>
@@ -943,7 +943,7 @@
     <value>Gli elementi che hai già vengono sostituiti da quelli importati dopo la tua revisione dell’importazione.</value>
   </data>
   <data name="DefinitionImportResult" xml:space="preserve">
-    <value>{inserted, plural, =0 {{replaced, plural, =0 {Non è stato importato nulla} one {Sostituito # elemento} other {Sostituiti # elementi}}} one {Importato # nuovo elemento{replaced, plural, =0 {} one { e sostituito # elemento} other { e sostituiti # elementi}}} other {Importati # nuovi elementi{replaced, plural, =0 {} one { e sostituito # elemento} other { e sostituiti # elementi}}}}{outcome, select, reloaded {.} unavailable {, ma Asura non ha potuto ricaricare le impostazioni. I workspace importati restano non disponibili finché Asura non li ricarica o non viene riavviata.} failed {, ma Asura non ha potuto ricaricare le impostazioni.} other {}}</value>
+    <value>{inserted, plural, =0 {{replaced, plural, =0 {Non è stato importato nulla} one {Sostituito # elemento} other {Sostituiti # elementi}}} one {Importato # nuovo elemento{replaced, plural, =0 {} one { e sostituito # elemento} other { e sostituiti # elementi}}} other {Importati # nuovi elementi{replaced, plural, =0 {} one { e sostituito # elemento} other { e sostituiti # elementi}}}}{outcome, select, reloaded {.} unavailable {, ma Asura non ha potuto ricaricare le impostazioni. Le aree di lavoro importate restano non disponibili finché Asura non le ricarica o non viene riavviata.} failed {, ma Asura non ha potuto ricaricare le impostazioni.} other {}}</value>
   </data>
   <data name="DefinitionImportReviewSubtitle" xml:space="preserve">
     <value>Asura ha verificato il file. Non è stato ancora importato nulla.</value>
@@ -961,13 +961,13 @@
     <value>Opzione più sicura. Gli elementi che hai già non vengono mai sostituiti.</value>
   </data>
   <data name="DefinitionImportTrustConfirmation" xml:space="preserve">
-    <value>Ho esaminato e ritengo attendibili questi comandi, immagini, montaggi host e destinazioni di connessione. L’apertura di un workspace o pannello importato può eseguire questo codice o connettersi con queste impostazioni.</value>
+    <value>Ho esaminato e ritengo attendibili questi comandi, immagini, montaggi host e destinazioni di connessione. L’apertura di un’area di lavoro o di un pannello importato può eseguire questo codice o connettersi con queste impostazioni.</value>
   </data>
   <data name="DefinitionImportUnknownFormat" xml:space="preserve">
     <value>Il file selezionato utilizza un formato che questa versione di Asura non è in grado di leggere.</value>
   </data>
   <data name="DefinitionImportWorkspacesAfterRestart" xml:space="preserve">
-    <value>{reason} I workspace importati si apriranno dopo il riavvio di Asura.</value>
+    <value>{reason} Le aree di lavoro importate si apriranno dopo il riavvio di Asura.</value>
   </data>
   <data name="DefinitionIssueAiProviderDisabled" xml:space="preserve">
     <value>Provider AI disabilitato per la revisione</value>
@@ -1024,16 +1024,16 @@
     <value>La mappatura tasti contiene una scorciatoia o una mappatura tasti di base che questa versione di Asura non può utilizzare.</value>
   </data>
   <data name="DefinitionItemNamed" xml:space="preserve">
-    <value>{kind, select, connection {la connessione “{name}”} layout {il layout “{name}”} screen {la schermata “{name}”} workspace {il workspace “{name}”} theme {il tema “{name}”} terminalProfile {il profilo terminale “{name}”} keymap {la mappatura tasti “{name}”} fileProvider {il provider di file “{name}”} aiProvider {il provider AI “{name}”} mcpServer {il server MCP “{name}”} browserProfile {il profilo browser “{name}”} kubernetesConnection {la connessione Kubernetes “{name}”} databaseConnection {la connessione database “{name}”} quickTerminal {l’impostazione Quick Terminal “{name}”} route {la rotta “{name}”} networkSettings {l’impostazione di rete “{name}”} other {l’elemento “{name}”}}</value>
+    <value>{kind, select, connection {la connessione “{name}”} layout {il layout “{name}”} screen {la schermata “{name}”} workspace {l’area di lavoro “{name}”} theme {il tema “{name}”} terminalProfile {il profilo terminale “{name}”} keymap {la mappatura tasti “{name}”} fileProvider {il provider di file “{name}”} aiProvider {il provider AI “{name}”} mcpServer {il server MCP “{name}”} browserProfile {il profilo browser “{name}”} kubernetesConnection {la connessione Kubernetes “{name}”} databaseConnection {la connessione database “{name}”} quickTerminal {l’impostazione Quick Terminal “{name}”} route {la rotta “{name}”} networkSettings {l’impostazione di rete “{name}”} other {l’elemento “{name}”}}</value>
   </data>
   <data name="DefinitionItemNamedAtStart" xml:space="preserve">
-    <value>{kind, select, connection {La connessione “{name}”} layout {Il layout “{name}”} screen {La schermata “{name}”} workspace {Il workspace “{name}”} theme {Il tema “{name}”} terminalProfile {Il profilo terminale “{name}”} keymap {La mappatura tasti “{name}”} fileProvider {Il provider di file “{name}”} aiProvider {Il provider AI “{name}”} mcpServer {Il server MCP “{name}”} browserProfile {Il profilo browser “{name}”} kubernetesConnection {La connessione Kubernetes “{name}”} databaseConnection {La connessione database “{name}”} quickTerminal {L’impostazione Quick Terminal “{name}”} route {La rotta “{name}”} networkSettings {L’impostazione di rete “{name}”} other {L’elemento “{name}”}}</value>
+    <value>{kind, select, connection {La connessione “{name}”} layout {Il layout “{name}”} screen {La schermata “{name}”} workspace {L’area di lavoro “{name}”} theme {Il tema “{name}”} terminalProfile {Il profilo terminale “{name}”} keymap {La mappatura tasti “{name}”} fileProvider {Il provider di file “{name}”} aiProvider {Il provider AI “{name}”} mcpServer {Il server MCP “{name}”} browserProfile {Il profilo browser “{name}”} kubernetesConnection {La connessione Kubernetes “{name}”} databaseConnection {La connessione database “{name}”} quickTerminal {L’impostazione Quick Terminal “{name}”} route {La rotta “{name}”} networkSettings {L’impostazione di rete “{name}”} other {L’elemento “{name}”}}</value>
   </data>
   <data name="DefinitionItemNeedsUpdate" xml:space="preserve">
     <value>Questa versione di Asura non può leggere uno degli elementi. Aggiorna Asura, poi riprova.</value>
   </data>
   <data name="DefinitionItemNoun" xml:space="preserve">
-    <value>{kind, select, connection {connessione} layout {layout} screen {schermata} workspace {workspace} theme {tema} terminalProfile {profilo terminale} keymap {mappatura tasti} fileProvider {provider di file} aiProvider {provider AI} mcpServer {server MCP} browserProfile {profilo browser} kubernetesConnection {connessione Kubernetes} databaseConnection {connessione database} quickTerminal {impostazione Quick Terminal} route {rotta} networkSettings {impostazione di rete} other {elemento}}</value>
+    <value>{kind, select, connection {connessione} layout {layout} screen {schermata} workspace {area di lavoro} theme {tema} terminalProfile {profilo terminale} keymap {mappatura tasti} fileProvider {provider di file} aiProvider {provider AI} mcpServer {server MCP} browserProfile {profilo browser} kubernetesConnection {connessione Kubernetes} databaseConnection {connessione database} quickTerminal {impostazione Quick Terminal} route {rotta} networkSettings {impostazione di rete} other {elemento}}</value>
   </data>
   <data name="DefinitionItemScreenIncomplete" xml:space="preserve">
     <value>La schermata utilizza un layout, un pannello o una connessione non disponibile.</value>
@@ -1045,7 +1045,7 @@
     <value>Il profilo terminale richiede una mappatura tasti. Scegline una, poi salva di nuovo.</value>
   </data>
   <data name="DefinitionItemThis" xml:space="preserve">
-    <value>{kind, select, connection {Questa connessione} layout {Questo layout} screen {Questa schermata} workspace {Questo workspace} theme {Questo tema} terminalProfile {Questo profilo terminale} keymap {Questa mappatura tasti} fileProvider {Questo provider di file} aiProvider {Questo provider AI} mcpServer {Questo server MCP} browserProfile {Questo profilo browser} kubernetesConnection {Questa connessione Kubernetes} databaseConnection {Questa connessione database} quickTerminal {Questa impostazione Quick Terminal} route {Questa rotta} networkSettings {Questa impostazione di rete} other {Questo elemento}}</value>
+    <value>{kind, select, connection {Questa connessione} layout {Questo layout} screen {Questa schermata} workspace {Questa area di lavoro} theme {Questo tema} terminalProfile {Questo profilo terminale} keymap {Questa mappatura tasti} fileProvider {Questo provider di file} aiProvider {Questo provider AI} mcpServer {Questo server MCP} browserProfile {Questo profilo browser} kubernetesConnection {Questa connessione Kubernetes} databaseConnection {Questa connessione database} quickTerminal {Questa impostazione Quick Terminal} route {Questa rotta} networkSettings {Questa impostazione di rete} other {Questo elemento}}</value>
   </data>
   <data name="DefinitionItemTooLarge" xml:space="preserve">
     <value>Un elemento è troppo grande per essere importato o esportato.</value>
@@ -1054,10 +1054,10 @@
     <value>Utilizza un’impostazione che questa versione di Asura non riconosce.</value>
   </data>
   <data name="DefinitionItemWithArticle" xml:space="preserve">
-    <value>{kind, select, connection {una connessione} layout {un layout} screen {una schermata} workspace {un workspace} theme {un tema} terminalProfile {un profilo terminale} keymap {una mappatura tasti} fileProvider {un provider di file} aiProvider {un provider AI} mcpServer {un server MCP} browserProfile {un profilo browser} kubernetesConnection {una connessione Kubernetes} databaseConnection {una connessione database} quickTerminal {un’impostazione Quick Terminal} route {una rotta} networkSettings {un’impostazione di rete} other {un elemento}}</value>
+    <value>{kind, select, connection {una connessione} layout {un layout} screen {una schermata} workspace {un’area di lavoro} theme {un tema} terminalProfile {un profilo terminale} keymap {una mappatura tasti} fileProvider {un provider di file} aiProvider {un provider AI} mcpServer {un server MCP} browserProfile {un profilo browser} kubernetesConnection {una connessione Kubernetes} databaseConnection {una connessione database} quickTerminal {un’impostazione Quick Terminal} route {una rotta} networkSettings {un’impostazione di rete} other {un elemento}}</value>
   </data>
   <data name="DefinitionItemWithArticleAtStart" xml:space="preserve">
-    <value>{kind, select, connection {Una connessione} layout {Un layout} screen {Una schermata} workspace {Un workspace} theme {Un tema} terminalProfile {Un profilo terminale} keymap {Una mappatura tasti} fileProvider {Un provider di file} aiProvider {Un provider AI} mcpServer {Un server MCP} browserProfile {Un profilo browser} kubernetesConnection {Una connessione Kubernetes} databaseConnection {Una connessione database} quickTerminal {Un’impostazione Quick Terminal} route {Una rotta} networkSettings {Un’impostazione di rete} other {Un elemento}}</value>
+    <value>{kind, select, connection {Una connessione} layout {Un layout} screen {Una schermata} workspace {Un’area di lavoro} theme {Un tema} terminalProfile {Un profilo terminale} keymap {Una mappatura tasti} fileProvider {Un provider di file} aiProvider {Un provider AI} mcpServer {Un server MCP} browserProfile {Un profilo browser} kubernetesConnection {Una connessione Kubernetes} databaseConnection {Una connessione database} quickTerminal {Un’impostazione Quick Terminal} route {Una rotta} networkSettings {Un’impostazione di rete} other {Un elemento}}</value>
   </data>
   <data name="DefinitionItemYoloNotSaved" xml:space="preserve">
     <value>La modalità YOLO si applica solo a una singola esecuzione e non può essere salvata nei criteri dell’agente.</value>
@@ -1078,12 +1078,12 @@
     <value>autenticazione sconosciuta</value>
   </data>
   <data name="DefinitionReviewBootsImage" xml:space="preserve">
-    <value>L’apertura di questo workspace avvia codice da quell’immagine.</value>
+    <value>L’apertura di questa area di lavoro avvia codice da quell’immagine.</value>
   </data>
   <data name="DefinitionReviewBrowserStartupDetails" xml:space="preserve">
     <value>Pannello: {panelId}; connessione: {connection}
 Destinazione: {address}
-L’apertura di questo workspace o schermata carica automaticamente questo indirizzo, anche nelle schede in background prima che vengano selezionate.</value>
+L’apertura di questa area di lavoro o schermata carica automaticamente questo indirizzo, anche nelle schede in background prima che vengano selezionate.</value>
   </data>
   <data name="DefinitionReviewBrowserStartupHeading" xml:space="preserve">
     <value>Avvio browser — {owner} / {panel}</value>
@@ -1111,7 +1111,7 @@ L’apertura di questo pannello avvia automaticamente la connessione; l’autent
     <value>Connessione database — {name}</value>
   </data>
   <data name="DefinitionReviewDatabaseReconnectDetails" xml:space="preserve">
-    <value>La destinazione riservata locale del dispositivo non viene importata. Scegli di nuovo questa connessione database dopo aver aperto il workspace. Questo pannello importato non accede ad alcuna credenziale database o SSH salvata.</value>
+    <value>La destinazione riservata locale del dispositivo non viene importata. Scegli di nuovo questa connessione database dopo aver aperto l’area di lavoro. Questo pannello importato non accede ad alcuna credenziale database o SSH salvata.</value>
   </data>
   <data name="DefinitionReviewDatabaseReconnectHeading" xml:space="preserve">
     <value>Riconnessione database richiesta — {owner} / {panel}</value>
@@ -1135,7 +1135,7 @@ L’apertura di questo pannello avvia automaticamente la connessione; l’autent
     <value>Endpoint SSH inline: {endpoint}; autenticazione: {authentication}</value>
   </data>
   <data name="DefinitionReviewIsolatedHeading" xml:space="preserve">
-    <value>Workspace isolato — {name}</value>
+    <value>Area di lavoro isolata — {name}</value>
   </data>
   <data name="DefinitionReviewKubernetesDetails" xml:space="preserve">
     <value>Contesto: {context}
@@ -1172,7 +1172,7 @@ Esegue automaticamente:
     <value>Questa voce importata utilizza una copia separata della schermata salvata, scollegata dai futuri aggiornamenti della schermata originale. La copia mantiene i propri criteri dell’agente e il layout specifici della schermata, ma le sessioni database locali del dispositivo richiedono la riconnessione; la schermata salvata originale resta invariata.</value>
   </data>
   <data name="DefinitionReviewScreenSnapshotDetails" xml:space="preserve">
-    <value>Questa voce importata diventa un’istantanea locale del workspace, scollegata dai futuri aggiornamenti della schermata salvata collegata. Le sue sessioni database locali del dispositivo richiedono la riconnessione; la schermata salvata originale resta invariata.</value>
+    <value>Questa voce importata diventa un’istantanea locale dell’area di lavoro, scollegata dai futuri aggiornamenti della schermata salvata collegata. Le sue sessioni database locali del dispositivo richiedono la riconnessione; la schermata salvata originale resta invariata.</value>
   </data>
   <data name="DefinitionReviewScreenSnapshotHeading" xml:space="preserve">
     <value>Istantanea schermata locale — {workspace} / {screen}</value>

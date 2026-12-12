@@ -418,7 +418,7 @@
     <value>Підтвердити видалення</value>
   </data>
   <data name="ConfirmDeleteAiProviderHeading" xml:space="preserve">
-    <value>Видалити AI-провайдера?</value>
+    <value>Видалити AI-постачальника?</value>
   </data>
   <data name="ConfirmDeleteBrowserProfileHeading" xml:space="preserve">
     <value>Видалити профіль браузера?</value>
@@ -721,7 +721,7 @@
     <value>Відхилити зміни бази даних?</value>
   </data>
   <data name="DefinitionBundleAiProviderDetached" xml:space="preserve">
-    <value>Імпортованого AI-провайдера вимкнено, а прив’язку його API-ключа або OAuth від’єднано. Перш ніж вмикати його, перевірте в налаштуваннях кінцеву точку, модель, можливості та автентифікацію.</value>
+    <value>Імпортованого AI-постачальника вимкнено, а прив’язку його API-ключа або OAuth від’єднано. Перш ніж вмикати його, перевірте в налаштуваннях кінцеву точку, модель, можливості та автентифікацію.</value>
   </data>
   <data name="DefinitionBundleAppNetworkingDisabled" xml:space="preserve">
     <value>Імпортовану мережу програми вимкнено. Перш ніж вмикати її, перевірте вибране підключення та облікові дані в налаштуваннях.</value>
@@ -826,16 +826,16 @@
     <value>Asura не змогла записати файл експорту. Перевірте, чи можна зберігати в цю папку, і спробуйте ще раз.</value>
   </data>
   <data name="DefinitionGraphAgentProviderMissing" xml:space="preserve">
-    <value>Налаштування агента ({item}) використовують AI-провайдера, якого більше не існує. Виберіть іншого AI-провайдера й збережіть знову.</value>
+    <value>Налаштування агента ({item}) використовують AI-постачальника, якого більше не існує. Виберіть іншого AI-постачальника й збережіть знову.</value>
   </data>
   <data name="DefinitionGraphAgentProviderOff" xml:space="preserve">
-    <value>Налаштування агента ({item}) використовують AI-провайдера «{provider}», якого вимкнено. Увімкніть його або виберіть іншого AI-провайдера.</value>
+    <value>Налаштування агента ({item}) використовують AI-постачальника «{provider}», якого вимкнено. Увімкніть його або виберіть іншого AI-постачальника.</value>
   </data>
   <data name="DefinitionGraphAiProviderDamaged" xml:space="preserve">
-    <value>Збережений AI-провайдер пошкоджено, і його неможливо прочитати. Видаліть його в Налаштування › AI-провайдери, а потім додайте знову.</value>
+    <value>Збереженого AI-постачальника пошкоджено, і його неможливо прочитати. Видаліть його в Налаштування › AI-постачальники, а потім додайте знову.</value>
   </data>
   <data name="DefinitionGraphAiProviderOrder" xml:space="preserve">
-    <value>AI-провайдери «{first}» і «{second}» мають однакову позицію в списку. Перемістіть один із них і збережіть знову.</value>
+    <value>AI-постачальники «{first}» і «{second}» мають однакову позицію в списку. Перемістіть один із них і збережіть знову.</value>
   </data>
   <data name="DefinitionGraphFileProviderNeedsSsh" xml:space="preserve">
     <value>{item} потребує підключення SSH, але натомість використовується {connection}. Виберіть підключення SSH і збережіть знову.</value>
@@ -934,7 +934,7 @@
     <value>Вашу конфігурацію імпортовано, але Asura не змогла оновити свої списки.</value>
   </data>
   <data name="DefinitionImportReplaceHint" xml:space="preserve">
-    <value>Збіжні елементи замінюються всі разом. Імпорт ніколи не містить секретних значень: облікові дані AI залишаються непризначеними, а AI-провайдери та MCP-сервери залишаються вимкненими, доки ви їх не перевірите.</value>
+    <value>Збіжні елементи замінюються всі разом. Імпорт ніколи не містить секретних значень: облікові дані AI залишаються непризначеними, а AI-постачальники та MCP-сервери залишаються вимкненими, доки ви їх не перевірите.</value>
   </data>
   <data name="DefinitionImportReplaceMatching" xml:space="preserve">
     <value>Замінити збіжні елементи</value>
@@ -952,7 +952,7 @@
     <value>Перегляд імпорту</value>
   </data>
   <data name="DefinitionImportStopHint" xml:space="preserve">
-    <value>Усе імпортується за один раз, а наявні елементи залишаються без змін. Облікові дані AI залишаються непризначеними, а AI-провайдери та MCP-сервери залишаються вимкненими, доки ви їх не перевірите.</value>
+    <value>Усе імпортується за один раз, а наявні елементи залишаються без змін. Облікові дані AI залишаються непризначеними, а AI-постачальники та MCP-сервери залишаються вимкненими, доки ви їх не перевірите.</value>
   </data>
   <data name="DefinitionImportStopOnConflicts" xml:space="preserve">
     <value>Зупинитися в разі конфліктів</value>
@@ -970,7 +970,7 @@
     <value>{reason} Імпортовані робочі простори відкриються після перезапуску Asura.</value>
   </data>
   <data name="DefinitionIssueAiProviderDisabled" xml:space="preserve">
-    <value>AI-провайдера вимкнено для перевірки</value>
+    <value>AI-постачальника вимкнено для перевірки</value>
   </data>
   <data name="DefinitionIssueBlocking" xml:space="preserve">
     <value>Блокувальна</value>
@@ -1024,16 +1024,16 @@
     <value>Схема клавіш містить комбінацію клавіш або базову схему, які ця версія Asura не може використовувати.</value>
   </data>
   <data name="DefinitionItemNamed" xml:space="preserve">
-    <value>{kind, select, connection {підключення «{name}»} layout {макет «{name}»} screen {екран «{name}»} workspace {робочий простір «{name}»} theme {тема «{name}»} terminalProfile {профіль термінала «{name}»} keymap {схема клавіш «{name}»} fileProvider {файловий провайдер «{name}»} aiProvider {AI-провайдер «{name}»} mcpServer {MCP-сервер «{name}»} browserProfile {профіль браузера «{name}»} kubernetesConnection {підключення Kubernetes «{name}»} databaseConnection {підключення бази даних «{name}»} quickTerminal {налаштування швидкого термінала «{name}»} route {маршрут «{name}»} networkSettings {налаштування мережі «{name}»} other {елемент «{name}»}}</value>
+    <value>{kind, select, connection {підключення «{name}»} layout {макет «{name}»} screen {екран «{name}»} workspace {робочий простір «{name}»} theme {тема «{name}»} terminalProfile {профіль термінала «{name}»} keymap {схема клавіш «{name}»} fileProvider {файловий постачальник «{name}»} aiProvider {AI-постачальник «{name}»} mcpServer {MCP-сервер «{name}»} browserProfile {профіль браузера «{name}»} kubernetesConnection {підключення Kubernetes «{name}»} databaseConnection {підключення бази даних «{name}»} quickTerminal {налаштування швидкого термінала «{name}»} route {маршрут «{name}»} networkSettings {налаштування мережі «{name}»} other {елемент «{name}»}}</value>
   </data>
   <data name="DefinitionItemNamedAtStart" xml:space="preserve">
-    <value>{kind, select, connection {Підключення «{name}»} layout {Макет «{name}»} screen {Екран «{name}»} workspace {Робочий простір «{name}»} theme {Тема «{name}»} terminalProfile {Профіль термінала «{name}»} keymap {Схема клавіш «{name}»} fileProvider {Файловий провайдер «{name}»} aiProvider {AI-провайдер «{name}»} mcpServer {MCP-сервер «{name}»} browserProfile {Профіль браузера «{name}»} kubernetesConnection {Підключення Kubernetes «{name}»} databaseConnection {Підключення бази даних «{name}»} quickTerminal {Налаштування швидкого термінала «{name}»} route {Маршрут «{name}»} networkSettings {Налаштування мережі «{name}»} other {Елемент «{name}»}}</value>
+    <value>{kind, select, connection {Підключення «{name}»} layout {Макет «{name}»} screen {Екран «{name}»} workspace {Робочий простір «{name}»} theme {Тема «{name}»} terminalProfile {Профіль термінала «{name}»} keymap {Схема клавіш «{name}»} fileProvider {Файловий постачальник «{name}»} aiProvider {AI-постачальник «{name}»} mcpServer {MCP-сервер «{name}»} browserProfile {Профіль браузера «{name}»} kubernetesConnection {Підключення Kubernetes «{name}»} databaseConnection {Підключення бази даних «{name}»} quickTerminal {Налаштування швидкого термінала «{name}»} route {Маршрут «{name}»} networkSettings {Налаштування мережі «{name}»} other {Елемент «{name}»}}</value>
   </data>
   <data name="DefinitionItemNeedsUpdate" xml:space="preserve">
     <value>Ця версія Asura не може прочитати один з елементів. Оновіть Asura та спробуйте ще раз.</value>
   </data>
   <data name="DefinitionItemNoun" xml:space="preserve">
-    <value>{kind, select, connection {підключення} layout {макет} screen {екран} workspace {робочий простір} theme {тема} terminalProfile {профіль термінала} keymap {схема клавіш} fileProvider {файловий провайдер} aiProvider {AI-провайдер} mcpServer {MCP-сервер} browserProfile {профіль браузера} kubernetesConnection {підключення Kubernetes} databaseConnection {підключення бази даних} quickTerminal {налаштування швидкого термінала} route {маршрут} networkSettings {налаштування мережі} other {елемент}}</value>
+    <value>{kind, select, connection {підключення} layout {макет} screen {екран} workspace {робочий простір} theme {тема} terminalProfile {профіль термінала} keymap {схема клавіш} fileProvider {файловий постачальник} aiProvider {AI-постачальник} mcpServer {MCP-сервер} browserProfile {профіль браузера} kubernetesConnection {підключення Kubernetes} databaseConnection {підключення бази даних} quickTerminal {налаштування швидкого термінала} route {маршрут} networkSettings {налаштування мережі} other {елемент}}</value>
   </data>
   <data name="DefinitionItemScreenIncomplete" xml:space="preserve">
     <value>Екран використовує макет, панель або підключення, яке недоступне.</value>
@@ -1045,7 +1045,7 @@
     <value>Профіль термінала потребує схеми клавіш. Виберіть її й збережіть знову.</value>
   </data>
   <data name="DefinitionItemThis" xml:space="preserve">
-    <value>{kind, select, connection {Це підключення} layout {Цей макет} screen {Цей екран} workspace {Цей робочий простір} theme {Ця тема} terminalProfile {Цей профіль термінала} keymap {Ця схема клавіш} fileProvider {Цей файловий провайдер} aiProvider {Цей AI-провайдер} mcpServer {Цей MCP-сервер} browserProfile {Цей профіль браузера} kubernetesConnection {Це підключення Kubernetes} databaseConnection {Це підключення бази даних} quickTerminal {Це налаштування швидкого термінала} route {Цей маршрут} networkSettings {Це налаштування мережі} other {Цей елемент}}</value>
+    <value>{kind, select, connection {Це підключення} layout {Цей макет} screen {Цей екран} workspace {Цей робочий простір} theme {Ця тема} terminalProfile {Цей профіль термінала} keymap {Ця схема клавіш} fileProvider {Цей файловий постачальник} aiProvider {Цей AI-постачальник} mcpServer {Цей MCP-сервер} browserProfile {Цей профіль браузера} kubernetesConnection {Це підключення Kubernetes} databaseConnection {Це підключення бази даних} quickTerminal {Це налаштування швидкого термінала} route {Цей маршрут} networkSettings {Це налаштування мережі} other {Цей елемент}}</value>
   </data>
   <data name="DefinitionItemTooLarge" xml:space="preserve">
     <value>Один з елементів завеликий для імпорту або експорту.</value>
@@ -1054,10 +1054,10 @@
     <value>У ньому використано налаштування, яке ця версія Asura не розпізнає.</value>
   </data>
   <data name="DefinitionItemWithArticle" xml:space="preserve">
-    <value>{kind, select, connection {підключення} layout {макет} screen {екран} workspace {робочий простір} theme {тема} terminalProfile {профіль термінала} keymap {схема клавіш} fileProvider {файловий провайдер} aiProvider {AI-провайдер} mcpServer {MCP-сервер} browserProfile {профіль браузера} kubernetesConnection {підключення Kubernetes} databaseConnection {підключення бази даних} quickTerminal {налаштування швидкого термінала} route {маршрут} networkSettings {налаштування мережі} other {елемент}}</value>
+    <value>{kind, select, connection {підключення} layout {макет} screen {екран} workspace {робочий простір} theme {тема} terminalProfile {профіль термінала} keymap {схема клавіш} fileProvider {файловий постачальник} aiProvider {AI-постачальник} mcpServer {MCP-сервер} browserProfile {профіль браузера} kubernetesConnection {підключення Kubernetes} databaseConnection {підключення бази даних} quickTerminal {налаштування швидкого термінала} route {маршрут} networkSettings {налаштування мережі} other {елемент}}</value>
   </data>
   <data name="DefinitionItemWithArticleAtStart" xml:space="preserve">
-    <value>{kind, select, connection {Підключення} layout {Макет} screen {Екран} workspace {Робочий простір} theme {Тема} terminalProfile {Профіль термінала} keymap {Схема клавіш} fileProvider {Файловий провайдер} aiProvider {AI-провайдер} mcpServer {MCP-сервер} browserProfile {Профіль браузера} kubernetesConnection {Підключення Kubernetes} databaseConnection {Підключення бази даних} quickTerminal {Налаштування швидкого термінала} route {Маршрут} networkSettings {Налаштування мережі} other {Елемент}}</value>
+    <value>{kind, select, connection {Підключення} layout {Макет} screen {Екран} workspace {Робочий простір} theme {Тема} terminalProfile {Профіль термінала} keymap {Схема клавіш} fileProvider {Файловий постачальник} aiProvider {AI-постачальник} mcpServer {MCP-сервер} browserProfile {Профіль браузера} kubernetesConnection {Підключення Kubernetes} databaseConnection {Підключення бази даних} quickTerminal {Налаштування швидкого термінала} route {Маршрут} networkSettings {Налаштування мережі} other {Елемент}}</value>
   </data>
   <data name="DefinitionItemYoloNotSaved" xml:space="preserve">
     <value>Режим YOLO діє лише для одного запуску й не може бути збережений у політиці агента.</value>
@@ -1345,7 +1345,7 @@
     <value>Закрити повідомлення про помилку</value>
   </data>
   <data name="FailureAiProviderEditor" xml:space="preserve">
-    <value>Asura не змогла відкрити або зберегти AI-провайдера. Спробуйте ще раз.</value>
+    <value>Asura не змогла відкрити або зберегти AI-постачальника. Спробуйте ще раз.</value>
   </data>
   <data name="FailureBrowserNavigation" xml:space="preserve">
     <value>Браузер зараз не зміг цього зробити. Дочекайтеся завершення завантаження сторінки та спробуйте ще раз.</value>

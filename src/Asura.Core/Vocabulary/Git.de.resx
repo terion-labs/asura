@@ -121,7 +121,7 @@
     <value>Als Worktree auschecken</value>
   </data>
   <data name="ClientAuthenticationFailed" xml:space="preserve">
-    <value>Git konnte den authentifizierten Vorgang nicht abschließen. Prüfen Sie Ihre Anmeldedaten und den Repository-Zugriff.</value>
+    <value>Git konnte den authentifizierten Vorgang nicht abschließen. Prüfen Sie Ihre Zugangsdaten und den Repository-Zugriff.</value>
   </data>
   <data name="ClientCanceled" xml:space="preserve">
     <value>Der Vorgang wurde abgebrochen.</value>
@@ -145,7 +145,7 @@
     <value>Die Verbindung ist fehlgeschlagen.</value>
   </data>
   <data name="ClientCredentialsNotSaved" xml:space="preserve">
-    <value>Der Git-Vorgang war erfolgreich, aber die Anmeldedaten konnten nicht gespeichert werden.</value>
+    <value>Der Git-Vorgang war erfolgreich, aber die Zugangsdaten konnten nicht gespeichert werden.</value>
   </data>
   <data name="ClientExitCode" xml:space="preserve">
     <value>Git wurde mit Code {code} beendet.</value>
@@ -214,13 +214,13 @@
     <value>Asura konnte Ihre Hosting-Konten nicht aus {store} lesen. Prüfen Sie, ob der Speicher entsperrt ist, und versuchen Sie es erneut.</value>
   </data>
   <data name="ClientHostingApiAddress" xml:space="preserve">
-    <value>Verwenden Sie eine HTTPS-API-Basis-URL ohne Anmeldedaten, Query oder Fragment.</value>
+    <value>Verwenden Sie eine HTTPS-API-Basis-URL ohne Zugangsdaten, Query oder Fragment.</value>
   </data>
   <data name="ClientHostingCloneMismatch" xml:space="preserve">
     <value>Die Klon-Adresse gehört nicht zum ausgewählten Hosting-Konto.</value>
   </data>
   <data name="ClientHostingCredentialsInvalid" xml:space="preserve">
-    <value>Die gespeicherten Konto-Anmeldedaten sind ungültig.</value>
+    <value>Die gespeicherten Konto-Zugangsdaten sind ungültig.</value>
   </data>
   <data name="ClientHostingHttpStatus" xml:space="preserve">
     <value>Der Hosting-Anbieter hat HTTP {status} zurückgegeben.</value>
@@ -229,7 +229,7 @@
     <value>Die Hosting-Repository-Liste konnte nicht gelesen werden. Prüfen Sie die Verbindung und die API-Adresse.</value>
   </data>
   <data name="ClientHostingRemoveFailed" xml:space="preserve">
-    <value>Die Hosting-Anmeldedaten konnten nicht entfernt werden.</value>
+    <value>Die Hosting-Zugangsdaten konnten nicht entfernt werden.</value>
   </data>
   <data name="ClientHostingResponseTooLarge" xml:space="preserve">
     <value>Die Antwort des Anbieters überschreitet das Limit des Repository-Browsers.</value>
@@ -630,7 +630,7 @@ Dateiobjekt, Stufe 3: {fileObject}</value>
     <value>Passwort oder Zugriffstoken</value>
   </data>
   <data name="CredentialRejectedSubtitle" xml:space="preserve">
-    <value>Die gespeicherten Anmeldedaten für {host} haben nicht funktioniert. Geben Sie einen Benutzernamen sowie ein Passwort oder einen Zugriffstoken ein, um es erneut zu versuchen.</value>
+    <value>Die gespeicherten Zugangsdaten für {host} haben nicht funktioniert. Geben Sie einen Benutzernamen sowie ein Passwort oder einen Zugriffstoken ein, um es erneut zu versuchen.</value>
   </data>
   <data name="CredentialSignInButton" xml:space="preserve">
     <value>Anmelden</value>

@@ -16,7 +16,7 @@
     <value>Pengumuman agen AI</value>
   </data>
   <data name="AgentChooseTerminals" xml:space="preserve">
-    <value>{max, plural, other {Pilih antara 1 dan # terminal dari workspace ini.}}</value>
+    <value>{max, plural, other {Pilih antara 1 dan # terminal dari ruang kerja ini.}}</value>
   </data>
   <data name="AgentScopeActivePanel" xml:space="preserve">
     <value>Panel aktif</value>
@@ -31,7 +31,7 @@
     <value>Cakupan agen yang dipilih tidak tersedia.</value>
   </data>
   <data name="AgentScopeWorkspace" xml:space="preserve">
-    <value>Workspace</value>
+    <value>Ruang kerja</value>
   </data>
   <data name="AgentSelectAtLeastOne" xml:space="preserve">
     <value>Pilih setidaknya satu terminal yang terhubung sebelum mengirim.</value>
@@ -607,7 +607,7 @@
     <value>Pasang program yang dibutuhkan koneksi ini, lalu coba lagi.</value>
   </data>
   <data name="RecoveryMultiplexerMissing" xml:space="preserve">
-    <value>Lanjutkan Tanpa Kontinuitas untuk membuka terminal biasa dan memasang tmux atau GNU Screen di host jarak jauh. Kemudian buka terminal baru untuk menggunakan kontinuitas. Lanjutkan Tanpa Kontinuitas hanya berlaku untuk tab ini. Pengaturan workspace Anda tetap tidak berubah.</value>
+    <value>Lanjutkan Tanpa Kontinuitas untuk membuka terminal biasa dan memasang tmux atau GNU Screen di host jarak jauh. Kemudian buka terminal baru untuk menggunakan kontinuitas. Lanjutkan Tanpa Kontinuitas hanya berlaku untuk tab ini. Pengaturan ruang kerja Anda tetap tidak berubah.</value>
   </data>
   <data name="RecoveryProvideAuthentication" xml:space="preserve">
     <value>Periksa pengaturan masuk untuk koneksi ini, lalu coba lagi.</value>
@@ -619,7 +619,7 @@
     <value>Edit koneksi untuk memilih distribusi WSL yang terpasang.</value>
   </data>
   <data name="RecoverySessionMissing" xml:space="preserve">
-    <value>Untuk memulai sesi baru, tutup tab yang gagal ini dan buka kembali koneksi. Lanjutkan Tanpa Kontinuitas hanya berlaku untuk tab ini. Pengaturan workspace Anda tetap tidak berubah.</value>
+    <value>Untuk memulai sesi baru, tutup tab yang gagal ini dan buka kembali koneksi. Lanjutkan Tanpa Kontinuitas hanya berlaku untuk tab ini. Pengaturan ruang kerja Anda tetap tidak berubah.</value>
   </data>
   <data name="ResizeQuickTerminalName" xml:space="preserve">
     <value>Ubah ukuran Quick Terminal</value>
@@ -940,9 +940,9 @@
     <value>Memulai di direktori kerja melalui SSH memerlukan host dengan /bin/sh. Host yang menjalankan Windows OpenSSH tidak mendukung opsi ini.</value>
   </data>
   <data name="WorkspaceContextUnavailable" xml:space="preserve">
-    <value>Konteks workspace Quick Terminal untuk sementara tidak tersedia.</value>
+    <value>Konteks ruang kerja Quick Terminal untuk sementara tidak tersedia.</value>
   </data>
   <data name="WorkspaceReopenFailed" xml:space="preserve">
-    <value>Quick Terminal tidak dapat membuka kembali workspace-nya. Buka Quick Terminal lagi.</value>
+    <value>Quick Terminal tidak dapat membuka kembali ruang kerjanya. Buka Quick Terminal lagi.</value>
   </data>
 </root>

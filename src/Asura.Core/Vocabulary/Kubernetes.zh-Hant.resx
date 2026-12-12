@@ -112,7 +112,7 @@
     <value>連線至 Kubernetes 叢集</value>
   </data>
   <data name="ConnectSettingsError" xml:space="preserve">
-    <value>Asura 無法使用此連線的 Kubernetes 設定進行連線。請編輯連線以檢查其 context、認證資訊與伺服器，然後重新整理。</value>
+    <value>Asura 無法使用此連線的 Kubernetes 設定進行連線。請編輯連線以檢查其 context、憑證與伺服器，然後重新整理。</value>
   </data>
   <data name="ConnectionFailedError" xml:space="preserve">
     <value>Asura 無法連線至叢集。請檢查工作區的網路連線與叢集位址，然後重新整理。</value>
@@ -165,7 +165,7 @@
 指紋：{fingerprint}</value>
   </data>
   <data name="CredentialFilesList" xml:space="preserve">
-    <value>連線時讀取的認證檔案：
+    <value>連線時讀取的憑證檔案：
 {paths}</value>
   </data>
   <data name="CurrentResourceHeading" xml:space="preserve">
@@ -481,7 +481,7 @@
     <value>已轉發資料庫名稱</value>
   </data>
   <data name="ForwardDatabaseNote" xml:space="preserve">
-    <value>暫時性連線。重新啟動 Asura 後請重新開啟轉發。系統不會儲存認證資訊。</value>
+    <value>暫時性連線。重新啟動 Asura 後請重新開啟轉發。系統不會儲存憑證。</value>
   </data>
   <data name="ForwardDatabaseWatermark" xml:space="preserve">
     <value>資料庫</value>
@@ -688,7 +688,7 @@
     <value>Kubernetes 組態信任必須為 SHA-256 指紋。</value>
   </data>
   <data name="KubernetesProfileValidationCredentialTrust" xml:space="preserve">
-    <value>認證可執行檔信任必須為 SHA-256 指紋。</value>
+    <value>憑證可執行檔信任必須為 SHA-256 指紋。</value>
   </data>
   <data name="KubernetesProfileValidationIdentity" xml:space="preserve">
     <value>Kubernetes 設定檔需要識別碼、名稱與明確指定的 context。</value>
@@ -718,7 +718,7 @@
     <value>用戶端憑證</value>
   </data>
   <data name="KubernetesReviewAuthenticationExec" xml:space="preserve">
-    <value>認證可執行檔</value>
+    <value>憑證可執行檔</value>
   </data>
   <data name="KubernetesReviewAuthenticationToken" xml:space="preserve">
     <value>Bearer Token</value>
@@ -871,7 +871,7 @@
     <value>未選取 context</value>
   </data>
   <data name="NoCredentialFiles" xml:space="preserve">
-    <value>沒有外部認證檔案。</value>
+    <value>沒有外部憑證檔案。</value>
   </data>
   <data name="NoListableTypes" xml:space="preserve">
     <value>未探索到可列出的資源類型。</value>

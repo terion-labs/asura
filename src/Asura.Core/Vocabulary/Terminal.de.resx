@@ -211,7 +211,7 @@
     <value>Das Kopieren in die Zwischenablage ist für dieses Terminal in den Einstellungen deaktiviert.</value>
   </data>
   <data name="CredentialDeliveryUnavailable" xml:space="preserve">
-    <value>Übergabe von Anmeldedaten nicht verfügbar</value>
+    <value>Übergabe von Zugangsdaten nicht verfügbar</value>
   </data>
   <data name="CredentialDeliveryUnavailableDetail" xml:space="preserve">
     <value>Das gespeicherte Passwort ist bereit, aber diese Version von Asura kann es nicht an ein SSH-Terminal übergeben, ohne es offenzulegen. Beim Testen der Verbindung in den Einstellungen wird es weiterhin zur Anmeldung verwendet.</value>
@@ -640,7 +640,7 @@
     <value>Wählen Sie eine Scrollback-Länge von 0 bis 10.000.000 Zeilen.</value>
   </data>
   <data name="SecretBrokerRequired" xml:space="preserve">
-    <value>Diese Verbindung erfordert die Bereitstellung geheimer Zugangsdaten, die erst nach Installation des sicheren Anmeldedaten-Brokers verfügbar ist.</value>
+    <value>Diese Verbindung erfordert die Bereitstellung geheimer Zugangsdaten, die erst nach Installation des sicheren Zugangsdaten-Brokers verfügbar ist.</value>
   </data>
   <data name="SelectionColorInvalid" xml:space="preserve">
     <value>Geben Sie die Auswahlfarbe als sechs Hexadezimalziffern ein, z. B. #1E1E2E.</value>
@@ -934,7 +934,7 @@
     <value>Die SSH-Umgebungsweiterleitung erfordert passende AcceptEnv-Regeln auf dem Remote-Server.</value>
   </data>
   <data name="WarningSecretBrokerRequired" xml:space="preserve">
-    <value>Diese Verbindung erfordert den sicheren Anmeldedaten-Broker.</value>
+    <value>Diese Verbindung erfordert den sicheren Zugangsdaten-Broker.</value>
   </data>
   <data name="WarningStartupDirectory" xml:space="preserve">
     <value>Das Starten in einem Arbeitsverzeichnis über SSH erfordert einen Host mit /bin/sh. Hosts mit Windows OpenSSH unterstützen diese Option nicht.</value>

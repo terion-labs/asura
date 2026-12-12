@@ -16,7 +16,7 @@
     <value>Powiadomienia agenta AI</value>
   </data>
   <data name="AgentChooseTerminals" xml:space="preserve">
-    <value>{max, plural, one {Wybierz od 1 do # terminala z tego obszaru roboczego.} few {Wybierz od 1 do # terminali z tego obszaru roboczego.} many {Wybierz od 1 do # terminali z tego obszaru roboczego.} other {Wybierz od 1 do # terminali z tego obszaru roboczego.}}</value>
+    <value>{max, plural, one {Wybierz od 1 do # terminala z tej przestrzeni roboczej.} few {Wybierz od 1 do # terminali z tej przestrzeni roboczej.} many {Wybierz od 1 do # terminali z tej przestrzeni roboczej.} other {Wybierz od 1 do # terminali z tej przestrzeni roboczej.}}</value>
   </data>
   <data name="AgentScopeActivePanel" xml:space="preserve">
     <value>Aktywny panel</value>
@@ -31,7 +31,7 @@
     <value>Wybrany zakres agenta jest niedostępny.</value>
   </data>
   <data name="AgentScopeWorkspace" xml:space="preserve">
-    <value>Obszar roboczy</value>
+    <value>Przestrzeń robocza</value>
   </data>
   <data name="AgentSelectAtLeastOne" xml:space="preserve">
     <value>Wybierz co najmniej jeden połączony terminal przed wysłaniem.</value>
@@ -607,7 +607,7 @@
     <value>Zainstaluj program wymagany przez to połączenie, a następnie spróbuj ponownie.</value>
   </data>
   <data name="RecoveryMultiplexerMissing" xml:space="preserve">
-    <value>Wybierz „Kontynuuj bez ciągłości”, aby otworzyć zwykły terminal i zainstalować tmux lub GNU Screen na zdalnym hoście. Następnie otwórz nowy terminal, aby korzystać z ciągłości. Opcja „Kontynuuj bez ciągłości” dotyczy tylko tej karty. Ustawienie obszaru roboczego pozostaje bez zmian.</value>
+    <value>Wybierz „Kontynuuj bez ciągłości”, aby otworzyć zwykły terminal i zainstalować tmux lub GNU Screen na zdalnym hoście. Następnie otwórz nowy terminal, aby korzystać z ciągłości. Opcja „Kontynuuj bez ciągłości” dotyczy tylko tej karty. Ustawienie przestrzeni roboczej pozostaje bez zmian.</value>
   </data>
   <data name="RecoveryProvideAuthentication" xml:space="preserve">
     <value>Sprawdź ustawienia logowania dla tego połączenia, a następnie spróbuj ponownie.</value>
@@ -619,7 +619,7 @@
     <value>Edytuj połączenie, aby wybrać zainstalowaną dystrybucję WSL.</value>
   </data>
   <data name="RecoverySessionMissing" xml:space="preserve">
-    <value>Aby rozpocząć nową sesję, zamknij tę niedziałającą kartę i otwórz połączenie ponownie. Opcja „Kontynuuj bez ciągłości” dotyczy tylko tej karty. Ustawienie obszaru roboczego pozostaje bez zmian.</value>
+    <value>Aby rozpocząć nową sesję, zamknij tę niedziałającą kartę i otwórz połączenie ponownie. Opcja „Kontynuuj bez ciągłości” dotyczy tylko tej karty. Ustawienie przestrzeni roboczej pozostaje bez zmian.</value>
   </data>
   <data name="ResizeQuickTerminalName" xml:space="preserve">
     <value>Zmień rozmiar Szybkiego terminala</value>
@@ -940,9 +940,9 @@
     <value>Rozpoczęcie pracy w katalogu roboczym przez SSH wymaga hosta z powłoką /bin/sh. Hosty używające Windows OpenSSH nie obsługują tej opcji.</value>
   </data>
   <data name="WorkspaceContextUnavailable" xml:space="preserve">
-    <value>Kontekst obszaru roboczego Szybkiego terminala jest tymczasowo niedostępny.</value>
+    <value>Kontekst przestrzeni roboczej Szybkiego terminala jest tymczasowo niedostępny.</value>
   </data>
   <data name="WorkspaceReopenFailed" xml:space="preserve">
-    <value>Szybki terminal nie mógł ponownie otworzyć swojego obszaru roboczego. Otwórz Szybki terminal ponownie.</value>
+    <value>Szybki terminal nie mógł ponownie otworzyć swojej przestrzeni roboczej. Otwórz Szybki terminal ponownie.</value>
   </data>
 </root>

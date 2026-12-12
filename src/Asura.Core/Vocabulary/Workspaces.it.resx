@@ -958,13 +958,13 @@
     <value>creazione della nuova scheda browser</value>
   </data>
   <data name="GraphOperationChangedBeforeRetry" xml:space="preserve">
-    <value>L’area di lavoro è cambiata prima di poter riprovare l’operazione di {operation}. Riprova.</value>
+    <value>L’area di lavoro è cambiata prima di poter riprovare l’operazione «{operation}». Riprova.</value>
   </data>
   <data name="GraphOperationChangedBeforeStart" xml:space="preserve">
-    <value>L’area di lavoro è cambiata prima che l’operazione di {operation} potesse iniziare. Riprova.</value>
+    <value>L’area di lavoro è cambiata prima che l’operazione «{operation}» potesse iniziare. Riprova.</value>
   </data>
   <data name="GraphOperationChangedDuring" xml:space="preserve">
-    <value>L’area di lavoro è cambiata durante l’operazione di {operation}. Riprova.</value>
+    <value>L’area di lavoro è cambiata durante l’operazione «{operation}». Riprova.</value>
   </data>
   <data name="GraphOperationClosedTabReopen" xml:space="preserve">
     <value>riapertura della scheda chiusa</value>
@@ -994,10 +994,10 @@
     <value>creazione del pannello Docker</value>
   </data>
   <data name="GraphOperationFailed" xml:space="preserve">
-    <value>Asura non è riuscito a completare l’operazione di {operation}. Riprova.</value>
+    <value>Asura non è riuscito a completare l’operazione «{operation}». Riprova.</value>
   </data>
   <data name="GraphOperationFailedWithReason" xml:space="preserve">
-    <value>Asura non è riuscito a completare l’operazione di {operation}. {reason}</value>
+    <value>Asura non è riuscito a completare l’operazione «{operation}». {reason}</value>
   </data>
   <data name="GraphOperationFileConnectionTabCreation" xml:space="preserve">
     <value>creazione della scheda di connessione ai file</value>
@@ -1033,13 +1033,13 @@
     <value>rimozione dell’ultima scheda</value>
   </data>
   <data name="GraphOperationLauncherTabCreation" xml:space="preserve">
-    <value>creazione della scheda Launcher</value>
+    <value>creazione della scheda launcher</value>
   </data>
   <data name="GraphOperationNamedPanelCreation" xml:space="preserve">
     <value>creazione del pannello {panel}</value>
   </data>
   <data name="GraphOperationNotConfirmed" xml:space="preserve">
-    <value>Asura non è riuscito a confermare l’operazione di {operation}. Riprova.</value>
+    <value>Asura non è riuscito a confermare l’operazione «{operation}». Riprova.</value>
   </data>
   <data name="GraphOperationPanelActivation" xml:space="preserve">
     <value>attivazione del pannello</value>
@@ -1075,7 +1075,7 @@
     <value>creazione del terminale del repository</value>
   </data>
   <data name="GraphOperationResultNotShown" xml:space="preserve">
-    <value>Asura ha completato l’operazione di {operation}, ma non è riuscito a mostrarne il risultato. Chiudi l’area di lavoro e riaprila.</value>
+    <value>Asura ha completato l’operazione «{operation}», ma non è riuscito a mostrarne il risultato. Chiudi l’area di lavoro e riaprila.</value>
   </data>
   <data name="GraphOperationSavedScreenTabCreation" xml:space="preserve">
     <value>creazione della scheda da schermata salvata</value>
@@ -2533,25 +2533,25 @@
     <value>L'isolamento dell'area di lavoro è cambiato da quando questo snapshot di ripristino è stato scritto. Scarta lo snapshot e riapri l'area di lavoro.</value>
   </data>
   <data name="RecoveryIsolationNoIdentity" xml:space="preserve">
-    <value>Il workspace isolato ripristinato non ha un'identità del workspace salvata. Il ripristino è stato interrotto per impedire l'esecuzione sull'host.</value>
+    <value>L'area di lavoro isolata ripristinata non ha un'identità dell'area di lavoro salvata. Il ripristino è stato interrotto per impedire l'esecuzione sull'host.</value>
   </data>
   <data name="RecoveryIsolationSettingsMissing" xml:space="preserve">
-    <value>Asura non ha trovato le impostazioni salvate per questo workspace isolato, quindi non lo ha ripristinato. Ripristinarlo senza di esse eseguirebbe i suoi comandi al di fuori dell'ambiente isolato.</value>
+    <value>Asura non ha trovato le impostazioni salvate per quest'area di lavoro isolata, quindi non l'ha ripristinata. Ripristinarla senza di esse eseguirebbe i suoi comandi al di fuori dell'ambiente isolato.</value>
   </data>
   <data name="RecoveryMountsChanged" xml:space="preserve">
-    <value>I mount del workspace sono cambiati dopo la creazione di questo snapshot di ripristino. Scarta lo snapshot e riapri il workspace.</value>
+    <value>I mount dell'area di lavoro sono cambiati dopo la creazione di questo snapshot di ripristino. Scarta lo snapshot e riapri l'area di lavoro.</value>
   </data>
   <data name="RecoveryNoticeMessage" xml:space="preserve">
-    <value>I tuoi workspace sono al sicuro nel tuo profilo, che Asura non è riuscito ad aprire al momento. Ciò che fai qui viene conservato separatamente.</value>
+    <value>Le tue aree di lavoro sono al sicuro nel tuo profilo, che Asura non è riuscito ad aprire al momento. Ciò che fai qui viene conservato separatamente.</value>
   </data>
   <data name="RecoveryNoticeOnPurpose" xml:space="preserve">
-    <value>Questo workspace di ripristino è stato aperto intenzionalmente.</value>
+    <value>Quest'area di lavoro di ripristino è stata aperta intenzionalmente.</value>
   </data>
   <data name="RecoveryNoticeOpenProfile" xml:space="preserve">
-    <value>Apri I miei workspace</value>
+    <value>Apri Le mie aree di lavoro</value>
   </data>
   <data name="RecoveryNoticeTitle" xml:space="preserve">
-    <value>Sei in un workspace di ripristino</value>
+    <value>Sei in un'area di lavoro di ripristino</value>
   </data>
   <data name="RecoverySaveFailed" xml:space="preserve">
     <value>Asura non è riuscito a salvare i dati necessari per riaprire le schede dopo un riavvio. Il tuo lavoro non è compromesso.</value>
@@ -2560,16 +2560,16 @@
     <value>Il ripristino del runtime non è disponibile ({code}).</value>
   </data>
   <data name="RefreshFailed" xml:space="preserve">
-    <value>Asura non è riuscito ad aggiornare il workspace. Riprova.</value>
+    <value>Asura non è riuscito ad aggiornare l'area di lavoro. Riprova.</value>
   </data>
   <data name="RefreshFailedBecause" xml:space="preserve">
-    <value>Asura non è riuscito ad aggiornare il workspace. {reason}</value>
+    <value>Asura non è riuscito ad aggiornare l'area di lavoro. {reason}</value>
   </data>
   <data name="RefreshNotConfirmed" xml:space="preserve">
-    <value>Asura non è riuscito a confermare l'aggiornamento del workspace. Riprova.</value>
+    <value>Asura non è riuscito a confermare l'aggiornamento dell'area di lavoro. Riprova.</value>
   </data>
   <data name="RemovalUpdateFailed" xml:space="preserve">
-    <value>Asura non è riuscito ad aggiornare la finestra dopo la chiusura di un workspace. Chiudi la finestra e riaprila.</value>
+    <value>Asura non è riuscito ad aggiornare la finestra dopo la chiusura di un'area di lavoro. Chiudi la finestra e riaprila.</value>
   </data>
   <data name="RenameTabDescription" xml:space="preserve">
     <value>Rinomina solo la scheda aperta. La schermata salvata mantiene il proprio nome.</value>
@@ -2584,10 +2584,10 @@
     <value>Proxy</value>
   </data>
   <data name="SaveBeforeCreatingAnother" xml:space="preserve">
-    <value>Salva o scarta le modifiche del workspace corrente prima di crearne un altro.</value>
+    <value>Salva o scarta le modifiche dell'area di lavoro corrente prima di crearne un'altra.</value>
   </data>
   <data name="SaveBeforeEditingAnother" xml:space="preserve">
-    <value>Salva o scarta le modifiche del workspace corrente prima di modificarne un altro.</value>
+    <value>Salva o scarta le modifiche dell'area di lavoro corrente prima di modificarne un'altra.</value>
   </data>
   <data name="SaveCanceledDraftOpen" xml:space="preserve">
     <value>Il salvataggio è stato annullato. La bozza rimane aperta.</value>
@@ -2752,7 +2752,7 @@
     <value>Sostituzione prompt di sistema</value>
   </data>
   <data name="ScreenEditorSystemPromptWatermark" xml:space="preserve">
-    <value>Lascia vuoto per ereditare le istruzioni del workspace o globali.</value>
+    <value>Lascia vuoto per ereditare le istruzioni dell'area di lavoro o globali.</value>
   </data>
   <data name="ScreenEditorTitleModelAccessibleName" xml:space="preserve">
     <value>Modello per il titolo della conversazione della schermata salvata</value>
@@ -2881,7 +2881,7 @@
     <value>Apri le impostazioni {section} di {name}</value>
   </data>
   <data name="SharedConnectionsSummary" xml:space="preserve">
-    <value>{count, plural, =0 {Nessuna connessione ancora condivisa.} one {# connessione è condivisa da tutti i workspace, incluso questo.} other {# connessioni sono condivise da tutti i workspace, incluso questo.}}</value>
+    <value>{count, plural, =0 {Nessuna connessione ancora condivisa.} one {# connessione è condivisa da tutte le aree di lavoro, inclusa questa.} other {# connessioni sono condivise da tutte le aree di lavoro, inclusa questa.}}</value>
   </data>
   <data name="ShowProblemIn" xml:space="preserve">
     <value>Mostra in {section}</value>
@@ -2905,46 +2905,46 @@
     <value>Scheda “{tab}” spostata da “{source}” in una nuova finestra.</value>
   </data>
   <data name="TabStayedWorkspacesChanged" xml:space="preserve">
-    <value>I workspace sono cambiati mentre la scheda veniva spostata, quindi è rimasta dov'era. Prova a spostarla di nuovo.</value>
+    <value>Le aree di lavoro sono cambiate mentre la scheda veniva spostata, quindi è rimasta dov'era. Prova a spostarla di nuovo.</value>
   </data>
   <data name="TabTransferWorkspacesChanged" xml:space="preserve">
-    <value>I workspace sono cambiati prima che il trasferimento della scheda potesse iniziare.</value>
+    <value>Le aree di lavoro sono cambiate prima che il trasferimento della scheda potesse iniziare.</value>
   </data>
   <data name="TabWindowWorkspaceChanged" xml:space="preserve">
-    <value>Il workspace è cambiato prima che la scheda potesse essere spostata nella nuova finestra.</value>
+    <value>L'area di lavoro è cambiata prima che la scheda potesse essere spostata nella nuova finestra.</value>
   </data>
   <data name="TerminalContinuityAutomaticOption" xml:space="preserve">
     <value>tmux con fallback su Screen</value>
   </data>
   <data name="TerminalContinuityDescription" xml:space="preserve">
-    <value>Scegli se i terminali SSH in questo workspace utilizzano tmux gestito dall'app con GNU Screen come fallback.</value>
+    <value>Scegli se i terminali SSH in quest'area di lavoro utilizzano tmux gestito dall'app con GNU Screen come fallback.</value>
   </data>
   <data name="TerminalContinuityDescriptionDefaultAutomatic" xml:space="preserve">
-    <value>Scegli se i terminali SSH in questo workspace utilizzano tmux gestito dall'app con GNU Screen come fallback. L'impostazione predefinita dell'app è tmux con fallback su Screen.</value>
+    <value>Scegli se i terminali SSH in quest'area di lavoro utilizzano tmux gestito dall'app con GNU Screen come fallback. L'impostazione predefinita dell'app è tmux con fallback su Screen.</value>
   </data>
   <data name="TerminalContinuityDescriptionDefaultOff" xml:space="preserve">
-    <value>Scegli se i terminali SSH in questo workspace utilizzano tmux gestito dall'app con GNU Screen come fallback. L'impostazione predefinita dell'app è Disattivato.</value>
+    <value>Scegli se i terminali SSH in quest'area di lavoro utilizzano tmux gestito dall'app con GNU Screen come fallback. L'impostazione predefinita dell'app è Disattivato.</value>
   </data>
   <data name="TerminalContinuityOffOption" xml:space="preserve">
-    <value>Disattivato per questo workspace</value>
+    <value>Disattivato per quest'area di lavoro</value>
   </data>
   <data name="TerminalNeedsConnection" xml:space="preserve">
     <value>Crea una connessione prima di aprire un terminale.</value>
   </data>
   <data name="TooManyPanels" xml:space="preserve">
-    <value>{count, plural, one {Un workspace può contenere al massimo # pannello.} other {Un workspace può contenere al massimo # pannelli.}}</value>
+    <value>{count, plural, one {Un'area di lavoro può contenere al massimo # pannello.} other {Un'area di lavoro può contenere al massimo # pannelli.}}</value>
   </data>
   <data name="TooManySharedFolders" xml:space="preserve">
-    <value>Un workspace non può avere più di {count, plural, one {# cartella condivisa} other {# cartelle condivise}}. Rimuovine una, quindi aggiungi questa.</value>
+    <value>Un'area di lavoro non può avere più di {count, plural, one {# cartella condivisa} other {# cartelle condivise}}. Rimuovine una, quindi aggiungi questa.</value>
   </data>
   <data name="TransferIsolationMismatch" xml:space="preserve">
-    <value>Le schede e i pannelli aperti non possono essere spostati tra workspace isolati in modo diverso. Riapri l'elemento nell'altro workspace.</value>
+    <value>Le schede e i pannelli aperti non possono essere spostati tra aree di lavoro isolate in modo diverso. Riapri l'elemento nell'altra area di lavoro.</value>
   </data>
   <data name="UntitledLayoutName" xml:space="preserve">
     <value>Layout senza titolo</value>
   </data>
   <data name="UntitledWorkspaceName" xml:space="preserve">
-    <value>Workspace senza titolo</value>
+    <value>Area di lavoro senza titolo</value>
   </data>
   <data name="ViewAddPanel" xml:space="preserve">
     <value>Aggiungi pannello</value>
@@ -2965,13 +2965,13 @@
     <value>Blocca Asura</value>
   </data>
   <data name="ViewNewWorkspaceAccessibleName" xml:space="preserve">
-    <value>Crea un nuovo workspace</value>
+    <value>Crea una nuova area di lavoro</value>
   </data>
   <data name="ViewNewWorkspaceTooltip" xml:space="preserve">
-    <value>Nuovo workspace…</value>
+    <value>Nuova area di lavoro…</value>
   </data>
   <data name="ViewNoWorkspace" xml:space="preserve">
-    <value>Apri un workspace dal launcher.</value>
+    <value>Apri un'area di lavoro dal launcher.</value>
   </data>
   <data name="ViewOpenLauncher" xml:space="preserve">
     <value>Apri launcher</value>
@@ -2992,7 +2992,7 @@
     <value>Mostra o nascondi il pannello dell'agente</value>
   </data>
   <data name="ViewTransferStatusAccessibleName" xml:space="preserve">
-    <value>Stato trasferimento del workspace · {status}</value>
+    <value>Stato trasferimento dell'area di lavoro · {status}</value>
   </data>
   <data name="ViewTransfersDescription" xml:space="preserve">
     <value>I trasferimenti transitano attraverso questo computer tra i provider di file.</value>
@@ -3004,40 +3004,40 @@
     <value>Gestore trasferimenti di file</value>
   </data>
   <data name="ViewWorkspacesTooltip" xml:space="preserve">
-    <value>Workspace</value>
+    <value>Aree di lavoro</value>
   </data>
   <data name="WindowClosingCannotOpen" xml:space="preserve">
-    <value>Questa finestra si sta chiudendo, quindi il workspace non può essere aperto qui. Aprilo in un'altra finestra.</value>
+    <value>Questa finestra si sta chiudendo, quindi l'area di lavoro non può essere aperta qui. Aprila in un'altra finestra.</value>
   </data>
   <data name="WorkspaceGone" xml:space="preserve">
-    <value>Quel workspace non esiste più.</value>
+    <value>Quell'area di lavoro non esiste più.</value>
   </data>
   <data name="WorkspaceValid" xml:space="preserve">
-    <value>Il workspace è valido.</value>
+    <value>L'area di lavoro è valida.</value>
   </data>
   <data name="WorkspaceValidationAgentIsolation" xml:space="preserve">
-    <value>L'agente AI può usare l'isolamento del workspace solo quando il workspace è isolato.</value>
+    <value>L'agente AI può usare l'isolamento dell'area di lavoro solo quando l'area di lavoro è isolata.</value>
   </data>
   <data name="WorkspaceValidationAgentPolicy" xml:space="preserve">
-    <value>La policy dell'agente salvata per un workspace deve essere valida. YOLO si applica solo all'esecuzione corrente e non può essere salvato.</value>
+    <value>La policy dell'agente salvata per un'area di lavoro deve essere valida. YOLO si applica solo all'esecuzione corrente e non può essere salvato.</value>
   </data>
   <data name="WorkspaceValidationConnectionEntry" xml:space="preserve">
-    <value>Una voce di connessione del workspace richiede un ID connessione.</value>
+    <value>Una voce di connessione dell'area di lavoro richiede un ID connessione.</value>
   </data>
   <data name="WorkspaceValidationEntryIdsUnique" xml:space="preserve">
-    <value>Gli ID delle voci del workspace devono essere presenti e univoci.</value>
+    <value>Gli ID delle voci dell'area di lavoro devono essere presenti e univoci.</value>
   </data>
   <data name="WorkspaceValidationIconIdentifier" xml:space="preserve">
-    <value>L'icona di un workspace deve essere un identificatore semantico in minuscolo.</value>
+    <value>L'icona di un'area di lavoro deve essere un identificatore semantico in minuscolo.</value>
   </data>
   <data name="WorkspaceValidationIdRequired" xml:space="preserve">
-    <value>È necessario un ID workspace.</value>
+    <value>È necessario un ID dell'area di lavoro.</value>
   </data>
   <data name="WorkspaceValidationIsolationImage" xml:space="preserve">
-    <value>L'immagine di isolamento del workspace deve essere un riferimento di immagine OCI valido, privo di spazi o caratteri di controllo.</value>
+    <value>L'immagine di isolamento dell'area di lavoro deve essere un riferimento di immagine OCI valido, privo di spazi o caratteri di controllo.</value>
   </data>
   <data name="WorkspaceValidationMountCount" xml:space="preserve">
-    <value>Un workspace può avere al massimo {count, plural, one {# mount host} other {# mount host}}.</value>
+    <value>Un'area di lavoro può avere al massimo {count, plural, one {# mount host} other {# mount host}}.</value>
   </data>
   <data name="WorkspaceValidationMountGuestPath" xml:space="preserve">
     <value>Ogni mount host richiede un percorso guest assoluto al di fuori delle cartelle di sistema del guest.</value>
@@ -3049,25 +3049,25 @@
     <value>Ogni mount host richiede un percorso host assoluto.</value>
   </data>
   <data name="WorkspaceValidationNameRequired" xml:space="preserve">
-    <value>È necessario un nome per il workspace.</value>
+    <value>È necessario un nome per l'area di lavoro.</value>
   </data>
   <data name="WorkspaceValidationSchemaVersion" xml:space="preserve">
-    <value>La versione dello schema del workspace deve essere almeno 1.</value>
+    <value>La versione dello schema dell'area di lavoro deve essere almeno 1.</value>
   </data>
   <data name="WorkspaceValidationScreenEntry" xml:space="preserve">
-    <value>Una voce di schermata del workspace richiede un ID schermata.</value>
+    <value>Una voce di schermata dell'area di lavoro richiede un ID schermata.</value>
   </data>
   <data name="WorkspaceValidationTabIdsUnique" xml:space="preserve">
-    <value>Gli ID dei pannelli e degli slot delle schede esclusive del workspace devono essere univoci.</value>
+    <value>Gli ID dei pannelli e degli slot delle schede esclusive dell'area di lavoro devono essere univoci.</value>
   </data>
   <data name="WorkspaceValidationTabIncomplete" xml:space="preserve">
-    <value>Una scheda esclusiva del workspace richiede un nome, un layout e almeno un pannello.</value>
+    <value>Una scheda esclusiva dell'area di lavoro richiede un nome, un layout e almeno un pannello.</value>
   </data>
   <data name="WorkspacesMenuAgentWorking" xml:space="preserve">
     <value>agente in esecuzione</value>
   </data>
   <data name="WorkspacesMenuTerminate" xml:space="preserve">
-    <value>Termina workspace</value>
+    <value>Termina area di lavoro</value>
   </data>
   <data name="WorkspacesMenuTerminateItem" xml:space="preserve">
     <value>Termina {name}…</value>

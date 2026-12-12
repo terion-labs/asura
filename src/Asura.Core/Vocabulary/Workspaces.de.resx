@@ -484,7 +484,7 @@
     <value>In {store} für die eigenen Verbindungen und Routen dieses Arbeitsbereichs gespeichert.</value>
   </data>
   <data name="EditorCredentialsHeading" xml:space="preserve">
-    <value>Anmeldedaten</value>
+    <value>Zugangsdaten</value>
   </data>
   <data name="EditorDefaultProviderLabel" xml:space="preserve">
     <value>Standardanbieter und -modell</value>
@@ -499,10 +499,10 @@
     <value>Verbindung löschen</value>
   </data>
   <data name="EditorDeleteCredentialAccessibleName" xml:space="preserve">
-    <value>Ausgewählte Anmeldedaten löschen</value>
+    <value>Ausgewählte Zugangsdaten löschen</value>
   </data>
   <data name="EditorDeleteCredentialTooltip" xml:space="preserve">
-    <value>Anmeldedaten löschen…</value>
+    <value>Zugangsdaten löschen…</value>
   </data>
   <data name="EditorDeleteEllipsis" xml:space="preserve">
     <value>Löschen…</value>
@@ -565,7 +565,7 @@
     <value>System-Prompt des Arbeitsbereichs-Agenten</value>
   </data>
   <data name="EditorInstructionsDescription" xml:space="preserve">
-    <value>Wird für jeden Tab in diesem Arbeitsbereich hinzugefügt, sofern eine gespeicherte Ansicht keine eigenen Anweisungen hat.</value>
+    <value>Wird für jeden Tab in diesem Arbeitsbereich hinzugefügt, sofern ein gespeicherter Bildschirm keine eigenen Anweisungen hat.</value>
   </data>
   <data name="EditorInstructionsLabel" xml:space="preserve">
     <value>Anweisungen</value>
@@ -715,7 +715,7 @@
     <value>Dieser Arbeitsbereich hat eigene Verbindungen</value>
   </data>
   <data name="EditorOwnCredentialsListName" xml:space="preserve">
-    <value>Anmeldedaten dieses Arbeitsbereichs</value>
+    <value>Zugangsdaten dieses Arbeitsbereichs</value>
   </data>
   <data name="EditorOwnNetworkTooltip" xml:space="preserve">
     <value>Dieser Arbeitsbereich hat eigene Netzwerkeinstellungen</value>
@@ -796,13 +796,13 @@
     <value>Arbeitsbereich zuerst speichern</value>
   </data>
   <data name="EditorSavedScreenAccessibleName" xml:space="preserve">
-    <value>Gespeicherte Ansicht des Arbeitsbereich-Eintrags</value>
+    <value>Gespeicherter Bildschirm des Arbeitsbereich-Eintrags</value>
   </data>
   <data name="EditorSavedScreenHint" xml:space="preserve">
     <value>Die verknüpfte Ansicht bleibt wiederverwendbar; künftige Änderungen an der Ansicht werden beim Öffnen dieses Arbeitsbereichs übernommen.</value>
   </data>
   <data name="EditorSavedScreenLabel" xml:space="preserve">
-    <value>Gespeicherte Ansicht</value>
+    <value>Gespeicherter Bildschirm</value>
   </data>
   <data name="EditorScreenNameLabel" xml:space="preserve">
     <value>Name der Ansicht</value>
@@ -913,7 +913,7 @@
     <value>„{name}“ verwendet eine Ansicht oder ein Layout, das nicht mehr existiert. Wählen Sie eine andere Option oder entfernen Sie den Eintrag.</value>
   </data>
   <data name="EntryMissingScreen" xml:space="preserve">
-    <value>Fehlende gespeicherte Ansicht</value>
+    <value>Fehlender gespeicherter Bildschirm</value>
   </data>
   <data name="EntryRemoveFailed" xml:space="preserve">
     <value>Das Element konnte nicht aus dem Arbeitsbereich entfernt werden.</value>
@@ -922,7 +922,7 @@
     <value>Verbindung auswählen</value>
   </data>
   <data name="EntrySelectScreen" xml:space="preserve">
-    <value>Gespeicherte Ansicht auswählen</value>
+    <value>Gespeicherten Bildschirm auswählen</value>
   </data>
   <data name="EntryTabUnavailable" xml:space="preserve">
     <value>Tab nicht verfügbar</value>
@@ -1078,7 +1078,7 @@
     <value>Asura hat den Vorgang „{operation}“ abgeschlossen, konnte das Ergebnis aber nicht anzeigen. Schließen Sie den Arbeitsbereich und öffnen Sie ihn erneut.</value>
   </data>
   <data name="GraphOperationSavedScreenTabCreation" xml:space="preserve">
-    <value>Erstellung des Tabs für gespeicherte Ansicht</value>
+    <value>Erstellung des Tabs für den gespeicherten Bildschirm</value>
   </data>
   <data name="GraphOperationSinglePanelTabCreation" xml:space="preserve">
     <value>Erstellung des {panel}-Tabs</value>
@@ -2449,7 +2449,7 @@
     <value>Ein wiederverwendbares Panel-Layout.</value>
   </data>
   <data name="NewScreenName" xml:space="preserve">
-    <value>Gespeicherte Ansicht</value>
+    <value>Gespeicherter Bildschirm</value>
   </data>
   <data name="NewWindowWorkspaceFailed" xml:space="preserve">
     <value>Das neue Fenster konnte keinen Arbeitsbereich für den Tab öffnen. Versuchen Sie es erneut.</value>
@@ -2572,7 +2572,7 @@
     <value>Asura konnte das Fenster nach dem Schließen eines Arbeitsbereichs nicht aktualisieren. Schließen Sie das Fenster und öffnen Sie es erneut.</value>
   </data>
   <data name="RenameTabDescription" xml:space="preserve">
-    <value>Dies benennt nur den geöffneten Tab um. Die gespeicherte Ansicht behält ihren Namen.</value>
+    <value>Dies benennt nur den geöffneten Tab um. Der gespeicherte Bildschirm behält seinen Namen.</value>
   </data>
   <data name="RenameTabTitle" xml:space="preserve">
     <value>Tab umbenennen</value>
@@ -2611,10 +2611,10 @@
     <value>Speicher nicht verfügbar</value>
   </data>
   <data name="SavedScreenUndoWrongKind" xml:space="preserve">
-    <value>Nur eine gespeicherte Ansicht kann mit dem Rückgängigmachen für gespeicherte Ansichten gelöscht werden.</value>
+    <value>Nur ein gespeicherter Bildschirm kann mit dem Rückgängigmachen für gespeicherte Bildschirme gelöscht werden.</value>
   </data>
   <data name="ScreenChangedBeforeDelete" xml:space="preserve">
-    <value>Diese gespeicherte Ansicht wurde geändert, bevor sie gelöscht werden konnte.</value>
+    <value>Dieser gespeicherte Bildschirm wurde geändert, bevor er gelöscht werden konnte.</value>
   </data>
   <data name="ScreenEditorAgentPolicyHeading" xml:space="preserve">
     <value>Agentenrichtlinie</value>
@@ -2629,10 +2629,10 @@
     <value>Geben Sie jede Browser-Startadresse als vollständige HTTP- oder HTTPS-URL ein</value>
   </data>
   <data name="ScreenEditorCancelAccessibleName" xml:space="preserve">
-    <value>Bearbeitung der gespeicherten Ansicht abbrechen</value>
+    <value>Bearbeitung des gespeicherten Bildschirms abbrechen</value>
   </data>
   <data name="ScreenEditorCompactionModelAccessibleName" xml:space="preserve">
-    <value>Modell für die Konversationskomprimierung der gespeicherten Ansicht</value>
+    <value>Modell für die Konversationskomprimierung des gespeicherten Bildschirms</value>
   </data>
   <data name="ScreenEditorConnectionAccessibleName" xml:space="preserve">
     <value>Verbindung für {panel}</value>
@@ -2644,19 +2644,19 @@
     <value>Bei Zustellungsfehler für {panel}</value>
   </data>
   <data name="ScreenEditorDescriptionAccessibleName" xml:space="preserve">
-    <value>Beschreibung der gespeicherten Ansicht</value>
+    <value>Beschreibung des gespeicherten Bildschirms</value>
   </data>
   <data name="ScreenEditorDiscardDetail" xml:space="preserve">
     <value>Der ungespeicherte Name, die Beschreibung, die Panel-Zuweisungen und die Starteinstellungen gehen verloren.</value>
   </data>
   <data name="ScreenEditorDiscardTitle" xml:space="preserve">
-    <value>Änderungen an der gespeicherten Ansicht verwerfen?</value>
+    <value>Änderungen am gespeicherten Bildschirm verwerfen?</value>
   </data>
   <data name="ScreenEditorDuplicateAccessibleName" xml:space="preserve">
-    <value>Gespeicherte Ansicht duplizieren</value>
+    <value>Gespeicherten Bildschirm duplizieren</value>
   </data>
   <data name="ScreenEditorEditTitle" xml:space="preserve">
-    <value>Gespeicherte Ansicht bearbeiten</value>
+    <value>Gespeicherten Bildschirm bearbeiten</value>
   </data>
   <data name="ScreenEditorFileProviderAccessibleName" xml:space="preserve">
     <value>Dateianbieter für {panel}</value>
@@ -2665,13 +2665,13 @@
     <value>Änderungen werden beim nächsten Öffnen der Ansicht wirksam. Bereits geöffnete Tabs ändern sich nicht.</value>
   </data>
   <data name="ScreenEditorLayoutAccessibleName" xml:space="preserve">
-    <value>Layout für gespeicherte Ansicht</value>
+    <value>Layout für gespeicherten Bildschirm</value>
   </data>
   <data name="ScreenEditorLayoutUnavailable" xml:space="preserve">
     <value>Das vorherige Layout ist nicht verfügbar. Wählen Sie vor dem Speichern ein verfügbares Layout aus.</value>
   </data>
   <data name="ScreenEditorLayoutUnavailableAccessibleName" xml:space="preserve">
-    <value>Das Layout der gespeicherten Ansicht ist nicht verfügbar</value>
+    <value>Das Layout des gespeicherten Bildschirms ist nicht verfügbar</value>
   </data>
   <data name="ScreenEditorLiveStructure" xml:space="preserve">
     <value>Live-Struktur</value>
@@ -2683,16 +2683,16 @@
     <value>{count, plural, one {Wählen Sie einen Ersatz für das, was in # Panel fehlt} other {Wählen Sie einen Ersatz für das, was in # Panels fehlt}}</value>
   </data>
   <data name="ScreenEditorNameAccessibleName" xml:space="preserve">
-    <value>Name der gespeicherten Ansicht</value>
+    <value>Name des gespeicherten Bildschirms</value>
   </data>
   <data name="ScreenEditorNewTitle" xml:space="preserve">
-    <value>Neue gespeicherte Ansicht</value>
+    <value>Neuer gespeicherter Bildschirm</value>
   </data>
   <data name="ScreenEditorOverridePolicy" xml:space="preserve">
-    <value>Agentenrichtlinie für diese gespeicherte Ansicht überschreiben</value>
+    <value>Agentenrichtlinie für diesen gespeicherten Bildschirm überschreiben</value>
   </data>
   <data name="ScreenEditorOverridePolicyAccessibleName" xml:space="preserve">
-    <value>KI-Agentenrichtlinie für diese gespeicherte Ansicht überschreiben</value>
+    <value>KI-Agentenrichtlinie für diesen gespeicherten Bildschirm überschreiben</value>
   </data>
   <data name="ScreenEditorPanelTitleAccessibleName" xml:space="preserve">
     <value>Titel für {panel}</value>
@@ -2710,7 +2710,7 @@
     <value>Panels &amp; Verbindungen</value>
   </data>
   <data name="ScreenEditorPolicyModelAccessibleName" xml:space="preserve">
-    <value>Modell der Agentenrichtlinie für gespeicherte Ansicht</value>
+    <value>Modell der Agentenrichtlinie für gespeicherten Bildschirm</value>
   </data>
   <data name="ScreenEditorPolicyModelLabel" xml:space="preserve">
     <value>Richtlinienmodell</value>
@@ -2719,7 +2719,7 @@
     <value>„Aus“, „Nachfragen“ und „Automatisch“ werden mit dieser Ansicht gespeichert. „Vollzugriff“ kann über den Agenten geändert werden.</value>
   </data>
   <data name="ScreenEditorProviderProfileAccessibleName" xml:space="preserve">
-    <value>Anbieterprofil für die Agent-Richtlinie der gespeicherten Ansicht</value>
+    <value>Anbieterprofil für die Agent-Richtlinie des gespeicherten Bildschirms</value>
   </data>
   <data name="ScreenEditorSaveButton" xml:space="preserve">
     <value>Ansicht speichern</value>
@@ -2740,13 +2740,13 @@
     <value>Arbeitsverzeichnis, URL oder Anbieterpfad</value>
   </data>
   <data name="ScreenEditorStatusAccessibleName" xml:space="preserve">
-    <value>Editorstatus der gespeicherten Ansicht: {status}</value>
+    <value>Editorstatus des gespeicherten Bildschirms: {status}</value>
   </data>
   <data name="ScreenEditorSubtitle" xml:space="preserve">
     <value>Wählen Sie ein Layout und richten Sie anschließend jedes Panel ein.</value>
   </data>
   <data name="ScreenEditorSystemPromptAccessibleName" xml:space="preserve">
-    <value>System-Prompt des Agenten der gespeicherten Ansicht</value>
+    <value>System-Prompt des Agenten des gespeicherten Bildschirms</value>
   </data>
   <data name="ScreenEditorSystemPromptLabel" xml:space="preserve">
     <value>Abweichender System-Prompt</value>
@@ -2755,13 +2755,13 @@
     <value>Leer lassen, um Arbeitsbereichs- oder globale Anweisungen zu übernehmen.</value>
   </data>
   <data name="ScreenEditorTitleModelAccessibleName" xml:space="preserve">
-    <value>Modell für den Unterhaltungstitel der gespeicherten Ansicht</value>
+    <value>Modell für den Unterhaltungstitel des gespeicherten Bildschirms</value>
   </data>
   <data name="ScreenGone" xml:space="preserve">
-    <value>Diese gespeicherte Ansicht ist nicht mehr verfügbar. Wählen Sie eine andere Ansicht.</value>
+    <value>Dieser gespeicherte Bildschirm ist nicht mehr verfügbar. Wählen Sie einen anderen Bildschirm.</value>
   </data>
   <data name="ScreenGoneFromSettings" xml:space="preserve">
-    <value>Diese gespeicherte Ansicht existiert nicht mehr.</value>
+    <value>Dieser gespeicherte Bildschirm existiert nicht mehr.</value>
   </data>
   <data name="ScreenInvalidAgentPolicy" xml:space="preserve">
     <value>Wählen Sie einen verfügbaren KI-Anbieter und geben Sie ein Modell für den Agenten der Ansicht ein, oder deaktivieren Sie den Agenten.</value>
@@ -2776,7 +2776,7 @@
     <value>Geben Sie einen Namen für die Ansicht ein.</value>
   </data>
   <data name="ScreenNeedsLayout" xml:space="preserve">
-    <value>Erstellen Sie ein Layout, bevor Sie eine gespeicherte Ansicht anlegen.</value>
+    <value>Erstellen Sie ein Layout, bevor Sie einen gespeicherten Bildschirm anlegen.</value>
   </data>
   <data name="ScreenSaveFailed" xml:space="preserve">
     <value>Asura konnte die Ansicht nicht speichern. Versuchen Sie es erneut.</value>
@@ -2785,7 +2785,7 @@
     <value>Das Wiederherstellen von „{name}“ wurde abgebrochen. Versuchen Sie es erneut oder verwerfen Sie diese Rückgängigmachung.</value>
   </data>
   <data name="ScreenUndoDeleted" xml:space="preserve">
-    <value>„{name}“ wurde gelöscht. Laufende Instanzen wurden nicht geändert. Über „Rückgängig“ wird diese gespeicherte Ansicht wiederhergestellt.</value>
+    <value>„{name}“ wurde gelöscht. Laufende Instanzen wurden nicht geändert. Über „Rückgängig“ wird dieser gespeicherte Bildschirm wiederhergestellt.</value>
   </data>
   <data name="ScreenUndoDismissed" xml:space="preserve">
     <value>Rückgängigmachen des Löschens der gespeicherten Ansicht verworfen.</value>
@@ -2794,10 +2794,10 @@
     <value>Asura konnte „{name}“ nicht wiederherstellen. Versuchen Sie es erneut oder verwerfen Sie diese Rückgängigmachung.</value>
   </data>
   <data name="ScreenUndoInProgress" xml:space="preserve">
-    <value>Die gespeicherte Ansicht wird bereits wiederhergestellt.</value>
+    <value>Der gespeicherte Bildschirm wird bereits wiederhergestellt.</value>
   </data>
   <data name="ScreenUndoNothing" xml:space="preserve">
-    <value>Es gibt keine gelöschte Ansicht zum Wiederherstellen. Das Löschen einer gespeicherten Ansicht ändert bereits geöffnete Tabs nicht.</value>
+    <value>Es gibt keinen gelöschten Bildschirm zum Wiederherstellen. Das Löschen eines gespeicherten Bildschirms ändert bereits geöffnete Tabs nicht.</value>
   </data>
   <data name="ScreenUndoRestored" xml:space="preserve">
     <value>„{name}“ wiederhergestellt.</value>
@@ -2809,7 +2809,7 @@
     <value>Es liegt kein Löschen einer gespeicherten Ansicht zum Rückgängigmachen vor.</value>
   </data>
   <data name="ScreenValidationAgentPolicy" xml:space="preserve">
-    <value>Die Agent-Richtlinie einer gespeicherten Ansicht muss gültig sein. YOLO gilt nur für den aktuellen Lauf und kann nicht gespeichert werden.</value>
+    <value>Die Agent-Richtlinie eines gespeicherten Bildschirms muss gültig sein. YOLO gilt nur für den aktuellen Lauf und kann nicht gespeichert werden.</value>
   </data>
   <data name="ScreenValidationConnectionEmpty" xml:space="preserve">
     <value>Die Verbindungsreferenz eines Panels darf nicht leer sein.</value>

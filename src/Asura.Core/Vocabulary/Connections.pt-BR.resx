@@ -106,7 +106,7 @@
     <value>Cancelar teste</value>
   </data>
   <data name="CatalogConnectsThroughOwned" xml:space="preserve">
-    <value>Esta conexão passa por “{connection}”, que só pode ser usada pelo workspace “{workspace}”. Mova “{connection}” primeiro ou escolha outra conexão.</value>
+    <value>Esta conexão passa por “{connection}”, que só pode ser usada pelo espaço de trabalho “{workspace}”. Mova “{connection}” primeiro ou escolha outra conexão.</value>
   </data>
   <data name="CatalogNetworkRouteMissing" xml:space="preserve">
     <value>As configurações de rede usam uma rota que não existe mais. Escolha outra rota.</value>
@@ -118,16 +118,16 @@
     <value>As configurações de rede do Asura sempre existem e não podem ser excluídas.</value>
   </data>
   <data name="CatalogOnlyConnectionsAndRoutes" xml:space="preserve">
-    <value>Apenas conexões e rotas podem pertencer a um workspace.</value>
+    <value>Apenas conexões e rotas podem pertencer a um espaço de trabalho.</value>
   </data>
   <data name="CatalogRouteInUse" xml:space="preserve">
-    <value>A rota padrão ou as configurações de rede de um workspace usam esta rota, portanto ela não pode ser excluída.</value>
+    <value>A rota padrão ou as configurações de rede de um espaço de trabalho usam esta rota, portanto ela não pode ser excluída.</value>
   </data>
   <data name="CatalogRouteOfferedElsewhere" xml:space="preserve">
-    <value>O workspace “{workspace}” oferece “{route}”. Desmarque-a primeiro nas configurações de rede desse workspace.</value>
+    <value>O espaço de trabalho “{workspace}” oferece “{route}”. Desmarque-a primeiro nas configurações de rede desse espaço de trabalho.</value>
   </data>
   <data name="CatalogRouteOwnedElsewhere" xml:space="preserve">
-    <value>Apenas o workspace “{workspace}” pode usar a rota “{route}”. Escolha outra rota ou compartilhe “{route}” com todos os workspaces.</value>
+    <value>Apenas o espaço de trabalho “{workspace}” pode usar a rota “{route}”. Escolha outra rota ou compartilhe “{route}” com todos os espaços de trabalho.</value>
   </data>
   <data name="CatalogTunnelMissing" xml:space="preserve">
     <value>A conexão de túnel não existe mais. Escolha outra conexão.</value>
@@ -178,13 +178,13 @@
     <value>Configuração validada</value>
   </data>
   <data name="ConnectInWorkspaceFirstDetail" xml:space="preserve">
-    <value>Nenhum workspace está conectado por uma rota com estas configurações. Salve a rota e conecte-se a partir de um workspace para entrar e depois teste aqui. O teste não criará outro dispositivo no Tailscale.</value>
+    <value>Nenhum espaço de trabalho está conectado por uma rota com estas configurações. Salve a rota e conecte-se a partir de um espaço de trabalho para entrar e depois teste aqui. O teste não criará outro dispositivo no Tailscale.</value>
   </data>
   <data name="ConnectInWorkspaceFirstStatus" xml:space="preserve">
-    <value>Conecte-se primeiro em um workspace</value>
+    <value>Conecte-se primeiro em um espaço de trabalho</value>
   </data>
   <data name="ConnectWorkspaceRouteName" xml:space="preserve">
-    <value>Conectar a rota do workspace</value>
+    <value>Conectar a rota do espaço de trabalho</value>
   </data>
   <data name="ConnectionActionsName" xml:space="preserve">
     <value>Ações para {name}</value>
@@ -208,7 +208,7 @@
     <value>Credencial da conexão</value>
   </data>
   <data name="ConnectionCredentialStorageHint" xml:space="preserve">
-    <value>As credenciais salvas permanecem em {store} se você cancelar a conexão. Gerencie-as em Configurações › Segurança e Segredos, ou nas configurações do workspace quando a conexão pertencer a um.</value>
+    <value>As credenciais salvas permanecem em {store} se você cancelar a conexão. Gerencie-as em Configurações › Segurança e Segredos, ou nas configurações do espaço de trabalho quando a conexão pertencer a um.</value>
   </data>
   <data name="ConnectionEditorSubtitle" xml:space="preserve">
     <value>Configure a conexão e suas credenciais.</value>
@@ -568,7 +568,7 @@
     <value>Para outro item</value>
   </data>
   <data name="CredentialScopeWorkspaceChat" xml:space="preserve">
-    <value>Para um chat de workspace</value>
+    <value>Para um chat de espaço de trabalho</value>
   </data>
   <data name="CredentialStillReferenced" xml:space="preserve">
     <value>Esta credencial ainda está em uso por: {items}. Substitua-a antes de excluir.</value>
@@ -859,19 +859,19 @@
     <value>Provedor do host pronto</value>
   </data>
   <data name="HostVpnReadyDetail" xml:space="preserve">
-    <value>A sessão VPN do host está pronta. A vinculação ao workspace isolado é verificada quando a rota é selecionada em um workspace.</value>
+    <value>A sessão VPN do host está pronta. A vinculação ao espaço de trabalho isolado é verificada quando a rota é selecionada em um espaço de trabalho.</value>
   </data>
   <data name="IsolatedConnectionKindUnsupported" xml:space="preserve">
-    <value>A conexão {kind} não pode ser executada dentro deste workspace isolado. Abra-a a partir de um workspace sem isolamento.</value>
+    <value>A conexão {kind} não pode ser executada dentro deste espaço de trabalho isolado. Abra-a a partir de um espaço de trabalho sem isolamento.</value>
   </data>
   <data name="IsolatedConnectionTestUnavailable" xml:space="preserve">
-    <value>Os testes de conexão ficam indisponíveis até que possam ser executados dentro do workspace isolado.</value>
+    <value>Os testes de conexão ficam indisponíveis até que possam ser executados dentro do espaço de trabalho isolado.</value>
   </data>
   <data name="IsolationBindingMissing" xml:space="preserve">
-    <value>A vinculação de isolamento do workspace está indisponível. Feche e reabra o workspace antes de iniciar outro terminal.</value>
+    <value>A vinculação de isolamento do espaço de trabalho está indisponível. Feche e reabra o espaço de trabalho antes de iniciar outro terminal.</value>
   </data>
   <data name="IsolationScopeChanged" xml:space="preserve">
-    <value>O isolamento do workspace foi alterado enquanto este workspace estava aberto. Feche e reabra-o antes de iniciar outro terminal.</value>
+    <value>O isolamento do espaço de trabalho foi alterado enquanto este espaço de trabalho estava aberto. Feche e reabra-o antes de iniciar outro terminal.</value>
   </data>
   <data name="KeepAliveCheckBox" xml:space="preserve">
     <value>Manter conexão ativa</value>
@@ -886,7 +886,7 @@
     <value>Máximo de falhas</value>
   </data>
   <data name="KillSwitchBlockingTraffic" xml:space="preserve">
-    <value>O kill switch de rede do workspace está bloqueando o tráfego.</value>
+    <value>O kill switch de rede do espaço de trabalho está bloqueando o tráfego.</value>
   </data>
   <data name="KillSwitchOnMenuItem" xml:space="preserve">
     <value>Kill switch ativado</value>
@@ -925,13 +925,13 @@
     <value>Confiar neste endpoint, na configuração TLS e nas fontes de credenciais</value>
   </data>
   <data name="KubernetesTrustConfigurationDescription" xml:space="preserve">
-    <value>Sem isolamento do workspace, os arquivos e comandos de credenciais usam este computador. Workspaces isolados resolvem as credenciais dentro do workspace.</value>
+    <value>Sem isolamento do espaço de trabalho, os arquivos e comandos de credenciais usam este computador. Espaços de trabalho isolados resolvem as credenciais dentro do espaço de trabalho.</value>
   </data>
   <data name="KubernetesTrustCredentialCommandCheckBox" xml:space="preserve">
     <value>Confiar exatamente neste comando de credencial ao conectar</value>
   </data>
   <data name="KubernetesTrustCredentialCommandDescription" xml:space="preserve">
-    <value>Sem isolamento do workspace, a autenticação é executada neste computador usando suas ferramentas instaladas, arquivos de login e rede. O tráfego Kubernetes usa a conexão de rede do workspace. Em workspaces isolados, a autenticação é executada dentro do workspace.</value>
+    <value>Sem isolamento do espaço de trabalho, a autenticação é executada neste computador usando suas ferramentas instaladas, arquivos de login e rede. O tráfego Kubernetes usa a conexão de rede do espaço de trabalho. Em espaços de trabalho isolados, a autenticação é executada dentro do espaço de trabalho.</value>
   </data>
   <data name="LocalFolderHint" xml:space="preserve">
     <value>O Asura permanece dentro desta pasta e não segue links que apontam para fora dela.</value>
@@ -970,13 +970,13 @@
     <value>O mecanismo de conexão Cisco AnyConnect integrado está ausente ou inválido. Reinstale ou atualize o Asura para restaurá-lo.</value>
   </data>
   <data name="NetworkAnyConnectIsolatedRuntimeMissing" xml:space="preserve">
-    <value>A rota isolada do Cisco AnyConnect requer o OpenConnect e o auxiliar de rede do workspace integrado no host.</value>
+    <value>A rota isolada do Cisco AnyConnect requer o OpenConnect e o auxiliar de rede do espaço de trabalho integrado no host.</value>
   </data>
   <data name="NetworkAnyConnectWindowsUnavailable" xml:space="preserve">
     <value>O Cisco AnyConnect com escopo no aplicativo requer o script-tun do OpenConnect e o auxiliar de pacotes integrado, cujo transporte de socket em espaço de usuário não está disponível no Windows.</value>
   </data>
   <data name="NetworkGatewayAlreadyActive" xml:space="preserve">
-    <value>Este ambiente de workspace já possui um gateway de pacotes do host ativo.</value>
+    <value>Este ambiente de espaço de trabalho já possui um gateway de pacotes do host ativo.</value>
   </data>
   <data name="NetworkGatewayAnyConnectAdapterMissing" xml:space="preserve">
     <value>O Cisco AnyConnect expõe atualmente apenas uma rota SOCKS do host. Workspaces isolados exigem o adaptador de pacotes brutos do OpenConnect, que não está incluído nesta compilação.</value>
@@ -985,34 +985,34 @@
     <value>Conectando o gateway de pacotes do host…</value>
   </data>
   <data name="NetworkGatewayHelperFailed" xml:space="preserve">
-    <value>Não foi possível iniciar a rota de rede do workspace. Reinicie o workspace e tente novamente.</value>
+    <value>Não foi possível iniciar a rota de rede do espaço de trabalho. Reinicie o espaço de trabalho e tente novamente.</value>
   </data>
   <data name="NetworkGatewayHelperFailedWithGuest" xml:space="preserve">
-    <value>Não foi possível iniciar a rota de rede do workspace. Reinicie o workspace e tente novamente. Roteador convidado: {detail}</value>
+    <value>Não foi possível iniciar a rota de rede do espaço de trabalho. Reinicie o espaço de trabalho e tente novamente. Roteador convidado: {detail}</value>
   </data>
   <data name="NetworkGatewayHelperMissing" xml:space="preserve">
-    <value>O auxiliar de rede do workspace está ausente nesta instalação do Asura.</value>
+    <value>O auxiliar de rede do espaço de trabalho está ausente nesta instalação do Asura.</value>
   </data>
   <data name="NetworkGatewayHostDnsMissing" xml:space="preserve">
-    <value>O Asura não conseguiu ler as configurações de DNS do host para o workspace isolado.</value>
+    <value>O Asura não conseguiu ler as configurações de DNS do host para o espaço de trabalho isolado.</value>
   </data>
   <data name="NetworkGatewayHostOnlyMissing" xml:space="preserve">
-    <value>O ambiente do workspace não possui uma rede somente host para o gateway de pacotes.</value>
+    <value>O ambiente do espaço de trabalho não possui uma rede somente host para o gateway de pacotes.</value>
   </data>
   <data name="NetworkGatewayProcessStopped" xml:space="preserve">
-    <value>{component, select, router {O roteador de pacotes do workspace parou inesperadamente.} anyconnect {O Cisco AnyConnect parou inesperadamente.} other {O gateway de pacotes do host parou inesperadamente.}}</value>
+    <value>{component, select, router {O roteador de pacotes do espaço de trabalho parou inesperadamente.} anyconnect {O Cisco AnyConnect parou inesperadamente.} other {O gateway de pacotes do host parou inesperadamente.}}</value>
   </data>
   <data name="NetworkGatewayProcessStoppedExitCode" xml:space="preserve">
-    <value>{component, select, router {O roteador de pacotes do workspace parou inesperadamente. Código de saída: {exitCode}.} anyconnect {O Cisco AnyConnect parou inesperadamente. Código de saída: {exitCode}.} other {O gateway de pacotes do host parou inesperadamente. Código de saída: {exitCode}.}}</value>
+    <value>{component, select, router {O roteador de pacotes do espaço de trabalho parou inesperadamente. Código de saída: {exitCode}.} anyconnect {O Cisco AnyConnect parou inesperadamente. Código de saída: {exitCode}.} other {O gateway de pacotes do host parou inesperadamente. Código de saída: {exitCode}.}}</value>
   </data>
   <data name="NetworkGatewayProviderDnsMissing" xml:space="preserve">
-    <value>A conexão selecionada não forneceu configurações de DNS para o workspace isolado.</value>
+    <value>A conexão selecionada não forneceu configurações de DNS para o espaço de trabalho isolado.</value>
   </data>
   <data name="NetworkGatewayProviderRouteUnsupported" xml:space="preserve">
-    <value>A conexão selecionada não expõe uma rota do host que o gateway do workspace possa usar.</value>
+    <value>A conexão selecionada não expõe uma rota do host que o gateway do espaço de trabalho possa usar.</value>
   </data>
   <data name="NetworkGatewayProviderStopped" xml:space="preserve">
-    <value>A conexão de rede do workspace selecionada parou inesperadamente.</value>
+    <value>A conexão de rede do espaço de trabalho selecionada parou inesperadamente.</value>
   </data>
   <data name="NetworkGatewayProviderUnavailable" xml:space="preserve">
     <value>O provedor de rede {kind} está indisponível.</value>
@@ -1036,22 +1036,22 @@
     <value>O sistema convidado rejeitou um pacote de rede recebido.</value>
   </data>
   <data name="NetworkGatewayReasonHostChannelClosed" xml:space="preserve">
-    <value>O canal de pacotes entre o host e o workspace foi fechado.</value>
+    <value>O canal de pacotes entre o host e o espaço de trabalho foi fechado.</value>
   </data>
   <data name="NetworkGatewayReasonNicCongestion" xml:space="preserve">
-    <value>A interface de rede do workspace no host ficou sem espaço de buffer.</value>
+    <value>A interface de rede do espaço de trabalho no host ficou sem espaço de buffer.</value>
   </data>
   <data name="NetworkGatewayReasonNicFailed" xml:space="preserve">
-    <value>A interface de rede do workspace no host falhou.</value>
+    <value>A interface de rede do espaço de trabalho no host falhou.</value>
   </data>
   <data name="NetworkGatewayReasonShortBuffer" xml:space="preserve">
     <value>Um pacote de rede excedeu o tamanho do buffer da rota.</value>
   </data>
   <data name="NetworkGatewayReasonVpnChannelClosed" xml:space="preserve">
-    <value>O canal de pacotes entre a VPN e o workspace foi fechado.</value>
+    <value>O canal de pacotes entre a VPN e o espaço de trabalho foi fechado.</value>
   </data>
   <data name="NetworkGatewayReasonVpnChannelFailed" xml:space="preserve">
-    <value>O canal de pacotes entre a VPN e o workspace falhou.</value>
+    <value>O canal de pacotes entre a VPN e o espaço de trabalho falhou.</value>
   </data>
   <data name="NetworkGatewayReasonVpnHandshakeFailed" xml:space="preserve">
     <value>Não foi possível estabelecer o canal de pacotes da VPN.</value>
@@ -1063,13 +1063,13 @@
     <value>O socket de pacotes da VPN parou de responder.</value>
   </data>
   <data name="NetworkGatewayRouteIncomplete" xml:space="preserve">
-    <value>A rota do host deve transportar tráfego TCP para cada família de endereços negociada do workspace.</value>
+    <value>A rota do host deve transportar tráfego TCP para cada família de endereços negociada do espaço de trabalho.</value>
   </data>
   <data name="NetworkGatewayRouteStartCanceled" xml:space="preserve">
-    <value>A inicialização da rota de pacotes do workspace foi cancelada.</value>
+    <value>A inicialização da rota de pacotes do espaço de trabalho foi cancelada.</value>
   </data>
   <data name="NetworkGatewaySocketMissing" xml:space="preserve">
-    <value>O ambiente do workspace não expõe seu socket de gateway de pacotes.</value>
+    <value>O ambiente do espaço de trabalho não expõe seu socket de gateway de pacotes.</value>
   </data>
   <data name="NetworkGatewayStartCanceled" xml:space="preserve">
     <value>A inicialização do gateway de pacotes do host foi cancelada.</value>
@@ -1078,25 +1078,25 @@
     <value>Não foi possível iniciar o gateway de pacotes do host. Nenhuma rota de pacotes foi aberta.</value>
   </data>
   <data name="NetworkGatewayStartRace" xml:space="preserve">
-    <value>A rota de pacotes do workspace foi interrompida enquanto estava iniciando.</value>
+    <value>A rota de pacotes do espaço de trabalho foi interrompida enquanto estava iniciando.</value>
   </data>
   <data name="NetworkGatewayStartingProgress" xml:space="preserve">
     <value>Iniciando gateway de pacotes do host…</value>
   </data>
   <data name="NetworkGuardHttpsProxyHostInvalid" xml:space="preserve">
-    <value>Um proxy HTTPS usado por um workspace isolado deve ter um nome DNS ou endereço IPv4.</value>
+    <value>Um proxy HTTPS usado por um espaço de trabalho isolado deve ter um nome DNS ou endereço IPv4.</value>
   </data>
   <data name="NetworkGuardHttpsProxyToolsMissing" xml:space="preserve">
-    <value>A imagem do workspace precisa de iproute2, nftables, procps, redsocks, socat e ca-certificates para impor este proxy HTTPS.</value>
+    <value>A imagem do espaço de trabalho precisa de iproute2, nftables, procps, redsocks, socat e ca-certificates para impor este proxy HTTPS.</value>
   </data>
   <data name="NetworkGuardProxyCanceled" xml:space="preserve">
-    <value>A ativação do proxy do workspace isolado foi cancelada após a inicialização. A saída direta é tratada como bloqueada porque não foi possível confirmar o estado da proteção.</value>
+    <value>A ativação do proxy do espaço de trabalho isolado foi cancelada após a inicialização. A saída direta é tratada como bloqueada porque não foi possível confirmar o estado da proteção.</value>
   </data>
   <data name="NetworkGuardProxyDnsBlocked" xml:space="preserve">
     <value>O DNS não pôde passar pelo proxy. O proxy deve permitir conexões TCP a um resolvedor DNS na porta 53. A saída direta permanece bloqueada.</value>
   </data>
   <data name="NetworkGuardProxyDnsConfigFailed" xml:space="preserve">
-    <value>O workspace isolado não conseguiu configurar o DNS através do proxy. A saída direta permanece bloqueada.</value>
+    <value>O espaço de trabalho isolado não conseguiu configurar o DNS através do proxy. A saída direta permanece bloqueada.</value>
   </data>
   <data name="NetworkGuardProxyPasswordControlCharacters" xml:space="preserve">
     <value>A senha do proxy não pode conter caracteres de controle.</value>
@@ -1105,49 +1105,49 @@
     <value>A senha do proxy deve ser um texto UTF-8 válido.</value>
   </data>
   <data name="NetworkGuardProxyPrivilegesMissing" xml:space="preserve">
-    <value>O usuário do workspace não pode administrar o limite de rede isolada exigido pela rota de proxy.</value>
+    <value>O usuário do espaço de trabalho não pode administrar o limite de rede isolada exigido pela rota de proxy.</value>
   </data>
   <data name="NetworkGuardProxyResolveFailed" xml:space="preserve">
-    <value>O workspace isolado não conseguiu resolver o servidor proxy para um endereço IPv4. A saída direta permanece bloqueada.</value>
+    <value>O espaço de trabalho isolado não conseguiu resolver o servidor proxy para um endereço IPv4. A saída direta permanece bloqueada.</value>
   </data>
   <data name="NetworkGuardProxyRouteFailed" xml:space="preserve">
-    <value>O workspace isolado não conseguiu impor a rota de proxy. A saída direta permanece bloqueada.</value>
+    <value>O espaço de trabalho isolado não conseguiu impor a rota de proxy. A saída direta permanece bloqueada.</value>
   </data>
   <data name="NetworkGuardProxyServiceFailed" xml:space="preserve">
-    <value>O workspace isolado não conseguiu iniciar seu serviço de proxy transparente. A saída direta permanece bloqueada.</value>
+    <value>O espaço de trabalho isolado não conseguiu iniciar seu serviço de proxy transparente. A saída direta permanece bloqueada.</value>
   </data>
   <data name="NetworkGuardProxyStartUnconfirmed" xml:space="preserve">
-    <value>O proxy do workspace isolado não concluiu a inicialização. A saída direta é tratada como bloqueada porque não foi possível confirmar o estado da proteção.</value>
+    <value>O proxy do espaço de trabalho isolado não concluiu a inicialização. A saída direta é tratada como bloqueada porque não foi possível confirmar o estado da proteção.</value>
   </data>
   <data name="NetworkGuardProxyToolsMissing" xml:space="preserve">
-    <value>A imagem do workspace precisa de iproute2, nftables, procps e redsocks para impor este proxy.</value>
+    <value>A imagem do espaço de trabalho precisa de iproute2, nftables, procps e redsocks para impor este proxy.</value>
   </data>
   <data name="NetworkGuardStateUnconfirmed" xml:space="preserve">
     <value>{reason} A saída direta é tratada como bloqueada porque não foi possível confirmar o estado da proteção.</value>
   </data>
   <data name="NetworkKillSwitchArmFailed" xml:space="preserve">
-    <value>Não foi possível ativar o kill switch de rede do workspace dentro do ambiente isolado.</value>
+    <value>Não foi possível ativar o kill switch de rede do espaço de trabalho dentro do ambiente isolado.</value>
   </data>
   <data name="NetworkKillSwitchCanceled" xml:space="preserve">
-    <value>A alteração do kill switch de rede do workspace foi cancelada.</value>
+    <value>A alteração do kill switch de rede do espaço de trabalho foi cancelada.</value>
   </data>
   <data name="NetworkKillSwitchCanceledAfterLaunch" xml:space="preserve">
-    <value>A alteração do kill switch de rede do workspace foi cancelada após a inicialização. A saída direta é tratada como bloqueada porque não foi possível confirmar o estado da proteção.</value>
+    <value>A alteração do kill switch de rede do espaço de trabalho foi cancelada após a inicialização. A saída direta é tratada como bloqueada porque não foi possível confirmar o estado da proteção.</value>
   </data>
   <data name="NetworkKillSwitchDisarmFailed" xml:space="preserve">
-    <value>O kill switch de rede do workspace não conseguiu restaurar a saída direta do ambiente isolado.</value>
+    <value>O kill switch de rede do espaço de trabalho não conseguiu restaurar a saída direta do ambiente isolado.</value>
   </data>
   <data name="NetworkKillSwitchNeedsIsolation" xml:space="preserve">
-    <value>Um kill switch de VPN requer o isolamento do workspace; o roteamento global do host nunca é alterado.</value>
+    <value>Um kill switch de VPN requer o isolamento do espaço de trabalho; o roteamento global do host nunca é alterado.</value>
   </data>
   <data name="NetworkKillSwitchPrivilegesMissing" xml:space="preserve">
-    <value>O usuário do workspace não pode administrar o namespace de rede isolada exigido pelo kill switch.</value>
+    <value>O usuário do espaço de trabalho não pode administrar o namespace de rede isolada exigido pelo kill switch.</value>
   </data>
   <data name="NetworkKillSwitchToolsMissing" xml:space="preserve">
-    <value>O workspace isolado precisa de iproute2, nftables e procps para impor seu kill switch de rede.</value>
+    <value>O espaço de trabalho isolado precisa de iproute2, nftables e procps para impor seu kill switch de rede.</value>
   </data>
   <data name="NetworkKillSwitchUnsupported" xml:space="preserve">
-    <value>Este runtime de isolamento de workspace não consegue impor o kill switch de VPN.</value>
+    <value>Este runtime de isolamento de espaço de trabalho não consegue impor o kill switch de VPN.</value>
   </data>
   <data name="NetworkPasswordNeeded" xml:space="preserve">
     <value>{name} precisa de uma senha para conectar.</value>
@@ -1171,10 +1171,10 @@
     <value>Proxy ativado</value>
   </data>
   <data name="NetworkProxyEnforcedInWorkspace" xml:space="preserve">
-    <value>O proxy é imposto dentro do ambiente do workspace.</value>
+    <value>O proxy é imposto dentro do ambiente do espaço de trabalho.</value>
   </data>
   <data name="NetworkProxyIsolatedUnavailable" xml:space="preserve">
-    <value>O roteamento por proxy ainda não consegue cobrir todo o tráfego de um workspace isolado.</value>
+    <value>O roteamento por proxy ainda não consegue cobrir todo o tráfego de um espaço de trabalho isolado.</value>
   </data>
   <data name="NetworkProxyPasswordRejected" xml:space="preserve">
     <value>O proxy rejeitou a senha fornecida.</value>
@@ -1222,10 +1222,10 @@
     <value>A rota perdeu a conexão.</value>
   </data>
   <data name="NetworkRouteGatewayNotReady" xml:space="preserve">
-    <value>O gateway de rede do workspace isolado não ficou pronto.</value>
+    <value>O gateway de rede do espaço de trabalho isolado não ficou pronto.</value>
   </data>
   <data name="NetworkRouteGatewayUnavailable" xml:space="preserve">
-    <value>Esta instalação não consegue iniciar o gateway de rede do workspace isolado.</value>
+    <value>Esta instalação não consegue iniciar o gateway de rede do espaço de trabalho isolado.</value>
   </data>
   <data name="NetworkRoutePasswordRejectedWaiting" xml:space="preserve">
     <value>Senha armazenada rejeitada. Aguardando uma nova senha…</value>
@@ -1234,7 +1234,7 @@
     <value>O provedor de rede {kind} não está disponível.</value>
   </data>
   <data name="NetworkRouteProviderUnusable" xml:space="preserve">
-    <value>O provedor de rede não retornou uma rota utilizável para o workspace.</value>
+    <value>O provedor de rede não retornou uma rota utilizável para o espaço de trabalho.</value>
   </data>
   <data name="NetworkRouteReconnectStopped" xml:space="preserve">
     <value>A reconexão automática de rede parou inesperadamente. Selecione a rota novamente para tentar outra vez.</value>
@@ -1243,10 +1243,10 @@
     <value>Aguardando senha…</value>
   </data>
   <data name="NetworkRouterHelperMissing" xml:space="preserve">
-    <value>Não foi possível iniciar o roteador de pacotes do workspace porque falta um componente auxiliar obrigatório.</value>
+    <value>Não foi possível iniciar o roteador de pacotes do espaço de trabalho porque falta um componente auxiliar obrigatório.</value>
   </data>
   <data name="NetworkRouterStartingProgress" xml:space="preserve">
-    <value>Iniciando o roteador de pacotes do workspace…</value>
+    <value>Iniciando o roteador de pacotes do espaço de trabalho…</value>
   </data>
   <data name="NetworkSecretAccessCanceled" xml:space="preserve">
     <value>O acesso a “{secret}” foi cancelado.</value>
@@ -1372,7 +1372,7 @@
     <value>A conexão de {name} foi cancelada.</value>
   </data>
   <data name="NetworkVpnConnectingPacketRouteProgress" xml:space="preserve">
-    <value>Conectando {name} à rota de pacotes do workspace…</value>
+    <value>Conectando {name} à rota de pacotes do espaço de trabalho…</value>
   </data>
   <data name="NetworkVpnConnectingUserspaceProgress" xml:space="preserve">
     <value>Conectando {name} através da rede em espaço de usuário com escopo do aplicativo…</value>
@@ -1384,13 +1384,13 @@
     <value>O mecanismo {name} integrado está ausente ou inválido. Reinstale ou atualize o Asura.</value>
   </data>
   <data name="NetworkVpnIsolatedNeedsGateway" xml:space="preserve">
-    <value>Conexões de workspace isolado devem usar o gateway de pacotes do host. Nenhum software de VPN é necessário dentro da imagem do workspace.</value>
+    <value>Conexões de espaço de trabalho isolado devem usar o gateway de pacotes do host. Nenhum software de VPN é necessário dentro da imagem do espaço de trabalho.</value>
   </data>
   <data name="NetworkVpnKillSwitchDisarmFailed" xml:space="preserve">
-    <value>O kill switch de VPN do workspace não conseguiu restaurar a saída direta do ambiente isolado.</value>
+    <value>O kill switch de VPN do espaço de trabalho não conseguiu restaurar a saída direta do ambiente isolado.</value>
   </data>
   <data name="NetworkVpnPacketRouteFailed" xml:space="preserve">
-    <value>{name} não conseguiu estabelecer a rota de pacotes do workspace.</value>
+    <value>{name} não conseguiu estabelecer a rota de pacotes do espaço de trabalho.</value>
   </data>
   <data name="NetworkVpnProcessStartFailed" xml:space="preserve">
     <value>Não foi possível iniciar o processo em espaço de usuário de {name}.</value>
@@ -1441,13 +1441,13 @@
     <value>Excluir rota…</value>
   </data>
   <data name="NetworkingDescription" xml:space="preserve">
-    <value>Envie o tráfego do workspace por um proxy ou VPN salvo. Cada workspace segue o padrão abaixo ou escolhe sua própria rota.</value>
+    <value>Envie o tráfego do espaço de trabalho por um proxy ou VPN salvo. Cada espaço de trabalho segue o padrão abaixo ou escolhe sua própria rota.</value>
   </data>
   <data name="NetworkingHeading" xml:space="preserve">
     <value>Rede</value>
   </data>
   <data name="NetworkingKillSwitchDescription" xml:space="preserve">
-    <value>Bloqueie o tráfego roteado quando a rota falhar em vez de conectar diretamente. Programas que ignoram configurações de proxy não são retidos; isole um workspace quando todo processo precisar ser bloqueado.</value>
+    <value>Bloqueie o tráfego roteado quando a rota falhar em vez de conectar diretamente. Programas que ignoram configurações de proxy não são retidos; isole um espaço de trabalho quando todo processo precisar ser bloqueado.</value>
   </data>
   <data name="NetworkingKillSwitchLabel" xml:space="preserve">
     <value>Kill switch</value>
@@ -1456,19 +1456,19 @@
     <value>Kill switch padrão</value>
   </data>
   <data name="NetworkingMoveRouteToWorkspace" xml:space="preserve">
-    <value>Mover para o workspace</value>
+    <value>Mover para o espaço de trabalho</value>
   </data>
   <data name="NetworkingNewRouteTooltip" xml:space="preserve">
     <value>Nova rota…</value>
   </data>
   <data name="NetworkingNoRoutesText" xml:space="preserve">
-    <value>Adicione um proxy ou VPN e escolha-o como padrão ou disponibilize-o para um workspace.</value>
+    <value>Adicione um proxy ou VPN e escolha-o como padrão ou disponibilize-o para um espaço de trabalho.</value>
   </data>
   <data name="NetworkingNoRoutesTitle" xml:space="preserve">
     <value>Nenhuma rota ainda</value>
   </data>
   <data name="NetworkingOwnRoutesWorkspacesDescription" xml:space="preserve">
-    <value>Estes mantêm rotas que só eles podem usar. Abra as configurações de Rede de um workspace para vê-las.</value>
+    <value>Estes mantêm rotas que só eles podem usar. Abra as configurações de Rede de um espaço de trabalho para vê-las.</value>
   </data>
   <data name="NetworkingOwnRoutesWorkspacesLabel" xml:space="preserve">
     <value>Workspaces com rotas próprias</value>
@@ -1672,7 +1672,7 @@
     <value>Protocolo do proxy</value>
   </data>
   <data name="ProxyReadyDetail" xml:space="preserve">
-    <value>O proxy passou na verificação neste computador. A vinculação ao workspace isolado é verificada quando a rota é selecionada em um workspace.</value>
+    <value>O proxy passou na verificação neste computador. A vinculação ao espaço de trabalho isolado é verificada quando a rota é selecionada em um espaço de trabalho.</value>
   </data>
   <data name="ProxyUsernameFieldName" xml:space="preserve">
     <value>Nome de usuário do proxy</value>
@@ -1765,7 +1765,7 @@
     <value>Revisar chave do host…</value>
   </data>
   <data name="RouteAlreadyConnectedDetail" xml:space="preserve">
-    <value>Um workspace já está conectado com essas configurações do Tailscale. A sessão autenticada está ativa; não é necessário fazer login novamente.</value>
+    <value>Um espaço de trabalho já está conectado com essas configurações do Tailscale. A sessão autenticada está ativa; não é necessário fazer login novamente.</value>
   </data>
   <data name="RouteAlreadyConnectedStatus" xml:space="preserve">
     <value>Rota já conectada</value>
@@ -1774,7 +1774,7 @@
     <value>O Asura não conseguiu conectar. Verifique as configurações da rota e tente novamente.</value>
   </data>
   <data name="RouteConnectionTestUnavailable" xml:space="preserve">
-    <value>Os testes de conexão ficam indisponíveis até poderem usar a rota de rede ativa do workspace.</value>
+    <value>Os testes de conexão ficam indisponíveis até poderem usar a rota de rede ativa do espaço de trabalho.</value>
   </data>
   <data name="RouteCredentialDetailsUnavailable" xml:space="preserve">
     <value>Não foi possível obter os detalhes da credencial para esta rota em {store}.</value>
@@ -1807,7 +1807,7 @@
     <value>Proxy SOCKS5, HTTP ou HTTPS.</value>
   </data>
   <data name="RouteKindTailscaleDescription" xml:space="preserve">
-    <value>Nó de saída do Tailscale para o tráfego do workspace.</value>
+    <value>Nó de saída do Tailscale para o tráfego do espaço de trabalho.</value>
   </data>
   <data name="RouteKindWireGuardDescription" xml:space="preserve">
     <value>Configuração de cliente WireGuard armazenada em {store}.</value>
@@ -2203,7 +2203,7 @@
     <value>Nome de usuário do túnel</value>
   </data>
   <data name="TurnOffWorkspaceRouteName" xml:space="preserve">
-    <value>Desativar a rota do workspace</value>
+    <value>Desativar a rota do espaço de trabalho</value>
   </data>
   <data name="UnsupportedUrlParameterUnnamed" xml:space="preserve">
     <value>O driver {engine} desta compilação não pode usar um parâmetro na URL. Em vez disso, escreva a conexão como pares palavra-chave=valor.</value>
@@ -2275,7 +2275,7 @@
     <value>Diretório de trabalho</value>
   </data>
   <data name="WorkspaceNetworkStatusName" xml:space="preserve">
-    <value>Status da rede do workspace: {status}</value>
+    <value>Status da rede do espaço de trabalho: {status}</value>
   </data>
   <data name="WslDistributionLabel" xml:space="preserve">
     <value>Distribuição</value>

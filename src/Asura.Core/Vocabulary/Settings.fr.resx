@@ -1168,7 +1168,7 @@
     <value>Partagées par tous les espaces de travail : n’importe quel espace de travail peut en ouvrir une dans un onglet ou un panneau.</value>
   </data>
   <data name="ConnectionsTheseKeepConnectionsOnlyDescription" xml:space="preserve">
-    <value>Ces espaces de travail conservent leurs propres connexions. Ouvrez les réglages d’un espace de travail pour les voir.</value>
+    <value>Ces espaces de travail conservent leurs propres connexions. Ouvrez les paramètres d’un espace de travail pour les voir.</value>
   </data>
   <data name="ConnectionsWorkspacesTheirOwnConnectionsLabel" xml:space="preserve">
     <value>Espaces de travail avec leurs propres connexions</value>
@@ -1192,7 +1192,7 @@
     <value>Revoir la configuration…</value>
   </data>
   <data name="DataReviewSetupImportExportDescription" xml:space="preserve">
-    <value>Revoyez la configuration, importez ou exportez les réglages et gérez la conservation de l’historique des sessions.</value>
+    <value>Revoyez la configuration, importez ou exportez les paramètres et gérez la conservation de l’historique des sessions.</value>
   </data>
   <data name="DataSessionHistoryButton" xml:space="preserve">
     <value>Historique des sessions</value>
@@ -1525,13 +1525,13 @@
     <value>Terminal rapide</value>
   </data>
   <data name="NavSearchSettingsAccessibleName" xml:space="preserve">
-    <value>Rechercher dans les réglages</value>
+    <value>Rechercher dans les paramètres</value>
   </data>
   <data name="NavSecuritySecretsLabel" xml:space="preserve">
     <value>Sécurité et secrets</value>
   </data>
   <data name="NavSettingsPagesAccessibleName" xml:space="preserve">
-    <value>Pages des réglages</value>
+    <value>Pages des paramètres</value>
   </data>
   <data name="NavSharedAllWorkspacesText" xml:space="preserve">
     <value>Partagé par tous les espaces de travail</value>
@@ -1837,7 +1837,7 @@
     <value>Cet identifiant existe déjà dans {store}. Sélectionnez-le au lieu de l’ajouter à nouveau.</value>
   </data>
   <data name="SecretVaultAuditFailed" xml:space="preserve">
-    <value>La modification de l’identifiant a réussi, mais Asura n’a pas pu l’enregistrer dans le journal d’audit. Vérifiez l’identifiant dans Réglages › Sécurité et secrets avant de réessayer.</value>
+    <value>La modification de l’identifiant a réussi, mais Asura n’a pas pu l’enregistrer dans le journal d’audit. Vérifiez l’identifiant dans Paramètres › Sécurité et secrets avant de réessayer.</value>
   </data>
   <data name="SecretVaultAuthenticationRequired" xml:space="preserve">
     <value>Déverrouillez {store} pour continuer.</value>
@@ -1915,7 +1915,7 @@
     <value>Dernière utilisation : {time}</value>
   </data>
   <data name="SecurityCredentialsWorkspacesOwnConnectionsDescription" xml:space="preserve">
-    <value>Les identifiants des connexions et des routes propres à un espace de travail figurent dans ses réglages.</value>
+    <value>Les identifiants des connexions et des routes propres à un espace de travail figurent dans ses paramètres.</value>
   </data>
   <data name="SecurityCurrentPINLabel" xml:space="preserve">
     <value>Code PIN actuel</value>
@@ -1924,10 +1924,10 @@
     <value>Code PIN de démarrage actuel</value>
   </data>
   <data name="SecurityDecryptFailed" xml:space="preserve">
-    <value>Asura n’a pas pu déchiffrer sa base de données de réglages. Rien n’a été modifié. Réessayez.</value>
+    <value>Asura n’a pas pu déchiffrer sa base de données de paramètres. Rien n’a été modifié. Réessayez.</value>
   </data>
   <data name="SecurityDecryptFailedKeptKeys" xml:space="preserve">
-    <value>Asura n’a pas pu déchiffrer sa base de données de réglages et a donc conservé ses clés. Redémarrez Asura afin qu’il vérifie quelle clé la base de données utilise.</value>
+    <value>Asura n’a pas pu déchiffrer sa base de données de paramètres et a donc conservé ses clés. Redémarrez Asura afin qu’il vérifie quelle clé la base de données utilise.</value>
   </data>
   <data name="SecurityDeleteCredentialTooltip" xml:space="preserve">
     <value>Supprimer l’identifiant…</value>
@@ -1942,10 +1942,10 @@
     <value>Activer le chiffrement de l’application</value>
   </data>
   <data name="SecurityEncryptFailed" xml:space="preserve">
-    <value>Asura n’a pas pu chiffrer sa base de données de réglages. Rien n’a été modifié. Réessayez.</value>
+    <value>Asura n’a pas pu chiffrer sa base de données de paramètres. Rien n’a été modifié. Réessayez.</value>
   </data>
   <data name="SecurityEncryptFailedKeptKeys" xml:space="preserve">
-    <value>Asura n’a pas pu chiffrer sa base de données de réglages et a donc conservé ses clés. Redémarrez Asura afin qu’il vérifie quelle clé la base de données utilise.</value>
+    <value>Asura n’a pas pu chiffrer sa base de données de paramètres et a donc conservé ses clés. Redémarrez Asura afin qu’il vérifie quelle clé la base de données utilise.</value>
   </data>
   <data name="SecurityEncryptionNeedsStore" xml:space="preserve">
     <value>Le chiffrement de l’application nécessite {store}, qui n’est pas disponible. {reason}</value>
@@ -1978,7 +1978,7 @@
     <value>État de la conservation de l’historique</value>
   </data>
   <data name="SecurityHistorySettingsBecomeAvailableDescription" xml:space="preserve">
-    <value>Les réglages de l’historique deviennent disponibles une fois le réglage enregistré chargé.</value>
+    <value>Les paramètres de l’historique deviennent disponibles une fois le paramètre enregistré chargé.</value>
   </data>
   <data name="SecurityHowLongAppMayDescription" xml:space="preserve">
     <value>Durée d’inactivité avant le verrouillage automatique de l’application. Toute action au clavier ou au pointeur compte comme une activité.</value>
@@ -2173,7 +2173,7 @@
     <value>Espaces de travail avec leurs propres identifiants</value>
   </data>
   <data name="SettingsWindowTitle" xml:space="preserve">
-    <value>Réglages</value>
+    <value>Paramètres</value>
   </data>
   <data name="ShortcutContextBrowser" xml:space="preserve">
     <value>Navigateur</value>

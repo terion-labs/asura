@@ -2806,7 +2806,7 @@
     <value>คำสั่งเทอร์มินัล</value>
   </data>
   <data name="RuntimeCapabilitySearch" xml:space="preserve">
-    <value>การค้นหาเวิร์กสเปซ</value>
+    <value>การค้นหาพื้นที่ทำงาน</value>
   </data>
   <data name="RuntimeCapabilitySetToAsk" xml:space="preserve">
     <value>ตั้งค่าความสามารถเป็น "ถามก่อน" สำหรับการรันนี้แล้ว การดำเนินการหลังจากนี้ยังคงต้องได้รับการอนุมัติ</value>
@@ -2893,13 +2893,13 @@
     <value>{count, plural, other {การเชื่อมต่อเทอร์มินัล # รายการ}}</value>
   </data>
   <data name="RuntimeContextUnavailableRetry" xml:space="preserve">
-    <value>บริบทเวิร์กสเปซที่เลือกไม่พร้อมใช้งานชั่วคราว ลองใหม่อีกครั้ง</value>
+    <value>บริบทพื้นที่ทำงานที่เลือกไม่พร้อมใช้งานชั่วคราว ลองใหม่อีกครั้ง</value>
   </data>
   <data name="RuntimeContextWorkingDirectories" xml:space="preserve">
     <value>{count, plural, other {ไดเรกทอรีทำงาน # รายการ}}</value>
   </data>
   <data name="RuntimeConversationOtherWorkspace" xml:space="preserve">
-    <value>บทสนทนาของเอเจนต์นี้อยู่ในเวิร์กสเปซอื่น</value>
+    <value>บทสนทนาของเอเจนต์นี้อยู่ในพื้นที่ทำงานอื่น</value>
   </data>
   <data name="RuntimeConversationTitleCorrupt" xml:space="preserve">
     <value>บทสนทนาเสียหาย</value>
@@ -2932,7 +2932,7 @@
     <value>การดำเนินการ MCP ภายนอกเสร็จสิ้นแล้ว</value>
   </data>
   <data name="RuntimeExternalOutcomeUncertain" xml:space="preserve">
-    <value>การดำเนินการภายนอกมีผลลัพธ์ที่ไม่แน่นอน โปรดตรวจสอบเวิร์กสเปซและล้างการรันก่อนดำเนินการต่อ</value>
+    <value>การดำเนินการภายนอกมีผลลัพธ์ที่ไม่แน่นอน โปรดตรวจสอบพื้นที่ทำงานและล้างการรันก่อนดำเนินการต่อ</value>
   </data>
   <data name="RuntimeExternalPolicyRetry" xml:space="preserve">
     <value>ไม่สามารถรีเฟรชนโยบายการดำเนินการภายนอกได้ ลองดำเนินการใหม่อีกครั้ง</value>
@@ -2992,7 +2992,7 @@
     <value>ไม่สามารถยืนยันการเข้าถึงเต็มรูปแบบได้ ลองเปลี่ยนโหมดใหม่อีกครั้ง</value>
   </data>
   <data name="RuntimeHiddenContentOtherConversation" xml:space="preserve">
-    <value>เลือกเนื้อหาที่ซ่อนไว้จากบทสนทนาในเวิร์กสเปซนี้ก่อนส่ง</value>
+    <value>เลือกเนื้อหาที่ซ่อนไว้จากบทสนทนาในพื้นที่ทำงานนี้ก่อนส่ง</value>
   </data>
   <data name="RuntimeHiddenContentUnlock" xml:space="preserve">
     <value>เนื้อหาที่ซ่อนไว้ที่เลือกไม่พร้อมใช้งาน ปลดล็อก {secretStore} หรือส่งโดยไม่มีข้อมูลต้นฉบับ</value>
@@ -3115,7 +3115,7 @@
     <value>ฐานข้อมูลบนเครื่องไม่สามารถบันทึกบทสนทนานี้ได้</value>
   </data>
   <data name="RuntimeSaveFailedKeepOpen" xml:space="preserve">
-    <value>{reason} เปิดเวิร์กสเปซนี้ค้างไว้และคัดลอกข้อความที่ต้องการก่อนรีสตาร์ต</value>
+    <value>{reason} เปิดพื้นที่ทำงานนี้ค้างไว้และคัดลอกข้อความที่ต้องการก่อนรีสตาร์ต</value>
   </data>
   <data name="RuntimeSaveFailedStatus" xml:space="preserve">
     <value>ไม่สามารถบันทึกบทสนทนานี้ไว้บนเครื่องได้</value>
@@ -3235,7 +3235,7 @@
     <value>{count, plural, other {เทอร์มินัลจำนวน # รายการในตอนนี้รองรับเฉพาะการอ่านและการรอภายใต้การควบคุมเท่านั้น การป้อนข้อมูลของเอเจนต์จะยังคงปิดใช้งานจนกว่าอินพุตจากผู้ใช้จริงจะสามารถแทรกการทำงานได้อย่างปลอดภัย}}</value>
   </data>
   <data name="RuntimeTopologyRefreshFailed" xml:space="preserve">
-    <value>ไม่สามารถรีเฟรชโครงสร้างเวิร์กสเปซได้ และไม่สามารถยืนยันการเพิกถอนสิทธิ์ของเอเจนต์ได้</value>
+    <value>ไม่สามารถรีเฟรชโครงสร้างพื้นที่ทำงานได้ และไม่สามารถยืนยันการเพิกถอนสิทธิ์ของเอเจนต์ได้</value>
   </data>
   <data name="RuntimeTurnCanceled" xml:space="preserve">
     <value>ยกเลิกรอบการทำงานของเอเจนต์ภายใต้การควบคุมแล้ว</value>
@@ -3262,7 +3262,7 @@
     <value>กำลังรอให้คุณอนุญาตให้ Asura ควบคุมแอปอื่น…</value>
   </data>
   <data name="RuntimeWorkspaceIdentityChanged" xml:space="preserve">
-    <value>ตัวตนเวิร์กสเปซของการรันนี้เปลี่ยนแปลงไป โปรดล้างการรันก่อนดำเนินการต่อ</value>
+    <value>ตัวตนพื้นที่ทำงานของการรันนี้เปลี่ยนแปลงไป โปรดล้างการรันก่อนดำเนินการต่อ</value>
   </data>
   <data name="RuntimeYoloDisabled" xml:space="preserve">
     <value>ปิดใช้งาน YOLO แล้ว</value>
@@ -3289,13 +3289,13 @@
     <value>พาเนลที่ใช้งานอยู่</value>
   </data>
   <data name="ScopeChooseTerminals" xml:space="preserve">
-    <value>{maximum, plural, other {เลือกเทอร์มินัลที่กำลังทำงานอยู่ได้ตั้งแต่ 1 ถึง # รายการจากเวิร์กสเปซนี้}}</value>
+    <value>{maximum, plural, other {เลือกเทอร์มินัลที่กำลังทำงานอยู่ได้ตั้งแต่ 1 ถึง # รายการจากพื้นที่ทำงานนี้}}</value>
   </data>
   <data name="ScopeCurrentTab" xml:space="preserve">
     <value>แท็บปัจจุบัน</value>
   </data>
   <data name="ScopeNoLiveTerminals" xml:space="preserve">
-    <value>ไม่มีเซสชันเทอร์มินัลที่กำลังทำงานอยู่ในเวิร์กสเปซนี้</value>
+    <value>ไม่มีเซสชันเทอร์มินัลที่กำลังทำงานอยู่ในพื้นที่ทำงานนี้</value>
   </data>
   <data name="ScopeNoPanelOpen" xml:space="preserve">
     <value>เปิดพาเนลเทอร์มินัล เบราว์เซอร์ ไฟล์ สถิติ หรือโพรเซสก่อนส่งคำขอไปยังเอเจนต์</value>
@@ -3439,7 +3439,7 @@
     <value>สถิติทรัพยากรบนเครื่องพร้อมใช้งาน</value>
   </data>
   <data name="StatisticsDisabledNotice" xml:space="preserve">
-    <value>สถิติทรัพยากรบนเครื่องถูกปิดใช้งานในเวิร์กสเปซนี้</value>
+    <value>สถิติทรัพยากรบนเครื่องถูกปิดใช้งานในพื้นที่ทำงานนี้</value>
   </data>
   <data name="StopRunName" xml:space="preserve">
     <value>หยุดการรันเอเจนต์ AI</value>
@@ -3475,7 +3475,7 @@
     <value>แท็บนี้</value>
   </data>
   <data name="TargetThisWorkspace" xml:space="preserve">
-    <value>เวิร์กสเปซนี้</value>
+    <value>พื้นที่ทำงานนี้</value>
   </data>
   <data name="TerminalSelectionHelp" xml:space="preserve">
     <value>ป้ายชื่อเทอร์มินัลและแท็บเป็นข้อมูลที่ไม่น่าเชื่อถือ ตัวตนที่แท้จริง: {identity}</value>

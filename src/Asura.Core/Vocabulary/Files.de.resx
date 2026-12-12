@@ -652,10 +652,10 @@
     <value>Der FTP-Ordner konnte nicht erstellt werden.</value>
   </data>
   <data name="FtpSessionCredentialEncoding" xml:space="preserve">
-    <value>Die FTP-Anmeldedaten sind nicht mit der konfigurierten Kodierung des Steuerkanals kompatibel.</value>
+    <value>Die FTP-Zugangsdaten sind nicht mit der konfigurierten Kodierung des Steuerkanals kompatibel.</value>
   </data>
   <data name="FtpSessionCredentialUnresolved" xml:space="preserve">
-    <value>Die FTP-Anmeldedaten konnten nicht aufgelöst werden.</value>
+    <value>Die FTP-Zugangsdaten konnten nicht aufgelöst werden.</value>
   </data>
   <data name="FtpSessionHandshakeFailed" xml:space="preserve">
     <value>Der FTPS-Handshake ist fehlgeschlagen.</value>
@@ -1198,7 +1198,7 @@
     <value>Beim Lesen der Objektmetadaten ist beim Anbieter ein unerwarteter Fehler aufgetreten.</value>
   </data>
   <data name="MissingCredential" xml:space="preserve">
-    <value>Fehlende Anmeldedaten</value>
+    <value>Fehlende Zugangsdaten</value>
   </data>
   <data name="MissingReference" xml:space="preserve">
     <value>Fehlt · {reference}</value>
@@ -1270,7 +1270,7 @@
     <value>Dateisuche hat keine Ergebnisse</value>
   </data>
   <data name="NoStoredCredential" xml:space="preserve">
-    <value>Keine gespeicherten Anmeldedaten</value>
+    <value>Keine gespeicherten Zugangsdaten</value>
   </data>
   <data name="OnlyRegularItemsTransfer" xml:space="preserve">
     <value>Nur reguläre Dateien und Ordner können übertragen werden.</value>
@@ -1498,10 +1498,10 @@
     <value>Diese Verbindung gibt nicht an, wer ihre Dateien lesen oder ändern kann.</value>
   </data>
   <data name="ProviderConfigCredentialEncoding" xml:space="preserve">
-    <value>Die Anmeldedaten des Anbieters müssen gültigen UTF-8-Text enthalten.</value>
+    <value>Die Zugangsdaten des Anbieters müssen gültigen UTF-8-Text enthalten.</value>
   </data>
   <data name="ProviderConfigCredentialReadFailed" xml:space="preserve">
-    <value>Asura konnte die Anmeldedaten des Anbieters nicht aus {store} lesen. Prüfen Sie, ob der Speicher entsperrt ist, und versuchen Sie es erneut.</value>
+    <value>Asura konnte die Zugangsdaten des Anbieters nicht aus {store} lesen. Prüfen Sie, ob der Speicher entsperrt ist, und versuchen Sie es erneut.</value>
   </data>
   <data name="ProviderConfigFtpDataMode" xml:space="preserve">
     <value>Der FTP-Datenverbindungsmodus ist ungültig.</value>
@@ -1516,10 +1516,10 @@
     <value>Das lokale Stammverzeichnis des Anbieters muss ein absoluter Pfad sein.</value>
   </data>
   <data name="ProviderConfigS3CredentialMissing" xml:space="preserve">
-    <value>In den S3-Anmeldedaten fehlt ''{property}''.</value>
+    <value>In den S3-Zugangsdaten fehlt ''{property}''.</value>
   </data>
   <data name="ProviderConfigS3CredentialShape" xml:space="preserve">
-    <value>Die S3-Anmeldedaten müssen ein JSON-Objekt mit accessKeyId und secretAccessKey sein.</value>
+    <value>Die S3-Zugangsdaten müssen ein JSON-Objekt mit accessKeyId und secretAccessKey sein.</value>
   </data>
   <data name="ProviderConfigS3PrefixEmptySegment" xml:space="preserve">
     <value>Ein S3-Startpräfix darf keine leeren hierarchischen Segmente enthalten.</value>
@@ -1537,7 +1537,7 @@
     <value>Der Vorgang des Anbieters wurde abgebrochen.</value>
   </data>
   <data name="ProviderDeferredInitFailed" xml:space="preserve">
-    <value>Der Anbieter konnte nicht initialisiert werden. Prüfen Sie Endpunkt und Anmeldedaten.</value>
+    <value>Der Anbieter konnte nicht initialisiert werden. Prüfen Sie Endpunkt und Zugangsdaten.</value>
   </data>
   <data name="ProviderDeferredUnreachable" xml:space="preserve">
     <value>Der Anbieter konnte nicht initialisiert oder erreicht werden.</value>
@@ -1552,7 +1552,7 @@
     <value>Der Dateianbieter hat ein Fortsetzungstoken wiederholt.</value>
   </data>
   <data name="ProviderRuntimeFtpPlaintext" xml:space="preserve">
-    <value>FTP-Anmeldedaten und Dateiinhalte werden ohne TLS übertragen.</value>
+    <value>FTP-Zugangsdaten und Dateiinhalte werden ohne TLS übertragen.</value>
   </data>
   <data name="ProviderRuntimeIdReserved" xml:space="preserve">
     <value>Die Profil-ID 'builtin.files.home' ist für den integrierten Home-Anbieter reserviert.</value>
@@ -1570,7 +1570,7 @@
     <value>Der Stammordner des Speicherorts existiert nicht. Wählen Sie in den Einstellungen einen anderen Ordner.</value>
   </data>
   <data name="ProviderRuntimeS3Prefix" xml:space="preserve">
-    <value>Das S3-Stammpräfix wählt den anfänglichen Speicherort im Browser aus; der Zugriff auf Bucket-Ebene wird durch die Richtlinie der Anmeldedaten geregelt.</value>
+    <value>Das S3-Stammpräfix wählt den anfänglichen Speicherort im Browser aus; der Zugriff auf Bucket-Ebene wird durch die Richtlinie der Zugangsdaten geregelt.</value>
   </data>
   <data name="ProviderRuntimeSettingsInvalid" xml:space="preserve">
     <value>Einige Einstellungen dieses Dateispeicherorts sind unvollständig oder ungültig. Prüfen Sie sie und versuchen Sie es erneut.</value>
@@ -2107,7 +2107,7 @@
     <value>Die SFTP-Verbindung ist fehlgeschlagen.</value>
   </data>
   <data name="SftpSessionCredentialUnresolved" xml:space="preserve">
-    <value>Die SFTP-Anmeldedaten konnten nicht aufgelöst werden.</value>
+    <value>Die SFTP-Zugangsdaten konnten nicht aufgelöst werden.</value>
   </data>
   <data name="SftpSessionDenied" xml:space="preserve">
     <value>Der SFTP-Server hat den Vorgang verweigert.</value>

@@ -159,4 +159,36 @@ public sealed class MessageFormatterTests
     {
         Assert.Equal(expected, PluralRules.Select(CultureInfo.GetCultureInfo(language), count));
     }
+
+    [Theory]
+    [InlineData("en", 1d, PluralCategory.One)]
+    [InlineData("en", 0.25d, PluralCategory.Other)]
+    [InlineData("en", 5d, PluralCategory.Other)]
+    [InlineData("ru", 1d, PluralCategory.One)]
+    [InlineData("ru", 2d, PluralCategory.Few)]
+    [InlineData("ru", 5d, PluralCategory.Many)]
+    [InlineData("ru", 21d, PluralCategory.One)]
+    [InlineData("ru", 0.25d, PluralCategory.Other)]
+    [InlineData("ru", 1.5d, PluralCategory.Other)]
+    [InlineData("uk", 5d, PluralCategory.Many)]
+    [InlineData("uk", 0.25d, PluralCategory.Other)]
+    [InlineData("pl", 5d, PluralCategory.Many)]
+    [InlineData("pl", 0.25d, PluralCategory.Other)]
+    [InlineData("cs", 2d, PluralCategory.Few)]
+    [InlineData("cs", 5d, PluralCategory.Other)]
+    [InlineData("cs", 0.25d, PluralCategory.Many)]
+    [InlineData("ro", 1d, PluralCategory.One)]
+    [InlineData("ro", 2d, PluralCategory.Few)]
+    [InlineData("ro", 20d, PluralCategory.Other)]
+    [InlineData("ro", 0.25d, PluralCategory.Few)]
+    [InlineData("fr", 0.25d, PluralCategory.One)]
+    [InlineData("fr", 1.5d, PluralCategory.One)]
+    [InlineData("fr", 2.5d, PluralCategory.Other)]
+    [InlineData("pt-BR", 0.25d, PluralCategory.One)]
+    [InlineData("pt-PT", 0.25d, PluralCategory.Other)]
+    [InlineData("pt-PT", 1d, PluralCategory.One)]
+    public void Fractional_values_follow_cldr_decimal_plural_rules(string language, double value, PluralCategory expected)
+    {
+        Assert.Equal(expected, PluralRules.Select(CultureInfo.GetCultureInfo(language), value));
+    }
 }

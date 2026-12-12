@@ -277,7 +277,7 @@
     <value>O fornecedor selecionado não suporta imagens. Escolha um fornecedor que suporte imagens.</value>
   </data>
   <data name="AttachmentStorageFull" xml:space="preserve">
-    <value>As conversas do agente desta área de trabalho utilizaram a totalidade de 1 GiB de armazenamento para anexos. Elimine conversas mais antigas do histórico de conversas e volte a anexar os ficheiros.</value>
+    <value>As conversas do agente deste espaço de trabalho utilizaram a totalidade de 1 GiB de armazenamento para anexos. Elimine conversas mais antigas do histórico de conversas e volte a anexar os ficheiros.</value>
   </data>
   <data name="AttachmentTooLarge" xml:space="preserve">
     <value>Um anexo não pode ter mais de 50 MiB.</value>
@@ -619,7 +619,7 @@
     <value>Pesquisar e obter recursos da Internet.</value>
   </data>
   <data name="CapabilityDescriptionWorkspaceLayout" xml:space="preserve">
-    <value>Criar, dividir e fechar separadores e painéis nesta área de trabalho.</value>
+    <value>Criar, dividir e fechar separadores e painéis neste espaço de trabalho.</value>
   </data>
   <data name="CapabilityDesktopControl" xml:space="preserve">
     <value>Controlo de aplicações de ambiente de trabalho</value>
@@ -724,16 +724,16 @@
     <value>Pesquisa e obtenção na Web</value>
   </data>
   <data name="CapabilityWorkspaceLayout" xml:space="preserve">
-    <value>Esquema da área de trabalho</value>
+    <value>Disposição do espaço de trabalho</value>
   </data>
   <data name="CatalogPolicyProviderMissing" xml:space="preserve">
     <value>As definições do agente necessitam de um fornecedor de IA existente e ativo.</value>
   </data>
   <data name="CatalogProviderInUseDelete" xml:space="preserve">
-    <value>Um ecrã guardado ou uma área de trabalho guardada utiliza este fornecedor de IA para o respetivo agente, pelo que não pode ser eliminado.</value>
+    <value>Um ecrã guardado ou um espaço de trabalho utiliza este fornecedor de IA para o respetivo agente, pelo que não pode ser eliminado.</value>
   </data>
   <data name="CatalogProviderInUseDisable" xml:space="preserve">
-    <value>Um ecrã guardado ou uma área de trabalho guardada utiliza este fornecedor de IA para o respetivo agente, pelo que não pode ser desativado.</value>
+    <value>Um ecrã guardado ou um espaço de trabalho utiliza este fornecedor de IA para o respetivo agente, pelo que não pode ser desativado.</value>
   </data>
   <data name="CatalogProviderOrderTaken" xml:space="preserve">
     <value>Cada fornecedor de IA precisa do seu próprio lugar na lista.</value>
@@ -1024,7 +1024,7 @@
     <value>O Asura não conseguiu guardar o modelo favorito. Tente novamente.</value>
   </data>
   <data name="FileAttachmentsUnavailable" xml:space="preserve">
-    <value>Os anexos de ficheiros estão indisponíveis nesta área de trabalho.</value>
+    <value>Os anexos de ficheiros estão indisponíveis neste espaço de trabalho.</value>
   </data>
   <data name="FileToolsScopeNotice" xml:space="preserve">
     <value>As ferramentas de ficheiros só conseguem aceder à pasta aberta no painel Ficheiros selecionado.</value>
@@ -1156,7 +1156,7 @@
     <value>Copiar URL do servidor</value>
   </data>
   <data name="LocalMcpDescription" xml:space="preserve">
-    <value>Permitir que um agente neste computador invoque as ferramentas do Asura através de MCP. As permissões da área de trabalho e os pedidos de aprovação continuam a aplicar-se.</value>
+    <value>Permitir que um agente neste computador invoque as ferramentas do Asura através de MCP. As permissões do espaço de trabalho e os pedidos de aprovação continuam a aplicar-se.</value>
   </data>
   <data name="LocalMcpErrorTitle" xml:space="preserve">
     <value>Erro do servidor MCP</value>
@@ -1531,7 +1531,7 @@
     <value>Ferramentas locais</value>
   </data>
   <data name="McpNetworkKillSwitch" xml:space="preserve">
-    <value>O interruptor de corte de rede da área de trabalho está a bloquear o servidor.</value>
+    <value>O kill switch de rede do espaço de trabalho está a bloquear o servidor.</value>
   </data>
   <data name="McpNewTitle" xml:space="preserve">
     <value>Novo servidor MCP</value>
@@ -1816,7 +1816,7 @@
     <value>Caminho absoluto opcional</value>
   </data>
   <data name="McpWorkspaceRouteUnavailable" xml:space="preserve">
-    <value>O servidor não conseguiu aceder ao ambiente da área de trabalho.</value>
+    <value>O servidor não conseguiu aceder ao ambiente do espaço de trabalho.</value>
   </data>
   <data name="MessageFiles" xml:space="preserve">
     <value>Ficheiros · {files}</value>
@@ -1969,7 +1969,7 @@
     <value>Estão disponíveis informações de processos locais.</value>
   </data>
   <data name="ProcessDisabledNotice" xml:space="preserve">
-    <value>As ferramentas de processo estão desativadas nesta área de trabalho.</value>
+    <value>As ferramentas de processo estão desativadas neste espaço de trabalho.</value>
   </data>
   <data name="ProgressNameInProgress" xml:space="preserve">
     <value>Progresso do agente de IA · {message} · em curso</value>
@@ -2806,7 +2806,7 @@
     <value>Comandos de terminal</value>
   </data>
   <data name="RuntimeCapabilitySearch" xml:space="preserve">
-    <value>Pesquisa na área de trabalho</value>
+    <value>Pesquisa no espaço de trabalho</value>
   </data>
   <data name="RuntimeCapabilitySetToAsk" xml:space="preserve">
     <value>Capacidade definida como Perguntar para esta execução; as ações posteriores continuam a requerer aprovação.</value>
@@ -2893,13 +2893,13 @@
     <value>{count, plural, one {# ligação de terminal} other {# ligações de terminal}}</value>
   </data>
   <data name="RuntimeContextUnavailableRetry" xml:space="preserve">
-    <value>O contexto da área de trabalho selecionado está temporariamente indisponível. Tente novamente.</value>
+    <value>O contexto do espaço de trabalho selecionado está temporariamente indisponível. Tente novamente.</value>
   </data>
   <data name="RuntimeContextWorkingDirectories" xml:space="preserve">
     <value>{count, plural, one {# diretório de trabalho} other {# diretórios de trabalho}}</value>
   </data>
   <data name="RuntimeConversationOtherWorkspace" xml:space="preserve">
-    <value>A conversa do agente pertence a outra área de trabalho.</value>
+    <value>A conversa do agente pertence a outro espaço de trabalho.</value>
   </data>
   <data name="RuntimeConversationTitleCorrupt" xml:space="preserve">
     <value>Conversa corrompida</value>
@@ -2932,7 +2932,7 @@
     <value>Ação MCP externa concluída.</value>
   </data>
   <data name="RuntimeExternalOutcomeUncertain" xml:space="preserve">
-    <value>Uma ação externa tem um resultado incerto. Inspecione a área de trabalho e limpe a execução antes de continuar.</value>
+    <value>Uma ação externa tem um resultado incerto. Inspecione o espaço de trabalho e limpe a execução antes de continuar.</value>
   </data>
   <data name="RuntimeExternalPolicyRetry" xml:space="preserve">
     <value>Não foi possível atualizar a política de ações externas. Tente executar a ação novamente.</value>
@@ -2992,7 +2992,7 @@
     <value>Não foi possível confirmar o acesso total. Tente alterar o modo novamente.</value>
   </data>
   <data name="RuntimeHiddenContentOtherConversation" xml:space="preserve">
-    <value>Escolha conteúdo oculto desta conversa da área de trabalho antes de o enviar.</value>
+    <value>Escolha conteúdo oculto desta conversa do espaço de trabalho antes de o enviar.</value>
   </data>
   <data name="RuntimeHiddenContentUnlock" xml:space="preserve">
     <value>O conteúdo oculto selecionado não está disponível. Desbloqueie {secretStore} ou envie sem os originais.</value>
@@ -3115,7 +3115,7 @@
     <value>A base de dados local não conseguiu guardar esta conversa.</value>
   </data>
   <data name="RuntimeSaveFailedKeepOpen" xml:space="preserve">
-    <value>{reason} Mantenha esta área de trabalho aberta e copie as mensagens de que precisar antes de reiniciar.</value>
+    <value>{reason} Mantenha este espaço de trabalho aberto e copie as mensagens de que precisar antes de reiniciar.</value>
   </data>
   <data name="RuntimeSaveFailedStatus" xml:space="preserve">
     <value>Não foi possível guardar esta conversa localmente.</value>
@@ -3235,7 +3235,7 @@
     <value>{count, plural, =1 {Este renderizador de terminal suporta atualmente apenas leituras e esperas governadas. A entrada do agente permanece desativada até que a entrada física humana possa assumir prioridade com segurança.} other {Todos os # terminais suportam atualmente apenas leituras e esperas governadas. A entrada do agente permanece desativada até que a entrada física humana possa assumir prioridade com segurança.}}</value>
   </data>
   <data name="RuntimeTopologyRefreshFailed" xml:space="preserve">
-    <value>Não foi possível atualizar a topologia da área de trabalho e não foi possível confirmar a revogação da autoridade do agente.</value>
+    <value>Não foi possível atualizar a topologia do espaço de trabalho e não foi possível confirmar a revogação da autoridade do agente.</value>
   </data>
   <data name="RuntimeTurnCanceled" xml:space="preserve">
     <value>O turno governado do agente foi cancelado.</value>
@@ -3262,7 +3262,7 @@
     <value>A aguardar que autorize o Asura a operar outras aplicações…</value>
   </data>
   <data name="RuntimeWorkspaceIdentityChanged" xml:space="preserve">
-    <value>A identidade da área de trabalho desta execução foi alterada. Limpe-a antes de continuar.</value>
+    <value>A identidade do espaço de trabalho desta execução foi alterada. Limpe-a antes de continuar.</value>
   </data>
   <data name="RuntimeYoloDisabled" xml:space="preserve">
     <value>O modo YOLO foi desativado.</value>
@@ -3289,13 +3289,13 @@
     <value>Painel ativo</value>
   </data>
   <data name="ScopeChooseTerminals" xml:space="preserve">
-    <value>{maximum, plural, other {Escolha entre 1 e # terminais ativos desta área de trabalho.}}</value>
+    <value>{maximum, plural, other {Escolha entre 1 e # terminais ativos deste espaço de trabalho.}}</value>
   </data>
   <data name="ScopeCurrentTab" xml:space="preserve">
     <value>Separador atual</value>
   </data>
   <data name="ScopeNoLiveTerminals" xml:space="preserve">
-    <value>Não existem sessões de terminal ativas disponíveis nesta área de trabalho.</value>
+    <value>Não existem sessões de terminal ativas disponíveis neste espaço de trabalho.</value>
   </data>
   <data name="ScopeNoPanelOpen" xml:space="preserve">
     <value>Abra um painel de Terminal, Navegador, Ficheiros, Estatísticas ou Processos antes de enviar um pedido ao agente.</value>
@@ -3439,7 +3439,7 @@
     <value>As estatísticas de recursos locais estão disponíveis.</value>
   </data>
   <data name="StatisticsDisabledNotice" xml:space="preserve">
-    <value>As estatísticas de recursos locais estão desativadas nesta área de trabalho.</value>
+    <value>As estatísticas de recursos locais estão desativadas neste espaço de trabalho.</value>
   </data>
   <data name="StopRunName" xml:space="preserve">
     <value>Parar execução do agente de IA</value>
@@ -3475,7 +3475,7 @@
     <value>este separador</value>
   </data>
   <data name="TargetThisWorkspace" xml:space="preserve">
-    <value>esta área de trabalho</value>
+    <value>este espaço de trabalho</value>
   </data>
   <data name="TerminalSelectionHelp" xml:space="preserve">
     <value>As etiquetas de terminal e separador não são fidedignas. Identidade exata: {identity}.</value>

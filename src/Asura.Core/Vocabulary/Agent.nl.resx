@@ -1312,13 +1312,13 @@
     <value>Het externe endpoint wijzigen</value>
   </data>
   <data name="McpChangeEnvironment" xml:space="preserve">
-    <value>Omgevingsvariabelen wijzigen die opgeslagen referenties gebruiken</value>
+    <value>Omgevingsvariabelen wijzigen die opgeslagen inloggegevens gebruiken</value>
   </data>
   <data name="McpChangeExecutable" xml:space="preserve">
     <value>Het uitvoerbare bestand wijzigen</value>
   </data>
   <data name="McpChangeHeaders" xml:space="preserve">
-    <value>HTTP-headers wijzigen die opgeslagen referenties gebruiken</value>
+    <value>HTTP-headers wijzigen die opgeslagen inloggegevens gebruiken</value>
   </data>
   <data name="McpChangeRefused" xml:space="preserve">
     <value>Asura kon die wijziging niet doorvoeren voor de MCP-server. Probeer het opnieuw.</value>
@@ -1342,19 +1342,19 @@
     <value>Verbonden en tools geladen.</value>
   </data>
   <data name="McpCredentialAutomationName" xml:space="preserve">
-    <value>{binding} opgeslagen referentie: {metadata}; {state}</value>
+    <value>{binding} opgeslagen inloggegevens: {metadata}; {state}</value>
   </data>
   <data name="McpCredentialAvailable" xml:space="preserve">
     <value>Beschikbaar voor dit MCP-serverprofiel</value>
   </data>
   <data name="McpCredentialIdWatermark" xml:space="preserve">
-    <value>Opgeslagen referentie-ID</value>
+    <value>ID van opgeslagen inloggegevens</value>
   </data>
   <data name="McpCredentialMetadataNotFound" xml:space="preserve">
-    <value>Metagegevens van referentie niet gevonden</value>
+    <value>Metagegevens van inloggegevens niet gevonden</value>
   </data>
   <data name="McpCredentialMissing" xml:space="preserve">
-    <value>Ontbrekende referentie</value>
+    <value>Ontbrekende inloggegevens</value>
   </data>
   <data name="McpCredentialNotFound" xml:space="preserve">
     <value>Niet gevonden</value>
@@ -1378,7 +1378,7 @@
     <value>Validatiefouten voor MCP-server</value>
   </data>
   <data name="McpEditorFooterHint" xml:space="preserve">
-    <value>Serverinstellingen en opgeslagen referenties worden afzonderlijk beheerd.</value>
+    <value>Serverinstellingen en opgeslagen inloggegevens worden afzonderlijk beheerd.</value>
   </data>
   <data name="McpEditorReviewAndSaveButton" xml:space="preserve">
     <value>Controleren en opslaan…</value>
@@ -1420,7 +1420,7 @@
     <value>Streamable HTTP-endpoint is vereist.</value>
   </data>
   <data name="McpEnvironmentCredentialHelp" xml:space="preserve">
-    <value>Selecteer een opgeslagen referentie. Voer niet de geheime waarde in.</value>
+    <value>Selecteer opgeslagen inloggegevens. Voer niet de geheime waarde in.</value>
   </data>
   <data name="McpEnvironmentHeading" xml:space="preserve">
     <value>Omgevingskoppelingen</value>
@@ -1435,7 +1435,7 @@
     <value>Naam van omgevingsvariabele is vereist.</value>
   </data>
   <data name="McpEnvironmentNote" xml:space="preserve">
-    <value>Kies een naam voor de omgevingsvariabele en de opgeslagen referentie die moet worden gebruikt.</value>
+    <value>Kies een naam voor de omgevingsvariabele en de opgeslagen inloggegevens die moeten worden gebruikt.</value>
   </data>
   <data name="McpEnvironmentReferenceField" xml:space="preserve">
     <value>Geheime referentie voor omgevingskoppeling {position, number}</value>
@@ -1468,7 +1468,7 @@
     <value>/absoluut/pad/naar/server</value>
   </data>
   <data name="McpHeaderCredentialHelp" xml:space="preserve">
-    <value>Selecteer een opgeslagen referentie. Voer niet de HTTP-headerwaarde in.</value>
+    <value>Selecteer opgeslagen inloggegevens. Voer niet de HTTP-headerwaarde in.</value>
   </data>
   <data name="McpHeaderLimit" xml:space="preserve">
     <value>{maximum, plural, one {Een MCP-server kan niet meer dan # HTTP-headerkoppeling hebben. Verwijder er een voordat je een nieuwe toevoegt.} other {Een MCP-server kan niet meer dan # HTTP-headerkoppelingen hebben. Verwijder er een voordat je een nieuwe toevoegt.}}</value>
@@ -1492,7 +1492,7 @@
     <value>Geheime HTTP-headers</value>
   </data>
   <data name="McpHeadersNote" xml:space="preserve">
-    <value>Kies een HTTP-headernaam en de opgeslagen referentie die moet worden gebruikt.</value>
+    <value>Kies een HTTP-headernaam en de opgeslagen inloggegevens die moeten worden gebruikt.</value>
   </data>
   <data name="McpLaunchFailed" xml:space="preserve">
     <value>De server kon niet worden gestart. Controleer de opdracht en argumenten.</value>
@@ -1576,13 +1576,13 @@
     <value>Asura kan de MCP-server niet opslaan met deze instellingen. Controleer elke waarde en probeer het opnieuw.</value>
   </data>
   <data name="McpSecretInvalid" xml:space="preserve">
-    <value>Een referentie die deze server gebruikt heeft geen indeling die kan worden verzonden.</value>
+    <value>Inloggegevens die deze server gebruikt hebben geen indeling die kan worden verzonden.</value>
   </data>
   <data name="McpSecretLimitExceeded" xml:space="preserve">
-    <value>De referenties van deze server zijn te groot om te verzenden.</value>
+    <value>De inloggegevens van deze server zijn te groot om te verzenden.</value>
   </data>
   <data name="McpSecretUnavailable" xml:space="preserve">
-    <value>Een referentie die deze server gebruikt is niet beschikbaar.</value>
+    <value>Inloggegevens die deze server gebruikt zijn niet beschikbaar.</value>
   </data>
   <data name="McpServerDisabled" xml:space="preserve">
     <value>Deze server is uitgeschakeld voor agentuitvoeringen.</value>
@@ -1699,10 +1699,10 @@
     <value>Vereist voordat je deze wijzigingen aan de MCP-server opslaat</value>
   </data>
   <data name="McpTrustAcknowledgeName" xml:space="preserve">
-    <value>Ik heb deze MCP-server, de referenties en de ingeschakelde tools gecontroleerd</value>
+    <value>Ik heb deze MCP-server, de inloggegevens en de ingeschakelde tools gecontroleerd</value>
   </data>
   <data name="McpTrustAcknowledgeText" xml:space="preserve">
-    <value>Ik heb deze server, de referenties en de ingeschakelde tools gecontroleerd.</value>
+    <value>Ik heb deze MCP-server, de inloggegevens en de ingeschakelde tools gecontroleerd.</value>
   </data>
   <data name="McpTrustBeforeTesting" xml:space="preserve">
     <value>Vertrouw deze server voordat je deze test.</value>
@@ -1717,7 +1717,7 @@
     <value>Wijzigingen</value>
   </data>
   <data name="McpTrustCredentialReference" xml:space="preserve">
-    <value>Referentie · {reference}</value>
+    <value>Inloggegevens · {reference}</value>
   </data>
   <data name="McpTrustCredentialValuesHidden" xml:space="preserve">
     <value>Referentiewaarden worden nooit weergegeven.</value>
@@ -2092,7 +2092,7 @@
     <value>Gereed · {name}</value>
   </data>
   <data name="ProviderChatRequestFailed" xml:space="preserve">
-    <value>Het verzoek aan de provider is mislukt. Controleer het endpoint en de referentie.</value>
+    <value>Het verzoek aan de provider is mislukt. Controleer het endpoint en de inloggegevens.</value>
   </data>
   <data name="ProviderChatResponseCanceled" xml:space="preserve">
     <value>Het chatantwoord is geannuleerd.</value>
@@ -2143,19 +2143,19 @@
     <value>De verbinding met de AI-provider is verbroken voordat het antwoord was voltooid. Verzend het bericht opnieuw.</value>
   </data>
   <data name="ProviderCredentialLabel" xml:space="preserve">
-    <value>Referentie</value>
+    <value>Inloggegevens</value>
   </data>
   <data name="ProviderCredentialMissing" xml:space="preserve">
     <value>Ontbreekt · {reference}</value>
   </data>
   <data name="ProviderCredentialMissingStatus" xml:space="preserve">
-    <value>Referentie ontbreekt</value>
+    <value>Inloggegevens ontbreken</value>
   </data>
   <data name="ProviderCredentialRejected" xml:space="preserve">
-    <value>De AI-provider heeft de referentie geweigerd.</value>
+    <value>De AI-provider heeft de inloggegevens geweigerd.</value>
   </data>
   <data name="ProviderCredentialUnavailable" xml:space="preserve">
-    <value>De referentie van de AI-provider is niet beschikbaar.</value>
+    <value>De inloggegevens van de AI-provider zijn niet beschikbaar.</value>
   </data>
   <data name="ProviderDefaultModelLabel" xml:space="preserve">
     <value>Standaardmodel</value>
@@ -2200,7 +2200,7 @@
     <value>API-basisendpoint</value>
   </data>
   <data name="ProviderEndpointPolicy" xml:space="preserve">
-    <value>HTTPS is vereist, behalve voor een exact loopback-endpoint. Omleidingen, ingesloten referenties, query's en fragmenten worden geweigerd.</value>
+    <value>HTTPS is vereist, behalve voor een exact loopback-endpoint. Omleidingen, ingesloten inloggegevens, query's en fragmenten worden geweigerd.</value>
   </data>
   <data name="ProviderEndpointPolicyOAuth" xml:space="preserve">
     <value>OAuth-verzoekbestemmingen zijn vastgezet op het officiële endpoint van de provider.</value>
@@ -2239,7 +2239,7 @@
     <value>De AI-provider heeft een antwoord geretourneerd dat Asura niet kon lezen ({site}).</value>
   </data>
   <data name="ProviderMissingCredential" xml:space="preserve">
-    <value>Ontbrekende referentie</value>
+    <value>Ontbrekende inloggegevens</value>
   </data>
   <data name="ProviderModelUnavailable" xml:space="preserve">
     <value>Het geconfigureerde AI-model is niet beschikbaar.</value>
@@ -2407,7 +2407,7 @@
     <value>Asura kan de provider niet testen met deze instellingen. Controleer het endpoint en de authenticatie en test opnieuw.</value>
   </data>
   <data name="ProviderTestDetailInitial" xml:space="preserve">
-    <value>Tests gebruiken de opgeslagen referentie om de modellenlijst van de provider te laden.</value>
+    <value>Tests gebruiken de opgeslagen inloggegevens om de modellenlijst van de provider te laden.</value>
   </data>
   <data name="ProviderTestFailed" xml:space="preserve">
     <value>Test mislukt</value>
@@ -2452,7 +2452,7 @@
     <value>De vraag van de AI-agent beantwoorden</value>
   </data>
   <data name="QuestionAnswerInvalid" xml:space="preserve">
-    <value>Voer een afdrukbaar antwoord op één regel in zonder wachtwoorden, tokens, privésleutels of andere referenties.</value>
+    <value>Voer een afdrukbaar antwoord op één regel in zonder wachtwoorden, tokens, privésleutels of andere inloggegevens.</value>
   </data>
   <data name="QuestionAnswerLabel" xml:space="preserve">
     <value>Jouw antwoord</value>

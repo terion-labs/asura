@@ -1,0 +1,144 @@
+{
+  "doNotTranslate": {
+    "stems": {
+      "Asura": "Asu",
+      "Git": "Git",
+      "Kubernetes": "Kubernet",
+      "Redis": "Redi"
+    },
+    "optionalPresence": ["Asura"],
+    "allowlist": {},
+    "rejected": {
+      "ru": ["\\bасур[а-яё]*", "\\bгит[а-яё]*", "\\bкубернетес[а-яё]*", "\\bдокер[а-яё]*", "\\bредис[а-яё]*"],
+      "uk": ["\\bасур[а-яіїєґ]*", "\\bгіт[а-яіїєґ]*", "\\bкубернетес[а-яіїєґ]*", "\\bдокер[а-яіїєґ]*", "\\bредіс[а-яіїєґ]*"],
+      "ja": ["アズラ", "ギット", "クバネティス", "ドッカー"],
+      "ko": ["아수라", "깃", "쿠버네티스", "도커"]
+    }
+  },
+  "rules": [
+    {
+      "term": "workspace",
+      "en_pattern": "\\bworkspaces?\\b",
+      "en_exclude": "/workspace\\b",
+      "languages": {
+        "ru": ["рабоч\\w*\\s+област\\w*"],
+        "uk": ["робоч\\w*\\s+област\\w*"],
+        "it": ["\\bworkspace\\b", "spaz\\w+\\s+di\\s+lavoro"],
+        "pl": ["obszar\\w*\\s+robocz\\w*"],
+        "pt-BR": ["\\bworkspace\\b", "área\\w*\\s+de\\s+trabalho"],
+        "pt-PT": ["\\bworkspace\\b", "área\\w*\\s+de\\s+trabalho"],
+        "ko": ["워크스페이스"],
+        "id": ["\\bworkspace\\b"],
+        "th": ["เวิร์กสเปซ"]
+      }
+    },
+    {
+      "term": "saved screen",
+      "en_pattern": "\\bsaved\\s+screens?\\b",
+      "languages": {
+        "de": ["gespeichert\\w*\\s+ansicht\\w*"]
+      }
+    },
+    {
+      "term": "keymap",
+      "en_pattern": "\\bkeymaps?\\b",
+      "languages": {
+        "ru": ["раскладк\\w*"],
+        "uk": ["розкладк\\w*"],
+        "de": ["\\bkeymap\\b"]
+      }
+    },
+    {
+      "term": "settings",
+      "en_pattern": "\\bsettings\\b",
+      "en_exclude": "\\bSystem\\s+Settings\\b",
+      "languages": {
+        "pt-PT": ["\\bconfigurações\\b"],
+        "pt-BR": ["\\bdefinições\\b"],
+        "es": ["\\bajustes?\\b"],
+        "fr": ["\\bréglages?\\b"]
+      }
+    },
+    {
+      "term": "file",
+      "en_pattern": "\\bfiles?\\b",
+      "en_exclude": "\\barchive\\b",
+      "languages": {
+        "pt-PT": ["\\barquivos?\\b"],
+        "pt-BR": ["\\bficheiros?\\b"]
+      }
+    },
+    {
+      "term": "password",
+      "en_pattern": "\\bpasswords?\\b",
+      "languages": {
+        "pt-PT": ["\\bsenhas?\\b"],
+        "pt-BR": ["\\bpalavras?-passe\\b"]
+      }
+    },
+    {
+      "term": "tab",
+      "en_pattern": "\\btabs?\\b",
+      "en_exclude": "\\btab\\s+characters?\\b|\\bspaces?\\s+or\\s+tabs?\\b|\\btabs?\\s+and\\s+spaces?\\b",
+      "languages": {
+        "pt-PT": ["\\babas?\\b", "\\bguias?\\b"],
+        "pt-BR": ["\\bseparadores?\\b"],
+        "ru": ["\\bтаб(?:а|у|ом|е|ы|ов|ам|ами|ах)?\\b"],
+        "uk": ["\\bтаб(?:а|у|ом|і|и|ів|ам|ами|ах)?\\b"]
+      }
+    },
+    {
+      "term": "file provider",
+      "en_pattern": "\\bfile\\s+providers?\\b",
+      "languages": {
+        "uk": ["провайдер\\w*"]
+      }
+    },
+    {
+      "term": "AI provider",
+      "en_pattern": "\\bAI\\s+providers?\\b",
+      "languages": {
+        "uk": ["провайдер\\w*"]
+      }
+    },
+    {
+      "term": "folder",
+      "en_pattern": "\\bfolders?\\b",
+      "languages": {
+        "uk": ["\\bтек[аиуіою]\\b", "\\bтекам[и]?\\b", "\\bтеках\\b"]
+      }
+    },
+    {
+      "term": "connection",
+      "en_pattern": "\\bconnections?\\b",
+      "languages": {
+        "pt-PT": ["\\bconex(?:ão|ões)\\b"],
+        "pt-BR": ["\\bligaç(?:ão|ões)\\b"]
+      }
+    },
+    {
+      "term": "credential",
+      "en_pattern": "\\bcredentials?\\b",
+      "languages": {
+        "de": ["\\banmeldedaten\\b"],
+        "nl": ["\\breferenties?\\b"],
+        "sv": ["\\bautentiseringsuppgift\\w*"],
+        "ja": ["認証情報"],
+        "zh-Hant": ["認證"],
+        "ru": ["\\bреквизит\\w*"],
+        "uk": ["\\bреквізит\\w*"]
+      }
+    },
+    {
+      "term": "run",
+      "en_pattern": "\\bagent\\s+runs?\\b",
+      "languages": {
+        "ru": ["выполнени\\w*\\s+агент\\w*"]
+      }
+    }
+  ],
+  "allowlist": [
+    "Settings:NotificationsAsuraPostsSystemsNotificationDescription",
+    "Settings:NotificationsChooseWhatAsuraPostsDescription"
+  ]
+}

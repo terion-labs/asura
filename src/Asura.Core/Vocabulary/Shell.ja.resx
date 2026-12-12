@@ -424,7 +424,7 @@
     <value>ブラウザプロファイルを削除しますか？</value>
   </data>
   <data name="ConfirmDeleteCredentialHeading" xml:space="preserve">
-    <value>認証情報を削除しますか？</value>
+    <value>資格情報を削除しますか？</value>
   </data>
   <data name="ConfirmDeleteFileHeading" xml:space="preserve">
     <value>ファイルを削除しますか？</value>
@@ -724,19 +724,19 @@
     <value>インポートされた AI プロバイダーは無効化され、API キーまたは OAuth のバインドが解除されました。有効にする前に、設定でエンドポイント、モデル、機能、および認証を確認してください。</value>
   </data>
   <data name="DefinitionBundleAppNetworkingDisabled" xml:space="preserve">
-    <value>インポートされたアプリケーションネットワークは無効化されました。有効にする前に、設定で選択された接続と認証情報を確認してください。</value>
+    <value>インポートされたアプリケーションネットワークは無効化されました。有効にする前に、設定で選択された接続と資格情報を確認してください。</value>
   </data>
   <data name="DefinitionBundleApprovalRequired" xml:space="preserve">
     <value>このインポートを適用する前に、実行可能な内容と接続権限を確認して明示的に承認してください。</value>
   </data>
   <data name="DefinitionBundleBrowserProfileDetached" xml:space="preserve">
-    <value>インポートされたブラウザプロファイルは無効化され、マシンローカルの認証情報のバインドが解除されました。Web コンテンツはセットアップエクスポートには一切含まれません。</value>
+    <value>インポートされたブラウザプロファイルは無効化され、マシンローカルの資格情報のバインドが解除されました。Web コンテンツはセットアップエクスポートには一切含まれません。</value>
   </data>
   <data name="DefinitionBundleCheckFailed" xml:space="preserve">
     <value>このインポートを確認できませんでした。もう一度お試しください。</value>
   </data>
   <data name="DefinitionBundleDatabaseSessionsLocal" xml:space="preserve">
-    <value>このワークスペースにはデバイスローカルのデータベースセッションが含まれています。機密性の高い接続先や認証情報はインポートされません。開いた後にそれらのデータベース接続を再選択してください。</value>
+    <value>このワークスペースにはデバイスローカルのデータベースセッションが含まれています。機密性の高い接続先や資格情報はインポートされません。開いた後にそれらのデータベース接続を再選択してください。</value>
   </data>
   <data name="DefinitionBundleDuplicateItem" xml:space="preserve">
     <value>ファイルに同じ項目が複数含まれています。</value>
@@ -757,7 +757,7 @@
     <value>一部の項目がすでに存在するため、何もインポートされませんでした。</value>
   </data>
   <data name="DefinitionBundleKubernetesDetached" xml:space="preserve">
-    <value>インポートされた Kubernetes プロファイルは無効化され、マネージド認証情報と実行ファイルの信頼設定が解除されました。接続する前に、リンクされたファイル、明示的なコンテキスト、および認証情報ヘルパーを確認してください。</value>
+    <value>インポートされた Kubernetes プロファイルは無効化され、マネージド資格情報と実行ファイルの信頼設定が解除されました。接続する前に、リンクされたファイル、明示的なコンテキスト、および資格情報ヘルパーを確認してください。</value>
   </data>
   <data name="DefinitionBundleLegacyDatabaseTarget" xml:space="preserve">
     <value>旧形式のデータベース接続先は安全なエクスポートのためのチェックを行えません。エクスポートする前にそのパネルを開いて再接続してください。エクスポートは作成されませんでした。</value>
@@ -772,7 +772,7 @@
     <value>Asura はその方法でファイルをインポートできません。</value>
   </data>
   <data name="DefinitionBundleRouteDetached" xml:space="preserve">
-    <value>インポートされたルートのマシンローカルの認証情報のバインドが解除されました。使用する前に設定で認証情報を追加してください。</value>
+    <value>インポートされたルートのマシンローカルの資格情報のバインドが解除されました。使用する前に設定で資格情報を追加してください。</value>
   </data>
   <data name="DefinitionBundleSetupChanged" xml:space="preserve">
     <value>インポートの確認後にセットアップが変更されました。変更内容を確認するにはファイルをもう一度インポートしてください。</value>
@@ -787,7 +787,7 @@
     <value>ファイルを読み取れませんでした。破損している可能性があります。</value>
   </data>
   <data name="DefinitionBundleWorkspaceNetworkingDisabled" xml:space="preserve">
-    <value>インポートされたワークスペースネットワークは無効化されました。有効にする前に、設定で選択された接続と認証情報を確認してください。</value>
+    <value>インポートされたワークスペースネットワークは無効化されました。有効にする前に、設定で選択された接続と資格情報を確認してください。</value>
   </data>
   <data name="DefinitionBundlesUnavailable" xml:space="preserve">
     <value>このバージョンの Asura ではエクスポートおよびインポートは利用できません。</value>
@@ -817,7 +817,7 @@
     <value>エクスポートを準備できませんでした。もう一度お試しください。</value>
   </data>
   <data name="DefinitionExportReconnectWarning" xml:space="preserve">
-    <value>保存された接続に認証情報が含まれているため、{count, plural, other {このエクスポートに含まれる # 個の旧形式データベースパネルでは接続を再選択する必要があります}}。このコンピュータ上の保存済み接続は変更されません。</value>
+    <value>保存された接続に資格情報が含まれているため、{count, plural, other {このエクスポートに含まれる # 個の旧形式データベースパネルでは接続を再選択する必要があります}}。このコンピュータ上の保存済み接続は変更されません。</value>
   </data>
   <data name="DefinitionExportUnwritableValue" xml:space="preserve">
     <value>セットアップにエクスポートファイルへ書き込めない値が含まれています。</value>
@@ -934,7 +934,7 @@
     <value>セットアップはインポートされましたが、一覧を更新できませんでした。</value>
   </data>
   <data name="DefinitionImportReplaceHint" xml:space="preserve">
-    <value>一致する項目はまとめて置換されます。インポートにはシークレット値は一切含まれません。AI 認証情報は未割り当てのままになり、AI プロバイダーと MCP サーバーは確認するまでオフのままになります。</value>
+    <value>一致する項目はまとめて置換されます。インポートにはシークレット値は一切含まれません。AI 資格情報は未割り当てのままになり、AI プロバイダーと MCP サーバーは確認するまでオフのままになります。</value>
   </data>
   <data name="DefinitionImportReplaceMatching" xml:space="preserve">
     <value>一致する項目を置換</value>
@@ -952,7 +952,7 @@
     <value>インポートの確認</value>
   </data>
   <data name="DefinitionImportStopHint" xml:space="preserve">
-    <value>すべて一度にインポートされ、すでに持っている項目はそのまま保持されます。AI 認証情報は未割り当てのままになり、AI プロバイダーと MCP サーバーは確認するまでオフのままになります。</value>
+    <value>すべて一度にインポートされ、すでに持っている項目はそのまま保持されます。AI 資格情報は未割り当てのままになり、AI プロバイダーと MCP サーバーは確認するまでオフのままになります。</value>
   </data>
   <data name="DefinitionImportStopOnConflicts" xml:space="preserve">
     <value>競合時に停止</value>
@@ -2135,7 +2135,7 @@
     <value>ローカルシステム</value>
   </data>
   <data name="MainMcpAddMissingCredentials" xml:space="preserve">
-    <value>{count, plural, other {不足している認証情報を # 件追加してください。}}</value>
+    <value>{count, plural, other {不足している資格情報を # 件追加してください。}}</value>
   </data>
   <data name="MainMcpChangedBeforeTest" xml:space="preserve">
     <value>テストを開始する前に MCP サーバーが変更されました。</value>
@@ -2150,7 +2150,7 @@
     <value>以前の MCP プロセスがまだ実行中の可能性があります。もう一度試す前に Asura を再起動してください。</value>
   </data>
   <data name="MainMcpCredentialMissing" xml:space="preserve">
-    <value>認証情報が不足しています</value>
+    <value>資格情報が不足しています</value>
   </data>
   <data name="MainMcpDegraded" xml:space="preserve">
     <value>機能低下</value>

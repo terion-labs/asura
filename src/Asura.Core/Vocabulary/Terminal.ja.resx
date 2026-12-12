@@ -211,7 +211,7 @@
     <value>設定でこのターミナルからのクリップボードへのコピーが無効になっています。</value>
   </data>
   <data name="CredentialDeliveryUnavailable" xml:space="preserve">
-    <value>認証情報の受け渡しが利用できません</value>
+    <value>資格情報の受け渡しが利用できません</value>
   </data>
   <data name="CredentialDeliveryUnavailableDetail" xml:space="preserve">
     <value>保存済みのパスワードは用意されていますが、このバージョンのAsuraではSSHターミナルに露出せずに安全に渡すことができません。設定での接続テストでは引き続きそのパスワードでサインインできます。</value>
@@ -640,7 +640,7 @@
     <value>スクロールバック行数は0〜10,000,000行の範囲で選択してください。</value>
   </data>
   <data name="SecretBrokerRequired" xml:space="preserve">
-    <value>この接続にはシークレットの受け渡しが必要ですが、セキュア認証情報ブローカーがインストールされるまで利用できません。</value>
+    <value>この接続にはシークレットの受け渡しが必要ですが、セキュア資格情報ブローカーがインストールされるまで利用できません。</value>
   </data>
   <data name="SelectionColorInvalid" xml:space="preserve">
     <value>選択範囲の色は #1E1E2E のように6桁の16進数で入力してください。</value>
@@ -934,7 +934,7 @@
     <value>SSH環境変数転送には、リモートサーバー側で一致する AcceptEnv ルールが必要です。</value>
   </data>
   <data name="WarningSecretBrokerRequired" xml:space="preserve">
-    <value>この接続にはセキュア認証情報ブローカーが必要です。</value>
+    <value>この接続にはセキュア資格情報ブローカーが必要です。</value>
   </data>
   <data name="WarningStartupDirectory" xml:space="preserve">
     <value>SSH経由で作業ディレクトリを指定して開始するには、/bin/sh を備えたホストが必要です。Windows OpenSSH を実行しているホストではこのオプションはサポートされません。</value>

@@ -115,7 +115,7 @@
     <value>Asura가 이 연결의 Kubernetes 설정으로 연결할 수 없습니다. 연결을 편집하여 컨텍스트, 자격 증명 및 서버를 확인한 다음 새로 고침하세요.</value>
   </data>
   <data name="ConnectionFailedError" xml:space="preserve">
-    <value>Asura가 클러스터에 연결할 수 없습니다. 워크스페이스의 네트워크 연결과 클러스터 주소를 확인한 다음 새로 고침하세요.</value>
+    <value>Asura가 클러스터에 연결할 수 없습니다. 작업 공간의 네트워크 연결과 클러스터 주소를 확인한 다음 새로 고침하세요.</value>
   </data>
   <data name="ConnectionFieldsInvalid" xml:space="preserve">
     <value>이름, kubeconfig 경로, 명시적 컨텍스트 및 유효한 네임스페이스를 입력하세요.</value>
@@ -421,7 +421,7 @@
     <value>컨테이너 파일 명령이 실패했습니다. 경로와 필수 컨테이너 도구를 확인하세요.</value>
   </data>
   <data name="FilesExecUnavailable" xml:space="preserve">
-    <value>Asura가 이 컨테이너를 읽을 수 없습니다. 파드가 여전히 존재하는지, 해당 파드에서 명령을 실행할 권한이 있는지, 워크스페이스가 연결되어 있는지 확인하세요.</value>
+    <value>Asura가 이 컨테이너를 읽을 수 없습니다. 파드가 여전히 존재하는지, 해당 파드에서 명령을 실행할 권한이 있는지, 작업 공간이 연결되어 있는지 확인하세요.</value>
   </data>
   <data name="FilesFolderTooLarge" xml:space="preserve">
     <value>이 폴더가 10,000개 항목 탐색 제한을 초과했습니다.</value>
@@ -493,10 +493,10 @@
     <value>클러스터가 파드 접근을 거부하여 포트 포워드가 중지되었습니다. 권한을 확인한 다음 다시 시작하세요.</value>
   </data>
   <data name="ForwardHint" xml:space="preserve">
-    <value>Asura가 사용 가능한 로컬 포트를 선택합니다. 포트 포워드는 중지하거나 워크스페이스를 닫을 때까지 활성 상태로 유지됩니다.</value>
+    <value>Asura가 사용 가능한 로컬 포트를 선택합니다. 포트 포워드는 중지하거나 작업 공간을 닫을 때까지 활성 상태로 유지됩니다.</value>
   </data>
   <data name="ForwardOpenFailed" xml:space="preserve">
-    <value>워크스페이스 네트워크에서 이 포트 포워드를 열 수 없습니다. 워크스페이스의 네트워크 연결을 확인한 다음 다시 시도하세요.</value>
+    <value>작업 공간 네트워크에서 이 포트 포워드를 열 수 없습니다. 작업 공간의 네트워크 연결을 확인한 다음 다시 시도하세요.</value>
   </data>
   <data name="ForwardPasswordName" xml:space="preserve">
     <value>전달된 데이터베이스 세션 비밀번호</value>
@@ -625,7 +625,7 @@
     <value>이 릴리스 기록에서 양수인 롤백 리비전을 입력하세요.</value>
   </data>
   <data name="HelmUnavailableError" xml:space="preserve">
-    <value>이 워크스페이스가 명령을 실행하는 환경에서 Helm을 사용할 수 없습니다. 해당 환경에 Helm을 설치한 다음 새로 고침하세요.</value>
+    <value>이 작업 공간이 명령을 실행하는 환경에서 Helm을 사용할 수 없습니다. 해당 환경에 Helm을 설치한 다음 새로 고침하세요.</value>
   </data>
   <data name="HelmUnchanged" xml:space="preserve">
     <value>변경 없음</value>
@@ -679,7 +679,7 @@
     <value>Asura가 해당 kubeconfig 파일을 검토할 수 없습니다. 다시 시도하세요.</value>
   </data>
   <data name="KubeconfigReviewUnsupportedError" xml:space="preserve">
-    <value>이 워크스페이스가 명령을 실행하는 환경에서는 kubeconfig 파일 검토를 사용할 수 없습니다.</value>
+    <value>이 작업 공간이 명령을 실행하는 환경에서는 kubeconfig 파일 검토를 사용할 수 없습니다.</value>
   </data>
   <data name="KubeconfigUnreadableError" xml:space="preserve">
     <value>Asura가 해당 kubeconfig 파일을 읽을 수 없습니다. 경로가 읽을 수 있는 kubeconfig 파일을 가리키는지 확인한 다음 다시 검토하세요.</value>
@@ -964,7 +964,7 @@
     <value>파드 터미널 열기</value>
   </data>
   <data name="OpenTabFirst" xml:space="preserve">
-    <value>Kubernetes 패널을 추가하기 전에 워크스페이스 탭을 여세요.</value>
+    <value>Kubernetes 패널을 추가하기 전에 작업 공간 탭을 여세요.</value>
   </data>
   <data name="OperationCompleted" xml:space="preserve">
     <value>작업이 완료되었습니다. 현재 리소스를 검사하려면 새로 고침하세요.</value>
@@ -1576,10 +1576,10 @@
     <value>클러스터가 바빠서 Asura에 요청 속도를 늦추도록 요청했습니다. 잠시 기다린 후 새로고침하세요.</value>
   </data>
   <data name="UnauthorizedError" xml:space="preserve">
-    <value>클러스터가 연결의 자격 증명을 수락하지 않았습니다. 이 워크스페이스가 명령을 실행하는 위치에서 클러스터의 명령줄 도구로 다시 로그인한 후 새로고침하세요.</value>
+    <value>클러스터가 연결의 자격 증명을 수락하지 않았습니다. 이 작업 공간이 명령을 실행하는 위치에서 클러스터의 명령줄 도구로 다시 로그인한 후 새로고침하세요.</value>
   </data>
   <data name="UnavailableInEnvironment" xml:space="preserve">
-    <value>이 워크스페이스 실행 환경에서는 Kubernetes를 사용할 수 없습니다.</value>
+    <value>이 작업 공간 실행 환경에서는 Kubernetes를 사용할 수 없습니다.</value>
   </data>
   <data name="UncordonNodeButton" xml:space="preserve">
     <value>노드 Uncordon</value>

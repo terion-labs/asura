@@ -109,7 +109,7 @@
     <value>Обновить до версии {version} и перезапустить</value>
   </data>
   <data name="AboutUpdatePreparingRestart" xml:space="preserve">
-    <value>Закрытие сессий и сохранение состояния рабочей области перед перезапуском…</value>
+    <value>Закрытие сеансов и сохранение состояния рабочего пространства перед перезапуском…</value>
   </data>
   <data name="AboutUpdateReady" xml:space="preserve">
     <value>Версия {version} готова. Перезапустите приложение, чтобы применить её.</value>
@@ -172,13 +172,13 @@
     <value>Спрашивать</value>
   </data>
   <data name="AiBaseInstructionsAddedEveryDescription" xml:space="preserve">
-    <value>Базовые инструкции, добавляемые в каждый новый диалог с агентом. Рабочая область или сохранённый экран могут переопределить их.</value>
+    <value>Базовые инструкции, добавляемые в каждый новый диалог с агентом. Рабочее пространство или сохранённый экран могут переопределить их.</value>
   </data>
   <data name="AiCapabilityPermissionAccessibleName" xml:space="preserve">
     <value>Разрешение: {name}</value>
   </data>
   <data name="AiChooseAgentDefaultsConnectDescription" xml:space="preserve">
-    <value>Выберите настройки агента по умолчанию, подключите провайдеров моделей и управляйте MCP-серверами. Рабочие области и сохранённые экраны могут переопределять настройки агента по умолчанию.</value>
+    <value>Выберите настройки агента по умолчанию, подключите провайдеров моделей и управляйте MCP-серверами. Рабочие пространства и сохранённые экраны могут переопределять настройки агента по умолчанию.</value>
   </data>
   <data name="AiChooseAvailableProviderValidText" xml:space="preserve">
     <value>Выберите доступного провайдера и допустимую модель. Значения по умолчанию сохранятся, когда будут указаны оба параметра.</value>
@@ -238,7 +238,7 @@
     <value>Разрешения инструментов агента по умолчанию</value>
   </data>
   <data name="AiDefaultEveryWorkspaceAgentDescription" xml:space="preserve">
-    <value>Настройка по умолчанию для всех рабочих областей. Агент использует её, если у текущей рабочей области или сохранённого экрана нет собственных настроек ИИ.</value>
+    <value>Настройка по умолчанию для всех рабочих пространств. Агент использует её, если у текущего рабочего пространства или сохранённого экрана нет собственных настроек ИИ.</value>
   </data>
   <data name="AiDefaultModelLabel" xml:space="preserve">
     <value>Модель по умолчанию</value>
@@ -301,7 +301,7 @@
     <value>Статус MCP-сервера · {status}</value>
   </data>
   <data name="AiModelProvidersSharedAllWorkspacesDescription" xml:space="preserve">
-    <value>Провайдеры моделей, общие для всех рабочих областей.</value>
+    <value>Провайдеры моделей, общие для всех рабочих пространств.</value>
   </data>
   <data name="AiModelUsedCompactLongAccessibleName" xml:space="preserve">
     <value>Модель для сжатия длинных ИИ-диалогов</value>
@@ -373,7 +373,7 @@
     <value>Если настроена, генерация названия выполняется один раз после первого завершённого ответа.</value>
   </data>
   <data name="AiWorkspacesTheirOwnSettingsLabel" xml:space="preserve">
-    <value>Рабочие области со своими настройками</value>
+    <value>Рабочие пространства со своими настройками</value>
   </data>
   <data name="AppearanceAccentFollowSystem" xml:space="preserve">
     <value>Следовать системному акценту</value>
@@ -793,7 +793,7 @@
     <value>Показывать панель вкладок</value>
   </data>
   <data name="AppearanceShowWorkspacesPanelLabel" xml:space="preserve">
-    <value>Показывать панель рабочих областей</value>
+    <value>Показывать панель рабочих пространств</value>
   </data>
   <data name="AppearanceSizeLabel" xml:space="preserve">
     <value>Размер</value>
@@ -826,7 +826,7 @@
     <value>Панель вкладок сверху</value>
   </data>
   <data name="AppearanceTabsWorkspacesHeading" xml:space="preserve">
-    <value>Вкладки и рабочие области</value>
+    <value>Вкладки и рабочие пространства</value>
   </data>
   <data name="AppearanceTerminalBackgroundColorAccessibleName" xml:space="preserve">
     <value>Цвет фона терминала</value>
@@ -904,13 +904,13 @@
     <value>Откуда берётся акцентный цвет интерфейса.</value>
   </data>
   <data name="AppearanceWhereTabStripSitsDescription" xml:space="preserve">
-    <value>Где располагается панель вкладок и как устроена панель рабочих областей.</value>
+    <value>Где располагается панель вкладок и как устроена панель рабочих пространств.</value>
   </data>
   <data name="AppearanceWhereTabStripSitsDescription2" xml:space="preserve">
     <value>Где располагается панель вкладок</value>
   </data>
   <data name="AppearanceWhichEdgeWorkspacesPanelDescription" xml:space="preserve">
-    <value>У какого края располагается панель рабочих областей</value>
+    <value>У какого края располагается панель рабочих пространств</value>
   </data>
   <data name="AppearanceWhichSystemsLookMatchDescription" xml:space="preserve">
     <value>Стилю какой системы следовать: кнопки окна, скругление углов и плотность интерфейса.</value>
@@ -919,13 +919,13 @@
     <value>Углы окон, плотность и поведение интерфейса.</value>
   </data>
   <data name="AppearanceWorkspacesPanelOnLeftAccessibleName" xml:space="preserve">
-    <value>Панель рабочих областей слева</value>
+    <value>Панель рабочих пространств слева</value>
   </data>
   <data name="AppearanceWorkspacesPanelOnRightAccessibleName" xml:space="preserve">
-    <value>Панель рабочих областей справа</value>
+    <value>Панель рабочих пространств справа</value>
   </data>
   <data name="AppearanceWorkspacesPanelPlacementLabel" xml:space="preserve">
-    <value>Расположение панели рабочих областей</value>
+    <value>Расположение панели рабочих пространств</value>
   </data>
   <data name="ArtifactCount" xml:space="preserve">
     <value>{count, plural, one {# артефакт} few {# артефакта} many {# артефактов} other {# артефактов}}</value>
@@ -1111,7 +1111,7 @@
     <value>Используется новыми панелями браузера. Если профиль отключён или отсутствует, панель сообщит об этом вместо использования другого профиля.</value>
   </data>
   <data name="BrowserWhetherBrowserPanelsUseDescription" xml:space="preserve">
-    <value>Будут ли панели браузера со встроенным профилем «По умолчанию» использовать общую сессию для всех рабочих областей или отдельную для каждой.</value>
+    <value>Будут ли панели браузера со встроенным профилем «По умолчанию» использовать общий сеанс для всех рабочих пространств или отдельный для каждого.</value>
   </data>
   <data name="ClearedSnapshots" xml:space="preserve">
     <value>{count, plural, one {Удалён # снимок.} few {Удалено # снимка.} many {Удалено # снимков.} other {Удалено # снимков.}}</value>
@@ -1150,7 +1150,7 @@
     <value>Управляйте сохранёнными подключениями к терминалам, файлам, базам данных и Kubernetes.</value>
   </data>
   <data name="ConnectionsMoveWorkspaceMenuItem" xml:space="preserve">
-    <value>Переместить в рабочую область</value>
+    <value>Переместить в рабочее пространство</value>
   </data>
   <data name="ConnectionsNoMatchesHeading" xml:space="preserve">
     <value>Нет совпадений</value>
@@ -1165,13 +1165,13 @@
     <value>Сохранённые подключения</value>
   </data>
   <data name="ConnectionsSharedAllWorkspacesAnyDescription" xml:space="preserve">
-    <value>Доступно всем рабочим областям: любая из них может открыть подключение во вкладке или панели.</value>
+    <value>Доступно всем рабочим пространствам: любое из них может открыть подключение во вкладке или панели.</value>
   </data>
   <data name="ConnectionsTheseKeepConnectionsOnlyDescription" xml:space="preserve">
-    <value>Эти рабочие области хранят собственные подключения. Откройте настройки рабочей области, чтобы просмотреть их.</value>
+    <value>Эти рабочие пространства хранят собственные подключения. Откройте настройки рабочего пространства, чтобы просмотреть их.</value>
   </data>
   <data name="ConnectionsWorkspacesTheirOwnConnectionsLabel" xml:space="preserve">
-    <value>Рабочие области со своими подключениями</value>
+    <value>Рабочие пространства со своими подключениями</value>
   </data>
   <data name="DataCurrentSessionHistoryPrivacyAccessibleName" xml:space="preserve">
     <value>Текущая конфиденциальность истории сеансов</value>
@@ -1444,7 +1444,7 @@
     <value>Сочетание «{shortcut}» зарезервировано macOS для {owner}, поэтому оно не передаётся в Asura.</value>
   </data>
   <data name="KeymapIssueTerminalSequence" xml:space="preserve">
-    <value>Сочетание клавиш терминала «{shortcut}» должно состоять ровно из одного нажатия. Многошаговые последовательности доступны в раскладках приложения.</value>
+    <value>Сочетание клавиш терминала «{shortcut}» должно состоять ровно из одного нажатия. Многошаговые последовательности доступны в схемах клавиш приложения.</value>
   </data>
   <data name="KeymapIssueUnknownCommand" xml:space="preserve">
     <value>В этой версии Asura нет команды «{command}». Её сочетание клавиш сохранено для будущих версий.</value>
@@ -1534,19 +1534,19 @@
     <value>Страницы настроек</value>
   </data>
   <data name="NavSharedAllWorkspacesText" xml:space="preserve">
-    <value>Общие для всех рабочих областей</value>
+    <value>Общие для всех рабочих пространств</value>
   </data>
   <data name="NavTerminalLabel" xml:space="preserve">
     <value>Терминал</value>
   </data>
   <data name="NavWorkspacesScreensLabel" xml:space="preserve">
-    <value>Рабочие области и экраны</value>
+    <value>Рабочие пространства и экраны</value>
   </data>
   <data name="NetworkConnectionMovedToWorkspace" xml:space="preserve">
-    <value>Подключение «{connection}» теперь относится к рабочей области «{workspace}».</value>
+    <value>Подключение «{connection}» теперь относится к рабочему пространству «{workspace}».</value>
   </data>
   <data name="NetworkConnectionNowShared" xml:space="preserve">
-    <value>Подключение «{connection}» теперь доступно всем рабочим областям.</value>
+    <value>Подключение «{connection}» теперь доступно всем рабочим пространствам.</value>
   </data>
   <data name="NetworkCredentialReady" xml:space="preserve">
     <value>{credential}: готово. Сохраните маршрут, чтобы записать в {store}.</value>
@@ -1615,7 +1615,7 @@
     <value>Уведомления для Asura</value>
   </data>
   <data name="NotificationsNotificationsProgramsSendTerminalDescription" xml:space="preserve">
-    <value>Уведомления от программ в терминале, звуковой сигнал, отправляемый профилем терминала в систему, и задачи, завершившиеся в фоновой рабочей области.</value>
+    <value>Уведомления от программ в терминале, звуковой сигнал, отправляемый профилем терминала в систему, и задачи, завершившиеся в фоновом рабочем пространстве.</value>
   </data>
   <data name="NotificationsOpenNotificationSettingsAsuraAccessibleName" xml:space="preserve">
     <value>Открыть настройки уведомлений для Asura в системных настройках</value>
@@ -1705,7 +1705,7 @@
     <value>Пароли будут храниться только до закрытия Asura.</value>
   </data>
   <data name="OnboardingVaultPassphrase" xml:space="preserve">
-    <value>Ваша парольная фраза защищает пароли, сохранённые в этой рабочей области.</value>
+    <value>Ваша парольная фраза защищает пароли, сохранённые в этом рабочем пространстве.</value>
   </data>
   <data name="OnboardingVaultSystem" xml:space="preserve">
     <value>Пароли могут безопасно храниться средствами вашей операционной системы.</value>
@@ -1720,7 +1720,7 @@
     <value>Добро пожаловать в Asura</value>
   </data>
   <data name="OwnedNowShared" xml:space="preserve">
-    <value>{connections, plural, =0 {{routes, plural, =1 {Её маршрут теперь доступен всем рабочим областям.} one {Её # маршрут теперь доступен всем рабочим областям.} few {Её # маршрута теперь доступны всем рабочим областям.} many {Её # маршрутов теперь доступны всем рабочим областям.} other {Её # маршрутов теперь доступны всем рабочим областям.}}} =1 {{routes, plural, =0 {Её подключение теперь доступно всем рабочим областям.} =1 {Её подключение и маршрут теперь доступны всем рабочим областям.} one {Её подключение и # маршрут теперь доступны всем рабочим областям.} few {Её подключение и # маршрута теперь доступны всем рабочим областям.} many {Её подключение и # маршрутов теперь доступны всем рабочим областям.} other {Её подключение и # маршрутов теперь доступны всем рабочим областям.}}} one {{routes, plural, =0 {Её {connectionTotal, number} подключение теперь доступно всем рабочим областям.} =1 {Её {connectionTotal, number} подключение и маршрут теперь доступны всем рабочим областям.} one {Её {connectionTotal, number} подключение и # маршрут теперь доступны всем рабочим областям.} few {Её {connectionTotal, number} подключение и # маршрута теперь доступны всем рабочим областям.} many {Её {connectionTotal, number} подключение и # маршрутов теперь доступны всем рабочим областям.} other {Её {connectionTotal, number} подключение и # маршрутов теперь доступны всем рабочим областям.}}} few {{routes, plural, =0 {Её {connectionTotal, number} подключения теперь доступны всем рабочим областям.} =1 {Её {connectionTotal, number} подключения и маршрут теперь доступны всем рабочим областям.} one {Её {connectionTotal, number} подключения и # маршрут теперь доступны всем рабочим областям.} few {Её {connectionTotal, number} подключения и # маршрута теперь доступны всем рабочим областям.} many {Её {connectionTotal, number} подключения и # маршрутов теперь доступны всем рабочим областям.} other {Её {connectionTotal, number} подключения и # маршрутов теперь доступны всем рабочим областям.}}} many {{routes, plural, =0 {Её {connectionTotal, number} подключений теперь доступны всем рабочим областям.} =1 {Её {connectionTotal, number} подключений и маршрут теперь доступны всем рабочим областям.} one {Её {connectionTotal, number} подключений и # маршрут теперь доступны всем рабочим областям.} few {Её {connectionTotal, number} подключений и # маршрута теперь доступны всем рабочим областям.} many {Её {connectionTotal, number} подключений и # маршрутов теперь доступны всем рабочим областям.} other {Её {connectionTotal, number} подключений и # маршрутов теперь доступны всем рабочим областям.}}} other {{routes, plural, =0 {Её {connectionTotal, number} подключений теперь доступны всем рабочим областям.} =1 {Её {connectionTotal, number} подключений и маршрут теперь доступны всем рабочим областям.} one {Её {connectionTotal, number} подключений и # маршрут теперь доступны всем рабочим областям.} few {Её {connectionTotal, number} подключений и # маршрута теперь доступны всем рабочим областям.} many {Её {connectionTotal, number} подключений и # маршрутов теперь доступны всем рабочим областям.} other {Её {connectionTotal, number} подключений и # маршрутов теперь доступны всем рабочим областям.}}}}</value>
+    <value>{connections, plural, =0 {{routes, plural, =1 {Его маршрут теперь доступен всем рабочим пространствам.} one {Его # маршрут теперь доступен всем рабочим пространствам.} few {Его # маршрута теперь доступны всем рабочим пространствам.} many {Его # маршрутов теперь доступны всем рабочим пространствам.} other {Его # маршрутов теперь доступны всем рабочим пространствам.}}} =1 {{routes, plural, =0 {Его подключение теперь доступно всем рабочим пространствам.} =1 {Его подключение и маршрут теперь доступны всем рабочим пространствам.} one {Его подключение и # маршрут теперь доступны всем рабочим пространствам.} few {Его подключение и # маршрута теперь доступны всем рабочим пространствам.} many {Его подключение и # маршрутов теперь доступны всем рабочим пространствам.} other {Его подключение и # маршрутов теперь доступны всем рабочим пространствам.}}} one {{routes, plural, =0 {Его {connectionTotal, number} подключение теперь доступно всем рабочим пространствам.} =1 {Его {connectionTotal, number} подключение и маршрут теперь доступны всем рабочим пространствам.} one {Его {connectionTotal, number} подключение и # маршрут теперь доступны всем рабочим пространствам.} few {Его {connectionTotal, number} подключение и # маршрута теперь доступны всем рабочим пространствам.} many {Его {connectionTotal, number} подключение и # маршрутов теперь доступны всем рабочим пространствам.} other {Его {connectionTotal, number} подключение и # маршрутов теперь доступны всем рабочим пространствам.}}} few {{routes, plural, =0 {Его {connectionTotal, number} подключения теперь доступны всем рабочим пространствам.} =1 {Его {connectionTotal, number} подключения и маршрут теперь доступны всем рабочим пространствам.} one {Его {connectionTotal, number} подключения и # маршрут теперь доступны всем рабочим пространствам.} few {Его {connectionTotal, number} подключения и # маршрута теперь доступны всем рабочим пространствам.} many {Его {connectionTotal, number} подключения и # маршрутов теперь доступны всем рабочим пространствам.} other {Его {connectionTotal, number} подключения и # маршрутов теперь доступны всем рабочим пространствам.}}} many {{routes, plural, =0 {Его {connectionTotal, number} подключений теперь доступны всем рабочим пространствам.} =1 {Его {connectionTotal, number} подключений и маршрут теперь доступны всем рабочим пространствам.} one {Его {connectionTotal, number} подключений и # маршрут теперь доступны всем рабочим пространствам.} few {Его {connectionTotal, number} подключений и # маршрута теперь доступны всем рабочим пространствам.} many {Его {connectionTotal, number} подключений и # маршрутов теперь доступны всем рабочим пространствам.} other {Его {connectionTotal, number} подключений и # маршрутов теперь доступны всем рабочим пространствам.}}} other {{routes, plural, =0 {Его {connectionTotal, number} подключений теперь доступны всем рабочим пространствам.} =1 {Его {connectionTotal, number} подключений и маршрут теперь доступны всем рабочим пространствам.} one {Его {connectionTotal, number} подключений и # маршрут теперь доступны всем рабочим пространствам.} few {Его {connectionTotal, number} подключений и # маршрута теперь доступны всем рабочим пространствам.} many {Его {connectionTotal, number} подключений и # маршрутов теперь доступны всем рабочим пространствам.} other {Его {connectionTotal, number} подключений и # маршрутов теперь доступны всем рабочим пространствам.}}}}</value>
   </data>
   <data name="PlatformProfileAsura" xml:space="preserve">
     <value>Asura</value>
@@ -1906,7 +1906,7 @@
     <value>Подтвердите, чтобы заблокировать приложение сейчас или отключить защиту.</value>
   </data>
   <data name="SecurityConnectionsRoutesProvidersEveryDescription" xml:space="preserve">
-    <value>Для подключений, маршрутов и провайдеров, общих для всех рабочих областей.</value>
+    <value>Для подключений, маршрутов и провайдеров, общих для всех рабочих пространств.</value>
   </data>
   <data name="SecurityCredentialIDAccessibleName" xml:space="preserve">
     <value>Идентификатор учётных данных</value>
@@ -1915,7 +1915,7 @@
     <value>Последнее использование: {time}</value>
   </data>
   <data name="SecurityCredentialsWorkspacesOwnConnectionsDescription" xml:space="preserve">
-    <value>Учётные данные для собственных подключений и маршрутов рабочей области отображаются в её настройках.</value>
+    <value>Учётные данные для собственных подключений и маршрутов рабочего пространства отображаются в его настройках.</value>
   </data>
   <data name="SecurityCurrentPINLabel" xml:space="preserve">
     <value>Текущий PIN-код</value>
@@ -2704,7 +2704,7 @@
     <value>Интеграция с оболочкой</value>
   </data>
   <data name="TerminalTerminalKeymapLabel" xml:space="preserve">
-    <value>Раскладка клавиш терминала</value>
+    <value>Схема клавиш терминала</value>
   </data>
   <data name="TerminalTerminalSettingsApplyNewSessionsDescription" xml:space="preserve">
     <value>Настройки терминала применяются к новым сеансам.</value>

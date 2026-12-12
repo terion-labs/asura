@@ -109,7 +109,7 @@
     <value>Atualizar para a versão {version} e reiniciar</value>
   </data>
   <data name="AboutUpdatePreparingRestart" xml:space="preserve">
-    <value>Fechando sessões e salvando o estado do workspace antes de reiniciar…</value>
+    <value>Fechando sessões e salvando o estado do espaço de trabalho antes de reiniciar…</value>
   </data>
   <data name="AboutUpdateReady" xml:space="preserve">
     <value>A versão {version} está pronta. Reinicie para aplicá-la.</value>
@@ -172,7 +172,7 @@
     <value>Perguntar</value>
   </data>
   <data name="AiBaseInstructionsAddedEveryDescription" xml:space="preserve">
-    <value>Instruções base adicionadas a cada nova conversa com o agente. Um workspace ou tela salva pode substituí-las.</value>
+    <value>Instruções base adicionadas a cada nova conversa com o agente. Um espaço de trabalho ou tela salva pode substituí-las.</value>
   </data>
   <data name="AiCapabilityPermissionAccessibleName" xml:space="preserve">
     <value>Permissão de {name}</value>
@@ -238,7 +238,7 @@
     <value>Permissões padrão das ferramentas do agente</value>
   </data>
   <data name="AiDefaultEveryWorkspaceAgentDescription" xml:space="preserve">
-    <value>O padrão para todos os workspaces. O agente o utiliza, a menos que o workspace atual ou a tela salva tenha suas próprias configurações de IA.</value>
+    <value>O padrão para todos os espaços de trabalho. O agente o utiliza, a menos que o espaço de trabalho atual ou a tela salva tenha suas próprias configurações de IA.</value>
   </data>
   <data name="AiDefaultModelLabel" xml:space="preserve">
     <value>Modelo padrão</value>
@@ -1978,7 +1978,7 @@
     <value>Estado da retenção do histórico</value>
   </data>
   <data name="SecurityHistorySettingsBecomeAvailableDescription" xml:space="preserve">
-    <value>As configurações de histórico ficam disponíveis assim que a definição salva for carregada.</value>
+    <value>As configurações de histórico ficam disponíveis assim que a configuração salva for carregada.</value>
   </data>
   <data name="SecurityHowLongAppMayDescription" xml:space="preserve">
     <value>Por quanto tempo o aplicativo pode ficar ocioso antes de se bloquear. Qualquer entrada de tecla ou ponteiro conta como atividade.</value>
@@ -2686,7 +2686,7 @@
     <value>Multiplexar terminais SSH</value>
   </data>
   <data name="TerminalNewSSHTerminalsUseDescription" xml:space="preserve">
-    <value>Novos terminais SSH usam uma sessão tmux gerenciada pelo aplicativo, com GNU Screen como alternativa. Desconectar ou fechar o Asura a preserva; fechar explicitamente o painel, a aba ou o workspace a encerra.</value>
+    <value>Novos terminais SSH usam uma sessão tmux gerenciada pelo aplicativo, com GNU Screen como alternativa. Desconectar ou fechar o Asura a preserva; fechar explicitamente o painel, a aba ou o espaço de trabalho a encerra.</value>
   </data>
   <data name="TerminalNoManagedRemoteSessionsText" xml:space="preserve">
     <value>Nenhuma sessão remota gerenciada</value>
@@ -2773,7 +2773,7 @@
     <value>{count, plural, =0 {Nenhum aviso} one {# aviso} other {# avisos}}</value>
   </data>
   <data name="WorkspacesAsuraUsesAppleContainerText" xml:space="preserve">
-    <value>O Asura usa o Apple container neste Mac para executar cada workspace isolado em seu próprio ambiente persistente. Instale e inicie o Apple container e reinicie o Asura.</value>
+    <value>O Asura usa o Apple container neste Mac para executar cada espaço de trabalho isolado em seu próprio ambiente persistente. Instale e inicie o Apple container e reinicie o Asura.</value>
   </data>
   <data name="WorkspacesCustomAIButton" xml:space="preserve">
     <value>IA personalizada</value>
@@ -2788,10 +2788,10 @@
     <value>Excluir tela salva selecionada</value>
   </data>
   <data name="WorkspacesDeleteSelectedWorkspaceAccessibleName" xml:space="preserve">
-    <value>Excluir workspace selecionado</value>
+    <value>Excluir espaço de trabalho selecionado</value>
   </data>
   <data name="WorkspacesDeleteWorkspaceTooltip" xml:space="preserve">
-    <value>Excluir workspace</value>
+    <value>Excluir espaço de trabalho</value>
   </data>
   <data name="WorkspacesDismissButton" xml:space="preserve">
     <value>Dispensar</value>
@@ -2806,7 +2806,7 @@
     <value>Editar tela salva {name}</value>
   </data>
   <data name="WorkspacesEditWorkspaceAccessibleName" xml:space="preserve">
-    <value>Editar workspace {name}</value>
+    <value>Editar espaço de trabalho {name}</value>
   </data>
   <data name="WorkspacesExportAsuraSetupAccessibleName" xml:space="preserve">
     <value>Exportar sua configuração do Asura</value>
@@ -2881,10 +2881,10 @@
     <value>Nova tela salva…</value>
   </data>
   <data name="WorkspacesNewWorkspaceAccessibleName" xml:space="preserve">
-    <value>Novo workspace</value>
+    <value>Novo espaço de trabalho</value>
   </data>
   <data name="WorkspacesNewWorkspaceTooltip" xml:space="preserve">
-    <value>Novo workspace…</value>
+    <value>Novo espaço de trabalho…</value>
   </data>
   <data name="WorkspacesNoLayoutsHeading" xml:space="preserve">
     <value>Nenhum layout</value>

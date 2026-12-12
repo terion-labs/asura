@@ -106,7 +106,7 @@
     <value>Отменить проверку</value>
   </data>
   <data name="CatalogConnectsThroughOwned" xml:space="preserve">
-    <value>Подключение выполняется через «{connection}», которое доступно только в рабочей области «{workspace}». Сначала переместите «{connection}» или выберите другое подключение.</value>
+    <value>Подключение выполняется через «{connection}», которое доступно только в рабочем пространстве «{workspace}». Сначала переместите «{connection}» или выберите другое подключение.</value>
   </data>
   <data name="CatalogNetworkRouteMissing" xml:space="preserve">
     <value>В сетевых настройках указан маршрут, который больше не существует. Выберите другой маршрут.</value>
@@ -118,16 +118,16 @@
     <value>Сетевые настройки Asura существуют всегда и не могут быть удалены.</value>
   </data>
   <data name="CatalogOnlyConnectionsAndRoutes" xml:space="preserve">
-    <value>Рабочей области могут принадлежать только подключения и маршруты.</value>
+    <value>Рабочему пространству могут принадлежать только подключения и маршруты.</value>
   </data>
   <data name="CatalogRouteInUse" xml:space="preserve">
-    <value>Этот маршрут используется как маршрут по умолчанию или в сетевых настройках рабочей области, поэтому его нельзя удалить.</value>
+    <value>Этот маршрут используется как маршрут по умолчанию или в сетевых настройках рабочего пространства, поэтому его нельзя удалить.</value>
   </data>
   <data name="CatalogRouteOfferedElsewhere" xml:space="preserve">
-    <value>Рабочая область «{workspace}» предоставляет маршрут «{route}». Сначала снимите его выбор в сетевых настройках этой рабочей области.</value>
+    <value>Рабочее пространство «{workspace}» предоставляет маршрут «{route}». Сначала снимите его выбор в сетевых настройках этого рабочего пространства.</value>
   </data>
   <data name="CatalogRouteOwnedElsewhere" xml:space="preserve">
-    <value>Маршрут «{route}» может использовать только рабочая область «{workspace}». Выберите другой маршрут или откройте общий доступ к «{route}» для всех рабочих областей.</value>
+    <value>Маршрут «{route}» может использовать только рабочее пространство «{workspace}». Выберите другой маршрут или откройте общий доступ к «{route}» для всех рабочих пространств.</value>
   </data>
   <data name="CatalogTunnelMissing" xml:space="preserve">
     <value>Туннельное подключение больше не существует. Выберите другое подключение.</value>
@@ -178,13 +178,13 @@
     <value>Конфигурация проверена</value>
   </data>
   <data name="ConnectInWorkspaceFirstDetail" xml:space="preserve">
-    <value>Ни одна рабочая область не подключена через маршрут с такими настройками. Сохраните маршрут и подключитесь из рабочей области для входа, затем выполните проверку здесь. Проверка не создаст новое устройство Tailscale.</value>
+    <value>Ни одно рабочее пространство не подключено через маршрут с такими настройками. Сохраните маршрут и подключитесь из рабочего пространства для входа, затем выполните проверку здесь. Проверка не создаст новое устройство Tailscale.</value>
   </data>
   <data name="ConnectInWorkspaceFirstStatus" xml:space="preserve">
-    <value>Сначала подключитесь в рабочей области</value>
+    <value>Сначала подключитесь в рабочем пространстве</value>
   </data>
   <data name="ConnectWorkspaceRouteName" xml:space="preserve">
-    <value>Подключить маршрут рабочей области</value>
+    <value>Подключить маршрут рабочего пространства</value>
   </data>
   <data name="ConnectionActionsName" xml:space="preserve">
     <value>Действия для {name}</value>
@@ -208,7 +208,7 @@
     <value>Учётные данные подключения</value>
   </data>
   <data name="ConnectionCredentialStorageHint" xml:space="preserve">
-    <value>Сохранённые учётные данные останутся в {store}, если вы отмените подключение. Управляйте ими в разделе «Настройки › Безопасность и секреты» или в настройках рабочей области, если подключение принадлежит ей.</value>
+    <value>Сохранённые учётные данные останутся в {store}, если вы отмените подключение. Управляйте ими в разделе «Настройки › Безопасность и секреты» или в настройках рабочего пространства, если подключение принадлежит ему.</value>
   </data>
   <data name="ConnectionEditorSubtitle" xml:space="preserve">
     <value>Настройте подключение и его учётные данные.</value>
@@ -568,7 +568,7 @@
     <value>Для другого элемента</value>
   </data>
   <data name="CredentialScopeWorkspaceChat" xml:space="preserve">
-    <value>Для чата рабочей области</value>
+    <value>Для чата рабочего пространства</value>
   </data>
   <data name="CredentialStillReferenced" xml:space="preserve">
     <value>Эти учётные данные всё ещё используются: {items}. Замените их перед удалением.</value>
@@ -859,19 +859,19 @@
     <value>Провайдер хоста готов</value>
   </data>
   <data name="HostVpnReadyDetail" xml:space="preserve">
-    <value>VPN-сеанс хоста готов. Подключение к изолированной рабочей области проверяется при выборе маршрута в рабочей области.</value>
+    <value>VPN-сеанс хоста готов. Подключение к изолированному рабочему пространству проверяется при выборе маршрута в рабочем пространстве.</value>
   </data>
   <data name="IsolatedConnectionKindUnsupported" xml:space="preserve">
-    <value>Подключение {kind} не может выполняться внутри этой изолированной рабочей области. Откройте его из рабочей области без изоляции.</value>
+    <value>Подключение {kind} не может выполняться внутри этого изолированного рабочего пространства. Откройте его из рабочего пространства без изоляции.</value>
   </data>
   <data name="IsolatedConnectionTestUnavailable" xml:space="preserve">
-    <value>Проверки подключений недоступны, пока они не могут выполняться внутри изолированной рабочей области.</value>
+    <value>Проверки подключений недоступны, пока они не могут выполняться внутри изолированного рабочего пространства.</value>
   </data>
   <data name="IsolationBindingMissing" xml:space="preserve">
-    <value>Привязка изоляции рабочей области недоступна. Закройте и снова откройте рабочую область перед запуском другого терминала.</value>
+    <value>Привязка изоляции рабочего пространства недоступна. Закройте и снова откройте рабочее пространство перед запуском другого терминала.</value>
   </data>
   <data name="IsolationScopeChanged" xml:space="preserve">
-    <value>Параметры изоляции рабочей области изменились, пока она была открыта. Закройте и снова откройте её перед запуском другого терминала.</value>
+    <value>Параметры изоляции рабочего пространства изменились, пока оно было открыто. Закройте и снова откройте его перед запуском другого терминала.</value>
   </data>
   <data name="KeepAliveCheckBox" xml:space="preserve">
     <value>Поддерживать подключение активным</value>
@@ -886,7 +886,7 @@
     <value>Максимум сбоев</value>
   </data>
   <data name="KillSwitchBlockingTraffic" xml:space="preserve">
-    <value>Сетевой Kill Switch рабочей области блокирует трафик.</value>
+    <value>Сетевой kill switch рабочего пространства блокирует трафик.</value>
   </data>
   <data name="KillSwitchOnMenuItem" xml:space="preserve">
     <value>Kill Switch включён</value>
@@ -925,13 +925,13 @@
     <value>Доверять этой конечной точке, конфигурации TLS и источникам учётных данных</value>
   </data>
   <data name="KubernetesTrustConfigurationDescription" xml:space="preserve">
-    <value>Без изоляции рабочей области файлы и команды учётных данных выполняются на этом компьютере. Изолированные рабочие области получают учётные данные внутри рабочей области.</value>
+    <value>Без изоляции рабочего пространства файлы и команды учётных данных выполняются на этом компьютере. Изолированные рабочие пространства получают учётные данные внутри рабочего пространства.</value>
   </data>
   <data name="KubernetesTrustCredentialCommandCheckBox" xml:space="preserve">
     <value>Доверять именно этой команде получения учётных данных при подключении</value>
   </data>
   <data name="KubernetesTrustCredentialCommandDescription" xml:space="preserve">
-    <value>Без изоляции рабочей области аутентификация выполняется на этом компьютере с использованием установленных инструментов, файлов входа и сети. Трафик Kubernetes использует сетевое подключение рабочей области. В изолированных рабочих областях аутентификация выполняется внутри рабочей области.</value>
+    <value>Без изоляции рабочего пространства аутентификация выполняется на этом компьютере с использованием установленных инструментов, файлов входа и сети. Трафик Kubernetes использует сетевое подключение рабочего пространства. В изолированных рабочих пространствах аутентификация выполняется внутри рабочего пространства.</value>
   </data>
   <data name="LocalFolderHint" xml:space="preserve">
     <value>Asura остаётся внутри этой папки и не переходит по ссылкам, ведущим за её пределы.</value>
@@ -970,49 +970,49 @@
     <value>Встроенный модуль подключения Cisco AnyConnect отсутствует или повреждён. Переустановите или обновите Asura, чтобы восстановить его.</value>
   </data>
   <data name="NetworkAnyConnectIsolatedRuntimeMissing" xml:space="preserve">
-    <value>Для изолированного маршрута Cisco AnyConnect на хосте требуются OpenConnect и встроенный сетевой помощник рабочей области.</value>
+    <value>Для изолированного маршрута Cisco AnyConnect на хосте требуются OpenConnect и встроенный сетевой помощник рабочего пространства.</value>
   </data>
   <data name="NetworkAnyConnectWindowsUnavailable" xml:space="preserve">
     <value>Для Cisco AnyConnect на уровне приложения требуются OpenConnect script-tun и встроенный пакетный помощник, транспорт пользовательских сокетов которого недоступен в Windows.</value>
   </data>
   <data name="NetworkGatewayAlreadyActive" xml:space="preserve">
-    <value>В этой среде рабочей области уже активен пакетный шлюз хоста.</value>
+    <value>В этой среде рабочего пространства уже активен пакетный шлюз хоста.</value>
   </data>
   <data name="NetworkGatewayAnyConnectAdapterMissing" xml:space="preserve">
-    <value>Cisco AnyConnect сейчас предоставляет только маршрут SOCKS на хосте. Для изолированных рабочих областей требуется адаптер необработанных пакетов OpenConnect, который не включён в эту сборку.</value>
+    <value>Cisco AnyConnect сейчас предоставляет только маршрут SOCKS на хосте. Для изолированных рабочих пространств требуется адаптер необработанных пакетов OpenConnect, который не включён в эту сборку.</value>
   </data>
   <data name="NetworkGatewayConnectingProgress" xml:space="preserve">
     <value>Подключение пакетного шлюза хоста…</value>
   </data>
   <data name="NetworkGatewayHelperFailed" xml:space="preserve">
-    <value>Не удалось запустить сетевой маршрут рабочей области. Перезапустите рабочую область и повторите попытку.</value>
+    <value>Не удалось запустить сетевой маршрут рабочего пространства. Перезапустите рабочее пространство и повторите попытку.</value>
   </data>
   <data name="NetworkGatewayHelperFailedWithGuest" xml:space="preserve">
-    <value>Не удалось запустить сетевой маршрут рабочей области. Перезапустите рабочую область и повторите попытку. Гостевой маршрутизатор: {detail}</value>
+    <value>Не удалось запустить сетевой маршрут рабочего пространства. Перезапустите рабочее пространство и повторите попытку. Гостевой маршрутизатор: {detail}</value>
   </data>
   <data name="NetworkGatewayHelperMissing" xml:space="preserve">
-    <value>Сетевой помощник рабочей области отсутствует в этой установке Asura.</value>
+    <value>Сетевой помощник рабочего пространства отсутствует в этой установке Asura.</value>
   </data>
   <data name="NetworkGatewayHostDnsMissing" xml:space="preserve">
-    <value>Asura не удалось прочитать настройки DNS хоста для изолированной рабочей области.</value>
+    <value>Asura не удалось прочитать настройки DNS хоста для изолированного рабочего пространства.</value>
   </data>
   <data name="NetworkGatewayHostOnlyMissing" xml:space="preserve">
-    <value>В среде рабочей области отсутствует сеть типа host-only для пакетного шлюза.</value>
+    <value>В среде рабочего пространства отсутствует сеть типа host-only для пакетного шлюза.</value>
   </data>
   <data name="NetworkGatewayProcessStopped" xml:space="preserve">
-    <value>{component, select, router {Пакетный маршрутизатор рабочей области неожиданно остановился.} anyconnect {Cisco AnyConnect неожиданно остановился.} other {Пакетный шлюз хоста неожиданно остановился.}}</value>
+    <value>{component, select, router {Пакетный маршрутизатор рабочего пространства неожиданно остановился.} anyconnect {Cisco AnyConnect неожиданно остановился.} other {Пакетный шлюз хоста неожиданно остановился.}}</value>
   </data>
   <data name="NetworkGatewayProcessStoppedExitCode" xml:space="preserve">
-    <value>{component, select, router {Пакетный маршрутизатор рабочей области неожиданно остановился. Код завершения: {exitCode}.} anyconnect {Cisco AnyConnect неожиданно остановился. Код завершения: {exitCode}.} other {Пакетный шлюз хоста неожиданно остановился. Код завершения: {exitCode}.}}</value>
+    <value>{component, select, router {Пакетный маршрутизатор рабочего пространства неожиданно остановился. Код завершения: {exitCode}.} anyconnect {Cisco AnyConnect неожиданно остановился. Код завершения: {exitCode}.} other {Пакетный шлюз хоста неожиданно остановился. Код завершения: {exitCode}.}}</value>
   </data>
   <data name="NetworkGatewayProviderDnsMissing" xml:space="preserve">
-    <value>Выбранное подключение не предоставило настройки DNS для изолированной рабочей области.</value>
+    <value>Выбранное подключение не предоставило настройки DNS для изолированного рабочего пространства.</value>
   </data>
   <data name="NetworkGatewayProviderRouteUnsupported" xml:space="preserve">
-    <value>Выбранное подключение не предоставляет маршрут хоста, который может использовать шлюз рабочей области.</value>
+    <value>Выбранное подключение не предоставляет маршрут хоста, который может использовать шлюз рабочего пространства.</value>
   </data>
   <data name="NetworkGatewayProviderStopped" xml:space="preserve">
-    <value>Выбранное сетевое подключение рабочей области неожиданно остановилось.</value>
+    <value>Выбранное сетевое подключение рабочего пространства неожиданно остановилось.</value>
   </data>
   <data name="NetworkGatewayProviderUnavailable" xml:space="preserve">
     <value>Сетевой провайдер {kind} недоступен.</value>
@@ -1036,22 +1036,22 @@
     <value>Гостевая система отклонила входящий сетевой пакет.</value>
   </data>
   <data name="NetworkGatewayReasonHostChannelClosed" xml:space="preserve">
-    <value>Пакетный канал между хостом и рабочей областью закрылся.</value>
+    <value>Пакетный канал между хостом и рабочим пространством закрылся.</value>
   </data>
   <data name="NetworkGatewayReasonNicCongestion" xml:space="preserve">
-    <value>Сетевой интерфейс рабочей области на хосте исчерпал буферное пространство.</value>
+    <value>Сетевой интерфейс рабочего пространства на хосте исчерпал буферное пространство.</value>
   </data>
   <data name="NetworkGatewayReasonNicFailed" xml:space="preserve">
-    <value>Сбой сетевого интерфейса рабочей области на хосте.</value>
+    <value>Сбой сетевого интерфейса рабочего пространства на хосте.</value>
   </data>
   <data name="NetworkGatewayReasonShortBuffer" xml:space="preserve">
     <value>Размер сетевого пакета превысил размер буфера маршрута.</value>
   </data>
   <data name="NetworkGatewayReasonVpnChannelClosed" xml:space="preserve">
-    <value>Пакетный канал между VPN и рабочей областью закрылся.</value>
+    <value>Пакетный канал между VPN и рабочим пространством закрылся.</value>
   </data>
   <data name="NetworkGatewayReasonVpnChannelFailed" xml:space="preserve">
-    <value>Сбой пакетного канала между VPN и рабочей областью.</value>
+    <value>Сбой пакетного канала между VPN и рабочим пространством.</value>
   </data>
   <data name="NetworkGatewayReasonVpnHandshakeFailed" xml:space="preserve">
     <value>Не удалось установить пакетный канал VPN.</value>
@@ -1063,13 +1063,13 @@
     <value>Пакетный сокет VPN перестал отвечать.</value>
   </data>
   <data name="NetworkGatewayRouteIncomplete" xml:space="preserve">
-    <value>Маршрут хоста должен передавать TCP-трафик для каждого согласованного семейства адресов рабочей области.</value>
+    <value>Маршрут хоста должен передавать TCP-трафик для каждого согласованного семейства адресов рабочего пространства.</value>
   </data>
   <data name="NetworkGatewayRouteStartCanceled" xml:space="preserve">
-    <value>Запуск пакетного маршрута рабочей области был отменён.</value>
+    <value>Запуск пакетного маршрута рабочего пространства был отменён.</value>
   </data>
   <data name="NetworkGatewaySocketMissing" xml:space="preserve">
-    <value>Среда рабочей области не предоставляет сокет своего пакетного шлюза.</value>
+    <value>Среда рабочего пространства не предоставляет сокет своего пакетного шлюза.</value>
   </data>
   <data name="NetworkGatewayStartCanceled" xml:space="preserve">
     <value>Запуск пакетного шлюза хоста был отменён.</value>
@@ -1078,25 +1078,25 @@
     <value>Не удалось запустить пакетный шлюз хоста. Пакетный маршрут не был открыт.</value>
   </data>
   <data name="NetworkGatewayStartRace" xml:space="preserve">
-    <value>Пакетный маршрут рабочей области остановился во время запуска.</value>
+    <value>Пакетный маршрут рабочего пространства остановился во время запуска.</value>
   </data>
   <data name="NetworkGatewayStartingProgress" xml:space="preserve">
     <value>Запуск пакетного шлюза хоста…</value>
   </data>
   <data name="NetworkGuardHttpsProxyHostInvalid" xml:space="preserve">
-    <value>HTTPS-прокси, используемый изолированной рабочей областью, должен иметь DNS-имя или IPv4-адрес.</value>
+    <value>HTTPS-прокси, используемый изолированным рабочим пространством, должен иметь DNS-имя или IPv4-адрес.</value>
   </data>
   <data name="NetworkGuardHttpsProxyToolsMissing" xml:space="preserve">
-    <value>Для принудительного использования этого HTTPS-прокси в образе рабочей области требуются пакеты iproute2, nftables, procps, redsocks, socat и ca-certificates.</value>
+    <value>Для принудительного использования этого HTTPS-прокси в образе рабочего пространства требуются пакеты iproute2, nftables, procps, redsocks, socat и ca-certificates.</value>
   </data>
   <data name="NetworkGuardProxyCanceled" xml:space="preserve">
-    <value>Включение прокси для изолированной рабочей области было отменено после запуска. Прямой исходящий трафик считается заблокированным, так как не удалось подтвердить состояние защиты.</value>
+    <value>Включение прокси для изолированного рабочего пространства было отменено после запуска. Прямой исходящий трафик считается заблокированным, так как не удалось подтвердить состояние защиты.</value>
   </data>
   <data name="NetworkGuardProxyDnsBlocked" xml:space="preserve">
     <value>DNS-трафик не прошёл через прокси. Прокси должен разрешать TCP-подключения к DNS-резолверу на порту 53. Прямой исходящий трафик остаётся заблокированным.</value>
   </data>
   <data name="NetworkGuardProxyDnsConfigFailed" xml:space="preserve">
-    <value>Изолированной рабочей области не удалось настроить DNS через прокси. Прямой исходящий трафик остаётся заблокированным.</value>
+    <value>Изолированному рабочему пространству не удалось настроить DNS через прокси. Прямой исходящий трафик остаётся заблокированным.</value>
   </data>
   <data name="NetworkGuardProxyPasswordControlCharacters" xml:space="preserve">
     <value>Пароль прокси не может содержать управляющие символы.</value>
@@ -1105,49 +1105,49 @@
     <value>Пароль прокси должен быть допустимым текстом в кодировке UTF-8.</value>
   </data>
   <data name="NetworkGuardProxyPrivilegesMissing" xml:space="preserve">
-    <value>Пользователь рабочей области не имеет прав на администрирование изолированной сетевой границы, необходимой для маршрута прокси.</value>
+    <value>Пользователь рабочего пространства не имеет прав на администрирование изолированной сетевой границы, необходимой для маршрута прокси.</value>
   </data>
   <data name="NetworkGuardProxyResolveFailed" xml:space="preserve">
-    <value>Изолированной рабочей области не удалось преобразовать адрес прокси-сервера в IPv4-адрес. Прямой исходящий трафик остаётся заблокированным.</value>
+    <value>Изолированному рабочему пространству не удалось преобразовать адрес прокси-сервера в IPv4-адрес. Прямой исходящий трафик остаётся заблокированным.</value>
   </data>
   <data name="NetworkGuardProxyRouteFailed" xml:space="preserve">
-    <value>Изолированной рабочей области не удалось применить маршрут прокси. Прямой исходящий трафик остаётся заблокированным.</value>
+    <value>Изолированному рабочему пространству не удалось применить маршрут прокси. Прямой исходящий трафик остаётся заблокированным.</value>
   </data>
   <data name="NetworkGuardProxyServiceFailed" xml:space="preserve">
-    <value>Изолированной рабочей области не удалось запустить службу прозрачного прокси. Прямой исходящий трафик остаётся заблокированным.</value>
+    <value>Изолированному рабочему пространству не удалось запустить службу прозрачного прокси. Прямой исходящий трафик остаётся заблокированным.</value>
   </data>
   <data name="NetworkGuardProxyStartUnconfirmed" xml:space="preserve">
-    <value>Запуск прокси для изолированной рабочей области не завершился. Прямой исходящий трафик считается заблокированным, так как не удалось подтвердить состояние защиты.</value>
+    <value>Запуск прокси для изолированного рабочего пространства не завершился. Прямой исходящий трафик считается заблокированным, так как не удалось подтвердить состояние защиты.</value>
   </data>
   <data name="NetworkGuardProxyToolsMissing" xml:space="preserve">
-    <value>Для принудительного использования этого прокси в образе рабочей области требуются пакеты iproute2, nftables, procps и redsocks.</value>
+    <value>Для принудительного использования этого прокси в образе рабочего пространства требуются пакеты iproute2, nftables, procps и redsocks.</value>
   </data>
   <data name="NetworkGuardStateUnconfirmed" xml:space="preserve">
     <value>{reason} Прямой исходящий трафик считается заблокированным, так как не удалось подтвердить состояние защиты.</value>
   </data>
   <data name="NetworkKillSwitchArmFailed" xml:space="preserve">
-    <value>Не удалось включить сетевой kill switch рабочей области в изолированной среде.</value>
+    <value>Не удалось включить сетевой kill switch рабочего пространства в изолированной среде.</value>
   </data>
   <data name="NetworkKillSwitchCanceled" xml:space="preserve">
-    <value>Изменение сетевого kill switch рабочей области было отменено.</value>
+    <value>Изменение сетевого kill switch рабочего пространства было отменено.</value>
   </data>
   <data name="NetworkKillSwitchCanceledAfterLaunch" xml:space="preserve">
-    <value>Изменение сетевого kill switch рабочей области было отменено после запуска. Прямой исходящий трафик считается заблокированным, так как не удалось подтвердить состояние защиты.</value>
+    <value>Изменение сетевого kill switch рабочего пространства было отменено после запуска. Прямой исходящий трафик считается заблокированным, так как не удалось подтвердить состояние защиты.</value>
   </data>
   <data name="NetworkKillSwitchDisarmFailed" xml:space="preserve">
-    <value>Сетевому kill switch рабочей области не удалось восстановить прямой исходящий трафик изолированной среды.</value>
+    <value>Сетевому kill switch рабочего пространства не удалось восстановить прямой исходящий трафик изолированной среды.</value>
   </data>
   <data name="NetworkKillSwitchNeedsIsolation" xml:space="preserve">
-    <value>Для работы VPN kill switch требуется изоляция рабочей области; маршрутизация на уровне хоста никогда не изменяется.</value>
+    <value>Для работы VPN kill switch требуется изоляция рабочего пространства; маршрутизация на уровне хоста никогда не изменяется.</value>
   </data>
   <data name="NetworkKillSwitchPrivilegesMissing" xml:space="preserve">
-    <value>Пользователь рабочей области не имеет прав на администрирование изолированного сетевого пространства имён, необходимого для работы kill switch.</value>
+    <value>Пользователь рабочего пространства не имеет прав на администрирование изолированного сетевого пространства имён, необходимого для работы kill switch.</value>
   </data>
   <data name="NetworkKillSwitchToolsMissing" xml:space="preserve">
-    <value>Для работы сетевого kill switch в изолированной рабочей области требуются пакеты iproute2, nftables и procps.</value>
+    <value>Для работы сетевого kill switch в изолированном рабочем пространстве требуются пакеты iproute2, nftables и procps.</value>
   </data>
   <data name="NetworkKillSwitchUnsupported" xml:space="preserve">
-    <value>Эта среда изоляции рабочей области не поддерживает принудительную работу VPN kill switch.</value>
+    <value>Эта среда изоляции рабочего пространства не поддерживает принудительную работу VPN kill switch.</value>
   </data>
   <data name="NetworkPasswordNeeded" xml:space="preserve">
     <value>Для подключения «{name}» требуется пароль.</value>
@@ -1171,10 +1171,10 @@
     <value>Прокси включён</value>
   </data>
   <data name="NetworkProxyEnforcedInWorkspace" xml:space="preserve">
-    <value>Прокси принудительно применяется внутри среды рабочей области.</value>
+    <value>Прокси принудительно применяется внутри среды рабочего пространства.</value>
   </data>
   <data name="NetworkProxyIsolatedUnavailable" xml:space="preserve">
-    <value>Маршрутизация через прокси пока не может охватывать весь трафик изолированной рабочей области.</value>
+    <value>Маршрутизация через прокси пока не может охватывать весь трафик изолированного рабочего пространства.</value>
   </data>
   <data name="NetworkProxyPasswordRejected" xml:space="preserve">
     <value>Прокси отклонил указанный пароль.</value>
@@ -1222,10 +1222,10 @@
     <value>Соединение по маршруту было потеряно.</value>
   </data>
   <data name="NetworkRouteGatewayNotReady" xml:space="preserve">
-    <value>Сетевой шлюз изолированной рабочей области не перешёл в состояние готовности.</value>
+    <value>Сетевой шлюз изолированного рабочего пространства не перешёл в состояние готовности.</value>
   </data>
   <data name="NetworkRouteGatewayUnavailable" xml:space="preserve">
-    <value>Эта установка не может запустить сетевой шлюз изолированной рабочей области.</value>
+    <value>Эта установка не может запустить сетевой шлюз изолированного рабочего пространства.</value>
   </data>
   <data name="NetworkRoutePasswordRejectedWaiting" xml:space="preserve">
     <value>Сохранённый пароль отклонён. Ожидание нового пароля…</value>
@@ -1234,7 +1234,7 @@
     <value>Сетевой провайдер {kind} недоступен.</value>
   </data>
   <data name="NetworkRouteProviderUnusable" xml:space="preserve">
-    <value>Сетевой провайдер не вернул пригодный для использования маршрут рабочей области.</value>
+    <value>Сетевой провайдер не вернул пригодный для использования маршрут рабочего пространства.</value>
   </data>
   <data name="NetworkRouteReconnectStopped" xml:space="preserve">
     <value>Автоматическое переподключение к сети неожиданно прекратилось. Выберите маршрут снова, чтобы повторить попытку.</value>
@@ -1243,10 +1243,10 @@
     <value>Ожидание пароля…</value>
   </data>
   <data name="NetworkRouterHelperMissing" xml:space="preserve">
-    <value>Не удалось запустить пакетный маршрутизатор рабочей области, так как отсутствует необходимый вспомогательный компонент.</value>
+    <value>Не удалось запустить пакетный маршрутизатор рабочего пространства, так как отсутствует необходимый вспомогательный компонент.</value>
   </data>
   <data name="NetworkRouterStartingProgress" xml:space="preserve">
-    <value>Запуск пакетного маршрутизатора рабочей области…</value>
+    <value>Запуск пакетного маршрутизатора рабочего пространства…</value>
   </data>
   <data name="NetworkSecretAccessCanceled" xml:space="preserve">
     <value>Доступ к секрету «{secret}» был отменён.</value>
@@ -1372,7 +1372,7 @@
     <value>Подключение {name} было отменено.</value>
   </data>
   <data name="NetworkVpnConnectingPacketRouteProgress" xml:space="preserve">
-    <value>Подключение {name} к пакетному маршруту рабочей области…</value>
+    <value>Подключение {name} к пакетному маршруту рабочего пространства…</value>
   </data>
   <data name="NetworkVpnConnectingUserspaceProgress" xml:space="preserve">
     <value>Подключение {name} через сеть пространства пользователя уровня приложения…</value>
@@ -1384,13 +1384,13 @@
     <value>Встроенный модуль {name} отсутствует или повреждён. Переустановите или обновите Asura.</value>
   </data>
   <data name="NetworkVpnIsolatedNeedsGateway" xml:space="preserve">
-    <value>Подключения изолированных рабочих областей должны использовать пакетный шлюз хоста. Установка VPN-клиента внутри образа рабочей области не требуется.</value>
+    <value>Подключения изолированных рабочих пространств должны использовать пакетный шлюз хоста. Установка VPN-клиента внутри образа рабочего пространства не требуется.</value>
   </data>
   <data name="NetworkVpnKillSwitchDisarmFailed" xml:space="preserve">
-    <value>VPN kill switch рабочей области не удалось восстановить прямой исходящий трафик изолированной среды.</value>
+    <value>VPN kill switch рабочего пространства не удалось восстановить прямой исходящий трафик изолированной среды.</value>
   </data>
   <data name="NetworkVpnPacketRouteFailed" xml:space="preserve">
-    <value>{name} не удалось установить пакетный маршрут рабочей области.</value>
+    <value>{name} не удалось установить пакетный маршрут рабочего пространства.</value>
   </data>
   <data name="NetworkVpnProcessStartFailed" xml:space="preserve">
     <value>Не удалось запустить процесс {name} в пространстве пользователя.</value>
@@ -1417,10 +1417,10 @@
     <value>Добавить маршрут</value>
   </data>
   <data name="NetworkingDefaultGroupDescription" xml:space="preserve">
-    <value>Используется каждой рабочей областью, если её собственные настройки не переопределяют это.</value>
+    <value>Используется каждым рабочим пространством, если его собственные настройки не переопределяют это.</value>
   </data>
   <data name="NetworkingDefaultGroupHeading" xml:space="preserve">
-    <value>По умолчанию для рабочих областей</value>
+    <value>По умолчанию для рабочих пространств</value>
   </data>
   <data name="NetworkingDefaultRouteDescription" xml:space="preserve">
     <value>«Прямое подключение» использует собственную сеть этого компьютера.</value>
@@ -1441,13 +1441,13 @@
     <value>Удалить маршрут…</value>
   </data>
   <data name="NetworkingDescription" xml:space="preserve">
-    <value>Направляйте трафик рабочих областей через сохранённый прокси или VPN. Каждая рабочая область использует настройки по умолчанию ниже или выбирает собственный маршрут.</value>
+    <value>Направляйте трафик рабочих пространств через сохранённый прокси или VPN. Каждое рабочее пространство использует настройки по умолчанию ниже или выбирает собственный маршрут.</value>
   </data>
   <data name="NetworkingHeading" xml:space="preserve">
     <value>Сеть</value>
   </data>
   <data name="NetworkingKillSwitchDescription" xml:space="preserve">
-    <value>Блокировать маршрутизируемый трафик при сбое маршрута вместо прямого подключения. Программы, игнорирующие настройки прокси, не ограничиваются; изолируйте рабочую область, если нужно ограничить каждый процесс.</value>
+    <value>Блокировать маршрутизируемый трафик при сбое маршрута вместо прямого подключения. Программы, игнорирующие настройки прокси, не ограничиваются; изолируйте рабочее пространство, если нужно ограничить каждый процесс.</value>
   </data>
   <data name="NetworkingKillSwitchLabel" xml:space="preserve">
     <value>Kill switch</value>
@@ -1456,31 +1456,31 @@
     <value>Kill switch по умолчанию</value>
   </data>
   <data name="NetworkingMoveRouteToWorkspace" xml:space="preserve">
-    <value>Переместить в рабочую область</value>
+    <value>Переместить в рабочее пространство</value>
   </data>
   <data name="NetworkingNewRouteTooltip" xml:space="preserve">
     <value>Новый маршрут…</value>
   </data>
   <data name="NetworkingNoRoutesText" xml:space="preserve">
-    <value>Добавьте прокси или VPN, затем выберите его по умолчанию или предоставьте рабочей области.</value>
+    <value>Добавьте прокси или VPN, затем выберите его по умолчанию или предоставьте рабочему пространству.</value>
   </data>
   <data name="NetworkingNoRoutesTitle" xml:space="preserve">
     <value>Маршрутов пока нет</value>
   </data>
   <data name="NetworkingOwnRoutesWorkspacesDescription" xml:space="preserve">
-    <value>Эти рабочие области хранят маршруты, доступные только им. Откройте сетевые настройки рабочей области, чтобы просмотреть их.</value>
+    <value>Эти рабочие пространства хранят маршруты, доступные только им. Откройте сетевые настройки рабочего пространства, чтобы просмотреть их.</value>
   </data>
   <data name="NetworkingOwnRoutesWorkspacesLabel" xml:space="preserve">
-    <value>Рабочие области со своими маршрутами</value>
+    <value>Рабочие пространства со своими маршрутами</value>
   </data>
   <data name="NetworkingOwnSettingsWorkspacesDescription" xml:space="preserve">
     <value>У этих рабочих областей собственные настройки сети, поэтому изменения здесь на них не влияют.</value>
   </data>
   <data name="NetworkingOwnSettingsWorkspacesLabel" xml:space="preserve">
-    <value>Рабочие области со своими настройками сети</value>
+    <value>Рабочие пространства со своими настройками сети</value>
   </data>
   <data name="NetworkingRoutesDescription" xml:space="preserve">
-    <value>Сохранённые прокси и VPN, которые можно назначать любой рабочей области. Учётные данные хранятся в хранилище «{store}».</value>
+    <value>Сохранённые прокси и VPN, которые можно назначать любому рабочему пространству. Учётные данные хранятся в хранилище «{store}».</value>
   </data>
   <data name="NetworkingRoutesHeading" xml:space="preserve">
     <value>Маршруты</value>
@@ -1672,7 +1672,7 @@
     <value>Протокол прокси</value>
   </data>
   <data name="ProxyReadyDetail" xml:space="preserve">
-    <value>Прокси прошёл проверку на этом компьютере. Привязка к изолированной рабочей области проверяется при выборе маршрута в рабочей области.</value>
+    <value>Прокси прошёл проверку на этом компьютере. Привязка к изолированному рабочему пространству проверяется при выборе маршрута в рабочем пространстве.</value>
   </data>
   <data name="ProxyUsernameFieldName" xml:space="preserve">
     <value>Имя пользователя прокси</value>
@@ -1765,7 +1765,7 @@
     <value>Проверить ключ хоста…</value>
   </data>
   <data name="RouteAlreadyConnectedDetail" xml:space="preserve">
-    <value>Рабочая область подключена с этими настройками Tailscale. Её аутентифицированный сеанс активен; дополнительный вход не требуется.</value>
+    <value>Рабочее пространство подключено с этими настройками Tailscale. Его аутентифицированный сеанс активен; дополнительный вход не требуется.</value>
   </data>
   <data name="RouteAlreadyConnectedStatus" xml:space="preserve">
     <value>Маршрут уже подключён</value>
@@ -1774,7 +1774,7 @@
     <value>Asura не удалось подключиться. Проверьте настройки маршрута и повторите попытку.</value>
   </data>
   <data name="RouteConnectionTestUnavailable" xml:space="preserve">
-    <value>Проверка подключений недоступна, пока они не смогут использовать активный сетевой маршрут рабочей области.</value>
+    <value>Проверка подключений недоступна, пока они не смогут использовать активный сетевой маршрут рабочего пространства.</value>
   </data>
   <data name="RouteCredentialDetailsUnavailable" xml:space="preserve">
     <value>Хранилищу «{store}» не удалось предоставить сведения об учётных данных для этого маршрута.</value>
@@ -1807,7 +1807,7 @@
     <value>Прокси SOCKS5, HTTP или HTTPS.</value>
   </data>
   <data name="RouteKindTailscaleDescription" xml:space="preserve">
-    <value>Выходной узел Tailscale для трафика рабочей области.</value>
+    <value>Выходной узел Tailscale для трафика рабочего пространства.</value>
   </data>
   <data name="RouteKindWireGuardDescription" xml:space="preserve">
     <value>Конфигурация клиента WireGuard, хранящаяся в хранилище «{store}».</value>
@@ -2203,7 +2203,7 @@
     <value>Имя пользователя туннеля</value>
   </data>
   <data name="TurnOffWorkspaceRouteName" xml:space="preserve">
-    <value>Отключить маршрут рабочей области</value>
+    <value>Отключить маршрут рабочего пространства</value>
   </data>
   <data name="UnsupportedUrlParameterUnnamed" xml:space="preserve">
     <value>Драйвер {engine} в этой сборке не может использовать параметр из URL. Укажите подключение в виде пар ключ=значение.</value>
@@ -2275,7 +2275,7 @@
     <value>Рабочий каталог</value>
   </data>
   <data name="WorkspaceNetworkStatusName" xml:space="preserve">
-    <value>Состояние сети рабочей области: {status}</value>
+    <value>Состояние сети рабочего пространства: {status}</value>
   </data>
   <data name="WslDistributionLabel" xml:space="preserve">
     <value>Дистрибутив</value>

@@ -121,7 +121,7 @@
     <value>簽出為工作樹</value>
   </data>
   <data name="ClientAuthenticationFailed" xml:space="preserve">
-    <value>Git 無法完成需要驗證的操作。請檢查您的認證資訊與存放庫存取權限。</value>
+    <value>Git 無法完成需要驗證的操作。請檢查您的憑證與儲存庫存取權限。</value>
   </data>
   <data name="ClientCanceled" xml:space="preserve">
     <value>操作已取消。</value>
@@ -145,7 +145,7 @@
     <value>連線失敗。</value>
   </data>
   <data name="ClientCredentialsNotSaved" xml:space="preserve">
-    <value>Git 操作成功，但無法儲存認證資訊。</value>
+    <value>Git 操作成功，但無法儲存憑證。</value>
   </data>
   <data name="ClientExitCode" xml:space="preserve">
     <value>Git 已結束，結束代碼為 {code}。</value>
@@ -214,13 +214,13 @@
     <value>Asura 無法從 {store} 讀取您的託管帳號。請確認已解鎖後再試一次。</value>
   </data>
   <data name="ClientHostingApiAddress" xml:space="preserve">
-    <value>請使用不含認證資訊、查詢字串或片段的 HTTPS API 基底 URL。</value>
+    <value>請使用不含憑證、查詢字串或片段的 HTTPS API 基底 URL。</value>
   </data>
   <data name="ClientHostingCloneMismatch" xml:space="preserve">
     <value>複製位址不屬於所選的託管帳號。</value>
   </data>
   <data name="ClientHostingCredentialsInvalid" xml:space="preserve">
-    <value>已儲存的帳號認證資訊無效。</value>
+    <value>已儲存的帳號憑證無效。</value>
   </data>
   <data name="ClientHostingHttpStatus" xml:space="preserve">
     <value>託管服務商傳回 HTTP {status}。</value>
@@ -229,7 +229,7 @@
     <value>無法讀取託管存放庫清單。請檢查連線與 API 位址。</value>
   </data>
   <data name="ClientHostingRemoveFailed" xml:space="preserve">
-    <value>無法移除託管認證資訊。</value>
+    <value>無法移除託管憑證。</value>
   </data>
   <data name="ClientHostingResponseTooLarge" xml:space="preserve">
     <value>服務商回應超過存放庫瀏覽器上限。</value>
@@ -630,7 +630,7 @@
     <value>密碼或存取權杖</value>
   </data>
   <data name="CredentialRejectedSubtitle" xml:space="preserve">
-    <value>已儲存的 {host} 認證資訊無效。請輸入使用者名稱與密碼或存取權杖以重試。</value>
+    <value>已儲存的 {host} 憑證無效。請輸入使用者名稱與密碼或存取權杖以重試。</value>
   </data>
   <data name="CredentialSignInButton" xml:space="preserve">
     <value>登入</value>
@@ -1219,7 +1219,7 @@ Git Flow 會在失敗時暫停。繼續此已儲存的計畫前，請先解決�
     <value>僅顯示已加星號</value>
   </data>
   <data name="HostingSubtitle" xml:space="preserve">
-    <value>瀏覽您帳號的存放庫與已加星號的專案。認證資訊會保留在 {store} 中，且請求會使用該連線的網路路由。</value>
+    <value>瀏覽您帳號的儲存庫與已加星號的專案。憑證會保留在 {store} 中，且請求會使用該連線的網路路由。</value>
   </data>
   <data name="HostingTitle" xml:space="preserve">
     <value>託管帳號與存放庫</value>
@@ -1330,7 +1330,7 @@ Git Flow 會在失敗時暫停。繼續此已儲存的計畫前，請先解決�
     <value>請選擇行</value>
   </data>
   <data name="IssueCloneCredentialsNotSaved" xml:space="preserve">
-    <value>存放庫已複製，但無法儲存認證資訊</value>
+    <value>儲存庫已複製，但無法儲存憑證</value>
   </data>
   <data name="IssueCloneRepository" xml:space="preserve">
     <value>無法複製存放庫</value>

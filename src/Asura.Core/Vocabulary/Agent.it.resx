@@ -2806,7 +2806,7 @@
     <value>Comandi del terminale</value>
   </data>
   <data name="RuntimeCapabilitySearch" xml:space="preserve">
-    <value>Ricerca nello spazio di lavoro</value>
+    <value>Ricerca nell'area di lavoro</value>
   </data>
   <data name="RuntimeCapabilitySetToAsk" xml:space="preserve">
     <value>Capacità impostata su Chiedi per questa esecuzione; le azioni successive richiedono comunque approvazione.</value>
@@ -2893,13 +2893,13 @@
     <value>{count, plural, one {# connessione terminale} other {# connessioni terminale}}</value>
   </data>
   <data name="RuntimeContextUnavailableRetry" xml:space="preserve">
-    <value>Il contesto dello spazio di lavoro selezionato è temporaneamente non disponibile. Riprova.</value>
+    <value>Il contesto selezionato dell'area di lavoro è temporaneamente non disponibile. Riprova.</value>
   </data>
   <data name="RuntimeContextWorkingDirectories" xml:space="preserve">
     <value>{count, plural, one {# directory di lavoro} other {# directory di lavoro}}</value>
   </data>
   <data name="RuntimeConversationOtherWorkspace" xml:space="preserve">
-    <value>La conversazione dell'agente appartiene a un altro spazio di lavoro.</value>
+    <value>La conversazione dell'agente appartiene a un'altra area di lavoro.</value>
   </data>
   <data name="RuntimeConversationTitleCorrupt" xml:space="preserve">
     <value>Conversazione danneggiata</value>
@@ -2932,7 +2932,7 @@
     <value>Azione MCP esterna completata.</value>
   </data>
   <data name="RuntimeExternalOutcomeUncertain" xml:space="preserve">
-    <value>Un'azione esterna ha un esito incerto. Ispeziona lo spazio di lavoro e azzera l'esecuzione prima di continuare.</value>
+    <value>Un'azione esterna ha un esito incerto. Ispeziona l'area di lavoro e azzera l'esecuzione prima di continuare.</value>
   </data>
   <data name="RuntimeExternalPolicyRetry" xml:space="preserve">
     <value>Impossibile aggiornare i criteri delle azioni esterne. Riprova l'azione.</value>
@@ -2992,7 +2992,7 @@
     <value>Impossibile confermare l'accesso completo. Riprova a cambiare modalità.</value>
   </data>
   <data name="RuntimeHiddenContentOtherConversation" xml:space="preserve">
-    <value>Scegli contenuto nascosto da questa conversazione dello spazio di lavoro prima di inviarlo.</value>
+    <value>Scegli contenuto nascosto da questa conversazione dell'area di lavoro prima di inviarlo.</value>
   </data>
   <data name="RuntimeHiddenContentUnlock" xml:space="preserve">
     <value>Il contenuto nascosto selezionato non è disponibile. Sblocca {secretStore} oppure invia senza gli originali.</value>
@@ -3115,7 +3115,7 @@
     <value>Il database locale non è riuscito a salvare questa conversazione.</value>
   </data>
   <data name="RuntimeSaveFailedKeepOpen" xml:space="preserve">
-    <value>{reason} Tieni aperto questo spazio di lavoro e copia i messaggi necessari prima di riavviare.</value>
+    <value>{reason} Tieni aperta questa area di lavoro e copia i messaggi necessari prima di riavviare.</value>
   </data>
   <data name="RuntimeSaveFailedStatus" xml:space="preserve">
     <value>Impossibile salvare questa conversazione localmente.</value>
@@ -3235,7 +3235,7 @@
     <value>{count, plural, =1 {Questo renderer del terminale supporta attualmente solo letture e attese controllate. L'input dell'agente resta disabilitato finché l'input fisico umano non potrà interromperlo in sicurezza.} other {Tutti i # terminali supportano attualmente solo letture e attese controllate. L'input dell'agente resta disabilitato finché l'input fisico umano non potrà interromperlo in sicurezza.}}</value>
   </data>
   <data name="RuntimeTopologyRefreshFailed" xml:space="preserve">
-    <value>Impossibile aggiornare la topologia dello spazio di lavoro e impossibile confermare la revoca dell'autorizzazione dell'agente.</value>
+    <value>Impossibile aggiornare la topologia dell'area di lavoro e impossibile confermare la revoca dell'autorizzazione dell'agente.</value>
   </data>
   <data name="RuntimeTurnCanceled" xml:space="preserve">
     <value>Il turno controllato dell'agente è stato annullato.</value>
@@ -3262,7 +3262,7 @@
     <value>In attesa che tu consenta ad Asura di controllare altre applicazioni…</value>
   </data>
   <data name="RuntimeWorkspaceIdentityChanged" xml:space="preserve">
-    <value>L'identità dello spazio di lavoro di questa esecuzione è cambiata. Azzerala prima di continuare.</value>
+    <value>L'identità dell'area di lavoro di questa esecuzione è cambiata. Azzerala prima di continuare.</value>
   </data>
   <data name="RuntimeYoloDisabled" xml:space="preserve">
     <value>YOLO è stato disattivato.</value>
@@ -3289,13 +3289,13 @@
     <value>Pannello attivo</value>
   </data>
   <data name="ScopeChooseTerminals" xml:space="preserve">
-    <value>{maximum, plural, one {Scegli tra 1 e # terminale attivo in questo spazio di lavoro.} other {Scegli tra 1 e # terminali attivi in questo spazio di lavoro.}}</value>
+    <value>{maximum, plural, one {Scegli tra 1 e # terminale attivo in questa area di lavoro.} other {Scegli tra 1 e # terminali attivi in questa area di lavoro.}}</value>
   </data>
   <data name="ScopeCurrentTab" xml:space="preserve">
     <value>Scheda corrente</value>
   </data>
   <data name="ScopeNoLiveTerminals" xml:space="preserve">
-    <value>Nessuna sessione di terminale attiva disponibile in questo spazio di lavoro.</value>
+    <value>Nessuna sessione di terminale attiva disponibile in questa area di lavoro.</value>
   </data>
   <data name="ScopeNoPanelOpen" xml:space="preserve">
     <value>Apri un pannello Terminale, Browser, File, Statistiche o Processi prima di inviare una richiesta all'agente.</value>
@@ -3439,7 +3439,7 @@
     <value>Le statistiche delle risorse locali sono disponibili.</value>
   </data>
   <data name="StatisticsDisabledNotice" xml:space="preserve">
-    <value>Le statistiche delle risorse locali sono disattivate in questo spazio di lavoro.</value>
+    <value>Le statistiche delle risorse locali sono disattivate in questa area di lavoro.</value>
   </data>
   <data name="StopRunName" xml:space="preserve">
     <value>Arresta l'esecuzione dell'agente IA</value>
@@ -3475,7 +3475,7 @@
     <value>questa scheda</value>
   </data>
   <data name="TargetThisWorkspace" xml:space="preserve">
-    <value>questo spazio di lavoro</value>
+    <value>questa area di lavoro</value>
   </data>
   <data name="TerminalSelectionHelp" xml:space="preserve">
     <value>Le etichette di terminale e scheda non sono attendibili. Identità esatta: {identity}.</value>

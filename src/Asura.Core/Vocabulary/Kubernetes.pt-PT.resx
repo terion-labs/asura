@@ -115,7 +115,7 @@
     <value>O Asura não consegue estabelecer ligação com as definições Kubernetes desta ligação. Edite a ligação para verificar o contexto, as credenciais e o servidor e, em seguida, atualize.</value>
   </data>
   <data name="ConnectionFailedError" xml:space="preserve">
-    <value>O Asura não conseguiu contactar o cluster. Verifique a ligação de rede da área de trabalho e o endereço do cluster e, em seguida, atualize.</value>
+    <value>O Asura não conseguiu contactar o cluster. Verifique a ligação de rede do espaço de trabalho e o endereço do cluster e, em seguida, atualize.</value>
   </data>
   <data name="ConnectionFieldsInvalid" xml:space="preserve">
     <value>Introduza um nome, caminho kubeconfig, contexto explícito e namespace válido.</value>
@@ -418,7 +418,7 @@
     <value>O comando de ficheiros do contentor falhou. Verifique o caminho e as ferramentas necessárias no contentor.</value>
   </data>
   <data name="FilesExecUnavailable" xml:space="preserve">
-    <value>O Asura não consegue ler este contentor. Verifique se o pod ainda existe, se tem permissão para executar comandos nele e se a área de trabalho está ligada.</value>
+    <value>O Asura não consegue ler este contentor. Verifique se o pod ainda existe, se tem permissão para executar comandos nele e se o espaço de trabalho está ligado.</value>
   </data>
   <data name="FilesFolderTooLarge" xml:space="preserve">
     <value>Esta pasta excede o limite de navegação de 10 000 entradas.</value>
@@ -490,10 +490,10 @@
     <value>O reencaminhamento parou porque o cluster recusou o acesso ao pod. Verifique as suas permissões e inicie-o novamente.</value>
   </data>
   <data name="ForwardHint" xml:space="preserve">
-    <value>O Asura escolhe uma porta local livre. Os reencaminhamentos permanecem ativos até os parar ou fechar a área de trabalho.</value>
+    <value>O Asura escolhe uma porta local livre. Os reencaminhamentos permanecem ativos até os parar ou fechar o espaço de trabalho.</value>
   </data>
   <data name="ForwardOpenFailed" xml:space="preserve">
-    <value>A rede da área de trabalho não conseguiu abrir este reencaminhamento. Verifique a ligação de rede da área de trabalho e tente novamente.</value>
+    <value>A rede do espaço de trabalho não conseguiu abrir este reencaminhamento. Verifique a ligação de rede do espaço de trabalho e tente novamente.</value>
   </data>
   <data name="ForwardPasswordName" xml:space="preserve">
     <value>Palavra-passe de sessão da base de dados reencaminhada</value>
@@ -622,7 +622,7 @@
     <value>Introduza uma revisão de reversão positiva do histórico desta release.</value>
   </data>
   <data name="HelmUnavailableError" xml:space="preserve">
-    <value>O Helm não está disponível onde esta área de trabalho executa comandos. Instale o Helm aí e atualize.</value>
+    <value>O Helm não está disponível onde este espaço de trabalho executa comandos. Instale o Helm aí e atualize.</value>
   </data>
   <data name="HelmUnchanged" xml:space="preserve">
     <value>inalterado</value>
@@ -676,7 +676,7 @@
     <value>O Asura não conseguiu rever esse ficheiro kubeconfig. Tente novamente.</value>
   </data>
   <data name="KubeconfigReviewUnsupportedError" xml:space="preserve">
-    <value>A revisão de um ficheiro kubeconfig não está disponível onde esta área de trabalho executa comandos.</value>
+    <value>A revisão de um ficheiro kubeconfig não está disponível onde este espaço de trabalho executa comandos.</value>
   </data>
   <data name="KubeconfigUnreadableError" xml:space="preserve">
     <value>O Asura não conseguiu ler esse ficheiro kubeconfig. Verifique se o caminho aponta para um ficheiro kubeconfig legível e reveja-o novamente.</value>
@@ -961,7 +961,7 @@
     <value>Abrir terminal do pod</value>
   </data>
   <data name="OpenTabFirst" xml:space="preserve">
-    <value>Abra um separador da área de trabalho antes de adicionar um painel Kubernetes.</value>
+    <value>Abra um separador do espaço de trabalho antes de adicionar um painel Kubernetes.</value>
   </data>
   <data name="OperationCompleted" xml:space="preserve">
     <value>Operação concluída. Atualize para inspecionar o recurso atual.</value>
@@ -1573,7 +1573,7 @@
     <value>O cluster está ocupado e pediu ao Asura para abrandar. Aguarde um momento e atualize.</value>
   </data>
   <data name="UnauthorizedError" xml:space="preserve">
-    <value>O cluster não aceitou as credenciais da ligação. Inicie sessão novamente com a ferramenta de linha de comandos do cluster onde esta área de trabalho… wait: espaço de trabalho!</value>
+    <value>O cluster não aceitou as credenciais da ligação. Inicie sessão novamente com a ferramenta de linha de comandos do cluster onde este espaço de trabalho executa comandos e, em seguida, atualize.</value>
   </data>
   <data name="UnavailableInEnvironment" xml:space="preserve">
     <value>O Kubernetes está indisponível neste ambiente de execução do espaço de trabalho.</value>

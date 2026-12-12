@@ -112,7 +112,7 @@
     <value>Anslut ett Kubernetes-kluster</value>
   </data>
   <data name="ConnectSettingsError" xml:space="preserve">
-    <value>Asura kan inte ansluta med den här anslutningens Kubernetes-inställningar. Redigera anslutningen för att kontrollera kontext, autentiseringsuppgifter och server och uppdatera sedan.</value>
+    <value>Asura kan inte ansluta med den här anslutningens Kubernetes-inställningar. Redigera anslutningen för att kontrollera kontext, inloggningsuppgifter och server och uppdatera sedan.</value>
   </data>
   <data name="ConnectionFailedError" xml:space="preserve">
     <value>Asura kunde inte nå klustret. Kontrollera arbetsytans nätverksanslutning och klustrets adress och uppdatera sedan.</value>
@@ -481,7 +481,7 @@ Fingeravtryck: {fingerprint}</value>
     <value>Vidarebefordrat databasnamn</value>
   </data>
   <data name="ForwardDatabaseNote" xml:space="preserve">
-    <value>Tillfällig anslutning. Öppna vidarebefordran igen efter att du startat om Asura. Autentiseringsuppgifter sparas inte.</value>
+    <value>Tillfällig anslutning. Öppna vidarebefordran igen efter att du startat om Asura. Inloggningsuppgifter sparas inte.</value>
   </data>
   <data name="ForwardDatabaseWatermark" xml:space="preserve">
     <value>Databas</value>
@@ -1381,7 +1381,7 @@ Fingeravtryck: {fingerprint}</value>
     <value>Granska skalning</value>
   </data>
   <data name="ReviewStatusChanged" xml:space="preserve">
-    <value>Konfigurationen har ändrats. Granska slutpunkt, TLS-inställningar och källor för autentiseringsuppgifter innan du ansluter.</value>
+    <value>Konfigurationen har ändrats. Granska slutpunkt, TLS-inställningar och källor för inloggningsuppgifter innan du ansluter.</value>
   </data>
   <data name="ReviewStatusContextsFound" xml:space="preserve">
     <value>{count, plural, =0 {Inga kontexter hittades} one {# kontext hittades} other {# kontexter hittades}}. Granskningen kör inga autentiseringskommandon och ansluter inte.</value>
@@ -1576,7 +1576,7 @@ Fingeravtryck: {fingerprint}</value>
     <value>Klustret är upptaget och bad Asura sakta ner. Vänta en stund och uppdatera sedan.</value>
   </data>
   <data name="UnauthorizedError" xml:space="preserve">
-    <value>Klustret godkände inte anslutningens autentiseringsuppgifter. Logga in igen med klustrets kommandoradsverktyg där den här arbetsytan kör kommandon och uppdatera sedan.</value>
+    <value>Klustret godkände inte anslutningens inloggningsuppgifter. Logga in igen med klustrets kommandoradsverktyg där den här arbetsytan kör kommandon och uppdatera sedan.</value>
   </data>
   <data name="UnavailableInEnvironment" xml:space="preserve">
     <value>Kubernetes är inte tillgängligt i den här arbetsytans körningsmiljö.</value>

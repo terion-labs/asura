@@ -115,7 +115,7 @@
     <value>Asura non riesce a connettersi con queste impostazioni Kubernetes. Modifica la connessione per verificare contesto, credenziali e server, quindi aggiorna.</value>
   </data>
   <data name="ConnectionFailedError" xml:space="preserve">
-    <value>Asura non è riuscito a raggiungere il cluster. Controlla la connessione di rete del workspace e l'indirizzo del cluster, quindi aggiorna.</value>
+    <value>Asura non è riuscito a raggiungere il cluster. Controlla la connessione di rete dell'area di lavoro e l'indirizzo del cluster, quindi aggiorna.</value>
   </data>
   <data name="ConnectionFieldsInvalid" xml:space="preserve">
     <value>Inserisci un nome, il percorso kubeconfig, un contesto esplicito e un namespace valido.</value>
@@ -421,7 +421,7 @@ Impronta: {fingerprint}</value>
     <value>Il comando sui file del container non è riuscito. Controlla il percorso e gli strumenti richiesti nel container.</value>
   </data>
   <data name="FilesExecUnavailable" xml:space="preserve">
-    <value>Asura non riesce a leggere questo container. Verifica che il pod esista ancora, che tu abbia il permesso di eseguire comandi al suo interno e che il workspace sia connesso.</value>
+    <value>Asura non riesce a leggere questo container. Verifica che il pod esista ancora, che tu abbia il permesso di eseguire comandi al suo interno e che l'area di lavoro sia connessa.</value>
   </data>
   <data name="FilesFolderTooLarge" xml:space="preserve">
     <value>Questa cartella supera il limite di esplorazione di 10.000 elementi.</value>
@@ -493,10 +493,10 @@ Impronta: {fingerprint}</value>
     <value>Il port forward si è interrotto perché il cluster ha negato l'accesso al pod. Controlla i tuoi permessi, quindi avvialo di nuovo.</value>
   </data>
   <data name="ForwardHint" xml:space="preserve">
-    <value>Asura sceglie una porta locale libera. I port forward restano attivi finché non li interrompi o chiudi il workspace.</value>
+    <value>Asura sceglie una porta locale libera. I port forward restano attivi finché non li interrompi o chiudi l'area di lavoro.</value>
   </data>
   <data name="ForwardOpenFailed" xml:space="preserve">
-    <value>La rete del workspace non è riuscita ad aprire questo port forward. Controlla la connessione di rete del workspace, quindi riprova.</value>
+    <value>La rete dell'area di lavoro non è riuscita ad aprire questo port forward. Controlla la connessione di rete dell'area di lavoro, quindi riprova.</value>
   </data>
   <data name="ForwardPasswordName" xml:space="preserve">
     <value>Password di sessione del database inoltrato</value>
@@ -625,7 +625,7 @@ Impronta: {fingerprint}</value>
     <value>Inserisci un numero di revisione positivo da questa cronologia delle release per il rollback.</value>
   </data>
   <data name="HelmUnavailableError" xml:space="preserve">
-    <value>Helm non è disponibile nell'ambiente in cui questo workspace esegue i comandi. Installa Helm lì, quindi aggiorna.</value>
+    <value>Helm non è disponibile nell'ambiente in cui quest'area di lavoro esegue i comandi. Installa Helm lì, quindi aggiorna.</value>
   </data>
   <data name="HelmUnchanged" xml:space="preserve">
     <value>invariato</value>
@@ -679,7 +679,7 @@ Impronta: {fingerprint}</value>
     <value>Asura non è riuscito a esaminare quel file kubeconfig. Riprova.</value>
   </data>
   <data name="KubeconfigReviewUnsupportedError" xml:space="preserve">
-    <value>La verifica di un file kubeconfig non è disponibile nell'ambiente in cui questo workspace esegue i comandi.</value>
+    <value>La verifica di un file kubeconfig non è disponibile nell'ambiente in cui quest'area di lavoro esegue i comandi.</value>
   </data>
   <data name="KubeconfigUnreadableError" xml:space="preserve">
     <value>Asura non è riuscito a leggere quel file kubeconfig. Verifica che il percorso punti a un file kubeconfig leggibile, quindi riesaminalo.</value>
@@ -964,7 +964,7 @@ Impronta: {fingerprint}</value>
     <value>Apri terminale del pod</value>
   </data>
   <data name="OpenTabFirst" xml:space="preserve">
-    <value>Apri una scheda del workspace prima di aggiungere un pannello Kubernetes.</value>
+    <value>Apri una scheda dell'area di lavoro prima di aggiungere un pannello Kubernetes.</value>
   </data>
   <data name="OperationCompleted" xml:space="preserve">
     <value>Operazione completata. Aggiorna per esaminare la risorsa attuale.</value>

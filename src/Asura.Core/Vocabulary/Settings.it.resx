@@ -1534,19 +1534,19 @@
     <value>Pagine delle impostazioni</value>
   </data>
   <data name="NavSharedAllWorkspacesText" xml:space="preserve">
-    <value>Condivisi da tutti gli spazi di lavoro</value>
+    <value>Condivisi da tutte le aree di lavoro</value>
   </data>
   <data name="NavTerminalLabel" xml:space="preserve">
     <value>Terminale</value>
   </data>
   <data name="NavWorkspacesScreensLabel" xml:space="preserve">
-    <value>Spazi di lavoro e schermi</value>
+    <value>Aree di lavoro e schermate</value>
   </data>
   <data name="NetworkConnectionMovedToWorkspace" xml:space="preserve">
-    <value>“{connection}” ora appartiene allo spazio di lavoro “{workspace}”.</value>
+    <value>“{connection}” ora appartiene all'area di lavoro “{workspace}”.</value>
   </data>
   <data name="NetworkConnectionNowShared" xml:space="preserve">
-    <value>“{connection}” ora è condivisa da tutti gli spazi di lavoro.</value>
+    <value>“{connection}” ora è condivisa da tutte le aree di lavoro.</value>
   </data>
   <data name="NetworkCredentialReady" xml:space="preserve">
     <value>{credential} è pronta. Salva la rotta per archiviarla in {store}.</value>
@@ -1615,7 +1615,7 @@
     <value>Notifiche per Asura</value>
   </data>
   <data name="NotificationsNotificationsProgramsSendTerminalDescription" xml:space="preserve">
-    <value>Notifiche inviate dai programmi dal terminale, segnale acustico quando il profilo del terminale lo invia al sistema e lavori completati in uno spazio di lavoro in background.</value>
+    <value>Notifiche inviate dai programmi dal terminale, segnale acustico quando il profilo del terminale lo invia al sistema e lavori completati in un'area di lavoro in background.</value>
   </data>
   <data name="NotificationsOpenNotificationSettingsAsuraAccessibleName" xml:space="preserve">
     <value>Apri le impostazioni delle notifiche per Asura in Impostazioni di Sistema</value>
@@ -1705,7 +1705,7 @@
     <value>Le password verranno conservate solo finché Asura non viene chiuso.</value>
   </data>
   <data name="OnboardingVaultPassphrase" xml:space="preserve">
-    <value>La tua passphrase protegge le password salvate in questo spazio di lavoro.</value>
+    <value>La tua passphrase protegge le password salvate in quest'area di lavoro.</value>
   </data>
   <data name="OnboardingVaultSystem" xml:space="preserve">
     <value>Le password possono essere archiviate in modo sicuro dal sistema operativo.</value>
@@ -1720,7 +1720,7 @@
     <value>Benvenuto in Asura</value>
   </data>
   <data name="OwnedNowShared" xml:space="preserve">
-    <value>{connections, plural, =0 {{routes, plural, one {La sua rotta è ora condivisa da tutti gli spazi di lavoro.} other {Le sue # rotte sono ora condivise da tutti gli spazi di lavoro.}}} one {{routes, plural, =0 {La sua connessione è ora condivisa da tutti gli spazi di lavoro.} one {La sua connessione e la sua rotta sono ora condivise da tutti gli spazi di lavoro.} other {La sua connessione e le sue # rotte sono ora condivise da tutti gli spazi di lavoro.}}} other {{routes, plural, =0 {Le sue {connectionTotal, number} connessioni sono ora condivise da tutti gli spazi di lavoro.} one {Le sue {connectionTotal, number} connessioni e la sua rotta sono ora condivise da tutti gli spazi di lavoro.} other {Le sue {connectionTotal, number} connessioni e le sue # rotte sono ora condivise da tutti gli spazi di lavoro.}}}}</value>
+    <value>{connections, plural, =0 {{routes, plural, one {La sua rotta è ora condivisa da tutte le aree di lavoro.} other {Le sue # rotte sono ora condivise da tutte le aree di lavoro.}}} one {{routes, plural, =0 {La sua connessione è ora condivisa da tutte le aree di lavoro.} one {La sua connessione e la sua rotta sono ora condivise da tutte le aree di lavoro.} other {La sua connessione e le sue # rotte sono ora condivise da tutte le aree di lavoro.}}} other {{routes, plural, =0 {Le sue {connectionTotal, number} connessioni sono ora condivise da tutte le aree di lavoro.} one {Le sue {connectionTotal, number} connessioni e la sua rotta sono ora condivise da tutte le aree di lavoro.} other {Le sue {connectionTotal, number} connessioni e le sue # rotte sono ora condivise da tutte le aree di lavoro.}}}}</value>
   </data>
   <data name="PlatformProfileAsura" xml:space="preserve">
     <value>Asura</value>
@@ -1906,7 +1906,7 @@
     <value>Confermalo per bloccare subito l'app o per disattivare la protezione.</value>
   </data>
   <data name="SecurityConnectionsRoutesProvidersEveryDescription" xml:space="preserve">
-    <value>Per le connessioni, le rotte e i provider condivisi da tutti gli spazi di lavoro.</value>
+    <value>Per le connessioni, le rotte e i provider condivisi da tutte le aree di lavoro.</value>
   </data>
   <data name="SecurityCredentialIDAccessibleName" xml:space="preserve">
     <value>ID credenziale</value>
@@ -1915,7 +1915,7 @@
     <value>Ultimo utilizzo: {time}</value>
   </data>
   <data name="SecurityCredentialsWorkspacesOwnConnectionsDescription" xml:space="preserve">
-    <value>Le credenziali per le connessioni e le rotte specifiche di uno spazio di lavoro sono elencate nelle sue impostazioni.</value>
+    <value>Le credenziali per le connessioni e le rotte specifiche di un'area di lavoro sono elencate nelle sue impostazioni.</value>
   </data>
   <data name="SecurityCurrentPINLabel" xml:space="preserve">
     <value>PIN attuale</value>
@@ -2116,13 +2116,13 @@
     <value>L'archivio locale non è riuscito a leggere la chiave della cache. Ripristina i file del profilo da un backup.</value>
   </data>
   <data name="SecurityStartupConfigKeyMissing" xml:space="preserve">
-    <value>Il database di configurazione è cifrato, ma la sua chiave non è presente in {store}. I tuoi dati sono conservati. Riprova oppure apri uno spazio di lavoro di ripristino separato.</value>
+    <value>Il database di configurazione è cifrato, ma la sua chiave non è presente in {store}. I tuoi dati sono conservati. Riprova oppure apri un'area di lavoro di ripristino separata.</value>
   </data>
   <data name="SecurityStartupConfigKeyUnreadable" xml:space="preserve">
     <value>L'archivio locale non è riuscito a leggere la chiave di configurazione. Ripristina i file del profilo da un backup.</value>
   </data>
   <data name="SecurityStartupDatabaseTruncated" xml:space="preserve">
-    <value>Il database di configurazione è troncato e non può essere aperto in sicurezza. I tuoi dati sono conservati. Riprova oppure apri uno spazio di lavoro di ripristino separato.</value>
+    <value>Il database di configurazione è troncato e non può essere aperto in sicurezza. I tuoi dati sono conservati. Riprova oppure apri un'area di lavoro di ripristino separata.</value>
   </data>
   <data name="SecurityStartupDatabaseUnencrypted" xml:space="preserve">
     <value>Il database di configurazione dell'archivio locale risulta inaspettatamente non cifrato. Ripristina il profilo cifrato per continuare.</value>
@@ -2170,7 +2170,7 @@
     <value>L'archivio è bloccato.</value>
   </data>
   <data name="SecurityWorkspacesTheirOwnCredentialsLabel" xml:space="preserve">
-    <value>Spazi di lavoro con credenziali proprie</value>
+    <value>Aree di lavoro con credenziali proprie</value>
   </data>
   <data name="SettingsWindowTitle" xml:space="preserve">
     <value>Impostazioni</value>
@@ -2203,7 +2203,7 @@
     <value>Finestra</value>
   </data>
   <data name="ShortcutContextWorkspace" xml:space="preserve">
-    <value>Spazio di lavoro</value>
+    <value>Area di lavoro</value>
   </data>
   <data name="ShortcutOwnerApplicationWindows" xml:space="preserve">
     <value>Finestre dell'applicazione</value>
@@ -2602,7 +2602,7 @@
     <value>{status} Asura non è riuscito a caricare i dettagli attuali di cache e log. Aggiorna per riprovare.</value>
   </data>
   <data name="StorageSavedWorkspacesScreensConnectionsText" xml:space="preserve">
-    <value>Spazi di lavoro salvati, schermate, connessioni, segreti, cronologia, istantanee di ripristino, contenuto del terminale, cache di sistema, tracce di debug e il log in uso non vengono mai cancellati qui.</value>
+    <value>Aree di lavoro salvate, schermate, connessioni, segreti, cronologia, istantanee di ripristino, contenuto del terminale, cache di sistema, tracce di debug e il log in uso non vengono mai cancellati qui.</value>
   </data>
   <data name="StorageStatusAccessibleName" xml:space="preserve">
     <value>Stato dell'archiviazione gestita dall'app: {status}</value>
@@ -2686,7 +2686,7 @@
     <value>Esegui multiplexing dei terminali SSH</value>
   </data>
   <data name="TerminalNewSSHTerminalsUseDescription" xml:space="preserve">
-    <value>I nuovi terminali SSH utilizzano una sessione tmux gestita dall'app, con GNU Screen come alternativa. La disconnessione o la chiusura di Asura la preserva; la chiusura esplicita del pannello, della scheda o dello spazio di lavoro la termina.</value>
+    <value>I nuovi terminali SSH utilizzano una sessione tmux gestita dall'app, con GNU Screen come alternativa. La disconnessione o la chiusura di Asura la preserva; la chiusura esplicita del pannello, della scheda o dell'area di lavoro la termina.</value>
   </data>
   <data name="TerminalNoManagedRemoteSessionsText" xml:space="preserve">
     <value>Nessuna sessione remota gestita</value>
@@ -2773,7 +2773,7 @@
     <value>{count, plural, =0 {Nessun avviso} one {# avviso} other {# avvisi}}</value>
   </data>
   <data name="WorkspacesAsuraUsesAppleContainerText" xml:space="preserve">
-    <value>Asura utilizza Apple container su questo Mac per eseguire ogni spazio di lavoro isolato nel proprio ambiente persistente. Installa e avvia Apple container, quindi riavvia Asura.</value>
+    <value>Asura utilizza Apple container su questo Mac per eseguire ogni area di lavoro isolata nel proprio ambiente persistente. Installa e avvia Apple container, quindi riavvia Asura.</value>
   </data>
   <data name="WorkspacesCustomAIButton" xml:space="preserve">
     <value>IA personalizzata</value>
@@ -2788,10 +2788,10 @@
     <value>Elimina la schermata salvata selezionata</value>
   </data>
   <data name="WorkspacesDeleteSelectedWorkspaceAccessibleName" xml:space="preserve">
-    <value>Elimina lo spazio di lavoro selezionato</value>
+    <value>Elimina l'area di lavoro selezionata</value>
   </data>
   <data name="WorkspacesDeleteWorkspaceTooltip" xml:space="preserve">
-    <value>Elimina spazio di lavoro</value>
+    <value>Elimina area di lavoro</value>
   </data>
   <data name="WorkspacesDismissButton" xml:space="preserve">
     <value>Chiudi</value>
@@ -2806,7 +2806,7 @@
     <value>Modifica schermata salvata {name}</value>
   </data>
   <data name="WorkspacesEditWorkspaceAccessibleName" xml:space="preserve">
-    <value>Modifica spazio di lavoro {name}</value>
+    <value>Modifica area di lavoro {name}</value>
   </data>
   <data name="WorkspacesExportAsuraSetupAccessibleName" xml:space="preserve">
     <value>Esporta la configurazione di Asura</value>
@@ -2836,7 +2836,7 @@
     <value>Installa Apple container…</value>
   </data>
   <data name="WorkspacesInstallAppleContainerEnableTitle" xml:space="preserve">
-    <value>Installa Apple container per abilitare l'isolamento degli spazi di lavoro</value>
+    <value>Installa Apple container per abilitare l'isolamento delle aree di lavoro</value>
   </data>
   <data name="WorkspacesInstallAppleContainerRuntimeAccessibleName" xml:space="preserve">
     <value>Installa il runtime Apple container</value>
@@ -2869,7 +2869,7 @@
     <value>Layout</value>
   </data>
   <data name="WorkspacesManageSavedWorkspacesScreensDescription" xml:space="preserve">
-    <value>Gestisci gli spazi di lavoro salvati, le schermate che aprono e i layout di avvio.</value>
+    <value>Gestisci le aree di lavoro salvate, le schermate che aprono e i layout di avvio.</value>
   </data>
   <data name="WorkspacesMoveAsuraSetupLabel" xml:space="preserve">
     <value>Sposta la tua configurazione di Asura</value>
@@ -2881,10 +2881,10 @@
     <value>Nuova schermata salvata…</value>
   </data>
   <data name="WorkspacesNewWorkspaceAccessibleName" xml:space="preserve">
-    <value>Nuovo spazio di lavoro</value>
+    <value>Nuova area di lavoro</value>
   </data>
   <data name="WorkspacesNewWorkspaceTooltip" xml:space="preserve">
-    <value>Nuovo spazio di lavoro…</value>
+    <value>Nuova area di lavoro…</value>
   </data>
   <data name="WorkspacesNoLayoutsHeading" xml:space="preserve">
     <value>Nessun layout</value>
@@ -2929,6 +2929,6 @@
     <value>Annulla l'eliminazione della schermata salvata</value>
   </data>
   <data name="WorkspacesWorkspacesHeading" xml:space="preserve">
-    <value>Spazi di lavoro</value>
+    <value>Aree di lavoro</value>
   </data>
 </root>

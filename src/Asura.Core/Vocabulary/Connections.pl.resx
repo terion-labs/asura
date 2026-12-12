@@ -1372,7 +1372,7 @@
     <value>Łączenie przez {name} zostało anulowane.</value>
   </data>
   <data name="NetworkVpnConnectingPacketRouteProgress" xml:space="preserve">
-    <value>Łączenie {name} z trasą pakietów obszaru roboczego…</value>
+    <value>Łączenie {name} z trasą pakietów przestrzeni roboczej…</value>
   </data>
   <data name="NetworkVpnConnectingUserspaceProgress" xml:space="preserve">
     <value>Łączenie {name} przez sieć w przestrzeni użytkownika w zakresie aplikacji…</value>
@@ -1384,13 +1384,13 @@
     <value>Wbudowany silnik {name} jest uszkodzony lub go brakuje. Zainstaluj ponownie lub zaktualizuj aplikację Asura.</value>
   </data>
   <data name="NetworkVpnIsolatedNeedsGateway" xml:space="preserve">
-    <value>Połączenia izolowanego obszaru roboczego muszą korzystać z bramy pakietów hosta. Wewnątrz obrazu obszaru roboczego nie jest wymagane żadne oprogramowanie VPN.</value>
+    <value>Połączenia izolowanej przestrzeni roboczej muszą korzystać z bramy pakietów hosta. Wewnątrz obrazu przestrzeni roboczej nie jest wymagane żadne oprogramowanie VPN.</value>
   </data>
   <data name="NetworkVpnKillSwitchDisarmFailed" xml:space="preserve">
-    <value>Wyłącznik awaryjny VPN obszaru roboczego nie mógł przywrócić bezpośredniego ruchu wychodzącego izolacji.</value>
+    <value>Kill switch VPN przestrzeni roboczej nie mógł przywrócić bezpośredniego ruchu wychodzącego izolacji.</value>
   </data>
   <data name="NetworkVpnPacketRouteFailed" xml:space="preserve">
-    <value>{name} nie mógł ustanowić trasy pakietów obszaru roboczego.</value>
+    <value>{name} nie mógł ustanowić trasy pakietów przestrzeni roboczej.</value>
   </data>
   <data name="NetworkVpnProcessStartFailed" xml:space="preserve">
     <value>Nie udało się uruchomić procesu {name} w przestrzeni użytkownika.</value>
@@ -1417,10 +1417,10 @@
     <value>Dodaj trasę</value>
   </data>
   <data name="NetworkingDefaultGroupDescription" xml:space="preserve">
-    <value>Każdy obszar roboczy korzysta z tych ustawień, chyba że własne ustawienia je zastępują.</value>
+    <value>Każda przestrzeń robocza korzysta z tych ustawień, chyba że własne ustawienia je zastępują.</value>
   </data>
   <data name="NetworkingDefaultGroupHeading" xml:space="preserve">
-    <value>Domyślne dla obszarów roboczych</value>
+    <value>Domyślne dla przestrzeni roboczych</value>
   </data>
   <data name="NetworkingDefaultRouteDescription" xml:space="preserve">
     <value>Trasa bezpośrednia korzysta z własnej sieci tego komputera.</value>
@@ -1441,13 +1441,13 @@
     <value>Usuń trasę…</value>
   </data>
   <data name="NetworkingDescription" xml:space="preserve">
-    <value>Kieruj ruch obszaru roboczego przez zapisane proxy lub VPN. Każdy obszar roboczy korzysta z poniższego ustawienia domyślnego albo wybiera własną trasę.</value>
+    <value>Kieruj ruch przestrzeni roboczej przez zapisane proxy lub VPN. Każda przestrzeń robocza korzysta z poniższego ustawienia domyślnego albo wybiera własną trasę.</value>
   </data>
   <data name="NetworkingHeading" xml:space="preserve">
     <value>Sieć</value>
   </data>
   <data name="NetworkingKillSwitchDescription" xml:space="preserve">
-    <value>Blokuj kierowany ruch w razie awarii trasy zamiast łączyć bezpośrednio. Programy ignorujące ustawienia proxy nie są wstrzymywane; odizoluj obszar roboczy, jeśli musi to dotyczyć każdego procesu.</value>
+    <value>Blokuj kierowany ruch w razie awarii trasy zamiast łączyć bezpośrednio. Programy ignorujące ustawienia proxy nie są wstrzymywane; odizoluj przestrzeń roboczą, jeśli musi to dotyczyć każdego procesu.</value>
   </data>
   <data name="NetworkingKillSwitchLabel" xml:space="preserve">
     <value>Wyłącznik awaryjny</value>
@@ -1456,31 +1456,31 @@
     <value>Domyślny wyłącznik awaryjny</value>
   </data>
   <data name="NetworkingMoveRouteToWorkspace" xml:space="preserve">
-    <value>Przenieś do obszaru roboczego</value>
+    <value>Przenieś do przestrzeni roboczej</value>
   </data>
   <data name="NetworkingNewRouteTooltip" xml:space="preserve">
     <value>Nowa trasa…</value>
   </data>
   <data name="NetworkingNoRoutesText" xml:space="preserve">
-    <value>Dodaj proxy lub VPN, a następnie wybierz je jako domyślne albo udostępnij obszarowi roboczemu.</value>
+    <value>Dodaj proxy lub VPN, a następnie wybierz je jako domyślne albo udostępnij przestrzeni roboczej.</value>
   </data>
   <data name="NetworkingNoRoutesTitle" xml:space="preserve">
     <value>Brak tras</value>
   </data>
   <data name="NetworkingOwnRoutesWorkspacesDescription" xml:space="preserve">
-    <value>Mają trasy, z których mogą korzystać tylko one. Otwórz ustawienia sieci obszaru roboczego, aby je zobaczyć.</value>
+    <value>Mają trasy, z których mogą korzystać tylko one. Otwórz ustawienia sieci przestrzeni roboczej, aby je zobaczyć.</value>
   </data>
   <data name="NetworkingOwnRoutesWorkspacesLabel" xml:space="preserve">
-    <value>Obszary robocze z własnymi trasami</value>
+    <value>Przestrzenie robocze z własnymi trasami</value>
   </data>
   <data name="NetworkingOwnSettingsWorkspacesDescription" xml:space="preserve">
     <value>Mają własne ustawienia sieci, więc zmiany wprowadzone tutaj ich nie dotyczą.</value>
   </data>
   <data name="NetworkingOwnSettingsWorkspacesLabel" xml:space="preserve">
-    <value>Obszary robocze z własnymi ustawieniami</value>
+    <value>Przestrzenie robocze z własnymi ustawieniami</value>
   </data>
   <data name="NetworkingRoutesDescription" xml:space="preserve">
-    <value>Zapisane serwery proxy i sieci VPN, które można udostępnić każdemu obszarowi roboczemu. Poświadczenia przechowuje {store}.</value>
+    <value>Zapisane serwery proxy i sieci VPN, które można udostępnić każdej przestrzeni roboczej. Poświadczenia przechowuje {store}.</value>
   </data>
   <data name="NetworkingRoutesHeading" xml:space="preserve">
     <value>Trasy</value>
@@ -1672,7 +1672,7 @@
     <value>Protokół proxy</value>
   </data>
   <data name="ProxyReadyDetail" xml:space="preserve">
-    <value>Serwer proxy przeszedł pomyślnie test na tym komputerze. Podłączenie izolowanego obszaru roboczego jest weryfikowane po wybraniu trasy w obszarze roboczym.</value>
+    <value>Serwer proxy przeszedł pomyślnie test na tym komputerze. Podłączenie izolowanej przestrzeni roboczej jest weryfikowane po wybraniu trasy w przestrzeni roboczej.</value>
   </data>
   <data name="ProxyUsernameFieldName" xml:space="preserve">
     <value>Nazwa użytkownika proxy</value>
@@ -1765,7 +1765,7 @@
     <value>Sprawdź klucz hosta…</value>
   </data>
   <data name="RouteAlreadyConnectedDetail" xml:space="preserve">
-    <value>Obszar roboczy jest połączony przy użyciu tych ustawień Tailscale. Jego uwierzytelniona sesja jest aktywna; dodatkowe logowanie nie jest potrzebne.</value>
+    <value>Przestrzeń robocza jest połączona przy użyciu tych ustawień Tailscale. Jej uwierzytelniona sesja jest aktywna; dodatkowe logowanie nie jest potrzebne.</value>
   </data>
   <data name="RouteAlreadyConnectedStatus" xml:space="preserve">
     <value>Trasa jest już połączona</value>
@@ -1774,7 +1774,7 @@
     <value>Asura nie mogła nawiązać połączenia. Sprawdź ustawienia trasy, a następnie spróbuj ponownie.</value>
   </data>
   <data name="RouteConnectionTestUnavailable" xml:space="preserve">
-    <value>Testy połączenia są niedostępne, dopóki nie będą mogły używać aktywnej trasy sieciowej obszaru roboczego.</value>
+    <value>Testy połączenia są niedostępne, dopóki nie będą mogły używać aktywnej trasy sieciowej przestrzeni roboczej.</value>
   </data>
   <data name="RouteCredentialDetailsUnavailable" xml:space="preserve">
     <value>{store} nie mógł udostępnić szczegółów poświadczenia dla tej trasy.</value>
@@ -1807,7 +1807,7 @@
     <value>Proxy SOCKS5, HTTP lub HTTPS.</value>
   </data>
   <data name="RouteKindTailscaleDescription" xml:space="preserve">
-    <value>Węzeł wyjściowy Tailscale dla ruchu obszaru roboczego.</value>
+    <value>Węzeł wyjściowy Tailscale dla ruchu przestrzeni roboczej.</value>
   </data>
   <data name="RouteKindWireGuardDescription" xml:space="preserve">
     <value>Konfiguracja klienta WireGuard; przechowuje ją {store}.</value>
@@ -2203,7 +2203,7 @@
     <value>Nazwa użytkownika tunelu</value>
   </data>
   <data name="TurnOffWorkspaceRouteName" xml:space="preserve">
-    <value>Wyłącz trasę obszaru roboczego</value>
+    <value>Wyłącz trasę przestrzeni roboczej</value>
   </data>
   <data name="UnsupportedUrlParameterUnnamed" xml:space="preserve">
     <value>Sterownik {engine} w tej kompilacji nie może użyć parametru w adresie URL. Zapisz zamiast tego połączenie jako pary klucz=wartość.</value>
@@ -2275,7 +2275,7 @@
     <value>Katalog roboczy</value>
   </data>
   <data name="WorkspaceNetworkStatusName" xml:space="preserve">
-    <value>Stan sieci obszaru roboczego: {status}</value>
+    <value>Stan sieci przestrzeni roboczej: {status}</value>
   </data>
   <data name="WslDistributionLabel" xml:space="preserve">
     <value>Dystrybucja</value>

@@ -82,7 +82,7 @@
     <value>Браузер остановлен.</value>
   </data>
   <data name="BuiltInProfilePerWorkspace" xml:space="preserve">
-    <value>Встроенный профиль использует по одному зашифрованному сеансу браузера на каждую рабочую область. Очистка в настройках не затрагивает данные в других рабочих областях.</value>
+    <value>Встроенный профиль использует по одному зашифрованному сеансу браузера на каждое рабочее пространство. Очистка в настройках не затрагивает данные в других рабочих пространствах.</value>
   </data>
   <data name="CatalogDefaultProfileRules" xml:space="preserve">
     <value>Профиль браузера по умолчанию должен оставаться включённым и не может использовать сохранённые учётные данные.</value>
@@ -469,7 +469,7 @@
     <value>Этот профиль браузера больше не существует.</value>
   </data>
   <data name="ProfileIsolatedWorkspace" xml:space="preserve">
-    <value>{profile} · Изолированная рабочая область</value>
+    <value>{profile} · Изолированное рабочее пространство</value>
   </data>
   <data name="ProfileNameInvalid" xml:space="preserve">
     <value>{max, plural, one {Введите название профиля длиной до # символа без переносов строк и повторите создание.} few {Введите название профиля длиной до # символов без переносов строк и повторите создание.} many {Введите название профиля длиной до # символов без переносов строк и повторите создание.} other {Введите название профиля длиной до # символов без переносов строк и повторите создание.}}</value>
@@ -514,7 +514,7 @@
     <value>SSH · {connection}</value>
   </data>
   <data name="RouteWorkspaceNetwork" xml:space="preserve">
-    <value>Сеть рабочей области · {route}</value>
+    <value>Сеть рабочего пространства · {route}</value>
   </data>
   <data name="RunRecoveryActionName" xml:space="preserve">
     <value>Выполнить действие по восстановлению браузера</value>
@@ -535,13 +535,13 @@
     <value>Состояние сеанса браузера</value>
   </data>
   <data name="SharingPerWorkspace" xml:space="preserve">
-    <value>Раздельно по рабочим областям</value>
+    <value>Раздельно по рабочим пространствам</value>
   </data>
   <data name="SharingPerWorkspaceDescription" xml:space="preserve">
-    <value>Устаревшие панели по умолчанию используют отдельный зашифрованный сеанс браузера для каждой рабочей области.</value>
+    <value>Устаревшие панели по умолчанию используют отдельный зашифрованный сеанс браузера для каждого рабочего пространства.</value>
   </data>
   <data name="SharingShared" xml:space="preserve">
-    <value>Общий для всех рабочих областей</value>
+    <value>Общий для всех рабочих пространств</value>
   </data>
   <data name="SharingSharedDescription" xml:space="preserve">
     <value>Устаревшие панели по умолчанию используют один общий зашифрованный сеанс браузера.</value>
@@ -577,7 +577,7 @@
     <value>Сохранённые данные браузера недоступны.</value>
   </data>
   <data name="StartupSessionsNeedRecovery" xml:space="preserve">
-    <value>Сохранённые сеансы браузера требуют восстановления. Повторите запуск браузера после завершения открытия этой рабочей области.</value>
+    <value>Сохранённые сеансы браузера требуют восстановления. Повторите запуск браузера после завершения открытия этого рабочего пространства.</value>
   </data>
   <data name="StartupStarting" xml:space="preserve">
     <value>Браузер запускается. Попробуйте открыть эту панель снова.</value>

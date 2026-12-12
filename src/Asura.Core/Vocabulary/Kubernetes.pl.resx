@@ -115,7 +115,7 @@
     <value>Asura nie może nawiązać połączenia przy użyciu tych ustawień Kubernetes. Edytuj połączenie, aby sprawdzić jego kontekst, dane uwierzytelniania i serwer, a następnie odśwież.</value>
   </data>
   <data name="ConnectionFailedError" xml:space="preserve">
-    <value>Asura nie mogła połączyć się z klastrem. Sprawdź połączenie sieciowe obszaru roboczego oraz adres klastra, a następnie odśwież.</value>
+    <value>Asura nie mogła połączyć się z klastrem. Sprawdź połączenie sieciowe przestrzeni roboczej oraz adres klastra, a następnie odśwież.</value>
   </data>
   <data name="ConnectionFieldsInvalid" xml:space="preserve">
     <value>Wpisz nazwę, ścieżkę kubeconfig, jawny kontekst i prawidłową przestrzeń nazw.</value>
@@ -421,7 +421,7 @@ Odcisk: {fingerprint}</value>
     <value>Polecenie obsługi plików kontenera nie powiodło się. Sprawdź ścieżkę i wymagane narzędzia kontenera.</value>
   </data>
   <data name="FilesExecUnavailable" xml:space="preserve">
-    <value>Asura nie może odczytać tego kontenera. Sprawdź, czy pod nadal istnieje, czy masz uprawnienia do uruchamiania w nim poleceń oraz czy obszar roboczy jest połączony.</value>
+    <value>Asura nie może odczytać tego kontenera. Sprawdź, czy pod nadal istnieje, czy masz uprawnienia do uruchamiania w nim poleceń oraz czy przestrzeń robocza jest połączona.</value>
   </data>
   <data name="FilesFolderTooLarge" xml:space="preserve">
     <value>Ten folder przekracza limit przeglądania wynoszący 10 000 wpisów.</value>
@@ -493,10 +493,10 @@ Odcisk: {fingerprint}</value>
     <value>Przekierowanie zostało zatrzymane, ponieważ klaster odmówił dostępu do poda. Sprawdź uprawnienia i uruchom je ponownie.</value>
   </data>
   <data name="ForwardHint" xml:space="preserve">
-    <value>Asura wybiera wolny port lokalny. Przekierowania pozostają aktywne do momentu ich zatrzymania lub zamknięcia obszaru roboczego.</value>
+    <value>Asura wybiera wolny port lokalny. Przekierowania pozostają aktywne do momentu ich zatrzymania lub zamknięcia przestrzeni roboczej.</value>
   </data>
   <data name="ForwardOpenFailed" xml:space="preserve">
-    <value>Sieć obszaru roboczego nie mogła otworzyć tego przekierowania. Sprawdź połączenie sieciowe obszaru roboczego i spróbuj ponownie.</value>
+    <value>Sieć przestrzeni roboczej nie mogła otworzyć tego przekierowania. Sprawdź połączenie sieciowe przestrzeni roboczej i spróbuj ponownie.</value>
   </data>
   <data name="ForwardPasswordName" xml:space="preserve">
     <value>Hasło sesji przekierowanej bazy danych</value>
@@ -625,7 +625,7 @@ Odcisk: {fingerprint}</value>
     <value>Wpisz dodatni numer rewizji do wycofania z historii tego wydania.</value>
   </data>
   <data name="HelmUnavailableError" xml:space="preserve">
-    <value>Helm nie jest dostępny tam, gdzie ten obszar roboczy wykonuje polecenia. Zainstaluj tam Helm, a następnie odśwież.</value>
+    <value>Helm nie jest dostępny tam, gdzie ta przestrzeń robocza wykonuje polecenia. Zainstaluj tam Helm, a następnie odśwież.</value>
   </data>
   <data name="HelmUnchanged" xml:space="preserve">
     <value>bez zmian</value>
@@ -679,7 +679,7 @@ Odcisk: {fingerprint}</value>
     <value>Asura nie mogła sprawdzić tego pliku kubeconfig. Spróbuj ponownie.</value>
   </data>
   <data name="KubeconfigReviewUnsupportedError" xml:space="preserve">
-    <value>Sprawdzanie pliku kubeconfig nie jest dostępne tam, gdzie ten obszar roboczy wykonuje polecenia.</value>
+    <value>Sprawdzanie pliku kubeconfig nie jest dostępne tam, gdzie ta przestrzeń robocza wykonuje polecenia.</value>
   </data>
   <data name="KubeconfigUnreadableError" xml:space="preserve">
     <value>Asura nie mogła odczytać tego pliku kubeconfig. Sprawdź, czy ścieżka wskazuje na plik kubeconfig z uprawnieniami do odczytu, a następnie sprawdź go ponownie.</value>
@@ -964,7 +964,7 @@ Odcisk: {fingerprint}</value>
     <value>Otwórz terminal poda</value>
   </data>
   <data name="OpenTabFirst" xml:space="preserve">
-    <value>Otwórz kartę obszaru roboczego przed dodaniem panelu Kubernetes.</value>
+    <value>Otwórz kartę przestrzeni roboczej przed dodaniem panelu Kubernetes.</value>
   </data>
   <data name="OperationCompleted" xml:space="preserve">
     <value>Operacja zakończona. Odśwież, aby sprawdzić bieżący zasób.</value>
@@ -1576,10 +1576,10 @@ Odcisk: {fingerprint}</value>
     <value>Klaster jest zajęty i poprosił aplikację Asura o spowolnienie zapytań. Poczekaj chwilę, a następnie odśwież.</value>
   </data>
   <data name="UnauthorizedError" xml:space="preserve">
-    <value>Klaster nie zaakceptował poświadczeń tego połączenia. Zaloguj się ponownie za pomocą narzędzia wiersza poleceń klastra w środowisku, w którym ten obszar roboczy wykonuje polecenia, a następnie odśwież.</value>
+    <value>Klaster nie zaakceptował poświadczeń tego połączenia. Zaloguj się ponownie za pomocą narzędzia wiersza poleceń klastra w środowisku, w którym ta przestrzeń robocza wykonuje polecenia, a następnie odśwież.</value>
   </data>
   <data name="UnavailableInEnvironment" xml:space="preserve">
-    <value>Kubernetes jest niedostępny w tym środowisku wykonawczym obszaru roboczego.</value>
+    <value>Kubernetes jest niedostępny w tym środowisku wykonawczym przestrzeni roboczej.</value>
   </data>
   <data name="UncordonNodeButton" xml:space="preserve">
     <value>Uncordon węzła</value>

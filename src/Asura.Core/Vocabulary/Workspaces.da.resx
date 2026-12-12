@@ -958,13 +958,13 @@
     <value>oprettelse af ny browserfane</value>
   </data>
   <data name="GraphOperationChangedBeforeRetry" xml:space="preserve">
-    <value>Arbejdsområdet blev ændret, før {operation} kunne gentages. Prøv igen.</value>
+    <value>Arbejdsområdet blev ændret, før handlingen “{operation}” kunne gentages. Prøv igen.</value>
   </data>
   <data name="GraphOperationChangedBeforeStart" xml:space="preserve">
-    <value>Arbejdsområdet blev ændret, før {operation} kunne starte. Prøv igen.</value>
+    <value>Arbejdsområdet blev ændret, før handlingen “{operation}” kunne starte. Prøv igen.</value>
   </data>
   <data name="GraphOperationChangedDuring" xml:space="preserve">
-    <value>Arbejdsområdet blev ændret under {operation}. Prøv igen.</value>
+    <value>Arbejdsområdet blev ændret under handlingen “{operation}”. Prøv igen.</value>
   </data>
   <data name="GraphOperationClosedTabReopen" xml:space="preserve">
     <value>genåbning af lukket fane</value>
@@ -994,10 +994,10 @@
     <value>oprettelse af Docker-panel</value>
   </data>
   <data name="GraphOperationFailed" xml:space="preserve">
-    <value>Asura kunne ikke fuldføre {operation}. Prøv igen.</value>
+    <value>Asura kunne ikke fuldføre handlingen “{operation}”. Prøv igen.</value>
   </data>
   <data name="GraphOperationFailedWithReason" xml:space="preserve">
-    <value>Asura kunne ikke fuldføre {operation}. {reason}</value>
+    <value>Asura kunne ikke fuldføre handlingen “{operation}”. {reason}</value>
   </data>
   <data name="GraphOperationFileConnectionTabCreation" xml:space="preserve">
     <value>oprettelse af fane til filforbindelse</value>
@@ -1033,13 +1033,13 @@
     <value>fjernelse af sidste fane</value>
   </data>
   <data name="GraphOperationLauncherTabCreation" xml:space="preserve">
-    <value>oprettelse af Launcher-fane</value>
+    <value>oprettelse af launcherfane</value>
   </data>
   <data name="GraphOperationNamedPanelCreation" xml:space="preserve">
     <value>oprettelse af {panel}-panel</value>
   </data>
   <data name="GraphOperationNotConfirmed" xml:space="preserve">
-    <value>Asura kunne ikke bekræfte {operation}. Prøv igen.</value>
+    <value>Asura kunne ikke bekræfte handlingen “{operation}”. Prøv igen.</value>
   </data>
   <data name="GraphOperationPanelActivation" xml:space="preserve">
     <value>aktivering af panel</value>
@@ -1075,7 +1075,7 @@
     <value>oprettelse af repository-terminal</value>
   </data>
   <data name="GraphOperationResultNotShown" xml:space="preserve">
-    <value>Asura fuldførte {operation}, men kunne ikke vise resultatet. Luk arbejdsområdet, og åbn det igen.</value>
+    <value>Asura fuldførte handlingen “{operation}”, men kunne ikke vise resultatet. Luk arbejdsområdet, og åbn det igen.</value>
   </data>
   <data name="GraphOperationSavedScreenTabCreation" xml:space="preserve">
     <value>oprettelse af fane til gemt skærm</value>

@@ -137,6 +137,71 @@ public static class PluralRules
     /// <summary>The category <paramref name="count"/> takes in <paramref name="language"/>.</summary>
     public static PluralCategory Select(CultureInfo language, long count) => For(language)(count);
 
+    /// <summary>
+    /// The CLDR cardinal plural category for a numeric value formatted with
+    /// up to three decimal places (<c>0.###</c>).
+    /// </summary>
+    public static PluralCategory Select(CultureInfo language, double value)
+    {
+        ArgumentNullException.ThrowIfNull(language);
+        if (!double.IsFinite(value))
+        {
+            return PluralCategory.Other;
+        }
+
+        var invariant = Math.Abs(value).ToString("0.###", CultureInfo.InvariantCulture);
+        var dot = invariant.IndexOf('.', StringComparison.Ordinal);
+        if (dot < 0)
+        {
+            return long.TryParse(invariant, NumberStyles.None, CultureInfo.InvariantCulture, out var integer)
+                ? Select(language, integer)
+                : PluralCategory.Other;
+        }
+
+        for (var culture = language; culture.Name.Length > 0; culture = culture.Parent)
+        {
+            if (string.Equals(culture.Name, "pt-PT", StringComparison.OrdinalIgnoreCase))
+            {
+                return PluralCategory.Other;
+            }
+
+            if (string.Equals(culture.Name, "cs", StringComparison.OrdinalIgnoreCase))
+            {
+                return PluralCategory.Many;
+            }
+
+            if (string.Equals(culture.Name, "ro", StringComparison.OrdinalIgnoreCase))
+            {
+                return PluralCategory.Few;
+            }
+
+            if (string.Equals(culture.Name, "fr", StringComparison.OrdinalIgnoreCase)
+                || string.Equals(culture.Name, "pt", StringComparison.OrdinalIgnoreCase)
+                || string.Equals(culture.Name, "pt-BR", StringComparison.OrdinalIgnoreCase))
+            {
+                return invariant[..dot] is "0" or "1" ? PluralCategory.One : PluralCategory.Other;
+            }
+
+            if (ByLanguage.ContainsKey(culture.Name))
+            {
+                return PluralCategory.Other;
+            }
+        }
+
+        return PluralCategory.Other;
+    }
+
+    /// <summary>The CLDR plural keyword (<c>one</c>, <c>few</c>, <c>many</c>, <c>other</c>, …) for <paramref name="value"/> in <paramref name="language"/>.</summary>
+    public static string SelectCategoryName(CultureInfo language, double value) => Select(language, value) switch
+    {
+        PluralCategory.Zero => "zero",
+        PluralCategory.One => "one",
+        PluralCategory.Two => "two",
+        PluralCategory.Few => "few",
+        PluralCategory.Many => "many",
+        _ => "other",
+    };
+
     /// <summary>Whether <paramref name="language"/> (or one of its parent cultures) has an explicit CLDR rule registered.</summary>
     public static bool HasRule(CultureInfo language)
     {

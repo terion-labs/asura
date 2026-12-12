@@ -1050,15 +1050,15 @@
   </data>
   <data name="GraphOperationChangedBeforeRetry" xml:space="preserve">
     <value>The workspace changed before the {operation} could be retried. Try again.</value>
-    <comment>operation: The operation phrase is inserted after "the", for example "tab reorder" or "panel split".</comment>
+    <comment>operation: A standalone operation label (nominative/base form, e.g. "tab reorder"); inflected or gendered languages should wrap {operation} with an inflectable head noun such as operation «{operation}».</comment>
   </data>
   <data name="GraphOperationChangedBeforeStart" xml:space="preserve">
     <value>The workspace changed before the {operation} could start. Try again.</value>
-    <comment>operation: The operation phrase is inserted after "the", for example "tab reorder" or "panel split".</comment>
+    <comment>operation: A standalone operation label (nominative/base form, e.g. "tab reorder"); inflected or gendered languages should wrap {operation} with an inflectable head noun such as operation «{operation}».</comment>
   </data>
   <data name="GraphOperationChangedDuring" xml:space="preserve">
     <value>The workspace changed during the {operation}. Try again.</value>
-    <comment>operation: The operation phrase is inserted after "the", for example "tab reorder" or "panel split".</comment>
+    <comment>operation: A standalone operation label (nominative/base form, e.g. "tab reorder"); inflected or gendered languages should wrap {operation} with an inflectable head noun such as operation «{operation}».</comment>
   </data>
   <data name="GraphOperationClosedTabReopen" xml:space="preserve">
     <value>closed tab reopen</value>
@@ -1098,11 +1098,11 @@
   </data>
   <data name="GraphOperationFailed" xml:space="preserve">
     <value>Asura couldn't finish the {operation}. Try again.</value>
-    <comment>operation: The operation phrase is inserted after "the", for example "tab reorder" or "panel split".</comment>
+    <comment>operation: A standalone operation label (nominative/base form, e.g. "tab reorder"); inflected or gendered languages should wrap {operation} with an inflectable head noun such as operation «{operation}».</comment>
   </data>
   <data name="GraphOperationFailedWithReason" xml:space="preserve">
     <value>Asura couldn't finish the {operation}. {reason}</value>
-    <comment>operation: The operation phrase is inserted after "the", for example "tab reorder" or "panel split". reason: a sentence saying why the session host refused.</comment>
+    <comment>operation: A standalone operation label (nominative/base form, e.g. "tab reorder"); inflected or gendered languages should wrap {operation} with an inflectable head noun such as operation «{operation}». reason: a sentence saying why the session host refused.</comment>
   </data>
   <data name="GraphOperationFileConnectionTabCreation" xml:space="preserve">
     <value>file connection tab creation</value>
@@ -1158,7 +1158,7 @@
   </data>
   <data name="GraphOperationNotConfirmed" xml:space="preserve">
     <value>Asura couldn't confirm the {operation}. Try again.</value>
-    <comment>operation: The operation phrase is inserted after "the", for example "tab reorder" or "panel split".</comment>
+    <comment>operation: A standalone operation label (nominative/base form, e.g. "tab reorder"); inflected or gendered languages should wrap {operation} with an inflectable head noun such as operation «{operation}».</comment>
   </data>
   <data name="GraphOperationPanelActivation" xml:space="preserve">
     <value>panel activation</value>
@@ -1206,7 +1206,7 @@
   </data>
   <data name="GraphOperationResultNotShown" xml:space="preserve">
     <value>Asura finished the {operation} but couldn't show the result. Close the workspace and open it again.</value>
-    <comment>operation: The operation phrase is inserted after "the", for example "tab reorder" or "panel split".</comment>
+    <comment>operation: A standalone operation label (nominative/base form, e.g. "tab reorder"); inflected or gendered languages should wrap {operation} with an inflectable head noun such as operation «{operation}».</comment>
   </data>
   <data name="GraphOperationSavedScreenTabCreation" xml:space="preserve">
     <value>saved-screen tab creation</value>

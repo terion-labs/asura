@@ -13,7 +13,7 @@
     <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
   <data name="CpuCores" xml:space="preserve">
-    <value>{value, select, 1 {1 lõi} other {{cores} lõi}}</value>
+    <value>{category, select, other {{cores} lõi}}</value>
   </data>
   <data name="DurationAbbreviatedDaysHours" xml:space="preserve">
     <value>{days} ngày {hours} giờ</value>

@@ -184,7 +184,7 @@
     <value>利用可能なプロバイダーと有効なモデルを選択してください。両方を設定するとデフォルトとして保存されます。</value>
   </data>
   <data name="AiChooseCredentialBindingAboveText" xml:space="preserve">
-    <value>上で認証情報のバインディングを選択してください。</value>
+    <value>上で資格情報のバインディングを選択してください。</value>
   </data>
   <data name="AiChooseHowMuchAgentDescription" xml:space="preserve">
     <value>保持するエージェント履歴の量を選択するか、過去の実行記録をエクスポートします。</value>
@@ -196,7 +196,7 @@
     <value>プロバイダーを選択</value>
   </data>
   <data name="AiChooseServerSettingError" xml:space="preserve">
-    <value>この認証情報を入力するサーバー設定を選択してください。</value>
+    <value>この資格情報を入力するサーバー設定を選択してください。</value>
   </data>
   <data name="AiChooseServerSettingWatermark" xml:space="preserve">
     <value>サーバーと設定を選択</value>
@@ -220,7 +220,7 @@
     <value>接続済みサーバー</value>
   </data>
   <data name="AiCredentialBindingLabel" xml:space="preserve">
-    <value>認証情報のバインディング</value>
+    <value>資格情報のバインディング</value>
   </data>
   <data name="AiDefaultAIModelAccessibleName" xml:space="preserve">
     <value>デフォルトの AI モデル</value>
@@ -280,19 +280,19 @@
     <value>長い会話はプロバイダーのコンテキスト上限に達する前に自動的に圧縮されます。</value>
   </data>
   <data name="AiMCPCredentialBindingAccessibleName" xml:space="preserve">
-    <value>MCP 認証情報のバインディング</value>
+    <value>MCP 資格情報のバインディング</value>
   </data>
   <data name="AiMCPCredentialKindAccessibleName" xml:space="preserve">
-    <value>MCP 認証情報の種類</value>
+    <value>MCP 資格情報の種類</value>
   </data>
   <data name="AiMCPCredentialLabelAccessibleName" xml:space="preserve">
-    <value>MCP 認証情報のラベル</value>
+    <value>MCP 資格情報のラベル</value>
   </data>
   <data name="AiMCPCredentialValueAccessibleName" xml:space="preserve">
-    <value>MCP 認証情報の値</value>
+    <value>MCP 資格情報の値</value>
   </data>
   <data name="AiMcpCredentialDescription" xml:space="preserve">
-    <value>保存済み MCP サーバーの認証情報を保存します。値は {store} に保管されます。</value>
+    <value>保存済み MCP サーバーの資格情報を保存します。値は {store} に保管されます。</value>
   </data>
   <data name="AiMcpServerAccessibleName" xml:space="preserve">
     <value>MCP サーバー {name}</value>
@@ -349,10 +349,10 @@
     <value>エージェントが呼び出せるサーバーです。それぞれが提供するツール一覧から、必要なものだけを有効にしてください。</value>
   </data>
   <data name="AiStoreAIProviderCredentialAccessibleName" xml:space="preserve">
-    <value>AI プロバイダーの認証情報を保存</value>
+    <value>AI プロバイダーの資格情報を保存</value>
   </data>
   <data name="AiStoreMCPCredentialHeading" xml:space="preserve">
-    <value>MCP 認証情報を保存</value>
+    <value>MCP 資格情報を保存</value>
   </data>
   <data name="AiSystemPromptHeading" xml:space="preserve">
     <value>システムプロンプト</value>
@@ -1129,7 +1129,7 @@
     <value>接続を追加…</value>
   </data>
   <data name="ConnectionsCredentialsStayIn" xml:space="preserve">
-    <value>保存した接続の認証情報は {store} に保管されます。</value>
+    <value>保存した接続の資格情報は {store} に保管されます。</value>
   </data>
   <data name="ConnectionsDeleteConnectionTooltip" xml:space="preserve">
     <value>接続を削除</value>
@@ -1177,7 +1177,7 @@
     <value>現在のセッション履歴のプライバシー</value>
   </data>
   <data name="DataExportSupportInformationWithoutDescription" xml:space="preserve">
-    <value>ターミナルの内容、コマンド、認証情報、環境変数の値を含めずにサポート情報をエクスポートします。</value>
+    <value>ターミナルの内容、コマンド、資格情報、環境変数の値を含めずにサポート情報をエクスポートします。</value>
   </data>
   <data name="DataGettingStartedLocalPrivacyLabel" xml:space="preserve">
     <value>初期設定とローカルプライバシー</value>
@@ -1330,7 +1330,7 @@
     <value>診断エクスポートの状態：{message}</value>
   </data>
   <data name="DiagnosticsTerminalContentsCommandsCredentialsFootnote" xml:space="preserve">
-    <value>ターミナルの内容、コマンド、認証情報、環境変数の値、その他の機密情報がバンドルに追加されることはありません。</value>
+    <value>ターミナルの内容、コマンド、資格情報、環境変数の値、その他のシークレットがバンドルに追加されることはありません。</value>
   </data>
   <data name="DiagnosticsTooLarge" xml:space="preserve">
     <value>選択した診断情報が安全なエクスポートサイズの上限を超えています。</value>
@@ -1831,28 +1831,28 @@
     <value>トークン</value>
   </data>
   <data name="SecretVaultAccessDenied" xml:space="preserve">
-    <value>{store} によって認証情報へのアクセスが拒否されました。</value>
+    <value>{store} によって資格情報へのアクセスが拒否されました。</value>
   </data>
   <data name="SecretVaultAlreadyExists" xml:space="preserve">
-    <value>その認証情報はすでに {store} に存在します。新しく追加する代わりに既存のものを選択してください。</value>
+    <value>その資格情報はすでに {store} に存在します。新しく追加する代わりに既存のものを選択してください。</value>
   </data>
   <data name="SecretVaultAuditFailed" xml:space="preserve">
-    <value>認証情報の変更は完了しましたが、監査ログに記録できませんでした。「設定」›「セキュリティとシークレット」で認証情報を確認してからもう一度お試しください。</value>
+    <value>資格情報の変更は完了しましたが、Asura は監査ログに記録できませんでした。「設定」›「セキュリティとシークレット」で資格情報を確認してからもう一度お試しください。</value>
   </data>
   <data name="SecretVaultAuthenticationRequired" xml:space="preserve">
     <value>続行するには {store} のロックを解除してください。</value>
   </data>
   <data name="SecretVaultCancelled" xml:space="preserve">
-    <value>認証情報のリクエストがキャンセルされました。</value>
+    <value>資格情報のリクエストがキャンセルされました。</value>
   </data>
   <data name="SecretVaultCorruptEntry" xml:space="preserve">
-    <value>{store} に保存されている認証情報が破損しています。削除してからもう一度保存してください。</value>
+    <value>{store} に保存されている資格情報が破損しています。削除してからもう一度保存してください。</value>
   </data>
   <data name="SecretVaultInvalidRequest" xml:space="preserve">
-    <value>認証情報の一部の詳細が不足しています。確認してからもう一度お試しください。</value>
+    <value>資格情報の一部の詳細が不足しています。確認してからもう一度お試しください。</value>
   </data>
   <data name="SecretVaultNotFound" xml:space="preserve">
-    <value>その認証情報は {store} に存在しません。もう一度保存してください。</value>
+    <value>その資格情報は {store} に存在しません。もう一度保存してください。</value>
   </data>
   <data name="SecretVaultPlatformFailure" xml:space="preserve">
     <value>{store} がリクエストを完了できませんでした。もう一度お試しください。</value>
@@ -1876,19 +1876,19 @@
     <value>セッション履歴のエクスポートをキャンセル</value>
   </data>
   <data name="SecurityChooseConnectionError" xml:space="preserve">
-    <value>この認証情報を使用する接続を選択してください。</value>
+    <value>この資格情報を使用する接続を選択してください。</value>
   </data>
   <data name="SecurityChooseConnectionWatermark" xml:space="preserve">
     <value>接続を選択</value>
   </data>
   <data name="SecurityChooseFileProviderError" xml:space="preserve">
-    <value>この認証情報を使用するファイルプロバイダーを選択してください。</value>
+    <value>この資格情報を使用するファイルプロバイダーを選択してください。</value>
   </data>
   <data name="SecurityChooseFileProviderWatermark" xml:space="preserve">
     <value>ファイルプロバイダーを選択</value>
   </data>
   <data name="SecurityChooseKindError" xml:space="preserve">
-    <value>この認証情報の種類を選択してください。</value>
+    <value>この資格情報の種類を選択してください。</value>
   </data>
   <data name="SecurityChoosePINLabel" xml:space="preserve">
     <value>PIN を設定</value>
@@ -1909,13 +1909,13 @@
     <value>すべてのワークスペースで共有される接続、ルート、およびプロバイダー用です。</value>
   </data>
   <data name="SecurityCredentialIDAccessibleName" xml:space="preserve">
-    <value>認証情報 ID</value>
+    <value>資格情報 ID</value>
   </data>
   <data name="SecurityCredentialLastUsed" xml:space="preserve">
     <value>最終使用：{time}</value>
   </data>
   <data name="SecurityCredentialsWorkspacesOwnConnectionsDescription" xml:space="preserve">
-    <value>ワークスペース独自の接続およびルートの認証情報は、そのワークスペースの設定に表示されます。</value>
+    <value>ワークスペース独自の接続およびルートの資格情報は、そのワークスペースの設定に表示されます。</value>
   </data>
   <data name="SecurityCurrentPINLabel" xml:space="preserve">
     <value>現在の PIN</value>
@@ -1930,13 +1930,13 @@
     <value>設定データベースを復号できなかったため、キーはそのまま保持されました。データベースが使用しているキーを確認するには、Asura を再起動してください。</value>
   </data>
   <data name="SecurityDeleteCredentialTooltip" xml:space="preserve">
-    <value>認証情報を削除…</value>
+    <value>資格情報を削除…</value>
   </data>
   <data name="SecurityDeleteSelectedCredentialAccessibleName" xml:space="preserve">
-    <value>選択した認証情報を削除</value>
+    <value>選択した資格情報を削除</value>
   </data>
   <data name="SecurityEditCredentialAccessibleName" xml:space="preserve">
-    <value>認証情報「{label}」を編集</value>
+    <value>資格情報「{label}」を編集</value>
   </data>
   <data name="SecurityEnableAppEncryptionLabel" xml:space="preserve">
     <value>アプリの暗号化を有効にする</value>
@@ -2023,25 +2023,25 @@
     <value>起動時および選択したアイドル時間が経過した後に Asura をロックします。</value>
   </data>
   <data name="SecurityManageAppEncryptionSavedCredentialsDescription" xml:space="preserve">
-    <value>アプリの暗号化と保存済みの認証情報を管理します。</value>
+    <value>アプリの暗号化と保存済みの資格情報を管理します。</value>
   </data>
   <data name="SecurityNeverDisplayedAgainWatermark" xml:space="preserve">
     <value>再表示されません</value>
   </data>
   <data name="SecurityNewConnectionCredentialHeading" xml:space="preserve">
-    <value>新しい接続の認証情報</value>
+    <value>新しい接続の資格情報</value>
   </data>
   <data name="SecurityNewFileProviderCredentialHeading" xml:space="preserve">
-    <value>新しいファイルプロバイダーの認証情報</value>
+    <value>新しいファイルプロバイダーの資格情報</value>
   </data>
   <data name="SecurityNewStartupPINAccessibleName" xml:space="preserve">
     <value>新しい起動時 PIN</value>
   </data>
   <data name="SecurityNoStoredCredentialsHeading" xml:space="preserve">
-    <value>保存された認証情報はありません</value>
+    <value>保存された資格情報はありません</value>
   </data>
   <data name="SecurityOffUnlessTurnOnDescription" xml:space="preserve">
-    <value>オンにしない限り無効です。オンにすると、ランチャーは開いた項目の名前と場所のみを記録します。コマンド、出力、環境変数の値、認証情報は一切記録されません。</value>
+    <value>オンにしない限り無効です。オンにすると、ランチャーは開いた項目の名前と場所のみを記録します。コマンド、出力、環境変数の値、資格情報は一切記録されません。</value>
   </data>
   <data name="SecurityPassphraseRefused" xml:space="preserve">
     <value>このパスフレーズではボールトのロックを解除できませんでした。</value>
@@ -2074,7 +2074,7 @@
     <value>本番用パスワード</value>
   </data>
   <data name="SecurityProductionProviderCredentialWatermark" xml:space="preserve">
-    <value>本番用プロバイダー認証情報</value>
+    <value>本番用プロバイダー資格情報</value>
   </data>
   <data name="SecurityProtectionNeedsStore" xml:space="preserve">
     <value>起動時保護には {store} が必要ですが、利用できません。{reason}</value>
@@ -2095,13 +2095,13 @@
     <value>読み取れないセッション履歴をリセット</value>
   </data>
   <data name="SecuritySaveProviderFirstThenText" xml:space="preserve">
-    <value>最初にプロバイダーを保存してから、その認証情報を保管して選択してください。</value>
+    <value>最初にプロバイダーを保存してから、その資格情報を保管して選択してください。</value>
   </data>
   <data name="SecuritySavedCredentialsAppearHereDescription" xml:space="preserve">
-    <value>保存された認証情報がここに表示されます。</value>
+    <value>保存された資格情報がここに表示されます。</value>
   </data>
   <data name="SecuritySavedCredentialsHeading" xml:space="preserve">
-    <value>保存済みの認証情報</value>
+    <value>保存済みの資格情報</value>
   </data>
   <data name="SecuritySessionHistoryHeading" xml:space="preserve">
     <value>セッション履歴</value>
@@ -2137,16 +2137,16 @@
     <value>起動時保護はオンです。</value>
   </data>
   <data name="SecurityStoreConnectionCredentialAccessibleName" xml:space="preserve">
-    <value>接続の認証情報を保存</value>
+    <value>接続の資格情報を保存</value>
   </data>
   <data name="SecurityStoreCredentialButton" xml:space="preserve">
-    <value>認証情報を保存</value>
+    <value>資格情報を保存</value>
   </data>
   <data name="SecurityStoreFileProviderCredentialAccessibleName" xml:space="preserve">
-    <value>ファイルプロバイダーの認証情報を保存</value>
+    <value>ファイルプロバイダーの資格情報を保存</value>
   </data>
   <data name="SecurityStoredCredentialsAccessibleName" xml:space="preserve">
-    <value>保存済みの認証情報</value>
+    <value>保存済みの資格情報</value>
   </data>
   <data name="SecurityTurnOffButton" xml:space="preserve">
     <value>オフにする</value>
@@ -2161,7 +2161,7 @@
     <value>起動時保護をオンにする</value>
   </data>
   <data name="SecurityUseCredentialWhenEditingConnectionText" xml:space="preserve">
-    <value>接続を編集するときにこの認証情報を使用します。</value>
+    <value>接続を編集するときにこの資格情報を使用します。</value>
   </data>
   <data name="SecurityVaultAlreadyOpening" xml:space="preserve">
     <value>保管庫はすでに開く処理中です。</value>
@@ -2170,7 +2170,7 @@
     <value>保管庫はロックされています。</value>
   </data>
   <data name="SecurityWorkspacesTheirOwnCredentialsLabel" xml:space="preserve">
-    <value>独自の認証情報を持つワークスペース</value>
+    <value>独自の資格情報を持つワークスペース</value>
   </data>
   <data name="SettingsWindowTitle" xml:space="preserve">
     <value>設定</value>
@@ -2734,7 +2734,7 @@
     <value>24 時間制</value>
   </data>
   <data name="VaultDpapiStatus" xml:space="preserve">
-    <value>認証情報は Windows ユーザーアカウント用に暗号化されています。</value>
+    <value>資格情報は Windows ユーザーアカウント用に暗号化されています。</value>
   </data>
   <data name="VaultDpapiUnavailable" xml:space="preserve">
     <value>Windows DPAPI 保管庫は Windows でのみ利用できます。</value>
@@ -2746,13 +2746,13 @@
     <value>Keychain Services は macOS でのみ利用できます。</value>
   </data>
   <data name="VaultMemoryOnlyStatus" xml:space="preserve">
-    <value>認証情報は現在のプロセスでのみ利用可能であり、再起動すると保持されません。</value>
+    <value>資格情報は現在のプロセスでのみ利用可能であり、再起動すると保持されません。</value>
   </data>
   <data name="VaultOpenFailed" xml:space="preserve">
     <value>Asura は {store} を開けませんでした。Asura を再起動してから、もう一度お試しください。</value>
   </data>
   <data name="VaultPassphraseStatus" xml:space="preserve">
-    <value>認証情報は保管庫のパスフレーズで暗号化されています。</value>
+    <value>資格情報は保管庫のパスフレーズで暗号化されています。</value>
   </data>
   <data name="VaultPlatformUnsupported" xml:space="preserve">
     <value>Asura はこのオペレーティングシステムにパスワードやキーを保存できません。</value>
@@ -2761,10 +2761,10 @@
     <value>Secret Service を使用するには、Linux と利用可能な secret-tool 実行ファイルが必要です。</value>
   </data>
   <data name="VaultStoredInLoginStatus" xml:space="preserve">
-    <value>認証情報はログイン {store} に保存されています。</value>
+    <value>資格情報はログイン {store} に保存されています。</value>
   </data>
   <data name="VaultStoredInStatus" xml:space="preserve">
-    <value>認証情報は {store} に保存されています。</value>
+    <value>資格情報は {store} に保存されています。</value>
   </data>
   <data name="VaultWindowsOnly" xml:space="preserve">
     <value>{store} は Windows でのみ利用できます。</value>

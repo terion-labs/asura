@@ -13,7 +13,7 @@
     <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
   <data name="CpuCores" xml:space="preserve">
-    <value>{value, select, 1 {1 ядро} other {{cores} ядра}}</value>
+    <value>{category, select, one {{cores} ядро} few {{cores} ядра} many {{cores} ядер} other {{cores} ядра}}</value>
   </data>
   <data name="DurationAbbreviatedDaysHours" xml:space="preserve">
     <value>{days} дн {hours} год</value>

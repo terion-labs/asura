@@ -109,7 +109,7 @@
     <value>Perbarui ke versi {version} dan mulai ulang</value>
   </data>
   <data name="AboutUpdatePreparingRestart" xml:space="preserve">
-    <value>Menutup sesi dan menyimpan status workspace sebelum memulai ulang…</value>
+    <value>Menutup sesi dan menyimpan status ruang kerja sebelum memulai ulang…</value>
   </data>
   <data name="AboutUpdateReady" xml:space="preserve">
     <value>Versi {version} siap. Mulai ulang untuk menerapkannya.</value>
@@ -172,13 +172,13 @@
     <value>Tanya</value>
   </data>
   <data name="AiBaseInstructionsAddedEveryDescription" xml:space="preserve">
-    <value>Instruksi dasar yang ditambahkan ke setiap percakapan agen baru. Workspace atau layar tersimpan dapat menggantinya.</value>
+    <value>Instruksi dasar yang ditambahkan ke setiap percakapan agen baru. Ruang kerja atau layar tersimpan dapat menggantinya.</value>
   </data>
   <data name="AiCapabilityPermissionAccessibleName" xml:space="preserve">
     <value>Izin {name}</value>
   </data>
   <data name="AiChooseAgentDefaultsConnectDescription" xml:space="preserve">
-    <value>Pilih pengaturan default agen, hubungkan penyedia model, dan kelola server MCP. Workspace dan layar tersimpan dapat mengganti pengaturan default agen.</value>
+    <value>Pilih pengaturan default agen, hubungkan penyedia model, dan kelola server MCP. Ruang kerja dan layar tersimpan dapat mengganti pengaturan default agen.</value>
   </data>
   <data name="AiChooseAvailableProviderValidText" xml:space="preserve">
     <value>Pilih penyedia yang tersedia dan model yang valid. Pengaturan default tersimpan setelah keduanya ditetapkan.</value>
@@ -238,7 +238,7 @@
     <value>Izin alat agen default</value>
   </data>
   <data name="AiDefaultEveryWorkspaceAgentDescription" xml:space="preserve">
-    <value>Pengaturan default untuk setiap workspace. Agen menggunakannya kecuali workspace atau layar tersimpan saat ini memiliki pengaturan AI sendiri.</value>
+    <value>Pengaturan default untuk setiap ruang kerja. Agen menggunakannya kecuali ruang kerja atau layar tersimpan saat ini memiliki pengaturan AI sendiri.</value>
   </data>
   <data name="AiDefaultModelLabel" xml:space="preserve">
     <value>Model default</value>
@@ -301,7 +301,7 @@
     <value>Status server MCP · {status}</value>
   </data>
   <data name="AiModelProvidersSharedAllWorkspacesDescription" xml:space="preserve">
-    <value>Penyedia model, dibagikan oleh semua workspace.</value>
+    <value>Penyedia model, dibagikan oleh semua ruang kerja.</value>
   </data>
   <data name="AiModelUsedCompactLongAccessibleName" xml:space="preserve">
     <value>Model yang digunakan untuk memadatkan percakapan AI yang panjang</value>
@@ -373,7 +373,7 @@
     <value>Jika dikonfigurasi, pembuatan judul dijalankan sekali setelah respons pertama selesai.</value>
   </data>
   <data name="AiWorkspacesTheirOwnSettingsLabel" xml:space="preserve">
-    <value>Workspace dengan pengaturannya sendiri</value>
+    <value>Ruang kerja dengan pengaturannya sendiri</value>
   </data>
   <data name="AppearanceAccentFollowSystem" xml:space="preserve">
     <value>Ikuti aksen sistem</value>
@@ -793,7 +793,7 @@
     <value>Tampilkan bilah tab</value>
   </data>
   <data name="AppearanceShowWorkspacesPanelLabel" xml:space="preserve">
-    <value>Tampilkan panel workspace</value>
+    <value>Tampilkan panel ruang kerja</value>
   </data>
   <data name="AppearanceSizeLabel" xml:space="preserve">
     <value>Ukuran</value>
@@ -826,7 +826,7 @@
     <value>Bilah tab di atas</value>
   </data>
   <data name="AppearanceTabsWorkspacesHeading" xml:space="preserve">
-    <value>Tab &amp; workspace</value>
+    <value>Tab &amp; ruang kerja</value>
   </data>
   <data name="AppearanceTerminalBackgroundColorAccessibleName" xml:space="preserve">
     <value>Warna latar belakang terminal</value>
@@ -904,13 +904,13 @@
     <value>Dari mana asal aksen antarmuka.</value>
   </data>
   <data name="AppearanceWhereTabStripSitsDescription" xml:space="preserve">
-    <value>Letak bilah tab, serta cara panel workspace ditata.</value>
+    <value>Letak bilah tab, serta cara panel ruang kerja ditata.</value>
   </data>
   <data name="AppearanceWhereTabStripSitsDescription2" xml:space="preserve">
     <value>Letak bilah tab</value>
   </data>
   <data name="AppearanceWhichEdgeWorkspacesPanelDescription" xml:space="preserve">
-    <value>Di tepi mana panel workspace berada</value>
+    <value>Di tepi mana panel ruang kerja berada</value>
   </data>
   <data name="AppearanceWhichSystemsLookMatchDescription" xml:space="preserve">
     <value>Tampilan sistem mana yang diikuti: kontrol jendela, radius sudut, dan kepadatan.</value>
@@ -919,13 +919,13 @@
     <value>Sudut jendela, kepadatan, dan perilaku antarmuka.</value>
   </data>
   <data name="AppearanceWorkspacesPanelOnLeftAccessibleName" xml:space="preserve">
-    <value>Panel workspace di kiri</value>
+    <value>Panel ruang kerja di kiri</value>
   </data>
   <data name="AppearanceWorkspacesPanelOnRightAccessibleName" xml:space="preserve">
-    <value>Panel workspace di kanan</value>
+    <value>Panel ruang kerja di kanan</value>
   </data>
   <data name="AppearanceWorkspacesPanelPlacementLabel" xml:space="preserve">
-    <value>Penempatan panel workspace</value>
+    <value>Penempatan panel ruang kerja</value>
   </data>
   <data name="ArtifactCount" xml:space="preserve">
     <value>{count, plural, other {# artefak}}</value>
@@ -1111,7 +1111,7 @@
     <value>Digunakan oleh panel browser baru. Jika dinonaktifkan atau tidak ada, panel akan memberi tahu alih-alih menggunakan profil lain.</value>
   </data>
   <data name="BrowserWhetherBrowserPanelsUseDescription" xml:space="preserve">
-    <value>Apakah panel browser yang menggunakan profil Default bawaan berbagi satu sesi di semua workspace atau menyimpan satu sesi untuk masing-masing workspace.</value>
+    <value>Apakah panel browser yang menggunakan profil Default bawaan berbagi satu sesi di semua ruang kerja atau menyimpan satu sesi untuk masing-masing ruang kerja.</value>
   </data>
   <data name="ClearedSnapshots" xml:space="preserve">
     <value>{count, plural, other {# snapshot dihapus.}}</value>
@@ -1150,7 +1150,7 @@
     <value>Kelola koneksi terminal, file, database, dan Kubernetes tersimpan Anda.</value>
   </data>
   <data name="ConnectionsMoveWorkspaceMenuItem" xml:space="preserve">
-    <value>Pindahkan ke Workspace</value>
+    <value>Pindahkan ke Ruang Kerja</value>
   </data>
   <data name="ConnectionsNoMatchesHeading" xml:space="preserve">
     <value>Tidak ada yang cocok</value>
@@ -1165,13 +1165,13 @@
     <value>Koneksi tersimpan</value>
   </data>
   <data name="ConnectionsSharedAllWorkspacesAnyDescription" xml:space="preserve">
-    <value>Dibagikan oleh semua workspace: workspace mana pun dapat membukanya di tab atau panel.</value>
+    <value>Dibagikan oleh semua ruang kerja: ruang kerja mana pun dapat membukanya di tab atau panel.</value>
   </data>
   <data name="ConnectionsTheseKeepConnectionsOnlyDescription" xml:space="preserve">
-    <value>Workspace ini menyimpan koneksinya sendiri. Buka pengaturan workspace untuk melihatnya.</value>
+    <value>Ruang kerja ini menyimpan koneksinya sendiri. Buka pengaturan ruang kerja untuk melihatnya.</value>
   </data>
   <data name="ConnectionsWorkspacesTheirOwnConnectionsLabel" xml:space="preserve">
-    <value>Workspace dengan koneksinya sendiri</value>
+    <value>Ruang kerja dengan koneksinya sendiri</value>
   </data>
   <data name="DataCurrentSessionHistoryPrivacyAccessibleName" xml:space="preserve">
     <value>Privasi riwayat sesi saat ini</value>

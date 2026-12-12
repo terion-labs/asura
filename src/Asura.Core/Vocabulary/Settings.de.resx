@@ -184,7 +184,7 @@
     <value>Wählen Sie einen verfügbaren Anbieter und ein gültiges Modell. Der Standard wird gespeichert, sobald beides festgelegt ist.</value>
   </data>
   <data name="AiChooseCredentialBindingAboveText" xml:space="preserve">
-    <value>Wählen Sie oben eine Anmeldedaten-Zuordnung.</value>
+    <value>Wählen Sie oben eine Zugangsdaten-Zuordnung.</value>
   </data>
   <data name="AiChooseHowMuchAgentDescription" xml:space="preserve">
     <value>Wählen Sie, wie viel vom Agenten-Verlauf aufbewahrt werden soll, oder exportieren Sie ein Protokoll vergangener Ausführungen.</value>
@@ -196,7 +196,7 @@
     <value>Anbieter auswählen</value>
   </data>
   <data name="AiChooseServerSettingError" xml:space="preserve">
-    <value>Wählen Sie die Server-Einstellung, die diese Anmeldedaten ausfüllen.</value>
+    <value>Wählen Sie die Server-Einstellung, die diese Zugangsdaten ausfüllen.</value>
   </data>
   <data name="AiChooseServerSettingWatermark" xml:space="preserve">
     <value>Server und Einstellung auswählen</value>
@@ -220,7 +220,7 @@
     <value>Verbundene Server</value>
   </data>
   <data name="AiCredentialBindingLabel" xml:space="preserve">
-    <value>Anmeldedaten-Zuordnung</value>
+    <value>Zugangsdaten-Zuordnung</value>
   </data>
   <data name="AiDefaultAIModelAccessibleName" xml:space="preserve">
     <value>Standard-KI-Modell</value>
@@ -280,19 +280,19 @@
     <value>Lange Konversationen werden automatisch komprimiert, bevor das Kontextlimit des Anbieters erreicht wird.</value>
   </data>
   <data name="AiMCPCredentialBindingAccessibleName" xml:space="preserve">
-    <value>MCP-Anmeldedaten-Zuordnung</value>
+    <value>MCP-Zugangsdaten-Zuordnung</value>
   </data>
   <data name="AiMCPCredentialKindAccessibleName" xml:space="preserve">
-    <value>Art der MCP-Anmeldedaten</value>
+    <value>Art der MCP-Zugangsdaten</value>
   </data>
   <data name="AiMCPCredentialLabelAccessibleName" xml:space="preserve">
-    <value>Bezeichnung der MCP-Anmeldedaten</value>
+    <value>Bezeichnung der MCP-Zugangsdaten</value>
   </data>
   <data name="AiMCPCredentialValueAccessibleName" xml:space="preserve">
-    <value>Wert der MCP-Anmeldedaten</value>
+    <value>Wert der MCP-Zugangsdaten</value>
   </data>
   <data name="AiMcpCredentialDescription" xml:space="preserve">
-    <value>Speichern Sie Anmeldedaten für einen gespeicherten MCP-Server. Die Werte bleiben in {store}.</value>
+    <value>Speichern Sie Zugangsdaten für einen gespeicherten MCP-Server. Die Werte bleiben in {store}.</value>
   </data>
   <data name="AiMcpServerAccessibleName" xml:space="preserve">
     <value>MCP-Server {name}</value>
@@ -349,10 +349,10 @@
     <value>Server, die der Agent aufrufen kann. Jeder listet die angebotenen Tools auf; aktivieren Sie nur die gewünschten.</value>
   </data>
   <data name="AiStoreAIProviderCredentialAccessibleName" xml:space="preserve">
-    <value>KI-Anbieter-Anmeldedaten speichern</value>
+    <value>KI-Anbieter-Zugangsdaten speichern</value>
   </data>
   <data name="AiStoreMCPCredentialHeading" xml:space="preserve">
-    <value>MCP-Anmeldedaten speichern</value>
+    <value>MCP-Zugangsdaten speichern</value>
   </data>
   <data name="AiSystemPromptHeading" xml:space="preserve">
     <value>System-Prompt</value>
@@ -1129,7 +1129,7 @@
     <value>Verbindung hinzufügen…</value>
   </data>
   <data name="ConnectionsCredentialsStayIn" xml:space="preserve">
-    <value>Anmeldedaten für gespeicherte Verbindungen bleiben in {store}.</value>
+    <value>Zugangsdaten für gespeicherte Verbindungen bleiben in {store}.</value>
   </data>
   <data name="ConnectionsDeleteConnectionTooltip" xml:space="preserve">
     <value>Verbindung löschen</value>
@@ -1177,7 +1177,7 @@
     <value>Aktueller Datenschutz für den Sitzungsverlauf</value>
   </data>
   <data name="DataExportSupportInformationWithoutDescription" xml:space="preserve">
-    <value>Supportinformationen ohne Terminalinhalte, Befehle, Anmeldedaten oder Umgebungswerte exportieren.</value>
+    <value>Supportinformationen ohne Terminalinhalte, Befehle, Zugangsdaten oder Umgebungswerte exportieren.</value>
   </data>
   <data name="DataGettingStartedLocalPrivacyLabel" xml:space="preserve">
     <value>Erste Schritte &amp; lokaler Datenschutz</value>
@@ -1330,7 +1330,7 @@
     <value>Status des Diagnoseexports: {message}</value>
   </data>
   <data name="DiagnosticsTerminalContentsCommandsCredentialsFootnote" xml:space="preserve">
-    <value>Terminalinhalte, Befehle, Anmeldedaten, Umgebungswerte und andere Secrets werden dem Paket niemals hinzugefügt.</value>
+    <value>Terminalinhalte, Befehle, Zugangsdaten, Umgebungswerte und andere Geheimnisse werden dem Paket niemals hinzugefügt.</value>
   </data>
   <data name="DiagnosticsTooLarge" xml:space="preserve">
     <value>Die ausgewählten Diagnosedaten überschreiten das sichere Größenlimit für den Export.</value>

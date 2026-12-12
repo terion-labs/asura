@@ -397,7 +397,7 @@
     <value>{kind} · {storage} · Оновлено: {updated}</value>
   </data>
   <data name="CredentialDependentAiProvider" xml:space="preserve">
-    <value>ШІ-провайдер {name}</value>
+    <value>AI-постачальник {name}</value>
   </data>
   <data name="CredentialDependentBrowserProfile" xml:space="preserve">
     <value>профіль браузера {name}</value>
@@ -409,7 +409,7 @@
     <value>база даних {name}</value>
   </data>
   <data name="CredentialDependentFileProvider" xml:space="preserve">
-    <value>файловий провайдер {name}</value>
+    <value>файловий постачальник {name}</value>
   </data>
   <data name="CredentialDependentKubernetesConnection" xml:space="preserve">
     <value>з’єднання Kubernetes {name}</value>
@@ -535,7 +535,7 @@
     <value>Asura не змогла зберегти облікові дані. Переконайтеся, що {store} розблоковано, і повторіть спробу.</value>
   </data>
   <data name="CredentialScopeAiProvider" xml:space="preserve">
-    <value>Для ШІ-провайдера</value>
+    <value>Для AI-постачальника</value>
   </data>
   <data name="CredentialScopeBrowserProfile" xml:space="preserve">
     <value>Для профілю браузера</value>
@@ -1372,7 +1372,7 @@
     <value>Підключення {name} скасовано.</value>
   </data>
   <data name="NetworkVpnConnectingPacketRouteProgress" xml:space="preserve">
-    <value>Підключення {name} до пакетного маршруту робочої області…</value>
+    <value>Підключення {name} до пакетного маршруту робочого простору…</value>
   </data>
   <data name="NetworkVpnConnectingUserspaceProgress" xml:space="preserve">
     <value>Підключення {name} через мережу простору користувача на рівні програми…</value>
@@ -1384,13 +1384,13 @@
     <value>Вбудований рушій {name} відсутній або недійсний. Перевстановіть або оновіть Asura.</value>
   </data>
   <data name="NetworkVpnIsolatedNeedsGateway" xml:space="preserve">
-    <value>Ізольовані підключення робочої області мають використовувати пакетний шлюз хоста. Програмне забезпечення VPN усередині образу робочої області не потрібне.</value>
+    <value>Ізольовані підключення робочого простору мають використовувати пакетний шлюз хоста. Програмне забезпечення VPN усередині образу робочого простору не потрібне.</value>
   </data>
   <data name="NetworkVpnKillSwitchDisarmFailed" xml:space="preserve">
-    <value>Аварійний вимикач VPN робочої області не зміг відновити прямий вихідний трафік ізольованого середовища.</value>
+    <value>Аварійний вимикач VPN робочого простору не зміг відновити прямий вихідний трафік ізольованого середовища.</value>
   </data>
   <data name="NetworkVpnPacketRouteFailed" xml:space="preserve">
-    <value>{name} не зміг встановити пакетний маршрут робочої області.</value>
+    <value>{name} не зміг встановити пакетний маршрут робочого простору.</value>
   </data>
   <data name="NetworkVpnProcessStartFailed" xml:space="preserve">
     <value>Не вдалося запустити процес {name} у просторі користувача.</value>
@@ -1417,10 +1417,10 @@
     <value>Додати маршрут</value>
   </data>
   <data name="NetworkingDefaultGroupDescription" xml:space="preserve">
-    <value>Використовується кожною робочою областю, якщо не перевизначено її власними налаштуваннями.</value>
+    <value>Використовується кожним робочим простором, якщо не перевизначено його власними налаштуваннями.</value>
   </data>
   <data name="NetworkingDefaultGroupHeading" xml:space="preserve">
-    <value>За замовчуванням для робочих областей</value>
+    <value>За замовчуванням для робочих просторів</value>
   </data>
   <data name="NetworkingDefaultRouteDescription" xml:space="preserve">
     <value>«Прямий» використовує власну мережу цього комп’ютера.</value>
@@ -1441,13 +1441,13 @@
     <value>Видалити маршрут…</value>
   </data>
   <data name="NetworkingDescription" xml:space="preserve">
-    <value>Спрямовуйте трафік робочої області через збережений проксі або VPN. Кожна робоча область використовує маршрут за замовчуванням нижче або вибирає власний.</value>
+    <value>Спрямовуйте трафік робочого простору через збережений проксі або VPN. Кожен робочий простір використовує маршрут за замовчуванням нижче або вибирає власний.</value>
   </data>
   <data name="NetworkingHeading" xml:space="preserve">
     <value>Мережа</value>
   </data>
   <data name="NetworkingKillSwitchDescription" xml:space="preserve">
-    <value>Блокувати маршрутизований трафік у разі збою маршруту замість прямого підключення. Програми, що ігнорують налаштування проксі, не обмежуються; ізолюйте робочу область, якщо потрібно обмежити кожен процес.</value>
+    <value>Блокувати маршрутизований трафік у разі збою маршруту замість прямого підключення. Програми, що ігнорують налаштування проксі, не обмежуються; ізолюйте робочий простір, якщо потрібно обмежити кожен процес.</value>
   </data>
   <data name="NetworkingKillSwitchLabel" xml:space="preserve">
     <value>Аварійний вимикач</value>
@@ -1456,31 +1456,31 @@
     <value>Аварійний вимикач за замовчуванням</value>
   </data>
   <data name="NetworkingMoveRouteToWorkspace" xml:space="preserve">
-    <value>Перемістити до робочої області</value>
+    <value>Перемістити до робочого простору</value>
   </data>
   <data name="NetworkingNewRouteTooltip" xml:space="preserve">
     <value>Новий маршрут…</value>
   </data>
   <data name="NetworkingNoRoutesText" xml:space="preserve">
-    <value>Додайте проксі або VPN, а потім виберіть його за замовчуванням або запропонуйте робочій області.</value>
+    <value>Додайте проксі або VPN, а потім виберіть його за замовчуванням або запропонуйте робочому простору.</value>
   </data>
   <data name="NetworkingNoRoutesTitle" xml:space="preserve">
     <value>Маршрутів ще немає</value>
   </data>
   <data name="NetworkingOwnRoutesWorkspacesDescription" xml:space="preserve">
-    <value>Вони зберігають маршрути, доступні лише для них. Відкрийте налаштування мережі робочої області, щоб переглянути їх.</value>
+    <value>Вони зберігають маршрути, доступні лише для них. Відкрийте налаштування мережі робочого простору, щоб переглянути їх.</value>
   </data>
   <data name="NetworkingOwnRoutesWorkspacesLabel" xml:space="preserve">
-    <value>Робочі області з власними маршрутами</value>
+    <value>Робочі простори з власними маршрутами</value>
   </data>
   <data name="NetworkingOwnSettingsWorkspacesDescription" xml:space="preserve">
     <value>Вони мають власні налаштування мережі, тому зміни тут на них не впливають.</value>
   </data>
   <data name="NetworkingOwnSettingsWorkspacesLabel" xml:space="preserve">
-    <value>Робочі області з власними налаштуваннями</value>
+    <value>Робочі простори з власними налаштуваннями</value>
   </data>
   <data name="NetworkingRoutesDescription" xml:space="preserve">
-    <value>Збережені проксі та VPN, які можна запропонувати кожній робочій області. Облікові дані залишаються у сховищі {store}.</value>
+    <value>Збережені проксі та VPN, які можна запропонувати кожному робочому простору. Облікові дані залишаються у сховищі {store}.</value>
   </data>
   <data name="NetworkingRoutesHeading" xml:space="preserve">
     <value>Маршрути</value>
@@ -1672,7 +1672,7 @@
     <value>Протокол проксі</value>
   </data>
   <data name="ProxyReadyDetail" xml:space="preserve">
-    <value>Проксі пройшов перевірку на цьому комп’ютері. Приєднання ізольованої робочої області перевіряється після вибору маршруту в робочій області.</value>
+    <value>Проксі пройшов перевірку на цьому комп’ютері. Приєднання ізольованого робочого простору перевіряється після вибору маршруту в робочому просторі.</value>
   </data>
   <data name="ProxyUsernameFieldName" xml:space="preserve">
     <value>Ім’я користувача проксі</value>
@@ -1765,7 +1765,7 @@
     <value>Переглянути ключ хоста…</value>
   </data>
   <data name="RouteAlreadyConnectedDetail" xml:space="preserve">
-    <value>Робоча область підключена з цими налаштуваннями Tailscale. Її автентифікований сеанс активний; додатковий вхід не потрібен.</value>
+    <value>Робочий простір підключений з цими налаштуваннями Tailscale. Його автентифікований сеанс активний; додатковий вхід не потрібен.</value>
   </data>
   <data name="RouteAlreadyConnectedStatus" xml:space="preserve">
     <value>Маршрут уже підключено</value>
@@ -1774,7 +1774,7 @@
     <value>Asura не вдалося підключитися. Перевірте налаштування маршруту, а потім спробуйте ще раз.</value>
   </data>
   <data name="RouteConnectionTestUnavailable" xml:space="preserve">
-    <value>Перевірка підключення недоступна, доки не зможе використовувати активний мережевий маршрут робочої області.</value>
+    <value>Перевірка підключення недоступна, доки не зможе використовувати активний мережевий маршрут робочого простору.</value>
   </data>
   <data name="RouteCredentialDetailsUnavailable" xml:space="preserve">
     <value>Сховищу {store} не вдалося надати відомості про облікові дані для цього маршруту.</value>
@@ -1807,7 +1807,7 @@
     <value>Проксі SOCKS5, HTTP або HTTPS.</value>
   </data>
   <data name="RouteKindTailscaleDescription" xml:space="preserve">
-    <value>Вихідний вузол Tailscale для трафіку робочої області.</value>
+    <value>Вихідний вузол Tailscale для трафіку робочого простору.</value>
   </data>
   <data name="RouteKindWireGuardDescription" xml:space="preserve">
     <value>Конфігурація клієнта WireGuard, збережена у сховищі {store}.</value>
@@ -2203,7 +2203,7 @@
     <value>Ім’я користувача тунелю</value>
   </data>
   <data name="TurnOffWorkspaceRouteName" xml:space="preserve">
-    <value>Вимкнути маршрут робочої області</value>
+    <value>Вимкнути маршрут робочого простору</value>
   </data>
   <data name="UnsupportedUrlParameterUnnamed" xml:space="preserve">
     <value>Драйвер {engine} у цій збірці не може використовувати параметр в URL. Запишіть підключення у вигляді пар «ключ=значення».</value>
@@ -2275,7 +2275,7 @@
     <value>Робочий каталог</value>
   </data>
   <data name="WorkspaceNetworkStatusName" xml:space="preserve">
-    <value>Стан мережі робочої області: {status}</value>
+    <value>Стан мережі робочого простору: {status}</value>
   </data>
   <data name="WslDistributionLabel" xml:space="preserve">
     <value>Дистрибутив</value>

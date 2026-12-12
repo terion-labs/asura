@@ -109,7 +109,7 @@
     <value>อัปเดตเป็นเวอร์ชัน {version} แล้วรีสตาร์ต</value>
   </data>
   <data name="AboutUpdatePreparingRestart" xml:space="preserve">
-    <value>กำลังปิดเซสชันและบันทึกสถานะเวิร์กสเปซก่อนรีสตาร์ต…</value>
+    <value>กำลังปิดเซสชันและบันทึกสถานะพื้นที่ทำงานก่อนรีสตาร์ต…</value>
   </data>
   <data name="AboutUpdateReady" xml:space="preserve">
     <value>เวอร์ชัน {version} พร้อมแล้ว รีสตาร์ตเพื่อติดตั้งการอัปเดต</value>
@@ -172,13 +172,13 @@
     <value>ถามก่อน</value>
   </data>
   <data name="AiBaseInstructionsAddedEveryDescription" xml:space="preserve">
-    <value>คำสั่งพื้นฐานที่จะเพิ่มเข้าไปในการสนทนาใหม่ของเอเจนต์ทุกครั้ง เวิร์กสเปซหรือหน้าจอที่บันทึกไว้สามารถแทนที่ค่านี้ได้</value>
+    <value>คำสั่งพื้นฐานที่จะเพิ่มเข้าไปในการสนทนาใหม่ของเอเจนต์ทุกครั้ง พื้นที่ทำงานหรือหน้าจอที่บันทึกไว้สามารถแทนที่ค่านี้ได้</value>
   </data>
   <data name="AiCapabilityPermissionAccessibleName" xml:space="preserve">
     <value>สิทธิ์ {name}</value>
   </data>
   <data name="AiChooseAgentDefaultsConnectDescription" xml:space="preserve">
-    <value>เลือกค่าเริ่มต้นของเอเจนต์ เชื่อมต่อผู้ให้บริการโมเดล และจัดการเซิร์ฟเวอร์ MCP เวิร์กสเปซและหน้าจอที่บันทึกไว้สามารถแทนที่ค่าเริ่มต้นของเอเจนต์ได้</value>
+    <value>เลือกค่าเริ่มต้นของเอเจนต์ เชื่อมต่อผู้ให้บริการโมเดล และจัดการเซิร์ฟเวอร์ MCP พื้นที่ทำงานและหน้าจอที่บันทึกไว้สามารถแทนที่ค่าเริ่มต้นของเอเจนต์ได้</value>
   </data>
   <data name="AiChooseAvailableProviderValidText" xml:space="preserve">
     <value>เลือกผู้ให้บริการที่พร้อมใช้งานและโมเดลที่ถูกต้อง ระบบจะบันทึกค่าเริ่มต้นเมื่อกำหนดครบทั้งสองอย่าง</value>
@@ -238,7 +238,7 @@
     <value>สิทธิ์เครื่องมือเริ่มต้นของเอเจนต์</value>
   </data>
   <data name="AiDefaultEveryWorkspaceAgentDescription" xml:space="preserve">
-    <value>ค่าเริ่มต้นสำหรับทุกเวิร์กสเปซ เอเจนต์จะใช้ค่านี้เว้นแต่เวิร์กสเปซปัจจุบันหรือหน้าจอที่บันทึกไว้จะมีการตั้งค่า AI ของตัวเอง</value>
+    <value>ค่าเริ่มต้นสำหรับทุกพื้นที่ทำงาน เอเจนต์จะใช้ค่านี้เว้นแต่พื้นที่ทำงานปัจจุบันหรือหน้าจอที่บันทึกไว้จะมีการตั้งค่า AI ของตัวเอง</value>
   </data>
   <data name="AiDefaultModelLabel" xml:space="preserve">
     <value>โมเดลเริ่มต้น</value>
@@ -301,7 +301,7 @@
     <value>สถานะเซิร์ฟเวอร์ MCP · {status}</value>
   </data>
   <data name="AiModelProvidersSharedAllWorkspacesDescription" xml:space="preserve">
-    <value>ผู้ให้บริการโมเดล ใช้ร่วมกันในทุกเวิร์กสเปซ</value>
+    <value>ผู้ให้บริการโมเดล ใช้ร่วมกันในทุกพื้นที่ทำงาน</value>
   </data>
   <data name="AiModelUsedCompactLongAccessibleName" xml:space="preserve">
     <value>โมเดลที่ใช้ย่อการสนทนา AI ที่ยาว</value>
@@ -373,7 +373,7 @@
     <value>เมื่อตั้งค่าไว้ ระบบจะสร้างชื่อเรื่องหนึ่งครั้งหลังจากคำตอบแรกเสร็จสมบูรณ์</value>
   </data>
   <data name="AiWorkspacesTheirOwnSettingsLabel" xml:space="preserve">
-    <value>เวิร์กสเปซที่มีการตั้งค่าของตัวเอง</value>
+    <value>พื้นที่ทำงานที่มีการตั้งค่าของตัวเอง</value>
   </data>
   <data name="AppearanceAccentFollowSystem" xml:space="preserve">
     <value>ตามสีเน้นของระบบ</value>
@@ -793,7 +793,7 @@
     <value>แสดงแถบแท็บ</value>
   </data>
   <data name="AppearanceShowWorkspacesPanelLabel" xml:space="preserve">
-    <value>แสดงแผงเวิร์กสเปซ</value>
+    <value>แสดงแผงพื้นที่ทำงาน</value>
   </data>
   <data name="AppearanceSizeLabel" xml:space="preserve">
     <value>ขนาด</value>
@@ -826,7 +826,7 @@
     <value>แถบแท็บอยู่ด้านบน</value>
   </data>
   <data name="AppearanceTabsWorkspacesHeading" xml:space="preserve">
-    <value>แท็บและเวิร์กสเปซ</value>
+    <value>แท็บและพื้นที่ทำงาน</value>
   </data>
   <data name="AppearanceTerminalBackgroundColorAccessibleName" xml:space="preserve">
     <value>สีพื้นหลังเทอร์มินัล</value>
@@ -904,13 +904,13 @@
     <value>แหล่งที่มาของสีเน้นอินเทอร์เฟซ</value>
   </data>
   <data name="AppearanceWhereTabStripSitsDescription" xml:space="preserve">
-    <value>ตำแหน่งของแถบแท็บ รวมถึงการจัดวางแผงเวิร์กสเปซ</value>
+    <value>ตำแหน่งของแถบแท็บ รวมถึงการจัดวางแผงพื้นที่ทำงาน</value>
   </data>
   <data name="AppearanceWhereTabStripSitsDescription2" xml:space="preserve">
     <value>ตำแหน่งของแถบแท็บ</value>
   </data>
   <data name="AppearanceWhichEdgeWorkspacesPanelDescription" xml:space="preserve">
-    <value>ขอบด้านที่วางแผงเวิร์กสเปซ</value>
+    <value>ขอบด้านที่วางแผงพื้นที่ทำงาน</value>
   </data>
   <data name="AppearanceWhichSystemsLookMatchDescription" xml:space="preserve">
     <value>สไตล์ระบบที่ต้องการอิงตาม ทั้งปุ่มควบคุมหน้าต่าง รัศมีมุม และความหนาแน่น</value>
@@ -919,13 +919,13 @@
     <value>มุมหน้าต่าง ความหนาแน่น และพฤติกรรมของอินเทอร์เฟซ</value>
   </data>
   <data name="AppearanceWorkspacesPanelOnLeftAccessibleName" xml:space="preserve">
-    <value>แผงเวิร์กสเปซอยู่ด้านซ้าย</value>
+    <value>แผงพื้นที่ทำงานอยู่ด้านซ้าย</value>
   </data>
   <data name="AppearanceWorkspacesPanelOnRightAccessibleName" xml:space="preserve">
-    <value>แผงเวิร์กสเปซอยู่ด้านขวา</value>
+    <value>แผงพื้นที่ทำงานอยู่ด้านขวา</value>
   </data>
   <data name="AppearanceWorkspacesPanelPlacementLabel" xml:space="preserve">
-    <value>ตำแหน่งแผงเวิร์กสเปซ</value>
+    <value>ตำแหน่งแผงพื้นที่ทำงาน</value>
   </data>
   <data name="ArtifactCount" xml:space="preserve">
     <value>{count, plural, other {# อาร์ติแฟกต์}}</value>
@@ -1111,7 +1111,7 @@
     <value>ใช้โดยแผงเบราว์เซอร์ใหม่ หากปิดใช้งานหรือไม่มีอยู่ แผงจะแจ้งให้ทราบแทนการใช้โปรไฟล์อื่น</value>
   </data>
   <data name="BrowserWhetherBrowserPanelsUseDescription" xml:space="preserve">
-    <value>กำหนดให้แผงเบราว์เซอร์ที่ใช้โปรไฟล์เริ่มต้นในตัวแชร์เซสชันเดียวกันข้ามเวิร์กสเปซ หรือแยกเซสชันสำหรับแต่ละเวิร์กสเปซ</value>
+    <value>กำหนดให้แผงเบราว์เซอร์ที่ใช้โปรไฟล์เริ่มต้นในตัวแชร์เซสชันเดียวกันข้ามพื้นที่ทำงาน หรือแยกเซสชันสำหรับแต่ละพื้นที่ทำงาน</value>
   </data>
   <data name="ClearedSnapshots" xml:space="preserve">
     <value>{count, plural, other {ล้างสแนปช็อต # รายการแล้ว}}</value>
@@ -1150,7 +1150,7 @@
     <value>จัดการการเชื่อมต่อเทอร์มินัล ไฟล์ ฐานข้อมูล และ Kubernetes ที่บันทึกไว้</value>
   </data>
   <data name="ConnectionsMoveWorkspaceMenuItem" xml:space="preserve">
-    <value>ย้ายไปยังเวิร์กสเปซ</value>
+    <value>ย้ายไปยังพื้นที่ทำงาน</value>
   </data>
   <data name="ConnectionsNoMatchesHeading" xml:space="preserve">
     <value>ไม่พบรายการที่ตรงกัน</value>
@@ -1165,13 +1165,13 @@
     <value>การเชื่อมต่อที่บันทึกไว้</value>
   </data>
   <data name="ConnectionsSharedAllWorkspacesAnyDescription" xml:space="preserve">
-    <value>ใช้ร่วมกันในทุกเวิร์กสเปซ: เวิร์กสเปซใดก็สามารถเปิดได้ในแท็บหรือแผง</value>
+    <value>ใช้ร่วมกันในทุกพื้นที่ทำงาน: พื้นที่ทำงานใดก็สามารถเปิดได้ในแท็บหรือแผง</value>
   </data>
   <data name="ConnectionsTheseKeepConnectionsOnlyDescription" xml:space="preserve">
-    <value>เวิร์กสเปซเหล่านี้เก็บการเชื่อมต่อของตัวเองไว้ เปิดการตั้งค่าของเวิร์กสเปซเพื่อดูรายการ</value>
+    <value>พื้นที่ทำงานเหล่านี้เก็บการเชื่อมต่อของตัวเองไว้ เปิดการตั้งค่าของพื้นที่ทำงานเพื่อดูรายการ</value>
   </data>
   <data name="ConnectionsWorkspacesTheirOwnConnectionsLabel" xml:space="preserve">
-    <value>เวิร์กสเปซที่มีการเชื่อมต่อของตัวเอง</value>
+    <value>พื้นที่ทำงานที่มีการเชื่อมต่อของตัวเอง</value>
   </data>
   <data name="DataCurrentSessionHistoryPrivacyAccessibleName" xml:space="preserve">
     <value>ความเป็นส่วนตัวของประวัติเซสชันปัจจุบัน</value>
